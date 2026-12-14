@@ -40,8 +40,6 @@ jobs:
       RELEASE_TAG: ${{ github.event_name == 'workflow_dispatch' && inputs.release_tag || github.ref_name }}
     steps:
       - uses: actions/checkout@v5
-        with:
-          ref: refs/tags/${{ env.RELEASE_TAG }}
       - uses: actions/setup-node@v5
         with:
           node-version: 22
@@ -63,7 +61,7 @@ jobs:
           $installer = Get-Item "src-electron/target/PianoGame-Electron-*-x64-setup.exe" -ErrorAction Stop
           gh release view $env:RELEASE_TAG --json tagName
           if ($LASTEXITCODE -ne 0) {
-            gh release create $env:RELEASE_TAG --verify-tag --generate-notes --prerelease="$($env:RELEASE_TAG.Contains('-').ToString().ToLowerInvariant())"
+            gh release create $env:RELEASE_TAG --target $env:GITHUB_SHA --generate-notes --prerelease="$($env:RELEASE_TAG.Contains('-').ToString().ToLowerInvariant())"
             if ($LASTEXITCODE -ne 0) {
               gh release view $env:RELEASE_TAG --json tagName
               if ($LASTEXITCODE -ne 0) { throw "Release unavailable" }
