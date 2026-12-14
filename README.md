@@ -117,9 +117,14 @@ npm run tauri:android:build    # Build Android APKs
 
 ### Electron builds
 
+On Windows x64, choose the **PianoGame-Electron** installer for USB MIDI. Open Settings → Music Devices, select your MIDI input and try Free Play. If the device is missing, reconnect it and retry. Changing your default browser has no effect on the desktop runtime.
+
+The Windows Electron and Tauri builds can coexist. Each keeps its own local library, profiles and scores. Keep the Tauri installation and its data if you need your existing progress. You can import the original MIDI or MusicXML files into Electron. Profiles and scores do not transfer automatically.
+
 The Electron build compiles the app with Vite in electron mode first (`electron:build`), then packages it with electron-builder:
 
 ```sh
+npm ci --prefix src-electron # Install desktop dependencies from the lockfile
 npm run electron:dist:win    # Build Windows installer (NSIS)
 npm run electron:dist:mac    # Build macOS DMG
 npm run electron:dist:linux  # Build Linux packages (AppImage, deb, rpm)

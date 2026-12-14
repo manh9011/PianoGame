@@ -3,11 +3,11 @@ import { onBeforeUnmount, onMounted, ref } from 'vue'
 import { useI18n } from 'vue-i18n'
 import { usePlayerStore } from '../../stores/playerStore'
 import { useSettingsStore } from '../../stores/settingsStore'
-import { layoutNotes } from '../../modules/render/pianoRollLayout'
+import { getRollAnnotationBottom, getRollNoteLabelFontSize, layoutNotes } from '../../modules/render/pianoRollLayout'
 import type { LaidOutNote } from '../../modules/render/pianoRollLayout'
 import { createPianoKeys, WHITE_KEY_COUNT } from '../../modules/render/pianoGeometry'
 import { drawStableFallingNoteSprite, paintFallingNoteDirect } from '../../modules/render/fallingNoteSprites'
-import { formatKeySignature, getNoteLabel, isBlackNote, notePitchClass } from '../../modules/render/pianoLabels'
+import { fingerBadgeColor, formatKeySignature, getNoteLabel, isBlackNote, notePitchClass } from '../../modules/render/pianoLabels'
 import { FLAT_GRAY, MISSED_NOTE_COLOR, TRACK_INVISIBLE_COLOR } from '../../modules/game/trackProperties'
 import { HAND_COLORS, HAND_HIT_COLORS } from '../../modules/game/handAssignment'
 import { drawRollHitLine, ROLL_HIT_LINE_HEIGHT as HIT_LINE_HEIGHT } from '../../modules/render/hitLineRenderer'
@@ -470,30 +470,15 @@ function drawNote(ctx: CanvasRenderingContext2D, note: LaidOutNote<SessionNote>)
   const fillColor = color(note)
 
   drawNoteBody(ctx, note, x, y, w, h, fillColor)
-  if (settings.showFingerHints && note.finger && settings.noteLabelMode !== 'finger-hint') drawFingerBadge(ctx, note, true)
 }
 
-function fingerBadgeColor(finger?: number | null) {
-  if (!settings.showColoredFingerHints) return '#ffffff'
-  switch (finger) {
-    case 1: return '#22C55E'
-    case 2: return '#FACC15'
-    case 3: return '#A855F7'
-    case 4: return '#3B82F6'
-    case 5: return '#EF4444'
-    default: return '#ffffff'
-  }
-}
-
-function drawFingerBadge(ctx: CanvasRenderingContext2D, note: LaidOutNote<SessionNote>, belowNote = false) {
+function drawFingerBadge(ctx: CanvasRenderingContext2D, note: LaidOutNote<SessionNote>, bottom: number) {
   const radius = Math.max(9, Math.min(15, note.width * 0.32))
   const x = note.x + note.width / 2
-  const y = belowNote
-    ? note.initialY + radius + 6
-    : Math.max(note.y - note.height + radius + 4, note.initialY - radius - 5)
+  const y = bottom - radius
   const size = radius * 2
   ctx.save()
-  ctx.fillStyle = fingerBadgeColor(note.finger)
+  ctx.fillStyle = fingerBadgeColor(note.finger, settings.showColoredFingerHints)
   ctx.strokeStyle = 'rgba(0,0,0,0.75)'
   ctx.lineWidth = 2
   ctx.beginPath()
@@ -512,20 +497,17 @@ function drawFingerBadge(ctx: CanvasRenderingContext2D, note: LaidOutNote<Sessio
   ctx.restore()
 }
 
-function drawNoteLabel(ctx: CanvasRenderingContext2D, note: LaidOutNote<SessionNote>, text: string) {
-  const baseFontSize = 16
-  const fontSize = baseFontSize + settings.noteLabelSize * 2
+function drawNoteLabel(ctx: CanvasRenderingContext2D, note: LaidOutNote<SessionNote>, text: string, y: number, fontSize: number) {
   ctx.save()
   ctx.font = `600 ${fontSize}px sans-serif`
   ctx.textAlign = 'center'
-  ctx.textBaseline = 'middle'
+  ctx.textBaseline = 'bottom'
   ctx.lineJoin = 'round'
   ctx.miterLimit = 2
   ctx.lineWidth = 3
   ctx.strokeStyle = 'rgba(0,0,0,0.82)'
   ctx.fillStyle = '#ffffff'
   const x = note.x + note.width / 2
-  const y = note.initialY - 6
   ctx.strokeText(text, x, y)
   ctx.fillText(text, x, y)
   ctx.restore()
@@ -595,25 +577,6 @@ function draw(frameProfile: PlaybackProfilerContext | null) {
         drawNote(ctx, note)
       }
     })
-    if (settings.showNoteLabels) {
-      let labelsDrawn = 0
-      measurePlaybackSpan(frameProfile, 'frame.drawLabels', () => {
-        const keyAccidentals = currentKeySignatureAccidentals(session)
-        for (const note of visibleNotes) {
-          if (settings.noteLabelMode === 'finger-hint') {
-            if (!note.finger) continue
-            labelsDrawn += 1
-            drawFingerBadge(ctx, note, false)
-            continue
-          }
-          const text = getNoteLabel(settings.noteLabelMode, note.noteId, keyAccidentals)
-          if (!text) continue
-          labelsDrawn += 1
-          drawNoteLabel(ctx, note, text)
-        }
-      })
-      setPlaybackGauge(frameProfile, 'labelsDrawn', labelsDrawn)
-    }
   }
 
   setPlaybackGauge(frameProfile, 'visibleNotes', visibleNotes.length)
@@ -632,6 +595,27 @@ function draw(frameProfile: PlaybackProfilerContext | null) {
         end: note.end,
       })), session.currentUs, logicalHeight, 0, settings.advancedReduceAnimations)
     })
+    if (settings.showNoteLabels || settings.showFingerHints) {
+      let labelsDrawn = 0
+      measurePlaybackSpan(frameProfile, 'frame.drawLabels', () => {
+        const keyAccidentals = currentKeySignatureAccidentals(session)
+        const fontSize = getRollNoteLabelFontSize(settings.noteLabelSize)
+        const fingerLabels = settings.noteLabelMode === 'finger-hint'
+        for (const note of visibleNotes) {
+          const bottom = getRollAnnotationBottom(note.y, logicalHeight)
+          const text = settings.showNoteLabels && !fingerLabels ? getNoteLabel(settings.noteLabelMode, note.noteId, keyAccidentals) : null
+          if (text) {
+            labelsDrawn += 1
+            drawNoteLabel(ctx, note, text, bottom, fontSize)
+          }
+          if (note.finger && settings.visibleFingers.includes(note.finger) && (fingerLabels ? settings.showNoteLabels : settings.showFingerHints)) {
+            if (fingerLabels) labelsDrawn += 1
+            drawFingerBadge(ctx, note, text ? bottom - fontSize - 4 : bottom)
+          }
+        }
+      })
+      setPlaybackGauge(frameProfile, 'labelsDrawn', labelsDrawn)
+    }
   }
   publishSpriteCacheStats(frameProfile)
 }

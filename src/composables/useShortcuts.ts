@@ -11,6 +11,7 @@ export function useShortcuts(actions: ShortcutActionMap) {
   const settingsStore = useSettingsStore()
   
   let unbindMidi: (() => void) | null = null
+  let disposed = false
 
   const isFocusInInput = (target: EventTarget | null) => {
     if (!target) return false
@@ -110,8 +111,11 @@ export function useShortcuts(actions: ShortcutActionMap) {
     window.addEventListener('wheel', handleWheel, { passive: false })
     
     try {
-      const access = await requestMidiAccess({ sysex: true })
-      if (access) {
+      const sysex = settingsStore.advancedMidiSysEx
+      const permission = await navigator.permissions?.query({ name: 'midi', sysex } as PermissionDescriptor)
+      if (disposed || permission?.state !== 'granted') return
+      const access = await requestMidiAccess({ sysex })
+      if (access && !disposed) {
         unbindMidi = bindMidiMessageListener(access, (mappedName) => {
           triggerAction(mappedName)
         })
@@ -122,6 +126,7 @@ export function useShortcuts(actions: ShortcutActionMap) {
   })
 
   onUnmounted(() => {
+    disposed = true
     window.removeEventListener('keydown', handleKeydown)
     window.removeEventListener('wheel', handleWheel)
     if (unbindMidi) unbindMidi()

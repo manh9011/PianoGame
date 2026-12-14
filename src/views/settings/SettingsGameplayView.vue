@@ -31,6 +31,7 @@ const labelModes: Array<{ value: LabelMode; labelKey: string }> = [
   { value: 'movable-do', labelKey: 'settings.labelModeOptions.movableDo' },
   { value: 'scale-number', labelKey: 'settings.labelModeOptions.scaleNumber' },
   { value: 'simple', labelKey: 'settings.labelModeOptions.simple' },
+  { value: 'simple-all', labelKey: 'settings.labelModeOptions.simpleAll' },
 ]
 </script>
 
@@ -72,6 +73,9 @@ const labelModes: Array<{ value: LabelMode; labelKey: string }> = [
       </SettingsRow>
       <SettingsRow :title="t('settings.sheetMusic')" :description="t('settings.sheetMusicDescription')">
         <SettingsToggle :model-value="settings.showSheetMusic" @change="settings.patchSettings({ showSheetMusic: $event })" />
+      </SettingsRow>
+      <SettingsRow :title="t('settings.sheetMusicCentered')">
+        <SettingsToggle :model-value="settings.sheetMusicCentered" @change="settings.patchSettings({ sheetMusicCentered: $event })" />
       </SettingsRow>
     </SettingsSection>
 

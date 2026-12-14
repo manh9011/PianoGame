@@ -1,11 +1,14 @@
-import { getKeyboardLabel } from '../pianoLabels'
+import { getKeyboardLabel, getNoteLabel } from '../pianoLabels'
 import { createPianoKeys, WHITE_KEY_COUNT, type PianoKey } from '../pianoGeometry'
 import { isNoteInRange } from '../keyboardRange'
 import { drawKeyboardHitLine, keyboardWhiteKeyTopOffset } from '../hitLineRenderer'
+import { drawReachedNoteLabel, notesStartingBetween } from '../pianoRollLayout'
 import type { LabelMode } from '../../../types/settings'
+import { getRecordLayoutNotes, isRecordTrackVisible } from './recordRenderModel'
 import type { RecordRenderImages, RecordRenderScene, RecordRenderVisualOptions } from './recordRenderModel'
 
 const keys = createPianoKeys()
+const keyByNoteId = new Map(keys.map(key => [key.noteId, key]))
 const whiteKeys = keys.filter(key => !key.black)
 const blackKeys = keys.filter(key => key.black)
 const BLACK_KEY_HEIGHT_RATIO = 95 / 150
@@ -14,6 +17,7 @@ export interface PianoKeyboardRenderInput {
   ctx: CanvasRenderingContext2D | OffscreenCanvasRenderingContext2D
   width: number
   height: number
+  currentUs: number
   scene: RecordRenderScene
   visuals: RecordRenderVisualOptions
   activeNotes?: { noteId: number, trackId: number }[]
@@ -260,10 +264,34 @@ function drawHitLine(ctx: CanvasRenderingContext2D | OffscreenCanvasRenderingCon
   drawKeyboardHitLine(ctx, width)
 }
 
+function drawReachedLabels({ ctx, width, height, currentUs, scene, visuals, keySignatureAccidentals = 0 }: PianoKeyboardRenderInput) {
+  const labelMode = visuals.noteLabelMode
+  if (!visuals.showFallingNotes || !visuals.showNoteLabels || labelMode === 'none') return
+
+  const windowUs = 3_250_000 / (scene.zoomPercent / 100)
+  const recent = notesStartingBetween(getRecordLayoutNotes(scene), currentUs - windowUs * 0.1, currentUs)
+  const labels = new Map<number, { text: string; color: string }>()
+  for (const note of recent) {
+    if (note.start === currentUs || !isRecordTrackVisible(note.trackId, scene)) continue
+    const label = getNoteLabel(labelMode, note.noteId, keySignatureAccidentals, note.finger, visuals.visibleFingers)
+    if (label) {
+      const color = scene.tracks.find(track => track.trackId === note.trackId)?.color ?? '#888a85'
+      labels.set(note.noteId, { text: label, color })
+    }
+  }
+
+  for (const [noteId, label] of labels) {
+    const key = keyByNoteId.get(noteId)
+    if (!key || isKeyDisabled(noteId, scene)) continue
+    drawReachedNoteLabel(ctx, keyRect(key, width, height), label.text, visuals.noteLabelSize, label.color)
+  }
+}
+
 export function renderPianoKeyboard({
   ctx,
   width,
   height,
+  currentUs,
   scene,
   visuals,
   activeNotes = [],
@@ -291,4 +319,6 @@ export function renderPianoKeyboard({
   for (const key of blackKeys) {
     drawBlackKey(ctx, keyRect(key, width, height), scene, visuals, activeNotes, keySignatureAccidentals, images)
   }
+
+  drawReachedLabels({ ctx, width, height, currentUs, scene, visuals, keySignatureAccidentals })
 }

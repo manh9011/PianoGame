@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { onMounted, ref } from 'vue'
-import { bindInput, isWebMidiSupported, listInputs, listOutputs, requestMidiAccess, type MidiDeviceInfo } from '../../modules/midi/webMidi'
+import { isWebMidiSupported, listInputs, listOutputs, requestMidiAccess, type MidiDeviceInfo } from '../../modules/midi/webMidi'
 import { useSettingsStore } from '../../stores/settingsStore'
 
 const settings = useSettingsStore()
@@ -14,9 +14,8 @@ onMounted(async () => {
   access = await requestMidiAccess()
   inputs.value = listInputs(access)
   outputs.value = listOutputs(access)
-  bindInput(access, settings.midiInputId, () => {})
 })
-function selectInput(id: string) { settings.midiInputId = id; settings.persist(); bindInput(access, id, () => {}) }
+function selectInput(id: string) { settings.midiInputId = id; settings.persist() }
 function selectOutput(id: string) { settings.midiOutputId = id; settings.persist() }
 </script>
 

@@ -34,6 +34,43 @@ jobs:
       release_tag: ${{ github.event_name == 'workflow_dispatch' && inputs.release_tag || github.ref_name }}
     secrets: inherit
 
+  release-windows-electron:
+    runs-on: windows-latest
+    env:
+      RELEASE_TAG: ${{ github.event_name == 'workflow_dispatch' && inputs.release_tag || github.ref_name }}
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: refs/tags/${{ env.RELEASE_TAG }}
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: |
+            package-lock.json
+            src-electron/package-lock.json
+      - name: Check Electron version
+        run: |
+          $version = (Get-Content -Raw src-electron/package.json | ConvertFrom-Json).version
+          if ("v$version" -ne $env:RELEASE_TAG) { throw "Electron version and release tag differ" }
+      - run: npm ci
+      - run: npm ci --prefix src-electron
+      - run: npm run electron:dist:win
+      - name: Upload Windows Electron installer
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          $installer = Get-Item "src-electron/target/PianoGame-Electron-*-x64-setup.exe" -ErrorAction Stop
+          gh release view $env:RELEASE_TAG --json tagName
+          if ($LASTEXITCODE -ne 0) {
+            gh release create $env:RELEASE_TAG --verify-tag --generate-notes --prerelease="$($env:RELEASE_TAG.Contains('-').ToString().ToLowerInvariant())"
+            if ($LASTEXITCODE -ne 0) {
+              gh release view $env:RELEASE_TAG --json tagName
+              if ($LASTEXITCODE -ne 0) { throw "Release unavailable" }
+            }
+          }
+          gh release upload $env:RELEASE_TAG $installer.FullName --clobber
+
   release-linux:
     uses: ./.github/workflows/electron-linux.yml
     with:

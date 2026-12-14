@@ -6,6 +6,11 @@ const DIST = app.isPackaged
   ? path.join(process.resourcesPath, 'dist')
   : path.join(__dirname, '..', 'dist')
 const DEV_URL = 'http://localhost:1420'
+const APP_URL = process.env.ELECTRON_DEV && !app.isPackaged ? DEV_URL : 'app://bundle'
+
+function isAppUrl(url) {
+  return url === APP_URL || url?.startsWith(APP_URL + '/')
+}
 
 const MIME = {
   '.html': 'text/html',
@@ -87,17 +92,13 @@ function createWindow() {
     return { action: 'deny' }
   })
   win.webContents.on('will-navigate', (event, url) => {
-    if (!url.startsWith('app://') && !url.startsWith(DEV_URL)) {
+    if (!isAppUrl(url)) {
       event.preventDefault()
       if (/^https?:/i.test(url)) shell.openExternal(url)
     }
   })
 
-  if (process.env.ELECTRON_DEV) {
-    win.loadURL(DEV_URL)
-  } else {
-    win.loadURL('app://bundle/index.html')
-  }
+  win.loadURL(APP_URL + '/index.html')
   return win
 }
 
@@ -108,11 +109,12 @@ ipcMain.on('open-url', (_event, url) => {
 
 app.whenReady().then(() => {
   registerAppProtocol()
-  session.defaultSession.setPermissionRequestHandler((_wc, permission, callback) => {
-    callback(['midi', 'midiSysex', 'fullscreen'].includes(permission))
+  const permissions = new Set(['midi', 'midiSysex', 'fullscreen'])
+  session.defaultSession.setPermissionRequestHandler((wc, permission, callback, details) => {
+    callback(permissions.has(permission) && isAppUrl(wc.getURL()) && isAppUrl(details.requestingUrl))
   })
-  session.defaultSession.setPermissionCheckHandler((_wc, permission) => {
-    return ['midi', 'midiSysex', 'fullscreen'].includes(permission)
+  session.defaultSession.setPermissionCheckHandler((_wc, permission, origin) => {
+    return permissions.has(permission) && isAppUrl(origin)
   })
   session.defaultSession.webRequest.onHeadersReceived((details, callback) => {
     const headers = { ...details.responseHeaders }

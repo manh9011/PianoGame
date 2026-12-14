@@ -10,6 +10,7 @@ export type LabelMode =
   | 'movable-do'
   | 'scale-number'
   | 'simple'
+  | 'simple-all'
 
 export type KeyboardRangeMode =
   | '18-keys'
@@ -35,6 +36,7 @@ export interface UserSettings {
   showNoteLabels: boolean
   showFingerHints: boolean
   showColoredFingerHints: boolean
+  visibleFingers: number[]
   keyLabelMode: LabelMode
   noteLabelMode: LabelMode
   keyLabelSize: number
@@ -42,6 +44,7 @@ export interface UserSettings {
   showGrid: boolean
   showFallingNotes: boolean
   showSheetMusic: boolean
+  sheetMusicCentered: boolean
   showKaraokeSub: boolean
   showMyBookmarks: boolean
   showMetadataBookmarks: boolean

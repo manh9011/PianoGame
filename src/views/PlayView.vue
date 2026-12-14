@@ -51,7 +51,8 @@ const settings = useSettingsStore()
 const toast = useToastStore()
 const { confirm } = useConfirmDialog()
 let saved = false
-let midiAccess: Awaited<ReturnType<typeof requestMidiAccess>> = null
+let unbindMidi: (() => void) | undefined
+let disposed = false
 
 const playLayoutRef = ref<HTMLElement>()
 const keyboardHeight = ref(150)
@@ -621,10 +622,11 @@ onMounted(async () => {
 
   sheetReady.value = !settings.showSheetMusic
   startWhenSheetIsReady()
-  midiAccess = await requestMidiAccess()
-  bindInput(
-    midiAccess, 
-    settings.midiInputId, 
+  const midiAccess = settings.midiInputId ? await requestMidiAccess() : null
+  if (disposed) return
+  unbindMidi = bindInput(
+    midiAccess,
+    settings.midiInputId,
     (note, velocity, on) => {
       // Bỏ qua echo của tín hiệu đèn hướng dẫn (note-on velocity=1 vừa gửi ra output),
       // phím người chơi bấm thật (velocity > 1) vẫn được ghi nhận bình thường
@@ -633,9 +635,9 @@ onMounted(async () => {
     },
     (controller, value) => {
       if (!settings.advancedMidiPedal) return
-      if (controller === 64) player.setPedal('sustain', value > 0, 'midi_keyboard')
-      else if (controller === 66) player.setPedal('sostenuto', value > 0, 'midi_keyboard')
-      else if (controller === 67) player.setPedal('soft', value > 0, 'midi_keyboard')
+      if (controller === 64) player.setPedal('sustain', value >= 64, 'midi_keyboard')
+      else if (controller === 66) player.setPedal('sostenuto', value >= 64, 'midi_keyboard')
+      else if (controller === 67) player.setPedal('soft', value >= 64, 'midi_keyboard')
     }
   )
 
@@ -656,7 +658,8 @@ onMounted(async () => {
 })
 
 onBeforeUnmount(() => {
-  bindInput(midiAccess, '', () => {})
+  disposed = true
+  unbindMidi?.()
   document.removeEventListener('fullscreenchange', updateFullscreenState)
   window.removeEventListener('resize', updateFullscreenState)
   window.removeEventListener('resize', updateKeyboardHeight)

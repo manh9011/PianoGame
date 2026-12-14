@@ -1,7 +1,7 @@
 import { renderPianoKeyboard } from './pianoKeyboardRenderer'
 import { renderPianoRoll } from './pianoRollRenderer'
 import { WHITE_KEY_COUNT } from '../pianoGeometry'
-import { TRACK_INVISIBLE_COLOR } from '../../game/trackProperties'
+import { isRecordTrackVisible } from './recordRenderModel'
 import type { RecordRenderImages, RecordRenderScene, RecordRenderVisualOptions } from './recordRenderModel'
 
 const WHITE_KEY_ASPECT_RATIO = 150 / 23.5
@@ -13,11 +13,6 @@ const INTRO_HOLD_US = 1_500_000
 const INTRO_OUT_US = INTRO_TOTAL_US - INTRO_IN_US - INTRO_HOLD_US
 const PANEL_MAX_OPACITY = 0.9
 
-function visibleTrack(trackId: number, scene: RecordRenderScene) {
-  const track = scene.tracks.find(item => item.trackId === trackId)
-  return track?.color !== TRACK_INVISIBLE_COLOR && track?.mode !== 'playedButHidden'
-}
-
 export interface ActiveRenderNote {
   noteId: number
   trackId: number
@@ -25,7 +20,7 @@ export interface ActiveRenderNote {
 
 function activeNotesAt(currentUs: number, scene: RecordRenderScene): ActiveRenderNote[] {
   return scene.notes
-    .filter(note => visibleTrack(note.trackId, scene) && note.startUs <= currentUs && note.endUs >= currentUs)
+    .filter(note => isRecordTrackVisible(note.trackId, scene) && note.startUs <= currentUs && note.endUs >= currentUs)
     .map(note => ({ noteId: note.noteId, trackId: note.trackId }))
 }
 
@@ -200,6 +195,7 @@ function renderRecordSceneLandscape({ ctx, width, height, currentUs, scene, visu
       ctx: keyboardCtx,
       width,
       height: keyboardHeight,
+      currentUs,
       scene,
       visuals,
       activeNotes: currentActiveNotes,
@@ -300,6 +296,7 @@ function renderRecordScenePortrait({ ctx, width, height, currentUs, scene, visua
       ctx: keyboardCtx,
       width: contentWidth,
       height: keyboardHeight,
+      currentUs,
       scene,
       visuals,
       activeNotes: currentActiveNotes,

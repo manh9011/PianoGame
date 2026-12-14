@@ -39,7 +39,7 @@ function handleClickOutside(event: MouseEvent) {
           :style="popupStyle"
           @click.stop
         >
-          <div class="settings-dialog-content">
+          <div class="settings-dialog-content" :style="{ maxHeight: `calc(100vh - ${popupStyle.top} - 10px)` }">
             <div class="setting-item">
               <span class="setting-label">{{ t('settings.fallingNotes') }}</span>
               <BaseToggle :model-value="settings.showFallingNotes" @update:model-value="(v) => { settings.showFallingNotes = v; settings.persist() }" />
@@ -53,6 +53,11 @@ function handleClickOutside(event: MouseEvent) {
             <div class="setting-item">
               <span class="setting-label">{{ t('settings.sheetMusic') }}</span>
               <BaseToggle :model-value="settings.showSheetMusic" @update:model-value="(v) => { settings.showSheetMusic = v; settings.persist() }" />
+            </div>
+
+            <div v-if="settings.showSheetMusic" class="setting-item">
+              <span class="setting-label">{{ t('settings.sheetMusicCentered') }}</span>
+              <BaseToggle :model-value="settings.sheetMusicCentered" @update:model-value="(v) => { settings.sheetMusicCentered = v; settings.persist() }" />
             </div>
 
             <div class="setting-item">
@@ -92,6 +97,7 @@ function handleClickOutside(event: MouseEvent) {
 }
 
 .settings-dialog-content {
+  overflow-y: auto;
   padding: 1.25rem;
   display: flex;
   flex-direction: column;

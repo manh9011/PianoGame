@@ -1,6 +1,8 @@
 import type { LabelMode, RecordVideoOrientation, RecordVideoSize } from '../../../types/settings'
 import type { Hand, PlaySession, SessionKeySignature } from '../../game/playSession'
 import type { TrackMode } from '../../game/trackProperties'
+import { TRACK_INVISIBLE_COLOR } from '../../game/trackProperties'
+import type { TranslatedNote } from '../../midi/midiTypes'
 import type { KeyboardRange } from '../keyboardRange'
 
 export interface RecordRenderableNote {
@@ -36,6 +38,30 @@ export interface RecordRenderScene {
   title: string
 }
 
+export type RecordLayoutNote = RecordRenderableNote & TranslatedNote
+
+const layoutNotesCache = new WeakMap<RecordRenderableNote[], RecordLayoutNote[]>()
+
+export function getRecordLayoutNotes(scene: RecordRenderScene) {
+  const cached = layoutNotesCache.get(scene.notes)
+  if (cached) return cached
+
+  const notes: RecordLayoutNote[] = scene.notes.map(note => ({
+    ...note,
+    start: note.startUs,
+    end: note.endUs,
+    channel: 0,
+    state: 'waiting',
+  }))
+  layoutNotesCache.set(scene.notes, notes)
+  return notes
+}
+
+export function isRecordTrackVisible(trackId: number, scene: RecordRenderScene) {
+  const track = scene.tracks.find(item => item.trackId === trackId)
+  return track?.color !== TRACK_INVISIBLE_COLOR && track?.mode !== 'playedButHidden'
+}
+
 export interface RecordRenderVisualOptions {
   showGrid: boolean
   showFallingNotes: boolean
@@ -44,6 +70,7 @@ export interface RecordRenderVisualOptions {
   showNoteLabels: boolean
   showFingerHints: boolean
   showColoredFingerHints: boolean
+  visibleFingers: number[]
   keyLabelMode: LabelMode | 'none'
   noteLabelMode: LabelMode | 'none'
   keyLabelSize: number

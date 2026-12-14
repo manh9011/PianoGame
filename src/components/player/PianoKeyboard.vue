@@ -4,7 +4,9 @@ import { usePlayerStore } from '../../stores/playerStore'
 import { useSettingsStore } from '../../stores/settingsStore'
 import { useFreePlayStore, getFreePlayTrackLoopDurationUs } from '../../stores/freePlayStore'
 import { createPianoKeys, WHITE_KEY_COUNT, type PianoKey } from '../../modules/render/pianoGeometry'
-import { getKeyboardLabel, getVirtualPianoNoteIdFromKey } from '../../modules/render/pianoLabels'
+import { getKeyboardLabel, getNoteLabel, getVirtualPianoNoteIdFromKey } from '../../modules/render/pianoLabels'
+import { drawReachedNoteLabel, notesStartingBetween } from '../../modules/render/pianoRollLayout'
+import { collectChordAtStart } from '../../modules/game/hitDetection'
 import { HAND_COLORS } from '../../modules/game/handAssignment'
 import { TRACK_INVISIBLE_COLOR } from '../../modules/game/trackProperties'
 import { getKeyboardRange, isNoteInRange, type KeyboardRange } from '../../modules/render/keyboardRange'
@@ -281,7 +283,7 @@ function activeFingerLabel(noteId: number) {
     if (!best || score < best.score) best = { finger: note.finger, score }
   }
 
-  return best ? String(best.finger) : null
+  return best && settings.visibleFingers.includes(best.finger) ? String(best.finger) : null
 }
 
 function keyboardLabel(noteId: number) {
@@ -289,19 +291,29 @@ function keyboardLabel(noteId: number) {
   return getKeyboardLabel(settings.keyLabelMode, noteId, currentKeySignatureAccidentals())
 }
 
-function melodyWaitNote() {
-  const session = player.session
-  if (!session?.melodyWaitNoteId) return null
-  return session.notes.find(note => note.id === session.melodyWaitNoteId) ?? null
-}
+const labelStartUs = ref(-Infinity)
+watch(() => player.session?.notes, () => {
+  labelStartUs.value = player.session?.currentUs ?? -Infinity
+})
 
-function melodyWaitColor() {
+const reachedLabels = computed(() => {
+  const labels = new Map<number, { text: string; color: string }>()
   const session = player.session
-  const note = melodyWaitNote()
-  if (!session || !note) return HAND_COLORS.unknown
-  const track = session.tracks.find(t => t.trackId === note.trackId)
-  return track?.color ?? HAND_COLORS[note.hand]
-}
+  if (!session?.notes.length || !settings.showFallingNotes || !settings.showNoteLabels || session.finished) return labels
+  const windowUs = 3_250_000 / (session.zoomPercent / 100)
+  const fromUs = Math.max(labelStartUs.value, session.currentUs - windowUs * 0.1)
+  const recent = notesStartingBetween(session.notes, fromUs, session.currentUs)
+  if (!recent.length) return labels
+  const accidentals = currentKeySignatureAccidentals()
+  for (const note of recent) {
+    if (note.start >= session.currentUs) continue
+    const track = trackForId(note.trackId)
+    if (track?.mode === 'playedButHidden' || track?.color === TRACK_INVISIBLE_COLOR) continue
+    const label = getNoteLabel(settings.noteLabelMode, note.noteId, accidentals, note.finger, settings.visibleFingers)
+    if (label) labels.set(note.noteId, { text: label, color: track?.color ?? HAND_COLORS.unknown })
+  }
+  return labels
+})
 
 function currentKeySignatureAccidentals() {
   const session = player.session
@@ -743,16 +755,12 @@ function drawHitLine(ctx: CanvasRenderingContext2D) {
   drawKeyboardHitLine(ctx, logicalWidth)
 }
 
-function drawMelodyWaitHighlight(ctx: CanvasRenderingContext2D) {
-  const note = melodyWaitNote()
-  if (!note) return
-  const key = keys.find(item => item.noteId === note.noteId)
-  if (!key) return
+function drawMelodyWaitHighlight(ctx: CanvasRenderingContext2D, key: PianoKey, note: SessionNote) {
   const rect = keyRect(key)
   const radius = Math.max(5, Math.min(rect.width, rect.height) * (key.black ? 0.22 : 0.16))
   const cx = rect.x + rect.width / 2
   const cy = key.black ? rect.y + rect.height * 0.52 : rect.y + rect.height * 0.5
-  const color = melodyWaitColor()
+  const color = trackForId(note.trackId)?.color ?? HAND_COLORS[note.hand]
 
   ctx.save()
   ctx.beginPath()
@@ -771,7 +779,40 @@ function drawMelodyWaitHighlight(ctx: CanvasRenderingContext2D) {
   ctx.lineWidth = Math.max(2, radius * 0.18)
   ctx.strokeStyle = 'rgba(0, 0, 0, 0.42)'
   ctx.stroke()
+  const mode = settings.keyLabelMode === 'finger-hint' ? 'english' : settings.keyLabelMode
+  const label = getKeyboardLabel(mode, key.noteId, currentKeySignatureAccidentals())
+  if (settings.showKeyLabels && label) {
+    ctx.font = `700 ${Math.max(9, radius * 1.4)}px sans-serif`
+    ctx.textAlign = 'center'
+    ctx.textBaseline = 'middle'
+    ctx.lineWidth = 2
+    ctx.strokeStyle = '#111'
+    ctx.fillStyle = '#fff'
+    ctx.strokeText(label, cx, cy, radius * 2)
+    ctx.fillText(label, cx, cy, radius * 2)
+  }
   ctx.restore()
+}
+
+function drawNoteOverlays(ctx: CanvasRenderingContext2D) {
+  const session = player.session
+  if (!session) return
+  const waiting = new Set<number>()
+  if (session.melodyWaitNoteId) {
+    const chord = collectChordAtStart(session.notes, session.tracks, session.handSelection, session.currentUs, session)
+    for (const note of chord) {
+      if (waiting.has(note.noteId) || isKeyDisabled(note.noteId)) continue
+      const key = keys.find(item => item.noteId === note.noteId)
+      if (!key) continue
+      waiting.add(note.noteId)
+      drawMelodyWaitHighlight(ctx, key, note)
+    }
+  }
+  for (const [noteId, label] of reachedLabels.value) {
+    if (isKeyDisabled(noteId) || waiting.has(noteId)) continue
+    const key = keys.find(item => item.noteId === noteId)
+    if (key) drawReachedNoteLabel(ctx, keyRect(key), label.text, settings.noteLabelSize, label.color)
+  }
 }
 
 function draw() {
@@ -839,7 +880,7 @@ function draw() {
     }
   }
 
-  drawMelodyWaitHighlight(ctx)
+  drawNoteOverlays(ctx)
 }
 
 function requestDraw() {
@@ -854,8 +895,7 @@ function drawFrame() {
   
   const now = performance.now()
   if (settings.advancedReduceAnimations && now - lastFrameMs < 33.0) {
-    if (animatingPressFlash) requestDraw()
-    // leave dirty = true so it will redraw eventually
+    requestDraw()
     return
   }
   lastFrameMs = now
@@ -875,9 +915,12 @@ function keyboardVisualKey() {
 
   return [
     session.keyboardVisualVersion,
+    session.melodyWaitNoteId,
+    [...reachedLabels.value].map(([id, label]) => `${id}:${label.text}:${label.color}`).join(';'),
     props.previewActiveFromTimeline ? Math.round(session.currentUs) : '',
     freePlayKey,
     settings.keyLabelMode === 'finger-hint' ? session.fingeringVersion : 0,
+    settings.keyLabelMode === 'finger-hint' ? settings.visibleFingers.join(',') : '',
     session.keyboardRange ? `${session.keyboardRange.lowNote}:${session.keyboardRange.highNote}` : '',
   ].join('|')
 }
@@ -893,6 +936,7 @@ watch(() => [
   settings.showKeyLabels,
   settings.keyLabelMode,
   settings.keyLabelSize,
+  settings.noteLabelSize,
   settings.keyboardRangeMode,
   props.transparentBackground,
   props.previewActiveFromTimeline,

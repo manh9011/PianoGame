@@ -37,7 +37,8 @@ const player = usePlayerStore()
 const settings = useSettingsStore()
 const toast = useToastStore()
 
-let midiAccess: Awaited<ReturnType<typeof requestMidiAccess>> = null
+let unbindMidi: (() => void) | undefined
+let disposed = false
 let unsubscribeNoteInput: (() => void) | undefined
 let resizeObserver: ResizeObserver | null = null
 let timerId: number | null = null
@@ -590,9 +591,11 @@ onMounted(async () => {
     color: freePlay.selectedTrack.color,
   })
   await player.prepareAudio(settings.midiOutputId)
+  if (disposed) return
   unsubscribeNoteInput = player.subscribeNoteInput(event => freePlay.handleNoteInput(event))
-  midiAccess = await requestMidiAccess()
-  bindInput(midiAccess, settings.midiInputId, (note, velocity, on) => player.noteInput(note, on, { velocity, source: 'midi', trackId: freePlay.selectedTrack.id }))
+  const midiAccess = settings.midiInputId ? await requestMidiAccess() : null
+  if (disposed) return
+  unbindMidi = bindInput(midiAccess, settings.midiInputId, (note, velocity, on) => player.noteInput(note, on, { velocity, source: 'midi', trackId: freePlay.selectedTrack.id }))
 
   document.addEventListener('fullscreenchange', updateFullscreenState)
   window.addEventListener('resize', updateFullscreenState)
@@ -610,7 +613,8 @@ onBeforeUnmount(() => {
   if (freePlay.status === 'recording') freePlay.stopRecording()
   stopPlayback()
   stopBackingPlayback()
-  bindInput(midiAccess, '', () => { })
+  disposed = true
+  unbindMidi?.()
   unsubscribeNoteInput?.()
   stopTimer()
   closeDialogs()

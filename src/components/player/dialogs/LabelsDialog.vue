@@ -3,6 +3,7 @@ import { computed, ref } from 'vue'
 import { useI18n } from 'vue-i18n'
 import type { LabelMode } from '../../../types/settings'
 import { useSettingsStore } from '../../../stores/settingsStore'
+import { fingerBadgeColor } from '../../../modules/render/pianoLabels'
 import BasePopover from '../../ui/BasePopover.vue'
 import BaseToggle from '../../ui/BaseToggle.vue'
 import BaseSlider from '../../ui/BaseSlider.vue'
@@ -25,6 +26,13 @@ const { t } = useI18n()
 const activeTab = ref('key')
 const settings = useSettingsStore()
 
+function toggleFinger(finger: number) {
+  const selected = settings.visibleFingers
+  settings.patchSettings({
+    visibleFingers: selected.includes(finger) ? selected.filter(value => value !== finger) : [...selected, finger],
+  })
+}
+
 const tabOptions = computed(() => [
   { id: 'key', label: t('labelsDialog.keyLabels') },
   { id: 'note', label: t('labelsDialog.noteLabels') }
@@ -42,6 +50,7 @@ const keyLabelOptions = computed<BaseOptionItem<LabelOptionValue>[]>(() => [
   { value: 'movable-do', label: t('labelsDialog.options.movableDo') },
   { value: 'scale-number', label: t('labelsDialog.options.scaleNumber') },
   { value: 'simple', label: t('labelsDialog.options.simple') },
+  { value: 'simple-all', label: t('labelsDialog.options.simpleAll') },
 ])
 
 const noteLabelOptions = keyLabelOptions
@@ -112,6 +121,19 @@ function selectNoteLabel(value: LabelOptionValue) {
           </div>
         </div>
 
+        <div class="toggle-row finger-filter" role="group" :aria-label="t('labelsDialog.visibleFingers')">
+          <span class="toggle-label">{{ t('labelsDialog.visibleFingers') }}</span>
+          <div class="finger-buttons">
+            <button
+              v-for="finger in 5" :key="finger" type="button"
+              :aria-label="t('fingerDialog.currentFinger', { finger })"
+              :aria-pressed="settings.visibleFingers.includes(finger)"
+              :style="{ '--finger-color': fingerBadgeColor(finger, settings.showColoredFingerHints) }"
+              @click="toggleFinger(finger)"
+            >{{ finger }}</button>
+          </div>
+        </div>
+
         <div class="slider-row">
           <BaseSlider :model-value="settings.noteLabelSize" @update:model-value="(v: number) => settings.setNoteLabelSize(v)" :min="-10" :max="25" :step="1" :label="t('labelsDialog.labelSize')" show-value :format-value="(v: number) => v > 0 ? '+' + v : String(v)" />
         </div>
@@ -126,6 +148,27 @@ function selectNoteLabel(value: LabelOptionValue) {
 .toggles-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.42rem; }
 .toggle-row { display: flex; align-items: center; justify-content: space-between; gap: 0.75rem; padding: 0.6rem 0.75rem; border-radius: 8px; background: var(--color-bg-subtle); border: 1px solid var(--color-border-default); }
 .toggle-row.compact { min-width: 0; }
+.finger-filter { flex-wrap: wrap; gap: 0.4rem; }
+.finger-buttons { display: flex; gap: 0.45rem; }
+.finger-buttons button {
+  width: 2rem;
+  height: 2rem;
+  padding: 0;
+  border-radius: 50%;
+  border: 1px solid var(--color-border-default);
+  background: transparent;
+  color: var(--color-text-muted);
+  font-size: 0.95rem;
+  font-weight: 700;
+  text-decoration: line-through;
+  cursor: pointer;
+}
+.finger-buttons button[aria-pressed="true"] {
+  background: var(--finger-color);
+  color: #111827;
+  text-decoration: none;
+}
+.finger-buttons button:focus-visible { outline: 2px solid var(--color-accent-green); outline-offset: 2px; }
 .toggle-label { color: var(--color-text-primary); font-size: 0.88rem; font-weight: 500; line-height: 1.25; }
 .slider-row { display: flex; flex-direction: column; gap: 0.55rem; padding: 0.6rem 0.75rem; border-radius: 8px; background: var(--color-bg-subtle); border: 1px solid var(--color-border-default); }
 @media (max-width: 520px) {

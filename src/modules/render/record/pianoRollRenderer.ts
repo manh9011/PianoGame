@@ -1,12 +1,13 @@
 import { HAND_COLORS, HAND_HIT_COLORS } from '../../game/handAssignment'
-import { FLAT_GRAY, MISSED_NOTE_COLOR, TRACK_INVISIBLE_COLOR } from '../../game/trackProperties'
+import { FLAT_GRAY, MISSED_NOTE_COLOR } from '../../game/trackProperties'
 import { createPianoKeys, WHITE_KEY_COUNT } from '../pianoGeometry'
-import { formatKeySignature, getNoteLabel, isBlackNote, notePitchClass } from '../pianoLabels'
+import { fingerBadgeColor, formatKeySignature, getNoteLabel, isBlackNote, notePitchClass } from '../pianoLabels'
 import { drawFallingNoteSprite } from '../fallingNoteSprites'
 import { drawRollHitLine, ROLL_HIT_LINE_HEIGHT as HIT_LINE_HEIGHT } from '../hitLineRenderer'
 import { drawImpactParticlesStatelessWithSprites } from '../impactParticlesRenderer'
-import { layoutNotes, type LaidOutNote } from '../pianoRollLayout'
-import type { RecordRenderableNote, RecordRenderImages, RecordRenderScene, RecordRenderVisualOptions } from './recordRenderModel'
+import { getRollAnnotationBottom, getRollNoteLabelFontSize, layoutNotes, type LaidOutNote } from '../pianoRollLayout'
+import { getRecordLayoutNotes, isRecordTrackVisible, type RecordLayoutNote } from './recordRenderModel'
+import type { RecordRenderImages, RecordRenderScene, RecordRenderVisualOptions } from './recordRenderModel'
 
 const PIANO_ROLL_BACKGROUND = '#303030'
 const NOTE_BODY_PAD_X = 8
@@ -34,8 +35,7 @@ export interface PianoRollRenderInput {
   drawLogo?: boolean
 }
 
-type ExportRenderableNote = RecordRenderableNote & { start: number; end: number; channel: number; state: 'waiting' | 'hit' | 'missed' }
-type ExportLayoutNote = LaidOutNote<ExportRenderableNote>
+type ExportLayoutNote = LaidOutNote<RecordLayoutNote>
 
 function roundedRect(ctx: CanvasRenderingContext2D | OffscreenCanvasRenderingContext2D, x: number, y: number, w: number, h: number, r: number) {
   const radius = Math.max(0, Math.min(r, w / 2, h / 2))
@@ -82,12 +82,7 @@ function trackForId(trackId: number, scene: RecordRenderScene) {
   return scene.tracks.find(track => track.trackId === trackId) ?? null
 }
 
-function noteVisible(note: Pick<RecordRenderableNote, 'trackId'>, scene: RecordRenderScene) {
-  const track = trackForId(note.trackId, scene)
-  return track?.color !== TRACK_INVISIBLE_COLOR && track?.mode !== 'playedButHidden'
-}
-
-function noteColor(note: Pick<RecordRenderableNote, 'trackId' | 'hand'> & { state?: 'waiting' | 'hit' | 'missed' }, scene: RecordRenderScene) {
+function noteColor(note: Pick<RecordLayoutNote, 'trackId' | 'hand' | 'state'>, scene: RecordRenderScene) {
   const track = trackForId(note.trackId, scene)
   if (!track) return FLAT_GRAY
   if (note.state === 'missed') return MISSED_NOTE_COLOR
@@ -175,28 +170,13 @@ function drawNoteBody(ctx: CanvasRenderingContext2D | OffscreenCanvasRenderingCo
   drawFallingNoteSprite(ctx, { color: fillColor, blackKey: isBlackNote(note.noteId) }, x, y, w, h)
 }
 
-function fingerBadgeColor(finger: number | null | undefined, visuals: RecordRenderVisualOptions) {
-  if (!visuals.showColoredFingerHints) return '#ffffff'
-  switch (finger) {
-    case 1: return '#22C55E'
-    case 2: return '#FACC15'
-    case 3: return '#A855F7'
-    case 4: return '#3B82F6'
-    case 5: return '#EF4444'
-    default: return '#ffffff'
-  }
-}
-
-function drawFingerBadge(ctx: CanvasRenderingContext2D | OffscreenCanvasRenderingContext2D, note: ExportLayoutNote, visuals: RecordRenderVisualOptions, belowNote = false) {
-  if (!note.finger) return
+function drawFingerBadge(ctx: CanvasRenderingContext2D | OffscreenCanvasRenderingContext2D, note: ExportLayoutNote, visuals: RecordRenderVisualOptions, bottom: number) {
   const radius = Math.max(9, Math.min(15, note.width * 0.32))
   const x = note.x + note.width / 2
-  const y = belowNote
-    ? note.initialY + radius + 6
-    : Math.max(note.y - note.height + radius + 4, note.initialY - radius - 5)
+  const y = bottom - radius
   const size = radius * 2
   ctx.save()
-  ctx.fillStyle = fingerBadgeColor(note.finger, visuals)
+  ctx.fillStyle = fingerBadgeColor(note.finger, visuals.showColoredFingerHints)
   ctx.strokeStyle = 'rgba(0,0,0,0.75)'
   ctx.lineWidth = 2
   ctx.beginPath()
@@ -215,31 +195,28 @@ function drawFingerBadge(ctx: CanvasRenderingContext2D | OffscreenCanvasRenderin
   ctx.restore()
 }
 
-function drawNoteLabel(ctx: CanvasRenderingContext2D | OffscreenCanvasRenderingContext2D, note: ExportLayoutNote, text: string, visuals: RecordRenderVisualOptions) {
-  const baseFontSize = 16
-  const fontSize = baseFontSize + visuals.noteLabelSize * 2
+function drawNoteLabel(ctx: CanvasRenderingContext2D | OffscreenCanvasRenderingContext2D, note: ExportLayoutNote, text: string, y: number, fontSize: number) {
   ctx.save()
   ctx.font = `600 ${fontSize}px sans-serif`
   ctx.textAlign = 'center'
-  ctx.textBaseline = 'middle'
+  ctx.textBaseline = 'bottom'
   ctx.lineJoin = 'round'
   ctx.miterLimit = 2
   ctx.lineWidth = 3
   ctx.strokeStyle = 'rgba(0,0,0,0.82)'
   ctx.fillStyle = '#ffffff'
-  ctx.strokeText(text, note.x + note.width / 2, note.initialY - 6)
-  ctx.fillText(text, note.x + note.width / 2, note.initialY - 6)
+  ctx.strokeText(text, note.x + note.width / 2, y)
+  ctx.fillText(text, note.x + note.width / 2, y)
   ctx.restore()
 }
 
-function drawNote(ctx: CanvasRenderingContext2D | OffscreenCanvasRenderingContext2D, note: ExportLayoutNote, scene: RecordRenderScene, visuals: RecordRenderVisualOptions) {
+function drawNote(ctx: CanvasRenderingContext2D | OffscreenCanvasRenderingContext2D, note: ExportLayoutNote, scene: RecordRenderScene) {
   const x = note.x
   const y = note.y - note.height
   const w = Math.max(1, Math.round(note.width))
   const h = Math.max(1, Math.round(note.height))
   const fillColor = noteColor(note, scene)
   drawNoteBody(ctx, note, x, y, w, h, fillColor)
-  if (visuals.showFingerHints && note.finger && visuals.noteLabelMode !== 'finger-hint') drawFingerBadge(ctx, note, visuals, true)
 }
 
 function drawImpactParticles(
@@ -255,18 +232,12 @@ function drawImpactParticles(
 
 function layoutVisibleNotes(width: number, height: number, currentUs: number, scene: RecordRenderScene) {
   return layoutNotes(
-    scene.notes.map(note => ({
-      ...note,
-      start: note.startUs,
-      end: note.endUs,
-      channel: 0,
-      state: 'waiting' as const,
-    })),
+    getRecordLayoutNotes(scene),
     currentUs,
     3.25 / (scene.zoomPercent / 100),
     width,
     height,
-  ).filter(note => noteVisible(note, scene))
+  ).filter(note => isRecordTrackVisible(note.trackId, scene))
 }
 
 function renderBackground(ctx: CanvasRenderingContext2D | OffscreenCanvasRenderingContext2D, width: number, height: number) {
@@ -312,17 +283,21 @@ export function renderPianoRoll({
 
     if (visuals.showFallingNotes) {
       for (const note of visibleNotes) {
-        drawNote(ctx, note, scene, visuals)
+        drawNote(ctx, note, scene)
       }
 
-      if (visuals.showNoteLabels && visuals.noteLabelMode !== 'none') {
+      if (drawImpacts) drawImpactParticles(ctx, visibleNotes, currentUs, height, scene)
+      if (visuals.showNoteLabels || visuals.showFingerHints) {
+        const fontSize = getRollNoteLabelFontSize(visuals.noteLabelSize)
+        const labelMode = visuals.noteLabelMode
+        const fingerLabels = labelMode === 'finger-hint'
         for (const note of visibleNotes) {
-          if (visuals.noteLabelMode === 'finger-hint') {
-            drawFingerBadge(ctx, note, visuals, false)
-            continue
+          const bottom = getRollAnnotationBottom(note.y, height)
+          const text = visuals.showNoteLabels && labelMode !== 'none' && !fingerLabels ? getNoteLabel(labelMode, note.noteId, keySignatureAccidentals) : null
+          if (text) drawNoteLabel(ctx, note, text, bottom, fontSize)
+          if (note.finger && visuals.visibleFingers.includes(note.finger) && (fingerLabels ? visuals.showNoteLabels : visuals.showFingerHints)) {
+            drawFingerBadge(ctx, note, visuals, text ? bottom - fontSize - 4 : bottom)
           }
-          const text = getNoteLabel(visuals.noteLabelMode, note.noteId, keySignatureAccidentals, note.finger)
-          if (text) drawNoteLabel(ctx, note, text, visuals)
         }
       }
     }
@@ -330,7 +305,7 @@ export function renderPianoRoll({
     drawHitLine(ctx, width, height, false)
   }
 
-  if (drawImpacts && visuals.showFallingNotes) drawImpactParticles(ctx, visibleNotes, currentUs, height, scene)
+  if (!drawContent && drawImpacts && visuals.showFallingNotes) drawImpactParticles(ctx, visibleNotes, currentUs, height, scene)
   if (drawLogo) renderLogo(ctx, width, height, visuals, images)
 }
 

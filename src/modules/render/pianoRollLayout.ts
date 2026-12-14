@@ -1,12 +1,54 @@
 import type { TranslatedNote } from '../midi/midiTypes'
 import { addActivePlaybackCounter, isPlaybackProfilerEnabled, setActivePlaybackGauge } from '../perf/playbackProfiler'
 import { createPianoKeys, WHITE_KEY_COUNT } from './pianoGeometry'
+import { ROLL_HIT_LINE_HEIGHT, type Canvas2DContext } from './hitLineRenderer'
 
 const keyByNoteId = new Map(createPianoKeys().map(key => [key.noteId, key]))
 const columnGeometryCache = new Map<string, { x: number; width: number }>()
 let cachedViewportWidth = 0
 
-export type LaidOutNote<T extends TranslatedNote = TranslatedNote> = T & { x: number; y: number; width: number; height: number; initialY: number }
+export type LaidOutNote<T extends TranslatedNote = TranslatedNote> = T & { x: number; y: number; width: number; height: number }
+
+export function getRollAnnotationBottom(noteY: number, viewportHeight: number) {
+  return Math.min(noteY, viewportHeight - ROLL_HIT_LINE_HEIGHT) - 4
+}
+
+export function getRollNoteLabelFontSize(sizeOffset: number) {
+  return Math.max(6, 16 + sizeOffset * 2)
+}
+
+export function drawReachedNoteLabel(
+  ctx: Canvas2DContext,
+  rect: { x: number; width: number; height: number; key: { black: boolean } },
+  text: string,
+  noteLabelSize: number,
+  color: string,
+) {
+  const { x, width, height, key } = rect
+  const cx = x + width / 2
+  const cy = height * (key.black ? 0.36 : 0.74)
+  const radius = Math.max(1, Math.min(width * 0.45, height * (key.black ? 0.18 : 0.09)))
+  const fontSize = Math.min(radius * 1.45, Math.max(7, key.black ? 10 + noteLabelSize : 14 + noteLabelSize * 2))
+  const maxWidth = radius * 1.85
+  ctx.save()
+  ctx.beginPath()
+  ctx.arc(cx, cy, radius, 0, Math.PI * 2)
+  ctx.fillStyle = color
+  ctx.fill()
+  ctx.lineWidth = 1
+  ctx.strokeStyle = key.black ? '#fff' : '#111'
+  ctx.stroke()
+  ctx.font = `700 ${fontSize}px sans-serif`
+  ctx.textAlign = 'center'
+  ctx.textBaseline = 'middle'
+  ctx.lineJoin = 'round'
+  ctx.lineWidth = 2.5
+  ctx.strokeStyle = '#111'
+  ctx.fillStyle = '#fff'
+  ctx.strokeText(text, cx, cy, maxWidth)
+  ctx.fillText(text, cx, cy, maxWidth)
+  ctx.restore()
+}
 
 interface NotesLayoutCache {
   maxDurationUs: number
@@ -59,6 +101,13 @@ function upperBoundStart<T extends TranslatedNote>(notes: T[], startUs: number) 
   return lo
 }
 
+export function notesStartingBetween<T extends TranslatedNote>(notes: T[], fromUs: number, toUs: number) {
+  if (!getNotesLayoutCache(notes).sortedByStart) {
+    return notes.filter(note => note.start >= fromUs && note.start <= toUs)
+  }
+  return notes.slice(lowerBoundStart(notes, fromUs), upperBoundStart(notes, toUs))
+}
+
 function lowerBoundEnd<T extends TranslatedNote>(notes: T[], endUs: number) {
   let lo = 0
   let hi = notes.length
@@ -75,7 +124,6 @@ function layoutNote<T extends TranslatedNote>(note: T, currentUs: number, window
   const visibleStartUs = Math.max(note.start, currentUs)
   const visibleEndUs = Math.min(note.end, currentUs + windowUs)
   const y = viewportHeight - ((visibleStartUs - currentUs) / windowUs) * viewportHeight
-  const initialY = viewportHeight - ((note.start - currentUs) / windowUs) * viewportHeight
   const visibleHeight = ((visibleEndUs - visibleStartUs) / windowUs) * viewportHeight
   return {
     ...note,
@@ -83,7 +131,6 @@ function layoutNote<T extends TranslatedNote>(note: T, currentUs: number, window
     width: column.width,
     y,
     height: Math.max(8, visibleHeight),
-    initialY,
   }
 }
 

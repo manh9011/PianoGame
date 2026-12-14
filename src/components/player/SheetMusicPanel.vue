@@ -2,6 +2,8 @@
 import { computed, nextTick, onBeforeUnmount, ref, watch } from 'vue'
 import { useI18n } from 'vue-i18n'
 import { usePlayerStore } from '../../stores/playerStore'
+import { useSettingsStore } from '../../stores/settingsStore'
+import { getTempoPointAtMicroseconds, microsecondsPerQuarterToBpm } from '../../modules/midi/midiTempo'
 import { base64ToBuffer, loadSongCompressedMusicXmlData, loadSongMidiData, loadSongMusicXmlData } from '../../modules/library/songLibrary'
 import { generateSheetMusic } from '../../modules/sheet/sheetMusicClient'
 import { loadVerovio } from '../../modules/sheet/verovioLoader'
@@ -15,6 +17,7 @@ const emit = defineEmits<{
 
 const { t } = useI18n()
 const player = usePlayerStore()
+const settings = useSettingsStore()
 const viewportRef = ref<HTMLElement | null>(null)
 const stageRef = ref<HTMLElement | null>(null)
 const measureHighlightRef = ref<HTMLElement | null>(null)
@@ -33,6 +36,86 @@ const statusMessage = computed(() => status.value.code ? t(`sheetMusic.progress.
 const errorMessage = computed(() => errorCode.value ? t(`sheetMusic.errors.${errorCode.value}`, errorValues.value) : errorFallback.value)
 const SHEET_DRAG_SEEK_SENSITIVITY = 2.5
 const sheetDragActive = ref(false)
+const bpm = computed(() => {
+  const session = player.session
+  if (!session) return 0
+  const tempo = getTempoPointAtMicroseconds(Math.max(0, session.currentUs), session.tempoMap)
+  return Math.round(microsecondsPerQuarterToBpm(tempo.microsecondsPerQuarter) * session.speed / 100)
+})
+
+type StaffSymbol = { id: string; x: number; width: number; scale: number; y: number; left: number }
+const staffLines = ref<number[]>([])
+const headerSymbols = ref<Array<{ id: string; transform: string }>>([])
+const headerWidth = ref(0)
+const firstHeaderEnd = ref(0)
+const lineEnd = ref(0)
+let symbolColumns: StaffSymbol[][][] = []
+let headerFromX = Infinity
+let headerUntilX = -Infinity
+
+function indexStaffHeaders() {
+  const svg = scoreSvgElement
+  if (!svg) return
+  const origin = svg.getBoundingClientRect()
+  const first = svg.querySelector('.measure')
+  const lines = Array.from(first?.querySelectorAll('.staff > path') ?? [])
+  staffLines.value = lines.map(line => line.getBoundingClientRect().top - origin.top)
+  firstHeaderEnd.value = 0
+  headerFromX = Infinity
+  symbolColumns = ['clef', 'keySig', 'meterSig'].map(name => {
+    const rows: StaffSymbol[][] = []
+    for (const symbol of svg.querySelectorAll<SVGGElement>(`.staff .${name}`)) {
+      const staff = symbol.closest('.staff')
+      const measure = staff?.closest('.measure')
+      const matrix = symbol.getScreenCTM()
+      if (!staff || !measure || !matrix || !symbol.id) continue
+      const row = Array.from(measure.querySelectorAll('.staff')).indexOf(staff)
+      const rect = symbol.getBoundingClientRect()
+      const x = (rect.width ? rect.left : staff.getBoundingClientRect().left) - origin.left
+      if (measure === first && !symbol.closest('.layer') && rect.width) {
+        firstHeaderEnd.value = Math.max(firstHeaderEnd.value, rect.right - origin.left)
+      }
+      const changes = rows[row] ??= []
+      if (name === 'clef' && changes.length) {
+        const last = document.getElementById(changes[changes.length - 1].id)
+        const glyph = symbol.querySelector('use')?.href.baseVal
+        if (glyph && glyph === last?.querySelector('use')?.href.baseVal) continue
+      }
+      changes.push({ id: symbol.id, x, width: rect.width, scale: matrix.a, y: matrix.f - origin.top, left: rect.left - matrix.e })
+    }
+    return rows
+  })
+  updateStaffHeader(0)
+}
+
+function updateStaffHeader(x: number) {
+  if (!symbolColumns.length) return
+  const position = Math.max(firstHeaderEnd.value, x)
+  if (position >= headerFromX && position < headerUntilX) return
+  // Reuse the header between notation changes, including after a backward seek.
+  headerFromX = -Infinity
+  headerUntilX = Infinity
+  const visible = []
+  let left = 7
+  for (const column of symbolColumns) {
+    let width = 0
+    for (const changes of column) {
+      if (!changes) continue
+      let index = changes.length - 1
+      while (index >= 0 && changes[index].x > position) index--
+      const symbol = changes[index]
+      headerFromX = Math.max(headerFromX, symbol?.x ?? -Infinity)
+      headerUntilX = Math.min(headerUntilX, changes[index + 1]?.x ?? Infinity)
+      if (!symbol?.width) continue
+      const transform = `translate(${left - symbol.left} ${symbol.y}) scale(${symbol.scale})`
+      visible.push({ id: symbol.id, transform })
+      width = Math.max(width, symbol.width)
+    }
+    if (width) left += width + 8
+  }
+  headerWidth.value = visible.length ? Math.max(72, Math.ceil(left)) : 0
+  headerSymbols.value = visible
+}
 
 let toolkit: Awaited<ReturnType<typeof loadVerovio>>['toolkit']['prototype'] | null = null
 let requestToken = 0
@@ -174,7 +257,7 @@ function updatePanelHeight() {
   const svgHeight = scoreSvgElement?.getBoundingClientRect().height ?? 0
   if (!svgHeight) return
   const maxHeight = Math.max(128, Math.floor(window.innerHeight * 0.42))
-  panelHeight.value = Math.min(maxHeight, Math.max(128, Math.ceil(svgHeight + 20)))
+  panelHeight.value = Math.min(maxHeight, Math.max(128, Math.ceil(svgHeight + 4)))
 }
 
 function updateSheetFollow(force = false, allowDuringDrag = false) {
@@ -182,33 +265,32 @@ function updateSheetFollow(force = false, allowDuringDrag = false) {
   const viewport = viewportRef.value
   if (!viewport || !scoreSvgElement) return
 
-  const contentWidth = Math.max(scoreContentWidth, viewport.scrollWidth, scoreSvgElement.getBoundingClientRect().width)
-  if (contentWidth <= viewport.clientWidth) {
-    viewport.scrollLeft = 0
-    return
-  }
-
-  const anchorX = viewport.clientWidth * 0.35
-  const maxScrollLeft = contentWidth - viewport.clientWidth
-  const targetScrollLeft = Math.min(maxScrollLeft, Math.max(0, currentPlayheadX - anchorX))
-  if (force) viewport.scrollLeft = targetScrollLeft
+  updateStaffHeader(currentPlayheadX)
+  const targetScrollLeft = sheetScrollTarget(viewport, currentPlayheadX)
+  if (force || Math.abs(targetScrollLeft - viewport.scrollLeft) < 3) viewport.scrollLeft = targetScrollLeft
   else viewport.scrollLeft += (targetScrollLeft - viewport.scrollLeft) * 0.18
+  updateStaffLines(viewport)
+}
+
+function updateStaffLines(viewport: HTMLElement) {
+  const start = settings.sheetMusicCentered ? viewport.clientWidth / 2 + firstHeaderEnd.value - viewport.scrollLeft : 0
+  lineEnd.value = Math.max(headerWidth.value, start)
+}
+
+function sheetScrollTarget(viewport: HTMLElement, x: number) {
+  // The half-viewport spacers cancel the center anchor in score coordinates.
+  const offset = settings.sheetMusicCentered ? 0 : Math.max(headerWidth.value + 12, viewport.clientWidth * 0.35) + firstHeaderEnd.value - headerWidth.value
+  return Math.max(0, Math.min(viewport.scrollWidth - viewport.clientWidth, x - offset))
 }
 
 function previewSheetFollowAt(timeUs: number, durationUs: number) {
   const viewport = viewportRef.value
   if (!viewport || !scoreSvgElement || durationUs <= 0) return
 
-  const contentWidth = Math.max(scoreContentWidth, viewport.scrollWidth, scoreSvgElement.getBoundingClientRect().width)
-  if (contentWidth <= viewport.clientWidth) {
-    viewport.scrollLeft = 0
-    return
-  }
-
-  const progressX = Math.max(0, Math.min(1, timeUs / durationUs)) * contentWidth
-  const anchorX = viewport.clientWidth * 0.35
-  const maxScrollLeft = contentWidth - viewport.clientWidth
-  viewport.scrollLeft = Math.min(maxScrollLeft, Math.max(0, progressX - anchorX))
+  const progressX = Math.max(0, Math.min(1, timeUs / durationUs)) * scoreContentWidth
+  updateStaffHeader(progressX)
+  viewport.scrollLeft = sheetScrollTarget(viewport, progressX)
+  updateStaffLines(viewport)
 }
 
 function seekSheetFromDrag(clientX: number) {
@@ -218,8 +300,7 @@ function seekSheetFromDrag(clientX: number) {
   if (!session || !player.canSeek || durationUs <= 0 || !viewport) return
 
   const deltaX = clientX - sheetDragStartClientX
-  const contentWidth = Math.max(scoreContentWidth, viewport.scrollWidth, scoreSvgElement?.getBoundingClientRect().width ?? 0, viewport.clientWidth)
-  const usableWidth = Math.max(viewport.clientWidth, contentWidth)
+  const usableWidth = Math.max(viewport.clientWidth, scoreContentWidth)
   const usPerPixel = durationUs / usableWidth * SHEET_DRAG_SEEK_SENSITIVITY
   const targetUs = Math.max(0, Math.min(durationUs, sheetDragStartUs - deltaX * usPerPixel))
   player.seekToUs(targetUs)
@@ -307,6 +388,7 @@ async function renderArtifact(nextArtifact: SheetMusicArtifact, token: number) {
   requestAnimationFrame(() => {
     if (token !== requestToken) return
     scoreContentWidth = scoreSvgElement?.getBoundingClientRect().width ?? 0
+    indexStaffHeaders()
     updatePanelHeight()
     resetFollowState()
     updatePlaybackWindow()
@@ -323,6 +405,11 @@ async function loadSheet() {
   errorValues.value = {}
   errorFallback.value = ''
   svgMarkup.value = ''
+  scoreSvgElement = null
+  symbolColumns = []
+  headerSymbols.value = []
+  headerWidth.value = 0
+  firstHeaderEnd.value = 0
   artifact.value = null
   toolkit = null
   resetFollowState()
@@ -372,6 +459,8 @@ watch(() => player.session?.currentUs ?? 0, (currentUs, previousUs) => {
   if (currentUs < previousUs - 50_000) resetFollowState()
 })
 
+watch(() => settings.sheetMusicCentered, () => updateSheetFollow(true), { flush: 'post' })
+
 watch(svgMarkup, () => {
   resizeObserver?.disconnect()
   nextTick(() => {
@@ -402,7 +491,7 @@ onBeforeUnmount(() => {
     <div
       ref="viewportRef"
       class="sheet-viewport"
-      :class="{ dragging: sheetDragActive }"
+      :class="{ dragging: sheetDragActive, centered: settings.sheetMusicCentered && !loading && !errorMessage }"
       @pointerdown="handleSheetPointerDown"
       @pointermove="handleSheetPointerMove"
       @pointerup="endSheetDrag"
@@ -417,10 +506,20 @@ onBeforeUnmount(() => {
         <span>{{ t('sheetMusic.errorDisplay', { message: errorMessage }) }}</span>
         <button type="button" @click="loadSheet">{{ t('sheetMusic.retry') }}</button>
       </div>
-      <div v-else ref="stageRef" class="sheet-stage" dir="ltr">
+      <div v-else ref="stageRef" class="sheet-stage" dir="ltr" :style="{
+        clipPath: `inset(0 0 0 ${firstHeaderEnd}px)`,
+        marginLeft: settings.sheetMusicCentered ? '0' : `${headerWidth - firstHeaderEnd}px`,
+      }">
         <div v-html="svgMarkup" />
         <div ref="measureHighlightRef" class="measure-highlight" aria-hidden="true" />
       </div>
+    </div>
+    <div v-if="headerWidth" class="sheet-header" dir="ltr" :style="{ width: headerWidth + 'px' }">
+      <span :style="{ top: Math.max(0, (staffLines[0] ?? 0) - 36) + 'px' }">{{ t('play.bpmLabel', { value: bpm }) }}</span>
+      <svg :width="lineEnd" height="100%" aria-hidden="true">
+        <line v-for="y in staffLines" :key="y" x1="0" x2="100%" :y1="y" :y2="y" stroke="currentColor" stroke-width="0.65" />
+        <use v-for="symbol in headerSymbols" :key="symbol.id" :href="'#' + symbol.id" :transform="symbol.transform" />
+      </svg>
     </div>
   </section>
 </template>
@@ -449,8 +548,34 @@ onBeforeUnmount(() => {
   touch-action: none;
 }
 
+.sheet-header {
+  position: absolute;
+  inset: 0 auto 0 0;
+  z-index: 11;
+  background: #f8fafc;
+  color: #111827;
+  pointer-events: none;
+  box-shadow: 2px 0 4px rgba(15, 23, 42, 0.12);
+}
+
+.sheet-header span {
+  position: absolute;
+  left: 0;
+  right: 0;
+  font: 600 12px/16px system-ui, sans-serif;
+  text-align: center;
+  white-space: nowrap;
+}
+
 .sheet-viewport.dragging {
   cursor: grabbing;
+}
+
+.sheet-viewport.centered::before,
+.sheet-viewport.centered::after {
+  content: '';
+  display: inline-block;
+  width: 50%;
 }
 
 .sheet-viewport::-webkit-scrollbar {

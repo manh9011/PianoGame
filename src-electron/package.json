@@ -1,6 +1,6 @@
 {
   "name": "pianogame-electron",
-  "version": "0.1.7",
+  "version": "0.1.8",
   "private": true,
   "description": "PianoGame desktop build (Electron, macOS/Linux/Windows)",
   "homepage": "https://github.com/manh9011/PianoGame",
@@ -13,7 +13,7 @@
   "scripts": {
     "start": "electron .",
     "dist:mac": "electron-builder --mac",
-    "dist:win": "electron-builder --win",
+    "dist:win": "electron-builder --win --x64 --publish never -c.appId=com.pianogame.electron -c.productName=\"PianoGame Electron\"",
     "dist:linux": "electron-builder --linux",
     "dist:win:local": "electron-builder --win -c.directories.output=../../pg-release-electron"
   },
@@ -44,6 +44,7 @@
     },
     "win": {
       "target": "nsis",
+      "artifactName": "PianoGame-Electron-${version}-${arch}-setup.${ext}",
       "icon": "../src-tauri/icons/icon.ico"
     },
     "linux": {

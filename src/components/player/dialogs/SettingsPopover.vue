@@ -44,6 +44,10 @@ const settings = useSettingsStore()
         <span class="setting-label">{{ t('settings.sheetMusic') }}</span>
         <BaseToggle :model-value="settings.showSheetMusic" @update:model-value="(v) => { settings.showSheetMusic = v; settings.persist() }" />
       </div>
+      <div v-if="settings.showSheetMusic" class="setting-item">
+        <span class="setting-label">{{ t('settings.sheetMusicCentered') }}</span>
+        <BaseToggle :model-value="settings.sheetMusicCentered" @update:model-value="(v) => { settings.sheetMusicCentered = v; settings.persist() }" />
+      </div>
     </div>
   </BasePopover>
 </template>

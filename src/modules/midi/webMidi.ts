@@ -1,42 +1,86 @@
 export interface MidiDeviceInfo { id: string; name: string }
 
-export type MidiAccess = { inputs: Map<string, MIDIInput>; outputs: Map<string, MIDIOutput> }
-export type MIDIInput = { id: string; name?: string; onmidimessage: ((event: { data: Uint8Array }) => void) | null }
-export type MIDIOutput = { id: string; name?: string; send: (data: number[]) => void }
+export type MidiAccess = MIDIAccess
+export type MidiFailure = 'midiUnsupported' | 'midiDenied' | 'midiFailed'
 
-export function isWebMidiSupported() { return 'requestMIDIAccess' in navigator }
+export function isWebMidiSupported() { return typeof navigator.requestMIDIAccess === 'function' }
 
-export async function requestMidiAccess(options?: { sysex?: boolean }): Promise<MidiAccess | null> {
-  const midiNavigator = navigator as unknown as { requestMIDIAccess?: (options?: { sysex?: boolean }) => Promise<MidiAccess> }
-
-  const notifyUnsupported = () => {
-    import('../../stores/toastStore').then(({ useToastStore }) => {
-      useToastStore().show('Your browser/device does not support WebMIDI (e.g., Safari/iOS). Please use Google Chrome, Edge, or the desktop application.', 'error')
-    }).catch(() => { })
-  }
-
-  if (!midiNavigator.requestMIDIAccess) {
-    notifyUnsupported()
-    return null
-  }
-
+export async function connectMidi(options?: MIDIOptions): Promise<
+  { access: MidiAccess; error: null } | { access: null; error: MidiFailure }
+> {
+  if (!isWebMidiSupported()) return { access: null, error: 'midiUnsupported' }
   try {
-    return await midiNavigator.requestMIDIAccess(options)
+    return { access: await navigator.requestMIDIAccess(options), error: null }
   } catch (error) {
-    console.warn('Không thể truy cập Web MIDI API (bị từ chối quyền hoặc không hỗ trợ):', error)
-    notifyUnsupported()
-    return null
+    const denied = error instanceof DOMException && ['NotAllowedError', 'SecurityError'].includes(error.name)
+    return { access: null, error: denied ? 'midiDenied' : 'midiFailed' }
   }
+}
+
+export async function requestMidiAccess(options?: MIDIOptions) {
+  return (await connectMidi(options)).access
 }
 
 export function listInputs(access: MidiAccess | null): MidiDeviceInfo[] { return access ? [...access.inputs.values()].map(d => ({ id: d.id, name: d.name || d.id })) : [] }
 export function listOutputs(access: MidiAccess | null): MidiDeviceInfo[] { return access ? [...access.outputs.values()].map(d => ({ id: d.id, name: d.name || d.id })) : [] }
 
+function listenToInputs(access: MidiAccess | null, id: string | null, onData: (data: Uint8Array) => void, onDisconnect?: () => void) {
+  const bound = new Set<MIDIInput>()
+  const receive = (event: MIDIMessageEvent) => {
+    if (event.data) onData(event.data)
+  }
+  function sync() {
+    for (const port of bound) {
+      if (access?.inputs.get(port.id) === port && port.state === 'connected') continue
+      port.removeEventListener('midimessage', receive)
+      bound.delete(port)
+      onDisconnect?.()
+    }
+    access?.inputs.forEach(port => {
+      if ((id !== null && port.id !== id) || port.state !== 'connected' || bound.has(port)) return
+      bound.add(port)
+      port.addEventListener('midimessage', receive)
+    })
+  }
+  access?.addEventListener('statechange', sync)
+  sync()
+  return () => {
+    access?.removeEventListener('statechange', sync)
+    for (const port of bound) port.removeEventListener('midimessage', receive)
+    bound.clear()
+  }
+}
+
 export function bindInput(access: MidiAccess | null, id: string, cb: (note: number, velocity: number, on: boolean) => void, cbCC?: (controller: number, value: number) => void) {
-  access?.inputs.forEach(input => { input.onmidimessage = null })
-  const input = access?.inputs.get(id)
-  if (!input) return
-  input.onmidimessage = e => { const [s, n, v] = [...e.data]; const k = s & 0xf0; if (k === 0x90 || k === 0x80) cb(n, v, k === 0x90 && v > 0); else if (k === 0xb0 && cbCC) cbCC(n, v) }
+  const held = new Set<number>()
+  const pedals = new Set<number>()
+  const release = () => {
+    for (const note of held) cb(note, 0, false)
+    for (const controller of pedals) cbCC?.(controller, 0)
+    held.clear()
+    pedals.clear()
+  }
+  const stop = listenToInputs(access, id, data => {
+    if (data.length < 3) return
+    const [status, number, value] = data
+    const kind = status & 0xf0
+    if (kind === 0x90 || kind === 0x80) {
+      const on = kind === 0x90 && value > 0
+      if (on) held.add(number)
+      else held.delete(number)
+      cb(number, value, on)
+    } else if (kind === 0xb0 && cbCC) {
+      if (number === 64 || number === 66 || number === 67) {
+        if (value >= 64) pedals.add(number)
+        else pedals.delete(number)
+      }
+      cbCC(number, value)
+    }
+  }, release)
+  return () => {
+    stop()
+    release()
+  }
 }
 
 export function sendNote(access: MidiAccess | null, id: string, note: number, velocity: number, on: boolean, channel = 0) {
@@ -88,28 +132,8 @@ export function bindMidiMessageListener(
   access: MidiAccess | null,
   onMessage: (name: string, data: Uint8Array) => void
 ): () => void {
-  if (!access) return () => { }
-
-  const unbindFns: Array<() => void> = []
-
-  access.inputs.forEach(input => {
-    const prevHandler = input.onmidimessage
-    const handler = (e: { data: Uint8Array }) => {
-      if (prevHandler) prevHandler(e)
-      const name = parseMidiSysExOrRealtime(e.data)
-      if (name) {
-        onMessage(name, e.data)
-      }
-    }
-    input.onmidimessage = handler
-    unbindFns.push(() => {
-      if (input.onmidimessage === handler) {
-        input.onmidimessage = prevHandler
-      }
-    })
+  return listenToInputs(access, null, data => {
+    const name = parseMidiSysExOrRealtime(data)
+    if (name) onMessage(name, data)
   })
-
-  return () => {
-    unbindFns.forEach(fn => fn())
-  }
 }
