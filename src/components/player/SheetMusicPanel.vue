@@ -4,12 +4,17 @@ import { useI18n } from 'vue-i18n'
 import { usePlayerStore } from '../../stores/playerStore'
 import { useSettingsStore } from '../../stores/settingsStore'
 import { getTempoPointAtMicroseconds, microsecondsPerQuarterToBpm } from '../../modules/midi/midiTempo'
+import { normalizeWheelDeltaY } from '../../modules/render/pianoRollLayout'
 import { base64ToBuffer, loadSongCompressedMusicXmlData, loadSongMidiData, loadSongMusicXmlData } from '../../modules/library/songLibrary'
 import { generateSheetMusic } from '../../modules/sheet/sheetMusicClient'
 import { loadVerovio } from '../../modules/sheet/verovioLoader'
 import { getSheetTrackIds, getSheetTrackSelectionKey } from '../../modules/game/trackProperties'
 import { SheetMusicError, toSheetMusicError } from '../../modules/sheet/sheetTypes'
 import type { SheetErrorCode, SheetGenerationProgress, SheetMessageValues, SheetMusicArtifact } from '../../modules/sheet/sheetTypes'
+
+const props = defineProps<{
+  expanded?: boolean
+}>()
 
 const emit = defineEmits<{
   ready: []
@@ -18,6 +23,7 @@ const emit = defineEmits<{
 const { t } = useI18n()
 const player = usePlayerStore()
 const settings = useSettingsStore()
+const panelRef = ref<HTMLElement | null>(null)
 const viewportRef = ref<HTMLElement | null>(null)
 const stageRef = ref<HTMLElement | null>(null)
 const measureHighlightRef = ref<HTMLElement | null>(null)
@@ -57,9 +63,11 @@ function indexStaffHeaders() {
   const svg = scoreSvgElement
   if (!svg) return
   const origin = svg.getBoundingClientRect()
+  if (!origin.width || !origin.height) return
+  const panelOrigin = (panelRef.value ?? svg).getBoundingClientRect()
   const first = svg.querySelector('.measure')
   const lines = Array.from(first?.querySelectorAll('.staff > path') ?? [])
-  staffLines.value = lines.map(line => line.getBoundingClientRect().top - origin.top)
+  staffLines.value = lines.map(line => line.getBoundingClientRect().top - panelOrigin.top)
   firstHeaderEnd.value = 0
   headerFromX = Infinity
   symbolColumns = ['clef', 'keySig', 'meterSig'].map(name => {
@@ -81,7 +89,7 @@ function indexStaffHeaders() {
         const glyph = symbol.querySelector('use')?.href.baseVal
         if (glyph && glyph === last?.querySelector('use')?.href.baseVal) continue
       }
-      changes.push({ id: symbol.id, x, width: rect.width, scale: matrix.a, y: matrix.f - origin.top, left: rect.left - matrix.e })
+      changes.push({ id: symbol.id, x, width: rect.width, scale: matrix.a, y: matrix.f - panelOrigin.top, left: rect.left - matrix.e })
     }
     return rows
   })
@@ -119,6 +127,7 @@ function updateStaffHeader(x: number) {
 
 let toolkit: Awaited<ReturnType<typeof loadVerovio>>['toolkit']['prototype'] | null = null
 let requestToken = 0
+let hasEmittedReadyForLoad = false
 let animationFrame = 0
 let activeNoteIds: string[] = []
 let currentMeasureElement: Element | null = null
@@ -175,6 +184,12 @@ function hideMeasureHighlight() {
   if (measureHighlightRef.value) measureHighlightRef.value.style.opacity = '0'
 }
 
+function proportionalPlayheadX(timeUs: number) {
+  const durationUs = player.clock?.seekableDurationUs ?? player.session?.loopState.durationUs ?? 0
+  if (durationUs <= 0 || scoreContentWidth <= 0 || timeUs <= 0) return 0
+  return Math.max(0, Math.min(1, timeUs / durationUs)) * scoreContentWidth
+}
+
 function updatePlaybackWindow() {
   if (!toolkit || !stageRef.value || !scoreSvgElement) return
   const currentUs = player.session?.currentUs ?? Number.NEGATIVE_INFINITY
@@ -185,7 +200,8 @@ function updatePlaybackWindow() {
     return
   }
 
-  if (currentUs < lastPlaybackUs - 50_000) resetFollowState()
+  const soughtBackward = currentUs < lastPlaybackUs - 50_000
+  if (soughtBackward) resetFollowState()
   lastPlaybackUs = currentUs
 
   const currentMs = Math.round(currentUs / 1000)
@@ -193,6 +209,9 @@ function updatePlaybackWindow() {
   clearHighlights()
   if (!currentElements || currentElements.page === 0 || !currentElements.notes?.length) {
     hideMeasureHighlight()
+    if (currentPlayheadX === 0 && currentUs > 0) {
+      currentPlayheadX = proportionalPlayheadX(currentUs)
+    }
     return
   }
 
@@ -224,6 +243,9 @@ function updatePlaybackWindow() {
   const validOnsets = timedElements.map(item => item.onset)
   if (!validOnsets.length) {
     hideMeasureHighlight()
+    if (currentPlayheadX === 0 && currentUs > 0) {
+      currentPlayheadX = proportionalPlayheadX(currentUs)
+    }
     return
   }
 
@@ -254,9 +276,10 @@ function updatePlaybackWindow() {
 }
 
 function updatePanelHeight() {
+  if (props.expanded) return
   const svgHeight = scoreSvgElement?.getBoundingClientRect().height ?? 0
   if (!svgHeight) return
-  const maxHeight = Math.max(128, Math.floor(window.innerHeight * 0.42))
+  const maxHeight = Math.max(128, Math.floor(window.innerHeight * 0.56))
   panelHeight.value = Math.min(maxHeight, Math.max(128, Math.ceil(svgHeight + 4)))
 }
 
@@ -291,6 +314,43 @@ function previewSheetFollowAt(timeUs: number, durationUs: number) {
   updateStaffHeader(progressX)
   viewport.scrollLeft = sheetScrollTarget(viewport, progressX)
   updateStaffLines(viewport)
+}
+
+function handleSheetWheel(event: WheelEvent) {
+  if (event.ctrlKey) {
+    event.preventDefault()
+    event.stopPropagation()
+    if (!event.deltaY) return
+    const delta = event.deltaY < 0 ? 10 : -10
+    settings.setSheetMusicZoomPercent(settings.sheetMusicZoomPercent + delta)
+    return
+  }
+  const session = player.session
+  if (!session || !player.canSeek) return
+
+  const useHorizontal = Math.abs(event.deltaX) > Math.abs(event.deltaY)
+  const rawDelta = useHorizontal ? event.deltaX : event.deltaY
+  const pageHeight = panelRef.value?.clientHeight || panelHeight.value
+  const normalizedDelta = normalizeWheelDeltaY(rawDelta, event.deltaMode, pageHeight)
+  if (!normalizedDelta) return
+
+  event.preventDefault()
+  const windowUs = (3.25 / (session.zoomPercent / 100)) * 1_000_000
+  const direction = useHorizontal ? 1 : -1
+  const scrollUs = direction * (normalizedDelta / 100) * (windowUs * 0.1)
+  const durationUs = player.clock?.seekableDurationUs ?? session.loopState.durationUs ?? 0
+  const targetUs = Math.max(-3_000_000, Math.min(durationUs, session.currentUs + scrollUs))
+  player.seekToUs(targetUs)
+  updatePlaybackWindow()
+  updateSheetFollow(true)
+}
+
+function toggleExpand() {
+  if (props.expanded) {
+    settings.patchSettings({ sheetMusicOnly: false, showFallingNotes: true })
+  } else {
+    settings.setSheetMusicOnly(true)
+  }
 }
 
 function seekSheetFromDrag(clientX: number) {
@@ -350,16 +410,14 @@ function stopPlaybackLoop() {
   animationFrame = 0
 }
 
-async function renderArtifact(nextArtifact: SheetMusicArtifact, token: number) {
-  status.value = { stage: 'rendering', message: 'sheetMusic.progress.renderingVerovio', code: 'renderingVerovio' }
-  const verovio = await loadVerovio()
-  if (token !== requestToken) return
+const verovioScale = computed(() => Math.max(25, Math.min(110, Math.round(45 * (settings.sheetMusicZoomPercent / 100)))))
+let zoomRerenderTimer: ReturnType<typeof setTimeout> | null = null
 
-  toolkit = new verovio.toolkit()
-  toolkit.setOptions({
+function verovioOptions() {
+  return {
     pageHeight: 800,
     pageWidth: 60000,
-    scale: 45,
+    scale: verovioScale.value,
     breaks: 'none',
     header: 'none',
     footer: 'none',
@@ -368,14 +426,10 @@ async function renderArtifact(nextArtifact: SheetMusicArtifact, token: number) {
     pageMarginBottom: 10,
     pageMarginLeft: 100,
     pageMarginRight: 100,
-  })
-  if (nextArtifact.compressedMusicXmlData) toolkit.loadZipDataBase64(nextArtifact.compressedMusicXmlData)
-  else toolkit.loadData(nextArtifact.musicXml)
-  toolkit.renderToMIDI()
-  svgMarkup.value = toolkit.renderToSVG(1, {})
-  artifact.value = nextArtifact
-  status.value = { stage: 'ready', message: 'sheetMusic.progress.ready', code: 'ready' }
+  }
+}
 
+async function applySvgRender(token: number) {
   await nextTick()
   if (token !== requestToken) return
   scoreSvgElement = stageRef.value?.querySelector('svg') ?? null
@@ -392,15 +446,59 @@ async function renderArtifact(nextArtifact: SheetMusicArtifact, token: number) {
     updatePanelHeight()
     resetFollowState()
     updatePlaybackWindow()
+    if (currentPlayheadX === 0 && (player.session?.currentUs ?? 0) > 0) {
+      currentPlayheadX = proportionalPlayheadX(player.session?.currentUs ?? 0)
+    }
     updateSheetFollow(true)
-    emit('ready')
+    if (!hasEmittedReadyForLoad) {
+      hasEmittedReadyForLoad = true
+      emit('ready')
+    }
   })
+}
+
+async function rerenderZoom() {
+  const currentArtifact = artifact.value
+  if (!toolkit || !currentArtifact) return
+  const token = ++requestToken
+  try {
+    toolkit.setOptions(verovioOptions())
+    if (currentArtifact.compressedMusicXmlData) toolkit.loadZipDataBase64(currentArtifact.compressedMusicXmlData)
+    else toolkit.loadData(currentArtifact.musicXml)
+    toolkit.renderToMIDI()
+    svgMarkup.value = toolkit.renderToSVG(1, {})
+    await applySvgRender(token)
+  } catch (error) {
+    console.warn('[SheetMusicPanel] Failed to re-render zoom:', error)
+  }
+}
+
+async function renderArtifact(nextArtifact: SheetMusicArtifact, token: number) {
+  status.value = { stage: 'rendering', message: 'sheetMusic.progress.renderingVerovio', code: 'renderingVerovio' }
+  const verovio = await loadVerovio()
+  if (token !== requestToken) return
+
+  toolkit = new verovio.toolkit()
+  toolkit.setOptions(verovioOptions())
+  if (nextArtifact.compressedMusicXmlData) toolkit.loadZipDataBase64(nextArtifact.compressedMusicXmlData)
+  else toolkit.loadData(nextArtifact.musicXml)
+  toolkit.renderToMIDI()
+  svgMarkup.value = toolkit.renderToSVG(1, {})
+  artifact.value = nextArtifact
+  status.value = { stage: 'ready', message: 'sheetMusic.progress.ready', code: 'ready' }
+
+  await applySvgRender(token)
 }
 
 async function loadSheet() {
   const song = player.song
   if (!song) return
+  if (zoomRerenderTimer) {
+    clearTimeout(zoomRerenderTimer)
+    zoomRerenderTimer = null
+  }
   const token = ++requestToken
+  hasEmittedReadyForLoad = false
   errorCode.value = null
   errorValues.value = {}
   errorFallback.value = ''
@@ -461,12 +559,30 @@ watch(() => player.session?.currentUs ?? 0, (currentUs, previousUs) => {
 
 watch(() => settings.sheetMusicCentered, () => updateSheetFollow(true), { flush: 'post' })
 
+watch(() => settings.sheetMusicZoomPercent, () => {
+  if (!toolkit || !artifact.value) return
+  if (zoomRerenderTimer) clearTimeout(zoomRerenderTimer)
+  zoomRerenderTimer = setTimeout(() => {
+    zoomRerenderTimer = null
+    void rerenderZoom()
+  }, 60)
+})
+
+watch(() => props.expanded, () => {
+  nextTick(() => {
+    indexStaffHeaders()
+    updatePanelHeight()
+    updateSheetFollow(true)
+  })
+})
+
 watch(svgMarkup, () => {
   resizeObserver?.disconnect()
   nextTick(() => {
     if (!viewportRef.value) return
     resizeObserver = new ResizeObserver(() => {
       scoreContentWidth = scoreSvgElement?.getBoundingClientRect().width ?? 0
+      indexStaffHeaders()
       updatePanelHeight()
       updatePlaybackWindow()
       updateSheetFollow(true)
@@ -479,6 +595,7 @@ startPlaybackLoop()
 
 onBeforeUnmount(() => {
   requestToken++
+  if (zoomRerenderTimer) clearTimeout(zoomRerenderTimer)
   stopPlaybackLoop()
   endSheetDrag()
   resizeObserver?.disconnect()
@@ -487,7 +604,46 @@ onBeforeUnmount(() => {
 </script>
 
 <template>
-  <section class="sheet-panel" :style="{ height: `${panelHeight}px` }" :aria-label="t('sheetMusic.aria')">
+  <section
+    ref="panelRef"
+    class="sheet-panel"
+    :class="{ expanded: props.expanded }"
+    :style="props.expanded ? undefined : { height: `${panelHeight}px` }"
+    :aria-label="t('sheetMusic.aria')"
+  >
+    <div v-if="!loading && !errorMessage" class="sheet-controls" @pointerdown.stop>
+      <button
+        type="button"
+        class="sheet-ctrl-btn"
+        :title="t('sheetMusic.zoomOut')"
+        :aria-label="t('sheetMusic.zoomOut')"
+        :disabled="settings.sheetMusicZoomPercent <= 70"
+        @click="settings.setSheetMusicZoomPercent(settings.sheetMusicZoomPercent - 10)"
+      >
+        <i class="fa-solid fa-magnifying-glass-minus" aria-hidden="true" />
+      </button>
+      <span class="sheet-zoom-value">{{ settings.sheetMusicZoomPercent }}%</span>
+      <button
+        type="button"
+        class="sheet-ctrl-btn"
+        :title="t('sheetMusic.zoomIn')"
+        :aria-label="t('sheetMusic.zoomIn')"
+        :disabled="settings.sheetMusicZoomPercent >= 220"
+        @click="settings.setSheetMusicZoomPercent(settings.sheetMusicZoomPercent + 10)"
+      >
+        <i class="fa-solid fa-magnifying-glass-plus" aria-hidden="true" />
+      </button>
+      <button
+        type="button"
+        class="sheet-ctrl-btn"
+        :class="{ active: props.expanded }"
+        :title="props.expanded ? t('sheetMusic.collapse') : t('sheetMusic.expand')"
+        :aria-label="props.expanded ? t('sheetMusic.collapse') : t('sheetMusic.expand')"
+        @click="toggleExpand"
+      >
+        <i :class="props.expanded ? 'fa-solid fa-compress' : 'fa-solid fa-expand'" aria-hidden="true" />
+      </button>
+    </div>
     <div
       ref="viewportRef"
       class="sheet-viewport"
@@ -497,6 +653,7 @@ onBeforeUnmount(() => {
       @pointerup="endSheetDrag"
       @pointercancel="endSheetDrag"
       @lostpointercapture="endSheetDrag"
+      @wheel="handleSheetWheel"
     >
       <div v-if="loading" class="sheet-message">
         <span class="spinner" />
@@ -529,11 +686,93 @@ onBeforeUnmount(() => {
   position: relative;
   z-index: 1;
   min-height: 128px;
-  max-height: 42dvh;
+  max-height: 56dvh;
   background: #f8fafc;
   border-bottom: 1px solid rgba(15, 23, 42, 0.28);
   box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
   overflow: hidden;
+}
+
+.sheet-panel.expanded {
+  height: 100%;
+  max-height: none;
+  border-bottom: none;
+  box-shadow: none;
+}
+
+.sheet-controls {
+  position: absolute;
+  top: 6px;
+  right: 8px;
+  z-index: 20;
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  padding: 2px 4px;
+  border-radius: 6px;
+  background: rgba(15, 23, 42, 0.78);
+  color: #f8fafc;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
+  backdrop-filter: blur(4px);
+}
+
+.sheet-ctrl-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  padding: 0;
+  border: none;
+  border-radius: 4px;
+  background: transparent;
+  color: inherit;
+  font-size: 11px;
+  cursor: pointer;
+}
+
+.sheet-ctrl-btn:hover:not(:disabled) {
+  background: rgba(255, 255, 255, 0.16);
+}
+
+.sheet-ctrl-btn.active {
+  background: rgba(56, 189, 248, 0.35);
+  color: #bae6fd;
+}
+
+.sheet-ctrl-btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.sheet-zoom-value {
+  min-width: 36px;
+  text-align: center;
+  font: 600 11px/1 system-ui, sans-serif;
+  user-select: none;
+}
+
+.sheet-panel.expanded .sheet-controls {
+  top: auto;
+  bottom: 8px;
+  right: 8px;
+}
+
+.sheet-panel.expanded .sheet-viewport {
+  display: flex;
+  align-items: center;
+}
+
+.sheet-panel.expanded .sheet-viewport.centered::before,
+.sheet-panel.expanded .sheet-viewport.centered::after {
+  flex: 0 0 50%;
+}
+
+.sheet-panel.expanded .sheet-stage {
+  flex: 0 0 auto;
+  min-height: auto;
+  margin-top: auto;
+  margin-bottom: auto;
 }
 
 .sheet-viewport {
@@ -626,6 +865,7 @@ onBeforeUnmount(() => {
 }
 
 .sheet-message {
+  width: 100%;
   height: 100%;
   min-height: 128px;
   display: flex;

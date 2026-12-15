@@ -5,12 +5,12 @@ import { FREE_PLAY_KEY_SIGNATURES, getFreePlayTrackLoopDurationUs, parseFreePlay
 import { usePlayerStore } from '../../stores/playerStore'
 import { useSettingsStore } from '../../stores/settingsStore'
 import { detectBestChord } from '../../modules/game/chordDetection'
-import { createPianoKeys, WHITE_KEY_COUNT } from '../../modules/render/pianoGeometry'
+import { createPianoKeys } from '../../modules/render/pianoGeometry'
 import { getNoteLabel, isBlackNote } from '../../modules/render/pianoLabels'
 import { drawStableFallingNoteSprite, paintFallingNoteDirect } from '../../modules/render/fallingNoteSprites'
 import { drawRollHitLine, ROLL_HIT_LINE_HEIGHT } from '../../modules/render/hitLineRenderer'
 import { drawImpactParticlesStatelessWithSprites } from '../../modules/render/impactParticlesRenderer'
-import { isNoteInRange } from '../../modules/render/keyboardRange'
+import { getKeyboardViewport, isNoteInRange } from '../../modules/render/keyboardRange'
 
 const PIANO_ROLL_BACKGROUND = '#303030'
 const MIN_NOTE_HEIGHT = 8
@@ -30,6 +30,7 @@ let pixelRatio = 1
 let lastFrameMs = 0
 
 const keyboardRange = computed(() => player.session?.keyboardRange ?? null)
+const keyboardViewport = computed(() => getKeyboardViewport(keyboardRange.value, settings.zoomKeyboardToRange))
 const selectedKeySignature = computed(() => FREE_PLAY_KEY_SIGNATURES.find(signature => signature.id === freePlay.keySignature) ?? FREE_PLAY_KEY_SIGNATURES[0])
 const currentKeyLabel = computed(() => {
   if (!freePlay.showKeySignature) return ''
@@ -94,12 +95,13 @@ function visibleNotes(nowUs: number, viewStartUs: number): DrawableNote[] {
 }
 
 function noteColumn(noteId: number) {
-  const unitWidth = logicalWidth / WHITE_KEY_COUNT
+  const vp = keyboardViewport.value
+  const unitWidth = logicalWidth / vp.whiteKeyCount
   const key = keyByNoteId.get(noteId)
   const fallbackWidth = unitWidth * 0.8
   const inset = key ? Math.min(unitWidth * key.width * 0.08, 2) : 0
   return {
-    x: key ? key.x * unitWidth + inset : ((noteId - 21) / 87) * logicalWidth,
+    x: key ? (key.x - vp.startWhiteX) * unitWidth + inset : ((noteId - 21) / 87) * logicalWidth,
     width: Math.max(4, key ? key.width * unitWidth - inset * 2 : fallbackWidth),
   }
 }
@@ -114,7 +116,8 @@ function yForTime(timeUs: number, viewStartUs: number, windowUs: number) {
 }
 
 function drawGrid(ctx: CanvasRenderingContext2D) {
-  const unitWidth = logicalWidth / WHITE_KEY_COUNT
+  const vp = keyboardViewport.value
+  const unitWidth = logicalWidth / vp.whiteKeyCount
   ctx.save()
   for (const key of keys) {
     if (key.black) continue
@@ -123,7 +126,8 @@ function drawGrid(ctx: CanvasRenderingContext2D) {
     const isFiveKeyGroupSeparator = pitch === 5
     if (!isOctaveSeparator && !isFiveKeyGroupSeparator) continue
 
-    const x = Math.round(key.x * unitWidth) + 0.5
+    const x = Math.round((key.x - vp.startWhiteX) * unitWidth) + 0.5
+    if (x < -1 || x > logicalWidth + 1) continue
     ctx.strokeStyle = isOctaveSeparator ? 'rgba(255,255,255,0.22)' : 'rgba(255,255,255,0.08)'
     ctx.lineWidth = isOctaveSeparator ? 1.4 : 1
     ctx.beginPath()
@@ -204,9 +208,11 @@ function drawNotes(ctx: CanvasRenderingContext2D) {
   const now = currentUs()
   const viewStart = now - windowUs
   const range = keyboardRange.value
+  const vp = keyboardViewport.value
 
   for (const note of visibleNotes(now, viewStart)) {
     if (range && !isNoteInRange(note.noteId, range)) continue
+    if (note.noteId < vp.lowNote || note.noteId > vp.highNote) continue
     if (note.endUs < viewStart || note.startUs > now) continue
     const visibleStart = Math.max(note.startUs, viewStart)
     const visibleEnd = Math.min(note.endUs, now)
@@ -288,18 +294,22 @@ function draw() {
   const now = currentUs()
   const windowUs = Math.max(250_000, (3.25 / (settings.zoomPercent / 100)) * 1_000_000)
   const viewStart = now - windowUs
-  drawImpactParticlesStatelessWithSprites(ctx, visibleNotes(now, viewStart).map(note => {
-    const col = noteColumn(note.noteId)
-    return {
-      id: note.id,
-      noteId: note.noteId,
-      trackId: note.trackId,
-      x: col.x,
-      width: col.width,
-      startUs: note.startUs,
-      endUs: note.endUs,
-    }
-  }), now, logicalHeight, 0, settings.advancedReduceAnimations)
+  const range = keyboardRange.value
+  const vp = keyboardViewport.value
+  drawImpactParticlesStatelessWithSprites(ctx, visibleNotes(now, viewStart)
+    .filter(note => (!range || isNoteInRange(note.noteId, range)) && note.noteId >= vp.lowNote && note.noteId <= vp.highNote)
+    .map(note => {
+      const col = noteColumn(note.noteId)
+      return {
+        id: note.id,
+        noteId: note.noteId,
+        trackId: note.trackId,
+        x: col.x,
+        width: col.width,
+        startUs: note.startUs,
+        endUs: note.endUs,
+      }
+    }), now, logicalHeight, 0, settings.advancedReduceAnimations)
   drawEmptyHint(ctx)
 }
 
@@ -393,7 +403,7 @@ function handlePointerUp(event: PointerEvent) {
   }
 }
 
-watch(() => [freePlay.status, freePlay.viewUs, freePlay.notes.length, freePlay.clockTick, freePlay.trackVersion, freePlay.selectedTrackId, freePlay.bpm, freePlay.timeSignature, freePlay.keySignature, freePlay.keySignatureMode, freePlay.showKeySignature, freePlay.showChordName, settings.showGrid, settings.showNoteLabels, settings.noteLabelMode, settings.noteLabelSize, settings.zoomPercent], requestDraw)
+watch(() => [freePlay.status, freePlay.viewUs, freePlay.notes.length, freePlay.clockTick, freePlay.trackVersion, freePlay.selectedTrackId, freePlay.bpm, freePlay.timeSignature, freePlay.keySignature, freePlay.keySignatureMode, freePlay.showKeySignature, freePlay.showChordName, settings.showGrid, settings.showNoteLabels, settings.noteLabelMode, settings.noteLabelSize, settings.zoomPercent, settings.zoomKeyboardToRange], requestDraw)
 watch(() => player.session?.keyboardRange ? `${player.session.keyboardRange.lowNote}:${player.session.keyboardRange.highNote}` : '', requestDraw)
 
 onMounted(() => {

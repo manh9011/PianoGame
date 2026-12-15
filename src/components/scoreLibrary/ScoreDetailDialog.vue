@@ -15,6 +15,8 @@ interface Props {
   midiBlob: Blob | null
   midiLoading: boolean
   playLoading: boolean
+  isSaved?: boolean
+  saveLoading?: boolean
 }
 
 const props = defineProps<Props>()
@@ -37,6 +39,8 @@ const emit = defineEmits<{
   close: []
   download: [score: ScoreLibraryItem]
   play: [score: ScoreLibraryItem]
+  saveToLibrary: [score: ScoreLibraryItem]
+  removeSaved: [score: ScoreLibraryItem]
   midiReady: [blob: Blob]
 }>()
 
@@ -145,10 +149,19 @@ onBeforeUnmount(() => {
           >
             <i class="fa-solid fa-arrow-up-right-from-square" />
           </a>
-          <BaseButton variant="icon" size="sm" :title="t('scoreLibrary.download')" @click="emit('download', score)">
+          <BaseButton
+            variant="icon"
+            size="sm"
+            :title="isSaved ? t('scoreLibrary.removeSaved') : t('scoreLibrary.saveToLibrary')"
+            :disabled="detailLoading || saveLoading || playLoading"
+            @click="isSaved ? emit('removeSaved', score) : emit('saveToLibrary', score)"
+          >
+            <i :class="saveLoading ? 'fa-solid fa-spinner fa-spin' : isSaved ? 'fa-solid fa-bookmark' : 'fa-regular fa-bookmark'" />
+          </BaseButton>
+          <BaseButton variant="icon" size="sm" :title="t('scoreLibrary.download')" :disabled="detailLoading || midiLoading || saveLoading || playLoading" @click="emit('download', score)">
             <i class="fa-solid fa-download" />
           </BaseButton>
-          <BaseButton variant="icon" size="sm" :title="playLoading ? t('scoreLibrary.playPreparing') : t('scoreLibrary.play')" :disabled="playLoading" @click="emit('play', score)">
+          <BaseButton variant="icon" size="sm" :title="playLoading ? t('scoreLibrary.playPreparing') : t('scoreLibrary.play')" :disabled="detailLoading || playLoading || saveLoading" @click="emit('play', score)">
             <i :class="playLoading ? 'fa-solid fa-spinner fa-spin' : 'fa-solid fa-gamepad'" />
           </BaseButton>
         </template>

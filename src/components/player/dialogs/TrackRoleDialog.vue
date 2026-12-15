@@ -17,15 +17,13 @@ const emit = defineEmits<{
 
 const { t } = useI18n()
 
-const options: Array<{ role: TrackRole | 'custom'; labelKey: string; icon: string; disabled?: boolean; flipped?: boolean }> = [
+const options: Array<{ role: TrackRole; labelKey: string; icon: string; disabled?: boolean; flipped?: boolean }> = [
   { role: 'left', labelKey: 'trackSettings.left', icon: 'fas fa-hand-paper', flipped: true },
   { role: 'right', labelKey: 'trackSettings.right', icon: 'fas fa-hand-paper' },
   { role: 'background', labelKey: 'trackSettings.background', icon: 'fas fa-cog' },
-  { role: 'custom', labelKey: 'trackSettings.custom', icon: 'fas fa-sliders-h', disabled: true },
 ]
 
-function choose(role: TrackRole | 'custom') {
-  if (role === 'custom') return
+function choose(role: TrackRole) {
   emit('select', role)
   emit('close')
 }

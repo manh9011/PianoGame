@@ -46,7 +46,13 @@ export async function getFolderHandle(folderName: string): Promise<DirectoryHand
 export async function pickSongFilesFromFolder(targetFolderName?: string): Promise<PickedSongFolder | null> {
   const picker = (window as unknown as { showDirectoryPicker?: () => Promise<DirectoryHandleLike> }).showDirectoryPicker
   if (!picker) return null
-  const handle = await picker()
+  let handle: DirectoryHandleLike
+  try {
+    handle = await picker()
+  } catch (error) {
+    if (error && typeof error === 'object' && 'name' in error && (error as { name?: unknown }).name === 'AbortError') return null
+    throw error
+  }
   const folderName = targetFolderName || handle.name
   await saveFolderHandle(handle.name, handle)
   if (targetFolderName && targetFolderName !== handle.name) {

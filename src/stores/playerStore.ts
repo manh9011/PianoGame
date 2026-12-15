@@ -1,4 +1,4 @@
-import { defineStore } from 'pinia'
+import { acceptHMRUpdate, defineStore } from 'pinia'
 import type { SongMetadata } from '../types/song'
 import { base64ToBuffer, loadSongMidiData, loadSongMusicXmlData, loadSongCompressedMusicXmlData } from '../modules/library/songLibrary'
 import { parseMidi } from '../modules/midi/midiParser'
@@ -10,7 +10,7 @@ import { PLAY_MODE_CONFIGS, clampLeadInDuration, clampZoomPercent, clampSpeed, c
 import { getKeyboardRange } from '../modules/render/keyboardRange'
 import { getKeySignatureAccidentals } from '../modules/render/pianoLabels'
 import { MidiPlayerClock } from '../modules/midi/midiPlayerClock'
-import { collectChordAtStart, findEarliestPlayableWaitingStart, findHit, findPlayableWaitingNoteDueBy, HIT_WINDOW_US, isPlayableNote, markMisses } from '../modules/game/hitDetection'
+import { collectChordAtStart, evaluateChordCompletion, findEarliestPlayableWaitingStart, findHit, findPlayableWaitingNoteDueBy, HIT_WINDOW_US, isPlayableNote, markMisses, resolveNoteStateAfterSeek } from '../modules/game/hitDetection'
 import { awardHoldPoints, createScoreState, recordHit, recordMiss, recordMisses, recordPassiveRealTime, recordStray, resetSpeedTrackingAnchor, stopHoldsForInput, summarizeScoreWithinRange, trimScoreAfter, updateSpeedTracking, type ScoreState } from '../modules/game/scoring'
 import { summarizeStats, type SongPlayStats } from '../modules/game/songStatistics'
 import { assignHands } from '../modules/game/handAssignment'
@@ -471,7 +471,64 @@ export const usePlayerStore = defineStore('player', {
       const session = this.session
       if (!session) return
       const settings = useSettingsStore()
-      session.keyboardRange = getKeyboardRange(settings.keyboardRangeMode, session.notes)
+      session.keyboardRange = getKeyboardRange(settings.keyboardRangeMode, session.notes, settings.customKeyboardRange)
+      if (session.setupComplete) {
+        const doneThresholdUs = session.mode === 'noteMemory' ? session.currentUs : session.currentUs - HIT_WINDOW_US
+        for (const note of session.notes) {
+          if (note.state === 'waiting' && note.start < doneThresholdUs) {
+            note.state = 'done'
+          }
+        }
+        this.reconcileMelodyWaitState(session)
+      }
+      markKeyboardVisualChanged(session)
+    },
+    reconcileMelodyWaitState(session: PlaySession) {
+      if (!session.setupComplete || !session.melodyWaitNoteId) return
+      const waitNote = session.notes.find(note => note.id === session.melodyWaitNoteId)
+      const waitUs = waitNote?.start ?? session.currentUs
+      const remainingChord = collectChordAtStart(session.notes, session.tracks, session.handSelection, waitUs, session)
+      const allowRolledChords = useSettingsStore().waitModeRolledChords
+
+      if (!remainingChord.length) {
+        session.melodyWaitNoteId = undefined
+        session.melodyWaitStartedMs = undefined
+        session.melodyWaitLatchedNoteIds.clear()
+      } else {
+        if (!waitNote || !isPlayableNote(waitNote, session.tracks, session.handSelection, session)) {
+          session.melodyWaitNoteId = remainingChord[0].id
+        }
+        const remainingIds = new Set(remainingChord.map(note => note.id))
+        for (const latchedId of session.melodyWaitLatchedNoteIds) {
+          if (!remainingIds.has(latchedId)) session.melodyWaitLatchedNoteIds.delete(latchedId)
+        }
+        if (!allowRolledChords || remainingChord.every(note => session.melodyWaitLatchedNoteIds.has(note.id))) {
+          session.melodyWaitLatchedNoteIds.clear()
+        }
+      }
+
+      if (!this.playbackOutputBlocked) {
+        this.autoPlayer.pauseForMelodyWait(session, waitUs)
+        if (remainingChord.length) {
+          this.autoPlayer.sendKeyLightsForNotes(
+            allowRolledChords
+              ? remainingChord.filter(note => !session.melodyWaitLatchedNoteIds.has(note.id))
+              : remainingChord
+          )
+        }
+      }
+      markKeyboardVisualChanged(session)
+    },
+    syncWaitModeRolledChords(enabled: boolean) {
+      const session = this.session
+      if (!session) return
+      if (!enabled && session.melodyWaitLatchedNoteIds.size > 0) {
+        session.melodyWaitLatchedNoteIds.clear()
+        markKeyboardVisualChanged(session)
+      }
+      if (session.melodyWaitNoteId) {
+        this.reconcileMelodyWaitState(session)
+      }
     },
     setPedal(type: 'sustain' | 'sostenuto' | 'soft', isPressed: boolean, source: 'song' | 'midi_keyboard' = 'song') {
       this.pedalState[type] = isPressed
@@ -605,19 +662,25 @@ export const usePlayerStore = defineStore('player', {
             measurePlaybackSpan(tickProfile, 'tick.performanceAutoPlay', () => this.runPerformanceAutoPlay(session, Math.max(state.currentUs, activeWaitNote.start), nowMs))
           }
           if (activeWaitNote && activeWaitNote.state === 'waiting') {
-            session.currentUs = activeWaitNote.start
-            session.finished = false
-            session.paused = true
-            if (!this.interactionLocked) resumeMelodyWaitTracking(session, nowMs)
-            for (const score of activeScoresFor(session)) resetSpeedTrackingAnchor(score, activeWaitNote.start, nowMs)
-            return
+            if (isPlayableNote(activeWaitNote, session.tracks, session.handSelection, session)) {
+              session.currentUs = activeWaitNote.start
+              session.finished = false
+              session.paused = true
+              if (!this.interactionLocked) resumeMelodyWaitTracking(session, nowMs)
+              for (const score of activeScoresFor(session)) resetSpeedTrackingAnchor(score, activeWaitNote.start, nowMs)
+              return
+            }
+            session.melodyWaitNoteId = undefined
+            session.melodyWaitStartedMs = undefined
+            session.melodyWaitLatchedNoteIds.clear()
+            markKeyboardVisualChanged(session)
           }
 
           if (this.performanceAutoPlay) {
             measurePlaybackSpan(tickProfile, 'tick.performanceAutoPlay', () => this.runPerformanceAutoPlay(session, state.currentUs, nowMs))
           }
 
-          if (session.mode === 'noteMemory' && !this.performanceAutoPlay) {
+          if (session.mode === 'noteMemory' && !this.performanceAutoPlay && !this.playbackOutputBlocked) {
             const waitNote = measurePlaybackSpan(tickProfile, 'tick.noteMemoryWaitLookup', () => {
               const result = findPlayableWaitingNoteDueBy(session.notes, session.tracks, session.handSelection, state.currentUs, session)
               addPlaybackCounter(tickProfile, 'noteMemoryWaitScanned', result.scanned)
@@ -625,15 +688,27 @@ export const usePlayerStore = defineStore('player', {
               return result.note
             })
             if (waitNote) {
+              const waitChord = collectChordAtStart(session.notes, session.tracks, session.handSelection, waitNote.start, session)
+              const allowRolledChords = settings.waitModeRolledChords
+              if (allowRolledChords) {
+                const waitChordIds = new Set(waitChord.map(note => note.id))
+                for (const latchedId of session.melodyWaitLatchedNoteIds) {
+                  if (!waitChordIds.has(latchedId)) session.melodyWaitLatchedNoteIds.delete(latchedId)
+                }
+              } else {
+                session.melodyWaitLatchedNoteIds.clear()
+              }
               session.melodyWaitNoteId = waitNote.id
               session.melodyWaitStartedMs = nowMs
               markKeyboardVisualChanged(session)
               session.currentUs = waitNote.start
               session.finished = false
               session.paused = true
-              this.autoPlayer.allNotesOff(session)
+              this.autoPlayer.pauseForMelodyWait(session, waitNote.start)
               this.autoPlayer.sendKeyLightsForNotes(
-                collectChordAtStart(session.notes, session.tracks, session.handSelection, waitNote.start, session)
+                allowRolledChords
+                  ? waitChord.filter(note => !session.melodyWaitLatchedNoteIds.has(note.id))
+                  : waitChord
               )
               for (const score of activeScoresFor(session)) resetSpeedTrackingAnchor(score, waitNote.start, nowMs)
               this.clock?.pause()
@@ -733,6 +808,7 @@ export const usePlayerStore = defineStore('player', {
       session.failureReason = undefined
       session.melodyWaitNoteId = undefined
       session.melodyWaitStartedMs = undefined
+      session.melodyWaitLatchedNoteIds.clear()
       session.finished = false
       session.score = createScoreState()
       resetBackgroundScores(session)
@@ -775,9 +851,10 @@ export const usePlayerStore = defineStore('player', {
       }
       this.stopTrackPreview()
       this.playbackManuallyStopped = false
-      this.playbackRunning = true
-      this.clock?.start()
       this.session.paused = false
+      this.clock?.start()
+      this.playbackRunning = !!this.clock?.state.running
+      this.session.paused = !this.clock?.state.running
     },
     togglePause() {
       const session = this.session
@@ -817,7 +894,10 @@ export const usePlayerStore = defineStore('player', {
         return
       }
       this.unblockPlaybackOutput()
-      if (session.melodyWaitNoteId && !session.finished) resumeMelodyWaitTracking(session, performance.now())
+      if (session.melodyWaitNoteId && !session.finished) {
+        resumeMelodyWaitTracking(session, performance.now())
+        this.reconcileMelodyWaitState(session)
+      }
     },
     blockPlaybackOutput() {
       this.playbackOutputBlockCount += 1
@@ -938,6 +1018,7 @@ export const usePlayerStore = defineStore('player', {
       session.failureReason = undefined
       session.melodyWaitNoteId = undefined
       session.melodyWaitStartedMs = undefined
+      session.melodyWaitLatchedNoteIds.clear()
       this.pedalEventIndex = 0
       this.pedalState.sustain = false
       this.pedalState.sostenuto = false
@@ -965,9 +1046,7 @@ export const usePlayerStore = defineStore('player', {
       session.keyboardVisualVersion += 1
       session.notes = session.notes.map(note => {
         const outcome = session.score.noteOutcomes[note.id]
-        let state: typeof note.state = outcome?.status ?? 'waiting'
-        if (!outcome && isPlayableNote(note, session.tracks, session.handSelection, session) && note.start + HIT_WINDOW_US < seekUs) state = 'done'
-        if (note.start >= seekUs) state = 'waiting'
+        const state = resolveNoteStateAfterSeek(note, session.mode, session.tracks, session.handSelection, seekUs, outcome?.status, session)
         return { ...note, state }
       })
       for (const score of activeScoresFor(session)) resetSpeedTrackingAnchor(score, seekUs, performance.now())
@@ -1299,6 +1378,7 @@ export const usePlayerStore = defineStore('player', {
     setTrackMode(trackId: number, mode: TrackMode) {
       const session = this.session
       if (!session || !updateTrack(session, trackId, track => { track.mode = mode })) return
+      this.reconcileMelodyWaitState(session)
       markKeyboardVisualChanged(session)
       persistSessionTrackSettings(this.song?.id, session)
     },
@@ -1482,18 +1562,40 @@ export const usePlayerStore = defineStore('player', {
         for (const activeNoteId of session.activeNotes) {
           activeInputByPlayableNote.set(activeNoteId - session.octaveShift * 12, activeNoteId)
         }
-        const chordComplete = chordNotes.every(chordNote => activeInputByPlayableNote.has(chordNote.noteId))
+        const allowRolledChords = session.mode === 'noteMemory' && useSettingsStore().waitModeRolledChords
+        const activePlayableSet = new Set(activeInputByPlayableNote.keys())
+        const { complete: chordComplete, newlyLatched } = evaluateChordCompletion(
+          chordNotes,
+          activePlayableSet,
+          session.melodyWaitLatchedNoteIds,
+          playableNoteId,
+          allowRolledChords,
+        )
+
+        if (newlyLatched.length) {
+          this.autoPlayer.clearKeyLightsForNotes(newlyLatched)
+          markKeyboardVisualChanged(session)
+        }
 
         if (!chordComplete) return
 
         const nowMs = performance.now()
         for (const chordNote of chordNotes) {
-          const inputNoteId = activeInputByPlayableNote.get(chordNote.noteId) ?? noteId
-          session.activeNoteHands.set(inputNoteId, chordNote.hand)
-          session.activeNoteTrackIds.set(inputNoteId, chordNote.trackId)
+          const activeInputId = activeInputByPlayableNote.get(chordNote.noteId)
+          const inputNoteId = activeInputId ?? (chordNote.noteId + session.octaveShift * 12)
+          if (activeInputId !== undefined) {
+            session.activeNoteHands.set(activeInputId, chordNote.hand)
+            session.activeNoteTrackIds.set(activeInputId, chordNote.trackId)
+          }
           chordNote.state = 'hit'
-          if (session.modeConfig.scoringEnabled) recordHitForSessionNote(session, chordNote, session.currentUs, inputNoteId, nowMs)
+          if (session.modeConfig.scoringEnabled) {
+            recordHitForSessionNote(session, chordNote, session.currentUs, inputNoteId, nowMs)
+            if (activeInputId === undefined) {
+              for (const score of activeScoresFor(session)) stopHoldsForInput(score, inputNoteId)
+            }
+          }
         }
+        session.melodyWaitLatchedNoteIds.clear()
         if (session.mode === 'noteMemory' && chordNotes.some(note => note.id === session.melodyWaitNoteId)) {
           flushMelodyWaitTracking(session, nowMs)
           session.melodyWaitNoteId = undefined
@@ -1517,6 +1619,9 @@ export const usePlayerStore = defineStore('player', {
       session.failed = true
       session.failureReason ??= reason
       if (!stop) return
+      session.melodyWaitNoteId = undefined
+      session.melodyWaitStartedMs = undefined
+      session.melodyWaitLatchedNoteIds.clear()
       session.finished = true
       this.clock?.pause()
       this.autoPlayer.allNotesOff(session)
@@ -1528,6 +1633,9 @@ export const usePlayerStore = defineStore('player', {
       const session = this.session
       if (!session || this.stats) return
       const finishStartMs = performance.now()
+      session.melodyWaitNoteId = undefined
+      session.melodyWaitStartedMs = undefined
+      session.melodyWaitLatchedNoteIds.clear()
       session.finished = true
       session.paused = true
       this.autoPlayer.allNotesOff(session)
@@ -1538,3 +1646,7 @@ export const usePlayerStore = defineStore('player', {
     },
   },
 })
+
+if (import.meta.hot) {
+  import.meta.hot.accept(acceptHMRUpdate(usePlayerStore, import.meta.hot))
+}

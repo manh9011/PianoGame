@@ -3,9 +3,10 @@ import { onBeforeUnmount, onMounted, ref } from 'vue'
 import { useI18n } from 'vue-i18n'
 import { usePlayerStore } from '../../stores/playerStore'
 import { useSettingsStore } from '../../stores/settingsStore'
-import { getRollAnnotationBottom, getRollNoteLabelFontSize, layoutNotes } from '../../modules/render/pianoRollLayout'
+import { getRollAnnotationBottom, getRollNoteLabelFontSize, layoutNotes, normalizeWheelDeltaY } from '../../modules/render/pianoRollLayout'
 import type { LaidOutNote } from '../../modules/render/pianoRollLayout'
 import { createPianoKeys, WHITE_KEY_COUNT } from '../../modules/render/pianoGeometry'
+import { getKeyboardViewport } from '../../modules/render/keyboardRange'
 import { drawStableFallingNoteSprite, paintFallingNoteDirect } from '../../modules/render/fallingNoteSprites'
 import { fingerBadgeColor, formatKeySignature, getNoteLabel, isBlackNote, notePitchClass } from '../../modules/render/pianoLabels'
 import { FLAT_GRAY, MISSED_NOTE_COLOR, TRACK_INVISIBLE_COLOR } from '../../modules/game/trackProperties'
@@ -370,9 +371,15 @@ function drawCurrentKey(ctx: CanvasRenderingContext2D, session: NonNullable<type
   ctx.fillText(text, x, y)
   ctx.restore()
 }
+function sessionKeyboardViewport(session: NonNullable<typeof player.session>) {
+  return getKeyboardViewport(session.keyboardRange, settings.zoomKeyboardToRange)
+}
+
 function drawGrid(ctx: CanvasRenderingContext2D, session: NonNullable<typeof player.session>) {
+  const vp = sessionKeyboardViewport(session)
   for (const line of verticalGridLines) {
-    const x = line.x * logicalWidth / WHITE_KEY_COUNT
+    const x = (line.x - vp.startWhiteX) * logicalWidth / vp.whiteKeyCount
+    if (x < -1 || x > logicalWidth + 1) continue
     ctx.beginPath()
     ctx.moveTo(x, 0)
     ctx.lineTo(x, logicalHeight)
@@ -565,11 +572,12 @@ function draw(frameProfile: PlaybackProfilerContext | null) {
   measurePlaybackSpan(frameProfile, 'frame.drawUserBookmarks', () => drawUserBookmarks(ctx, session))
   measurePlaybackSpan(frameProfile, 'frame.drawCurrentKey', () => drawCurrentKey(ctx, session))
 
-  const notes = measurePlaybackSpan(frameProfile, 'frame.layoutNotes', () => layoutNotes(session.notes, session.currentUs, 3.25 / (session.zoomPercent / 100), logicalWidth, logicalHeight))
+  const notes = measurePlaybackSpan(frameProfile, 'frame.layoutNotes', () => layoutNotes(session.notes, session.currentUs, 3.25 / (session.zoomPercent / 100), logicalWidth, logicalHeight, sessionKeyboardViewport(session)))
   setPlaybackGauge(frameProfile, 'laidOutNotes', notes.length)
 
   const visibleNotes: LaidOutNote<SessionNote>[] = []
-  if (settings.showFallingNotes) {
+  const showNotes = settings.showFallingNotes || props.fingerMode
+  if (showNotes) {
     measurePlaybackSpan(frameProfile, 'frame.drawNotes', () => {
       for (const note of notes) {
         if (!visible(note)) continue
@@ -583,7 +591,7 @@ function draw(frameProfile: PlaybackProfilerContext | null) {
   setPlaybackGauge(frameProfile, 'hiddenNotes', Math.max(0, notes.length - visibleNotes.length))
   const isStopped = session.paused || session.finished
   measurePlaybackSpan(frameProfile, 'frame.drawHitLine', () => drawHitLine(ctx, isStopped))
-  if (settings.showFallingNotes) {
+  if (showNotes) {
     measurePlaybackSpan(frameProfile, 'frame.drawParticles', () => {
       drawImpactParticlesStatelessWithSprites(ctx, visibleNotes.map(note => ({
         id: `${note.trackId}:${note.noteId}:${note.start}:${note.end}`,
@@ -595,7 +603,7 @@ function draw(frameProfile: PlaybackProfilerContext | null) {
         end: note.end,
       })), session.currentUs, logicalHeight, 0, settings.advancedReduceAnimations)
     })
-    if (settings.showNoteLabels || settings.showFingerHints) {
+    if (settings.showNoteLabels || settings.showFingerHints || props.fingerMode) {
       let labelsDrawn = 0
       measurePlaybackSpan(frameProfile, 'frame.drawLabels', () => {
         const keyAccidentals = currentKeySignatureAccidentals(session)
@@ -608,7 +616,8 @@ function draw(frameProfile: PlaybackProfilerContext | null) {
             labelsDrawn += 1
             drawNoteLabel(ctx, note, text, bottom, fontSize)
           }
-          if (note.finger && settings.visibleFingers.includes(note.finger) && (fingerLabels ? settings.showNoteLabels : settings.showFingerHints)) {
+          const fingerVisible = props.fingerMode || (settings.visibleFingers.includes(note.finger ?? 0) && (fingerLabels ? settings.showNoteLabels : settings.showFingerHints))
+          if (note.finger && fingerVisible) {
             if (fingerLabels) labelsDrawn += 1
             drawFingerBadge(ctx, note, text ? bottom - fontSize - 4 : bottom)
           }
@@ -769,13 +778,17 @@ function handleLoopEdgeDragEnd() {
 }
 
 function handleWheel(event: WheelEvent) {
+  if (event.ctrlKey) return
   const session = player.session
   if (!session || !player.canSeek) return
+
+  const normalizedDeltaY = normalizeWheelDeltaY(event.deltaY, event.deltaMode, logicalHeight)
+  if (!normalizedDeltaY) return
 
   event.preventDefault()
 
   const windowUs = sessionWindowUs(session)
-  const scrollUs = (-event.deltaY / 100) * (windowUs * 0.1)
+  const scrollUs = (-normalizedDeltaY / 100) * (windowUs * 0.1)
 
   player.seekToUs(session.currentUs + scrollUs)
 }
@@ -804,7 +817,7 @@ function handleFingerNoteClick(event: MouseEvent) {
   if (!session) return false
   const coords = getCanvasCoordinates(event)
   if (!coords) return false
-  const notes = layoutNotes(session.notes, session.currentUs, 3.25 / (session.zoomPercent / 100), logicalWidth, logicalHeight)
+  const notes = layoutNotes(session.notes, session.currentUs, 3.25 / (session.zoomPercent / 100), logicalWidth, logicalHeight, sessionKeyboardViewport(session))
     .filter(note => visible(note))
   for (let index = notes.length - 1; index >= 0; index -= 1) {
     const note = notes[index]

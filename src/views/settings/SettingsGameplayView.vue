@@ -15,9 +15,9 @@ const settings = useSettingsStore()
 const keyboardRangeOptions: Array<{ value: KeyboardRangeMode; labelKey: string }> = [
   { value: '18-keys', labelKey: 'settings.keyboardRangeOptions.keys18' },
   { value: '25-keys', labelKey: 'settings.keyboardRangeOptions.keys25' },
+  { value: '49-keys', labelKey: 'settings.keyboardRangeOptions.keys49' },
+  { value: '61-keys', labelKey: 'settings.keyboardRangeOptions.keys61' },
   { value: '88-keys', labelKey: 'settings.keyboardRangeOptions.keys88' },
-  { value: 'my-notes', labelKey: 'settings.keyboardRangeOptions.myNotes' },
-  { value: 'my-keyboard', labelKey: 'settings.keyboardRangeOptions.myKeyboard' },
   { value: 'song-only', labelKey: 'settings.keyboardRangeOptions.songOnly' },
   { value: 'custom', labelKey: 'settings.keyboardRangeOptions.custom' },
 ]
@@ -62,6 +62,12 @@ const labelModes: Array<{ value: LabelMode; labelKey: string }> = [
           <option v-for="option in keyboardRangeOptions" :key="option.value" :value="option.value">{{ t(option.labelKey) }}</option>
         </BaseSelect>
       </SettingsRow>
+      <SettingsRow :title="t('settings.zoomKeyboardToRange')" :description="t('settings.zoomKeyboardToRangeDescription')">
+        <SettingsToggle :model-value="settings.zoomKeyboardToRange" @change="settings.setZoomKeyboardToRange($event)" />
+      </SettingsRow>
+      <SettingsRow :title="t('settings.waitModeRolledChords')" :description="t('settings.waitModeRolledChordsDescription')">
+        <SettingsToggle :model-value="settings.waitModeRolledChords" @change="settings.setWaitModeRolledChords($event)" />
+      </SettingsRow>
     </SettingsSection>
 
     <SettingsSection :title="t('settings.displayDuringPlay')">
@@ -76,6 +82,15 @@ const labelModes: Array<{ value: LabelMode; labelKey: string }> = [
       </SettingsRow>
       <SettingsRow :title="t('settings.sheetMusicCentered')">
         <SettingsToggle :model-value="settings.sheetMusicCentered" @change="settings.patchSettings({ sheetMusicCentered: $event })" />
+      </SettingsRow>
+      <SettingsRow :title="t('settings.sheetMusicZoom')" :description="t('settings.sheetMusicZoomDescription')">
+        <BaseSlider class="compact" :min="70" :max="220" :step="10" :model-value="settings.sheetMusicZoomPercent" @update:model-value="settings.setSheetMusicZoomPercent($event)" style="flex: 1" show-value :format-value="(v) => v + '%'" />
+      </SettingsRow>
+      <SettingsRow :title="t('settings.sheetMusicOnly')" :description="t('settings.sheetMusicOnlyDescription')">
+        <SettingsToggle :model-value="settings.sheetMusicOnly" @change="settings.setSheetMusicOnly($event)" />
+      </SettingsRow>
+      <SettingsRow :title="t('settings.hideKeyboardInSheetOnly')" :description="t('settings.hideKeyboardInSheetOnlyDescription')">
+        <SettingsToggle :model-value="settings.hideKeyboardInSheetOnly" @change="settings.setHideKeyboardInSheetOnly($event)" />
       </SettingsRow>
     </SettingsSection>
 

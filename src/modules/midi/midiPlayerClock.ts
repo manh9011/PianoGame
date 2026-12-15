@@ -66,7 +66,7 @@ export class MidiPlayerClock {
     this.delayEndMs = null
     this.state = { currentUs: current, progress: this.progressFor(current), running: wasRunning && !finished, finished }
     this.onTick(this.state)
-    if (wasRunning && !finished) {
+    if (this.state.running && !finished) {
       this.attachVisibilityListener()
       this.scheduleNext()
     } else {

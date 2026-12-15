@@ -1,7 +1,7 @@
-import { defineStore } from 'pinia'
+import { acceptHMRUpdate, defineStore } from 'pinia'
 import type { SupportedLocale } from '../i18n'
 import { setI18nLocale } from '../i18n'
-import type { LabelMode, KeyboardRangeMode, RecordVideoOrientation, RecordVideoSize, UserSettings } from '../types/settings'
+import type { LabelMode, KeyboardRange, KeyboardRangeMode, RecordVideoOrientation, RecordVideoSize, UserSettings } from '../types/settings'
 import { loadSettings, saveSettings, defaultSettings } from '../modules/settings/userSettings'
 import { clampLeadInDuration, clampZoomPercent, clampSpeed } from '../modules/game/playSession'
 import { persistQueue } from '../modules/storage/indexedDb'
@@ -50,6 +50,7 @@ export const useSettingsStore = defineStore('settings', {
     },
     patchSettings(settings: Partial<UserSettings>) {
       Object.assign(this.$state, settings)
+      if (settings.showSheetMusic === false) this.sheetMusicOnly = false
       if (settings.locale) setI18nLocale(settings.locale)
       if (settings.advancedCompactMode !== undefined) updateViewportMeta(settings.advancedCompactMode)
       this.persist()
@@ -75,6 +76,22 @@ export const useSettingsStore = defineStore('settings', {
     setKeyLabelSize(size: number) { this.keyLabelSize = Math.max(-10, Math.min(25, size)); this.persist() },
     setNoteLabelSize(size: number) { this.noteLabelSize = Math.max(-10, Math.min(25, size)); this.persist() },
     setKeyboardRangeMode(mode: KeyboardRangeMode) { this.keyboardRangeMode = mode; this.persist() },
+    setCustomKeyboardRange(range: KeyboardRange) {
+      const lowNote = Math.max(21, Math.min(108, Math.round(Math.min(range.lowNote, range.highNote))))
+      const highNote = Math.max(lowNote, Math.min(108, Math.round(Math.max(range.lowNote, range.highNote))))
+      this.customKeyboardRange = { lowNote, highNote }
+      this.keyboardRangeMode = 'custom'
+      this.persist()
+    },
+    setZoomKeyboardToRange(v: boolean) { this.zoomKeyboardToRange = v; this.persist() },
+    setSheetMusicZoomPercent(v: number) { this.sheetMusicZoomPercent = Math.max(70, Math.min(220, Math.round(v))); this.persist() },
+    setSheetMusicOnly(v: boolean) {
+      this.sheetMusicOnly = v
+      if (v) this.showSheetMusic = true
+      this.persist()
+    },
+    setHideKeyboardInSheetOnly(v: boolean) { this.hideKeyboardInSheetOnly = v; this.persist() },
+    setWaitModeRolledChords(v: boolean) { this.waitModeRolledChords = v; this.persist() },
     setLibraryAutoPreviewEnabled(v: boolean) { this.libraryAutoPreviewEnabled = v; this.persist() },
     setRecordVideoSize(size: RecordVideoSize) { this.recordVideoSize = size; this.persist() },
     setRecordVideoOrientation(orientation: RecordVideoOrientation) { this.recordVideoOrientation = orientation; this.persist() },
@@ -111,3 +128,7 @@ export const useSettingsStore = defineStore('settings', {
     },
   },
 })
+
+if (import.meta.hot) {
+  import.meta.hot.accept(acceptHMRUpdate(useSettingsStore, import.meta.hot))
+}

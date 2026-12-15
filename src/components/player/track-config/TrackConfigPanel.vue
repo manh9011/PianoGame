@@ -165,7 +165,7 @@ function openRoleDialog(event: MouseEvent, trackId: number) {
   if (!props.allowRoleEdit) return
   closeDialogs()
   selectedTrackId.value = trackId
-  positionPopup(event, 290, 220)
+  positionPopup(event, 290, 176)
   showRoleDialog.value = true
 }
 

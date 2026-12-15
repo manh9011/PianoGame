@@ -28,12 +28,16 @@ export interface SongPlayStats extends ScoreState {
   timeSpentUs: number
 }
 
-function playableNotesFor(session: PlaySession, handSelection: HandSelection) {
+function playableNotesInRange(session: PlaySession, handSelection: HandSelection) {
   return session.notes.filter(note => isPlayableNote(note, session.tracks, handSelection, session))
 }
 
+function allPlayableNotesForHand(session: PlaySession, handSelection: HandSelection) {
+  return session.notes.filter(note => isPlayableNote(note, session.tracks, handSelection))
+}
+
 function playableProgressRatio(score: ScoreState, session: PlaySession, handSelection: HandSelection) {
-  const playableNotes = playableNotesFor(session, handSelection)
+  const playableNotes = playableNotesInRange(session, handSelection)
   if (!playableNotes.length) return 0
   const completedNotes = playableNotes.filter(note => score.noteOutcomes[note.id])
   return Math.max(0, Math.min(1, completedNotes.length / playableNotes.length))
@@ -54,7 +58,7 @@ export function summarizeStats(score: ScoreState, session: PlaySession, options:
   const scoringEnabled = session.modeConfig.scoringEnabled
   const progressRatio = playedProgressRatio(score, session, handSelection)
   const finishedEnough = progressRatio >= 0.995 && session.finished
-  const totalPlayableNotes = playableNotesFor(session, handSelection).length
+  const totalPlayableNotes = allPlayableNotesForHand(session, handSelection).length
   const weights = achievementWeightsFor(handSelection)
   const displayedAverageSpeed = averageSpeed(score)
   const achievementScore = { ...score, totalPlayableNotes, averageSpeed: displayedAverageSpeed }

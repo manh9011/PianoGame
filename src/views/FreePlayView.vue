@@ -8,6 +8,7 @@ import { usePlayerStore } from '../stores/playerStore'
 import { useSettingsStore } from '../stores/settingsStore'
 import { useToastStore } from '../stores/toastStore'
 import { bindInput, requestMidiAccess } from '../modules/midi/webMidi'
+import { getKeyboardRange, getKeyboardViewport } from '../modules/render/keyboardRange'
 import { WHITE_KEY_COUNT } from '../modules/render/pianoGeometry'
 import { createFreePlayMidi } from '../modules/midi/freePlayMidiExport'
 import { getMelodicMidiChannel } from '../modules/audio/autoNotePlayer'
@@ -185,7 +186,7 @@ function openKeyboardRange(event: MouseEvent) {
   }
   closeDialogs()
   const element = event.currentTarget as HTMLElement
-  const { popupStyle, arrowStyle, arrowPlacement } = calculatePopupPosition(element, 360, 400)
+  const { popupStyle, arrowStyle, arrowPlacement } = calculatePopupPosition(element, 360, 540)
   keyboardRangePopupStyle.value = popupStyle
   keyboardRangeArrowStyle.value = arrowStyle
   keyboardRangeArrowPlacement.value = arrowPlacement
@@ -252,8 +253,11 @@ function updateKeyboardHeight() {
   if (!freePlayLayoutRef.value) return
   const containerWidth = freePlayLayoutRef.value.offsetWidth
   if (!containerWidth) return
-  const whiteKeyWidth = containerWidth / WHITE_KEY_COUNT
-  keyboardHeight.value = whiteKeyWidth * WHITE_KEY_ASPECT_RATIO
+  const range = player.session?.keyboardRange ?? getKeyboardRange(settings.keyboardRangeMode, player.session?.notes ?? [], settings.customKeyboardRange)
+  const visibleWhiteCount = getKeyboardViewport(range, settings.zoomKeyboardToRange).whiteKeyCount || WHITE_KEY_COUNT
+  const whiteKeyWidth = containerWidth / visibleWhiteCount
+  const maxKeyboardHeight = Math.max(150, Math.min(240, window.innerHeight * 0.28))
+  keyboardHeight.value = Math.min(maxKeyboardHeight, whiteKeyWidth * WHITE_KEY_ASPECT_RATIO)
   blackKeyHeight.value = keyboardHeight.value * BLACK_KEY_HEIGHT_RATIO
 }
 
@@ -632,6 +636,11 @@ watch(() => settings.midiOutputId, outputId => {
 
 watch(() => settings.keyboardRangeMode, () => {
   player.refreshKeyboardRange()
+  updateKeyboardHeight()
+})
+
+watch(() => [settings.zoomKeyboardToRange, settings.customKeyboardRange, player.session?.keyboardRange], () => {
+  updateKeyboardHeight()
 })
 
 watch(selectedTrackMonitorKey, () => {

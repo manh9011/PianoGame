@@ -1,7 +1,9 @@
 ﻿<script setup lang="ts">
 import { useI18n } from 'vue-i18n'
 import { useSettingsStore } from '../../../stores/settingsStore'
+import { usePlayerStore } from '../../../stores/playerStore'
 import BaseToggle from '../../ui/BaseToggle.vue'
+import BaseSlider from '../../ui/BaseSlider.vue'
 
 interface Props {
   show: boolean
@@ -22,6 +24,7 @@ const emit = defineEmits<{
 
 const { t } = useI18n()
 const settings = useSettingsStore()
+const player = usePlayerStore()
 
 function handleClickOutside(event: MouseEvent) {
   const target = event.target as HTMLElement
@@ -39,7 +42,7 @@ function handleClickOutside(event: MouseEvent) {
           :style="popupStyle"
           @click.stop
         >
-          <div class="settings-dialog-content" :style="{ maxHeight: `calc(100vh - ${popupStyle.top} - 10px)` }">
+          <div class="settings-dialog-content" :style="{ maxHeight: `calc(100dvh - ${popupStyle.top} - 10px)` }">
             <div class="setting-item">
               <span class="setting-label">{{ t('settings.fallingNotes') }}</span>
               <BaseToggle :model-value="settings.showFallingNotes" @update:model-value="(v) => { settings.showFallingNotes = v; settings.persist() }" />
@@ -52,7 +55,7 @@ function handleClickOutside(event: MouseEvent) {
 
             <div class="setting-item">
               <span class="setting-label">{{ t('settings.sheetMusic') }}</span>
-              <BaseToggle :model-value="settings.showSheetMusic" @update:model-value="(v) => { settings.showSheetMusic = v; settings.persist() }" />
+              <BaseToggle :model-value="settings.showSheetMusic" @update:model-value="(v) => settings.patchSettings({ showSheetMusic: v })" />
             </div>
 
             <div v-if="settings.showSheetMusic" class="setting-item">
@@ -60,9 +63,32 @@ function handleClickOutside(event: MouseEvent) {
               <BaseToggle :model-value="settings.sheetMusicCentered" @update:model-value="(v) => { settings.sheetMusicCentered = v; settings.persist() }" />
             </div>
 
+            <div v-if="settings.showSheetMusic" class="setting-item setting-item--stack">
+              <div class="setting-row-top">
+                <span class="setting-label">{{ t('settings.sheetMusicZoom') }}</span>
+                <span class="setting-value">{{ settings.sheetMusicZoomPercent }}%</span>
+              </div>
+              <BaseSlider class="compact" :min="70" :max="220" :step="10" :model-value="settings.sheetMusicZoomPercent" @update:model-value="settings.setSheetMusicZoomPercent($event)" />
+            </div>
+
+            <div class="setting-item">
+              <span class="setting-label">{{ t('settings.sheetMusicOnly') }}</span>
+              <BaseToggle :model-value="settings.sheetMusicOnly" @update:model-value="settings.setSheetMusicOnly($event)" />
+            </div>
+
+            <div v-if="settings.showSheetMusic && (settings.sheetMusicOnly || !settings.showFallingNotes)" class="setting-item">
+              <span class="setting-label">{{ t('settings.hideKeyboardInSheetOnly') }}</span>
+              <BaseToggle :model-value="settings.hideKeyboardInSheetOnly" @update:model-value="settings.setHideKeyboardInSheetOnly($event)" />
+            </div>
+
             <div class="setting-item">
               <span class="setting-label">{{ t('settings.karaokeSub') }}</span>
               <BaseToggle :model-value="settings.showKaraokeSub" @update:model-value="(v) => { settings.showKaraokeSub = v; settings.persist() }" />
+            </div>
+
+            <div v-if="player.session?.mode === 'noteMemory'" class="setting-item">
+              <span class="setting-label">{{ t('settings.waitModeRolledChords') }}</span>
+              <BaseToggle :model-value="settings.waitModeRolledChords" @update:model-value="(v) => settings.setWaitModeRolledChords(v)" />
             </div>
           </div>
           <div
@@ -119,6 +145,25 @@ function handleClickOutside(event: MouseEvent) {
   color: var(--color-text-primary);
   font-size: 0.95rem;
   font-weight: 500;
+}
+
+.setting-item--stack {
+  flex-direction: column;
+  align-items: stretch;
+  gap: 0.5rem;
+}
+
+.setting-row-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+.setting-value {
+  color: var(--color-text-secondary);
+  font-size: 0.85rem;
+  font-weight: 600;
 }
 
 

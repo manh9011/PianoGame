@@ -1,5 +1,5 @@
 import type { TrackProperties } from './trackProperties'
-import type { HandSelection, PlaySession, SessionNote } from './playSession'
+import type { HandSelection, PlayMode, PlaySession, SessionNote } from './playSession'
 import { addActivePlaybackCounter, isPlaybackProfilerEnabled, setActivePlaybackGauge } from '../perf/playbackProfiler'
 export const HIT_WINDOW_US = 330000
 export const CHORD_START_TOLERANCE_US = 2000
@@ -65,6 +65,27 @@ export function isPlayableNote(note: SessionNote, tracks: TrackProperties[], han
   if (!track || track.mode !== 'youPlay' || !handMatches(handSelection, note)) return false
   if (session && !isNoteInKeyboardRange(note, session)) return false
   return true
+}
+
+export function resolveNoteStateAfterSeek(
+  note: SessionNote,
+  mode: PlayMode,
+  tracks: TrackProperties[],
+  handSelection: HandSelection,
+  seekUs: number,
+  outcomeStatus: 'hit' | 'missed' | undefined,
+  session?: PlaySession,
+): SessionNote['state'] {
+  let state: SessionNote['state'] = outcomeStatus ?? 'waiting'
+  // In Wait Mode (noteMemory), notes starting before seekUs must be marked 'done' so a small forward wheel scroll (< HIT_WINDOW_US) is not snapped back to the previous note.
+  const doneThresholdUs = mode === 'noteMemory' ? seekUs : seekUs - HIT_WINDOW_US
+  if (!outcomeStatus && isPlayableNote(note, tracks, handSelection, session) && note.start < doneThresholdUs) {
+    state = 'done'
+  }
+  if (note.start >= seekUs) {
+    state = 'waiting'
+  }
+  return state
 }
 
 export function playableWaitingNotes(notes: SessionNote[], tracks: TrackProperties[], handSelection: HandSelection, session?: PlaySession) {
@@ -153,6 +174,35 @@ export function collectChordAtStart(notes: SessionNote[], tracks: TrackPropertie
     if (note.state === 'waiting' && isPlayableNote(note, tracks, handSelection, session)) chord.push(note)
   }
   return chord
+}
+
+export function evaluateChordCompletion(
+  chordNotes: SessionNote[],
+  activePlayableNoteIds: ReadonlySet<number>,
+  latchedNoteIds: Set<string>,
+  hitNoteId: number,
+  allowRolledChords: boolean,
+): { complete: boolean; newlyLatched: SessionNote[] } {
+  if (!allowRolledChords) {
+    latchedNoteIds.clear()
+    return {
+      complete: chordNotes.every(chordNote => activePlayableNoteIds.has(chordNote.noteId)),
+      newlyLatched: [],
+    }
+  }
+
+  const newlyLatched: SessionNote[] = []
+  for (const chordNote of chordNotes) {
+    if ((chordNote.noteId === hitNoteId || activePlayableNoteIds.has(chordNote.noteId)) && !latchedNoteIds.has(chordNote.id)) {
+      latchedNoteIds.add(chordNote.id)
+      newlyLatched.push(chordNote)
+    }
+  }
+
+  return {
+    complete: chordNotes.every(chordNote => activePlayableNoteIds.has(chordNote.noteId) || latchedNoteIds.has(chordNote.id)),
+    newlyLatched,
+  }
 }
 
 export function findHit(notes: SessionNote[], tracks: TrackProperties[], handSelection: HandSelection, noteId: number, currentUs: number, session?: PlaySession): SessionNote | null {

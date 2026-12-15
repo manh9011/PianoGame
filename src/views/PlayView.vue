@@ -9,6 +9,7 @@ import { useProfileStore } from '../stores/profileStore'
 import { useSettingsStore } from '../stores/settingsStore'
 import { useToastStore } from '../stores/toastStore'
 import { bindInput, requestMidiAccess } from '../modules/midi/webMidi'
+import { getKeyboardRange, getKeyboardViewport } from '../modules/render/keyboardRange'
 import { WHITE_KEY_COUNT } from '../modules/render/pianoGeometry'
 import type { HandSelection, PlayMode, SessionNote } from '../modules/game/playSession'
 import PlayTopBar from '../components/player/PlayTopBar.vue'
@@ -99,6 +100,10 @@ const hasBlockingOverlay = computed(() =>
   showHelpOverlay.value ||
   showPerformanceDetail.value
 )
+const isSheetOnly = computed(() => settings.showSheetMusic && (settings.sheetMusicOnly || !settings.showFallingNotes))
+const effectiveSheetOnly = computed(() => isSheetOnly.value && !showFingerDialog.value)
+const showSheetPanel = computed(() => settings.showSheetMusic && !showFingerDialog.value)
+const showKeyboard = computed(() => !(effectiveSheetOnly.value && settings.hideKeyboardInSheetOnly))
 const playbackBlocked = computed(() => (settings.showSheetMusic && !sheetReady.value) || player.interactionLocked)
 const performanceMode = computed(() => settings.advancedEnableDebugOverlay)
 const showPerformanceOverlay = computed(() => performanceMode.value)
@@ -168,20 +173,25 @@ function handleTouchStart(e: TouchEvent) {
     const t1 = e.touches[0]
     const t2 = e.touches[1]
     initialPinchDistance = Math.hypot(t1.clientX - t2.clientX, t1.clientY - t2.clientY)
-    initialPinchZoom = settings.zoomPercent
+    initialPinchZoom = effectiveSheetOnly.value ? settings.sheetMusicZoomPercent : settings.zoomPercent
   }
 }
 
 function handleTouchMove(e: TouchEvent) {
   if (e.touches.length === 2) {
     if (e.cancelable) e.preventDefault()
+    if (!initialPinchDistance) return
     const t1 = e.touches[0]
     const t2 = e.touches[1]
     const currentDistance = Math.hypot(t1.clientX - t2.clientX, t1.clientY - t2.clientY)
     const scale = currentDistance / initialPinchDistance
-    let newPercent = initialPinchZoom * scale
-    newPercent = Math.max(50, Math.min(200, newPercent))
-    settings.setZoomPercent(newPercent)
+    if (effectiveSheetOnly.value) {
+      const nextSheetZoom = Math.max(70, Math.min(220, initialPinchZoom * scale))
+      settings.setSheetMusicZoomPercent(nextSheetZoom)
+    } else {
+      const newPercent = Math.max(50, Math.min(200, initialPinchZoom * scale))
+      settings.setZoomPercent(newPercent)
+    }
   }
 }
 
@@ -206,8 +216,11 @@ function updateKeyboardHeight() {
   if (!playLayoutRef.value) return
   const containerWidth = playLayoutRef.value.offsetWidth
   if (containerWidth === 0) return // DOM chưa render xong
-  const whiteKeyWidth = containerWidth / WHITE_KEY_COUNT
-  keyboardHeight.value = whiteKeyWidth * WHITE_KEY_ASPECT_RATIO
+  const range = player.session?.keyboardRange ?? getKeyboardRange(settings.keyboardRangeMode, player.session?.notes ?? [], settings.customKeyboardRange)
+  const visibleWhiteCount = getKeyboardViewport(range, settings.zoomKeyboardToRange).whiteKeyCount || WHITE_KEY_COUNT
+  const whiteKeyWidth = containerWidth / visibleWhiteCount
+  const maxKeyboardHeight = Math.max(150, Math.min(240, window.innerHeight * 0.28))
+  keyboardHeight.value = Math.min(maxKeyboardHeight, whiteKeyWidth * WHITE_KEY_ASPECT_RATIO)
   blackKeyHeight.value = keyboardHeight.value * BLACK_KEY_HEIGHT_RATIO
 }
 
@@ -265,7 +278,7 @@ function openKeyboardRange(event?: MouseEvent) {
   closeAllDialogs()
   if (event) {
     const element = event.currentTarget as HTMLElement
-    const { popupStyle, arrowStyle, arrowPlacement } = calculatePopupPosition(element, 360, 400)
+    const { popupStyle, arrowStyle, arrowPlacement } = calculatePopupPosition(element, 360, 540)
     keyboardRangePopupStyle.value = popupStyle
     keyboardRangeArrowStyle.value = arrowStyle
     keyboardRangeArrowPlacement.value = arrowPlacement
@@ -392,7 +405,7 @@ function openSettings(event?: MouseEvent) {
   closeAllDialogs()
   if (event) {
     const element = event.currentTarget as HTMLElement
-    const { popupStyle, arrowStyle, arrowPlacement } = calculatePopupPosition(element, 280, 250)
+    const { popupStyle, arrowStyle, arrowPlacement } = calculatePopupPosition(element, 280, 460)
     settingsPopupStyle.value = popupStyle
     settingsArrowStyle.value = arrowStyle
     settingsArrowPlacement.value = arrowPlacement
@@ -460,6 +473,10 @@ function handleSheetReady() {
   sheetReady.value = true
   if (shouldStartAfterSheetReady.value) {
     shouldStartAfterSheetReady.value = false
+    if (hasBlockingOverlay.value) {
+      wasPlayingBeforeDialog.value = true
+      return
+    }
     songTitleIntroStarted.value = true
     player.start()
   }
@@ -479,6 +496,13 @@ useShortcuts({
   shiftInputOctaveUp: () => settings.patchSettings({ octaveShift: Math.min(settings.octaveShift + 1, 3) }),
   shiftInputOctaveDown: () => settings.patchSettings({ octaveShift: Math.max(settings.octaveShift - 1, -3) }),
   toggleSheetMusic: () => settings.patchSettings({ showSheetMusic: !settings.showSheetMusic }),
+  adjustSheetMusicSize: () => {
+    const steps = [100, 130, 160, 200]
+    const current = settings.sheetMusicZoomPercent
+    const next = steps.find(step => step > current + 5) ?? steps[0]
+    settings.setSheetMusicZoomPercent(next)
+  },
+  toggleFallingNotes: () => settings.patchSettings({ showFallingNotes: !settings.showFallingNotes }),
   
   // Song Navigation
   speedUp: () => {
@@ -660,6 +684,8 @@ onMounted(async () => {
 onBeforeUnmount(() => {
   disposed = true
   unbindMidi?.()
+  player.autoPlayer.allNotesOff(player.session)
+  player.inputSynth.allNotesOff()
   document.removeEventListener('fullscreenchange', updateFullscreenState)
   window.removeEventListener('resize', updateFullscreenState)
   window.removeEventListener('resize', updateKeyboardHeight)
@@ -671,10 +697,19 @@ onBeforeUnmount(() => {
 
 watch(() => settings.keyboardRangeMode, () => {
   player.refreshKeyboardRange()
+  updateKeyboardHeight()
+})
+
+watch(() => [settings.zoomKeyboardToRange, settings.customKeyboardRange, player.session?.keyboardRange], () => {
+  updateKeyboardHeight()
 })
 
 watch(() => settings.zoomPercent, zoomPercent => {
   if (player.session) player.session.zoomPercent = zoomPercent
+})
+
+watch(() => settings.waitModeRolledChords, enabled => {
+  player.syncWaitModeRolledChords(enabled)
 })
 
 watch(() => settings.showSheetMusic, show => {
@@ -695,6 +730,18 @@ watch(() => settings.showSheetMusic, show => {
   wasPlayingBeforeSheetLoad.value = false
 })
 
+watch(isSheetOnly, () => {
+  if (!settings.showSheetMusic) return
+  sheetReady.value = false
+  const wasRunning = !!player.clock?.state.running
+  if (wasRunning) {
+    player.clock?.pause()
+    if (player.session) player.session.paused = true
+    player.autoPlayer.allNotesOff(player.session)
+  }
+  shouldStartAfterSheetReady.value = wasRunning || shouldStartAfterSheetReady.value
+})
+
 watch(showPerformanceOverlay, enabled => {
   setPlaybackProfilerMode({ summaryEnabled: enabled, detailEnabled: showPerformanceDetails.value })
 }, { immediate: true })
@@ -711,14 +758,14 @@ watch(hasBlockingOverlay, open => {
   }
 
   if (open) {
-    wasPlayingBeforeDialog.value = !!player.clock?.state.running
+    wasPlayingBeforeDialog.value = !!player.clock?.state.running || shouldStartAfterSheetReady.value
     player.setInteractionLocked(true)
     return
   }
 
   player.setInteractionLocked(false)
   if (wasPlayingBeforeDialog.value && !player.clock?.state.running) {
-    player.start()
+    startWhenSheetIsReady()
   }
   wasPlayingBeforeDialog.value = false
 })
@@ -741,7 +788,7 @@ watch(() => player.stats, stats => {
     v-if="player.session && player.song"
     ref="playLayoutRef"
     class="play-layout"
-    :class="{ 'with-sheet': settings.showSheetMusic }"
+    :class="{ 'with-sheet': showSheetPanel && !effectiveSheetOnly, 'sheet-only': effectiveSheetOnly, 'no-keyboard': !showKeyboard }"
     :style="{ '--keyboard-height': `${keyboardHeight}px`, '--black-key-height': `${blackKeyHeight}px` }"
   >
     <PlayTopBar
@@ -769,9 +816,10 @@ watch(() => player.stats, stats => {
       @toggle-fullscreen="toggleFullscreen"
     />
     <TrackProgressBar :loop-setup-active="showLoopControl" :finger-mode-active="showFingerDialog" />
-    <SheetMusicPanel v-if="settings.showSheetMusic" @ready="handleSheetReady" />
+    <SheetMusicPanel v-if="settings.showSheetMusic && !isSheetOnly" v-show="!showFingerDialog" @ready="handleSheetReady" />
     <section class="play-stage" @wheel="handleWheel" @touchstart="handleTouchStart" @touchmove="handleTouchMove" @touchend="handleTouchEnd" @touchcancel="handleTouchEnd">
-      <section class="kbd-area">
+      <SheetMusicPanel v-if="isSheetOnly" v-show="!showFingerDialog" :expanded="true" @ready="handleSheetReady" />
+      <section v-if="!effectiveSheetOnly" class="kbd-area">
         <PianoRoll
           :bookmark-mode="showBookmarksDialog"
           :benchmark-mode="performanceMode"
@@ -782,6 +830,7 @@ watch(() => player.stats, stats => {
         <PedalIndicator />
         <KaraokeSubtitle v-if="settings.showKaraokeSub && player.karaokeLines.length" />
       </section>
+      <KaraokeSubtitle v-if="effectiveSheetOnly && settings.showKaraokeSub && player.karaokeLines.length" />
       <SongTitleIntroOverlay
         :title="player.song?.title ?? ''"
         :current-us="player.session?.currentUs ?? -leadInUs"
@@ -798,18 +847,18 @@ watch(() => player.stats, stats => {
       <LoopPerformanceOverlay />
       <GameplayFeedbackOverlay />
     </section>
-    <section class="keyboard-shell">
+    <section v-if="showKeyboard" class="keyboard-shell">
       <PianoKeyboard />
-      <div class="finger-control-layer">
-        <FingerDialog
-          :show="showFingerDialog"
-          :hand-size="fingerHandSize"
-          @select-hand-size="fingerHandSize = $event"
-          @clear-all-fingers="clearAllFingers"
-          @auto-assign="autoAssignFingers"
-        />
-      </div>
     </section>
+    <div class="finger-control-layer">
+      <FingerDialog
+        :show="showFingerDialog"
+        :hand-size="fingerHandSize"
+        @select-hand-size="fingerHandSize = $event"
+        @clear-all-fingers="clearAllFingers"
+        @auto-assign="autoAssignFingers"
+      />
+    </div>
     <FingerPickerDialog
       :show="showFingerPicker"
       :selected-note="selectedFingerNote"
@@ -874,6 +923,7 @@ watch(() => player.stats, stats => {
 
 <style scoped>
 .play-layout {
+  position: relative;
   height: var(--app-viewport-height, 100dvh);
   display: grid;
   grid-template-rows: auto auto minmax(0, 1fr) var(--keyboard-height);
@@ -883,6 +933,33 @@ watch(() => player.stats, stats => {
 
 .play-layout.with-sheet {
   grid-template-rows: auto auto auto minmax(0, 1fr) var(--keyboard-height);
+}
+
+.play-layout.sheet-only {
+  grid-template-rows: auto auto minmax(0, 1fr) var(--keyboard-height);
+}
+
+.play-layout.sheet-only.no-keyboard {
+  grid-template-rows: auto auto minmax(0, 1fr);
+}
+
+.play-layout.sheet-only :deep(.score-live) {
+  background: rgba(15, 23, 42, 0.78);
+  color: #f8fafc;
+  border-radius: 8px;
+  backdrop-filter: blur(4px);
+}
+
+.play-layout.sheet-only :deep(.score-live .muted) {
+  color: rgba(226, 232, 240, 0.8);
+}
+
+.play-layout.sheet-only :deep(.loop-performance-overlay) {
+  background: rgba(15, 23, 42, 0.78);
+  color: #f8fafc;
+  border-radius: 8px;
+  padding: 6px 10px;
+  backdrop-filter: blur(4px);
 }
 
 .play-stage {
@@ -907,13 +984,18 @@ watch(() => player.stats, stats => {
 
 .finger-control-layer {
   position: absolute;
-  z-index: 12;
-  top: 8px;
+  z-index: 30;
+  top: calc(100% - var(--keyboard-height) + 8px);
   left: 50%;
   transform: translateX(-50%);
   width: fit-content;
   max-width: calc(100% - 24px);
   pointer-events: none;
+}
+
+.play-layout.no-keyboard .finger-control-layer {
+  top: auto;
+  bottom: 16px;
 }
 
 .finger-control-layer :deep(.finger-dialog) {

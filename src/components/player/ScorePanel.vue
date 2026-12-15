@@ -22,7 +22,7 @@ const playableTotal = computed(() => {
   const session = player.session
   if (!session) return 0
   if (isListenMode.value) return countedListenNotes.value.length
-  return session.notes.filter(note => isPlayableNote(note, session.tracks, session.handSelection, session)).length
+  return session.notes.filter(note => isPlayableNote(note, session.tracks, session.handSelection)).length
 })
 const hitNotes = computed(() => {
   const session = player.session

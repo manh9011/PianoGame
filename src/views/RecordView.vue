@@ -180,7 +180,7 @@ function openKeyboardRange(event: MouseEvent) {
   showLabelsDialog.value = false
   showRenderMenu.value = false
   const element = event.currentTarget as HTMLElement
-  const { popupStyle, arrowStyle, arrowPlacement } = calculatePopupPosition(element, 360, 400)
+  const { popupStyle, arrowStyle, arrowPlacement } = calculatePopupPosition(element, 360, 540)
   keyboardRangePopupStyle.value = popupStyle
   keyboardRangeArrowStyle.value = arrowStyle
   keyboardRangeArrowPlacement.value = arrowPlacement

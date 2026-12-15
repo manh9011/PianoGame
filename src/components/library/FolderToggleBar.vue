@@ -22,6 +22,13 @@ const availableFolders = computed(() => {
   return Array.from(set)
 })
 
+const canRescanSelectedFolder = computed(() => {
+  const selected = library.selectedFolder
+  if (selected === 'imported') return false
+  if (selected === 'all') return settings.folders.length > 0
+  return settings.folders.includes(selected)
+})
+
 onMounted(() => {
   if (settings.songsRememberLastFolder && settings.lastSelectedFolder) {
     library.setSelectedFolder(settings.lastSelectedFolder)
@@ -35,38 +42,17 @@ function selectFolder(folderKey: string) {
   }
 }
 
-async function refreshFolder() {
-  const currentFolder = library.selectedFolder
-  let picked: PickedSongFolder | null = null
-
-  if (currentFolder && currentFolder !== 'all' && currentFolder !== 'imported') {
-    // Automatic silent rescan of the currently active folder
-    toastStore.showLoading(t('library.folderImporting', { count: 0, name: currentFolder }))
-    picked = await rescanSongFilesFromFolder(currentFolder)
-  } else if (currentFolder === 'all' && settings.folders.length > 0) {
-    // Rescan all saved folders automatically
-    toastStore.showLoading(t('library.folderImporting', { count: 0, name: t('library.allFolders') }))
-    let totalImported = 0
-    for (const folderName of settings.folders) {
-      const result = await rescanSongFilesFromFolder(folderName)
-      if (result && result.files.length) {
-        const importRes = await library.importFiles(result.files, result.name)
-        totalImported += importRes.imported
-      }
-    }
-    toastStore.showSuccess(t('library.folderImportSuccess', { name: t('library.allFolders'), count: totalImported }))
+async function importPickedFolder(picked: PickedSongFolder | null) {
+  if (!picked) {
+    toastStore.hide()
     return
-  } else {
-    picked = await pickSongFilesFromFolder()
   }
-
-  if (!picked) return
-  settings.folders = [...new Set([...settings.folders, picked.name])]
-  settings.persist()
   if (!picked.files.length) {
     toastStore.showError(t('library.folderNoSupportedFiles', { name: picked.name }))
     return
   }
+  settings.folders = [...new Set([...settings.folders, picked.name])]
+  settings.persist()
 
   toastStore.showLoading(t('library.folderImporting', { count: picked.files.length, name: picked.name }))
 
@@ -77,6 +63,53 @@ async function refreshFolder() {
   } else {
     toastStore.showSuccess(t('library.folderImportSuccess', { name: picked.name, count: result.imported }))
     selectFolder(picked.name)
+  }
+}
+
+async function linkFolder() {
+  try {
+    const picked = await pickSongFilesFromFolder()
+    await importPickedFolder(picked)
+  } catch (error) {
+    console.error('[FolderToggleBar] Failed to link folder:', error)
+    toastStore.hide()
+  }
+}
+
+async function refreshFolder() {
+  const currentFolder = library.selectedFolder
+  let picked: PickedSongFolder | null = null
+
+  try {
+    if (currentFolder && currentFolder !== 'all' && currentFolder !== 'imported') {
+      // Automatic silent rescan of the currently active folder
+      toastStore.showLoading(t('library.folderImporting', { count: 0, name: currentFolder }))
+      picked = await rescanSongFilesFromFolder(currentFolder)
+    } else if (currentFolder === 'all' && settings.folders.length > 0) {
+      // Rescan all saved folders automatically
+      toastStore.showLoading(t('library.folderImporting', { count: 0, name: t('library.allFolders') }))
+      let totalImported = 0
+      for (const folderName of settings.folders) {
+        try {
+          const result = await rescanSongFilesFromFolder(folderName)
+          if (result && result.files.length) {
+            const importRes = await library.importFiles(result.files, result.name)
+            totalImported += importRes.imported
+          }
+        } catch (error) {
+          console.warn('[FolderToggleBar] Failed to rescan folder:', folderName, error)
+        }
+      }
+      toastStore.showSuccess(t('library.folderImportSuccess', { name: t('library.allFolders'), count: totalImported }))
+      return
+    } else {
+      picked = await pickSongFilesFromFolder()
+    }
+
+    await importPickedFolder(picked)
+  } catch (error) {
+    console.error('[FolderToggleBar] Failed to refresh folder:', error)
+    toastStore.hide()
   }
 }
 </script>
@@ -121,11 +154,22 @@ async function refreshFolder() {
     </nav>
 
     <button
-      v-if="library.selectedFolder !== 'all' && library.selectedFolder !== 'imported'"
       type="button"
       class="folder-add-btn"
       :disabled="!supportsFileSystemAccess()"
-      :title="t('library.rescanFolder')"
+      :title="supportsFileSystemAccess() ? t('library.linkFolder') : t('library.folderUnsupported')"
+      :aria-label="t('library.linkFolder')"
+      @click="linkFolder"
+    >
+      <i class="fa-solid fa-folder-plus" aria-hidden="true" />
+    </button>
+
+    <button
+      v-if="canRescanSelectedFolder"
+      type="button"
+      class="folder-add-btn"
+      :disabled="!supportsFileSystemAccess()"
+      :title="supportsFileSystemAccess() ? t('library.rescanFolder') : t('library.folderUnsupported')"
       :aria-label="t('library.rescanFolder')"
       @click="refreshFolder"
     >

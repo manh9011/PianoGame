@@ -12,9 +12,16 @@ export type LabelMode =
   | 'simple'
   | 'simple-all'
 
+export interface KeyboardRange {
+  lowNote: number
+  highNote: number
+}
+
 export type KeyboardRangeMode =
   | '18-keys'
   | '25-keys'
+  | '49-keys'
+  | '61-keys'
   | '88-keys'
   | 'my-notes'
   | 'my-keyboard'
@@ -45,6 +52,9 @@ export interface UserSettings {
   showFallingNotes: boolean
   showSheetMusic: boolean
   sheetMusicCentered: boolean
+  sheetMusicZoomPercent: number
+  sheetMusicOnly: boolean
+  hideKeyboardInSheetOnly: boolean
   showKaraokeSub: boolean
   showMyBookmarks: boolean
   showMetadataBookmarks: boolean
@@ -54,6 +64,7 @@ export interface UserSettings {
   leadInDuration: number
   zoomPercent: number
   octaveShift: number
+  waitModeRolledChords: boolean
   libraryAutoPreviewEnabled: boolean
   metronomeVolume: number
   metronomeDoubleSpeed: boolean
@@ -63,6 +74,8 @@ export interface UserSettings {
   songsRememberLastFolder: boolean
   lastSelectedFolder?: string
   keyboardRangeMode: KeyboardRangeMode
+  customKeyboardRange: KeyboardRange | null
+  zoomKeyboardToRange: boolean
   recordVideoSize: RecordVideoSize
   recordVideoOrientation: RecordVideoOrientation
   recordOutputVolume: number

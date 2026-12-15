@@ -18,6 +18,12 @@ import {
   listAuthors,
   listComposers,
 } from '../modules/scoreLibrary/scoreLibraryApi'
+import {
+  isScoreSaved,
+  loadSavedScores,
+  removeSavedScore,
+  saveScoreItem,
+} from '../modules/scoreLibrary/savedScores'
 import type {
   ScoreLibraryItem,
   ScorePagination,
@@ -36,6 +42,12 @@ const activeTab = ref('library')
 
 const tabs = computed(() => [
   { id: 'library', label: t('scoreLibrary.tabLibrary') },
+  {
+    id: 'saved',
+    label: savedScores.value.length
+      ? `${t('scoreLibrary.tabSaved')} (${savedScores.value.length})`
+      : t('scoreLibrary.tabSaved'),
+  },
   { id: 'import', label: t('scoreLibrary.tabImport') },
 ])
 
@@ -62,6 +74,11 @@ const detailLoading = ref(false)
 const midiBlob = ref<Blob | null>(null)
 const midiLoading = ref(false)
 const playLoading = ref(false)
+const saveLoading = ref(false)
+const savedScores = ref<ScoreLibraryItem[]>(loadSavedScores())
+const selectedScoreSaved = computed(() =>
+  selectedScore.value ? isScoreSaved(savedScores.value, selectedScore.value.user_id, selectedScore.value.score_id) : false,
+)
 
 // ---- Help ----
 const helpOpen = ref(false)
@@ -69,6 +86,11 @@ const helpOpen = ref(false)
 // ---- Search debounce ----
 let debounceTimer: ReturnType<typeof setTimeout> | null = null
 let abortController: AbortController | null = null
+let detailRequestToken = 0
+
+function isSelectedScore(score: ScoreLibraryItem): boolean {
+  return selectedScore.value?.user_id === score.user_id && selectedScore.value?.score_id === score.score_id
+}
 
 function debouncedFetchScores() {
   if (debounceTimer) clearTimeout(debounceTimer)
@@ -145,6 +167,7 @@ async function fetchComposersList() {
 }
 
 async function openDetail(score: ScoreLibraryItem) {
+  const token = ++detailRequestToken
   selectedScore.value = score
   detailOpen.value = true
   detailLoading.value = true
@@ -152,28 +175,32 @@ async function openDetail(score: ScoreLibraryItem) {
 
   try {
     const detail = await getScore(score.user_id, score.score_id)
+    if (token !== detailRequestToken) return
     selectedScore.value = detail
   } catch {
     // keep list data if detail fails
   } finally {
-    detailLoading.value = false
+    if (token === detailRequestToken) detailLoading.value = false
   }
 }
 
 function closeDetail() {
+  detailRequestToken += 1
   detailOpen.value = false
+  detailLoading.value = false
   selectedScore.value = null
   midiBlob.value = null
 }
 
 async function handleDownload(score: ScoreLibraryItem) {
+  let fetchedHere = false
   try {
-    if (!midiBlob.value) {
+    let blob = isSelectedScore(score) ? midiBlob.value : null
+    if (!blob) {
       midiLoading.value = true
-      midiBlob.value = await fetchMidiBlob(score.user_id, score.score_id)
-      midiLoading.value = false
+      fetchedHere = true
+      blob = await fetchMidiBlob(score.user_id, score.score_id)
     }
-    const blob = midiBlob.value
     const url = URL.createObjectURL(blob)
     const a = document.createElement('a')
     const safeTitle = score.title.replace(/[\\/:*?"<>|]/g, '_')
@@ -183,23 +210,28 @@ async function handleDownload(score: ScoreLibraryItem) {
     a.click()
     document.body.removeChild(a)
     URL.revokeObjectURL(url)
-    if (selectedScore.value) {
+    if (selectedScore.value && isSelectedScore(score)) {
       selectedScore.value = { ...selectedScore.value, downloads: selectedScore.value.downloads + 1 }
     }
   } catch (e) {
     toastStore.showError(t('scoreLibrary.downloadFailed'))
+  } finally {
+    if (fetchedHere) midiLoading.value = false
   }
 }
 
 async function handlePlay(score: ScoreLibraryItem) {
+  if (playLoading.value) return
   playLoading.value = true
+  let fetchedHere = false
   try {
-    if (!midiBlob.value) {
+    let blob = isSelectedScore(score) ? midiBlob.value : null
+    if (!blob) {
       midiLoading.value = true
-      midiBlob.value = await fetchMidiBlob(score.user_id, score.score_id)
-      midiLoading.value = false
+      fetchedHere = true
+      blob = await fetchMidiBlob(score.user_id, score.score_id)
     }
-    const file = new File([midiBlob.value], `${score.title}.mid`, { type: 'audio/midi' })
+    const file = new File([blob], `${score.title}.mid`, { type: 'audio/midi' })
     const imported = await libraryStore.importFile(file)
     const hash = imported.playbackHash ?? imported.hash
     if (hash) {
@@ -209,8 +241,37 @@ async function handlePlay(score: ScoreLibraryItem) {
   } catch (e) {
     toastStore.showError(t('scoreLibrary.playFailed'))
   } finally {
+    if (fetchedHere) midiLoading.value = false
     playLoading.value = false
   }
+}
+
+async function handleSaveToLibrary(score: ScoreLibraryItem) {
+  if (saveLoading.value) return
+  saveLoading.value = true
+  let fetchedHere = false
+  try {
+    let blob = isSelectedScore(score) ? midiBlob.value : null
+    if (!blob) {
+      midiLoading.value = true
+      fetchedHere = true
+      blob = await fetchMidiBlob(score.user_id, score.score_id)
+    }
+    const safeTitle = score.title.replace(/[\\/:*?"<>|]/g, '_') || 'score'
+    const file = new File([blob], `${safeTitle}.mid`, { type: 'audio/midi' })
+    await libraryStore.importFile(file, 'Score Library')
+    savedScores.value = saveScoreItem(score)
+    toastStore.showSuccess(t('scoreLibrary.saveSuccess', { title: score.title }))
+  } catch {
+    toastStore.showError(t('scoreLibrary.saveFailed'))
+  } finally {
+    if (fetchedHere) midiLoading.value = false
+    saveLoading.value = false
+  }
+}
+
+function handleRemoveSaved(score: ScoreLibraryItem) {
+  savedScores.value = removeSavedScore(score.user_id, score.score_id)
 }
 
 // ---- Watchers ----
@@ -319,6 +380,13 @@ onBeforeUnmount(() => {
         </template>
       </template>
 
+      <template v-else-if="activeTab === 'saved'">
+        <div v-if="savedScores.length === 0" class="sl-empty">
+          <p>{{ t('scoreLibrary.noSavedScores') }}</p>
+        </div>
+        <ScoreGrid v-else :scores="savedScores" :loading="false" @select="openDetail" />
+      </template>
+
       <template v-else>
         <ImportTab @score-imported="fetchScores" />
       </template>
@@ -326,8 +394,10 @@ onBeforeUnmount(() => {
 
     <!-- Detail Dialog -->
     <ScoreDetailDialog :show="detailOpen" :score="selectedScore" :detail-loading="detailLoading" :midi-blob="midiBlob"
-      :midi-loading="midiLoading" :play-loading="playLoading" @close="closeDetail" @download="handleDownload"
-      @play="handlePlay" @midi-ready="(blob: Blob) => midiBlob = blob" />
+      :midi-loading="midiLoading" :play-loading="playLoading" :is-saved="selectedScoreSaved" :save-loading="saveLoading"
+      @close="closeDetail" @download="handleDownload" @play="handlePlay"
+      @save-to-library="handleSaveToLibrary" @remove-saved="handleRemoveSaved"
+      @midi-ready="(blob: Blob) => { if (detailOpen && selectedScore) midiBlob = blob }" />
 
     <!-- Help Dialog -->
     <ScoreLibraryHelp :show="helpOpen" @close="helpOpen = false" />

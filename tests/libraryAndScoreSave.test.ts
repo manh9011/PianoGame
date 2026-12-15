@@ -1,0 +1,101 @@
+import test from 'node:test'
+import assert from 'node:assert/strict'
+import {
+  isScoreSaved,
+  loadSavedScores,
+  removeSavedScore,
+  saveScoreItem,
+  scoreUniqueKey,
+} from '../src/modules/scoreLibrary/savedScores'
+import { pickSongFilesFromFolder } from '../src/modules/library/fileSystemAccess'
+import type { ScoreLibraryItem } from '../src/types/scoreLibrary'
+
+function installMockLocalStorage(initial?: Record<string, string>) {
+  const store = new Map<string, string>(Object.entries(initial ?? {}))
+  ;(globalThis as unknown as { localStorage: Storage }).localStorage = {
+    get length() {
+      return store.size
+    },
+    clear() {
+      store.clear()
+    },
+    getItem(key: string) {
+      return store.has(key) ? store.get(key)! : null
+    },
+    key(index: number) {
+      return [...store.keys()][index] ?? null
+    },
+    removeItem(key: string) {
+      store.delete(key)
+    },
+    setItem(key: string, value: string) {
+      store.set(key, value)
+    },
+  }
+  return store
+}
+
+function makeScore(userId: string, scoreId: string, title: string): ScoreLibraryItem {
+  return {
+    user_id: userId,
+    score_id: scoreId,
+    title,
+    author: 'Author',
+    composer: 'Composer',
+    image: '',
+    created_date: '2026-01-01T00:00:00Z',
+    updated_date: '2026-01-01T00:00:00Z',
+    views: 10,
+    downloads: 5,
+  }
+}
+
+test('savedScores saves, deduplicates, checks, and removes personal scores', () => {
+  installMockLocalStorage()
+  assert.deepEqual(loadSavedScores(), [])
+
+  const s1 = makeScore('u1', '101', 'Nocturne')
+  const s2 = makeScore('u2', '202', 'Prelude')
+  const s1Updated = makeScore('u1', '101', 'Nocturne Op.9')
+
+  saveScoreItem(s1)
+  saveScoreItem(s2)
+  const afterUpdate = saveScoreItem(s1Updated)
+
+  assert.equal(afterUpdate.length, 2)
+  assert.equal(afterUpdate[0].title, 'Nocturne Op.9')
+  assert.equal(scoreUniqueKey('u1', '101'), 'u1:101')
+  assert.equal(isScoreSaved(loadSavedScores(), 'u1', '101'), true)
+  assert.equal(isScoreSaved(loadSavedScores(), 'u9', '999'), false)
+
+  const afterRemove = removeSavedScore('u1', '101')
+  assert.equal(afterRemove.length, 1)
+  assert.equal(isScoreSaved(loadSavedScores(), 'u1', '101'), false)
+  assert.equal(isScoreSaved(loadSavedScores(), 'u2', '202'), true)
+})
+
+test('savedScores handles corrupted JSON gracefully', () => {
+  installMockLocalStorage({ 'pianogame:saved-scores': '{not-valid-json' })
+  assert.deepEqual(loadSavedScores(), [])
+})
+
+test('pickSongFilesFromFolder returns null on AbortError (including cross-realm objects) and rethrows other errors', async () => {
+  const prevWindow = (globalThis as unknown as { window?: unknown }).window
+  try {
+    ;(globalThis as unknown as { window: unknown }).window = {
+      showDirectoryPicker: async () => {
+        throw { name: 'AbortError', message: 'User cancelled' }
+      },
+    }
+    assert.equal(await pickSongFilesFromFolder(), null)
+
+    ;(globalThis as unknown as { window: unknown }).window = {
+      showDirectoryPicker: async () => {
+        throw new Error('SecurityError')
+      },
+    }
+    await assert.rejects(() => pickSongFilesFromFolder(), /SecurityError/)
+  } finally {
+    ;(globalThis as unknown as { window?: unknown }).window = prevWindow
+  }
+})

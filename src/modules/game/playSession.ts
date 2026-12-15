@@ -66,6 +66,7 @@ export interface PlaySession {
   failureReason?: FailureReason
   melodyWaitNoteId?: string
   melodyWaitStartedMs?: number
+  melodyWaitLatchedNoteIds: Set<string>
   loopState: LoopState
 }
 
@@ -138,6 +139,7 @@ export function createPlaySession(notes: SessionNote[], controlChanges: Translat
     failed: false,
     melodyWaitNoteId: undefined,
     melodyWaitStartedMs: undefined,
+    melodyWaitLatchedNoteIds: new Set(),
     loopState: {
       enabled: false,
       startUs: 0,
@@ -161,6 +163,7 @@ export function applySessionOptions(session: PlaySession, options: ConfigureSess
   session.failureReason = undefined
   session.melodyWaitNoteId = undefined
   session.melodyWaitStartedMs = undefined
+  session.melodyWaitLatchedNoteIds.clear()
   session.finished = false
   session.score = createScoreState()
   session.backgroundScores = createBackgroundScores(session.handSelection, session.modeConfig.scoringEnabled)

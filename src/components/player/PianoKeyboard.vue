@@ -3,13 +3,13 @@ import { computed, onBeforeUnmount, onMounted, ref, watch } from 'vue'
 import { usePlayerStore } from '../../stores/playerStore'
 import { useSettingsStore } from '../../stores/settingsStore'
 import { useFreePlayStore, getFreePlayTrackLoopDurationUs } from '../../stores/freePlayStore'
-import { createPianoKeys, WHITE_KEY_COUNT, type PianoKey } from '../../modules/render/pianoGeometry'
+import { createPianoKeys, type PianoKey } from '../../modules/render/pianoGeometry'
 import { getKeyboardLabel, getNoteLabel, getVirtualPianoNoteIdFromKey } from '../../modules/render/pianoLabels'
 import { drawReachedNoteLabel, notesStartingBetween } from '../../modules/render/pianoRollLayout'
 import { collectChordAtStart } from '../../modules/game/hitDetection'
 import { HAND_COLORS } from '../../modules/game/handAssignment'
 import { TRACK_INVISIBLE_COLOR } from '../../modules/game/trackProperties'
-import { getKeyboardRange, isNoteInRange, type KeyboardRange } from '../../modules/render/keyboardRange'
+import { getKeyboardRange, getKeyboardViewport, isNoteInRange, type KeyboardRange } from '../../modules/render/keyboardRange'
 import { drawKeyboardHitLine, keyboardWhiteKeyTopOffset } from '../../modules/render/hitLineRenderer'
 import { createSpriteCanvas } from '../../modules/render/canvasSpriteCache'
 import type { Hand, SessionNote } from '../../modules/game/playSession'
@@ -66,7 +66,19 @@ let diagnosticLogged = false
 
 const keyboardRange = computed<KeyboardRange>(() => {
   const session = player.session
-  return session?.keyboardRange ?? getKeyboardRange(settings.keyboardRangeMode, session?.notes ?? [])
+  return session?.keyboardRange ?? getKeyboardRange(settings.keyboardRangeMode, session?.notes ?? [], settings.customKeyboardRange)
+})
+
+const keyboardViewport = computed(() => getKeyboardViewport(keyboardRange.value, settings.zoomKeyboardToRange))
+
+const visibleWhiteKeys = computed(() => {
+  const vp = keyboardViewport.value
+  return whiteKeys.filter(key => key.noteId >= vp.lowNote && key.noteId <= vp.highNote)
+})
+
+const visibleBlackKeys = computed(() => {
+  const vp = keyboardViewport.value
+  return blackKeys.filter(key => key.noteId >= vp.lowNote && key.noteId <= vp.highNote)
 })
 
 function isKeyDisabled(noteId: number): boolean {
@@ -83,10 +95,11 @@ function blackKeyHeight() {
 }
 
 function keyRect(key: PianoKey): KeyRect {
-  const unitWidth = logicalWidth / WHITE_KEY_COUNT
+  const vp = keyboardViewport.value
+  const unitWidth = logicalWidth / vp.whiteKeyCount
   return {
     key,
-    x: key.x * unitWidth,
+    x: (key.x - vp.startWhiteX) * unitWidth,
     y: key.black ? 2 : 0,
     width: key.width * unitWidth,
     height: key.black ? blackKeyHeight() : logicalHeight,
@@ -438,7 +451,7 @@ function drawWhiteLabel(ctx: CanvasRenderingContext2D, rect: KeyRect, isActive =
   if (!label) return
 
   const baseFontSize = 16
-  const fontSize = baseFontSize + settings.keyLabelSize * 2
+  const fontSize = Math.max(8, baseFontSize + settings.keyLabelSize * 2)
   ctx.save()
   ctx.font = `700 ${fontSize}px sans-serif`
   ctx.textAlign = 'center'
@@ -561,7 +574,7 @@ function drawBlackLabel(ctx: CanvasRenderingContext2D, rect: KeyRect, isActive =
   if (!label) return
 
   const baseFontSize = 9
-  const fontSize = baseFontSize + settings.keyLabelSize
+  const fontSize = Math.max(6, baseFontSize + settings.keyLabelSize)
   ctx.save()
   ctx.font = `700 ${fontSize}px sans-serif`
   ctx.textAlign = 'center'
@@ -679,7 +692,7 @@ function drawTextSprite(ctx: CanvasRenderingContext2D, options: TextSpriteOption
 }
 
 function drawBlackKeyLayer(ctx: CanvasRenderingContext2D) {
-  for (const k of blackKeys) {
+  for (const k of visibleBlackKeys.value) {
     const { x, y, width, height } = keyRect(k)
     const slotX = Math.round(x) + 0.5
     const slotY = Math.round(y) + 0.5
@@ -692,16 +705,19 @@ function drawBlackKeyLayer(ctx: CanvasRenderingContext2D) {
   }
 
   drawHitLine(ctx)
-  for (const key of blackKeys) drawBlackKey(ctx, keyRect(key), false, isKeyDisabled(key.noteId))
+  for (const key of visibleBlackKeys.value) drawBlackKey(ctx, keyRect(key), false, isKeyDisabled(key.noteId))
 }
 
 function getKeyboardBaseCacheKey() {
   const range = keyboardRange.value
+  const vp = keyboardViewport.value
   return [
     Math.round(logicalWidth),
     Math.round(logicalHeight),
     Math.round(blackKeyHeight()),
     `${range.lowNote}-${range.highNote}`,
+    `${vp.startWhiteX}:${vp.whiteKeyCount}`,
+    settings.zoomKeyboardToRange,
     props.transparentBackground ? 'transparent' : 'opaque',
     settings.showKeyLabels,
     settings.keyLabelMode === 'finger-hint' ? 'finger-hint-base' : settings.keyLabelMode,
@@ -726,7 +742,7 @@ function buildKeyboardBaseLayer(cacheKey: string) {
     ctx.fillStyle = '#000000'
     ctx.fillRect(0, 0, logicalWidth, logicalHeight)
   }
-  for (const key of whiteKeys) drawWhiteKey(ctx, keyRect(key), false, isKeyDisabled(key.noteId))
+  for (const key of visibleWhiteKeys.value) drawWhiteKey(ctx, keyRect(key), false, isKeyDisabled(key.noteId))
   drawBlackKeyLayer(ctx)
   keyboardBaseCanvas = canvas
   keyboardBaseKey = cacheKey
@@ -801,7 +817,7 @@ function drawNoteOverlays(ctx: CanvasRenderingContext2D) {
   if (session.melodyWaitNoteId) {
     const chord = collectChordAtStart(session.notes, session.tracks, session.handSelection, session.currentUs, session)
     for (const note of chord) {
-      if (waiting.has(note.noteId) || isKeyDisabled(note.noteId)) continue
+      if (waiting.has(note.noteId) || isKeyDisabled(note.noteId) || (settings.waitModeRolledChords && session.melodyWaitLatchedNoteIds.has(note.id))) continue
       const key = keys.find(item => item.noteId === note.noteId)
       if (!key) continue
       waiting.add(note.noteId)
@@ -849,7 +865,7 @@ function draw() {
     ctx.drawImage(baseLayer, 0, 0, logicalWidth, logicalHeight)
   }
 
-  const activeWhiteKeys = whiteKeys.filter(key => !isKeyDisabled(key.noteId) && active(key.noteId))
+  const activeWhiteKeys = visibleWhiteKeys.value.filter(key => !isKeyDisabled(key.noteId) && active(key.noteId))
   for (const key of activeWhiteKeys) {
     const release = forcingRelease(key.noteId, nowMs)
     const flash = release ? 0 : pressFlashStrength(key.noteId, nowMs)
@@ -861,7 +877,7 @@ function draw() {
     // Phím trắng active vẽ đè lên cache, phủ lại lớp phím đen + hit line ở trên.
     const blackLayer = ensureKeyboardBlackLayer()
     if (blackLayer) ctx.drawImage(blackLayer, 0, 0, logicalWidth, logicalHeight)
-    for (const key of blackKeys) {
+    for (const key of visibleBlackKeys.value) {
       if (!isKeyDisabled(key.noteId) && active(key.noteId)) {
         const release = forcingRelease(key.noteId, nowMs)
         const flash = release ? 0 : pressFlashStrength(key.noteId, nowMs)
@@ -870,7 +886,7 @@ function draw() {
       }
     }
   } else {
-    for (const key of blackKeys) {
+    for (const key of visibleBlackKeys.value) {
       if (!isKeyDisabled(key.noteId) && active(key.noteId)) {
         const release = forcingRelease(key.noteId, nowMs)
         const flash = release ? 0 : pressFlashStrength(key.noteId, nowMs)
@@ -916,6 +932,7 @@ function keyboardVisualKey() {
   return [
     session.keyboardVisualVersion,
     session.melodyWaitNoteId,
+    settings.waitModeRolledChords ? session.melodyWaitLatchedNoteIds.size : 0,
     [...reachedLabels.value].map(([id, label]) => `${id}:${label.text}:${label.color}`).join(';'),
     props.previewActiveFromTimeline ? Math.round(session.currentUs) : '',
     freePlayKey,
@@ -938,6 +955,8 @@ watch(() => [
   settings.keyLabelSize,
   settings.noteLabelSize,
   settings.keyboardRangeMode,
+  settings.customKeyboardRange ? `${settings.customKeyboardRange.lowNote}:${settings.customKeyboardRange.highNote}` : '',
+  settings.zoomKeyboardToRange,
   props.transparentBackground,
   props.previewActiveFromTimeline,
 ], () => {
@@ -956,13 +975,13 @@ function pointFromEvent(event: PointerEvent) {
 function hitTest(event: PointerEvent) {
   const point = pointFromEvent(event)
   if (!point || !point.inside) return null
-  for (const key of blackKeys) {
+  for (const key of visibleBlackKeys.value) {
     const rect = keyRect(key)
     if (point.x >= rect.x && point.x <= rect.x + rect.width && point.y >= rect.y && point.y <= rect.y + rect.height) {
       return isKeyDisabled(key.noteId) ? null : key.noteId
     }
   }
-  for (const key of whiteKeys) {
+  for (const key of visibleWhiteKeys.value) {
     const rect = keyRect(key)
     if (point.x >= rect.x && point.x <= rect.x + rect.width && point.y >= rect.y && point.y <= rect.y + rect.height) {
       return isKeyDisabled(key.noteId) ? null : key.noteId

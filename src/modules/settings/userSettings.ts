@@ -25,6 +25,9 @@ export const defaultSettings: UserSettings = {
   showFallingNotes: true,
   showSheetMusic: false,
   sheetMusicCentered: false,
+  sheetMusicZoomPercent: 100,
+  sheetMusicOnly: false,
+  hideKeyboardInSheetOnly: false,
   showKaraokeSub: true,
   showMyBookmarks: true,
   showMetadataBookmarks: true,
@@ -34,6 +37,7 @@ export const defaultSettings: UserSettings = {
   leadInDuration: 3,
   zoomPercent: 100,
   octaveShift: 0,
+  waitModeRolledChords: false,
   libraryAutoPreviewEnabled: false,
   metronomeVolume: 0,
   metronomeDoubleSpeed: false,
@@ -43,6 +47,8 @@ export const defaultSettings: UserSettings = {
   songsRememberLastFolder: true,
   lastSelectedFolder: 'all',
   keyboardRangeMode: 'song-only',
+  customKeyboardRange: null,
+  zoomKeyboardToRange: true,
   recordVideoSize: 'fhd',
   recordVideoOrientation: 'landscape',
   recordOutputVolume: 72,
@@ -82,7 +88,21 @@ function normalizeShortcuts(userShortcuts?: Record<string, Record<string, string
 function normalizeSettings(value?: Partial<UserSettings> | null): UserSettings {
   const locale = isSupportedLocale(value?.locale) ? value.locale : detectLocaleFromNavigator()
   const shortcuts = normalizeShortcuts(value?.shortcuts)
-  return { ...defaultSettings, ...value, locale, shortcuts }
+  const rawMode = value?.keyboardRangeMode
+  const keyboardRangeMode = rawMode === 'my-notes' || rawMode === 'my-keyboard' ? 'song-only' : (rawMode ?? defaultSettings.keyboardRangeMode)
+  const rawCustom = value?.customKeyboardRange
+  const customKeyboardRange = rawCustom && Number.isFinite(rawCustom.lowNote) && Number.isFinite(rawCustom.highNote)
+    ? {
+        lowNote: Math.max(21, Math.min(108, Math.round(rawCustom.lowNote))),
+        highNote: Math.max(21, Math.min(108, Math.round(rawCustom.highNote))),
+      }
+    : null
+  if (customKeyboardRange && customKeyboardRange.lowNote > customKeyboardRange.highNote) {
+    const tmp = customKeyboardRange.lowNote
+    customKeyboardRange.lowNote = customKeyboardRange.highNote
+    customKeyboardRange.highNote = tmp
+  }
+  return { ...defaultSettings, ...value, locale, shortcuts, keyboardRangeMode, customKeyboardRange }
 }
 
 export async function loadSettings(): Promise<UserSettings> {

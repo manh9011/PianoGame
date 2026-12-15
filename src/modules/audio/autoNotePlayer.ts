@@ -1,13 +1,14 @@
 import type { MidiDeviceInfo } from '../midi/webMidi'
 import { isWebMidiSupported, requestMidiAccess, sendNote, sendProgramChange } from '../midi/webMidi'
 import type { Hand, PlaySession, SessionNote } from '../game/playSession'
+import type { TrackProperties } from '../game/trackProperties'
 import { SimpleSynth } from './simpleSynth'
 import { handMatches, isNoteInKeyboardRange } from '../game/hitDetection'
 import { getInstrumentByProgram } from './gmInstrumentCatalog'
 import { addActivePlaybackCounter, isPlaybackProfilerEnabled, setActivePlaybackGauge } from '../perf/playbackProfiler'
 
 type MidiAccess = Awaited<ReturnType<typeof requestMidiAccess>>
-interface ActivePitchEntry { hand: Hand; trackId: number }
+interface ActivePitchEntry { id: string; hand: Hand; trackId: number }
 
 const DEFAULT_SYNTH_MASTER_VOLUME = 0.72
 const MELODIC_MIDI_CHANNELS = [0, 1, 2, 3, 4, 5, 6, 7, 8, 10, 11, 12, 13, 14, 15] as const
@@ -137,6 +138,16 @@ export class AutoNotePlayer {
     }
   }
 
+  private shouldAutoPlayNote(session: PlaySession, trackLookup: Map<number, TrackProperties>, note: SessionNote): boolean {
+    const track = trackLookup.get(note.trackId)
+    if (!track || track.mode === 'notPlayed' || track.mode === 'playedButHidden') return false
+    if (session.mode === 'listen') return true
+    if (track.mode === 'playedAutomatically') return true
+    if (track.mode === 'youPlay' && !isNoteInKeyboardRange(note, session)) return true
+    if (track.mode === 'youPlay' && session.handSelection !== 'both' && !handMatches(session.handSelection, note)) return true
+    return false
+  }
+
   tick(session: PlaySession) {
     if (!session.setupComplete) return
     const profileEnabled = isPlaybackProfilerEnabled()
@@ -145,15 +156,7 @@ export class AutoNotePlayer {
     let deactivatedNotes = 0
     this.currentSession = session
     const trackLookup = new Map(session.tracks.map(track => [track.trackId, track]))
-    const shouldAutoPlay = (note: SessionNote) => {
-      const track = trackLookup.get(note.trackId)
-      if (!track || track.mode === 'notPlayed' || track.mode === 'playedButHidden') return false
-      if (session.mode === 'listen') return true
-      if (track.mode === 'playedAutomatically') return true
-      if (track.mode === 'youPlay' && !isNoteInKeyboardRange(note, session)) return true
-      if (track.mode === 'youPlay' && session.handSelection !== 'both' && !handMatches(session.handSelection, note)) return true
-      return false
-    }
+    const shouldAutoPlay = (note: SessionNote) => this.shouldAutoPlayNote(session, trackLookup, note)
     // Notes the player must play (youPlay + matching hand) — sent with velocity=0 as LED guides
     const shouldKeyLight = this.zeroVolumeKeyLights
       ? (note: SessionNote) => {
@@ -265,9 +268,33 @@ export class AutoNotePlayer {
     return sentAtMs !== undefined && nowMs - sentAtMs < 300 && this._keyLightNoteIds.has(note)
   }
 
+  pauseForMelodyWait(session: PlaySession, waitUs: number) {
+    this.currentSession = session
+    if (this.active.size > 0) {
+      const trackLookup = new Map(session.tracks.map(track => [track.trackId, track]))
+      const activeIds = new Set(this.active.keys())
+      const currentById = new Map<string, SessionNote>()
+      for (const sessionNote of session.notes) {
+        if (activeIds.has(sessionNote.id)) currentById.set(sessionNote.id, sessionNote)
+      }
+      for (const note of [...this.active.values()]) {
+        const currentNote = currentById.get(note.id)
+        if (!currentNote || currentNote.end <= waitUs || currentNote.start >= waitUs || !this.shouldAutoPlayNote(session, trackLookup, currentNote)) {
+          this.syncNote(session, note, false)
+        } else if (currentNote !== note) {
+          this.active.set(note.id, currentNote)
+        }
+      }
+    }
+    this.clearKeyLights()
+  }
+
   allNotesOff(session?: PlaySession | null) {
     const hadActiveNotes = this.active.size > 0
-    for (const note of this.active.values()) this.noteOff(note)
+    for (const [key, note] of [...this.active.entries()]) {
+      this.active.delete(key)
+      this.noteOff(note)
+    }
     this.active.clear()
     this.activeByPitch.clear()
     for (const voiceId of [...this.manualVoices.keys()]) this.noteOffVoice(voiceId)
@@ -321,18 +348,18 @@ export class AutoNotePlayer {
     const key = note.id
     if (activeNow && !this.active.has(key)) {
       this.active.set(key, note)
-      this.addAutoActiveNote(session, note.noteId, note.hand, note.trackId)
+      this.addAutoActiveNote(session, note.id, note.noteId, note.hand, note.trackId)
       this.noteOn(note)
     } else if (!activeNow && this.active.has(key)) {
       this.active.delete(key)
-      this.removeAutoActiveNote(session, note.noteId)
+      this.removeAutoActiveNote(session, note.id, note.noteId)
       this.noteOff(note)
     }
   }
 
-  private addAutoActiveNote(session: PlaySession, noteId: number, hand: Hand, trackId: number) {
+  private addAutoActiveNote(session: PlaySession, id: string, noteId: number, hand: Hand, trackId: number) {
     const entries = this.activeByPitch.get(noteId) ?? []
-    entries.push({ hand, trackId })
+    entries.push({ id, hand, trackId })
     this.activeByPitch.set(noteId, entries)
     session.autoActiveNotePressCounts.set(noteId, (session.autoActiveNotePressCounts.get(noteId) ?? 0) + 1)
     session.autoActiveNotes.add(noteId)
@@ -341,9 +368,11 @@ export class AutoNotePlayer {
     session.keyboardVisualVersion += 1
   }
 
-  private removeAutoActiveNote(session: PlaySession, noteId: number) {
+  private removeAutoActiveNote(session: PlaySession, id: string, noteId: number) {
     const entries = this.activeByPitch.get(noteId) ?? []
-    entries.pop()
+    const entryIndex = entries.findIndex(entry => entry.id === id)
+    if (entryIndex >= 0) entries.splice(entryIndex, 1)
+    else entries.pop()
     const current = entries[entries.length - 1]
     if (!current) {
       this.activeByPitch.delete(noteId)
@@ -381,7 +410,14 @@ export class AutoNotePlayer {
 
   private noteOff(note: SessionNote) {
     if (this.usingSynth || this.alsoUseSynth) this.synth.noteOff(note.id)
-    if (!this.usingSynth) sendNote(this.midiAccess, this.midiOutputId, note.noteId, 0, false, note.channel ?? 0)
+    if (this.usingSynth) return
+    const channel = note.channel ?? 0
+    const stillHeldOnChannel =
+      [...this.active.values()].some(other => other.id !== note.id && (other.channel ?? 0) === channel && other.noteId === note.noteId) ||
+      [...this.manualVoices.values()].some(other => other.channel === channel && other.noteId === note.noteId)
+    if (!stillHeldOnChannel) {
+      sendNote(this.midiAccess, this.midiOutputId, note.noteId, 0, false, channel)
+    }
   }
 
   private syncKeyLight(note: SessionNote, activeNow: boolean) {
@@ -411,7 +447,13 @@ export class AutoNotePlayer {
   }
 
   private noteOffKeyLight(note: SessionNote, pitch: number) {
-    sendNote(this.midiAccess, this.midiOutputId, pitch, 0, false, note.channel ?? 0)
+    const channel = note.channel ?? 0
+    const stillHeldOnChannel =
+      [...this.active.values()].some(other => (other.channel ?? 0) === channel && other.noteId === pitch) ||
+      [...this.manualVoices.values()].some(other => other.channel === channel && other.noteId === pitch)
+    if (!stillHeldOnChannel) {
+      sendNote(this.midiAccess, this.midiOutputId, pitch, 0, false, channel)
+    }
   }
 
   private currentSession: PlaySession | null = null
