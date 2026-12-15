@@ -10,7 +10,7 @@ import { PLAY_MODE_CONFIGS, clampLeadInDuration, clampZoomPercent, clampSpeed, c
 import { getKeyboardRange } from '../modules/render/keyboardRange'
 import { getKeySignatureAccidentals } from '../modules/render/pianoLabels'
 import { MidiPlayerClock } from '../modules/midi/midiPlayerClock'
-import { collectChordAtStart, evaluateChordCompletion, findEarliestPlayableWaitingStart, findHit, findPlayableWaitingNoteDueBy, HIT_WINDOW_US, isPlayableNote, markMisses, resolveNoteStateAfterSeek } from '../modules/game/hitDetection'
+import { CHORD_START_TOLERANCE_US, collectChordAtStart, evaluateChordCompletion, findEarliestPlayableWaitingStart, findHit, findPlayableWaitingNoteDueBy, HIT_WINDOW_US, isPlayableNote, markMisses, resolveNoteStateAfterSeek } from '../modules/game/hitDetection'
 import { awardHoldPoints, createScoreState, recordHit, recordMiss, recordMisses, recordPassiveRealTime, recordStray, resetSpeedTrackingAnchor, stopHoldsForInput, summarizeScoreWithinRange, trimScoreAfter, updateSpeedTracking, type ScoreState } from '../modules/game/scoring'
 import { summarizeStats, type SongPlayStats } from '../modules/game/songStatistics'
 import { assignHands } from '../modules/game/handAssignment'
@@ -473,7 +473,9 @@ export const usePlayerStore = defineStore('player', {
       const settings = useSettingsStore()
       session.keyboardRange = getKeyboardRange(settings.keyboardRangeMode, session.notes, settings.customKeyboardRange)
       if (session.setupComplete) {
-        const doneThresholdUs = session.mode === 'noteMemory' ? session.currentUs : session.currentUs - HIT_WINDOW_US
+        const doneThresholdUs = session.mode === 'noteMemory'
+          ? session.currentUs - CHORD_START_TOLERANCE_US
+          : session.currentUs - HIT_WINDOW_US
         for (const note of session.notes) {
           if (note.state === 'waiting' && note.start < doneThresholdUs) {
             note.state = 'done'
@@ -608,6 +610,11 @@ export const usePlayerStore = defineStore('player', {
       this.refreshKeyboardRange()
       this.stats = null
       this.completedStatsBatch = []
+      this.currentProgress = 0
+      this.pedalEventIndex = 0
+      this.pedalState.sustain = false
+      this.pedalState.sostenuto = false
+      this.pedalState.soft = false
       this.performanceAutoPlay = false
       this.performanceAutoPlayUsed = false
       this.playbackManuallyStopped = false
@@ -804,6 +811,7 @@ export const usePlayerStore = defineStore('player', {
       session.speed = modeConfig.fixedSpeed ?? clampSpeed(options.speed)
       session.setupComplete = true
       session.paused = true
+      session.currentUs = this.clock?.state.currentUs ?? -(session.leadInDuration * 1_000_000)
       session.failed = false
       session.failureReason = undefined
       session.melodyWaitNoteId = undefined
@@ -815,9 +823,19 @@ export const usePlayerStore = defineStore('player', {
       clearActiveNoteMetadata(session)
       session.notes = session.notes.map(n => ({ ...n, state: 'waiting' }))
       session.tracks.forEach(track => { track.mode = resolveTrackModeForSession(track, options.mode) })
+      this.currentProgress = 0
+      this.pedalEventIndex = 0
+      this.pedalState.sustain = false
+      this.pedalState.sostenuto = false
+      this.pedalState.soft = false
       this.refreshKeyboardRange()
       this.stats = null
       this.completedStatsBatch = []
+      this.currentProgress = 0
+      this.pedalEventIndex = 0
+      this.pedalState.sustain = false
+      this.pedalState.sostenuto = false
+      this.pedalState.soft = false
       this.performanceAutoPlay = false
       this.performanceAutoPlayUsed = false
       this.playbackManuallyStopped = false

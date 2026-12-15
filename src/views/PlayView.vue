@@ -684,6 +684,12 @@ onMounted(async () => {
 onBeforeUnmount(() => {
   disposed = true
   unbindMidi?.()
+  player.clock?.stop()
+  player.playbackRunning = false
+  if (player.session) {
+    player.session.paused = true
+    player.session.setupComplete = false
+  }
   player.autoPlayer.allNotesOff(player.session)
   player.inputSynth.allNotesOff()
   document.removeEventListener('fullscreenchange', updateFullscreenState)

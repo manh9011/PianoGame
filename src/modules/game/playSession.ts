@@ -159,6 +159,7 @@ export function applySessionOptions(session: PlaySession, options: ConfigureSess
   session.speed = modeConfig.fixedSpeed ?? clampSpeed(options.speed)
   session.setupComplete = true
   session.paused = true
+  session.currentUs = -(session.leadInDuration * 1_000_000)
   session.failed = false
   session.failureReason = undefined
   session.melodyWaitNoteId = undefined
