@@ -86,6 +86,11 @@ function handleClickOutside(event: MouseEvent) {
               <BaseToggle :model-value="settings.showKaraokeSub" @update:model-value="(v) => { settings.showKaraokeSub = v; settings.persist() }" />
             </div>
 
+            <div class="setting-item">
+              <span class="setting-label">{{ t('settings.floatingPlaybackController') }}</span>
+              <BaseToggle :model-value="settings.floatingPlaybackController" @update:model-value="(v) => settings.setFloatingPlaybackController(v)" />
+            </div>
+
             <div v-if="player.session?.mode === 'noteMemory'" class="setting-item">
               <span class="setting-label">{{ t('settings.waitModeRolledChords') }}</span>
               <BaseToggle :model-value="settings.waitModeRolledChords" @update:model-value="(v) => settings.setWaitModeRolledChords(v)" />

@@ -237,6 +237,9 @@ export const ko = {
     loop: "루프",
     fullscreen: "전체 화면",
     exitFullscreen: "전체 화면 종료",
+    floatingControllerDrag: "컨트롤러 이동",
+    floatingControllerCollapse: "컨트롤러 최소화",
+    floatingControllerExpand: "컨트롤러 펼치기",
   },
   help: {
     aria: "단축키 도움말",
@@ -677,6 +680,7 @@ export const ko = {
     zoomKeyboardToRange: "표시 건반 자동 확대",
     zoomKeyboardToRangeDescription: "건반 수가 적은 범위일 때 화면 너비에 맞게 키보드와 떨어지는 노트를 확대합니다.",
     waitModeRolledChords: "대기 모드에서 아르페지오 화음 허용",
+    floatingPlaybackController: "플로팅 재생 컨트롤러",
     waitModeRolledChordsDescription: "모든 음을 동시에 누르지 않고 빠른 아르페지오(롤)로 연주한 넓은 화음도 인정합니다.",
     displayDuringPlay: "연주 중 표시",
     fallingNotes: "떨어지는 노트",

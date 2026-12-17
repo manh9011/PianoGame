@@ -237,6 +237,9 @@ export const sl = {
     loop: "Zanka",
     fullscreen: "Celozaslonsko",
     exitFullscreen: "Izhod iz celozaslonskega načina",
+    floatingControllerDrag: "Povleci krmilnik",
+    floatingControllerCollapse: "Strni krmilnik",
+    floatingControllerExpand: "Razširi krmilnik",
   },
   help: {
     aria: "Pomoč za bližnjice",
@@ -677,6 +680,7 @@ export const sl = {
     zoomKeyboardToRange: "Samodejno razširi vidne tipke",
     zoomKeyboardToRangeDescription: "Prilagodi velikost tipkovnice in padajočih not širini zaslona pri manjših obsegih tipk.",
     waitModeRolledChords: "Dovoli razložene akorde v načinu čakanja",
+    floatingPlaybackController: "Plavajoči krmilnik predvajanja",
     waitModeRolledChordsDescription: "Sprejmi široke akorde, zaigrane kot hiter arpeggio/razloženi akord, brez sočasnega držanja vseh not.",
     displayDuringPlay: "Prikaz med igranjem",
     fallingNotes: "Padajoče note",

@@ -17,6 +17,7 @@ import {
   clampFingerBadgeSizeOffset,
 } from '../modules/render/pianoRollLayout'
 import { clampKeyOpacityPreviewLevel } from '../modules/render/upcomingKeyPreview'
+import { clampFloatingRatio } from '../modules/render/floatingControllerPosition'
 
 function updateThemeMetaColor(theme: 'dark' | 'light') {
   const meta = document.querySelector('meta[name="theme-color"]')
@@ -163,6 +164,19 @@ export const useSettingsStore = defineStore('settings', {
     },
     setHideKeyboardInSheetOnly(v: boolean) { this.hideKeyboardInSheetOnly = v; this.persist() },
     setWaitModeRolledChords(v: boolean) { this.waitModeRolledChords = v; this.persist() },
+    setFloatingPlaybackController(enabled: boolean) {
+      this.floatingPlaybackController = enabled
+      this.persist()
+    },
+    setFloatingControllerPosition(xRatio: number, yRatio: number) {
+      this.floatingControllerX = clampFloatingRatio(xRatio, defaultSettings.floatingControllerX)
+      this.floatingControllerY = clampFloatingRatio(yRatio, defaultSettings.floatingControllerY)
+      this.persist()
+    },
+    setFloatingControllerCollapsed(collapsed: boolean) {
+      this.floatingControllerCollapsed = collapsed
+      this.persist()
+    },
     setLibraryAutoPreviewEnabled(v: boolean) { this.libraryAutoPreviewEnabled = v; this.persist() },
     setRecordVideoSize(size: RecordVideoSize) { this.recordVideoSize = size; this.persist() },
     setRecordVideoOrientation(orientation: RecordVideoOrientation) { this.recordVideoOrientation = orientation; this.persist() },

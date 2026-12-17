@@ -237,6 +237,9 @@ export const zh = {
     loop: "循环",
     fullscreen: "全屏",
     exitFullscreen: "退出全屏",
+    floatingControllerDrag: "拖动悬浮控制器",
+    floatingControllerCollapse: "收起控制器",
+    floatingControllerExpand: "展开控制器",
   },
   help: {
     aria: "快捷键帮助",
@@ -677,6 +680,7 @@ export const zh = {
     zoomKeyboardToRange: "自动扩展可见琴键",
     zoomKeyboardToRangeDescription: "对于较小的琴键范围，缩放键盘和下落音符以填满屏幕宽度。",
     waitModeRolledChords: "在等待模式中允许琶音和弦",
+    floatingPlaybackController: "悬浮播放控制器",
     waitModeRolledChordsDescription: "允许以快速琶音/滚奏的方式演奏宽音程和弦，而无需同时按住所有音符。",
     displayDuringPlay: "演奏时显示",
     fallingNotes: "下落音符",

@@ -237,6 +237,9 @@ export const de = {
     loop: "Schleife",
     fullscreen: "Vollbild",
     exitFullscreen: "Vollbild verlassen",
+    floatingControllerDrag: "Steuerung verschieben",
+    floatingControllerCollapse: "Steuerung minimieren",
+    floatingControllerExpand: "Steuerung erweitern",
   },
   help: {
     aria: "Hilfe zu Tastenkürzeln",
@@ -677,6 +680,7 @@ export const de = {
     zoomKeyboardToRange: "Sichtbare Tasten automatisch vergrößern",
     zoomKeyboardToRangeDescription: "Tastatur und fallende Noten bei kleineren Tastaturbereichen auf die gesamte Bildschirmbreite skalieren.",
     waitModeRolledChords: "Gebrochene Akkorde im Wartemodus erlauben",
+    floatingPlaybackController: "Schwebende Wiedergabesteuerung",
     waitModeRolledChordsDescription: "Weite Akkorde akzeptieren, die als schnelles Arpeggio gespielt werden, ohne alle Tasten gleichzeitig gedrückt zu halten.",
     displayDuringPlay: "Anzeige während des Spielens",
     fallingNotes: "Fallende Noten",

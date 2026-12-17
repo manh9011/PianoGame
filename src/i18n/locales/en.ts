@@ -236,6 +236,9 @@ export const en = {
     loop: 'Loop',
     fullscreen: 'Fullscreen',
     exitFullscreen: 'Exit fullscreen',
+    floatingControllerDrag: "Drag floating controller",
+    floatingControllerCollapse: "Minimize controller",
+    floatingControllerExpand: "Expand controller",
   },
   help: {
     aria: 'Shortcut help',
@@ -670,6 +673,7 @@ export const en = {
     zoomKeyboardToRange: 'Auto-expand visible keys',
     zoomKeyboardToRangeDescription: 'Scale the keyboard and falling notes to fill the screen width for smaller key ranges.',
     waitModeRolledChords: 'Allow rolled chords in Wait Mode',
+    floatingPlaybackController: "Floating Playback Controller",
     waitModeRolledChordsDescription: 'Accept wide chords played as a quick arpeggio/roll without holding all notes simultaneously.',
     displayDuringPlay: 'Display During Play',
     fallingNotes: 'Falling notes',

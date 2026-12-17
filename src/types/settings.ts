@@ -80,6 +80,10 @@ export interface UserSettings {
   zoomPercent: number
   octaveShift: number
   waitModeRolledChords: boolean
+  floatingPlaybackController: boolean
+  floatingControllerX: number
+  floatingControllerY: number
+  floatingControllerCollapsed: boolean
   libraryAutoPreviewEnabled: boolean
   metronomeVolume: number
   metronomeDoubleSpeed: boolean

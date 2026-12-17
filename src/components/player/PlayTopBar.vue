@@ -16,6 +16,7 @@ const settings = useSettingsStore()
 const props = defineProps<{
   isFullscreen: boolean
   fullscreenAvailable?: boolean
+  hideCenterControls?: boolean
   bookmarksDialogOpen?: boolean
   loopDialogOpen?: boolean
   fingerDialogOpen?: boolean
@@ -134,7 +135,7 @@ function zoomIn() {
         </BaseButton>
       </div>
 
-      <div class="center-controls">
+      <div v-if="!hideCenterControls" class="center-controls">
         <BaseButton variant="icon" data-help-anchor="play-pause" :disabled="playbackControlsDisabled" :title="playButtonTitle" :aria-label="player.playbackRunning ? t('play.stop') : t('play.play')" @click="togglePlayback">
           <i :class="player.playbackRunning ? 'fas fa-stop' : 'fas fa-play'"></i>
         </BaseButton>

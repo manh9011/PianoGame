@@ -13,6 +13,7 @@ import { getKeyboardRange, getKeyboardViewport } from '../modules/render/keyboar
 import { WHITE_KEY_COUNT } from '../modules/render/pianoGeometry'
 import type { HandSelection, PlayMode, SessionNote } from '../modules/game/playSession'
 import PlayTopBar from '../components/player/PlayTopBar.vue'
+import FloatingPlaybackController from '../components/player/FloatingPlaybackController.vue'
 import TrackProgressBar from '../components/player/TrackProgressBar.vue'
 import SheetMusicPanel from '../components/player/SheetMusicPanel.vue'
 import PianoRoll from '../components/player/PianoRoll.vue'
@@ -876,6 +877,7 @@ watch(() => player.stats, stats => {
     <PlayTopBar
       :is-fullscreen="isFullscreen"
       :fullscreen-available="fullscreenAvailable"
+      :hide-center-controls="settings.floatingPlaybackController"
       :bookmarks-dialog-open="showBookmarksDialog"
       :loop-dialog-open="showLoopControl"
       :finger-dialog-open="showFingerDialog"
@@ -954,6 +956,10 @@ watch(() => player.stats, stats => {
       @close="closeFingerPicker"
     />
     <HelpOverlay :show="showHelpOverlay" />
+    <FloatingPlaybackController
+      v-if="settings.floatingPlaybackController"
+      :playback-blocked="playbackBlocked"
+    />
     <PerformanceOverlay
       v-if="showPerformanceDetail && frozenPerformanceSnapshot"
       variant="detail"

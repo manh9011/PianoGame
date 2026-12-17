@@ -237,6 +237,9 @@ export const es = {
     loop: "Bucle",
     fullscreen: "Pantalla completa",
     exitFullscreen: "Salir de pantalla completa",
+    floatingControllerDrag: "Arrastrar controlador",
+    floatingControllerCollapse: "Minimizar controlador",
+    floatingControllerExpand: "Expandir controlador",
   },
   help: {
     aria: "Ayuda de atajos",
@@ -677,6 +680,7 @@ export const es = {
     zoomKeyboardToRange: "Ampliar teclas visibles automáticamente",
     zoomKeyboardToRangeDescription: "Escala el teclado y las notas descendentes para llenar el ancho de la pantalla en rangos de teclas más pequeños.",
     waitModeRolledChords: "Permitir acordes arpegiados en modo de espera",
+    floatingPlaybackController: "Controlador de reproducción flotante",
     waitModeRolledChordsDescription: "Acepta acordes amplios tocados como un arpegio rápido sin mantener pulsadas todas las notas simultáneamente.",
     displayDuringPlay: "Mostrar durante la reproducción",
     fallingNotes: "Notas descendentes",

@@ -237,6 +237,9 @@ export const ru = {
     loop: "Цикл",
     fullscreen: "Полный экран",
     exitFullscreen: "Выйти из полного экрана",
+    floatingControllerDrag: "Переместить контроллер",
+    floatingControllerCollapse: "Свернуть контроллер",
+    floatingControllerExpand: "Развернуть контроллер",
   },
   help: {
     aria: "Помощь по горячим клавишам",
@@ -677,6 +680,7 @@ export const ru = {
     zoomKeyboardToRange: "Автоматически расширять видимые клавиши",
     zoomKeyboardToRangeDescription: "Масштабировать клавиатуру и падающие ноты на всю ширину экрана для меньших диапазонов клавиш.",
     waitModeRolledChords: "Разрешить арпеджированные аккорды в режиме ожидания",
+    floatingPlaybackController: "Плавающий контроллер воспроизведения",
     waitModeRolledChordsDescription: "Засчитывать широкие аккорды, сыгранные быстрым арпеджио/перебором, без одновременного удержания всех нот.",
     displayDuringPlay: "Отображение во время игры",
     fallingNotes: "Падающие ноты",

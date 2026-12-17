@@ -237,6 +237,9 @@ export const th = {
     loop: "ลูป",
     fullscreen: "เต็มหน้าจอ",
     exitFullscreen: "ออกจากเต็มหน้าจอ",
+    floatingControllerDrag: "ลากตัวควบคุม",
+    floatingControllerCollapse: "ย่อตัวควบคุม",
+    floatingControllerExpand: "ขยายตัวควบคุม",
   },
   help: {
     aria: "ช่วยเหลือปุ่มลัด",
@@ -677,6 +680,7 @@ export const th = {
     zoomKeyboardToRange: "ขยายคีย์ที่มองเห็นโดยอัตโนมัติ",
     zoomKeyboardToRangeDescription: "ปรับขนาดคีย์บอร์ดและโน้ตที่ตกลงมาให้เต็มความกว้างหน้าจอสำหรับช่วงคีย์ที่แคบลง",
     waitModeRolledChords: "อนุญาตคอร์ดแบบไล่เสียงในโหมดรอ",
+    floatingPlaybackController: "ตัวควบคุมการเล่นแบบลอยตัว",
     waitModeRolledChordsDescription: "ยอมรับคอร์ดช่วงกว้างที่เล่นแบบอาร์เปจจิโอ/ไล่เสียงอย่างรวดเร็วโดยไม่ต้องกดทุกโน้ตค้างพร้อมกัน",
     displayDuringPlay: "การแสดงผลระหว่างเล่น",
     fallingNotes: "โน้ตที่ตกลงมา",

@@ -237,6 +237,9 @@ export const ar = {
     loop: "تكرار",
     fullscreen: "ملء الشاشة",
     exitFullscreen: "الخروج من ملء الشاشة",
+    floatingControllerDrag: "سحب وحدة التحكم",
+    floatingControllerCollapse: "تصغير وحدة التحكم",
+    floatingControllerExpand: "توسيع وحدة التحكم",
   },
   help: {
     aria: "مساعدة الاختصارات",
@@ -677,6 +680,7 @@ export const ar = {
     zoomKeyboardToRange: "توسيع المفاتيح المرئية تلقائيًا",
     zoomKeyboardToRangeDescription: "تغيير مقياس لوحة المفاتيح والنغمات الهابطة لملء عرض الشاشة لنطاقات المفاتيح الأصغر.",
     waitModeRolledChords: "السماح بالأوتار المتتابعة في وضع الانتظار",
+    floatingPlaybackController: "وحدة تحكم تشغيل عائمة",
     waitModeRolledChordsDescription: "قبول الأوتار الواسعة المعزوفة كأربيجيو سريع أو متتابع دون الضغط على جميع النغمات في آنٍ واحد.",
     displayDuringPlay: "العرض أثناء العزف",
     fallingNotes: "النغمات الهابطة",

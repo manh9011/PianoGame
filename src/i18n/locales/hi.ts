@@ -237,6 +237,9 @@ export const hi = {
     loop: "लूप",
     fullscreen: "पूर्ण स्क्रीन",
     exitFullscreen: "पूर्ण स्क्रीन से बाहर निकलें",
+    floatingControllerDrag: "नियंत्रक खींचें",
+    floatingControllerCollapse: "नियंत्रक छोटा करें",
+    floatingControllerExpand: "नियंत्रक बड़ा करें",
   },
   help: {
     aria: "शॉर्टकट सहायता",
@@ -677,6 +680,7 @@ export const hi = {
     zoomKeyboardToRange: "दृश्यमान कीज़ को स्वतः विस्तारित करें",
     zoomKeyboardToRangeDescription: "छोटी की रेंज के लिए स्क्रीन की चौड़ाई भरने हेतु कीबोर्ड और गिरते नोट्स को स्केल करें।",
     waitModeRolledChords: "प्रतीक्षा मोड में रोल्ड कॉर्ड की अनुमति दें",
+    floatingPlaybackController: "फ़्लोटिंग प्लेबैक नियंत्रक",
     waitModeRolledChordsDescription: "सभी नोट्स को एक साथ दबाए बिना त्वरित आर्पेजियो/रोल के रूप में बजाए गए चौड़े कॉर्ड को स्वीकार करें।",
     displayDuringPlay: "प्ले के दौरान डिस्प्ले",
     fallingNotes: "गिरते नोट्स",

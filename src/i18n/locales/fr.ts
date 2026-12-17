@@ -237,6 +237,9 @@ export const fr = {
     loop: "Boucle",
     fullscreen: "Plein écran",
     exitFullscreen: "Quitter le plein écran",
+    floatingControllerDrag: "Déplacer le contrôleur",
+    floatingControllerCollapse: "Réduire le contrôleur",
+    floatingControllerExpand: "Déplier le contrôleur",
   },
   help: {
     aria: "Aide des raccourcis",
@@ -677,6 +680,7 @@ export const fr = {
     zoomKeyboardToRange: "Agrandir automatiquement les touches visibles",
     zoomKeyboardToRangeDescription: "Met à l’échelle le clavier et les notes descendantes pour remplir la largeur de l’écran pour les étendues plus petites.",
     waitModeRolledChords: "Autoriser les accords arpégés en mode attente",
+    floatingPlaybackController: "Contrôleur de lecture flottant",
     waitModeRolledChordsDescription: "Accepter les accords larges joués comme un arpège rapide sans maintenir toutes les notes simultanément.",
     displayDuringPlay: "Affichage pendant le jeu",
     fallingNotes: "Notes descendantes",

@@ -237,6 +237,9 @@ export const it = {
     loop: "Loop",
     fullscreen: "Schermo intero",
     exitFullscreen: "Esci da schermo intero",
+    floatingControllerDrag: "Trascina controller",
+    floatingControllerCollapse: "Riduci controller",
+    floatingControllerExpand: "Espandi controller",
   },
   help: {
     aria: "Guida alle scorciatoie",
@@ -677,6 +680,7 @@ export const it = {
     zoomKeyboardToRange: "Espandi automaticamente i tasti visibili",
     zoomKeyboardToRangeDescription: "Ridimensiona la tastiera e le note in caduta per riempire la larghezza dello schermo con estensioni di tasti ridotte.",
     waitModeRolledChords: "Consenti accordi arpeggiati in Modalità Attesa",
+    floatingPlaybackController: "Controller di riproduzione mobile",
     waitModeRolledChordsDescription: "Accetta accordi ampi suonati come un rapido arpeggio/rullata senza tenere premute tutte le note contemporaneamente.",
     displayDuringPlay: "Visualizzazione durante l'esecuzione",
     fallingNotes: "Note in caduta",

@@ -237,6 +237,9 @@ export const vi = {
     loop: "Lặp đoạn",
     fullscreen: "Toàn màn hình",
     exitFullscreen: "Thoát toàn màn hình",
+    floatingControllerDrag: "Kéo bộ điều khiển nổi",
+    floatingControllerCollapse: "Thu gọn bộ điều khiển",
+    floatingControllerExpand: "Mở rộng bộ điều khiển",
   },
   help: {
     aria: "Trợ giúp phím tắt",
@@ -677,6 +680,7 @@ export const vi = {
     zoomKeyboardToRange: "Tự động mở rộng phím hiển thị",
     zoomKeyboardToRangeDescription: "Phóng to bàn phím và nốt rơi vừa khít chiều ngang màn hình khi dùng phạm vi phím nhỏ.",
     waitModeRolledChords: "Cho phép rải hợp âm ở Chế độ Chờ",
+    floatingPlaybackController: "Bộ điều khiển phát nổi",
     waitModeRolledChordsDescription: "Chấp nhận hợp âm rộng được chơi rải nhanh từng nốt mà không cần giữ đồng thời tất cả phím.",
     displayDuringPlay: "Hiển thị khi chơi",
     fallingNotes: "Nốt rơi",

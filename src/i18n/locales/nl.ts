@@ -237,6 +237,9 @@ export const nl = {
     loop: "Loop",
     fullscreen: "Volledig scherm",
     exitFullscreen: "Volledig scherm verlaten",
+    floatingControllerDrag: "Bediening verslepen",
+    floatingControllerCollapse: "Bediening minimaliseren",
+    floatingControllerExpand: "Bediening uitvouwen",
   },
   help: {
     aria: "Sneltoetshelp",
@@ -677,6 +680,7 @@ export const nl = {
     zoomKeyboardToRange: "Zichtbare toetsen automatisch vergroten",
     zoomKeyboardToRangeDescription: "Schaal het toetsenbord en de vallende noten zodat ze de schermbreedte vullen bij kleinere toetsbereiken.",
     waitModeRolledChords: "Gebroken akkoorden toestaan in Wachtmodus",
+    floatingPlaybackController: "Zwevende afspeelbediening",
     waitModeRolledChordsDescription: "Accepteer brede akkoorden die als een snel arpeggio of gebroken akkoord worden gespeeld zonder alle noten tegelijk ingedrukt te houden.",
     displayDuringPlay: "Weergave tijdens het spelen",
     fallingNotes: "Vallende noten",

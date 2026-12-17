@@ -237,6 +237,9 @@ export const tr = {
     loop: "Döngü",
     fullscreen: "Tam ekran",
     exitFullscreen: "Tam ekrandan çık",
+    floatingControllerDrag: "Denetleyiciyi sürükle",
+    floatingControllerCollapse: "Denetleyiciyi küçült",
+    floatingControllerExpand: "Denetleyiciyi genişlet",
   },
   help: {
     aria: "Kısayol yardımı",
@@ -677,6 +680,7 @@ export const tr = {
     zoomKeyboardToRange: "Görünür tuşları otomatik genişlet",
     zoomKeyboardToRangeDescription: "Daha küçük tuş aralıklarında klavyeyi ve düşen notaları ekran genişliğini dolduracak şekilde ölçeklendirin.",
     waitModeRolledChords: "Bekleme Modunda kırık akorlara izin ver",
+    floatingPlaybackController: "Yüzen Oynatma Denetleyicisi",
     waitModeRolledChordsDescription: "Tüm notaları aynı anda basılı tutmadan hızlı bir arpej/kırık akor olarak çalınan geniş akorları kabul et.",
     displayDuringPlay: "Çalma sırasında gösterim",
     fallingNotes: "Düşen notalar",

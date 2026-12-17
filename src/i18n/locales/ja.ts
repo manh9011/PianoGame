@@ -237,6 +237,9 @@ export const ja = {
     loop: "ループ",
     fullscreen: "全画面",
     exitFullscreen: "全画面を終了",
+    floatingControllerDrag: "コントローラーを移動",
+    floatingControllerCollapse: "コントローラーを折りたたむ",
+    floatingControllerExpand: "コントローラーを展開",
   },
   help: {
     aria: "ショートカットヘルプ",
@@ -677,6 +680,7 @@ export const ja = {
     zoomKeyboardToRange: "表示鍵盤を自動拡大",
     zoomKeyboardToRangeDescription: "鍵盤数の少ない範囲でも画面幅いっぱいに収まるよう、キーボードと落下ノートを拡大表示します。",
     waitModeRolledChords: "待機モードでアルペジオ和音を許可",
+    floatingPlaybackController: "フローティング再生コントローラー",
     waitModeRolledChordsDescription: "すべての音を同時に押さえなくても、素早いアルペジオ（ロール）で弾いた広い和音を受け入れます。",
     displayDuringPlay: "演奏中の表示",
     fallingNotes: "落下ノート",

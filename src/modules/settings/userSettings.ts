@@ -13,6 +13,7 @@ import {
   clampFingerBadgeSizeOffset,
 } from '../render/pianoRollLayout'
 import { clampKeyOpacityPreviewLevel } from '../render/upcomingKeyPreview'
+import { clampFloatingRatio } from '../render/floatingControllerPosition'
 
 export const defaultSettings: UserSettings = {
   locale: 'en',
@@ -60,6 +61,10 @@ export const defaultSettings: UserSettings = {
   zoomPercent: 100,
   octaveShift: 0,
   waitModeRolledChords: false,
+  floatingPlaybackController: false,
+  floatingControllerX: 0.02,
+  floatingControllerY: 0.62,
+  floatingControllerCollapsed: false,
   libraryAutoPreviewEnabled: false,
   metronomeVolume: 0,
   metronomeDoubleSpeed: false,
@@ -152,6 +157,10 @@ function normalizeSettings(value?: Partial<UserSettings> | null): UserSettings {
     keyOpacityPreviewMode: normalizeKeyOpacityPreviewMode(value?.keyOpacityPreviewMode),
     keyOpacityPreviewLevel: clampKeyOpacityPreviewLevel(value?.keyOpacityPreviewLevel),
     directFingerEdit: value?.directFingerEdit ?? defaultSettings.directFingerEdit,
+    floatingPlaybackController: Boolean(value?.floatingPlaybackController),
+    floatingControllerX: clampFloatingRatio(value?.floatingControllerX, defaultSettings.floatingControllerX),
+    floatingControllerY: clampFloatingRatio(value?.floatingControllerY, defaultSettings.floatingControllerY),
+    floatingControllerCollapsed: Boolean(value?.floatingControllerCollapsed),
     fingerBadgeShape: normalizeFingerBadgeShape(value?.fingerBadgeShape),
     fingerBadgeSize: clampFingerBadgeSizeOffset(value?.fingerBadgeSize),
     fingerBadgeOffsetY: clampFingerBadgeOffsetY(value?.fingerBadgeOffsetY),

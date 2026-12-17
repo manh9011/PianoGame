@@ -237,6 +237,9 @@ export const ca = {
     loop: "Bucle",
     fullscreen: "Pantalla completa",
     exitFullscreen: "Surt de la pantalla completa",
+    floatingControllerDrag: "Arrossega el controlador",
+    floatingControllerCollapse: "Minimitza el controlador",
+    floatingControllerExpand: "Expandeix el controlador",
   },
   help: {
     aria: "Ajuda de dreceres",
@@ -677,6 +680,7 @@ export const ca = {
     zoomKeyboardToRange: "Amplia automàticament les tecles visibles",
     zoomKeyboardToRangeDescription: "Escala el teclat i les notes descendents per omplir l’amplada de la pantalla en rangs de tecles més petits.",
     waitModeRolledChords: "Permet acords arpegiats en mode d’espera",
+    floatingPlaybackController: "Controlador de reproducció flotant",
     waitModeRolledChordsDescription: "Accepta acords amples tocats com un arpegi ràpid sense mantenir premudes totes les notes alhora.",
     displayDuringPlay: "Mostra durant la reproducció",
     fallingNotes: "Notes descendents",

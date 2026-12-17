@@ -237,6 +237,9 @@ export const pl = {
     loop: "Pętla",
     fullscreen: "Pełny ekran",
     exitFullscreen: "Opuść pełny ekran",
+    floatingControllerDrag: "Przeciągnij kontroler",
+    floatingControllerCollapse: "Zwiń kontroler",
+    floatingControllerExpand: "Rozwiń kontroler",
   },
   help: {
     aria: "Pomoc skrótów",
@@ -677,6 +680,7 @@ export const pl = {
     zoomKeyboardToRange: "Automatycznie rozciągnij widoczne klawisze",
     zoomKeyboardToRangeDescription: "Skaluj klawiaturę i spadające nuty, aby wypełnić szerokość ekranu przy mniejszych zakresach klawiszy.",
     waitModeRolledChords: "Zezwalaj na arpeggiowane akordy w trybie oczekiwania",
+    floatingPlaybackController: "Pływający kontroler odtwarzania",
     waitModeRolledChordsDescription: "Akceptuj szerokie akordy grane jako szybkie arpeggio bez jednoczesnego przytrzymywania wszystkich dźwięków.",
     displayDuringPlay: "Wyświetlanie podczas gry",
     fallingNotes: "Spadające nuty",
