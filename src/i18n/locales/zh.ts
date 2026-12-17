@@ -242,6 +242,8 @@ export const zh = {
     floatingControllerExpand: "展开控制器",
     floatingControllerHorizontal: "横向条形布局",
     floatingControllerGrid: "紧凑方形布局",
+    floatingControllerUndock: "向外拖动以分离为浮动控制器",
+    floatingControllerDockHint: "拖放到此处以停靠回工具栏",
   },
   help: {
     aria: "快捷键帮助",

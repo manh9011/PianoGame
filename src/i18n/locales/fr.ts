@@ -242,6 +242,8 @@ export const fr = {
     floatingControllerExpand: "Déplier le contrôleur",
     floatingControllerHorizontal: "Disposition en barre horizontale",
     floatingControllerGrid: "Disposition carrée compacte",
+    floatingControllerUndock: "Glisser vers l'extérieur pour détacher le contrôleur flottant",
+    floatingControllerDockHint: "Déposer ici pour rattacher",
   },
   help: {
     aria: "Aide des raccourcis",

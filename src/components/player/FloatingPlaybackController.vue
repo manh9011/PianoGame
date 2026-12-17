@@ -6,13 +6,23 @@ import { useSettingsStore } from '../../stores/settingsStore'
 import { getTempoPointAtMicroseconds, microsecondsPerQuarterToBpm } from '../../modules/midi/midiTempo'
 import {
   clampFloatingPosition,
+  computePointerAnchoredFloatingPosition,
   positionToRatio,
   ratioToClampedPosition,
+  type RectLike,
 } from '../../modules/render/floatingControllerPosition'
 import BaseButton from '../ui/BaseButton.vue'
 
 const props = defineProps<{
   playbackBlocked?: boolean
+  dockHover?: boolean
+  externalDragPoint?: { x: number; y: number } | null
+}>()
+
+const emit = defineEmits<{
+  dragStart: []
+  dragMove: [payload: { clientX: number; clientY: number; rect: RectLike }]
+  dragEnd: [payload: { clientX: number; clientY: number; rect: RectLike; cancelled: boolean }]
 }>()
 
 const { t } = useI18n()
@@ -88,19 +98,72 @@ function zoomIn() {
   settings.setZoomPercent(Math.min(200, currentZoomPercent.value + 10))
 }
 
-function syncPositionFromRatio() {
-  const el = rootRef.value
-  let fallbackWidth = 164
-  let fallbackHeight = 164
+function getFallbackSize() {
   if (settings.floatingControllerCollapsed) {
-    fallbackWidth = 120
-    fallbackHeight = 46
-  } else if (settings.floatingControllerLayout === 'horizontal') {
-    fallbackWidth = 540
-    fallbackHeight = 52
+    return { width: 120, height: 46 }
   }
-  const width = el?.offsetWidth ?? fallbackWidth
-  const height = el?.offsetHeight ?? fallbackHeight
+  if (settings.floatingControllerLayout === 'horizontal') {
+    return { width: 540, height: 52 }
+  }
+  return { width: 164, height: 164 }
+}
+
+function getCurrentSize() {
+  const el = rootRef.value
+  const fb = getFallbackSize()
+  return {
+    width: el?.offsetWidth || fb.width,
+    height: el?.offsetHeight || fb.height,
+  }
+}
+
+function getFloatingRect(): RectLike {
+  const { width, height } = getCurrentSize()
+  return {
+    left: pos.value.x,
+    top: pos.value.y,
+    right: pos.value.x + width,
+    bottom: pos.value.y + height,
+    width,
+    height,
+  }
+}
+
+function applyExternalDragPoint(point: { x: number; y: number }) {
+  const { width, height } = getCurrentSize()
+  const mode = settings.floatingControllerCollapsed ? 'collapsed' : settings.floatingControllerLayout
+  pos.value = computePointerAnchoredFloatingPosition(
+    point.x,
+    point.y,
+    width,
+    height,
+    mode,
+    window.innerWidth,
+    window.innerHeight,
+  )
+}
+
+function commitCurrentPosition() {
+  const { width, height } = getCurrentSize()
+  const ratio = positionToRatio(
+    pos.value.x,
+    pos.value.y,
+    width,
+    height,
+    window.innerWidth,
+    window.innerHeight,
+  )
+  settings.setFloatingControllerPosition(ratio.xRatio, ratio.yRatio)
+}
+
+defineExpose({
+  commitCurrentPosition,
+  getFloatingRect,
+})
+
+function syncPositionFromRatio() {
+  if (dragging.value || props.externalDragPoint) return
+  const { width, height } = getCurrentSize()
   pos.value = ratioToClampedPosition(
     settings.floatingControllerX,
     settings.floatingControllerY,
@@ -132,16 +195,16 @@ function onDragStart(event: PointerEvent) {
   dragOriginX = pos.value.x
   dragOriginY = pos.value.y
   handle.setPointerCapture(event.pointerId)
+  emit('dragStart')
 }
 
 function onDragMove(event: PointerEvent) {
   if (!dragging.value || activePointerId !== event.pointerId) return
-  const el = rootRef.value
-  const width = el?.offsetWidth ?? 164
-  const height = el?.offsetHeight ?? 164
+  const { width, height } = getCurrentSize()
   const nextX = dragOriginX + (event.clientX - dragStartClientX)
   const nextY = dragOriginY + (event.clientY - dragStartClientY)
   pos.value = clampFloatingPosition(nextX, nextY, width, height, window.innerWidth, window.innerHeight)
+  emit('dragMove', { clientX: event.clientX, clientY: event.clientY, rect: getFloatingRect() })
 }
 
 function onDragEnd(event: PointerEvent) {
@@ -150,20 +213,30 @@ function onDragEnd(event: PointerEvent) {
   if (handle?.hasPointerCapture(event.pointerId)) {
     handle.releasePointerCapture(event.pointerId)
   }
+  const rect = getFloatingRect()
+  const cancelled = event.type === 'pointercancel'
+  const shouldCommit = !props.dockHover || cancelled
   dragging.value = false
   activePointerId = null
-  const el = rootRef.value
-  if (!el) return
-  const ratio = positionToRatio(
-    pos.value.x,
-    pos.value.y,
-    el.offsetWidth,
-    el.offsetHeight,
-    window.innerWidth,
-    window.innerHeight,
-  )
-  settings.setFloatingControllerPosition(ratio.xRatio, ratio.yRatio)
+  if (shouldCommit) {
+    commitCurrentPosition()
+  }
+  emit('dragEnd', { clientX: event.clientX, clientY: event.clientY, rect, cancelled })
 }
+
+watch(
+  () => props.externalDragPoint,
+  (point) => {
+    if (!point) return
+    applyExternalDragPoint(point)
+    nextTick(() => {
+      if (props.externalDragPoint) {
+        applyExternalDragPoint(props.externalDragPoint)
+      }
+    })
+  },
+  { immediate: true },
+)
 
 watch(
   () => [settings.floatingControllerCollapsed, settings.floatingControllerLayout],
@@ -193,7 +266,7 @@ onBeforeUnmount(() => {
     v-if="player.session"
     ref="rootRef"
     class="floating-controller"
-    :class="{ collapsed: settings.floatingControllerCollapsed, dragging }"
+    :class="{ collapsed: settings.floatingControllerCollapsed, dragging: dragging || !!externalDragPoint, 'dock-hover': dockHover }"
     :style="rootStyle"
     @pointerdown.stop
     @mousedown.stop
@@ -423,6 +496,12 @@ onBeforeUnmount(() => {
 
 .floating-controller.dragging {
   opacity: 0.94;
+}
+
+.floating-controller.dock-hover {
+  opacity: 0.72;
+  border-color: rgba(56, 189, 248, 0.85);
+  box-shadow: 0 0 0 2px rgba(56, 189, 248, 0.35), 0 10px 26px rgba(0, 0, 0, 0.45);
 }
 
 .expanded-shell {

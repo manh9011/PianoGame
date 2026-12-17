@@ -242,6 +242,8 @@ export const ko = {
     floatingControllerExpand: "컨트롤러 펼치기",
     floatingControllerHorizontal: "가로 막대 레이아웃",
     floatingControllerGrid: "컴팩트 정사각형 레이아웃",
+    floatingControllerUndock: "바깥으로 드래그하여 플로팅 컨트롤러로 분리",
+    floatingControllerDockHint: "여기에 놓아 상단 바에 다시 고정",
   },
   help: {
     aria: "단축키 도움말",

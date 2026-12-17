@@ -242,6 +242,8 @@ export const tr = {
     floatingControllerExpand: "Denetleyiciyi genişlet",
     floatingControllerHorizontal: "Yatay çubuk düzeni",
     floatingControllerGrid: "Kompakt kare düzen",
+    floatingControllerUndock: "Kayan denetleyici olarak ayırmak için dışarı sürükleyin",
+    floatingControllerDockHint: "Geri yerleştirmek için buraya bırakın",
   },
   help: {
     aria: "Kısayol yardımı",

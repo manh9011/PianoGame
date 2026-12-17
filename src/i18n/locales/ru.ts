@@ -242,6 +242,8 @@ export const ru = {
     floatingControllerExpand: "Развернуть контроллер",
     floatingControllerHorizontal: "Горизонтальная панель",
     floatingControllerGrid: "Компактная квадратная сетка",
+    floatingControllerUndock: "Потяните наружу, чтобы открепить плавающую панель",
+    floatingControllerDockHint: "Отпустите здесь, чтобы вернуть на панель",
   },
   help: {
     aria: "Помощь по горячим клавишам",

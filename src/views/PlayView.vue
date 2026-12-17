@@ -11,6 +11,7 @@ import { useToastStore } from '../stores/toastStore'
 import { bindInput, requestMidiAccess } from '../modules/midi/webMidi'
 import { getKeyboardRange, getKeyboardViewport } from '../modules/render/keyboardRange'
 import { WHITE_KEY_COUNT } from '../modules/render/pianoGeometry'
+import { isOverDockTarget, type RectLike } from '../modules/render/floatingControllerPosition'
 import type { HandSelection, PlayMode, SessionNote } from '../modules/game/playSession'
 import PlayTopBar from '../components/player/PlayTopBar.vue'
 import FloatingPlaybackController from '../components/player/FloatingPlaybackController.vue'
@@ -66,6 +67,11 @@ let unbindMidi: (() => void) | undefined
 let disposed = false
 
 const playLayoutRef = ref<HTMLElement>()
+const topBarRef = ref<InstanceType<typeof PlayTopBar> | null>(null)
+const floatingControllerRef = ref<InstanceType<typeof FloatingPlaybackController> | null>(null)
+const floatingDragActive = ref(false)
+const floatingDockHover = ref(false)
+const externalFloatingDragPoint = ref<{ x: number; y: number } | null>(null)
 const keyboardHeight = ref(150)
 const blackKeyHeight = ref(95)
 
@@ -240,6 +246,62 @@ function updateKeyboardHeight() {
 }
 
 let resizeObserver: ResizeObserver | null = null
+
+function evaluateDockHover(clientX: number, clientY: number, rect: RectLike | null): boolean {
+  const dockRect = topBarRef.value?.getDockRect() ?? null
+  return isOverDockTarget(clientX, clientY, rect, dockRect)
+}
+
+function handleFloatingDragStart() {
+  floatingDragActive.value = true
+  floatingDockHover.value = false
+}
+
+function handleFloatingDragMove(payload: { clientX: number; clientY: number; rect: RectLike }) {
+  floatingDockHover.value = evaluateDockHover(payload.clientX, payload.clientY, payload.rect)
+}
+
+function handleFloatingDragEnd(payload: { clientX: number; clientY: number; rect: RectLike; cancelled: boolean }) {
+  const shouldDock = !payload.cancelled && (floatingDockHover.value || evaluateDockHover(payload.clientX, payload.clientY, payload.rect))
+  if (shouldDock) {
+    settings.setFloatingPlaybackController(false)
+  }
+  floatingDragActive.value = false
+  floatingDockHover.value = false
+}
+
+function handleTopBarUndockStart(payload: { clientX: number; clientY: number }) {
+  floatingDragActive.value = true
+  externalFloatingDragPoint.value = { x: payload.clientX, y: payload.clientY }
+  settings.setFloatingPlaybackController(true)
+  nextTick(() => {
+    floatingDockHover.value = evaluateDockHover(payload.clientX, payload.clientY, floatingControllerRef.value?.getFloatingRect() ?? null)
+  })
+}
+
+function handleTopBarUndockMove(payload: { clientX: number; clientY: number }) {
+  externalFloatingDragPoint.value = { x: payload.clientX, y: payload.clientY }
+  nextTick(() => {
+    floatingDockHover.value = evaluateDockHover(payload.clientX, payload.clientY, floatingControllerRef.value?.getFloatingRect() ?? null)
+  })
+}
+
+function handleTopBarUndockEnd(payload: { clientX: number; clientY: number; cancelled: boolean }) {
+  const rect = floatingControllerRef.value?.getFloatingRect() ?? null
+  const shouldRedock = !payload.cancelled && (floatingDockHover.value || evaluateDockHover(payload.clientX, payload.clientY, rect))
+  if (shouldRedock) {
+    settings.setFloatingPlaybackController(false)
+  } else {
+    floatingControllerRef.value?.commitCurrentPosition()
+  }
+  externalFloatingDragPoint.value = null
+  floatingDragActive.value = false
+  floatingDockHover.value = false
+}
+
+function handleTopBarUndockClick() {
+  settings.setFloatingPlaybackController(true)
+}
 
 function closeAllDialogs() {
   showMetronomeDialog.value = false
@@ -875,9 +937,12 @@ watch(() => player.stats, stats => {
     :style="{ '--keyboard-height': `${keyboardHeight}px`, '--black-key-height': `${blackKeyHeight}px` }"
   >
     <PlayTopBar
+      ref="topBarRef"
       :is-fullscreen="isFullscreen"
       :fullscreen-available="fullscreenAvailable"
       :hide-center-controls="settings.floatingPlaybackController"
+      :floating-drag-active="floatingDragActive"
+      :floating-dock-hover="floatingDockHover"
       :bookmarks-dialog-open="showBookmarksDialog"
       :loop-dialog-open="showLoopControl"
       :finger-dialog-open="showFingerDialog"
@@ -898,6 +963,10 @@ watch(() => player.stats, stats => {
       @toggle-help="toggleHelpOverlay"
       @stop-playback="stopPlayback"
       @toggle-fullscreen="toggleFullscreen"
+      @undock-start="handleTopBarUndockStart"
+      @undock-move="handleTopBarUndockMove"
+      @undock-end="handleTopBarUndockEnd"
+      @undock-click="handleTopBarUndockClick"
     />
     <TrackProgressBar :loop-setup-active="showLoopControl" :finger-mode-active="showFingerDialog" />
     <SheetMusicPanel v-if="settings.showSheetMusic && !isSheetOnly" v-show="!showFingerDialog" @ready="handleSheetReady" />
@@ -909,6 +978,7 @@ watch(() => player.stats, stats => {
           :benchmark-mode="performanceMode"
           :loop-setup-active="showLoopControl"
           :finger-mode="showFingerDialog"
+          :force-show-finger-hints="showFingerPicker"
           @select-finger-note="openFingerForNote"
         />
         <PedalIndicator />
@@ -958,7 +1028,13 @@ watch(() => player.stats, stats => {
     <HelpOverlay :show="showHelpOverlay" />
     <FloatingPlaybackController
       v-if="settings.floatingPlaybackController"
+      ref="floatingControllerRef"
       :playback-blocked="playbackBlocked"
+      :dock-hover="floatingDockHover"
+      :external-drag-point="externalFloatingDragPoint"
+      @drag-start="handleFloatingDragStart"
+      @drag-move="handleFloatingDragMove"
+      @drag-end="handleFloatingDragEnd"
     />
     <PerformanceOverlay
       v-if="showPerformanceDetail && frozenPerformanceSnapshot"

@@ -242,6 +242,8 @@ export const pl = {
     floatingControllerExpand: "Rozwiń kontroler",
     floatingControllerHorizontal: "Układ paska poziomego",
     floatingControllerGrid: "Kompaktowy układ kwadratowy",
+    floatingControllerUndock: "Przeciągnij na zewnątrz, aby odłączyć jako pływający kontroler",
+    floatingControllerDockHint: "Upuść tutaj, aby zadokować z powrotem",
   },
   help: {
     aria: "Pomoc skrótów",

@@ -242,6 +242,8 @@ export const nl = {
     floatingControllerExpand: "Bediening uitvouwen",
     floatingControllerHorizontal: "Horizontale balkindeling",
     floatingControllerGrid: "Compacte vierkante indeling",
+    floatingControllerUndock: "Sleep naar buiten om los te maken als zwevende bediening",
+    floatingControllerDockHint: "Laat hier los om terug te plaatsen",
   },
   help: {
     aria: "Sneltoetshelp",

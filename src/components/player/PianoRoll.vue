@@ -33,6 +33,7 @@ const props = defineProps<{
   benchmarkMode?: boolean
   loopSetupActive?: boolean
   fingerMode?: boolean
+  forceShowFingerHints?: boolean
   transparentBackground?: boolean
 }>()
 
@@ -585,7 +586,8 @@ function draw(frameProfile: PlaybackProfilerContext | null) {
   setPlaybackGauge(frameProfile, 'laidOutNotes', notes.length)
 
   const visibleNotes: LaidOutNote<SessionNote>[] = []
-  const showNotes = settings.showFallingNotes || props.fingerMode
+  const forceFingerHints = Boolean(props.fingerMode || props.forceShowFingerHints)
+  const showNotes = settings.showFallingNotes || forceFingerHints
   if (showNotes) {
     measurePlaybackSpan(frameProfile, 'frame.drawNotes', () => {
       for (const note of notes) {
@@ -612,7 +614,7 @@ function draw(frameProfile: PlaybackProfilerContext | null) {
         end: note.end,
       })), session.currentUs, logicalHeight, 0, settings.advancedReduceAnimations)
     })
-    if (settings.showNoteLabels || settings.showFingerHints || props.fingerMode) {
+    if (settings.showNoteLabels || settings.showFingerHints || forceFingerHints) {
       let labelsDrawn = 0
       measurePlaybackSpan(frameProfile, 'frame.drawLabels', () => {
         const keyAccidentals = currentKeySignatureAccidentals(session)
@@ -625,7 +627,7 @@ function draw(frameProfile: PlaybackProfilerContext | null) {
             labelsDrawn += 1
             drawNoteLabel(ctx, note, text, bottom, fontSize)
           }
-          const fingerVisible = props.fingerMode || (settings.visibleFingers.includes(note.finger ?? 0) && (fingerLabels ? settings.showNoteLabels : settings.showFingerHints))
+          const fingerVisible = forceFingerHints || (settings.visibleFingers.includes(note.finger ?? 0) && (fingerLabels ? settings.showNoteLabels : settings.showFingerHints))
           if (note.finger && fingerVisible) {
             if (fingerLabels) labelsDrawn += 1
             drawFingerBadge(ctx, note, text ? bottom - fontSize - 4 : bottom)

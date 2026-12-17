@@ -3,8 +3,11 @@ import assert from 'node:assert/strict'
 import {
   clampFloatingPosition,
   clampFloatingRatio,
+  computePointerAnchoredFloatingPosition,
+  isOverDockTarget,
   positionToRatio,
   ratioToClampedPosition,
+  shouldUndockFromTopBar,
 } from '../src/modules/render/floatingControllerPosition'
 
 test('clampFloatingRatio clamps values into [0, 1] with fallback', () => {
@@ -47,4 +50,36 @@ test('layout toggle keeps ratio anchored without drift between grid and horizont
 
   const restoredGrid = ratioToClampedPosition(ratio.xRatio, ratio.yRatio, 164, 164, vw, vh)
   assert.deepEqual(restoredGrid, startPos)
+})
+
+test('isOverDockTarget detects pointer or floating center near dock without false positives on wide horizontal bar', () => {
+  const dock = { left: 420, top: 8, right: 860, bottom: 44, width: 440, height: 36 }
+  const emptyDock = { left: 0, top: 0, right: 0, bottom: 0, width: 0, height: 0 }
+
+  assert.equal(isOverDockTarget(500, 26, null, emptyDock), false)
+  assert.equal(isOverDockTarget(405, 55, { left: 10, top: 10, right: 174, bottom: 174, width: 164, height: 164 }, dock), true)
+  assert.equal(
+    isOverDockTarget(100, 200, { left: 560, top: 20, right: 724, bottom: 184, width: 164, height: 164 }, dock),
+    true,
+  )
+  // Wide horizontal bar anchored near top-left whose right edge reaches close to dock,
+  // while pointer and center remain clearly outside dock
+  assert.equal(
+    isOverDockTarget(60, 26, { left: 12, top: 8, right: 552, bottom: 60, width: 540, height: 52 }, dock),
+    false,
+  )
+})
+
+test('shouldUndockFromTopBar triggers past drag threshold or below top bar bottom', () => {
+  assert.equal(shouldUndockFromTopBar(400, 24, 405, 29, 54), false)
+  assert.equal(shouldUndockFromTopBar(400, 24, 415, 24, 54), true)
+  assert.equal(shouldUndockFromTopBar(400, 24, 400, 59, 54), true)
+})
+
+test('computePointerAnchoredFloatingPosition anchors grid at top center and horizontal/collapsed at left grip with clamping', () => {
+  assert.deepEqual(computePointerAnchoredFloatingPosition(500, 200, 164, 164, 'grid', 1280, 720), { x: 418, y: 184 })
+  assert.deepEqual(computePointerAnchoredFloatingPosition(500, 200, 540, 52, 'horizontal', 1280, 720), { x: 486, y: 174 })
+  assert.deepEqual(computePointerAnchoredFloatingPosition(500, 200, 120, 46, 'collapsed', 1280, 720), { x: 486, y: 177 })
+  assert.deepEqual(computePointerAnchoredFloatingPosition(5, 5, 164, 164, 'grid', 1280, 720), { x: 8, y: 8 })
+  assert.deepEqual(computePointerAnchoredFloatingPosition(1270, 710, 540, 52, 'horizontal', 1280, 720), { x: 732, y: 660 })
 })

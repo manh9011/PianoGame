@@ -1,11 +1,12 @@
 <script setup lang="ts">
-import { computed } from 'vue'
+import { computed, onBeforeUnmount, ref } from 'vue'
 import { useI18n } from 'vue-i18n'
 import { useRouter } from 'vue-router'
 import { usePlayerStore } from '../../stores/playerStore'
 import { useSettingsStore } from '../../stores/settingsStore'
 import BaseButton from '../ui/BaseButton.vue'
 import { getTempoPointAtMicroseconds, microsecondsPerQuarterToBpm } from '../../modules/midi/midiTempo'
+import { shouldUndockFromTopBar, type RectLike } from '../../modules/render/floatingControllerPosition'
 
 const DEBUG = import.meta.env.DEV
 const router = useRouter()
@@ -17,6 +18,8 @@ const props = defineProps<{
   isFullscreen: boolean
   fullscreenAvailable?: boolean
   hideCenterControls?: boolean
+  floatingDragActive?: boolean
+  floatingDockHover?: boolean
   bookmarksDialogOpen?: boolean
   loopDialogOpen?: boolean
   fingerDialogOpen?: boolean
@@ -40,6 +43,10 @@ const emit = defineEmits<{
   toggleHelp: []
   toggleFullscreen: []
   stopPlayback: []
+  undockStart: [payload: { clientX: number; clientY: number }]
+  undockMove: [payload: { clientX: number; clientY: number }]
+  undockEnd: [payload: { clientX: number; clientY: number; cancelled: boolean }]
+  undockClick: []
 }>()
 
 const currentSpeed = computed(() => player.session?.speed ?? 100)
@@ -105,10 +112,85 @@ function zoomIn() {
   const newPercent = Math.min(200, currentZoomPercent.value + 10)
   settings.setZoomPercent(newPercent)
 }
+
+const headerRef = ref<HTMLElement | null>(null)
+const centerControlsRef = ref<HTMLElement | null>(null)
+const dockZoneRef = ref<HTMLElement | null>(null)
+
+let activeUndockPointerId: number | null = null
+let undockStartX = 0
+let undockStartY = 0
+let undockTopBarBottom = 56
+let undockDetached = false
+
+function cleanupUndockListeners() {
+  window.removeEventListener('pointermove', onUndockPointerMove)
+  window.removeEventListener('pointerup', onUndockPointerUp)
+  window.removeEventListener('pointercancel', onUndockPointerUp)
+}
+
+function onUndockPointerDown(event: PointerEvent) {
+  if (event.button !== 0 && event.pointerType === 'mouse') return
+  event.preventDefault()
+  cleanupUndockListeners()
+  activeUndockPointerId = event.pointerId
+  undockStartX = event.clientX
+  undockStartY = event.clientY
+  undockTopBarBottom = headerRef.value?.getBoundingClientRect().bottom ?? 56
+  undockDetached = false
+  window.addEventListener('pointermove', onUndockPointerMove)
+  window.addEventListener('pointerup', onUndockPointerUp)
+  window.addEventListener('pointercancel', onUndockPointerUp)
+}
+
+function onUndockPointerMove(event: PointerEvent) {
+  if (activeUndockPointerId !== event.pointerId) return
+  if (!undockDetached) {
+    if (!shouldUndockFromTopBar(undockStartX, undockStartY, event.clientX, event.clientY, undockTopBarBottom)) {
+      return
+    }
+    undockDetached = true
+    emit('undockStart', { clientX: event.clientX, clientY: event.clientY })
+    return
+  }
+  emit('undockMove', { clientX: event.clientX, clientY: event.clientY })
+}
+
+function onUndockPointerUp(event: PointerEvent) {
+  if (activeUndockPointerId !== event.pointerId) return
+  cleanupUndockListeners()
+  activeUndockPointerId = null
+  if (undockDetached) {
+    emit('undockEnd', { clientX: event.clientX, clientY: event.clientY, cancelled: event.type === 'pointercancel' })
+  }
+  undockDetached = false
+}
+
+function getDockRect(): RectLike | null {
+  const target = dockZoneRef.value ?? centerControlsRef.value
+  if (!target) return null
+  const rect = target.getBoundingClientRect()
+  return {
+    left: rect.left,
+    top: rect.top,
+    right: rect.right,
+    bottom: rect.bottom,
+    width: rect.width,
+    height: rect.height,
+  }
+}
+
+onBeforeUnmount(() => {
+  cleanupUndockListeners()
+})
+
+defineExpose({
+  getDockRect,
+})
 </script>
 
 <template>
-  <header v-if="player.session" class="play-top-bar">
+  <header v-if="player.session" ref="headerRef" class="play-top-bar">
     <div class="top-main-row">
       <div class="left-controls">
         <BaseButton variant="secondary" :title="t('play.backToModes')" @click="back">{{ t('common.back') }}</BaseButton>
@@ -135,8 +217,22 @@ function zoomIn() {
         </BaseButton>
       </div>
 
-      <div class="center-controls">
+      <div ref="centerControlsRef" class="center-controls">
         <template v-if="!hideCenterControls">
+        <div
+          class="undock-handle"
+          role="button"
+          tabindex="0"
+          :title="t('play.floatingControllerUndock')"
+          :aria-label="t('play.floatingControllerUndock')"
+          @pointerdown="onUndockPointerDown"
+          @keydown.enter.prevent="emit('undockClick')"
+          @keydown.space.prevent="emit('undockClick')"
+        >
+          <span class="undock-grip-dots" aria-hidden="true">
+            <i v-for="dot in 8" :key="dot"></i>
+          </span>
+        </div>
         <BaseButton variant="icon" data-help-anchor="play-pause" :disabled="playbackControlsDisabled" :title="playButtonTitle" :aria-label="player.playbackRunning ? t('play.stop') : t('play.play')" @click="togglePlayback">
           <i :class="player.playbackRunning ? 'fas fa-stop' : 'fas fa-play'"></i>
         </BaseButton>
@@ -173,6 +269,15 @@ function zoomIn() {
           </BaseButton>
         </div>
         </template>
+        <div
+          v-else-if="floatingDragActive"
+          ref="dockZoneRef"
+          class="dock-drop-zone"
+          :class="{ active: floatingDockHover }"
+        >
+          <i class="fas fa-arrow-up"></i>
+          <span>{{ t('play.floatingControllerDockHint') }}</span>
+        </div>
       </div>
 
       <div class="right-controls">
@@ -220,6 +325,82 @@ function zoomIn() {
 
 .center-controls {
   justify-content: center;
+}
+
+.undock-handle {
+  width: 20px;
+  height: 36px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 6px;
+  cursor: grab;
+  touch-action: none;
+  transition: background-color 0.15s ease;
+}
+
+.undock-handle:hover {
+  background: var(--color-bg-subtle);
+}
+
+.undock-handle:active {
+  cursor: grabbing;
+}
+
+.undock-grip-dots {
+  display: grid;
+  grid-template-columns: repeat(2, 3px);
+  grid-auto-rows: 3px;
+  gap: 3px;
+}
+
+.undock-grip-dots i {
+  display: block;
+  width: 3px;
+  height: 3px;
+  border-radius: 50%;
+  background: var(--color-text-secondary);
+  opacity: 0.72;
+  transition: opacity 0.15s ease;
+}
+
+.undock-handle:hover .undock-grip-dots i {
+  opacity: 1;
+}
+
+.dock-drop-zone {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+  min-width: 220px;
+  max-width: 440px;
+  width: 100%;
+  height: 36px;
+  padding: 0 0.85rem;
+  border-radius: 8px;
+  border: 1.5px dashed var(--color-border-strong);
+  background: var(--color-bg-subtle);
+  color: var(--color-text-secondary);
+  font-size: 0.78rem;
+  font-weight: 600;
+  white-space: nowrap;
+  pointer-events: none;
+  transition:
+    border-color 0.16s ease,
+    background-color 0.16s ease,
+    color 0.16s ease,
+    box-shadow 0.16s ease,
+    transform 0.16s ease;
+}
+
+.dock-drop-zone.active {
+  border-style: solid;
+  border-color: #38bdf8;
+  background: rgba(56, 189, 248, 0.2);
+  color: var(--color-text-primary);
+  box-shadow: 0 0 0 3px rgba(56, 189, 248, 0.22), inset 0 0 12px rgba(56, 189, 248, 0.12);
+  transform: scale(1.02);
 }
 
 .tempo-control {

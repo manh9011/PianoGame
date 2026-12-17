@@ -242,6 +242,8 @@ export const de = {
     floatingControllerExpand: "Steuerung erweitern",
     floatingControllerHorizontal: "Horizontale Leistenansicht",
     floatingControllerGrid: "Kompaktes Quadratlayout",
+    floatingControllerUndock: "Nach außen ziehen, um als schwebende Steuerung zu lösen",
+    floatingControllerDockHint: "Zum Andocken hier ablegen",
   },
   help: {
     aria: "Hilfe zu Tastenkürzeln",

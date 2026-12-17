@@ -242,6 +242,8 @@ export const es = {
     floatingControllerExpand: "Expandir controlador",
     floatingControllerHorizontal: "Diseño de barra horizontal",
     floatingControllerGrid: "Diseño cuadrado compacto",
+    floatingControllerUndock: "Arrastra hacia afuera para separar el controlador flotante",
+    floatingControllerDockHint: "Suelta aquí para volver a acoplar",
   },
   help: {
     aria: "Ayuda de atajos",

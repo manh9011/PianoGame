@@ -242,6 +242,8 @@ export const vi = {
     floatingControllerExpand: "Mở rộng bộ điều khiển",
     floatingControllerHorizontal: "Chế độ thanh ngang",
     floatingControllerGrid: "Chế độ lưới vuông",
+    floatingControllerUndock: "Kéo ra ngoài để tách thành bộ điều khiển nổi",
+    floatingControllerDockHint: "Thả vào đây để gắn lại thanh công cụ",
   },
   help: {
     aria: "Trợ giúp phím tắt",

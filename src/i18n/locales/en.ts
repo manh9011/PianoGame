@@ -241,6 +241,8 @@ export const en = {
     floatingControllerExpand: "Expand controller",
     floatingControllerHorizontal: "Horizontal bar layout",
     floatingControllerGrid: "Compact square layout",
+    floatingControllerUndock: "Drag out to detach as floating controller",
+    floatingControllerDockHint: "Drop here to dock back",
   },
   help: {
     aria: 'Shortcut help',

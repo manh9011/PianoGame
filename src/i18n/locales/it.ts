@@ -242,6 +242,8 @@ export const it = {
     floatingControllerExpand: "Espandi controller",
     floatingControllerHorizontal: "Layout barra orizzontale",
     floatingControllerGrid: "Layout quadrato compatto",
+    floatingControllerUndock: "Trascina fuori per staccare il controller mobile",
+    floatingControllerDockHint: "Rilascia qui per riagganciare",
   },
   help: {
     aria: "Guida alle scorciatoie",

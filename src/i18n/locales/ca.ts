@@ -242,6 +242,8 @@ export const ca = {
     floatingControllerExpand: "Expandeix el controlador",
     floatingControllerHorizontal: "Disposició en barra horitzontal",
     floatingControllerGrid: "Disposició quadrada compacta",
+    floatingControllerUndock: "Arrossega cap enfora per separar el controlador flotant",
+    floatingControllerDockHint: "Deixa anar aquí per tornar a la barra",
   },
   help: {
     aria: "Ajuda de dreceres",

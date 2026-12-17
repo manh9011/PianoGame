@@ -242,6 +242,8 @@ export const th = {
     floatingControllerExpand: "ขยายตัวควบคุม",
     floatingControllerHorizontal: "รูปแบบแถบแนวนอน",
     floatingControllerGrid: "รูปแบบตารางสี่เหลี่ยมกะทัดรัด",
+    floatingControllerUndock: "ลากออกด้านนอกเพื่อแยกเป็นแผงควบคุมลอย",
+    floatingControllerDockHint: "วางที่นี่เพื่อกลับเข้าสู่แถบเครื่องมือ",
   },
   help: {
     aria: "ช่วยเหลือปุ่มลัด",

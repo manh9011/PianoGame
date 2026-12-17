@@ -242,6 +242,8 @@ export const pt = {
     floatingControllerExpand: "Expandir controlador",
     floatingControllerHorizontal: "Layout de barra horizontal",
     floatingControllerGrid: "Layout quadrado compacto",
+    floatingControllerUndock: "Arraste para fora para destacar o controlador flutuante",
+    floatingControllerDockHint: "Solte aqui para encaixar novamente",
   },
   help: {
     aria: "Ajuda de atalhos",

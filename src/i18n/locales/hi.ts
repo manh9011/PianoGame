@@ -242,6 +242,8 @@ export const hi = {
     floatingControllerExpand: "नियंत्रक बड़ा करें",
     floatingControllerHorizontal: "क्षैतिज बार लेआउट",
     floatingControllerGrid: "कॉम्पैक्ट चौकोर लेआउट",
+    floatingControllerUndock: "फ़्लोटिंग कंट्रोलर को अलग करने के लिए बाहर खींचें",
+    floatingControllerDockHint: "वापस डॉक करने के लिए यहाँ छोड़ें",
   },
   help: {
     aria: "शॉर्टकट सहायता",

@@ -242,6 +242,8 @@ export const ja = {
     floatingControllerExpand: "コントローラーを展開",
     floatingControllerHorizontal: "横一列バー表示",
     floatingControllerGrid: "コンパクト正方形表示",
+    floatingControllerUndock: "外へドラッグしてフローティング操作に切り替え",
+    floatingControllerDockHint: "ここにドロップして元の位置に戻す",
   },
   help: {
     aria: "ショートカットヘルプ",
