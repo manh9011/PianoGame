@@ -240,6 +240,8 @@ export const ru = {
     floatingControllerDrag: "Переместить контроллер",
     floatingControllerCollapse: "Свернуть контроллер",
     floatingControllerExpand: "Развернуть контроллер",
+    floatingControllerHorizontal: "Горизонтальная панель",
+    floatingControllerGrid: "Компактная квадратная сетка",
   },
   help: {
     aria: "Помощь по горячим клавишам",

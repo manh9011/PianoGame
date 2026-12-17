@@ -240,6 +240,8 @@ export const it = {
     floatingControllerDrag: "Trascina controller",
     floatingControllerCollapse: "Riduci controller",
     floatingControllerExpand: "Espandi controller",
+    floatingControllerHorizontal: "Layout barra orizzontale",
+    floatingControllerGrid: "Layout quadrato compatto",
   },
   help: {
     aria: "Guida alle scorciatoie",

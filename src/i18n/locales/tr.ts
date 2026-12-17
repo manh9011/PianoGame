@@ -240,6 +240,8 @@ export const tr = {
     floatingControllerDrag: "Denetleyiciyi sürükle",
     floatingControllerCollapse: "Denetleyiciyi küçült",
     floatingControllerExpand: "Denetleyiciyi genişlet",
+    floatingControllerHorizontal: "Yatay çubuk düzeni",
+    floatingControllerGrid: "Kompakt kare düzen",
   },
   help: {
     aria: "Kısayol yardımı",

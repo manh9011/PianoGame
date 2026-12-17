@@ -239,6 +239,8 @@ export const en = {
     floatingControllerDrag: "Drag floating controller",
     floatingControllerCollapse: "Minimize controller",
     floatingControllerExpand: "Expand controller",
+    floatingControllerHorizontal: "Horizontal bar layout",
+    floatingControllerGrid: "Compact square layout",
   },
   help: {
     aria: 'Shortcut help',

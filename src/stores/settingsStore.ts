@@ -1,7 +1,7 @@
 import { acceptHMRUpdate, defineStore } from 'pinia'
 import type { SupportedLocale } from '../i18n'
 import { setI18nLocale } from '../i18n'
-import type { FingerBadgeShape, KeyIndicatorShape, KeyOpacityPreviewMode, LabelMode, KeyboardRange, KeyboardRangeMode, RecordVideoOrientation, RecordVideoSize, UserSettings } from '../types/settings'
+import type { FingerBadgeShape, FloatingControllerLayout, KeyIndicatorShape, KeyOpacityPreviewMode, LabelMode, KeyboardRange, KeyboardRangeMode, RecordVideoOrientation, RecordVideoSize, UserSettings } from '../types/settings'
 import { loadSettings, saveSettings, defaultSettings } from '../modules/settings/userSettings'
 import { clampLeadInDuration, clampZoomPercent, clampSpeed } from '../modules/game/playSession'
 import { persistQueue } from '../modules/storage/indexedDb'
@@ -175,6 +175,10 @@ export const useSettingsStore = defineStore('settings', {
     },
     setFloatingControllerCollapsed(collapsed: boolean) {
       this.floatingControllerCollapsed = collapsed
+      this.persist()
+    },
+    setFloatingControllerLayout(layout: FloatingControllerLayout) {
+      this.floatingControllerLayout = layout
       this.persist()
     },
     setLibraryAutoPreviewEnabled(v: boolean) { this.libraryAutoPreviewEnabled = v; this.persist() },

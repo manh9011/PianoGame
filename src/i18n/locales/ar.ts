@@ -240,6 +240,8 @@ export const ar = {
     floatingControllerDrag: "سحب وحدة التحكم",
     floatingControllerCollapse: "تصغير وحدة التحكم",
     floatingControllerExpand: "توسيع وحدة التحكم",
+    floatingControllerHorizontal: "تخطيط شريط أفقي",
+    floatingControllerGrid: "تخطيط مربع مضغوط",
   },
   help: {
     aria: "مساعدة الاختصارات",

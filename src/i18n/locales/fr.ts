@@ -240,6 +240,8 @@ export const fr = {
     floatingControllerDrag: "Déplacer le contrôleur",
     floatingControllerCollapse: "Réduire le contrôleur",
     floatingControllerExpand: "Déplier le contrôleur",
+    floatingControllerHorizontal: "Disposition en barre horizontale",
+    floatingControllerGrid: "Disposition carrée compacte",
   },
   help: {
     aria: "Aide des raccourcis",

@@ -240,6 +240,8 @@ export const sl = {
     floatingControllerDrag: "Povleci krmilnik",
     floatingControllerCollapse: "Strni krmilnik",
     floatingControllerExpand: "Razširi krmilnik",
+    floatingControllerHorizontal: "Vodoravna postavitev vrstice",
+    floatingControllerGrid: "Kompaktna kvadratna postavitev",
   },
   help: {
     aria: "Pomoč za bližnjice",

@@ -90,8 +90,17 @@ function zoomIn() {
 
 function syncPositionFromRatio() {
   const el = rootRef.value
-  const width = el?.offsetWidth ?? (settings.floatingControllerCollapsed ? 120 : 164)
-  const height = el?.offsetHeight ?? (settings.floatingControllerCollapsed ? 46 : 164)
+  let fallbackWidth = 164
+  let fallbackHeight = 164
+  if (settings.floatingControllerCollapsed) {
+    fallbackWidth = 120
+    fallbackHeight = 46
+  } else if (settings.floatingControllerLayout === 'horizontal') {
+    fallbackWidth = 540
+    fallbackHeight = 52
+  }
+  const width = el?.offsetWidth ?? fallbackWidth
+  const height = el?.offsetHeight ?? fallbackHeight
   pos.value = ratioToClampedPosition(
     settings.floatingControllerX,
     settings.floatingControllerY,
@@ -104,27 +113,11 @@ function syncPositionFromRatio() {
 
 function toggleCollapsed() {
   settings.setFloatingControllerCollapsed(!settings.floatingControllerCollapsed)
-  nextTick(() => {
-    const el = rootRef.value
-    if (!el) return
-    pos.value = clampFloatingPosition(
-      pos.value.x,
-      pos.value.y,
-      el.offsetWidth,
-      el.offsetHeight,
-      window.innerWidth,
-      window.innerHeight,
-    )
-    const ratio = positionToRatio(
-      pos.value.x,
-      pos.value.y,
-      el.offsetWidth,
-      el.offsetHeight,
-      window.innerWidth,
-      window.innerHeight,
-    )
-    settings.setFloatingControllerPosition(ratio.xRatio, ratio.yRatio)
-  })
+}
+
+function toggleLayout() {
+  const next = settings.floatingControllerLayout === 'horizontal' ? 'grid' : 'horizontal'
+  settings.setFloatingControllerLayout(next)
 }
 
 function onDragStart(event: PointerEvent) {
@@ -172,9 +165,12 @@ function onDragEnd(event: PointerEvent) {
   settings.setFloatingControllerPosition(ratio.xRatio, ratio.yRatio)
 }
 
-watch(() => settings.floatingControllerCollapsed, () => {
-  nextTick(syncPositionFromRatio)
-})
+watch(
+  () => [settings.floatingControllerCollapsed, settings.floatingControllerLayout],
+  () => {
+    nextTick(syncPositionFromRatio)
+  },
+)
 
 onMounted(() => {
   nextTick(syncPositionFromRatio)
@@ -216,7 +212,7 @@ onBeforeUnmount(() => {
         @pointerup="onDragEnd"
         @pointercancel="onDragEnd"
       >
-        <span class="grip-dots" aria-hidden="true">
+        <span class="grip-dots grip-dots--vertical" aria-hidden="true">
           <i v-for="dot in 8" :key="dot"></i>
         </span>
       </div>
@@ -244,8 +240,8 @@ onBeforeUnmount(() => {
       </button>
     </div>
 
-    <div v-else class="expanded-shell">
-      <div class="controller-header">
+    <div v-else class="expanded-shell" :class="'layout-' + settings.floatingControllerLayout">
+      <div v-if="settings.floatingControllerLayout === 'grid'" class="controller-header">
         <div
           class="drag-handle"
           role="button"
@@ -264,6 +260,15 @@ onBeforeUnmount(() => {
         <button
           type="button"
           class="collapse-btn"
+          :title="t('play.floatingControllerHorizontal')"
+          :aria-label="t('play.floatingControllerHorizontal')"
+          @click="toggleLayout"
+        >
+          <i class="fas fa-arrows-left-right"></i>
+        </button>
+        <button
+          type="button"
+          class="collapse-btn"
           :title="t('play.floatingControllerCollapse')"
           :aria-label="t('play.floatingControllerCollapse')"
           @click="toggleCollapsed"
@@ -272,7 +277,24 @@ onBeforeUnmount(() => {
         </button>
       </div>
 
-      <div class="controller-grid">
+      <div
+        v-else
+        class="drag-handle drag-handle--vertical"
+        role="button"
+        tabindex="0"
+        :title="t('play.floatingControllerDrag')"
+        :aria-label="t('play.floatingControllerDrag')"
+        @pointerdown="onDragStart"
+        @pointermove="onDragMove"
+        @pointerup="onDragEnd"
+        @pointercancel="onDragEnd"
+      >
+        <span class="grip-dots grip-dots--vertical" aria-hidden="true">
+          <i v-for="dot in 8" :key="dot"></i>
+        </span>
+      </div>
+
+      <div class="controller-controls">
         <BaseButton
           variant="icon"
           class="ctrl-btn"
@@ -359,6 +381,27 @@ onBeforeUnmount(() => {
           <i class="fas fa-search-plus"></i>
         </BaseButton>
       </div>
+
+      <div v-if="settings.floatingControllerLayout === 'horizontal'" class="horizontal-actions">
+        <button
+          type="button"
+          class="collapse-btn collapse-btn--tall"
+          :title="t('play.floatingControllerGrid')"
+          :aria-label="t('play.floatingControllerGrid')"
+          @click="toggleLayout"
+        >
+          <i class="fas fa-th"></i>
+        </button>
+        <button
+          type="button"
+          class="collapse-btn collapse-btn--tall"
+          :title="t('play.floatingControllerCollapse')"
+          :aria-label="t('play.floatingControllerCollapse')"
+          @click="toggleCollapsed"
+        >
+          <i class="fas fa-chevron-down"></i>
+        </button>
+      </div>
     </div>
   </aside>
 </template>
@@ -384,14 +427,25 @@ onBeforeUnmount(() => {
 
 .expanded-shell {
   display: flex;
+}
+
+.expanded-shell.layout-grid {
   flex-direction: column;
   gap: 6px;
   padding: 6px 8px 8px;
 }
 
+.expanded-shell.layout-horizontal {
+  flex-direction: row;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 8px;
+  max-width: calc(100vw - 16px);
+}
+
 .controller-header {
   display: grid;
-  grid-template-columns: 1fr auto;
+  grid-template-columns: 1fr auto auto;
   align-items: center;
   gap: 4px;
 }
@@ -416,11 +470,23 @@ onBeforeUnmount(() => {
   height: 32px;
 }
 
+.drag-handle--vertical {
+  width: 20px;
+  height: 38px;
+  flex: 0 0 20px;
+}
+
 .grip-dots {
   display: grid;
   grid-template-columns: repeat(4, 3px);
   grid-auto-rows: 3px;
   gap: 2.5px;
+}
+
+.grip-dots--vertical {
+  grid-template-columns: repeat(2, 3px);
+  grid-auto-rows: 3px;
+  gap: 3px;
 }
 
 .grip-dots i {
@@ -445,12 +511,17 @@ onBeforeUnmount(() => {
   cursor: pointer;
 }
 
+.collapse-btn--tall {
+  width: 28px;
+  height: 38px;
+}
+
 .collapse-btn:hover {
   background: rgba(255, 255, 255, 0.14);
   color: #ffffff;
 }
 
-.controller-grid {
+.layout-grid .controller-controls {
   display: grid;
   grid-template-columns: repeat(3, 46px);
   grid-auto-rows: 40px;
@@ -459,11 +530,24 @@ onBeforeUnmount(() => {
   justify-items: stretch;
 }
 
+.layout-horizontal .controller-controls {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  flex-wrap: nowrap;
+}
+
 .ctrl-btn {
   width: 100%;
   height: 100%;
   min-width: 0;
   min-height: 0;
+}
+
+.layout-horizontal .ctrl-btn {
+  width: 38px;
+  height: 38px;
+  flex: 0 0 38px;
 }
 
 .metric-cell {
@@ -477,6 +561,26 @@ onBeforeUnmount(() => {
   background: rgba(255, 255, 255, 0.06);
   line-height: 1.1;
   text-align: center;
+}
+
+.layout-horizontal .metric-cell {
+  min-width: 58px;
+  height: 38px;
+  padding: 2px 8px;
+  flex: 0 0 auto;
+}
+
+.horizontal-actions {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  flex: 0 0 auto;
+}
+
+@media (max-width: 640px) {
+  .layout-horizontal .controller-controls {
+    flex-wrap: wrap;
+  }
 }
 
 .metric-primary {

@@ -240,6 +240,8 @@ export const pl = {
     floatingControllerDrag: "Przeciągnij kontroler",
     floatingControllerCollapse: "Zwiń kontroler",
     floatingControllerExpand: "Rozwiń kontroler",
+    floatingControllerHorizontal: "Układ paska poziomego",
+    floatingControllerGrid: "Kompaktowy układ kwadratowy",
   },
   help: {
     aria: "Pomoc skrótów",

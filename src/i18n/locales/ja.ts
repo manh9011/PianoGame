@@ -240,6 +240,8 @@ export const ja = {
     floatingControllerDrag: "コントローラーを移動",
     floatingControllerCollapse: "コントローラーを折りたたむ",
     floatingControllerExpand: "コントローラーを展開",
+    floatingControllerHorizontal: "横一列バー表示",
+    floatingControllerGrid: "コンパクト正方形表示",
   },
   help: {
     aria: "ショートカットヘルプ",

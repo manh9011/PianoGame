@@ -240,6 +240,8 @@ export const hi = {
     floatingControllerDrag: "नियंत्रक खींचें",
     floatingControllerCollapse: "नियंत्रक छोटा करें",
     floatingControllerExpand: "नियंत्रक बड़ा करें",
+    floatingControllerHorizontal: "क्षैतिज बार लेआउट",
+    floatingControllerGrid: "कॉम्पैक्ट चौकोर लेआउट",
   },
   help: {
     aria: "शॉर्टकट सहायता",

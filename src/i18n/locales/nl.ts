@@ -240,6 +240,8 @@ export const nl = {
     floatingControllerDrag: "Bediening verslepen",
     floatingControllerCollapse: "Bediening minimaliseren",
     floatingControllerExpand: "Bediening uitvouwen",
+    floatingControllerHorizontal: "Horizontale balkindeling",
+    floatingControllerGrid: "Compacte vierkante indeling",
   },
   help: {
     aria: "Sneltoetshelp",

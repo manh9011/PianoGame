@@ -240,6 +240,8 @@ export const pt = {
     floatingControllerDrag: "Arrastar controlador",
     floatingControllerCollapse: "Minimizar controlador",
     floatingControllerExpand: "Expandir controlador",
+    floatingControllerHorizontal: "Layout de barra horizontal",
+    floatingControllerGrid: "Layout quadrado compacto",
   },
   help: {
     aria: "Ajuda de atalhos",

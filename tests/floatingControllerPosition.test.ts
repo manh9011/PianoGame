@@ -34,3 +34,17 @@ test('positionToRatio and ratioToClampedPosition round-trip and stay inside view
   const restored = ratioToClampedPosition(midRatio.xRatio, midRatio.yRatio, 160, 160, 1280, 720)
   assert.deepEqual(restored, { x: 300, y: 200 })
 })
+
+test('layout toggle keeps ratio anchored without drift between grid and horizontal dimensions', () => {
+  const vw = 1280
+  const vh = 720
+  const startPos = { x: 1080, y: 400 }
+  const ratio = positionToRatio(startPos.x, startPos.y, 164, 164, vw, vh)
+
+  const horizPos = ratioToClampedPosition(ratio.xRatio, ratio.yRatio, 540, 52, vw, vh)
+  assert.ok(horizPos.x >= 8 && horizPos.x + 540 <= vw - 8)
+  assert.ok(horizPos.y >= 8 && horizPos.y + 52 <= vh - 8)
+
+  const restoredGrid = ratioToClampedPosition(ratio.xRatio, ratio.yRatio, 164, 164, vw, vh)
+  assert.deepEqual(restoredGrid, startPos)
+})

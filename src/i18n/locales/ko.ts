@@ -240,6 +240,8 @@ export const ko = {
     floatingControllerDrag: "컨트롤러 이동",
     floatingControllerCollapse: "컨트롤러 최소화",
     floatingControllerExpand: "컨트롤러 펼치기",
+    floatingControllerHorizontal: "가로 막대 레이아웃",
+    floatingControllerGrid: "컴팩트 정사각형 레이아웃",
   },
   help: {
     aria: "단축키 도움말",

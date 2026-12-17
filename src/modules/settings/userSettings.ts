@@ -1,4 +1,4 @@
-import type { FingerBadgeShape, KeyIndicatorShape, KeyOpacityPreviewMode, UserSettings } from '../../types/settings'
+import type { FingerBadgeShape, FloatingControllerLayout, KeyIndicatorShape, KeyOpacityPreviewMode, UserSettings } from '../../types/settings'
 import { detectLocaleFromNavigator, isSupportedLocale } from '../../i18n'
 import { STORAGE_KEYS } from './storageKeys'
 import { get, put } from '../storage/indexedDb'
@@ -65,6 +65,7 @@ export const defaultSettings: UserSettings = {
   floatingControllerX: 0.02,
   floatingControllerY: 0.62,
   floatingControllerCollapsed: false,
+  floatingControllerLayout: 'grid',
   libraryAutoPreviewEnabled: false,
   metronomeVolume: 0,
   metronomeDoubleSpeed: false,
@@ -124,6 +125,10 @@ function normalizeKeyOpacityPreviewMode(value: unknown): KeyOpacityPreviewMode {
   return value === 'arpeggio' ? 'arpeggio' : 'distance'
 }
 
+function normalizeFloatingControllerLayout(value: unknown): FloatingControllerLayout {
+  return value === 'horizontal' ? 'horizontal' : 'grid'
+}
+
 function normalizeSettings(value?: Partial<UserSettings> | null): UserSettings {
   const locale = isSupportedLocale(value?.locale) ? value.locale : detectLocaleFromNavigator()
   const shortcuts = normalizeShortcuts(value?.shortcuts)
@@ -161,6 +166,7 @@ function normalizeSettings(value?: Partial<UserSettings> | null): UserSettings {
     floatingControllerX: clampFloatingRatio(value?.floatingControllerX, defaultSettings.floatingControllerX),
     floatingControllerY: clampFloatingRatio(value?.floatingControllerY, defaultSettings.floatingControllerY),
     floatingControllerCollapsed: Boolean(value?.floatingControllerCollapsed),
+    floatingControllerLayout: normalizeFloatingControllerLayout(value?.floatingControllerLayout),
     fingerBadgeShape: normalizeFingerBadgeShape(value?.fingerBadgeShape),
     fingerBadgeSize: clampFingerBadgeSizeOffset(value?.fingerBadgeSize),
     fingerBadgeOffsetY: clampFingerBadgeOffsetY(value?.fingerBadgeOffsetY),

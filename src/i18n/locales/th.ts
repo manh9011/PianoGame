@@ -240,6 +240,8 @@ export const th = {
     floatingControllerDrag: "ลากตัวควบคุม",
     floatingControllerCollapse: "ย่อตัวควบคุม",
     floatingControllerExpand: "ขยายตัวควบคุม",
+    floatingControllerHorizontal: "รูปแบบแถบแนวนอน",
+    floatingControllerGrid: "รูปแบบตารางสี่เหลี่ยมกะทัดรัด",
   },
   help: {
     aria: "ช่วยเหลือปุ่มลัด",

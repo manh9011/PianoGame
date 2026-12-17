@@ -240,6 +240,8 @@ export const vi = {
     floatingControllerDrag: "Kéo bộ điều khiển nổi",
     floatingControllerCollapse: "Thu gọn bộ điều khiển",
     floatingControllerExpand: "Mở rộng bộ điều khiển",
+    floatingControllerHorizontal: "Chế độ thanh ngang",
+    floatingControllerGrid: "Chế độ lưới vuông",
   },
   help: {
     aria: "Trợ giúp phím tắt",

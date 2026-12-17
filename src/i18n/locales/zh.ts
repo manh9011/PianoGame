@@ -240,6 +240,8 @@ export const zh = {
     floatingControllerDrag: "拖动悬浮控制器",
     floatingControllerCollapse: "收起控制器",
     floatingControllerExpand: "展开控制器",
+    floatingControllerHorizontal: "横向条形布局",
+    floatingControllerGrid: "紧凑方形布局",
   },
   help: {
     aria: "快捷键帮助",

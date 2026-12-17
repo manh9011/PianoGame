@@ -240,6 +240,8 @@ export const es = {
     floatingControllerDrag: "Arrastrar controlador",
     floatingControllerCollapse: "Minimizar controlador",
     floatingControllerExpand: "Expandir controlador",
+    floatingControllerHorizontal: "Diseño de barra horizontal",
+    floatingControllerGrid: "Diseño cuadrado compacto",
   },
   help: {
     aria: "Ayuda de atajos",

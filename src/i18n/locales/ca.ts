@@ -240,6 +240,8 @@ export const ca = {
     floatingControllerDrag: "Arrossega el controlador",
     floatingControllerCollapse: "Minimitza el controlador",
     floatingControllerExpand: "Expandeix el controlador",
+    floatingControllerHorizontal: "Disposició en barra horitzontal",
+    floatingControllerGrid: "Disposició quadrada compacta",
   },
   help: {
     aria: "Ajuda de dreceres",

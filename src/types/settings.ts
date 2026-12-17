@@ -33,6 +33,7 @@ export type RecordVideoOrientation = 'landscape' | 'portrait'
 export type KeyIndicatorShape = 'circle' | 'square'
 export type FingerBadgeShape = 'auto' | 'circle' | 'square'
 export type KeyOpacityPreviewMode = 'distance' | 'arpeggio'
+export type FloatingControllerLayout = 'grid' | 'horizontal'
 
 export interface UserSettings {
   locale: SupportedLocale
@@ -84,6 +85,7 @@ export interface UserSettings {
   floatingControllerX: number
   floatingControllerY: number
   floatingControllerCollapsed: boolean
+  floatingControllerLayout: FloatingControllerLayout
   libraryAutoPreviewEnabled: boolean
   metronomeVolume: number
   metronomeDoubleSpeed: boolean

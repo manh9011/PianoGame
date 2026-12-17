@@ -240,6 +240,8 @@ export const de = {
     floatingControllerDrag: "Steuerung verschieben",
     floatingControllerCollapse: "Steuerung minimieren",
     floatingControllerExpand: "Steuerung erweitern",
+    floatingControllerHorizontal: "Horizontale Leistenansicht",
+    floatingControllerGrid: "Kompaktes Quadratlayout",
   },
   help: {
     aria: "Hilfe zu Tastenkürzeln",
