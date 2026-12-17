@@ -476,6 +476,13 @@ export const th = {
     whiteKeyYPosition: "ตำแหน่ง Y คีย์ขาว",
     fingersSize: "ขนาดเลขนิ้ว",
     fingersYPosition: "ตำแหน่ง Y เลขนิ้ว",
+    badgeShape: "รูปทรงป้าย",
+    fingerShape: "รูปทรงเลขนิ้ว",
+    shapes: {
+      auto: "อัตโนมัติ",
+      circle: "วงกลม",
+      square: "สี่เหลี่ยม",
+    },
     options: {
       octaves: "อ็อกเทฟ (เฉพาะ C)",
       fingerHint: "หมายเลขนิ้ว (1, 2, 3, 4, 5)",

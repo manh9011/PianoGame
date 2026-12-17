@@ -1,7 +1,7 @@
 import { acceptHMRUpdate, defineStore } from 'pinia'
 import type { SupportedLocale } from '../i18n'
 import { setI18nLocale } from '../i18n'
-import type { LabelMode, KeyboardRange, KeyboardRangeMode, RecordVideoOrientation, RecordVideoSize, UserSettings } from '../types/settings'
+import type { FingerBadgeShape, KeyIndicatorShape, LabelMode, KeyboardRange, KeyboardRangeMode, RecordVideoOrientation, RecordVideoSize, UserSettings } from '../types/settings'
 import { loadSettings, saveSettings, defaultSettings } from '../modules/settings/userSettings'
 import { clampLeadInDuration, clampZoomPercent, clampSpeed } from '../modules/game/playSession'
 import { persistQueue } from '../modules/storage/indexedDb'
@@ -88,6 +88,10 @@ export const useSettingsStore = defineStore('settings', {
       this.keyIndicatorOutlineThickness = clampKeyIndicatorOutlineThickness(thickness)
       this.persist()
     },
+    setKeyIndicatorShape(shape: KeyIndicatorShape) {
+      this.keyIndicatorShape = shape === 'square' ? 'square' : 'circle'
+      this.persist()
+    },
     setKeyIndicatorSize(size: number) {
       this.keyIndicatorSize = clampKeyIndicatorSizeOffset(size)
       this.persist()
@@ -100,6 +104,10 @@ export const useSettingsStore = defineStore('settings', {
       this.whiteKeyIndicatorY = clampKeyIndicatorYOffset(offset)
       this.persist()
     },
+    setFingerBadgeShape(shape: FingerBadgeShape) {
+      this.fingerBadgeShape = shape === 'circle' || shape === 'square' ? shape : 'auto'
+      this.persist()
+    },
     setFingerBadgeSize(size: number) {
       this.fingerBadgeSize = clampFingerBadgeSizeOffset(size)
       this.persist()
@@ -110,6 +118,7 @@ export const useSettingsStore = defineStore('settings', {
     },
     resetKeyLabelAppearance() {
       this.keyIndicatorOutlineThickness = defaultSettings.keyIndicatorOutlineThickness
+      this.keyIndicatorShape = defaultSettings.keyIndicatorShape
       this.keyIndicatorSize = defaultSettings.keyIndicatorSize
       this.blackKeyIndicatorY = defaultSettings.blackKeyIndicatorY
       this.whiteKeyIndicatorY = defaultSettings.whiteKeyIndicatorY
@@ -117,6 +126,7 @@ export const useSettingsStore = defineStore('settings', {
       this.persist()
     },
     resetNoteLabelAppearance() {
+      this.fingerBadgeShape = defaultSettings.fingerBadgeShape
       this.fingerBadgeSize = defaultSettings.fingerBadgeSize
       this.fingerBadgeOffsetY = defaultSettings.fingerBadgeOffsetY
       this.noteLabelSize = defaultSettings.noteLabelSize

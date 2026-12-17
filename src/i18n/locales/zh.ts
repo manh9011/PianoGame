@@ -476,6 +476,13 @@ export const zh = {
     whiteKeyYPosition: "白键 Y 位置",
     fingersSize: "指法大小",
     fingersYPosition: "指法 Y 位置",
+    badgeShape: "徽章形状",
+    fingerShape: "指法徽章形状",
+    shapes: {
+      auto: "自动",
+      circle: "圆形",
+      square: "方形",
+    },
     options: {
       octaves: "八度（仅 C）",
       fingerHint: "指法数字（1, 2, 3, 4, 5）",

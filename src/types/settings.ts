@@ -31,6 +31,7 @@ export type KeyboardRangeMode =
 export type RecordVideoSize = 'sd' | 'hd' | 'fhd' | '2k' | '4k'
 export type RecordVideoOrientation = 'landscape' | 'portrait'
 export type KeyIndicatorShape = 'circle' | 'square'
+export type FingerBadgeShape = 'auto' | 'circle' | 'square'
 
 export interface UserSettings {
   locale: SupportedLocale
@@ -50,9 +51,11 @@ export interface UserSettings {
   keyLabelSize: number
   noteLabelSize: number
   keyIndicatorOutlineThickness: number
+  keyIndicatorShape: KeyIndicatorShape
   keyIndicatorSize: number
   blackKeyIndicatorY: number
   whiteKeyIndicatorY: number
+  fingerBadgeShape: FingerBadgeShape
   fingerBadgeSize: number
   fingerBadgeOffsetY: number
   showGrid: boolean

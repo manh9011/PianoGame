@@ -476,6 +476,13 @@ export const ar = {
     whiteKeyYPosition: "الموضع الرأسي للمفتاح الأبيض",
     fingersSize: "حجم أرقام الأصابع",
     fingersYPosition: "الموضع الرأسي لأرقام الأصابع",
+    badgeShape: "شكل الشارة",
+    fingerShape: "شكل أرقام الأصابع",
+    shapes: {
+      auto: "تلقائي",
+      circle: "دائرة",
+      square: "مربع",
+    },
     options: {
       octaves: "الأوكتافات (C فقط)",
       fingerHint: "أرقام الأصابع (1, 2, 3, 4, 5)",

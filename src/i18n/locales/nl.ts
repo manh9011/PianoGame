@@ -476,6 +476,13 @@ export const nl = {
     whiteKeyYPosition: "Witte toets Y-positie",
     fingersSize: "Grootte vingers",
     fingersYPosition: "Vingers Y-positie",
+    badgeShape: "Badgevorm",
+    fingerShape: "Vingervorm",
+    shapes: {
+      auto: "Auto",
+      circle: "Cirkel",
+      square: "Vierkant",
+    },
     options: {
       octaves: "Octaven (alleen C)",
       fingerHint: "Vingernummers (1, 2, 3, 4, 5)",

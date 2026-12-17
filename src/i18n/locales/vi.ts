@@ -476,6 +476,13 @@ export const vi = {
     whiteKeyYPosition: "Vị trí dọc phím trắng",
     fingersSize: "Cỡ số ngón tay",
     fingersYPosition: "Vị trí dọc số ngón tay",
+    badgeShape: "Hình dạng huy hiệu",
+    fingerShape: "Hình dạng số ngón tay",
+    shapes: {
+      auto: "Tự động",
+      circle: "Tròn",
+      square: "Vuông",
+    },
     options: {
       octaves: "Quãng tám (chỉ C)",
       fingerHint: "Số ngón tay (1, 2, 3, 4, 5)",

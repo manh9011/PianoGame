@@ -5,7 +5,7 @@ import { fingerBadgeColor, formatKeySignature, getNoteLabel, isBlackNote, notePi
 import { drawFallingNoteSprite } from '../fallingNoteSprites'
 import { drawRollHitLine, ROLL_HIT_LINE_HEIGHT as HIT_LINE_HEIGHT } from '../hitLineRenderer'
 import { drawImpactParticlesStatelessWithSprites } from '../impactParticlesRenderer'
-import { drawFingerBadgeOnRoll, getRollAnnotationBottom, getRollNoteLabelFontSize, layoutNotes, type LaidOutNote } from '../pianoRollLayout'
+import { drawFingerBadgeOnRoll, getRollAnnotationBottom, getRollNoteLabelFontSize, layoutNotes, resolveFingerBadgeIsSquare, type LaidOutNote } from '../pianoRollLayout'
 import { getRecordLayoutNotes, isRecordTrackVisible, type RecordLayoutNote } from './recordRenderModel'
 import type { RecordRenderImages, RecordRenderScene, RecordRenderVisualOptions } from './recordRenderModel'
 
@@ -177,7 +177,7 @@ function drawFingerBadge(ctx: CanvasRenderingContext2D | OffscreenCanvasRenderin
     width: note.width,
     bottom,
     finger: note.finger,
-    isSquare: note.fingerSource === 'manual',
+    isSquare: resolveFingerBadgeIsSquare(visuals.fingerBadgeShape, note.fingerSource),
     colored: visuals.showColoredFingerHints,
     sizeOffset: visuals.fingerBadgeSize,
     offsetY: visuals.fingerBadgeOffsetY,

@@ -784,6 +784,7 @@ function drawMelodyWaitHighlight(ctx: CanvasRenderingContext2D, key: PianoKey, n
     label,
     showLabel: Boolean(settings.showKeyLabels && label),
     outlineThickness: settings.keyIndicatorOutlineThickness,
+    shape: settings.keyIndicatorShape,
     sizeOffset: settings.keyIndicatorSize,
     blackKeyYOffset: settings.blackKeyIndicatorY,
     whiteKeyYOffset: settings.whiteKeyIndicatorY,
@@ -811,6 +812,7 @@ function drawNoteOverlays(ctx: CanvasRenderingContext2D) {
     if (key) {
       drawReachedNoteLabel(ctx, keyRect(key), label.text, settings.noteLabelSize, label.color, {
         outlineThickness: settings.keyIndicatorOutlineThickness,
+        shape: settings.keyIndicatorShape,
         sizeOffset: settings.keyIndicatorSize,
         blackKeyYOffset: settings.blackKeyIndicatorY,
         whiteKeyYOffset: settings.whiteKeyIndicatorY,
@@ -943,6 +945,7 @@ watch(() => [
   settings.keyLabelSize,
   settings.noteLabelSize,
   settings.keyIndicatorOutlineThickness,
+  settings.keyIndicatorShape,
   settings.keyIndicatorSize,
   settings.blackKeyIndicatorY,
   settings.whiteKeyIndicatorY,

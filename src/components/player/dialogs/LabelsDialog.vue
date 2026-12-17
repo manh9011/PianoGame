@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { computed, ref } from 'vue'
 import { useI18n } from 'vue-i18n'
-import type { LabelMode } from '../../../types/settings'
+import type { FingerBadgeShape, KeyIndicatorShape, LabelMode } from '../../../types/settings'
 import { useSettingsStore } from '../../../stores/settingsStore'
 import { fingerBadgeColor } from '../../../modules/render/pianoLabels'
 import BasePopover from '../../ui/BasePopover.vue'
@@ -59,6 +59,17 @@ const selectedKeyLabel = computed<LabelOptionValue>(() => settings.showKeyLabels
 
 const selectedNoteLabel = computed<LabelOptionValue>(() => settings.showNoteLabels ? settings.noteLabelMode : 'none')
 
+const keyShapeOptions = computed<{ value: KeyIndicatorShape; label: string }[]>(() => [
+  { value: 'circle', label: t('labelsDialog.shapes.circle') },
+  { value: 'square', label: t('labelsDialog.shapes.square') },
+])
+
+const fingerShapeOptions = computed<{ value: FingerBadgeShape; label: string }[]>(() => [
+  { value: 'auto', label: t('labelsDialog.shapes.auto') },
+  { value: 'circle', label: t('labelsDialog.shapes.circle') },
+  { value: 'square', label: t('labelsDialog.shapes.square') },
+])
+
 function selectKeyLabel(value: LabelOptionValue) {
   if (value === 'none') {
     settings.setShowKeyLabels(false)
@@ -96,6 +107,21 @@ function selectNoteLabel(value: LabelOptionValue) {
           :model-value="selectedKeyLabel"
           @update:model-value="selectKeyLabel"
         />
+
+        <div class="toggle-row" role="group" :aria-label="t('labelsDialog.badgeShape')">
+          <span class="toggle-label">{{ t('labelsDialog.badgeShape') }}</span>
+          <div class="segmented-group">
+            <button
+              v-for="option in keyShapeOptions"
+              :key="option.value"
+              type="button"
+              class="segmented-btn"
+              :class="{ active: settings.keyIndicatorShape === option.value }"
+              :aria-pressed="settings.keyIndicatorShape === option.value"
+              @click="settings.setKeyIndicatorShape(option.value)"
+            >{{ option.label }}</button>
+          </div>
+        </div>
 
         <div class="slider-row">
           <div class="slider-section-header">
@@ -167,7 +193,7 @@ function selectNoteLabel(value: LabelOptionValue) {
 
         <div class="toggle-row finger-filter" role="group" :aria-label="t('labelsDialog.visibleFingers')">
           <span class="toggle-label">{{ t('labelsDialog.visibleFingers') }}</span>
-          <div class="finger-buttons">
+          <div class="finger-buttons" :class="{ square: settings.fingerBadgeShape === 'square' }">
             <button
               v-for="finger in 5" :key="finger" type="button"
               :aria-label="t('fingerDialog.currentFinger', { finger })"
@@ -175,6 +201,21 @@ function selectNoteLabel(value: LabelOptionValue) {
               :style="{ '--finger-color': fingerBadgeColor(finger, settings.showColoredFingerHints) }"
               @click="toggleFinger(finger)"
             >{{ finger }}</button>
+          </div>
+        </div>
+
+        <div class="toggle-row" role="group" :aria-label="t('labelsDialog.fingerShape')">
+          <span class="toggle-label">{{ t('labelsDialog.fingerShape') }}</span>
+          <div class="segmented-group">
+            <button
+              v-for="option in fingerShapeOptions"
+              :key="option.value"
+              type="button"
+              class="segmented-btn"
+              :class="{ active: settings.fingerBadgeShape === option.value }"
+              :aria-pressed="settings.fingerBadgeShape === option.value"
+              @click="settings.setFingerBadgeShape(option.value)"
+            >{{ option.label }}</button>
           </div>
         </div>
 
@@ -236,6 +277,32 @@ function selectNoteLabel(value: LabelOptionValue) {
   color: #111827;
   text-decoration: none;
 }
+.finger-buttons.square button { border-radius: 6px; }
+.segmented-group {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  padding: 2px;
+  border-radius: 7px;
+  background: rgba(0, 0, 0, 0.24);
+  border: 1px solid var(--color-border-default);
+}
+.segmented-btn {
+  border: 0;
+  padding: 0.28rem 0.58rem;
+  border-radius: 5px;
+  background: transparent;
+  color: var(--color-text-secondary);
+  font-size: 0.8rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+.segmented-btn.active {
+  background: var(--color-accent-green);
+  color: #111827;
+}
+.segmented-btn:focus-visible { outline: 2px solid var(--color-accent-green); outline-offset: 1px; }
 .finger-buttons button:focus-visible { outline: 2px solid var(--color-accent-green); outline-offset: 2px; }
 .toggle-label { color: var(--color-text-primary); font-size: 0.88rem; font-weight: 500; line-height: 1.25; }
 .slider-row { display: flex; flex-direction: column; gap: 0.55rem; padding: 0.6rem 0.75rem; border-radius: 8px; background: var(--color-bg-subtle); border: 1px solid var(--color-border-default); }

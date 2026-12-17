@@ -476,6 +476,13 @@ export const tr = {
     whiteKeyYPosition: "Beyaz Tuş Y Konumu",
     fingersSize: "Parmak Boyutu",
     fingersYPosition: "Parmak Y Konumu",
+    badgeShape: "Rozet Şekli",
+    fingerShape: "Parmak Şekli",
+    shapes: {
+      auto: "Otomatik",
+      circle: "Daire",
+      square: "Kare",
+    },
     options: {
       octaves: "Oktavlar (yalnızca C)",
       fingerHint: "Parmak numaraları (1, 2, 3, 4, 5)",

@@ -476,6 +476,13 @@ export const ko = {
     whiteKeyYPosition: "흰 건반 Y 위치",
     fingersSize: "손가락 번호 크기",
     fingersYPosition: "손가락 번호 Y 위치",
+    badgeShape: "배지 모양",
+    fingerShape: "손가락 번호 모양",
+    shapes: {
+      auto: "자동",
+      circle: "원형",
+      square: "사각형",
+    },
     options: {
       octaves: "옥타브(C만)",
       fingerHint: "손가락 번호(1, 2, 3, 4, 5)",

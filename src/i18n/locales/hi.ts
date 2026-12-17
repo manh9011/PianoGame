@@ -476,6 +476,13 @@ export const hi = {
     whiteKeyYPosition: "सफेद कुंजी Y स्थिति",
     fingersSize: "उंगली संख्या आकार",
     fingersYPosition: "उंगली संख्या Y स्थिति",
+    badgeShape: "बैज आकार",
+    fingerShape: "उंगली बैज आकार",
+    shapes: {
+      auto: "स्वतः",
+      circle: "वृत्त",
+      square: "वर्ग",
+    },
     options: {
       octaves: "ऑक्टेव (केवल C)",
       fingerHint: "उँगली संख्या (1, 2, 3, 4, 5)",

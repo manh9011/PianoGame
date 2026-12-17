@@ -476,6 +476,13 @@ export const it = {
     whiteKeyYPosition: "Posizione Y tasto bianco",
     fingersSize: "Dimensione dita",
     fingersYPosition: "Posizione Y dita",
+    badgeShape: "Forma badge",
+    fingerShape: "Forma dita",
+    shapes: {
+      auto: "Auto",
+      circle: "Cerchio",
+      square: "Quadrato",
+    },
     options: {
       octaves: "Ottave (solo C)",
       fingerHint: "Numeri delle dita (1, 2, 3, 4, 5)",

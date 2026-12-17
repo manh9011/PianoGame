@@ -476,6 +476,13 @@ export const ca = {
     whiteKeyYPosition: "Posició Y tecla blanca",
     fingersSize: "Mida dels dits",
     fingersYPosition: "Posició Y dels dits",
+    badgeShape: "Forma de la insígnia",
+    fingerShape: "Forma dels dits",
+    shapes: {
+      auto: "Auto",
+      circle: "Cercle",
+      square: "Quadrat",
+    },
     options: {
       octaves: "Octaves (només C)",
       fingerHint: "Números de digitació (1, 2, 3, 4, 5)",

@@ -476,6 +476,13 @@ export const ja = {
     whiteKeyYPosition: "白鍵 Y 位置",
     fingersSize: "指番号サイズ",
     fingersYPosition: "指番号 Y 位置",
+    badgeShape: "バッジ形状",
+    fingerShape: "指番号の形状",
+    shapes: {
+      auto: "自動",
+      circle: "丸形",
+      square: "四角形",
+    },
     options: {
       octaves: "オクターブ（C のみ）",
       fingerHint: "指番号（1, 2, 3, 4, 5）",

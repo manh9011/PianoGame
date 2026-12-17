@@ -476,6 +476,13 @@ export const de = {
     whiteKeyYPosition: "Weiße Taste Y-Position",
     fingersSize: "Fingergröße",
     fingersYPosition: "Finger Y-Position",
+    badgeShape: "Abzeichenform",
+    fingerShape: "Finger-Abzeichenform",
+    shapes: {
+      auto: "Auto",
+      circle: "Kreis",
+      square: "Quadrat",
+    },
     options: {
       octaves: "Oktaven (nur C)",
       fingerHint: "Fingernummern (1, 2, 3, 4, 5)",

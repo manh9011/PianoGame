@@ -475,6 +475,13 @@ export const en = {
     whiteKeyYPosition: "White Key Y Position",
     fingersSize: "Fingers Size",
     fingersYPosition: "Fingers Y Position",
+    badgeShape: "Badge Shape",
+    fingerShape: "Finger Shape",
+    shapes: {
+      auto: "Auto",
+      circle: "Circle",
+      square: "Square",
+    },
     options: {
       octaves: 'Octaves (C only)',
       fingerHint: 'Finger numbers (1, 2, 3, 4, 5)',

@@ -11,6 +11,8 @@ import {
   clampFingerBadgeOffsetY,
   clampFingerBadgeSizeOffset,
   computeFingerBadgeGeometry,
+  drawFingerBadgeOnRoll,
+  resolveFingerBadgeIsSquare,
 } from '../src/modules/render/pianoRollLayout'
 
 function createMockContext() {
@@ -169,4 +171,49 @@ test('computeFingerBadgeGeometry adjusts radius and vertical position cleanly', 
   const raised = computeFingerBadgeGeometry(100, 40, 200, 4, 15)
   assert.equal(raised.radius, 16.8)
   assert.equal(raised.cy, 200 - 16.8 - 15)
+})
+
+test('resolveFingerBadgeIsSquare handles auto, circle, and square modes', () => {
+  assert.equal(resolveFingerBadgeIsSquare('auto', 'manual'), true)
+  assert.equal(resolveFingerBadgeIsSquare('auto', 'auto'), false)
+  assert.equal(resolveFingerBadgeIsSquare('auto', undefined), false)
+  assert.equal(resolveFingerBadgeIsSquare('circle', 'manual'), false)
+  assert.equal(resolveFingerBadgeIsSquare('square', 'auto'), true)
+})
+
+test('drawKeyIndicatorBadge and drawFingerBadgeOnRoll render square vs circle geometry', () => {
+  const keySquare = createMockContext()
+  drawKeyIndicatorBadge(keySquare.ctx, {
+    rect: { x: 20, y: 0, width: 40, height: 150, key: { black: false } },
+    variant: 'reached',
+    color: '#3B82F6',
+    shape: 'square',
+    outlineThickness: 0,
+  })
+  assert.equal(keySquare.calls.some(c => c.op === 'arc'), false)
+  assert.equal(keySquare.calls.some(c => c.op === 'quadraticCurveTo'), true)
+
+  const fingerCircle = createMockContext()
+  drawFingerBadgeOnRoll(fingerCircle.ctx, {
+    x: 10,
+    width: 40,
+    bottom: 200,
+    finger: 3,
+    isSquare: false,
+    colored: true,
+  })
+  assert.equal(fingerCircle.calls.some(c => c.op === 'arc'), true)
+  assert.equal(fingerCircle.calls.some(c => c.op === 'quadraticCurveTo'), false)
+
+  const fingerSquare = createMockContext()
+  drawFingerBadgeOnRoll(fingerSquare.ctx, {
+    x: 10,
+    width: 40,
+    bottom: 200,
+    finger: 3,
+    isSquare: true,
+    colored: true,
+  })
+  assert.equal(fingerSquare.calls.some(c => c.op === 'arc'), false)
+  assert.equal(fingerSquare.calls.some(c => c.op === 'quadraticCurveTo'), true)
 })

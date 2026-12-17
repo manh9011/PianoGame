@@ -476,6 +476,13 @@ export const pl = {
     whiteKeyYPosition: "Pozycja Y białych klawiszy",
     fingersSize: "Rozmiar palców",
     fingersYPosition: "Pozycja Y palców",
+    badgeShape: "Kształt plakietki",
+    fingerShape: "Kształt palców",
+    shapes: {
+      auto: "Auto",
+      circle: "Koło",
+      square: "Kwadrat",
+    },
     options: {
       octaves: "Oktawy (tylko C)",
       fingerHint: "Numery palców (1, 2, 3, 4, 5)",

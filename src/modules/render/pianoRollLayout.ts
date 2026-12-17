@@ -1,3 +1,4 @@
+import type { FingerBadgeShape } from '../../types/settings'
 import type { TranslatedNote } from '../midi/midiTypes'
 import { addActivePlaybackCounter, isPlaybackProfilerEnabled, setActivePlaybackGauge } from '../perf/playbackProfiler'
 import { createPianoKeys, WHITE_KEY_COUNT } from './pianoGeometry'
@@ -27,6 +28,15 @@ export function getRollAnnotationBottom(noteY: number, viewportHeight: number) {
 
 export function getRollNoteLabelFontSize(sizeOffset: number) {
   return Math.max(6, 16 + sizeOffset * 2)
+}
+
+export function resolveFingerBadgeIsSquare(
+  shape: FingerBadgeShape | undefined,
+  fingerSource?: 'manual' | 'auto',
+): boolean {
+  if (shape === 'square') return true
+  if (shape === 'circle') return false
+  return fingerSource === 'manual'
 }
 
 export function clampFingerBadgeSizeOffset(value: number | undefined): number {

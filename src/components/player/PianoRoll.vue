@@ -3,7 +3,7 @@ import { onBeforeUnmount, onMounted, ref } from 'vue'
 import { useI18n } from 'vue-i18n'
 import { usePlayerStore } from '../../stores/playerStore'
 import { useSettingsStore } from '../../stores/settingsStore'
-import { drawFingerBadgeOnRoll, getRollAnnotationBottom, getRollNoteLabelFontSize, layoutNotes, normalizeWheelDeltaY } from '../../modules/render/pianoRollLayout'
+import { drawFingerBadgeOnRoll, getRollAnnotationBottom, getRollNoteLabelFontSize, layoutNotes, normalizeWheelDeltaY, resolveFingerBadgeIsSquare } from '../../modules/render/pianoRollLayout'
 import type { LaidOutNote } from '../../modules/render/pianoRollLayout'
 import { createPianoKeys, WHITE_KEY_COUNT } from '../../modules/render/pianoGeometry'
 import { getKeyboardViewport } from '../../modules/render/keyboardRange'
@@ -486,7 +486,7 @@ function drawFingerBadge(ctx: CanvasRenderingContext2D, note: LaidOutNote<Sessio
     width: note.width,
     bottom,
     finger: note.finger,
-    isSquare: note.fingerSource === 'manual',
+    isSquare: resolveFingerBadgeIsSquare(settings.fingerBadgeShape, note.fingerSource),
     colored: settings.showColoredFingerHints,
     sizeOffset: settings.fingerBadgeSize,
     offsetY: settings.fingerBadgeOffsetY,

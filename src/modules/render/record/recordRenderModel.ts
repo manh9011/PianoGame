@@ -1,4 +1,4 @@
-import type { LabelMode, RecordVideoOrientation, RecordVideoSize } from '../../../types/settings'
+import type { FingerBadgeShape, KeyIndicatorShape, LabelMode, RecordVideoOrientation, RecordVideoSize } from '../../../types/settings'
 import type { Hand, PlaySession, SessionKeySignature } from '../../game/playSession'
 import type { TrackMode } from '../../game/trackProperties'
 import { TRACK_INVISIBLE_COLOR } from '../../game/trackProperties'
@@ -76,9 +76,11 @@ export interface RecordRenderVisualOptions {
   keyLabelSize: number
   noteLabelSize: number
   keyIndicatorOutlineThickness?: number
+  keyIndicatorShape?: KeyIndicatorShape
   keyIndicatorSize?: number
   blackKeyIndicatorY?: number
   whiteKeyIndicatorY?: number
+  fingerBadgeShape?: FingerBadgeShape
   fingerBadgeSize?: number
   fingerBadgeOffsetY?: number
   orientation: RecordVideoOrientation

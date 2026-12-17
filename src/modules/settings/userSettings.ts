@@ -1,4 +1,4 @@
-import type { UserSettings } from '../../types/settings'
+import type { FingerBadgeShape, KeyIndicatorShape, UserSettings } from '../../types/settings'
 import { detectLocaleFromNavigator, isSupportedLocale } from '../../i18n'
 import { STORAGE_KEYS } from './storageKeys'
 import { get, put } from '../storage/indexedDb'
@@ -31,9 +31,11 @@ export const defaultSettings: UserSettings = {
   keyLabelSize: 0,
   noteLabelSize: 0,
   keyIndicatorOutlineThickness: 0,
+  keyIndicatorShape: 'circle',
   keyIndicatorSize: 0,
   blackKeyIndicatorY: 0,
   whiteKeyIndicatorY: 0,
+  fingerBadgeShape: 'auto',
   fingerBadgeSize: 0,
   fingerBadgeOffsetY: 0,
   showGrid: true,
@@ -100,6 +102,14 @@ function normalizeShortcuts(userShortcuts?: Record<string, Record<string, string
   return merged
 }
 
+function normalizeKeyIndicatorShape(value: unknown): KeyIndicatorShape {
+  return value === 'square' ? 'square' : 'circle'
+}
+
+function normalizeFingerBadgeShape(value: unknown): FingerBadgeShape {
+  return value === 'circle' || value === 'square' ? value : 'auto'
+}
+
 function normalizeSettings(value?: Partial<UserSettings> | null): UserSettings {
   const locale = isSupportedLocale(value?.locale) ? value.locale : detectLocaleFromNavigator()
   const shortcuts = normalizeShortcuts(value?.shortcuts)
@@ -125,9 +135,11 @@ function normalizeSettings(value?: Partial<UserSettings> | null): UserSettings {
     keyboardRangeMode,
     customKeyboardRange,
     keyIndicatorOutlineThickness: clampKeyIndicatorOutlineThickness(value?.keyIndicatorOutlineThickness),
+    keyIndicatorShape: normalizeKeyIndicatorShape(value?.keyIndicatorShape),
     keyIndicatorSize: clampKeyIndicatorSizeOffset(value?.keyIndicatorSize),
     blackKeyIndicatorY: clampKeyIndicatorYOffset(value?.blackKeyIndicatorY),
     whiteKeyIndicatorY: clampKeyIndicatorYOffset(value?.whiteKeyIndicatorY),
+    fingerBadgeShape: normalizeFingerBadgeShape(value?.fingerBadgeShape),
     fingerBadgeSize: clampFingerBadgeSizeOffset(value?.fingerBadgeSize),
     fingerBadgeOffsetY: clampFingerBadgeOffsetY(value?.fingerBadgeOffsetY),
   }

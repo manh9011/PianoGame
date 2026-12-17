@@ -476,6 +476,13 @@ export const sl = {
     whiteKeyYPosition: "Y položaj bele tipke",
     fingersSize: "Velikost prstov",
     fingersYPosition: "Y položaj prstov",
+    badgeShape: "Oblika značke",
+    fingerShape: "Oblika prstov",
+    shapes: {
+      auto: "Samodejno",
+      circle: "Krog",
+      square: "Kvadrat",
+    },
     options: {
       octaves: "Oktave (samo C)",
       fingerHint: "Številke prstov (1, 2, 3, 4, 5)",

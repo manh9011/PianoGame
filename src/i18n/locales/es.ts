@@ -476,6 +476,13 @@ export const es = {
     whiteKeyYPosition: "Posición Y tecla blanca",
     fingersSize: "Tamaño de dedos",
     fingersYPosition: "Posición Y de dedos",
+    badgeShape: "Forma del indicador",
+    fingerShape: "Forma de dedos",
+    shapes: {
+      auto: "Auto",
+      circle: "Círculo",
+      square: "Cuadrado",
+    },
     options: {
       octaves: "Octavas (solo C)",
       fingerHint: "Números de digitación (1, 2, 3, 4, 5)",

@@ -476,6 +476,13 @@ export const fr = {
     whiteKeyYPosition: "Position Y touche blanche",
     fingersSize: "Taille des doigts",
     fingersYPosition: "Position Y des doigts",
+    badgeShape: "Forme du badge",
+    fingerShape: "Forme des doigts",
+    shapes: {
+      auto: "Auto",
+      circle: "Cercle",
+      square: "Carré",
+    },
     options: {
       octaves: "Octaves (C uniquement)",
       fingerHint: "Numéros de doigté (1, 2, 3, 4, 5)",

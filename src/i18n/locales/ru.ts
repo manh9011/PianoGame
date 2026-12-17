@@ -476,6 +476,13 @@ export const ru = {
     whiteKeyYPosition: "Позиция Y белых клавиш",
     fingersSize: "Размер номеров пальцев",
     fingersYPosition: "Позиция Y номеров пальцев",
+    badgeShape: "Форма значка",
+    fingerShape: "Форма номеров пальцев",
+    shapes: {
+      auto: "Авто",
+      circle: "Круг",
+      square: "Квадрат",
+    },
     options: {
       octaves: "Октавы (только C)",
       fingerHint: "Номера пальцев (1, 2, 3, 4, 5)",
