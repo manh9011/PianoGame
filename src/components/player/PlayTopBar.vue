@@ -135,7 +135,8 @@ function zoomIn() {
         </BaseButton>
       </div>
 
-      <div v-if="!hideCenterControls" class="center-controls">
+      <div class="center-controls">
+        <template v-if="!hideCenterControls">
         <BaseButton variant="icon" data-help-anchor="play-pause" :disabled="playbackControlsDisabled" :title="playButtonTitle" :aria-label="player.playbackRunning ? t('play.stop') : t('play.play')" @click="togglePlayback">
           <i :class="player.playbackRunning ? 'fas fa-stop' : 'fas fa-play'"></i>
         </BaseButton>
@@ -171,6 +172,7 @@ function zoomIn() {
             <i class="fas fa-search-plus"></i>
           </BaseButton>
         </div>
+        </template>
       </div>
 
       <div class="right-controls">
@@ -264,6 +266,10 @@ function zoomIn() {
   .left-controls,
   .right-controls {
     justify-content: center;
+  }
+
+  .center-controls:empty {
+    display: none;
   }
 }
 </style>
