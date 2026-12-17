@@ -11,7 +11,7 @@ import { HAND_COLORS } from '../../modules/game/handAssignment'
 import { TRACK_INVISIBLE_COLOR } from '../../modules/game/trackProperties'
 import { getKeyboardRange, getKeyboardViewport, isNoteInRange, type KeyboardRange } from '../../modules/render/keyboardRange'
 import { drawKeyboardHitLine, keyboardWhiteKeyTopOffset } from '../../modules/render/hitLineRenderer'
-import { drawKeyIndicatorBadge } from '../../modules/render/keyIndicatorRenderer'
+import { drawKeyIndicatorBadge, drawWaitKeyIndicator } from '../../modules/render/keyIndicatorRenderer'
 import { computeUpcomingKeyPreviews, type UpcomingKeyPreviewItem } from '../../modules/render/upcomingKeyPreview'
 import { createSpriteCanvas } from '../../modules/render/canvasSpriteCache'
 import type { Hand, SessionNote } from '../../modules/game/playSession'
@@ -777,20 +777,12 @@ function drawHitLine(ctx: CanvasRenderingContext2D) {
 function drawMelodyWaitHighlight(ctx: CanvasRenderingContext2D, key: PianoKey, note: SessionNote) {
   const rect = keyRect(key)
   const color = trackForId(note.trackId)?.color ?? HAND_COLORS[note.hand]
-  const mode = settings.keyLabelMode === 'finger-hint' ? 'english' : settings.keyLabelMode
-  const label = getKeyboardLabel(mode, key.noteId, currentKeySignatureAccidentals())
-  drawKeyIndicatorBadge(ctx, {
+  drawWaitKeyIndicator(ctx, {
     rect,
-    variant: 'wait',
     color,
-    label,
-    showLabel: Boolean(settings.showKeyLabels && label),
-    outlineThickness: settings.keyIndicatorOutlineThickness,
-    shape: settings.keyIndicatorShape,
     sizeOffset: settings.keyIndicatorSize,
     blackKeyYOffset: settings.blackKeyIndicatorY,
     whiteKeyYOffset: settings.whiteKeyIndicatorY,
-    isWaitHighlight: true,
   })
 }
 

@@ -198,3 +198,54 @@ export function drawKeyIndicatorBadge(ctx: Canvas2DContext, options: KeyIndicato
   ctx.restore()
   return geom
 }
+
+export interface WaitKeyIndicatorOptions {
+  rect: KeyIndicatorRect
+  color: string
+  sizeOffset?: number
+  blackKeyYOffset?: number
+  whiteKeyYOffset?: number
+}
+
+/**
+ * Draws the Wait Mode target indicator as a clean textless colored dot
+ * with a crisp white outer border and soft drop shadow.
+ */
+export function drawWaitKeyIndicator(ctx: Canvas2DContext, options: WaitKeyIndicatorOptions): KeyIndicatorGeometry {
+  const geom = computeKeyIndicatorGeometry({
+    rect: options.rect,
+    variant: 'wait',
+    sizeOffset: options.sizeOffset,
+    blackKeyYOffset: options.blackKeyYOffset,
+    whiteKeyYOffset: options.whiteKeyYOffset,
+  })
+  const dotRadius = Math.max(5.5, geom.radius)
+  const borderWidth = Math.max(2, Math.min(3.5, dotRadius * 0.36))
+
+  ctx.save()
+  ctx.shadowColor = 'rgba(0, 0, 0, 0.5)'
+  ctx.shadowBlur = 7
+  ctx.shadowOffsetX = 0
+  ctx.shadowOffsetY = 2
+
+  ctx.beginPath()
+  ctx.arc(geom.cx, geom.cy, dotRadius + borderWidth, 0, Math.PI * 2)
+  ctx.fillStyle = '#ffffff'
+  ctx.fill()
+
+  ctx.shadowColor = 'transparent'
+  ctx.shadowBlur = 0
+  ctx.shadowOffsetX = 0
+  ctx.shadowOffsetY = 0
+
+  ctx.beginPath()
+  ctx.arc(geom.cx, geom.cy, dotRadius, 0, Math.PI * 2)
+  ctx.fillStyle = options.color
+  ctx.fill()
+  ctx.restore()
+
+  return {
+    ...geom,
+    radius: dotRadius,
+  }
+}

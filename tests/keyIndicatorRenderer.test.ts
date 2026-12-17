@@ -6,6 +6,7 @@ import {
   clampKeyIndicatorYOffset,
   computeKeyIndicatorGeometry,
   drawKeyIndicatorBadge,
+  drawWaitKeyIndicator,
 } from '../src/modules/render/keyIndicatorRenderer'
 import {
   clampFingerBadgeOffsetY,
@@ -216,4 +217,27 @@ test('drawKeyIndicatorBadge and drawFingerBadgeOnRoll render square vs circle ge
   })
   assert.equal(fingerSquare.calls.some(c => c.op === 'arc'), false)
   assert.equal(fingerSquare.calls.some(c => c.op === 'quadraticCurveTo'), true)
+})
+
+test('drawWaitKeyIndicator renders a textless colored dot with white border and drop shadow', () => {
+  const { ctx, calls } = createMockContext()
+  const geom = drawWaitKeyIndicator(ctx, {
+    rect: { x: 100, y: 0, width: 24, height: 150, key: { black: false } },
+    color: '#22C55E',
+  })
+
+  const arcs = calls.filter(call => call.op === 'arc')
+  assert.equal(arcs.length, 2)
+  assert.ok((arcs[0].args[2] as number) > (arcs[1].args[2] as number))
+  assert.equal(arcs[1].args[2], geom.radius)
+
+  const fills = calls.filter(call => call.op === 'fill')
+  assert.equal(fills.length, 2)
+  assert.equal(fills[0].args[0], '#ffffff')
+  assert.ok((fills[0].args[1] as number) > 0)
+  assert.ok((fills[0].args[2] as number) > 0)
+  assert.equal(fills[1].args[0], '#22C55E')
+  assert.equal(fills[1].args[1], 0)
+
+  assert.equal(calls.some(call => call.op === 'fillText' || call.op === 'strokeText'), false)
 })
