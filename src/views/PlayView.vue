@@ -125,6 +125,7 @@ const isSheetOnly = computed(() => settings.showSheetMusic && (settings.sheetMus
 const effectiveSheetOnly = computed(() => isSheetOnly.value && !showFingerDialog.value)
 const showSheetPanel = computed(() => settings.showSheetMusic && !showFingerDialog.value)
 const showKeyboard = computed(() => !(effectiveSheetOnly.value && settings.hideKeyboardInSheetOnly))
+const showFloatingController = computed(() => settings.floatingPlaybackController && !showHelpOverlay.value)
 const playbackBlocked = computed(() => (settings.showSheetMusic && !sheetReady.value) || player.interactionLocked)
 const performanceMode = computed(() => settings.advancedEnableDebugOverlay)
 const showPerformanceOverlay = computed(() => performanceMode.value)
@@ -895,6 +896,13 @@ watch(showPerformanceDetails, detailed => {
   setPlaybackProfilerMode({ summaryEnabled: showPerformanceOverlay.value, detailEnabled: detailed })
 }, { immediate: true })
 
+watch(showHelpOverlay, open => {
+  if (!open) return
+  floatingDragActive.value = false
+  floatingDockHover.value = false
+  externalFloatingDragPoint.value = null
+})
+
 watch(hasBlockingOverlay, open => {
   const session = player.session
   if (!session?.setupComplete || session.finished || player.stats) {
@@ -940,7 +948,7 @@ watch(() => player.stats, stats => {
       ref="topBarRef"
       :is-fullscreen="isFullscreen"
       :fullscreen-available="fullscreenAvailable"
-      :hide-center-controls="settings.floatingPlaybackController"
+      :hide-center-controls="showFloatingController"
       :floating-drag-active="floatingDragActive"
       :floating-dock-hover="floatingDockHover"
       :bookmarks-dialog-open="showBookmarksDialog"
@@ -1027,7 +1035,7 @@ watch(() => player.stats, stats => {
     />
     <HelpOverlay :show="showHelpOverlay" />
     <FloatingPlaybackController
-      v-if="settings.floatingPlaybackController"
+      v-if="showFloatingController"
       ref="floatingControllerRef"
       :playback-blocked="playbackBlocked"
       :dock-hover="floatingDockHover"
