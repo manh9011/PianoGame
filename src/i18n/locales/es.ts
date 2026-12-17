@@ -467,6 +467,8 @@ export const es = {
     showFingerHints: "Mostrar números de dedos en las notas descendentes",
     visibleFingers: 'Dedos visibles',
     labelSize: "Tamaño de etiqueta",
+    outlineThickness: "Grosor del contorno",
+    outlineOff: "No",
     options: {
       octaves: "Octavas (solo C)",
       fingerHint: "Números de digitación (1, 2, 3, 4, 5)",

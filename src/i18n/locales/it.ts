@@ -467,6 +467,8 @@ export const it = {
     showFingerHints: "Mostra i numeri delle dita sulle note in caduta",
     visibleFingers: 'Dita da mostrare',
     labelSize: "Dimensione etichetta",
+    outlineThickness: "Spessore contorno",
+    outlineOff: "No",
     options: {
       octaves: "Ottave (solo C)",
       fingerHint: "Numeri delle dita (1, 2, 3, 4, 5)",

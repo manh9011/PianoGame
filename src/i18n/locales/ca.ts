@@ -467,6 +467,8 @@ export const ca = {
     showFingerHints: "Mostra números de dits a les notes descendents",
     visibleFingers: 'Dits visibles',
     labelSize: "Mida de l’etiqueta",
+    outlineThickness: "Gruix del contorn",
+    outlineOff: "No",
     options: {
       octaves: "Octaves (només C)",
       fingerHint: "Números de digitació (1, 2, 3, 4, 5)",

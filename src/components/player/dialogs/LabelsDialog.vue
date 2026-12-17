@@ -98,6 +98,16 @@ function selectNoteLabel(value: LabelOptionValue) {
         />
 
         <div class="slider-row">
+          <BaseSlider
+            :model-value="settings.keyIndicatorOutlineThickness"
+            @update:model-value="(v: number) => settings.setKeyIndicatorOutlineThickness(v)"
+            :min="0"
+            :max="8"
+            :step="1"
+            :label="t('labelsDialog.outlineThickness')"
+            show-value
+            :format-value="(v: number) => v === 0 ? t('labelsDialog.outlineOff') : `${v}px`"
+          />
           <BaseSlider :model-value="settings.keyLabelSize" @update:model-value="(v: number) => settings.setKeyLabelSize(v)" :min="-10" :max="25" :step="1" :label="t('labelsDialog.labelSize')" show-value :format-value="(v: number) => v > 0 ? '+' + v : String(v)" />
         </div>
       </div>

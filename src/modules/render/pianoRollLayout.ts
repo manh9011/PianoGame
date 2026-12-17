@@ -3,6 +3,7 @@ import { addActivePlaybackCounter, isPlaybackProfilerEnabled, setActivePlaybackG
 import { createPianoKeys, WHITE_KEY_COUNT } from './pianoGeometry'
 import type { KeyboardViewport } from './keyboardRange'
 import { ROLL_HIT_LINE_HEIGHT, type Canvas2DContext } from './hitLineRenderer'
+import { drawKeyIndicatorBadge, type KeyIndicatorDrawOptions } from './keyIndicatorRenderer'
 
 const keyByNoteId = new Map(createPianoKeys().map(key => [key.noteId, key]))
 const columnGeometryCache = new Map<string, { x: number; width: number }>()
@@ -24,37 +25,32 @@ export function getRollNoteLabelFontSize(sizeOffset: number) {
   return Math.max(6, 16 + sizeOffset * 2)
 }
 
+export type ReachedNoteLabelOptions = Pick<
+  KeyIndicatorDrawOptions,
+  'outlineThickness' | 'shape' | 'sizeOffset' | 'blackKeyYOffset' | 'whiteKeyYOffset'
+>
+
 export function drawReachedNoteLabel(
   ctx: Canvas2DContext,
-  rect: { x: number; width: number; height: number; key: { black: boolean } },
+  rect: { x: number; y?: number; width: number; height: number; key: { black: boolean } },
   text: string,
   noteLabelSize: number,
   color: string,
+  options?: ReachedNoteLabelOptions,
 ) {
-  const { x, width, height, key } = rect
-  const cx = x + width / 2
-  const cy = height * (key.black ? 0.36 : 0.74)
-  const radius = Math.max(1, Math.min(width * 0.45, height * (key.black ? 0.18 : 0.09)))
-  const fontSize = Math.min(radius * 1.45, Math.max(7, key.black ? 10 + noteLabelSize : 14 + noteLabelSize * 2))
-  const maxWidth = radius * 1.85
-  ctx.save()
-  ctx.beginPath()
-  ctx.arc(cx, cy, radius, 0, Math.PI * 2)
-  ctx.fillStyle = color
-  ctx.fill()
-  ctx.lineWidth = 1
-  ctx.strokeStyle = key.black ? '#fff' : '#111'
-  ctx.stroke()
-  ctx.font = `700 ${fontSize}px sans-serif`
-  ctx.textAlign = 'center'
-  ctx.textBaseline = 'middle'
-  ctx.lineJoin = 'round'
-  ctx.lineWidth = 2.5
-  ctx.strokeStyle = '#111'
-  ctx.fillStyle = '#fff'
-  ctx.strokeText(text, cx, cy, maxWidth)
-  ctx.fillText(text, cx, cy, maxWidth)
-  ctx.restore()
+  drawKeyIndicatorBadge(ctx, {
+    rect,
+    variant: 'reached',
+    color,
+    label: text,
+    showLabel: true,
+    labelSizeOffset: noteLabelSize,
+    outlineThickness: options?.outlineThickness,
+    shape: options?.shape,
+    sizeOffset: options?.sizeOffset,
+    blackKeyYOffset: options?.blackKeyYOffset,
+    whiteKeyYOffset: options?.whiteKeyYOffset,
+  })
 }
 
 interface NotesLayoutCache {

@@ -467,6 +467,8 @@ export const sl = {
     showFingerHints: "Pokaži številke prstov na padajočih notah",
     visibleFingers: 'Prikazani prsti',
     labelSize: "Velikost oznak",
+    outlineThickness: "Debelina obrobe",
+    outlineOff: "Izklopljeno",
     options: {
       octaves: "Oktave (samo C)",
       fingerHint: "Številke prstov (1, 2, 3, 4, 5)",

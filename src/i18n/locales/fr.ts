@@ -467,6 +467,8 @@ export const fr = {
     showFingerHints: "Afficher les numéros de doigts sur les notes descendantes",
     visibleFingers: 'Doigts à afficher',
     labelSize: "Taille des étiquettes",
+    outlineThickness: "Épaisseur du contour",
+    outlineOff: "Désactivé",
     options: {
       octaves: "Octaves (C uniquement)",
       fingerHint: "Numéros de doigté (1, 2, 3, 4, 5)",

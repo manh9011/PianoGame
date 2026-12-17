@@ -467,6 +467,8 @@ export const pl = {
     showFingerHints: "Pokaż numery palców na spadających nutach",
     visibleFingers: 'Widoczne palce',
     labelSize: "Rozmiar etykiety",
+    outlineThickness: "Grubość obrysu",
+    outlineOff: "Wył.",
     options: {
       octaves: "Oktawy (tylko C)",
       fingerHint: "Numery palców (1, 2, 3, 4, 5)",

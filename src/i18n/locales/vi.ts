@@ -467,6 +467,8 @@ export const vi = {
     showFingerHints: "Hiện số ngón tay trên nốt rơi",
     visibleFingers: 'Ngón tay hiển thị',
     labelSize: "Cỡ nhãn",
+    outlineThickness: "Độ dày viền",
+    outlineOff: "Tắt",
     options: {
       octaves: "Quãng tám (chỉ C)",
       fingerHint: "Số ngón tay (1, 2, 3, 4, 5)",

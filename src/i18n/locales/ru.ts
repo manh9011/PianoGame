@@ -467,6 +467,8 @@ export const ru = {
     showFingerHints: "Показывать номера пальцев на падающих нотах",
     visibleFingers: 'Какие пальцы показывать',
     labelSize: "Размер меток",
+    outlineThickness: "Толщина обводки",
+    outlineOff: "Выкл",
     options: {
       octaves: "Октавы (только C)",
       fingerHint: "Номера пальцев (1, 2, 3, 4, 5)",

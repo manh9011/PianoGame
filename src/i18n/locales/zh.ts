@@ -467,6 +467,8 @@ export const zh = {
     showFingerHints: "在下落音符上显示指法数字",
     visibleFingers: '显示哪些指法编号',
     labelSize: "标签大小",
+    outlineThickness: "描边粗细",
+    outlineOff: "关闭",
     options: {
       octaves: "八度（仅 C）",
       fingerHint: "指法数字（1, 2, 3, 4, 5）",

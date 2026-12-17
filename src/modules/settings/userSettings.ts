@@ -3,6 +3,7 @@ import { detectLocaleFromNavigator, isSupportedLocale } from '../../i18n'
 import { STORAGE_KEYS } from './storageKeys'
 import { get, put } from '../storage/indexedDb'
 import { DEFAULT_SHORTCUTS } from './defaultShortcuts'
+import { clampKeyIndicatorOutlineThickness } from '../render/keyIndicatorRenderer'
 
 export const defaultSettings: UserSettings = {
   locale: 'en',
@@ -21,6 +22,7 @@ export const defaultSettings: UserSettings = {
   noteLabelMode: 'octaves',
   keyLabelSize: 0,
   noteLabelSize: 0,
+  keyIndicatorOutlineThickness: 0,
   showGrid: true,
   showFallingNotes: true,
   showSheetMusic: false,
@@ -102,7 +104,15 @@ function normalizeSettings(value?: Partial<UserSettings> | null): UserSettings {
     customKeyboardRange.lowNote = customKeyboardRange.highNote
     customKeyboardRange.highNote = tmp
   }
-  return { ...defaultSettings, ...value, locale, shortcuts, keyboardRangeMode, customKeyboardRange }
+  return {
+    ...defaultSettings,
+    ...value,
+    locale,
+    shortcuts,
+    keyboardRangeMode,
+    customKeyboardRange,
+    keyIndicatorOutlineThickness: clampKeyIndicatorOutlineThickness(value?.keyIndicatorOutlineThickness),
+  }
 }
 
 export async function loadSettings(): Promise<UserSettings> {

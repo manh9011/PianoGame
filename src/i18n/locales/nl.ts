@@ -467,6 +467,8 @@ export const nl = {
     showFingerHints: "Vingernummers op vallende noten tonen",
     visibleFingers: 'Zichtbare vingers',
     labelSize: "Labelgrootte",
+    outlineThickness: "Randdikte",
+    outlineOff: "Uit",
     options: {
       octaves: "Octaven (alleen C)",
       fingerHint: "Vingernummers (1, 2, 3, 4, 5)",

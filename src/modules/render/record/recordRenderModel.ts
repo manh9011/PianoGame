@@ -75,6 +75,7 @@ export interface RecordRenderVisualOptions {
   noteLabelMode: LabelMode | 'none'
   keyLabelSize: number
   noteLabelSize: number
+  keyIndicatorOutlineThickness?: number
   orientation: RecordVideoOrientation
   videoSize: RecordVideoSize
   backgroundOpacity: number

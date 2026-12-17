@@ -467,6 +467,8 @@ export const ja = {
     showFingerHints: "落下ノートに指番号を表示",
     visibleFingers: '表示する指番号',
     labelSize: "ラベルサイズ",
+    outlineThickness: "枠線の太さ",
+    outlineOff: "オフ",
     options: {
       octaves: "オクターブ（C のみ）",
       fingerHint: "指番号（1, 2, 3, 4, 5）",

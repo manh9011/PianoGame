@@ -467,6 +467,8 @@ export const pt = {
     showFingerHints: "Mostrar números dos dedos nas notas descendentes",
     visibleFingers: 'Dedos a mostrar',
     labelSize: "Tamanho do rótulo",
+    outlineThickness: "Espessura do contorno",
+    outlineOff: "Desativado",
     options: {
       octaves: "Oitavas (apenas C)",
       fingerHint: "Números de dedilhado (1, 2, 3, 4, 5)",

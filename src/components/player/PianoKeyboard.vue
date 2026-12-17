@@ -11,6 +11,7 @@ import { HAND_COLORS } from '../../modules/game/handAssignment'
 import { TRACK_INVISIBLE_COLOR } from '../../modules/game/trackProperties'
 import { getKeyboardRange, getKeyboardViewport, isNoteInRange, type KeyboardRange } from '../../modules/render/keyboardRange'
 import { drawKeyboardHitLine, keyboardWhiteKeyTopOffset } from '../../modules/render/hitLineRenderer'
+import { drawKeyIndicatorBadge } from '../../modules/render/keyIndicatorRenderer'
 import { createSpriteCanvas } from '../../modules/render/canvasSpriteCache'
 import type { Hand, SessionNote } from '../../modules/game/playSession'
 
@@ -773,41 +774,18 @@ function drawHitLine(ctx: CanvasRenderingContext2D) {
 
 function drawMelodyWaitHighlight(ctx: CanvasRenderingContext2D, key: PianoKey, note: SessionNote) {
   const rect = keyRect(key)
-  const radius = Math.max(5, Math.min(rect.width, rect.height) * (key.black ? 0.22 : 0.16))
-  const cx = rect.x + rect.width / 2
-  const cy = key.black ? rect.y + rect.height * 0.52 : rect.y + rect.height * 0.5
   const color = trackForId(note.trackId)?.color ?? HAND_COLORS[note.hand]
-
-  ctx.save()
-  ctx.beginPath()
-  ctx.arc(cx, cy, radius + 5, 0, Math.PI * 2)
-  ctx.fillStyle = 'rgba(255, 255, 255, 0.82)'
-  ctx.shadowColor = color
-  ctx.shadowBlur = 14
-  ctx.fill()
-
-  ctx.beginPath()
-  ctx.arc(cx, cy, radius, 0, Math.PI * 2)
-  ctx.fillStyle = color
-  ctx.shadowBlur = 0
-  ctx.fill()
-
-  ctx.lineWidth = Math.max(2, radius * 0.18)
-  ctx.strokeStyle = 'rgba(0, 0, 0, 0.42)'
-  ctx.stroke()
   const mode = settings.keyLabelMode === 'finger-hint' ? 'english' : settings.keyLabelMode
   const label = getKeyboardLabel(mode, key.noteId, currentKeySignatureAccidentals())
-  if (settings.showKeyLabels && label) {
-    ctx.font = `700 ${Math.max(9, radius * 1.4)}px sans-serif`
-    ctx.textAlign = 'center'
-    ctx.textBaseline = 'middle'
-    ctx.lineWidth = 2
-    ctx.strokeStyle = '#111'
-    ctx.fillStyle = '#fff'
-    ctx.strokeText(label, cx, cy, radius * 2)
-    ctx.fillText(label, cx, cy, radius * 2)
-  }
-  ctx.restore()
+  drawKeyIndicatorBadge(ctx, {
+    rect,
+    variant: 'wait',
+    color,
+    label,
+    showLabel: Boolean(settings.showKeyLabels && label),
+    outlineThickness: settings.keyIndicatorOutlineThickness,
+    isWaitHighlight: true,
+  })
 }
 
 function drawNoteOverlays(ctx: CanvasRenderingContext2D) {
@@ -827,7 +805,11 @@ function drawNoteOverlays(ctx: CanvasRenderingContext2D) {
   for (const [noteId, label] of reachedLabels.value) {
     if (isKeyDisabled(noteId) || waiting.has(noteId)) continue
     const key = keys.find(item => item.noteId === noteId)
-    if (key) drawReachedNoteLabel(ctx, keyRect(key), label.text, settings.noteLabelSize, label.color)
+    if (key) {
+      drawReachedNoteLabel(ctx, keyRect(key), label.text, settings.noteLabelSize, label.color, {
+        outlineThickness: settings.keyIndicatorOutlineThickness,
+      })
+    }
   }
 }
 
@@ -954,6 +936,7 @@ watch(() => [
   settings.keyLabelMode,
   settings.keyLabelSize,
   settings.noteLabelSize,
+  settings.keyIndicatorOutlineThickness,
   settings.keyboardRangeMode,
   settings.customKeyboardRange ? `${settings.customKeyboardRange.lowNote}:${settings.customKeyboardRange.highNote}` : '',
   settings.zoomKeyboardToRange,

@@ -68,6 +68,7 @@ const exportVisuals = computed<RecordRenderVisualOptions>(() => ({
   noteLabelMode: settings.showNoteLabels ? settings.noteLabelMode : 'none',
   keyLabelSize: settings.keyLabelSize,
   noteLabelSize: settings.noteLabelSize,
+  keyIndicatorOutlineThickness: settings.keyIndicatorOutlineThickness,
   orientation: settings.recordVideoOrientation,
   videoSize: settings.recordVideoSize,
   backgroundOpacity: 0.36,

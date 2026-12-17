@@ -7,6 +7,7 @@ import { clampLeadInDuration, clampZoomPercent, clampSpeed } from '../modules/ga
 import { persistQueue } from '../modules/storage/indexedDb'
 
 import { DEFAULT_SHORTCUTS, type ShortcutCategory, type ShortcutsConfig } from '../modules/settings/defaultShortcuts'
+import { clampKeyIndicatorOutlineThickness } from '../modules/render/keyIndicatorRenderer'
 
 function updateThemeMetaColor(theme: 'dark' | 'light') {
   const meta = document.querySelector('meta[name="theme-color"]')
@@ -75,6 +76,10 @@ export const useSettingsStore = defineStore('settings', {
     setNoteLabelMode(mode: LabelMode) { this.noteLabelMode = mode; this.showNoteLabels = true; this.persist() },
     setKeyLabelSize(size: number) { this.keyLabelSize = Math.max(-10, Math.min(25, size)); this.persist() },
     setNoteLabelSize(size: number) { this.noteLabelSize = Math.max(-10, Math.min(25, size)); this.persist() },
+    setKeyIndicatorOutlineThickness(thickness: number) {
+      this.keyIndicatorOutlineThickness = clampKeyIndicatorOutlineThickness(thickness)
+      this.persist()
+    },
     setKeyboardRangeMode(mode: KeyboardRangeMode) { this.keyboardRangeMode = mode; this.persist() },
     setCustomKeyboardRange(range: KeyboardRange) {
       const lowNote = Math.max(21, Math.min(108, Math.round(Math.min(range.lowNote, range.highNote))))

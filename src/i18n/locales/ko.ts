@@ -467,6 +467,8 @@ export const ko = {
     showFingerHints: "떨어지는 노트에 손가락 번호 표시",
     visibleFingers: '표시할 손가락 번호',
     labelSize: "라벨 크기",
+    outlineThickness: "테두리 두께",
+    outlineOff: "꺼짐",
     options: {
       octaves: "옥타브(C만)",
       fingerHint: "손가락 번호(1, 2, 3, 4, 5)",

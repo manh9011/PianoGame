@@ -467,6 +467,8 @@ export const ar = {
     showFingerHints: "إظهار أرقام الأصابع على النغمات الهابطة",
     visibleFingers: 'الأصابع المعروضة',
     labelSize: "حجم التسمية",
+    outlineThickness: "سُمك الإطار",
+    outlineOff: "إيقاف",
     options: {
       octaves: "الأوكتافات (C فقط)",
       fingerHint: "أرقام الأصابع (1, 2, 3, 4, 5)",

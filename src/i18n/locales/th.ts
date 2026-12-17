@@ -467,6 +467,8 @@ export const th = {
     showFingerHints: "แสดงหมายเลขนิ้วบนโน้ตที่ตกลงมา",
     visibleFingers: 'นิ้วที่ต้องการแสดง',
     labelSize: "ขนาดป้ายกำกับ",
+    outlineThickness: "ความหนาเส้นขอบ",
+    outlineOff: "ปิด",
     options: {
       octaves: "อ็อกเทฟ (เฉพาะ C)",
       fingerHint: "หมายเลขนิ้ว (1, 2, 3, 4, 5)",

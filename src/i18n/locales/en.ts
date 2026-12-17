@@ -466,6 +466,8 @@ export const en = {
     showFingerHints: 'Show finger numbers on falling notes',
     visibleFingers: 'Fingers to show',
     labelSize: 'Label Size',
+    outlineThickness: "Outline Thickness",
+    outlineOff: "Off",
     options: {
       octaves: 'Octaves (C only)',
       fingerHint: 'Finger numbers (1, 2, 3, 4, 5)',

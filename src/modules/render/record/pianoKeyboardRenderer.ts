@@ -283,7 +283,9 @@ function drawReachedLabels({ ctx, width, height, currentUs, scene, visuals, keyS
   for (const [noteId, label] of labels) {
     const key = keyByNoteId.get(noteId)
     if (!key || isKeyDisabled(noteId, scene)) continue
-    drawReachedNoteLabel(ctx, keyRect(key, width, height), label.text, visuals.noteLabelSize, label.color)
+    drawReachedNoteLabel(ctx, keyRect(key, width, height), label.text, visuals.noteLabelSize, label.color, {
+      outlineThickness: visuals.keyIndicatorOutlineThickness,
+    })
   }
 }
 

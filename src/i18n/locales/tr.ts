@@ -467,6 +467,8 @@ export const tr = {
     showFingerHints: "Düşen notalarda parmak numaralarını göster",
     visibleFingers: 'Gösterilecek parmaklar',
     labelSize: "Etiket boyutu",
+    outlineThickness: "Kenarlık Kalınlığı",
+    outlineOff: "Kapalı",
     options: {
       octaves: "Oktavlar (yalnızca C)",
       fingerHint: "Parmak numaraları (1, 2, 3, 4, 5)",

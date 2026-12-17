@@ -467,6 +467,8 @@ export const hi = {
     showFingerHints: "गिरते नोट्स पर उँगली संख्या दिखाएँ",
     visibleFingers: 'दिखाई जाने वाली उँगलियाँ',
     labelSize: "लेबल आकार",
+    outlineThickness: "आउटलाइन मोटाई",
+    outlineOff: "बंद",
     options: {
       octaves: "ऑक्टेव (केवल C)",
       fingerHint: "उँगली संख्या (1, 2, 3, 4, 5)",
