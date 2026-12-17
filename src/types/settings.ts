@@ -46,6 +46,7 @@ export interface UserSettings {
   showNoteLabels: boolean
   showFingerHints: boolean
   showColoredFingerHints: boolean
+  directFingerEdit: boolean
   visibleFingers: number[]
   keyLabelMode: LabelMode
   noteLabelMode: LabelMode

@@ -234,6 +234,11 @@ function selectNoteLabel(value: LabelOptionValue) {
           </div>
         </div>
 
+        <div class="toggle-row">
+          <span class="toggle-label">{{ t('labelsDialog.directFingerEdit') }}</span>
+          <BaseToggle :model-value="settings.directFingerEdit" @update:model-value="(v) => settings.setDirectFingerEdit(v)" />
+        </div>
+
         <div class="toggle-row finger-filter" role="group" :aria-label="t('labelsDialog.visibleFingers')">
           <span class="toggle-label">{{ t('labelsDialog.visibleFingers') }}</span>
           <div class="finger-buttons" :class="{ square: settings.fingerBadgeShape === 'square' }">

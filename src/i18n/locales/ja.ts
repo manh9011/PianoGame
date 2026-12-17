@@ -465,6 +465,7 @@ export const ja = {
     noteLabels: "ノートラベル",
     noLabels: "ラベルなし",
     showFingerHints: "落下ノートに指番号を表示",
+    directFingerEdit: "練習中にノートをクリックして指番号を直接編集",
     visibleFingers: '表示する指番号',
     labelSize: "ラベルサイズ",
     outlineThickness: "枠線の太さ",

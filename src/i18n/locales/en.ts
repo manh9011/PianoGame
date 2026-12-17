@@ -464,6 +464,7 @@ export const en = {
     noteLabels: 'Note Labels',
     noLabels: 'No labels',
     showFingerHints: 'Show finger numbers on falling notes',
+    directFingerEdit: "Click falling notes directly to edit finger numbers",
     visibleFingers: 'Fingers to show',
     labelSize: 'Label Size',
     outlineThickness: "Outline Thickness",

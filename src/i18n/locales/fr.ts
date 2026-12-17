@@ -465,6 +465,7 @@ export const fr = {
     noteLabels: "Étiquettes des notes",
     noLabels: "Aucune étiquette",
     showFingerHints: "Afficher les numéros de doigts sur les notes descendantes",
+    directFingerEdit: "Cliquer sur les notes pour modifier les doigts directement",
     visibleFingers: 'Doigts à afficher',
     labelSize: "Taille des étiquettes",
     outlineThickness: "Épaisseur du contour",

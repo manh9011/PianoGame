@@ -465,6 +465,7 @@ export const de = {
     noteLabels: "Notenbeschriftungen",
     noLabels: "Keine Beschriftungen",
     showFingerHints: "Fingernummern auf fallenden Noten anzeigen",
+    directFingerEdit: "Noten direkt anklicken, um Fingersätze zu bearbeiten",
     visibleFingers: 'Angezeigte Finger',
     labelSize: "Beschriftungsgröße",
     outlineThickness: "Konturstärke",

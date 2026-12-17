@@ -465,6 +465,7 @@ export const es = {
     noteLabels: "Etiquetas de notas",
     noLabels: "Sin etiquetas",
     showFingerHints: "Mostrar números de dedos en las notas descendentes",
+    directFingerEdit: "Haz clic en las notas para editar los dedos directamente",
     visibleFingers: 'Dedos visibles',
     labelSize: "Tamaño de etiqueta",
     outlineThickness: "Grosor del contorno",

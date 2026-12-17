@@ -465,6 +465,7 @@ export const ru = {
     noteLabels: "Метки нот",
     noLabels: "Без меток",
     showFingerHints: "Показывать номера пальцев на падающих нотах",
+    directFingerEdit: "Нажмите на ноту, чтобы сразу изменить номер пальца",
     visibleFingers: 'Какие пальцы показывать',
     labelSize: "Размер меток",
     outlineThickness: "Толщина обводки",

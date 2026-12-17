@@ -465,6 +465,7 @@ export const nl = {
     noteLabels: "Nootlabels",
     noLabels: "Geen labels",
     showFingerHints: "Vingernummers op vallende noten tonen",
+    directFingerEdit: "Klik direct op vallende noten om vingerzetting te bewerken",
     visibleFingers: 'Zichtbare vingers',
     labelSize: "Labelgrootte",
     outlineThickness: "Randdikte",

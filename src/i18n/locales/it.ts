@@ -465,6 +465,7 @@ export const it = {
     noteLabels: "Etichette note",
     noLabels: "Nessuna etichetta",
     showFingerHints: "Mostra i numeri delle dita sulle note in caduta",
+    directFingerEdit: "Clicca sulle note per modificare direttamente le dita",
     visibleFingers: 'Dita da mostrare',
     labelSize: "Dimensione etichetta",
     outlineThickness: "Spessore contorno",

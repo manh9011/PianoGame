@@ -465,6 +465,7 @@ export const hi = {
     noteLabels: "नोट लेबल",
     noLabels: "कोई लेबल नहीं",
     showFingerHints: "गिरते नोट्स पर उँगली संख्या दिखाएँ",
+    directFingerEdit: "उंगली संख्या सीधे संपादित करने के लिए नोट्स पर क्लिक करें",
     visibleFingers: 'दिखाई जाने वाली उँगलियाँ',
     labelSize: "लेबल आकार",
     outlineThickness: "आउटलाइन मोटाई",

@@ -77,6 +77,7 @@ export const useSettingsStore = defineStore('settings', {
     setShowNoteLabels(show: boolean) { this.showNoteLabels = show; this.persist() },
     setShowFingerHints(show: boolean) { this.showFingerHints = show; this.persist() },
     setShowColoredFingerHints(show: boolean) { this.showColoredFingerHints = show; this.persist() },
+    setDirectFingerEdit(enabled: boolean) { this.directFingerEdit = enabled; this.persist() },
     setShowMyBookmarks(show: boolean) { this.showMyBookmarks = show; this.persist() },
     setShowMetadataBookmarks(show: boolean) { this.showMetadataBookmarks = show; this.persist() },
     setShowKeySignatureBookmarks(show: boolean) { this.showKeySignatureBookmarks = show; this.persist() },

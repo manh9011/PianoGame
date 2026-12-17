@@ -16,6 +16,38 @@ let cachedViewportWidth = 0
 
 export type LaidOutNote<T extends TranslatedNote = TranslatedNote> = T & { x: number; y: number; width: number; height: number }
 
+export const DEFAULT_TAP_MAX_DISTANCE_PX = 6
+export const DEFAULT_TOUCH_TAP_MAX_DISTANCE_PX = 8
+export const DEFAULT_TAP_MAX_DURATION_MS = 500
+
+export function isTapGesture(
+  startX: number,
+  startY: number,
+  endX: number,
+  endY: number,
+  durationMs = 0,
+  maxDistancePx = DEFAULT_TAP_MAX_DISTANCE_PX,
+  maxDurationMs = DEFAULT_TAP_MAX_DURATION_MS,
+): boolean {
+  if (durationMs < 0 || durationMs > maxDurationMs) return false
+  return Math.hypot(endX - startX, endY - startY) <= maxDistancePx
+}
+
+export function findNoteAtPoint<T extends { x: number; y: number; width: number; height: number }>(
+  notes: T[],
+  x: number,
+  y: number,
+): T | null {
+  for (let index = notes.length - 1; index >= 0; index -= 1) {
+    const note = notes[index]
+    const top = note.y - note.height
+    if (x >= note.x && x <= note.x + note.width && y >= top && y <= note.y) {
+      return note
+    }
+  }
+  return null
+}
+
 export function normalizeWheelDeltaY(deltaY: number, deltaMode: number, pageHeight = 600): number {
   if (deltaMode === 1) return deltaY * 33
   if (deltaMode === 2) return deltaY * (pageHeight || 600)

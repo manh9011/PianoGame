@@ -465,6 +465,7 @@ export const th = {
     noteLabels: "ป้ายกำกับโน้ต",
     noLabels: "ไม่มีป้ายกำกับ",
     showFingerHints: "แสดงหมายเลขนิ้วบนโน้ตที่ตกลงมา",
+    directFingerEdit: "คลิกที่โน้ตโดยตรงเพื่อแก้ไขเลขนิ้ว",
     visibleFingers: 'นิ้วที่ต้องการแสดง',
     labelSize: "ขนาดป้ายกำกับ",
     outlineThickness: "ความหนาเส้นขอบ",

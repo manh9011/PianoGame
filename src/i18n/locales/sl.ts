@@ -465,6 +465,7 @@ export const sl = {
     noteLabels: "Oznake not",
     noLabels: "Brez oznak",
     showFingerHints: "Pokaži številke prstov na padajočih notah",
+    directFingerEdit: "Kliknite note za neposredno urejanje prstnega reda",
     visibleFingers: 'Prikazani prsti',
     labelSize: "Velikost oznak",
     outlineThickness: "Debelina obrobe",

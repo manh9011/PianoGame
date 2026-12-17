@@ -465,6 +465,7 @@ export const zh = {
     noteLabels: "音符标签",
     noLabels: "无标签",
     showFingerHints: "在下落音符上显示指法数字",
+    directFingerEdit: "点击下落音符直接修改指法编号",
     visibleFingers: '显示哪些指法编号',
     labelSize: "标签大小",
     outlineThickness: "描边粗细",

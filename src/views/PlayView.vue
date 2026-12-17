@@ -332,7 +332,6 @@ function openFinger() {
 
 function openFingerForNote(note: SessionNote, anchor: { x: number; y: number; width: number; height: number }) {
   selectedFingerNote.value = note
-  showFingerDialog.value = true
   showFingerPicker.value = true
   const dialogWidth = 250
   const dialogHeight = 64
@@ -351,6 +350,9 @@ function openFingerForNote(note: SessionNote, anchor: { x: number; y: number; wi
 
 function closeFingerPicker() {
   showFingerPicker.value = false
+  if (!showFingerDialog.value) {
+    selectedFingerNote.value = null
+  }
 }
 
 function assignSelectedFinger(hand: 'left' | 'right', finger: number) {

@@ -465,6 +465,7 @@ export const ar = {
     noteLabels: "تسميات النغمات",
     noLabels: "بلا تسميات",
     showFingerHints: "إظهار أرقام الأصابع على النغمات الهابطة",
+    directFingerEdit: "انقر مباشرة على النغمات لتعديل أرقام الأصابع",
     visibleFingers: 'الأصابع المعروضة',
     labelSize: "حجم التسمية",
     outlineThickness: "سُمك الإطار",

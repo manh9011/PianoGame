@@ -465,6 +465,7 @@ export const ca = {
     noteLabels: "Etiquetes de notes",
     noLabels: "Sense etiquetes",
     showFingerHints: "Mostra números de dits a les notes descendents",
+    directFingerEdit: "Fes clic a les notes per editar els dits directament",
     visibleFingers: 'Dits visibles',
     labelSize: "Mida de l’etiqueta",
     outlineThickness: "Gruix del contorn",

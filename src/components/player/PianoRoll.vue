@@ -3,7 +3,18 @@ import { onBeforeUnmount, onMounted, ref } from 'vue'
 import { useI18n } from 'vue-i18n'
 import { usePlayerStore } from '../../stores/playerStore'
 import { useSettingsStore } from '../../stores/settingsStore'
-import { drawFingerBadgeOnRoll, getRollAnnotationBottom, getRollNoteLabelFontSize, layoutNotes, normalizeWheelDeltaY, resolveFingerBadgeIsSquare } from '../../modules/render/pianoRollLayout'
+import {
+  DEFAULT_TAP_MAX_DISTANCE_PX,
+  DEFAULT_TOUCH_TAP_MAX_DISTANCE_PX,
+  drawFingerBadgeOnRoll,
+  findNoteAtPoint,
+  getRollAnnotationBottom,
+  getRollNoteLabelFontSize,
+  isTapGesture,
+  layoutNotes,
+  normalizeWheelDeltaY,
+  resolveFingerBadgeIsSquare,
+} from '../../modules/render/pianoRollLayout'
 import type { LaidOutNote } from '../../modules/render/pianoRollLayout'
 import { createPianoKeys, WHITE_KEY_COUNT } from '../../modules/render/pianoGeometry'
 import { getKeyboardViewport } from '../../modules/render/keyboardRange'
@@ -48,10 +59,19 @@ let fpsFrames = 0
 let fpsLastSampleMs = performance.now()
 let lastFps = 0
 
-// Touch scroll state
+// Touch & mouse tap/drag state
+let touchStartX = 0
 let touchStartY = 0
 let touchStartUs = 0
+let touchStartMs = 0
+let touchMoved = false
 let isTouchDragging = false
+let lastTouchInteractionMs = -Infinity
+let mouseDownX = 0
+let mouseDownY = 0
+let mouseDownMs = 0
+let mouseDragged = false
+let isMouseSeeking = false
 const SCROLL_SENSITIVITY = 2.5 // microseconds per pixel
 const pianoKeys = createPianoKeys()
 // Loop edge dragging state
@@ -650,28 +670,93 @@ function drawFrame() {
   rafId = requestAnimationFrame(drawFrame)
 }
 
+function canDirectEditFinger() {
+  const session = player.session
+  if (!session || session.mode === 'performance' || props.bookmarkMode) return false
+  if (!settings.showFallingNotes || !settings.directFingerEdit) return false
+  return settings.showFingerHints || (settings.showNoteLabels && settings.noteLabelMode === 'finger-hint')
+}
+
+function canClickNotesForFingerEdit() {
+  return Boolean(props.fingerMode || canDirectEditFinger())
+}
+
+function visibleLaidOutNotes(session: NonNullable<typeof player.session>) {
+  return layoutNotes(
+    session.notes,
+    session.currentUs,
+    3.25 / (session.zoomPercent / 100),
+    logicalWidth,
+    logicalHeight,
+    sessionKeyboardViewport(session),
+  ).filter(note => visible(note))
+}
+
+function findFingerNoteAtClientPoint(clientX: number, clientY: number) {
+  const canvas = canvasRef.value
+  const session = player.session
+  if (!canvas || !session) return null
+  const rect = canvas.getBoundingClientRect()
+  const x = clientX - rect.left
+  const y = clientY - rect.top
+  const note = findNoteAtPoint(visibleLaidOutNotes(session), x, y)
+  if (!note) return null
+  const top = note.y - note.height
+  return {
+    note,
+    anchor: {
+      x: rect.left + note.x,
+      y: rect.top + top,
+      width: note.width,
+      height: note.height,
+    },
+  }
+}
+
+function trySelectFingerNoteAtClientPoint(clientX: number, clientY: number) {
+  if (!canClickNotesForFingerEdit()) return false
+  const hit = findFingerNoteAtClientPoint(clientX, clientY)
+  if (!hit) return false
+  emit('selectFingerNote', hit.note, hit.anchor)
+  return true
+}
+
 function handleTouchStart(event: TouchEvent) {
-  if (!player.canSeek || !player.session) return
+  if (!player.session) return
   if (event.touches.length !== 1) return
 
   const touch = event.touches[0]
+  lastTouchInteractionMs = performance.now()
+  touchStartX = touch.clientX
   touchStartY = touch.clientY
   touchStartUs = player.session.currentUs
-  isTouchDragging = true
-  player.blockPlaybackOutput()
+  touchStartMs = lastTouchInteractionMs
+  touchMoved = false
+  isTouchDragging = false
 }
 
 function handleTouchMove(event: TouchEvent) {
-  if (!isTouchDragging || !player.canSeek || !player.session) return
+  if (!player.session) return
   if (event.touches.length !== 1) {
     if (isTouchDragging) player.unblockPlaybackOutput()
     isTouchDragging = false
+    touchMoved = true
     return
   }
 
+  const touch = event.touches[0]
+  if (!touchMoved && !isTapGesture(touchStartX, touchStartY, touch.clientX, touch.clientY, 0, DEFAULT_TOUCH_TAP_MAX_DISTANCE_PX)) {
+    touchMoved = true
+    if (player.canSeek) {
+      isTouchDragging = true
+      player.blockPlaybackOutput()
+    }
+  }
+
+  if (!isTouchDragging || !player.canSeek) return
+
   event.preventDefault()
 
-  const touch = event.touches[0]
   const deltaY = touch.clientY - touchStartY
 
   // Kéo lên (deltaY < 0) -> tua thuận (tăng currentUs)
@@ -684,9 +769,21 @@ function handleTouchMove(event: TouchEvent) {
   player.seekToUs(targetUs)
 }
 
-function handleTouchEnd() {
+function handleTouchEnd(event: TouchEvent) {
+  const wasDragging = isTouchDragging
   if (isTouchDragging) player.unblockPlaybackOutput()
   isTouchDragging = false
+  lastTouchInteractionMs = performance.now()
+
+  if (!wasDragging && !touchMoved && event.changedTouches.length === 1) {
+    const touch = event.changedTouches[0]
+    if (
+      isTapGesture(touchStartX, touchStartY, touch.clientX, touch.clientY, lastTouchInteractionMs - touchStartMs, DEFAULT_TOUCH_TAP_MAX_DISTANCE_PX)
+      && trySelectFingerNoteAtClientPoint(touch.clientX, touch.clientY)
+    ) {
+      if (event.cancelable) event.preventDefault()
+    }
+  }
 }
 
 function getCanvasCoordinates(event: MouseEvent) {
@@ -728,10 +825,10 @@ function handleCanvasMouseMove(event: MouseEvent) {
   const edge = getHoveredLoopEdge(coords.y, session)
   if (edge) {
     canvas.style.cursor = 'ns-resize'
-  } else if (props.fingerMode) {
+  } else if (props.fingerMode || (canDirectEditFinger() && Boolean(findNoteAtPoint(visibleLaidOutNotes(session), coords.x, coords.y)))) {
     canvas.style.cursor = 'pointer'
   } else if (player.canSeek) {
-    canvas.style.cursor = isTouchDragging ? 'grabbing' : 'grab'
+    canvas.style.cursor = isMouseSeeking || isTouchDragging ? 'grabbing' : 'grab'
   } else {
     canvas.style.cursor = 'default'
   }
@@ -800,35 +897,11 @@ function handleBookmarkGapClick(event: MouseEvent) {
   return true
 }
 
-function handleFingerNoteClick(event: MouseEvent) {
-  if (!props.fingerMode) return false
-  const session = player.session
-  if (!session) return false
-  const coords = getCanvasCoordinates(event)
-  if (!coords) return false
-  const notes = layoutNotes(session.notes, session.currentUs, 3.25 / (session.zoomPercent / 100), logicalWidth, logicalHeight, sessionKeyboardViewport(session))
-    .filter(note => visible(note))
-  for (let index = notes.length - 1; index >= 0; index -= 1) {
-    const note = notes[index]
-    const top = note.y - note.height
-    if (coords.x < note.x || coords.x > note.x + note.width || coords.y < top || coords.y > note.y) continue
-    const canvas = canvasRef.value
-    const rect = canvas?.getBoundingClientRect()
-    emit('selectFingerNote', note, {
-      x: rect ? rect.left + note.x : event.clientX,
-      y: rect ? rect.top + top : event.clientY,
-      width: note.width,
-      height: note.height,
-    })
-    return true
-  }
-  return false
-}
-
 function handleMouseDown(event: MouseEvent) {
   if (event.button !== 0) return
+  if (performance.now() - lastTouchInteractionMs < 400) return
 
-  if (handleBookmarkGapClick(event) || handleFingerNoteClick(event)) {
+  if (handleBookmarkGapClick(event)) {
     event.preventDefault()
     return
   }
@@ -848,19 +921,32 @@ function handleMouseDown(event: MouseEvent) {
     return
   }
 
-  if (!player.canSeek) return
+  if (!player.canSeek && !canClickNotesForFingerEdit()) return
 
+  mouseDownX = event.clientX
+  mouseDownY = event.clientY
+  mouseDownMs = performance.now()
+  mouseDragged = false
+  isMouseSeeking = false
   touchStartY = event.clientY
   touchStartUs = session.currentUs
-  isTouchDragging = true
-  player.blockPlaybackOutput()
 
   window.addEventListener('mousemove', handleMouseMove)
   window.addEventListener('mouseup', handleMouseUp)
 }
 
 function handleMouseMove(event: MouseEvent) {
-  if (!isTouchDragging || !player.canSeek || !player.session) return
+  if (!player.session) return
+
+  if (!mouseDragged && !isTapGesture(mouseDownX, mouseDownY, event.clientX, event.clientY, 0, DEFAULT_TAP_MAX_DISTANCE_PX)) {
+    mouseDragged = true
+    if (player.canSeek) {
+      isMouseSeeking = true
+      player.blockPlaybackOutput()
+    }
+  }
+
+  if (!isMouseSeeking || !player.canSeek) return
 
   event.preventDefault()
 
@@ -874,11 +960,16 @@ function handleMouseMove(event: MouseEvent) {
   player.seekToUs(targetUs)
 }
 
-function handleMouseUp() {
-  if (isTouchDragging) player.unblockPlaybackOutput()
-  isTouchDragging = false
+function handleMouseUp(event: MouseEvent) {
+  const wasSeeking = isMouseSeeking
+  if (isMouseSeeking) player.unblockPlaybackOutput()
+  isMouseSeeking = false
   window.removeEventListener('mousemove', handleMouseMove)
   window.removeEventListener('mouseup', handleMouseUp)
+
+  if (!wasSeeking && !mouseDragged && isTapGesture(mouseDownX, mouseDownY, event.clientX, event.clientY, performance.now() - mouseDownMs, DEFAULT_TAP_MAX_DISTANCE_PX)) {
+    trySelectFingerNoteAtClientPoint(event.clientX, event.clientY)
+  }
 }
 
 onMounted(() => {
@@ -904,7 +995,7 @@ onMounted(() => {
 })
 
 onBeforeUnmount(() => {
-  if (isTouchDragging || draggingLoopEdge) player.unblockPlaybackOutput(true)
+  if (isTouchDragging || isMouseSeeking || draggingLoopEdge) player.unblockPlaybackOutput(true)
   if (rafId !== null) cancelAnimationFrame(rafId)
   resizeObserver?.disconnect()
   window.removeEventListener('resize', handleResize)

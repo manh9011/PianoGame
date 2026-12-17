@@ -465,6 +465,7 @@ export const vi = {
     noteLabels: "Nhãn nốt",
     noLabels: "Không có nhãn",
     showFingerHints: "Hiện số ngón tay trên nốt rơi",
+    directFingerEdit: "Nhấp trực tiếp vào nốt rơi để sửa số ngón tay",
     visibleFingers: 'Ngón tay hiển thị',
     labelSize: "Cỡ nhãn",
     outlineThickness: "Độ dày viền",

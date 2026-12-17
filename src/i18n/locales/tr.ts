@@ -465,6 +465,7 @@ export const tr = {
     noteLabels: "Nota etiketleri",
     noLabels: "Etiket yok",
     showFingerHints: "Düşen notalarda parmak numaralarını göster",
+    directFingerEdit: "Parmak numaralarını düzenlemek için notalara doğrudan tıklayın",
     visibleFingers: 'Gösterilecek parmaklar',
     labelSize: "Etiket boyutu",
     outlineThickness: "Kenarlık Kalınlığı",

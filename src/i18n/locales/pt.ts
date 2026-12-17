@@ -465,6 +465,7 @@ export const pt = {
     noteLabels: "Rótulos das notas",
     noLabels: "Sem rótulos",
     showFingerHints: "Mostrar números dos dedos nas notas descendentes",
+    directFingerEdit: "Clique nas notas para editar os dedos diretamente",
     visibleFingers: 'Dedos a mostrar',
     labelSize: "Tamanho do rótulo",
     outlineThickness: "Espessura do contorno",

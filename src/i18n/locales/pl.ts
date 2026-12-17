@@ -465,6 +465,7 @@ export const pl = {
     noteLabels: "Etykiety nut",
     noLabels: "Brak etykiet",
     showFingerHints: "Pokaż numery palców na spadających nutach",
+    directFingerEdit: "Klikaj nuty, aby bezpośrednio edytować palcowanie",
     visibleFingers: 'Widoczne palce',
     labelSize: "Rozmiar etykiety",
     outlineThickness: "Grubość obrysu",

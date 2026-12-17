@@ -465,6 +465,7 @@ export const ko = {
     noteLabels: "노트 라벨",
     noLabels: "라벨 없음",
     showFingerHints: "떨어지는 노트에 손가락 번호 표시",
+    directFingerEdit: "연습 중 노트를 클릭해 손가락 번호 바로 수정",
     visibleFingers: '표시할 손가락 번호',
     labelSize: "라벨 크기",
     outlineThickness: "테두리 두께",
