@@ -98,6 +98,10 @@ function selectNoteLabel(value: LabelOptionValue) {
         />
 
         <div class="slider-row">
+          <div class="slider-section-header">
+            <span class="slider-section-title">{{ t('labelsDialog.appearanceSection') }}</span>
+            <button type="button" class="reset-link" @click="settings.resetKeyLabelAppearance()">{{ t('labelsDialog.resetAppearance') }}</button>
+          </div>
           <BaseSlider
             :model-value="settings.keyIndicatorOutlineThickness"
             @update:model-value="(v: number) => settings.setKeyIndicatorOutlineThickness(v)"
@@ -107,6 +111,36 @@ function selectNoteLabel(value: LabelOptionValue) {
             :label="t('labelsDialog.outlineThickness')"
             show-value
             :format-value="(v: number) => v === 0 ? t('labelsDialog.outlineOff') : `${v}px`"
+          />
+          <BaseSlider
+            :model-value="settings.keyIndicatorSize"
+            @update:model-value="(v: number) => settings.setKeyIndicatorSize(v)"
+            :min="-6"
+            :max="12"
+            :step="1"
+            :label="t('labelsDialog.keyIndicatorSize')"
+            show-value
+            :format-value="(v: number) => v > 0 ? '+' + v : String(v)"
+          />
+          <BaseSlider
+            :model-value="settings.blackKeyIndicatorY"
+            @update:model-value="(v: number) => settings.setBlackKeyIndicatorY(v)"
+            :min="-35"
+            :max="35"
+            :step="1"
+            :label="t('labelsDialog.blackKeyYPosition')"
+            show-value
+            :format-value="(v: number) => v > 0 ? `+${v}%` : `${v}%`"
+          />
+          <BaseSlider
+            :model-value="settings.whiteKeyIndicatorY"
+            @update:model-value="(v: number) => settings.setWhiteKeyIndicatorY(v)"
+            :min="-35"
+            :max="35"
+            :step="1"
+            :label="t('labelsDialog.whiteKeyYPosition')"
+            show-value
+            :format-value="(v: number) => v > 0 ? `+${v}%` : `${v}%`"
           />
           <BaseSlider :model-value="settings.keyLabelSize" @update:model-value="(v: number) => settings.setKeyLabelSize(v)" :min="-10" :max="25" :step="1" :label="t('labelsDialog.labelSize')" show-value :format-value="(v: number) => v > 0 ? '+' + v : String(v)" />
         </div>
@@ -145,6 +179,30 @@ function selectNoteLabel(value: LabelOptionValue) {
         </div>
 
         <div class="slider-row">
+          <div class="slider-section-header">
+            <span class="slider-section-title">{{ t('labelsDialog.appearanceSection') }}</span>
+            <button type="button" class="reset-link" @click="settings.resetNoteLabelAppearance()">{{ t('labelsDialog.resetAppearance') }}</button>
+          </div>
+          <BaseSlider
+            :model-value="settings.fingerBadgeSize"
+            @update:model-value="(v: number) => settings.setFingerBadgeSize(v)"
+            :min="-6"
+            :max="12"
+            :step="1"
+            :label="t('labelsDialog.fingersSize')"
+            show-value
+            :format-value="(v: number) => v > 0 ? '+' + v : String(v)"
+          />
+          <BaseSlider
+            :model-value="settings.fingerBadgeOffsetY"
+            @update:model-value="(v: number) => settings.setFingerBadgeOffsetY(v)"
+            :min="-30"
+            :max="30"
+            :step="1"
+            :label="t('labelsDialog.fingersYPosition')"
+            show-value
+            :format-value="(v: number) => v > 0 ? `+${v}px` : `${v}px`"
+          />
           <BaseSlider :model-value="settings.noteLabelSize" @update:model-value="(v: number) => settings.setNoteLabelSize(v)" :min="-10" :max="25" :step="1" :label="t('labelsDialog.labelSize')" show-value :format-value="(v: number) => v > 0 ? '+' + v : String(v)" />
         </div>
       </div>
@@ -181,6 +239,10 @@ function selectNoteLabel(value: LabelOptionValue) {
 .finger-buttons button:focus-visible { outline: 2px solid var(--color-accent-green); outline-offset: 2px; }
 .toggle-label { color: var(--color-text-primary); font-size: 0.88rem; font-weight: 500; line-height: 1.25; }
 .slider-row { display: flex; flex-direction: column; gap: 0.55rem; padding: 0.6rem 0.75rem; border-radius: 8px; background: var(--color-bg-subtle); border: 1px solid var(--color-border-default); }
+.slider-section-header { display: flex; align-items: center; justify-content: space-between; gap: 0.5rem; }
+.slider-section-title { color: var(--color-text-muted); font-size: 0.76rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.04em; }
+.reset-link { border: 0; padding: 0.1rem 0.35rem; border-radius: 4px; background: transparent; color: var(--color-accent-green); font-size: 0.78rem; font-weight: 600; cursor: pointer; }
+.reset-link:hover { background: rgba(255, 255, 255, 0.08); }
 @media (max-width: 520px) {
   .toggles-grid { grid-template-columns: 1fr; }
 }

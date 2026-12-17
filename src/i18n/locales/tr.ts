@@ -469,6 +469,13 @@ export const tr = {
     labelSize: "Etiket boyutu",
     outlineThickness: "Kenarlık Kalınlığı",
     outlineOff: "Kapalı",
+    appearanceSection: "Boyut ve Konum",
+    resetAppearance: "Sıfırla",
+    keyIndicatorSize: "Tuş Göstergesi Boyutu",
+    blackKeyYPosition: "Siyah Tuş Y Konumu",
+    whiteKeyYPosition: "Beyaz Tuş Y Konumu",
+    fingersSize: "Parmak Boyutu",
+    fingersYPosition: "Parmak Y Konumu",
     options: {
       octaves: "Oktavlar (yalnızca C)",
       fingerHint: "Parmak numaraları (1, 2, 3, 4, 5)",

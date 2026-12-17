@@ -285,6 +285,9 @@ function drawReachedLabels({ ctx, width, height, currentUs, scene, visuals, keyS
     if (!key || isKeyDisabled(noteId, scene)) continue
     drawReachedNoteLabel(ctx, keyRect(key, width, height), label.text, visuals.noteLabelSize, label.color, {
       outlineThickness: visuals.keyIndicatorOutlineThickness,
+      sizeOffset: visuals.keyIndicatorSize,
+      blackKeyYOffset: visuals.blackKeyIndicatorY,
+      whiteKeyYOffset: visuals.whiteKeyIndicatorY,
     })
   }
 }

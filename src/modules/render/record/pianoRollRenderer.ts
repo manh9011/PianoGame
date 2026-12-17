@@ -5,7 +5,7 @@ import { fingerBadgeColor, formatKeySignature, getNoteLabel, isBlackNote, notePi
 import { drawFallingNoteSprite } from '../fallingNoteSprites'
 import { drawRollHitLine, ROLL_HIT_LINE_HEIGHT as HIT_LINE_HEIGHT } from '../hitLineRenderer'
 import { drawImpactParticlesStatelessWithSprites } from '../impactParticlesRenderer'
-import { getRollAnnotationBottom, getRollNoteLabelFontSize, layoutNotes, type LaidOutNote } from '../pianoRollLayout'
+import { drawFingerBadgeOnRoll, getRollAnnotationBottom, getRollNoteLabelFontSize, layoutNotes, type LaidOutNote } from '../pianoRollLayout'
 import { getRecordLayoutNotes, isRecordTrackVisible, type RecordLayoutNote } from './recordRenderModel'
 import type { RecordRenderImages, RecordRenderScene, RecordRenderVisualOptions } from './recordRenderModel'
 
@@ -171,28 +171,17 @@ function drawNoteBody(ctx: CanvasRenderingContext2D | OffscreenCanvasRenderingCo
 }
 
 function drawFingerBadge(ctx: CanvasRenderingContext2D | OffscreenCanvasRenderingContext2D, note: ExportLayoutNote, visuals: RecordRenderVisualOptions, bottom: number) {
-  const radius = Math.max(9, Math.min(15, note.width * 0.32))
-  const x = note.x + note.width / 2
-  const y = bottom - radius
-  const size = radius * 2
-  ctx.save()
-  ctx.fillStyle = fingerBadgeColor(note.finger, visuals.showColoredFingerHints)
-  ctx.strokeStyle = 'rgba(0,0,0,0.75)'
-  ctx.lineWidth = 2
-  ctx.beginPath()
-  if (note.fingerSource === 'manual') {
-    roundedRect(ctx, x - radius, y - radius, size, size, 3)
-  } else {
-    ctx.arc(x, y, radius, 0, Math.PI * 2)
-  }
-  ctx.fill()
-  ctx.stroke()
-  ctx.fillStyle = '#111827'
-  ctx.font = `800 ${Math.round(radius * 1.2)}px sans-serif`
-  ctx.textAlign = 'center'
-  ctx.textBaseline = 'middle'
-  ctx.fillText(String(note.finger), x, y + 0.5)
-  ctx.restore()
+  if (!note.finger) return
+  drawFingerBadgeOnRoll(ctx, {
+    x: note.x,
+    width: note.width,
+    bottom,
+    finger: note.finger,
+    isSquare: note.fingerSource === 'manual',
+    colored: visuals.showColoredFingerHints,
+    sizeOffset: visuals.fingerBadgeSize,
+    offsetY: visuals.fingerBadgeOffsetY,
+  })
 }
 
 function drawNoteLabel(ctx: CanvasRenderingContext2D | OffscreenCanvasRenderingContext2D, note: ExportLayoutNote, text: string, y: number, fontSize: number) {

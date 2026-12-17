@@ -7,7 +7,15 @@ import { clampLeadInDuration, clampZoomPercent, clampSpeed } from '../modules/ga
 import { persistQueue } from '../modules/storage/indexedDb'
 
 import { DEFAULT_SHORTCUTS, type ShortcutCategory, type ShortcutsConfig } from '../modules/settings/defaultShortcuts'
-import { clampKeyIndicatorOutlineThickness } from '../modules/render/keyIndicatorRenderer'
+import {
+  clampKeyIndicatorOutlineThickness,
+  clampKeyIndicatorSizeOffset,
+  clampKeyIndicatorYOffset,
+} from '../modules/render/keyIndicatorRenderer'
+import {
+  clampFingerBadgeOffsetY,
+  clampFingerBadgeSizeOffset,
+} from '../modules/render/pianoRollLayout'
 
 function updateThemeMetaColor(theme: 'dark' | 'light') {
   const meta = document.querySelector('meta[name="theme-color"]')
@@ -78,6 +86,40 @@ export const useSettingsStore = defineStore('settings', {
     setNoteLabelSize(size: number) { this.noteLabelSize = Math.max(-10, Math.min(25, size)); this.persist() },
     setKeyIndicatorOutlineThickness(thickness: number) {
       this.keyIndicatorOutlineThickness = clampKeyIndicatorOutlineThickness(thickness)
+      this.persist()
+    },
+    setKeyIndicatorSize(size: number) {
+      this.keyIndicatorSize = clampKeyIndicatorSizeOffset(size)
+      this.persist()
+    },
+    setBlackKeyIndicatorY(offset: number) {
+      this.blackKeyIndicatorY = clampKeyIndicatorYOffset(offset)
+      this.persist()
+    },
+    setWhiteKeyIndicatorY(offset: number) {
+      this.whiteKeyIndicatorY = clampKeyIndicatorYOffset(offset)
+      this.persist()
+    },
+    setFingerBadgeSize(size: number) {
+      this.fingerBadgeSize = clampFingerBadgeSizeOffset(size)
+      this.persist()
+    },
+    setFingerBadgeOffsetY(offsetY: number) {
+      this.fingerBadgeOffsetY = clampFingerBadgeOffsetY(offsetY)
+      this.persist()
+    },
+    resetKeyLabelAppearance() {
+      this.keyIndicatorOutlineThickness = defaultSettings.keyIndicatorOutlineThickness
+      this.keyIndicatorSize = defaultSettings.keyIndicatorSize
+      this.blackKeyIndicatorY = defaultSettings.blackKeyIndicatorY
+      this.whiteKeyIndicatorY = defaultSettings.whiteKeyIndicatorY
+      this.keyLabelSize = defaultSettings.keyLabelSize
+      this.persist()
+    },
+    resetNoteLabelAppearance() {
+      this.fingerBadgeSize = defaultSettings.fingerBadgeSize
+      this.fingerBadgeOffsetY = defaultSettings.fingerBadgeOffsetY
+      this.noteLabelSize = defaultSettings.noteLabelSize
       this.persist()
     },
     setKeyboardRangeMode(mode: KeyboardRangeMode) { this.keyboardRangeMode = mode; this.persist() },

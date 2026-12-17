@@ -76,6 +76,11 @@ export interface RecordRenderVisualOptions {
   keyLabelSize: number
   noteLabelSize: number
   keyIndicatorOutlineThickness?: number
+  keyIndicatorSize?: number
+  blackKeyIndicatorY?: number
+  whiteKeyIndicatorY?: number
+  fingerBadgeSize?: number
+  fingerBadgeOffsetY?: number
   orientation: RecordVideoOrientation
   videoSize: RecordVideoSize
   backgroundOpacity: number

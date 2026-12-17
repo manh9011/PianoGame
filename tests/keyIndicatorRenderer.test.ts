@@ -2,9 +2,16 @@ import test from 'node:test'
 import assert from 'node:assert/strict'
 import {
   clampKeyIndicatorOutlineThickness,
+  clampKeyIndicatorSizeOffset,
+  clampKeyIndicatorYOffset,
   computeKeyIndicatorGeometry,
   drawKeyIndicatorBadge,
 } from '../src/modules/render/keyIndicatorRenderer'
+import {
+  clampFingerBadgeOffsetY,
+  clampFingerBadgeSizeOffset,
+  computeFingerBadgeGeometry,
+} from '../src/modules/render/pianoRollLayout'
 
 function createMockContext() {
   const calls: { op: string; args: unknown[] }[] = []
@@ -110,4 +117,56 @@ test('computeKeyIndicatorGeometry preserves wait and reached base positions', ()
   assert.equal(waitGeom.cx, 30)
   assert.equal(waitGeom.cy, 75)
   assert.equal(reachedGeom.cy, 111)
+})
+
+test('computeKeyIndicatorGeometry applies sizeOffset and separate black/white Y offsets with safe clamping', () => {
+  assert.equal(clampKeyIndicatorSizeOffset(-20), -6)
+  assert.equal(clampKeyIndicatorSizeOffset(30), 12)
+  assert.equal(clampKeyIndicatorYOffset(-50), -35)
+  assert.equal(clampKeyIndicatorYOffset(50), 35)
+
+  const whiteDefault = computeKeyIndicatorGeometry({
+    rect: { x: 0, y: 0, width: 60, height: 150, key: { black: false } },
+    variant: 'reached',
+  })
+  const whiteAdjusted = computeKeyIndicatorGeometry({
+    rect: { x: 0, y: 0, width: 60, height: 150, key: { black: false } },
+    variant: 'reached',
+    sizeOffset: 6,
+    blackKeyYOffset: 25,
+    whiteKeyYOffset: -10,
+  })
+  assert.equal(whiteAdjusted.radius, whiteDefault.radius + 6)
+  assert.equal(Math.round(whiteAdjusted.cy), Math.round(150 * 0.64))
+
+  const blackAdjusted = computeKeyIndicatorGeometry({
+    rect: { x: 0, y: 2, width: 32, height: 95, key: { black: true } },
+    variant: 'reached',
+    blackKeyYOffset: -20,
+    whiteKeyYOffset: 25,
+  })
+  assert.equal(Math.round(blackAdjusted.cy), Math.round(2 + 95 * 0.16))
+
+  const whiteClampedLow = computeKeyIndicatorGeometry({
+    rect: { x: 0, y: 0, width: 60, height: 150, key: { black: false } },
+    variant: 'reached',
+    whiteKeyYOffset: 35,
+  })
+  assert.equal(whiteClampedLow.cy, 150 * 0.92)
+})
+
+test('computeFingerBadgeGeometry adjusts radius and vertical position cleanly', () => {
+  assert.equal(clampFingerBadgeSizeOffset(-15), -6)
+  assert.equal(clampFingerBadgeSizeOffset(20), 12)
+  assert.equal(clampFingerBadgeOffsetY(-50), -30)
+  assert.equal(clampFingerBadgeOffsetY(50), 30)
+
+  const base = computeFingerBadgeGeometry(100, 40, 200, 0, 0)
+  assert.equal(base.cx, 120)
+  assert.equal(base.radius, 12.8)
+  assert.equal(base.cy, 200 - 12.8)
+
+  const raised = computeFingerBadgeGeometry(100, 40, 200, 4, 15)
+  assert.equal(raised.radius, 16.8)
+  assert.equal(raised.cy, 200 - 16.8 - 15)
 })

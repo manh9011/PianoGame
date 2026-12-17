@@ -469,6 +469,13 @@ export const ar = {
     labelSize: "حجم التسمية",
     outlineThickness: "سُمك الإطار",
     outlineOff: "إيقاف",
+    appearanceSection: "الحجم والموضع",
+    resetAppearance: "إعادة ضبط",
+    keyIndicatorSize: "حجم مؤشر المفتاح",
+    blackKeyYPosition: "الموضع الرأسي للمفتاح الأسود",
+    whiteKeyYPosition: "الموضع الرأسي للمفتاح الأبيض",
+    fingersSize: "حجم أرقام الأصابع",
+    fingersYPosition: "الموضع الرأسي لأرقام الأصابع",
     options: {
       octaves: "الأوكتافات (C فقط)",
       fingerHint: "أرقام الأصابع (1, 2, 3, 4, 5)",

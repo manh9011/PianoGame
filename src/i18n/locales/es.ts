@@ -469,6 +469,13 @@ export const es = {
     labelSize: "Tamaño de etiqueta",
     outlineThickness: "Grosor del contorno",
     outlineOff: "No",
+    appearanceSection: "Tamaño y posición",
+    resetAppearance: "Restablecer",
+    keyIndicatorSize: "Tamaño del indicador",
+    blackKeyYPosition: "Posición Y tecla negra",
+    whiteKeyYPosition: "Posición Y tecla blanca",
+    fingersSize: "Tamaño de dedos",
+    fingersYPosition: "Posición Y de dedos",
     options: {
       octaves: "Octavas (solo C)",
       fingerHint: "Números de digitación (1, 2, 3, 4, 5)",

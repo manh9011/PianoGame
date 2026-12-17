@@ -469,6 +469,13 @@ export const ja = {
     labelSize: "ラベルサイズ",
     outlineThickness: "枠線の太さ",
     outlineOff: "オフ",
+    appearanceSection: "サイズと位置",
+    resetAppearance: "リセット",
+    keyIndicatorSize: "キー表示サイズ",
+    blackKeyYPosition: "黒鍵 Y 位置",
+    whiteKeyYPosition: "白鍵 Y 位置",
+    fingersSize: "指番号サイズ",
+    fingersYPosition: "指番号 Y 位置",
     options: {
       octaves: "オクターブ（C のみ）",
       fingerHint: "指番号（1, 2, 3, 4, 5）",

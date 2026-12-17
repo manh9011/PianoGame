@@ -469,6 +469,13 @@ export const ca = {
     labelSize: "Mida de l’etiqueta",
     outlineThickness: "Gruix del contorn",
     outlineOff: "No",
+    appearanceSection: "Mida i posició",
+    resetAppearance: "Restableix",
+    keyIndicatorSize: "Mida de l’indicador",
+    blackKeyYPosition: "Posició Y tecla negra",
+    whiteKeyYPosition: "Posició Y tecla blanca",
+    fingersSize: "Mida dels dits",
+    fingersYPosition: "Posició Y dels dits",
     options: {
       octaves: "Octaves (només C)",
       fingerHint: "Números de digitació (1, 2, 3, 4, 5)",

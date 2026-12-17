@@ -3,7 +3,11 @@ import { addActivePlaybackCounter, isPlaybackProfilerEnabled, setActivePlaybackG
 import { createPianoKeys, WHITE_KEY_COUNT } from './pianoGeometry'
 import type { KeyboardViewport } from './keyboardRange'
 import { ROLL_HIT_LINE_HEIGHT, type Canvas2DContext } from './hitLineRenderer'
-import { drawKeyIndicatorBadge, type KeyIndicatorDrawOptions } from './keyIndicatorRenderer'
+import {
+  drawKeyIndicatorBadge,
+  type KeyIndicatorDrawOptions,
+} from './keyIndicatorRenderer'
+import { fingerBadgeColor } from './pianoLabels'
 
 const keyByNoteId = new Map(createPianoKeys().map(key => [key.noteId, key]))
 const columnGeometryCache = new Map<string, { x: number; width: number }>()
@@ -23,6 +27,98 @@ export function getRollAnnotationBottom(noteY: number, viewportHeight: number) {
 
 export function getRollNoteLabelFontSize(sizeOffset: number) {
   return Math.max(6, 16 + sizeOffset * 2)
+}
+
+export function clampFingerBadgeSizeOffset(value: number | undefined): number {
+  if (value === undefined || !Number.isFinite(value)) return 0
+  return Math.max(-6, Math.min(12, Math.round(value)))
+}
+
+export function clampFingerBadgeOffsetY(value: number | undefined): number {
+  if (value === undefined || !Number.isFinite(value)) return 0
+  return Math.max(-30, Math.min(30, Math.round(value)))
+}
+
+export interface FingerBadgeGeometry {
+  cx: number
+  cy: number
+  radius: number
+  size: number
+  fontSize: number
+}
+
+export function computeFingerBadgeGeometry(
+  noteX: number,
+  noteWidth: number,
+  baseBottom: number,
+  sizeOffset = 0,
+  offsetY = 0,
+): FingerBadgeGeometry {
+  const baseRadius = Math.max(9, Math.min(15, noteWidth * 0.32))
+  const radius = Math.max(5, Math.min(28, baseRadius + clampFingerBadgeSizeOffset(sizeOffset)))
+  const cx = noteX + noteWidth / 2
+  const cy = baseBottom - radius - clampFingerBadgeOffsetY(offsetY)
+  return {
+    cx,
+    cy,
+    radius,
+    size: radius * 2,
+    fontSize: Math.max(7, Math.round(radius * 1.2)),
+  }
+}
+
+function traceRoundedSquare(ctx: Canvas2DContext, x: number, y: number, w: number, h: number, r: number) {
+  const radius = Math.max(0, Math.min(r, w / 2, h / 2))
+  ctx.moveTo(x + radius, y)
+  ctx.lineTo(x + w - radius, y)
+  ctx.quadraticCurveTo(x + w, y, x + w, y + radius)
+  ctx.lineTo(x + w, y + h - radius)
+  ctx.quadraticCurveTo(x + w, y + h, x + w - radius, y + h)
+  ctx.lineTo(x + radius, y + h)
+  ctx.quadraticCurveTo(x, y + h, x, y + h - radius)
+  ctx.lineTo(x, y + radius)
+  ctx.quadraticCurveTo(x, y, x + radius, y)
+  ctx.closePath()
+}
+
+export interface DrawFingerBadgeOptions {
+  x: number
+  width: number
+  bottom: number
+  finger: number
+  isSquare: boolean
+  colored: boolean
+  sizeOffset?: number
+  offsetY?: number
+}
+
+export function drawFingerBadgeOnRoll(ctx: Canvas2DContext, options: DrawFingerBadgeOptions): FingerBadgeGeometry {
+  const geom = computeFingerBadgeGeometry(
+    options.x,
+    options.width,
+    options.bottom,
+    options.sizeOffset,
+    options.offsetY,
+  )
+  ctx.save()
+  ctx.fillStyle = fingerBadgeColor(options.finger, options.colored)
+  ctx.strokeStyle = 'rgba(0,0,0,0.75)'
+  ctx.lineWidth = 2
+  ctx.beginPath()
+  if (options.isSquare) {
+    traceRoundedSquare(ctx, geom.cx - geom.radius, geom.cy - geom.radius, geom.size, geom.size, 3)
+  } else {
+    ctx.arc(geom.cx, geom.cy, geom.radius, 0, Math.PI * 2)
+  }
+  ctx.fill()
+  ctx.stroke()
+  ctx.fillStyle = '#111827'
+  ctx.font = `800 ${geom.fontSize}px sans-serif`
+  ctx.textAlign = 'center'
+  ctx.textBaseline = 'middle'
+  ctx.fillText(String(options.finger), geom.cx, geom.cy + 0.5)
+  ctx.restore()
+  return geom
 }
 
 export type ReachedNoteLabelOptions = Pick<

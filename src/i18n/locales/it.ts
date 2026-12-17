@@ -469,6 +469,13 @@ export const it = {
     labelSize: "Dimensione etichetta",
     outlineThickness: "Spessore contorno",
     outlineOff: "No",
+    appearanceSection: "Dimensione e posizione",
+    resetAppearance: "Ripristina",
+    keyIndicatorSize: "Dimensione indicatore",
+    blackKeyYPosition: "Posizione Y tasto nero",
+    whiteKeyYPosition: "Posizione Y tasto bianco",
+    fingersSize: "Dimensione dita",
+    fingersYPosition: "Posizione Y dita",
     options: {
       octaves: "Ottave (solo C)",
       fingerHint: "Numeri delle dita (1, 2, 3, 4, 5)",

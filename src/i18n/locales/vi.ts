@@ -469,6 +469,13 @@ export const vi = {
     labelSize: "Cỡ nhãn",
     outlineThickness: "Độ dày viền",
     outlineOff: "Tắt",
+    appearanceSection: "Kích thước & Vị trí",
+    resetAppearance: "Đặt lại",
+    keyIndicatorSize: "Cỡ chỉ báo phím",
+    blackKeyYPosition: "Vị trí dọc phím đen",
+    whiteKeyYPosition: "Vị trí dọc phím trắng",
+    fingersSize: "Cỡ số ngón tay",
+    fingersYPosition: "Vị trí dọc số ngón tay",
     options: {
       octaves: "Quãng tám (chỉ C)",
       fingerHint: "Số ngón tay (1, 2, 3, 4, 5)",

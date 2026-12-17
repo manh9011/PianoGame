@@ -468,6 +468,13 @@ export const en = {
     labelSize: 'Label Size',
     outlineThickness: "Outline Thickness",
     outlineOff: "Off",
+    appearanceSection: "Size & Position",
+    resetAppearance: "Reset",
+    keyIndicatorSize: "Key Indicator Size",
+    blackKeyYPosition: "Black Key Y Position",
+    whiteKeyYPosition: "White Key Y Position",
+    fingersSize: "Fingers Size",
+    fingersYPosition: "Fingers Y Position",
     options: {
       octaves: 'Octaves (C only)',
       fingerHint: 'Finger numbers (1, 2, 3, 4, 5)',

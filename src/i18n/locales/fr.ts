@@ -469,6 +469,13 @@ export const fr = {
     labelSize: "Taille des étiquettes",
     outlineThickness: "Épaisseur du contour",
     outlineOff: "Désactivé",
+    appearanceSection: "Taille et position",
+    resetAppearance: "Réinitialiser",
+    keyIndicatorSize: "Taille de l’indicateur",
+    blackKeyYPosition: "Position Y touche noire",
+    whiteKeyYPosition: "Position Y touche blanche",
+    fingersSize: "Taille des doigts",
+    fingersYPosition: "Position Y des doigts",
     options: {
       octaves: "Octaves (C uniquement)",
       fingerHint: "Numéros de doigté (1, 2, 3, 4, 5)",

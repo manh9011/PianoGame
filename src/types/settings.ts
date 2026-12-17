@@ -50,6 +50,11 @@ export interface UserSettings {
   keyLabelSize: number
   noteLabelSize: number
   keyIndicatorOutlineThickness: number
+  keyIndicatorSize: number
+  blackKeyIndicatorY: number
+  whiteKeyIndicatorY: number
+  fingerBadgeSize: number
+  fingerBadgeOffsetY: number
   showGrid: boolean
   showFallingNotes: boolean
   showSheetMusic: boolean

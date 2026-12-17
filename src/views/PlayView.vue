@@ -294,7 +294,7 @@ function openLabels(event?: MouseEvent) {
   closeAllDialogs()
   if (event) {
     const element = event.currentTarget as HTMLElement
-    const { popupStyle, arrowStyle, arrowPlacement } = calculatePopupPosition(element, 430, 520)
+    const { popupStyle, arrowStyle, arrowPlacement } = calculatePopupPosition(element, 430, 580)
     labelsPopupStyle.value = popupStyle
     labelsArrowStyle.value = arrowStyle
     labelsArrowPlacement.value = arrowPlacement

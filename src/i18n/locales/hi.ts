@@ -469,6 +469,13 @@ export const hi = {
     labelSize: "लेबल आकार",
     outlineThickness: "आउटलाइन मोटाई",
     outlineOff: "बंद",
+    appearanceSection: "आकार और स्थिति",
+    resetAppearance: "रीसेट",
+    keyIndicatorSize: "की संकेतक आकार",
+    blackKeyYPosition: "काली कुंजी Y स्थिति",
+    whiteKeyYPosition: "सफेद कुंजी Y स्थिति",
+    fingersSize: "उंगली संख्या आकार",
+    fingersYPosition: "उंगली संख्या Y स्थिति",
     options: {
       octaves: "ऑक्टेव (केवल C)",
       fingerHint: "उँगली संख्या (1, 2, 3, 4, 5)",

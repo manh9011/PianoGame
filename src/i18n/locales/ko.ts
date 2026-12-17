@@ -469,6 +469,13 @@ export const ko = {
     labelSize: "라벨 크기",
     outlineThickness: "테두리 두께",
     outlineOff: "꺼짐",
+    appearanceSection: "크기 및 위치",
+    resetAppearance: "초기화",
+    keyIndicatorSize: "건반 표시 크기",
+    blackKeyYPosition: "검은 건반 Y 위치",
+    whiteKeyYPosition: "흰 건반 Y 위치",
+    fingersSize: "손가락 번호 크기",
+    fingersYPosition: "손가락 번호 Y 위치",
     options: {
       octaves: "옥타브(C만)",
       fingerHint: "손가락 번호(1, 2, 3, 4, 5)",

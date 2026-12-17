@@ -3,7 +3,7 @@ import { onBeforeUnmount, onMounted, ref } from 'vue'
 import { useI18n } from 'vue-i18n'
 import { usePlayerStore } from '../../stores/playerStore'
 import { useSettingsStore } from '../../stores/settingsStore'
-import { getRollAnnotationBottom, getRollNoteLabelFontSize, layoutNotes, normalizeWheelDeltaY } from '../../modules/render/pianoRollLayout'
+import { drawFingerBadgeOnRoll, getRollAnnotationBottom, getRollNoteLabelFontSize, layoutNotes, normalizeWheelDeltaY } from '../../modules/render/pianoRollLayout'
 import type { LaidOutNote } from '../../modules/render/pianoRollLayout'
 import { createPianoKeys, WHITE_KEY_COUNT } from '../../modules/render/pianoGeometry'
 import { getKeyboardViewport } from '../../modules/render/keyboardRange'
@@ -480,28 +480,17 @@ function drawNote(ctx: CanvasRenderingContext2D, note: LaidOutNote<SessionNote>)
 }
 
 function drawFingerBadge(ctx: CanvasRenderingContext2D, note: LaidOutNote<SessionNote>, bottom: number) {
-  const radius = Math.max(9, Math.min(15, note.width * 0.32))
-  const x = note.x + note.width / 2
-  const y = bottom - radius
-  const size = radius * 2
-  ctx.save()
-  ctx.fillStyle = fingerBadgeColor(note.finger, settings.showColoredFingerHints)
-  ctx.strokeStyle = 'rgba(0,0,0,0.75)'
-  ctx.lineWidth = 2
-  ctx.beginPath()
-  if (note.fingerSource === 'manual') {
-    roundedRect(ctx, x - radius, y - radius, size, size, 3)
-  } else {
-    ctx.arc(x, y, radius, 0, Math.PI * 2)
-  }
-  ctx.fill()
-  ctx.stroke()
-  ctx.fillStyle = '#111827'
-  ctx.font = `800 ${Math.round(radius * 1.2)}px sans-serif`
-  ctx.textAlign = 'center'
-  ctx.textBaseline = 'middle'
-  ctx.fillText(String(note.finger), x, y + 0.5)
-  ctx.restore()
+  if (!note.finger) return
+  drawFingerBadgeOnRoll(ctx, {
+    x: note.x,
+    width: note.width,
+    bottom,
+    finger: note.finger,
+    isSquare: note.fingerSource === 'manual',
+    colored: settings.showColoredFingerHints,
+    sizeOffset: settings.fingerBadgeSize,
+    offsetY: settings.fingerBadgeOffsetY,
+  })
 }
 
 function drawNoteLabel(ctx: CanvasRenderingContext2D, note: LaidOutNote<SessionNote>, text: string, y: number, fontSize: number) {

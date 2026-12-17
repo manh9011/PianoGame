@@ -469,6 +469,13 @@ export const sl = {
     labelSize: "Velikost oznak",
     outlineThickness: "Debelina obrobe",
     outlineOff: "Izklopljeno",
+    appearanceSection: "Velikost in položaj",
+    resetAppearance: "Ponastavi",
+    keyIndicatorSize: "Velikost indikatorja",
+    blackKeyYPosition: "Y položaj črne tipke",
+    whiteKeyYPosition: "Y položaj bele tipke",
+    fingersSize: "Velikost prstov",
+    fingersYPosition: "Y položaj prstov",
     options: {
       octaves: "Oktave (samo C)",
       fingerHint: "Številke prstov (1, 2, 3, 4, 5)",

@@ -469,6 +469,13 @@ export const de = {
     labelSize: "Beschriftungsgröße",
     outlineThickness: "Konturstärke",
     outlineOff: "Aus",
+    appearanceSection: "Größe & Position",
+    resetAppearance: "Zurücksetzen",
+    keyIndicatorSize: "Anzeigegröße",
+    blackKeyYPosition: "Schwarze Taste Y-Position",
+    whiteKeyYPosition: "Weiße Taste Y-Position",
+    fingersSize: "Fingergröße",
+    fingersYPosition: "Finger Y-Position",
     options: {
       octaves: "Oktaven (nur C)",
       fingerHint: "Fingernummern (1, 2, 3, 4, 5)",

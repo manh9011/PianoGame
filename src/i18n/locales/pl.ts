@@ -469,6 +469,13 @@ export const pl = {
     labelSize: "Rozmiar etykiety",
     outlineThickness: "Grubość obrysu",
     outlineOff: "Wył.",
+    appearanceSection: "Rozmiar i pozycja",
+    resetAppearance: "Resetuj",
+    keyIndicatorSize: "Rozmiar wskaźnika",
+    blackKeyYPosition: "Pozycja Y czarnych klawiszy",
+    whiteKeyYPosition: "Pozycja Y białych klawiszy",
+    fingersSize: "Rozmiar palców",
+    fingersYPosition: "Pozycja Y palców",
     options: {
       octaves: "Oktawy (tylko C)",
       fingerHint: "Numery palców (1, 2, 3, 4, 5)",

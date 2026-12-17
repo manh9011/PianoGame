@@ -469,6 +469,13 @@ export const zh = {
     labelSize: "标签大小",
     outlineThickness: "描边粗细",
     outlineOff: "关闭",
+    appearanceSection: "大小与位置",
+    resetAppearance: "重置",
+    keyIndicatorSize: "琴键指示器大小",
+    blackKeyYPosition: "黑键 Y 位置",
+    whiteKeyYPosition: "白键 Y 位置",
+    fingersSize: "指法大小",
+    fingersYPosition: "指法 Y 位置",
     options: {
       octaves: "八度（仅 C）",
       fingerHint: "指法数字（1, 2, 3, 4, 5）",

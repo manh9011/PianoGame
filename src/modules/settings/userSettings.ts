@@ -3,7 +3,15 @@ import { detectLocaleFromNavigator, isSupportedLocale } from '../../i18n'
 import { STORAGE_KEYS } from './storageKeys'
 import { get, put } from '../storage/indexedDb'
 import { DEFAULT_SHORTCUTS } from './defaultShortcuts'
-import { clampKeyIndicatorOutlineThickness } from '../render/keyIndicatorRenderer'
+import {
+  clampKeyIndicatorOutlineThickness,
+  clampKeyIndicatorSizeOffset,
+  clampKeyIndicatorYOffset,
+} from '../render/keyIndicatorRenderer'
+import {
+  clampFingerBadgeOffsetY,
+  clampFingerBadgeSizeOffset,
+} from '../render/pianoRollLayout'
 
 export const defaultSettings: UserSettings = {
   locale: 'en',
@@ -23,6 +31,11 @@ export const defaultSettings: UserSettings = {
   keyLabelSize: 0,
   noteLabelSize: 0,
   keyIndicatorOutlineThickness: 0,
+  keyIndicatorSize: 0,
+  blackKeyIndicatorY: 0,
+  whiteKeyIndicatorY: 0,
+  fingerBadgeSize: 0,
+  fingerBadgeOffsetY: 0,
   showGrid: true,
   showFallingNotes: true,
   showSheetMusic: false,
@@ -112,6 +125,11 @@ function normalizeSettings(value?: Partial<UserSettings> | null): UserSettings {
     keyboardRangeMode,
     customKeyboardRange,
     keyIndicatorOutlineThickness: clampKeyIndicatorOutlineThickness(value?.keyIndicatorOutlineThickness),
+    keyIndicatorSize: clampKeyIndicatorSizeOffset(value?.keyIndicatorSize),
+    blackKeyIndicatorY: clampKeyIndicatorYOffset(value?.blackKeyIndicatorY),
+    whiteKeyIndicatorY: clampKeyIndicatorYOffset(value?.whiteKeyIndicatorY),
+    fingerBadgeSize: clampFingerBadgeSizeOffset(value?.fingerBadgeSize),
+    fingerBadgeOffsetY: clampFingerBadgeOffsetY(value?.fingerBadgeOffsetY),
   }
 }
 

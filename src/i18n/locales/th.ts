@@ -469,6 +469,13 @@ export const th = {
     labelSize: "ขนาดป้ายกำกับ",
     outlineThickness: "ความหนาเส้นขอบ",
     outlineOff: "ปิด",
+    appearanceSection: "ขนาดและตำแหน่ง",
+    resetAppearance: "รีเซ็ต",
+    keyIndicatorSize: "ขนาดตัวชี้คีย์",
+    blackKeyYPosition: "ตำแหน่ง Y คีย์ดำ",
+    whiteKeyYPosition: "ตำแหน่ง Y คีย์ขาว",
+    fingersSize: "ขนาดเลขนิ้ว",
+    fingersYPosition: "ตำแหน่ง Y เลขนิ้ว",
     options: {
       octaves: "อ็อกเทฟ (เฉพาะ C)",
       fingerHint: "หมายเลขนิ้ว (1, 2, 3, 4, 5)",

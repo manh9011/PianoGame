@@ -469,6 +469,13 @@ export const ru = {
     labelSize: "Размер меток",
     outlineThickness: "Толщина обводки",
     outlineOff: "Выкл",
+    appearanceSection: "Размер и позиция",
+    resetAppearance: "Сбросить",
+    keyIndicatorSize: "Размер индикатора",
+    blackKeyYPosition: "Позиция Y чёрных клавиш",
+    whiteKeyYPosition: "Позиция Y белых клавиш",
+    fingersSize: "Размер номеров пальцев",
+    fingersYPosition: "Позиция Y номеров пальцев",
     options: {
       octaves: "Октавы (только C)",
       fingerHint: "Номера пальцев (1, 2, 3, 4, 5)",

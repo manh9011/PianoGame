@@ -469,6 +469,13 @@ export const nl = {
     labelSize: "Labelgrootte",
     outlineThickness: "Randdikte",
     outlineOff: "Uit",
+    appearanceSection: "Grootte & positie",
+    resetAppearance: "Herstellen",
+    keyIndicatorSize: "Grootte toetsindicator",
+    blackKeyYPosition: "Zwarte toets Y-positie",
+    whiteKeyYPosition: "Witte toets Y-positie",
+    fingersSize: "Grootte vingers",
+    fingersYPosition: "Vingers Y-positie",
     options: {
       octaves: "Octaven (alleen C)",
       fingerHint: "Vingernummers (1, 2, 3, 4, 5)",

@@ -469,6 +469,13 @@ export const pt = {
     labelSize: "Tamanho do rótulo",
     outlineThickness: "Espessura do contorno",
     outlineOff: "Desativado",
+    appearanceSection: "Tamanho e posição",
+    resetAppearance: "Redefinir",
+    keyIndicatorSize: "Tamanho do indicador",
+    blackKeyYPosition: "Posição Y tecla preta",
+    whiteKeyYPosition: "Posição Y tecla branca",
+    fingersSize: "Tamanho dos dedos",
+    fingersYPosition: "Posição Y dos dedos",
     options: {
       octaves: "Oitavas (apenas C)",
       fingerHint: "Números de dedilhado (1, 2, 3, 4, 5)",
