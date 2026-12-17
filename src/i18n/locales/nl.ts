@@ -483,6 +483,13 @@ export const nl = {
       circle: "Cirkel",
       square: "Vierkant",
     },
+    keyOpacityPreview: "Toets-dekking voorbeeld",
+    opacityMode: "Dekkingsmodus",
+    opacityLevel: "Dekkingsniveau",
+    opacityModes: {
+      distance: "Op afstand",
+      arpeggio: "Op arpeggio",
+    },
     options: {
       octaves: "Octaven (alleen C)",
       fingerHint: "Vingernummers (1, 2, 3, 4, 5)",

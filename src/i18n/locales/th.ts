@@ -483,6 +483,13 @@ export const th = {
       circle: "วงกลม",
       square: "สี่เหลี่ยม",
     },
+    keyOpacityPreview: "แสดงตัวอย่างความทึบคีย์",
+    opacityMode: "โหมดความทึบ",
+    opacityLevel: "ระดับความทึบ",
+    opacityModes: {
+      distance: "ตามระยะห่าง",
+      arpeggio: "ตามอาร์เปจจิโอ",
+    },
     options: {
       octaves: "อ็อกเทฟ (เฉพาะ C)",
       fingerHint: "หมายเลขนิ้ว (1, 2, 3, 4, 5)",

@@ -483,6 +483,13 @@ export const ar = {
       circle: "دائرة",
       square: "مربع",
     },
+    keyOpacityPreview: "معاينة شفافية المفاتيح",
+    opacityMode: "وضع الشفافية",
+    opacityLevel: "مستوى الشفافية",
+    opacityModes: {
+      distance: "حسب المسافة",
+      arpeggio: "حسب الأربيجيو",
+    },
     options: {
       octaves: "الأوكتافات (C فقط)",
       fingerHint: "أرقام الأصابع (1, 2, 3, 4, 5)",

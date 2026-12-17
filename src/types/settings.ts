@@ -32,6 +32,7 @@ export type RecordVideoSize = 'sd' | 'hd' | 'fhd' | '2k' | '4k'
 export type RecordVideoOrientation = 'landscape' | 'portrait'
 export type KeyIndicatorShape = 'circle' | 'square'
 export type FingerBadgeShape = 'auto' | 'circle' | 'square'
+export type KeyOpacityPreviewMode = 'distance' | 'arpeggio'
 
 export interface UserSettings {
   locale: SupportedLocale
@@ -55,6 +56,9 @@ export interface UserSettings {
   keyIndicatorSize: number
   blackKeyIndicatorY: number
   whiteKeyIndicatorY: number
+  keyOpacityPreviewEnabled: boolean
+  keyOpacityPreviewMode: KeyOpacityPreviewMode
+  keyOpacityPreviewLevel: number
   fingerBadgeShape: FingerBadgeShape
   fingerBadgeSize: number
   fingerBadgeOffsetY: number

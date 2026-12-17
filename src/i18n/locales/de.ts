@@ -483,6 +483,13 @@ export const de = {
       circle: "Kreis",
       square: "Quadrat",
     },
+    keyOpacityPreview: "Tasten-Deckkraft-Vorschau",
+    opacityMode: "Deckkraft-Modus",
+    opacityLevel: "Deckkraft-Stufe",
+    opacityModes: {
+      distance: "Nach Abstand",
+      arpeggio: "Nach Arpeggio",
+    },
     options: {
       octaves: "Oktaven (nur C)",
       fingerHint: "Fingernummern (1, 2, 3, 4, 5)",

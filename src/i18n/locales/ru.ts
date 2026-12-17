@@ -483,6 +483,13 @@ export const ru = {
       circle: "Круг",
       square: "Квадрат",
     },
+    keyOpacityPreview: "Предпросмотр прозрачности клавиш",
+    opacityMode: "Режим прозрачности",
+    opacityLevel: "Уровень прозрачности",
+    opacityModes: {
+      distance: "По расстоянию",
+      arpeggio: "По арпеджио",
+    },
     options: {
       octaves: "Октавы (только C)",
       fingerHint: "Номера пальцев (1, 2, 3, 4, 5)",

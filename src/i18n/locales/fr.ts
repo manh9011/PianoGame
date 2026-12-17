@@ -483,6 +483,13 @@ export const fr = {
       circle: "Cercle",
       square: "Carré",
     },
+    keyOpacityPreview: "Aperçu d’opacité des touches",
+    opacityMode: "Mode d’opacité",
+    opacityLevel: "Niveau d’opacité",
+    opacityModes: {
+      distance: "Par distance",
+      arpeggio: "Par arpège",
+    },
     options: {
       octaves: "Octaves (C uniquement)",
       fingerHint: "Numéros de doigté (1, 2, 3, 4, 5)",

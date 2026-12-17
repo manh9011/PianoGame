@@ -483,6 +483,13 @@ export const es = {
       circle: "Círculo",
       square: "Cuadrado",
     },
+    keyOpacityPreview: "Vista previa de opacidad",
+    opacityMode: "Modo de opacidad",
+    opacityLevel: "Nivel de opacidad",
+    opacityModes: {
+      distance: "Por distancia",
+      arpeggio: "Por arpegio",
+    },
     options: {
       octaves: "Octavas (solo C)",
       fingerHint: "Números de digitación (1, 2, 3, 4, 5)",

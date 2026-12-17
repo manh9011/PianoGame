@@ -483,6 +483,13 @@ export const sl = {
       circle: "Krog",
       square: "Kvadrat",
     },
+    keyOpacityPreview: "Predogled prosojnosti tipk",
+    opacityMode: "Način prosojnosti",
+    opacityLevel: "Raven prosojnosti",
+    opacityModes: {
+      distance: "Po razdalji",
+      arpeggio: "Po arpeggiu",
+    },
     options: {
       octaves: "Oktave (samo C)",
       fingerHint: "Številke prstov (1, 2, 3, 4, 5)",

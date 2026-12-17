@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { computed, ref } from 'vue'
 import { useI18n } from 'vue-i18n'
-import type { FingerBadgeShape, KeyIndicatorShape, LabelMode } from '../../../types/settings'
+import type { FingerBadgeShape, KeyIndicatorShape, KeyOpacityPreviewMode, LabelMode } from '../../../types/settings'
 import { useSettingsStore } from '../../../stores/settingsStore'
 import { fingerBadgeColor } from '../../../modules/render/pianoLabels'
 import BasePopover from '../../ui/BasePopover.vue'
@@ -64,6 +64,11 @@ const keyShapeOptions = computed<{ value: KeyIndicatorShape; label: string }[]>(
   { value: 'square', label: t('labelsDialog.shapes.square') },
 ])
 
+const opacityModeOptions = computed<{ value: KeyOpacityPreviewMode; label: string }[]>(() => [
+  { value: 'distance', label: t('labelsDialog.opacityModes.distance') },
+  { value: 'arpeggio', label: t('labelsDialog.opacityModes.arpeggio') },
+])
+
 const fingerShapeOptions = computed<{ value: FingerBadgeShape; label: string }[]>(() => [
   { value: 'auto', label: t('labelsDialog.shapes.auto') },
   { value: 'circle', label: t('labelsDialog.shapes.circle') },
@@ -121,6 +126,44 @@ function selectNoteLabel(value: LabelOptionValue) {
               @click="settings.setKeyIndicatorShape(option.value)"
             >{{ option.label }}</button>
           </div>
+        </div>
+
+        <div class="preview-box">
+          <div class="preview-row">
+            <div class="preview-toggle-group">
+              <span class="toggle-label">{{ t('labelsDialog.keyOpacityPreview') }}</span>
+              <BaseToggle
+                :model-value="settings.keyOpacityPreviewEnabled"
+                @update:model-value="(v) => settings.setKeyOpacityPreviewEnabled(v)"
+              />
+            </div>
+            <div class="preview-mode-group" role="group" :aria-label="t('labelsDialog.opacityMode')">
+              <span class="preview-mode-caption">{{ t('labelsDialog.opacityMode') }}</span>
+              <div class="segmented-group">
+                <button
+                  v-for="option in opacityModeOptions"
+                  :key="option.value"
+                  type="button"
+                  class="segmented-btn"
+                  :class="{ active: settings.keyOpacityPreviewMode === option.value }"
+                  :aria-pressed="settings.keyOpacityPreviewMode === option.value"
+                  @click="settings.setKeyOpacityPreviewMode(option.value)"
+                >{{ option.label }}</button>
+              </div>
+            </div>
+          </div>
+
+          <BaseSlider
+            v-if="settings.keyOpacityPreviewEnabled"
+            :model-value="settings.keyOpacityPreviewLevel"
+            @update:model-value="(v: number) => settings.setKeyOpacityPreviewLevel(v)"
+            :min="10"
+            :max="100"
+            :step="5"
+            :label="t('labelsDialog.opacityLevel')"
+            show-value
+            :format-value="(v: number) => `${v}%`"
+          />
         </div>
 
         <div class="slider-row">
@@ -306,6 +349,11 @@ function selectNoteLabel(value: LabelOptionValue) {
 .finger-buttons button:focus-visible { outline: 2px solid var(--color-accent-green); outline-offset: 2px; }
 .toggle-label { color: var(--color-text-primary); font-size: 0.88rem; font-weight: 500; line-height: 1.25; }
 .slider-row { display: flex; flex-direction: column; gap: 0.55rem; padding: 0.6rem 0.75rem; border-radius: 8px; background: var(--color-bg-subtle); border: 1px solid var(--color-border-default); }
+.preview-box { display: flex; flex-direction: column; gap: 0.55rem; padding: 0.6rem 0.75rem; border-radius: 8px; background: var(--color-bg-subtle); border: 1px solid var(--color-border-default); }
+.preview-row { display: flex; align-items: center; justify-content: space-between; gap: 0.6rem; flex-wrap: wrap; }
+.preview-toggle-group { display: flex; align-items: center; gap: 0.55rem; }
+.preview-mode-group { display: flex; align-items: center; gap: 0.45rem; }
+.preview-mode-caption { color: var(--color-text-secondary); font-size: 0.78rem; font-weight: 600; }
 .slider-section-header { display: flex; align-items: center; justify-content: space-between; gap: 0.5rem; }
 .slider-section-title { color: var(--color-text-muted); font-size: 0.76rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.04em; }
 .reset-link { border: 0; padding: 0.1rem 0.35rem; border-radius: 4px; background: transparent; color: var(--color-accent-green); font-size: 0.78rem; font-weight: 600; cursor: pointer; }

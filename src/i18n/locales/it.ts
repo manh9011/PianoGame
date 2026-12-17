@@ -483,6 +483,13 @@ export const it = {
       circle: "Cerchio",
       square: "Quadrato",
     },
+    keyOpacityPreview: "Anteprima opacità tasti",
+    opacityMode: "Modalità opacità",
+    opacityLevel: "Livello opacità",
+    opacityModes: {
+      distance: "Per distanza",
+      arpeggio: "Per arpeggio",
+    },
     options: {
       octaves: "Ottave (solo C)",
       fingerHint: "Numeri delle dita (1, 2, 3, 4, 5)",

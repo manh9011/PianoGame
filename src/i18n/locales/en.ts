@@ -482,6 +482,13 @@ export const en = {
       circle: "Circle",
       square: "Square",
     },
+    keyOpacityPreview: "Key Opacity Preview",
+    opacityMode: "Opacity Mode",
+    opacityLevel: "Opacity Level",
+    opacityModes: {
+      distance: "By Distance",
+      arpeggio: "By Arpeggio",
+    },
     options: {
       octaves: 'Octaves (C only)',
       fingerHint: 'Finger numbers (1, 2, 3, 4, 5)',

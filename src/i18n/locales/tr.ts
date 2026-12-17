@@ -483,6 +483,13 @@ export const tr = {
       circle: "Daire",
       square: "Kare",
     },
+    keyOpacityPreview: "Tuş Opaklık Önizlemesi",
+    opacityMode: "Opaklık Modu",
+    opacityLevel: "Opaklık Düzeyi",
+    opacityModes: {
+      distance: "Mesafeye Göre",
+      arpeggio: "Arpeje Göre",
+    },
     options: {
       octaves: "Oktavlar (yalnızca C)",
       fingerHint: "Parmak numaraları (1, 2, 3, 4, 5)",

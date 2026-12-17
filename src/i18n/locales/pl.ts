@@ -483,6 +483,13 @@ export const pl = {
       circle: "Koło",
       square: "Kwadrat",
     },
+    keyOpacityPreview: "Podgląd krycia klawiszy",
+    opacityMode: "Tryb krycia",
+    opacityLevel: "Poziom krycia",
+    opacityModes: {
+      distance: "Według odległości",
+      arpeggio: "Według arpeggia",
+    },
     options: {
       octaves: "Oktawy (tylko C)",
       fingerHint: "Numery palców (1, 2, 3, 4, 5)",

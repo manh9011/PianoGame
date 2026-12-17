@@ -483,6 +483,13 @@ export const ja = {
       circle: "丸形",
       square: "四角形",
     },
+    keyOpacityPreview: "鍵盤不透明度プレビュー",
+    opacityMode: "不透明度モード",
+    opacityLevel: "不透明度レベル",
+    opacityModes: {
+      distance: "距離順",
+      arpeggio: "アルペジオ順",
+    },
     options: {
       octaves: "オクターブ（C のみ）",
       fingerHint: "指番号（1, 2, 3, 4, 5）",

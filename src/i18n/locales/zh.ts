@@ -483,6 +483,13 @@ export const zh = {
       circle: "圆形",
       square: "方形",
     },
+    keyOpacityPreview: "琴键透明度预览",
+    opacityMode: "透明度模式",
+    opacityLevel: "透明度级别",
+    opacityModes: {
+      distance: "按距离",
+      arpeggio: "按琶音",
+    },
     options: {
       octaves: "八度（仅 C）",
       fingerHint: "指法数字（1, 2, 3, 4, 5）",

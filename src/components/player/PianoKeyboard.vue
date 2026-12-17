@@ -12,6 +12,7 @@ import { TRACK_INVISIBLE_COLOR } from '../../modules/game/trackProperties'
 import { getKeyboardRange, getKeyboardViewport, isNoteInRange, type KeyboardRange } from '../../modules/render/keyboardRange'
 import { drawKeyboardHitLine, keyboardWhiteKeyTopOffset } from '../../modules/render/hitLineRenderer'
 import { drawKeyIndicatorBadge } from '../../modules/render/keyIndicatorRenderer'
+import { computeUpcomingKeyPreviews, type UpcomingKeyPreviewItem } from '../../modules/render/upcomingKeyPreview'
 import { createSpriteCanvas } from '../../modules/render/canvasSpriteCache'
 import type { Hand, SessionNote } from '../../modules/game/playSession'
 
@@ -33,6 +34,7 @@ const props = defineProps<{
 }>()
 
 const keys = createPianoKeys()
+const keyByNoteId = new Map(keys.map(k => [k.noteId, k]))
 const whiteKeys = keys.filter(k => !k.black)
 const blackKeys = keys.filter(k => k.black)
 const player = usePlayerStore()
@@ -792,6 +794,45 @@ function drawMelodyWaitHighlight(ctx: CanvasRenderingContext2D, key: PianoKey, n
   })
 }
 
+function currentUpcomingPreviews(waitingNoteIds?: Set<number>): UpcomingKeyPreviewItem[] {
+  const session = player.session
+  if (!session || !settings.keyOpacityPreviewEnabled || !settings.showFallingNotes || session.finished) return []
+  const exclude = new Set<number>(reachedLabels.value.keys())
+  if (waitingNoteIds) {
+    for (const noteId of waitingNoteIds) exclude.add(noteId)
+  }
+  for (const noteId of session.activeNotes) exclude.add(noteId)
+  for (const noteId of session.autoActiveNotes) exclude.add(noteId)
+
+  const windowUs = 3_250_000 / (session.zoomPercent / 100)
+  return computeUpcomingKeyPreviews({
+    notes: session.notes,
+    tracks: session.tracks,
+    handSelection: session.handSelection,
+    mode: session.mode,
+    currentUs: session.currentUs,
+    windowUs,
+    tempoMap: session.tempoMap,
+    keyboardRange: keyboardRange.value,
+    previewMode: settings.keyOpacityPreviewMode,
+    opacityLevel: settings.keyOpacityPreviewLevel,
+    excludeNoteIds: exclude,
+  })
+}
+
+function previewIndicatorLabel(item: UpcomingKeyPreviewItem, accidentals: number): string | null {
+  if (settings.keyLabelMode === 'finger-hint') {
+    return item.finger && settings.visibleFingers.includes(item.finger) ? String(item.finger) : null
+  }
+  if (settings.showKeyLabels) {
+    return getKeyboardLabel(settings.keyLabelMode, item.noteId, accidentals)
+  }
+  if (settings.showNoteLabels) {
+    return getNoteLabel(settings.noteLabelMode, item.noteId, accidentals, item.finger, settings.visibleFingers)
+  }
+  return null
+}
+
 function drawNoteOverlays(ctx: CanvasRenderingContext2D) {
   const session = player.session
   if (!session) return
@@ -800,15 +841,41 @@ function drawNoteOverlays(ctx: CanvasRenderingContext2D) {
     const chord = collectChordAtStart(session.notes, session.tracks, session.handSelection, session.currentUs, session)
     for (const note of chord) {
       if (waiting.has(note.noteId) || isKeyDisabled(note.noteId) || (settings.waitModeRolledChords && session.melodyWaitLatchedNoteIds.has(note.id))) continue
-      const key = keys.find(item => item.noteId === note.noteId)
+      const key = keyByNoteId.get(note.noteId)
       if (!key) continue
       waiting.add(note.noteId)
       drawMelodyWaitHighlight(ctx, key, note)
     }
   }
+  const upcoming = currentUpcomingPreviews(waiting)
+  if (upcoming.length) {
+    const accidentals = currentKeySignatureAccidentals()
+    // Draw lower-opacity / later steps first so immediate notes stay visually dominant
+    for (let index = upcoming.length - 1; index >= 0; index -= 1) {
+      const item = upcoming[index]
+      if (isKeyDisabled(item.noteId) || active(item.noteId)) continue
+      const key = keyByNoteId.get(item.noteId)
+      if (!key) continue
+      const label = previewIndicatorLabel(item, accidentals)
+      drawKeyIndicatorBadge(ctx, {
+        rect: keyRect(key),
+        variant: 'preview',
+        color: item.color,
+        label,
+        showLabel: Boolean(label),
+        labelSizeOffset: settings.noteLabelSize,
+        outlineThickness: settings.keyIndicatorOutlineThickness,
+        shape: settings.keyIndicatorShape,
+        sizeOffset: settings.keyIndicatorSize,
+        blackKeyYOffset: settings.blackKeyIndicatorY,
+        whiteKeyYOffset: settings.whiteKeyIndicatorY,
+        alpha: item.alpha,
+      })
+    }
+  }
   for (const [noteId, label] of reachedLabels.value) {
     if (isKeyDisabled(noteId) || waiting.has(noteId)) continue
-    const key = keys.find(item => item.noteId === noteId)
+    const key = keyByNoteId.get(noteId)
     if (key) {
       drawReachedNoteLabel(ctx, keyRect(key), label.text, settings.noteLabelSize, label.color, {
         outlineThickness: settings.keyIndicatorOutlineThickness,
@@ -919,11 +986,16 @@ function keyboardVisualKey() {
     ? Math.round(freePlay.viewUs ?? freePlay.recordingDurationUs)
     : ''
 
+  const upcomingKey = settings.keyOpacityPreviewEnabled && settings.showFallingNotes && !session.finished
+    ? currentUpcomingPreviews().map(item => `${item.noteId}:${Math.round(item.alpha * 25)}`).join(';')
+    : ''
+
   return [
     session.keyboardVisualVersion,
     session.melodyWaitNoteId,
     settings.waitModeRolledChords ? session.melodyWaitLatchedNoteIds.size : 0,
     [...reachedLabels.value].map(([id, label]) => `${id}:${label.text}:${label.color}`).join(';'),
+    upcomingKey,
     props.previewActiveFromTimeline ? Math.round(session.currentUs) : '',
     freePlayKey,
     settings.keyLabelMode === 'finger-hint' ? session.fingeringVersion : 0,
@@ -949,6 +1021,10 @@ watch(() => [
   settings.keyIndicatorSize,
   settings.blackKeyIndicatorY,
   settings.whiteKeyIndicatorY,
+  settings.keyOpacityPreviewEnabled,
+  settings.keyOpacityPreviewMode,
+  settings.keyOpacityPreviewLevel,
+  settings.showFallingNotes,
   settings.keyboardRangeMode,
   settings.customKeyboardRange ? `${settings.customKeyboardRange.lowNote}:${settings.customKeyboardRange.highNote}` : '',
   settings.zoomKeyboardToRange,

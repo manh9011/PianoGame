@@ -483,6 +483,13 @@ export const ko = {
       circle: "원형",
       square: "사각형",
     },
+    keyOpacityPreview: "건반 투명도 미리보기",
+    opacityMode: "투명도 모드",
+    opacityLevel: "투명도 수준",
+    opacityModes: {
+      distance: "거리순",
+      arpeggio: "아르페지오순",
+    },
     options: {
       octaves: "옥타브(C만)",
       fingerHint: "손가락 번호(1, 2, 3, 4, 5)",

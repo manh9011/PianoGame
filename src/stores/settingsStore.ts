@@ -1,7 +1,7 @@
 import { acceptHMRUpdate, defineStore } from 'pinia'
 import type { SupportedLocale } from '../i18n'
 import { setI18nLocale } from '../i18n'
-import type { FingerBadgeShape, KeyIndicatorShape, LabelMode, KeyboardRange, KeyboardRangeMode, RecordVideoOrientation, RecordVideoSize, UserSettings } from '../types/settings'
+import type { FingerBadgeShape, KeyIndicatorShape, KeyOpacityPreviewMode, LabelMode, KeyboardRange, KeyboardRangeMode, RecordVideoOrientation, RecordVideoSize, UserSettings } from '../types/settings'
 import { loadSettings, saveSettings, defaultSettings } from '../modules/settings/userSettings'
 import { clampLeadInDuration, clampZoomPercent, clampSpeed } from '../modules/game/playSession'
 import { persistQueue } from '../modules/storage/indexedDb'
@@ -16,6 +16,7 @@ import {
   clampFingerBadgeOffsetY,
   clampFingerBadgeSizeOffset,
 } from '../modules/render/pianoRollLayout'
+import { clampKeyOpacityPreviewLevel } from '../modules/render/upcomingKeyPreview'
 
 function updateThemeMetaColor(theme: 'dark' | 'light') {
   const meta = document.querySelector('meta[name="theme-color"]')
@@ -102,6 +103,18 @@ export const useSettingsStore = defineStore('settings', {
     },
     setWhiteKeyIndicatorY(offset: number) {
       this.whiteKeyIndicatorY = clampKeyIndicatorYOffset(offset)
+      this.persist()
+    },
+    setKeyOpacityPreviewEnabled(enabled: boolean) {
+      this.keyOpacityPreviewEnabled = enabled
+      this.persist()
+    },
+    setKeyOpacityPreviewMode(mode: KeyOpacityPreviewMode) {
+      this.keyOpacityPreviewMode = mode === 'arpeggio' ? 'arpeggio' : 'distance'
+      this.persist()
+    },
+    setKeyOpacityPreviewLevel(level: number) {
+      this.keyOpacityPreviewLevel = clampKeyOpacityPreviewLevel(level)
       this.persist()
     },
     setFingerBadgeShape(shape: FingerBadgeShape) {

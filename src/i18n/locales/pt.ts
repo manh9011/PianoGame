@@ -483,6 +483,13 @@ export const pt = {
       circle: "Círculo",
       square: "Quadrado",
     },
+    keyOpacityPreview: "Prévia de opacidade das teclas",
+    opacityMode: "Modo de opacidade",
+    opacityLevel: "Nível de opacidade",
+    opacityModes: {
+      distance: "Por distância",
+      arpeggio: "Por arpejo",
+    },
     options: {
       octaves: "Oitavas (apenas C)",
       fingerHint: "Números de dedilhado (1, 2, 3, 4, 5)",

@@ -483,6 +483,13 @@ export const vi = {
       circle: "Tròn",
       square: "Vuông",
     },
+    keyOpacityPreview: "Xem trước độ mờ phím",
+    opacityMode: "Chế độ độ mờ",
+    opacityLevel: "Mức độ mờ",
+    opacityModes: {
+      distance: "Theo khoảng cách",
+      arpeggio: "Theo rải hợp âm",
+    },
     options: {
       octaves: "Quãng tám (chỉ C)",
       fingerHint: "Số ngón tay (1, 2, 3, 4, 5)",

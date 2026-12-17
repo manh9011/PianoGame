@@ -1,4 +1,4 @@
-import type { FingerBadgeShape, KeyIndicatorShape, UserSettings } from '../../types/settings'
+import type { FingerBadgeShape, KeyIndicatorShape, KeyOpacityPreviewMode, UserSettings } from '../../types/settings'
 import { detectLocaleFromNavigator, isSupportedLocale } from '../../i18n'
 import { STORAGE_KEYS } from './storageKeys'
 import { get, put } from '../storage/indexedDb'
@@ -12,6 +12,7 @@ import {
   clampFingerBadgeOffsetY,
   clampFingerBadgeSizeOffset,
 } from '../render/pianoRollLayout'
+import { clampKeyOpacityPreviewLevel } from '../render/upcomingKeyPreview'
 
 export const defaultSettings: UserSettings = {
   locale: 'en',
@@ -35,6 +36,9 @@ export const defaultSettings: UserSettings = {
   keyIndicatorSize: 0,
   blackKeyIndicatorY: 0,
   whiteKeyIndicatorY: 0,
+  keyOpacityPreviewEnabled: false,
+  keyOpacityPreviewMode: 'distance',
+  keyOpacityPreviewLevel: 60,
   fingerBadgeShape: 'auto',
   fingerBadgeSize: 0,
   fingerBadgeOffsetY: 0,
@@ -110,6 +114,10 @@ function normalizeFingerBadgeShape(value: unknown): FingerBadgeShape {
   return value === 'circle' || value === 'square' ? value : 'auto'
 }
 
+function normalizeKeyOpacityPreviewMode(value: unknown): KeyOpacityPreviewMode {
+  return value === 'arpeggio' ? 'arpeggio' : 'distance'
+}
+
 function normalizeSettings(value?: Partial<UserSettings> | null): UserSettings {
   const locale = isSupportedLocale(value?.locale) ? value.locale : detectLocaleFromNavigator()
   const shortcuts = normalizeShortcuts(value?.shortcuts)
@@ -139,6 +147,9 @@ function normalizeSettings(value?: Partial<UserSettings> | null): UserSettings {
     keyIndicatorSize: clampKeyIndicatorSizeOffset(value?.keyIndicatorSize),
     blackKeyIndicatorY: clampKeyIndicatorYOffset(value?.blackKeyIndicatorY),
     whiteKeyIndicatorY: clampKeyIndicatorYOffset(value?.whiteKeyIndicatorY),
+    keyOpacityPreviewEnabled: Boolean(value?.keyOpacityPreviewEnabled),
+    keyOpacityPreviewMode: normalizeKeyOpacityPreviewMode(value?.keyOpacityPreviewMode),
+    keyOpacityPreviewLevel: clampKeyOpacityPreviewLevel(value?.keyOpacityPreviewLevel),
     fingerBadgeShape: normalizeFingerBadgeShape(value?.fingerBadgeShape),
     fingerBadgeSize: clampFingerBadgeSizeOffset(value?.fingerBadgeSize),
     fingerBadgeOffsetY: clampFingerBadgeOffsetY(value?.fingerBadgeOffsetY),
