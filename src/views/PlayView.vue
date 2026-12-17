@@ -36,6 +36,15 @@ import FingerDialog from '../components/player/dialogs/FingerDialog.vue'
 import FingerPickerDialog from '../components/player/dialogs/FingerPickerDialog.vue'
 import { freezePlaybackProfiler, resumePlaybackProfiler, setPlaybackProfilerMode, type PlaybackProfilerSnapshot } from '../modules/perf/playbackProfiler'
 import type { HandSizePreset } from '../modules/fingering/fingeringTypes'
+import {
+  buildFingeringBackupFileName,
+  checkBackupSongMatch,
+  createFingeringBackup,
+  FingeringBackupError,
+  matchBackupAssignmentsToNotes,
+  parseFingeringBackup,
+  serializeFingeringBackup,
+} from '../modules/fingering/fingeringBackup'
 
 import { useShortcuts } from '../composables/useShortcuts'
 
@@ -82,6 +91,11 @@ const sheetReady = ref(!settings.showSheetMusic)
 const shouldStartAfterSheetReady = ref(false)
 const wasPlayingBeforeSheetLoad = ref(false)
 const songTitleIntroStarted = ref(false)
+const hasAnyAssignedFinger = computed(() => {
+  const session = player.session
+  void session?.fingeringVersion
+  return Boolean(session?.notes.some(note => note.finger && (note.hand === 'left' || note.hand === 'right')))
+})
 const leadInUs = computed(() => (player.session?.leadInDuration ?? settings.leadInDuration) * 1_000_000)
 if (window.location.search.includes('perf=1') || window.location.hash.includes('perf=1')) {
   settings.patchSettings({ advancedEnableDebugOverlay: true })
@@ -397,6 +411,66 @@ async function clearAllFingers() {
     selectedFingerNote.value = { ...selectedFingerNote.value, finger: null, fingerSource: undefined, fingerCost: undefined }
   }
   toast.showSuccess(t('fingerDialog.clearAllSuccess'))
+}
+
+function exportFingers() {
+  const session = player.session
+  const song = player.song
+  if (!session || !song) return
+  const backup = createFingeringBackup(song, session.notes, fingerHandSize.value)
+  if (!backup.assignments.length) {
+    toast.showError(t('fingerDialog.exportEmpty'))
+    return
+  }
+  const content = serializeFingeringBackup(backup)
+  const blob = new Blob([content], { type: 'application/json' })
+  const link = document.createElement('a')
+  const url = URL.createObjectURL(blob)
+  link.href = url
+  link.download = buildFingeringBackupFileName(song.title)
+  link.click()
+  URL.revokeObjectURL(url)
+  toast.showSuccess(t('fingerDialog.exportSuccess', { count: backup.assignments.length }))
+}
+
+async function importFingersFile(file: File) {
+  const session = player.session
+  const song = player.song
+  if (!session || !song) return
+  try {
+    const rawText = await file.text()
+    const backup = parseFingeringBackup(rawText)
+    const matchKind = checkBackupSongMatch(backup, song)
+    if (matchKind === 'mismatch') {
+      const confirmed = await confirm({
+        message: t('fingerDialog.importMismatchConfirm', { songTitle: backup.songTitle }),
+        confirmLabel: t('common.continue'),
+        cancelLabel: t('common.cancel'),
+      })
+      if (!confirmed) return
+    }
+
+    const result = matchBackupAssignmentsToNotes(backup, session.notes)
+    if (!result.matched.length) {
+      toast.showError(t('fingerDialog.importNoMatch'))
+      return
+    }
+
+    const nextHandSize = backup.handSize ?? fingerHandSize.value
+    if (backup.handSize) fingerHandSize.value = backup.handSize
+    player.applyImportedFingering(result.matched, nextHandSize)
+    if (selectedFingerNote.value) {
+      const updated = player.session?.notes.find(n => n.id === selectedFingerNote.value?.id) ?? null
+      selectedFingerNote.value = updated
+    }
+    toast.showSuccess(t('fingerDialog.importSuccess', { matched: result.matched.length, total: backup.assignments.length }))
+  } catch (error) {
+    if (error instanceof FingeringBackupError && error.code === 'EMPTY_ASSIGNMENTS') {
+      toast.showError(t('fingerDialog.exportEmpty'))
+      return
+    }
+    toast.showError(t('fingerDialog.importInvalidFile'))
+  }
 }
 
 function openSettings(event?: MouseEvent) {
@@ -862,9 +936,12 @@ watch(() => player.stats, stats => {
       <FingerDialog
         :show="showFingerDialog"
         :hand-size="fingerHandSize"
+        :has-any-finger="hasAnyAssignedFinger"
         @select-hand-size="fingerHandSize = $event"
         @clear-all-fingers="clearAllFingers"
         @auto-assign="autoAssignFingers"
+        @export-fingers="exportFingers"
+        @import-fingers-file="importFingersFile"
       />
     </div>
     <FingerPickerDialog

@@ -1,5 +1,6 @@
 import { acceptHMRUpdate, defineStore } from 'pinia'
 import type { SongMetadata } from '../types/song'
+import type { StoredFingeringAssignment } from '../types/profile'
 import { base64ToBuffer, loadSongMidiData, loadSongMusicXmlData, loadSongCompressedMusicXmlData } from '../modules/library/songLibrary'
 import { parseMidi } from '../modules/midi/midiParser'
 import { translateControlChanges, translateNotes } from '../modules/midi/midiNoteTranslator'
@@ -1369,6 +1370,32 @@ export const usePlayerStore = defineStore('player', {
       }))
       markFingeringChanged(session)
       persistSessionFingering(this.song?.id, session)
+    },
+    applyImportedFingering(assignments: StoredFingeringAssignment[], handSize?: HandSizePreset) {
+      const session = this.session
+      if (!session) return
+      const byNoteId = new Map(assignments.map(assignment => [assignment.noteId, assignment]))
+      session.notes = session.notes.map(note => {
+        const imported = byNoteId.get(note.id)
+        const finger = toFingerNumber(imported?.finger)
+        if (!imported || !finger) {
+          return {
+            ...note,
+            finger: null,
+            fingerSource: undefined,
+            fingerCost: undefined,
+          }
+        }
+        return {
+          ...note,
+          hand: imported.hand,
+          finger,
+          fingerSource: imported.source,
+          fingerCost: undefined,
+        }
+      })
+      markFingeringChanged(session)
+      persistSessionFingering(this.song?.id, session, handSize)
     },
     async autoAssignFingers(handSize: HandSizePreset = 'M') {
       const session = this.session

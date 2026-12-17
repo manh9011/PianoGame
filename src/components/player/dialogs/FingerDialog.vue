@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { computed } from 'vue'
+import { computed, ref } from 'vue'
 import { useI18n } from 'vue-i18n'
 import { usePlayerStore } from '../../../stores/playerStore'
 import { handSizeInfo } from '../../../modules/fingering/pianoFingering'
@@ -10,6 +10,7 @@ import BaseSelect from '../../ui/BaseSelect.vue'
 interface Props {
   show: boolean
   handSize: HandSizePreset
+  hasAnyFinger?: boolean
 }
 
 const props = defineProps<Props>()
@@ -17,10 +18,24 @@ const emit = defineEmits<{
   selectHandSize: [size: HandSizePreset]
   clearAllFingers: []
   autoAssign: []
+  exportFingers: []
+  importFingersFile: [file: File]
 }>()
 
 const { t } = useI18n()
 const player = usePlayerStore()
+const importInputRef = ref<HTMLInputElement | null>(null)
+
+function triggerImport() {
+  importInputRef.value?.click()
+}
+
+function handleFileChange(event: Event) {
+  const input = event.target as HTMLInputElement
+  const file = input.files?.[0]
+  input.value = ''
+  if (file) emit('importFingersFile', file)
+}
 
 function sizeDescription(size: HandSizePreset) {
   const info = handSizeInfo(size)
@@ -38,10 +53,37 @@ const handSizeOptions = computed(() => HAND_SIZE_PRESETS.map(size => ({
     <section v-if="show" class="finger-dialog" @click.stop>
       <div class="top-section control-box">
         <p class="hint">{{ t('fingerDialog.pickNoteHint') }}</p>
-        <BaseButton variant="danger" :disabled="player.fingeringGenerating" @click="emit('clearAllFingers')">
-          <i class="fas fa-trash"></i>
-          {{ t('fingerDialog.clearAllFingers') }}
-        </BaseButton>
+        <div class="top-actions">
+          <BaseButton
+            variant="secondary"
+            :disabled="player.fingeringGenerating || !hasAnyFinger"
+            :title="t('fingerDialog.exportFingersTooltip')"
+            @click="emit('exportFingers')"
+          >
+            <i class="fas fa-download"></i>
+            {{ t('fingerDialog.exportFingers') }}
+          </BaseButton>
+          <BaseButton
+            variant="secondary"
+            :disabled="player.fingeringGenerating"
+            :title="t('fingerDialog.importFingersTooltip')"
+            @click="triggerImport"
+          >
+            <i class="fas fa-upload"></i>
+            {{ t('fingerDialog.importFingers') }}
+          </BaseButton>
+          <BaseButton variant="danger" :disabled="player.fingeringGenerating" @click="emit('clearAllFingers')">
+            <i class="fas fa-trash"></i>
+            {{ t('fingerDialog.clearAllFingers') }}
+          </BaseButton>
+        </div>
+        <input
+          ref="importInputRef"
+          type="file"
+          accept=".json,application/json"
+          class="hidden-file-input"
+          @change="handleFileChange"
+        />
       </div>
 
       <div class="assist-section control-box">
@@ -91,7 +133,9 @@ const handSizeOptions = computed(() => HAND_SIZE_PRESETS.map(size => ({
   border: 1px solid var(--color-border-default);
   box-shadow: var(--shadow-md);
 }
-.top-section { justify-content: space-between; }
+.top-section { justify-content: space-between; flex-wrap: wrap; }
+.top-actions { display: flex; align-items: center; gap: 0.45rem; flex-wrap: wrap; }
+.hidden-file-input { display: none; }
 .assist-section { justify-content: flex-end; }
 .size-section { display: flex; flex-direction: column; align-items: stretch; gap: 0.25rem; min-width: 220px; }
 .hand-size-row { display: flex; align-items: center; gap: 0.55rem; }
