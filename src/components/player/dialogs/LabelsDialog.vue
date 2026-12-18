@@ -367,9 +367,9 @@ function selectNoteLabel(value: LabelOptionValue) {
 .toggle-label { color: var(--color-text-primary); font-size: 0.88rem; font-weight: 500; line-height: 1.25; }
 .slider-row { display: flex; flex-direction: column; gap: 0.55rem; padding: 0.6rem 0.75rem; border-radius: 8px; background: var(--color-bg-subtle); border: 1px solid var(--color-border-default); }
 .preview-box { display: flex; flex-direction: column; gap: 0.55rem; padding: 0.6rem 0.75rem; border-radius: 8px; background: var(--color-bg-subtle); border: 1px solid var(--color-border-default); }
-.preview-row { display: flex; align-items: center; justify-content: space-between; gap: 0.6rem; flex-wrap: wrap; }
-.preview-toggle-group { display: flex; align-items: center; gap: 0.55rem; }
-.preview-mode-group { display: flex; align-items: center; gap: 0.45rem; }
+.preview-row { display: flex; flex-direction: column; gap: 0.5rem; }
+.preview-toggle-group { width: 100%; display: flex; align-items: center; justify-content: space-between; gap: 0.75rem; }
+.preview-mode-group { width: 100%; display: flex; align-items: center; justify-content: space-between; gap: 0.75rem; }
 .preview-mode-caption { color: var(--color-text-secondary); font-size: 0.78rem; font-weight: 600; }
 .slider-section-header { display: flex; align-items: center; justify-content: space-between; gap: 0.5rem; }
 .slider-section-title { color: var(--color-text-muted); font-size: 0.76rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.04em; }
