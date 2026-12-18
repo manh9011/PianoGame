@@ -7,7 +7,7 @@ import { translateControlChanges, translateNotes } from '../modules/midi/midiNot
 import type { MidiBookmarkSource } from '../modules/midi/midiTypes'
 import { buildTempoMap, pulseToMicroseconds } from '../modules/midi/midiTempo'
 import { createDefaultTrackProperties, isTrackRoleComplete, resolveTrackModeForSession, roleToHandAssignment, TRACK_ROLE_COLORS, type TrackMode, type TrackProperties, type TrackRole } from '../modules/game/trackProperties'
-import { PLAY_MODE_CONFIGS, clampLeadInDuration, clampZoomPercent, clampSpeed, createBackgroundScores, createPlaySession, type BackgroundScoreHand, type ConfigureSessionOptions, type FailureReason, type LoopState, type PlaySession, type SessionNote } from '../modules/game/playSession'
+import { PLAY_MODE_CONFIGS, clampLeadInDuration, clampOctaveShift, clampZoomPercent, clampSpeed, createBackgroundScores, createPlaySession, type BackgroundScoreHand, type ConfigureSessionOptions, type FailureReason, type LoopState, type PlaySession, type SessionNote } from '../modules/game/playSession'
 import { getKeyboardRange } from '../modules/render/keyboardRange'
 import { getKeySignatureAccidentals } from '../modules/render/pianoLabels'
 import { MidiPlayerClock } from '../modules/midi/midiPlayerClock'
@@ -208,6 +208,7 @@ function markFingeringChanged(session: PlaySession) {
 
 function clearActiveNoteMetadata(session: PlaySession) {
   session.activeNotes.clear()
+  session.activeNotePlayableIds.clear()
   session.activeNoteHands.clear()
   session.activeNoteTrackIds.clear()
   session.activeNotePressCounts.clear()
@@ -947,6 +948,7 @@ export const usePlayerStore = defineStore('player', {
       this.inputSynth.allNotesOff()
       if (this.session) {
         this.session.activeNotes.clear()
+        this.session.activeNotePlayableIds.clear()
         this.session.activeNoteHands.clear()
         this.session.activeNoteTrackIds.clear()
         this.session.activeNotePressCounts.clear()
@@ -1121,6 +1123,17 @@ export const usePlayerStore = defineStore('player', {
       })
     },
     setZoomPercent(v: number) { if (this.session) this.session.zoomPercent = clampZoomPercent(v) },
+    setOctaveShift(v: number) {
+      const session = this.session
+      if (!session) return
+      const next = clampOctaveShift(v)
+      if (session.octaveShift === next) return
+      session.octaveShift = next
+      if (session.melodyWaitNoteId) {
+        this.reconcileMelodyWaitState(session)
+      }
+      markKeyboardVisualChanged(session)
+    },
     restoreSavedUserBookmarks(songId: string) {
       const session = this.session
       if (!session) return
@@ -1603,6 +1616,7 @@ export const usePlayerStore = defineStore('player', {
         if (source !== 'midi') this.autoPlayer.noteOffVoice(inputVoiceId)
         if (session) {
           const wasActive = session.activeNotes.delete(noteId)
+          session.activeNotePlayableIds.delete(noteId)
           session.activeNoteHands.delete(noteId)
           session.activeNoteTrackIds.delete(noteId)
           if (wasActive) {
@@ -1619,10 +1633,12 @@ export const usePlayerStore = defineStore('player', {
       if ((session.finished || this.stats) && session.mode !== 'listen') return
       const inputTrackId = options.trackId ?? session.tracks[0]?.trackId
 
-      const playableNoteId = noteId - session.octaveShift * 12
+      const effectiveOctaveShift = source === 'pointer' ? 0 : session.octaveShift
+      const playableNoteId = noteId - effectiveOctaveShift * 12
       const hit = session.mode === 'listen' ? null : findHit(session.notes, session.tracks, session.handSelection, playableNoteId, session.currentUs, session)
       session.activeNotePressCounts.set(noteId, (session.activeNotePressCounts.get(noteId) ?? 0) + 1)
       session.activeNotes.add(noteId)
+      session.activeNotePlayableIds.set(noteId, playableNoteId)
 
       if (hit) {
         session.activeNoteHands.set(noteId, hit.hand)
@@ -1648,7 +1664,8 @@ export const usePlayerStore = defineStore('player', {
           : collectChordAtStart(session.notes, session.tracks, session.handSelection, chordStart, session)
         const activeInputByPlayableNote = new Map<number, number>()
         for (const activeNoteId of session.activeNotes) {
-          activeInputByPlayableNote.set(activeNoteId - session.octaveShift * 12, activeNoteId)
+          const mappedPlayableId = session.activeNotePlayableIds.get(activeNoteId) ?? (activeNoteId - session.octaveShift * 12)
+          activeInputByPlayableNote.set(mappedPlayableId, activeNoteId)
         }
         const allowRolledChords = session.mode === 'noteMemory' && useSettingsStore().waitModeRolledChords
         const activePlayableSet = new Set(activeInputByPlayableNote.keys())
@@ -1670,7 +1687,7 @@ export const usePlayerStore = defineStore('player', {
         const nowMs = performance.now()
         for (const chordNote of chordNotes) {
           const activeInputId = activeInputByPlayableNote.get(chordNote.noteId)
-          const inputNoteId = activeInputId ?? (chordNote.noteId + session.octaveShift * 12)
+          const inputNoteId = activeInputId ?? (chordNote.noteId + effectiveOctaveShift * 12)
           if (activeInputId !== undefined) {
             session.activeNoteHands.set(activeInputId, chordNote.hand)
             session.activeNoteTrackIds.set(activeInputId, chordNote.trackId)

@@ -3,10 +3,23 @@ import { computed, onBeforeUnmount, ref, watch } from 'vue'
 import { useI18n } from 'vue-i18n'
 import { usePlayerStore } from '../../stores/playerStore'
 
+export interface GameplayFeedbackNotice {
+  sequence: number
+  title: string
+  detail: string
+  tone?: 'neutral' | 'shifted'
+}
+
+const props = defineProps<{
+  notice?: GameplayFeedbackNotice | null
+}>()
+
 const { t } = useI18n()
 const player = usePlayerStore()
 const nowMs = ref(performance.now())
+const noticeVisible = ref(false)
 let raf: number | null = null
+let noticeTimer: ReturnType<typeof setTimeout> | null = null
 
 function stopTicking() {
   if (raf !== null) cancelAnimationFrame(raf)
@@ -34,8 +47,28 @@ watch(() => player.session?.score.feedback?.sequence, sequence => {
   else stopTicking()
 }, { immediate: true })
 
+watch(() => props.notice?.sequence, sequence => {
+  if (noticeTimer) {
+    clearTimeout(noticeTimer)
+    noticeTimer = null
+  }
+  if (!sequence) {
+    noticeVisible.value = false
+    return
+  }
+  noticeVisible.value = true
+  noticeTimer = setTimeout(() => {
+    noticeTimer = null
+    noticeVisible.value = false
+  }, 1900)
+})
+
 onBeforeUnmount(() => {
   stopTicking()
+  if (noticeTimer) {
+    clearTimeout(noticeTimer)
+    noticeTimer = null
+  }
 })
 
 const feedback = computed(() => player.session?.score.feedback ?? null)
@@ -49,6 +82,10 @@ const comboText = computed(() => t('score.combo', { count: feedback.value?.combo
 </script>
 
 <template>
+  <div v-if="noticeVisible && props.notice" class="gameplay-feedback gameplay-feedback--notice" :key="`notice-${props.notice.sequence}`">
+    <div class="combo-text">{{ props.notice.title }}</div>
+    <div class="judgement-text" :class="props.notice.tone === 'shifted' ? 'perfect' : 'great'">{{ props.notice.detail }}</div>
+  </div>
   <div v-if="visible" class="gameplay-feedback" :key="feedback?.sequence">
     <div class="combo-text">{{ comboText }}</div>
     <div class="judgement-text" :class="feedback?.judgement">{{ judgement }}</div>
@@ -65,6 +102,14 @@ const comboText = computed(() => t('score.combo', { count: feedback.value?.combo
   pointer-events: none;
   text-align: center;
   animation: feedback-pop 850ms ease-out both;
+}
+
+.gameplay-feedback--notice {
+  top: auto;
+  bottom: 20px;
+  z-index: 13;
+  transform: translateX(-50%);
+  animation: notice-pop 1800ms ease-out both;
 }
 
 .combo-text,
@@ -110,6 +155,29 @@ const comboText = computed(() => t('score.combo', { count: feedback.value?.combo
   100% {
     opacity: 0;
     transform: translate(-50%, -62%) scale(0.96);
+  }
+}
+
+@keyframes notice-pop {
+  0% {
+    opacity: 0;
+    transform: translate(-50%, 6px) scale(0.86);
+  }
+  10% {
+    opacity: 1;
+    transform: translate(-50%, 0) scale(1.04);
+  }
+  18% {
+    opacity: 1;
+    transform: translate(-50%, 0) scale(1);
+  }
+  78% {
+    opacity: 1;
+    transform: translate(-50%, -2px) scale(1);
+  }
+  100% {
+    opacity: 0;
+    transform: translate(-50%, -10px) scale(0.96);
   }
 }
 </style>

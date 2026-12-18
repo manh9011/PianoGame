@@ -55,7 +55,7 @@ const labelModes: Array<{ value: LabelMode; labelKey: string }> = [
         <BaseSlider class="compact" :min="50" :max="200" :step="5" :model-value="settings.zoomPercent" @update:model-value="settings.setZoomPercent($event)" style="flex: 1" show-value :format-value="(v) => v + '%'" />
       </SettingsRow>
       <SettingsRow :title="t('settings.inputOctaveShift')" :description="t('settings.inputOctaveShiftDescription')">
-        <BaseSlider class="compact" :min="0" :max="44" :step="1" :model-value="settings.octaveShift" @update:model-value="settings.patchSettings({ octaveShift: Number($event) })" style="flex: 1" show-value />
+        <BaseSlider class="compact" :min="-3" :max="3" :step="1" :model-value="settings.octaveShift" @update:model-value="settings.setOctaveShift($event)" style="flex: 1" show-value :format-value="(v) => (v > 0 ? `+${v}` : `${v}`)" />
       </SettingsRow>
       <SettingsRow :title="t('settings.keyboardRange')" :description="t('settings.keyboardRangeDescription')">
         <BaseSelect class="settings-control" :model-value="settings.keyboardRangeMode" @update:model-value="settings.setKeyboardRangeMode($event as KeyboardRangeMode)">

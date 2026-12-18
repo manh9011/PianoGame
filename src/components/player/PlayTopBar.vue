@@ -7,6 +7,7 @@ import { useSettingsStore } from '../../stores/settingsStore'
 import BaseButton from '../ui/BaseButton.vue'
 import { getTempoPointAtMicroseconds, microsecondsPerQuarterToBpm } from '../../modules/midi/midiTempo'
 import { shouldUndockFromTopBar, type RectLike } from '../../modules/render/floatingControllerPosition'
+import { MAX_OCTAVE_SHIFT, MIN_OCTAVE_SHIFT } from '../../modules/game/playSession'
 
 const DEBUG = import.meta.env.DEV
 const router = useRouter()
@@ -61,6 +62,8 @@ const baseBPM = computed(() => {
 
 const currentBPM = computed(() => Math.round(baseBPM.value * (currentSpeed.value / 100)))
 
+const octaveShiftLabel = computed(() => (settings.octaveShift > 0 ? `+${settings.octaveShift}` : `${settings.octaveShift}`))
+
 const loopActive = computed(() => player.loopRegionConfigured)
 
 function back() {
@@ -111,6 +114,18 @@ function zoomOut() {
 function zoomIn() {
   const newPercent = Math.min(200, currentZoomPercent.value + 10)
   settings.setZoomPercent(newPercent)
+}
+
+function decreaseOctaveShift() {
+  settings.setOctaveShift(settings.octaveShift - 1)
+}
+
+function increaseOctaveShift() {
+  settings.setOctaveShift(settings.octaveShift + 1)
+}
+
+function resetOctaveShift() {
+  if (settings.octaveShift !== 0) settings.setOctaveShift(0)
 }
 
 const headerRef = ref<HTMLElement | null>(null)
@@ -217,7 +232,8 @@ defineExpose({
         </BaseButton>
       </div>
 
-      <div ref="centerControlsRef" class="center-controls">
+      <div class="center-controls">
+        <div ref="centerControlsRef" class="playback-dock-group">
         <template v-if="!hideCenterControls">
         <div
           class="undock-handle"
@@ -278,6 +294,37 @@ defineExpose({
           <i class="fas fa-arrow-up"></i>
           <span>{{ t('play.floatingControllerDockHint') }}</span>
         </div>
+        </div>
+        <div class="tempo-control octave-control">
+          <BaseButton
+            variant="icon"
+            :disabled="settings.octaveShift <= MIN_OCTAVE_SHIFT"
+            :title="t('help.shiftInputOctaveDown')"
+            :aria-label="t('help.shiftInputOctaveDown')"
+            @click="decreaseOctaveShift"
+          >
+            <i class="fas fa-angles-left"></i>
+          </BaseButton>
+          <button
+            type="button"
+            class="tempo-display octave-display"
+            :class="{ 'is-shifted': settings.octaveShift !== 0 }"
+            :title="`${t('settings.inputOctaveShift')}: ${octaveShiftLabel}`"
+            @click="resetOctaveShift"
+          >
+            <div class="tempo-percent">{{ octaveShiftLabel }}</div>
+            <div class="tempo-bpm">Octave</div>
+          </button>
+          <BaseButton
+            variant="icon"
+            :disabled="settings.octaveShift >= MAX_OCTAVE_SHIFT"
+            :title="t('help.shiftInputOctaveUp')"
+            :aria-label="t('help.shiftInputOctaveUp')"
+            @click="increaseOctaveShift"
+          >
+            <i class="fas fa-angles-right"></i>
+          </BaseButton>
+        </div>
       </div>
 
       <div class="right-controls">
@@ -325,6 +372,16 @@ defineExpose({
 
 .center-controls {
   justify-content: center;
+}
+
+.playback-dock-group {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+}
+
+.playback-dock-group:empty {
+  display: none;
 }
 
 .undock-handle {
@@ -411,6 +468,28 @@ defineExpose({
 
 .left-controls .base-btn {
   height: 36px;
+}
+
+.octave-display {
+  border: 1px solid transparent;
+  font: inherit;
+  cursor: default;
+  transition: border-color 0.15s ease, background-color 0.15s ease;
+}
+
+.octave-display.is-shifted {
+  border-color: rgba(245, 158, 11, 0.65);
+  background: rgba(245, 158, 11, 0.16);
+  cursor: pointer;
+}
+
+.octave-display.is-shifted:hover {
+  border-color: rgba(245, 158, 11, 0.9);
+  background: rgba(245, 158, 11, 0.24);
+}
+
+.octave-display.is-shifted .tempo-percent {
+  color: #fbbf24;
 }
 
 .tempo-display {

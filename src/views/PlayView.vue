@@ -22,7 +22,7 @@ import PedalIndicator from '../components/player/PedalIndicator.vue'
 import PianoKeyboard from '../components/player/PianoKeyboard.vue'
 import ScorePanel from '../components/player/ScorePanel.vue'
 import PerformanceOverlay from '../components/player/PerformanceOverlay.vue'
-import GameplayFeedbackOverlay from '../components/player/GameplayFeedbackOverlay.vue'
+import GameplayFeedbackOverlay, { type GameplayFeedbackNotice } from '../components/player/GameplayFeedbackOverlay.vue'
 import SongTitleIntroOverlay from '../components/player/SongTitleIntroOverlay.vue'
 import HelpOverlay from '../components/player/HelpOverlay.vue'
 import MetronomeDialog from '../components/player/dialogs/MetronomeDialog.vue'
@@ -98,6 +98,21 @@ const sheetReady = ref(!settings.showSheetMusic)
 const shouldStartAfterSheetReady = ref(false)
 const wasPlayingBeforeSheetLoad = ref(false)
 const songTitleIntroStarted = ref(false)
+const shortcutNotice = ref<GameplayFeedbackNotice | null>(null)
+let shortcutNoticeSeq = 0
+
+function triggerOctaveShiftShortcut(delta: number) {
+  settings.setOctaveShift(settings.octaveShift + delta)
+  const current = settings.octaveShift
+  const formatted = current > 0 ? `+${current}` : `${current}`
+  shortcutNoticeSeq += 1
+  shortcutNotice.value = {
+    sequence: shortcutNoticeSeq,
+    title: t('settings.inputOctaveShift'),
+    detail: formatted,
+    tone: current === 0 ? 'neutral' : 'shifted',
+  }
+}
 const hasAnyAssignedFinger = computed(() => {
   const session = player.session
   void session?.fingeringVersion
@@ -633,8 +648,8 @@ useShortcuts({
   toggleBookmarkEditingMode: openBookmarks,
   toggleLoopEditingMode: openLoop,
   toggleFingerHintEditingMode: openFinger,
-  shiftInputOctaveUp: () => settings.patchSettings({ octaveShift: Math.min(settings.octaveShift + 1, 3) }),
-  shiftInputOctaveDown: () => settings.patchSettings({ octaveShift: Math.max(settings.octaveShift - 1, -3) }),
+  shiftInputOctaveUp: () => triggerOctaveShiftShortcut(1),
+  shiftInputOctaveDown: () => triggerOctaveShiftShortcut(-1),
   toggleSheetMusic: () => settings.patchSettings({ showSheetMusic: !settings.showSheetMusic }),
   adjustSheetMusicSize: () => {
     const steps = [100, 130, 160, 200]
@@ -854,6 +869,10 @@ watch(() => settings.zoomPercent, zoomPercent => {
   if (player.session) player.session.zoomPercent = zoomPercent
 })
 
+watch(() => settings.octaveShift, octaveShift => {
+  player.setOctaveShift(octaveShift)
+})
+
 watch(() => settings.waitModeRolledChords, enabled => {
   player.syncWaitModeRolledChords(enabled)
 })
@@ -1007,7 +1026,7 @@ watch(() => player.stats, stats => {
       />
       <ScorePanel />
       <LoopPerformanceOverlay />
-      <GameplayFeedbackOverlay />
+      <GameplayFeedbackOverlay :notice="shortcutNotice" />
     </section>
     <section v-if="showKeyboard" class="keyboard-shell">
       <PianoKeyboard />

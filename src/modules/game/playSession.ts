@@ -49,6 +49,7 @@ export interface PlaySession {
   keySignatures: SessionKeySignature[]
   keyboardRange: KeyboardRange | null
   activeNotes: Set<number>
+  activeNotePlayableIds: Map<number, number>
   activeNoteHands: Map<number, Hand>
   activeNoteTrackIds: Map<number, number>
   activeNotePressCounts: Map<number, number>
@@ -114,7 +115,7 @@ export function createPlaySession(notes: SessionNote[], controlChanges: Translat
     paused: true,
     leadInDuration: clampLeadInDuration(options.leadInDuration),
     zoomPercent: clampZoomPercent(options.zoomPercent),
-    octaveShift: options.octaveShift,
+    octaveShift: clampOctaveShift(options.octaveShift),
     tempoMap: options.tempoMap ?? [],
     measureGridUs: options.measureGridUs ?? [],
     metronomeBeatGrid: options.metronomeBeatGrid ?? [],
@@ -123,6 +124,7 @@ export function createPlaySession(notes: SessionNote[], controlChanges: Translat
     keySignatures: options.keySignatures ?? [],
     keyboardRange: null,
     activeNotes: new Set(),
+    activeNotePlayableIds: new Map(),
     activeNoteHands: new Map(),
     activeNoteTrackIds: new Map(),
     activeNotePressCounts: new Map(),
@@ -169,6 +171,7 @@ export function applySessionOptions(session: PlaySession, options: ConfigureSess
   session.score = createScoreState()
   session.backgroundScores = createBackgroundScores(session.handSelection, session.modeConfig.scoringEnabled)
   session.activeNotes.clear()
+  session.activeNotePlayableIds.clear()
   session.activeNoteHands.clear()
   session.activeNoteTrackIds.clear()
   session.activeNotePressCounts.clear()
@@ -181,6 +184,14 @@ export function applySessionOptions(session: PlaySession, options: ConfigureSess
   session.tracks.forEach(track => { track.mode = resolveTrackModeForSession(track, options.mode) })
 }
 
+export const MIN_OCTAVE_SHIFT = -3
+export const MAX_OCTAVE_SHIFT = 3
+
+export function clampOctaveShift(v: unknown): number {
+  const numeric = typeof v === 'number' ? v : Number(v)
+  if (!Number.isFinite(numeric)) return 0
+  return Math.max(MIN_OCTAVE_SHIFT, Math.min(MAX_OCTAVE_SHIFT, Math.round(numeric)))
+}
 export function clampSpeed(v: number) { return Math.max(10, Math.min(400, Math.round(v))) }
 export function clampLeadInDuration(v: number) { return Math.max(0, Math.min(10, Number(v.toFixed(2)))) }
 export function clampZoomPercent(v: number) { return Math.max(50, Math.min(200, Math.round(v))) }

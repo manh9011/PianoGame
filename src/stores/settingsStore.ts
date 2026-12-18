@@ -3,7 +3,7 @@ import type { SupportedLocale } from '../i18n'
 import { setI18nLocale } from '../i18n'
 import type { FingerBadgeShape, FloatingControllerLayout, KeyIndicatorShape, KeyOpacityPreviewMode, LabelMode, KeyboardRange, KeyboardRangeMode, RecordVideoOrientation, RecordVideoSize, UserSettings } from '../types/settings'
 import { loadSettings, saveSettings, defaultSettings } from '../modules/settings/userSettings'
-import { clampLeadInDuration, clampZoomPercent, clampSpeed } from '../modules/game/playSession'
+import { clampLeadInDuration, clampOctaveShift, clampZoomPercent, clampSpeed } from '../modules/game/playSession'
 import { persistQueue } from '../modules/storage/indexedDb'
 
 import { DEFAULT_SHORTCUTS, type ShortcutCategory, type ShortcutsConfig } from '../modules/settings/defaultShortcuts'
@@ -61,6 +61,7 @@ export const useSettingsStore = defineStore('settings', {
     },
     patchSettings(settings: Partial<UserSettings>) {
       Object.assign(this.$state, settings)
+      if (settings.octaveShift !== undefined) this.octaveShift = clampOctaveShift(settings.octaveShift)
       if (settings.showSheetMusic === false) this.sheetMusicOnly = false
       if (settings.locale) setI18nLocale(settings.locale)
       if (settings.advancedCompactMode !== undefined) updateViewportMeta(settings.advancedCompactMode)
@@ -69,6 +70,7 @@ export const useSettingsStore = defineStore('settings', {
     setSpeed(v: number) { this.defaultSpeed = clampSpeed(v); this.persist() },
     setLeadInDuration(v: number) { this.leadInDuration = clampLeadInDuration(v); this.persist() },
     setZoomPercent(v: number) { this.zoomPercent = clampZoomPercent(v); this.persist() },
+    setOctaveShift(v: number) { this.octaveShift = clampOctaveShift(v); this.persist() },
     setMetronomeVolume(v: number) { this.metronomeVolume = Math.max(0, Math.min(100, Math.round(v / 5) * 5)); this.persist() },
     setMetronomeDoubleSpeed(v: boolean) { this.metronomeDoubleSpeed = v; this.persist() },
     setMetronomeEmphasizeFirstBeat(v: boolean) { this.metronomeEmphasizeFirstBeat = v; this.persist() },

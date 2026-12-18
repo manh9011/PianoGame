@@ -17,7 +17,7 @@ const settings = useSettingsStore()
       <span style="min-width: 3ch; text-align: right">{{ settings.zoomPercent }}%</span>
     </label>
     <label class="row">Octave shift
-      <input v-model.number="settings.octaveShift" type="number" min="-4" max="4" step="1" @change="settings.persist" />
+      <input type="number" min="-3" max="3" step="1" :value="settings.octaveShift" @change="settings.setOctaveShift(Number(($event.target as HTMLInputElement).value))" />
     </label>
   </section>
 </template>

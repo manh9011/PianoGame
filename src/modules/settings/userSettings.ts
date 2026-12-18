@@ -3,6 +3,7 @@ import { detectLocaleFromNavigator, isSupportedLocale } from '../../i18n'
 import { STORAGE_KEYS } from './storageKeys'
 import { get, put } from '../storage/indexedDb'
 import { DEFAULT_SHORTCUTS } from './defaultShortcuts'
+import { clampOctaveShift } from '../game/playSession'
 import {
   clampKeyIndicatorOutlineThickness,
   clampKeyIndicatorSizeOffset,
@@ -160,6 +161,7 @@ function normalizeSettings(value?: Partial<UserSettings> | null): UserSettings {
     shortcuts,
     keyboardRangeMode,
     customKeyboardRange,
+    octaveShift: clampOctaveShift(value?.octaveShift),
     keyIndicatorOutlineThickness: clampKeyIndicatorOutlineThickness(value?.keyIndicatorOutlineThickness),
     keyIndicatorShape: normalizeKeyIndicatorShape(value?.keyIndicatorShape),
     keyIndicatorSize: clampKeyIndicatorSizeOffset(value?.keyIndicatorSize),
