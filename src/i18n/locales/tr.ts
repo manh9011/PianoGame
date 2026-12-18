@@ -501,6 +501,8 @@ export const tr = {
       circle: "Daire",
       square: "Kare",
     },
+    showBadgeLabels: "Rozet etiketlerini göster",
+    showTintLabels: "Renklendirme etiketlerini göster",
     keyOpacityPreview: "Tuş Opaklık Önizlemesi",
     opacityMode: "Opaklık Modu",
     opacityLevel: "Opaklık Düzeyi",

@@ -501,6 +501,8 @@ export const ru = {
       circle: "Круг",
       square: "Квадрат",
     },
+    showBadgeLabels: "Показывать значки меток",
+    showTintLabels: "Показывать подсветку клавиш",
     keyOpacityPreview: "Предпросмотр прозрачности клавиш",
     opacityMode: "Режим прозрачности",
     opacityLevel: "Уровень прозрачности",

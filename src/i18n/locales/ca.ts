@@ -501,6 +501,8 @@ export const ca = {
       circle: "Cercle",
       square: "Quadrat",
     },
+    showBadgeLabels: "Mostra etiquetes d’insígnia",
+    showTintLabels: "Mostra etiquetes tenyides",
     keyOpacityPreview: "Previsualització d’opacitat",
     opacityMode: "Mode d’opacitat",
     opacityLevel: "Nivell d’opacitat",

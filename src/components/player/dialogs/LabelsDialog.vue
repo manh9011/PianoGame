@@ -113,6 +113,18 @@ function selectNoteLabel(value: LabelOptionValue) {
           @update:model-value="selectKeyLabel"
         />
 
+        <div class="toggles-grid">
+          <div class="toggle-row compact">
+            <span class="toggle-label">{{ t('labelsDialog.showBadgeLabels') }}</span>
+            <BaseToggle :model-value="settings.showKeyBadgeLabels" @update:model-value="(v) => settings.setShowKeyBadgeLabels(v)" />
+          </div>
+
+          <div class="toggle-row compact">
+            <span class="toggle-label">{{ t('labelsDialog.showTintLabels') }}</span>
+            <BaseToggle :model-value="settings.showKeyTintLabels" @update:model-value="(v) => settings.setShowKeyTintLabels(v)" />
+          </div>
+        </div>
+
         <div class="toggle-row" role="group" :aria-label="t('labelsDialog.badgeShape')">
           <span class="toggle-label">{{ t('labelsDialog.badgeShape') }}</span>
           <div class="segmented-group">
@@ -154,7 +166,7 @@ function selectNoteLabel(value: LabelOptionValue) {
           </div>
 
           <BaseSlider
-            v-if="settings.keyOpacityPreviewEnabled"
+            v-if="settings.keyOpacityPreviewEnabled || settings.showKeyTintLabels"
             :model-value="settings.keyOpacityPreviewLevel"
             @update:model-value="(v: number) => settings.setKeyOpacityPreviewLevel(v)"
             :min="10"

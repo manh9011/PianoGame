@@ -501,6 +501,8 @@ export const vi = {
       circle: "Tròn",
       square: "Vuông",
     },
+    showBadgeLabels: "Hiện nhãn huy hiệu",
+    showTintLabels: "Hiện phủ màu phím",
     keyOpacityPreview: "Xem trước độ mờ phím",
     opacityMode: "Chế độ độ mờ",
     opacityLevel: "Mức độ mờ",

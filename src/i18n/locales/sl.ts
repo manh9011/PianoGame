@@ -501,6 +501,8 @@ export const sl = {
       circle: "Krog",
       square: "Kvadrat",
     },
+    showBadgeLabels: "Prikaži oznake značk",
+    showTintLabels: "Prikaži obarvane oznake",
     keyOpacityPreview: "Predogled prosojnosti tipk",
     opacityMode: "Način prosojnosti",
     opacityLevel: "Raven prosojnosti",

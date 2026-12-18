@@ -5,8 +5,11 @@ import {
   clampKeyIndicatorSizeOffset,
   clampKeyIndicatorYOffset,
   computeKeyIndicatorGeometry,
+  computeKeyTintAlpha,
+  drawBlackKeyTint,
   drawKeyIndicatorBadge,
   drawWaitKeyIndicator,
+  drawWhiteKeyTint,
 } from '../src/modules/render/keyIndicatorRenderer'
 import {
   clampFingerBadgeOffsetY,
@@ -18,6 +21,7 @@ import {
 
 function createMockContext() {
   const calls: { op: string; args: unknown[] }[] = []
+  const alphaStack: number[] = []
   const ctx = {
     globalAlpha: 1,
     fillStyle: '',
@@ -32,15 +36,21 @@ function createMockContext() {
     font: '',
     textAlign: 'left',
     textBaseline: 'alphabetic',
-    save() { calls.push({ op: 'save', args: [] }) },
-    restore() { calls.push({ op: 'restore', args: [] }) },
+    save() {
+      alphaStack.push(this.globalAlpha)
+      calls.push({ op: 'save', args: [] })
+    },
+    restore() {
+      if (alphaStack.length) this.globalAlpha = alphaStack.pop()!
+      calls.push({ op: 'restore', args: [] })
+    },
     beginPath() { calls.push({ op: 'beginPath', args: [] }) },
     closePath() { calls.push({ op: 'closePath', args: [] }) },
     moveTo(x: number, y: number) { calls.push({ op: 'moveTo', args: [x, y] }) },
     lineTo(x: number, y: number) { calls.push({ op: 'lineTo', args: [x, y] }) },
     quadraticCurveTo(cpx: number, cpy: number, x: number, y: number) { calls.push({ op: 'quadraticCurveTo', args: [cpx, cpy, x, y] }) },
     arc(x: number, y: number, r: number, start: number, end: number) { calls.push({ op: 'arc', args: [x, y, r, start, end] }) },
-    fill() { calls.push({ op: 'fill', args: [this.fillStyle, this.shadowBlur, this.shadowOffsetY] }) },
+    fill() { calls.push({ op: 'fill', args: [this.fillStyle, this.shadowBlur, this.shadowOffsetY, this.globalAlpha] }) },
     stroke() { calls.push({ op: 'stroke', args: [this.strokeStyle, this.lineWidth] }) },
     strokeText(text: string, x: number, y: number) { calls.push({ op: 'strokeText', args: [text, x, y] }) },
     fillText(text: string, x: number, y: number) { calls.push({ op: 'fillText', args: [text, x, y] }) },
@@ -240,4 +250,48 @@ test('drawWaitKeyIndicator renders a textless colored dot with white border and 
   assert.equal(fills[1].args[1], 0)
 
   assert.equal(calls.some(call => call.op === 'fillText' || call.op === 'strokeText'), false)
+})
+
+test('computeKeyTintAlpha caps tint strictly below solid pressed state and preserves stepped preview ordering', () => {
+  assert.equal(computeKeyTintAlpha(0, false), 0)
+  assert.equal(computeKeyTintAlpha(-0.4, true), 0)
+  assert.equal(computeKeyTintAlpha(Number.NaN, false), 0)
+
+  const whiteWait = computeKeyTintAlpha(1, false, 'wait')
+  const blackWait = computeKeyTintAlpha(1, true, 'wait')
+  const whitePreview = computeKeyTintAlpha(1, false, 'preview')
+  const blackPreview = computeKeyTintAlpha(1, true, 'preview')
+
+  assert.ok(whiteWait > 0 && whiteWait <= 0.60)
+  assert.ok(blackWait > 0 && blackWait <= 0.68)
+  assert.ok(whitePreview > 0 && whitePreview <= 0.60)
+  assert.ok(blackPreview > 0 && blackPreview <= 0.66)
+
+  const steps = [1.0, 0.76, 0.54, 0.34].map(alpha => computeKeyTintAlpha(alpha, false, 'preview'))
+  assert.ok(steps[0] > steps[1] && steps[1] > steps[2] && steps[2] > steps[3])
+})
+
+test('drawWhiteKeyTint and drawBlackKeyTint skip alpha <= 0 and draw semi-transparent key surface fills', () => {
+  const skipped = createMockContext()
+  drawWhiteKeyTint(skipped.ctx, { x: 0, y: 0, width: 30, height: 150, key: { black: false } }, '#22C55E', 0)
+  drawBlackKeyTint(skipped.ctx, { x: 20, y: 2, width: 18, height: 95, key: { black: true } }, '#22C55E', -0.2)
+  assert.equal(skipped.calls.length, 0)
+
+  const white = createMockContext()
+  drawWhiteKeyTint(white.ctx, { x: 10, y: 0, width: 30, height: 150, key: { black: false } }, '#22C55E', 0.45)
+  assert.equal(white.calls[0].op, 'save')
+  assert.equal(white.calls[white.calls.length - 1].op, 'restore')
+  assert.equal(white.calls.filter(c => c.op === 'fill').length, 1)
+  assert.equal(white.calls.find(c => c.op === 'fill')?.args[0], '#22C55E')
+  assert.equal(white.calls.find(c => c.op === 'fill')?.args[3], 0.45)
+  assert.equal(white.ctx.globalAlpha, 1)
+
+  const black = createMockContext()
+  drawBlackKeyTint(black.ctx, { x: 25, y: 2, width: 20, height: 95, key: { black: true } }, '#38BDF8', 0.52)
+  assert.equal(black.calls[0].op, 'save')
+  assert.equal(black.calls[black.calls.length - 1].op, 'restore')
+  assert.equal(black.calls.filter(c => c.op === 'fill').length, 1)
+  assert.equal(black.calls.find(c => c.op === 'fill')?.args[0], '#38BDF8')
+  assert.equal(black.calls.find(c => c.op === 'fill')?.args[3], 0.52)
+  assert.equal(black.ctx.globalAlpha, 1)
 })

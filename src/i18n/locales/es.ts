@@ -501,6 +501,8 @@ export const es = {
       circle: "Círculo",
       square: "Cuadrado",
     },
+    showBadgeLabels: "Mostrar etiquetas de insignia",
+    showTintLabels: "Mostrar etiquetas con tinte",
     keyOpacityPreview: "Vista previa de opacidad",
     opacityMode: "Modo de opacidad",
     opacityLevel: "Nivel de opacidad",

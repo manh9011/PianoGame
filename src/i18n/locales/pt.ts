@@ -501,6 +501,8 @@ export const pt = {
       circle: "Círculo",
       square: "Quadrado",
     },
+    showBadgeLabels: "Mostrar rótulos de selo",
+    showTintLabels: "Mostrar rótulos coloridos",
     keyOpacityPreview: "Prévia de opacidade das teclas",
     opacityMode: "Modo de opacidade",
     opacityLevel: "Nível de opacidade",

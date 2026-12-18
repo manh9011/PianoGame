@@ -11,7 +11,13 @@ import { HAND_COLORS } from '../../modules/game/handAssignment'
 import { TRACK_INVISIBLE_COLOR } from '../../modules/game/trackProperties'
 import { getKeyboardRange, getKeyboardViewport, isNoteInRange, type KeyboardRange } from '../../modules/render/keyboardRange'
 import { drawKeyboardHitLine, keyboardWhiteKeyTopOffset } from '../../modules/render/hitLineRenderer'
-import { drawKeyIndicatorBadge, drawWaitKeyIndicator } from '../../modules/render/keyIndicatorRenderer'
+import {
+  computeKeyTintAlpha,
+  drawBlackKeyTint,
+  drawKeyIndicatorBadge,
+  drawWaitKeyIndicator,
+  drawWhiteKeyTint,
+} from '../../modules/render/keyIndicatorRenderer'
 import { computeUpcomingKeyPreviews, type UpcomingKeyPreviewItem } from '../../modules/render/upcomingKeyPreview'
 import { createSpriteCanvas } from '../../modules/render/canvasSpriteCache'
 import type { Hand, SessionNote } from '../../modules/game/playSession'
@@ -825,26 +831,115 @@ function previewIndicatorLabel(item: UpcomingKeyPreviewItem, accidentals: number
   return null
 }
 
-function drawNoteOverlays(ctx: CanvasRenderingContext2D) {
+interface TintedKeyEntry {
+  key: PianoKey
+  color: string
+  alpha: number
+}
+
+interface WaitingKeyEntry {
+  key: PianoKey
+  note: SessionNote
+  color: string
+}
+
+function collectFrameKeyOverlays(): {
+  waitingNotes: Map<number, WaitingKeyEntry>
+  upcomingItems: UpcomingKeyPreviewItem[]
+  tintedWhiteKeys: TintedKeyEntry[]
+  tintedBlackKeys: TintedKeyEntry[]
+} {
+  const waitingNotes = new Map<number, WaitingKeyEntry>()
   const session = player.session
-  if (!session) return
-  const waiting = new Set<number>()
+  if (!session) {
+    return { waitingNotes, upcomingItems: [], tintedWhiteKeys: [], tintedBlackKeys: [] }
+  }
+
   if (session.melodyWaitNoteId) {
     const chord = collectChordAtStart(session.notes, session.tracks, session.handSelection, session.currentUs, session)
     for (const note of chord) {
-      if (waiting.has(note.noteId) || isKeyDisabled(note.noteId) || (settings.waitModeRolledChords && session.melodyWaitLatchedNoteIds.has(note.id))) continue
+      if (waitingNotes.has(note.noteId) || isKeyDisabled(note.noteId) || (settings.waitModeRolledChords && session.melodyWaitLatchedNoteIds.has(note.id))) continue
       const key = keyByNoteId.get(note.noteId)
       if (!key) continue
-      waiting.add(note.noteId)
-      drawMelodyWaitHighlight(ctx, key, note)
+      const color = trackForId(note.trackId)?.color ?? HAND_COLORS[note.hand]
+      waitingNotes.set(note.noteId, { key, note, color })
     }
   }
-  const upcoming = currentUpcomingPreviews(waiting)
-  if (upcoming.length) {
+
+  const upcomingItems = (settings.showKeyBadgeLabels || settings.showKeyTintLabels)
+    ? currentUpcomingPreviews(new Set(waitingNotes.keys()))
+    : []
+
+  const tintedWhiteKeys: TintedKeyEntry[] = []
+  const tintedBlackKeys: TintedKeyEntry[] = []
+
+  if (settings.showKeyTintLabels) {
+    const vp = keyboardViewport.value
+    const tintByNoteId = new Map<number, TintedKeyEntry>()
+    const inViewport = (noteId: number) => noteId >= vp.lowNote && noteId <= vp.highNote
+
+    for (const item of upcomingItems) {
+      if (!inViewport(item.noteId) || isKeyDisabled(item.noteId) || active(item.noteId)) continue
+      const key = keyByNoteId.get(item.noteId)
+      if (!key) continue
+      tintByNoteId.set(item.noteId, {
+        key,
+        color: item.color,
+        alpha: computeKeyTintAlpha(item.alpha, key.black, 'preview'),
+      })
+    }
+
+    const baseTintRatio = settings.keyOpacityPreviewLevel / 100
+    for (const [noteId, label] of reachedLabels.value) {
+      if (!inViewport(noteId) || waitingNotes.has(noteId) || isKeyDisabled(noteId) || active(noteId)) continue
+      const key = keyByNoteId.get(noteId)
+      if (!key) continue
+      tintByNoteId.set(noteId, {
+        key,
+        color: label.color,
+        alpha: computeKeyTintAlpha(baseTintRatio, key.black, 'wait'),
+      })
+    }
+
+    for (const [noteId, entry] of waitingNotes) {
+      if (!inViewport(noteId) || isKeyDisabled(noteId) || active(noteId)) continue
+      tintByNoteId.set(noteId, {
+        key: entry.key,
+        color: entry.color,
+        alpha: computeKeyTintAlpha(baseTintRatio, entry.key.black, 'wait'),
+      })
+    }
+
+    for (const entry of tintByNoteId.values()) {
+      if (entry.alpha <= 0) continue
+      if (entry.key.black) tintedBlackKeys.push(entry)
+      else tintedWhiteKeys.push(entry)
+    }
+  }
+
+  return { waitingNotes, upcomingItems, tintedWhiteKeys, tintedBlackKeys }
+}
+
+function drawNoteOverlays(
+  ctx: CanvasRenderingContext2D,
+  waitingNotes: Map<number, WaitingKeyEntry>,
+  upcomingItems: UpcomingKeyPreviewItem[],
+) {
+  const session = player.session
+  if (!session) return
+  const showWaitDot = settings.showKeyBadgeLabels || !settings.showKeyTintLabels
+  if (showWaitDot) {
+    for (const entry of waitingNotes.values()) {
+      drawMelodyWaitHighlight(ctx, entry.key, entry.note)
+    }
+  }
+  if (!settings.showKeyBadgeLabels) return
+
+  if (upcomingItems.length) {
     const accidentals = currentKeySignatureAccidentals()
     // Draw lower-opacity / later steps first so immediate notes stay visually dominant
-    for (let index = upcoming.length - 1; index >= 0; index -= 1) {
-      const item = upcoming[index]
+    for (let index = upcomingItems.length - 1; index >= 0; index -= 1) {
+      const item = upcomingItems[index]
       if (isKeyDisabled(item.noteId) || active(item.noteId)) continue
       const key = keyByNoteId.get(item.noteId)
       if (!key) continue
@@ -866,7 +961,7 @@ function drawNoteOverlays(ctx: CanvasRenderingContext2D) {
     }
   }
   for (const [noteId, label] of reachedLabels.value) {
-    if (isKeyDisabled(noteId) || waiting.has(noteId)) continue
+    if (isKeyDisabled(noteId) || waitingNotes.has(noteId)) continue
     const key = keyByNoteId.get(noteId)
     if (key) {
       drawReachedNoteLabel(ctx, keyRect(key), label.text, settings.noteLabelSize, label.color, {
@@ -914,6 +1009,16 @@ function draw() {
     ctx.drawImage(baseLayer, 0, 0, logicalWidth, logicalHeight)
   }
 
+  const { waitingNotes, upcomingItems, tintedWhiteKeys, tintedBlackKeys } = collectFrameKeyOverlays()
+
+  for (const entry of tintedWhiteKeys) {
+    const rect = keyRect(entry.key)
+    drawWhiteKeyTint(ctx, rect, entry.color, entry.alpha)
+    if (settings.showKeyLabels && settings.keyLabelMode !== 'finger-hint') {
+      drawWhiteLabel(ctx, rect, false)
+    }
+  }
+
   const activeWhiteKeys = visibleWhiteKeys.value.filter(key => !isKeyDisabled(key.noteId) && active(key.noteId))
   for (const key of activeWhiteKeys) {
     const release = forcingRelease(key.noteId, nowMs)
@@ -922,30 +1027,30 @@ function draw() {
     drawWhiteKey(ctx, keyRect(key), !release, false, flash)
   }
 
-  if (activeWhiteKeys.length > 0) {
-    // Phím trắng active vẽ đè lên cache, phủ lại lớp phím đen + hit line ở trên.
+  if (activeWhiteKeys.length > 0 || tintedWhiteKeys.length > 0) {
+    // Phím trắng active/tinted vẽ đè lên cache, phủ lại lớp phím đen + hit line ở trên.
     const blackLayer = ensureKeyboardBlackLayer()
     if (blackLayer) ctx.drawImage(blackLayer, 0, 0, logicalWidth, logicalHeight)
-    for (const key of visibleBlackKeys.value) {
-      if (!isKeyDisabled(key.noteId) && active(key.noteId)) {
-        const release = forcingRelease(key.noteId, nowMs)
-        const flash = release ? 0 : pressFlashStrength(key.noteId, nowMs)
-        if (release || flash > 0) animatingPressFlash = true
-        drawBlackKey(ctx, keyRect(key), !release, false, flash)
-      }
-    }
-  } else {
-    for (const key of visibleBlackKeys.value) {
-      if (!isKeyDisabled(key.noteId) && active(key.noteId)) {
-        const release = forcingRelease(key.noteId, nowMs)
-        const flash = release ? 0 : pressFlashStrength(key.noteId, nowMs)
-        if (release || flash > 0) animatingPressFlash = true
-        drawBlackKey(ctx, keyRect(key), !release, false, flash)
-      }
+  }
+
+  for (const entry of tintedBlackKeys) {
+    const rect = keyRect(entry.key)
+    drawBlackKeyTint(ctx, rect, entry.color, entry.alpha)
+    if (settings.showKeyLabels && settings.keyLabelMode !== 'finger-hint') {
+      drawBlackLabel(ctx, rect, false)
     }
   }
 
-  drawNoteOverlays(ctx)
+  for (const key of visibleBlackKeys.value) {
+    if (!isKeyDisabled(key.noteId) && active(key.noteId)) {
+      const release = forcingRelease(key.noteId, nowMs)
+      const flash = release ? 0 : pressFlashStrength(key.noteId, nowMs)
+      if (release || flash > 0) animatingPressFlash = true
+      drawBlackKey(ctx, keyRect(key), !release, false, flash)
+    }
+  }
+
+  drawNoteOverlays(ctx, waitingNotes, upcomingItems)
 }
 
 function requestDraw() {
@@ -1016,6 +1121,8 @@ watch(() => [
   settings.keyOpacityPreviewEnabled,
   settings.keyOpacityPreviewMode,
   settings.keyOpacityPreviewLevel,
+  settings.showKeyBadgeLabels,
+  settings.showKeyTintLabels,
   settings.showFallingNotes,
   settings.keyboardRangeMode,
   settings.customKeyboardRange ? `${settings.customKeyboardRange.lowNote}:${settings.customKeyboardRange.highNote}` : '',

@@ -501,6 +501,8 @@ export const ko = {
       circle: "원형",
       square: "사각형",
     },
+    showBadgeLabels: "배지 라벨 표시",
+    showTintLabels: "틴트 라벨 표시",
     keyOpacityPreview: "건반 투명도 미리보기",
     opacityMode: "투명도 모드",
     opacityLevel: "투명도 수준",

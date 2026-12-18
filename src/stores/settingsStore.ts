@@ -119,6 +119,14 @@ export const useSettingsStore = defineStore('settings', {
       this.keyOpacityPreviewLevel = clampKeyOpacityPreviewLevel(level)
       this.persist()
     },
+    setShowKeyBadgeLabels(enabled: boolean) {
+      this.showKeyBadgeLabels = enabled
+      this.persist()
+    },
+    setShowKeyTintLabels(enabled: boolean) {
+      this.showKeyTintLabels = enabled
+      this.persist()
+    },
     setFingerBadgeShape(shape: FingerBadgeShape) {
       this.fingerBadgeShape = shape === 'circle' || shape === 'square' ? shape : 'auto'
       this.persist()

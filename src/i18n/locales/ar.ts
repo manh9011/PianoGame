@@ -501,6 +501,8 @@ export const ar = {
       circle: "دائرة",
       square: "مربع",
     },
+    showBadgeLabels: "إظهار تسميات الشارة",
+    showTintLabels: "إظهار تسميات التظليل",
     keyOpacityPreview: "معاينة شفافية المفاتيح",
     opacityMode: "وضع الشفافية",
     opacityLevel: "مستوى الشفافية",

@@ -61,6 +61,8 @@ export interface UserSettings {
   keyOpacityPreviewEnabled: boolean
   keyOpacityPreviewMode: KeyOpacityPreviewMode
   keyOpacityPreviewLevel: number
+  showKeyBadgeLabels: boolean
+  showKeyTintLabels: boolean
   fingerBadgeShape: FingerBadgeShape
   fingerBadgeSize: number
   fingerBadgeOffsetY: number

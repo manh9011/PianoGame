@@ -501,6 +501,8 @@ export const fr = {
       circle: "Cercle",
       square: "Carré",
     },
+    showBadgeLabels: "Afficher les badges",
+    showTintLabels: "Afficher les touches teintées",
     keyOpacityPreview: "Aperçu d’opacité des touches",
     opacityMode: "Mode d’opacité",
     opacityLevel: "Niveau d’opacité",

@@ -500,6 +500,8 @@ export const en = {
       circle: "Circle",
       square: "Square",
     },
+    showBadgeLabels: "Show badge labels",
+    showTintLabels: "Show tint labels",
     keyOpacityPreview: "Key Opacity Preview",
     opacityMode: "Opacity Mode",
     opacityLevel: "Opacity Level",

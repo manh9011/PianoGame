@@ -501,6 +501,8 @@ export const zh = {
       circle: "圆形",
       square: "方形",
     },
+    showBadgeLabels: "显示徽章标签",
+    showTintLabels: "显示染色标签",
     keyOpacityPreview: "琴键透明度预览",
     opacityMode: "透明度模式",
     opacityLevel: "透明度级别",

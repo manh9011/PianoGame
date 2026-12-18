@@ -1,5 +1,5 @@
 import type { KeyIndicatorShape } from '../../types/settings'
-import type { Canvas2DContext } from './hitLineRenderer'
+import { keyboardWhiteKeyTopOffset, type Canvas2DContext } from './hitLineRenderer'
 
 export interface KeyIndicatorRect {
   x: number
@@ -248,4 +248,83 @@ export function drawWaitKeyIndicator(ctx: Canvas2DContext, options: WaitKeyIndic
     ...geom,
     radius: dotRadius,
   }
+}
+
+export type KeyTintVariant = 'preview' | 'wait'
+
+export function computeKeyTintAlpha(rawAlpha: number, isBlack: boolean, variant: KeyTintVariant = 'preview'): number {
+  const a = Math.max(0, Math.min(1, Number.isFinite(rawAlpha) ? rawAlpha : 0))
+  if (a <= 0) return 0
+  if (!isBlack) {
+    return variant === 'wait'
+      ? Math.max(0.22, Math.min(0.60, a * 0.72))
+      : Math.max(0.10, Math.min(0.60, a * 0.62))
+  }
+  return variant === 'wait'
+    ? Math.max(0.28, Math.min(0.68, a * 0.78))
+    : Math.max(0.16, Math.min(0.66, a * 0.68))
+}
+
+function traceRoundedTintRect(ctx: Canvas2DContext, x: number, y: number, w: number, h: number, r: number) {
+  const radius = Math.max(0, Math.min(r, w / 2, h / 2))
+  ctx.beginPath()
+  ctx.moveTo(x + radius, y)
+  ctx.lineTo(x + w - radius, y)
+  ctx.quadraticCurveTo(x + w, y, x + w, y + radius)
+  ctx.lineTo(x + w, y + h - radius)
+  ctx.quadraticCurveTo(x + w, y + h, x + w - radius, y + h)
+  ctx.lineTo(x + radius, y + h)
+  ctx.quadraticCurveTo(x, y + h, x, y + h - radius)
+  ctx.lineTo(x, y + radius)
+  ctx.quadraticCurveTo(x, y, x + radius, y)
+  ctx.closePath()
+}
+
+export function drawWhiteKeyTint(
+  ctx: Canvas2DContext,
+  rect: KeyIndicatorRect,
+  color: string,
+  alpha: number,
+  topOffset = keyboardWhiteKeyTopOffset(),
+): void {
+  if (alpha <= 0) return
+  const drawX = rect.x + 0.75
+  const drawY = (rect.y ?? 0) - topOffset + 0.5
+  const drawWidth = Math.max(0, rect.width - 1.5)
+  const drawHeight = Math.max(0, rect.height - 1 - drawY)
+  if (drawWidth <= 0 || drawHeight <= 0) return
+
+  ctx.save()
+  ctx.globalAlpha *= Math.max(0, Math.min(1, alpha))
+  traceRoundedTintRect(ctx, drawX, drawY, drawWidth, drawHeight, 3.5)
+  ctx.fillStyle = color
+  ctx.fill()
+  ctx.restore()
+}
+
+export function drawBlackKeyTint(
+  ctx: Canvas2DContext,
+  rect: KeyIndicatorRect,
+  color: string,
+  alpha: number,
+): void {
+  if (alpha <= 0) return
+  const slotX = Math.round(rect.x) + 0.5
+  const slotY = Math.round(rect.y ?? 2) + 0.5
+  const slotW = Math.max(10, Math.round(rect.width) - 1)
+  const slotH = Math.max(24, Math.round(rect.height) - 1)
+  const gapX = Math.max(2, Math.round(slotW * 0.09))
+  const gapBottom = Math.max(2, Math.round(slotH * 0.025))
+  const bx = slotX + gapX - 0.5
+  const by = slotY
+  const bw = Math.max(0, slotW - gapX * 2 + 1)
+  const bh = Math.max(0, slotH - gapBottom + 2)
+  if (bw <= 0 || bh <= 0) return
+
+  ctx.save()
+  ctx.globalAlpha *= Math.max(0, Math.min(1, alpha))
+  traceRoundedTintRect(ctx, bx, by, bw, bh, 3)
+  ctx.fillStyle = color
+  ctx.fill()
+  ctx.restore()
 }

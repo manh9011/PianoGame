@@ -501,6 +501,8 @@ export const de = {
       circle: "Kreis",
       square: "Quadrat",
     },
+    showBadgeLabels: "Badge-Labels anzeigen",
+    showTintLabels: "Tönungs-Labels anzeigen",
     keyOpacityPreview: "Tasten-Deckkraft-Vorschau",
     opacityMode: "Deckkraft-Modus",
     opacityLevel: "Deckkraft-Stufe",

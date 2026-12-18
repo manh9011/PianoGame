@@ -501,6 +501,8 @@ export const pl = {
       circle: "Koło",
       square: "Kwadrat",
     },
+    showBadgeLabels: "Pokaż etykiety znaczników",
+    showTintLabels: "Pokaż etykiety podświetlenia",
     keyOpacityPreview: "Podgląd krycia klawiszy",
     opacityMode: "Tryb krycia",
     opacityLevel: "Poziom krycia",

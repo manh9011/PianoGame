@@ -501,6 +501,8 @@ export const it = {
       circle: "Cerchio",
       square: "Quadrato",
     },
+    showBadgeLabels: "Mostra etichette badge",
+    showTintLabels: "Mostra etichette colorate",
     keyOpacityPreview: "Anteprima opacità tasti",
     opacityMode: "Modalità opacità",
     opacityLevel: "Livello opacità",

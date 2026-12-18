@@ -501,6 +501,8 @@ export const nl = {
       circle: "Cirkel",
       square: "Vierkant",
     },
+    showBadgeLabels: "Badgelabels tonen",
+    showTintLabels: "Tintlabels tonen",
     keyOpacityPreview: "Toets-dekking voorbeeld",
     opacityMode: "Dekkingsmodus",
     opacityLevel: "Dekkingsniveau",

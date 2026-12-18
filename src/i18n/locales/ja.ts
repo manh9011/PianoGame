@@ -501,6 +501,8 @@ export const ja = {
       circle: "丸形",
       square: "四角形",
     },
+    showBadgeLabels: "バッジラベルを表示",
+    showTintLabels: "ティントラベルを表示",
     keyOpacityPreview: "鍵盤不透明度プレビュー",
     opacityMode: "不透明度モード",
     opacityLevel: "不透明度レベル",

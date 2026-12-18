@@ -501,6 +501,8 @@ export const hi = {
       circle: "वृत्त",
       square: "वर्ग",
     },
+    showBadgeLabels: "बैज लेबल दिखाएँ",
+    showTintLabels: "टिंट लेबल दिखाएँ",
     keyOpacityPreview: "कुंजी अपारदर्शिता पूर्वावलोकन",
     opacityMode: "अपारदर्शिता मोड",
     opacityLevel: "अपारदर्शिता स्तर",

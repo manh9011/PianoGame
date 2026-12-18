@@ -501,6 +501,8 @@ export const th = {
       circle: "วงกลม",
       square: "สี่เหลี่ยม",
     },
+    showBadgeLabels: "แสดงป้ายสัญลักษณ์",
+    showTintLabels: "แสดงสีเคลือบบนคีย์",
     keyOpacityPreview: "แสดงตัวอย่างความทึบคีย์",
     opacityMode: "โหมดความทึบ",
     opacityLevel: "ระดับความทึบ",
