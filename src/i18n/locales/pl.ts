@@ -244,6 +244,7 @@ export const pl = {
     floatingControllerGrid: "Kompaktowy układ kwadratowy",
     floatingControllerUndock: "Przeciągnij na zewnątrz, aby odłączyć jako pływający kontroler",
     floatingControllerDockHint: "Upuść tutaj, aby zadokować z powrotem",
+    floatingControllerResize: "Przeciągnij róg, aby zmienić rozmiar (kliknij dwukrotnie, aby zresetować)",
   },
   help: {
     aria: "Pomoc skrótów",

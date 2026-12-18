@@ -244,6 +244,7 @@ export const es = {
     floatingControllerGrid: "Diseño cuadrado compacto",
     floatingControllerUndock: "Arrastra hacia afuera para separar el controlador flotante",
     floatingControllerDockHint: "Suelta aquí para volver a acoplar",
+    floatingControllerResize: "Arrastra la esquina para cambiar el tamaño (doble clic para restablecer)",
   },
   help: {
     aria: "Ayuda de atajos",

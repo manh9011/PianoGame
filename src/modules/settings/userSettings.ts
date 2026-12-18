@@ -13,7 +13,11 @@ import {
   clampFingerBadgeSizeOffset,
 } from '../render/pianoRollLayout'
 import { clampKeyOpacityPreviewLevel } from '../render/upcomingKeyPreview'
-import { clampFloatingRatio } from '../render/floatingControllerPosition'
+import {
+  clampFloatingRatio,
+  clampFloatingScale,
+  FLOATING_CONTROLLER_DEFAULT_SCALE,
+} from '../render/floatingControllerPosition'
 
 export const defaultSettings: UserSettings = {
   locale: 'en',
@@ -68,6 +72,7 @@ export const defaultSettings: UserSettings = {
   floatingControllerY: 0.62,
   floatingControllerCollapsed: false,
   floatingControllerLayout: 'grid',
+  floatingControllerScale: FLOATING_CONTROLLER_DEFAULT_SCALE,
   libraryAutoPreviewEnabled: false,
   metronomeVolume: 0,
   metronomeDoubleSpeed: false,
@@ -171,6 +176,7 @@ function normalizeSettings(value?: Partial<UserSettings> | null): UserSettings {
     floatingControllerY: clampFloatingRatio(value?.floatingControllerY, defaultSettings.floatingControllerY),
     floatingControllerCollapsed: Boolean(value?.floatingControllerCollapsed),
     floatingControllerLayout: normalizeFloatingControllerLayout(value?.floatingControllerLayout),
+    floatingControllerScale: clampFloatingScale(value?.floatingControllerScale, defaultSettings.floatingControllerScale),
     fingerBadgeShape: normalizeFingerBadgeShape(value?.fingerBadgeShape),
     fingerBadgeSize: clampFingerBadgeSizeOffset(value?.fingerBadgeSize),
     fingerBadgeOffsetY: clampFingerBadgeOffsetY(value?.fingerBadgeOffsetY),

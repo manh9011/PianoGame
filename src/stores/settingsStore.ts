@@ -17,7 +17,7 @@ import {
   clampFingerBadgeSizeOffset,
 } from '../modules/render/pianoRollLayout'
 import { clampKeyOpacityPreviewLevel } from '../modules/render/upcomingKeyPreview'
-import { clampFloatingRatio } from '../modules/render/floatingControllerPosition'
+import { clampFloatingRatio, clampFloatingScale } from '../modules/render/floatingControllerPosition'
 
 function updateThemeMetaColor(theme: 'dark' | 'light') {
   const meta = document.querySelector('meta[name="theme-color"]')
@@ -187,6 +187,10 @@ export const useSettingsStore = defineStore('settings', {
     },
     setFloatingControllerLayout(layout: FloatingControllerLayout) {
       this.floatingControllerLayout = layout
+      this.persist()
+    },
+    setFloatingControllerScale(scale: number) {
+      this.floatingControllerScale = clampFloatingScale(scale)
       this.persist()
     },
     setLibraryAutoPreviewEnabled(v: boolean) { this.libraryAutoPreviewEnabled = v; this.persist() },

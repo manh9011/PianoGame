@@ -244,6 +244,7 @@ export const fr = {
     floatingControllerGrid: "Disposition carrée compacte",
     floatingControllerUndock: "Glisser vers l'extérieur pour détacher le contrôleur flottant",
     floatingControllerDockHint: "Déposer ici pour rattacher",
+    floatingControllerResize: "Faire glisser le coin pour redimensionner (double-clic pour réinitialiser)",
   },
   help: {
     aria: "Aide des raccourcis",

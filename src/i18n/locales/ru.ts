@@ -244,6 +244,7 @@ export const ru = {
     floatingControllerGrid: "Компактная квадратная сетка",
     floatingControllerUndock: "Потяните наружу, чтобы открепить плавающую панель",
     floatingControllerDockHint: "Отпустите здесь, чтобы вернуть на панель",
+    floatingControllerResize: "Потяните за угол для изменения размера (двойной щелчок — сброс)",
   },
   help: {
     aria: "Помощь по горячим клавишам",

@@ -6,9 +6,13 @@ import { useSettingsStore } from '../../stores/settingsStore'
 import { getTempoPointAtMicroseconds, microsecondsPerQuarterToBpm } from '../../modules/midi/midiTempo'
 import {
   clampFloatingPosition,
+  computeCornerResizeResult,
+  computeMaxScaleForViewport,
   computePointerAnchoredFloatingPosition,
+  FLOATING_CONTROLLER_DEFAULT_SCALE,
   positionToRatio,
   ratioToClampedPosition,
+  type FloatingResizeCorner,
   type RectLike,
 } from '../../modules/render/floatingControllerPosition'
 import BaseButton from '../ui/BaseButton.vue'
@@ -32,11 +36,23 @@ const settings = useSettingsStore()
 const rootRef = ref<HTMLElement | null>(null)
 const pos = ref({ x: 12, y: 200 })
 const dragging = ref(false)
+const resizing = ref(false)
+const liveScale = ref<number | null>(null)
+const viewportSize = ref({
+  width: typeof window !== 'undefined' ? window.innerWidth : 1280,
+  height: typeof window !== 'undefined' ? window.innerHeight : 720,
+})
 let activePointerId: number | null = null
 let dragStartClientX = 0
 let dragStartClientY = 0
 let dragOriginX = 0
 let dragOriginY = 0
+let activeResizePointerId: number | null = null
+let activeResizeCorner: FloatingResizeCorner | null = null
+let resizeStartClientX = 0
+let resizeStartClientY = 0
+let resizeStartScale = FLOATING_CONTROLLER_DEFAULT_SCALE
+let resizeStartRect: RectLike | null = null
 let resizeObserver: ResizeObserver | null = null
 
 const currentSpeed = computed(() => player.session?.speed ?? 100)
@@ -62,8 +78,16 @@ const playbackControlsDisabled = computed(() => !!props.playbackBlocked)
 const speedControlsDisabled = computed(() => playbackControlsDisabled.value || !player.session?.modeConfig.speedChangeAllowed)
 const seekControlsDisabled = computed(() => playbackControlsDisabled.value || !player.canSeek)
 
+const effectiveScale = computed(() => {
+  const base = getBaseUnscaledSize()
+  const maxScale = computeMaxScaleForViewport(base.width, base.height, viewportSize.value.width, viewportSize.value.height)
+  const target = liveScale.value ?? settings.floatingControllerScale
+  return Math.min(maxScale, target)
+})
+
 const rootStyle = computed(() => ({
   transform: `translate3d(${pos.value.x}px, ${pos.value.y}px, 0)`,
+  '--fc-scale': String(effectiveScale.value),
 }))
 
 function togglePlayback() {
@@ -98,7 +122,7 @@ function zoomIn() {
   settings.setZoomPercent(Math.min(200, currentZoomPercent.value + 10))
 }
 
-function getFallbackSize() {
+function getBaseUnscaledSize() {
   if (settings.floatingControllerCollapsed) {
     return { width: 120, height: 46 }
   }
@@ -106,6 +130,15 @@ function getFallbackSize() {
     return { width: 540, height: 52 }
   }
   return { width: 164, height: 164 }
+}
+
+function getFallbackSize() {
+  const base = getBaseUnscaledSize()
+  const scale = effectiveScale.value
+  return {
+    width: Math.round(base.width * scale),
+    height: Math.round(base.height * scale),
+  }
 }
 
 function getCurrentSize() {
@@ -162,16 +195,21 @@ defineExpose({
 })
 
 function syncPositionFromRatio() {
-  if (dragging.value || props.externalDragPoint) return
+  if (dragging.value || resizing.value || props.externalDragPoint) return
   const { width, height } = getCurrentSize()
   pos.value = ratioToClampedPosition(
     settings.floatingControllerX,
     settings.floatingControllerY,
     width,
     height,
-    window.innerWidth,
-    window.innerHeight,
+    viewportSize.value.width,
+    viewportSize.value.height,
   )
+}
+
+function handleWindowResize() {
+  viewportSize.value = { width: window.innerWidth, height: window.innerHeight }
+  syncPositionFromRatio()
 }
 
 function toggleCollapsed() {
@@ -224,6 +262,93 @@ function onDragEnd(event: PointerEvent) {
   emit('dragEnd', { clientX: event.clientX, clientY: event.clientY, rect, cancelled })
 }
 
+const resizeCorners: FloatingResizeCorner[] = ['nw', 'ne', 'sw', 'se']
+
+function onResizeStart(corner: FloatingResizeCorner, event: PointerEvent) {
+  if (event.button !== 0 && event.pointerType === 'mouse') return
+  const handle = event.currentTarget as HTMLElement | null
+  if (!handle) return
+  event.preventDefault()
+  event.stopPropagation()
+  activeResizePointerId = event.pointerId
+  activeResizeCorner = corner
+  resizing.value = true
+  resizeStartClientX = event.clientX
+  resizeStartClientY = event.clientY
+  resizeStartScale = effectiveScale.value
+  liveScale.value = resizeStartScale
+  resizeStartRect = getFloatingRect()
+  handle.setPointerCapture(event.pointerId)
+}
+
+function onResizeMove(event: PointerEvent) {
+  if (!resizing.value || activeResizePointerId !== event.pointerId || !activeResizeCorner || !resizeStartRect) return
+  event.preventDefault()
+  const result = computeCornerResizeResult({
+    corner: activeResizeCorner,
+    startScale: resizeStartScale,
+    startRect: resizeStartRect,
+    deltaX: event.clientX - resizeStartClientX,
+    deltaY: event.clientY - resizeStartClientY,
+    viewportWidth: viewportSize.value.width,
+    viewportHeight: viewportSize.value.height,
+  })
+  liveScale.value = result.scale
+  pos.value = result.position
+}
+
+function onResizeEnd(event: PointerEvent) {
+  if (!resizing.value || activeResizePointerId !== event.pointerId) return
+  const handle = event.currentTarget as HTMLElement | null
+  if (handle?.hasPointerCapture(event.pointerId)) {
+    handle.releasePointerCapture(event.pointerId)
+  }
+  const cancelled = event.type === 'pointercancel'
+  const finalScale = liveScale.value ?? effectiveScale.value
+  const fallbackRect = resizeStartRect
+  resizing.value = false
+  activeResizePointerId = null
+  activeResizeCorner = null
+  resizeStartRect = null
+  liveScale.value = null
+  if (cancelled) {
+    if (fallbackRect) {
+      pos.value = { x: fallbackRect.left, y: fallbackRect.top }
+    }
+    return
+  }
+  settings.setFloatingControllerScale(finalScale)
+  nextTick(() => {
+    const { width, height } = getCurrentSize()
+    pos.value = clampFloatingPosition(
+      pos.value.x,
+      pos.value.y,
+      width,
+      height,
+      viewportSize.value.width,
+      viewportSize.value.height,
+    )
+    commitCurrentPosition()
+  })
+}
+
+function resetScale() {
+  liveScale.value = null
+  settings.setFloatingControllerScale(FLOATING_CONTROLLER_DEFAULT_SCALE)
+  nextTick(() => {
+    const { width, height } = getCurrentSize()
+    pos.value = clampFloatingPosition(
+      pos.value.x,
+      pos.value.y,
+      width,
+      height,
+      viewportSize.value.width,
+      viewportSize.value.height,
+    )
+    commitCurrentPosition()
+  })
+}
+
 watch(
   () => props.externalDragPoint,
   (point) => {
@@ -239,15 +364,16 @@ watch(
 )
 
 watch(
-  () => [settings.floatingControllerCollapsed, settings.floatingControllerLayout],
+  () => [settings.floatingControllerCollapsed, settings.floatingControllerLayout, settings.floatingControllerScale],
   () => {
     nextTick(syncPositionFromRatio)
   },
 )
 
 onMounted(() => {
+  viewportSize.value = { width: window.innerWidth, height: window.innerHeight }
   nextTick(syncPositionFromRatio)
-  window.addEventListener('resize', syncPositionFromRatio)
+  window.addEventListener('resize', handleWindowResize)
   if (rootRef.value && typeof ResizeObserver !== 'undefined') {
     resizeObserver = new ResizeObserver(syncPositionFromRatio)
     resizeObserver.observe(rootRef.value)
@@ -255,7 +381,7 @@ onMounted(() => {
 })
 
 onBeforeUnmount(() => {
-  window.removeEventListener('resize', syncPositionFromRatio)
+  window.removeEventListener('resize', handleWindowResize)
   resizeObserver?.disconnect()
   resizeObserver = null
 })
@@ -266,13 +392,32 @@ onBeforeUnmount(() => {
     v-if="player.session"
     ref="rootRef"
     class="floating-controller"
-    :class="{ collapsed: settings.floatingControllerCollapsed, dragging: dragging || !!externalDragPoint, 'dock-hover': dockHover }"
+    :class="{ collapsed: settings.floatingControllerCollapsed, dragging: dragging || !!externalDragPoint, resizing, 'dock-hover': dockHover }"
     :style="rootStyle"
     @pointerdown.stop
     @mousedown.stop
     @touchstart.stop
     @wheel.stop
   >
+    <template v-if="!settings.floatingControllerCollapsed">
+      <div
+        v-for="corner in resizeCorners"
+        :key="corner"
+        class="resize-handle"
+        :class="'resize-handle--' + corner"
+        role="button"
+        tabindex="-1"
+        :title="t('play.floatingControllerResize')"
+        :aria-label="t('play.floatingControllerResize')"
+        @pointerdown.stop="onResizeStart(corner, $event)"
+        @pointermove="onResizeMove"
+        @pointerup="onResizeEnd"
+        @pointercancel="onResizeEnd"
+        @dblclick.stop="resetScale"
+      >
+        <span class="resize-corner-bracket" aria-hidden="true"></span>
+      </div>
+    </template>
     <div v-if="settings.floatingControllerCollapsed" class="collapsed-bar">
       <div
         class="drag-handle drag-handle--compact"
@@ -481,11 +626,12 @@ onBeforeUnmount(() => {
 
 <style scoped>
 .floating-controller {
+  --fc-scale: 1;
   position: fixed;
   top: 0;
   left: 0;
   z-index: 45;
-  border-radius: 12px;
+  border-radius: calc(12px * var(--fc-scale));
   background: rgba(34, 36, 40, 0.92);
   border: 1px solid rgba(255, 255, 255, 0.14);
   box-shadow: 0 10px 26px rgba(0, 0, 0, 0.48);
@@ -498,11 +644,51 @@ onBeforeUnmount(() => {
   opacity: 0.94;
 }
 
+.floating-controller.resizing {
+  opacity: 0.96;
+}
+
 .floating-controller.dock-hover {
   opacity: 0.72;
   border-color: rgba(56, 189, 248, 0.85);
   box-shadow: 0 0 0 2px rgba(56, 189, 248, 0.35), 0 10px 26px rgba(0, 0, 0, 0.45);
 }
+
+.resize-handle {
+  position: absolute;
+  width: 16px;
+  height: 16px;
+  z-index: 3;
+  display: flex;
+  touch-action: none;
+}
+
+.resize-handle--nw { top: -4px; left: -4px; align-items: flex-start; justify-content: flex-start; cursor: nwse-resize; }
+.resize-handle--ne { top: -4px; right: -4px; align-items: flex-start; justify-content: flex-end; cursor: nesw-resize; }
+.resize-handle--sw { bottom: -4px; left: -4px; align-items: flex-end; justify-content: flex-start; cursor: nesw-resize; }
+.resize-handle--se { bottom: -4px; right: -4px; align-items: flex-end; justify-content: flex-end; cursor: nwse-resize; }
+
+.resize-corner-bracket {
+  display: block;
+  width: calc(10px * var(--fc-scale));
+  height: calc(10px * var(--fc-scale));
+  min-width: 8px;
+  min-height: 8px;
+  border-color: rgba(255, 255, 255, 0.35);
+  border-style: solid;
+  border-width: 0;
+  transition: border-color 0.15s ease;
+}
+
+.resize-handle:hover .resize-corner-bracket,
+.floating-controller.resizing .resize-corner-bracket {
+  border-color: rgba(255, 255, 255, 0.95);
+}
+
+.resize-handle--nw .resize-corner-bracket { border-top-width: 2.5px; border-left-width: 2.5px; border-top-left-radius: calc(10px * var(--fc-scale)); }
+.resize-handle--ne .resize-corner-bracket { border-top-width: 2.5px; border-right-width: 2.5px; border-top-right-radius: calc(10px * var(--fc-scale)); }
+.resize-handle--sw .resize-corner-bracket { border-bottom-width: 2.5px; border-left-width: 2.5px; border-bottom-left-radius: calc(10px * var(--fc-scale)); }
+.resize-handle--se .resize-corner-bracket { border-bottom-width: 2.5px; border-right-width: 2.5px; border-bottom-right-radius: calc(10px * var(--fc-scale)); }
 
 .expanded-shell {
   display: flex;
@@ -510,15 +696,15 @@ onBeforeUnmount(() => {
 
 .expanded-shell.layout-grid {
   flex-direction: column;
-  gap: 6px;
-  padding: 6px 8px 8px;
+  gap: calc(6px * var(--fc-scale));
+  padding: calc(6px * var(--fc-scale)) calc(8px * var(--fc-scale)) calc(8px * var(--fc-scale));
 }
 
 .expanded-shell.layout-horizontal {
   flex-direction: row;
   align-items: center;
-  gap: 6px;
-  padding: 6px 8px;
+  gap: calc(6px * var(--fc-scale));
+  padding: calc(6px * var(--fc-scale)) calc(8px * var(--fc-scale));
   max-width: calc(100vw - 16px);
 }
 
@@ -526,15 +712,15 @@ onBeforeUnmount(() => {
   display: grid;
   grid-template-columns: 1fr auto auto;
   align-items: center;
-  gap: 4px;
+  gap: calc(4px * var(--fc-scale));
 }
 
 .drag-handle {
-  height: 22px;
+  height: calc(22px * var(--fc-scale));
   display: flex;
   align-items: center;
   justify-content: center;
-  border-radius: 6px;
+  border-radius: calc(6px * var(--fc-scale));
   cursor: grab;
   touch-action: none;
 }
@@ -545,54 +731,54 @@ onBeforeUnmount(() => {
 }
 
 .drag-handle--compact {
-  width: 28px;
-  height: 32px;
+  width: calc(28px * var(--fc-scale));
+  height: calc(32px * var(--fc-scale));
 }
 
 .drag-handle--vertical {
-  width: 20px;
-  height: 38px;
-  flex: 0 0 20px;
+  width: calc(20px * var(--fc-scale));
+  height: calc(38px * var(--fc-scale));
+  flex: 0 0 calc(20px * var(--fc-scale));
 }
 
 .grip-dots {
   display: grid;
-  grid-template-columns: repeat(4, 3px);
-  grid-auto-rows: 3px;
-  gap: 2.5px;
+  grid-template-columns: repeat(4, calc(3px * var(--fc-scale)));
+  grid-auto-rows: calc(3px * var(--fc-scale));
+  gap: calc(2.5px * var(--fc-scale));
 }
 
 .grip-dots--vertical {
-  grid-template-columns: repeat(2, 3px);
-  grid-auto-rows: 3px;
-  gap: 3px;
+  grid-template-columns: repeat(2, calc(3px * var(--fc-scale)));
+  grid-auto-rows: calc(3px * var(--fc-scale));
+  gap: calc(3px * var(--fc-scale));
 }
 
 .grip-dots i {
   display: block;
-  width: 3px;
-  height: 3px;
+  width: calc(3px * var(--fc-scale));
+  height: calc(3px * var(--fc-scale));
   border-radius: 50%;
   background: rgba(255, 255, 255, 0.55);
 }
 
 .collapse-btn {
-  width: 24px;
-  height: 22px;
+  width: calc(24px * var(--fc-scale));
+  height: calc(22px * var(--fc-scale));
   border: 0;
-  border-radius: 6px;
+  border-radius: calc(6px * var(--fc-scale));
   background: rgba(255, 255, 255, 0.06);
   color: rgba(255, 255, 255, 0.78);
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  font-size: 0.72rem;
+  font-size: calc(0.72rem * var(--fc-scale));
   cursor: pointer;
 }
 
 .collapse-btn--tall {
-  width: 28px;
-  height: 38px;
+  width: calc(28px * var(--fc-scale));
+  height: calc(38px * var(--fc-scale));
 }
 
 .collapse-btn:hover {
@@ -602,9 +788,9 @@ onBeforeUnmount(() => {
 
 .layout-grid .controller-controls {
   display: grid;
-  grid-template-columns: repeat(3, 46px);
-  grid-auto-rows: 40px;
-  gap: 5px;
+  grid-template-columns: repeat(3, calc(46px * var(--fc-scale)));
+  grid-auto-rows: calc(40px * var(--fc-scale));
+  gap: calc(5px * var(--fc-scale));
   align-items: center;
   justify-items: stretch;
 }
@@ -612,21 +798,23 @@ onBeforeUnmount(() => {
 .layout-horizontal .controller-controls {
   display: flex;
   align-items: center;
-  gap: 5px;
+  gap: calc(5px * var(--fc-scale));
   flex-wrap: nowrap;
 }
 
-.ctrl-btn {
+.floating-controller .ctrl-btn {
   width: 100%;
   height: 100%;
   min-width: 0;
   min-height: 0;
+  font-size: calc(1.05rem * var(--fc-scale));
+  border-radius: calc(6px * var(--fc-scale));
 }
 
 .layout-horizontal .ctrl-btn {
-  width: 38px;
-  height: 38px;
-  flex: 0 0 38px;
+  width: calc(38px * var(--fc-scale));
+  height: calc(38px * var(--fc-scale));
+  flex: 0 0 calc(38px * var(--fc-scale));
 }
 
 .metric-cell {
@@ -635,24 +823,24 @@ onBeforeUnmount(() => {
   align-items: center;
   justify-content: center;
   height: 100%;
-  padding: 2px;
-  border-radius: 6px;
+  padding: calc(2px * var(--fc-scale));
+  border-radius: calc(6px * var(--fc-scale));
   background: rgba(255, 255, 255, 0.06);
   line-height: 1.1;
   text-align: center;
 }
 
 .layout-horizontal .metric-cell {
-  min-width: 58px;
-  height: 38px;
-  padding: 2px 8px;
+  min-width: calc(58px * var(--fc-scale));
+  height: calc(38px * var(--fc-scale));
+  padding: calc(2px * var(--fc-scale)) calc(8px * var(--fc-scale));
   flex: 0 0 auto;
 }
 
 .horizontal-actions {
   display: flex;
   align-items: center;
-  gap: 4px;
+  gap: calc(4px * var(--fc-scale));
   flex: 0 0 auto;
 }
 
@@ -663,32 +851,33 @@ onBeforeUnmount(() => {
 }
 
 .metric-primary {
-  font-size: 0.88rem;
+  font-size: calc(0.88rem * var(--fc-scale));
   font-weight: 700;
   color: #f8fafc;
 }
 
 .metric-secondary {
-  font-size: 0.62rem;
+  font-size: calc(0.62rem * var(--fc-scale));
   color: rgba(226, 232, 240, 0.75);
-  margin-top: 2px;
+  margin-top: calc(2px * var(--fc-scale));
   white-space: nowrap;
 }
 
 .collapsed-bar {
   display: flex;
   align-items: center;
-  gap: 6px;
-  padding: 5px 7px;
+  gap: calc(6px * var(--fc-scale));
+  padding: calc(5px * var(--fc-scale)) calc(7px * var(--fc-scale));
 }
 
 .collapsed-bar .ctrl-btn {
-  width: 36px;
-  height: 34px;
+  width: calc(36px * var(--fc-scale));
+  height: calc(34px * var(--fc-scale));
+  font-size: calc(1rem * var(--fc-scale));
 }
 
 .collapsed-bar .collapse-btn {
-  width: 28px;
-  height: 34px;
+  width: calc(28px * var(--fc-scale));
+  height: calc(34px * var(--fc-scale));
 }
 </style>

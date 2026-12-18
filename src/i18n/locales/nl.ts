@@ -244,6 +244,7 @@ export const nl = {
     floatingControllerGrid: "Compacte vierkante indeling",
     floatingControllerUndock: "Sleep naar buiten om los te maken als zwevende bediening",
     floatingControllerDockHint: "Laat hier los om terug te plaatsen",
+    floatingControllerResize: "Sleep de hoek om te schalen (dubbelklik om te resetten)",
   },
   help: {
     aria: "Sneltoetshelp",

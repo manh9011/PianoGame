@@ -244,6 +244,7 @@ export const tr = {
     floatingControllerGrid: "Kompakt kare düzen",
     floatingControllerUndock: "Kayan denetleyici olarak ayırmak için dışarı sürükleyin",
     floatingControllerDockHint: "Geri yerleştirmek için buraya bırakın",
+    floatingControllerResize: "Boyutlandırmak için köşeden sürükleyin (sıfırlamak için çift tıklayın)",
   },
   help: {
     aria: "Kısayol yardımı",

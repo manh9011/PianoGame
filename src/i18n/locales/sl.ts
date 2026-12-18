@@ -244,6 +244,7 @@ export const sl = {
     floatingControllerGrid: "Kompaktna kvadratna postavitev",
     floatingControllerUndock: "Povlecite ven, da odpnete plavajoči krmilnik",
     floatingControllerDockHint: "Spustite tukaj za vrnitev v vrstico",
+    floatingControllerResize: "Povlecite kot za spremembo velikosti (dvojni klik za ponastavitev)",
   },
   help: {
     aria: "Pomoč za bližnjice",

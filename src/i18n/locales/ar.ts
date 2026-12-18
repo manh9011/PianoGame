@@ -244,6 +244,7 @@ export const ar = {
     floatingControllerGrid: "تخطيط مربع مضغوط",
     floatingControllerUndock: "اسحب للخارج لفصل وحدة التحكم العائمة",
     floatingControllerDockHint: "أفلت هنا للإرساء في شريط الأدوات",
+    floatingControllerResize: "اسحب الزاوية لتغيير الحجم (انقر نقرًا مزدوجًا لإعادة الضبط)",
   },
   help: {
     aria: "مساعدة الاختصارات",

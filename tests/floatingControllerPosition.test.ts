@@ -3,7 +3,13 @@ import assert from 'node:assert/strict'
 import {
   clampFloatingPosition,
   clampFloatingRatio,
+  clampFloatingScale,
+  computeCornerResizeResult,
+  computeMaxScaleForViewport,
   computePointerAnchoredFloatingPosition,
+  FLOATING_CONTROLLER_DEFAULT_SCALE,
+  FLOATING_CONTROLLER_MAX_SCALE,
+  FLOATING_CONTROLLER_MIN_SCALE,
   isOverDockTarget,
   positionToRatio,
   ratioToClampedPosition,
@@ -82,4 +88,74 @@ test('computePointerAnchoredFloatingPosition anchors grid at top center and hori
   assert.deepEqual(computePointerAnchoredFloatingPosition(500, 200, 120, 46, 'collapsed', 1280, 720), { x: 486, y: 177 })
   assert.deepEqual(computePointerAnchoredFloatingPosition(5, 5, 164, 164, 'grid', 1280, 720), { x: 8, y: 8 })
   assert.deepEqual(computePointerAnchoredFloatingPosition(1270, 710, 540, 52, 'horizontal', 1280, 720), { x: 732, y: 660 })
+})
+
+test('clampFloatingScale clamps values into min/max range with fallback and 2-decimal rounding', () => {
+  assert.equal(clampFloatingScale(undefined), FLOATING_CONTROLLER_DEFAULT_SCALE)
+  assert.equal(clampFloatingScale(Number.NaN), FLOATING_CONTROLLER_DEFAULT_SCALE)
+  assert.equal(clampFloatingScale(0.2), FLOATING_CONTROLLER_MIN_SCALE)
+  assert.equal(clampFloatingScale(3.5), FLOATING_CONTROLLER_MAX_SCALE)
+  assert.equal(clampFloatingScale(1.234), 1.23)
+})
+
+test('computeMaxScaleForViewport caps wide horizontal bars on narrow viewports', () => {
+  assert.equal(computeMaxScaleForViewport(164, 164, 1280, 720), FLOATING_CONTROLLER_MAX_SCALE)
+  const narrowMax = computeMaxScaleForViewport(540, 52, 660, 720)
+  assert.ok(narrowMax >= FLOATING_CONTROLLER_MIN_SCALE && narrowMax < FLOATING_CONTROLLER_MAX_SCALE)
+  assert.ok(540 * narrowMax <= 660 - 16)
+})
+
+test('computeCornerResizeResult anchors opposite corner for all 4 corners and clamps safely', () => {
+  const startRect = { left: 400, top: 300, right: 564, bottom: 464, width: 164, height: 164 }
+
+  const seGrow = computeCornerResizeResult({
+    corner: 'se',
+    startScale: 1,
+    startRect,
+    deltaX: 41,
+    deltaY: 41,
+    viewportWidth: 1280,
+    viewportHeight: 720,
+  })
+  assert.equal(seGrow.scale, 1.25)
+  assert.deepEqual(seGrow.position, { x: 400, y: 300 })
+
+  const nwGrow = computeCornerResizeResult({
+    corner: 'nw',
+    startScale: 1,
+    startRect,
+    deltaX: -41,
+    deltaY: -41,
+    viewportWidth: 1280,
+    viewportHeight: 720,
+  })
+  assert.equal(nwGrow.scale, 1.25)
+  assert.equal(nwGrow.position.x + Math.round(164 * nwGrow.scale), startRect.right)
+  assert.equal(nwGrow.position.y + Math.round(164 * nwGrow.scale), startRect.bottom)
+
+  const neGrow = computeCornerResizeResult({
+    corner: 'ne',
+    startScale: 1,
+    startRect,
+    deltaX: 41,
+    deltaY: -41,
+    viewportWidth: 1280,
+    viewportHeight: 720,
+  })
+  assert.equal(neGrow.scale, 1.25)
+  assert.equal(neGrow.position.x, startRect.left)
+  assert.equal(neGrow.position.y + Math.round(164 * neGrow.scale), startRect.bottom)
+
+  const swShrink = computeCornerResizeResult({
+    corner: 'sw',
+    startScale: 1,
+    startRect,
+    deltaX: 1000,
+    deltaY: -1000,
+    viewportWidth: 1280,
+    viewportHeight: 720,
+  })
+  assert.equal(swShrink.scale, FLOATING_CONTROLLER_MIN_SCALE)
+  assert.equal(swShrink.position.x + Math.round(164 * swShrink.scale), startRect.right)
+  assert.equal(swShrink.position.y, startRect.top)
 })

@@ -243,6 +243,7 @@ export const en = {
     floatingControllerGrid: "Compact square layout",
     floatingControllerUndock: "Drag out to detach as floating controller",
     floatingControllerDockHint: "Drop here to dock back",
+    floatingControllerResize: "Drag corner to resize (double-click to reset)",
   },
   help: {
     aria: 'Shortcut help',

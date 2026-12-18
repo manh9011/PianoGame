@@ -244,6 +244,7 @@ export const ja = {
     floatingControllerGrid: "コンパクト正方形表示",
     floatingControllerUndock: "外へドラッグしてフローティング操作に切り替え",
     floatingControllerDockHint: "ここにドロップして元の位置に戻す",
+    floatingControllerResize: "角をドラッグしてサイズ変更（ダブルクリックでリセット）",
   },
   help: {
     aria: "ショートカットヘルプ",

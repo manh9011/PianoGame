@@ -244,6 +244,7 @@ export const th = {
     floatingControllerGrid: "รูปแบบตารางสี่เหลี่ยมกะทัดรัด",
     floatingControllerUndock: "ลากออกด้านนอกเพื่อแยกเป็นแผงควบคุมลอย",
     floatingControllerDockHint: "วางที่นี่เพื่อกลับเข้าสู่แถบเครื่องมือ",
+    floatingControllerResize: "ลากมุมเพื่อปรับขนาด (ดับเบิลคลิกเพื่อรีเซ็ต)",
   },
   help: {
     aria: "ช่วยเหลือปุ่มลัด",

@@ -88,6 +88,7 @@ export interface UserSettings {
   floatingControllerY: number
   floatingControllerCollapsed: boolean
   floatingControllerLayout: FloatingControllerLayout
+  floatingControllerScale: number
   libraryAutoPreviewEnabled: boolean
   metronomeVolume: number
   metronomeDoubleSpeed: boolean

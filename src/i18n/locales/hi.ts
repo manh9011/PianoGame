@@ -244,6 +244,7 @@ export const hi = {
     floatingControllerGrid: "कॉम्पैक्ट चौकोर लेआउट",
     floatingControllerUndock: "फ़्लोटिंग कंट्रोलर को अलग करने के लिए बाहर खींचें",
     floatingControllerDockHint: "वापस डॉक करने के लिए यहाँ छोड़ें",
+    floatingControllerResize: "आकार बदलने के लिए कोना खींचें (रीसेट करने के लिए डबल-क्लिक करें)",
   },
   help: {
     aria: "शॉर्टकट सहायता",

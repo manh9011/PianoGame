@@ -244,6 +244,7 @@ export const de = {
     floatingControllerGrid: "Kompaktes Quadratlayout",
     floatingControllerUndock: "Nach außen ziehen, um als schwebende Steuerung zu lösen",
     floatingControllerDockHint: "Zum Andocken hier ablegen",
+    floatingControllerResize: "Ecke ziehen zum Skalieren (Doppelklick zum Zurücksetzen)",
   },
   help: {
     aria: "Hilfe zu Tastenkürzeln",
