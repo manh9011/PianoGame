@@ -446,6 +446,7 @@ export const usePlayerStore = defineStore('player', {
     playbackRunning: false,
     playbackOutputBlocked: false,
     playbackOutputBlockCount: 0,
+    resumeMelodyWaitAfterUnblock: false,
     interactionLocked: false,
     loopAttemptHistory: [] as LoopAttemptSummary[],
     loopAttemptCounter: 0,
@@ -521,6 +522,47 @@ export const usePlayerStore = defineStore('player', {
         }
       }
       markKeyboardVisualChanged(session)
+      if (!remainingChord.length && !this.playbackOutputBlocked && !this.interactionLocked && !this.playbackManuallyStopped && !this.clock?.state.running && !session.finished) {
+        this.start()
+      }
+    },
+    enterMelodyWait(session: PlaySession, waitNote: SessionNote, nowMs = performance.now()) {
+      const waitChord = collectChordAtStart(session.notes, session.tracks, session.handSelection, waitNote.start, session)
+      const allowRolledChords = useSettingsStore().waitModeRolledChords
+      if (allowRolledChords) {
+        const waitChordIds = new Set(waitChord.map(note => note.id))
+        for (const latchedId of session.melodyWaitLatchedNoteIds) {
+          if (!waitChordIds.has(latchedId)) session.melodyWaitLatchedNoteIds.delete(latchedId)
+        }
+      } else {
+        session.melodyWaitLatchedNoteIds.clear()
+      }
+      session.melodyWaitNoteId = waitNote.id
+      session.melodyWaitStartedMs = nowMs
+      markKeyboardVisualChanged(session)
+      session.currentUs = waitNote.start
+      session.finished = false
+      session.paused = true
+      this.autoPlayer.pauseForMelodyWait(session, waitNote.start)
+      this.autoPlayer.sendKeyLightsForNotes(
+        allowRolledChords
+          ? waitChord.filter(note => !session.melodyWaitLatchedNoteIds.has(note.id))
+          : waitChord
+      )
+      for (const score of activeScoresFor(session)) resetSpeedTrackingAnchor(score, waitNote.start, nowMs)
+      this.clock?.pause()
+      this.clock?.seek(waitNote.start)
+    },
+    syncNoteMemoryAfterSeek(session: PlaySession, shouldResume: boolean) {
+      if (session.mode !== 'noteMemory' || !session.setupComplete || this.performanceAutoPlay || this.playbackOutputBlocked || this.interactionLocked || session.finished) {
+        return
+      }
+      const due = findPlayableWaitingNoteDueBy(session.notes, session.tracks, session.handSelection, session.currentUs, session).note
+      if (due) {
+        this.enterMelodyWait(session, due)
+      } else if (shouldResume && !this.playbackManuallyStopped && !this.clock?.state.running) {
+        this.start()
+      }
     },
     syncWaitModeRolledChords(enabled: boolean) {
       const session = this.session
@@ -570,6 +612,7 @@ export const usePlayerStore = defineStore('player', {
       this.playbackManuallyStopped = false
       this.playbackRunning = false
       this.interactionLocked = false
+      this.resumeMelodyWaitAfterUnblock = false
       this.unblockPlaybackOutput(true)
       this.resetLoopAttemptHistory()
     },
@@ -621,6 +664,7 @@ export const usePlayerStore = defineStore('player', {
       this.playbackManuallyStopped = false
       this.playbackRunning = false
       this.interactionLocked = false
+      this.resumeMelodyWaitAfterUnblock = false
       this.unblockPlaybackOutput(true)
       this.resetLoopAttemptHistory()
       this.restoreSavedUserBookmarks(song.id)
@@ -696,31 +740,7 @@ export const usePlayerStore = defineStore('player', {
               return result.note
             })
             if (waitNote) {
-              const waitChord = collectChordAtStart(session.notes, session.tracks, session.handSelection, waitNote.start, session)
-              const allowRolledChords = settings.waitModeRolledChords
-              if (allowRolledChords) {
-                const waitChordIds = new Set(waitChord.map(note => note.id))
-                for (const latchedId of session.melodyWaitLatchedNoteIds) {
-                  if (!waitChordIds.has(latchedId)) session.melodyWaitLatchedNoteIds.delete(latchedId)
-                }
-              } else {
-                session.melodyWaitLatchedNoteIds.clear()
-              }
-              session.melodyWaitNoteId = waitNote.id
-              session.melodyWaitStartedMs = nowMs
-              markKeyboardVisualChanged(session)
-              session.currentUs = waitNote.start
-              session.finished = false
-              session.paused = true
-              this.autoPlayer.pauseForMelodyWait(session, waitNote.start)
-              this.autoPlayer.sendKeyLightsForNotes(
-                allowRolledChords
-                  ? waitChord.filter(note => !session.melodyWaitLatchedNoteIds.has(note.id))
-                  : waitChord
-              )
-              for (const score of activeScoresFor(session)) resetSpeedTrackingAnchor(score, waitNote.start, nowMs)
-              this.clock?.pause()
-              this.clock?.seek(waitNote.start)
+              this.enterMelodyWait(session, waitNote, nowMs)
               return
             }
           }
@@ -842,6 +862,7 @@ export const usePlayerStore = defineStore('player', {
       this.playbackManuallyStopped = false
       this.playbackRunning = false
       this.interactionLocked = false
+      this.resumeMelodyWaitAfterUnblock = false
       this.unblockPlaybackOutput(true)
       this.resetLoopAttemptHistory()
       this.applyLoopBoundsToClock()
@@ -896,6 +917,7 @@ export const usePlayerStore = defineStore('player', {
       session.paused = true
       this.playbackManuallyStopped = true
       this.playbackRunning = false
+      this.resumeMelodyWaitAfterUnblock = false
       this.currentProgress = this.clock?.state.progress ?? this.currentProgress
       session.currentUs = this.clock?.state.currentUs ?? session.currentUs
       this.autoPlayer.allNotesOff(session)
@@ -934,7 +956,18 @@ export const usePlayerStore = defineStore('player', {
     unblockPlaybackOutput(force = false) {
       this.playbackOutputBlockCount = force ? 0 : Math.max(0, this.playbackOutputBlockCount - 1)
       this.playbackOutputBlocked = this.playbackOutputBlockCount > 0
-      if (!this.playbackOutputBlocked) this.metronome.reset(this.session?.currentUs ?? 0)
+      if (force) {
+        this.resumeMelodyWaitAfterUnblock = false
+      }
+      if (!this.playbackOutputBlocked) {
+        this.metronome.reset(this.session?.currentUs ?? 0)
+        if (this.resumeMelodyWaitAfterUnblock) {
+          this.resumeMelodyWaitAfterUnblock = false
+          if (this.session && !this.interactionLocked) {
+            this.syncNoteMemoryAfterSeek(this.session, true)
+          }
+        }
+      }
     },
     withPlaybackOutputBlocked<T>(action: () => T): T {
       const wasBlocked = this.playbackOutputBlocked
@@ -996,11 +1029,21 @@ export const usePlayerStore = defineStore('player', {
       const seekStartMs = performance.now()
       const seekableStartUs = -SEEK_PRE_ROLL_US
       const seekUs = Math.max(seekableStartUs, Math.min(clock.seekableDurationUs, targetUs))
+      const wasWaitingForMelody = session.mode === 'noteMemory' && Boolean(session.melodyWaitNoteId)
       this.recordSkippedPlayableNotes(seekUs)
       this.resetSessionForSeek(seekUs)
       this.withPlaybackOutputBlocked(() => clock.seek(seekUs))
       this.metronome.reset(Math.max(0, seekUs))
       session.paused = !clock.state.running
+      if (wasWaitingForMelody && !this.playbackManuallyStopped) {
+        if (this.playbackOutputBlocked) {
+          this.resumeMelodyWaitAfterUnblock = true
+        } else {
+          this.syncNoteMemoryAfterSeek(session, true)
+        }
+      } else if (session.mode === 'noteMemory' && !this.playbackOutputBlocked && !this.playbackManuallyStopped) {
+        this.syncNoteMemoryAfterSeek(session, false)
+      }
       recordPlaybackEvent('seek', { durationMs: performance.now() - seekStartMs, currentUs: seekUs, notesTouched: session.notes.length })
     },
     recordSkippedPlayableNotes(seekUs: number) {
@@ -1641,7 +1684,8 @@ export const usePlayerStore = defineStore('player', {
           }
         }
         session.melodyWaitLatchedNoteIds.clear()
-        if (session.mode === 'noteMemory' && chordNotes.some(note => note.id === session.melodyWaitNoteId)) {
+        const matchedMelodyWait = chordNotes.some(note => note.id === session.melodyWaitNoteId)
+        if (session.mode === 'noteMemory' && (matchedMelodyWait || (!this.clock?.state.running && !this.playbackManuallyStopped))) {
           flushMelodyWaitTracking(session, nowMs)
           session.melodyWaitNoteId = undefined
           session.melodyWaitStartedMs = undefined
@@ -1664,6 +1708,7 @@ export const usePlayerStore = defineStore('player', {
       session.failed = true
       session.failureReason ??= reason
       if (!stop) return
+      this.resumeMelodyWaitAfterUnblock = false
       session.melodyWaitNoteId = undefined
       session.melodyWaitStartedMs = undefined
       session.melodyWaitLatchedNoteIds.clear()
@@ -1678,6 +1723,7 @@ export const usePlayerStore = defineStore('player', {
       const session = this.session
       if (!session || this.stats) return
       const finishStartMs = performance.now()
+      this.resumeMelodyWaitAfterUnblock = false
       session.melodyWaitNoteId = undefined
       session.melodyWaitStartedMs = undefined
       session.melodyWaitLatchedNoteIds.clear()

@@ -890,15 +890,17 @@ function collectFrameKeyOverlays(): {
     }
 
     const baseTintRatio = settings.keyOpacityPreviewLevel / 100
-    for (const [noteId, label] of reachedLabels.value) {
-      if (!inViewport(noteId) || waitingNotes.has(noteId) || isKeyDisabled(noteId) || active(noteId)) continue
-      const key = keyByNoteId.get(noteId)
-      if (!key) continue
-      tintByNoteId.set(noteId, {
-        key,
-        color: label.color,
-        alpha: computeKeyTintAlpha(baseTintRatio, key.black, 'wait'),
-      })
+    if (session.mode !== 'noteMemory') {
+      for (const [noteId, label] of reachedLabels.value) {
+        if (!inViewport(noteId) || waitingNotes.has(noteId) || isKeyDisabled(noteId) || active(noteId)) continue
+        const key = keyByNoteId.get(noteId)
+        if (!key) continue
+        tintByNoteId.set(noteId, {
+          key,
+          color: label.color,
+          alpha: computeKeyTintAlpha(baseTintRatio, key.black, 'wait'),
+        })
+      }
     }
 
     for (const [noteId, entry] of waitingNotes) {
