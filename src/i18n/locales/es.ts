@@ -415,7 +415,7 @@ export const es = {
     deleteBookmark: "Eliminar marcador",
     clearUserBookmarks: "Borrar marcadores del usuario",
     loopInstruction: "Arrastra en la línea de tiempo para crear un bucle. Ajústalo abajo.",
-    loopEmptyInstruction: "No hay ninguna región de bucle configurada.",
+    loopEmptyInstruction: "No hay ninguna región de bucle configurada. Arrastra en la línea de tiempo para crear una.",
     delayBetweenLoops: "Retraso entre bucles",
     restartLoopAfterErrors: "Reiniciar bucle tras límite de errores",
     loopErrorLimitValue: "{count} errores",
@@ -428,7 +428,6 @@ export const es = {
     loopSnap: "Ajustar a",
     loopMeasure: "Compás",
     loopBeat: 'Pulso',
-    loopDragHint: 'Arrastra los extremos para cambiar el tamaño y el centro para mover.',
   },
   loopStats: {
     title: "Historial de bucles",

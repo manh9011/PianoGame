@@ -415,7 +415,7 @@ export const hi = {
     deleteBookmark: "बुकमार्क हटाएँ",
     clearUserBookmarks: "उपयोगकर्ता बुकमार्क साफ़ करें",
     loopInstruction: "लूप बनाने के लिए टाइमलाइन में खींचें। नीचे सूक्ष्म समायोजन करें।",
-    loopEmptyInstruction: "कोई लूप क्षेत्र सेट नहीं है।",
+    loopEmptyInstruction: "कोई लूप क्षेत्र सेट नहीं है। एक बनाने के लिए टाइमलाइन पर खींचें।",
     delayBetweenLoops: "लूप के बीच विलंब",
     restartLoopAfterErrors: "त्रुटि सीमा के बाद लूप फिर शुरू करें",
     loopErrorLimitValue: "{count} त्रुटियाँ",
@@ -428,7 +428,6 @@ export const hi = {
     loopSnap: "स्नैप करें",
     loopMeasure: "मेज़र",
     loopBeat: 'बीट',
-    loopDragHint: 'आकार बदलने के लिए सिरों को और स्थानांतरित करने के लिए बीच को खींचें।',
   },
   loopStats: {
     title: "लूप इतिहास",

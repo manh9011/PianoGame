@@ -415,7 +415,7 @@ export const ja = {
     deleteBookmark: "ブックマークを削除",
     clearUserBookmarks: "ユーザーブックマークをクリア",
     loopInstruction: "タイムラインをドラッグしてループを作成します。下で微調整してください。",
-    loopEmptyInstruction: "ループ範囲が設定されていません。",
+    loopEmptyInstruction: "ループ範囲が設定されていません。タイムラインをドラッグして作成してください。",
     delayBetweenLoops: "ループ間の遅延",
     restartLoopAfterErrors: "ミス上限後にループ再開",
     loopErrorLimitValue: "{count} ミス",
@@ -428,7 +428,6 @@ export const ja = {
     loopSnap: "スナップ",
     loopMeasure: "小節",
     loopBeat: '拍',
-    loopDragHint: '端をドラッグして長さを変更、中央をドラッグして移動します。',
   },
   loopStats: {
     title: "ループ履歴",

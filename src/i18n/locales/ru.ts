@@ -415,7 +415,7 @@ export const ru = {
     deleteBookmark: "Удалить закладку",
     clearUserBookmarks: "Очистить пользовательские закладки",
     loopInstruction: "Перетащите на временной шкале, чтобы создать цикл. Ниже выполните точную настройку.",
-    loopEmptyInstruction: "Область цикла не задана.",
+    loopEmptyInstruction: "Область цикла не задана. Перетащите на временной шкале, чтобы создать её.",
     delayBetweenLoops: "Задержка между циклами",
     restartLoopAfterErrors: "Перезапуск после лимита ошибок",
     loopErrorLimitValue: "{count} ошибок",
@@ -428,7 +428,6 @@ export const ru = {
     loopSnap: "Привязка",
     loopMeasure: "Такт",
     loopBeat: 'Доля',
-    loopDragHint: 'Перетащите края, чтобы изменить размер, а середину — чтобы переместить.',
   },
   loopStats: {
     title: "История циклов",

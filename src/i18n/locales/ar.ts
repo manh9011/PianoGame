@@ -415,7 +415,7 @@ export const ar = {
     deleteBookmark: "حذف الإشارة المرجعية",
     clearUserBookmarks: "مسح إشارات المستخدم المرجعية",
     loopInstruction: "اسحب في الخط الزمني لإنشاء تكرار. يمكنك ضبطه بدقة أدناه.",
-    loopEmptyInstruction: "لم تُحدَّد منطقة تكرار.",
+    loopEmptyInstruction: "لم يتم تحديد منطقة تكرار. اسحب على الخط الزمني لإنشاء منطقة.",
     delayBetweenLoops: "التأخير بين التكرارات",
     restartLoopAfterErrors: "أعد التكرار بعد حد الأخطاء",
     loopErrorLimitValue: "{count} أخطاء",
@@ -428,7 +428,6 @@ export const ar = {
     loopSnap: "محاذاة",
     loopMeasure: "المازورة",
     loopBeat: 'نبضة',
-    loopDragHint: 'اسحب طرفي الحلقة لتغيير حجمها أو وسطها لنقلها.',
   },
   loopStats: {
     title: "سجل التكرار",

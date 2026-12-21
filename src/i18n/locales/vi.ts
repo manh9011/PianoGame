@@ -415,7 +415,7 @@ export const vi = {
     deleteBookmark: "Xóa dấu mốc",
     clearUserBookmarks: "Xóa dấu mốc của người dùng",
     loopInstruction: "Kéo trên dòng thời gian để tạo đoạn lặp. Tinh chỉnh bên dưới.",
-    loopEmptyInstruction: "Chưa có vùng lặp.",
+    loopEmptyInstruction: "Chưa thiết lập vùng lặp. Kéo trên dòng thời gian để tạo một vùng.",
     delayBetweenLoops: "Độ trễ giữa các lần lặp",
     restartLoopAfterErrors: "Bắt đầu lại đoạn lặp sau số lỗi",
     loopErrorLimitValue: "{count} lỗi",
@@ -428,7 +428,6 @@ export const vi = {
     loopSnap: "Bám ô",
     loopMeasure: "Nhịp",
     loopBeat: 'Phách',
-    loopDragHint: 'Kéo hai đầu để đổi độ dài, kéo giữa để di chuyển.',
   },
   loopStats: {
     title: "Lịch sử lặp",

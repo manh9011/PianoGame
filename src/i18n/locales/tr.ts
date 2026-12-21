@@ -415,7 +415,7 @@ export const tr = {
     deleteBookmark: "Yer imini sil",
     clearUserBookmarks: "Kullanıcı yer imlerini temizle",
     loopInstruction: "Döngü oluşturmak için zaman çizelgesinde sürükleyin. Aşağıdan ince ayar yapın.",
-    loopEmptyInstruction: "Döngü bölgesi ayarlanmamış.",
+    loopEmptyInstruction: "Döngü bölgesi ayarlanmamış. Bir tane oluşturmak için zaman çizelgesinde sürükleyin.",
     delayBetweenLoops: "Döngüler arası gecikme",
     restartLoopAfterErrors: "Hata sınırından sonra yeniden başlat",
     loopErrorLimitValue: "{count} hata",
@@ -428,7 +428,6 @@ export const tr = {
     loopSnap: "Şuna hizala",
     loopMeasure: "Ölçü",
     loopBeat: 'Vuruş',
-    loopDragHint: 'Yeniden boyutlandırmak için uçları, taşımak için ortayı sürükleyin.',
   },
   loopStats: {
     title: "Döngü geçmişi",

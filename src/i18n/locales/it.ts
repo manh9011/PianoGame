@@ -415,7 +415,7 @@ export const it = {
     deleteBookmark: "Elimina segnalibro",
     clearUserBookmarks: "Cancella i segnalibri utente",
     loopInstruction: "Trascina nella timeline per creare un loop. Rifiniscilo qui sotto.",
-    loopEmptyInstruction: "Nessuna regione di loop impostata.",
+    loopEmptyInstruction: "Nessuna regione di loop impostata. Trascina sulla timeline per crearne una.",
     delayBetweenLoops: "Ritardo tra i loop",
     restartLoopAfterErrors: "Riavvia dopo limite errori",
     loopErrorLimitValue: "{count} errori",
@@ -428,7 +428,6 @@ export const it = {
     loopSnap: "Allinea a",
     loopMeasure: "Battuta",
     loopBeat: 'Battito',
-    loopDragHint: 'Trascina le estremità per ridimensionare e il centro per spostare.',
   },
   loopStats: {
     title: "Cronologia loop",

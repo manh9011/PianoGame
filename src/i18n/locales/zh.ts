@@ -415,7 +415,7 @@ export const zh = {
     deleteBookmark: "删除书签",
     clearUserBookmarks: "清除用户书签",
     loopInstruction: "在时间线上拖动以创建循环。可在下方微调。",
-    loopEmptyInstruction: "尚未设置循环区域。",
+    loopEmptyInstruction: "尚未设置循环区域。请在时间线上拖动以创建一个区域。",
     delayBetweenLoops: "循环之间的延迟",
     restartLoopAfterErrors: "错误次数超限后重启循环",
     loopErrorLimitValue: "{count} 次错误",
@@ -428,7 +428,6 @@ export const zh = {
     loopSnap: "吸附到",
     loopMeasure: "小节",
     loopBeat: '拍',
-    loopDragHint: '拖动两端调整长度，拖动中间移动循环。',
   },
   loopStats: {
     title: "循环历史",

@@ -415,7 +415,7 @@ export const pl = {
     deleteBookmark: "Usuń zakładkę",
     clearUserBookmarks: "Wyczyść zakładki użytkownika",
     loopInstruction: "Przeciągnij na osi czasu, aby utworzyć pętlę. Dopracuj ją poniżej.",
-    loopEmptyInstruction: "Nie ustawiono obszaru pętli.",
+    loopEmptyInstruction: "Nie ustawiono obszaru pętli. Przeciągnij na osi czasu, aby go utworzyć.",
     delayBetweenLoops: "Opóźnienie między pętlami",
     restartLoopAfterErrors: "Uruchom po limicie błędów",
     loopErrorLimitValue: "{count} błędów",
@@ -428,7 +428,6 @@ export const pl = {
     loopSnap: "Przyciągaj do",
     loopMeasure: "Taktu",
     loopBeat: 'Miara',
-    loopDragHint: 'Przeciągnij końce, aby zmienić rozmiar, a środek, aby przesunąć.',
   },
   loopStats: {
     title: "Historia pętli",

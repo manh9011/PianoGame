@@ -414,7 +414,7 @@ export const en = {
     deleteBookmark: 'Delete bookmark',
     clearUserBookmarks: 'Clear User Bookmarks',
     loopInstruction: 'Drag in the timeline to create a loop. Fine-tune below.',
-    loopEmptyInstruction: "No loop region is set.",
+    loopEmptyInstruction: "No loop region is set. Drag on the timeline to create one.",
     delayBetweenLoops: 'Delay between loops',
     restartLoopAfterErrors: "Restart loop after errors",
     loopErrorLimitValue: "{count} errors",
@@ -427,7 +427,6 @@ export const en = {
     loopSnap: "Snap to",
     loopMeasure: "Bar",
     loopBeat: 'Beat',
-    loopDragHint: 'Drag endpoints to resize; drag middle to move.',
   },
   loopStats: {
     title: "Loop history",

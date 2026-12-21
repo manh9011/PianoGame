@@ -415,7 +415,7 @@ export const sl = {
     deleteBookmark: "Izbriši zaznamek",
     clearUserBookmarks: "Počisti uporabniške zaznamke",
     loopInstruction: "Povlecite po časovnici, da ustvarite zanko. Spodaj jo natančno prilagodite.",
-    loopEmptyInstruction: "Območje zanke ni nastavljeno.",
+    loopEmptyInstruction: "Območje zanke ni nastavljeno. Povlecite po časovnici, da ga ustvarite.",
     delayBetweenLoops: "Zamik med zankami",
     restartLoopAfterErrors: "Ponovni zagon po meji napak",
     loopErrorLimitValue: "{count} napak",
@@ -428,7 +428,6 @@ export const sl = {
     loopSnap: "Pripni na",
     loopMeasure: "Takt",
     loopBeat: 'Doba',
-    loopDragHint: 'Povlecite robova za spremembo velikosti, sredino pa za premik.',
   },
   loopStats: {
     title: "Zgodovina zank",

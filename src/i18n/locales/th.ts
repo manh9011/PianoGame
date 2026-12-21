@@ -415,7 +415,7 @@ export const th = {
     deleteBookmark: "ลบบุ๊กมาร์ก",
     clearUserBookmarks: "ล้างบุ๊กมาร์กของผู้ใช้",
     loopInstruction: "ลากบนไทม์ไลน์เพื่อสร้างลูป ปรับแต่งอย่างละเอียดด้านล่าง",
-    loopEmptyInstruction: "ยังไม่ได้ตั้งช่วงลูป",
+    loopEmptyInstruction: "ยังไม่ได้ตั้งช่วงลูป ลากบนไทม์ไลน์เพื่อสร้างช่วงหนึ่ง",
     delayBetweenLoops: "หน่วงเวลาระหว่างลูป",
     restartLoopAfterErrors: "เริ่มใหม่หลังเกินจำนวนผิด",
     loopErrorLimitValue: "ผิด {count} ครั้ง",
@@ -428,7 +428,6 @@ export const th = {
     loopSnap: "จัดแนวตาม",
     loopMeasure: "ห้องเพลง",
     loopBeat: 'จังหวะ',
-    loopDragHint: 'ลากปลายเพื่อปรับขนาด หรือลากตรงกลางเพื่อย้าย',
   },
   loopStats: {
     title: "ประวัติลูป",

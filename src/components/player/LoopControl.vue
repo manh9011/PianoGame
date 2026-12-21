@@ -106,7 +106,7 @@ function shiftEntireLoopForward() {
     <div class="loop-overlay">
       <div class="loop-bar" @click.stop>
         <div class="control-box clear-box">
-          <p class="instruction-text">{{ hasLoopRegion ? t('dialogs.loopDragHint') : t('dialogs.loopEmptyInstruction') }}</p>
+          <p class="instruction-text">{{ hasLoopRegion ? t('dialogs.loopInstruction') : t('dialogs.loopEmptyInstruction') }}</p>
           <div class="panel-actions">
             <div class="snap-control" role="group" :aria-label="t('dialogs.loopSnap')">
               <span>{{ t('dialogs.loopSnap') }}</span>
@@ -118,7 +118,7 @@ function shiftEntireLoopForward() {
             <button class="loop-action" type="button" :disabled="!session || session.mode === 'performance' || !session.loopState.durationUs" @click="hasLoopRegion ? player.clearLoopRegion() : player.ensureLoopRegion()">{{ hasLoopRegion ? t('common.clear') : t('common.create') }}</button>
           </div>
         </div>
-        <div class="sliders-box">
+        <div class="control-box sliders-box">
           <label class="slider-row">
             <span class="slider-label">{{ t('dialogs.delayBetweenLoops') }}</span>
             <input v-model.number="delayBetweenLoops" type="range" min="0" max="8" step="0.5" class="slider" :style="delaySliderStyle" :aria-label="t('dialogs.delayBetweenLoops')" />
@@ -155,48 +155,371 @@ function shiftEntireLoopForward() {
 <style scoped>
 .loop-control { position: absolute; z-index: 100; top: 100%; left: clamp(150px, var(--loop-center), calc(100% - 150px)); transform: translateX(-50%); display: flex; align-items: center; justify-content: center; gap: .4rem; width: min(300px, calc(100vw - 16px)); min-height: 30px; padding: .3rem .55rem; border: 1px solid var(--color-border-default); border-radius: 0 0 8px 8px; background: var(--color-bg-tooltip); color: #fff; box-shadow: var(--shadow-md); font-size: .78rem; white-space: nowrap; pointer-events: none; }
 .loop-control i, .loop-control strong { color: #fbbf24; }
-.loop-overlay { position: fixed; z-index: 100; inset: 0; display: flex; align-items: flex-end; justify-content: center; padding: 0 8px max(8px, env(safe-area-inset-bottom)); pointer-events: none; }
-.loop-bar { display: grid; justify-items: center; gap: .45rem; width: 100%; padding: 0 .5rem; color: #fff; pointer-events: none; }
-.control-box, .sliders-box, .nav-group { padding: .4rem .65rem; border: 1px solid var(--color-border-default); border-radius: 6px; background: var(--color-bg-tooltip); box-shadow: var(--shadow-md); pointer-events: auto; }
-.clear-box { display: flex; align-items: center; justify-content: space-between; gap: .8rem; max-width: 100%; }
-.instruction-text { margin: 0; color: #e3e4e8; font-size: .78rem; line-height: 1.25; }
-.panel-actions { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: .5rem; }
-.snap-control { display: flex; align-items: center; gap: .4rem; font-size: .8rem; white-space: nowrap; }
-.snap-options { display: inline-flex; overflow: hidden; border: 1px solid var(--color-border-default); border-radius: 6px; }
-.snap-options button { min-width: 44px; min-height: 34px; padding: .25rem .55rem; border: 0; background: var(--color-bg-elevated); color: inherit; cursor: pointer; }
-.snap-options button + button { border-inline-start: 1px solid var(--color-border-default); }
-.snap-options button[aria-pressed="true"] { background: #fbbf24; color: #171717; font-weight: 600; }
-.snap-options button:focus-visible { position: relative; z-index: 1; outline: 2px solid currentColor; outline-offset: -3px; }
-.loop-action:focus-visible { outline: 2px solid #fbbf24; outline-offset: 2px; }
-.loop-action { min-width: 44px; min-height: 34px; padding: .25rem .65rem; border: 1px solid var(--color-border-default); border-radius: 6px; background: var(--color-bg-elevated); color: inherit; cursor: pointer; }
-.loop-action:disabled { opacity: .45; cursor: not-allowed; }
-.nav-btn { border: 1px solid var(--color-border-default); border-radius: 5px; background: var(--color-bg-elevated); color: inherit; cursor: pointer; }
-.nav-btn:disabled { opacity: .4; cursor: not-allowed; }
-.navigation-row { display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); align-items: center; gap: .55rem; width: 100%; }
-.nav-group { display: flex; align-items: center; gap: .3rem; min-width: 0; }
-.nav-group.left { justify-self: start; }
-.nav-group.center { justify-self: center; }
-.nav-group.right { justify-self: end; }
-.nav-btn { display: grid; width: 38px; height: 36px; flex: 0 0 38px; place-items: center; }
-.nav-label { padding: 0 .25rem; color: #e3e4e8; font-size: .78rem; white-space: nowrap; }
-.nav-btn:not(:disabled):hover { background: var(--color-bg-elevated-hover, #5a606a); }
-.sliders-box { display: grid; gap: .25rem; width: min(600px, 100%); }
-.slider-row { display: grid; grid-template-columns: minmax(110px, 1fr) minmax(80px, 1.5fr) auto; align-items: center; gap: .6rem; min-height: 28px; }
-.slider-label, .slider-value { font-size: .76rem; }
-.slider-value { min-width: 42px; text-align: right; }
-.slider { width: 100%; min-height: 28px; accent-color: #60a5fa; }
+.loop-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  pointer-events: none;
+}
+
+.loop-bar {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  padding: 1rem 1.5rem max(1.25rem, env(safe-area-inset-bottom));
+  pointer-events: none;
+  align-items: center;
+}
+
+.control-box, .nav-group {
+  pointer-events: auto;
+}
+
+.control-box {
+  padding: 0.75rem 1rem;
+  border-radius: 6px;
+  background: var(--color-bg-tooltip);
+  border: 1px solid var(--color-border-default);
+  box-shadow: var(--shadow-md);
+}
+
+.clear-box {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1rem;
+  max-width: 100%;
+}
+
+.instruction-text {
+  margin: 0;
+  color: #ffffff;
+  font-size: 0.9rem;
+  font-weight: 600;
+  line-height: 1.3;
+  white-space: normal;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.9);
+}
+
+.loop-action {
+  padding: 0.4rem 0.9rem;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: 4px;
+  background: var(--color-bg-elevated);
+  color: #ffffff;
+  font-size: 0.85rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  white-space: nowrap;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.9);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.18),
+    0 3px 8px rgba(0, 0, 0, 0.42);
+}
+
+.loop-action:hover {
+  background: rgba(128, 132, 140, 0.96);
+  border-color: rgba(255, 255, 255, 0.45);
+}
+
+.sliders-box {
+  flex-direction: column;
+  align-items: stretch;
+  gap: 0.75rem;
+  width: min(720px, calc(100vw - 3rem));
+  min-width: 0;
+}
+
+.slider-row {
+  display: grid;
+  grid-template-columns: 210px minmax(280px, 1fr) 78px;
+  align-items: center;
+  gap: 0.9rem;
+}
+
+.slider-label {
+  color: #e3e4e8;
+  font-size: 0.85rem;
+  font-weight: 500;
+  white-space: nowrap;
+  min-width: 0;
+}
+
+.slider {
+  width: 100%;
+  min-width: 0;
+  height: 20px;
+  border-radius: 999px;
+  border: 0;
+  background: transparent;
+  outline: none;
+  box-shadow: none;
+  -webkit-appearance: none;
+  appearance: none;
+  cursor: pointer;
+}
+
+.slider::-webkit-slider-runnable-track {
+  height: 8px;
+  border-radius: 999px;
+  background: linear-gradient(
+    to right,
+    rgba(122, 126, 134, 0.98) 0%,
+    rgba(122, 126, 134, 0.98) var(--slider-progress),
+    rgba(255, 255, 255, 0.96) var(--slider-progress),
+    rgba(255, 255, 255, 0.96) 100%
+  );
+  box-shadow: none;
+}
+
+.slider::-webkit-slider-thumb {
+  width: 22px;
+  height: 22px;
+  margin-top: -7px;
+  border: 2px solid rgba(255, 255, 255, 0.96);
+  border-radius: 50%;
+  background: #ffffff;
+  cursor: pointer;
+  -webkit-appearance: none;
+  appearance: none;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.58);
+}
+
+.slider::-moz-range-track {
+  height: 8px;
+  border-radius: 999px;
+  background: linear-gradient(
+    to right,
+    rgba(122, 126, 134, 0.98) 0%,
+    rgba(122, 126, 134, 0.98) var(--slider-progress),
+    rgba(255, 255, 255, 0.96) var(--slider-progress),
+    rgba(255, 255, 255, 0.96) 100%
+  );
+  box-shadow: none;
+}
+
+.slider::-moz-range-thumb {
+  width: 18px;
+  height: 18px;
+  border: 2px solid rgba(255, 255, 255, 0.96);
+  border-radius: 50%;
+  background: #ffffff;
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.58);
+}
+
+.slider-value {
+  color: #ffffff;
+  font-size: 0.85rem;
+  font-weight: 600;
+  min-width: 60px;
+  text-align: right;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.9);
+}
+
+.navigation-row {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  gap: 1rem;
+  width: 100%;
+}
+
+.nav-group {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.6rem 0.75rem;
+  border-radius: 6px;
+  background: var(--color-bg-tooltip);
+  border: 1px solid var(--color-border-default);
+  box-shadow: var(--shadow-md);
+}
+
+.nav-group.left {
+  justify-self: start;
+}
+
+.nav-group.center {
+  justify-self: center;
+}
+
+.nav-group.right {
+  justify-self: end;
+}
+
+.nav-btn {
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 4px;
+  background: var(--color-bg-elevated);
+  color: #ffffff;
+  font-size: 0.9rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.9);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.18),
+    0 3px 8px rgba(0, 0, 0, 0.42);
+}
+
+.nav-btn:hover:not(:disabled) {
+  background: rgba(128, 132, 140, 0.96);
+  border-color: rgba(255, 255, 255, 0.45);
+}
+
+.nav-btn:active:not(:disabled) {
+  transform: scale(0.95);
+}
+
+.nav-btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.nav-label {
+  color: #e3e4e8;
+  font-size: 0.85rem;
+  font-weight: 500;
+  padding: 0 0.5rem;
+}
+
+@media (max-width: 768px) {
+  .loop-bar {
+    padding: 0.75rem 1rem 1rem;
+  }
+
+  .navigation-row {
+    grid-template-columns: 1fr auto 1fr;
+    gap: 0.25rem;
+  }
+
+  .nav-group {
+    min-width: 0;
+    gap: 0.2rem;
+    padding: 0.35rem 0.25rem;
+    justify-content: center;
+  }
+
+  .slider-row {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr) auto;
+    gap: 0.35rem;
+  }
+
+  .sliders-box {
+    min-width: 0;
+    width: min(720px, calc(100vw - 2rem));
+  }
+
+  .slider-label {
+    min-width: 0;
+    white-space: normal;
+    font-size: 0.8rem;
+  }
+}
+
+.panel-actions {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.snap-control {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+  color: #ffffff;
+  font-size: 0.85rem;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.snap-options {
+  display: inline-flex;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: 4px;
+}
+
+.snap-options button {
+  min-width: 44px;
+  min-height: 32px;
+  padding: 0.3rem 0.55rem;
+  border: 0;
+  background: var(--color-bg-elevated);
+  color: #ffffff;
+  font: inherit;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.snap-options button + button {
+  border-inline-start: 1px solid rgba(255, 255, 255, 0.25);
+}
+
+.snap-options button[aria-pressed="true"] {
+  background: #fbbf24;
+  color: #171717;
+  font-weight: 600;
+}
+
+.snap-options button:focus-visible {
+  position: relative;
+  z-index: 1;
+  outline: 2px solid currentColor;
+  outline-offset: -3px;
+}
+
+.slider:focus-visible,
+.loop-action:focus-visible {
+  outline: 2px solid #fbbf24;
+  outline-offset: 2px;
+}
+
+.loop-action:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
 @media (any-pointer: coarse) {
-  .snap-options button, .loop-action { min-height: 44px; }
+  .snap-options button,
+  .loop-action {
+    min-height: 44px;
+  }
 }
+
 @media (max-width: 640px) {
-  .loop-bar { gap: .35rem; padding: .45rem .5rem; }
-  .clear-box { align-items: stretch; flex-direction: column; gap: .35rem; }
-  .panel-actions { justify-content: space-between; }
-  .snap-options button, .loop-action { min-height: 44px; }
-  .navigation-row { gap: .15rem; }
-  .nav-group, .nav-group.left, .nav-group.center, .nav-group.right { justify-self: stretch; justify-content: center; padding: .2rem; gap: .15rem; }
-  .nav-btn { width: 36px; height: 40px; flex-basis: 36px; }
-  .nav-label { display: none; }
-  .slider-row { grid-template-columns: minmax(100px, 1fr) minmax(50px, 1.3fr) auto; gap: .4rem; }
+  .nav-label {
+    display: none;
+  }
+
+  .clear-box {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0.5rem;
+  }
+
+  .panel-actions {
+    justify-content: space-between;
+  }
+
+  .snap-options button,
+  .loop-action {
+    min-height: 44px;
+  }
 }
+
 </style>

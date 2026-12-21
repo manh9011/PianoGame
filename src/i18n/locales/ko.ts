@@ -415,7 +415,7 @@ export const ko = {
     deleteBookmark: "북마크 삭제",
     clearUserBookmarks: "사용자 북마크 지우기",
     loopInstruction: "타임라인에서 드래그해 루프를 만드세요. 아래에서 세부 조정합니다.",
-    loopEmptyInstruction: "루프 구간이 설정되지 않았습니다.",
+    loopEmptyInstruction: "루프 영역이 설정되지 않았습니다. 타임라인에서 드래그해 만드세요.",
     delayBetweenLoops: "루프 사이 지연",
     restartLoopAfterErrors: "오류 한도 후 루프 다시 시작",
     loopErrorLimitValue: "{count} 오류",
@@ -428,7 +428,6 @@ export const ko = {
     loopSnap: "맞춤",
     loopMeasure: "마디",
     loopBeat: '박자',
-    loopDragHint: '양 끝을 끌어 크기를 조절하고 가운데를 끌어 이동하세요.',
   },
   loopStats: {
     title: "루프 기록",

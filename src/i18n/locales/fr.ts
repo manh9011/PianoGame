@@ -415,7 +415,7 @@ export const fr = {
     deleteBookmark: "Supprimer le signet",
     clearUserBookmarks: "Effacer les signets utilisateur",
     loopInstruction: "Faites glisser sur la ligne du temps pour créer une boucle. Affinez-la ci-dessous.",
-    loopEmptyInstruction: "Aucune zone de boucle n’est définie.",
+    loopEmptyInstruction: "Aucune région de boucle n’est définie. Faites glisser sur la ligne du temps pour en créer une.",
     delayBetweenLoops: "Délai entre les boucles",
     restartLoopAfterErrors: "Redémarrer après limite d’erreurs",
     loopErrorLimitValue: "{count} erreurs",
@@ -428,7 +428,6 @@ export const fr = {
     loopSnap: "Aligner sur",
     loopMeasure: "Mesure",
     loopBeat: 'Temps',
-    loopDragHint: 'Faites glisser les extrémités pour redimensionner et le milieu pour déplacer.',
   },
   loopStats: {
     title: "Historique des boucles",

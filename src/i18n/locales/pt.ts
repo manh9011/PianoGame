@@ -415,7 +415,7 @@ export const pt = {
     deleteBookmark: "Excluir marcador",
     clearUserBookmarks: "Limpar marcadores do usuário",
     loopInstruction: "Arraste na linha do tempo para criar um loop. Ajuste abaixo.",
-    loopEmptyInstruction: "Nenhuma região de loop foi definida.",
+    loopEmptyInstruction: "Nenhuma região de loop foi definida. Arraste na linha do tempo para criar uma.",
     delayBetweenLoops: "Atraso entre loops",
     restartLoopAfterErrors: "Reiniciar após limite de erros",
     loopErrorLimitValue: "{count} erros",
@@ -428,7 +428,6 @@ export const pt = {
     loopSnap: "Ajustar a",
     loopMeasure: "Compasso",
     loopBeat: 'Batida',
-    loopDragHint: 'Arraste as extremidades para redimensionar e o meio para mover.',
   },
   loopStats: {
     title: "Histórico de loops",

@@ -415,7 +415,7 @@ export const de = {
     deleteBookmark: "Lesezeichen löschen",
     clearUserBookmarks: "Benutzer-Lesezeichen löschen",
     loopInstruction: "Ziehe in der Zeitleiste, um eine Schleife zu erstellen. Passe sie unten fein an.",
-    loopEmptyInstruction: "Kein Schleifenbereich festgelegt.",
+    loopEmptyInstruction: "Es ist kein Schleifenbereich festgelegt. Ziehe in der Zeitleiste, um einen zu erstellen.",
     delayBetweenLoops: "Verzögerung zwischen Schleifen",
     restartLoopAfterErrors: "Nach Fehlerlimit neu starten",
     loopErrorLimitValue: "{count} Fehler",
@@ -428,7 +428,6 @@ export const de = {
     loopSnap: "Einrasten",
     loopMeasure: "Takt",
     loopBeat: 'Schlag',
-    loopDragHint: 'Endpunkte zum Ändern der Länge, Mitte zum Verschieben ziehen.',
   },
   loopStats: {
     title: "Schleifenverlauf",

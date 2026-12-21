@@ -415,7 +415,7 @@ export const ca = {
     deleteBookmark: "Suprimeix el marcador",
     clearUserBookmarks: "Esborra els marcadors de l’usuari",
     loopInstruction: "Arrossega a la línia de temps per crear un bucle. Ajusta’l a sota.",
-    loopEmptyInstruction: "No hi ha cap regió de bucle definida.",
+    loopEmptyInstruction: "No hi ha cap regió de bucle definida. Arrossega a la línia de temps per crear-ne una.",
     delayBetweenLoops: "Retard entre bucles",
     restartLoopAfterErrors: "Reinicia després del límit d’errors",
     loopErrorLimitValue: "{count} errors",
@@ -428,7 +428,6 @@ export const ca = {
     loopSnap: "Ajusta a",
     loopMeasure: "Compàs",
     loopBeat: 'Temps',
-    loopDragHint: 'Arrossega els extrems per redimensionar i el centre per moure.',
   },
   loopStats: {
     title: "Historial de bucles",
