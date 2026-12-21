@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { computed, nextTick, onBeforeUnmount, ref, watch } from 'vue'
+import { computed, nextTick, onBeforeUnmount, onMounted, ref, watch } from 'vue'
 import { useI18n } from 'vue-i18n'
 import { usePlayerStore } from '../../stores/playerStore'
 import { useSettingsStore } from '../../stores/settingsStore'
@@ -34,6 +34,21 @@ const errorValues = ref<SheetMessageValues>({})
 const errorFallback = ref('')
 const artifact = ref<SheetMusicArtifact | null>(null)
 const panelHeight = ref(128)
+const manualPanelHeight = ref<number | null>(null)
+const viewportHeight = ref(window.innerHeight)
+const maxPanelHeight = computed(() => Math.max(128, Math.floor(viewportHeight.value * 0.56)))
+const displayedPanelHeight = computed(() => Math.min(maxPanelHeight.value, Math.max(128, manualPanelHeight.value ?? panelHeight.value)))
+let resizePointerId: number | null = null
+let resizePointerStartY = 0
+let resizeStartHeight = 128
+const resizeMove = (event: PointerEvent) => {
+  if (event.pointerId !== resizePointerId) return
+  const nextHeight = Math.min(maxPanelHeight.value, Math.max(128, Math.round(resizeStartHeight + event.clientY - resizePointerStartY)))
+  if (nextHeight !== displayedPanelHeight.value) manualPanelHeight.value = nextHeight
+}
+const resizeEnd = (event: PointerEvent) => {
+  if (event.pointerId === resizePointerId) resizePointerId = null
+}
 const hasError = computed(() => !!errorCode.value || !!errorFallback.value)
 const loading = computed(() => !hasError.value && status.value.stage !== 'ready')
 const includedSheetTrackIds = computed(() => getSheetTrackIds(player.session?.tracks ?? []))
@@ -278,12 +293,27 @@ function updatePlaybackWindow() {
   if (measureElement) updateMeasureHighlight(measureElement, stageRect)
 }
 
+function startPanelResize(event: PointerEvent) {
+  if (!event.isPrimary || event.button !== 0 || resizePointerId !== null) return
+  resizePointerId = event.pointerId
+  resizePointerStartY = event.clientY
+  resizeStartHeight = displayedPanelHeight.value
+  ;(event.currentTarget as HTMLElement).setPointerCapture(event.pointerId)
+}
+
+function adjustPanelHeight(delta: number) {
+  manualPanelHeight.value = Math.min(maxPanelHeight.value, Math.max(128, displayedPanelHeight.value + delta))
+}
+
+function updateViewportHeight() {
+  viewportHeight.value = window.innerHeight
+}
+
 function updatePanelHeight() {
   if (props.expanded) return
   const svgHeight = scoreSvgElement?.getBoundingClientRect().height ?? 0
   if (!svgHeight) return
-  const maxHeight = Math.max(128, Math.floor(window.innerHeight * 0.56))
-  panelHeight.value = Math.min(maxHeight, Math.max(128, Math.ceil(svgHeight + 4)))
+  panelHeight.value = Math.max(128, Math.ceil(svgHeight + 4))
 }
 
 function updateSheetFollow(force = false, allowDuringDrag = false) {
@@ -629,10 +659,14 @@ watch(svgMarkup, () => {
   })
 })
 
+onMounted(() => window.addEventListener('resize', updateViewportHeight))
+
 startPlaybackLoop()
 
 onBeforeUnmount(() => {
+  window.removeEventListener('resize', updateViewportHeight)
   requestToken++
+  resizePointerId = null
   if (zoomRerenderTimer) clearTimeout(zoomRerenderTimer)
   stopPlaybackLoop()
   endSheetDrag()
@@ -646,7 +680,7 @@ onBeforeUnmount(() => {
     ref="panelRef"
     class="sheet-panel"
     :class="{ expanded: props.expanded }"
-    :style="props.expanded ? undefined : { height: `${panelHeight}px` }"
+    :style="props.expanded ? undefined : { height: `${displayedPanelHeight}px` }"
     :aria-label="t('sheetMusic.aria')"
   >
     <div v-if="!loading && !errorMessage" class="sheet-controls" @pointerdown.stop>
@@ -720,6 +754,29 @@ onBeforeUnmount(() => {
         <use v-for="symbol in headerSymbols" :key="symbol.id" :href="'#' + symbol.id" :transform="symbol.transform" />
       </svg>
     </div>
+    <div
+      v-if="!props.expanded"
+      class="sheet-resize-handle"
+      role="separator"
+      aria-orientation="horizontal"
+      tabindex="0"
+      :aria-valuemin="128"
+      :aria-valuemax="maxPanelHeight"
+      :aria-valuenow="displayedPanelHeight"
+      :title="t('settings.shortcutActions.adjustSheetMusicSize')"
+      :aria-label="t('settings.shortcutActions.adjustSheetMusicSize')"
+      @pointerdown.stop="startPanelResize"
+      @pointermove.stop="resizeMove"
+      @pointerup.stop="resizeEnd"
+      @pointercancel.stop="resizeEnd"
+      @lostpointercapture.stop="resizeEnd"
+      @dblclick.stop="manualPanelHeight = null"
+      @keydown.up.stop.prevent="adjustPanelHeight(-10)"
+      @keydown.down.stop.prevent="adjustPanelHeight(10)"
+      @keydown.home.stop.prevent="manualPanelHeight = 128"
+      @keydown.end.stop.prevent="manualPanelHeight = maxPanelHeight"
+      @keydown.enter.stop.prevent="manualPanelHeight = null"
+    />
   </section>
 </template>
 
@@ -733,6 +790,50 @@ onBeforeUnmount(() => {
   border-bottom: 1px solid rgba(15, 23, 42, 0.28);
   box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
   overflow: hidden;
+}
+
+.sheet-resize-handle {
+  position: absolute;
+  z-index: 12;
+  bottom: 0;
+  left: 50%;
+  width: 76px;
+  height: 24px;
+  transform: translateX(-50%);
+  cursor: ns-resize;
+  touch-action: none;
+  user-select: none;
+}
+
+.sheet-resize-handle::after {
+  position: absolute;
+  right: 17px;
+  bottom: 5px;
+  left: 17px;
+  height: 4px;
+  border-radius: 999px;
+  background: rgba(15, 23, 42, 0.45);
+  content: '';
+  transition: background-color 120ms ease, height 120ms ease;
+}
+
+.sheet-resize-handle:hover::after,
+.sheet-resize-handle:active::after {
+  height: 5px;
+  background: #2563eb;
+}
+
+.sheet-resize-handle:focus-visible {
+  outline: 2px solid #2563eb;
+  outline-offset: -2px;
+  border-radius: 6px;
+}
+
+@media (pointer: coarse) {
+  .sheet-resize-handle {
+    width: 88px;
+    height: 36px;
+  }
 }
 
 .sheet-panel.expanded {

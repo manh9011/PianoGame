@@ -11,3 +11,23 @@ test('sheet music zoom can reset accessibly and pinch in both panel modes', () =
   assert.match(source, /@pointercancel="endSheetDrag"/)
   assert.match(source, /@media \(pointer: coarse\)[\s\S]*?width: 44px;[\s\S]*?height: 44px;/)
 })
+
+test('sheet resize handle is keyboard accessible and separate from sheet gestures', () => {
+  const marker = 'class="sheet-resize-handle"'
+  const start = source.indexOf(marker)
+  assert.notEqual(start, -1)
+  const end = source.indexOf('/>', start)
+  const handle = source.slice(start, end)
+  assert.match(handle, /role="separator"/)
+  assert.match(handle, /aria-orientation="horizontal"/)
+  assert.match(handle, /@pointerdown\.stop="startPanelResize"/)
+  assert.match(handle, /@pointermove\.stop="resizeMove"/)
+  assert.match(handle, /@pointercancel\.stop="resizeEnd"/)
+  assert.match(handle, /@keydown\.down\.stop\.prevent="adjustPanelHeight\(10\)"/)
+  assert.match(handle, /@dblclick\.stop="manualPanelHeight = null"/)
+  assert.doesNotMatch(handle, /@wheel|handleSheetPointer/)
+  assert.match(source, /if \(event\.pointerId !== resizePointerId\) return/)
+  assert.match(handle, /@keydown\.enter\.stop\.prevent="manualPanelHeight = null"/)
+  assert.match(source, /v-if="!props\.expanded"\s+class="sheet-resize-handle"/)
+  assert.ok(start > source.indexOf('class="sheet-viewport"'))
+})
