@@ -423,30 +423,9 @@ export const nl = {
     loopStart: "Loopstart",
     entireLoop: "Volledige loop",
     loopEnd: "Loopeinde",
-
-
-
-
     loopActive: 'Loop actief',
-
     loopSnap: 'Uitlijnen op maat/tel',
-
     loopBeat: 'Tel',
-
-    loopDragHint: 'Sleep de uiteinden om te vergroten/verkleinen en het midden om te verplaatsen.',
-    loopActive: 'Loop actief',
-
-    loopSnap: 'Uitlijnen op maat/tel',
-
-    loopBeat: 'Tel',
-
-    loopDragHint: 'Sleep de uiteinden om te vergroten/verkleinen en het midden om te verplaatsen.',
-    loopActive: 'Loop actief',
-
-    loopSnap: 'Uitlijnen op maat/tel',
-
-    loopBeat: 'Tel',
-
     loopDragHint: 'Sleep de uiteinden om te vergroten/verkleinen en het midden om te verplaatsen.',
   },
   loopStats: {

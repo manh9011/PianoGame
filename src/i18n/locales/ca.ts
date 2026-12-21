@@ -423,30 +423,9 @@ export const ca = {
     loopStart: "Inici del bucle",
     entireLoop: "Bucle sencer",
     loopEnd: "Final del bucle",
-
-
-
-
     loopActive: 'Bucle actiu',
-
     loopSnap: 'Ajust al compàs',
-
     loopBeat: 'Temps',
-
-    loopDragHint: 'Arrossega els extrems per redimensionar i el centre per moure.',
-    loopActive: 'Bucle actiu',
-
-    loopSnap: 'Ajust al compàs',
-
-    loopBeat: 'Temps',
-
-    loopDragHint: 'Arrossega els extrems per redimensionar i el centre per moure.',
-    loopActive: 'Bucle actiu',
-
-    loopSnap: 'Ajust al compàs',
-
-    loopBeat: 'Temps',
-
     loopDragHint: 'Arrossega els extrems per redimensionar i el centre per moure.',
   },
   loopStats: {

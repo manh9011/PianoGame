@@ -423,30 +423,9 @@ export const fr = {
     loopStart: "Début de la boucle",
     entireLoop: "Boucle entière",
     loopEnd: "Fin de la boucle",
-
-
-
-
     loopActive: 'Boucle active',
-
     loopSnap: 'Alignement mesure/temps',
-
     loopBeat: 'Temps',
-
-    loopDragHint: 'Faites glisser les extrémités pour redimensionner et le milieu pour déplacer.',
-    loopActive: 'Boucle active',
-
-    loopSnap: 'Alignement mesure/temps',
-
-    loopBeat: 'Temps',
-
-    loopDragHint: 'Faites glisser les extrémités pour redimensionner et le milieu pour déplacer.',
-    loopActive: 'Boucle active',
-
-    loopSnap: 'Alignement mesure/temps',
-
-    loopBeat: 'Temps',
-
     loopDragHint: 'Faites glisser les extrémités pour redimensionner et le milieu pour déplacer.',
   },
   loopStats: {

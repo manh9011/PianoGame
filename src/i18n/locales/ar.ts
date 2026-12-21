@@ -423,30 +423,9 @@ export const ar = {
     loopStart: "بداية التكرار",
     entireLoop: "التكرار بالكامل",
     loopEnd: "نهاية التكرار",
-
-
-
-
     loopActive: 'الحلقة مفعّلة',
-
     loopSnap: 'ضبط النبض',
-
     loopBeat: 'نبضة',
-
-    loopDragHint: 'اسحب طرفي الحلقة لتغيير حجمها أو وسطها لنقلها.',
-    loopActive: 'الحلقة مفعّلة',
-
-    loopSnap: 'ضبط النبض',
-
-    loopBeat: 'نبضة',
-
-    loopDragHint: 'اسحب طرفي الحلقة لتغيير حجمها أو وسطها لنقلها.',
-    loopActive: 'الحلقة مفعّلة',
-
-    loopSnap: 'ضبط النبض',
-
-    loopBeat: 'نبضة',
-
     loopDragHint: 'اسحب طرفي الحلقة لتغيير حجمها أو وسطها لنقلها.',
   },
   loopStats: {

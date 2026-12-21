@@ -423,30 +423,9 @@ export const pl = {
     loopStart: "Początek pętli",
     entireLoop: "Cała pętla",
     loopEnd: "Koniec pętli",
-
-
-
-
     loopActive: 'Pętla aktywna',
-
     loopSnap: 'Przyciąganie do taktu/miary',
-
     loopBeat: 'Miara',
-
-    loopDragHint: 'Przeciągnij końce, aby zmienić rozmiar, a środek, aby przesunąć.',
-    loopActive: 'Pętla aktywna',
-
-    loopSnap: 'Przyciąganie do taktu/miary',
-
-    loopBeat: 'Miara',
-
-    loopDragHint: 'Przeciągnij końce, aby zmienić rozmiar, a środek, aby przesunąć.',
-    loopActive: 'Pętla aktywna',
-
-    loopSnap: 'Przyciąganie do taktu/miary',
-
-    loopBeat: 'Miara',
-
     loopDragHint: 'Przeciągnij końce, aby zmienić rozmiar, a środek, aby przesunąć.',
   },
   loopStats: {

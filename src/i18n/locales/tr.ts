@@ -423,30 +423,9 @@ export const tr = {
     loopStart: "Döngü başlangıcı",
     entireLoop: "Tüm döngü",
     loopEnd: "Döngü sonu",
-
-
-
-
     loopActive: 'Döngü etkin',
-
     loopSnap: 'Ölçü/vuruşa hizala',
-
     loopBeat: 'Vuruş',
-
-    loopDragHint: 'Yeniden boyutlandırmak için uçları, taşımak için ortayı sürükleyin.',
-    loopActive: 'Döngü etkin',
-
-    loopSnap: 'Ölçü/vuruşa hizala',
-
-    loopBeat: 'Vuruş',
-
-    loopDragHint: 'Yeniden boyutlandırmak için uçları, taşımak için ortayı sürükleyin.',
-    loopActive: 'Döngü etkin',
-
-    loopSnap: 'Ölçü/vuruşa hizala',
-
-    loopBeat: 'Vuruş',
-
     loopDragHint: 'Yeniden boyutlandırmak için uçları, taşımak için ortayı sürükleyin.',
   },
   loopStats: {

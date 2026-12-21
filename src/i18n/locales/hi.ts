@@ -423,30 +423,9 @@ export const hi = {
     loopStart: "लूप आरंभ",
     entireLoop: "पूरा लूप",
     loopEnd: "लूप अंत",
-
-
-
-
     loopActive: 'लूप चालू',
-
     loopSnap: 'बार/बीट स्नैप',
-
     loopBeat: 'बीट',
-
-    loopDragHint: 'आकार बदलने के लिए सिरों को और स्थानांतरित करने के लिए बीच को खींचें।',
-    loopActive: 'लूप चालू',
-
-    loopSnap: 'बार/बीट स्नैप',
-
-    loopBeat: 'बीट',
-
-    loopDragHint: 'आकार बदलने के लिए सिरों को और स्थानांतरित करने के लिए बीच को खींचें।',
-    loopActive: 'लूप चालू',
-
-    loopSnap: 'बार/बीट स्नैप',
-
-    loopBeat: 'बीट',
-
     loopDragHint: 'आकार बदलने के लिए सिरों को और स्थानांतरित करने के लिए बीच को खींचें।',
   },
   loopStats: {

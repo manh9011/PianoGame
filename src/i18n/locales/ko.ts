@@ -423,30 +423,9 @@ export const ko = {
     loopStart: "루프 시작",
     entireLoop: "전체 루프",
     loopEnd: "루프 끝",
-
-
-
-
     loopActive: '루프 활성화',
-
     loopSnap: '마디/박자 스냅',
-
     loopBeat: '박자',
-
-    loopDragHint: '양 끝을 끌어 크기를 조절하고 가운데를 끌어 이동하세요.',
-    loopActive: '루프 활성화',
-
-    loopSnap: '마디/박자 스냅',
-
-    loopBeat: '박자',
-
-    loopDragHint: '양 끝을 끌어 크기를 조절하고 가운데를 끌어 이동하세요.',
-    loopActive: '루프 활성화',
-
-    loopSnap: '마디/박자 스냅',
-
-    loopBeat: '박자',
-
     loopDragHint: '양 끝을 끌어 크기를 조절하고 가운데를 끌어 이동하세요.',
   },
   loopStats: {

@@ -423,30 +423,9 @@ export const sl = {
     loopStart: "Začetek zanke",
     entireLoop: "Celotna zanka",
     loopEnd: "Konec zanke",
-
-
-
-
     loopActive: 'Zanka aktivna',
-
     loopSnap: 'Pripni na takt/dobo',
-
     loopBeat: 'Doba',
-
-    loopDragHint: 'Povlecite robova za spremembo velikosti, sredino pa za premik.',
-    loopActive: 'Zanka aktivna',
-
-    loopSnap: 'Pripni na takt/dobo',
-
-    loopBeat: 'Doba',
-
-    loopDragHint: 'Povlecite robova za spremembo velikosti, sredino pa za premik.',
-    loopActive: 'Zanka aktivna',
-
-    loopSnap: 'Pripni na takt/dobo',
-
-    loopBeat: 'Doba',
-
     loopDragHint: 'Povlecite robova za spremembo velikosti, sredino pa za premik.',
   },
   loopStats: {
