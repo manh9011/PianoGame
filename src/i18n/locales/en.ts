@@ -422,6 +422,31 @@ export const en = {
     loopStart: 'Loop Start',
     entireLoop: 'Entire Loop',
     loopEnd: 'Loop End',
+
+
+
+
+    loopActive: 'Loop Active',
+
+    loopSnap: 'Bar/Beat Snap',
+
+    loopBeat: 'Beat',
+
+    loopDragHint: 'Drag endpoints to resize; drag middle to move.',
+    loopActive: 'Loop Active',
+
+    loopSnap: 'Bar/Beat Snap',
+
+    loopBeat: 'Beat',
+
+    loopDragHint: 'Drag endpoints to resize; drag middle to move.',
+    loopActive: 'Loop Active',
+
+    loopSnap: 'Bar/Beat Snap',
+
+    loopBeat: 'Beat',
+
+    loopDragHint: 'Drag endpoints to resize; drag middle to move.',
   },
   loopStats: {
     title: "Loop history",

@@ -423,6 +423,31 @@ export const vi = {
     loopStart: "Bắt đầu đoạn lặp",
     entireLoop: "Toàn bộ đoạn lặp",
     loopEnd: "Kết thúc đoạn lặp",
+
+
+
+
+    loopActive: 'Đang bật lặp',
+
+    loopSnap: 'Bám ô nhịp/phách',
+
+    loopBeat: 'Phách',
+
+    loopDragHint: 'Kéo hai đầu để đổi độ dài, kéo giữa để di chuyển.',
+    loopActive: 'Đang bật lặp',
+
+    loopSnap: 'Bám ô nhịp/phách',
+
+    loopBeat: 'Phách',
+
+    loopDragHint: 'Kéo hai đầu để đổi độ dài, kéo giữa để di chuyển.',
+    loopActive: 'Đang bật lặp',
+
+    loopSnap: 'Bám ô nhịp/phách',
+
+    loopBeat: 'Phách',
+
+    loopDragHint: 'Kéo hai đầu để đổi độ dài, kéo giữa để di chuyển.',
   },
   loopStats: {
     title: "Lịch sử lặp",

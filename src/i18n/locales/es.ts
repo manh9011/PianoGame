@@ -423,6 +423,31 @@ export const es = {
     loopStart: "Inicio del bucle",
     entireLoop: "Bucle completo",
     loopEnd: "Fin del bucle",
+
+
+
+
+    loopActive: 'Bucle activo',
+
+    loopSnap: 'Ajuste al compás',
+
+    loopBeat: 'Pulso',
+
+    loopDragHint: 'Arrastra los extremos para cambiar el tamaño y el centro para mover.',
+    loopActive: 'Bucle activo',
+
+    loopSnap: 'Ajuste al compás',
+
+    loopBeat: 'Pulso',
+
+    loopDragHint: 'Arrastra los extremos para cambiar el tamaño y el centro para mover.',
+    loopActive: 'Bucle activo',
+
+    loopSnap: 'Ajuste al compás',
+
+    loopBeat: 'Pulso',
+
+    loopDragHint: 'Arrastra los extremos para cambiar el tamaño y el centro para mover.',
   },
   loopStats: {
     title: "Historial de bucles",

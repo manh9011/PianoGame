@@ -29,7 +29,6 @@ import MetronomeDialog from '../components/player/dialogs/MetronomeDialog.vue'
 import KeyboardRangeDialog from '../components/player/dialogs/KeyboardRangeDialog.vue'
 import LabelsDialog from '../components/player/dialogs/LabelsDialog.vue'
 import BookmarksDialog from '../components/player/dialogs/BookmarksDialog.vue'
-import LoopControl from '../components/player/LoopControl.vue'
 import LoopPerformanceOverlay from '../components/player/LoopPerformanceOverlay.vue'
 import KaraokeSubtitle from '../components/player/KaraokeSubtitle.vue'
 import SettingsDialog from '../components/player/dialogs/SettingsDialog.vue'
@@ -1108,9 +1107,6 @@ watch(() => player.stats, stats => {
     />
     <BookmarksDialog
       :show="showBookmarksDialog"
-    />
-    <LoopControl
-      :show="showLoopControl"
     />
   </main>
 </template>

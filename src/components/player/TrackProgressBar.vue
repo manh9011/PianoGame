@@ -1,10 +1,12 @@
-<script setup lang="ts">
+﻿<script setup lang="ts">
 import { computed, nextTick, ref, onBeforeUnmount, onMounted, watch } from 'vue'
 import { useI18n } from 'vue-i18n'
 import { usePlayerStore } from '../../stores/playerStore'
 import { useSettingsStore } from '../../stores/settingsStore'
 import type { MidiBookmarkSource } from '../../modules/midi/midiTypes'
 import { formatKeySignature } from '../../modules/render/pianoLabels'
+import { createLoopRange, moveLoopRange, resizeLoopRange, type LoopRange } from '../../modules/game/loopGrid'
+import LoopControl from './LoopControl.vue'
 
 const { t } = useI18n()
 const props = withDefaults(defineProps<{
@@ -80,8 +82,8 @@ const bookmarkMarkers = computed(() => {
 
 const loopRegion = computed(() => {
   if (props.cropRangeActive) return null
-  const loop = player.session?.loopState
-  if (!loop || !player.loopRegionConfigured) return null
+  const loop = previewRange.value ?? player.session?.loopState
+  if (!loop || !player.loopRegionConfigured && !previewRange.value) return null
   return {
     left: timeToPercent(loop.startUs),
     width: ((loop.endUs - loop.startUs) / seekSpanUs.value) * 100,
@@ -101,16 +103,26 @@ const cropRegion = computed(() => {
 const cropStartLabel = computed(() => formatTime(cropRegion.value?.startUs ?? 0))
 const cropEndLabel = computed(() => formatTime(cropRegion.value?.endUs ?? totalUs.value))
 
+const loopRange = computed(() => player.loopRegionConfigured ? player.session?.loopState ?? null : null)
+const previewRange = ref<LoopRange | null>(null)
+const loopPreview = computed(() => { const r = previewRange.value; return r ? { left: timeToPercent(r.startUs), width: (r.endUs-r.startUs)/seekSpanUs.value*100 } : null })
+const loopCenter = computed(() => { const r=previewRange.value ?? loopRange.value; return r ? timeToPercent((r.startUs+r.endUs)/2) : 50 })
+const loopRangeLabel = computed(() => { const r=previewRange.value ?? loopRange.value; return r ? `${measureAt(r.startUs)}â€“${measureAt(r.endUs-1)}` : '' })
+const loopTimeLabel = computed(() => previewRange.value ? `${formatTime(previewRange.value.startUs)}â€“${formatTime(previewRange.value.endUs)}` : undefined)
+let activePointerId: number | null = null
+let pointerTarget: HTMLElement | null = null
+let loopPlaybackBlocked = false
 let isDraggingLoop = false
 let isSeekingProgress = false
 let draggingCropHandle: 'start' | 'end' | null = null
+let loopDragMode: 'create' | 'start' | 'end' | 'move' | null = null
 const cropDragging = ref(false)
 let dragStartUs = 0
-let previewStartUs = 0
-let previewEndUs = 0
+let dragCurrentUs = 0
+let moveOffsetUs = 0
+let handleOffsetUs = 0
 let canvasResizeObserver: ResizeObserver | null = null
 const CROP_HANDLE_HIT_PX = 16
-const loopPreview = ref<{ left: number; width: number } | null>(null)
 let progressDiagnosticLogged = false
 let progressDiagnosticCount = 0
 const shouldDrawPlayedRegions = computed(() => !props.cropRangeActive && !!player.session && player.playbackManuallyStopped)
@@ -257,91 +269,40 @@ function applyCropHandle(clientX: number) {
   emit('updateCropRange', next.startUs, next.endUs, totalUs.value)
 }
 
-function handleMouseDown(event: MouseEvent) {
-  if (props.cropRangeActive) {
-    const handle = cropHandleAt(event)
-    if (handle) {
-      player.blockPlaybackOutput()
-      draggingCropHandle = handle
-      cropDragging.value = true
-      applyCropHandle(event.clientX)
-      window.addEventListener('mousemove', handleCropMove)
-      window.addEventListener('mouseup', handleCropEnd)
-      return
-    }
-  }
-
-  if (!props.loopSetupActive) {
-    if (!player.canSeek) return
-    player.blockPlaybackOutput()
-    isSeekingProgress = true
-    seekFromPointer(event)
-    window.addEventListener('mousemove', handleSeekMove)
-    window.addEventListener('mouseup', handleSeekEnd)
-    return
-  }
+function captureBlockedPlayback() {
+  if (loopPlaybackBlocked) return
+  loopPlaybackBlocked = true
   player.blockPlaybackOutput()
-  const rect = (event.currentTarget as HTMLElement).getBoundingClientRect()
-  const ratio = Math.max(0, Math.min(1, (event.clientX - rect.left) / rect.width))
-  isDraggingLoop = true
-  dragStartUs = Math.max(0, Math.min(loopTotalUs.value, seekStartUs.value + ratio * seekSpanUs.value))
-  previewStartUs = dragStartUs
-  previewEndUs = dragStartUs
-  loopPreview.value = { left: timeToPercent(dragStartUs), width: 0 }
-  window.addEventListener('mousemove', handleDragMove)
-  window.addEventListener('mouseup', handleDragEnd)
 }
 
-function handleSeekMove(event: MouseEvent) {
-  if (!isSeekingProgress || !seekBarRef.value) return
-  seekFromPointer(event)
+function releaseBlockedPlayback(cancelled = false) {
+  if (!loopPlaybackBlocked) return
+  loopPlaybackBlocked = false
+  player.unblockPlaybackOutput(cancelled)
 }
 
-function handleSeekEnd() {
-  if (!isSeekingProgress) return
-  isSeekingProgress = false
-  player.unblockPlaybackOutput()
-  window.removeEventListener('mousemove', handleSeekMove)
-  window.removeEventListener('mouseup', handleSeekEnd)
+function handlePointerDown(event: PointerEvent) {
+  if (!event.isPrimary || event.button !== 0 || activePointerId !== null) return
+  const target=event.currentTarget as HTMLElement
+  if (props.cropRangeActive) { const handle=cropHandleAt(event); if(handle){activePointerId=event.pointerId;pointerTarget=target;target.setPointerCapture(event.pointerId);captureBlockedPlayback();draggingCropHandle=handle;cropDragging.value=true;return} }
+  if (!props.loopSetupActive) { if(!player.canSeek)return; activePointerId=event.pointerId;pointerTarget=target;target.setPointerCapture(event.pointerId);captureBlockedPlayback();isSeekingProgress=true;seekFromPointer(event);return }
+  const current=Math.max(0,Math.min(loopTotalUs.value,clientXToTimeUs(event.clientX))), loop=player.loopRegionConfigured ? player.session?.loopState ?? null : null, rect=seekBarRef.value?.getBoundingClientRect()
+  if(loop&&rect){const sx=(loop.startUs-seekStartUs.value)/seekSpanUs.value*rect.width,ex=(loop.endUs-seekStartUs.value)/seekSpanUs.value*rect.width,x=event.clientX-rect.left;loopDragMode=Math.abs(x-sx)<=22?'start':Math.abs(x-ex)<=22?'end':current>loop.startUs&&current<loop.endUs?'move':'create'}else loopDragMode='create'
+  activePointerId=event.pointerId;pointerTarget=target;target.setPointerCapture(event.pointerId);captureBlockedPlayback();isDraggingLoop=true;dragStartUs=dragCurrentUs=current;moveOffsetUs=loop&&loopDragMode==='move'?current-loop.startUs:0;handleOffsetUs=loop&&loopDragMode==='start'?current-loop.startUs:loop&&loopDragMode==='end'?current-loop.endUs:0
+  previewRange.value=loopDragMode==='create'||!loop?createLoopRange(player.loopSnapGrid,current,current):{startUs:loop.startUs,endUs:loop.endUs}
 }
-
-function handleCropMove(event: MouseEvent) {
-  applyCropHandle(event.clientX)
-}
-
-function handleCropEnd() {
-  if (!draggingCropHandle) return
-  draggingCropHandle = null
-  cropDragging.value = false
-  player.unblockPlaybackOutput()
-  window.removeEventListener('mousemove', handleCropMove)
-  window.removeEventListener('mouseup', handleCropEnd)
-}
-
-function handleDragMove(event: MouseEvent) {
-  if (!isDraggingLoop || !seekBarRef.value) return
-  const rect = seekBarRef.value.getBoundingClientRect()
-  const ratio = Math.max(0, Math.min(1, (event.clientX - rect.left) / rect.width))
-  const currentUs = Math.max(0, Math.min(loopTotalUs.value, seekStartUs.value + ratio * seekSpanUs.value))
-  previewStartUs = Math.min(dragStartUs, currentUs)
-  previewEndUs = Math.max(dragStartUs, currentUs)
-  loopPreview.value = {
-    left: timeToPercent(previewStartUs),
-    width: ((previewEndUs - previewStartUs) / seekSpanUs.value) * 100,
+function handlePointerMove(event: PointerEvent) {
+  if(activePointerId!==event.pointerId){if(event.pointerType==='mouse')updateHoverPopover(event);return}
+  if(draggingCropHandle)applyCropHandle(event.clientX);else if(isSeekingProgress)seekFromPointer(event);else if(isDraggingLoop){const current=Math.max(0,Math.min(loopTotalUs.value,clientXToTimeUs(event.clientX)));dragCurrentUs=current;const original=player.loopRegionConfigured ? player.session?.loopState ?? null : null
+    if(loopDragMode==='move'&&original){const next=moveLoopRange(player.loopSnapGrid,original.startUs,original.endUs,current-moveOffsetUs-original.startUs);if(next)previewRange.value=next}
+    else if((loopDragMode==='start'||loopDragMode==='end')&&original){const next=resizeLoopRange(player.loopSnapGrid,original.startUs,original.endUs,loopDragMode,current-handleOffsetUs);if(next)previewRange.value=next}
+    else previewRange.value=createLoopRange(player.loopSnapGrid,dragStartUs,current)
   }
 }
-
-function handleDragEnd() {
-  if (!isDraggingLoop) return
-  isDraggingLoop = false
-  loopPreview.value = null
-  if (Math.abs(previewEndUs - previewStartUs) > 10000) {
-    player.setLoopRegion(previewStartUs, previewEndUs)
-  }
-  player.unblockPlaybackOutput()
-  window.removeEventListener('mousemove', handleDragMove)
-  window.removeEventListener('mouseup', handleDragEnd)
-}
+function handlePointerFinish(event: PointerEvent,cancelled=false){if(activePointerId!==event.pointerId)return;if(!cancelled&&isDraggingLoop&&loopDragMode==='create')previewRange.value=createLoopRange(player.loopSnapGrid,dragStartUs,dragCurrentUs);const next=previewRange.value,original=player.loopRegionConfigured ? player.session?.loopState : null;if(!cancelled&&isDraggingLoop&&next&&(next.startUs!==original?.startUs||next.endUs!==original?.endUs))player.setLoopRegion(next.startUs,next.endUs);const target=pointerTarget;activePointerId=null;pointerTarget=null;isDraggingLoop=false;isSeekingProgress=false;draggingCropHandle=null;loopDragMode=null;cropDragging.value=false;previewRange.value=null;releaseBlockedPlayback(cancelled);if(target?.hasPointerCapture(event.pointerId))target.releasePointerCapture(event.pointerId)}
+function handlePointerUp(event:PointerEvent){handlePointerFinish(event)}
+function handlePointerCancel(event:PointerEvent){handlePointerFinish(event,true)}
+function handleLostPointerCapture(event:PointerEvent){handlePointerFinish(event,true)}
 
 onMounted(() => {
   drawCanvases()
@@ -366,17 +327,7 @@ watch(
   { flush: 'post' },
 )
 
-onBeforeUnmount(() => {
-  if (isDraggingLoop || isSeekingProgress || draggingCropHandle) player.unblockPlaybackOutput(true)
-  cropDragging.value = false
-  window.removeEventListener('mousemove', handleSeekMove)
-  window.removeEventListener('mouseup', handleSeekEnd)
-  window.removeEventListener('mousemove', handleCropMove)
-  window.removeEventListener('mouseup', handleCropEnd)
-  window.removeEventListener('mousemove', handleDragMove)
-  window.removeEventListener('mouseup', handleDragEnd)
-  canvasResizeObserver?.disconnect()
-})
+onBeforeUnmount(() => { releaseBlockedPlayback(true); activePointerId=null; pointerTarget=null; cropDragging.value=false; canvasResizeObserver?.disconnect() })
 
 function formatTime(microseconds: number): string {
   const sign = microseconds < 0 ? '-' : ''
@@ -471,8 +422,11 @@ function seekFromPointer(event: MouseEvent) {
       ref="seekBarRef"
       class="seek-bar"
       :class="{ disabled: !player.canSeek && !loopSetupActive, 'loop-mode': loopSetupActive }"
-      @mousedown="handleMouseDown"
-      @mousemove="updateHoverPopover"
+      @pointerdown="handlePointerDown"
+      @pointermove="handlePointerMove"
+      @pointerup="handlePointerUp"
+      @pointercancel="handlePointerCancel"
+      @lostpointercapture="handleLostPointerCapture"
       @mouseleave="hideHoverPopover"
     >
       <canvas ref="progressCanvasRef" class="progress-canvas" />
@@ -519,11 +473,12 @@ function seekFromPointer(event: MouseEvent) {
         class="crop-handle crop-handle--end"
         :style="{ left: `${cropRegion.left + cropRegion.width}%` }"
       />
-      <div
-        v-if="loopPreview"
-        class="loop-preview"
-        :style="{ left: `${loopPreview.left}%`, width: `${loopPreview.width}%` }"
-      />
+      <div v-if="loopPreview" class="loop-preview" :style="{ left: `${loopPreview.left}%`, width: `${loopPreview.width}%` }" />
+      <template v-if="loopSetupActive && !cropRangeActive && (previewRange || loopRegion)">
+        <button class="loop-handle loop-handle--start" :style="{ left: `${timeToPercent((previewRange ?? loopRange)!.startUs)}%` }" :aria-label="t('dialogs.loopStart')" />
+        <button class="loop-handle loop-handle--end" :style="{ left: `${timeToPercent((previewRange ?? loopRange)!.endUs)}%` }" :aria-label="t('dialogs.loopEnd')" />
+        <div class="loop-move-hit" :style="{ left: `${timeToPercent((previewRange ?? loopRange)!.startUs)}%`, width: `${((previewRange ?? loopRange)!.endUs-(previewRange ?? loopRange)!.startUs)/seekSpanUs*100}%` }" />
+      </template>
       <div
         v-for="bookmark in bookmarkMarkers"
         :key="bookmark.id"
@@ -548,10 +503,11 @@ function seekFromPointer(event: MouseEvent) {
       <div v-if="cropRegion" class="crop-caption">
         {{ t('record.cropSelection') }}
         <strong>{{ cropStartLabel }}</strong>
-        –
+        â€“
         <strong>{{ cropEndLabel }}</strong>
       </div>
     </div>
+    <LoopControl v-if="loopSetupActive && !cropRangeActive" :center="loopCenter" :range-label="loopRangeLabel" :time-label="loopTimeLabel" />
   </section>
 </template>
 
@@ -565,6 +521,7 @@ function seekFromPointer(event: MouseEvent) {
   background: #10151b;
 }
 .seek-bar {
+  touch-action: none;
   position: relative;
   height: 36px;
   overflow: visible;
@@ -797,4 +754,19 @@ function seekFromPointer(event: MouseEvent) {
 .time-right {
   text-align: right;
 }
+.loop-handle,
+.loop-move-hit {
+  position: absolute;
+  z-index: 7;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  border: 0;
+  padding: 0;
+  background: transparent;
+  touch-action: none;
+}
+.loop-handle { width: 44px; height: 44px; cursor: ew-resize; }
+.loop-handle::after { content: '['; color: #fbbf24; font-size: 26px; font-weight: 800; text-shadow: 0 1px 4px #000; }
+.loop-handle--end::after { content: ']'; }
+.loop-move-hit { top: 0; height: 100%; transform: none; cursor: grab; z-index: 6; }
 </style>

@@ -423,6 +423,31 @@ export const de = {
     loopStart: "Schleifenstart",
     entireLoop: "Gesamte Schleife",
     loopEnd: "Schleifenende",
+
+
+
+
+    loopActive: 'Loop aktiv',
+
+    loopSnap: 'Am Takt ausrichten',
+
+    loopBeat: 'Schlag',
+
+    loopDragHint: 'Endpunkte zum Ändern der Länge, Mitte zum Verschieben ziehen.',
+    loopActive: 'Loop aktiv',
+
+    loopSnap: 'Am Takt ausrichten',
+
+    loopBeat: 'Schlag',
+
+    loopDragHint: 'Endpunkte zum Ändern der Länge, Mitte zum Verschieben ziehen.',
+    loopActive: 'Loop aktiv',
+
+    loopSnap: 'Am Takt ausrichten',
+
+    loopBeat: 'Schlag',
+
+    loopDragHint: 'Endpunkte zum Ändern der Länge, Mitte zum Verschieben ziehen.',
   },
   loopStats: {
     title: "Schleifenverlauf",

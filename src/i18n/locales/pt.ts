@@ -423,6 +423,31 @@ export const pt = {
     loopStart: "Início do loop",
     entireLoop: "Loop inteiro",
     loopEnd: "Fim do loop",
+
+
+
+
+    loopActive: 'Loop ativo',
+
+    loopSnap: 'Ajuste ao compasso',
+
+    loopBeat: 'Batida',
+
+    loopDragHint: 'Arraste as extremidades para redimensionar e o meio para mover.',
+    loopActive: 'Loop ativo',
+
+    loopSnap: 'Ajuste ao compasso',
+
+    loopBeat: 'Batida',
+
+    loopDragHint: 'Arraste as extremidades para redimensionar e o meio para mover.',
+    loopActive: 'Loop ativo',
+
+    loopSnap: 'Ajuste ao compasso',
+
+    loopBeat: 'Batida',
+
+    loopDragHint: 'Arraste as extremidades para redimensionar e o meio para mover.',
   },
   loopStats: {
     title: "Histórico de loops",

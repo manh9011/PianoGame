@@ -423,6 +423,31 @@ export const th = {
     loopStart: "จุดเริ่มลูป",
     entireLoop: "ทั้งลูป",
     loopEnd: "จุดสิ้นสุดลูป",
+
+
+
+
+    loopActive: 'เปิดใช้ลูป',
+
+    loopSnap: 'จัดแนวห้อง/จังหวะ',
+
+    loopBeat: 'จังหวะ',
+
+    loopDragHint: 'ลากปลายเพื่อปรับขนาด หรือลากตรงกลางเพื่อย้าย',
+    loopActive: 'เปิดใช้ลูป',
+
+    loopSnap: 'จัดแนวห้อง/จังหวะ',
+
+    loopBeat: 'จังหวะ',
+
+    loopDragHint: 'ลากปลายเพื่อปรับขนาด หรือลากตรงกลางเพื่อย้าย',
+    loopActive: 'เปิดใช้ลูป',
+
+    loopSnap: 'จัดแนวห้อง/จังหวะ',
+
+    loopBeat: 'จังหวะ',
+
+    loopDragHint: 'ลากปลายเพื่อปรับขนาด หรือลากตรงกลางเพื่อย้าย',
   },
   loopStats: {
     title: "ประวัติลูป",

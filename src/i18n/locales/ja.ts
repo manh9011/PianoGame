@@ -423,6 +423,31 @@ export const ja = {
     loopStart: "ループ開始",
     entireLoop: "ループ全体",
     loopEnd: "ループ終了",
+
+
+
+
+    loopActive: 'ループ有効',
+
+    loopSnap: '小節/拍にスナップ',
+
+    loopBeat: '拍',
+
+    loopDragHint: '端をドラッグして長さを変更、中央をドラッグして移動します。',
+    loopActive: 'ループ有効',
+
+    loopSnap: '小節/拍にスナップ',
+
+    loopBeat: '拍',
+
+    loopDragHint: '端をドラッグして長さを変更、中央をドラッグして移動します。',
+    loopActive: 'ループ有効',
+
+    loopSnap: '小節/拍にスナップ',
+
+    loopBeat: '拍',
+
+    loopDragHint: '端をドラッグして長さを変更、中央をドラッグして移動します。',
   },
   loopStats: {
     title: "ループ履歴",

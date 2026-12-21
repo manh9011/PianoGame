@@ -1,13 +1,17 @@
 ﻿<script setup lang="ts">
-import { computed } from 'vue'
+import { computed, ref } from 'vue'
 import { useI18n } from 'vue-i18n'
 import { usePlayerStore } from '../../stores/playerStore'
 
 interface Props {
-  show: boolean
+  center: number
+  rangeLabel: string
+  timeLabel?: string
 }
 
-defineProps<Props>()
+const props = defineProps<Props>()
+const isOpen = ref(false)
+const positionStyle = computed(() => ({ '--loop-center': `${props.center}%` }))
 
 const { t } = useI18n()
 const player = usePlayerStore()
@@ -96,357 +100,85 @@ function clearLoop() {
 </script>
 
 <template>
-  <Teleport to="body">
-    <Transition name="loop-fade">
-      <div v-if="show" class="loop-overlay">
-        <div class="loop-bar" @click.stop>
-          <!-- Row 1: Clear box -->
-          <div class="control-box clear-box">
-            <p class="instruction-text">{{ hasLoopRegion ? t('dialogs.loopInstruction') : t('dialogs.loopEmptyInstruction') }}</p>
-            <button class="clear-button" @click="clearLoop">{{ t('common.clear') }}</button>
+  <Transition name="loop-fade">
+    <section class="loop-control" :style="positionStyle" @click.stop>
+      <button class="loop-pill" :aria-expanded="isOpen" @click="isOpen = !isOpen">
+        <span v-if="hasLoopRegion">{{ t('dialogs.loopActive') }}</span>
+        <span v-else>{{ t('dialogs.loopEmptyInstruction') }}</span>
+        <template v-if="hasLoopRegion">
+          <strong>{{ rangeLabel }}</strong>
+          <span v-if="timeLabel">{{ timeLabel }}</span>
+        </template>
+        <i class="fas" :class="isOpen ? 'fa-chevron-up' : 'fa-chevron-down'" aria-hidden="true"></i>
+      </button>
+      <div v-if="isOpen" class="loop-panel">
+        <p class="instruction-text">{{ hasLoopRegion ? t('dialogs.loopDragHint') : t('dialogs.loopEmptyInstruction') }}</p>
+        <div class="panel-actions">
+          <label class="snap-control">
+            <span>{{ t('dialogs.loopSnap') }}</span>
+            <select v-model="player.loopSnapByBeat" :aria-label="t('dialogs.loopSnap')">
+              <option :value="false">{{ t('progress.measure') }}</option>
+              <option :value="true">{{ t('dialogs.loopBeat') }}</option>
+            </select>
+          </label>
+          <button class="clear-button" :disabled="!hasLoopRegion" @click="clearLoop">{{ t('common.clear') }}</button>
+        </div>
+        <div class="navigation-row" :class="{ 'navigation-row--disabled': !hasLoopRegion }">
+          <div class="nav-group">
+            <button class="nav-btn" :aria-label="t('dialogs.loopStart') + ' −'" :title="t('dialogs.loopStart')" :disabled="!canShiftStartBackward" @click="shiftLoopStartBackward"><i class="fas fa-step-backward" aria-hidden="true"></i></button>
+            <span class="nav-label">{{ t('dialogs.loopStart') }}</span>
+            <button class="nav-btn" :aria-label="t('dialogs.loopStart') + ' +'" :title="t('dialogs.loopStart')" :disabled="!canShiftStartForward" @click="shiftLoopStartForward"><i class="fas fa-step-forward" aria-hidden="true"></i></button>
           </div>
-
-          <!-- Row 2: Sliders box -->
-          <div class="control-box sliders-box">
-            <div class="slider-row">
-              <span class="slider-label">{{ t('dialogs.delayBetweenLoops') }}</span>
-              <input
-                v-model.number="delayBetweenLoops"
-                type="range"
-                min="0"
-                max="8"
-                step="0.5"
-                class="slider"
-                :style="delaySliderStyle"
-              />
-              <span class="slider-value">{{ delayBetweenLoops }}s</span>
-            </div>
-
-            <div class="slider-row">
-              <span class="slider-label">{{ t('dialogs.restartLoopAfterErrors') }}</span>
-              <input
-                v-model.number="restartLoopAfterErrors"
-                type="range"
-                min="0"
-                max="30"
-                step="1"
-                class="slider"
-                :style="restartSliderStyle"
-              />
-              <span class="slider-value">{{ restartLabel }}</span>
-            </div>
+          <div class="nav-group">
+            <button class="nav-btn" :aria-label="t('dialogs.entireLoop') + ' −'" :title="t('dialogs.entireLoop')" :disabled="!canShiftEntireBackward" @click="shiftEntireLoopBackward"><i class="fas fa-step-backward" aria-hidden="true"></i></button>
+            <span class="nav-label">{{ t('dialogs.entireLoop') }}</span>
+            <button class="nav-btn" :aria-label="t('dialogs.entireLoop') + ' +'" :title="t('dialogs.entireLoop')" :disabled="!canShiftEntireForward" @click="shiftEntireLoopForward"><i class="fas fa-step-forward" aria-hidden="true"></i></button>
           </div>
-
-          <!-- Row 3: Navigation controls -->
-          <div class="navigation-row" :class="{ 'navigation-row--disabled': !hasLoopRegion }">
-            <div class="nav-group left">
-              <button class="nav-btn" :disabled="!canShiftStartBackward" @click="shiftLoopStartBackward">
-                <i class="fas fa-step-backward"></i>
-              </button>
-              <span class="nav-label">{{ t('dialogs.loopStart') }}</span>
-              <button class="nav-btn" :disabled="!canShiftStartForward" @click="shiftLoopStartForward">
-                <i class="fas fa-step-forward"></i>
-              </button>
-            </div>
-
-            <div class="nav-group center">
-              <button class="nav-btn" :disabled="!canShiftEntireBackward" @click="shiftEntireLoopBackward">
-                <i class="fas fa-step-backward"></i>
-              </button>
-              <span class="nav-label">{{ t('dialogs.entireLoop') }}</span>
-              <button class="nav-btn" :disabled="!canShiftEntireForward" @click="shiftEntireLoopForward">
-                <i class="fas fa-step-forward"></i>
-              </button>
-            </div>
-
-            <div class="nav-group right">
-              <button class="nav-btn" :disabled="!canShiftEndBackward" @click="shiftLoopEndBackward">
-                <i class="fas fa-step-backward"></i>
-              </button>
-              <span class="nav-label">{{ t('dialogs.loopEnd') }}</span>
-              <button class="nav-btn" :disabled="!canShiftEndForward" @click="shiftLoopEndForward">
-                <i class="fas fa-step-forward"></i>
-              </button>
-            </div>
+          <div class="nav-group">
+            <button class="nav-btn" :aria-label="t('dialogs.loopEnd') + ' −'" :title="t('dialogs.loopEnd')" :disabled="!canShiftEndBackward" @click="shiftLoopEndBackward"><i class="fas fa-step-backward" aria-hidden="true"></i></button>
+            <span class="nav-label">{{ t('dialogs.loopEnd') }}</span>
+            <button class="nav-btn" :aria-label="t('dialogs.loopEnd') + ' +'" :title="t('dialogs.loopEnd')" :disabled="!canShiftEndForward" @click="shiftLoopEndForward"><i class="fas fa-step-forward" aria-hidden="true"></i></button>
           </div>
         </div>
+        <div class="sliders-box">
+          <label class="slider-row">
+            <span class="slider-label">{{ t('dialogs.delayBetweenLoops') }}</span>
+            <input v-model.number="delayBetweenLoops" type="range" min="0" max="8" step="0.5" class="slider" :style="delaySliderStyle" :aria-label="t('dialogs.delayBetweenLoops')" />
+            <span class="slider-value">{{ delayBetweenLoops }}s</span>
+          </label>
+          <label class="slider-row">
+            <span class="slider-label">{{ t('dialogs.restartLoopAfterErrors') }}</span>
+            <input v-model.number="restartLoopAfterErrors" type="range" min="0" max="30" step="1" class="slider" :style="restartSliderStyle" :aria-label="t('dialogs.restartLoopAfterErrors')" />
+            <span class="slider-value">{{ restartLabel }}</span>
+          </label>
+        </div>
       </div>
-    </Transition>
-  </Teleport>
+    </section>
+  </Transition>
 </template>
 
 <style scoped>
-.loop-overlay {
-  position: fixed;
-  inset: 0;
-  z-index: 100;
-  pointer-events: none;
-}
-
-.loop-bar {
-  position: fixed;
-  bottom: 0;
-  left: 0;
-  right: 0;
-  display: flex;
-  flex-direction: column;
-  gap: 0.75rem;
-  padding: 1rem 1.5rem 1.25rem;
-  pointer-events: auto;
-  align-items: center;
-}
-
-.control-box {
-  padding: 0.75rem 1rem;
-  border-radius: 6px;
-  background: var(--color-bg-tooltip);
-  border: 1px solid var(--color-border-default);
-  box-shadow: var(--shadow-md);
-}
-
-.clear-box {
-  display: flex;
-  align-items: center;
-  gap: 1rem;
-}
-
-.instruction-text {
-  margin: 0;
-  color: #ffffff;
-  font-size: 0.9rem;
-  font-weight: 600;
-  line-height: 1.3;
-  white-space: nowrap;
-  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.9);
-}
-
-.clear-button {
-  padding: 0.4rem 0.9rem;
-  border: 1px solid rgba(255, 255, 255, 0.25);
-  border-radius: 4px;
-  background: var(--color-bg-elevated);
-  color: #ffffff;
-  font-size: 0.85rem;
-  font-weight: 500;
-  cursor: pointer;
-  transition: all 0.2s ease;
-  white-space: nowrap;
-  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.9);
-  box-shadow:
-    inset 0 1px 0 rgba(255, 255, 255, 0.18),
-    0 3px 8px rgba(0, 0, 0, 0.42);
-}
-
-.clear-button:hover {
-  background: rgba(128, 132, 140, 0.96);
-  border-color: rgba(255, 255, 255, 0.45);
-}
-
-.sliders-box {
-  flex-direction: column;
-  align-items: stretch;
-  gap: 0.75rem;
-  width: min(720px, calc(100vw - 3rem));
-  min-width: 0;
-}
-
-.slider-row {
-  display: grid;
-  grid-template-columns: 210px minmax(280px, 1fr) 78px;
-  align-items: center;
-  gap: 0.9rem;
-}
-
-.slider-label {
-  color: #e3e4e8;
-  font-size: 0.85rem;
-  font-weight: 500;
-  white-space: nowrap;
-  min-width: 0;
-}
-
-.slider {
-  width: 100%;
-  height: 20px;
-  border-radius: 999px;
-  border: 0;
-  background: transparent;
-  outline: none;
-  box-shadow: none;
-  -webkit-appearance: none;
-  appearance: none;
-  cursor: pointer;
-}
-
-.slider::-webkit-slider-runnable-track {
-  height: 8px;
-  border-radius: 999px;
-  background: linear-gradient(
-    to right,
-    rgba(122, 126, 134, 0.98) 0%,
-    rgba(122, 126, 134, 0.98) var(--slider-progress),
-    rgba(255, 255, 255, 0.96) var(--slider-progress),
-    rgba(255, 255, 255, 0.96) 100%
-  );
-  box-shadow: none;
-}
-
-.slider::-webkit-slider-thumb {
-  width: 22px;
-  height: 22px;
-  margin-top: -7px;
-  border: 2px solid rgba(255, 255, 255, 0.96);
-  border-radius: 50%;
-  background: #ffffff;
-  cursor: pointer;
-  -webkit-appearance: none;
-  appearance: none;
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.58);
-}
-
-.slider::-moz-range-track {
-  height: 8px;
-  border-radius: 999px;
-  background: linear-gradient(
-    to right,
-    rgba(122, 126, 134, 0.98) 0%,
-    rgba(122, 126, 134, 0.98) var(--slider-progress),
-    rgba(255, 255, 255, 0.96) var(--slider-progress),
-    rgba(255, 255, 255, 0.96) 100%
-  );
-  box-shadow: none;
-}
-
-.slider::-moz-range-thumb {
-  width: 18px;
-  height: 18px;
-  border: 2px solid rgba(255, 255, 255, 0.96);
-  border-radius: 50%;
-  background: #ffffff;
-  cursor: pointer;
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.58);
-}
-
-.slider-value {
-  color: #ffffff;
-  font-size: 0.85rem;
-  font-weight: 600;
-  min-width: 60px;
-  text-align: right;
-  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.9);
-}
-
-.navigation-row {
-  display: grid;
-  grid-template-columns: 1fr auto 1fr;
-  align-items: center;
-  gap: 1rem;
-  width: 100%;
-}
-
-.nav-group {
-  display: flex;
-  align-items: center;
-  gap: 0.5rem;
-  padding: 0.6rem 0.75rem;
-  border-radius: 6px;
-  background: var(--color-bg-tooltip);
-  border: 1px solid var(--color-border-default);
-  box-shadow: var(--shadow-md);
-}
-
-.nav-group.left {
-  justify-self: start;
-}
-
-.nav-group.center {
-  justify-self: center;
-}
-
-.nav-group.right {
-  justify-self: end;
-}
-
-.nav-btn {
-  width: 32px;
-  height: 32px;
-  padding: 0;
-  border: 1px solid rgba(255, 255, 255, 0.2);
-  border-radius: 4px;
-  background: var(--color-bg-elevated);
-  color: #ffffff;
-  font-size: 0.9rem;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  cursor: pointer;
-  transition: all 0.2s ease;
-  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.9);
-  box-shadow:
-    inset 0 1px 0 rgba(255, 255, 255, 0.18),
-    0 3px 8px rgba(0, 0, 0, 0.42);
-}
-
-.nav-btn:hover:not(:disabled) {
-  background: rgba(128, 132, 140, 0.96);
-  border-color: rgba(255, 255, 255, 0.45);
-}
-
-.nav-btn:active:not(:disabled) {
-  transform: scale(0.95);
-}
-
-.nav-btn:disabled {
-  opacity: 0.4;
-  cursor: not-allowed;
-}
-
-.nav-label {
-  color: #e3e4e8;
-  font-size: 0.85rem;
-  font-weight: 500;
-  padding: 0 0.5rem;
-}
-
-.loop-fade-enter-active,
-.loop-fade-leave-active {
-  transition: opacity 0.2s ease;
-}
-
-.loop-fade-enter-from,
-.loop-fade-leave-to {
-  opacity: 0;
-}
-
-@media (max-width: 1200px) {
-  .sliders-box {
-    min-width: 350px;
-  }
-}
-
-@media (max-width: 768px) {
-  .loop-bar {
-    padding: 0.75rem 1rem 1rem;
-  }
-
-  .navigation-row {
-    flex-direction: column;
-    gap: 0.5rem;
-  }
-
-  .nav-group {
-    width: 100%;
-    justify-content: center;
-  }
-
-  .sliders-box {
-    min-width: 300px;
-  }
-
-  .slider-label {
-    min-width: 120px;
-    font-size: 0.8rem;
-  }
-}
+.loop-control { position: absolute; z-index: 100; top: 100%; left: clamp(calc(min(420px, calc(100vw - 16px), 100%) / 2), var(--loop-center), calc(100% - min(420px, calc(100vw - 16px), 100%) / 2)); transform: translateX(-50%); width: min(420px, calc(100vw - 16px), 100%); color: #fff; }
+.loop-pill, .loop-panel { background: var(--color-bg-tooltip); border: 1px solid var(--color-border-default); box-shadow: var(--shadow-md); }
+.loop-pill { width: 100%; min-height: 38px; display: flex; align-items: center; justify-content: center; gap: .6rem; padding: .4rem .8rem; border-radius: 0 0 8px 8px; color: inherit; cursor: pointer; }
+.loop-pill strong { color: #fff; }
+.loop-panel { display: grid; gap: .65rem; padding: .75rem; border-radius: 0 0 8px 8px; }
+.instruction-text { margin: 0; color: #e3e4e8; font-size: .8rem; text-align: center; }
+.panel-actions { display: flex; align-items: center; justify-content: space-between; gap: .5rem; }
+.snap-control { display: flex; align-items: center; gap: .4rem; font-size: .8rem; }
+.snap-control select { max-width: 130px; }
+.clear-button, .nav-btn { border: 1px solid var(--color-border-default); border-radius: 4px; background: var(--color-bg-elevated); color: inherit; cursor: pointer; }
+.clear-button { padding: .35rem .65rem; }
+.clear-button:disabled, .nav-btn:disabled { opacity: .4; cursor: not-allowed; }
+.navigation-row { display: flex; justify-content: space-between; gap: .25rem; }
+.nav-group { display: flex; align-items: center; gap: .25rem; min-width: 0; }
+.nav-btn { width: 28px; height: 28px; flex: 0 0 28px; }
+.nav-label { font-size: .72rem; white-space: nowrap; }
+.sliders-box { display: grid; gap: .4rem; }
+.slider-row { display: grid; grid-template-columns: minmax(100px, 1fr) minmax(70px, 1.4fr) auto; align-items: center; gap: .5rem; }
+.slider-label, .slider-value { font-size: .75rem; }
+.slider-value { min-width: 42px; text-align: right; }
+.slider { width: 100%; }
+.loop-fade-enter-active, .loop-fade-leave-active { transition: opacity .15s ease; }
+.loop-fade-enter-from, .loop-fade-leave-to { opacity: 0; }
 </style>
-

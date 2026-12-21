@@ -423,6 +423,31 @@ export const it = {
     loopStart: "Inizio loop",
     entireLoop: "Intero loop",
     loopEnd: "Fine loop",
+
+
+
+
+    loopActive: 'Loop attivo',
+
+    loopSnap: 'Allineamento battuta/battito',
+
+    loopBeat: 'Battito',
+
+    loopDragHint: 'Trascina le estremità per ridimensionare e il centro per spostare.',
+    loopActive: 'Loop attivo',
+
+    loopSnap: 'Allineamento battuta/battito',
+
+    loopBeat: 'Battito',
+
+    loopDragHint: 'Trascina le estremità per ridimensionare e il centro per spostare.',
+    loopActive: 'Loop attivo',
+
+    loopSnap: 'Allineamento battuta/battito',
+
+    loopBeat: 'Battito',
+
+    loopDragHint: 'Trascina le estremità per ridimensionare e il centro per spostare.',
   },
   loopStats: {
     title: "Cronologia loop",

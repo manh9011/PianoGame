@@ -423,6 +423,31 @@ export const zh = {
     loopStart: "循环开始",
     entireLoop: "整个循环",
     loopEnd: "循环结束",
+
+
+
+
+    loopActive: '循环已启用',
+
+    loopSnap: '吸附到小节/拍',
+
+    loopBeat: '拍',
+
+    loopDragHint: '拖动两端调整长度，拖动中间移动循环。',
+    loopActive: '循环已启用',
+
+    loopSnap: '吸附到小节/拍',
+
+    loopBeat: '拍',
+
+    loopDragHint: '拖动两端调整长度，拖动中间移动循环。',
+    loopActive: '循环已启用',
+
+    loopSnap: '吸附到小节/拍',
+
+    loopBeat: '拍',
+
+    loopDragHint: '拖动两端调整长度，拖动中间移动循环。',
   },
   loopStats: {
     title: "循环历史",

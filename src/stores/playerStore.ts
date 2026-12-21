@@ -15,6 +15,7 @@ import { CHORD_START_TOLERANCE_US, collectChordAtStart, evaluateChordCompletion,
 import { awardHoldPoints, createScoreState, recordHit, recordMiss, recordMisses, recordPassiveRealTime, recordStray, resetSpeedTrackingAnchor, stopHoldsForInput, summarizeScoreWithinRange, trimScoreAfter, updateSpeedTracking, type ScoreState } from '../modules/game/scoring'
 import { summarizeStats, type SongPlayStats } from '../modules/game/songStatistics'
 import { assignHands } from '../modules/game/handAssignment'
+import { buildLoopGrid, nearestLoopGridIndex, moveLoopRange } from '../modules/game/loopGrid'
 import { buildKaraokeLines, buildKaraokeLinesFromSyllables, type KaraokeLine } from '../modules/game/karaokeLyrics'
 import { decompressMxlBase64, extractTimedLyrics } from '../modules/musicxml/musicXmlLyrics'
 import { requestPianoFingering } from '../modules/fingering/fingeringClient'
@@ -224,13 +225,6 @@ function getTrackSoundfont(session: PlaySession, trackId: number | undefined) {
   return getInstrumentByProgram(track?.instrumentProgram).soundfontId
 }
 
-function getLoopSnapGrid(session: PlaySession) {
-  const grid = session.metronomeBeatGrid.length
-    ? session.metronomeBeatGrid.map(beat => beat.timeUs)
-    : session.measureGridUs
-  return [...new Set([0, ...grid.filter(us => us >= 0 && us <= session.loopState.durationUs), session.loopState.durationUs])]
-    .sort((a, b) => a - b)
-}
 
 function countWaitingNotes(session: PlaySession) {
   if (!isPlaybackProfilerDetailEnabled()) return 0
@@ -453,8 +447,13 @@ export const usePlayerStore = defineStore('player', {
     loopAttemptCounter: 0,
     pedalState: { sustain: false, sostenuto: false, soft: false },
     pedalEventIndex: 0,
+    loopSnapByBeat: false,
   }),
   getters: {
+    loopSnapGrid: state => {
+      const session = state.session
+      return session ? buildLoopGrid(session.measureGridUs, session.metronomeBeatGrid.map(beat => beat.timeUs), session.loopState.durationUs, state.loopSnapByBeat) : []
+    },
     canSeek: state => {
       if (!state.session?.setupComplete || state.session.mode === 'performance') return false
       if (state.session.mode === 'listen') return true
@@ -1271,22 +1270,13 @@ export const usePlayerStore = defineStore('player', {
     snapToMeasure(timeUs: number): number {
       const session = this.session
       if (!session) return timeUs
-      const grid = getLoopSnapGrid(session)
-      let lo = 0
-      let hi = grid.length - 1
-      while (lo < hi) {
-        const mid = Math.floor((lo + hi) / 2)
-        if (grid[mid] < timeUs) lo = mid + 1
-        else hi = mid
-      }
-      const after = grid[lo]
-      const before = lo > 0 ? grid[lo - 1] : grid[0]
-      return Math.abs(timeUs - before) <= Math.abs(timeUs - after) ? before : after
+      const index = nearestLoopGridIndex(this.loopSnapGrid, timeUs)
+      return index < 0 ? timeUs : this.loopSnapGrid[index]
     },
     findNextMeasure(timeUs: number): number {
       const session = this.session
       if (!session) return timeUs
-      for (const measure of getLoopSnapGrid(session)) {
+      for (const measure of this.loopSnapGrid) {
         if (measure > timeUs) return measure
       }
       return session.loopState.durationUs
@@ -1294,7 +1284,7 @@ export const usePlayerStore = defineStore('player', {
     findPrevMeasure(timeUs: number): number {
       const session = this.session
       if (!session) return timeUs
-      const grid = getLoopSnapGrid(session)
+      const grid = this.loopSnapGrid
       for (let i = grid.length - 1; i >= 0; i--) {
         if (grid[i] < timeUs) return grid[i]
       }
@@ -1340,21 +1330,14 @@ export const usePlayerStore = defineStore('player', {
       if (!session) return
       const loop = session.loopState
       if (!isLoopRegionConfigured(loop)) return
-      const durationUs = loop.durationUs
-      let shiftUs: number
-      const threshold = 1000
-      if (direction === -1) {
-        const prevMeasure = this.findPrevMeasure(loop.startUs - threshold)
-        const snappedStart = this.snapToMeasure(loop.startUs)
-        shiftUs = prevMeasure - snappedStart
-        if (loop.startUs + shiftUs < 0) return
-      } else {
-        const nextMeasure = this.findNextMeasure(loop.endUs + threshold)
-        const snappedEnd = this.snapToMeasure(loop.endUs)
-        shiftUs = nextMeasure - snappedEnd
-        if (loop.endUs + shiftUs > durationUs) return
-      }
-      this.setLoopRegion(loop.startUs + shiftUs, loop.endUs + shiftUs)
+      const grid = this.loopSnapGrid
+      if (grid.length < 2) return
+      const startIndex = nearestLoopGridIndex(grid, loop.startUs)
+      if (startIndex < 0) return
+      const targetIndex = startIndex + direction
+      if (targetIndex < 0 || targetIndex >= grid.length) return
+      const range = moveLoopRange(grid, loop.startUs, loop.endUs, grid[targetIndex] - grid[startIndex])
+      if (range && (range.startUs !== loop.startUs || range.endUs !== loop.endUs)) this.setLoopRegion(range.startUs, range.endUs)
     },
     resetLoopAttemptHistory() {
       this.loopAttemptHistory = []
