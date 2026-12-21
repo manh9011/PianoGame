@@ -1235,6 +1235,12 @@ export const usePlayerStore = defineStore('player', {
       if (!session || !this.song) return
       useProfileStore().saveLoopRegion(this.song.id, session.loopState.startUs, session.loopState.endUs)
     },
+    ensureLoopRegion() {
+      const session = this.session
+      if (!session || session.mode === 'performance' || this.loopRegionConfigured) return
+      const grid = buildLoopGrid(session.measureGridUs, [], session.loopState.durationUs)
+      if (grid.length >= 2) this.setLoopRegion(0, grid[Math.min(4, grid.length - 1)])
+    },
     setLoopRegion(startUs: number, endUs: number) {
       const session = this.session
       if (!session) return

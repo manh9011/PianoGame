@@ -412,6 +412,7 @@ function openLoop() {
     return
   }
   closeAllDialogs()
+  player.ensureLoopRegion()
   showLoopControl.value = true
 }
 
@@ -721,6 +722,7 @@ const midiShortcutControls = useShortcuts({
   // Loops
   toggleLoop: () => {
     if (player.loopRegionConfigured) player.clearLoopRegion()
+    else player.ensureLoopRegion()
   },
 
   // Finger Hints

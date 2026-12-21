@@ -1,5 +1,5 @@
 ﻿<script setup lang="ts">
-import { computed, ref } from 'vue'
+import { computed } from 'vue'
 import { useI18n } from 'vue-i18n'
 import { usePlayerStore } from '../../stores/playerStore'
 
@@ -10,7 +10,6 @@ interface Props {
 }
 
 const props = defineProps<Props>()
-const isOpen = ref(false)
 const positionStyle = computed(() => ({ '--loop-center': `${props.center}%` }))
 
 const { t } = useI18n()
@@ -100,44 +99,26 @@ function clearLoop() {
 </script>
 
 <template>
-  <Transition name="loop-fade">
-    <section class="loop-control" :style="positionStyle" @click.stop>
-      <button class="loop-pill" :aria-expanded="isOpen" @click="isOpen = !isOpen">
-        <span v-if="hasLoopRegion">{{ t('dialogs.loopActive') }}</span>
-        <span v-else>{{ t('dialogs.loopEmptyInstruction') }}</span>
-        <template v-if="hasLoopRegion">
-          <strong>{{ rangeLabel }}</strong>
-          <span v-if="timeLabel">{{ timeLabel }}</span>
-        </template>
-        <i class="fas" :class="isOpen ? 'fa-chevron-up' : 'fa-chevron-down'" aria-hidden="true"></i>
-      </button>
-      <div v-if="isOpen" class="loop-panel">
-        <p class="instruction-text">{{ hasLoopRegion ? t('dialogs.loopDragHint') : t('dialogs.loopEmptyInstruction') }}</p>
-        <div class="panel-actions">
-          <label class="snap-control">
-            <span>{{ t('dialogs.loopSnap') }}</span>
-            <select v-model="player.loopSnapByBeat" :aria-label="t('dialogs.loopSnap')">
-              <option :value="false">{{ t('progress.measure') }}</option>
-              <option :value="true">{{ t('dialogs.loopBeat') }}</option>
-            </select>
-          </label>
-          <button class="clear-button" :disabled="!hasLoopRegion" @click="clearLoop">{{ t('common.clear') }}</button>
-        </div>
-        <div class="navigation-row" :class="{ 'navigation-row--disabled': !hasLoopRegion }">
-          <div class="nav-group">
-            <button class="nav-btn" :aria-label="t('dialogs.loopStart') + ' −'" :title="t('dialogs.loopStart')" :disabled="!canShiftStartBackward" @click="shiftLoopStartBackward"><i class="fas fa-step-backward" aria-hidden="true"></i></button>
-            <span class="nav-label">{{ t('dialogs.loopStart') }}</span>
-            <button class="nav-btn" :aria-label="t('dialogs.loopStart') + ' +'" :title="t('dialogs.loopStart')" :disabled="!canShiftStartForward" @click="shiftLoopStartForward"><i class="fas fa-step-forward" aria-hidden="true"></i></button>
-          </div>
-          <div class="nav-group">
-            <button class="nav-btn" :aria-label="t('dialogs.entireLoop') + ' −'" :title="t('dialogs.entireLoop')" :disabled="!canShiftEntireBackward" @click="shiftEntireLoopBackward"><i class="fas fa-step-backward" aria-hidden="true"></i></button>
-            <span class="nav-label">{{ t('dialogs.entireLoop') }}</span>
-            <button class="nav-btn" :aria-label="t('dialogs.entireLoop') + ' +'" :title="t('dialogs.entireLoop')" :disabled="!canShiftEntireForward" @click="shiftEntireLoopForward"><i class="fas fa-step-forward" aria-hidden="true"></i></button>
-          </div>
-          <div class="nav-group">
-            <button class="nav-btn" :aria-label="t('dialogs.loopEnd') + ' −'" :title="t('dialogs.loopEnd')" :disabled="!canShiftEndBackward" @click="shiftLoopEndBackward"><i class="fas fa-step-backward" aria-hidden="true"></i></button>
-            <span class="nav-label">{{ t('dialogs.loopEnd') }}</span>
-            <button class="nav-btn" :aria-label="t('dialogs.loopEnd') + ' +'" :title="t('dialogs.loopEnd')" :disabled="!canShiftEndForward" @click="shiftLoopEndForward"><i class="fas fa-step-forward" aria-hidden="true"></i></button>
+  <div v-if="rangeLabel" class="loop-control" :style="positionStyle" aria-live="polite">
+    <i class="fas fa-repeat" aria-hidden="true" />
+    <span>{{ t('dialogs.loopActive') }}</span>
+    <strong dir="ltr">{{ rangeLabel }}</strong>
+    <span v-if="timeLabel" dir="ltr">[{{ timeLabel }}]</span>
+  </div>
+  <Teleport to="body">
+    <div class="loop-overlay">
+      <div class="loop-bar" @click.stop>
+        <div class="control-box clear-box">
+          <p class="instruction-text">{{ hasLoopRegion ? t('dialogs.loopDragHint') : t('dialogs.loopEmptyInstruction') }}</p>
+          <div class="panel-actions">
+            <label class="snap-control">
+              <span>{{ t('dialogs.loopSnap') }}</span>
+              <select v-model="player.loopSnapByBeat" :aria-label="t('dialogs.loopSnap')">
+                <option :value="false">{{ t('progress.measure') }}</option>
+                <option :value="true">{{ t('dialogs.loopBeat') }}</option>
+              </select>
+            </label>
+            <button class="clear-button" :disabled="!hasLoopRegion" @click="clearLoop">{{ t('common.clear') }}</button>
           </div>
         </div>
         <div class="sliders-box">
@@ -152,33 +133,63 @@ function clearLoop() {
             <span class="slider-value">{{ restartLabel }}</span>
           </label>
         </div>
+        <div class="navigation-row">
+          <div class="nav-group left">
+            <button class="nav-btn" :aria-label="t('dialogs.loopStart') + ' −'" :title="t('dialogs.loopStart')" :disabled="!canShiftStartBackward" @click="shiftLoopStartBackward"><i class="fas fa-step-backward" aria-hidden="true" /></button>
+            <span class="nav-label">{{ t('dialogs.loopStart') }}</span>
+            <button class="nav-btn" :aria-label="t('dialogs.loopStart') + ' +'" :title="t('dialogs.loopStart')" :disabled="!canShiftStartForward" @click="shiftLoopStartForward"><i class="fas fa-step-forward" aria-hidden="true" /></button>
+          </div>
+          <div class="nav-group center">
+            <button class="nav-btn" :aria-label="t('dialogs.entireLoop') + ' −'" :title="t('dialogs.entireLoop')" :disabled="!canShiftEntireBackward" @click="shiftEntireLoopBackward"><i class="fas fa-step-backward" aria-hidden="true" /></button>
+            <span class="nav-label">{{ t('dialogs.entireLoop') }}</span>
+            <button class="nav-btn" :aria-label="t('dialogs.entireLoop') + ' +'" :title="t('dialogs.entireLoop')" :disabled="!canShiftEntireForward" @click="shiftEntireLoopForward"><i class="fas fa-step-forward" aria-hidden="true" /></button>
+          </div>
+          <div class="nav-group right">
+            <button class="nav-btn" :aria-label="t('dialogs.loopEnd') + ' −'" :title="t('dialogs.loopEnd')" :disabled="!canShiftEndBackward" @click="shiftLoopEndBackward"><i class="fas fa-step-backward" aria-hidden="true" /></button>
+            <span class="nav-label">{{ t('dialogs.loopEnd') }}</span>
+            <button class="nav-btn" :aria-label="t('dialogs.loopEnd') + ' +'" :title="t('dialogs.loopEnd')" :disabled="!canShiftEndForward" @click="shiftLoopEndForward"><i class="fas fa-step-forward" aria-hidden="true" /></button>
+          </div>
+        </div>
       </div>
-    </section>
-  </Transition>
+    </div>
+  </Teleport>
 </template>
 
 <style scoped>
-.loop-control { position: absolute; z-index: 100; top: 100%; left: clamp(calc(min(420px, calc(100vw - 16px), 100%) / 2), var(--loop-center), calc(100% - min(420px, calc(100vw - 16px), 100%) / 2)); transform: translateX(-50%); width: min(420px, calc(100vw - 16px), 100%); color: #fff; }
-.loop-pill, .loop-panel { background: var(--color-bg-tooltip); border: 1px solid var(--color-border-default); box-shadow: var(--shadow-md); }
-.loop-pill { width: 100%; min-height: 38px; display: flex; align-items: center; justify-content: center; gap: .6rem; padding: .4rem .8rem; border-radius: 0 0 8px 8px; color: inherit; cursor: pointer; }
-.loop-pill strong { color: #fff; }
-.loop-panel { display: grid; gap: .65rem; padding: .75rem; border-radius: 0 0 8px 8px; }
-.instruction-text { margin: 0; color: #e3e4e8; font-size: .8rem; text-align: center; }
-.panel-actions { display: flex; align-items: center; justify-content: space-between; gap: .5rem; }
-.snap-control { display: flex; align-items: center; gap: .4rem; font-size: .8rem; }
+.loop-control { position: absolute; z-index: 100; top: 100%; left: clamp(150px, var(--loop-center), calc(100% - 150px)); transform: translateX(-50%); display: flex; align-items: center; justify-content: center; gap: .4rem; width: min(300px, calc(100vw - 16px)); min-height: 30px; padding: .3rem .55rem; border: 1px solid var(--color-border-default); border-radius: 0 0 8px 8px; background: var(--color-bg-tooltip); color: #fff; box-shadow: var(--shadow-md); font-size: .78rem; white-space: nowrap; pointer-events: none; }
+.loop-control i, .loop-control strong { color: #fbbf24; }
+.loop-overlay { position: fixed; z-index: 100; inset: 0; display: flex; align-items: flex-end; justify-content: center; padding: 0 8px max(8px, env(safe-area-inset-bottom)); pointer-events: none; }
+.loop-bar { display: grid; justify-items: center; gap: .45rem; width: 100%; padding: 0 .5rem; color: #fff; pointer-events: none; }
+.control-box, .sliders-box, .nav-group { padding: .4rem .65rem; border: 1px solid var(--color-border-default); border-radius: 6px; background: var(--color-bg-tooltip); box-shadow: var(--shadow-md); pointer-events: auto; }
+.clear-box { display: flex; align-items: center; justify-content: space-between; gap: .8rem; max-width: 100%; }
+.instruction-text { margin: 0; color: #e3e4e8; font-size: .78rem; line-height: 1.25; }
+.panel-actions { display: flex; align-items: center; gap: .5rem; flex: 0 0 auto; }
+.snap-control { display: flex; align-items: center; gap: .35rem; font-size: .78rem; white-space: nowrap; }
 .snap-control select { max-width: 130px; }
-.clear-button, .nav-btn { border: 1px solid var(--color-border-default); border-radius: 4px; background: var(--color-bg-elevated); color: inherit; cursor: pointer; }
-.clear-button { padding: .35rem .65rem; }
+.clear-button, .nav-btn { border: 1px solid var(--color-border-default); border-radius: 5px; background: var(--color-bg-elevated); color: inherit; cursor: pointer; }
+.clear-button { min-height: 32px; padding: .3rem .6rem; }
 .clear-button:disabled, .nav-btn:disabled { opacity: .4; cursor: not-allowed; }
-.navigation-row { display: flex; justify-content: space-between; gap: .25rem; }
-.nav-group { display: flex; align-items: center; gap: .25rem; min-width: 0; }
-.nav-btn { width: 28px; height: 28px; flex: 0 0 28px; }
-.nav-label { font-size: .72rem; white-space: nowrap; }
-.sliders-box { display: grid; gap: .4rem; }
-.slider-row { display: grid; grid-template-columns: minmax(100px, 1fr) minmax(70px, 1.4fr) auto; align-items: center; gap: .5rem; }
-.slider-label, .slider-value { font-size: .75rem; }
+.navigation-row { display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); align-items: center; gap: .55rem; width: 100%; }
+.nav-group { display: flex; align-items: center; gap: .3rem; min-width: 0; }
+.nav-group.left { justify-self: start; }
+.nav-group.center { justify-self: center; }
+.nav-group.right { justify-self: end; }
+.nav-btn { display: grid; width: 38px; height: 36px; flex: 0 0 38px; place-items: center; }
+.nav-label { padding: 0 .25rem; color: #e3e4e8; font-size: .78rem; white-space: nowrap; }
+.nav-btn:not(:disabled):hover, .clear-button:not(:disabled):hover { background: var(--color-bg-elevated-hover, #5a606a); }
+.sliders-box { display: grid; gap: .25rem; width: min(600px, 100%); }
+.slider-row { display: grid; grid-template-columns: minmax(110px, 1fr) minmax(80px, 1.5fr) auto; align-items: center; gap: .6rem; min-height: 28px; }
+.slider-label, .slider-value { font-size: .76rem; }
 .slider-value { min-width: 42px; text-align: right; }
-.slider { width: 100%; }
-.loop-fade-enter-active, .loop-fade-leave-active { transition: opacity .15s ease; }
-.loop-fade-enter-from, .loop-fade-leave-to { opacity: 0; }
+.slider { width: 100%; min-height: 28px; accent-color: #60a5fa; }
+@media (max-width: 640px) {
+  .loop-bar { gap: .35rem; padding: .45rem .5rem; }
+  .clear-box { align-items: stretch; flex-direction: column; gap: .35rem; }
+  .panel-actions { justify-content: space-between; }
+  .navigation-row { gap: .15rem; }
+  .nav-group, .nav-group.left, .nav-group.center, .nav-group.right { justify-self: stretch; justify-content: center; padding: .2rem; gap: .15rem; }
+  .nav-btn { width: 36px; height: 40px; flex-basis: 36px; }
+  .nav-label { display: none; }
+  .slider-row { grid-template-columns: minmax(100px, 1fr) minmax(50px, 1.3fr) auto; gap: .4rem; }
+}
 </style>

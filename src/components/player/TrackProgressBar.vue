@@ -106,9 +106,19 @@ const cropEndLabel = computed(() => formatTime(cropRegion.value?.endUs ?? totalU
 const loopRange = computed(() => player.loopRegionConfigured ? player.session?.loopState ?? null : null)
 const previewRange = ref<LoopRange | null>(null)
 const loopPreview = computed(() => { const r = previewRange.value; return r ? { left: timeToPercent(r.startUs), width: (r.endUs-r.startUs)/seekSpanUs.value*100 } : null })
-const loopCenter = computed(() => { const r=previewRange.value ?? loopRange.value; return r ? timeToPercent((r.startUs+r.endUs)/2) : 50 })
-const loopRangeLabel = computed(() => { const r=previewRange.value ?? loopRange.value; return r ? `${measureAt(r.startUs)}â€“${measureAt(r.endUs-1)}` : '' })
-const loopTimeLabel = computed(() => previewRange.value ? `${formatTime(previewRange.value.startUs)}â€“${formatTime(previewRange.value.endUs)}` : undefined)
+const displayedLoop = computed(() => previewRange.value ?? loopRange.value)
+const loopCenter = computed(() => {
+  const r = displayedLoop.value
+  return r ? timeToPercent((r.startUs + r.endUs) / 2) : 50
+})
+const loopRangeLabel = computed(() => {
+  const r = displayedLoop.value
+  return r ? `${measureAt(r.startUs)}–${measureAt(r.endUs - 1)}` : ''
+})
+const loopTimeLabel = computed(() => {
+  const r = displayedLoop.value
+  return r ? `${formatTime(r.startUs)}–${formatTime(r.endUs)}` : undefined
+})
 let activePointerId: number | null = null
 let pointerTarget: HTMLElement | null = null
 let loopPlaybackBlocked = false
@@ -503,7 +513,7 @@ function seekFromPointer(event: MouseEvent) {
       <div v-if="cropRegion" class="crop-caption">
         {{ t('record.cropSelection') }}
         <strong>{{ cropStartLabel }}</strong>
-        â€“
+        –
         <strong>{{ cropEndLabel }}</strong>
       </div>
     </div>
