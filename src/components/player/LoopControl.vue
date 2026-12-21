@@ -93,9 +93,6 @@ function shiftEntireLoopForward() {
   if (canShiftEntireForward.value) player.shiftEntireLoop(1)
 }
 
-function clearLoop() {
-  player.clearLoopRegion()
-}
 </script>
 
 <template>
@@ -111,14 +108,14 @@ function clearLoop() {
         <div class="control-box clear-box">
           <p class="instruction-text">{{ hasLoopRegion ? t('dialogs.loopDragHint') : t('dialogs.loopEmptyInstruction') }}</p>
           <div class="panel-actions">
-            <label class="snap-control">
+            <div class="snap-control" role="group" :aria-label="t('dialogs.loopSnap')">
               <span>{{ t('dialogs.loopSnap') }}</span>
-              <select v-model="player.loopSnapByBeat" :aria-label="t('dialogs.loopSnap')">
-                <option :value="false">{{ t('progress.measure') }}</option>
-                <option :value="true">{{ t('dialogs.loopBeat') }}</option>
-              </select>
-            </label>
-            <button class="clear-button" :disabled="!hasLoopRegion" @click="clearLoop">{{ t('common.clear') }}</button>
+              <div class="snap-options">
+                <button type="button" :aria-pressed="!player.loopSnapByBeat" @click="player.loopSnapByBeat = false">{{ t('dialogs.loopMeasure') }}</button>
+                <button type="button" :aria-pressed="player.loopSnapByBeat" @click="player.loopSnapByBeat = true">{{ t('dialogs.loopBeat') }}</button>
+              </div>
+            </div>
+            <button class="loop-action" type="button" :disabled="!session || session.mode === 'performance' || !session.loopState.durationUs" @click="hasLoopRegion ? player.clearLoopRegion() : player.ensureLoopRegion()">{{ hasLoopRegion ? t('common.clear') : t('common.create') }}</button>
           </div>
         </div>
         <div class="sliders-box">
@@ -163,12 +160,18 @@ function clearLoop() {
 .control-box, .sliders-box, .nav-group { padding: .4rem .65rem; border: 1px solid var(--color-border-default); border-radius: 6px; background: var(--color-bg-tooltip); box-shadow: var(--shadow-md); pointer-events: auto; }
 .clear-box { display: flex; align-items: center; justify-content: space-between; gap: .8rem; max-width: 100%; }
 .instruction-text { margin: 0; color: #e3e4e8; font-size: .78rem; line-height: 1.25; }
-.panel-actions { display: flex; align-items: center; gap: .5rem; flex: 0 0 auto; }
-.snap-control { display: flex; align-items: center; gap: .35rem; font-size: .78rem; white-space: nowrap; }
-.snap-control select { max-width: 130px; }
-.clear-button, .nav-btn { border: 1px solid var(--color-border-default); border-radius: 5px; background: var(--color-bg-elevated); color: inherit; cursor: pointer; }
-.clear-button { min-height: 32px; padding: .3rem .6rem; }
-.clear-button:disabled, .nav-btn:disabled { opacity: .4; cursor: not-allowed; }
+.panel-actions { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: .5rem; }
+.snap-control { display: flex; align-items: center; gap: .4rem; font-size: .8rem; white-space: nowrap; }
+.snap-options { display: inline-flex; overflow: hidden; border: 1px solid var(--color-border-default); border-radius: 6px; }
+.snap-options button { min-width: 44px; min-height: 34px; padding: .25rem .55rem; border: 0; background: var(--color-bg-elevated); color: inherit; cursor: pointer; }
+.snap-options button + button { border-inline-start: 1px solid var(--color-border-default); }
+.snap-options button[aria-pressed="true"] { background: #fbbf24; color: #171717; font-weight: 600; }
+.snap-options button:focus-visible { position: relative; z-index: 1; outline: 2px solid currentColor; outline-offset: -3px; }
+.loop-action:focus-visible { outline: 2px solid #fbbf24; outline-offset: 2px; }
+.loop-action { min-width: 44px; min-height: 34px; padding: .25rem .65rem; border: 1px solid var(--color-border-default); border-radius: 6px; background: var(--color-bg-elevated); color: inherit; cursor: pointer; }
+.loop-action:disabled { opacity: .45; cursor: not-allowed; }
+.nav-btn { border: 1px solid var(--color-border-default); border-radius: 5px; background: var(--color-bg-elevated); color: inherit; cursor: pointer; }
+.nav-btn:disabled { opacity: .4; cursor: not-allowed; }
 .navigation-row { display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); align-items: center; gap: .55rem; width: 100%; }
 .nav-group { display: flex; align-items: center; gap: .3rem; min-width: 0; }
 .nav-group.left { justify-self: start; }
@@ -176,16 +179,20 @@ function clearLoop() {
 .nav-group.right { justify-self: end; }
 .nav-btn { display: grid; width: 38px; height: 36px; flex: 0 0 38px; place-items: center; }
 .nav-label { padding: 0 .25rem; color: #e3e4e8; font-size: .78rem; white-space: nowrap; }
-.nav-btn:not(:disabled):hover, .clear-button:not(:disabled):hover { background: var(--color-bg-elevated-hover, #5a606a); }
+.nav-btn:not(:disabled):hover { background: var(--color-bg-elevated-hover, #5a606a); }
 .sliders-box { display: grid; gap: .25rem; width: min(600px, 100%); }
 .slider-row { display: grid; grid-template-columns: minmax(110px, 1fr) minmax(80px, 1.5fr) auto; align-items: center; gap: .6rem; min-height: 28px; }
 .slider-label, .slider-value { font-size: .76rem; }
 .slider-value { min-width: 42px; text-align: right; }
 .slider { width: 100%; min-height: 28px; accent-color: #60a5fa; }
+@media (any-pointer: coarse) {
+  .snap-options button, .loop-action { min-height: 44px; }
+}
 @media (max-width: 640px) {
   .loop-bar { gap: .35rem; padding: .45rem .5rem; }
   .clear-box { align-items: stretch; flex-direction: column; gap: .35rem; }
   .panel-actions { justify-content: space-between; }
+  .snap-options button, .loop-action { min-height: 44px; }
   .navigation-row { gap: .15rem; }
   .nav-group, .nav-group.left, .nav-group.center, .nav-group.right { justify-self: stretch; justify-content: center; padding: .2rem; gap: .15rem; }
   .nav-btn { width: 36px; height: 40px; flex-basis: 36px; }

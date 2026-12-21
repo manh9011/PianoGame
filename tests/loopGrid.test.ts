@@ -48,6 +48,7 @@ test('ensureLoopRegion uses first four measures and preserves saved custom regio
     mode: 'listen', handSelection: 'both', speed: 100, leadInDuration: 0,
     zoomPercent: 100, octaveShift: 0,
     measureGridUs: [0, 2_000_000, 4_000_000, 5_500_000, 7_000_000, 8_500_000],
+    metronomeBeatGrid: [0, 500_000, 1_000_000, 1_500_000, 2_000_000].map(timeUs => ({ timeUs, firstBeat: timeUs % 2_000_000 === 0 })),
     durationUs: 10_000_000,
   })
   player.loopSnapByBeat = true
@@ -57,6 +58,13 @@ test('ensureLoopRegion uses first four measures and preserves saved custom regio
   player.setLoopRegion(2_000_000, 5_500_000)
   player.ensureLoopRegion()
   assert.deepEqual([player.session.loopState.startUs, player.session.loopState.endUs], [2_000_000, 5_500_000])
+  player.clearLoopRegion()
+  assert.equal(player.loopRegionConfigured, false)
+  assert.equal(player.session.loopState.enabled, false)
+  player.ensureLoopRegion()
+  assert.deepEqual([player.session.loopState.startUs, player.session.loopState.endUs], [0, 7_000_000])
+  assert.equal(player.session.loopState.enabled, true)
+  assert.equal(player.loopSnapByBeat, true)
 })
 
 test('ensureLoopRegion clamps short songs and does not configure performance or empty grids', () => {
