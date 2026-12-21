@@ -5,7 +5,7 @@ import SettingsRow from '../../components/settings/ui/SettingsRow.vue'
 import SettingsSection from '../../components/settings/ui/SettingsSection.vue'
 import { useSettingsStore } from '../../stores/settingsStore'
 import { DEFAULT_SHORTCUTS } from '../../modules/settings/defaultShortcuts'
-import { requestMidiAccess, bindMidiMessageListener, bindInput } from '../../modules/midi/webMidi'
+import { connectMidi, bindMidiMessageListener, bindInput, listInputs, type MidiDeviceInfo } from '../../modules/midi/webMidi'
 import { formatMidiPianoShortcut, formatMidiPianoShortcutLabel, isMidiPianoShortcutAction, parseMidiPianoShortcut } from '../../modules/midi/midiPianoShortcuts'
 
 import { isShortcutsPaused } from '../../composables/useShortcuts'
@@ -26,6 +26,10 @@ const midiHeld = new Set<number>()
 const midiPresses = ref<1 | 2 | 3>(1)
 const midiCaptureError = ref('')
 const midiChordValid = ref(false)
+const midiInputs = ref<MidiDeviceInfo[]>([])
+const captureInputId = ref('')
+const canSaveMidi = computed(() => midiChordValid.value && midiInputs.value.some(port => port.id === captureInputId.value))
+let refreshMidiInput: (() => void) | null = null
 let captureGeneration = 0
 let midiCaptureStart = 0
 
@@ -53,69 +57,48 @@ function backToOverview() {
   activeAction.value = null
 }
 
-async function openCaptureModal(index: number) {
-  if (parseMidiPianoShortcut(currentActionKeys.value[index] ?? '')) {
-    await openMidiCapture(index)
-    return
-  }
-  closeCaptureModal()
-  const generation = captureGeneration
-  editingIndex.value = index
-  if (index < currentActionKeys.value.length) {
-    capturedKey.value = currentActionKeys.value[index]
-  } else {
-    capturedKey.value = ''
-  }
-  isModalOpen.value = true
-  isShortcutsPaused.value = true // Pause global shortcuts
-  window.addEventListener('keydown', handleModalKeyDown, true)
-  window.addEventListener('wheel', handleModalWheel, { passive: false, capture: true })
-
-  try {
-    const access = await requestMidiAccess({ sysex: true })
-    if (generation === captureGeneration && access && isModalOpen.value) {
-      if (unbindMidiListener) unbindMidiListener()
-      unbindMidiListener = bindMidiMessageListener(access, mappedName => { if (isModalOpen.value && mappedName) capturedKey.value = mappedName })
-    }
-  } catch {
-    // SysEx or Web MIDI not available
-  }
-}
-
-async function openMidiCapture(index = currentActionKeys.value.length) {
+async function openCaptureModal(index: number, pianoOnly = false) {
   if (!activeAction.value) return
   closeCaptureModal()
-  const generation = ++captureGeneration
-  midiCapture.value = true
-  midiNotes.value = []
-  midiHeld.clear()
-  midiChordValid.value = false
-  midiCaptureError.value = ''
-  midiPresses.value = 1
+  const generation = captureGeneration
+  const current = currentActionKeys.value[index] ?? ''
+  const parsed = parseMidiPianoShortcut(current)
+  midiCapture.value = pianoOnly || !!parsed
   editingIndex.value = index
   isModalOpen.value = true
   isShortcutsPaused.value = true
-
-  const parsed = parseMidiPianoShortcut(currentActionKeys.value[index] ?? '')
   if (parsed) {
     midiNotes.value = [...parsed.chord]
     midiPresses.value = parsed.presses as 1 | 2 | 3
     midiChordValid.value = true
+  } else if (!pianoOnly) {
+    capturedKey.value = current
+    window.addEventListener('keydown', handleModalKeyDown, true)
+    window.addEventListener('wheel', handleModalWheel, { passive: false, capture: true })
   }
 
-  const deviceId = settingsStore.midiInputId
-  const access = deviceId ? await requestMidiAccess() : null
+  const result = await connectMidi({ sysex: !midiCapture.value && settingsStore.advancedMidiSysEx })
   if (generation !== captureGeneration || !isModalOpen.value) return
-  const input = access?.inputs.get(deviceId)
-  if (!input || input.state !== 'connected') {
-    midiCaptureError.value = t('settings.midiPiano.unavailable')
+  if (!result.access) {
+    midiCaptureError.value = t('settings.' + result.error)
+    return
+  }
+  const access = result.access
+  const stopMessages = midiCapture.value ? null : bindMidiMessageListener(access, name => {
+    if (generation === captureGeneration && !midiCapture.value) capturedKey.value = name
+  })
+  if (!supportsMidiShortcut.value) {
+    unbindMidiListener = stopMessages
     return
   }
 
-  unbindMidiListener?.()
   let invalid = false
-  unbindMidiListener = bindInput(access, deviceId, (note, _velocity, on) => {
-    if (generation !== captureGeneration || !isModalOpen.value || !midiCapture.value) return
+  let bound: MIDIInput | undefined
+  let stopNotes: (() => void) | undefined
+  function captureNote(note: number, _velocity: number, on: boolean) {
+    if (generation !== captureGeneration || !bound) return
+    if (on) midiCapture.value = true
+    if (!midiCapture.value) return
     if (on) {
       if (midiHeld.has(note)) return
       const now = performance.now()
@@ -134,16 +117,56 @@ async function openMidiCapture(index = currentActionKeys.value.length) {
     } else if (midiHeld.delete(note) && !midiHeld.size) {
       midiChordValid.value = !invalid && midiNotes.value.length > 0
     }
-  }, undefined, () => {
-    midiHeld.clear()
-    midiChordValid.value = false
-    midiNotes.value = []
-    midiCaptureError.value = t('settings.midiPiano.unavailable')
-  })
+  }
+
+  captureInputId.value = settingsStore.midiInputId
+  const refresh = () => {
+    if (generation !== captureGeneration) return
+    midiInputs.value = listInputs(access).filter(port => access.inputs.get(port.id)?.state === 'connected')
+    if (!captureInputId.value && midiInputs.value.length === 1) captureInputId.value = midiInputs.value[0].id
+    const input = access.inputs.get(captureInputId.value)
+    const next = input?.state === 'connected' ? input : undefined
+    if (bound && bound === next) return
+    if (bound) {
+      bound = undefined
+      stopNotes?.()
+      stopNotes = undefined
+      midiHeld.clear()
+      midiNotes.value = []
+      midiChordValid.value = false
+    }
+    midiCaptureError.value = next ? '' : t('settings.midiPiano.unavailable')
+    if (!next) return
+    bound = next
+    stopNotes = bindInput(access, next.id, captureNote, undefined, () => {
+      midiHeld.clear()
+      midiNotes.value = []
+      midiChordValid.value = false
+    })
+    if (next.connection === 'closed') {
+      next.open().catch(() => {
+        if (generation === captureGeneration && bound === next) midiCaptureError.value = t('settings.midiFailed')
+      })
+    }
+  }
+  refreshMidiInput = refresh
+  access.addEventListener('statechange', refresh)
+  unbindMidiListener = () => {
+    access.removeEventListener('statechange', refresh)
+    stopNotes?.()
+    stopMessages?.()
+  }
+  refresh()
+}
+
+function selectMidiInput(event: Event) {
+  captureInputId.value = (event.target as HTMLSelectElement).value
+  midiCaptureError.value = ''
+  refreshMidiInput?.()
 }
 
 function saveMidiCapture() {
-  if (!activeAction.value || !midiChordValid.value || !midiNotes.value.length || editingIndex.value === null) return
+  if (!activeAction.value || !canSaveMidi.value || !midiNotes.value.length || editingIndex.value === null) return
   const token = formatMidiPianoShortcut(midiPresses.value, midiNotes.value)
   if (!token) return
   const chord = parseMidiPianoShortcut(token)!.chord.join(',')
@@ -155,6 +178,7 @@ function saveMidiCapture() {
     midiCaptureError.value = t('settings.midiPiano.duplicate')
     return
   }
+  if (captureInputId.value !== settingsStore.midiInputId) settingsStore.patchSettings({ midiInputId: captureInputId.value })
   saveShortcutKey(editingIndex.value, token)
   closeCaptureModal()
 }
@@ -172,6 +196,12 @@ function closeCaptureModal() {
   captureGeneration++
   unbindMidiListener?.()
   unbindMidiListener = null
+  refreshMidiInput = null
+  midiInputs.value = []
+  captureInputId.value = ''
+  midiCaptureError.value = ''
+  midiNotes.value = []
+  midiPresses.value = 1
   isModalOpen.value = false
   midiCapture.value = false
   midiHeld.clear()
@@ -184,7 +214,7 @@ function closeCaptureModal() {
 }
 
 function handleModalWheel(event: WheelEvent) {
-  if (!isModalOpen.value) return
+  if (!isModalOpen.value || midiCapture.value || event.target instanceof HTMLSelectElement) return
 
   event.preventDefault()
   event.stopPropagation()
@@ -204,7 +234,7 @@ function handleModalWheel(event: WheelEvent) {
 }
 
 function handleModalKeyDown(event: KeyboardEvent) {
-  if (!isModalOpen.value) return
+  if (!isModalOpen.value || midiCapture.value || event.target instanceof HTMLSelectElement) return
 
   event.preventDefault()
   event.stopPropagation()
@@ -406,7 +436,7 @@ onUnmounted(() => {
         <!-- BOTTOM TOOLBAR MATCHING SCREENSHOT -->
         <footer class="detail-actions">
           <div class="right-actions">
-            <button v-if="supportsMidiShortcut" class="settings-button action-btn-midi" type="button" @click="openMidiCapture(currentActionKeys.length)">{{ t('settings.midiPiano.add') }}</button>
+            <button v-if="supportsMidiShortcut" class="settings-button action-btn-midi" type="button" @click="openCaptureModal(currentActionKeys.length, true)">{{ t('settings.midiPiano.add') }}</button>
             <button class="action-btn-danger" type="button" @click="resetCurrentAction">
               {{ t('settings.resetToDefaults') }}
             </button>
@@ -426,12 +456,20 @@ onUnmounted(() => {
             <button class="modal-nav-btn" type="button" @click="closeCaptureModal">
               {{ t('common.cancel') }}
             </button>
-            <button class="modal-nav-btn" type="button" :disabled="midiCapture ? !midiChordValid || !midiNotes.length : !capturedKey" @click="midiCapture ? saveMidiCapture() : saveCapturedModal()">
+            <button class="modal-nav-btn" type="button" :disabled="midiCapture ? !canSaveMidi : !capturedKey" @click="midiCapture ? saveMidiCapture() : saveCapturedModal()">
               {{ t('common.save') }}
             </button>
           </header>
 
           <main class="modal-inner-card">
+            <label v-if="supportsMidiShortcut && (midiCapture || midiInputs.length)" class="capture-input">
+              {{ t('settings.midiInput') }}
+              <select :value="midiInputs.some(port => port.id === captureInputId) ? captureInputId : ''"
+                @change="selectMidiInput">
+                <option value="" disabled>{{ t('settings.noneSelected') }}</option>
+                <option v-for="port in midiInputs" :key="port.id" :value="port.id">{{ port.name }}</option>
+              </select>
+            </label>
             <template v-if="midiCapture">
               <p class="modal-instruction">{{ t('settings.midiPiano.hint') }}</p>
               <div class="modal-key-display">{{ midiNotes.length ? formatMidiPianoShortcutLabel(midiNotes) : '...' }}</div>
@@ -802,4 +840,7 @@ onUnmounted(() => {
     justify-content: flex-end;
   }
 }
+.capture-input { display: grid; gap: 0.3rem; width: 100%; margin-bottom: 0.75rem; text-align: left; }
+.capture-input select { width: 100%; padding: 0.45rem; }
+
 </style>

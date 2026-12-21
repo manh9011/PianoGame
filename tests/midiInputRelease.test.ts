@@ -64,3 +64,22 @@ test('MIDI piano whitelist accepts playback controls and rejects unrelated UI ac
   for (const action of ['pauseResume', 'jumpToBeginningSong', 'jumpToBookmark9', 'previousBookmark', 'nextBookmark', 'speedUp', 'speedDown', 'stepForward', 'stepBackward', 'toggleLoopEditingMode']) assert.equal(isMidiPianoShortcutAction(action), true)
   for (const action of ['showGameHelp', 'speedUpSmallStep', 'toggleBookmarkEditingMode', 'toggleLoop', 'shiftInputOctaveUp']) assert.equal(isMidiPianoShortcutAction(action), false)
 })
+
+test('MIDI capture follows a hot-plugged selected input and ignores other devices', () => {
+  const other = new FakeInput()
+  other.id = 'other'
+  const input = new FakeInput()
+  const access = makeAccess(other)
+  const events: [number, boolean][] = []
+  const stop = bindInput(access, input.id, (note, _, on) => events.push([note, on]))
+  const ports = access.inputs as unknown as Map<string, FakeInput>
+  ports.set(input.id, input)
+  access.dispatchEvent(new Event('statechange'))
+  access.dispatchEvent(new Event('statechange'))
+  other.deliver([0x90, 72, 100])
+  input.deliver([0x92, 36, 100])
+  input.deliver([0x92, 36, 0])
+  stop()
+  input.deliver([0x90, 40, 90])
+  assert.deepEqual(events, [[36, true], [36, false]])
+})
