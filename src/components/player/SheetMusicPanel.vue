@@ -35,19 +35,34 @@ const errorFallback = ref('')
 const artifact = ref<SheetMusicArtifact | null>(null)
 const panelHeight = ref(128)
 const manualPanelHeight = ref<number | null>(null)
+const previewZoom = ref<number | null>(null)
+const sheetZoom = computed(() => previewZoom.value ?? settings.sheetMusicZoomPercent)
+const renderedZoom = ref(settings.sheetMusicZoomPercent)
 const viewportHeight = ref(window.innerHeight)
 const maxPanelHeight = computed(() => Math.max(128, Math.floor(viewportHeight.value * 0.56)))
 const displayedPanelHeight = computed(() => Math.min(maxPanelHeight.value, Math.max(128, manualPanelHeight.value ?? panelHeight.value)))
 let resizePointerId: number | null = null
 let resizePointerStartY = 0
 let resizeStartHeight = 128
+let resizeStartZoom = 100
+function setResizePreview(targetHeight: number) {
+  const height = Math.min(maxPanelHeight.value, Math.max(128, targetHeight))
+  const zoom = Math.min(220, Math.max(70, Math.round(resizeStartZoom * height / resizeStartHeight)))
+  manualPanelHeight.value = zoom === Math.round(resizeStartZoom * height / resizeStartHeight)
+    ? height
+    : Math.min(maxPanelHeight.value, Math.max(128, Math.round(resizeStartHeight * zoom / resizeStartZoom)))
+  previewZoom.value = zoom
+}
 const resizeMove = (event: PointerEvent) => {
   if (event.pointerId !== resizePointerId) return
-  const nextHeight = Math.min(maxPanelHeight.value, Math.max(128, Math.round(resizeStartHeight + event.clientY - resizePointerStartY)))
-  if (nextHeight !== displayedPanelHeight.value) manualPanelHeight.value = nextHeight
+  setResizePreview(resizeStartHeight + event.clientY - resizePointerStartY)
 }
 const resizeEnd = (event: PointerEvent) => {
-  if (event.pointerId === resizePointerId) resizePointerId = null
+  if (event.pointerId !== resizePointerId) return
+  resizePointerId = null
+  const zoom = previewZoom.value
+  if (zoom !== null && zoom !== settings.sheetMusicZoomPercent) settings.setSheetMusicZoomPercent(zoom)
+  previewZoom.value = null
 }
 const hasError = computed(() => !!errorCode.value || !!errorFallback.value)
 const loading = computed(() => !hasError.value && status.value.stage !== 'ready')
@@ -298,11 +313,24 @@ function startPanelResize(event: PointerEvent) {
   resizePointerId = event.pointerId
   resizePointerStartY = event.clientY
   resizeStartHeight = displayedPanelHeight.value
+  resizeStartZoom = settings.sheetMusicZoomPercent
+  previewZoom.value = resizeStartZoom
   ;(event.currentTarget as HTMLElement).setPointerCapture(event.pointerId)
 }
 
+function resetPanelSize() {
+  manualPanelHeight.value = null
+  previewZoom.value = null
+  settings.setSheetMusicZoomPercent(100)
+}
+
 function adjustPanelHeight(delta: number) {
-  manualPanelHeight.value = Math.min(maxPanelHeight.value, Math.max(128, displayedPanelHeight.value + delta))
+  resizeStartHeight = displayedPanelHeight.value
+  resizeStartZoom = settings.sheetMusicZoomPercent
+  setResizePreview(displayedPanelHeight.value + delta)
+  const zoom = previewZoom.value
+  if (zoom !== null && zoom !== settings.sheetMusicZoomPercent) settings.setSheetMusicZoomPercent(zoom)
+  previewZoom.value = null
 }
 
 function updateViewportHeight() {
@@ -498,6 +526,8 @@ function verovioOptions() {
 }
 
 async function applySvgRender(token: number) {
+  renderedZoom.value = settings.sheetMusicZoomPercent
+  previewZoom.value = null
   await nextTick()
   if (token !== requestToken) return
   scoreSvgElement = stageRef.value?.querySelector('svg') ?? null
@@ -628,13 +658,14 @@ watch(() => player.session?.currentUs ?? 0, (currentUs, previousUs) => {
 watch(() => settings.sheetMusicCentered, () => updateSheetFollow(true), { flush: 'post' })
 
 watch(() => settings.sheetMusicZoomPercent, () => {
+  if (previewZoom.value === null) manualPanelHeight.value = null
   if (!toolkit || !artifact.value) return
   if (zoomRerenderTimer) clearTimeout(zoomRerenderTimer)
   zoomRerenderTimer = setTimeout(() => {
     zoomRerenderTimer = null
     void rerenderZoom()
   }, 60)
-})
+}, { flush: 'sync' })
 
 watch(() => props.expanded, () => {
   nextTick(() => {
@@ -694,7 +725,7 @@ onBeforeUnmount(() => {
       >
         <i class="fa-solid fa-magnifying-glass-minus" aria-hidden="true" />
       </button>
-      <button type="button" class="sheet-zoom-value" :title="t('sheetMusic.resetZoom')" :aria-label="t('sheetMusic.resetZoom')" @click="settings.setSheetMusicZoomPercent(100)">{{ settings.sheetMusicZoomPercent }}%</button>
+      <button type="button" class="sheet-zoom-value" :title="t('sheetMusic.resetZoom')" :aria-label="t('sheetMusic.resetZoom')" @click="resetPanelSize">{{ sheetZoom }}%</button>
       <button
         type="button"
         class="sheet-ctrl-btn"
@@ -740,6 +771,8 @@ onBeforeUnmount(() => {
         <button type="button" @click="loadSheet">{{ t('sheetMusic.retry') }}</button>
       </div>
       <div v-else ref="stageRef" class="sheet-stage" dir="ltr" :style="{
+        transform: manualPanelHeight !== null ? `scale(${sheetZoom / renderedZoom})` : undefined,
+        transformOrigin: 'top left',
         clipPath: `inset(0 0 0 ${firstHeaderEnd}px)`,
         marginLeft: settings.sheetMusicCentered ? '0' : `${headerWidth - firstHeaderEnd}px`,
       }">
@@ -747,7 +780,7 @@ onBeforeUnmount(() => {
         <div ref="measureHighlightRef" class="measure-highlight" aria-hidden="true" />
       </div>
     </div>
-    <div v-if="headerWidth" class="sheet-header" dir="ltr" :style="{ width: headerWidth + 'px' }">
+    <div v-if="headerWidth" class="sheet-header" dir="ltr" :style="{ width: headerWidth + 'px', transform: manualPanelHeight !== null ? `scale(${sheetZoom / renderedZoom})` : undefined, transformOrigin: 'top left' }">
       <span :style="{ top: Math.max(0, (staffLines[0] ?? 0) - 36) + 'px' }">{{ t('play.bpmLabel', { value: bpm }) }}</span>
       <svg :width="lineEnd" height="100%" aria-hidden="true">
         <line v-for="y in staffLines" :key="y" x1="0" x2="100%" :y1="y" :y2="y" stroke="currentColor" stroke-width="0.65" />
@@ -770,12 +803,12 @@ onBeforeUnmount(() => {
       @pointerup.stop="resizeEnd"
       @pointercancel.stop="resizeEnd"
       @lostpointercapture.stop="resizeEnd"
-      @dblclick.stop="manualPanelHeight = null"
+      @dblclick.stop="resetPanelSize"
       @keydown.up.stop.prevent="adjustPanelHeight(-10)"
       @keydown.down.stop.prevent="adjustPanelHeight(10)"
-      @keydown.home.stop.prevent="manualPanelHeight = 128"
-      @keydown.end.stop.prevent="manualPanelHeight = maxPanelHeight"
-      @keydown.enter.stop.prevent="manualPanelHeight = null"
+      @keydown.home.stop.prevent="adjustPanelHeight(128 - displayedPanelHeight)"
+      @keydown.end.stop.prevent="adjustPanelHeight(maxPanelHeight - displayedPanelHeight)"
+      @keydown.enter.stop.prevent="resetPanelSize"
     />
   </section>
 </template>
