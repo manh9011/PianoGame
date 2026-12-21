@@ -324,6 +324,7 @@ export const vi = {
     autoPlayTest: "Kiểm tra tự phát",
   },
   sheetMusic: {
+    resetZoom: "Đặt lại mức thu phóng",
     aria: "Bản nhạc",
     retry: "Thử lại",
     errorDisplay: "Không hiển thị được bản nhạc: {message}",

@@ -324,6 +324,7 @@ export const ar = {
     autoPlayTest: "اختبار التشغيل التلقائي",
   },
   sheetMusic: {
+    resetZoom: "إعادة ضبط التكبير",
     aria: "النوتة الموسيقية",
     retry: "حاول مرة أخرى",
     errorDisplay: "تعذر عرض النوتة الموسيقية: {message}",

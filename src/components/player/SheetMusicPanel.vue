@@ -140,6 +140,9 @@ let resizeObserver: ResizeObserver | null = null
 let sheetDragPointerId: number | null = null
 let sheetDragStartClientX = 0
 let sheetDragStartUs = 0
+const sheetTouchPoints = new Map<number, { x: number; y: number }>()
+let pinchStartDistance = 0
+let pinchStartZoom = 100
 
 function clearHighlights() {
   for (const id of activeNoteIds) {
@@ -368,6 +371,24 @@ function seekSheetFromDrag(clientX: number) {
 }
 
 function handleSheetPointerDown(event: PointerEvent) {
+  if (event.pointerType === 'touch') {
+    sheetTouchPoints.set(event.pointerId, { x: event.clientX, y: event.clientY })
+    event.stopPropagation()
+    if (sheetTouchPoints.size === 2) {
+      if (sheetDragActive.value) {
+        const viewport = viewportRef.value
+        if (sheetDragPointerId !== null && viewport?.hasPointerCapture(sheetDragPointerId)) viewport.releasePointerCapture(sheetDragPointerId)
+        sheetDragActive.value = false
+        sheetDragPointerId = null
+        player.unblockPlaybackOutput()
+      }
+      const [first, second] = [...sheetTouchPoints.values()]
+      pinchStartDistance = Math.hypot(second.x - first.x, second.y - first.y)
+      pinchStartZoom = settings.sheetMusicZoomPercent
+      return
+    }
+    if (sheetTouchPoints.size > 2) return
+  }
   if (!player.canSeek || !player.session) return
   if (event.button !== 0 && event.pointerType === 'mouse') return
   sheetDragActive.value = true
@@ -379,13 +400,32 @@ function handleSheetPointerDown(event: PointerEvent) {
 }
 
 function handleSheetPointerMove(event: PointerEvent) {
+  if (sheetTouchPoints.has(event.pointerId)) {
+    event.stopPropagation()
+    sheetTouchPoints.set(event.pointerId, { x: event.clientX, y: event.clientY })
+    if (sheetTouchPoints.size >= 2) {
+      if (pinchStartDistance > 0) {
+        const [first, second] = [...sheetTouchPoints.values()]
+        const distance = Math.hypot(second.x - first.x, second.y - first.y)
+        const steps = Math.round((distance / pinchStartDistance - 1) / 0.12)
+        settings.setSheetMusicZoomPercent(pinchStartZoom + steps * 10)
+      }
+      return
+    }
+  }
   if (!sheetDragActive.value || sheetDragPointerId !== event.pointerId) return
   event.preventDefault()
   seekSheetFromDrag(event.clientX)
 }
 
 function endSheetDrag(event?: PointerEvent) {
-  if (!sheetDragActive.value) return
+  const isTrackedTouch = !!event && sheetTouchPoints.has(event.pointerId)
+  if (isTrackedTouch && event) {
+    sheetTouchPoints.delete(event.pointerId)
+    event.stopPropagation()
+    if (sheetTouchPoints.size < 2) pinchStartDistance = 0
+  }
+  if (!sheetDragActive.value || (event && sheetDragPointerId !== event.pointerId)) return
   const viewport = viewportRef.value
   if (event && viewport?.hasPointerCapture(event.pointerId)) viewport.releasePointerCapture(event.pointerId)
   sheetDragActive.value = false
@@ -622,7 +662,7 @@ onBeforeUnmount(() => {
       >
         <i class="fa-solid fa-magnifying-glass-minus" aria-hidden="true" />
       </button>
-      <span class="sheet-zoom-value">{{ settings.sheetMusicZoomPercent }}%</span>
+      <button type="button" class="sheet-zoom-value" :title="t('sheetMusic.resetZoom')" :aria-label="t('sheetMusic.resetZoom')" @click="settings.setSheetMusicZoomPercent(100)">{{ settings.sheetMusicZoomPercent }}%</button>
       <button
         type="button"
         class="sheet-ctrl-btn"
@@ -648,6 +688,10 @@ onBeforeUnmount(() => {
       ref="viewportRef"
       class="sheet-viewport"
       :class="{ dragging: sheetDragActive, centered: settings.sheetMusicCentered && !loading && !errorMessage }"
+      @touchstart.stop
+      @touchmove.stop
+      @touchend.stop
+      @touchcancel.stop
       @pointerdown="handleSheetPointerDown"
       @pointermove="handleSheetPointerMove"
       @pointerup="endSheetDrag"
@@ -750,6 +794,32 @@ onBeforeUnmount(() => {
   text-align: center;
   font: 600 11px/1 system-ui, sans-serif;
   user-select: none;
+  padding: 0;
+  border: 0;
+  color: inherit;
+  background: transparent;
+  cursor: pointer;
+}
+
+.sheet-zoom-value:hover {
+  text-decoration: underline;
+}
+
+@media (pointer: coarse) {
+  .sheet-ctrl-btn {
+    width: 44px;
+    height: 44px;
+    font-size: 14px;
+  }
+
+  .sheet-controls {
+    gap: 4px;
+  }
+
+  .sheet-zoom-value {
+    min-width: 44px;
+    min-height: 44px;
+  }
 }
 
 .sheet-panel.expanded .sheet-controls {

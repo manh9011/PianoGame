@@ -324,6 +324,7 @@ export const tr = {
     autoPlayTest: "Otomatik çalma testi",
   },
   sheetMusic: {
+    resetZoom: "Yakınlaştırmayı sıfırla",
     aria: "Nota sayfası",
     retry: "Tekrar dene",
     errorDisplay: "Nota sayfası görüntülenemedi: {message}",

@@ -324,6 +324,7 @@ export const hi = {
     autoPlayTest: "स्वचालित प्लेबैक परीक्षण",
   },
   sheetMusic: {
+    resetZoom: "ज़ूम रीसेट करें",
     aria: "शीट संगीत",
     retry: "फिर कोशिश करें",
     errorDisplay: "शीट संगीत दिखाया नहीं जा सका: {message}",

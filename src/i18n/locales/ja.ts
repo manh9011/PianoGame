@@ -324,6 +324,7 @@ export const ja = {
     autoPlayTest: "自動再生テスト",
   },
   sheetMusic: {
+    resetZoom: "ズームをリセット",
     aria: "楽譜",
     retry: "もう一度試す",
     errorDisplay: "楽譜を表示できません: {message}",

@@ -324,6 +324,7 @@ export const ko = {
     autoPlayTest: "자동 재생 테스트",
   },
   sheetMusic: {
+    resetZoom: "확대/축소 초기화",
     aria: "악보",
     retry: "다시 시도",
     errorDisplay: "악보를 표시할 수 없습니다: {message}",

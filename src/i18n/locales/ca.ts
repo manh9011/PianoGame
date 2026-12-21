@@ -324,6 +324,7 @@ export const ca = {
     autoPlayTest: "Prova de reproducció automàtica",
   },
   sheetMusic: {
+    resetZoom: "Restableix el zoom",
     aria: "Partitura",
     retry: "Torna-ho a provar",
     errorDisplay: "No es pot mostrar la partitura: {message}",

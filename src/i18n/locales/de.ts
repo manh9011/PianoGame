@@ -324,6 +324,7 @@ export const de = {
     autoPlayTest: "Autoplay-Test",
   },
   sheetMusic: {
+    resetZoom: "Zoom zurücksetzen",
     aria: "Notenblatt",
     retry: "Erneut versuchen",
     errorDisplay: "Notenblatt kann nicht angezeigt werden: {message}",

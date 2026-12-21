@@ -324,6 +324,7 @@ export const th = {
     autoPlayTest: "ทดสอบเล่นอัตโนมัติ",
   },
   sheetMusic: {
+    resetZoom: "รีเซ็ตการซูม",
     aria: "โน้ตเพลง",
     retry: "ลองอีกครั้ง",
     errorDisplay: "ไม่สามารถแสดงโน้ตเพลงได้: {message}",

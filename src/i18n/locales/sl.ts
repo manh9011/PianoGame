@@ -324,6 +324,7 @@ export const sl = {
     autoPlayTest: "Preizkus samodejnega predvajanja",
   },
   sheetMusic: {
+    resetZoom: "Ponastavi povečavo",
     aria: "Notni zapis",
     retry: "Poskusi znova",
     errorDisplay: "Notnega zapisa ni mogoče prikazati: {message}",

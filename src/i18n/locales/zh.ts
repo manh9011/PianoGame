@@ -324,6 +324,7 @@ export const zh = {
     autoPlayTest: "自动播放测试",
   },
   sheetMusic: {
+    resetZoom: "重置缩放",
     aria: "乐谱",
     retry: "重试",
     errorDisplay: "无法显示乐谱：{message}",

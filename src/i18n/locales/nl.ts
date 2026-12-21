@@ -324,6 +324,7 @@ export const nl = {
     autoPlayTest: "Automatische afspeeltest",
   },
   sheetMusic: {
+    resetZoom: "Zoom herstellen",
     aria: "Bladmuziek",
     retry: "Opnieuw proberen",
     errorDisplay: "Bladmuziek kan niet worden weergegeven: {message}",

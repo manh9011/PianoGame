@@ -323,6 +323,7 @@ export const en = {
     autoPlayTest: "Auto-play test",
   },
   sheetMusic: {
+    resetZoom: 'Reset zoom',
     aria: 'Sheet music',
     retry: 'Try again',
     errorDisplay: 'Unable to display sheet music: {message}',

@@ -324,6 +324,7 @@ export const it = {
     autoPlayTest: "Test di riproduzione automatica",
   },
   sheetMusic: {
+    resetZoom: "Reimposta zoom",
     aria: "Spartito",
     retry: "Riprova",
     errorDisplay: "Impossibile mostrare lo spartito: {message}",

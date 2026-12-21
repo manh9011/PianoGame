@@ -324,6 +324,7 @@ export const pl = {
     autoPlayTest: "Test automatycznego odtwarzania",
   },
   sheetMusic: {
+    resetZoom: "Resetuj zoom",
     aria: "Nuty",
     retry: "Spróbuj ponownie",
     errorDisplay: "Nie można wyświetlić nut: {message}",

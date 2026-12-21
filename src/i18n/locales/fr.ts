@@ -324,6 +324,7 @@ export const fr = {
     autoPlayTest: "Test de lecture automatique",
   },
   sheetMusic: {
+    resetZoom: "Réinitialiser le zoom",
     aria: "Partition",
     retry: "Réessayer",
     errorDisplay: "Impossible d’afficher la partition : {message}",

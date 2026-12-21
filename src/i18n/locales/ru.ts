@@ -324,6 +324,7 @@ export const ru = {
     autoPlayTest: "Тест автовоспроизведения",
   },
   sheetMusic: {
+    resetZoom: "Сбросить масштаб",
     aria: "Ноты",
     retry: "Повторить",
     errorDisplay: "Не удалось отобразить ноты: {message}",
