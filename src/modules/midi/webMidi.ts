@@ -51,10 +51,11 @@ function listenToInputs(access: MidiAccess | null, id: string | null, onData: (d
   }
 }
 
-export function bindInput(access: MidiAccess | null, id: string, cb: (note: number, velocity: number, on: boolean) => void, cbCC?: (controller: number, value: number) => void) {
+export function bindInput(access: MidiAccess | null, id: string, cb: (note: number, velocity: number, on: boolean) => void, cbCC?: (controller: number, value: number) => void, beforeRelease?: () => void) {
   const held = new Set<number>()
   const pedals = new Set<number>()
   const release = () => {
+    beforeRelease?.()
     for (const note of held) cb(note, 0, false)
     for (const controller of pedals) cbCC?.(controller, 0)
     held.clear()

@@ -53,6 +53,7 @@ export interface UserSettings {
   noteLabelMode: LabelMode
   customNoteNamesText: string
   customNoteNamesEnabled: boolean
+  midiPianoShortcutsEnabled: boolean
   keyLabelSize: number
   noteLabelSize: number
   keyIndicatorOutlineThickness: number

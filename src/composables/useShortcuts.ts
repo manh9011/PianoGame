@@ -2,6 +2,7 @@ import { onMounted, onUnmounted, ref } from 'vue'
 import { useSettingsStore } from '../stores/settingsStore'
 import { requestMidiAccess, bindMidiMessageListener } from '../modules/midi/webMidi'
 
+
 export type ShortcutActionMap = Record<string, (e?: Event | string) => void>
 
 // Global pause flag for shortcuts (e.g. when capturing keys)
@@ -131,4 +132,6 @@ export function useShortcuts(actions: ShortcutActionMap) {
     window.removeEventListener('wheel', handleWheel)
     if (unbindMidi) unbindMidi()
   })
+
+  return { triggerAction, isFocusInInput }
 }

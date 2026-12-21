@@ -9,6 +9,9 @@ import { useProfileStore } from '../stores/profileStore'
 import { useSettingsStore } from '../stores/settingsStore'
 import { useToastStore } from '../stores/toastStore'
 import { bindInput, requestMidiAccess } from '../modules/midi/webMidi'
+import { parseMidiPianoShortcut, formatMidiPianoShortcutLabel, isMidiPianoShortcutAction, createMidiPianoGestureTracker } from '../modules/midi/midiPianoShortcuts'
+import { isShortcutsPaused } from '../composables/useShortcuts'
+import { isPlayableNote } from '../modules/game/hitDetection'
 import { getKeyboardRange, getKeyboardViewport } from '../modules/render/keyboardRange'
 import { WHITE_KEY_COUNT } from '../modules/render/pianoGeometry'
 import { isOverDockTarget, type RectLike } from '../modules/render/floatingControllerPosition'
@@ -636,7 +639,7 @@ function handleSheetReady() {
   }
 }
 
-useShortcuts({
+const midiShortcutControls = useShortcuts({
   // Play Controls
   showGameHelp: toggleHelpOverlay,
   pauseResume: () => {
@@ -802,13 +805,41 @@ onMounted(async () => {
   startWhenSheetIsReady()
   const midiAccess = settings.midiInputId ? await requestMidiAccess() : null
   if (disposed) return
+  const suppressedHeldPitches = new Set<number>()
+  const shortcutBindings = computed(() => {
+    const session = player.session
+    if (!settings.midiPianoShortcutsEnabled || !settings.midiInputId || !session || session.mode === 'performance') return []
+    return Object.values(settings.shortcuts).flatMap(category => Object.entries(category)).flatMap(([actionName, tokens]) =>
+      isMidiPianoShortcutAction(actionName) ? tokens.flatMap(token => { const shortcut = parseMidiPianoShortcut(token); return shortcut ? [{ id: token, shortcut }] : [] }) : [])
+  })
+  const playableMidiPitches = computed(() => {
+    const session = player.session
+    const bindings = shortcutBindings.value
+    if (!session || session.mode === 'listen' || !bindings.length) return new Set<number>()
+    const pitches = new Set<number>()
+    for (const item of session.notes) if (isPlayableNote(item, session.tracks, session.handSelection, session)) pitches.add(item.noteId + session.octaveShift * 12)
+    return pitches
+  })
+  const conflictLabels = computed(() => [...new Set(shortcutBindings.value.filter(binding => binding.shortcut.chord.some(note => playableMidiPitches.value.has(note))).map(binding => formatMidiPianoShortcutLabel(binding.shortcut.chord)).filter((name): name is string => Boolean(name)))])
+  const activeShortcutBindings = computed(() => shortcutBindings.value.filter(binding => !binding.shortcut.chord.some(note => playableMidiPitches.value.has(note))))
+  const reservedMidiPitches = computed(() => new Set(activeShortcutBindings.value.flatMap(binding => binding.shortcut.chord)))
+  const gestureTracker = computed(() => createMidiPianoGestureTracker(activeShortcutBindings.value.map(({ id, shortcut }) => ({ id, shortcut }))))
+  watch(conflictLabels, labels => { if (labels.length) toast.show(t('settings.midiPiano.conflict', { notes: labels.join(', ') }), 'info') })
+  watch([playbackBlocked, hasBlockingOverlay], ([blocked, overlay]) => { if (blocked || overlay) gestureTracker.value.reset() })
   unbindMidi = bindInput(
     midiAccess,
     settings.midiInputId,
     (note, velocity, on) => {
-      // Bỏ qua echo của tín hiệu đèn hướng dẫn (note-on velocity=1 vừa gửi ra output),
-      // phím người chơi bấm thật (velocity > 1) vẫn được ghi nhận bình thường
       if (on && player.autoPlayer.isKeyLightEcho(note, velocity)) return
+      const reserved = reservedMidiPitches.value.has(note)
+      if (reserved && on) suppressedHeldPitches.add(note)
+      const fired = on ? gestureTracker.value.noteOn(note, performance.now()) : gestureTracker.value.noteOff(note, performance.now())
+      for (const token of fired) if (!isShortcutsPaused.value && !playbackBlocked.value && !hasBlockingOverlay.value && !midiShortcutControls.isFocusInInput(document.activeElement)) midiShortcutControls.triggerAction(token)
+      if (suppressedHeldPitches.has(note)) {
+        if (!on) suppressedHeldPitches.delete(note)
+        return
+      }
+      if (reserved) return
       player.noteInput(note, on, { velocity, source: 'midi' })
     },
     (controller, value) => {
@@ -816,7 +847,8 @@ onMounted(async () => {
       if (controller === 64) player.setPedal('sustain', value >= 64, 'midi_keyboard')
       else if (controller === 66) player.setPedal('sostenuto', value >= 64, 'midi_keyboard')
       else if (controller === 67) player.setPedal('soft', value >= 64, 'midi_keyboard')
-    }
+    },
+    () => gestureTracker.value.reset()
   )
 
   document.addEventListener('fullscreenchange', updateFullscreenState)
