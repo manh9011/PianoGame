@@ -775,8 +775,8 @@ function seekFromPointer(event: MouseEvent) {
   background: transparent;
   touch-action: none;
 }
-.loop-handle { width: 44px; height: 44px; cursor: ew-resize; }
-.loop-handle::after { content: '['; color: #fbbf24; font-size: 26px; font-weight: 800; text-shadow: 0 1px 4px #000; }
-.loop-handle--end::after { content: ']'; }
+.loop-handle { display: grid; place-items: center; width: 44px; height: 44px; cursor: ew-resize; }
+.loop-handle::after { content: ''; box-sizing: border-box; width: 8px; height: 24px; border: 4px solid #fbbf24; border-right: 0; filter: drop-shadow(0 1px 2px #000); }
+.loop-handle--end::after { transform: scaleX(-1); }
 .loop-move-hit { top: 0; height: 100%; transform: none; cursor: grab; z-index: 6; }
 </style>
