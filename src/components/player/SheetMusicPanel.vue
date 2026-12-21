@@ -780,12 +780,14 @@ onBeforeUnmount(() => {
         <div ref="measureHighlightRef" class="measure-highlight" aria-hidden="true" />
       </div>
     </div>
-    <div v-if="headerWidth" class="sheet-header" dir="ltr" :style="{ width: headerWidth + 'px', transform: manualPanelHeight !== null ? `scale(${sheetZoom / renderedZoom})` : undefined, transformOrigin: 'top left' }">
-      <span :style="{ top: Math.max(0, (staffLines[0] ?? 0) - 36) + 'px' }">{{ t('play.bpmLabel', { value: bpm }) }}</span>
-      <svg :width="lineEnd" height="100%" aria-hidden="true">
-        <line v-for="y in staffLines" :key="y" x1="0" x2="100%" :y1="y" :y2="y" stroke="currentColor" stroke-width="0.65" />
-        <use v-for="symbol in headerSymbols" :key="symbol.id" :href="'#' + symbol.id" :transform="symbol.transform" />
-      </svg>
+    <div v-if="headerWidth" class="sheet-header-clip">
+      <div class="sheet-header" dir="ltr" :style="{ width: headerWidth + 'px', transform: manualPanelHeight !== null ? `scale(${sheetZoom / renderedZoom})` : undefined, transformOrigin: 'top left' }">
+        <span :style="{ top: Math.max(0, (staffLines[0] ?? 0) - 36) + 'px' }">{{ t('play.bpmLabel', { value: bpm }) }}</span>
+        <svg :width="lineEnd" height="100%" aria-hidden="true">
+          <line v-for="y in staffLines" :key="y" x1="0" x2="100%" :y1="y" :y2="y" stroke="currentColor" stroke-width="0.65" />
+          <use v-for="symbol in headerSymbols" :key="symbol.id" :href="'#' + symbol.id" :transform="symbol.transform" />
+        </svg>
+      </div>
     </div>
     <div
       v-if="!props.expanded"
@@ -822,7 +824,7 @@ onBeforeUnmount(() => {
   background: #f8fafc;
   border-bottom: 1px solid rgba(15, 23, 42, 0.28);
   box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
-  overflow: hidden;
+  overflow: visible;
 }
 
 .sheet-resize-handle {
@@ -830,42 +832,89 @@ onBeforeUnmount(() => {
   z-index: 12;
   bottom: 0;
   left: 50%;
-  width: 76px;
-  height: 24px;
-  transform: translateX(-50%);
+  display: grid;
+  width: 80px;
+  height: 28px;
+  place-items: center;
+  transform: translate(-50%, 50%);
   cursor: ns-resize;
   touch-action: none;
   user-select: none;
+  transition: opacity 120ms ease;
+}
+
+.sheet-resize-handle::before,
+.sheet-resize-handle::after {
+  grid-area: 1 / 1;
+  content: '';
+}
+
+.sheet-resize-handle::before {
+  box-sizing: border-box;
+  width: 64px;
+  height: 16px;
+  border: 1px solid #64748b;
+  border-radius: 999px;
+  background: #f8fafc;
+  box-shadow: 0 2px 6px rgba(15, 23, 42, 0.35), 0 1px 2px rgba(15, 23, 42, 0.2);
+  transition: border-color 120ms ease, box-shadow 120ms ease;
 }
 
 .sheet-resize-handle::after {
-  position: absolute;
-  right: 17px;
-  bottom: 5px;
-  left: 17px;
+  width: 32px;
   height: 4px;
   border-radius: 999px;
-  background: rgba(15, 23, 42, 0.45);
-  content: '';
-  transition: background-color 120ms ease, height 120ms ease;
+  background: #475569;
+  transition: background-color 120ms ease;
+}
+
+.sheet-resize-handle:hover::before,
+.sheet-resize-handle:active::before {
+  border-color: #2563eb;
+  box-shadow: 0 3px 8px rgba(15, 23, 42, 0.42), 0 0 0 1px rgba(37, 99, 235, 0.2);
 }
 
 .sheet-resize-handle:hover::after,
 .sheet-resize-handle:active::after {
-  height: 5px;
   background: #2563eb;
 }
 
 .sheet-resize-handle:focus-visible {
-  outline: 2px solid #2563eb;
-  outline-offset: -2px;
-  border-radius: 6px;
+  outline: none;
 }
 
-@media (pointer: coarse) {
+.sheet-resize-handle:focus-visible::before {
+  outline: 2px solid #2563eb;
+  outline-offset: 2px;
+}
+
+@media (hover: hover) and (pointer: fine) {
   .sheet-resize-handle {
+    opacity: 0;
+  }
+
+  .sheet-panel:hover .sheet-resize-handle,
+  .sheet-resize-handle:active,
+  .sheet-resize-handle:focus-visible {
+    opacity: 1;
+  }
+}
+
+@media (any-pointer: coarse), (hover: none) {
+  .sheet-resize-handle {
+    width: 104px;
+    height: 48px;
+    opacity: 1;
+  }
+
+  .sheet-resize-handle::before {
     width: 88px;
-    height: 36px;
+    height: 26px;
+  }
+
+  .sheet-resize-handle::after {
+    width: 44px;
+    height: 5px;
   }
 }
 
@@ -989,13 +1038,19 @@ onBeforeUnmount(() => {
   touch-action: none;
 }
 
+.sheet-header-clip {
+  position: absolute;
+  z-index: 11;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
 .sheet-header {
   position: absolute;
   inset: 0 auto 0 0;
-  z-index: 11;
   background: #f8fafc;
   color: #111827;
-  pointer-events: none;
   box-shadow: 2px 0 4px rgba(15, 23, 42, 0.12);
 }
 
