@@ -741,7 +741,7 @@ export const ca = {
     midiPiano: {
       add: "Afegeix una drecera de piano MIDI",
       enabled: "Activa les assignacions del piano MIDI",
-      hint: "Prem tres tecles alhora. Les tecles assignades a dreceres no reprodueixen notes.",
+      hint: "Prem entre 1 i 3 tecles alhora. Les tecles assignades a dreceres no reprodueixen notes.",
       presses: "Nombre de pulsacions",
       duplicate: "Aquest acord ja està assignat",
       unavailable: "Connecta o selecciona un dispositiu MIDI",

@@ -129,8 +129,8 @@ async function openMidiCapture(index = currentActionKeys.value.length) {
         invalid = true
       }
       midiHeld.add(note)
-      if (invalid) { midiNotes.value = []; midiCaptureError.value = t('settings.midiPiano.conflict') }
-      else midiNotes.value = [...midiHeld].sort((a, b) => a - b)
+      if (invalid) { midiNotes.value = []; midiCaptureError.value = t('settings.midiPiano.hint') }
+      else { midiCaptureError.value = ''; midiNotes.value = [...midiHeld].sort((a, b) => a - b) }
     } else if (midiHeld.delete(note) && !midiHeld.size) {
       midiChordValid.value = !invalid && midiNotes.value.length > 0
     }
@@ -406,7 +406,7 @@ onUnmounted(() => {
         <!-- BOTTOM TOOLBAR MATCHING SCREENSHOT -->
         <footer class="detail-actions">
           <div class="right-actions">
-            <button v-if="supportsMidiShortcut" class="action-btn-midi" type="button" @click="openMidiCapture(currentActionKeys.length)">{{ t('settings.midiPiano.add') }}</button>
+            <button v-if="supportsMidiShortcut" class="settings-button action-btn-midi" type="button" @click="openMidiCapture(currentActionKeys.length)">{{ t('settings.midiPiano.add') }}</button>
             <button class="action-btn-danger" type="button" @click="resetCurrentAction">
               {{ t('settings.resetToDefaults') }}
             </button>
@@ -620,6 +620,7 @@ onUnmounted(() => {
 
 .right-actions {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   gap: 0.75rem;
   margin-left: auto;

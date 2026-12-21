@@ -754,6 +754,32 @@ const midiShortcutControls = useShortcuts({
   }
 })
 
+const shortcutBindings = computed(() => {
+  const session = player.session
+  if (!settings.midiPianoShortcutsEnabled || !settings.midiInputId || !session || session.mode === 'performance') return []
+  return Object.values(settings.shortcuts).flatMap(category => Object.entries(category)).flatMap(([actionName, tokens]) =>
+    isMidiPianoShortcutAction(actionName) ? tokens.flatMap(token => { const shortcut = parseMidiPianoShortcut(token); return shortcut ? [{ id: token, shortcut }] : [] }) : [])
+})
+const playableMidiPitches = computed(() => {
+  const session = player.session
+  const bindings = shortcutBindings.value
+  if (!session || session.mode === 'listen' || !bindings.length) return new Set<number>()
+  const pitches = new Set<number>()
+  for (const item of session.notes) if (isPlayableNote(item, session.tracks, session.handSelection, session)) pitches.add(item.noteId + session.octaveShift * 12)
+  return pitches
+})
+const conflictLabels = computed(() => [...new Set(shortcutBindings.value.filter(binding => binding.shortcut.chord.some(note => playableMidiPitches.value.has(note))).map(binding => formatMidiPianoShortcutLabel(binding.shortcut.chord)).filter((name): name is string => Boolean(name)))])
+const activeShortcutBindings = computed(() => shortcutBindings.value.filter(binding => !binding.shortcut.chord.some(note => playableMidiPitches.value.has(note))))
+const reservedMidiPitches = computed(() => new Set(activeShortcutBindings.value.flatMap(binding => binding.shortcut.chord)))
+const gestureTracker = computed(() => createMidiPianoGestureTracker(activeShortcutBindings.value))
+let warnedConflict = false
+watch(conflictLabels, labels => {
+  if (!labels.length || warnedConflict) return
+  warnedConflict = true
+  toast.show(t('settings.midiPiano.conflict', { notes: labels.join(', ') }), 'info')
+}, { immediate: true })
+watch([playbackBlocked, hasBlockingOverlay], ([blocked, overlay]) => { if (blocked || overlay) gestureTracker.value.reset() })
+
 onMounted(async () => {
   const hash = route.params.hash as string
   const modeId = route.params.modeId as string
@@ -806,26 +832,6 @@ onMounted(async () => {
   const midiAccess = settings.midiInputId ? await requestMidiAccess() : null
   if (disposed) return
   const suppressedHeldPitches = new Set<number>()
-  const shortcutBindings = computed(() => {
-    const session = player.session
-    if (!settings.midiPianoShortcutsEnabled || !settings.midiInputId || !session || session.mode === 'performance') return []
-    return Object.values(settings.shortcuts).flatMap(category => Object.entries(category)).flatMap(([actionName, tokens]) =>
-      isMidiPianoShortcutAction(actionName) ? tokens.flatMap(token => { const shortcut = parseMidiPianoShortcut(token); return shortcut ? [{ id: token, shortcut }] : [] }) : [])
-  })
-  const playableMidiPitches = computed(() => {
-    const session = player.session
-    const bindings = shortcutBindings.value
-    if (!session || session.mode === 'listen' || !bindings.length) return new Set<number>()
-    const pitches = new Set<number>()
-    for (const item of session.notes) if (isPlayableNote(item, session.tracks, session.handSelection, session)) pitches.add(item.noteId + session.octaveShift * 12)
-    return pitches
-  })
-  const conflictLabels = computed(() => [...new Set(shortcutBindings.value.filter(binding => binding.shortcut.chord.some(note => playableMidiPitches.value.has(note))).map(binding => formatMidiPianoShortcutLabel(binding.shortcut.chord)).filter((name): name is string => Boolean(name)))])
-  const activeShortcutBindings = computed(() => shortcutBindings.value.filter(binding => !binding.shortcut.chord.some(note => playableMidiPitches.value.has(note))))
-  const reservedMidiPitches = computed(() => new Set(activeShortcutBindings.value.flatMap(binding => binding.shortcut.chord)))
-  const gestureTracker = computed(() => createMidiPianoGestureTracker(activeShortcutBindings.value.map(({ id, shortcut }) => ({ id, shortcut }))))
-  watch(conflictLabels, labels => { if (labels.length) toast.show(t('settings.midiPiano.conflict', { notes: labels.join(', ') }), 'info') })
-  watch([playbackBlocked, hasBlockingOverlay], ([blocked, overlay]) => { if (blocked || overlay) gestureTracker.value.reset() })
   unbindMidi = bindInput(
     midiAccess,
     settings.midiInputId,
@@ -833,13 +839,15 @@ onMounted(async () => {
       if (on && player.autoPlayer.isKeyLightEcho(note, velocity)) return
       const reserved = reservedMidiPitches.value.has(note)
       if (reserved && on) suppressedHeldPitches.add(note)
-      const fired = on ? gestureTracker.value.noteOn(note, performance.now()) : gestureTracker.value.noteOff(note, performance.now())
-      for (const token of fired) if (!isShortcutsPaused.value && !playbackBlocked.value && !hasBlockingOverlay.value && !midiShortcutControls.isFocusInInput(document.activeElement)) midiShortcutControls.triggerAction(token)
+      if (activeShortcutBindings.value.length && (isShortcutsPaused.value || playbackBlocked.value || hasBlockingOverlay.value || midiShortcutControls.isFocusInInput(document.activeElement))) gestureTracker.value.reset()
+      else if (activeShortcutBindings.value.length) {
+        const fired = on ? gestureTracker.value.noteOn(note, performance.now()) : gestureTracker.value.noteOff(note, performance.now())
+        for (const token of fired) midiShortcutControls.triggerAction(token)
+      }
       if (suppressedHeldPitches.has(note)) {
         if (!on) suppressedHeldPitches.delete(note)
         return
       }
-      if (reserved) return
       player.noteInput(note, on, { velocity, source: 'midi' })
     },
     (controller, value) => {
