@@ -96,9 +96,9 @@ function activeColor(noteId: number, activeNotes: { noteId: number, trackId: num
   return scene.tracks.find(track => track.trackId === activeNote.trackId)?.color ?? '#888a85'
 }
 
-function keyboardLabel(mode: LabelMode | 'none', noteId: number, keySignatureAccidentals: number) {
+function keyboardLabel(mode: LabelMode | 'none', noteId: number, keySignatureAccidentals: number, customNoteNames?: string[]) {
   if (mode === 'none' || mode === 'finger-hint') return null
-  return getKeyboardLabel(mode, noteId, keySignatureAccidentals)
+  return getKeyboardLabel(mode, noteId, keySignatureAccidentals, customNoteNames)
 }
 
 function drawLabel(
@@ -108,8 +108,9 @@ function drawLabel(
   sizeOffset: number,
   keySignatureAccidentals: number,
   isActive: boolean,
+  customNoteNames?: string[],
 ) {
-  const label = keyboardLabel(mode, rect.key.noteId, keySignatureAccidentals)
+  const label = keyboardLabel(mode, rect.key.noteId, keySignatureAccidentals, customNoteNames)
   if (!label) return
   const baseFontSize = rect.key.black ? 9 : 16
   const fontSize = rect.key.black ? baseFontSize + sizeOffset : baseFontSize + sizeOffset * 2
@@ -127,8 +128,8 @@ function drawLabel(
   ctx.fillStyle = rect.key.black
     ? isActive ? 'rgba(255,255,255,0.92)' : 'rgba(245,245,245,0.9)'
     : isActive ? 'rgba(0,0,0,0.92)' : 'rgba(0,0,0,0.9)'
-  ctx.strokeText(label, rect.x + rect.width / 2, labelY)
-  ctx.fillText(label, rect.x + rect.width / 2, labelY)
+  ctx.strokeText(label, rect.x + rect.width / 2, labelY, Math.max(1, rect.width - 2))
+  ctx.fillText(label, rect.x + rect.width / 2, labelY, Math.max(1, rect.width - 2))
   ctx.restore()
 }
 
@@ -190,7 +191,7 @@ function drawWhiteKey(
     ctx.fill()
   }
 
-  if (visuals.showKeyLabels) drawLabel(ctx, rect, visuals.keyLabelMode, visuals.keyLabelSize, keySignatureAccidentals, drawActive)
+  if (visuals.showKeyLabels) drawLabel(ctx, rect, visuals.keyLabelMode, visuals.keyLabelSize, keySignatureAccidentals, drawActive, visuals.customNoteNames)
 }
 
 function drawBlackKey(
@@ -256,7 +257,7 @@ function drawBlackKey(
     ctx.fill()
   }
 
-  if (visuals.showKeyLabels) drawLabel(ctx, rect, visuals.keyLabelMode, visuals.keyLabelSize, keySignatureAccidentals, drawDown)
+  if (visuals.showKeyLabels) drawLabel(ctx, rect, visuals.keyLabelMode, visuals.keyLabelSize, keySignatureAccidentals, drawDown, visuals.customNoteNames)
   ctx.restore()
 }
 
@@ -273,7 +274,7 @@ function drawReachedLabels({ ctx, width, height, currentUs, scene, visuals, keyS
   const labels = new Map<number, { text: string; color: string }>()
   for (const note of recent) {
     if (note.start === currentUs || !isRecordTrackVisible(note.trackId, scene)) continue
-    const label = getNoteLabel(labelMode, note.noteId, keySignatureAccidentals, note.finger, visuals.visibleFingers)
+    const label = getNoteLabel(labelMode, note.noteId, keySignatureAccidentals, note.finger, visuals.visibleFingers, visuals.customNoteNames)
     if (label) {
       const color = scene.tracks.find(track => track.trackId === note.trackId)?.color ?? '#888a85'
       labels.set(note.noteId, { text: label, color })

@@ -1,5 +1,20 @@
 import type { LabelMode } from '../../types/settings'
 
+const WHITE_PITCH_CLASSES = [0, 2, 4, 5, 7, 9, 11] as const
+const WHITE_INDICES = new Set<number>(WHITE_PITCH_CLASSES)
+
+export function parseCustomNoteNames(input: string): string[] | null {
+  const tokens = input.split(',').map((name) => name.trim())
+  if ((tokens.length !== 7 && tokens.length !== 12) || tokens.some((name) => !name)) return null
+  if (tokens.length === 12) return tokens
+  const names: string[] = []
+  WHITE_PITCH_CLASSES.forEach((pitchClass, index) => {
+    names[pitchClass] = tokens[index]
+    if (index !== 2 && index !== 6) names[pitchClass + 1] = `${tokens[index]}♯`
+  })
+  return names
+}
+
 const fingerColors = ['#22C55E', '#FACC15', '#A855F7', '#3B82F6', '#EF4444']
 
 export function fingerBadgeColor(finger: number | null | undefined, colored: boolean) {
@@ -196,7 +211,7 @@ export function getVirtualPianoLabel(noteId: number) {
   return VIRTUAL_PIANO_NOTE_TO_KEY.get(noteId) ?? null
 }
 
-function getLabelForMode(mode: LabelMode, noteId: number, keySignatureAccidentals = 0) {
+function getLabelForMode(mode: LabelMode, noteId: number, keySignatureAccidentals = 0, customNames?: readonly string[] | null) {
   const pitchClass = notePitchClass(noteId)
 
   switch (mode) {
@@ -215,17 +230,17 @@ function getLabelForMode(mode: LabelMode, noteId: number, keySignatureAccidental
     case 'scale-number':
       return SCALE_NUMBERS[pitchClass]
     case 'simple':
-      return SIMPLE_NAMES[pitchClass]
+      return customNames?.length === 12 ? (WHITE_INDICES.has(pitchClass) ? customNames[pitchClass] : null) : SIMPLE_NAMES[pitchClass]
     case 'simple-all':
-      return SIMPLE_ALL_NAMES[pitchClass]
+      return customNames?.length === 12 ? customNames[pitchClass] : SIMPLE_ALL_NAMES[pitchClass]
   }
 }
 
-export function getKeyboardLabel(mode: LabelMode, noteId: number, keySignatureAccidentals = 0) {
-  return getLabelForMode(mode, noteId, keySignatureAccidentals)
+export function getKeyboardLabel(mode: LabelMode, noteId: number, keySignatureAccidentals = 0, customNames?: readonly string[] | null) {
+  return getLabelForMode(mode, noteId, keySignatureAccidentals, customNames)
 }
 
-export function getNoteLabel(mode: LabelMode, noteId: number, keySignatureAccidentals = 0, finger?: number | null, visibleFingers?: number[]) {
+export function getNoteLabel(mode: LabelMode, noteId: number, keySignatureAccidentals = 0, finger?: number | null, visibleFingers?: number[], customNames?: readonly string[] | null) {
   if (mode === 'finger-hint') return finger && (!visibleFingers || visibleFingers.includes(finger)) ? String(finger) : null
-  return getLabelForMode(mode, noteId, keySignatureAccidentals)
+  return getLabelForMode(mode, noteId, keySignatureAccidentals, customNames)
 }

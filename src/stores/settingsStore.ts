@@ -1,6 +1,7 @@
 import { acceptHMRUpdate, defineStore } from 'pinia'
 import type { SupportedLocale } from '../i18n'
 import { setI18nLocale } from '../i18n'
+import { parseCustomNoteNames } from '../modules/render/pianoLabels'
 import type { FingerBadgeShape, FloatingControllerLayout, KeyIndicatorShape, KeyOpacityPreviewMode, LabelMode, KeyboardRange, KeyboardRangeMode, RecordVideoOrientation, RecordVideoSize, UserSettings } from '../types/settings'
 import { loadSettings, saveSettings, defaultSettings } from '../modules/settings/userSettings'
 import { clampLeadInDuration, clampOctaveShift, clampZoomPercent, clampSpeed } from '../modules/game/playSession'
@@ -38,6 +39,9 @@ export const useSettingsStore = defineStore('settings', {
     loading: false,
     initialized: false,
   }),
+  getters: {
+    customNoteNames: (state) => state.customNoteNamesEnabled ? parseCustomNoteNames(state.customNoteNamesText) ?? undefined : undefined,
+  },
   actions: {
     async hydrate() {
       if (this.initialized) return
@@ -87,6 +91,14 @@ export const useSettingsStore = defineStore('settings', {
     setShowMidiMarkers(show: boolean) { this.showMidiMarkers = show; this.persist() },
     setKeyLabelMode(mode: LabelMode) { this.keyLabelMode = mode; this.showKeyLabels = true; this.persist() },
     setNoteLabelMode(mode: LabelMode) { this.noteLabelMode = mode; this.showNoteLabels = true; this.persist() },
+    setCustomNoteNamesText(value: string) {
+      this.customNoteNamesText = value
+      this.persist()
+    },
+    setCustomNoteNamesEnabled(enabled: boolean) {
+      this.customNoteNamesEnabled = enabled
+      this.persist()
+    },
     setKeyLabelSize(size: number) { this.keyLabelSize = Math.max(-10, Math.min(25, size)); this.persist() },
     setNoteLabelSize(size: number) { this.noteLabelSize = Math.max(-10, Math.min(25, size)); this.persist() },
     setKeyIndicatorOutlineThickness(thickness: number) {

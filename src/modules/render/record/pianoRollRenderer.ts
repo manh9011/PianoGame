@@ -282,7 +282,7 @@ export function renderPianoRoll({
         const fingerLabels = labelMode === 'finger-hint'
         for (const note of visibleNotes) {
           const bottom = getRollAnnotationBottom(note.y, height)
-          const text = visuals.showNoteLabels && labelMode !== 'none' && !fingerLabels ? getNoteLabel(labelMode, note.noteId, keySignatureAccidentals) : null
+          const text = visuals.showNoteLabels && labelMode !== 'none' && !fingerLabels ? getNoteLabel(labelMode, note.noteId, keySignatureAccidentals, undefined, undefined, visuals.customNoteNames) : null
           if (text) drawNoteLabel(ctx, note, text, bottom, fontSize)
           if (note.finger && visuals.visibleFingers.includes(note.finger) && (fingerLabels ? visuals.showNoteLabels : visuals.showFingerHints)) {
             drawFingerBadge(ctx, note, visuals, text ? bottom - fontSize - 4 : bottom)

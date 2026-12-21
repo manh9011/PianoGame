@@ -622,7 +622,7 @@ function draw(frameProfile: PlaybackProfilerContext | null) {
         const fingerLabels = settings.noteLabelMode === 'finger-hint'
         for (const note of visibleNotes) {
           const bottom = getRollAnnotationBottom(note.y, logicalHeight)
-          const text = settings.showNoteLabels && !fingerLabels ? getNoteLabel(settings.noteLabelMode, note.noteId, keyAccidentals) : null
+          const text = settings.showNoteLabels && !fingerLabels ? getNoteLabel(settings.noteLabelMode, note.noteId, keyAccidentals, undefined, undefined, settings.customNoteNames) : null
           if (text) {
             labelsDrawn += 1
             drawNoteLabel(ctx, note, text, bottom, fontSize)

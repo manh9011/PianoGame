@@ -51,6 +51,8 @@ export interface UserSettings {
   visibleFingers: number[]
   keyLabelMode: LabelMode
   noteLabelMode: LabelMode
+  customNoteNamesText: string
+  customNoteNamesEnabled: boolean
   keyLabelSize: number
   noteLabelSize: number
   keyIndicatorOutlineThickness: number

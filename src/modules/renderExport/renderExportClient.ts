@@ -64,6 +64,7 @@ function cloneVisuals(visuals: RecordRenderVisualOptions): RecordRenderVisualOpt
     showFingerHints: visuals.showFingerHints,
     showColoredFingerHints: visuals.showColoredFingerHints,
     visibleFingers: [...visuals.visibleFingers],
+    customNoteNames: visuals.customNoteNames ? [...visuals.customNoteNames] : undefined,
     keyLabelMode: visuals.keyLabelMode,
     noteLabelMode: visuals.noteLabelMode,
     keyLabelSize: visuals.keyLabelSize,

@@ -71,6 +71,7 @@ export interface RecordRenderVisualOptions {
   showFingerHints: boolean
   showColoredFingerHints: boolean
   visibleFingers: number[]
+  customNoteNames?: string[]
   keyLabelMode: LabelMode | 'none'
   noteLabelMode: LabelMode | 'none'
   keyLabelSize: number

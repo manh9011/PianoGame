@@ -9,6 +9,7 @@ import BaseToggle from '../../ui/BaseToggle.vue'
 import BaseSlider from '../../ui/BaseSlider.vue'
 import BaseTabs from '../../ui/BaseTabs.vue'
 import BaseOptionsList, { type BaseOptionItem } from '../../ui/BaseOptionsList.vue'
+import CustomNoteNamesSettings from '../../settings/CustomNoteNamesSettings.vue'
 
 interface Props {
   show: boolean
@@ -112,6 +113,7 @@ function selectNoteLabel(value: LabelOptionValue) {
           :model-value="selectedKeyLabel"
           @update:model-value="selectKeyLabel"
         />
+        <CustomNoteNamesSettings />
 
         <div class="toggles-grid">
           <div class="toggle-row compact">

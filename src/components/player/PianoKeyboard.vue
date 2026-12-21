@@ -310,7 +310,7 @@ function activeFingerLabel(noteId: number) {
 
 function keyboardLabel(noteId: number) {
   if (settings.keyLabelMode === 'finger-hint') return activeFingerLabel(noteId)
-  return getKeyboardLabel(settings.keyLabelMode, noteId, currentKeySignatureAccidentals())
+  return getKeyboardLabel(settings.keyLabelMode, noteId, currentKeySignatureAccidentals(), settings.customNoteNames)
 }
 
 const labelStartUs = ref(-Infinity)
@@ -331,7 +331,7 @@ const reachedLabels = computed(() => {
     if (note.start >= session.currentUs) continue
     const track = trackForId(note.trackId)
     if (track?.mode === 'playedButHidden' || track?.color === TRACK_INVISIBLE_COLOR) continue
-    const label = getNoteLabel(settings.noteLabelMode, note.noteId, accidentals, note.finger, settings.visibleFingers)
+    const label = getNoteLabel(settings.noteLabelMode, note.noteId, accidentals, note.finger, settings.visibleFingers, settings.customNoteNames)
     if (label) labels.set(note.noteId, { text: label, color: track?.color ?? HAND_COLORS.unknown })
   }
   return labels
@@ -470,6 +470,7 @@ function drawWhiteLabel(ctx: CanvasRenderingContext2D, rect: KeyRect, isActive =
   const fillStyle = isActive ? 'rgba(0,0,0,0.92)' : 'rgba(0,0,0,0.9)'
   drawTextSprite(ctx, {
     text: label,
+    maxWidth: Math.max(1, width - 2),
     font: `700 ${fontSize}px sans-serif`,
     lineWidth: 3,
     strokeStyle,
@@ -593,6 +594,7 @@ function drawBlackLabel(ctx: CanvasRenderingContext2D, rect: KeyRect, isActive =
   const fillStyle = isActive ? 'rgba(255,255,255,0.92)' : 'rgba(245,245,245,0.9)'
   drawTextSprite(ctx, {
     text: label,
+    maxWidth: Math.max(1, width - 2),
     font: `700 ${fontSize}px sans-serif`,
     lineWidth: 2.5,
     strokeStyle,
@@ -682,6 +684,7 @@ type TextSpriteOptions = {
   x: number
   y: number
   baseline: CanvasTextBaseline
+  maxWidth?: number
 }
 
 function drawTextSprite(ctx: CanvasRenderingContext2D, options: TextSpriteOptions) {
@@ -695,8 +698,8 @@ function drawTextSprite(ctx: CanvasRenderingContext2D, options: TextSpriteOption
   ctx.strokeStyle = options.strokeStyle
   ctx.fillStyle = options.fillStyle
   const y = options.baseline === 'alphabetic' ? options.y : options.y
-  ctx.strokeText(options.text, options.x, y)
-  ctx.fillText(options.text, options.x, y)
+  ctx.strokeText(options.text, options.x, y, options.maxWidth)
+  ctx.fillText(options.text, options.x, y, options.maxWidth)
   ctx.restore()
 }
 
@@ -730,6 +733,8 @@ function getKeyboardBaseCacheKey() {
     props.transparentBackground ? 'transparent' : 'opaque',
     settings.showKeyLabels,
     settings.keyLabelMode === 'finger-hint' ? 'finger-hint-base' : settings.keyLabelMode,
+    settings.customNoteNamesEnabled,
+    settings.customNoteNamesText,
     settings.keyLabelSize,
     currentKeySignatureAccidentals(),
   ].join(':')
@@ -823,10 +828,10 @@ function previewIndicatorLabel(item: UpcomingKeyPreviewItem, accidentals: number
     return item.finger && settings.visibleFingers.includes(item.finger) ? String(item.finger) : null
   }
   if (settings.showKeyLabels) {
-    return getKeyboardLabel(settings.keyLabelMode, item.noteId, accidentals)
+    return getKeyboardLabel(settings.keyLabelMode, item.noteId, accidentals, settings.customNoteNames)
   }
   if (settings.showNoteLabels) {
-    return getNoteLabel(settings.noteLabelMode, item.noteId, accidentals, item.finger, settings.visibleFingers)
+    return getNoteLabel(settings.noteLabelMode, item.noteId, accidentals, item.finger, settings.visibleFingers, settings.customNoteNames)
   }
   return null
 }
@@ -1099,6 +1104,7 @@ function keyboardVisualKey() {
     freePlayKey,
     settings.keyLabelMode === 'finger-hint' ? session.fingeringVersion : 0,
     settings.keyLabelMode === 'finger-hint' ? settings.visibleFingers.join(',') : '',
+    settings.customNoteNames?.join(','),
     session.keyboardRange ? `${session.keyboardRange.lowNote}:${session.keyboardRange.highNote}` : '',
   ].join('|')
 }
@@ -1113,6 +1119,7 @@ watch(() => {
 watch(() => [
   settings.showKeyLabels,
   settings.keyLabelMode,
+  settings.customNoteNames?.join(','),
   settings.keyLabelSize,
   settings.noteLabelSize,
   settings.keyIndicatorOutlineThickness,

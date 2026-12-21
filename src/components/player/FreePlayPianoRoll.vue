@@ -186,7 +186,7 @@ function drawNoteBody(ctx: CanvasRenderingContext2D, note: DrawableNote, x: numb
 
 function drawNoteLabel(ctx: CanvasRenderingContext2D, note: DrawableNote, x: number, y: number, width: number, height: number) {
   if (!settings.showNoteLabels) return
-  const label = getNoteLabel(settings.noteLabelMode, note.noteId)
+  const label = getNoteLabel(settings.noteLabelMode, note.noteId, 0, undefined, undefined, settings.customNoteNames)
   if (!label) return
   const fontSize = 16 + settings.noteLabelSize * 2
   ctx.save()
@@ -198,8 +198,8 @@ function drawNoteLabel(ctx: CanvasRenderingContext2D, note: DrawableNote, x: num
   ctx.strokeStyle = 'rgba(0,0,0,0.72)'
   ctx.fillStyle = 'rgba(255,255,255,0.94)'
   const labelY = y + Math.min(height / 2, Math.max(12, fontSize * 0.75))
-  ctx.strokeText(label, x + width / 2, labelY)
-  ctx.fillText(label, x + width / 2, labelY)
+  ctx.strokeText(label, x + width / 2, labelY, Math.max(1, width - 2))
+  ctx.fillText(label, x + width / 2, labelY, Math.max(1, width - 2))
   ctx.restore()
 }
 
@@ -403,7 +403,7 @@ function handlePointerUp(event: PointerEvent) {
   }
 }
 
-watch(() => [freePlay.status, freePlay.viewUs, freePlay.notes.length, freePlay.clockTick, freePlay.trackVersion, freePlay.selectedTrackId, freePlay.bpm, freePlay.timeSignature, freePlay.keySignature, freePlay.keySignatureMode, freePlay.showKeySignature, freePlay.showChordName, settings.showGrid, settings.showNoteLabels, settings.noteLabelMode, settings.noteLabelSize, settings.zoomPercent, settings.zoomKeyboardToRange], requestDraw)
+watch(() => [freePlay.status, freePlay.viewUs, freePlay.notes.length, freePlay.clockTick, freePlay.trackVersion, freePlay.selectedTrackId, freePlay.bpm, freePlay.timeSignature, freePlay.keySignature, freePlay.keySignatureMode, freePlay.showKeySignature, freePlay.showChordName, settings.showGrid, settings.showNoteLabels, settings.noteLabelMode, settings.customNoteNames?.join(','), settings.noteLabelSize, settings.zoomPercent, settings.zoomKeyboardToRange], requestDraw)
 watch(() => player.session?.keyboardRange ? `${player.session.keyboardRange.lowNote}:${player.session.keyboardRange.highNote}` : '', requestDraw)
 
 onMounted(() => {

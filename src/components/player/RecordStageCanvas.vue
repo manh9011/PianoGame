@@ -36,6 +36,7 @@ const exportVisuals = computed<RecordRenderVisualOptions>(() => ({
   showFingerHints: settings.showFingerHints,
   showColoredFingerHints: settings.showColoredFingerHints,
   visibleFingers: settings.visibleFingers,
+  customNoteNames: settings.customNoteNames ? [...settings.customNoteNames] : undefined,
   keyLabelMode: settings.showKeyLabels ? settings.keyLabelMode : 'none',
   noteLabelMode: settings.showNoteLabels ? settings.noteLabelMode : 'none',
   keyLabelSize: settings.keyLabelSize,

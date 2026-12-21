@@ -14,6 +14,7 @@ import {
   clampFingerBadgeSizeOffset,
 } from '../render/pianoRollLayout'
 import { clampKeyOpacityPreviewLevel } from '../render/upcomingKeyPreview'
+import { parseCustomNoteNames } from '../render/pianoLabels'
 import {
   clampFloatingRatio,
   clampFloatingScale,
@@ -36,6 +37,8 @@ export const defaultSettings: UserSettings = {
   visibleFingers: [1, 2, 3, 4, 5],
   keyLabelMode: 'octaves',
   noteLabelMode: 'octaves',
+  customNoteNamesText: 'C,D,E,F,G,A,B',
+  customNoteNamesEnabled: false,
   keyLabelSize: 0,
   noteLabelSize: 0,
   keyIndicatorOutlineThickness: 0,
@@ -159,6 +162,8 @@ function normalizeSettings(value?: Partial<UserSettings> | null): UserSettings {
     ...value,
     locale,
     shortcuts,
+    customNoteNamesText: typeof value?.customNoteNamesText === 'string' && parseCustomNoteNames(value.customNoteNamesText) ? value.customNoteNamesText : defaultSettings.customNoteNamesText,
+    customNoteNamesEnabled: typeof value?.customNoteNamesEnabled === 'boolean' && parseCustomNoteNames(typeof value?.customNoteNamesText === 'string' ? value.customNoteNamesText : '') ? value.customNoteNamesEnabled : defaultSettings.customNoteNamesEnabled,
     keyboardRangeMode,
     customKeyboardRange,
     octaveShift: clampOctaveShift(value?.octaveShift),

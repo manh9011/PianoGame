@@ -3,6 +3,7 @@ import { useI18n } from 'vue-i18n'
 import SettingsRow from '../../components/settings/ui/SettingsRow.vue'
 import SettingsSection from '../../components/settings/ui/SettingsSection.vue'
 import SettingsToggle from '../../components/settings/ui/SettingsToggle.vue'
+import CustomNoteNamesSettings from '../../components/settings/CustomNoteNamesSettings.vue'
 import BaseInput from '../../components/ui/BaseInput.vue'
 import BaseSelect from '../../components/ui/BaseSelect.vue'
 import BaseSlider from '../../components/ui/BaseSlider.vue'
@@ -114,6 +115,7 @@ const labelModes: Array<{ value: LabelMode; labelKey: string }> = [
           <option v-for="mode in labelModes" :key="mode.value" :value="mode.value">{{ t(mode.labelKey) }}</option>
         </BaseSelect>
       </SettingsRow>
+      <CustomNoteNamesSettings />
       <SettingsRow :title="t('settings.noteLabelSize')" :description="t('settings.noteLabelSizeDescription')">
         <BaseSlider class="compact" :min="-10" :max="25" :step="1" :model-value="settings.noteLabelSize" @update:model-value="settings.setNoteLabelSize($event)" style="flex: 1" show-value />
       </SettingsRow>
