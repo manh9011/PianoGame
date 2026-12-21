@@ -376,8 +376,6 @@ function handleSheetPointerDown(event: PointerEvent) {
     event.stopPropagation()
     if (sheetTouchPoints.size === 2) {
       if (sheetDragActive.value) {
-        const viewport = viewportRef.value
-        if (sheetDragPointerId !== null && viewport?.hasPointerCapture(sheetDragPointerId)) viewport.releasePointerCapture(sheetDragPointerId)
         sheetDragActive.value = false
         sheetDragPointerId = null
         player.unblockPlaybackOutput()
