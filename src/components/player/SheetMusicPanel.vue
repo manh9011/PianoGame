@@ -819,6 +819,7 @@ onBeforeUnmount(() => {
 .sheet-panel {
   position: relative;
   z-index: 1;
+  min-width: 0;
   min-height: 128px;
   max-height: 56dvh;
   background: #f8fafc;
