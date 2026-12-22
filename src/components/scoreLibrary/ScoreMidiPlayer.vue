@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { computed, ref, watch, onBeforeUnmount } from 'vue'
+import { computed, ref, watch, onBeforeUnmount, onDeactivated } from 'vue'
 import BaseButton from '../ui/BaseButton.vue'
 import { useLibraryStore } from '../../stores/libraryStore'
 import { useSettingsStore } from '../../stores/settingsStore'
@@ -123,6 +123,8 @@ watch([() => props.userId, () => props.scoreId], () => {
   internalBlob.value = null
   stopPlayback()
 })
+
+onDeactivated(stopPlayback)
 
 onBeforeUnmount(() => {
   stopPlayback()

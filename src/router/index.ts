@@ -31,6 +31,14 @@ const router = createRouter({
   ],
 })
 
+router.beforeResolve((to, from) => {
+  const enteredFromScoreLibrary = from.name === 'score-library' && to.name === 'mode-select'
+  const continuingScoreLibraryFlow = from.meta.fromScoreLibrary === true
+    && to.params.hash === from.params.hash
+    && ['mode-select', 'track-settings', 'play'].includes(String(to.name))
+  if (enteredFromScoreLibrary || continuingScoreLibraryFlow) to.meta.fromScoreLibrary = true
+})
+
 router.onError((error, to) => {
   const isChunkError =
     error.message.includes('Failed to fetch dynamically imported module') ||

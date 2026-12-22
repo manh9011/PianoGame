@@ -23,6 +23,13 @@ import BaseTable, { type TableColumn } from '../components/ui/BaseTable.vue'
 const DEBUG = import.meta.env.DEV
 const route = useRoute()
 const router = useRouter()
+const fromScoreLibrary = computed(() => route.meta.fromScoreLibrary === true)
+
+function backToSongs() {
+  if (!fromScoreLibrary.value) return router.push('/library')
+  if (router.options.history.state.back === '/score-library') return router.back()
+  return router.replace('/score-library')
+}
 const { t } = useI18n()
 const library = useLibraryStore()
 const player = usePlayerStore()
@@ -399,7 +406,7 @@ import { useShortcuts } from '../composables/useShortcuts'
 
 useShortcuts({
   menuContinue: startPlay,
-  menuBack: () => router.push('/library'),
+  menuBack: backToSongs,
 })
 </script>
 
@@ -409,7 +416,7 @@ useShortcuts({
       @done="achievementCelebration = null" />
     <header class="setup-header">
       <div class="header-actions">
-        <BaseButton variant="secondary" class="header-btn" @click="router.push('/library')">{{ t('modeSelect.songs') }}
+        <BaseButton variant="secondary" class="header-btn" @click="backToSongs">{{ t(fromScoreLibrary ? 'home.scoreLibrary' : 'modeSelect.songs') }}
         </BaseButton>
         <BaseButton v-if="DEBUG" variant="secondary" class="header-btn" @click="testAchievementCelebration">{{
           t('modeSelect.testCelebration') }}</BaseButton>

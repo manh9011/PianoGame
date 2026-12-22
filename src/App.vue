@@ -30,5 +30,9 @@ useShortcuts(globalActions, () => route.name === 'play' || route.name === 'free-
   <Analytics v-if="!isElectron()" />
   <Toast />
   <ConfirmDialog />
-  <RouterView />
+  <RouterView v-slot="{ Component }">
+    <KeepAlive :include="route.name === 'score-library' || route.meta.fromScoreLibrary === true ? 'ScoreLibraryView' : []">
+      <component :is="Component" />
+    </KeepAlive>
+  </RouterView>
 </template>

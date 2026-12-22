@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { ref, computed, watch, onBeforeUnmount } from 'vue'
+import { ref, computed, watch, onBeforeUnmount, onActivated } from 'vue'
 import { useI18n } from 'vue-i18n'
 import { useRouter } from 'vue-router'
 import { useLibraryStore } from '../stores/libraryStore'
@@ -37,6 +37,9 @@ const { t } = useI18n()
 const router = useRouter()
 const libraryStore = useLibraryStore()
 const toastStore = useToastStore()
+
+const content = ref<HTMLElement | null>(null)
+let returnScrollTop = 0
 
 const activeTab = ref('library')
 
@@ -235,7 +238,8 @@ async function handlePlay(score: ScoreLibraryItem) {
     const imported = await libraryStore.importFile(file)
     const hash = imported.playbackHash ?? imported.hash
     if (hash) {
-      closeDetail()
+      returnScrollTop = content.value?.scrollTop ?? 0
+      if (isSelectedScore(score)) midiBlob.value = blob
       router.push(`/mode-select/${hash}`)
     }
   } catch (e) {
@@ -308,6 +312,10 @@ fetchScores()
 fetchAuthorsList()
 fetchComposersList()
 
+onActivated(() => {
+  if (content.value) content.value.scrollTop = returnScrollTop
+})
+
 onBeforeUnmount(() => {
   if (debounceTimer) clearTimeout(debounceTimer)
   if (abortController) abortController.abort()
@@ -345,7 +353,7 @@ onBeforeUnmount(() => {
     </div>
 
     <!-- Content -->
-    <div class="sl-content">
+    <div ref="content" class="sl-content">
       <template v-if="activeTab === 'library'">
         <!-- Error State -->
         <div v-if="libraryError" class="sl-error">
