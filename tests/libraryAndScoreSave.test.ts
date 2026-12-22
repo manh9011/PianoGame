@@ -8,6 +8,8 @@ import {
   scoreUniqueKey,
 } from '../src/modules/scoreLibrary/savedScores'
 import { pickSongFilesFromFolder } from '../src/modules/library/fileSystemAccess'
+import { parseLibrarySort } from '../src/modules/library/songLibrary'
+import { SONG_SORT_KEYS } from '../src/types/song'
 import type { ScoreLibraryItem } from '../src/types/scoreLibrary'
 
 function installMockLocalStorage(initial?: Record<string, string>) {
@@ -49,6 +51,20 @@ function makeScore(userId: string, scoreId: string, title: string): ScoreLibrary
     downloads: 5,
   }
 }
+
+test('parseLibrarySort accepts every supported key and direction and rejects invalid values', () => {
+  for (const sortKey of SONG_SORT_KEYS) {
+    for (const sortDirection of ['asc', 'desc'] as const) {
+      const value = { sortKey, sortDirection }
+      assert.deepEqual(parseLibrarySort(JSON.parse(JSON.stringify(value))), value)
+    }
+  }
+  assert.equal(parseLibrarySort(null), undefined)
+  assert.equal(parseLibrarySort({}), undefined)
+  assert.equal(parseLibrarySort({ sortKey: 'missing', sortDirection: 'asc' }), undefined)
+  assert.equal(parseLibrarySort({ sortKey: 'title', sortDirection: 'sideways' }), undefined)
+  assert.deepEqual(parseLibrarySort({ sortKey: 'importedAt', sortDirection: 'desc', extra: true }), { sortKey: 'importedAt', sortDirection: 'desc' })
+})
 
 test('savedScores saves, deduplicates, checks, and removes personal scores', () => {
   installMockLocalStorage()

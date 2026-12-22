@@ -1,4 +1,4 @@
-import type { SongMetadata, SongSortKey, SortDirection } from '../../types/song'
+import { SONG_SORT_KEYS, type SongMetadata, type SongSortKey, type SortDirection } from '../../types/song'
 import { STORAGE_KEYS } from '../settings/storageKeys'
 import { getAll, put, get, deleteRecord, type SongDataRecord } from '../storage/indexedDb'
 
@@ -125,6 +125,14 @@ export async function loadSongCompressedMusicXmlData(songId: string): Promise<st
 
 export async function loadSongData(songId: string): Promise<string | undefined> {
   return loadSongMidiData(songId)
+}
+
+export function parseLibrarySort(value: unknown): { sortKey: SongSortKey; sortDirection: SortDirection } | undefined {
+  if (!value || typeof value !== 'object' || !('sortKey' in value) || !('sortDirection' in value)) return undefined
+  const data = value as { sortKey: unknown; sortDirection: unknown }
+  const sortKey = SONG_SORT_KEYS.find(key => key === data.sortKey)
+  if (!sortKey || (data.sortDirection !== 'asc' && data.sortDirection !== 'desc')) return undefined
+  return { sortKey, sortDirection: data.sortDirection }
 }
 
 export function sortSongs(songs: SongMetadata[], key: SongSortKey, direction: SortDirection, achievementScores?: Record<string, number>) {

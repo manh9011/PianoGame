@@ -27,5 +27,6 @@ export interface SongMetadata {
   folderPath?: string
 }
 
-export type SongSortKey = 'bestScore' | 'playCount' | 'lastPlayed' | 'importedAt' | 'title' | 'duration' | 'rating' | 'difficulty' | 'source'
+export const SONG_SORT_KEYS = ['bestScore', 'playCount', 'lastPlayed', 'importedAt', 'title', 'duration', 'rating', 'difficulty', 'source'] as const
+export type SongSortKey = typeof SONG_SORT_KEYS[number]
 export type SortDirection = 'asc' | 'desc'

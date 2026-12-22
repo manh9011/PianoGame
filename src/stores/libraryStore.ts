@@ -1,8 +1,8 @@
 import { defineStore } from 'pinia'
 import type { SongMetadata, SongSortKey, SortDirection } from '../types/song'
-import { base64ToBuffer, deleteSongFromLibrary, loadLibrary, saveLibrary, sortSongs, loadSongCompressedMusicXmlData, loadSongMidiData, loadSongMusicXmlData, migrateSongIdInLibrary } from '../modules/library/songLibrary'
+import { base64ToBuffer, deleteSongFromLibrary, loadLibrary, saveLibrary, sortSongs, parseLibrarySort, loadSongCompressedMusicXmlData, loadSongMidiData, loadSongMusicXmlData, migrateSongIdInLibrary } from '../modules/library/songLibrary'
 import { computeSongAchievementScores } from '../modules/game/songAchievements'
-import { persistQueue, deleteRecord } from '../modules/storage/indexedDb'
+import { persistQueue, deleteRecord, get, put } from '../modules/storage/indexedDb'
 import { useProfileStore } from './profileStore'
 import { useSettingsStore } from './settingsStore'
 import { parseMidi } from '../modules/midi/midiParser'
@@ -16,6 +16,8 @@ import { AutoNotePlayer } from '../modules/audio/autoNotePlayer'
 import { createImportedSongCandidate, type ImportedSongCandidate } from '../modules/library/songImport'
 import { evaluateMidiDifficultyAuto } from '../modules/midi/midiDifficulty'
 import { supportsFileSystemAccess, rescanSongFilesFromFolder } from '../modules/library/fileSystemAccess'
+
+const LIBRARY_SORT_KEY = 'library-sort'
 
 export interface ImportResult {
   imported: number
@@ -168,7 +170,19 @@ export const useLibraryStore = defineStore('library', {
       if (this.initialized) return
       this.loading = true
       try {
-        this.songs = await loadLibrary()
+        const [songs, record] = await Promise.all([
+          loadLibrary(),
+          get<{ value: unknown }>('app-state', LIBRARY_SORT_KEY).catch(error => {
+            console.warn('[Library Store] Không thể tải tùy chọn sắp xếp:', error)
+            return undefined
+          }),
+        ])
+        this.songs = songs
+        const sort = parseLibrarySort(record?.value)
+        if (sort && !this.sortTouched) {
+          this.sortKey = sort.sortKey
+          this.sortDirection = sort.sortDirection
+        }
 
         const idMigrations = new Map<string, string>()
         let needsMigration = false
@@ -341,10 +355,12 @@ export const useLibraryStore = defineStore('library', {
       this.sortTouched = true
       if (this.sortKey === key) {
         this.sortDirection = this.sortDirection === 'asc' ? 'desc' : 'asc'
-        return
+      } else {
+        this.sortKey = key
+        this.sortDirection = key === 'title' ? 'asc' : 'desc'
       }
-      this.sortKey = key
-      this.sortDirection = key === 'title' ? 'asc' : 'desc'
+      const value = { sortKey: this.sortKey, sortDirection: this.sortDirection }
+      persistQueue.enqueue(() => put('app-state', { key: LIBRARY_SORT_KEY, value }))
     },
 
     renameSong(id: string, rawTitle: string) {
