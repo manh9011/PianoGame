@@ -1,8 +1,9 @@
 <script setup lang="ts">
 import Toast from './components/Toast.vue'
 import ConfirmDialog from './components/player/dialogs/ConfirmDialog.vue'
-import { RouterView } from 'vue-router'
+import { RouterView, useRoute } from 'vue-router'
 import { Analytics } from "@vercel/analytics/vue"
+import { provide } from 'vue'
 import { useShortcuts } from './composables/useShortcuts'
 import { isElectron } from './modules/desktopBridge'
 
@@ -10,7 +11,7 @@ function fullscreenAllowed() {
   return !(navigator.maxTouchPoints > 0 || window.matchMedia('(pointer: coarse)').matches)
 }
 
-useShortcuts({
+const globalActions = {
   toggleFullScreen: () => {
     if (!fullscreenAllowed()) return
     if (!document.fullscreenElement) {
@@ -19,7 +20,10 @@ useShortcuts({
       document.exitFullscreen().catch(() => {})
     }
   }
-})
+}
+const route = useRoute()
+provide('globalShortcutActions', globalActions)
+useShortcuts(globalActions, () => route.name === 'play' || route.name === 'free-play')
 </script>
 
 <template>

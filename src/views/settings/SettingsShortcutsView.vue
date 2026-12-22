@@ -3,10 +3,11 @@ import { ref, computed, onUnmounted, watch } from 'vue'
 import { useI18n } from 'vue-i18n'
 import SettingsRow from '../../components/settings/ui/SettingsRow.vue'
 import SettingsSection from '../../components/settings/ui/SettingsSection.vue'
+import SettingsToggle from '../../components/settings/ui/SettingsToggle.vue'
 import { useSettingsStore } from '../../stores/settingsStore'
 import { DEFAULT_SHORTCUTS } from '../../modules/settings/defaultShortcuts'
 import { connectMidi, bindMidiMessageListener, bindInput, listInputs, type MidiDeviceInfo } from '../../modules/midi/webMidi'
-import { formatMidiPianoShortcut, formatMidiPianoShortcutLabel, isMidiPianoShortcutAction, parseMidiPianoShortcut } from '../../modules/midi/midiPianoShortcuts'
+import { formatMidiPianoShortcut, formatMidiPianoShortcutLabel, parseMidiPianoShortcut } from '../../modules/midi/midiPianoShortcuts'
 
 import { isShortcutsPaused } from '../../composables/useShortcuts'
 import { useConfirmDialog } from '../../composables/useConfirmDialog'
@@ -39,7 +40,6 @@ const shortcutsConfig = computed(() => {
   return settingsStore.shortcuts || DEFAULT_SHORTCUTS
 })
 
-const supportsMidiShortcut = computed(() => Boolean(activeAction.value && isMidiPianoShortcutAction(activeAction.value.actionName)))
 
 const currentActionKeys = computed(() => {
   if (!activeAction.value) return []
@@ -87,10 +87,6 @@ async function openCaptureModal(index: number, pianoOnly = false) {
   const stopMessages = midiCapture.value ? null : bindMidiMessageListener(access, name => {
     if (generation === captureGeneration && !midiCapture.value) capturedKey.value = name
   })
-  if (!supportsMidiShortcut.value) {
-    unbindMidiListener = stopMessages
-    return
-  }
 
   let invalid = false
   let bound: MIDIInput | undefined
@@ -373,12 +369,15 @@ onUnmounted(() => {
         <div>
           <h2>{{ t('settings.shortcuts') }}</h2>
           <p>{{ t('settings.shortcutsDescription') }}</p>
-          <label><input type="checkbox" :checked="settingsStore.midiPianoShortcutsEnabled" @change="settingsStore.patchSettings({ midiPianoShortcutsEnabled: ($event.target as HTMLInputElement).checked })" /> {{ t('settings.midiPiano.enabled') }}</label>
-          <p>{{ t('settings.midiPiano.hint') }}</p>
         </div>
       </header>
 
       <div class="category-sections">
+        <SettingsSection>
+          <SettingsRow :title="t('settings.midiPiano.enabled')" :description="t('settings.midiPiano.hint')">
+            <SettingsToggle :model-value="settingsStore.midiPianoShortcutsEnabled" :label="t('settings.midiPiano.enabled')" @change="settingsStore.patchSettings({ midiPianoShortcutsEnabled: $event })" />
+          </SettingsRow>
+        </SettingsSection>
         <SettingsSection v-for="(actions, categoryName) in shortcutsConfig" :key="categoryName"
           :title="getCategoryLabel(categoryName)">
           <div v-for="(_, actionName) in actions" :key="actionName" class="shortcut-overview-row"
@@ -436,11 +435,13 @@ onUnmounted(() => {
         <!-- BOTTOM TOOLBAR MATCHING SCREENSHOT -->
         <footer class="detail-actions">
           <div class="right-actions">
-            <button v-if="supportsMidiShortcut" class="settings-button action-btn-midi" type="button" @click="openCaptureModal(currentActionKeys.length, true)">{{ t('settings.midiPiano.add') }}</button>
             <button class="action-btn-danger" type="button" @click="resetCurrentAction">
               {{ t('settings.resetToDefaults') }}
             </button>
-            <button class="action-btn-add" type="button" :title="t('settings.addShortcut')" @click="addNewShortcut">
+            <button class="action-btn-add action-btn-midi" type="button" :title="t('settings.midiPiano.add')" :aria-label="t('settings.midiPiano.add')" @click="openCaptureModal(currentActionKeys.length, true)">
+              <i class="fa-solid fa-music" aria-hidden="true" />
+            </button>
+            <button class="action-btn-add" type="button" :title="t('settings.addShortcut')" :aria-label="t('settings.addShortcut')" @click="addNewShortcut">
               <i class="fa-solid fa-plus" aria-hidden="true" />
             </button>
           </div>
@@ -462,7 +463,7 @@ onUnmounted(() => {
           </header>
 
           <main class="modal-inner-card">
-            <label v-if="supportsMidiShortcut && (midiCapture || midiInputs.length)" class="capture-input">
+            <label v-if="midiCapture || midiInputs.length" class="capture-input">
               {{ t('settings.midiInput') }}
               <select :value="midiInputs.some(port => port.id === captureInputId) ? captureInputId : ''"
                 @change="selectMidiInput">
@@ -472,7 +473,7 @@ onUnmounted(() => {
             </label>
             <template v-if="midiCapture">
               <p class="modal-instruction">{{ t('settings.midiPiano.hint') }}</p>
-              <div class="modal-key-display">{{ midiNotes.length ? formatMidiPianoShortcutLabel(midiNotes) : '...' }}</div>
+              <div class="modal-key-display" aria-live="polite">{{ midiNotes.length ? formatMidiPianoShortcutLabel(midiNotes) : '...' }}</div>
               <label>{{ t('settings.midiPiano.presses') }} <select v-model.number="midiPresses"><option :value="1">1×</option><option :value="2">2×</option><option :value="3">3×</option></select></label>
               <p v-if="midiCaptureError" role="alert">{{ midiCaptureError }}</p>
             </template><template v-else>

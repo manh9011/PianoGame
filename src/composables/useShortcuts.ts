@@ -1,6 +1,7 @@
-import { onMounted, onUnmounted, ref } from 'vue'
+import { computed, inject, onMounted, onUnmounted, ref, watch } from 'vue'
 import { useSettingsStore } from '../stores/settingsStore'
-import { requestMidiAccess, bindMidiMessageListener } from '../modules/midi/webMidi'
+import { requestMidiAccess, bindMidiMessageListener, bindInput } from '../modules/midi/webMidi'
+import { createMidiPianoGestureTracker, getMidiPianoBindings } from '../modules/midi/midiPianoShortcuts'
 
 
 export type ShortcutActionMap = Record<string, (e?: Event | string) => void>
@@ -8,11 +9,16 @@ export type ShortcutActionMap = Record<string, (e?: Event | string) => void>
 // Global pause flag for shortcuts (e.g. when capturing keys)
 export const isShortcutsPaused = ref(false)
 
-export function useShortcuts(actions: ShortcutActionMap) {
+export function useShortcuts(actions: ShortcutActionMap, externalMidiInput: boolean | (() => boolean) = false) {
   const settingsStore = useSettingsStore()
+  const midiActions = externalMidiInput === true
+    ? { ...inject<ShortcutActionMap>('globalShortcutActions', {}), ...actions }
+    : actions
   
   let unbindMidi: (() => void) | null = null
   let disposed = false
+  const midiBindings = computed(() => settingsStore.midiPianoShortcutsEnabled && settingsStore.midiInputId ? getMidiPianoBindings(settingsStore.shortcuts, midiActions) : [])
+  const gestureTracker = computed(() => createMidiPianoGestureTracker(midiBindings.value))
 
   const isFocusInInput = (target: EventTarget | null) => {
     if (!target) return false
@@ -27,19 +33,39 @@ export function useShortcuts(actions: ShortcutActionMap) {
     const config = settingsStore.shortcuts
     if (!config) return false
 
+    const handlers = keyStr.startsWith('MidiPiano:') ? midiActions : actions
     for (const category in config) {
       const categoryActions = config[category as keyof typeof config]
       for (const actionName in categoryActions) {
-        if (categoryActions[actionName].includes(keyStr)) {
-          if (actions[actionName]) {
-            actions[actionName](originalEvent || keyStr)
-            return true
-          }
+        if (categoryActions[actionName].includes(keyStr) && handlers[actionName]) {
+          handlers[actionName](originalEvent || keyStr)
+          return true
         }
       }
     }
     return false
   }
+
+  function resetMidiNotes() { gestureTracker.value.reset() }
+  watch(isShortcutsPaused, resetMidiNotes, { flush: 'sync' })
+
+  function handleMidiNote(note: number, _velocity: number, on: boolean) {
+    if (!midiBindings.value.length || isShortcutsPaused.value || isFocusInInput(document.activeElement)) { gestureTracker.value.reset(); return }
+    const fired = on ? gestureTracker.value.noteOn(note, performance.now()) : gestureTracker.value.noteOff(note, performance.now())
+    for (const token of fired) triggerAction(token)
+  }
+
+  watch(() => {
+    const external = typeof externalMidiInput === 'function' ? externalMidiInput() : externalMidiInput
+    return !external && midiBindings.value.length ? settingsStore.midiInputId : ''
+  }, async (id, _previous, onCleanup) => {
+    if (!id) return
+    let cancelled = false
+    let stop: (() => void) | undefined
+    onCleanup(() => { cancelled = true; stop?.() })
+    const access = await requestMidiAccess()
+    if (access && !cancelled) stop = bindInput(access, id, handleMidiNote, undefined, resetMidiNotes)
+  }, { immediate: true })
 
   const handleKeydown = (event: KeyboardEvent) => {
     if (isFocusInInput(event.target)) return
@@ -133,5 +159,5 @@ export function useShortcuts(actions: ShortcutActionMap) {
     if (unbindMidi) unbindMidi()
   })
 
-  return { triggerAction, isFocusInInput }
+  return { triggerAction, isFocusInInput, midiBindings, handleMidiNote, resetMidiNotes }
 }

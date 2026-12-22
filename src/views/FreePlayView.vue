@@ -581,12 +581,14 @@ function stopTimer() {
   timerId = null
 }
 
-useShortcuts({
+const midiShortcutControls = useShortcuts({
   startStopRecording: () => {
     if (freePlay.status === 'recording') stopRecording()
     else startRecording()
   }
-})
+}, true)
+const reservedMidiPitches = computed(() => new Set(midiShortcutControls.midiBindings.value.flatMap(binding => binding.shortcut.chord)))
+
 
 onMounted(async () => {
   player.loadFreePlaySession(settings.defaultSpeed, settings.leadInDuration, settings.zoomPercent, settings.octaveShift, {
@@ -599,7 +601,16 @@ onMounted(async () => {
   unsubscribeNoteInput = player.subscribeNoteInput(event => freePlay.handleNoteInput(event))
   const midiAccess = settings.midiInputId ? await requestMidiAccess() : null
   if (disposed) return
-  unbindMidi = bindInput(midiAccess, settings.midiInputId, (note, velocity, on) => player.noteInput(note, on, { velocity, source: 'midi', trackId: freePlay.selectedTrack.id }))
+  const suppressedHeldPitches = new Set<number>()
+  unbindMidi = bindInput(midiAccess, settings.midiInputId, (note, velocity, on) => {
+    if (on && reservedMidiPitches.value.has(note)) suppressedHeldPitches.add(note)
+    midiShortcutControls.handleMidiNote(note, velocity, on)
+    if (suppressedHeldPitches.has(note)) {
+      if (!on) suppressedHeldPitches.delete(note)
+      return
+    }
+    player.noteInput(note, on, { velocity, source: 'midi', trackId: freePlay.selectedTrack.id })
+  }, undefined, midiShortcutControls.resetMidiNotes)
 
   document.addEventListener('fullscreenchange', updateFullscreenState)
   window.addEventListener('resize', updateFullscreenState)

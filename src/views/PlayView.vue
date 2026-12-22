@@ -9,7 +9,7 @@ import { useProfileStore } from '../stores/profileStore'
 import { useSettingsStore } from '../stores/settingsStore'
 import { useToastStore } from '../stores/toastStore'
 import { bindInput, requestMidiAccess } from '../modules/midi/webMidi'
-import { parseMidiPianoShortcut, formatMidiPianoShortcutLabel, isMidiPianoShortcutAction, createMidiPianoGestureTracker } from '../modules/midi/midiPianoShortcuts'
+import { formatMidiPianoShortcutLabel, createMidiPianoGestureTracker } from '../modules/midi/midiPianoShortcuts'
 import { isShortcutsPaused } from '../composables/useShortcuts'
 import { isPlayableNote } from '../modules/game/hitDetection'
 import { getKeyboardRange, getKeyboardViewport } from '../modules/render/keyboardRange'
@@ -754,13 +754,12 @@ const midiShortcutControls = useShortcuts({
       player.seekToUs(-leadInUs.value)
     }
   }
-})
+}, true)
 
 const shortcutBindings = computed(() => {
   const session = player.session
-  if (!settings.midiPianoShortcutsEnabled || !settings.midiInputId || !session || session.mode === 'performance') return []
-  return Object.values(settings.shortcuts).flatMap(category => Object.entries(category)).flatMap(([actionName, tokens]) =>
-    isMidiPianoShortcutAction(actionName) ? tokens.flatMap(token => { const shortcut = parseMidiPianoShortcut(token); return shortcut ? [{ id: token, shortcut }] : [] }) : [])
+  if (!session || session.mode === 'performance') return []
+  return midiShortcutControls.midiBindings.value
 })
 const playableMidiPitches = computed(() => {
   const session = player.session

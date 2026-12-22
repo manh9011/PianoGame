@@ -1,9 +1,18 @@
-export function isMidiPianoShortcutAction(actionName: string): boolean {
-  return actionName === 'pauseResume' || actionName === 'jumpToBeginningSong'
-    || actionName === 'previousBookmark' || actionName === 'nextBookmark'
-    || actionName === 'speedUp' || actionName === 'speedDown'
-    || actionName === 'stepForward' || actionName === 'stepBackward'
-    || actionName === 'toggleLoopEditingMode' || /^jumpToBookmark[1-9]$/.test(actionName)
+export function getMidiPianoBindings(
+  shortcuts: Record<string, Record<string, string[]>>,
+  actions: Record<string, unknown>,
+): MidiPianoGestureBinding[] {
+  const bindings: MidiPianoGestureBinding[] = []
+  for (const category of Object.values(shortcuts)) {
+    for (const [action, tokens] of Object.entries(category)) {
+      if (!Object.prototype.hasOwnProperty.call(actions, action)) continue
+      for (const id of tokens) {
+        const shortcut = parseMidiPianoShortcut(id)
+        if (shortcut) bindings.push({ id, shortcut })
+      }
+    }
+  }
+  return bindings
 }
 
 export interface MidiPianoShortcut {

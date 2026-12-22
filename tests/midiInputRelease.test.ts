@@ -1,7 +1,7 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
 import { bindInput } from '../src/modules/midi/webMidi'
-import { createMidiPianoGestureTracker, isMidiPianoShortcutAction } from '../src/modules/midi/midiPianoShortcuts'
+import { createMidiPianoGestureTracker, getMidiPianoBindings } from '../src/modules/midi/midiPianoShortcuts'
 
 class FakeInput extends EventTarget {
   id = 'piano'
@@ -60,9 +60,21 @@ test('real MIDI note-off triggers tracker; disconnect resets before synthetic re
   unbind()
 })
 
-test('MIDI piano whitelist accepts playback controls and rejects unrelated UI actions', () => {
-  for (const action of ['pauseResume', 'jumpToBeginningSong', 'jumpToBookmark9', 'previousBookmark', 'nextBookmark', 'speedUp', 'speedDown', 'stepForward', 'stepBackward', 'toggleLoopEditingMode']) assert.equal(isMidiPianoShortcutAction(action), true)
-  for (const action of ['showGameHelp', 'speedUpSmallStep', 'toggleBookmarkEditingMode', 'toggleLoop', 'shiftInputOctaveUp']) assert.equal(isMidiPianoShortcutAction(action), false)
+test('MIDI bindings allow any valid shortcut with a handler in current scope', () => {
+  const shortcuts = { play: {
+    showGameHelp: ['MidiPiano:1:36'],
+    speedUpSmallStep: ['MidiPiano:1:38'],
+    toggleLoop: ['MidiPiano:1:40'],
+    otherScreenOnly: ['MidiPiano:1:41'],
+    malformed: ['MidiPiano:9:42'],
+    keyboardOnly: ['Space'],
+  } }
+  const actions = { showGameHelp: () => {}, speedUpSmallStep: () => {}, toggleLoop: () => {}, malformed: () => {}, keyboardOnly: () => {} }
+  const bindings = getMidiPianoBindings(shortcuts, actions)
+  assert.deepEqual(bindings.map(binding => binding.id), ['MidiPiano:1:36', 'MidiPiano:1:38', 'MidiPiano:1:40'])
+  const tracker = createMidiPianoGestureTracker(bindings)
+  assert.deepEqual(tracker.noteOn(38, 100), [])
+  assert.deepEqual(tracker.noteOff(38, 150), ['MidiPiano:1:38'])
 })
 
 test('MIDI capture follows a hot-plugged selected input and ignores other devices', () => {
