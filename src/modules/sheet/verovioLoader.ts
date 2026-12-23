@@ -8,6 +8,7 @@ interface VerovioToolkit {
   renderToSVG(page: number, options?: Record<string, unknown>): string
   getElementsAtTime(milliseconds: number): { page?: number; notes?: string[] }
   getTimeForElement(id: string): number
+  renderToTimemap?(options?: Record<string, unknown>): string | Array<{ tstamp?: number; qstamp?: number; on?: string[]; off?: string[] }>
   getMIDIValuesForElement?(id: string): { pitch?: number; time?: number; duration?: number } | null
   getElementAttr?(id: string): Record<string, string> | null
 }

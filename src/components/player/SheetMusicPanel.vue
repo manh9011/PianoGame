@@ -10,6 +10,7 @@ import { generateSheetMusic } from '../../modules/sheet/sheetMusicClient'
 import { decompressMxlBase64 } from '../../modules/musicxml/musicXmlLyrics'
 import { isEffectiveFingerHintMode, rewriteMusicXmlWithNoteLabels } from '../../modules/sheet/sheetNoteLabels'
 import { loadVerovio } from '../../modules/sheet/verovioLoader'
+import { SheetTimemapCursor, normalizeVerovioTimemap, stripRepeatSuffix } from '../../modules/sheet/sheetPlaybackIndex'
 import { getSheetTrackIds, getSheetTrackSelectionKey } from '../../modules/game/trackProperties'
 import { SheetMusicError, toSheetMusicError } from '../../modules/sheet/sheetTypes'
 import type { SheetErrorCode, SheetGenerationProgress, SheetMessageValues, SheetMusicArtifact } from '../../modules/sheet/sheetTypes'
@@ -28,6 +29,7 @@ const settings = useSettingsStore()
 const panelRef = ref<HTMLElement | null>(null)
 const viewportRef = ref<HTMLElement | null>(null)
 const stageRef = ref<HTMLElement | null>(null)
+const headerSvgRef = ref<SVGSVGElement | null>(null)
 const measureHighlightRef = ref<HTMLElement | null>(null)
 const svgMarkup = ref('')
 const status = ref<SheetGenerationProgress>({ stage: 'idle', message: 'sheetMusic.progress.preparing', code: 'preparing' })
@@ -81,14 +83,20 @@ const bpm = computed(() => {
 })
 
 type StaffSymbol = { id: string; x: number; width: number; scale: number; y: number; left: number }
+type IndexedNote = { element: Element; left: number; right: number; measure: Element | null }
+type IndexedMeasure = { left: number; width: number }
 const staffLines = ref<number[]>([])
 const headerSymbols = ref<Array<{ id: string; transform: string }>>([])
 const headerWidth = ref(0)
 const firstHeaderEnd = ref(0)
-const lineEnd = ref(0)
 let symbolColumns: StaffSymbol[][][] = []
 let headerFromX = Infinity
 let headerUntilX = -Infinity
+let lastHeaderLineEnd = -1
+let viewportClientWidth = 0
+let viewportMaxScroll = 0
+let currentScrollLeft = 0
+let lastAppliedScrollLeft = Number.NaN
 
 function indexStaffHeaders() {
   const svg = scoreSvgElement
@@ -161,7 +169,12 @@ let loadedArtifact: SheetMusicArtifact | null = null
 let requestToken = 0
 let hasEmittedReadyForLoad = false
 let animationFrame = 0
-let activeNoteIds: string[] = []
+let activeNoteElements = new Map<string, Element>()
+let noteIndexMap = new Map<string, IndexedNote>()
+let measureBoundsMap = new WeakMap<Element, IndexedMeasure>()
+let timemapCursor: SheetTimemapCursor | null = null
+let elementTimeCache = new Map<string, number>()
+let lastQueriedMs = Number.NaN
 let currentMeasureElement: Element | null = null
 let scoreSvgElement: SVGSVGElement | null = null
 let currentPlayheadX = 0
@@ -176,11 +189,20 @@ let pinchStartDistance = 0
 let pinchStartZoom = 100
 
 function clearHighlights() {
-  for (const id of activeNoteIds) {
-    const element = document.getElementById(id)
-    element?.classList.remove('sheet-playing-note')
+  for (const element of activeNoteElements.values()) {
+    element.classList.remove('sheet-playing-note')
   }
-  activeNoteIds = []
+  activeNoteElements.clear()
+}
+
+function syncHighlightedNotes(nextNotes: Map<string, Element>) {
+  for (const [id, element] of activeNoteElements) {
+    if (!nextNotes.has(id)) element.classList.remove('sheet-playing-note')
+  }
+  for (const [id, element] of nextNotes) {
+    if (!activeNoteElements.has(id)) element.classList.add('sheet-playing-note')
+  }
+  activeNoteElements = nextNotes
 }
 
 function findMeasureElement(element: Element) {
@@ -192,16 +214,73 @@ function findMeasureElement(element: Element) {
   return null
 }
 
-function updateMeasureHighlight(measureElement: Element, stageRect: DOMRect) {
+function indexScoreGeometry() {
+  const svg = scoreSvgElement
+  const stage = stageRef.value
+  noteIndexMap.clear()
+  measureBoundsMap = new WeakMap()
+  if (!svg || !stage) return
+  const stageRect = stage.getBoundingClientRect()
+  const scale = sheetScale.value
+  if (!scale) return
+
+  for (const measure of svg.querySelectorAll('.measure')) {
+    const rect = measure.getBoundingClientRect()
+    measureBoundsMap.set(measure, {
+      left: (rect.left - stageRect.left) / scale,
+      width: rect.width / scale,
+    })
+  }
+  for (const note of svg.querySelectorAll('.note[id]')) {
+    const rect = note.getBoundingClientRect()
+    noteIndexMap.set(note.id, {
+      element: note,
+      left: (rect.left - stageRect.left) / scale,
+      right: (rect.right - stageRect.left) / scale,
+      measure: findMeasureElement(note),
+    })
+  }
+}
+
+function resolveIndexedNote(baseId: string): IndexedNote | null {
+  const cached = noteIndexMap.get(baseId)
+  if (cached) return cached
+  const element = document.getElementById(baseId)
+  const stage = stageRef.value
+  if (!element || !stage) return null
+  const stageRect = stage.getBoundingClientRect()
+  const rect = element.getBoundingClientRect()
+  const scale = sheetScale.value || 1
+  const indexed: IndexedNote = {
+    element,
+    left: (rect.left - stageRect.left) / scale,
+    right: (rect.right - stageRect.left) / scale,
+    measure: findMeasureElement(element),
+  }
+  noteIndexMap.set(baseId, indexed)
+  return indexed
+}
+
+function updateMeasureHighlight(measureElement: Element) {
   const highlight = measureHighlightRef.value
   if (!highlight || !scoreSvgElement || measureElement === currentMeasureElement) return
 
   currentMeasureElement = measureElement
-  const rect = measureElement.getBoundingClientRect()
-  const scale = sheetScale.value
-  highlight.style.transform = `translateX(${(rect.left - stageRect.left) / scale}px)`
+  let bounds = measureBoundsMap.get(measureElement)
+  if (!bounds && stageRef.value) {
+    const stageRect = stageRef.value.getBoundingClientRect()
+    const rect = measureElement.getBoundingClientRect()
+    const scale = sheetScale.value || 1
+    bounds = {
+      left: (rect.left - stageRect.left) / scale,
+      width: rect.width / scale,
+    }
+    measureBoundsMap.set(measureElement, bounds)
+  }
+  if (!bounds) return
+  highlight.style.transform = `translateX(${bounds.left}px)`
   highlight.style.top = '0px'
-  highlight.style.width = `${rect.width / scale}px`
+  highlight.style.width = `${bounds.width}px`
   highlight.style.height = '100%'
   highlight.style.opacity = '1'
 }
@@ -209,7 +288,9 @@ function updateMeasureHighlight(measureElement: Element, stageRect: DOMRect) {
 function resetFollowState() {
   currentPlayheadX = 0
   lastAnchorOnsetMs = -Infinity
+  lastQueriedMs = Number.NaN
   currentMeasureElement = null
+  timemapCursor?.reset()
   clearHighlights()
   if (measureHighlightRef.value) measureHighlightRef.value.style.opacity = '0'
 }
@@ -225,13 +306,31 @@ function proportionalPlayheadX(timeUs: number) {
   return Math.max(0, Math.min(1, timeUs / durationUs)) * scoreContentWidth.value
 }
 
+function getCachedElementTime(id: string, baseId: string): number {
+  const cached = elementTimeCache.get(id)
+  if (cached !== undefined) return cached
+  let onset = -1
+  if (toolkit) {
+    try {
+      onset = Number(toolkit.getTimeForElement(id))
+      if (onset < 0) onset = Number(toolkit.getTimeForElement(baseId))
+    } catch {
+      onset = -1
+    }
+  }
+  elementTimeCache.set(id, onset)
+  return onset
+}
+
 function updatePlaybackWindow() {
   if (!toolkit || !stageRef.value || !scoreSvgElement || !scoreContentWidth.value) return
   const currentUs = player.session?.currentUs ?? Number.NEGATIVE_INFINITY
 
   if (!Number.isFinite(currentUs) || currentUs < 0) {
-    lastPlaybackUs = currentUs
-    resetFollowState()
+    if (lastPlaybackUs !== currentUs) {
+      lastPlaybackUs = currentUs
+      resetFollowState()
+    }
     return
   }
 
@@ -240,43 +339,54 @@ function updatePlaybackWindow() {
   lastPlaybackUs = currentUs
 
   const currentMs = Math.round(currentUs / 1000)
-  const currentElements = toolkit.getElementsAtTime(currentMs)
-  clearHighlights()
-  if (!currentElements || currentElements.page === 0 || !currentElements.notes?.length) {
-    hideMeasureHighlight()
-    if (currentPlayheadX === 0 && currentUs > 0) {
-      currentPlayheadX = proportionalPlayheadX(currentUs)
-    }
-    return
-  }
+  if (!soughtBackward && currentMs === lastQueriedMs) return
+  lastQueriedMs = currentMs
 
   const onsetToleranceMs = 3
-  const timedElements: Array<{ id: string; element: Element; onset: number }> = []
-  for (const id of currentElements.notes) {
-    const baseId = id.replace(/-rend\d+$/, '')
-    const element = document.getElementById(baseId)
-    if (!element) continue
+  const timedElements: Array<{ indexed: IndexedNote; onset: number }> = []
+  const nextActiveElements = new Map<string, Element>()
 
-    let onset = -1
-    try {
-      onset = Number(toolkit.getTimeForElement(id))
-      // Fallback to baseId if the toolkit doesn't have the expanded ID
-      if (onset < 0) onset = Number(toolkit.getTimeForElement(baseId))
-    } catch {
-      onset = -1
+  if (timemapCursor) {
+    const { changed, active } = timemapCursor.advanceTo(currentMs, onsetToleranceMs)
+    if (!changed && !soughtBackward) return
+    if (active.size === 0) {
+      clearHighlights()
+      hideMeasureHighlight()
+      if (currentPlayheadX === 0 && currentUs > 0) {
+        currentPlayheadX = proportionalPlayheadX(currentUs)
+      }
+      return
     }
-    
-    // If we only got the first pass onset (e.g. 10000) while current is 50000, it's still <= currentMs + tol
-    if (!Number.isFinite(onset) || onset < 0 || onset > currentMs + onsetToleranceMs) continue
-
-    timedElements.push({ id, element, onset })
-    element.classList.add('sheet-playing-note')
-    // We add baseId so we can clear the class later
-    activeNoteIds.push(baseId)
+    for (const item of active.values()) {
+      const indexed = resolveIndexedNote(item.baseId)
+      if (!indexed) continue
+      timedElements.push({ indexed, onset: item.onset })
+      nextActiveElements.set(item.baseId, indexed.element)
+    }
+  } else {
+    const currentElements = toolkit.getElementsAtTime(currentMs)
+    if (!currentElements || currentElements.page === 0 || !currentElements.notes?.length) {
+      clearHighlights()
+      hideMeasureHighlight()
+      if (currentPlayheadX === 0 && currentUs > 0) {
+        currentPlayheadX = proportionalPlayheadX(currentUs)
+      }
+      return
+    }
+    for (const id of currentElements.notes) {
+      const baseId = stripRepeatSuffix(id)
+      const indexed = resolveIndexedNote(baseId)
+      if (!indexed) continue
+      const onset = getCachedElementTime(id, baseId)
+      if (!Number.isFinite(onset) || onset < 0 || onset > currentMs + onsetToleranceMs) continue
+      timedElements.push({ indexed, onset })
+      nextActiveElements.set(baseId, indexed.element)
+    }
   }
 
-  const validOnsets = timedElements.map(item => item.onset)
-  if (!validOnsets.length) {
+  syncHighlightedNotes(nextActiveElements)
+
+  if (!timedElements.length) {
     hideMeasureHighlight()
     if (currentPlayheadX === 0 && currentUs > 0) {
       currentPlayheadX = proportionalPlayheadX(currentUs)
@@ -284,16 +394,24 @@ function updatePlaybackWindow() {
     return
   }
 
-  const latestOnset = Math.max(...validOnsets)
+  let latestOnset = -Infinity
+  for (const item of timedElements) {
+    if (item.onset > latestOnset) latestOnset = item.onset
+  }
 
-  const anchorItems = timedElements.filter(item => item.onset >= 0 && Math.abs(item.onset - latestOnset) <= onsetToleranceMs)
-  if (!anchorItems.length) return
+  let left = Infinity
+  let right = -Infinity
+  let anchorMeasure: Element | null = null
+  for (const item of timedElements) {
+    if (item.onset >= 0 && Math.abs(item.onset - latestOnset) <= onsetToleranceMs) {
+      if (item.indexed.left < left) left = item.indexed.left
+      if (item.indexed.right > right) right = item.indexed.right
+      if (!anchorMeasure) anchorMeasure = item.indexed.measure
+    }
+  }
+  if (!Number.isFinite(left) || !Number.isFinite(right)) return
 
-  const stageRect = stageRef.value.getBoundingClientRect()
-  const noteRects = anchorItems.map(item => item.element.getBoundingClientRect())
-  const left = Math.min(...noteRects.map(rect => rect.left))
-  const right = Math.max(...noteRects.map(rect => rect.right))
-  const candidateX = ((left + right) / 2 - stageRect.left) / sheetScale.value
+  const candidateX = (left + right) / 2
 
   if (candidateX < currentPlayheadX - 50) {
     // Large jump backwards means a repeat occurred
@@ -306,8 +424,7 @@ function updatePlaybackWindow() {
     currentPlayheadX = Math.max(currentPlayheadX, candidateX)
   }
 
-  const measureElement = findMeasureElement(anchorItems[0].element)
-  if (measureElement) updateMeasureHighlight(measureElement, stageRect)
+  if (anchorMeasure) updateMeasureHighlight(anchorMeasure)
 }
 
 function startPanelResize(event: PointerEvent) {
@@ -336,13 +453,25 @@ function updateViewportHeight() {
   viewportHeight.value = window.innerHeight
 }
 
+function syncViewportMetrics() {
+  const viewport = viewportRef.value
+  if (!viewport) return
+  viewportClientWidth = viewport.clientWidth
+  viewportMaxScroll = Math.max(0, viewport.scrollWidth - viewport.clientWidth)
+  currentScrollLeft = viewport.scrollLeft
+  lastAppliedScrollLeft = viewport.scrollLeft
+  updateStaffLines(currentScrollLeft, true)
+}
+
 function measureScore() {
   if (!scoreSvgElement || scoreContentWidth.value) return
   const rect = scoreSvgElement.getBoundingClientRect()
   if (!rect.width || !rect.height) return
   scoreContentWidth.value = rect.width / sheetScale.value
   scoreContentHeight.value = rect.height / sheetScale.value
+  indexScoreGeometry()
   indexStaffHeaders()
+  syncViewportMetrics()
 }
 
 function updateSheetFollow(force = false, allowDuringDrag = false) {
@@ -351,22 +480,33 @@ function updateSheetFollow(force = false, allowDuringDrag = false) {
   if (!viewport || !scoreSvgElement) return
 
   updateStaffHeader(currentPlayheadX)
-  const targetScrollLeft = sheetScrollTarget(viewport, currentPlayheadX)
-  if (force || Math.abs(targetScrollLeft - viewport.scrollLeft) < 3) viewport.scrollLeft = targetScrollLeft
-  else viewport.scrollLeft += (targetScrollLeft - viewport.scrollLeft) * 0.18
-  updateStaffLines(viewport)
+  const targetScrollLeft = sheetScrollTarget(currentPlayheadX)
+  if (!force && Math.abs(targetScrollLeft - currentScrollLeft) < 0.25) return
+  const nextScrollLeft = (force || Math.abs(targetScrollLeft - currentScrollLeft) < 3)
+    ? targetScrollLeft
+    : currentScrollLeft + (targetScrollLeft - currentScrollLeft) * 0.18
+  currentScrollLeft = nextScrollLeft
+  if (force || Number.isNaN(lastAppliedScrollLeft) || Math.abs(nextScrollLeft - lastAppliedScrollLeft) >= 0.25) {
+    viewport.scrollLeft = nextScrollLeft
+    lastAppliedScrollLeft = nextScrollLeft
+  }
+  updateStaffLines(nextScrollLeft, force)
 }
 
-function updateStaffLines(viewport: HTMLElement) {
-  const start = settings.sheetMusicCentered ? (viewport.clientWidth / 2 - viewport.scrollLeft) / sheetScale.value + firstHeaderEnd.value : 0
-  lineEnd.value = Math.max(headerWidth.value, start)
+function updateStaffLines(scrollLeft: number, force = false) {
+  const start = settings.sheetMusicCentered ? (viewportClientWidth / 2 - scrollLeft) / sheetScale.value + firstHeaderEnd.value : 0
+  const nextLineEnd = Math.max(headerWidth.value, start)
+  if (headerSvgRef.value && (force || Math.abs(nextLineEnd - lastHeaderLineEnd) >= 0.5)) {
+    lastHeaderLineEnd = nextLineEnd
+    headerSvgRef.value.setAttribute('width', String(nextLineEnd))
+  }
 }
 
-function sheetScrollTarget(viewport: HTMLElement, x: number) {
+function sheetScrollTarget(x: number) {
   // The half-viewport spacers cancel the center anchor in score coordinates.
   const scale = sheetScale.value
-  const offset = settings.sheetMusicCentered ? 0 : Math.max(headerWidth.value * scale + 12, viewport.clientWidth * 0.35) + (firstHeaderEnd.value - headerWidth.value) * scale
-  return Math.max(0, Math.min(viewport.scrollWidth - viewport.clientWidth, x * scale - offset))
+  const offset = settings.sheetMusicCentered ? 0 : Math.max(headerWidth.value * scale + 12, viewportClientWidth * 0.35) + (firstHeaderEnd.value - headerWidth.value) * scale
+  return Math.max(0, Math.min(viewportMaxScroll, x * scale - offset))
 }
 
 function previewSheetFollowAt(timeUs: number, durationUs: number) {
@@ -375,8 +515,11 @@ function previewSheetFollowAt(timeUs: number, durationUs: number) {
 
   const progressX = Math.max(0, Math.min(1, timeUs / durationUs)) * scoreContentWidth.value
   updateStaffHeader(progressX)
-  viewport.scrollLeft = sheetScrollTarget(viewport, progressX)
-  updateStaffLines(viewport)
+  const target = sheetScrollTarget(progressX)
+  currentScrollLeft = target
+  lastAppliedScrollLeft = target
+  viewport.scrollLeft = target
+  updateStaffLines(target)
 }
 
 function handleSheetWheel(event: WheelEvent) {
@@ -564,6 +707,10 @@ async function renderArtifact(nextArtifact: SheetMusicArtifact, token: number) {
   if (token !== requestToken) return
 
   scoreSvgElement = null
+  noteIndexMap.clear()
+  measureBoundsMap = new WeakMap()
+  timemapCursor = null
+  elementTimeCache.clear()
   symbolColumns = []
   headerSymbols.value = []
   headerWidth.value = 0
@@ -571,7 +718,9 @@ async function renderArtifact(nextArtifact: SheetMusicArtifact, token: number) {
   scoreContentWidth.value = 0
   scoreContentHeight.value = 0
   staffLines.value = []
-  lineEnd.value = 0
+  lastHeaderLineEnd = -1
+  currentScrollLeft = 0
+  lastAppliedScrollLeft = Number.NaN
   resetFollowState()
 
   toolkit = new verovio.toolkit()
@@ -600,6 +749,13 @@ async function renderArtifact(nextArtifact: SheetMusicArtifact, token: number) {
     toolkit.loadData(nextArtifact.musicXml)
   }
   toolkit.renderToMIDI()
+  try {
+    const rawTimemap = toolkit.renderToTimemap?.({ includeMeasures: false, includeRests: false })
+    const normalized = normalizeVerovioTimemap(rawTimemap)
+    timemapCursor = normalized.length > 0 ? new SheetTimemapCursor(normalized) : null
+  } catch {
+    timemapCursor = null
+  }
   svgMarkup.value = toolkit.renderToSVG(1, {})
   status.value = { stage: 'ready', message: 'sheetMusic.progress.ready', code: 'ready' }
 
@@ -618,6 +774,10 @@ async function loadSheet() {
   errorFallback.value = ''
   svgMarkup.value = ''
   scoreSvgElement = null
+  noteIndexMap.clear()
+  measureBoundsMap = new WeakMap()
+  timemapCursor = null
+  elementTimeCache.clear()
   symbolColumns = []
   headerSymbols.value = []
   headerWidth.value = 0
@@ -625,7 +785,9 @@ async function loadSheet() {
   scoreContentWidth.value = 0
   scoreContentHeight.value = 0
   staffLines.value = []
-  lineEnd.value = 0
+  lastHeaderLineEnd = -1
+  currentScrollLeft = 0
+  lastAppliedScrollLeft = Number.NaN
   toolkit = null
   loadedArtifact = null
   resetFollowState()
@@ -671,11 +833,10 @@ watch(() => [player.song?.playbackHash ?? player.song?.hash, player.song?.notati
   void loadSheet()
 }, { immediate: true })
 
-watch(() => player.session?.currentUs ?? 0, (currentUs, previousUs) => {
-  if (currentUs < previousUs - 50_000) resetFollowState()
-})
-
-watch([sheetScale, () => settings.sheetMusicCentered, () => props.expanded, scoreContentWidth], () => updateSheetFollow(true), { flush: 'post' })
+watch([sheetScale, () => settings.sheetMusicCentered, () => props.expanded, scoreContentWidth, headerWidth], () => {
+  syncViewportMetrics()
+  updateSheetFollow(true)
+}, { flush: 'post' })
 
 watch(
   () => [
@@ -706,6 +867,7 @@ onMounted(() => {
   resizeObserver = new ResizeObserver(([entry]) => {
     sheetViewportHeight.value = entry.contentRect.height
     if (!scoreContentWidth.value) measureScore()
+    syncViewportMetrics()
     updateSheetFollow(true)
   })
   resizeObserver.observe(viewportRef.value)
@@ -812,7 +974,7 @@ onBeforeUnmount(() => {
           transform: `translateY(${scoreTop}px) scale(${sheetScale})`,
         }">
           <span :style="{ top: Math.max(0, (staffLines[0] ?? 0) - 36) + 'px' }">{{ t('play.bpmLabel', { value: bpm }) }}</span>
-          <svg :width="lineEnd" height="100%" aria-hidden="true">
+          <svg ref="headerSvgRef" height="100%" aria-hidden="true">
             <line v-for="y in staffLines" :key="y" x1="0" x2="100%" :y1="y" :y2="y" stroke="currentColor" stroke-width="0.65" />
             <use v-for="symbol in headerSymbols" :key="symbol.id" :href="'#' + symbol.id" :transform="symbol.transform" />
           </svg>
@@ -966,10 +1128,9 @@ onBeforeUnmount(() => {
   gap: 2px;
   padding: 2px 4px;
   border-radius: 6px;
-  background: rgba(15, 23, 42, 0.78);
+  background: rgba(15, 23, 42, 0.88);
   color: #f8fafc;
   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
-  backdrop-filter: blur(4px);
 }
 
 .sheet-ctrl-btn {
@@ -1067,6 +1228,7 @@ onBeforeUnmount(() => {
   white-space: nowrap;
   cursor: grab;
   touch-action: none;
+  contain: layout style paint;
 }
 
 .sheet-header-clip {
@@ -1075,6 +1237,7 @@ onBeforeUnmount(() => {
   inset: 0;
   overflow: hidden;
   pointer-events: none;
+  contain: layout style paint;
 }
 
 .sheet-header {
