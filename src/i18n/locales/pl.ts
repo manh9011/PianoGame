@@ -1050,6 +1050,8 @@ export const pl = {
     mxlDownloadSuccess: "Pobrano MXL.",
     mxlDownloadFailed: "Nie można pobrać MXL: {message}",
     renameSong: "Zmień nazwę utworu",
+    renameConfirmMessage: "Zapisać nową nazwę utworu?\n{title}",
+    renameDiscard: "Nie zapisuj",
     deleteConfirmTitle: 'Potwierdź usunięcie',
     deleteConfirmMessage: '{title}\nCzas trwania: {duration}\nOdtworzono: {playCount} razy',
     deleteSuccess: "Usunięto \"{title}\".",

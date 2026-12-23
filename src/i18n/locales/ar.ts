@@ -1050,6 +1050,8 @@ export const ar = {
     mxlDownloadSuccess: "تم تنزيل MXL.",
     mxlDownloadFailed: "تعذر تنزيل MXL: {message}",
     renameSong: "إعادة تسمية الأغنية",
+    renameConfirmMessage: "هل تريد حفظ اسم الأغنية الجديد؟\n{title}",
+    renameDiscard: "عدم الحفظ",
     deleteConfirmTitle: 'تأكيد الحذف',
     deleteConfirmMessage: '{title}\nالمدة: {duration}\nتم التشغيل: {playCount} مرات',
     deleteSuccess: "تم حذف \"{title}\".",

@@ -1,5 +1,9 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
+import { readFileSync } from 'node:fs'
+import { createPinia, setActivePinia } from 'pinia'
+import { useConfirmStore } from '../src/stores/confirmStore'
+import { useSettingsStore } from '../src/stores/settingsStore'
 import {
   isScoreSaved,
   loadSavedScores,
@@ -114,4 +118,47 @@ test('pickSongFilesFromFolder returns null on AbortError (including cross-realm 
   } finally {
     ;(globalThis as unknown as { window?: unknown }).window = prevWindow
   }
+})
+
+test('confirmStore.open respects force option even when destructive confirmations are disabled', async () => {
+  setActivePinia(createPinia())
+  const settings = useSettingsStore()
+  const confirmStore = useConfirmStore()
+  settings.advancedConfirmBeforeDestructiveAction = false
+
+  // Without force, bypasses dialog and resolves true
+  const autoConfirmed = await confirmStore.open({ message: 'Destructive?' })
+  assert.equal(autoConfirmed, true)
+  assert.equal(confirmStore.visible, false)
+
+  // With force, still opens dialog and waits for explicit confirm/cancel
+  const pendingSave = confirmStore.open({
+    title: 'Rename song',
+    message: 'Save?',
+    confirmLabel: 'Save',
+    cancelLabel: "Don't save",
+    tone: 'primary',
+    force: true,
+  })
+  assert.equal(confirmStore.visible, true)
+  confirmStore.confirm()
+  assert.equal(await pendingSave, true)
+  assert.equal(confirmStore.visible, false)
+
+  const pendingDiscard = confirmStore.open({
+    title: 'Rename song',
+    message: 'Save?',
+    force: true,
+  })
+  assert.equal(confirmStore.visible, true)
+  confirmStore.cancel()
+  assert.equal(await pendingDiscard, false)
+  assert.equal(confirmStore.visible, false)
+})
+
+test('SongList prompts to save modified song title on blur instead of silently discarding', () => {
+  const source = readFileSync('src/components/library/SongList.vue', 'utf8')
+  assert.match(source, /@blur="handleRenameBlur"/)
+  assert.doesNotMatch(source, /@blur="cancelRename"/)
+  assert.match(source, /confirm\(\{[\s\S]*renameConfirmMessage[\s\S]*force:\s*true/)
 })

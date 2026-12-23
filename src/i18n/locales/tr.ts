@@ -1049,6 +1049,8 @@ export const tr = {
     mxlDownloadSuccess: "MXL indirildi.",
     mxlDownloadFailed: "MXL indirilemedi: {message}",
     renameSong: "Şarkıyı yeniden adlandır",
+    renameConfirmMessage: "Yeni şarkı adı kaydedilsin mi?\n{title}",
+    renameDiscard: "Kaydetme",
     deleteConfirmTitle: 'Silmeyi onayla',
     deleteConfirmMessage: '{title}\nSüre: {duration}\nOynanma: {playCount} kez',
     deleteSuccess: "“{title}” silindi.",

@@ -1050,6 +1050,8 @@ export const nl = {
     mxlDownloadSuccess: "MXL gedownload.",
     mxlDownloadFailed: "Kan MXL niet downloaden: {message}",
     renameSong: "Nummer hernoemen",
+    renameConfirmMessage: "Nieuwe titel van het nummer opslaan?\n{title}",
+    renameDiscard: "Niet opslaan",
     deleteConfirmTitle: 'Verwijderen bevestigen',
     deleteConfirmMessage: '{title}\nDuur: {duration}\nGespeeld: {playCount} keer',
     deleteSuccess: "\"{title}\" verwijderd.",

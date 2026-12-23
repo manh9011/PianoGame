@@ -1050,6 +1050,8 @@ export const ru = {
     mxlDownloadSuccess: "MXL скачан.",
     mxlDownloadFailed: "Не удалось скачать MXL: {message}",
     renameSong: "Переименовать песню",
+    renameConfirmMessage: "Сохранить новое название композиции?\n{title}",
+    renameDiscard: "Не сохранять",
     deleteConfirmTitle: 'Подтвердить удаление',
     deleteConfirmMessage: '{title}\nДлительность: {duration}\nСыграно: {playCount} раз',
     deleteSuccess: "«{title}» удалена.",

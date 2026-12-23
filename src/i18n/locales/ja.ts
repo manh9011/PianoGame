@@ -1050,6 +1050,8 @@ export const ja = {
     mxlDownloadSuccess: "MXL をダウンロードしました。",
     mxlDownloadFailed: "MXL をダウンロードできませんでした: {message}",
     renameSong: "曲名を変更",
+    renameConfirmMessage: "新しい曲名を保存しますか？\n{title}",
+    renameDiscard: "保存しない",
     deleteConfirmTitle: '削除の確認',
     deleteConfirmMessage: '{title}\n再生時間: {duration}\nプレイ回数: {playCount}回',
     deleteSuccess: "「{title}」を削除しました。",

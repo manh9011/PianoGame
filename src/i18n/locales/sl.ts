@@ -1050,6 +1050,8 @@ export const sl = {
     mxlDownloadSuccess: "MXL prenesen.",
     mxlDownloadFailed: "MXL ni bilo mogoče prenesti: {message}",
     renameSong: "Preimenuj skladbo",
+    renameConfirmMessage: "Ali želite shraniti novo ime skladbe?\n{title}",
+    renameDiscard: "Ne shrani",
     deleteConfirmTitle: 'Potrdi izbris',
     deleteConfirmMessage: '{title}\nTrajanje: {duration}\nPredvajano: {playCount}-krat',
     deleteSuccess: "»{title}« je izbrisana.",

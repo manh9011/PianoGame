@@ -1050,6 +1050,8 @@ export const ca = {
     mxlDownloadSuccess: "MXL descarregat.",
     mxlDownloadFailed: "No s’ha pogut descarregar MXL: {message}",
     renameSong: "Canvia el nom de la cançó",
+    renameConfirmMessage: "Vols desar el nou nom de la cançó?\n{title}",
+    renameDiscard: "No desis",
     deleteConfirmTitle: 'Confirma la supressió',
     deleteConfirmMessage: '{title}\nDurada: {duration}\nJugat: {playCount} vegades',
     deleteSuccess: "S’ha suprimit \"{title}\".",

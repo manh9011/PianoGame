@@ -1050,6 +1050,8 @@ export const ko = {
     mxlDownloadSuccess: "MXL을 다운로드했습니다.",
     mxlDownloadFailed: "MXL을 다운로드할 수 없습니다: {message}",
     renameSong: "곡 이름 바꾸기",
+    renameConfirmMessage: "새 곡 제목을 저장할까요?\n{title}",
+    renameDiscard: "저장 안 함",
     deleteConfirmTitle: '삭제 확인',
     deleteConfirmMessage: '{title}\n재생 시간: {duration}\n플레이 횟수: {playCount}번',
     deleteSuccess: "“{title}”을(를) 삭제했습니다.",

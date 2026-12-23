@@ -5,6 +5,7 @@ import type { SongMetadata } from '../../types/song'
 import { useLibraryStore } from '../../stores/libraryStore'
 import { useSettingsStore } from '../../stores/settingsStore'
 import { useToastStore } from '../../stores/toastStore'
+import { useConfirmDialog } from '../../composables/useConfirmDialog'
 import { formatDate, formatDateTime } from '../../i18n/formatters'
 import { achievementColorStyle } from '../../modules/game/achievementColors'
 import { MAX_LIBRARY_ACHIEVEMENT } from '../../modules/game/songAchievements'
@@ -35,8 +36,11 @@ const { t } = useI18n()
 const library = useLibraryStore()
 const settings = useSettingsStore()
 const toastStore = useToastStore()
+const { confirm } = useConfirmDialog()
 const editingSongId = ref<string | null>(null)
 const editingTitle = ref('')
+const editingOriginalTitle = ref('')
+const isConfirmingRename = ref(false)
 const titleInputRef = ref<HTMLInputElement | null>(null)
 
 const songAchievementScores = computed(() => library.achievementScores)
@@ -129,16 +133,58 @@ function focusTitleInput() {
   titleInputRef.value?.select()
 }
 
+function clearRenameState() {
+  editingSongId.value = null
+  editingTitle.value = ''
+  editingOriginalTitle.value = ''
+}
+
+async function confirmOrClearRename(): Promise<boolean> {
+  const id = editingSongId.value
+  if (!id) return true
+  if (isConfirmingRename.value) return false
+
+  const trimmed = editingTitle.value.trim()
+  const originalTrimmed = editingOriginalTitle.value.trim()
+  if (!trimmed || trimmed === originalTrimmed) {
+    clearRenameState()
+    return true
+  }
+
+  isConfirmingRename.value = true
+  try {
+    const shouldSave = await confirm({
+      title: t('library.renameSong'),
+      message: t('library.renameConfirmMessage', { title: trimmed }),
+      confirmLabel: t('common.save'),
+      cancelLabel: t('library.renameDiscard'),
+      tone: 'primary',
+      force: true,
+    })
+    if (shouldSave) library.renameSong(id, trimmed)
+    clearRenameState()
+    return true
+  } finally {
+    isConfirmingRename.value = false
+  }
+}
+
 async function startRename(event: Event, song: SongMetadata) {
   event.stopPropagation()
+  if (editingSongId.value && editingSongId.value !== song.id) {
+    const settled = await confirmOrClearRename()
+    if (!settled) return
+  }
   editingSongId.value = song.id
   editingTitle.value = song.title
+  editingOriginalTitle.value = song.title
   await nextTick()
   focusTitleInput()
 }
 
 function saveRename(event?: Event) {
   event?.stopPropagation()
+  if (isConfirmingRename.value) return
   const id = editingSongId.value
   if (!id) return
   const saved = library.renameSong(id, editingTitle.value)
@@ -146,28 +192,31 @@ function saveRename(event?: Event) {
     focusTitleInput()
     return
   }
-  editingSongId.value = null
-  editingTitle.value = ''
+  clearRenameState()
 }
 
 function cancelRename(event?: Event) {
   event?.stopPropagation()
-  editingSongId.value = null
-  editingTitle.value = ''
+  if (isConfirmingRename.value) return
+  clearRenameState()
+}
+
+function handleRenameBlur() {
+  void confirmOrClearRename()
 }
 
 function handleRowClick(song: SongMetadata) {
-  if (isRenaming(song)) return
+  if (isRenaming(song) || isConfirmingRename.value) return
   emit('select', song)
 }
 
 function handleRowDoubleClick(song: SongMetadata) {
-  if (isRenaming(song)) return
+  if (isRenaming(song) || isConfirmingRename.value) return
   emit('play')
 }
 
 function handleRowKeydown(event: KeyboardEvent, song: SongMetadata) {
-  if (isRenaming(song)) return
+  if (isRenaming(song) || isConfirmingRename.value) return
   if (event.key !== 'Enter' && event.key !== ' ') return
   event.preventDefault()
   emit('select', song)
@@ -336,7 +385,7 @@ function clearDifficulty() {
                 @keydown.escape.stop="cancelRename"
                 @click.stop
                 @dblclick.stop
-                @blur="cancelRename"
+                @blur="handleRenameBlur"
               />
             </span>
             <BaseButton

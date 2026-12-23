@@ -9,6 +9,7 @@ export interface ConfirmDialogOptions {
   confirmLabel?: string
   cancelLabel?: string
   tone?: ConfirmDialogTone
+  force?: boolean
 }
 
 export interface ConfirmDialogState {
@@ -34,7 +35,7 @@ export const useConfirmStore = defineStore('confirm', {
   actions: {
     open(options: ConfirmDialogOptions) {
       const settingsStore = useSettingsStore()
-      if (!settingsStore.advancedConfirmBeforeDestructiveAction) {
+      if (!options.force && !settingsStore.advancedConfirmBeforeDestructiveAction) {
         return Promise.resolve(true)
       }
 

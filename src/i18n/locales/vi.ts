@@ -1050,6 +1050,8 @@ export const vi = {
     mxlDownloadSuccess: "Đã tải MXL xuống.",
     mxlDownloadFailed: "Không thể tải MXL xuống: {message}",
     renameSong: "Đổi tên bài hát",
+    renameConfirmMessage: "Bạn có muốn lưu tên bài hát mới không?\n{title}",
+    renameDiscard: "Không lưu",
     deleteConfirmTitle: 'Xác nhận xóa',
     deleteConfirmMessage: '{title}\nThời lượng: {duration}\nĐã chơi: {playCount} lần',
     deleteSuccess: "Đã xóa “{title}”.",

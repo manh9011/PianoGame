@@ -1050,6 +1050,8 @@ export const hi = {
     mxlDownloadSuccess: "MXL डाउनलोड हो गया।",
     mxlDownloadFailed: "MXL डाउनलोड नहीं किया जा सका: {message}",
     renameSong: "गीत का नाम बदलें",
+    renameConfirmMessage: "क्या आप गाने का नया नाम सहेजना चाहते हैं?\n{title}",
+    renameDiscard: "सहेजें नहीं",
     deleteConfirmTitle: 'हटाना सुनिश्चित करें',
     deleteConfirmMessage: '{title}\nअवधि: {duration}\nखेला गया: {playCount} बार',
     deleteSuccess: "\"{title}\" हटा दिया गया।",

@@ -1050,6 +1050,8 @@ export const th = {
     mxlDownloadSuccess: "ดาวน์โหลด MXL แล้ว",
     mxlDownloadFailed: "ไม่สามารถดาวน์โหลด MXL ได้: {message}",
     renameSong: "เปลี่ยนชื่อเพลง",
+    renameConfirmMessage: "ต้องการบันทึกชื่อเพลงใหม่หรือไม่?\n{title}",
+    renameDiscard: "ไม่บันทึก",
     deleteConfirmTitle: 'ยืนยันการลบ',
     deleteConfirmMessage: '{title}\nระยะเวลา: {duration}\nเล่นไปแล้ว: {playCount} ครั้ง',
     deleteSuccess: "ลบ “{title}” แล้ว",

@@ -1050,6 +1050,8 @@ export const pt = {
     mxlDownloadSuccess: "MXL baixado.",
     mxlDownloadFailed: "Não foi possível baixar MXL: {message}",
     renameSong: "Renomear música",
+    renameConfirmMessage: "Salvar o novo título da música?\n{title}",
+    renameDiscard: "Não salvar",
     deleteConfirmTitle: 'Confirmar exclusão',
     deleteConfirmMessage: '{title}\nDuração: {duration}\nJogado: {playCount} vezes',
     deleteSuccess: "\"{title}\" excluída.",

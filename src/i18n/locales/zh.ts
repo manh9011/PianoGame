@@ -1050,6 +1050,8 @@ export const zh = {
     mxlDownloadSuccess: "MXL 已下载。",
     mxlDownloadFailed: "无法下载 MXL：{message}",
     renameSong: "重命名歌曲",
+    renameConfirmMessage: "是否保存新的曲目名称？\n{title}",
+    renameDiscard: "不保存",
     deleteConfirmTitle: '确认删除',
     deleteConfirmMessage: '{title}\n时长: {duration}\n游玩次数: {playCount}次',
     deleteSuccess: "已删除“{title}”。",

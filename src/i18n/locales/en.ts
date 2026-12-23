@@ -1043,6 +1043,8 @@ export const en = {
     mxlDownloadSuccess: 'MXL downloaded.',
     mxlDownloadFailed: 'Could not download MXL: {message}',
     renameSong: 'Rename song',
+    renameConfirmMessage: "Save the new song title?\n{title}",
+    renameDiscard: "Don't save",
     deleteConfirmTitle: 'Confirm deletion',
     deleteConfirmMessage: '{title}\nDuration: {duration}\nPlayed: {playCount} times',
     deleteSuccess: 'Deleted "{title}".',

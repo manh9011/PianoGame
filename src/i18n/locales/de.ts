@@ -1050,6 +1050,8 @@ export const de = {
     mxlDownloadSuccess: "MXL heruntergeladen.",
     mxlDownloadFailed: "MXL konnte nicht heruntergeladen werden: {message}",
     renameSong: "Song umbenennen",
+    renameConfirmMessage: "Möchtest du den neuen Songtitel speichern?\n{title}",
+    renameDiscard: "Nicht speichern",
     deleteConfirmTitle: 'Löschen bestätigen',
     deleteConfirmMessage: '{title}\nDauer: {duration}\nGespielt: {playCount} mal',
     deleteSuccess: "„{title}“ wurde gelöscht.",
