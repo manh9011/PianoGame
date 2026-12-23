@@ -29,6 +29,11 @@ export const TRACK_MODES: TrackMode[] = ['playedAutomatically', 'youPlay', 'play
 export const TANGO_COLORS = ['#ef2929', '#f57900', '#fce94f', '#8ae234', '#729fcf', '#ad7fa8', '#e9b96e']
 export const TRACK_SETTINGS_PALETTE = ['#729fcf', '#4e9a06', '#f57900', '#fce94f', '#ad7fa8', '#ef2929']
 export const TRACK_INVISIBLE_COLOR = 'transparent'
+
+export function isTrackVisible(track: Pick<TrackProperties, 'color' | 'mode'> | null | undefined): boolean {
+  if (!track) return true
+  return track.color !== TRACK_INVISIBLE_COLOR && track.mode !== 'playedButHidden'
+}
 export const TRACK_ROLE_COLORS = {
   left: '#729fcf',
   right: '#4e9a06',

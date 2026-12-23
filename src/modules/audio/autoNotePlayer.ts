@@ -1,7 +1,7 @@
 import type { MidiDeviceInfo } from '../midi/webMidi'
 import { isWebMidiSupported, requestMidiAccess, sendControlChange, sendNote, sendProgramChange } from '../midi/webMidi'
 import type { Hand, PlaySession, SessionNote } from '../game/playSession'
-import { getEffectiveTrackVolume, type TrackProperties } from '../game/trackProperties'
+import { getEffectiveTrackVolume, isTrackVisible, type TrackProperties } from '../game/trackProperties'
 import type { MusicOutputDeviceConfig } from '../../types/settings'
 import { isHiddenMidiOutputDevice } from '../settings/musicDevices'
 import { SimpleSynth } from './simpleSynth'
@@ -631,10 +631,57 @@ export class AutoNotePlayer {
     }
   }
 
+  private isTrackVisibleInSession(session: PlaySession, trackId: number): boolean {
+    const track = session.tracks.find(item => item.trackId === trackId)
+    return isTrackVisible(track)
+  }
+
+  private findLatestVisibleEntry(session: PlaySession, entries: ActivePitchEntry[]): ActivePitchEntry | undefined {
+    for (let index = entries.length - 1; index >= 0; index -= 1) {
+      if (this.isTrackVisibleInSession(session, entries[index].trackId)) return entries[index]
+    }
+    return undefined
+  }
+
+  refreshAutoActiveVisuals(session: PlaySession) {
+    let changed = false
+    for (const noteId of [...session.autoActiveNotes]) {
+      if (!this.activeByPitch.has(noteId)) {
+        session.autoActiveNotes.delete(noteId)
+        session.autoActiveNoteHands.delete(noteId)
+        session.autoActiveNoteTrackIds.delete(noteId)
+        changed = true
+      }
+    }
+    for (const [noteId, entries] of this.activeByPitch.entries()) {
+      const visible = this.findLatestVisibleEntry(session, entries)
+      if (!visible) {
+        if (session.autoActiveNotes.delete(noteId)) changed = true
+        if (session.autoActiveNoteHands.delete(noteId)) changed = true
+        if (session.autoActiveNoteTrackIds.delete(noteId)) changed = true
+      } else {
+        if (!session.autoActiveNotes.has(noteId)) {
+          session.autoActiveNotes.add(noteId)
+          changed = true
+        }
+        if (session.autoActiveNoteHands.get(noteId) !== visible.hand) {
+          session.autoActiveNoteHands.set(noteId, visible.hand)
+          changed = true
+        }
+        if (session.autoActiveNoteTrackIds.get(noteId) !== visible.trackId) {
+          session.autoActiveNoteTrackIds.set(noteId, visible.trackId)
+          changed = true
+        }
+      }
+    }
+    if (changed) session.keyboardVisualVersion += 1
+  }
+
   private addAutoActiveNote(session: PlaySession, id: string, noteId: number, hand: Hand, trackId: number) {
     const entries = this.activeByPitch.get(noteId) ?? []
     entries.push({ id, hand, trackId })
     this.activeByPitch.set(noteId, entries)
+    if (!this.isTrackVisibleInSession(session, trackId)) return
     session.autoActiveNotePressCounts.set(noteId, (session.autoActiveNotePressCounts.get(noteId) ?? 0) + 1)
     session.autoActiveNotes.add(noteId)
     session.autoActiveNoteHands.set(noteId, hand)
@@ -647,19 +694,27 @@ export class AutoNotePlayer {
     const entryIndex = entries.findIndex(entry => entry.id === id)
     if (entryIndex >= 0) entries.splice(entryIndex, 1)
     else entries.pop()
-    const current = entries[entries.length - 1]
-    if (!current) {
+    if (!entries.length) {
       this.activeByPitch.delete(noteId)
-      session.autoActiveNotes.delete(noteId)
+    } else {
+      this.activeByPitch.set(noteId, entries)
+    }
+    const current = this.findLatestVisibleEntry(session, entries)
+    if (!current) {
+      const wasActive = session.autoActiveNotes.delete(noteId)
       session.autoActiveNoteHands.delete(noteId)
       session.autoActiveNoteTrackIds.delete(noteId)
-      session.keyboardVisualVersion += 1
+      if (wasActive) session.keyboardVisualVersion += 1
       return
     }
-    this.activeByPitch.set(noteId, entries)
+    const changed =
+      !session.autoActiveNotes.has(noteId) ||
+      session.autoActiveNoteHands.get(noteId) !== current.hand ||
+      session.autoActiveNoteTrackIds.get(noteId) !== current.trackId
+    session.autoActiveNotes.add(noteId)
     session.autoActiveNoteHands.set(noteId, current.hand)
     session.autoActiveNoteTrackIds.set(noteId, current.trackId)
-    session.keyboardVisualVersion += 1
+    if (changed) session.keyboardVisualVersion += 1
   }
 
   private noteOn(note: SessionNote) {

@@ -6,7 +6,7 @@ import { useProfileStore } from '../src/stores/profileStore'
 import { useSettingsStore } from '../src/stores/settingsStore'
 import { AutoNotePlayer } from '../src/modules/audio/autoNotePlayer'
 import { createPlaySession, type HandSelection, type SessionNote } from '../src/modules/game/playSession'
-import { clampTrackVolume, createDefaultTrackProperties, getEffectiveTrackVolume, isTrackMuted, isTrackSounded } from '../src/modules/game/trackProperties'
+import { clampTrackVolume, createDefaultTrackProperties, getEffectiveTrackVolume, isTrackMuted, isTrackSounded, isTrackVisible, TRACK_INVISIBLE_COLOR } from '../src/modules/game/trackProperties'
 import { findPlayableWaitingNoteDueBy, isPlayableNote } from '../src/modules/game/hitDetection'
 import { MidiPlayerClock } from '../src/modules/midi/midiPlayerClock'
 
@@ -409,5 +409,140 @@ test('muting background track 0 in listen mode keeps unmuted tracks playing and 
     player.setTrackMuted(2, true)
     player.noteInput(64, true, { source: 'pointer' })
     assert.equal(inputCalls.length, 2)
+  })
+})
+
+test('invisible tracks (TRACK_INVISIBLE_COLOR) play audio without hijacking visible keyboard active state', () => {
+  const tracks = createDefaultTrackProperties([
+    { trackId: 0, role: 'background' },
+    { trackId: 1, role: 'right' },
+  ])
+  tracks[0].mode = 'playedAutomatically'
+  tracks[0].color = TRACK_INVISIBLE_COLOR
+  tracks[1].mode = 'playedAutomatically'
+
+  assert.equal(isTrackVisible(tracks[0]), false)
+  assert.equal(isTrackVisible(tracks[1]), true)
+
+  const notes: SessionNote[] = [
+    // Visible right-hand B3 starts at 0, ends at 800ms
+    makeNote({ id: 'vis-B', trackId: 1, hand: 'right', noteId: 59, start: 0, end: 800_000 }),
+    // Invisible background B3 overlaps later (100ms..1_200ms) — must NOT overwrite trackId 1
+    makeNote({ id: 'inv-B', trackId: 0, hand: 'unknown', noteId: 59, start: 100_000, end: 1_200_000 }),
+    // Standalone invisible C4 (0..500ms) — must play audio but never mark key active
+    makeNote({ id: 'inv-C', trackId: 0, hand: 'unknown', noteId: 60, start: 0, end: 500_000 }),
+  ]
+
+  const session = createPlaySession(notes, [], tracks, {
+    mode: 'listen',
+    handSelection: 'both',
+    speed: 100,
+    leadInDuration: 0,
+    zoomPercent: 100,
+    octaveShift: 0,
+    durationUs: 2_000_000,
+  })
+  session.setupComplete = true
+
+  const synthNoteOns: string[] = []
+  const autoPlayer = new AutoNotePlayer()
+  ;(autoPlayer as unknown as { usingSynth: boolean }).usingSynth = true
+  ;(autoPlayer as unknown as { synth: unknown }).synth = {
+    noteOn: async (key: string) => { synthNoteOns.push(key) },
+    noteOff: () => {},
+    allNotesOff: () => {},
+  }
+
+  // At 50ms: vis-B and inv-C are active
+  session.currentUs = 50_000
+  autoPlayer.tick(session)
+  assert.deepEqual(synthNoteOns, ['vis-B', 'inv-C'])
+  assert.equal(session.autoActiveNotes.has(59), true)
+  assert.equal(session.autoActiveNoteTrackIds.get(59), 1)
+  assert.equal(session.autoActiveNotePressCounts.get(59), 1)
+  assert.equal(session.autoActiveNotes.has(60), false)
+  assert.equal(session.autoActiveNoteTrackIds.has(60), false)
+
+  // At 200ms: inv-B starts on pitch 59 — audio plays, but visible track 1 keeps keyboard state and press count
+  session.currentUs = 200_000
+  autoPlayer.tick(session)
+  assert.deepEqual(synthNoteOns, ['vis-B', 'inv-C', 'inv-B'])
+  assert.equal(session.autoActiveNotes.has(59), true)
+  assert.equal(session.autoActiveNoteTrackIds.get(59), 1)
+  assert.equal(session.autoActiveNoteHands.get(59), 'right')
+  assert.equal(session.autoActiveNotePressCounts.get(59), 1)
+
+  // At 900ms: vis-B ends while inv-B still plays — pitch 59 clears from visible keyboard active state
+  session.currentUs = 900_000
+  autoPlayer.tick(session)
+  assert.equal(session.autoActiveNotes.has(59), false)
+  assert.equal(session.autoActiveNoteTrackIds.has(59), false)
+
+  // Toggling track 0 to a visible color while inv-B is still held reveals pitch 59 immediately
+  tracks[0].color = '#f57900'
+  autoPlayer.refreshAutoActiveVisuals(session)
+  assert.equal(session.autoActiveNotes.has(59), true)
+  assert.equal(session.autoActiveNoteTrackIds.get(59), 0)
+
+  // Toggling track 0 back to TRACK_INVISIBLE_COLOR hides pitch 59 again
+  tracks[0].color = TRACK_INVISIBLE_COLOR
+  autoPlayer.refreshAutoActiveVisuals(session)
+  assert.equal(session.autoActiveNotes.has(59), false)
+  assert.equal(session.autoActiveNoteTrackIds.has(59), false)
+})
+
+test('setTrackColor refreshes active keyboard visuals and listen input prefers visible tracks', () => {
+  withRafStub(() => {
+    setActivePinia(createPinia())
+    const player = usePlayerStore()
+    ;(player.inputSynth as unknown as Record<string, unknown>).noteOn = async () => {}
+    ;(player.inputSynth as unknown as Record<string, unknown>).noteOff = () => {}
+    ;(player.autoPlayer as unknown as { usingSynth: boolean }).usingSynth = true
+    ;(player.autoPlayer as unknown as { synth: unknown }).synth = {
+      noteOn: async () => {},
+      noteOff: () => {},
+      allNotesOff: () => {},
+    }
+
+    const tracks = createDefaultTrackProperties([
+      { trackId: 0, role: 'background' },
+      { trackId: 1, role: 'right' },
+    ])
+    tracks[0].mode = 'playedAutomatically'
+    tracks[0].color = TRACK_INVISIBLE_COLOR
+    tracks[1].mode = 'playedAutomatically'
+
+    const notes: SessionNote[] = [
+      makeNote({ id: 'inv-note', trackId: 0, hand: 'unknown', noteId: 62, start: 0, end: 1_000_000 }),
+      makeNote({ id: 'vis-note', trackId: 1, hand: 'right', noteId: 62, start: 0, end: 1_000_000 }),
+    ]
+    player.session = createPlaySession(notes, [], tracks, {
+      mode: 'listen',
+      handSelection: 'both',
+      speed: 100,
+      leadInDuration: 0,
+      zoomPercent: 100,
+      octaveShift: 0,
+      durationUs: 2_000_000,
+    })
+    player.session.setupComplete = true
+    player.session.currentUs = 100_000
+    player.autoPlayer.tick(player.session)
+
+    assert.equal(player.session.autoActiveNoteTrackIds.get(62), 1)
+
+    // Hide track 1 mid-hold -> pitch 62 should disappear from autoActiveNotes
+    player.setTrackColor(1, TRACK_INVISIBLE_COLOR)
+    assert.equal(player.session.autoActiveNotes.has(62), false)
+
+    // Restore track 1 color -> pitch 62 immediately reappears with track 1
+    player.setTrackColor(1, '#4e9a06')
+    assert.equal(player.session.autoActiveNotes.has(62), true)
+    assert.equal(player.session.autoActiveNoteTrackIds.get(62), 1)
+
+    // Manual input in listen mode chooses visible track 1 instead of invisible track 0
+    player.noteInput(64, true, { source: 'pointer' })
+    assert.equal(player.session.activeNoteTrackIds.get(64), 1)
+    player.noteInput(64, false, { source: 'pointer' })
   })
 })

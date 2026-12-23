@@ -9,7 +9,7 @@ import { scaleVelocity } from '../../modules/settings/musicDevices'
 import { drawReachedNoteLabel, notesStartingBetween } from '../../modules/render/pianoRollLayout'
 import { collectChordAtStart } from '../../modules/game/hitDetection'
 import { HAND_COLORS } from '../../modules/game/handAssignment'
-import { TRACK_INVISIBLE_COLOR } from '../../modules/game/trackProperties'
+import { isTrackVisible, TRACK_INVISIBLE_COLOR } from '../../modules/game/trackProperties'
 import { getKeyboardRange, getKeyboardViewport, isNoteInRange, type KeyboardRange } from '../../modules/render/keyboardRange'
 import { drawKeyboardHitLine, keyboardWhiteKeyTopOffset } from '../../modules/render/hitLineRenderer'
 import {
@@ -122,8 +122,19 @@ function trackForId(trackId: number | undefined) {
 }
 
 function isVisibleTrackId(trackId: number | undefined) {
-  const track = trackForId(trackId)
-  return !track || track.color !== TRACK_INVISIBLE_COLOR
+  return isTrackVisible(trackForId(trackId))
+}
+
+function visibleAutoTrackId(session: NonNullable<typeof player.session>, noteId: number) {
+  if (!session.autoActiveNotes.has(noteId)) return undefined
+  const trackId = session.autoActiveNoteTrackIds.get(noteId)
+  return isVisibleTrackId(trackId) ? trackId : undefined
+}
+
+function visibleInputTrackId(session: NonNullable<typeof player.session>, noteId: number) {
+  if (!session.activeNotes.has(noteId)) return undefined
+  const trackId = session.activeNoteTrackIds.get(noteId)
+  return isVisibleTrackId(trackId) ? trackId : undefined
 }
 
 let cachedFreePlayFrameTime = -1
@@ -140,7 +151,7 @@ function prepareFreePlayNotes(nowMs: number) {
     : (freePlay.viewUs ?? freePlay.recordingDurationUs)
     
   for (const track of freePlay.tracks) {
-    if (!track.notes.length) continue
+    if (!track.notes.length || track.color === TRACK_INVISIBLE_COLOR) continue
     const loopDurationUs = getFreePlayTrackLoopDurationUs(track, freePlay.bpm, freePlay.timeSignature)
     if (loopDurationUs <= 0) continue
     const localUs = track.loop ? nowUs % loopDurationUs : nowUs
@@ -256,11 +267,16 @@ function activeColor(noteId: number) {
   const session = player.session
   if (!session) return HAND_COLORS.unknown
   const timelineNote = timelineNoteFor(noteId) as { trackId: number; hand: Hand; color?: string } | null
-  if (timelineNote?.color) return timelineNote.color
-  const trackId = session.autoActiveNoteTrackIds.get(noteId) ?? session.activeNoteTrackIds.get(noteId) ?? timelineNote?.trackId
+  if (timelineNote?.color && timelineNote.color !== TRACK_INVISIBLE_COLOR) return timelineNote.color
+  const autoTrackId = visibleAutoTrackId(session, noteId)
+  const inputTrackId = visibleInputTrackId(session, noteId)
+  const trackId = autoTrackId ?? inputTrackId ?? timelineNote?.trackId
   const track = session.tracks.find(t => t.trackId === trackId)
-  if (track) return track.color
-  const hand = session.autoActiveNoteHands.get(noteId) ?? session.activeNoteHands.get(noteId) ?? timelineNote?.hand ?? 'unknown'
+  if (track && isTrackVisible(track)) return track.color
+  const hand = (autoTrackId !== undefined ? session.autoActiveNoteHands.get(noteId) : undefined)
+    ?? (inputTrackId !== undefined ? session.activeNoteHands.get(noteId) : undefined)
+    ?? timelineNote?.hand
+    ?? 'unknown'
   return HAND_COLORS[hand as Hand]
 }
 
@@ -290,12 +306,16 @@ function activeFingerLabel(noteId: number) {
   const candidates = playableNoteId === noteId
     ? byPitch?.get(noteId) ?? []
     : [...(byPitch?.get(noteId) ?? []), ...(byPitch?.get(playableNoteId) ?? [])]
-  const activeTrackId = session.autoActiveNoteTrackIds.get(noteId) ?? session.activeNoteTrackIds.get(noteId) ?? timelineNote?.trackId
-  const activeHand = session.autoActiveNoteHands.get(noteId) ?? session.activeNoteHands.get(noteId) ?? timelineNote?.hand
+  const autoTrackId = visibleAutoTrackId(session, noteId)
+  const inputTrackId = visibleInputTrackId(session, noteId)
+  const activeTrackId = autoTrackId ?? inputTrackId ?? timelineNote?.trackId
+  const activeHand = (autoTrackId !== undefined ? session.autoActiveNoteHands.get(noteId) : undefined)
+    ?? (inputTrackId !== undefined ? session.activeNoteHands.get(noteId) : undefined)
+    ?? timelineNote?.hand
   let best: { finger: number; score: number } | null = null
 
   for (const note of candidates) {
-    if (!note.finger) continue
+    if (!note.finger || !isVisibleTrackId(note.trackId)) continue
     const overlapsCurrentTime = note.start <= session.currentUs && note.end >= session.currentUs
     const distance = overlapsCurrentTime
       ? 0
@@ -805,8 +825,12 @@ function currentUpcomingPreviews(waitingNoteIds?: Set<number>): UpcomingKeyPrevi
   if (waitingNoteIds) {
     for (const noteId of waitingNoteIds) exclude.add(noteId)
   }
-  for (const noteId of session.activeNotes) exclude.add(noteId)
-  for (const noteId of session.autoActiveNotes) exclude.add(noteId)
+  for (const noteId of session.activeNotes) {
+    if (isVisibleTrackId(session.activeNoteTrackIds.get(noteId))) exclude.add(noteId)
+  }
+  for (const noteId of session.autoActiveNotes) {
+    if (isVisibleTrackId(session.autoActiveNoteTrackIds.get(noteId))) exclude.add(noteId)
+  }
 
   const windowUs = 3_250_000 / (session.zoomPercent / 100)
   return computeUpcomingKeyPreviews({
@@ -864,7 +888,7 @@ function collectFrameKeyOverlays(): {
   if (session.melodyWaitNoteId) {
     const chord = collectChordAtStart(session.notes, session.tracks, session.handSelection, session.currentUs, session)
     for (const note of chord) {
-      if (waitingNotes.has(note.noteId) || isKeyDisabled(note.noteId) || (settings.waitModeRolledChords && session.melodyWaitLatchedNoteIds.has(note.id))) continue
+      if (!isVisibleTrackId(note.trackId) || waitingNotes.has(note.noteId) || isKeyDisabled(note.noteId) || (settings.waitModeRolledChords && session.melodyWaitLatchedNoteIds.has(note.id))) continue
       const key = keyByNoteId.get(note.noteId)
       if (!key) continue
       const color = trackForId(note.trackId)?.color ?? HAND_COLORS[note.hand]

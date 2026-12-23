@@ -6,7 +6,7 @@ import { parseMidi } from '../modules/midi/midiParser'
 import { translateControlChanges, translateNotes } from '../modules/midi/midiNoteTranslator'
 import type { MidiBookmarkSource } from '../modules/midi/midiTypes'
 import { buildTempoMap, pulseToMicroseconds } from '../modules/midi/midiTempo'
-import { clampTrackVolume, createDefaultTrackProperties, DEFAULT_TRACK_VOLUME, getEffectiveTrackVolume, isTrackMuted, isTrackRoleComplete, resolveTrackModeForSession, roleToHandAssignment, roleToTrackMode, TRACK_ROLE_COLORS, type TrackMode, type TrackProperties, type TrackRole } from '../modules/game/trackProperties'
+import { clampTrackVolume, createDefaultTrackProperties, DEFAULT_TRACK_VOLUME, getEffectiveTrackVolume, isTrackMuted, isTrackRoleComplete, isTrackVisible, resolveTrackModeForSession, roleToHandAssignment, roleToTrackMode, TRACK_ROLE_COLORS, type TrackMode, type TrackProperties, type TrackRole } from '../modules/game/trackProperties'
 import { PLAY_MODE_CONFIGS, clampLeadInDuration, clampOctaveShift, clampZoomPercent, clampSpeed, createBackgroundScores, createPlaySession, type BackgroundScoreHand, type ConfigureSessionOptions, type FailureReason, type LoopState, type PlaySession, type SessionNote } from '../modules/game/playSession'
 import { getKeyboardRange } from '../modules/render/keyboardRange'
 import { getKeySignatureAccidentals } from '../modules/render/pianoLabels'
@@ -222,7 +222,9 @@ function resolveInputTrackForPlayback(session: PlaySession, hit: SessionNote | n
       return practicedTracks.find(track => !isTrackMuted(track)) ?? practicedTracks[0]
     }
   }
-  return session.tracks.find(track => !isTrackMuted(track)) ?? session.tracks[0]
+  return session.tracks.find(track => !isTrackMuted(track) && isTrackVisible(track))
+    ?? session.tracks.find(track => !isTrackMuted(track))
+    ?? session.tracks[0]
 }
 
 function updateTrack(session: PlaySession | null, trackId: number, updater: (track: TrackProperties) => void) {
@@ -1514,6 +1516,7 @@ export const usePlayerStore = defineStore('player', {
     setTrackMode(trackId: number, mode: TrackMode) {
       const session = this.session
       if (!session || !updateTrack(session, trackId, track => { track.mode = mode })) return
+      this.autoPlayer.refreshAutoActiveVisuals(session)
       this.reconcileMelodyWaitState(session)
       markKeyboardVisualChanged(session)
       persistSessionTrackSettings(this.song?.id, session)
@@ -1550,6 +1553,7 @@ export const usePlayerStore = defineStore('player', {
     setTrackColor(trackId: number, color: string) {
       const session = this.session
       if (!session || !updateTrack(session, trackId, track => { track.color = color })) return
+      this.autoPlayer.refreshAutoActiveVisuals(session)
       markKeyboardVisualChanged(session)
       persistSessionTrackSettings(this.song?.id, session)
     },
@@ -1580,6 +1584,7 @@ export const usePlayerStore = defineStore('player', {
       if (role === 'left' || role === 'right') track.color = TRACK_ROLE_COLORS[role]
       track.mode = resolveTrackModeForSession(track, session.mode)
       applyTrackRoleToNotes(session, trackId, role)
+      this.autoPlayer.refreshAutoActiveVisuals(session)
       markKeyboardVisualChanged(session)
       this.refreshKeyboardRange()
       session.needsTrackConfiguration = session.tracks.some(t => !isTrackRoleComplete(t))

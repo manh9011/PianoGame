@@ -5,6 +5,7 @@ import { FREE_PLAY_KEY_SIGNATURES, getFreePlayTrackLoopDurationUs, parseFreePlay
 import { usePlayerStore } from '../../stores/playerStore'
 import { useSettingsStore } from '../../stores/settingsStore'
 import { detectBestChord } from '../../modules/game/chordDetection'
+import { TRACK_INVISIBLE_COLOR } from '../../modules/game/trackProperties'
 import { createPianoKeys } from '../../modules/render/pianoGeometry'
 import { getNoteLabel, isBlackNote } from '../../modules/render/pianoLabels'
 import { drawStableFallingNoteSprite, paintFallingNoteDirect } from '../../modules/render/fallingNoteSprites'
@@ -58,7 +59,12 @@ function currentUs() {
 
 function visibleNotes(nowUs: number, viewStartUs: number): DrawableNote[] {
   const notes: DrawableNote[] = []
+  const hiddenTrackIds = new Set<number>()
   for (const track of freePlay.tracks) {
+    if (track.color === TRACK_INVISIBLE_COLOR) {
+      hiddenTrackIds.add(track.id)
+      continue
+    }
     if (!track.loop || !track.notes.length) {
       notes.push(...track.notes)
       continue
@@ -81,7 +87,9 @@ function visibleNotes(nowUs: number, viewStartUs: number): DrawableNote[] {
     }
   }
 
-  const activeNotes: DrawableNote[] = freePlay.activeCaptures.map((capture, index) => ({
+  const activeNotes: DrawableNote[] = freePlay.activeCaptures
+    .filter(capture => !hiddenTrackIds.has(capture.trackId))
+    .map((capture, index) => ({
     id: `active:${capture.noteId}:${index}:${capture.startUs}`,
     trackId: capture.trackId,
     noteId: capture.noteId,
