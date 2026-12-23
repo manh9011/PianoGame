@@ -40,6 +40,7 @@ export function createAudioBufferLike(channels: Float32Array[]): AudioBufferLike
 
 export function visibleTracks(request: RenderExportRequest) {
   return request.scene.tracks.filter(track =>
+    !track.muted &&
     track.mode !== 'notPlayed' &&
     track.mode !== 'playedButHidden' &&
     track.color !== 'transparent'

@@ -7,6 +7,7 @@ export type TrackRole = 'left' | 'right' | 'background'
 export interface TrackProperties {
   trackId: number
   mode: TrackMode
+  muted?: boolean
   color: string
   hitColor: string
   blackColor: string
@@ -17,6 +18,7 @@ export interface TrackProperties {
   defaultRole?: TrackRole
   defaultColor?: string
   defaultMode?: TrackMode
+  defaultMuted?: boolean
 }
 export interface TrackPropertyDefaults { trackId: number; instrumentProgram?: number; role?: TrackRole; percussion?: boolean }
 export const TRACK_MODES: TrackMode[] = ['playedAutomatically', 'youPlay', 'playedButHidden', 'notPlayed']
@@ -44,8 +46,15 @@ export function roleToTrackMode(role: TrackRole | undefined, playMode: PlayMode)
   return role === 'background' ? 'playedAutomatically' : 'youPlay'
 }
 
-export function isTrackSounded(mode: TrackMode): boolean {
-  return mode === 'playedAutomatically' || mode === 'youPlay'
+export function isTrackMuted(track?: Pick<TrackProperties, 'mode' | 'muted'> | null): boolean {
+  return !track || Boolean(track.muted) || track.mode === 'notPlayed'
+}
+
+export function isTrackSounded(trackOrMode: TrackMode | Pick<TrackProperties, 'mode' | 'muted'>): boolean {
+  if (typeof trackOrMode === 'string') {
+    return trackOrMode === 'playedAutomatically' || trackOrMode === 'youPlay'
+  }
+  return !trackOrMode.muted && (trackOrMode.mode === 'playedAutomatically' || trackOrMode.mode === 'youPlay')
 }
 
 export function resolveTrackModeForSession(track: TrackProperties, playMode: PlayMode): TrackMode {
@@ -90,6 +99,7 @@ export function createDefaultTrackProperties(trackIdsOrDefaults: Array<number | 
     return {
       trackId: defaults.trackId,
       mode: defaultMode,
+      muted: false,
       color: defaultColor,
       hitColor: '#ffffff',
       blackColor: '#2e3436',
@@ -100,6 +110,7 @@ export function createDefaultTrackProperties(trackIdsOrDefaults: Array<number | 
       defaultRole: role,
       defaultColor: defaultColor,
       defaultMode: defaultMode,
+      defaultMuted: false,
     }
   })
 }

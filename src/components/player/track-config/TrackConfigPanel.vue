@@ -2,7 +2,7 @@
 import { computed, ref } from 'vue'
 import { useI18n } from 'vue-i18n'
 import { usePlayerStore } from '../../../stores/playerStore'
-import { isTrackSounded, type TrackMode, type TrackRole } from '../../../modules/game/trackProperties'
+import { isTrackMuted, isTrackSounded, type TrackMode, type TrackRole } from '../../../modules/game/trackProperties'
 import { getInstrumentByProgram, getInstrumentImageUrl } from '../../../modules/audio/gmInstrumentCatalog'
 import ColorPickerDialog from '../dialogs/ColorPickerDialog.vue'
 import TrackInstrumentDialog from '../dialogs/TrackInstrumentDialog.vue'
@@ -34,6 +34,7 @@ interface TrackData {
   channel: number
   color: string
   mode: TrackMode
+  muted: boolean
   role?: TrackRole
   predominantHand: 'left' | 'right' | 'background'
 }
@@ -80,6 +81,7 @@ const tracksData = computed<TrackData[]>(() => {
       channel: trackNotes[0]?.channel ?? 0,
       color: track.color,
       mode: track.mode,
+      muted: isTrackMuted(track),
       role: track.role,
       predominantHand,
     }
@@ -184,16 +186,11 @@ function handleRoleSelect(role: TrackRole) {
 function toggleSound(trackId: number) {
   const track = player.session?.tracks.find(item => item.trackId === trackId)
   if (!track) return
-
-  if (track.mode === 'playedAutomatically' || track.mode === 'youPlay') {
-    player.setTrackMode(trackId, 'notPlayed')
-  } else {
-    player.setTrackMode(trackId, track.role === 'background' ? 'playedAutomatically' : 'youPlay')
-  }
+  player.setTrackMuted(trackId, !isTrackMuted(track))
 }
 
-function isSounded(mode: TrackMode) {
-  return isTrackSounded(mode)
+function isSounded(track: Pick<TrackData, 'mode' | 'muted'>) {
+  return isTrackSounded(track)
 }
 
 function createCustomGhost(event: DragEvent, text: string, iconHtml: string, color: string) {
@@ -249,7 +246,7 @@ function onDragStart(event: DragEvent, type: DragType, value: any, track: TrackD
       text = colorName(track.color)
       iconHtml = `<i class="fas fa-keyboard"></i>`
     } else if (type === 'mode') {
-      const sounded = isSounded(track.mode)
+      const sounded = isSounded(track)
       text = sounded ? t('trackSettings.sounded') : t('trackSettings.muted')
       iconHtml = `<i class="${sounded ? 'fas fa-volume-up' : 'fas fa-times'}"></i>`
     }
@@ -295,7 +292,8 @@ function handleDrop(event: DragEvent, targetTrackId: number) {
     } else if (type === 'color') {
       player.setTrackColor(targetTrackId, value)
     } else if (type === 'mode') {
-      player.setTrackMode(targetTrackId, value)
+      if (typeof value === 'boolean') player.setTrackMuted(targetTrackId, value)
+      else player.setTrackMode(targetTrackId, value)
     }
   } catch (e) {
     const program = parseInt(jsonStr, 10)
@@ -363,14 +361,14 @@ function handleDrop(event: DragEvent, targetTrackId: number) {
             <span class="keyboard-icon"><i class="fas fa-keyboard"></i></span>
             <span>{{ colorName(track.color) }}</span>
           </button>
-          <button class="control-btn" :class="{ muted: !isSounded(track.mode), danger: !isSounded(track.mode) }"
+          <button class="control-btn" :class="{ muted: !isSounded(track), danger: !isSounded(track) }"
             type="button"
             draggable="true"
-            @dragstart="(event) => onDragStart(event, 'mode', track.mode, track)"
+            @dragstart="(event) => onDragStart(event, 'mode', track.muted, track)"
             @dragend="onDragEnd"
             @click="toggleSound(track.trackId)">
-            <i :class="isSounded(track.mode) ? 'fas fa-volume-up' : 'fas fa-times'" />
-            <span>{{ isSounded(track.mode) ? t('trackSettings.sounded') : t('trackSettings.muted') }}</span>
+            <i :class="isSounded(track) ? 'fas fa-volume-up' : 'fas fa-times'" />
+            <span>{{ isSounded(track) ? t('trackSettings.sounded') : t('trackSettings.muted') }}</span>
           </button>
         </div>
       </section>

@@ -140,7 +140,7 @@ export class AutoNotePlayer {
 
   private shouldAutoPlayNote(session: PlaySession, trackLookup: Map<number, TrackProperties>, note: SessionNote): boolean {
     const track = trackLookup.get(note.trackId)
-    if (!track || track.mode === 'notPlayed' || track.mode === 'playedButHidden') return false
+    if (!track || track.muted || track.mode === 'notPlayed' || track.mode === 'playedButHidden') return false
     if (session.mode === 'listen') return true
     if (track.mode === 'playedAutomatically') return true
     if (track.mode === 'youPlay' && !isNoteInKeyboardRange(note, session)) return true
@@ -175,7 +175,7 @@ export class AutoNotePlayer {
       session.mode,
       session.handSelection,
       session.keyboardRange ? `${session.keyboardRange.lowNote}:${session.keyboardRange.highNote}` : '',
-      session.tracks.map(track => `${track.trackId}:${track.mode}`).join('|'),
+      session.tracks.map(track => `${track.trackId}:${track.mode}:${track.muted ? 1 : 0}`).join('|'),
     ].join('|')
     let state = this.sessionState
     if (!state || state.session !== session || state.notes !== session.notes || state.key !== autoKey || state.lastUs > session.currentUs) {
@@ -287,6 +287,19 @@ export class AutoNotePlayer {
       }
     }
     this.clearKeyLights()
+  }
+
+  stopNotesForTrack(trackId: number, session?: PlaySession | null) {
+    if (session) this.currentSession = session
+    for (const note of [...this.active.values()]) {
+      if (note.trackId !== trackId) continue
+      if (session) {
+        this.syncNote(session, note, false)
+      } else {
+        this.active.delete(note.id)
+        this.noteOff(note)
+      }
+    }
   }
 
   allNotesOff(session?: PlaySession | null) {

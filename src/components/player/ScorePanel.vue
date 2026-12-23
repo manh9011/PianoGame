@@ -4,6 +4,7 @@ import { useI18n } from 'vue-i18n'
 import { usePlayerStore } from '../../stores/playerStore'
 import { displayPoints, resolveComboBonus } from '../../modules/game/scoring'
 import { isPlayableNote } from '../../modules/game/hitDetection'
+import { isTrackSounded } from '../../modules/game/trackProperties'
 const { t } = useI18n()
 const player = usePlayerStore()
 
@@ -13,7 +14,7 @@ const countedListenNotes = computed(() => {
   if (!session) return []
   const soundedTrackIds = new Set(
     session.tracks
-      .filter(track => track.mode !== 'notPlayed' && track.mode !== 'playedButHidden')
+      .filter(track => isTrackSounded(track))
       .map(track => track.trackId)
   )
   return session.notes.filter(note => soundedTrackIds.has(note.trackId))

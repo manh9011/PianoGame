@@ -20,6 +20,7 @@ export interface RecordRenderableNote {
 export interface RecordRenderableTrack {
   trackId: number
   mode: TrackMode
+  muted?: boolean
   color: string
   hitColor: string
   blackColor: string
@@ -134,6 +135,7 @@ export function createRecordRenderScene(session: PlaySession, title: string): Re
     tracks: session.tracks.map(track => ({
       trackId: track.trackId,
       mode: track.mode,
+      muted: Boolean(track.muted),
       color: track.color,
       hitColor: track.hitColor,
       blackColor: track.blackColor,

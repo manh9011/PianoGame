@@ -6,7 +6,7 @@ import { parseMidi } from '../modules/midi/midiParser'
 import { translateControlChanges, translateNotes } from '../modules/midi/midiNoteTranslator'
 import type { MidiBookmarkSource } from '../modules/midi/midiTypes'
 import { buildTempoMap, pulseToMicroseconds } from '../modules/midi/midiTempo'
-import { createDefaultTrackProperties, isTrackRoleComplete, resolveTrackModeForSession, roleToHandAssignment, TRACK_ROLE_COLORS, type TrackMode, type TrackProperties, type TrackRole } from '../modules/game/trackProperties'
+import { createDefaultTrackProperties, isTrackMuted, isTrackRoleComplete, resolveTrackModeForSession, roleToHandAssignment, roleToTrackMode, TRACK_ROLE_COLORS, type TrackMode, type TrackProperties, type TrackRole } from '../modules/game/trackProperties'
 import { PLAY_MODE_CONFIGS, clampLeadInDuration, clampOctaveShift, clampZoomPercent, clampSpeed, createBackgroundScores, createPlaySession, type BackgroundScoreHand, type ConfigureSessionOptions, type FailureReason, type LoopState, type PlaySession, type SessionNote } from '../modules/game/playSession'
 import { getKeyboardRange } from '../modules/render/keyboardRange'
 import { getKeySignatureAccidentals } from '../modules/render/pianoLabels'
@@ -160,6 +160,7 @@ function persistSessionTrackSettings(songId: string | undefined, session: PlaySe
   useProfileStore().saveTrackSettings(songId, session.tracks.map(track => ({
     trackId: track.trackId,
     mode: track.mode,
+    muted: Boolean(track.muted),
     color: track.color,
     hitColor: track.hitColor,
     blackColor: track.blackColor,
@@ -176,9 +177,14 @@ function restoreSavedTrackSettings(songId: string, session: PlaySession) {
   session.tracks = session.tracks.map(track => {
     const savedTrack = byTrackId.get(track.trackId)
     if (!savedTrack) return track
+    const legacyMuted = savedTrack.muted === undefined && savedTrack.mode === 'notPlayed'
+    const role = savedTrack.role ?? track.role
+    const mode = legacyMuted ? roleToTrackMode(role, 'listen') : savedTrack.mode
+    const muted = legacyMuted ? true : Boolean(savedTrack.muted)
     return {
       ...track,
-      mode: savedTrack.mode,
+      mode,
+      muted,
       color: savedTrack.color,
       hitColor: savedTrack.hitColor ?? track.hitColor,
       blackColor: savedTrack.blackColor ?? track.blackColor,
@@ -189,6 +195,21 @@ function restoreSavedTrackSettings(songId: string, session: PlaySession) {
   })
   for (const track of session.tracks) applyTrackRoleToNotes(session, track.trackId, track.role)
   session.needsTrackConfiguration = session.tracks.some(track => !isTrackRoleComplete(track))
+}
+
+function resolveInputTrackForPlayback(session: PlaySession, hit: SessionNote | null, explicitTrackId?: number): TrackProperties | undefined {
+  if (hit) return session.tracks.find(track => track.trackId === hit.trackId)
+  if (explicitTrackId != null) return session.tracks.find(track => track.trackId === explicitTrackId)
+  if (session.mode !== 'listen') {
+    const practicedTracks = session.tracks.filter(track =>
+      track.mode === 'youPlay' &&
+      (session.handSelection === 'both' || track.role === session.handSelection || track.handAssignment === session.handSelection)
+    )
+    if (practicedTracks.length) {
+      return practicedTracks.find(track => !isTrackMuted(track)) ?? practicedTracks[0]
+    }
+  }
+  return session.tracks[0]
 }
 
 function updateTrack(session: PlaySession | null, trackId: number, updater: (track: TrackProperties) => void) {
@@ -1472,6 +1493,18 @@ export const usePlayerStore = defineStore('player', {
       markKeyboardVisualChanged(session)
       persistSessionTrackSettings(this.song?.id, session)
     },
+    setTrackMuted(trackId: number, muted: boolean) {
+      const session = this.session
+      if (!session || !updateTrack(session, trackId, track => {
+        track.muted = muted
+        if (!muted && track.mode === 'notPlayed') {
+          track.mode = roleToTrackMode(track.role, session.mode)
+        }
+      })) return
+      if (muted) this.autoPlayer.stopNotesForTrack(trackId, session)
+      markKeyboardVisualChanged(session)
+      persistSessionTrackSettings(this.song?.id, session)
+    },
     setTrackColor(trackId: number, color: string) {
       const session = this.session
       if (!session || !updateTrack(session, trackId, track => { track.color = color })) return
@@ -1548,7 +1581,7 @@ export const usePlayerStore = defineStore('player', {
 
       const firstStartUs = Math.min(...notes.map(note => note.start))
       const lastEndUs = Math.max(...notes.map(note => note.end))
-      const previewTrack = { ...track, mode: 'playedAutomatically' as TrackMode }
+      const previewTrack = { ...track, mode: 'playedAutomatically' as TrackMode, muted: false }
       const previewSession = createPlaySession(notes, [], [previewTrack], {
         mode: 'listen',
         handSelection: 'both',
@@ -1636,12 +1669,15 @@ export const usePlayerStore = defineStore('player', {
         session.activeNoteTrackIds.set(noteId, inputTrackId)
       }
       markKeyboardVisualChanged(session)
-      const activeTrackId = hit?.trackId ?? inputTrackId
-      if (source !== 'midi' && this.autoPlayer.isUsingMidiOutput()) {
-        const trackProgram = session.tracks.find(track => track.trackId === activeTrackId)?.instrumentProgram ?? 0
-        this.autoPlayer.noteOnVoice(inputVoiceId, noteId, velocity, trackProgram, hit?.channel ?? 0)
-      } else {
-        void this.inputSynth.noteOn(String(noteId), noteId, velocity, getTrackSoundfont(session, activeTrackId))
+      const activeTrack = resolveInputTrackForPlayback(session, hit, options.trackId)
+      const activeTrackId = activeTrack?.trackId ?? inputTrackId
+      if (!isTrackMuted(activeTrack)) {
+        if (source !== 'midi' && this.autoPlayer.isUsingMidiOutput()) {
+          const trackProgram = activeTrack?.instrumentProgram ?? 0
+          this.autoPlayer.noteOnVoice(inputVoiceId, noteId, velocity, trackProgram, hit?.channel ?? 0)
+        } else {
+          void this.inputSynth.noteOn(String(noteId), noteId, velocity, getTrackSoundfont(session, activeTrackId))
+        }
       }
       emitNoteInput({ noteId, on, velocity, source, atMs })
       if (session.mode === 'listen') return

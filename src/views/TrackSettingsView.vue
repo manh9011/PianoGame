@@ -107,7 +107,8 @@ function handleDropAll(event: DragEvent) {
       } else if (type === 'color') {
         player.setTrackColor(track.trackId, val)
       } else if (type === 'mode') {
-        player.setTrackMode(track.trackId, val)
+        if (typeof val === 'boolean') player.setTrackMuted(track.trackId, val)
+        else player.setTrackMode(track.trackId, val)
       }
     }
   })
@@ -128,8 +129,11 @@ function handleDropReset(event: DragEvent) {
       player.setTrackRole(trackId, track.defaultRole)
     } else if (type === 'color' && track.defaultColor !== undefined) {
       player.setTrackColor(trackId, track.defaultColor)
-    } else if (type === 'mode' && track.defaultMode !== undefined) {
-      player.setTrackMode(trackId, track.defaultMode)
+    } else if (type === 'mode') {
+      player.setTrackMuted(trackId, track.defaultMuted ?? false)
+      if (track.defaultMode !== undefined) {
+        player.setTrackMode(trackId, track.defaultMode)
+      }
     }
   }
   handleDragEnd()

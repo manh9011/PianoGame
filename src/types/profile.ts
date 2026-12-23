@@ -62,6 +62,7 @@ export interface StoredSongFingering {
 export interface StoredTrackProperties {
   trackId: number
   mode: TrackMode
+  muted?: boolean
   color: string
   hitColor?: string
   blackColor?: string
