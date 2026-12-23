@@ -1,4 +1,4 @@
-import type { FingerBadgeShape, FloatingControllerLayout, KeyIndicatorShape, KeyOpacityPreviewMode, UserSettings } from '../../types/settings'
+import type { FingerBadgeShape, FloatingControllerLayout, KeyIndicatorShape, KeyOpacityPreviewMode, SheetMusicNoteLabelMode, UserSettings } from '../../types/settings'
 import { detectLocaleFromNavigator, isSupportedLocale } from '../../i18n'
 import { STORAGE_KEYS } from './storageKeys'
 import { get, put } from '../storage/indexedDb'
@@ -62,6 +62,8 @@ export const defaultSettings: UserSettings = {
   sheetMusicZoomPercent: 100,
   sheetMusicOnly: false,
   hideKeyboardInSheetOnly: false,
+  showSheetMusicNoteLabels: false,
+  sheetMusicNoteLabelMode: 'auto',
   showKaraokeSub: true,
   showMyBookmarks: true,
   showMetadataBookmarks: true,
@@ -141,6 +143,10 @@ function normalizeFloatingControllerLayout(value: unknown): FloatingControllerLa
   return value === 'horizontal' ? 'horizontal' : 'grid'
 }
 
+function normalizeSheetMusicNoteLabelMode(value: unknown): SheetMusicNoteLabelMode {
+  return value === 'english' || value === 'solfege' || value === 'scale-number' ? value : 'auto'
+}
+
 function normalizeSettings(value?: Partial<UserSettings> | null): UserSettings {
   const locale = isSupportedLocale(value?.locale) ? value.locale : detectLocaleFromNavigator()
   const shortcuts = normalizeShortcuts(value?.shortcuts)
@@ -180,6 +186,8 @@ function normalizeSettings(value?: Partial<UserSettings> | null): UserSettings {
     showKeyBadgeLabels: value?.showKeyBadgeLabels ?? defaultSettings.showKeyBadgeLabels,
     showKeyTintLabels: Boolean(value?.showKeyTintLabels),
     directFingerEdit: value?.directFingerEdit ?? defaultSettings.directFingerEdit,
+    showSheetMusicNoteLabels: Boolean(value?.showSheetMusicNoteLabels),
+    sheetMusicNoteLabelMode: normalizeSheetMusicNoteLabelMode(value?.sheetMusicNoteLabelMode),
     floatingPlaybackController: Boolean(value?.floatingPlaybackController),
     floatingControllerX: clampFloatingRatio(value?.floatingControllerX, defaultSettings.floatingControllerX),
     floatingControllerY: clampFloatingRatio(value?.floatingControllerY, defaultSettings.floatingControllerY),

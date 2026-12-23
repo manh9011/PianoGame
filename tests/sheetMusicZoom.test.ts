@@ -39,8 +39,9 @@ test('sheet resize handle is keyboard accessible and separate from sheet gesture
 
 test('sheet resize derives zoom directly from scoreContentHeight without stale manual height', () => {
   assert.doesNotMatch(source, /manualPanelHeight/)
-  assert.match(source, /\(\(height - 4\) \/ scoreContentHeight\.value\) \* 100/)
-  assert.match(source, /if \(scoreContentHeight\.value <= 0\) return/)
+  assert.match(source, /const effectiveHeight = totalScoreHeight\.value \|\| scoreContentHeight\.value/)
+  assert.match(source, /\(\(height - 4\) \/ effectiveHeight\) \* 100/)
+  assert.match(source, /if \(effectiveHeight <= 0\) return/)
 })
 
 test('sheet zoom reuses the rendered SVG and its original geometry', () => {

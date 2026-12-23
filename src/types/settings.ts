@@ -34,6 +34,7 @@ export type KeyIndicatorShape = 'circle' | 'square'
 export type FingerBadgeShape = 'auto' | 'circle' | 'square'
 export type KeyOpacityPreviewMode = 'distance' | 'arpeggio'
 export type FloatingControllerLayout = 'grid' | 'horizontal'
+export type SheetMusicNoteLabelMode = 'auto' | 'english' | 'solfege' | 'scale-number'
 
 export interface UserSettings {
   locale: SupportedLocale
@@ -76,6 +77,8 @@ export interface UserSettings {
   sheetMusicZoomPercent: number
   sheetMusicOnly: boolean
   hideKeyboardInSheetOnly: boolean
+  showSheetMusicNoteLabels: boolean
+  sheetMusicNoteLabelMode: SheetMusicNoteLabelMode
   showKaraokeSub: boolean
   showMyBookmarks: boolean
   showMetadataBookmarks: boolean

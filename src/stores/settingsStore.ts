@@ -2,7 +2,7 @@ import { acceptHMRUpdate, defineStore } from 'pinia'
 import type { SupportedLocale } from '../i18n'
 import { setI18nLocale } from '../i18n'
 import { parseCustomNoteNames } from '../modules/render/pianoLabels'
-import type { FingerBadgeShape, FloatingControllerLayout, KeyIndicatorShape, KeyOpacityPreviewMode, LabelMode, KeyboardRange, KeyboardRangeMode, RecordVideoOrientation, RecordVideoSize, UserSettings } from '../types/settings'
+import type { FingerBadgeShape, FloatingControllerLayout, KeyIndicatorShape, KeyOpacityPreviewMode, LabelMode, KeyboardRange, KeyboardRangeMode, RecordVideoOrientation, RecordVideoSize, SheetMusicNoteLabelMode, UserSettings } from '../types/settings'
 import { loadSettings, saveSettings, defaultSettings } from '../modules/settings/userSettings'
 import { clampLeadInDuration, clampOctaveShift, clampZoomPercent, clampSpeed } from '../modules/game/playSession'
 import { persistQueue } from '../modules/storage/indexedDb'
@@ -185,6 +185,8 @@ export const useSettingsStore = defineStore('settings', {
       this.persist()
     },
     setHideKeyboardInSheetOnly(v: boolean) { this.hideKeyboardInSheetOnly = v; this.persist() },
+    setShowSheetMusicNoteLabels(v: boolean) { this.showSheetMusicNoteLabels = v; this.persist() },
+    setSheetMusicNoteLabelMode(mode: SheetMusicNoteLabelMode) { this.sheetMusicNoteLabelMode = mode; this.persist() },
     setWaitModeRolledChords(v: boolean) { this.waitModeRolledChords = v; this.persist() },
     setFloatingPlaybackController(enabled: boolean) {
       this.floatingPlaybackController = enabled
