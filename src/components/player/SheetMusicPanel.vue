@@ -7,7 +7,8 @@ import { getTempoPointAtMicroseconds, microsecondsPerQuarterToBpm } from '../../
 import { normalizeWheelDeltaY } from '../../modules/render/pianoRollLayout'
 import { base64ToBuffer, loadSongCompressedMusicXmlData, loadSongMidiData, loadSongMusicXmlData } from '../../modules/library/songLibrary'
 import { generateSheetMusic } from '../../modules/sheet/sheetMusicClient'
-import { layoutSheetNoteLabels, type ExtractedSheetNote } from '../../modules/sheet/sheetNoteLabels'
+import { decompressMxlBase64 } from '../../modules/musicxml/musicXmlLyrics'
+import { rewriteMusicXmlWithNoteLabels } from '../../modules/sheet/sheetNoteLabels'
 import { loadVerovio } from '../../modules/sheet/verovioLoader'
 import { getSheetTrackIds, getSheetTrackSelectionKey } from '../../modules/game/trackProperties'
 import { SheetMusicError, toSheetMusicError } from '../../modules/sheet/sheetTypes'
@@ -36,29 +37,11 @@ const errorFallback = ref('')
 const scoreContentWidth = ref(0)
 const scoreContentHeight = ref(0)
 const sheetViewportHeight = ref(0)
-const extractedSheetNotes = ref<ExtractedSheetNote[]>([])
-const sheetNoteLabelsLayout = computed(() => {
-  if (!settings.showSheetMusicNoteLabels || !extractedSheetNotes.value.length || scoreContentHeight.value <= 0) {
-    return { labels: [], padTop: 0, padBottom: 0 }
-  }
-  return layoutSheetNoteLabels(
-    extractedSheetNotes.value,
-    settings.sheetMusicNoteLabelMode,
-    scoreContentHeight.value,
-    {
-      customNamesText: settings.customNoteNamesText,
-      customNamesEnabled: settings.customNoteNamesEnabled,
-    },
-  )
-})
-const totalScoreHeight = computed(() => scoreContentHeight.value
-  ? scoreContentHeight.value + sheetNoteLabelsLayout.value.padTop + sheetNoteLabelsLayout.value.padBottom
-  : 0)
 const previewZoom = ref<number | null>(null)
 const sheetZoom = computed(() => previewZoom.value ?? settings.sheetMusicZoomPercent)
 const sheetScale = computed(() => sheetZoom.value / 100)
-const panelHeight = computed(() => Math.max(128, Math.ceil(totalScoreHeight.value * sheetScale.value + 4)))
-const scoreTop = computed(() => props.expanded ? Math.max(0, (sheetViewportHeight.value - totalScoreHeight.value * sheetScale.value) / 2) : 0)
+const panelHeight = computed(() => Math.max(128, Math.ceil(scoreContentHeight.value * sheetScale.value + 4)))
+const scoreTop = computed(() => props.expanded ? Math.max(0, (sheetViewportHeight.value - scoreContentHeight.value * sheetScale.value) / 2) : 0)
 const viewportHeight = ref(window.innerHeight)
 const maxPanelHeight = computed(() => Math.max(128, Math.floor(viewportHeight.value * 0.56)))
 const displayedPanelHeight = computed(() => Math.min(maxPanelHeight.value, Math.max(128, panelHeight.value)))
@@ -66,10 +49,9 @@ let resizePointerId: number | null = null
 let resizePointerStartY = 0
 let resizeStartHeight = 128
 function setResizePreview(targetHeight: number) {
-  const effectiveHeight = totalScoreHeight.value || scoreContentHeight.value
-  if (effectiveHeight <= 0) return
+  if (scoreContentHeight.value <= 0) return
   const height = Math.min(maxPanelHeight.value, Math.max(128, targetHeight))
-  const zoom = Math.min(220, Math.max(70, Math.round(((height - 4) / effectiveHeight) * 100)))
+  const zoom = Math.min(220, Math.max(70, Math.round(((height - 4) / scoreContentHeight.value) * 100)))
   previewZoom.value = zoom
 }
 const resizeMove = (event: PointerEvent) => {
@@ -175,6 +157,7 @@ function updateStaffHeader(x: number) {
 }
 
 let toolkit: Awaited<ReturnType<typeof loadVerovio>>['toolkit']['prototype'] | null = null
+let loadedArtifact: SheetMusicArtifact | null = null
 let requestToken = 0
 let hasEmittedReadyForLoad = false
 let animationFrame = 0
@@ -353,82 +336,6 @@ function updateViewportHeight() {
   viewportHeight.value = window.innerHeight
 }
 
-function extractSheetNotes() {
-  const svg = scoreSvgElement
-  if (!svg) {
-    extractedSheetNotes.value = []
-    return
-  }
-  const origin = svg.getBoundingClientRect()
-  if (!origin.width || !origin.height) {
-    extractedSheetNotes.value = []
-    return
-  }
-  const scale = sheetScale.value
-  const collected: ExtractedSheetNote[] = []
-  const measures = svg.querySelectorAll('.measure')
-  for (const measure of measures) {
-    const staves = Array.from(measure.querySelectorAll('.staff'))
-    const staffCount = staves.length
-    staves.forEach((staff, staffIndex) => {
-      const staffLinesEls = Array.from(staff.querySelectorAll(':scope > path'))
-      let staffTop = Infinity
-      let staffBottom = -Infinity
-      for (const line of staffLinesEls) {
-        const lineRect = line.getBoundingClientRect()
-        staffTop = Math.min(staffTop, (lineRect.top - origin.top) / scale)
-        staffBottom = Math.max(staffBottom, (lineRect.bottom - origin.top) / scale)
-      }
-      if (!Number.isFinite(staffTop) || !Number.isFinite(staffBottom)) {
-        const staffRect = staff.getBoundingClientRect()
-        staffTop = (staffRect.top - origin.top) / scale
-        staffBottom = (staffRect.bottom - origin.top) / scale
-      }
-      const noteElements = staff.querySelectorAll<SVGGElement>('.note')
-      for (const noteEl of noteElements) {
-        const noteId = noteEl.id
-        if (!noteId) continue
-        const attrs = toolkit?.getElementAttr?.(noteId) ?? null
-        const pname = noteEl.getAttribute('data-pname') ?? attrs?.pname ?? ''
-        const octRaw = noteEl.getAttribute('data-oct') ?? attrs?.oct
-        const oct = octRaw !== undefined && octRaw !== null ? Number(octRaw) : Number.NaN
-        if (!pname || !Number.isFinite(oct)) continue
-        const accid = noteEl.getAttribute('data-accid') ?? attrs?.accid ?? null
-        const accidGes = noteEl.getAttribute('data-accid.ges') ?? attrs?.['accid.ges'] ?? null
-        const tie = (noteEl.getAttribute('data-tie') ?? attrs?.tie ?? '').trim().toLowerCase()
-        const head = noteEl.querySelector('.notehead') ?? noteEl
-        const rect = head.getBoundingClientRect()
-        if (!rect.width && !rect.height) continue
-        let midiPitch: number | undefined
-        try {
-          const midiValues = toolkit?.getMIDIValuesForElement?.(noteId)
-          if (midiValues && Number.isFinite(midiValues.pitch)) midiPitch = Number(midiValues.pitch)
-        } catch {
-          midiPitch = undefined
-        }
-        collected.push({
-          id: noteId,
-          staffIndex,
-          staffCount,
-          chordId: noteEl.closest('.chord')?.id || null,
-          x: ((rect.left + rect.right) / 2 - origin.left) / scale,
-          yTop: (rect.top - origin.top) / scale,
-          yBottom: (rect.bottom - origin.top) / scale,
-          staffTop,
-          staffBottom,
-          pname,
-          oct,
-          accid,
-          accidGes,
-          midiPitch,
-          isTieContinuation: tie === 't' || tie === 'm',
-        })
-      }
-    })
-  }
-  extractedSheetNotes.value = collected
-}
-
 function measureScore() {
   if (!scoreSvgElement || scoreContentWidth.value) return
   const rect = scoreSvgElement.getBoundingClientRect()
@@ -436,7 +343,6 @@ function measureScore() {
   scoreContentWidth.value = rect.width / sheetScale.value
   scoreContentHeight.value = rect.height / sheetScale.value
   indexStaffHeaders()
-  extractSheetNotes()
 }
 
 function updateSheetFollow(force = false, allowDuringDrag = false) {
@@ -603,6 +509,7 @@ function stopPlaybackLoop() {
 }
 
 function verovioOptions() {
+  const showLabels = settings.showSheetMusicNoteLabels
   return {
     pageHeight: 800,
     pageWidth: 60000,
@@ -611,11 +518,15 @@ function verovioOptions() {
     header: 'none',
     footer: 'none',
     adjustPageHeight: true,
-    pageMarginTop: 10,
-    pageMarginBottom: 10,
+    pageMarginTop: showLabels ? 20 : 10,
+    pageMarginBottom: showLabels ? 20 : 10,
     pageMarginLeft: 100,
     pageMarginRight: 100,
-    svgAdditionalAttribute: ['note@pname', 'note@oct', 'note@accid', 'note@accid.ges', 'note@tie'],
+    ...(showLabels ? {
+      fingeringScale: 0.72,
+      spacingLinear: 0.34,
+      spacingStaff: 14,
+    } : {}),
   }
 }
 
@@ -646,14 +557,45 @@ async function applySvgRender(token: number) {
 }
 
 async function renderArtifact(nextArtifact: SheetMusicArtifact, token: number) {
+  loadedArtifact = nextArtifact
   status.value = { stage: 'rendering', message: 'sheetMusic.progress.renderingVerovio', code: 'renderingVerovio' }
   const verovio = await loadVerovio()
   if (token !== requestToken) return
 
+  scoreSvgElement = null
+  symbolColumns = []
+  headerSymbols.value = []
+  headerWidth.value = 0
+  firstHeaderEnd.value = 0
+  scoreContentWidth.value = 0
+  scoreContentHeight.value = 0
+  staffLines.value = []
+  lineEnd.value = 0
+  resetFollowState()
+
   toolkit = new verovio.toolkit()
   toolkit.setOptions(verovioOptions())
-  if (nextArtifact.compressedMusicXmlData) toolkit.loadZipDataBase64(nextArtifact.compressedMusicXmlData)
-  else toolkit.loadData(nextArtifact.musicXml)
+  if (settings.showSheetMusicNoteLabels) {
+    let xml = nextArtifact.musicXml
+    if (!xml && nextArtifact.compressedMusicXmlData) {
+      xml = (await decompressMxlBase64(nextArtifact.compressedMusicXmlData)) ?? ''
+      if (token !== requestToken) return
+      if (xml) nextArtifact.musicXml = xml
+    }
+    if (xml) {
+      const labeledXml = rewriteMusicXmlWithNoteLabels(xml, settings.sheetMusicNoteLabelMode, {
+        customNamesEnabled: settings.customNoteNamesEnabled,
+        customNamesText: settings.customNoteNamesText,
+      })
+      toolkit.loadData(labeledXml)
+    } else if (nextArtifact.compressedMusicXmlData) {
+      toolkit.loadZipDataBase64(nextArtifact.compressedMusicXmlData)
+    }
+  } else if (nextArtifact.compressedMusicXmlData) {
+    toolkit.loadZipDataBase64(nextArtifact.compressedMusicXmlData)
+  } else {
+    toolkit.loadData(nextArtifact.musicXml)
+  }
   toolkit.renderToMIDI()
   svgMarkup.value = toolkit.renderToSVG(1, {})
   status.value = { stage: 'ready', message: 'sheetMusic.progress.ready', code: 'ready' }
@@ -679,10 +621,10 @@ async function loadSheet() {
   firstHeaderEnd.value = 0
   scoreContentWidth.value = 0
   scoreContentHeight.value = 0
-  extractedSheetNotes.value = []
   staffLines.value = []
   lineEnd.value = 0
   toolkit = null
+  loadedArtifact = null
   resetFollowState()
   status.value = { stage: 'building-model', message: 'sheetMusic.progress.loadingMidiData', code: 'loadingMidiData' }
 
@@ -731,6 +673,19 @@ watch(() => player.session?.currentUs ?? 0, (currentUs, previousUs) => {
 })
 
 watch([sheetScale, () => settings.sheetMusicCentered, () => props.expanded, scoreContentWidth], () => updateSheetFollow(true), { flush: 'post' })
+
+watch(
+  () => [
+    settings.showSheetMusicNoteLabels,
+    settings.sheetMusicNoteLabelMode,
+    settings.customNoteNamesEnabled,
+    settings.customNoteNamesText,
+  ],
+  () => {
+    if (!loadedArtifact || loading.value || hasError.value) return
+    void renderArtifact(loadedArtifact, ++requestToken)
+  },
+)
 
 onMounted(() => {
   window.addEventListener('resize', updateViewportHeight)
@@ -822,35 +777,17 @@ onBeforeUnmount(() => {
       </div>
       <div v-else class="sheet-stage" dir="ltr" :style="{
         width: scoreContentWidth ? `${scoreContentWidth * sheetScale}px` : undefined,
-        height: totalScoreHeight ? `${totalScoreHeight * sheetScale}px` : undefined,
+        height: scoreContentHeight ? `${scoreContentHeight * sheetScale}px` : undefined,
         clipPath: `inset(0 0 0 ${firstHeaderEnd * sheetScale}px)`,
         marginLeft: settings.sheetMusicCentered ? '0' : `${(headerWidth - firstHeaderEnd) * sheetScale}px`,
       }">
         <div
           ref="stageRef"
           class="sheet-score"
-          :style="{
-            transform: `scale(${sheetScale})`,
-            paddingTop: sheetNoteLabelsLayout.padTop ? `${sheetNoteLabelsLayout.padTop}px` : undefined,
-            paddingBottom: sheetNoteLabelsLayout.padBottom ? `${sheetNoteLabelsLayout.padBottom}px` : undefined,
-          }"
+          :class="{ 'with-note-labels': settings.showSheetMusicNoteLabels }"
+          :style="{ transform: `scale(${sheetScale})` }"
         >
           <div v-html="svgMarkup" />
-          <svg
-            v-if="sheetNoteLabelsLayout.labels.length"
-            class="sheet-note-labels"
-            :width="scoreContentWidth"
-            :height="totalScoreHeight"
-            aria-hidden="true"
-          >
-            <text
-              v-for="label in sheetNoteLabelsLayout.labels"
-              :key="label.key"
-              :x="label.x"
-              :y="label.y"
-              class="sheet-note-label"
-            >{{ label.text }}</text>
-          </svg>
           <div ref="measureHighlightRef" class="measure-highlight" aria-hidden="true" />
         </div>
       </div>
@@ -859,7 +796,7 @@ onBeforeUnmount(() => {
       <div class="sheet-header" dir="ltr" :style="{ width: `${headerWidth * sheetScale}px` }">
         <div class="sheet-header-content" :style="{
           width: `${headerWidth}px`, height: `${scoreContentHeight}px`,
-          transform: `translateY(${scoreTop + sheetNoteLabelsLayout.padTop * sheetScale}px) scale(${sheetScale})`,
+          transform: `translateY(${scoreTop}px) scale(${sheetScale})`,
         }">
           <span :style="{ top: Math.max(0, (staffLines[0] ?? 0) - 36) + 'px' }">{{ t('play.bpmLabel', { value: bpm }) }}</span>
           <svg :width="lineEnd" height="100%" aria-hidden="true">
@@ -1190,24 +1127,11 @@ onBeforeUnmount(() => {
   height: auto;
 }
 
-.sheet-stage :deep(.sheet-note-labels) {
-  position: absolute;
-  top: 0;
-  left: 0;
-  z-index: 12;
-  pointer-events: none;
-  overflow: visible;
-}
-
-.sheet-note-label {
+.sheet-score.with-note-labels :deep(.fing text) {
+  font-style: normal;
+  font-family: system-ui, -apple-system, 'Segoe UI', sans-serif;
+  font-weight: 600;
   fill: #1e293b;
-  stroke: #f8fafc;
-  stroke-width: 3px;
-  stroke-linejoin: round;
-  paint-order: stroke;
-  font: 600 10.5px/1 system-ui, -apple-system, sans-serif;
-  text-anchor: middle;
-  user-select: none;
 }
 
 .measure-highlight {

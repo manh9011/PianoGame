@@ -39,7 +39,8 @@ export async function decompressMxlBase64(base64: string): Promise<string | null
     const localHeaderOffset = view.getUint32(cursor + 42, true)
     const name = new TextDecoder().decode(arr.subarray(cursor + 46, cursor + 46 + nameLen))
 
-    if (name.toLowerCase().endsWith('.xml')) {
+    const lowerName = name.toLowerCase()
+    if (!lowerName.startsWith('meta-inf/') && (lowerName.endsWith('.xml') || lowerName.endsWith('.musicxml'))) {
       if (view.getUint32(localHeaderOffset, true) !== 0x04034b50) return null
       const lfNameLen = view.getUint16(localHeaderOffset + 26, true)
       const lfExtraLen = view.getUint16(localHeaderOffset + 28, true)
