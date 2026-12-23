@@ -4,6 +4,10 @@ PianoGame is a free, open-source piano learning and practice game for the web. I
 
 Anyone can jump in and play a song right away: falling-line visuals guide your hands, and you gradually pick up traditional notation as you go. Experienced players can use it to sight-read any MIDI or MusicXML file and to track progress with a detailed scoring and achievement system.
 
+<p align="center">
+  <img src="docs/images/gameplay-3d-hands.jpg" alt="PianoGame falling notes with 3D hand guide overlay" width="100%" />
+</p>
+
 ## Features
 
 ### Core gameplay
@@ -40,6 +44,7 @@ Anyone can jump in and play a song right away: falling-line visuals guide your h
 - **Realtime chord detection** with key-signature awareness
 
 ### Piano display and customization
+- **3D hand guide overlay** powered by [vPiano 3D](https://github.com/manh9011) hand rigs — follows assigned or auto-generated fingerings in realtime with customizable opacity, skin tone, wrist/ring accessories, scale, curl, dynamics, camera angle, and graphics quality
 - **8 label modes** for keys and notes (octaves, English/Fixed-Do/Movable-Do names, scale numbers, finger hints, virtual piano mapping, and more)
 - **Flexible keyboard ranges:** 18 / 25 / 88 keys, custom ranges, song-only, or "my notes"
 - **Per-track configuration:** auto-play / you-play / hidden / muted, instrument selection, automatic hand assignment by pitch, and multiple track color palettes
