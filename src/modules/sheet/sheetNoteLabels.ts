@@ -1,5 +1,5 @@
 import type { LabelMode, SheetMusicNoteLabelMode } from '../../types/settings'
-import { getVirtualPianoLabel } from '../render/pianoLabels'
+import { getNoteLabel, parseCustomNoteNames } from '../render/pianoLabels'
 
 export interface SheetNoteFingerInput {
   start: number
@@ -12,6 +12,7 @@ export interface FormatSheetNoteLabelOptions {
   noteLabelMode?: LabelMode
   customNamesText?: string
   customNamesEnabled?: boolean
+  keySignatureAccidentals?: number
   sessionNotes?: readonly SheetNoteFingerInput[]
 }
 
@@ -33,9 +34,6 @@ const NATURAL_SEMITONES = [0, 2, 4, 5, 7, 9, 11] as const
 const ENGLISH_DIATONIC = ['C', 'D', 'E', 'F', 'G', 'A', 'B'] as const
 const SOLFEGE_DIATONIC = ['Do', 'Re', 'Mi', 'Fa', 'Sol', 'La', 'Si'] as const
 const SCALE_NUMBER_DIATONIC = ['1', '2', '3', '4', '5', '6', '7'] as const
-const MOVABLE_DO_PITCH_CLASS: Record<number, string> = { 0: 'Do', 2: 'Re', 4: 'Mi', 5: 'Fa', 7: 'So', 9: 'La', 11: 'Ti' }
-const SCALE_NUMBER_PITCH_CLASS: Record<number, string> = { 0: '1', 2: '2', 4: '3', 5: '4', 7: '5', 9: '6', 11: '7' }
-const WHITE_PITCH_CLASSES = new Set([0, 2, 4, 5, 7, 9, 11])
 const MAX_CHORD_LABELS = 3
 const MAX_CHORD_FINGERS = 5
 const FINGER_TIME_MATCH_TOLERANCE_US = 350_000
@@ -47,13 +45,6 @@ function accidentalGlyphForAlter(alter: number): string {
   if (rounded === 1) return '♯'
   if (rounded === 2) return '𝄪'
   return ''
-}
-
-function parseCustomTokens(input?: string): string[] | null {
-  if (!input) return null
-  const tokens = input.split(',').map(token => token.trim())
-  if ((tokens.length !== 7 && tokens.length !== 12) || tokens.some(token => !token)) return null
-  return tokens
 }
 
 function escapeXml(text: string): string {
@@ -79,36 +70,19 @@ export function formatMusicXmlPitchLabel(
   const glyph = accidentalGlyphForAlter(roundedAlter)
 
   if (mode === 'auto') {
-    const inherited = options.noteLabelMode ?? 'simple-all'
     const safeOctave = Number.isFinite(octave) ? Math.round(octave) : 4
     const midi = (safeOctave + 1) * 12 + NATURAL_SEMITONES[diatonic] + roundedAlter
-    const pitchClass = ((midi % 12) + 12) % 12
-    const customTokens = options.customNamesEnabled ? parseCustomTokens(options.customNamesText) : null
-
-    switch (inherited) {
-      case 'octaves':
-        return pitchClass === 0 ? `C${safeOctave}` : ''
-      case 'virtual-piano':
-        return getVirtualPianoLabel(midi) ?? ''
-      case 'english':
-        return `${ENGLISH_DIATONIC[diatonic]}${glyph}`
-      case 'fixed-do':
-        return `${SOLFEGE_DIATONIC[diatonic]}${glyph}`
-      case 'movable-do':
-        return MOVABLE_DO_PITCH_CLASS[pitchClass] ?? ''
-      case 'scale-number':
-        return SCALE_NUMBER_PITCH_CLASS[pitchClass] ?? ''
-      case 'simple':
-        if (!WHITE_PITCH_CLASSES.has(pitchClass)) return ''
-        if (customTokens?.length === 7 && roundedAlter === 0) return customTokens[diatonic]
-        if (customTokens?.length === 12) return customTokens[pitchClass]
-        return ENGLISH_DIATONIC[diatonic]
-      case 'simple-all':
-      default:
-        if (customTokens?.length === 7) return `${customTokens[diatonic]}${glyph}`
-        if (customTokens?.length === 12) return customTokens[pitchClass]
-        return `${ENGLISH_DIATONIC[diatonic]}${glyph}`
-    }
+    const customNames = options.customNamesEnabled && options.customNamesText
+      ? parseCustomNoteNames(options.customNamesText)
+      : null
+    return getNoteLabel(
+      options.noteLabelMode ?? 'simple-all',
+      midi,
+      options.keySignatureAccidentals ?? 0,
+      undefined,
+      undefined,
+      customNames,
+    ) ?? ''
   }
 
   if (mode === 'solfege') return `${SOLFEGE_DIATONIC[diatonic]}${glyph}`
@@ -282,6 +256,7 @@ interface MeasureTimingState {
   divisions: number
   bpm: number
   measureStartUs: number
+  keySignatureAccidentals: number
 }
 
 function rewriteMeasure(
@@ -307,6 +282,13 @@ function rewriteMeasure(
       const divRaw = token.match(/<divisions>\s*(\d+(?:\.\d+)?)\s*<\/divisions>/i)?.[1]
       const div = divRaw !== undefined ? Number(divRaw) : Number.NaN
       if (Number.isFinite(div) && div > 0) timing.divisions = div
+      const fifthsRaw = token.match(/<key\b[^>]*>[\s\S]*?<fifths>\s*([+-]?\d+)\s*<\/fifths>[\s\S]*?<\/key>/i)?.[1]
+      if (fifthsRaw !== undefined) {
+        const fifths = Number(fifthsRaw)
+        if (Number.isFinite(fifths)) {
+          timing.keySignatureAccidentals = Math.max(-7, Math.min(7, Math.round(fifths)))
+        }
+      }
       continue
     }
     if (/^<(direction|sound)\b/i.test(token)) {
@@ -330,7 +312,10 @@ function rewriteMeasure(
       continue
     }
 
-    const parsed = parseNote(token, match.index, match.index + token.length, mode, options)
+    const parsed = parseNote(token, match.index, match.index + token.length, mode, {
+      ...options,
+      keySignatureAccidentals: timing.keySignatureAccidentals,
+    })
     const usPerTick = 60_000_000 / Math.max(1, timing.bpm) / Math.max(0.001, timing.divisions)
     if (parsed.isChord) {
       parsed.startUs = lastNonChordStartUs
@@ -425,7 +410,12 @@ export function rewriteMusicXmlWithNoteLabels(
     const partHasMultipleStaves =
       /<staves>\s*[2-9]\d*\s*<\/staves>/i.test(partXml) ||
       /<staff>\s*[2-9]\d*\s*<\/staff>/i.test(partXml)
-    const timing: MeasureTimingState = { divisions: 1, bpm: 120, measureStartUs: 0 }
+    const timing: MeasureTimingState = {
+      divisions: 1,
+      bpm: 120,
+      measureStartUs: 0,
+      keySignatureAccidentals: options.keySignatureAccidentals ?? 0,
+    }
     return partXml.replace(/<measure\b[^>]*>[\s\S]*?<\/measure>/gi, measureXml =>
       rewriteMeasure(measureXml, currentPartIndex, partHasMultipleStaves, mode, options, timing, useFingerHints, fingerLookup),
     )

@@ -5,6 +5,7 @@ import {
   isEffectiveFingerHintMode,
   rewriteMusicXmlWithNoteLabels,
 } from '../src/modules/sheet/sheetNoteLabels'
+import { getNoteLabel, parseCustomNoteNames } from '../src/modules/render/pianoLabels'
 
 test('formatMusicXmlPitchLabel formats english, solfege, scale-number, and custom note names accurately', () => {
   assert.equal(formatMusicXmlPitchLabel('G', -1, 4, 'english'), 'G♭')
@@ -16,10 +17,10 @@ test('formatMusicXmlPitchLabel formats english, solfege, scale-number, and custo
 
   const korean7 = { customNamesEnabled: true, customNamesText: '도,레,미,파,솔,라,시' }
   assert.equal(formatMusicXmlPitchLabel('F', 0, 4, 'auto', korean7), '파')
-  assert.equal(formatMusicXmlPitchLabel('G', -1, 4, 'auto', korean7), '솔♭')
-  assert.equal(formatMusicXmlPitchLabel('A', -1, 4, 'auto', korean7), '라♭')
-  assert.equal(formatMusicXmlPitchLabel('B', -1, 4, 'auto', korean7), '시♭')
-  assert.equal(formatMusicXmlPitchLabel('D', -1, 5, 'auto', korean7), '레♭')
+  assert.equal(formatMusicXmlPitchLabel('G', -1, 4, 'auto', korean7), '파♯')
+  assert.equal(formatMusicXmlPitchLabel('A', -1, 4, 'auto', korean7), '솔♯')
+  assert.equal(formatMusicXmlPitchLabel('B', -1, 4, 'auto', korean7), '라♯')
+  assert.equal(formatMusicXmlPitchLabel('D', -1, 5, 'auto', korean7), '도♯')
 
   const custom12 = { customNamesEnabled: true, customNamesText: 'N0,N1,N2,N3,N4,N5,N6,N7,N8,N9,N10,N11' }
   assert.equal(formatMusicXmlPitchLabel('G', -1, 4, 'auto', custom12), 'N6')
@@ -157,7 +158,7 @@ test('auto sheet label mode mirrors noteLabelMode including octaves, virtual-pia
   assert.equal(formatMusicXmlPitchLabel('C', 1, 4, 'auto', { noteLabelMode: 'virtual-piano' }), 'w')
   assert.equal(formatMusicXmlPitchLabel('C', 0, 2, 'auto', { noteLabelMode: 'virtual-piano' }), '')
 
-  assert.equal(formatMusicXmlPitchLabel('G', -1, 4, 'auto', { noteLabelMode: 'fixed-do' }), 'Sol♭')
+  assert.equal(formatMusicXmlPitchLabel('G', -1, 4, 'auto', { noteLabelMode: 'fixed-do' }), 'Fa')
   assert.equal(formatMusicXmlPitchLabel('G', 0, 4, 'auto', { noteLabelMode: 'movable-do' }), 'So')
   assert.equal(formatMusicXmlPitchLabel('G', 1, 4, 'auto', { noteLabelMode: 'movable-do' }), '')
   assert.equal(formatMusicXmlPitchLabel('B', 0, 4, 'auto', { noteLabelMode: 'scale-number' }), '7')
@@ -189,4 +190,75 @@ test('auto sheet label mode mirrors noteLabelMode including octaves, virtual-pia
     sessionNotes: [{ start: 0, noteId: 60, hand: 'right', finger: 2 }],
   })
   assert.match(autoFingerOut, /<fingering placement="above">2<\/fingering>/)
+})
+
+test('auto sheet label mode matches getNoteLabel across all label modes and enharmonic spellings', () => {
+  // Exact enharmonic parity in simple-all (e.g. Bb4 -> A♯, matching falling note label)
+  assert.equal(formatMusicXmlPitchLabel('B', -1, 4, 'auto', { noteLabelMode: 'simple-all' }), 'A♯')
+  assert.equal(formatMusicXmlPitchLabel('A', -1, 4, 'auto', { noteLabelMode: 'simple-all' }), 'G♯')
+  assert.equal(formatMusicXmlPitchLabel('G', -1, 4, 'auto', { noteLabelMode: 'simple-all' }), 'F♯')
+  assert.equal(formatMusicXmlPitchLabel('C', -1, 4, 'auto', { noteLabelMode: 'simple-all' }), 'B')
+  assert.equal(formatMusicXmlPitchLabel('E', -1, 4, 'auto', { noteLabelMode: 'simple-all' }), 'D♯')
+
+  // Enharmonic white-key and octave boundary parity
+  assert.equal(formatMusicXmlPitchLabel('C', -1, 4, 'auto', { noteLabelMode: 'simple' }), 'B')
+  assert.equal(formatMusicXmlPitchLabel('B', 1, 3, 'auto', { noteLabelMode: 'octaves' }), 'C4')
+
+  const modes = ['simple-all', 'simple', 'english', 'fixed-do', 'movable-do', 'scale-number', 'octaves', 'virtual-piano'] as const
+  const samples = [
+    { step: 'B', alter: -1, octave: 4, midi: 70 },
+    { step: 'C', alter: -1, octave: 4, midi: 59 },
+    { step: 'B', alter: 1, octave: 3, midi: 60 },
+    { step: 'G', alter: -1, octave: 4, midi: 66 },
+    { step: 'F', alter: 1, octave: 4, midi: 66 },
+    { step: 'E', alter: -1, octave: 4, midi: 63 },
+  ]
+  const customNamesText = '도,레,미,파,솔,라,시'
+  const parsedCustom = parseCustomNoteNames(customNamesText)
+  for (const mode of modes) {
+    for (const s of samples) {
+      assert.equal(
+        formatMusicXmlPitchLabel(s.step, s.alter, s.octave, 'auto', { noteLabelMode: mode, keySignatureAccidentals: -1 }),
+        getNoteLabel(mode, s.midi, -1, undefined, undefined, null) ?? '',
+        `mode=${mode} ${s.step}${s.alter} oct=${s.octave}`,
+      )
+      assert.equal(
+        formatMusicXmlPitchLabel(s.step, s.alter, s.octave, 'auto', {
+          noteLabelMode: mode,
+          keySignatureAccidentals: 2,
+          customNamesEnabled: true,
+          customNamesText,
+        }),
+        getNoteLabel(mode, s.midi, 2, undefined, undefined, parsedCustom) ?? '',
+        `custom mode=${mode} ${s.step}${s.alter} oct=${s.octave}`,
+      )
+    }
+  }
+})
+
+test('rewriteMusicXmlWithNoteLabels tracks key signature fifths across measures in auto english mode', () => {
+  const xml = `
+    <score-partwise>
+      <part id="P1">
+        <measure number="1">
+          <attributes><divisions>1</divisions><key><fifths>-1</fifths></key></attributes>
+          <note><pitch><step>A</step><alter>1</alter><octave>4</octave></pitch><duration>1</duration></note>
+        </measure>
+        <measure number="2">
+          <attributes><key><fifths>3</fifths></key></attributes>
+          <note><pitch><step>B</step><alter>-1</alter><octave>4</octave></pitch><duration>1</duration></note>
+        </measure>
+      </part>
+    </score-partwise>
+  `
+  const out = rewriteMusicXmlWithNoteLabels(xml, 'auto', { noteLabelMode: 'english' })
+  // Measure 1 (F major, fifths=-1): pitch 70 -> Bb (same as PianoRoll english mode)
+  assert.match(out, /<measure number="1">[\s\S]*?<fingering placement="above">Bb<\/fingering>/)
+  // Measure 2 (A major, fifths=3): pitch 70 -> Bb per NOTE_NAMES_BY_KEY_SIGNATURE[3]
+  assert.match(out, /<measure number="2">[\s\S]*?<fingering placement="above">Bb<\/fingering>/)
+
+  const sharpXml = xml.replace('<fifths>3</fifths>', '<fifths>4</fifths>')
+  const sharpOut = rewriteMusicXmlWithNoteLabels(sharpXml, 'auto', { noteLabelMode: 'english' })
+  // Measure 2 (E major, fifths=4): pitch 70 -> A#
+  assert.match(sharpOut, /<measure number="2">[\s\S]*?<fingering placement="above">A#<\/fingering>/)
 })
