@@ -476,11 +476,15 @@ class SharedSoundFontEngine {
     const safeVolumeScale = Math.max(0, Math.min(1, Number.isFinite(volumeScale) ? volumeScale : 1))
     if (safeVolumeScale <= 0) return
     const key = this.voiceKey(ownerId, voiceId)
+    this.cancelled.delete(key)
     if (!this.ctx || !this.dryBus || !this.reverbBus) {
       await this.start()
+      if (this.cancelled.has(key)) {
+        this.cancelled.delete(key)
+        return
+      }
     }
     if (!this.ctx || !this.dryBus || !this.reverbBus) return
-    this.cancelled.delete(key)
 
     const ownerVol = this.getOwnerVolume(ownerId)
     const combinedScale = clamp(safeVolumeScale * ownerVol, 0, 1.5)

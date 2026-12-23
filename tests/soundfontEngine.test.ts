@@ -15,7 +15,10 @@ import {
   computeZoneLfo,
   computeZoneModEnv,
   computeZonePlaybackRate,
+  MAX_ACTIVE_VOICES,
   selectMatchingZones,
+  selectVoicesToSteal,
+  type VoiceStealCandidate,
 } from '../src/modules/audio/sf2Synth.ts'
 import {
   cloneEqPreset,
@@ -131,4 +134,58 @@ test('sampleAudioSettings validates config, curves, EQ, and reverb IR determinis
   let energy = 0
   for (let i = 0; i < l.length; i += 1) energy += Math.abs(l[i]) + Math.abs(r[i])
   assert.ok(energy > 1)
+})
+
+test('MAX_ACTIVE_VOICES provides headroom for multi-zone SF3 presets', () => {
+  assert.ok(MAX_ACTIVE_VOICES >= 256)
+})
+
+test('selectVoicesToSteal trims stopping tails first and protects held long notes', () => {
+  const make = (id: string, partial: Partial<VoiceStealCandidate>): VoiceStealCandidate & { id: string } => ({
+    id,
+    held: false,
+    sustained: false,
+    stopping: false,
+    fastStopping: false,
+    startedAt: 0,
+    ...partial,
+  })
+
+  // Stopping tails must be stolen before sustained or held notes
+  const voices1 = [
+    make('held-old', { held: true, startedAt: 1 }),
+    make('sus-mid', { sustained: true, startedAt: 2 }),
+    make('stop-new', { stopping: true, startedAt: 3, stoppingAt: 10 }),
+    make('stop-old', { stopping: true, startedAt: 4, stoppingAt: 5 }),
+  ]
+  const stolen1 = selectVoicesToSteal(voices1, 2, 4)
+  assert.deepEqual(stolen1.map(v => v.id), ['stop-old', 'stop-new'])
+
+  // fastStopping voices must not count toward budget (prevents cascading steals)
+  const voices2 = [
+    make('held-1', { held: true, startedAt: 1 }),
+    make('held-2', { held: true, startedAt: 2 }),
+    make('draining-1', { stopping: true, fastStopping: true, startedAt: 0, stoppingAt: 0 }),
+    make('draining-2', { stopping: true, fastStopping: true, startedAt: 0, stoppingAt: 0 }),
+  ]
+  assert.deepEqual(selectVoicesToSteal(voices2, 2, 4), [])
+
+  // When no stopping voices remain, steal sustained voices before held notes
+  const voices3 = [
+    make('held-oldest', { held: true, startedAt: 1 }),
+    make('sus-newer', { sustained: true, startedAt: 5 }),
+    make('sus-older', { sustained: true, startedAt: 3 }),
+    make('held-newest', { held: true, startedAt: 6 }),
+  ]
+  const stolen3 = selectVoicesToSteal(voices3, 2, 4)
+  assert.deepEqual(stolen3.map(v => v.id), ['sus-older', 'sus-newer'])
+
+  // Only steal held notes as a last resort, oldest first
+  const voices4 = [
+    make('held-b', { held: true, startedAt: 2 }),
+    make('held-a', { held: true, startedAt: 1 }),
+    make('held-c', { held: true, startedAt: 3 }),
+  ]
+  const stolen4 = selectVoicesToSteal(voices4, 1, 3)
+  assert.deepEqual(stolen4.map(v => v.id), ['held-a'])
 })

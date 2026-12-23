@@ -97,7 +97,18 @@ interface ActiveSF2Voice {
   sustained: boolean
   exclusiveClass: number
   startedAt: number
+  stoppingAt?: number
   stopping: boolean
+  fastStopping?: boolean
+}
+
+export interface VoiceStealCandidate {
+  held: boolean
+  sustained: boolean
+  stopping: boolean
+  fastStopping?: boolean
+  startedAt: number
+  stoppingAt?: number
 }
 
 interface HydratedPresetCache {
@@ -111,8 +122,41 @@ interface HydratedPresetCache {
   lastUsedAt: number
 }
 
-const MAX_ACTIVE_VOICES = 96
+export const MAX_ACTIVE_VOICES = 256
 const MAX_CACHED_PRESETS = 16
+
+function voiceStealTier(v: VoiceStealCandidate): number {
+  if (v.stopping) return 0
+  if (!v.held) return 1
+  return 2
+}
+
+/**
+ * Selects voices to fast-stop when active non-draining voices exceed `maxVoices`.
+ * Priority: already-released `stopping` tails first, pedal-`sustained` notes second,
+ * actively `held` notes only as a last resort.
+ */
+export function selectVoicesToSteal<T extends VoiceStealCandidate>(
+  voices: Iterable<T>,
+  needed: number,
+  maxVoices = MAX_ACTIVE_VOICES,
+): T[] {
+  const eligible: T[] = []
+  for (const v of voices) {
+    if (!v.fastStopping) eligible.push(v)
+  }
+  if (eligible.length + needed <= maxVoices) return []
+  const excess = Math.min(eligible.length, eligible.length + needed - maxVoices)
+  eligible.sort((a, b) => {
+    const tierDiff = voiceStealTier(a) - voiceStealTier(b)
+    if (tierDiff !== 0) return tierDiff
+    if (voiceStealTier(a) === 0) {
+      return (a.stoppingAt ?? a.startedAt) - (b.stoppingAt ?? b.startedAt)
+    }
+    return a.startedAt - b.startedAt
+  })
+  return eligible.slice(0, excess)
+}
 const nativeDecoderCtxCache = new Map<number, OfflineAudioContext>()
 
 /**
@@ -787,8 +831,15 @@ export class SF2MultiSynth {
   }
 
   private stopVoiceWithRelease(voice: ActiveSF2Voice, fastSec?: number): void {
-    if (voice.stopping) return
+    const isFast = fastSec !== undefined
+    if (isFast ? voice.fastStopping : voice.stopping) return
+    const now = voice.source.context.currentTime
     voice.stopping = true
+    if (isFast) {
+      voice.fastStopping = true
+    } else {
+      voice.stoppingAt = now
+    }
     voice.held = false
     voice.sustained = false
     if (voice.loopReleaseTimer !== undefined) {
@@ -798,19 +849,22 @@ export class SF2MultiSynth {
     if (voice.sampleModes === 3) {
       try { voice.source.loop = false } catch { /* ignore */ }
     }
-    const now = voice.source.context.currentTime
     const gain = voice.gainNode.gain
     const curVal = Math.max(0.00005, gain.value)
     const decayedDb = clamp(-20 * Math.log10(curVal / Math.max(0.0001, voice.peakGain)), 0, 96)
     const remainingFrac = Math.max(0.08, (100 - decayedDb) / 100)
-    const rel = fastSec ?? Math.max(0.03, voice.releaseSec * remainingFrac)
-    const stopAt = now + Math.max(0.035, rel + 0.08)
+    const rel = isFast ? fastSec : Math.max(0.03, voice.releaseSec * remainingFrac)
+    const stopAt = isFast ? now + fastSec + 0.01 : now + Math.max(0.035, rel + 0.08)
     try {
       gain.cancelScheduledValues(now)
       gain.setValueAtTime(curVal, now)
-      gain.setTargetAtTime(0, now, Math.max(0.008, rel / 5))
+      if (isFast) {
+        gain.linearRampToValueAtTime(0, now + fastSec)
+      } else {
+        gain.setTargetAtTime(0, now, Math.max(0.008, rel / 5))
+      }
       if (voice.modEnvRelease) {
-        const mRel = fastSec ?? voice.modEnvRelease.releaseSec
+        const mRel = isFast ? fastSec : voice.modEnvRelease.releaseSec
         if (voice.modEnvRelease.hasFilter && voice.toneFilter) {
           const curHz = Math.max(120, voice.toneFilter.frequency.value || voice.modEnvRelease.baseCutoffHz)
           voice.toneFilter.frequency.cancelScheduledValues(now)
@@ -839,13 +893,9 @@ export class SF2MultiSynth {
   }
 
   private enforceVoiceBudget(needed: number): void {
-    if (this.liveVoices.size + needed <= MAX_ACTIVE_VOICES) return
-    const candidates = [...this.liveVoices]
-      .filter((v) => !v.stopping)
-      .sort((a, b) => Number(a.held) - Number(b.held) || a.startedAt - b.startedAt)
-    const toSteal = Math.min(candidates.length, this.liveVoices.size + needed - MAX_ACTIVE_VOICES)
-    for (let i = 0; i < toSteal; i++) {
-      this.stopVoiceWithRelease(candidates[i], 0.02)
+    const victims = selectVoicesToSteal(this.liveVoices, needed, MAX_ACTIVE_VOICES)
+    for (const victim of victims) {
+      this.stopVoiceWithRelease(victim, 0.015)
     }
   }
 
