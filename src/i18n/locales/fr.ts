@@ -692,6 +692,8 @@ export const fr = {
     outputKeyLights: "Voyants des touches",
     keyLightsOff: "Désactivé",
     keyLightsZeroVolume: 'Suivre le canal MIDI (ancien)',
+    keyLightsChannel1Hint: 'La plupart des Yamaha, quelques modèles Casio',
+    keyLightsChannel3Hint: 'La plupart des modèles Casio, AKAI',
     preventLocalNotes: "Bloquer les notes « locales »",
     preventLocalNotesCaption: "Tous les claviers ne gèrent pas le contrôle local. Si le vôtre le supporte, ses sons internes seront temporairement coupés pour éviter les doublons.",
     outputVolumeScaleCaption: "S’applique aux notes, percussions et métronome envoyés vers cet appareil. 100 % laisse tout inchangé.",

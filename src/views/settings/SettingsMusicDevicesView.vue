@@ -132,15 +132,17 @@ const canResetNoteRange = computed(() => {
 })
 
 const channelOptions = computed(() => {
-  const options: Array<{ value: string; label: string }> = channelPicker.value === 'keyLights'
+  const options: Array<{ value: string; label: string; hint?: string }> = channelPicker.value === 'keyLights'
     ? [{ value: 'off', label: t('settings.keyLightsOff') }]
-    : [{ value: 'all', label: t('settings.midiChannelAll') }]
+    : [{ value: 'all', label: t('settings.midiChannelAll'), hint: t('settings.midiChannelDefault') }]
   if (channelPicker.value === 'keyLights' && currentOutputConfig.value?.keyLights === 'zeroVolume') {
     options.push({ value: 'zeroVolume', label: t('settings.keyLightsZeroVolume') })
   }
   options.push(...Array.from({ length: 16 }, (_, idx) => ({
     value: String(idx),
     label: t('settings.midiChannelSingle', { channel: idx + 1 }),
+    ...(channelPicker.value === 'keyLights' && idx === 0 ? { hint: t('settings.keyLightsChannel1Hint') } : {}),
+    ...(channelPicker.value === 'keyLights' && idx === 2 ? { hint: t('settings.keyLightsChannel3Hint') } : {}),
   })))
   return options
 })
@@ -618,7 +620,7 @@ onBeforeUnmount(() => {
         >
           <span>{{ option.label }}</span>
           <span class="picker-option-end">
-            <span v-if="channelPicker === 'midiChannel' && option.value === 'all'" class="picker-option-hint">{{ t('settings.midiChannelDefault') }}</span>
+            <span v-if="option.hint" class="picker-option-hint">{{ option.hint }}</span>
             <i v-if="currentPickerValue === option.value" class="fa-solid fa-check picker-check" aria-hidden="true" />
           </span>
         </button>
@@ -674,12 +676,13 @@ onBeforeUnmount(() => {
           />
         </SettingsRow>
         <template v-if="isExternalOutputSelected">
-          <SettingsRow :title="t('settings.outputKeyLights')">
-            <button ref="keyLightsPickerButton" type="button" class="device-list-row channel-choice-row" @click="openChannelPicker('keyLights')">
+          <button ref="keyLightsPickerButton" type="button" class="device-list-row channel-choice-row" @click="openChannelPicker('keyLights')">
+            <span class="device-row-name">{{ t('settings.outputKeyLights') }}</span>
+            <span class="device-row-status">
               <span>{{ channelLabel(String(currentOutputConfig.keyLights)) }}</span>
               <i class="fa-solid fa-chevron-right" aria-hidden="true" />
-            </button>
-          </SettingsRow>
+            </span>
+          </button>
           <SettingsRow :title="t('settings.preventLocalNotes')">
             <SettingsToggle
               :model-value="currentOutputConfig.preventLocalNotes"
@@ -709,12 +712,13 @@ onBeforeUnmount(() => {
       </SettingsSection>
 
       <SettingsSection v-if="isExternalOutputSelected" :note="t('settings.midiChannelCaption')">
-        <SettingsRow :title="t('settings.midiChannel')">
-          <button ref="midiChannelPickerButton" type="button" class="device-list-row channel-choice-row" @click="openChannelPicker('midiChannel')">
+        <button ref="midiChannelPickerButton" type="button" class="device-list-row channel-choice-row" @click="openChannelPicker('midiChannel')">
+          <span class="device-row-name">{{ t('settings.midiChannel') }}</span>
+          <span class="device-row-status">
             <span>{{ channelLabel(currentOutputConfig.midiChannel === 'all' ? 'all' : String(currentOutputConfig.midiChannel)) }}</span>
             <i class="fa-solid fa-chevron-right" aria-hidden="true" />
-          </button>
-        </SettingsRow>
+          </span>
+        </button>
       </SettingsSection>
 
       <DevicePreviewKeyboard
@@ -787,6 +791,10 @@ onBeforeUnmount(() => {
 .device-row-status i {
   font-size: 0.72rem;
   opacity: 0.8;
+}
+
+.channel-choice-row {
+  padding-inline-start: 0.62rem;
 }
 
 .refresh-devices-card {
@@ -907,23 +915,22 @@ onBeforeUnmount(() => {
 .embedded-soundfont-wrap {
   padding: 0.6rem;
 }
-.channel-choice-row {
-  min-width: min(19rem, 100%);
-  border: 1px solid var(--color-border-default);
-  border-radius: 0.42rem;
-  color: var(--color-text-primary);
-}
-
 .picker-option-end {
   display: inline-flex;
   align-items: center;
+  justify-content: flex-end;
   gap: 0.5rem;
-  flex-shrink: 0;
+  flex: 0 1 auto;
+  min-width: 0;
+  text-align: right;
 }
 
 .picker-option-hint {
   color: var(--color-text-muted);
   font-size: 0.82rem;
+  font-weight: 400;
+  white-space: normal;
+  line-height: 1.25;
 }
 
 .picker-check {

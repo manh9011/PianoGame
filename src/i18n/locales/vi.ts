@@ -692,6 +692,8 @@ export const vi = {
     outputKeyLights: "Đèn phím",
     keyLightsOff: "Tắt",
     keyLightsZeroVolume: 'Theo kênh MIDI (thiết lập cũ)',
+    keyLightsChannel1Hint: 'Hầu hết đàn Yamaha, một số mẫu Casio',
+    keyLightsChannel3Hint: 'Hầu hết mẫu Casio, AKAI',
     preventLocalNotes: "Chặn âm thanh cục bộ trên đàn",
     preventLocalNotesCaption: "Không phải đàn nào cũng hỗ trợ tắt âm cục bộ. Nếu đàn hỗ trợ, tùy chọn này sẽ tạm tắt tiếng phát trực tiếp trên đàn để tránh lặp tiếng khi bạn phát qua thiết bị đầu ra khác.",
     outputVolumeScaleCaption: "Tỷ lệ áp dụng cho nốt nhạc, bộ gõ và tiếng máy đếm nhịp gửi tới thiết bị này. 100% giữ nguyên.",

@@ -692,6 +692,8 @@ export const ko = {
     outputKeyLights: "건반 조명",
     keyLightsOff: "끄기",
     keyLightsZeroVolume: 'MIDI 채널 따르기 (이전 설정)',
+    keyLightsChannel1Hint: '대부분의 Yamaha, 일부 Casio 모델',
+    keyLightsChannel3Hint: '대부분의 Casio 모델, AKAI',
     preventLocalNotes: "\"로컬\" 음 방지",
     preventLocalNotesCaption: "모든 키보드가 로컬 제어를 지원하지는 않습니다. 지원되는 경우 다른 출력 장치와 소리가 겹치지 않도록 키보드 자체 소리를 일시적으로 끕니다.",
     outputVolumeScaleCaption: "이 장치로 보내는 음표, 타악기, 메트로놈에 적용됩니다. 100%는 그대로 유지합니다.",

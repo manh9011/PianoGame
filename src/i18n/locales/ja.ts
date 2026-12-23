@@ -692,6 +692,8 @@ export const ja = {
     outputKeyLights: "キーライト",
     keyLightsOff: "オフ",
     keyLightsZeroVolume: 'MIDI チャンネルに従う（旧設定）',
+    keyLightsChannel1Hint: 'ヤマハの大半、一部のカシオ機種',
+    keyLightsChannel3Hint: 'カシオの大半、AKAI',
     preventLocalNotes: "「ローカル」発音を防止",
     preventLocalNotesCaption: "すべてのキーボードがローカル制御に対応しているわけではありません。対応している場合、二重発音を防ぐため本体音を一時的に無効化します。",
     outputVolumeScaleCaption: "このデバイスに送る音符、パーカッション、メトロノームに適用されます。100% で変更なし。",

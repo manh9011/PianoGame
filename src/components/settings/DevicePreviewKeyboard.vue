@@ -27,6 +27,8 @@ const VIEWBOX_HEIGHT = 6.2
 const WHITE_HEIGHT = 5.95
 const BLACK_HEIGHT = 3.75
 const FELT_HEIGHT = 0.22
+const BLACK_KEY_RAISED_URL = `${import.meta.env.BASE_URL}keys/black-key-raised.png`
+const BLACK_KEY_PRESSED_URL = `${import.meta.env.BASE_URL}keys/black-key-pressed.png`
 
 const pointerNotes = new Map<number, number>()
 const svgRef = ref<SVGSVGElement | null>(null)
@@ -127,11 +129,6 @@ onBeforeUnmount(releaseAll)
           <stop offset="0%" stop-color="#7dd3fc" />
           <stop offset="100%" stop-color="#38bdf8" />
         </linearGradient>
-        <linearGradient id="devKbBlackGrad" x1="0" y1="0" x2="0" y2="1">
-          <stop offset="0%" stop-color="#3a3a3a" />
-          <stop offset="78%" stop-color="#171717" />
-          <stop offset="100%" stop-color="#050505" />
-        </linearGradient>
         <linearGradient id="devKbBlackActive" x1="0" y1="0" x2="0" y2="1">
           <stop offset="0%" stop-color="#0ea5e9" />
           <stop offset="100%" stop-color="#0284c7" />
@@ -185,21 +182,30 @@ onBeforeUnmount(releaseAll)
 
       <!-- Black keys -->
       <g>
-        <rect
-          v-for="key in blackKeys"
-          :key="key.noteId"
-          :data-note-id="key.noteId"
-          :x="key.x"
-          :y="FELT_HEIGHT"
-          :width="key.width"
-          :height="BLACK_HEIGHT"
-          rx="0.04"
-          :fill="isActive(key.noteId) ? 'url(#devKbBlackActive)' : 'url(#devKbBlackGrad)'"
-          :opacity="isInRange(key.noteId) ? 1 : 0.42"
-          stroke="#09090b"
-          stroke-width="0.035"
-          class="kb-key"
-        />
+        <g v-for="key in blackKeys" :key="key.noteId" :class="{ 'black-key-out-of-range': !isInRange(key.noteId) }">
+          <image
+            :x="key.x"
+            :y="FELT_HEIGHT"
+            :width="key.width"
+            :height="BLACK_HEIGHT"
+            preserveAspectRatio="none"
+            :href="isActive(key.noteId) ? BLACK_KEY_PRESSED_URL : BLACK_KEY_RAISED_URL"
+            pointer-events="none"
+          />
+          <rect
+            :data-note-id="key.noteId"
+            :x="key.x"
+            :y="FELT_HEIGHT"
+            :width="key.width"
+            :height="BLACK_HEIGHT"
+            rx="0.04"
+            :fill="isActive(key.noteId) ? 'url(#devKbBlackActive)' : 'transparent'"
+            :fill-opacity="isActive(key.noteId) ? 0.35 : 1"
+            stroke="transparent"
+            stroke-width="0.035"
+            class="kb-key"
+          />
+        </g>
       </g>
     </svg>
   </div>
@@ -225,5 +231,9 @@ onBeforeUnmount(releaseAll)
 
 .kb-key {
   cursor: pointer;
+}
+
+.black-key-out-of-range {
+  filter: contrast(0.42) brightness(0.8);
 }
 </style>

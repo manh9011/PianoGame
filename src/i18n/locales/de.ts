@@ -692,6 +692,8 @@ export const de = {
     outputKeyLights: "Tastenlichter",
     keyLightsOff: "Aus",
     keyLightsZeroVolume: 'MIDI-Kanal folgen (alt)',
+    keyLightsChannel1Hint: 'Die meisten Yamaha- und einige Casio-Modelle',
+    keyLightsChannel3Hint: 'Die meisten Casio-Modelle und AKAI',
     preventLocalNotes: "„Lokale“ Töne verhindern",
     preventLocalNotesCaption: "Nicht alle Keyboards unterstützen Local Control. Falls doch, wird der interne Klang vorübergehend stummgeschaltet.",
     outputVolumeScaleCaption: "Gilt für Noten, Perkussion und Metronom an dieses Gerät. 100 % verändert nichts.",

@@ -692,6 +692,8 @@ export const zh = {
     outputKeyLights: "琴键灯",
     keyLightsOff: "关闭",
     keyLightsZeroVolume: '跟随 MIDI 通道（旧设置）',
+    keyLightsChannel1Hint: '大多数 Yamaha，部分 Casio 型号',
+    keyLightsChannel3Hint: '大多数 Casio 型号、AKAI',
     preventLocalNotes: "禁用“本地”声音",
     preventLocalNotesCaption: "并非所有键盘都支持控制“本地”声音。如果支持，这将临时禁用键盘本身发声，避免与其它输出设备重复。",
     outputVolumeScaleCaption: "该比例应用于发送到此设备的音符、打击乐和节拍器。100% 保持不变。",

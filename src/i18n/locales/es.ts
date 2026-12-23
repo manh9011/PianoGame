@@ -692,6 +692,8 @@ export const es = {
     outputKeyLights: "Luces de teclas",
     keyLightsOff: "Desactivado",
     keyLightsZeroVolume: 'Seguir el canal MIDI (anterior)',
+    keyLightsChannel1Hint: 'La mayoría de Yamaha y algunos modelos Casio',
+    keyLightsChannel3Hint: 'La mayoría de modelos Casio, AKAI',
     preventLocalNotes: "Evitar notas «locales»",
     preventLocalNotesCaption: "No todos los teclados permiten control local. Si el tuyo sí, desactivará temporalmente su sonido interno para evitar ecos duplicados.",
     outputVolumeScaleCaption: "Afecta a notas, percusión y metrónomo enviados a este dispositivo. 100 % lo deja sin cambios.",

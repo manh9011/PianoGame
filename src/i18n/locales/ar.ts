@@ -692,6 +692,8 @@ export const ar = {
     outputKeyLights: "Key Lights",
     keyLightsOff: "Off",
     keyLightsZeroVolume: 'اتّباع قناة MIDI (قديم)',
+    keyLightsChannel1Hint: 'معظم أجهزة Yamaha وبعض طرز Casio',
+    keyLightsChannel3Hint: 'معظم طرز Casio وAKAI',
     preventLocalNotes: "Prevent \"local\" notes",
     preventLocalNotesCaption: "Not all keyboards allow control over \"local\" notes. If yours does, this will temporarily disable your keyboard's sounds. This is handy if you prefer a different output device. Notes will only play from that device without a duplicate note echoing from your keyboard.",
     outputVolumeScaleCaption: "Scale affects notes, percussion, and metronome beats sent to this device. 100% leaves everything unaltered.",
