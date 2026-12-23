@@ -27,13 +27,15 @@ export class SimpleSynth {
     if (this.context.state === 'suspended') await this.context.resume()
   }
 
-  async noteOn(voiceIdOrNoteId: string | number, noteIdOrVelocity?: number, velocityOrInstrument = 80, instrumentId?: string) {
+  async noteOn(voiceIdOrNoteId: string | number, noteIdOrVelocity?: number, velocityOrInstrument = 80, instrumentId?: string, volumeScale = 1) {
     const legacyCall = typeof voiceIdOrNoteId === 'number'
     const voiceId = legacyCall ? String(voiceIdOrNoteId) : voiceIdOrNoteId
     const noteId = legacyCall ? voiceIdOrNoteId : noteIdOrVelocity ?? 0
     const velocity = legacyCall ? noteIdOrVelocity ?? 80 : velocityOrInstrument
     const soundfontId = instrumentId ?? getInstrumentByProgram(0).soundfontId
+    const safeVolumeScale = Math.max(0, Math.min(1, Number.isFinite(volumeScale) ? volumeScale : 1))
 
+    if (safeVolumeScale <= 0) return
     if (!this.context || !this.master || this.active.has(voiceId) || this.fallbackActive.has(voiceId)) return
     this.cancelled.delete(voiceId)
 
@@ -43,11 +45,11 @@ export class SimpleSynth {
       return
     }
     if (!instrument) {
-      this.fallbackNoteOn(voiceId, noteId, velocity)
+      this.fallbackNoteOn(voiceId, noteId, velocity, safeVolumeScale)
       return
     }
 
-    const gain = Math.min(1, Math.max(0.08, velocity / 127))
+    const gain = Math.min(1, Math.max(0.08, velocity / 127)) * safeVolumeScale
     const note = instrument.play(String(noteId), this.context.currentTime, {
       gain,
       attack: 0.002,
@@ -109,7 +111,7 @@ export class SimpleSynth {
     }
   }
 
-  private fallbackNoteOn(voiceId: string, noteId: number, velocity = 80) {
+  private fallbackNoteOn(voiceId: string, noteId: number, velocity = 80, volumeScale = 1) {
     if (!this.context || !this.master || this.fallbackActive.has(voiceId)) return
     const now = this.context.currentTime
     const oscillator = this.context.createOscillator()
@@ -117,7 +119,7 @@ export class SimpleSynth {
     oscillator.type = 'triangle'
     oscillator.frequency.value = midiToFrequency(noteId)
     gain.gain.setValueAtTime(0, now)
-    gain.gain.linearRampToValueAtTime(Math.max(0.03, velocity / 127) * 0.18, now + 0.01)
+    gain.gain.linearRampToValueAtTime(Math.max(0.03, velocity / 127) * 0.18 * volumeScale, now + 0.01)
     oscillator.connect(gain)
     gain.connect(this.master)
     oscillator.start(now)

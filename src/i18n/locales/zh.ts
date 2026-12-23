@@ -390,6 +390,7 @@ export const zh = {
     color: "颜色",
     sounded: "有声",
     muted: "静音",
+    volume: "音量",
     reset: "重置",
     preview: "预览",
     copySettingsByDragging: "拖拽即可复制设置。",

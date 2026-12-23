@@ -390,6 +390,7 @@ export const nl = {
     color: "Kleur",
     sounded: "Klinkt",
     muted: "Gedempt",
+    volume: "Volume",
     reset: "Resetten",
     preview: "Voorbeeld",
     copySettingsByDragging: "Kopieer instellingen door ze te slepen.",

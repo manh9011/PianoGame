@@ -390,6 +390,7 @@ export const ko = {
     color: "색상",
     sounded: "소리 켜짐",
     muted: "음소거",
+    volume: "음량",
     reset: "초기화",
     preview: "미리보기",
     copySettingsByDragging: "드래그하여 설정을 복사하세요.",

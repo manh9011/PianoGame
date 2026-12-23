@@ -6,7 +6,7 @@ import { parseMidi } from '../modules/midi/midiParser'
 import { translateControlChanges, translateNotes } from '../modules/midi/midiNoteTranslator'
 import type { MidiBookmarkSource } from '../modules/midi/midiTypes'
 import { buildTempoMap, pulseToMicroseconds } from '../modules/midi/midiTempo'
-import { createDefaultTrackProperties, isTrackMuted, isTrackRoleComplete, resolveTrackModeForSession, roleToHandAssignment, roleToTrackMode, TRACK_ROLE_COLORS, type TrackMode, type TrackProperties, type TrackRole } from '../modules/game/trackProperties'
+import { clampTrackVolume, createDefaultTrackProperties, DEFAULT_TRACK_VOLUME, getEffectiveTrackVolume, isTrackMuted, isTrackRoleComplete, resolveTrackModeForSession, roleToHandAssignment, roleToTrackMode, TRACK_ROLE_COLORS, type TrackMode, type TrackProperties, type TrackRole } from '../modules/game/trackProperties'
 import { PLAY_MODE_CONFIGS, clampLeadInDuration, clampOctaveShift, clampZoomPercent, clampSpeed, createBackgroundScores, createPlaySession, type BackgroundScoreHand, type ConfigureSessionOptions, type FailureReason, type LoopState, type PlaySession, type SessionNote } from '../modules/game/playSession'
 import { getKeyboardRange } from '../modules/render/keyboardRange'
 import { getKeySignatureAccidentals } from '../modules/render/pianoLabels'
@@ -161,6 +161,7 @@ function persistSessionTrackSettings(songId: string | undefined, session: PlaySe
     trackId: track.trackId,
     mode: track.mode,
     muted: Boolean(track.muted),
+    volume: clampTrackVolume(track.volume),
     color: track.color,
     hitColor: track.hitColor,
     blackColor: track.blackColor,
@@ -181,10 +182,12 @@ function restoreSavedTrackSettings(songId: string, session: PlaySession) {
     const role = savedTrack.role ?? track.role
     const mode = legacyMuted ? roleToTrackMode(role, 'listen') : savedTrack.mode
     const muted = legacyMuted ? true : Boolean(savedTrack.muted)
+    const volume = clampTrackVolume(savedTrack.volume)
     return {
       ...track,
       mode,
       muted,
+      volume,
       color: savedTrack.color,
       hitColor: savedTrack.hitColor ?? track.hitColor,
       blackColor: savedTrack.blackColor ?? track.blackColor,
@@ -1497,11 +1500,28 @@ export const usePlayerStore = defineStore('player', {
       const session = this.session
       if (!session || !updateTrack(session, trackId, track => {
         track.muted = muted
-        if (!muted && track.mode === 'notPlayed') {
-          track.mode = roleToTrackMode(track.role, session.mode)
+        if (!muted) {
+          if (clampTrackVolume(track.volume) <= 0) track.volume = DEFAULT_TRACK_VOLUME
+          if (track.mode === 'notPlayed') track.mode = roleToTrackMode(track.role, session.mode)
         }
       })) return
       if (muted) this.autoPlayer.stopNotesForTrack(trackId, session)
+      markKeyboardVisualChanged(session)
+      persistSessionTrackSettings(this.song?.id, session)
+    },
+    setTrackVolume(trackId: number, volume: number) {
+      const session = this.session
+      const clamped = clampTrackVolume(volume)
+      if (!session || !updateTrack(session, trackId, track => {
+        track.volume = clamped
+        if (clamped <= 0) {
+          track.muted = true
+        } else {
+          track.muted = false
+          if (track.mode === 'notPlayed') track.mode = roleToTrackMode(track.role, session.mode)
+        }
+      })) return
+      if (clamped <= 0) this.autoPlayer.stopNotesForTrack(trackId, session)
       markKeyboardVisualChanged(session)
       persistSessionTrackSettings(this.song?.id, session)
     },
@@ -1581,7 +1601,13 @@ export const usePlayerStore = defineStore('player', {
 
       const firstStartUs = Math.min(...notes.map(note => note.start))
       const lastEndUs = Math.max(...notes.map(note => note.end))
-      const previewTrack = { ...track, mode: 'playedAutomatically' as TrackMode, muted: false }
+      const previewVolume = clampTrackVolume(track.volume)
+      const previewTrack = {
+        ...track,
+        mode: 'playedAutomatically' as TrackMode,
+        muted: false,
+        volume: previewVolume > 0 ? previewVolume : DEFAULT_TRACK_VOLUME,
+      }
       const previewSession = createPlaySession(notes, [], [previewTrack], {
         mode: 'listen',
         handSelection: 'both',
@@ -1671,12 +1697,13 @@ export const usePlayerStore = defineStore('player', {
       markKeyboardVisualChanged(session)
       const activeTrack = resolveInputTrackForPlayback(session, hit, options.trackId)
       const activeTrackId = activeTrack?.trackId ?? inputTrackId
-      if (!isTrackMuted(activeTrack)) {
+      const trackVolumeScale = getEffectiveTrackVolume(activeTrack) / 100
+      if (trackVolumeScale > 0) {
         if (source !== 'midi' && this.autoPlayer.isUsingMidiOutput()) {
           const trackProgram = activeTrack?.instrumentProgram ?? 0
-          this.autoPlayer.noteOnVoice(inputVoiceId, noteId, velocity, trackProgram, hit?.channel ?? 0)
+          this.autoPlayer.noteOnVoice(inputVoiceId, noteId, velocity, trackProgram, hit?.channel ?? 0, trackVolumeScale)
         } else {
-          void this.inputSynth.noteOn(String(noteId), noteId, velocity, getTrackSoundfont(session, activeTrackId))
+          void this.inputSynth.noteOn(String(noteId), noteId, velocity, getTrackSoundfont(session, activeTrackId), trackVolumeScale)
         }
       }
       emitNoteInput({ noteId, on, velocity, source, atMs })

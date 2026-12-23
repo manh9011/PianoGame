@@ -390,6 +390,7 @@ export const fr = {
     color: "Couleur",
     sounded: "Avec son",
     muted: "Muet",
+    volume: "Volume",
     reset: "Réinitialiser",
     preview: "Aperçu",
     copySettingsByDragging: "Copiez les paramètres en les faisant glisser.",

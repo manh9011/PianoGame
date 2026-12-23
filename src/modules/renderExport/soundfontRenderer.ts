@@ -1,5 +1,6 @@
 import type * as Soundfont from 'soundfont-player'
 import { getInstrumentByProgram } from '../audio/gmInstrumentCatalog'
+import { getEffectiveTrackVolume } from '../game/trackProperties'
 import { soundfontNameToUrl } from '../audio/soundfontSource'
 import type { RenderExportRequest } from './exportTypes'
 import {
@@ -79,9 +80,12 @@ async function renderSoundfontAudioRange(request: RenderExportRequest, rangeStar
     const noteDurationSec = Math.max(0.03, endSec - startSec)
     if (startSec >= durationSec || endSec <= 0) continue
 
+    const trackScale = getEffectiveTrackVolume(track) / 100
+    if (trackScale <= 0) continue
+
     instrument.play(midiToSoundfontNoteName(note.noteId), startSec, {
       duration: noteDurationSec,
-      gain: Math.max(0.02, Math.min(1, (note.velocity || 80) / 127)),
+      gain: Math.max(0.02, Math.min(1, (note.velocity || 80) / 127)) * trackScale,
     })
   }
 

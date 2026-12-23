@@ -389,6 +389,7 @@ export const en = {
     color: 'Color',
     sounded: 'Sounded',
     muted: 'Muted',
+    volume: 'Volume',
     reset: 'Reset',
     preview: 'Preview',
     copySettingsByDragging: 'Copy settings by dragging them.',

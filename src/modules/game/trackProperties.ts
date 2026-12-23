@@ -4,10 +4,13 @@ import { DEFAULT_INSTRUMENT_PROGRAM } from '../audio/gmInstrumentCatalog'
 export type TrackMode = 'playedAutomatically' | 'youPlay' | 'playedButHidden' | 'notPlayed'
 export type HandAssignment = 'left' | 'right'
 export type TrackRole = 'left' | 'right' | 'background'
+export const DEFAULT_TRACK_VOLUME = 100
+
 export interface TrackProperties {
   trackId: number
   mode: TrackMode
   muted?: boolean
+  volume?: number
   color: string
   hitColor: string
   blackColor: string
@@ -19,6 +22,7 @@ export interface TrackProperties {
   defaultColor?: string
   defaultMode?: TrackMode
   defaultMuted?: boolean
+  defaultVolume?: number
 }
 export interface TrackPropertyDefaults { trackId: number; instrumentProgram?: number; role?: TrackRole; percussion?: boolean }
 export const TRACK_MODES: TrackMode[] = ['playedAutomatically', 'youPlay', 'playedButHidden', 'notPlayed']
@@ -46,15 +50,25 @@ export function roleToTrackMode(role: TrackRole | undefined, playMode: PlayMode)
   return role === 'background' ? 'playedAutomatically' : 'youPlay'
 }
 
-export function isTrackMuted(track?: Pick<TrackProperties, 'mode' | 'muted'> | null): boolean {
-  return !track || Boolean(track.muted) || track.mode === 'notPlayed'
+export function clampTrackVolume(value: number | undefined | null): number {
+  if (!Number.isFinite(value)) return DEFAULT_TRACK_VOLUME
+  return Math.max(0, Math.min(100, Math.round(value!)))
 }
 
-export function isTrackSounded(trackOrMode: TrackMode | Pick<TrackProperties, 'mode' | 'muted'>): boolean {
+export function getEffectiveTrackVolume(track?: Pick<TrackProperties, 'mode' | 'muted' | 'volume'> | null): number {
+  if (!track || Boolean(track.muted) || track.mode === 'notPlayed') return 0
+  return clampTrackVolume(track.volume)
+}
+
+export function isTrackMuted(track?: Pick<TrackProperties, 'mode' | 'muted' | 'volume'> | null): boolean {
+  return getEffectiveTrackVolume(track) <= 0
+}
+
+export function isTrackSounded(trackOrMode: TrackMode | Pick<TrackProperties, 'mode' | 'muted' | 'volume'>): boolean {
   if (typeof trackOrMode === 'string') {
     return trackOrMode === 'playedAutomatically' || trackOrMode === 'youPlay'
   }
-  return !trackOrMode.muted && (trackOrMode.mode === 'playedAutomatically' || trackOrMode.mode === 'youPlay')
+  return getEffectiveTrackVolume(trackOrMode) > 0 && (trackOrMode.mode === 'playedAutomatically' || trackOrMode.mode === 'youPlay')
 }
 
 export function resolveTrackModeForSession(track: TrackProperties, playMode: PlayMode): TrackMode {
@@ -100,6 +114,7 @@ export function createDefaultTrackProperties(trackIdsOrDefaults: Array<number | 
       trackId: defaults.trackId,
       mode: defaultMode,
       muted: false,
+      volume: DEFAULT_TRACK_VOLUME,
       color: defaultColor,
       hitColor: '#ffffff',
       blackColor: '#2e3436',
@@ -111,6 +126,7 @@ export function createDefaultTrackProperties(trackIdsOrDefaults: Array<number | 
       defaultColor: defaultColor,
       defaultMode: defaultMode,
       defaultMuted: false,
+      defaultVolume: DEFAULT_TRACK_VOLUME,
     }
   })
 }

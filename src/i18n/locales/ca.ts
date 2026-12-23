@@ -390,6 +390,7 @@ export const ca = {
     color: "Color",
     sounded: "Amb so",
     muted: "Silenciat",
+    volume: "Volum",
     reset: "Restableix",
     preview: "Vista prèvia",
     copySettingsByDragging: "Copia els paràmetres arrossegant-los.",

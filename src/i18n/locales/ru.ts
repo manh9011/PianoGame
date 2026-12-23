@@ -390,6 +390,7 @@ export const ru = {
     color: "Цвет",
     sounded: "Со звуком",
     muted: "Без звука",
+    volume: "Громкость",
     reset: "Сбросить",
     preview: "Предпросмотр",
     copySettingsByDragging: "Перетащите, чтобы скопировать настройки.",

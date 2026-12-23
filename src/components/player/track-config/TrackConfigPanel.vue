@@ -2,7 +2,7 @@
 import { computed, ref } from 'vue'
 import { useI18n } from 'vue-i18n'
 import { usePlayerStore } from '../../../stores/playerStore'
-import { isTrackMuted, isTrackSounded, type TrackMode, type TrackRole } from '../../../modules/game/trackProperties'
+import { clampTrackVolume, isTrackMuted, isTrackSounded, type TrackMode, type TrackRole } from '../../../modules/game/trackProperties'
 import { getInstrumentByProgram, getInstrumentImageUrl } from '../../../modules/audio/gmInstrumentCatalog'
 import ColorPickerDialog from '../dialogs/ColorPickerDialog.vue'
 import TrackInstrumentDialog from '../dialogs/TrackInstrumentDialog.vue'
@@ -35,6 +35,8 @@ interface TrackData {
   color: string
   mode: TrackMode
   muted: boolean
+  volume: number
+  displayedVolume: number
   role?: TrackRole
   predominantHand: 'left' | 'right' | 'background'
 }
@@ -82,6 +84,8 @@ const tracksData = computed<TrackData[]>(() => {
       color: track.color,
       mode: track.mode,
       muted: isTrackMuted(track),
+      volume: clampTrackVolume(track.volume),
+      displayedVolume: isTrackMuted(track) ? 0 : clampTrackVolume(track.volume),
       role: track.role,
       predominantHand,
     }
@@ -189,8 +193,19 @@ function toggleSound(trackId: number) {
   player.setTrackMuted(trackId, !isTrackMuted(track))
 }
 
-function isSounded(track: Pick<TrackData, 'mode' | 'muted'>) {
+function isSounded(track: Pick<TrackData, 'mode' | 'muted' | 'volume'>) {
   return isTrackSounded(track)
+}
+
+function volumeIconClass(displayedVolume: number) {
+  if (displayedVolume <= 0) return 'fas fa-volume-mute'
+  if (displayedVolume < 50) return 'fas fa-volume-down'
+  return 'fas fa-volume-up'
+}
+
+function handleVolumeInput(trackId: number, event: Event) {
+  const input = event.target as HTMLInputElement
+  player.setTrackVolume(trackId, Number(input.value))
 }
 
 function createCustomGhost(event: DragEvent, text: string, iconHtml: string, color: string) {
@@ -370,6 +385,30 @@ function handleDrop(event: DragEvent, targetTrackId: number) {
             <i :class="isSounded(track) ? 'fas fa-volume-up' : 'fas fa-times'" />
             <span>{{ isSounded(track) ? t('trackSettings.sounded') : t('trackSettings.muted') }}</span>
           </button>
+        </div>
+        <div class="track-volume-row" @pointerdown.stop>
+          <button
+            type="button"
+            class="track-volume-btn"
+            :class="{ muted: track.displayedVolume <= 0 }"
+            :title="isSounded(track) ? t('trackSettings.muted') : t('trackSettings.sounded')"
+            :aria-label="isSounded(track) ? t('trackSettings.muted') : t('trackSettings.sounded')"
+            @click="toggleSound(track.trackId)"
+          >
+            <i :class="volumeIconClass(track.displayedVolume)" aria-hidden="true" />
+          </button>
+          <input
+            type="range"
+            class="track-volume-slider"
+            min="0"
+            max="100"
+            step="1"
+            :value="track.displayedVolume"
+            :style="{ '--volume-percent': `${track.displayedVolume}%` }"
+            :aria-label="t('trackSettings.volume')"
+            @input="handleVolumeInput(track.trackId, $event)"
+          />
+          <span class="track-volume-value">{{ track.displayedVolume }}%</span>
         </div>
       </section>
     </div>
@@ -630,6 +669,89 @@ function handleDrop(event: DragEvent, targetTrackId: number) {
 
 .flipped {
   transform: scaleX(-1);
+}
+
+.track-volume-row {
+  display: grid;
+  grid-template-columns: 26px minmax(0, 1fr) 40px;
+  align-items: center;
+  gap: 8px;
+  padding: 7px 12px 9px;
+  background: rgba(0, 0, 0, 0.14);
+  border-top: 1px solid rgba(0, 0, 0, 0.22);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.1);
+}
+
+.track-volume-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 26px;
+  height: 24px;
+  padding: 0;
+  border: 0;
+  border-radius: 4px;
+  background: transparent;
+  color: rgba(255, 255, 255, 0.94);
+  font-size: 0.92rem;
+  cursor: pointer;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.75);
+}
+
+.track-volume-btn:hover {
+  background: rgba(255, 255, 255, 0.14);
+}
+
+.track-volume-btn.muted {
+  color: #fecaca;
+}
+
+.track-volume-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  height: 6px;
+  border-radius: 999px;
+  background: linear-gradient(
+    to right,
+    rgba(255, 255, 255, 0.92) 0%,
+    rgba(255, 255, 255, 0.92) var(--volume-percent, 100%),
+    rgba(0, 0, 0, 0.34) var(--volume-percent, 100%),
+    rgba(0, 0, 0, 0.34) 100%
+  );
+  outline: none;
+  cursor: pointer;
+}
+
+.track-volume-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 14px;
+  height: 14px;
+  border-radius: 999px;
+  background: #ffffff;
+  border: 1px solid rgba(0, 0, 0, 0.28);
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.4);
+  cursor: pointer;
+}
+
+.track-volume-slider::-moz-range-thumb {
+  width: 14px;
+  height: 14px;
+  border-radius: 999px;
+  background: #ffffff;
+  border: 1px solid rgba(0, 0, 0, 0.28);
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.4);
+  cursor: pointer;
+}
+
+.track-volume-value {
+  color: #ffffff;
+  font-size: 0.78rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  text-align: right;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.85);
 }
 </style>
 

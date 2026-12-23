@@ -390,6 +390,7 @@ export const tr = {
     color: "Renk",
     sounded: "Sesli",
     muted: "Sessiz",
+    volume: "Ses düzeyi",
     reset: "Sıfırla",
     preview: "Önizleme",
     copySettingsByDragging: "Ayarları sürükleyerek kopyalayın.",

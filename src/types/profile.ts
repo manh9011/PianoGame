@@ -63,6 +63,7 @@ export interface StoredTrackProperties {
   trackId: number
   mode: TrackMode
   muted?: boolean
+  volume?: number
   color: string
   hitColor?: string
   blackColor?: string

@@ -131,6 +131,7 @@ function handleDropReset(event: DragEvent) {
       player.setTrackColor(trackId, track.defaultColor)
     } else if (type === 'mode') {
       player.setTrackMuted(trackId, track.defaultMuted ?? false)
+      player.setTrackVolume(trackId, track.defaultVolume ?? 100)
       if (track.defaultMode !== undefined) {
         player.setTrackMode(trackId, track.defaultMode)
       }

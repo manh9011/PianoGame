@@ -390,6 +390,7 @@ export const th = {
     color: "สี",
     sounded: "มีเสียง",
     muted: "ปิดเสียง",
+    volume: "ระดับเสียง",
     reset: "รีเซ็ต",
     preview: "ดูตัวอย่าง",
     copySettingsByDragging: "คัดลอกการตั้งค่าด้วยการลาก",

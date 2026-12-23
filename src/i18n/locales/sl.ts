@@ -390,6 +390,7 @@ export const sl = {
     color: "Barva",
     sounded: "Z zvokom",
     muted: "Utišano",
+    volume: "Glasnost",
     reset: "Ponastavi",
     preview: "Predogled",
     copySettingsByDragging: "Kopirajte nastavitve z vlečenjem.",

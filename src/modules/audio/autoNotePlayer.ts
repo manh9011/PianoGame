@@ -1,7 +1,7 @@
 import type { MidiDeviceInfo } from '../midi/webMidi'
 import { isWebMidiSupported, requestMidiAccess, sendNote, sendProgramChange } from '../midi/webMidi'
 import type { Hand, PlaySession, SessionNote } from '../game/playSession'
-import type { TrackProperties } from '../game/trackProperties'
+import { getEffectiveTrackVolume, type TrackProperties } from '../game/trackProperties'
 import { SimpleSynth } from './simpleSynth'
 import { handMatches, isNoteInKeyboardRange } from '../game/hitDetection'
 import { getInstrumentByProgram } from './gmInstrumentCatalog'
@@ -94,7 +94,9 @@ export class AutoNotePlayer {
     return !this.usingSynth && Boolean(this.midiOutputId && this.midiAccess?.outputs.get(this.midiOutputId))
   }
 
-  noteOnVoice(voiceId: string, noteId: number, velocity = 80, instrumentProgram = 0, channel = 0) {
+  noteOnVoice(voiceId: string, noteId: number, velocity = 80, instrumentProgram = 0, channel = 0, volumeScale = 1) {
+    const safeVolumeScale = Math.max(0, Math.min(1, Number.isFinite(volumeScale) ? volumeScale : 1))
+    if (safeVolumeScale <= 0) return
     if (this.manualVoices.has(voiceId)) this.noteOffVoice(voiceId)
     const safeChannel = Math.max(0, Math.min(15, Math.floor(channel)))
     const safeNoteId = Math.max(0, Math.min(127, Math.round(noteId)))
@@ -105,19 +107,20 @@ export class AutoNotePlayer {
     if (!usingMidi || this.alsoUseSynth) {
       void this.synth.start().then(() => {
         if (!this.manualVoices.has(voiceId)) return
-        void this.synth.noteOn(voiceId, safeNoteId, velocity, instrument.soundfontId)
+        void this.synth.noteOn(voiceId, safeNoteId, velocity, instrument.soundfontId, safeVolumeScale)
       })
     }
     if (!usingMidi) return
-    if (this.midiVolumeScale <= 0) return
+    const combinedScale = this.midiVolumeScale * safeVolumeScale
+    if (combinedScale <= 0) return
     if (this.sentPrograms.get(safeChannel) !== instrument.program) {
       sendProgramChange(this.midiAccess, this.midiOutputId, safeChannel, instrument.program)
       this.sentPrograms.set(safeChannel, instrument.program)
     }
     const baseVelocity = velocity || 80
-    const scaledVelocity = this.midiVolumeScale === 1
+    const scaledVelocity = combinedScale === 1
       ? baseVelocity
-      : Math.max(1, Math.min(127, Math.round(baseVelocity * this.midiVolumeScale)))
+      : Math.max(1, Math.min(127, Math.round(baseVelocity * combinedScale)))
     sendNote(this.midiAccess, this.midiOutputId, safeNoteId, scaledVelocity, true, safeChannel)
   }
 
@@ -140,7 +143,7 @@ export class AutoNotePlayer {
 
   private shouldAutoPlayNote(session: PlaySession, trackLookup: Map<number, TrackProperties>, note: SessionNote): boolean {
     const track = trackLookup.get(note.trackId)
-    if (!track || track.muted || track.mode === 'notPlayed' || track.mode === 'playedButHidden') return false
+    if (!track || track.mode === 'notPlayed' || track.mode === 'playedButHidden' || getEffectiveTrackVolume(track) <= 0) return false
     if (session.mode === 'listen') return true
     if (track.mode === 'playedAutomatically') return true
     if (track.mode === 'youPlay' && !isNoteInKeyboardRange(note, session)) return true
@@ -175,7 +178,7 @@ export class AutoNotePlayer {
       session.mode,
       session.handSelection,
       session.keyboardRange ? `${session.keyboardRange.lowNote}:${session.keyboardRange.highNote}` : '',
-      session.tracks.map(track => `${track.trackId}:${track.mode}:${track.muted ? 1 : 0}`).join('|'),
+      session.tracks.map(track => `${track.trackId}:${track.mode}:${getEffectiveTrackVolume(track)}`).join('|'),
     ].join('|')
     let state = this.sessionState
     if (!state || state.session !== session || state.notes !== session.notes || state.key !== autoKey || state.lastUs > session.currentUs) {
@@ -403,21 +406,24 @@ export class AutoNotePlayer {
 
   private noteOn(note: SessionNote) {
     const sessionTrack = this.currentTrackFor(note)
+    const trackScale = getEffectiveTrackVolume(sessionTrack) / 100
+    if (trackScale <= 0) return
     const instrument = getInstrumentByProgram(sessionTrack?.instrumentProgram)
     if (this.usingSynth || this.alsoUseSynth) {
-      void this.synth.noteOn(note.id, note.noteId, note.velocity, instrument.soundfontId)
+      void this.synth.noteOn(note.id, note.noteId, note.velocity, instrument.soundfontId, trackScale)
     }
     if (this.usingSynth) return
-    if (this.midiVolumeScale <= 0) return
+    const combinedScale = this.midiVolumeScale * trackScale
+    if (combinedScale <= 0) return
     const channel = note.channel ?? 0
     if (this.sentPrograms.get(channel) !== instrument.program) {
       sendProgramChange(this.midiAccess, this.midiOutputId, channel, instrument.program)
       this.sentPrograms.set(channel, instrument.program)
     }
     const baseVelocity = note.velocity || 80
-    const velocity = this.midiVolumeScale === 1
+    const velocity = combinedScale === 1
       ? baseVelocity
-      : Math.max(1, Math.min(127, Math.round(baseVelocity * this.midiVolumeScale)))
+      : Math.max(1, Math.min(127, Math.round(baseVelocity * combinedScale)))
     sendNote(this.midiAccess, this.midiOutputId, note.noteId, velocity, true, channel)
   }
 

@@ -1,4 +1,5 @@
 import { getInstrumentByProgram } from '../audio/gmInstrumentCatalog'
+import { getEffectiveTrackVolume } from '../game/trackProperties'
 import { LEAD_IN_US } from '../midi/midiPlayerClock'
 import type { RenderedAudioPayload, RenderExportRequest } from './exportTypes'
 
@@ -40,15 +41,15 @@ export function createAudioBufferLike(channels: Float32Array[]): AudioBufferLike
 
 export function visibleTracks(request: RenderExportRequest) {
   return request.scene.tracks.filter(track =>
-    !track.muted &&
     track.mode !== 'notPlayed' &&
     track.mode !== 'playedButHidden' &&
-    track.color !== 'transparent'
+    track.color !== 'transparent' &&
+    getEffectiveTrackVolume(track) > 0
   )
 }
 
-function visibleTrackIds(request: RenderExportRequest) {
-  return new Set(visibleTracks(request).map(track => track.trackId))
+function visibleTrackLookup(request: RenderExportRequest) {
+  return new Map(visibleTracks(request).map(track => [track.trackId, track]))
 }
 
 function envelopeAt(timeSec: number, noteStartSec: number, noteEndSec: number) {
@@ -65,15 +66,15 @@ function waveform(phase: number) {
   return sine + second + third
 }
 
-function mixNote(channels: Float32Array[], sampleRate: number, durationSec: number, noteStartSec: number, noteEndSec: number, noteId: number, velocity: number) {
+function mixNote(channels: Float32Array[], sampleRate: number, durationSec: number, noteStartSec: number, noteEndSec: number, noteId: number, velocity: number, volumeScale = 1) {
   const left = channels[0]
   const right = channels[1]
   const startFrame = Math.max(0, Math.floor(noteStartSec * sampleRate))
   const endFrame = Math.min(left.length, Math.ceil(Math.min(durationSec, noteEndSec + RELEASE_SEC) * sampleRate))
-  if (endFrame <= startFrame) return
+  if (endFrame <= startFrame || volumeScale <= 0) return
 
   const frequency = 440 * 2 ** ((noteId - 69) / 12)
-  const gain = Math.max(0.02, Math.min(1, velocity / 127)) * 0.075
+  const gain = Math.max(0.02, Math.min(1, velocity / 127)) * 0.075 * volumeScale
   const pan = Math.max(-0.35, Math.min(0.35, (noteId - 60) / 72))
   const leftGain = Math.cos((pan + 1) * Math.PI / 4)
   const rightGain = Math.sin((pan + 1) * Math.PI / 4)
@@ -122,16 +123,18 @@ function renderPcmAudio(request: RenderExportRequest, durationSec: number, sampl
   const channels = [new Float32Array(frameCount), new Float32Array(frameCount)]
   const startUs = renderStartUs(request)
   const endUs = renderEndUs(request)
-  const tracks = visibleTrackIds(request)
+  const tracks = visibleTrackLookup(request)
   const outputGain = Math.max(0, Math.min(2, request.outputVolume / 100))
 
   for (const note of request.scene.notes) {
-    if (!tracks.has(note.trackId)) continue
+    const track = tracks.get(note.trackId)
+    if (!track) continue
     if (note.endUs < startUs || note.startUs > endUs) continue
     const noteStartSec = Math.max(0, (note.startUs - startUs) / 1_000_000)
     const noteEndSec = Math.min(durationSec, (note.endUs - startUs) / 1_000_000)
     if (noteEndSec <= 0 || noteStartSec >= durationSec) continue
-    mixNote(channels, sampleRate, durationSec, noteStartSec, Math.max(noteStartSec + 0.03, noteEndSec), note.noteId, note.velocity || 80)
+    const trackScale = getEffectiveTrackVolume(track) / 100
+    mixNote(channels, sampleRate, durationSec, noteStartSec, Math.max(noteStartSec + 0.03, noteEndSec), note.noteId, note.velocity || 80, trackScale)
   }
 
   for (const channel of channels) {

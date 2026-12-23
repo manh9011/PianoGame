@@ -390,6 +390,7 @@ export const pt = {
     color: "Cor",
     sounded: "Com som",
     muted: "Silenciado",
+    volume: "Volume",
     reset: "Redefinir",
     preview: "Prévia",
     copySettingsByDragging: "Copie as configurações arrastando-as.",

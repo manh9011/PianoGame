@@ -390,6 +390,7 @@ export const ja = {
     color: "色",
     sounded: "音あり",
     muted: "ミュート",
+    volume: "音量",
     reset: "リセット",
     preview: "プレビュー",
     copySettingsByDragging: "ドラッグして設定をコピーします。",

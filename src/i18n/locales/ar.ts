@@ -390,6 +390,7 @@ export const ar = {
     color: "اللون",
     sounded: "يصدر صوتًا",
     muted: "مكتوم",
+    volume: "مستوى الصوت",
     reset: "إعادة تعيين",
     preview: "معاينة",
     copySettingsByDragging: "انسخ الإعدادات عن طريق سحبها.",

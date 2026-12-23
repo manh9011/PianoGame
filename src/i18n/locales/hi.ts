@@ -390,6 +390,7 @@ export const hi = {
     color: "रंग",
     sounded: "ध्वनि चालू",
     muted: "म्यूट",
+    volume: "वॉल्यूम",
     reset: "रीसेट",
     preview: "पूर्वावलोकन",
     copySettingsByDragging: "खींचकर सेटिंग्स कॉपी करें।",

@@ -357,7 +357,7 @@ function openTrackConfig(event?: MouseEvent) {
   closeAllDialogs()
   if (event) {
     const element = event.currentTarget as HTMLElement
-    const { popupStyle, arrowStyle, arrowPlacement } = calculatePopupPosition(element, 420, 420)
+    const { popupStyle, arrowStyle, arrowPlacement } = calculatePopupPosition(element, 420, 480)
     trackConfigPopupStyle.value = popupStyle
     trackConfigArrowStyle.value = arrowStyle
     trackConfigArrowPlacement.value = arrowPlacement

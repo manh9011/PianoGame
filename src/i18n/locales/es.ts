@@ -390,6 +390,7 @@ export const es = {
     color: "Color de pista",
     sounded: "Con sonido",
     muted: "Silenciado",
+    volume: "Volumen",
     reset: "Restablecer",
     preview: "Vista previa",
     copySettingsByDragging: "Copia los ajustes arrastrándolos.",

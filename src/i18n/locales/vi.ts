@@ -390,6 +390,7 @@ export const vi = {
     color: "Màu",
     sounded: "Có tiếng",
     muted: "Tắt tiếng",
+    volume: "Âm lượng",
     reset: "Đặt lại",
     preview: "Xem trước",
     copySettingsByDragging: "Sao chép cài đặt bằng cách kéo thả.",

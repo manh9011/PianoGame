@@ -6,7 +6,7 @@ import { useProfileStore } from '../src/stores/profileStore'
 import { useSettingsStore } from '../src/stores/settingsStore'
 import { AutoNotePlayer } from '../src/modules/audio/autoNotePlayer'
 import { createPlaySession, type HandSelection, type SessionNote } from '../src/modules/game/playSession'
-import { createDefaultTrackProperties, isTrackMuted, isTrackSounded } from '../src/modules/game/trackProperties'
+import { clampTrackVolume, createDefaultTrackProperties, getEffectiveTrackVolume, isTrackMuted, isTrackSounded } from '../src/modules/game/trackProperties'
 import { findPlayableWaitingNoteDueBy, isPlayableNote } from '../src/modules/game/hitDetection'
 import { MidiPlayerClock } from '../src/modules/midi/midiPlayerClock'
 
@@ -217,4 +217,114 @@ test('profile store saves track muted flag alongside track mode', () => {
   const saved = profiles.trackSettingsFor('song-1')
   assert.equal(saved?.tracks[0]?.muted, true)
   assert.equal(saved?.tracks[0]?.mode, 'playedAutomatically')
+})
+
+test('clampTrackVolume and getEffectiveTrackVolume enforce bounds and mute semantics', () => {
+  assert.equal(clampTrackVolume(undefined), 100)
+  assert.equal(clampTrackVolume(Number.NaN), 100)
+  assert.equal(clampTrackVolume(-10), 0)
+  assert.equal(clampTrackVolume(150), 100)
+  assert.equal(clampTrackVolume(42.6), 43)
+
+  const track = createDefaultTrackProperties([{ trackId: 0, role: 'left' }])[0]
+  assert.equal(getEffectiveTrackVolume(track), 100)
+  track.volume = 65
+  assert.equal(getEffectiveTrackVolume(track), 65)
+  track.muted = true
+  assert.equal(getEffectiveTrackVolume(track), 0)
+  assert.equal(isTrackMuted(track), true)
+  assert.equal(isTrackSounded(track), false)
+})
+
+test('setTrackVolume syncs mute state, restores previous level on unmute, and scales audio output', () => {
+  withRafStub(() => {
+    const { player } = setupPracticePlayer('right')
+    const inputCalls: Array<{ key: string; noteId: number; velocity: number; instrument?: string; volumeScale?: number }> = []
+    ;(player.inputSynth as unknown as Record<string, unknown>).noteOn = async (
+      key: string,
+      noteId: number,
+      velocity: number,
+      instrument?: string,
+      volumeScale?: number,
+    ) => {
+      inputCalls.push({ key, noteId, velocity, instrument, volumeScale })
+    }
+
+    const session = player.session!
+    const rightTrack = session.tracks.find(t => t.trackId === 1)!
+
+    // Set volume to 80% -> sounded at 80%
+    player.setTrackVolume(1, 80)
+    assert.equal(rightTrack.volume, 80)
+    assert.equal(rightTrack.muted, false)
+    assert.equal(getEffectiveTrackVolume(rightTrack), 80)
+
+    // Mute -> unmute restores 80%
+    player.setTrackMuted(1, true)
+    assert.equal(rightTrack.muted, true)
+    assert.equal(rightTrack.volume, 80)
+    player.setTrackMuted(1, false)
+    assert.equal(rightTrack.muted, false)
+    assert.equal(rightTrack.volume, 80)
+
+    // Drag slider to 0% -> automatically muted; unmuting restores 100%
+    player.setTrackVolume(1, 0)
+    assert.equal(rightTrack.volume, 0)
+    assert.equal(rightTrack.muted, true)
+    player.setTrackMuted(1, false)
+    assert.equal(rightTrack.volume, 100)
+    assert.equal(rightTrack.muted, false)
+
+    // Playing right-hand note at 40% passes 0.4 volumeScale to inputSynth
+    player.setTrackVolume(1, 40)
+    const rightNote = session.notes.find(n => n.id === 'R1')!
+    player.enterMelodyWait(session, rightNote, 100)
+    player.noteInput(rightNote.noteId, true, { source: 'midi' })
+    assert.equal(inputCalls.length, 1)
+    assert.equal(inputCalls[0].volumeScale, 0.4)
+    player.clock?.stop()
+  })
+})
+
+test('AutoNotePlayer scales synth noteOn volumeScale by track volume', () => {
+  const tracks = createDefaultTrackProperties([
+    { trackId: 0, role: 'left' },
+    { trackId: 1, role: 'right' },
+  ])
+  tracks[0].mode = 'playedAutomatically'
+  tracks[0].volume = 35
+  tracks[1].mode = 'playedAutomatically'
+  tracks[1].volume = 0
+
+  const notes: SessionNote[] = [
+    makeNote({ id: 'L1', trackId: 0, hand: 'left', noteId: 48, start: 0 }),
+    makeNote({ id: 'R1', trackId: 1, hand: 'right', noteId: 64, start: 0 }),
+  ]
+  const session = createPlaySession(notes, [], tracks, {
+    mode: 'listen',
+    handSelection: 'both',
+    speed: 100,
+    leadInDuration: 0,
+    zoomPercent: 100,
+    octaveShift: 0,
+    durationUs: 2_000_000,
+  })
+  session.setupComplete = true
+  session.currentUs = 100_000
+
+  const autoPlayer = new AutoNotePlayer()
+  const noteOns: Array<{ key: string; volumeScale?: number }> = []
+  ;(autoPlayer as unknown as { synth: unknown }).synth = {
+    start: async () => {},
+    setMasterVolume: () => {},
+    noteOn: async (key: string, _noteId: number, _velocity: number, _instrument?: string, volumeScale?: number) => {
+      noteOns.push({ key, volumeScale })
+    },
+    noteOff: () => {},
+    allNotesOff: () => {},
+  }
+  ;(autoPlayer as unknown as { usingSynth: boolean }).usingSynth = true
+
+  autoPlayer.tick(session)
+  assert.deepEqual(noteOns, [{ key: 'L1', volumeScale: 0.35 }])
 })
