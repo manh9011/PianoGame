@@ -59,7 +59,7 @@ impl MimeType {
   pub fn parse_from_uri_with_fallback(uri: &str, fallback: MimeType) -> MimeType {
     let suffix = uri.split('.').next_back();
     match suffix {
-      Some("bin") => Self::OctetStream,
+      Some("bin" | "sf2" | "sf3") => Self::OctetStream,
       Some("css" | "less" | "sass" | "styl") => Self::Css,
       Some("csv") => Self::Csv,
       Some("html") => Self::Html,

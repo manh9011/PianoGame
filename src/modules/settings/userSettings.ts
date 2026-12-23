@@ -20,6 +20,9 @@ import {
   clampFloatingScale,
   FLOATING_CONTROLLER_DEFAULT_SCALE,
 } from '../render/floatingControllerPosition'
+import { BUILTIN_SOUNDFONT_ID } from '../audio/soundfontSource'
+import { createDefaultSampleAudioConfig, validateSampleAudioConfig } from '../audio/sampleAudioSettings'
+import type { SoundFontPresetMode } from '../audio/sf2Synth'
 
 export const defaultSettings: UserSettings = {
   locale: 'en',
@@ -29,6 +32,10 @@ export const defaultSettings: UserSettings = {
   musicDevicesAutoConnectInput: true,
   musicDevicesAutoConnectOutput: true,
   musicDevicesPreferBuiltInSynth: true,
+  soundFontId: BUILTIN_SOUNDFONT_ID,
+  soundFontPresetMode: 'auto-gm',
+  soundFontPresetKey: '0:0',
+  soundFontAudio: createDefaultSampleAudioConfig(),
   showKeyLabels: true,
   showNoteLabels: false,
   showFingerHints: true,
@@ -152,6 +159,10 @@ function normalizeFingeringOverflowVoiceMode(value: unknown): FingeringOverflowV
   return value === 'redistribute' || value === 'keep' ? value : 'drop'
 }
 
+function normalizeSoundFontPresetMode(value: unknown): SoundFontPresetMode {
+  return value === 'fixed' ? 'fixed' : 'auto-gm'
+}
+
 function normalizeSettings(value?: Partial<UserSettings> | null): UserSettings {
   const locale = isSupportedLocale(value?.locale) ? value.locale : detectLocaleFromNavigator()
   const shortcuts = normalizeShortcuts(value?.shortcuts)
@@ -174,6 +185,11 @@ function normalizeSettings(value?: Partial<UserSettings> | null): UserSettings {
     ...value,
     locale,
     midiPianoShortcutsEnabled: value?.midiPianoShortcutsEnabled !== false,
+    musicDevicesPreferBuiltInSynth: value?.musicDevicesPreferBuiltInSynth ?? defaultSettings.musicDevicesPreferBuiltInSynth,
+    soundFontId: typeof value?.soundFontId === 'string' && value.soundFontId.trim() ? value.soundFontId.trim() : BUILTIN_SOUNDFONT_ID,
+    soundFontPresetMode: normalizeSoundFontPresetMode(value?.soundFontPresetMode),
+    soundFontPresetKey: typeof value?.soundFontPresetKey === 'string' && value.soundFontPresetKey.trim() ? value.soundFontPresetKey.trim() : '0:0',
+    soundFontAudio: validateSampleAudioConfig(value?.soundFontAudio),
     shortcuts,
     customNoteNamesText: typeof value?.customNoteNamesText === 'string' && parseCustomNoteNames(value.customNoteNamesText) ? value.customNoteNamesText : defaultSettings.customNoteNamesText,
     customNoteNamesEnabled: typeof value?.customNoteNamesEnabled === 'boolean' && parseCustomNoteNames(typeof value?.customNoteNamesText === 'string' ? value.customNoteNamesText : '') ? value.customNoteNamesEnabled : defaultSettings.customNoteNamesEnabled,

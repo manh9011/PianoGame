@@ -36,6 +36,7 @@ import LoopPerformanceOverlay from '../components/player/LoopPerformanceOverlay.
 import KaraokeSubtitle from '../components/player/KaraokeSubtitle.vue'
 import SettingsDialog from '../components/player/dialogs/SettingsDialog.vue'
 import SheetMusicDialog from '../components/player/dialogs/SheetMusicDialog.vue'
+import SoundFontDialog from '../components/player/dialogs/SoundFontDialog.vue'
 import TrackConfigDialog from '../components/player/dialogs/TrackConfigDialog.vue'
 import FingerDialog from '../components/player/dialogs/FingerDialog.vue'
 import FingerPickerDialog from '../components/player/dialogs/FingerPickerDialog.vue'
@@ -87,6 +88,7 @@ const showLoopControl = ref(false)
 const showFingerDialog = ref(false)
 const showSettingsDialog = ref(false)
 const showSheetMusicDialog = ref(false)
+const showSoundFontDialog = ref(false)
 const showFingerPicker = ref(false)
 const selectedFingerNote = ref<SessionNote | null>(null)
 const fingerPickerStyle = ref({ top: '0px', left: '0px' })
@@ -175,6 +177,10 @@ const settingsArrowPlacement = ref<'left' | 'right'>('right')
 const sheetMusicPopupStyle = ref({ top: '0px', left: '0px' })
 const sheetMusicArrowStyle = ref<{ top: string; left?: string; right?: string }>({ top: '0px', right: '-7px' })
 const sheetMusicArrowPlacement = ref<'left' | 'right'>('right')
+
+const soundFontPopupStyle = ref({ top: '0px', left: '0px' })
+const soundFontArrowStyle = ref<{ top: string; left?: string; right?: string }>({ top: '0px', right: '-7px' })
+const soundFontArrowPlacement = ref<'left' | 'right'>('right')
 
 function calculatePopupPosition(element: HTMLElement, popupWidth: number, popupHeight: number) {
   const rect = element.getBoundingClientRect()
@@ -339,6 +345,7 @@ function closeAllDialogs() {
   showFingerPicker.value = false
   showSettingsDialog.value = false
   showSheetMusicDialog.value = false
+  showSoundFontDialog.value = false
 }
 
 function openMetronome(event?: MouseEvent) {
@@ -593,6 +600,22 @@ function openSheetMusic(event?: MouseEvent) {
     sheetMusicArrowPlacement.value = arrowPlacement
   }
   showSheetMusicDialog.value = true
+}
+
+function openSoundFont(event?: MouseEvent) {
+  if (showSoundFontDialog.value) {
+    showSoundFontDialog.value = false
+    return
+  }
+  closeAllDialogs()
+  if (event) {
+    const element = event.currentTarget as HTMLElement
+    const { popupStyle, arrowStyle, arrowPlacement } = calculatePopupPosition(element, 360, 580)
+    soundFontPopupStyle.value = popupStyle
+    soundFontArrowStyle.value = arrowStyle
+    soundFontArrowPlacement.value = arrowPlacement
+  }
+  showSoundFontDialog.value = true
 }
 
 function toggleBenchmark() {
@@ -1038,6 +1061,7 @@ watch(() => player.stats, stats => {
       :loop-dialog-open="showLoopControl"
       :finger-dialog-open="showFingerDialog"
       :sheet-music-dialog-open="showSheetMusicDialog"
+      :sound-font-dialog-open="showSoundFontDialog"
       :help-overlay-open="showHelpOverlay"
       :benchmark-mode="performanceMode"
       :performance-auto-play="player.performanceAutoPlay"
@@ -1051,6 +1075,7 @@ watch(() => player.stats, stats => {
       @open-loop="openLoop"
       @open-settings="openSettings"
       @open-sheet-music="openSheetMusic"
+      @open-sound-font="openSoundFont"
       @toggle-benchmark="toggleBenchmark"
       @toggle-performance-auto-play="togglePerformanceAutoPlay"
       @toggle-help="toggleHelpOverlay"
@@ -1152,6 +1177,13 @@ watch(() => player.stats, stats => {
       :arrow-style="sheetMusicArrowStyle"
       :arrow-placement="sheetMusicArrowPlacement"
       @close="showSheetMusicDialog = false"
+    />
+    <SoundFontDialog
+      :show="showSoundFontDialog"
+      :popup-style="soundFontPopupStyle"
+      :arrow-style="soundFontArrowStyle"
+      :arrow-placement="soundFontArrowPlacement"
+      @close="showSoundFontDialog = false"
     />
     <MetronomeDialog
       :show="showMetronomeDialog"

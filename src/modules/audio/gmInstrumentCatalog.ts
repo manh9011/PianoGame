@@ -227,8 +227,17 @@ const DISPLAY_INSTRUMENT_FAMILIES = [
   InstrumentDisplayFamily.SoundEffects,
 ] as const
 
+const PROGRAM_BY_SOUNDFONT_ID = new Map<string, number>(
+  GM_INSTRUMENTS.map(instrument => [instrument.soundfontId, instrument.program]),
+)
+
 export function getInstrumentByProgram(program: number | undefined): InstrumentOption {
   return GM_INSTRUMENTS[program ?? DEFAULT_INSTRUMENT_PROGRAM] ?? GM_INSTRUMENTS[DEFAULT_INSTRUMENT_PROGRAM]
+}
+
+export function getProgramBySoundfontId(soundfontId: string | undefined): number {
+  if (!soundfontId) return DEFAULT_INSTRUMENT_PROGRAM
+  return PROGRAM_BY_SOUNDFONT_ID.get(soundfontId) ?? DEFAULT_INSTRUMENT_PROGRAM
 }
 
 

@@ -90,6 +90,31 @@ export class AutoNotePlayer {
     this.synth.setMasterVolume(DEFAULT_SYNTH_MASTER_VOLUME)
   }
 
+  preloadSessionInstruments(session: PlaySession | null | undefined) {
+    if (!session || (!this.usingSynth && !this.alsoUseSynth)) return
+    const entries: Array<{ program: number; bank?: number }> = []
+    const trackBankMap = new Map<number, Set<number>>()
+    for (const note of session.notes) {
+      let banks = trackBankMap.get(note.trackId)
+      if (!banks) {
+        banks = new Set<number>()
+        trackBankMap.set(note.trackId, banks)
+      }
+      banks.add(note.channel === 9 ? 128 : 0)
+    }
+    for (const track of session.tracks) {
+      const banks = trackBankMap.get(track.trackId)
+      if (!banks || banks.size === 0) {
+        entries.push({ program: track.instrumentProgram ?? 0, bank: 0 })
+      } else {
+        for (const bank of banks) {
+          entries.push({ program: track.instrumentProgram ?? 0, bank })
+        }
+      }
+    }
+    void this.synth.preloadPrograms(entries)
+  }
+
   isUsingMidiOutput(): boolean {
     return !this.usingSynth && Boolean(this.midiOutputId && this.midiAccess?.outputs.get(this.midiOutputId))
   }
@@ -107,7 +132,12 @@ export class AutoNotePlayer {
     if (!usingMidi || this.alsoUseSynth) {
       void this.synth.start().then(() => {
         if (!this.manualVoices.has(voiceId)) return
-        void this.synth.noteOn(voiceId, safeNoteId, velocity, instrument.soundfontId, safeVolumeScale)
+        const bank = safeChannel === 9 ? 128 : 0
+        if (bank === 128) {
+          void this.synth.noteOnProgram(voiceId, safeNoteId, velocity, instrument.program, safeVolumeScale, bank)
+        } else {
+          void this.synth.noteOn(voiceId, safeNoteId, velocity, instrument.soundfontId, safeVolumeScale)
+        }
       })
     }
     if (!usingMidi) return
@@ -410,7 +440,12 @@ export class AutoNotePlayer {
     if (trackScale <= 0) return
     const instrument = getInstrumentByProgram(sessionTrack?.instrumentProgram)
     if (this.usingSynth || this.alsoUseSynth) {
-      void this.synth.noteOn(note.id, note.noteId, note.velocity, instrument.soundfontId, trackScale)
+      const bank = note.channel === 9 ? 128 : 0
+      if (bank === 128) {
+        void this.synth.noteOnProgram(note.id, note.noteId, note.velocity, instrument.program, trackScale, bank)
+      } else {
+        void this.synth.noteOn(note.id, note.noteId, note.velocity, instrument.soundfontId, trackScale)
+      }
     }
     if (this.usingSynth) return
     const combinedScale = this.midiVolumeScale * trackScale

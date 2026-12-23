@@ -25,6 +25,7 @@ const props = defineProps<{
   loopDialogOpen?: boolean
   fingerDialogOpen?: boolean
   sheetMusicDialogOpen?: boolean
+  soundFontDialogOpen?: boolean
   helpOverlayOpen?: boolean
   benchmarkMode?: boolean
   performanceAutoPlay?: boolean
@@ -41,6 +42,7 @@ const emit = defineEmits<{
   openLoop: [event: MouseEvent]
   openSettings: [event: MouseEvent]
   openSheetMusic: [event: MouseEvent]
+  openSoundFont: [event: MouseEvent]
   toggleBenchmark: []
   togglePerformanceAutoPlay: []
   toggleHelp: []
@@ -332,6 +334,7 @@ defineExpose({
       <div class="right-controls">
         <BaseButton variant="icon" data-help-anchor="settings" :title="t('common.settings')" :aria-label="t('common.settings')" @click="(e) => emit('openSettings', e)"><i class="fas fa-cog"></i></BaseButton>
         <BaseButton variant="icon" data-help-anchor="sheet-music" :active="settings.showSheetMusic || sheetMusicDialogOpen" :title="t('settings.sheetMusic')" :aria-label="t('settings.sheetMusic')" @click="(e) => emit('openSheetMusic', e)"><i class="fas fa-music"></i></BaseButton>
+        <BaseButton variant="icon" data-help-anchor="soundfont" :active="soundFontDialogOpen" :title="t('play.soundFont')" :aria-label="t('play.soundFont')" @click="(e) => emit('openSoundFont', e)"><i class="fas fa-wave-square"></i></BaseButton>
         <BaseButton variant="icon" data-help-anchor="metronome" :title="t('play.metronome')" :aria-label="t('play.metronome')" @click="(e) => emit('openMetronome', e)"><i class="fas fa-drum"></i></BaseButton>
         <BaseButton variant="icon" data-help-anchor="track-config" :title="t('play.trackConfig')" :aria-label="t('play.trackConfig')" @click="(e) => emit('openTrackConfig', e)"><i class="fas fa-sliders-h"></i></BaseButton>
         <BaseButton variant="icon" data-help-anchor="keyboard-range" :title="t('play.keyboardRange')" :aria-label="t('play.keyboardRange')" @click="(e) => emit('openKeyboardRange', e)"><i class="fas fa-keyboard"></i></BaseButton>

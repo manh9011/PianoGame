@@ -25,7 +25,6 @@ export default defineConfig(({ mode }) => {
                 'instruments/*.png',
                 'keys/*.svg',
                 'keys/*.png',
-                'soundfonts/*/*.js',
                 'sounds/*.mid',
                 'favicon.ico',
               ],
@@ -66,13 +65,29 @@ export default defineConfig(({ mode }) => {
                   '**/*.{js,css,html,ico,png,svg,mid,woff,woff2}',
                 ],
                 maximumFileSizeToCacheInBytes: 5 * 1024 * 1024,
+                runtimeCaching: [
+                  {
+                    urlPattern: /\.sf[23](\?.*)?$/i,
+                    handler: 'CacheFirst',
+                    options: {
+                      cacheName: 'soundfont-assets',
+                      expiration: {
+                        maxEntries: 4,
+                        maxAgeSeconds: 60 * 60 * 24 * 365,
+                      },
+                      cacheableResponse: {
+                        statuses: [0, 200],
+                      },
+                    },
+                  },
+                ],
               },
             }),
           ]
         : []),
     ],
 
-    assetsInclude: ['**/*.mid'],
+    assetsInclude: ['**/*.mid', '**/*.sf2', '**/*.sf3'],
 
     clearScreen: false,
 

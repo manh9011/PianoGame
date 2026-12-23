@@ -19,6 +19,9 @@ import {
 } from '../modules/render/pianoRollLayout'
 import { clampKeyOpacityPreviewLevel } from '../modules/render/upcomingKeyPreview'
 import { clampFloatingRatio, clampFloatingScale } from '../modules/render/floatingControllerPosition'
+import { cloneSampleAudioConfig, createDefaultSampleAudioConfig, type SampleAudioConfig } from '../modules/audio/sampleAudioSettings'
+import type { SoundFontPresetMode } from '../modules/audio/sf2Synth'
+import { BUILTIN_SOUNDFONT_ID } from '../modules/audio/soundfontSource'
 
 function updateThemeMetaColor(theme: 'dark' | 'light') {
   const meta = document.querySelector('meta[name="theme-color"]')
@@ -219,6 +222,26 @@ export const useSettingsStore = defineStore('settings', {
     setRecordOutputVolume(volume: number) { this.recordOutputVolume = Math.max(0, Math.min(200, Math.round(volume))); this.persist() },
     setRecordBackgroundAssetId(assetId: string) { this.recordBackgroundAssetId = assetId; this.persist() },
     setRecordLogoAssetId(assetId: string) { this.recordLogoAssetId = assetId; this.persist() },
+    setSoundFontSelection(fontId: string, presetMode: SoundFontPresetMode, presetKey: string) {
+      this.soundFontId = fontId || BUILTIN_SOUNDFONT_ID
+      this.soundFontPresetMode = presetMode === 'fixed' ? 'fixed' : 'auto-gm'
+      this.soundFontPresetKey = presetKey || '0:0'
+      this.persist()
+    },
+    patchSoundFontAudio(patch: Partial<SampleAudioConfig>) {
+      const cur = this.soundFontAudio
+      this.soundFontAudio = cloneSampleAudioConfig({
+        ...cur,
+        ...patch,
+        velocityCurve: patch.velocityCurve ? patch.velocityCurve.map(p => ({ ...p })) : cur.velocityCurve,
+        eqBands: patch.eqBands ? patch.eqBands.map(b => ({ ...b })) : cur.eqBands,
+      })
+      this.persist()
+    },
+    resetSoundFontAudio() {
+      this.soundFontAudio = createDefaultSampleAudioConfig()
+      this.persist()
+    },
     setShortcutAction(category: ShortcutCategory, actionName: string, keys: string[]) {
       if (!this.shortcuts[category]) {
         this.shortcuts[category] = {}

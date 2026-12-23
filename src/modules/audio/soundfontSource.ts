@@ -1,7 +1,9 @@
-const SOUNDFONT_PATH = 'soundfonts/FluidR3_GM'
+export const BUILTIN_SOUNDFONT_ID = 'builtin:ms-basic'
+export const BUILTIN_SOUNDFONT_NAME = 'MS Basic (GM)'
+export const BUILTIN_SOUNDFONT_FILE = 'MS_Basic.sf3'
 
-export function soundfontNameToUrl(name: string, _soundfont?: string, format = 'mp3') {
-  const safeFormat = format === 'ogg' ? 'ogg' : 'mp3'
-  const baseUrl = import.meta.env.BASE_URL.endsWith('/') ? import.meta.env.BASE_URL : `${import.meta.env.BASE_URL}/`
-  return `${baseUrl}${SOUNDFONT_PATH}/${name}-${safeFormat}.js`
+export function getBuiltInSoundFontUrl(): string {
+  const rawBase = (import.meta as { env?: { BASE_URL?: string } }).env?.BASE_URL ?? '/'
+  const baseUrl = rawBase.endsWith('/') ? rawBase : `${rawBase}/`
+  return `${baseUrl}soundfonts/${BUILTIN_SOUNDFONT_FILE}`
 }

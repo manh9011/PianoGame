@@ -23,6 +23,7 @@ import type { FingeringAssignment, FingerNumber, HandSizePreset, OverflowVoiceMo
 import { AutoNotePlayer } from '../modules/audio/autoNotePlayer'
 import { MetronomePlayer, type MetronomeBeat } from '../modules/audio/metronomePlayer'
 import { SimpleSynth } from '../modules/audio/simpleSynth'
+import { sharedSoundFontEngine } from '../modules/audio/soundfontEngine'
 import { getInstrumentByProgram } from '../modules/audio/gmInstrumentCatalog'
 import { useSettingsStore } from './settingsStore'
 import { useProfileStore } from './profileStore'
@@ -611,6 +612,7 @@ export const usePlayerStore = defineStore('player', {
     },
     setPedal(type: 'sustain' | 'sostenuto' | 'soft', isPressed: boolean, source: 'song' | 'midi_keyboard' = 'song') {
       this.pedalState[type] = isPressed
+      sharedSoundFontEngine.setPedal(this.pedalState.sustain ? 1 : 0, this.pedalState.soft ? 1 : 0)
     },
     subscribeNoteInput(listener: NoteInputListener) {
       noteInputListeners.add(listener)
@@ -693,6 +695,7 @@ export const usePlayerStore = defineStore('player', {
       this.pedalState.sustain = false
       this.pedalState.sostenuto = false
       this.pedalState.soft = false
+      sharedSoundFontEngine.setPedal(0, 0)
       this.performanceAutoPlay = false
       this.performanceAutoPlayUsed = false
       this.playbackManuallyStopped = false
@@ -891,6 +894,7 @@ export const usePlayerStore = defineStore('player', {
       this.pedalState.sustain = false
       this.pedalState.sostenuto = false
       this.pedalState.soft = false
+      sharedSoundFontEngine.setPedal(0, 0)
       this.performanceAutoPlay = false
       this.performanceAutoPlayUsed = false
       this.playbackManuallyStopped = false
@@ -906,6 +910,7 @@ export const usePlayerStore = defineStore('player', {
       const settings = useSettingsStore()
       await this.autoPlayer.configure(outputId, { zeroVolumeKeyLights: settings.advancedMidiZeroVolumeKeyLights })
       await this.inputSynth.start()
+      this.autoPlayer.preloadSessionInstruments(this.session)
     },
     setFreePlayMonitorTrack(trackId: number, instrumentProgram: number, color: string) {
       const session = this.session
@@ -1133,6 +1138,7 @@ export const usePlayerStore = defineStore('player', {
           this.pedalEventIndex++
         }
       }
+      sharedSoundFontEngine.setPedal(this.pedalState.sustain ? 1 : 0, this.pedalState.soft ? 1 : 0)
 
       session.finished = false
       this.stats = null
@@ -1715,7 +1721,13 @@ export const usePlayerStore = defineStore('player', {
           const trackProgram = activeTrack?.instrumentProgram ?? 0
           this.autoPlayer.noteOnVoice(inputVoiceId, noteId, velocity, trackProgram, hit?.channel ?? 0, trackVolumeScale)
         } else {
-          void this.inputSynth.noteOn(String(noteId), noteId, velocity, getTrackSoundfont(session, activeTrackId), trackVolumeScale)
+          const trackProgram = activeTrack?.instrumentProgram ?? 0
+          const bank = hit?.channel === 9 ? 128 : 0
+          if (bank === 128) {
+            void this.inputSynth.noteOnProgram(String(noteId), noteId, velocity, trackProgram, trackVolumeScale, bank)
+          } else {
+            void this.inputSynth.noteOn(String(noteId), noteId, velocity, getTrackSoundfont(session, activeTrackId), trackVolumeScale)
+          }
         }
       }
       emitNoteInput({ noteId, on, velocity, source, atMs })

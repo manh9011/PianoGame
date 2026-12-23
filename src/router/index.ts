@@ -20,6 +20,7 @@ const router = createRouter({
       redirect: '/settings/music-devices',
       children: [
         { path: 'music-devices', name: 'settings-music-devices', component: () => import('../views/settings/SettingsMusicDevicesView.vue') },
+        { path: 'soundfont', name: 'settings-soundfont', component: () => import('../views/settings/SettingsSoundFontView.vue') },
         { path: 'songs', name: 'settings-songs', component: () => import('../views/settings/SettingsSongsView.vue') },
         { path: 'user-profiles', name: 'settings-user-profiles', component: () => import('../views/settings/SettingsUserProfilesView.vue') },
         { path: 'gameplay', name: 'settings-gameplay', component: () => import('../views/settings/SettingsGameplayView.vue') },

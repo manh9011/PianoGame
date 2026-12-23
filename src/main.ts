@@ -8,6 +8,7 @@ import { useLibraryStore } from './stores/libraryStore'
 import { useSettingsStore } from './stores/settingsStore'
 import { useProfileStore } from './stores/profileStore'
 import { useFreePlayStore } from './stores/freePlayStore'
+import { useSoundfontStore } from './stores/soundfontStore'
 import { i18n } from './i18n'
 import { useToastStore } from './stores/toastStore'
 
@@ -49,6 +50,7 @@ async function initApp() {
     settingsStore.hydrate().then(() => {
       completed++
       toastStore.updateProgress((completed / total) * 100)
+      void useSoundfontStore().hydrate()
     }),
     profileStore.hydrate().then(() => {
       completed++

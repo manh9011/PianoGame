@@ -1,5 +1,7 @@
 import type { SupportedLocale } from '../i18n'
 import { ShortcutCategory } from '../modules/settings/defaultShortcuts'
+import type { SampleAudioConfig } from '../modules/audio/sampleAudioSettings'
+import type { SoundFontPresetMode } from '../modules/audio/sf2Synth'
 
 export type LabelMode =
   | 'octaves'
@@ -45,6 +47,10 @@ export interface UserSettings {
   musicDevicesAutoConnectInput: boolean
   musicDevicesAutoConnectOutput: boolean
   musicDevicesPreferBuiltInSynth: boolean
+  soundFontId: string
+  soundFontPresetMode: SoundFontPresetMode
+  soundFontPresetKey: string
+  soundFontAudio: SampleAudioConfig
   showKeyLabels: boolean
   showNoteLabels: boolean
   showFingerHints: boolean
