@@ -83,10 +83,6 @@ async function resetAdvanced() {
         <SettingsToggle :model-value="settings.advancedMidiPedal"
           @change="settings.patchSettings({ advancedMidiPedal: $event })" />
       </SettingsRow>
-      <SettingsRow :title="t('settings.midiZeroVolumeKeyLights')">
-        <SettingsToggle :model-value="settings.advancedMidiZeroVolumeKeyLights"
-          @change="settings.patchSettings({ advancedMidiZeroVolumeKeyLights: $event })" />
-      </SettingsRow>
       <SettingsRow :title="t('settings.midiForceUniqueTrackChannels')">
         <SettingsToggle :model-value="settings.advancedMidiForceUniqueTrackChannels"
           @change="settings.patchSettings({ advancedMidiForceUniqueTrackChannels: $event })" />

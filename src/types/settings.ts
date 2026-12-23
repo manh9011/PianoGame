@@ -38,7 +38,7 @@ export type KeyOpacityPreviewMode = 'distance' | 'arpeggio'
 export type FloatingControllerLayout = 'grid' | 'horizontal'
 export type SheetMusicNoteLabelMode = 'auto' | 'english' | 'solfege' | 'scale-number' | 'finger-hint'
 export type FingeringOverflowVoiceMode = 'drop' | 'redistribute' | 'keep'
-export type KeyLightsMode = 'off' | 'zeroVolume'
+export type KeyLightsMode = 'off' | 'zeroVolume' | number
 export type MidiOutputChannel = 'all' | number
 
 export interface MusicInputDeviceConfig {

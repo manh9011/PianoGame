@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { computed, onBeforeUnmount, onMounted, ref, watch } from 'vue'
+import { computed, nextTick, onBeforeUnmount, onMounted, ref, watch } from 'vue'
 import { useI18n } from 'vue-i18n'
 import { useRoute, useRouter } from 'vue-router'
 import SettingsRow from '../../components/settings/ui/SettingsRow.vue'
@@ -7,7 +7,6 @@ import SettingsSection from '../../components/settings/ui/SettingsSection.vue'
 import SettingsToggle from '../../components/settings/ui/SettingsToggle.vue'
 import DevicePreviewKeyboard from '../../components/settings/DevicePreviewKeyboard.vue'
 import SoundFontPanel from '../../components/audio/SoundFontPanel.vue'
-import BaseSelect from '../../components/ui/BaseSelect.vue'
 import BaseButton from '../../components/ui/BaseButton.vue'
 import {
   bindInput,
@@ -33,7 +32,7 @@ import { getVirtualPianoNoteIdFromKey } from '../../modules/render/pianoLabels'
 import { sharedSoundFontEngine } from '../../modules/audio/soundfontEngine'
 import { useSettingsStore } from '../../stores/settingsStore'
 import { useSoundfontStore } from '../../stores/soundfontStore'
-import type { KeyboardRange, KeyLightsMode, MusicInputDeviceConfig, MusicOutputDeviceConfig } from '../../types/settings'
+import type { KeyboardRange, MusicInputDeviceConfig, MusicOutputDeviceConfig } from '../../types/settings'
 
 interface SelectedDevice {
   kind: 'input' | 'output'
@@ -56,6 +55,11 @@ const loading = ref(true)
 const error = ref<MidiFailure | null>(null)
 
 const selectedDevice = ref<SelectedDevice | null>(null)
+const channelPicker = ref<'midiChannel' | 'keyLights' | null>(null)
+const pickerBackButton = ref<HTMLButtonElement | null>(null)
+const keyLightsPickerButton = ref<HTMLButtonElement | null>(null)
+const midiChannelPickerButton = ref<HTMLButtonElement | null>(null)
+const pickerReturnFocus = ref<'keyLights' | 'midiChannel' | null>(null)
 const previewActiveNotes = ref(new Set<number>())
 let unbindPreviewInput: (() => void) | null = null
 let rangeCaptureFresh = false
@@ -127,13 +131,59 @@ const canResetNoteRange = computed(() => {
   return cfg.noteRange !== null
 })
 
-const midiChannelOptions = computed(() => [
-  { value: 'all', label: t('settings.midiChannelAll') },
-  ...Array.from({ length: 16 }, (_, idx) => ({
+const channelOptions = computed(() => {
+  const options: Array<{ value: string; label: string }> = channelPicker.value === 'keyLights'
+    ? [{ value: 'off', label: t('settings.keyLightsOff') }]
+    : [{ value: 'all', label: t('settings.midiChannelAll') }]
+  if (channelPicker.value === 'keyLights' && currentOutputConfig.value?.keyLights === 'zeroVolume') {
+    options.push({ value: 'zeroVolume', label: t('settings.keyLightsZeroVolume') })
+  }
+  options.push(...Array.from({ length: 16 }, (_, idx) => ({
     value: String(idx),
     label: t('settings.midiChannelSingle', { channel: idx + 1 }),
-  })),
-])
+  })))
+  return options
+})
+
+const currentPickerValue = computed(() => {
+  const cfg = currentOutputConfig.value
+  if (!cfg || !channelPicker.value) return ''
+  if (channelPicker.value === 'keyLights') return String(cfg.keyLights)
+  return cfg.midiChannel === 'all' ? 'all' : String(cfg.midiChannel)
+})
+
+function channelLabel(value: string) {
+  if (value === 'off') return t('settings.keyLightsOff')
+  if (value === 'zeroVolume') return t('settings.keyLightsZeroVolume')
+  if (value === 'all') return t('settings.midiChannelAll')
+  return t('settings.midiChannelSingle', { channel: Number(value) + 1 })
+}
+
+function openChannelPicker(kind: 'midiChannel' | 'keyLights') {
+  pickerReturnFocus.value = kind
+  stopAllPreviewAudio()
+  channelPicker.value = kind
+  void nextTick(() => pickerBackButton.value?.focus())
+}
+
+function closeChannelPicker() {
+  const returnFocus = pickerReturnFocus.value
+  channelPicker.value = null
+  void nextTick(() => {
+    const target = returnFocus === 'keyLights' ? keyLightsPickerButton.value : midiChannelPickerButton.value
+    target?.focus()
+  })
+}
+
+function selectChannelOption(value: string) {
+  if (channelPicker.value === 'midiChannel') {
+    if (value === 'all') updateCurrentOutput({ midiChannel: 'all' })
+    else updateCurrentOutput({ midiChannel: Number(value) })
+  } else if (channelPicker.value === 'keyLights') {
+    if (value === 'off' || value === 'zeroVolume') updateCurrentOutput({ keyLights: value })
+    else updateCurrentOutput({ keyLights: Number(value) })
+  }
+}
 
 function refreshDevices() {
   inputs.value = listInputs(access)
@@ -247,6 +297,7 @@ function syncPreviewInputBinding() {
 
 function openInputDevice(id: string, name: string) {
   stopAllPreviewAudio()
+  channelPicker.value = null
   rangeCaptureFresh = id !== VIRTUAL_PIANO_DEVICE_ID
   clickedRangeFirstNote = null
   selectedDevice.value = { kind: 'input', id, name }
@@ -254,6 +305,7 @@ function openInputDevice(id: string, name: string) {
 }
 
 function openOutputDevice(id: string, name: string) {
+  channelPicker.value = null
   cleanupPreviewInput()
   stopAllPreviewAudio()
   rangeCaptureFresh = false
@@ -262,6 +314,7 @@ function openOutputDevice(id: string, name: string) {
 }
 
 function backToList() {
+  channelPicker.value = null
   cleanupPreviewInput()
   stopAllPreviewAudio()
   selectedDevice.value = null
@@ -543,6 +596,35 @@ onBeforeUnmount(() => {
       />
     </template>
 
+    <!-- Output channel picker -->
+    <template v-else-if="selectedDevice.kind === 'output' && currentOutputConfig && channelPicker">
+      <header class="device-detail-header">
+        <button ref="pickerBackButton" type="button" class="device-back-btn" @click="closeChannelPicker">
+          <i class="fa-solid fa-chevron-left" aria-hidden="true" />
+          <span>{{ t('common.back') }}</span>
+        </button>
+        <h2>{{ selectedDevice.name }} · {{ t(channelPicker === 'keyLights' ? 'settings.outputKeyLights' : 'settings.midiChannel') }}</h2>
+        <span class="device-detail-spacer" />
+      </header>
+
+      <SettingsSection>
+        <button
+          v-for="option in channelOptions"
+          :key="option.value"
+          type="button"
+          class="device-list-row picker-option-row"
+          :aria-pressed="currentPickerValue === option.value"
+          @click="selectChannelOption(option.value)"
+        >
+          <span>{{ option.label }}</span>
+          <span class="picker-option-end">
+            <span v-if="channelPicker === 'midiChannel' && option.value === 'all'" class="picker-option-hint">{{ t('settings.midiChannelDefault') }}</span>
+            <i v-if="currentPickerValue === option.value" class="fa-solid fa-check picker-check" aria-hidden="true" />
+          </span>
+        </button>
+      </SettingsSection>
+    </template>
+
     <!-- View C: Output Device Detail -->
     <template v-else-if="selectedDevice.kind === 'output' && currentOutputConfig">
       <header class="device-detail-header">
@@ -593,14 +675,10 @@ onBeforeUnmount(() => {
         </SettingsRow>
         <template v-if="isExternalOutputSelected">
           <SettingsRow :title="t('settings.outputKeyLights')">
-            <BaseSelect
-              class="settings-control compact"
-              :model-value="currentOutputConfig.keyLights"
-              @update:model-value="updateCurrentOutput({ keyLights: $event as KeyLightsMode })"
-            >
-              <option value="off">{{ t('settings.keyLightsOff') }}</option>
-              <option value="zeroVolume">{{ t('settings.keyLightsZeroVolume') }}</option>
-            </BaseSelect>
+            <button ref="keyLightsPickerButton" type="button" class="device-list-row channel-choice-row" @click="openChannelPicker('keyLights')">
+              <span>{{ channelLabel(String(currentOutputConfig.keyLights)) }}</span>
+              <i class="fa-solid fa-chevron-right" aria-hidden="true" />
+            </button>
           </SettingsRow>
           <SettingsRow :title="t('settings.preventLocalNotes')">
             <SettingsToggle
@@ -632,15 +710,10 @@ onBeforeUnmount(() => {
 
       <SettingsSection v-if="isExternalOutputSelected" :note="t('settings.midiChannelCaption')">
         <SettingsRow :title="t('settings.midiChannel')">
-          <BaseSelect
-            class="settings-control compact"
-            :model-value="currentOutputConfig.midiChannel === 'all' ? 'all' : String(currentOutputConfig.midiChannel)"
-            @update:model-value="updateCurrentOutput({ midiChannel: $event === 'all' ? 'all' : Number($event) })"
-          >
-            <option v-for="opt in midiChannelOptions" :key="opt.value" :value="opt.value">
-              {{ opt.label }}
-            </option>
-          </BaseSelect>
+          <button ref="midiChannelPickerButton" type="button" class="device-list-row channel-choice-row" @click="openChannelPicker('midiChannel')">
+            <span>{{ channelLabel(currentOutputConfig.midiChannel === 'all' ? 'all' : String(currentOutputConfig.midiChannel)) }}</span>
+            <i class="fa-solid fa-chevron-right" aria-hidden="true" />
+          </button>
         </SettingsRow>
       </SettingsSection>
 
@@ -833,5 +906,27 @@ onBeforeUnmount(() => {
 
 .embedded-soundfont-wrap {
   padding: 0.6rem;
+}
+.channel-choice-row {
+  min-width: min(19rem, 100%);
+  border: 1px solid var(--color-border-default);
+  border-radius: 0.42rem;
+  color: var(--color-text-primary);
+}
+
+.picker-option-end {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  flex-shrink: 0;
+}
+
+.picker-option-hint {
+  color: var(--color-text-muted);
+  font-size: 0.82rem;
+}
+
+.picker-check {
+  color: var(--color-accent-amber);
 }
 </style>

@@ -44,6 +44,12 @@ export function getMelodicMidiChannel(trackIndex: number): number {
   return MELODIC_MIDI_CHANNELS[safeIndex % MELODIC_MIDI_CHANNELS.length]
 }
 
+function resolveKeyLightChannel(config: MusicOutputDeviceConfig, sourceChannel: number): number | null {
+  if (config.keyLights === 'off') return null
+  if (typeof config.keyLights === 'number') return config.keyLights
+  return config.midiChannel === 'all' ? sourceChannel : config.midiChannel
+}
+
 function lowerBoundStart(notes: SessionNote[], startUs: number) {
   let lo = 0
   let hi = notes.length
@@ -151,7 +157,7 @@ export class AutoNotePlayer {
       this.midiOutputId = targets[0]?.id ?? ''
       this.usingSynth = this.routing.builtInSynth.enabled && targets.length === 0
       this.alsoUseSynth = this.routing.builtInSynth.enabled && targets.length > 0
-      this.zeroVolumeKeyLights = targets.some(t => t.config.keyLights === 'zeroVolume')
+      this.zeroVolumeKeyLights = targets.some(t => t.config.keyLights !== 'off')
       this.sentPrograms.clear()
       this.resetMasterVolume()
       if (this.routing.builtInSynth.enabled) await this.synth.start()
@@ -565,10 +571,11 @@ export class AutoNotePlayer {
   }
 
   private clearKeyLights() {
-    for (const entry of this.activeKeyLights.values()) this.noteOffKeyLight(entry.note, entry.pitch)
+    const entries = [...this.activeKeyLights.values()]
     this.activeKeyLights.clear()
     this._keyLightNoteIds.clear()
     this.lightPitchSentAtMs.clear()
+    for (const entry of entries) this.noteOffKeyLight(entry.note, entry.pitch)
   }
 
   /** Gửi key light ngay lập tức cho danh sách nốt cho trước.
@@ -589,8 +596,11 @@ export class AutoNotePlayer {
     if (this.routing) {
       if (!this.midiAccess) return
       for (const target of this.midiTargets) {
-        if (!target.config.enabled || target.config.keyLights !== 'zeroVolume') continue
-        for (let channel = 0; channel < 16; channel++) {
+        if (!target.config.enabled || target.config.keyLights === 'off') continue
+        const channels = target.config.keyLights === 'zeroVolume' && target.config.midiChannel === 'all'
+          ? Array.from({ length: 16 }, (_, channel) => channel)
+          : [resolveKeyLightChannel(target.config, 0)!]
+        for (const channel of channels) {
           for (let note = 0; note < 128; note++) {
             sendNote(this.midiAccess, target.id, note, 0, false, channel)
           }
@@ -757,8 +767,9 @@ export class AutoNotePlayer {
   private noteOnKeyLight(note: SessionNote, pitch: number) {
     if (this.routing) {
       for (const target of this.midiTargets) {
-        if (!target.config.enabled || target.config.keyLights !== 'zeroVolume') continue
-        const channel = target.config.midiChannel === 'all' ? (note.channel ?? 0) : target.config.midiChannel
+        if (!target.config.enabled) continue
+        const channel = resolveKeyLightChannel(target.config, note.channel ?? 0)
+        if (channel === null) continue
         sendNote(this.midiAccess, target.id, pitch, 1, true, channel)
       }
       return
@@ -770,9 +781,13 @@ export class AutoNotePlayer {
   private noteOffKeyLight(note: SessionNote, pitch: number) {
     if (this.routing) {
       for (const target of this.midiTargets) {
-        if (!target.config.enabled || target.config.keyLights !== 'zeroVolume') continue
-        const channel = target.config.midiChannel === 'all' ? (note.channel ?? 0) : target.config.midiChannel
-        if (!this.isTargetNoteStillHeld(target.id, channel, pitch)) {
+        if (!target.config.enabled) continue
+        const channel = resolveKeyLightChannel(target.config, note.channel ?? 0)
+        if (channel === null) continue
+        const anotherGuideHeld = [...this.activeKeyLights.values()].some(entry =>
+          entry.pitch === pitch && resolveKeyLightChannel(target.config, entry.note.channel ?? 0) === channel,
+        )
+        if (!anotherGuideHeld && !this.isTargetNoteStillHeld(target.id, channel, pitch)) {
           sendNote(this.midiAccess, target.id, pitch, 0, false, channel)
         }
       }

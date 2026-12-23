@@ -51,7 +51,9 @@ export function normalizeMidiOutputChannel(value: unknown): MidiOutputChannel {
 }
 
 export function normalizeKeyLightsMode(value: unknown): KeyLightsMode {
-  return value === 'zeroVolume' ? 'zeroVolume' : 'off'
+  if (value === 'zeroVolume') return 'zeroVolume'
+  if (typeof value === 'number' && Number.isInteger(value) && value >= 0 && value <= 15) return value
+  return 'off'
 }
 
 export function createDefaultVirtualPianoInputConfig(): MusicInputDeviceConfig {

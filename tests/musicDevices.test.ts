@@ -79,6 +79,19 @@ test('migrateMusicDeviceSettings handles fresh defaults and legacy settings accu
   })
   assert.equal(legacyKeyLightsOff.musicOutputDevices['out-2']?.keyLights, 'off')
   assert.equal(legacyKeyLightsOff.builtInSynthOutput.enabled, true)
+
+  const channelSettings = migrateMusicDeviceSettings({
+    musicOutputDevices: {
+      first: { keyLights: 0 } as never,
+      last: { keyLights: 15 } as never,
+      invalid: { keyLights: 16 } as never,
+      legacy: { keyLights: 'zeroVolume' } as never,
+    },
+  })
+  assert.equal(channelSettings.musicOutputDevices.first?.keyLights, 0)
+  assert.equal(channelSettings.musicOutputDevices.last?.keyLights, 15)
+  assert.equal(channelSettings.musicOutputDevices.invalid?.keyLights, 'off')
+  assert.equal(channelSettings.musicOutputDevices.legacy?.keyLights, 'zeroVolume')
 })
 
 test('scaleVelocity, formatMidiNoteLabel, countKeysInRange, summarizeOutputConfig', () => {
@@ -141,7 +154,7 @@ test('AutoNotePlayer routes Built-in Synth and multiple external MIDI outputs in
         {
           id: 'out-a',
           config: {
-            ...createDefaultMidiOutputDeviceConfig(true, 'zeroVolume'),
+            ...createDefaultMidiOutputDeviceConfig(true, 0),
             myNotes: true,
             backgroundInstruments: false,
             percussion: false,
@@ -220,10 +233,13 @@ test('AutoNotePlayer routes Built-in Synth and multiple external MIDI outputs in
   assert.deepEqual(manualOnsA, [[0x92, 64, 50]])
   assert.equal(sentB.length, beforeManualB)
 
-  // Key lights go to out-a (forced ch 2, vel 1) and skip out-b
+  // Key lights use selected channel 1; sound channel 3 remains unchanged.
   player.sendKeyLightsForNotes([makeNote({ id: 'kl1', trackId: 0, channel: 0, noteId: 67, start: 0, end: 500_000 })])
-  assert.equal(sentA.some(m => m[0] === 0x92 && m[1] === 67 && m[2] === 1), true)
+  assert.equal(sentA.some(m => m[0] === 0x90 && m[1] === 67 && m[2] === 1), true)
+  assert.equal(sentA.some(m => m[0] === 0x92 && m[1] === 67 && m[2] === 1), false)
   assert.equal(sentB.some(m => m[2] === 1 && m[1] === 67), false)
+  player.clearKeyLightsForNotes([makeNote({ id: 'kl1', trackId: 0, channel: 0, noteId: 67, start: 0, end: 500_000 })])
+  assert.equal(sentA.some(m => m[0] === 0x80 && m[1] === 67), true)
 
   // Restore local control sends CC 122 = 127 to out-a
   player.restoreLocalControl()

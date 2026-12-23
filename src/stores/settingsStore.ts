@@ -115,16 +115,8 @@ export const useSettingsStore = defineStore('settings', {
         if (!trimmed && prevMidiOutputId && nextOutputs[prevMidiOutputId]) {
           nextOutputs[prevMidiOutputId] = { ...nextOutputs[prevMidiOutputId], enabled: false }
         } else if (trimmed) {
-          const base = nextOutputs[trimmed] ?? createDefaultMidiOutputDeviceConfig(true, this.advancedMidiZeroVolumeKeyLights ? 'zeroVolume' : 'off')
+          const base = nextOutputs[trimmed] ?? createDefaultMidiOutputDeviceConfig(true)
           nextOutputs[trimmed] = { ...base, enabled: true }
-        }
-        this.musicOutputDevices = nextOutputs
-      }
-      if (settings.advancedMidiZeroVolumeKeyLights !== undefined) {
-        const keyLights = settings.advancedMidiZeroVolumeKeyLights ? 'zeroVolume' : 'off'
-        const nextOutputs: Record<string, MusicOutputDeviceConfig> = {}
-        for (const [id, cfg] of Object.entries(this.musicOutputDevices)) {
-          nextOutputs[id] = cfg.enabled ? { ...cfg, keyLights } : cfg
         }
         this.musicOutputDevices = nextOutputs
       }
@@ -173,9 +165,6 @@ export const useSettingsStore = defineStore('settings', {
         [trimmed]: next,
       }
       this.midiOutputId = this.enabledMidiOutputIds[0] ?? ''
-      if (patch.keyLights !== undefined) {
-        this.advancedMidiZeroVolumeKeyLights = next.keyLights === 'zeroVolume'
-      }
       this.persist()
     },
     setSpeed(v: number) { this.defaultSpeed = clampSpeed(v); this.persist() },

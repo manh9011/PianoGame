@@ -909,7 +909,6 @@ export const usePlayerStore = defineStore('player', {
     async prepareAudio(outputId?: string) {
       const settings = useSettingsStore()
       await this.autoPlayer.configure(outputId ?? settings.midiOutputId, {
-        zeroVolumeKeyLights: settings.advancedMidiZeroVolumeKeyLights,
         routing: settings.musicOutputRuntimeConfig,
       })
       if (settings.builtInSynthOutput.enabled) {
