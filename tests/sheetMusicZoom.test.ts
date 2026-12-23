@@ -33,8 +33,14 @@ test('sheet resize handle is keyboard accessible and separate from sheet gesture
   assert.doesNotMatch(handle, /@wheel|handleSheetPointer/)
   assert.match(source, /if \(event\.pointerId !== resizePointerId\) return/)
   assert.match(handle, /@keydown\.enter\.stop\.prevent="resetPanelSize"/)
-  assert.match(source, /v-if="!props\.expanded"\s+class="sheet-resize-handle"/)
+  assert.match(source, /v-if="!props\.expanded && !loading && !errorMessage && scoreContentHeight > 0"\s+class="sheet-resize-handle"/)
   assert.ok(start > source.indexOf('class="sheet-viewport"'))
+})
+
+test('sheet resize derives zoom directly from scoreContentHeight without stale manual height', () => {
+  assert.doesNotMatch(source, /manualPanelHeight/)
+  assert.match(source, /\(\(height - 4\) \/ scoreContentHeight\.value\) \* 100/)
+  assert.match(source, /if \(scoreContentHeight\.value <= 0\) return/)
 })
 
 test('sheet zoom reuses the rendered SVG and its original geometry', () => {

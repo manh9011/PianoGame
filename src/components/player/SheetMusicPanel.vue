@@ -35,7 +35,6 @@ const errorFallback = ref('')
 const scoreContentWidth = ref(0)
 const scoreContentHeight = ref(0)
 const sheetViewportHeight = ref(0)
-const manualPanelHeight = ref<number | null>(null)
 const previewZoom = ref<number | null>(null)
 const sheetZoom = computed(() => previewZoom.value ?? settings.sheetMusicZoomPercent)
 const sheetScale = computed(() => sheetZoom.value / 100)
@@ -43,17 +42,14 @@ const panelHeight = computed(() => Math.max(128, Math.ceil(scoreContentHeight.va
 const scoreTop = computed(() => props.expanded ? Math.max(0, (sheetViewportHeight.value - scoreContentHeight.value * sheetScale.value) / 2) : 0)
 const viewportHeight = ref(window.innerHeight)
 const maxPanelHeight = computed(() => Math.max(128, Math.floor(viewportHeight.value * 0.56)))
-const displayedPanelHeight = computed(() => Math.min(maxPanelHeight.value, Math.max(128, manualPanelHeight.value ?? panelHeight.value)))
+const displayedPanelHeight = computed(() => Math.min(maxPanelHeight.value, Math.max(128, panelHeight.value)))
 let resizePointerId: number | null = null
 let resizePointerStartY = 0
 let resizeStartHeight = 128
-let resizeStartZoom = 100
 function setResizePreview(targetHeight: number) {
+  if (scoreContentHeight.value <= 0) return
   const height = Math.min(maxPanelHeight.value, Math.max(128, targetHeight))
-  const zoom = Math.min(220, Math.max(70, Math.round(resizeStartZoom * height / resizeStartHeight)))
-  manualPanelHeight.value = zoom === Math.round(resizeStartZoom * height / resizeStartHeight)
-    ? height
-    : Math.min(maxPanelHeight.value, Math.max(128, Math.round(resizeStartHeight * zoom / resizeStartZoom)))
+  const zoom = Math.min(220, Math.max(70, Math.round(((height - 4) / scoreContentHeight.value) * 100)))
   previewZoom.value = zoom
 }
 const resizeMove = (event: PointerEvent) => {
@@ -64,8 +60,8 @@ const resizeEnd = (event: PointerEvent) => {
   if (event.pointerId !== resizePointerId) return
   resizePointerId = null
   const zoom = previewZoom.value
-  if (zoom !== null && zoom !== settings.sheetMusicZoomPercent) settings.setSheetMusicZoomPercent(zoom)
   previewZoom.value = null
+  if (zoom !== null && zoom !== settings.sheetMusicZoomPercent) settings.setSheetMusicZoomPercent(zoom)
 }
 const hasError = computed(() => !!errorCode.value || !!errorFallback.value)
 const loading = computed(() => !hasError.value && status.value.stage !== 'ready')
@@ -312,28 +308,25 @@ function updatePlaybackWindow() {
 }
 
 function startPanelResize(event: PointerEvent) {
-  if (!event.isPrimary || event.button !== 0 || resizePointerId !== null) return
+  if (!event.isPrimary || event.button !== 0 || resizePointerId !== null || loading.value || hasError.value || scoreContentHeight.value <= 0) return
   resizePointerId = event.pointerId
   resizePointerStartY = event.clientY
   resizeStartHeight = displayedPanelHeight.value
-  resizeStartZoom = settings.sheetMusicZoomPercent
-  previewZoom.value = resizeStartZoom
+  previewZoom.value = settings.sheetMusicZoomPercent
   ;(event.currentTarget as HTMLElement).setPointerCapture(event.pointerId)
 }
 
 function resetPanelSize() {
-  manualPanelHeight.value = null
   previewZoom.value = null
   settings.setSheetMusicZoomPercent(100)
 }
 
 function adjustPanelHeight(delta: number) {
-  resizeStartHeight = displayedPanelHeight.value
-  resizeStartZoom = settings.sheetMusicZoomPercent
+  if (loading.value || hasError.value || scoreContentHeight.value <= 0) return
   setResizePreview(displayedPanelHeight.value + delta)
   const zoom = previewZoom.value
-  if (zoom !== null && zoom !== settings.sheetMusicZoomPercent) settings.setSheetMusicZoomPercent(zoom)
   previewZoom.value = null
+  if (zoom !== null && zoom !== settings.sheetMusicZoomPercent) settings.setSheetMusicZoomPercent(zoom)
 }
 
 function updateViewportHeight() {
@@ -575,6 +568,8 @@ async function loadSheet() {
   if (!song) return
   const token = ++requestToken
   hasEmittedReadyForLoad = false
+  resizePointerId = null
+  previewZoom.value = null
   errorCode.value = null
   errorValues.value = {}
   errorFallback.value = ''
@@ -637,10 +632,6 @@ watch(() => player.session?.currentUs ?? 0, (currentUs, previousUs) => {
 })
 
 watch([sheetScale, () => settings.sheetMusicCentered, () => props.expanded, scoreContentWidth], () => updateSheetFollow(true), { flush: 'post' })
-
-watch(() => settings.sheetMusicZoomPercent, () => {
-  if (previewZoom.value === null) manualPanelHeight.value = null
-}, { flush: 'sync' })
 
 onMounted(() => {
   window.addEventListener('resize', updateViewportHeight)
@@ -757,7 +748,7 @@ onBeforeUnmount(() => {
       </div>
     </div>
     <div
-      v-if="!props.expanded"
+      v-if="!props.expanded && !loading && !errorMessage && scoreContentHeight > 0"
       class="sheet-resize-handle"
       role="separator"
       aria-orientation="horizontal"
