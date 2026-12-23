@@ -19,7 +19,7 @@ import { buildLoopGrid, nearestLoopGridIndex, moveLoopRange } from '../modules/g
 import { buildKaraokeLines, buildKaraokeLinesFromSyllables, type KaraokeLine } from '../modules/game/karaokeLyrics'
 import { decompressMxlBase64, extractTimedLyrics } from '../modules/musicxml/musicXmlLyrics'
 import { requestPianoFingering } from '../modules/fingering/fingeringClient'
-import type { FingeringAssignment, FingerNumber, HandSizePreset } from '../modules/fingering/fingeringTypes'
+import type { FingeringAssignment, FingerNumber, HandSizePreset, OverflowVoiceMode } from '../modules/fingering/fingeringTypes'
 import { AutoNotePlayer } from '../modules/audio/autoNotePlayer'
 import { MetronomePlayer, type MetronomeBeat } from '../modules/audio/metronomePlayer'
 import { SimpleSynth } from '../modules/audio/simpleSynth'
@@ -102,11 +102,21 @@ function applyTrackRoleToNotes(session: PlaySession, trackId: number, role: Trac
   markKeyboardVisualChanged(session)
 }
 
-function applyFingeringAssignments(session: PlaySession, assignments: FingeringAssignment[]) {
+function applyFingeringAssignments(session: PlaySession, assignments: FingeringAssignment[], clearUnassignedAuto = false) {
   const byNoteId = new Map(assignments.map(assignment => [assignment.noteId, assignment]))
   session.notes = session.notes.map(note => {
     const assignment = byNoteId.get(note.id)
-    if (!assignment) return note
+    if (!assignment) {
+      if (clearUnassignedAuto && (note.hand === 'left' || note.hand === 'right') && note.fingerSource !== 'manual') {
+        return {
+          ...note,
+          finger: null,
+          fingerSource: undefined,
+          fingerCost: undefined,
+        }
+      }
+      return note
+    }
     return {
       ...note,
       hand: assignment.hand,
@@ -1466,9 +1476,10 @@ export const usePlayerStore = defineStore('player', {
       markFingeringChanged(session)
       persistSessionFingering(this.song?.id, session, handSize)
     },
-    async autoAssignFingers(handSize: HandSizePreset = 'M') {
+    async autoAssignFingers(handSize: HandSizePreset = 'M', overflowVoiceMode?: OverflowVoiceMode) {
       const session = this.session
       if (!session) return
+      const mode = overflowVoiceMode ?? useSettingsStore().fingeringOverflowVoiceMode
       this.fingeringGenerating = true
       this.fingeringError = null
       try {
@@ -1480,8 +1491,9 @@ export const usePlayerStore = defineStore('player', {
           hand: note.hand,
           finger: toFingerNumber(note.finger),
           fingerSource: note.fingerSource,
-        })), { hand: 'both', handSize })
-        applyFingeringAssignments(session, result.assignments)
+        })), { hand: 'both', handSize, overflowVoiceMode: mode })
+        applyFingeringAssignments(session, result.assignments, true)
+        markKeyboardVisualChanged(session)
         persistSessionFingering(this.song?.id, session, result.handSize)
       } catch (error) {
         this.fingeringError = error instanceof Error ? error.message : String(error)

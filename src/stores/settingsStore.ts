@@ -2,7 +2,7 @@ import { acceptHMRUpdate, defineStore } from 'pinia'
 import type { SupportedLocale } from '../i18n'
 import { setI18nLocale } from '../i18n'
 import { parseCustomNoteNames } from '../modules/render/pianoLabels'
-import type { FingerBadgeShape, FloatingControllerLayout, KeyIndicatorShape, KeyOpacityPreviewMode, LabelMode, KeyboardRange, KeyboardRangeMode, RecordVideoOrientation, RecordVideoSize, SheetMusicNoteLabelMode, UserSettings } from '../types/settings'
+import type { FingerBadgeShape, FingeringOverflowVoiceMode, FloatingControllerLayout, KeyIndicatorShape, KeyOpacityPreviewMode, LabelMode, KeyboardRange, KeyboardRangeMode, RecordVideoOrientation, RecordVideoSize, SheetMusicNoteLabelMode, UserSettings } from '../types/settings'
 import { loadSettings, saveSettings, defaultSettings } from '../modules/settings/userSettings'
 import { clampLeadInDuration, clampOctaveShift, clampZoomPercent, clampSpeed } from '../modules/game/playSession'
 import { persistQueue } from '../modules/storage/indexedDb'
@@ -85,6 +85,10 @@ export const useSettingsStore = defineStore('settings', {
     setShowFingerHints(show: boolean) { this.showFingerHints = show; this.persist() },
     setShowColoredFingerHints(show: boolean) { this.showColoredFingerHints = show; this.persist() },
     setDirectFingerEdit(enabled: boolean) { this.directFingerEdit = enabled; this.persist() },
+    setFingeringOverflowVoiceMode(mode: FingeringOverflowVoiceMode) {
+      this.fingeringOverflowVoiceMode = mode === 'redistribute' || mode === 'keep' ? mode : 'drop'
+      this.persist()
+    },
     setShowMyBookmarks(show: boolean) { this.showMyBookmarks = show; this.persist() },
     setShowMetadataBookmarks(show: boolean) { this.showMetadataBookmarks = show; this.persist() },
     setShowKeySignatureBookmarks(show: boolean) { this.showKeySignatureBookmarks = show; this.persist() },

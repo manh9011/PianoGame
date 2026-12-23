@@ -474,7 +474,7 @@ function clearSelectedFinger() {
 async function autoAssignFingers() {
   toast.showLoading(t('fingerDialog.autoAssignLoading'))
   try {
-    await player.autoAssignFingers(fingerHandSize.value)
+    await player.autoAssignFingers(fingerHandSize.value, settings.fingeringOverflowVoiceMode)
     if (player.fingeringError) {
       toast.showError(t('fingerDialog.autoAssignError', { message: player.fingeringError }))
       return
@@ -1101,8 +1101,10 @@ watch(() => player.stats, stats => {
       <FingerDialog
         :show="showFingerDialog"
         :hand-size="fingerHandSize"
+        :overflow-voice-mode="settings.fingeringOverflowVoiceMode"
         :has-any-finger="hasAnyAssignedFinger"
         @select-hand-size="fingerHandSize = $event"
+        @select-overflow-voice-mode="settings.setFingeringOverflowVoiceMode($event)"
         @clear-all-fingers="clearAllFingers"
         @auto-assign="autoAssignFingers"
         @export-fingers="exportFingers"

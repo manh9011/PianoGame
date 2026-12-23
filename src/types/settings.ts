@@ -35,6 +35,7 @@ export type FingerBadgeShape = 'auto' | 'circle' | 'square'
 export type KeyOpacityPreviewMode = 'distance' | 'arpeggio'
 export type FloatingControllerLayout = 'grid' | 'horizontal'
 export type SheetMusicNoteLabelMode = 'auto' | 'english' | 'solfege' | 'scale-number' | 'finger-hint'
+export type FingeringOverflowVoiceMode = 'drop' | 'redistribute' | 'keep'
 
 export interface UserSettings {
   locale: SupportedLocale
@@ -49,6 +50,7 @@ export interface UserSettings {
   showFingerHints: boolean
   showColoredFingerHints: boolean
   directFingerEdit: boolean
+  fingeringOverflowVoiceMode: FingeringOverflowVoiceMode
   visibleFingers: number[]
   keyLabelMode: LabelMode
   noteLabelMode: LabelMode

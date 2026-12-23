@@ -1,4 +1,4 @@
-import type { FingerBadgeShape, FloatingControllerLayout, KeyIndicatorShape, KeyOpacityPreviewMode, SheetMusicNoteLabelMode, UserSettings } from '../../types/settings'
+import type { FingerBadgeShape, FingeringOverflowVoiceMode, FloatingControllerLayout, KeyIndicatorShape, KeyOpacityPreviewMode, SheetMusicNoteLabelMode, UserSettings } from '../../types/settings'
 import { detectLocaleFromNavigator, isSupportedLocale } from '../../i18n'
 import { STORAGE_KEYS } from './storageKeys'
 import { get, put } from '../storage/indexedDb'
@@ -34,6 +34,7 @@ export const defaultSettings: UserSettings = {
   showFingerHints: true,
   showColoredFingerHints: true,
   directFingerEdit: true,
+  fingeringOverflowVoiceMode: 'drop',
   visibleFingers: [1, 2, 3, 4, 5],
   keyLabelMode: 'octaves',
   noteLabelMode: 'octaves',
@@ -147,6 +148,10 @@ function normalizeSheetMusicNoteLabelMode(value: unknown): SheetMusicNoteLabelMo
   return value === 'english' || value === 'solfege' || value === 'scale-number' || value === 'finger-hint' ? value : 'auto'
 }
 
+function normalizeFingeringOverflowVoiceMode(value: unknown): FingeringOverflowVoiceMode {
+  return value === 'redistribute' || value === 'keep' ? value : 'drop'
+}
+
 function normalizeSettings(value?: Partial<UserSettings> | null): UserSettings {
   const locale = isSupportedLocale(value?.locale) ? value.locale : detectLocaleFromNavigator()
   const shortcuts = normalizeShortcuts(value?.shortcuts)
@@ -186,6 +191,7 @@ function normalizeSettings(value?: Partial<UserSettings> | null): UserSettings {
     showKeyBadgeLabels: value?.showKeyBadgeLabels ?? defaultSettings.showKeyBadgeLabels,
     showKeyTintLabels: Boolean(value?.showKeyTintLabels),
     directFingerEdit: value?.directFingerEdit ?? defaultSettings.directFingerEdit,
+    fingeringOverflowVoiceMode: normalizeFingeringOverflowVoiceMode(value?.fingeringOverflowVoiceMode),
     showSheetMusicNoteLabels: Boolean(value?.showSheetMusicNoteLabels),
     sheetMusicNoteLabelMode: normalizeSheetMusicNoteLabelMode(value?.sheetMusicNoteLabelMode),
     floatingPlaybackController: Boolean(value?.floatingPlaybackController),
