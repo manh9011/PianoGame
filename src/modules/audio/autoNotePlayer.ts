@@ -133,11 +133,7 @@ export class AutoNotePlayer {
       void this.synth.start().then(() => {
         if (!this.manualVoices.has(voiceId)) return
         const bank = safeChannel === 9 ? 128 : 0
-        if (bank === 128) {
-          void this.synth.noteOnProgram(voiceId, safeNoteId, velocity, instrument.program, safeVolumeScale, bank)
-        } else {
-          void this.synth.noteOn(voiceId, safeNoteId, velocity, instrument.soundfontId, safeVolumeScale)
-        }
+        void this.synth.noteOn(voiceId, safeNoteId, velocity, instrument.program, safeVolumeScale, bank)
       })
     }
     if (!usingMidi) return
@@ -441,11 +437,7 @@ export class AutoNotePlayer {
     const instrument = getInstrumentByProgram(sessionTrack?.instrumentProgram)
     if (this.usingSynth || this.alsoUseSynth) {
       const bank = note.channel === 9 ? 128 : 0
-      if (bank === 128) {
-        void this.synth.noteOnProgram(note.id, note.noteId, note.velocity, instrument.program, trackScale, bank)
-      } else {
-        void this.synth.noteOn(note.id, note.noteId, note.velocity, instrument.soundfontId, trackScale)
-      }
+      void this.synth.noteOn(note.id, note.noteId, note.velocity, instrument.program, trackScale, bank)
     }
     if (this.usingSynth) return
     const combinedScale = this.midiVolumeScale * trackScale

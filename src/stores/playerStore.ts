@@ -24,7 +24,6 @@ import { AutoNotePlayer } from '../modules/audio/autoNotePlayer'
 import { MetronomePlayer, type MetronomeBeat } from '../modules/audio/metronomePlayer'
 import { SimpleSynth } from '../modules/audio/simpleSynth'
 import { sharedSoundFontEngine } from '../modules/audio/soundfontEngine'
-import { getInstrumentByProgram } from '../modules/audio/gmInstrumentCatalog'
 import { useSettingsStore } from './settingsStore'
 import { useProfileStore } from './profileStore'
 import { addActivePlaybackCounter, addPlaybackCounter, beginSimulationTick, endSimulationTick, isPlaybackProfilerDetailEnabled, measurePlaybackSpan, recordPlaybackEvent, setPlaybackGauge } from '../modules/perf/playbackProfiler'
@@ -253,11 +252,6 @@ function clearActiveNoteMetadata(session: PlaySession) {
   session.autoActiveNoteTrackIds.clear()
   session.autoActiveNotePressCounts.clear()
   markKeyboardVisualChanged(session)
-}
-
-function getTrackSoundfont(session: PlaySession, trackId: number | undefined) {
-  const track = session.tracks.find(t => t.trackId === trackId)
-  return getInstrumentByProgram(track?.instrumentProgram).soundfontId
 }
 
 
@@ -1723,11 +1717,7 @@ export const usePlayerStore = defineStore('player', {
         } else {
           const trackProgram = activeTrack?.instrumentProgram ?? 0
           const bank = hit?.channel === 9 ? 128 : 0
-          if (bank === 128) {
-            void this.inputSynth.noteOnProgram(String(noteId), noteId, velocity, trackProgram, trackVolumeScale, bank)
-          } else {
-            void this.inputSynth.noteOn(String(noteId), noteId, velocity, getTrackSoundfont(session, activeTrackId), trackVolumeScale)
-          }
+          void this.inputSynth.noteOn(String(noteId), noteId, velocity, trackProgram, trackVolumeScale, bank)
         }
       }
       emitNoteInput({ noteId, on, velocity, source, atMs })

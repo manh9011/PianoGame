@@ -27,7 +27,7 @@ import {
   shapeSampleVelocity,
   validateSampleAudioConfig,
 } from '../src/modules/audio/sampleAudioSettings.ts'
-import { GM_INSTRUMENTS, getProgramBySoundfontId } from '../src/modules/audio/gmInstrumentCatalog.ts'
+import { GM_INSTRUMENTS, getInstrumentByProgram } from '../src/modules/audio/gmInstrumentCatalog.ts'
 import {
   BUILTIN_SOUNDFONT_FILE,
   BUILTIN_SOUNDFONT_ID,
@@ -88,13 +88,13 @@ test('parses bundled MS_Basic.sf3 with full GM Bank 0 and percussion Bank 128 co
   assert.ok((softMod.byDest.get(SF2_GEN.INITIAL_ATTENUATION) ?? 0) > (loudMod.byDest.get(SF2_GEN.INITIAL_ATTENUATION) ?? 0))
 })
 
-test('gmInstrumentCatalog round-trips getProgramBySoundfontId across all 128 instruments', () => {
+test('gmInstrumentCatalog covers all 128 GM programs and built-in SoundFont constants', () => {
   assert.equal(GM_INSTRUMENTS.length, 128)
-  for (const inst of GM_INSTRUMENTS) {
-    assert.equal(getProgramBySoundfontId(inst.soundfontId), inst.program)
+  for (let program = 0; program < 128; program += 1) {
+    assert.equal(getInstrumentByProgram(program).program, program)
   }
-  assert.equal(getProgramBySoundfontId('nonexistent_instrument'), 0)
-  assert.equal(getProgramBySoundfontId(undefined), 0)
+  assert.equal(getInstrumentByProgram(undefined).program, 0)
+  assert.equal(getInstrumentByProgram(999).program, 0)
   assert.equal(BUILTIN_SOUNDFONT_ID, 'builtin:ms-basic')
   assert.ok(getBuiltInSoundFontUrl().endsWith('soundfonts/MS_Basic.sf3'))
 })

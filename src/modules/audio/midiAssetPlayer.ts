@@ -62,7 +62,7 @@ export class MidiAssetPlayer {
       return { durationMs }
     }
 
-    const trackInstruments = new Map(midi.tracks.map(track => [track.trackId, getInstrumentByProgram(track.instrumentProgram).soundfontId]))
+    const trackInstruments = new Map(midi.tracks.map(track => [track.trackId, getInstrumentByProgram(track.instrumentProgram).program]))
     if (hasMidiOutput && midiOutputId) {
       const channelPrograms = new Map<number, number>()
       midi.tracks.forEach(track => {
@@ -75,12 +75,13 @@ export class MidiAssetPlayer {
       const voiceId = `asset-${runId}-${index}-${note.id}`
       const startMs = Math.max(0, note.startUs / 1000)
       const endMs = Math.max(startMs, note.endUs / 1000)
-      const instrumentId = trackInstruments.get(note.trackId)
+      const program = trackInstruments.get(note.trackId) ?? 0
+      const bank = note.channel === 9 ? 128 : 0
 
       this.timers.push(window.setTimeout(() => {
         if (this.isStale(runId)) return
         this.activeSynthVoices.add(voiceId)
-        void synth.noteOn(voiceId, note.noteId, note.velocity, instrumentId)
+        void synth.noteOn(voiceId, note.noteId, note.velocity, program, 1, bank)
         if (hasMidiOutput && midiOutputId) {
           this.activeMidiNotes.push({ access: midiAccess, outputId: midiOutputId, noteId: note.noteId, channel: note.channel })
           sendNote(midiAccess, midiOutputId, note.noteId, note.velocity, true, note.channel)

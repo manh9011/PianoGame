@@ -1,4 +1,3 @@
-import { getProgramBySoundfontId } from './gmInstrumentCatalog'
 import { sharedSoundFontEngine } from './soundfontEngine'
 
 let nextOwnerSeq = 1
@@ -13,26 +12,15 @@ export class SimpleSynth {
   async noteOn(
     voiceIdOrNoteId: string | number,
     noteIdOrVelocity?: number,
-    velocityOrInstrument = 80,
-    instrumentId?: string,
-    volumeScale = 1,
-  ) {
-    const legacyCall = typeof voiceIdOrNoteId === 'number'
-    const voiceId = legacyCall ? String(voiceIdOrNoteId) : voiceIdOrNoteId
-    const noteId = legacyCall ? voiceIdOrNoteId : noteIdOrVelocity ?? 0
-    const velocity = legacyCall ? noteIdOrVelocity ?? 80 : velocityOrInstrument
-    const program = getProgramBySoundfontId(instrumentId)
-    await sharedSoundFontEngine.noteOn(this.ownerId, voiceId, noteId, velocity, program, volumeScale, 0)
-  }
-
-  async noteOnProgram(
-    voiceId: string,
-    noteId: number,
-    velocity = 80,
+    velocityOrProgram = 80,
     program = 0,
     volumeScale = 1,
     bank = 0,
   ) {
+    const legacyCall = typeof voiceIdOrNoteId === 'number'
+    const voiceId = legacyCall ? String(voiceIdOrNoteId) : voiceIdOrNoteId
+    const noteId = legacyCall ? voiceIdOrNoteId : noteIdOrVelocity ?? 0
+    const velocity = legacyCall ? noteIdOrVelocity ?? 80 : velocityOrProgram
     await sharedSoundFontEngine.noteOn(this.ownerId, voiceId, noteId, velocity, program, volumeScale, bank)
   }
 

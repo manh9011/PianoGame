@@ -17,7 +17,7 @@ PianoGame là ứng dụng học và luyện tập piano đa nền tảng, lấy
 | Desktop      | Tauri v2 (Rust), Electron                        |
 | PWA          | vite-plugin-pwa (offline support)                |
 | CSS          | Thuần CSS + CSS variables (dark/light theme)     |
-| Audio        | Web Audio API, soundfont-player, SimpleSynth     |
+| Audio        | Web Audio API, SF2/SF3 (MS_Basic.sf3), SimpleSynth |
 | MIDI parse   | @tonejs/midi                                     |
 | Sheet music  | Verovio (SVG), music21 (Python qua Pyodide WASM) |
 | Video export | mp4-muxer, webm-muxer (Web Workers)              |
@@ -34,7 +34,7 @@ PianoGame/
 │
 ├── public/                           # Static assets served as-is
 │   ├── assets/                       # Key signature SVGs (0_C_Am.svg, ...)
-│   ├── soundfonts/FluidR3_GM/        # Soundfont samples (mp3.js)
+│   ├── soundfonts/MS_Basic.sf3          # Built-in GM SF3 SoundFont (~48.9 MB)
 │   └── icons/                        # PWA icons
 │
 ├── src/
@@ -135,7 +135,7 @@ PianoGame/
 │   │   ├── audio/                    # Audio engine
 │   │   │   ├── midiAssetPlayer.ts    #    Achievement sound playback
 │   │   │   ├── autoNotePlayer.ts     #    ⭐ Auto-play notes via MIDI output or SimpleSynth
-│   │   │   ├── simpleSynth.ts        #    Web Audio synth (soundfont-player wrapper)
+│   │   │   ├── simpleSynth.ts        #    Web Audio synth wrapper → sharedSoundFontEngine
 │   │   │   ├── soundfontSource.ts    #    Soundfont URL resolution
 │   │   │   ├── gmInstrumentCatalog.ts#    GM instrument program → name/family mapping
 │   │   │   ├── metronomePlayer.ts    #    Metronome click track
@@ -267,7 +267,7 @@ PianoGame/
 ### 1. Playback Engine (playerStore + MidiPlayerClock)
 - **MidiPlayerClock**: RAF-based clock, hỗ trợ loop region, lead-in/lead-out
 - **AutoNotePlayer**: Tự động phát nốt cho track `playedAutomatically` qua MIDI output hoặc SimpleSynth
-- **SimpleSynth**: soundfont-player wrapper, fallback oscillator khi soundfont không tải được
+- **SimpleSynth**: wrapper cho `sharedSoundFontEngine` (SF2/SF3 `MS_Basic.sf3`, hỗ trợ custom `.sf2`/`.sf3` qua IndexedDB, EQ/Reverb/Chorus), fallback oscillator khi không tải được SoundFont
 - **Note Input Pipeline**: MIDI → noteInput() → findHit() → scoring → hold tracking
 
 ### 2. Game Modes
@@ -349,7 +349,7 @@ freePlayStore ←── orchestrate ──→ freePlayMidiImport, editor
 | pinia                          | State management                |
 | vue-i18n                       | Đa ngôn ngữ (19 languages)      |
 | @tonejs/midi                   | MIDI file parsing               |
-| soundfont-player               | Soundfont playback (FluidR3_GM) |
+| SF2/SF3 engine (pure TS)       | SoundFont playback (`MS_Basic.sf3` + custom `.sf2`/`.sf3`) |
 | verovio (WASM)                 | Sheet music SVG rendering       |
 | music21 (Pyodide)              | MusicXML generation từ MIDI     |
 | @tauri-apps/api + cli          | Tauri v2 desktop bridge         |
