@@ -2,8 +2,16 @@ import { acceptHMRUpdate, defineStore } from 'pinia'
 import type { SupportedLocale } from '../i18n'
 import { setI18nLocale } from '../i18n'
 import { parseCustomNoteNames } from '../modules/render/pianoLabels'
-import type { FingerBadgeShape, FingeringOverflowVoiceMode, FloatingControllerLayout, KeyIndicatorShape, KeyOpacityPreviewMode, LabelMode, KeyboardRange, KeyboardRangeMode, RecordVideoOrientation, RecordVideoSize, SheetMusicNoteLabelMode, UserSettings } from '../types/settings'
+import type { FingerBadgeShape, FingeringOverflowVoiceMode, FloatingControllerLayout, KeyIndicatorShape, KeyOpacityPreviewMode, LabelMode, KeyboardRange, KeyboardRangeMode, MusicInputDeviceConfig, MusicOutputDeviceConfig, RecordVideoOrientation, RecordVideoSize, SheetMusicNoteLabelMode, UserSettings } from '../types/settings'
 import { loadSettings, saveSettings, defaultSettings } from '../modules/settings/userSettings'
+import {
+  createDefaultBuiltInSynthOutputConfig,
+  createDefaultMidiInputDeviceConfig,
+  createDefaultMidiOutputDeviceConfig,
+  createDefaultVirtualPianoInputConfig,
+  normalizeInputDeviceConfig,
+  normalizeOutputDeviceConfig,
+} from '../modules/settings/musicDevices'
 import { clampLeadInDuration, clampOctaveShift, clampZoomPercent, clampSpeed } from '../modules/game/playSession'
 import { persistQueue } from '../modules/storage/indexedDb'
 
@@ -44,6 +52,26 @@ export const useSettingsStore = defineStore('settings', {
   }),
   getters: {
     customNoteNames: (state) => state.customNoteNamesEnabled ? parseCustomNoteNames(state.customNoteNamesText) ?? undefined : undefined,
+    enabledMidiInputIds: (state): string[] =>
+      Object.entries(state.musicInputDevices)
+        .filter(([, cfg]) => cfg.enabled)
+        .map(([id]) => id),
+    enabledMidiOutputIds: (state): string[] =>
+      Object.entries(state.musicOutputDevices)
+        .filter(([, cfg]) => cfg.enabled)
+        .map(([id]) => id),
+    musicOutputRuntimeConfig: (state) => ({
+      builtInSynth: state.builtInSynthOutput,
+      midiOutputs: Object.entries(state.musicOutputDevices)
+        .filter(([, cfg]) => cfg.enabled)
+        .map(([id, config]) => ({ id, config })),
+    }),
+    musicInputRuntimeConfig: (state) => ({
+      virtualPiano: state.virtualPianoInput,
+      midiInputs: Object.entries(state.musicInputDevices)
+        .filter(([, cfg]) => cfg.enabled)
+        .map(([id, config]) => ({ id, config })),
+    }),
   },
   actions: {
     async hydrate() {
@@ -67,11 +95,87 @@ export const useSettingsStore = defineStore('settings', {
       persistQueue.enqueue(() => saveSettings(plainSettings))
     },
     patchSettings(settings: Partial<UserSettings>) {
+      const prevMidiInputId = this.midiInputId
+      const prevMidiOutputId = this.midiOutputId
       Object.assign(this.$state, settings)
+      if (settings.midiInputId !== undefined && settings.musicInputDevices === undefined) {
+        const nextInputs = { ...this.musicInputDevices }
+        const trimmed = settings.midiInputId.trim()
+        if (!trimmed && prevMidiInputId && nextInputs[prevMidiInputId]) {
+          nextInputs[prevMidiInputId] = { ...nextInputs[prevMidiInputId], enabled: false }
+        } else if (trimmed) {
+          const base = nextInputs[trimmed] ?? createDefaultMidiInputDeviceConfig(true)
+          nextInputs[trimmed] = { ...base, enabled: true }
+        }
+        this.musicInputDevices = nextInputs
+      }
+      if (settings.midiOutputId !== undefined && settings.musicOutputDevices === undefined) {
+        const nextOutputs = { ...this.musicOutputDevices }
+        const trimmed = settings.midiOutputId.trim()
+        if (!trimmed && prevMidiOutputId && nextOutputs[prevMidiOutputId]) {
+          nextOutputs[prevMidiOutputId] = { ...nextOutputs[prevMidiOutputId], enabled: false }
+        } else if (trimmed) {
+          const base = nextOutputs[trimmed] ?? createDefaultMidiOutputDeviceConfig(true, this.advancedMidiZeroVolumeKeyLights ? 'zeroVolume' : 'off')
+          nextOutputs[trimmed] = { ...base, enabled: true }
+        }
+        this.musicOutputDevices = nextOutputs
+      }
+      if (settings.advancedMidiZeroVolumeKeyLights !== undefined) {
+        const keyLights = settings.advancedMidiZeroVolumeKeyLights ? 'zeroVolume' : 'off'
+        const nextOutputs: Record<string, MusicOutputDeviceConfig> = {}
+        for (const [id, cfg] of Object.entries(this.musicOutputDevices)) {
+          nextOutputs[id] = cfg.enabled ? { ...cfg, keyLights } : cfg
+        }
+        this.musicOutputDevices = nextOutputs
+      }
       if (settings.octaveShift !== undefined) this.octaveShift = clampOctaveShift(settings.octaveShift)
       if (settings.showSheetMusic === false) this.sheetMusicOnly = false
       if (settings.locale) setI18nLocale(settings.locale)
       if (settings.advancedCompactMode !== undefined) updateViewportMeta(settings.advancedCompactMode)
+      this.persist()
+    },
+    getMidiInputConfig(deviceId: string): MusicInputDeviceConfig {
+      return this.musicInputDevices[deviceId] ?? createDefaultMidiInputDeviceConfig(false)
+    },
+    getMidiOutputConfig(deviceId: string): MusicOutputDeviceConfig {
+      return this.musicOutputDevices[deviceId] ?? createDefaultMidiOutputDeviceConfig(false)
+    },
+    updateVirtualPianoInput(patch: Partial<MusicInputDeviceConfig>) {
+      const current = this.virtualPianoInput ?? createDefaultVirtualPianoInputConfig()
+      this.virtualPianoInput = normalizeInputDeviceConfig({ ...current, ...patch }, current)
+      this.persist()
+    },
+    updateMidiInputDevice(deviceId: string, patch: Partial<MusicInputDeviceConfig>) {
+      const trimmed = deviceId.trim()
+      if (!trimmed) return
+      const current = this.musicInputDevices[trimmed] ?? createDefaultMidiInputDeviceConfig(false)
+      const next = normalizeInputDeviceConfig({ ...current, ...patch }, current)
+      this.musicInputDevices = {
+        ...this.musicInputDevices,
+        [trimmed]: next,
+      }
+      this.midiInputId = this.enabledMidiInputIds[0] ?? ''
+      this.persist()
+    },
+    updateBuiltInSynthOutput(patch: Partial<MusicOutputDeviceConfig>) {
+      const current = this.builtInSynthOutput ?? createDefaultBuiltInSynthOutputConfig()
+      this.builtInSynthOutput = normalizeOutputDeviceConfig({ ...current, ...patch }, current)
+      this.musicDevicesPreferBuiltInSynth = this.builtInSynthOutput.enabled
+      this.persist()
+    },
+    updateMidiOutputDevice(deviceId: string, patch: Partial<MusicOutputDeviceConfig>) {
+      const trimmed = deviceId.trim()
+      if (!trimmed) return
+      const current = this.musicOutputDevices[trimmed] ?? createDefaultMidiOutputDeviceConfig(false)
+      const next = normalizeOutputDeviceConfig({ ...current, ...patch }, current)
+      this.musicOutputDevices = {
+        ...this.musicOutputDevices,
+        [trimmed]: next,
+      }
+      this.midiOutputId = this.enabledMidiOutputIds[0] ?? ''
+      if (patch.keyLights !== undefined) {
+        this.advancedMidiZeroVolumeKeyLights = next.keyLights === 'zeroVolume'
+      }
       this.persist()
     },
     setSpeed(v: number) { this.defaultSpeed = clampSpeed(v); this.persist() },

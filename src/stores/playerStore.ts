@@ -381,6 +381,8 @@ export interface NoteInputOptions {
   velocity?: number
   source?: NoteInputSource
   trackId?: number
+  inputDeviceId?: string
+  inputDeviceName?: string
 }
 
 export interface NoteInputEvent {
@@ -759,6 +761,9 @@ export const usePlayerStore = defineStore('player', {
             markKeyboardVisualChanged(session)
           }
 
+          session.currentUs = state.currentUs
+          session.finished = state.finished
+
           if (this.performanceAutoPlay) {
             measurePlaybackSpan(tickProfile, 'tick.performanceAutoPlay', () => this.runPerformanceAutoPlay(session, state.currentUs, nowMs))
           }
@@ -782,8 +787,6 @@ export const usePlayerStore = defineStore('player', {
               else resetSpeedTrackingAnchor(score, state.currentUs, nowMs)
             }
           })
-          session.currentUs = state.currentUs
-          session.finished = state.finished
           if (this.playbackOutputBlocked) {
             measurePlaybackSpan(tickProfile, 'tick.outputBlocked', () => {
               this.autoPlayer.allNotesOff(session)
@@ -809,6 +812,9 @@ export const usePlayerStore = defineStore('player', {
               volume: settings.metronomeVolume,
               doubleSpeed: settings.metronomeDoubleSpeed,
               emphasizeFirstBeat: settings.metronomeEmphasizeFirstBeat,
+              playBuiltIn: settings.builtInSynthOutput.enabled && settings.builtInSynthOutput.metronome,
+              builtInVolumeScale: settings.builtInSynthOutput.volumeScale / 100,
+              onBeat: (vol, accented) => this.autoPlayer.playMetronomeClick(vol, accented),
             }))
           }
           const misses = measurePlaybackSpan(tickProfile, 'tick.markMisses', () => markMisses(session.notes, session.tracks, session.handSelection, state.currentUs, session))
@@ -900,10 +906,15 @@ export const usePlayerStore = defineStore('player', {
       this.applyLoopBoundsToClock()
       recordPlaybackEvent('configure', { durationMs: performance.now() - configureStartMs, notesTouched: session.notes.length, currentUs: session.currentUs })
     },
-    async prepareAudio(outputId: string) {
+    async prepareAudio(outputId?: string) {
       const settings = useSettingsStore()
-      await this.autoPlayer.configure(outputId, { zeroVolumeKeyLights: settings.advancedMidiZeroVolumeKeyLights })
-      await this.inputSynth.start()
+      await this.autoPlayer.configure(outputId ?? settings.midiOutputId, {
+        zeroVolumeKeyLights: settings.advancedMidiZeroVolumeKeyLights,
+        routing: settings.musicOutputRuntimeConfig,
+      })
+      if (settings.builtInSynthOutput.enabled) {
+        await this.inputSynth.start()
+      }
       this.autoPlayer.preloadSessionInstruments(this.session)
     },
     setFreePlayMonitorTrack(trackId: number, instrumentProgram: number, color: string) {
@@ -1673,7 +1684,7 @@ export const usePlayerStore = defineStore('player', {
       const atMs = performance.now()
       const inputVoiceId = `input:${source}:${noteId}`
       if (!on) {
-        if (source !== 'midi') this.autoPlayer.noteOffVoice(inputVoiceId)
+        this.autoPlayer.noteOffVoiceExternal(inputVoiceId)
         if (session) {
           const wasActive = session.activeNotes.delete(noteId)
           session.activeNotePlayableIds.delete(noteId)
@@ -1708,17 +1719,31 @@ export const usePlayerStore = defineStore('player', {
       }
       markKeyboardVisualChanged(session)
       const activeTrack = resolveInputTrackForPlayback(session, hit, options.trackId)
-      const activeTrackId = activeTrack?.trackId ?? inputTrackId
       const trackVolumeScale = getEffectiveTrackVolume(activeTrack) / 100
       if (trackVolumeScale > 0) {
-        if (source !== 'midi' && this.autoPlayer.isUsingMidiOutput()) {
-          const trackProgram = activeTrack?.instrumentProgram ?? 0
-          this.autoPlayer.noteOnVoice(inputVoiceId, noteId, velocity, trackProgram, hit?.channel ?? 0, trackVolumeScale)
-        } else {
-          const trackProgram = activeTrack?.instrumentProgram ?? 0
-          const bank = hit?.channel === 9 ? 128 : 0
-          void this.inputSynth.noteOn(String(noteId), noteId, velocity, trackProgram, trackVolumeScale, bank)
+        const settings = useSettingsStore()
+        const isPercussion = hit?.channel === 9
+        const trackProgram = activeTrack?.instrumentProgram ?? 0
+        const bank = isPercussion ? 128 : 0
+        const synthCfg = settings.builtInSynthOutput
+        if (synthCfg.enabled && synthCfg.myNotes && (!isPercussion || synthCfg.percussion)) {
+          const synthScale = Math.max(0, Math.min(2, trackVolumeScale * (synthCfg.volumeScale / 100)))
+          if (synthScale > 0) {
+            void this.inputSynth.noteOn(String(noteId), noteId, velocity, trackProgram, synthScale, bank)
+          }
         }
+        this.autoPlayer.noteOnVoiceExternal(
+          inputVoiceId,
+          noteId,
+          velocity,
+          trackProgram,
+          hit?.channel ?? 0,
+          trackVolumeScale,
+          {
+            isPercussion,
+            skipTargetName: source === 'midi' ? options.inputDeviceName : undefined,
+          },
+        )
       }
       emitNoteInput({ noteId, on, velocity, source, atMs })
       if (session.mode === 'listen') return

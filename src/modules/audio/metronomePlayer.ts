@@ -7,6 +7,9 @@ export interface MetronomeOptions {
   volume: number
   doubleSpeed: boolean
   emphasizeFirstBeat: boolean
+  playBuiltIn?: boolean
+  builtInVolumeScale?: number
+  onBeat?: (volume: number, accented: boolean) => void
 }
 
 interface TickPoint {
@@ -50,7 +53,13 @@ export class MetronomePlayer {
     while (this.cursor < this.ticks.length && this.ticks[this.cursor].timeUs <= currentUs) {
       const tick = this.ticks[this.cursor]
       if (this.lastCurrentUs === null || tick.timeUs >= this.lastCurrentUs - 1_000) {
-        this.play(options.volume, tick.firstBeat && options.emphasizeFirstBeat)
+        const accented = tick.firstBeat && options.emphasizeFirstBeat
+        options.onBeat?.(options.volume, accented)
+        const playBuiltIn = options.playBuiltIn ?? true
+        const builtInVol = options.volume * (options.builtInVolumeScale ?? 1)
+        if (playBuiltIn && builtInVol > 0) {
+          this.play(builtInVol, accented)
+        }
         played += 1
       }
       this.cursor += 1

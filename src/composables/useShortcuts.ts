@@ -1,6 +1,6 @@
 import { computed, inject, onMounted, onUnmounted, ref, watch } from 'vue'
 import { useSettingsStore } from '../stores/settingsStore'
-import { requestMidiAccess, bindMidiMessageListener, bindInput } from '../modules/midi/webMidi'
+import { requestMidiAccess, bindMidiMessageListener, bindMultipleInputs } from '../modules/midi/webMidi'
 import { createMidiPianoGestureTracker, getMidiPianoBindings } from '../modules/midi/midiPianoShortcuts'
 
 
@@ -17,7 +17,7 @@ export function useShortcuts(actions: ShortcutActionMap, externalMidiInput: bool
   
   let unbindMidi: (() => void) | null = null
   let disposed = false
-  const midiBindings = computed(() => settingsStore.midiPianoShortcutsEnabled && settingsStore.midiInputId ? getMidiPianoBindings(settingsStore.shortcuts, midiActions) : [])
+  const midiBindings = computed(() => settingsStore.midiPianoShortcutsEnabled && settingsStore.enabledMidiInputIds.length ? getMidiPianoBindings(settingsStore.shortcuts, midiActions) : [])
   const gestureTracker = computed(() => createMidiPianoGestureTracker(midiBindings.value))
 
   const isFocusInInput = (target: EventTarget | null) => {
@@ -57,14 +57,16 @@ export function useShortcuts(actions: ShortcutActionMap, externalMidiInput: bool
 
   watch(() => {
     const external = typeof externalMidiInput === 'function' ? externalMidiInput() : externalMidiInput
-    return !external && midiBindings.value.length ? settingsStore.midiInputId : ''
-  }, async (id, _previous, onCleanup) => {
-    if (!id) return
+    return !external && midiBindings.value.length ? settingsStore.enabledMidiInputIds.join('\0') : ''
+  }, async (joinedIds, _previous, onCleanup) => {
+    if (!joinedIds) return
+    const ids = joinedIds.split('\0').filter(Boolean)
+    if (!ids.length) return
     let cancelled = false
     let stop: (() => void) | undefined
     onCleanup(() => { cancelled = true; stop?.() })
     const access = await requestMidiAccess()
-    if (access && !cancelled) stop = bindInput(access, id, handleMidiNote, undefined, resetMidiNotes)
+    if (access && !cancelled) stop = bindMultipleInputs(access, ids, (note, velocity, on) => handleMidiNote(note, velocity, on), undefined, resetMidiNotes)
   }, { immediate: true })
 
   const handleKeydown = (event: KeyboardEvent) => {

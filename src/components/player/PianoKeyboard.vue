@@ -5,6 +5,7 @@ import { useSettingsStore } from '../../stores/settingsStore'
 import { useFreePlayStore, getFreePlayTrackLoopDurationUs } from '../../stores/freePlayStore'
 import { createPianoKeys, type PianoKey } from '../../modules/render/pianoGeometry'
 import { getKeyboardLabel, getNoteLabel, getVirtualPianoNoteIdFromKey } from '../../modules/render/pianoLabels'
+import { scaleVelocity } from '../../modules/settings/musicDevices'
 import { drawReachedNoteLabel, notesStartingBetween } from '../../modules/render/pianoRollLayout'
 import { collectChordAtStart } from '../../modules/game/hitDetection'
 import { HAND_COLORS } from '../../modules/game/handAssignment'
@@ -1211,7 +1212,7 @@ function isTypingTarget(target: EventTarget | null) {
 }
 
 function virtualPianoEnabled() {
-  return settings.showKeyLabels && settings.keyLabelMode === 'virtual-piano'
+  return settings.virtualPianoInput.enabled
 }
 
 function normalizeComputerKey(key: string) {
@@ -1219,13 +1220,17 @@ function normalizeComputerKey(key: string) {
 }
 
 function onComputerKeyDown(event: KeyboardEvent) {
-  if (!virtualPianoEnabled() || isTypingTarget(event.target) || event.repeat) return
+  if (!virtualPianoEnabled() || isTypingTarget(event.target) || event.repeat || event.ctrlKey || event.altKey || event.metaKey) return
   const key = normalizeComputerKey(event.key)
   const noteId = getVirtualPianoNoteIdFromKey(key)
   if (noteId === null || pressedComputerKeys.has(key)) return
+  const range = settings.virtualPianoInput.noteRange
+  if (range && (noteId < range.lowNote || noteId > range.highNote)) return
+  const velocity = scaleVelocity(80, settings.virtualPianoInput.volumeScale)
+  if (velocity <= 0) return
   event.preventDefault()
   pressedComputerKeys.add(key)
-  player.noteInput(noteId, true, { source: 'computer' })
+  player.noteInput(noteId, true, { velocity, source: 'computer' })
 }
 
 function onComputerKeyUp(event: KeyboardEvent) {

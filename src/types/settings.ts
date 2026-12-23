@@ -38,6 +38,26 @@ export type KeyOpacityPreviewMode = 'distance' | 'arpeggio'
 export type FloatingControllerLayout = 'grid' | 'horizontal'
 export type SheetMusicNoteLabelMode = 'auto' | 'english' | 'solfege' | 'scale-number' | 'finger-hint'
 export type FingeringOverflowVoiceMode = 'drop' | 'redistribute' | 'keep'
+export type KeyLightsMode = 'off' | 'zeroVolume'
+export type MidiOutputChannel = 'all' | number
+
+export interface MusicInputDeviceConfig {
+  enabled: boolean
+  volumeScale: number
+  noteRange: KeyboardRange | null
+}
+
+export interface MusicOutputDeviceConfig {
+  enabled: boolean
+  myNotes: boolean
+  backgroundInstruments: boolean
+  percussion: boolean
+  metronome: boolean
+  keyLights: KeyLightsMode
+  preventLocalNotes: boolean
+  volumeScale: number
+  midiChannel: MidiOutputChannel
+}
 
 export interface UserSettings {
   locale: SupportedLocale
@@ -47,6 +67,10 @@ export interface UserSettings {
   musicDevicesAutoConnectInput: boolean
   musicDevicesAutoConnectOutput: boolean
   musicDevicesPreferBuiltInSynth: boolean
+  virtualPianoInput: MusicInputDeviceConfig
+  builtInSynthOutput: MusicOutputDeviceConfig
+  musicInputDevices: Record<string, MusicInputDeviceConfig>
+  musicOutputDevices: Record<string, MusicOutputDeviceConfig>
   soundFontId: string
   soundFontPresetMode: SoundFontPresetMode
   soundFontPresetKey: string

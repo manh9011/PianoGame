@@ -1,3 +1,5 @@
+import { isHiddenMidiOutputDevice } from '../settings/musicDevices'
+
 export interface MidiDeviceInfo { id: string; name: string }
 
 export type MidiAccess = MIDIAccess
@@ -22,7 +24,13 @@ export async function requestMidiAccess(options?: MIDIOptions) {
 }
 
 export function listInputs(access: MidiAccess | null): MidiDeviceInfo[] { return access ? [...access.inputs.values()].map(d => ({ id: d.id, name: d.name || d.id })) : [] }
-export function listOutputs(access: MidiAccess | null): MidiDeviceInfo[] { return access ? [...access.outputs.values()].map(d => ({ id: d.id, name: d.name || d.id })) : [] }
+export function listOutputs(access: MidiAccess | null): MidiDeviceInfo[] {
+  return access
+    ? [...access.outputs.values()]
+        .map(d => ({ id: d.id, name: d.name || d.id }))
+        .filter(d => !isHiddenMidiOutputDevice(d.name))
+    : []
+}
 
 function listenToInputs(access: MidiAccess | null, id: string | null, onData: (data: Uint8Array) => void, onDisconnect?: () => void) {
   const bound = new Set<MIDIInput>()
@@ -84,9 +92,39 @@ export function bindInput(access: MidiAccess | null, id: string, cb: (note: numb
   }
 }
 
+export function bindMultipleInputs(
+  access: MidiAccess | null,
+  ids: readonly string[],
+  cb: (note: number, velocity: number, on: boolean, deviceId: string, deviceName: string) => void,
+  cbCC?: (controller: number, value: number, deviceId: string) => void,
+  beforeRelease?: () => void,
+) {
+  const uniqueIds = [...new Set(ids.map(id => id.trim()).filter(Boolean))]
+  const cleanups = uniqueIds.map(id => {
+    const deviceName = access?.inputs.get(id)?.name || id
+    return bindInput(
+      access,
+      id,
+      (note, velocity, on) => cb(note, velocity, on, id, access?.inputs.get(id)?.name || deviceName),
+      cbCC ? (controller, value) => cbCC(controller, value, id) : undefined,
+      beforeRelease,
+    )
+  })
+  return () => {
+    for (const cleanup of cleanups) cleanup()
+  }
+}
+
 export function sendNote(access: MidiAccess | null, id: string, note: number, velocity: number, on: boolean, channel = 0) {
   const safeChannel = Math.max(0, Math.min(15, channel))
   access?.outputs.get(id)?.send([(on ? 0x90 : 0x80) | safeChannel, note, velocity])
+}
+
+export function sendControlChange(access: MidiAccess | null, id: string, controller: number, value: number, channel = 0) {
+  const safeChannel = Math.max(0, Math.min(15, channel))
+  const safeController = Math.max(0, Math.min(127, Math.round(controller)))
+  const safeValue = Math.max(0, Math.min(127, Math.round(value)))
+  access?.outputs.get(id)?.send([0xb0 | safeChannel, safeController, safeValue])
 }
 
 export function sendProgramChange(access: MidiAccess | null, id: string, channel: number, program: number) {

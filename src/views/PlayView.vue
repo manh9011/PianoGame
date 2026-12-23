@@ -8,7 +8,8 @@ import { useLibraryStore } from '../stores/libraryStore'
 import { useProfileStore } from '../stores/profileStore'
 import { useSettingsStore } from '../stores/settingsStore'
 import { useToastStore } from '../stores/toastStore'
-import { bindInput, requestMidiAccess } from '../modules/midi/webMidi'
+import { bindMultipleInputs, requestMidiAccess } from '../modules/midi/webMidi'
+import { scaleVelocity } from '../modules/settings/musicDevices'
 import { formatMidiPianoShortcutLabel, createMidiPianoGestureTracker } from '../modules/midi/midiPianoShortcuts'
 import { isShortcutsPaused } from '../composables/useShortcuts'
 import { isPlayableNote } from '../modules/game/hitDetection'
@@ -877,14 +878,19 @@ onMounted(async () => {
 
   sheetReady.value = !settings.showSheetMusic
   startWhenSheetIsReady()
-  const midiAccess = settings.midiInputId ? await requestMidiAccess() : null
+  const enabledInputIds = settings.enabledMidiInputIds
+  const midiAccess = enabledInputIds.length ? await requestMidiAccess() : null
   if (disposed) return
   const suppressedHeldPitches = new Set<number>()
-  unbindMidi = bindInput(
+  unbindMidi = bindMultipleInputs(
     midiAccess,
-    settings.midiInputId,
-    (note, velocity, on) => {
+    enabledInputIds,
+    (note, velocity, on, deviceId, deviceName) => {
       if (on && player.autoPlayer.isKeyLightEcho(note, velocity)) return
+      const inputCfg = settings.musicInputDevices[deviceId]
+      if (on && inputCfg?.noteRange && (note < inputCfg.noteRange.lowNote || note > inputCfg.noteRange.highNote)) return
+      const scaledVelocity = on ? scaleVelocity(velocity, inputCfg?.volumeScale ?? 100) : 0
+      if (on && scaledVelocity <= 0) return
       const reserved = reservedMidiPitches.value.has(note)
       if (reserved && on) suppressedHeldPitches.add(note)
       if (activeShortcutBindings.value.length && (isShortcutsPaused.value || playbackBlocked.value || hasBlockingOverlay.value || midiShortcutControls.isFocusInInput(document.activeElement))) gestureTracker.value.reset()
@@ -896,7 +902,13 @@ onMounted(async () => {
         if (!on) suppressedHeldPitches.delete(note)
         return
       }
-      player.noteInput(note, on, { velocity, source: 'midi' })
+      if (player.performanceAutoPlay) return
+      player.noteInput(note, on, {
+        velocity: scaledVelocity,
+        source: 'midi',
+        inputDeviceId: deviceId,
+        inputDeviceName: deviceName,
+      })
     },
     (controller, value) => {
       if (!settings.advancedMidiPedal) return
@@ -932,6 +944,7 @@ onBeforeUnmount(() => {
     player.session.paused = true
     player.session.setupComplete = false
   }
+  player.autoPlayer.restoreLocalControl()
   player.autoPlayer.allNotesOff(player.session)
   player.inputSynth.allNotesOff()
   document.removeEventListener('fullscreenchange', updateFullscreenState)
@@ -971,7 +984,8 @@ watch(() => settings.showSheetMusic, show => {
     if (wasPlayingBeforeSheetLoad.value) {
       player.clock?.pause()
       if (player.session) player.session.paused = true
-      player.autoPlayer.allNotesOff(player.session)
+      player.autoPlayer.restoreLocalControl()
+  player.autoPlayer.allNotesOff(player.session)
     }
     shouldStartAfterSheetReady.value = wasPlayingBeforeSheetLoad.value
     return
@@ -989,7 +1003,8 @@ watch(isSheetOnly, () => {
   if (wasRunning) {
     player.clock?.pause()
     if (player.session) player.session.paused = true
-    player.autoPlayer.allNotesOff(player.session)
+    player.autoPlayer.restoreLocalControl()
+  player.autoPlayer.allNotesOff(player.session)
   }
   shouldStartAfterSheetReady.value = wasRunning || shouldStartAfterSheetReady.value
 })

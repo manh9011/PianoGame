@@ -1,11 +1,12 @@
 <script setup lang="ts">
-import { ref, computed } from 'vue'
+import { ref, computed, onMounted } from 'vue'
 import { useI18n } from 'vue-i18n'
 import { useRouter } from 'vue-router'
 import { useAppStore } from '../stores/appStore'
 import { useLibraryStore } from '../stores/libraryStore'
 import { useProfileStore } from '../stores/profileStore'
 import { useSettingsStore } from '../stores/settingsStore'
+import { listInputs, listOutputs, requestMidiAccess } from '../modules/midi/webMidi'
 import LanguageDropup from '../components/home/LanguageDropup.vue'
 import ProfileManager from '../components/home/ProfileManager.vue'
 import BaseButton from '../components/ui/BaseButton.vue'
@@ -21,6 +22,34 @@ const settings = useSettingsStore()
 
 const showProfileManager = ref(false)
 const showAboutDialog = ref(false)
+const midiInputNames = ref<Record<string, string>>({})
+const midiOutputNames = ref<Record<string, string>>({})
+
+onMounted(async () => {
+  if (!settings.enabledMidiInputIds.length && !settings.enabledMidiOutputIds.length) return
+  const access = await requestMidiAccess()
+  if (!access) return
+  midiInputNames.value = Object.fromEntries(listInputs(access).map(d => [d.id, d.name]))
+  midiOutputNames.value = Object.fromEntries(listOutputs(access).map(d => [d.id, d.name]))
+})
+
+const activeInputSummary = computed(() => {
+  const parts: string[] = []
+  if (settings.virtualPianoInput.enabled) parts.push(t('settings.virtualPiano'))
+  for (const id of settings.enabledMidiInputIds) {
+    parts.push(midiInputNames.value[id] || id)
+  }
+  return parts.length ? parts.join(', ') : t('common.noMidiInput')
+})
+
+const activeOutputSummary = computed(() => {
+  const parts: string[] = []
+  if (settings.builtInSynthOutput.enabled) parts.push(t('common.builtInSynthesizer'))
+  for (const id of settings.enabledMidiOutputIds) {
+    parts.push(midiOutputNames.value[id] || id)
+  }
+  return parts.length ? parts.join(', ') : t('settings.deviceOff')
+})
 
 const recentSongs = computed(() =>
   profile.activeProfile.recentSongIds
@@ -129,8 +158,8 @@ function closeProfileManager() {
         <LanguageDropup />
       </div>
       <div class="footer-center">
-        <div class="footer-info">{{ t('common.input') }}: {{ settings.midiInputId || t('common.noMidiInput') }}</div>
-        <div class="footer-info">{{ t('common.output') }}: {{ settings.midiOutputId || t('common.builtInSynthesizer') }}
+        <div class="footer-info">{{ t('common.input') }}: {{ activeInputSummary }}</div>
+        <div class="footer-info">{{ t('common.output') }}: {{ activeOutputSummary }}
         </div>
       </div>
       <div class="footer-right">

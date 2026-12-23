@@ -7,7 +7,8 @@ import { getFreePlayTrackLoopDurationUs, parseFreePlayTimeSignature, useFreePlay
 import { usePlayerStore } from '../stores/playerStore'
 import { useSettingsStore } from '../stores/settingsStore'
 import { useToastStore } from '../stores/toastStore'
-import { bindInput, requestMidiAccess } from '../modules/midi/webMidi'
+import { bindMultipleInputs, requestMidiAccess } from '../modules/midi/webMidi'
+import { scaleVelocity } from '../modules/settings/musicDevices'
 import { getKeyboardRange, getKeyboardViewport } from '../modules/render/keyboardRange'
 import { WHITE_KEY_COUNT } from '../modules/render/pianoGeometry'
 import { createFreePlayMidi } from '../modules/midi/freePlayMidiExport'
@@ -599,17 +600,28 @@ onMounted(async () => {
   await player.prepareAudio(settings.midiOutputId)
   if (disposed) return
   unsubscribeNoteInput = player.subscribeNoteInput(event => freePlay.handleNoteInput(event))
-  const midiAccess = settings.midiInputId ? await requestMidiAccess() : null
+  const enabledInputIds = settings.enabledMidiInputIds
+  const midiAccess = enabledInputIds.length ? await requestMidiAccess() : null
   if (disposed) return
   const suppressedHeldPitches = new Set<number>()
-  unbindMidi = bindInput(midiAccess, settings.midiInputId, (note, velocity, on) => {
+  unbindMidi = bindMultipleInputs(midiAccess, enabledInputIds, (note, velocity, on, deviceId, deviceName) => {
+    const inputCfg = settings.musicInputDevices[deviceId]
+    if (on && inputCfg?.noteRange && (note < inputCfg.noteRange.lowNote || note > inputCfg.noteRange.highNote)) return
+    const scaledVelocity = on ? scaleVelocity(velocity, inputCfg?.volumeScale ?? 100) : 0
+    if (on && scaledVelocity <= 0) return
     if (on && reservedMidiPitches.value.has(note)) suppressedHeldPitches.add(note)
-    midiShortcutControls.handleMidiNote(note, velocity, on)
+    midiShortcutControls.handleMidiNote(note, scaledVelocity, on)
     if (suppressedHeldPitches.has(note)) {
       if (!on) suppressedHeldPitches.delete(note)
       return
     }
-    player.noteInput(note, on, { velocity, source: 'midi', trackId: freePlay.selectedTrack.id })
+    player.noteInput(note, on, {
+      velocity: scaledVelocity,
+      source: 'midi',
+      trackId: freePlay.selectedTrack.id,
+      inputDeviceId: deviceId,
+      inputDeviceName: deviceName,
+    })
   }, undefined, midiShortcutControls.resetMidiNotes)
 
   document.addEventListener('fullscreenchange', updateFullscreenState)
@@ -633,6 +645,7 @@ onBeforeUnmount(() => {
   unsubscribeNoteInput?.()
   stopTimer()
   closeDialogs()
+  player.autoPlayer.restoreLocalControl()
   player.autoPlayer.allNotesOff(player.session)
   player.inputSynth.allNotesOff()
   freePlay.pressedMidiNotes.clear()
@@ -641,8 +654,8 @@ onBeforeUnmount(() => {
   if (resizeObserver) resizeObserver.disconnect()
 })
 
-watch(() => settings.midiOutputId, outputId => {
-  void player.prepareAudio(outputId)
+watch(() => JSON.stringify(settings.musicOutputRuntimeConfig), () => {
+  void player.prepareAudio(settings.midiOutputId)
 })
 
 watch(() => settings.keyboardRangeMode, () => {

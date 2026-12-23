@@ -23,6 +23,11 @@ import {
 import { BUILTIN_SOUNDFONT_ID } from '../audio/soundfontSource'
 import { createDefaultSampleAudioConfig, validateSampleAudioConfig } from '../audio/sampleAudioSettings'
 import type { SoundFontPresetMode } from '../audio/sf2Synth'
+import {
+  createDefaultBuiltInSynthOutputConfig,
+  createDefaultVirtualPianoInputConfig,
+  migrateMusicDeviceSettings,
+} from './musicDevices'
 
 export const defaultSettings: UserSettings = {
   locale: 'en',
@@ -32,6 +37,10 @@ export const defaultSettings: UserSettings = {
   musicDevicesAutoConnectInput: true,
   musicDevicesAutoConnectOutput: true,
   musicDevicesPreferBuiltInSynth: true,
+  virtualPianoInput: createDefaultVirtualPianoInputConfig(),
+  builtInSynthOutput: createDefaultBuiltInSynthOutputConfig(),
+  musicInputDevices: {},
+  musicOutputDevices: {},
   soundFontId: BUILTIN_SOUNDFONT_ID,
   soundFontPresetMode: 'auto-gm',
   soundFontPresetKey: '0:0',
@@ -180,12 +189,21 @@ function normalizeSettings(value?: Partial<UserSettings> | null): UserSettings {
     customKeyboardRange.lowNote = customKeyboardRange.highNote
     customKeyboardRange.highNote = tmp
   }
+  const migratedDevices = migrateMusicDeviceSettings(value)
+  const firstEnabledInputId = Object.entries(migratedDevices.musicInputDevices).find(([, cfg]) => cfg.enabled)?.[0] ?? ''
+  const firstEnabledOutputId = Object.entries(migratedDevices.musicOutputDevices).find(([, cfg]) => cfg.enabled)?.[0] ?? ''
   return {
     ...defaultSettings,
     ...value,
     locale,
+    midiInputId: firstEnabledInputId,
+    midiOutputId: firstEnabledOutputId,
     midiPianoShortcutsEnabled: value?.midiPianoShortcutsEnabled !== false,
-    musicDevicesPreferBuiltInSynth: value?.musicDevicesPreferBuiltInSynth ?? defaultSettings.musicDevicesPreferBuiltInSynth,
+    musicDevicesPreferBuiltInSynth: migratedDevices.builtInSynthOutput.enabled,
+    virtualPianoInput: migratedDevices.virtualPianoInput,
+    builtInSynthOutput: migratedDevices.builtInSynthOutput,
+    musicInputDevices: migratedDevices.musicInputDevices,
+    musicOutputDevices: migratedDevices.musicOutputDevices,
     soundFontId: typeof value?.soundFontId === 'string' && value.soundFontId.trim() ? value.soundFontId.trim() : BUILTIN_SOUNDFONT_ID,
     soundFontPresetMode: normalizeSoundFontPresetMode(value?.soundFontPresetMode),
     soundFontPresetKey: typeof value?.soundFontPresetKey === 'string' && value.soundFontPresetKey.trim() ? value.soundFontPresetKey.trim() : '0:0',

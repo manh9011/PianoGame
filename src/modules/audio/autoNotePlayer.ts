@@ -1,7 +1,9 @@
 import type { MidiDeviceInfo } from '../midi/webMidi'
-import { isWebMidiSupported, requestMidiAccess, sendNote, sendProgramChange } from '../midi/webMidi'
+import { isWebMidiSupported, requestMidiAccess, sendControlChange, sendNote, sendProgramChange } from '../midi/webMidi'
 import type { Hand, PlaySession, SessionNote } from '../game/playSession'
 import { getEffectiveTrackVolume, type TrackProperties } from '../game/trackProperties'
+import type { MusicOutputDeviceConfig } from '../../types/settings'
+import { isHiddenMidiOutputDevice } from '../settings/musicDevices'
 import { SimpleSynth } from './simpleSynth'
 import { handMatches, isNoteInKeyboardRange } from '../game/hitDetection'
 import { getInstrumentByProgram } from './gmInstrumentCatalog'
@@ -9,6 +11,30 @@ import { addActivePlaybackCounter, isPlaybackProfilerEnabled, setActivePlaybackG
 
 type MidiAccess = Awaited<ReturnType<typeof requestMidiAccess>>
 interface ActivePitchEntry { id: string; hand: Hand; trackId: number }
+
+export interface ExternalMidiOutputTarget {
+  id: string
+  config: MusicOutputDeviceConfig
+}
+
+export interface MusicOutputRoutingConfig {
+  builtInSynth: MusicOutputDeviceConfig
+  midiOutputs: ExternalMidiOutputTarget[]
+}
+
+interface ActiveMidiTargetState {
+  id: string
+  name: string
+  config: MusicOutputDeviceConfig
+  sentPrograms: Map<number, number>
+  localControlDisabled: boolean
+}
+
+interface SentTargetNote {
+  targetId: string
+  noteId: number
+  channel: number
+}
 
 const DEFAULT_SYNTH_MASTER_VOLUME = 0.72
 const MELODIC_MIDI_CHANNELS = [0, 1, 2, 3, 4, 5, 6, 7, 8, 10, 11, 12, 13, 14, 15] as const
@@ -55,6 +81,11 @@ export class AutoNotePlayer {
   private zeroVolumeKeyLights = false
   private midiVolumeScale = 1
   private sentPrograms = new Map<number, number>()
+  private routing: MusicOutputRoutingConfig | null = null
+  private midiTargets: ActiveMidiTargetState[] = []
+  private targetManualVoices = new Map<string, SentTargetNote[]>()
+  private targetActiveNotes = new Map<string, SentTargetNote[]>()
+  private metronomeTimers = new Set<ReturnType<typeof setTimeout>>()
   private sessionState: {
     session: PlaySession
     notes: SessionNote[]
@@ -66,17 +97,94 @@ export class AutoNotePlayer {
     lastUs: number
   } | null = null
 
-  async configure(outputId: string, options?: { zeroVolumeKeyLights?: boolean; alsoUseSynth?: boolean }) {
+  async configure(
+    outputId: string,
+    options?: {
+      zeroVolumeKeyLights?: boolean
+      alsoUseSynth?: boolean
+      routing?: MusicOutputRoutingConfig
+      midiAccess?: MidiAccess
+    },
+  ) {
+    this.restoreLocalControl()
     for (const voiceId of [...this.manualVoices.keys()]) this.noteOffVoice(voiceId)
+    for (const voiceId of [...this.targetManualVoices.keys()]) this.noteOffVoiceExternal(voiceId)
+    this.clearKeyLights()
+
+    if (options?.routing) {
+      const routing = options.routing
+      this.routing = {
+        builtInSynth: { ...routing.builtInSynth },
+        midiOutputs: routing.midiOutputs.map(entry => ({ id: entry.id, config: { ...entry.config } })),
+      }
+      const needsMidi = this.routing.midiOutputs.some(entry => entry.config.enabled && entry.id.trim())
+      this.midiAccess = options.midiAccess !== undefined
+        ? options.midiAccess
+        : needsMidi && isWebMidiSupported()
+          ? await requestMidiAccess()
+          : null
+
+      const targets: ActiveMidiTargetState[] = []
+      const seenIds = new Set<string>()
+      for (const entry of this.routing.midiOutputs) {
+        const id = entry.id.trim()
+        if (!id || seenIds.has(id) || !entry.config.enabled) continue
+        const port = this.midiAccess?.outputs.get(id)
+        if (!port) continue
+        const portName = port.name || id
+        if (isHiddenMidiOutputDevice(portName)) continue
+        seenIds.add(id)
+        const target: ActiveMidiTargetState = {
+          id,
+          name: portName,
+          config: { ...entry.config },
+          sentPrograms: new Map<number, number>(),
+          localControlDisabled: false,
+        }
+        if (target.config.preventLocalNotes) {
+          sendControlChange(this.midiAccess, target.id, 122, 0, 0)
+          target.localControlDisabled = true
+        }
+        targets.push(target)
+      }
+      this.midiTargets = targets
+      this.midiOutputId = targets[0]?.id ?? ''
+      this.usingSynth = this.routing.builtInSynth.enabled && targets.length === 0
+      this.alsoUseSynth = this.routing.builtInSynth.enabled && targets.length > 0
+      this.zeroVolumeKeyLights = targets.some(t => t.config.keyLights === 'zeroVolume')
+      this.sentPrograms.clear()
+      this.resetMasterVolume()
+      if (this.routing.builtInSynth.enabled) await this.synth.start()
+      return
+    }
+
+    this.routing = null
+    this.midiTargets = []
     this.midiOutputId = outputId.trim()
-    this.midiAccess = this.midiOutputId && isWebMidiSupported() ? await requestMidiAccess() : null
+    this.midiAccess = options?.midiAccess !== undefined
+      ? options.midiAccess
+      : this.midiOutputId && isWebMidiSupported()
+        ? await requestMidiAccess()
+        : null
     this.usingSynth = !this.midiOutputId || !this.midiAccess?.outputs.get(this.midiOutputId)
     this.alsoUseSynth = !this.usingSynth && (options?.alsoUseSynth ?? false)
     this.zeroVolumeKeyLights = !this.usingSynth && (options?.zeroVolumeKeyLights ?? false)
     this.sentPrograms.clear()
-    this.clearKeyLights()
     this.resetMasterVolume()
     if (this.usingSynth || this.alsoUseSynth) await this.synth.start()
+  }
+
+  restoreLocalControl() {
+    for (const target of this.midiTargets) {
+      if (target.localControlDisabled) {
+        sendControlChange(this.midiAccess, target.id, 122, 127, 0)
+        target.localControlDisabled = false
+      }
+    }
+  }
+
+  getBuiltInSynthConfig(): MusicOutputDeviceConfig | null {
+    return this.routing ? { ...this.routing.builtInSynth } : null
   }
 
   setMasterVolume(volume: number) {
@@ -165,6 +273,103 @@ export class AutoNotePlayer {
     if (!stillHeldOnChannel) {
       sendNote(this.midiAccess, this.midiOutputId, entry.noteId, 0, false, entry.channel)
     }
+  }
+
+  noteOnVoiceExternal(
+    voiceId: string,
+    noteId: number,
+    velocity = 80,
+    instrumentProgram = 0,
+    channel = 0,
+    volumeScale = 1,
+    options?: { isPercussion?: boolean; skipTargetName?: string },
+  ) {
+    const safeVolumeScale = Math.max(0, Math.min(1, Number.isFinite(volumeScale) ? volumeScale : 1))
+    if (safeVolumeScale <= 0) return
+
+    if (!this.routing) {
+      if (this.isUsingMidiOutput()) {
+        this.noteOnVoice(voiceId, noteId, velocity, instrumentProgram, channel, safeVolumeScale)
+      }
+      return
+    }
+
+    if (this.targetManualVoices.has(voiceId)) this.noteOffVoiceExternal(voiceId)
+    const safeChannel = Math.max(0, Math.min(15, Math.floor(channel)))
+    const safeNoteId = Math.max(0, Math.min(127, Math.round(noteId)))
+    const instrument = getInstrumentByProgram(instrumentProgram)
+    const sent: SentTargetNote[] = []
+    const baseVelocity = velocity || 80
+
+    for (const target of this.midiTargets) {
+      if (!target.config.enabled || !target.config.myNotes) continue
+      if (options?.isPercussion && !target.config.percussion) continue
+      if (options?.skipTargetName && !target.config.preventLocalNotes && target.name === options.skipTargetName) {
+        continue
+      }
+      const targetChannel = target.config.midiChannel === 'all' ? safeChannel : target.config.midiChannel
+      const combinedScale = this.midiVolumeScale * safeVolumeScale * (target.config.volumeScale / 100)
+      if (combinedScale <= 0) continue
+      if ((targetChannel !== 9 || target.config.midiChannel !== 'all') && target.sentPrograms.get(targetChannel) !== instrument.program) {
+        sendProgramChange(this.midiAccess, target.id, targetChannel, instrument.program)
+        target.sentPrograms.set(targetChannel, instrument.program)
+      }
+      const scaledVelocity = Math.max(1, Math.min(127, Math.round(baseVelocity * combinedScale)))
+      sendNote(this.midiAccess, target.id, safeNoteId, scaledVelocity, true, targetChannel)
+      sent.push({ targetId: target.id, noteId: safeNoteId, channel: targetChannel })
+    }
+
+    if (sent.length > 0) {
+      this.targetManualVoices.set(voiceId, sent)
+    }
+  }
+
+  noteOffVoiceExternal(voiceId: string) {
+    if (!this.routing) {
+      this.noteOffVoice(voiceId)
+      return
+    }
+    const entries = this.targetManualVoices.get(voiceId)
+    if (!entries) return
+    this.targetManualVoices.delete(voiceId)
+    for (const entry of entries) {
+      if (!this.isTargetNoteStillHeld(entry.targetId, entry.channel, entry.noteId)) {
+        sendNote(this.midiAccess, entry.targetId, entry.noteId, 0, false, entry.channel)
+      }
+    }
+  }
+
+  playMetronomeClick(volume: number, accented: boolean) {
+    if (!this.routing || volume <= 0) return
+    const noteId = accented ? 76 : 77
+    for (const target of this.midiTargets) {
+      if (!target.config.enabled || !target.config.metronome) continue
+      const channel = target.config.midiChannel === 'all' ? 9 : target.config.midiChannel
+      const scale = (volume / 100) * (target.config.volumeScale / 100) * this.midiVolumeScale
+      if (scale <= 0) continue
+      const velocity = Math.max(1, Math.min(127, Math.round(110 * scale)))
+      const targetId = target.id
+      sendNote(this.midiAccess, targetId, noteId, velocity, true, channel)
+      const timer = setTimeout(() => {
+        this.metronomeTimers.delete(timer)
+        sendNote(this.midiAccess, targetId, noteId, 0, false, channel)
+      }, 60)
+      this.metronomeTimers.add(timer)
+    }
+  }
+
+  private isTargetNoteStillHeld(targetId: string, channel: number, noteId: number): boolean {
+    for (const entries of this.targetActiveNotes.values()) {
+      if (entries.some(e => e.targetId === targetId && e.channel === channel && e.noteId === noteId)) {
+        return true
+      }
+    }
+    for (const entries of this.targetManualVoices.values()) {
+      if (entries.some(e => e.targetId === targetId && e.channel === channel && e.noteId === noteId)) {
+        return true
+      }
+    }
+    return false
   }
 
   private shouldAutoPlayNote(session: PlaySession, trackLookup: Map<number, TrackProperties>, note: SessionNote): boolean {
@@ -333,14 +538,19 @@ export class AutoNotePlayer {
 
   allNotesOff(session?: PlaySession | null) {
     const hadActiveNotes = this.active.size > 0
+    for (const timer of this.metronomeTimers) clearTimeout(timer)
+    this.metronomeTimers.clear()
     for (const [key, note] of [...this.active.entries()]) {
       this.active.delete(key)
       this.noteOff(note)
     }
     this.active.clear()
     this.activeByPitch.clear()
+    this.targetActiveNotes.clear()
     for (const voiceId of [...this.manualVoices.keys()]) this.noteOffVoice(voiceId)
     this.manualVoices.clear()
+    for (const voiceId of [...this.targetManualVoices.keys()]) this.noteOffVoiceExternal(voiceId)
+    this.targetManualVoices.clear()
     this.clearKeyLights()
     if (session) {
       session.autoActiveNotes.clear()
@@ -376,6 +586,18 @@ export class AutoNotePlayer {
 
   /** Gửi note-off cho toàn bộ 128 phím (trên tất cả 16 channels) tới hardware để tắt mọi đèn LED có thể bị kẹt. */
   clearAllHardwareKeyLights() {
+    if (this.routing) {
+      if (!this.midiAccess) return
+      for (const target of this.midiTargets) {
+        if (!target.config.enabled || target.config.keyLights !== 'zeroVolume') continue
+        for (let channel = 0; channel < 16; channel++) {
+          for (let note = 0; note < 128; note++) {
+            sendNote(this.midiAccess, target.id, note, 0, false, channel)
+          }
+        }
+      }
+      return
+    }
     if (this.usingSynth || !this.midiAccess || !this.midiOutputId) return
     // Gửi note-off cho tất cả 128 notes trên tất cả 16 channels
     for (let channel = 0; channel < 16; channel++) {
@@ -435,6 +657,39 @@ export class AutoNotePlayer {
     const trackScale = getEffectiveTrackVolume(sessionTrack) / 100
     if (trackScale <= 0) return
     const instrument = getInstrumentByProgram(sessionTrack?.instrumentProgram)
+
+    if (this.routing) {
+      const isPercussion = note.channel === 9
+      const synthCfg = this.routing.builtInSynth
+      if (synthCfg.enabled && (isPercussion ? synthCfg.percussion : synthCfg.backgroundInstruments)) {
+        const synthScale = Math.max(0, Math.min(2, trackScale * (synthCfg.volumeScale / 100)))
+        if (synthScale > 0) {
+          const bank = isPercussion ? 128 : 0
+          void this.synth.noteOn(note.id, note.noteId, note.velocity, instrument.program, synthScale, bank)
+        }
+      }
+      const baseVelocity = note.velocity || 80
+      const sent: SentTargetNote[] = []
+      for (const target of this.midiTargets) {
+        if (!target.config.enabled) continue
+        if (isPercussion ? !target.config.percussion : !target.config.backgroundInstruments) continue
+        const targetChannel = target.config.midiChannel === 'all' ? (note.channel ?? 0) : target.config.midiChannel
+        const combinedScale = this.midiVolumeScale * trackScale * (target.config.volumeScale / 100)
+        if (combinedScale <= 0) continue
+        if ((targetChannel !== 9 || target.config.midiChannel !== 'all') && target.sentPrograms.get(targetChannel) !== instrument.program) {
+          sendProgramChange(this.midiAccess, target.id, targetChannel, instrument.program)
+          target.sentPrograms.set(targetChannel, instrument.program)
+        }
+        const velocity = Math.max(1, Math.min(127, Math.round(baseVelocity * combinedScale)))
+        sendNote(this.midiAccess, target.id, note.noteId, velocity, true, targetChannel)
+        sent.push({ targetId: target.id, noteId: note.noteId, channel: targetChannel })
+      }
+      if (sent.length > 0) {
+        this.targetActiveNotes.set(note.id, sent)
+      }
+      return
+    }
+
     if (this.usingSynth || this.alsoUseSynth) {
       const bank = note.channel === 9 ? 128 : 0
       void this.synth.noteOn(note.id, note.noteId, note.velocity, instrument.program, trackScale, bank)
@@ -455,6 +710,18 @@ export class AutoNotePlayer {
   }
 
   private noteOff(note: SessionNote) {
+    if (this.routing) {
+      if (this.routing.builtInSynth.enabled) this.synth.noteOff(note.id)
+      const entries = this.targetActiveNotes.get(note.id)
+      if (!entries) return
+      this.targetActiveNotes.delete(note.id)
+      for (const entry of entries) {
+        if (!this.isTargetNoteStillHeld(entry.targetId, entry.channel, entry.noteId)) {
+          sendNote(this.midiAccess, entry.targetId, entry.noteId, 0, false, entry.channel)
+        }
+      }
+      return
+    }
     if (this.usingSynth || this.alsoUseSynth) this.synth.noteOff(note.id)
     if (this.usingSynth) return
     const channel = note.channel ?? 0
@@ -488,11 +755,29 @@ export class AutoNotePlayer {
   }
 
   private noteOnKeyLight(note: SessionNote, pitch: number) {
+    if (this.routing) {
+      for (const target of this.midiTargets) {
+        if (!target.config.enabled || target.config.keyLights !== 'zeroVolume') continue
+        const channel = target.config.midiChannel === 'all' ? (note.channel ?? 0) : target.config.midiChannel
+        sendNote(this.midiAccess, target.id, pitch, 1, true, channel)
+      }
+      return
+    }
     // velocity=0 trong note-on = note-off theo chuẩn MIDI; dùng 1 để phím thực sự sáng
     sendNote(this.midiAccess, this.midiOutputId, pitch, 1, true, note.channel ?? 0)
   }
 
   private noteOffKeyLight(note: SessionNote, pitch: number) {
+    if (this.routing) {
+      for (const target of this.midiTargets) {
+        if (!target.config.enabled || target.config.keyLights !== 'zeroVolume') continue
+        const channel = target.config.midiChannel === 'all' ? (note.channel ?? 0) : target.config.midiChannel
+        if (!this.isTargetNoteStillHeld(target.id, channel, pitch)) {
+          sendNote(this.midiAccess, target.id, pitch, 0, false, channel)
+        }
+      }
+      return
+    }
     const channel = note.channel ?? 0
     const stillHeldOnChannel =
       [...this.active.values()].some(other => (other.channel ?? 0) === channel && other.noteId === pitch) ||
