@@ -1,8 +1,12 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
+import { Midi } from '@tonejs/midi'
 import {
-  normalizeVerovioTimemap,
   SheetTimemapCursor,
+  buildSheetTimeAligner,
+  extractVerovioMidiOnsets,
+  groupOnsetFrames,
+  normalizeVerovioTimemap,
   stripRepeatSuffix,
 } from '../src/modules/sheet/sheetPlaybackIndex.ts'
 
@@ -70,4 +74,88 @@ test('SheetTimemapCursor steps forward, skips unchanged frames, handles same-tst
   const sBack = cursor.advanceTo(100, 3)
   assert.equal(sBack.changed, true)
   assert.deepEqual([...sBack.active.values()], [{ id: 'n1', baseId: 'n1', onset: 0 }])
+})
+
+test('SheetTimeAligner keeps identity when playback and Verovio timelines already match', () => {
+  const frames = groupOnsetFrames([
+    { startMs: 0, pitch: 60 },
+    { startMs: 5, pitch: 64 },
+    { startMs: 500, pitch: 62 },
+    { startMs: 1000, pitch: 65 },
+    { startMs: 1500, pitch: 67 },
+  ])
+  const aligner = buildSheetTimeAligner(frames, frames)
+  assert.ok(aligner)
+  assert.equal(aligner.isIdentity, true)
+  assert.equal(aligner.toSheetMs(750), 750)
+})
+
+test('SheetTimeAligner corrects mid-song fermata/ritardando drift (Issue #6 Bug 1)', () => {
+  // Simulate a piece where playback MIDI holds a fermata (+1500ms delay after beat 4)
+  // while Verovio ignores the fermata and stays 1500ms earlier on subsequent bars.
+  const pitches = [
+    [60, 64], [62, 65], [64, 67], [65, 69],
+    // After fermata:
+    [56, 63, 66, 70], [58, 65, 68, 71], [61, 68, 70, 73], [63, 70, 73, 75],
+  ]
+  const verovioFrames = pitches.map((chord, idx) => ({ ms: idx * 500, pitches: chord }))
+  const sessionFrames = pitches.map((chord, idx) => ({
+    ms: idx * 500 + (idx >= 4 ? 1500 : 0),
+    pitches: chord,
+  }))
+
+  const aligner = buildSheetTimeAligner(sessionFrames, verovioFrames)
+  assert.ok(aligner)
+  assert.equal(aligner.isIdentity, false)
+
+  // Before fermata: 1:1
+  assert.equal(Math.round(aligner.toSheetMs(1000)), 1000)
+  // During fermata hold (interpolated smoothly between 1500->3500 sessionMs to 1500->2000 sheetMs)
+  assert.equal(Math.round(aligner.toSheetMs(2500)), 1750)
+  // After fermata: session 3500ms maps back to Verovio 2000ms (no longer 1500ms ahead!)
+  assert.equal(Math.round(aligner.toSheetMs(3500)), 2000)
+  assert.equal(Math.round(aligner.toSheetMs(4500)), 3000)
+  // Backward seek remains exact
+  assert.equal(Math.round(aligner.toSheetMs(500)), 500)
+})
+
+test('SheetTimeAligner handles leading silence and extra grace notes cleanly', () => {
+  const verovioFrames = [
+    { ms: 0, pitches: [60] },
+    { ms: 500, pitches: [62] },
+    { ms: 1000, pitches: [64] },
+    { ms: 1500, pitches: [65] },
+    { ms: 2000, pitches: [67] },
+  ]
+  // Playback MIDI has +800ms leading silence plus an extra grace note before 64
+  const sessionFrames = [
+    { ms: 800, pitches: [60] },
+    { ms: 1300, pitches: [62] },
+    { ms: 1740, pitches: [63] }, // extra grace note
+    { ms: 1800, pitches: [64] },
+    { ms: 2300, pitches: [65] },
+    { ms: 2800, pitches: [67] },
+  ]
+
+  const aligner = buildSheetTimeAligner(sessionFrames, verovioFrames)
+  assert.ok(aligner)
+  assert.equal(Math.round(aligner.toSheetMs(800)), 0)
+  assert.equal(Math.round(aligner.toSheetMs(1800)), 1000)
+  assert.equal(Math.round(aligner.toSheetMs(2800)), 2000)
+})
+
+test('extractVerovioMidiOnsets parses base64 MIDI produced by Verovio', () => {
+  const midi = new Midi()
+  midi.header.setTempo(120)
+  const track = midi.addTrack()
+  track.addNote({ midi: 60, time: 0, duration: 0.5 })
+  track.addNote({ midi: 64, time: 0.01, duration: 0.5 })
+  track.addNote({ midi: 67, time: 1.0, duration: 0.5 })
+  const base64 = Buffer.from(midi.toArray()).toString('base64')
+
+  const frames = extractVerovioMidiOnsets(base64)
+  assert.equal(frames.length, 2)
+  assert.deepEqual(frames[0].pitches, [60, 64])
+  assert.deepEqual(frames[1].pitches, [67])
+  assert.ok(Math.abs(frames[1].ms - 1000) < 5)
 })

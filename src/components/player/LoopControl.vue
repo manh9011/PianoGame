@@ -1,5 +1,5 @@
 ﻿<script setup lang="ts">
-import { computed } from 'vue'
+import { computed, ref } from 'vue'
 import { useI18n } from 'vue-i18n'
 import { usePlayerStore } from '../../stores/playerStore'
 
@@ -10,6 +10,7 @@ interface Props {
 }
 
 const props = defineProps<Props>()
+const quickPanelExpanded = ref(false)
 const positionStyle = computed(() => ({ '--loop-center': `${props.center}%` }))
 
 const { t } = useI18n()
@@ -17,6 +18,16 @@ const player = usePlayerStore()
 const session = computed(() => player.session)
 const loopState = computed(() => session.value?.loopState)
 const durationUs = computed(() => player.clock?.seekableDurationUs ?? 0)
+const canClearLoop = computed(() => !!session.value && session.value.mode !== 'performance' && hasLoopRegion.value)
+
+function toggleQuickPanel() {
+  quickPanelExpanded.value = !quickPanelExpanded.value
+}
+
+function handleClearLoop() {
+  if (!canClearLoop.value) return
+  player.clearLoopRegion()
+}
 
 const delayBetweenLoops = computed({
   get: () => loopState.value?.delayBetweenLoops ?? 0,
@@ -96,11 +107,80 @@ function shiftEntireLoopForward() {
 </script>
 
 <template>
-  <div v-if="rangeLabel" class="loop-control" :style="positionStyle" aria-live="polite">
-    <i class="fas fa-repeat" aria-hidden="true" />
-    <span>{{ t('dialogs.loopActive') }}</span>
-    <strong dir="ltr">{{ rangeLabel }}</strong>
-    <span v-if="timeLabel" dir="ltr">[{{ timeLabel }}]</span>
+  <div
+    v-if="rangeLabel"
+    class="loop-control"
+    :class="{ 'is-expanded': quickPanelExpanded }"
+    :style="positionStyle"
+    aria-live="polite"
+    @pointerdown.stop
+    @click.stop
+  >
+    <div class="loop-control-header">
+      <div class="loop-control-summary">
+        <i class="fas fa-repeat loop-active-icon" aria-hidden="true" />
+        <span class="loop-active-label">{{ t('dialogs.loopActive') }}:</span>
+        <strong class="loop-range-value" dir="ltr">{{ rangeLabel }}</strong>
+        <span v-if="timeLabel" class="loop-time-label" dir="ltr">[{{ timeLabel }}]</span>
+      </div>
+      <div class="loop-control-actions">
+        <button
+          type="button"
+          class="loop-header-btn loop-expand-btn"
+          :aria-expanded="quickPanelExpanded"
+          :title="quickPanelExpanded ? t('dialogs.loopQuickCollapse') : t('dialogs.loopQuickExpand')"
+          :aria-label="quickPanelExpanded ? t('dialogs.loopQuickCollapse') : t('dialogs.loopQuickExpand')"
+          @click="toggleQuickPanel"
+        >
+          <i class="fas" :class="quickPanelExpanded ? 'fa-chevron-up' : 'fa-chevron-down'" aria-hidden="true" />
+        </button>
+        <button
+          type="button"
+          class="loop-header-btn loop-clear-btn"
+          :disabled="!canClearLoop"
+          :title="t('dialogs.clearLoop')"
+          @click="handleClearLoop"
+        >
+          <span>{{ t('dialogs.clearLoop') }}</span>
+          <i class="fas fa-xmark" aria-hidden="true" />
+        </button>
+      </div>
+    </div>
+    <div v-if="quickPanelExpanded" class="loop-control-body">
+      <label class="quick-slider-row">
+        <span class="quick-slider-label">{{ t('dialogs.delayBetweenLoops') }}</span>
+        <input
+          v-model.number="delayBetweenLoops"
+          type="range"
+          min="0"
+          max="8"
+          step="0.5"
+          class="slider quick-slider"
+          :style="delaySliderStyle"
+          :aria-label="t('dialogs.delayBetweenLoops')"
+        />
+        <span class="quick-slider-value">{{ delayBetweenLoops }}s</span>
+      </label>
+      <label class="quick-slider-row">
+        <span class="quick-slider-label">{{ t('dialogs.restartLoopAfterErrors') }}</span>
+        <input
+          v-model.number="restartLoopAfterErrors"
+          type="range"
+          min="0"
+          max="30"
+          step="1"
+          class="slider quick-slider"
+          :style="restartSliderStyle"
+          :aria-label="t('dialogs.restartLoopAfterErrors')"
+        />
+        <span class="quick-slider-value">{{ restartLabel }}</span>
+      </label>
+      <i18n-t keypath="dialogs.loopQuickDragHint" tag="p" class="loop-control-hint">
+        <template #handles>
+          <span class="hint-handles" dir="ltr">◀/▶</span>
+        </template>
+      </i18n-t>
+    </div>
   </div>
   <Teleport to="body">
     <div class="loop-overlay">
@@ -153,8 +233,208 @@ function shiftEntireLoopForward() {
 </template>
 
 <style scoped>
-.loop-control { position: absolute; z-index: 100; top: 100%; left: clamp(150px, var(--loop-center), calc(100% - 150px)); transform: translateX(-50%); display: flex; align-items: center; justify-content: center; gap: .4rem; width: min(300px, calc(100vw - 16px)); min-height: 30px; padding: .3rem .55rem; border: 1px solid var(--color-border-default); border-radius: 0 0 8px 8px; background: var(--color-bg-tooltip); color: #fff; box-shadow: var(--shadow-md); font-size: .78rem; white-space: nowrap; pointer-events: none; }
-.loop-control i, .loop-control strong { color: #fbbf24; }
+.loop-control {
+  --loop-card-w: min(392px, calc(100vw - 16px));
+  position: absolute;
+  z-index: 100;
+  top: calc(100% + 6px);
+  left: clamp(calc(var(--loop-card-w) / 2 + 8px), var(--loop-center), calc(100% - var(--loop-card-w) / 2 - 8px));
+  transform: translateX(-50%);
+  display: flex;
+  flex-direction: column;
+  width: var(--loop-card-w);
+  padding: 0.45rem 0.65rem;
+  border: 1px solid rgba(251, 191, 36, 0.38);
+  border-radius: 8px;
+  background: rgba(36, 32, 24, 0.94);
+  -webkit-backdrop-filter: blur(8px);
+  backdrop-filter: blur(8px);
+  color: #f8fafc;
+  box-shadow: 0 10px 26px rgba(0, 0, 0, 0.52);
+  font-size: 0.78rem;
+  pointer-events: auto;
+}
+
+.loop-control.is-expanded {
+  --loop-card-w: min(416px, calc(100vw - 16px));
+  padding: 0.55rem 0.75rem 0.6rem;
+}
+
+.loop-control-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  min-height: 24px;
+}
+
+.loop-control-summary {
+  display: flex;
+  align-items: center;
+  gap: 0.32rem;
+  min-width: 0;
+  overflow: hidden;
+  white-space: nowrap;
+}
+
+.loop-active-icon,
+.loop-active-label,
+.loop-range-value {
+  color: #fbbf24;
+}
+
+.loop-active-label {
+  font-weight: 600;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.loop-time-label {
+  color: rgba(251, 191, 36, 0.88);
+  font-size: 0.75rem;
+}
+
+.loop-control-actions {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  flex-shrink: 0;
+}
+
+.loop-header-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.32rem;
+  height: 24px;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-radius: 5px;
+  background: rgba(255, 255, 255, 0.08);
+  color: #f1f5f9;
+  font-size: 0.74rem;
+  font-weight: 600;
+  line-height: 1;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+}
+
+.loop-header-btn:hover:not(:disabled) {
+  background: rgba(255, 255, 255, 0.18);
+  border-color: rgba(251, 191, 36, 0.55);
+  color: #ffffff;
+}
+
+.loop-header-btn:focus-visible {
+  outline: 2px solid #fbbf24;
+  outline-offset: 2px;
+}
+
+.loop-header-btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.loop-expand-btn {
+  width: 24px;
+  padding: 0;
+}
+
+.loop-clear-btn {
+  padding: 0 0.5rem;
+}
+
+.loop-control-body {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin-top: 0.5rem;
+  padding-top: 0.5rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.quick-slider-row {
+  display: grid;
+  grid-template-columns: minmax(115px, 145px) minmax(96px, 1fr) minmax(48px, auto);
+  align-items: center;
+  gap: 0.55rem;
+}
+
+.quick-slider-label {
+  color: rgba(241, 245, 249, 0.88);
+  font-size: 0.76rem;
+  font-weight: 500;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.quick-slider {
+  height: 16px;
+}
+
+.quick-slider::-webkit-slider-runnable-track {
+  height: 5px;
+  background: linear-gradient(
+    to right,
+    #fbbf24 0%,
+    #fbbf24 var(--slider-progress),
+    rgba(255, 255, 255, 0.34) var(--slider-progress),
+    rgba(255, 255, 255, 0.34) 100%
+  );
+}
+
+.quick-slider::-webkit-slider-thumb {
+  width: 14px;
+  height: 14px;
+  margin-top: -4.5px;
+  border-width: 1.5px;
+}
+
+.quick-slider::-moz-range-track {
+  height: 5px;
+  background: linear-gradient(
+    to right,
+    #fbbf24 0%,
+    #fbbf24 var(--slider-progress),
+    rgba(255, 255, 255, 0.34) var(--slider-progress),
+    rgba(255, 255, 255, 0.34) 100%
+  );
+}
+
+.quick-slider::-moz-range-thumb {
+  width: 12px;
+  height: 12px;
+  border-width: 1.5px;
+}
+
+.quick-slider-value {
+  color: #fbbf24;
+  font-size: 0.76rem;
+  font-weight: 700;
+  text-align: right;
+  white-space: nowrap;
+}
+
+.loop-control-hint {
+  margin: 0.15rem 0 0;
+  color: rgba(226, 232, 240, 0.74);
+  font-size: 0.72rem;
+  line-height: 1.35;
+  white-space: normal;
+}
+
+.hint-handles {
+  display: inline-block;
+  margin: 0 0.1rem;
+  padding: 0 0.25rem;
+  border-radius: 3px;
+  background: rgba(251, 191, 36, 0.16);
+  color: #fbbf24;
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
 .loop-overlay {
   position: fixed;
   inset: 0;

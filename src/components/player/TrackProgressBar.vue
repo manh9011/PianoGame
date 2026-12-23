@@ -456,6 +456,7 @@ function seekFromPointer(event: MouseEvent) {
       <div
         v-if="loopRegion"
         class="loop-region"
+        :class="{ 'loop-region--active': loopSetupActive && !cropRangeActive }"
         :style="{ left: `${loopRegion.left}%`, width: `${loopRegion.width}%` }"
       />
       <div
@@ -631,14 +632,23 @@ function seekFromPointer(event: MouseEvent) {
   border-right: 2px solid #fbbf24;
   pointer-events: none;
 }
+.loop-region--active {
+  z-index: 5;
+  top: 2px;
+  bottom: 2px;
+  border: 2px solid #fbbf24;
+  border-radius: 5px;
+  background: rgba(251, 191, 36, 0.16);
+  box-shadow: 0 0 8px rgba(251, 191, 36, 0.28);
+}
 .loop-preview {
   position: absolute;
   z-index: 6;
-  top: 0;
-  bottom: 0;
-  background: rgba(251, 191, 36, 0.25);
-  border-left: 2px dashed #fbbf24;
-  border-right: 2px dashed #fbbf24;
+  top: 2px;
+  bottom: 2px;
+  border: 2px dashed #fbbf24;
+  border-radius: 5px;
+  background: rgba(251, 191, 36, 0.24);
   pointer-events: none;
 }
 .seek-bar.loop-mode {
@@ -776,7 +786,25 @@ function seekFromPointer(event: MouseEvent) {
   touch-action: none;
 }
 .loop-handle { display: grid; place-items: center; width: 44px; height: 44px; cursor: ew-resize; }
-.loop-handle::after { content: ''; box-sizing: border-box; width: 8px; height: 24px; border: 4px solid #fbbf24; border-right: 0; filter: drop-shadow(0 1px 2px #000); }
-.loop-handle--end::after { transform: scaleX(-1); }
+.loop-handle::after {
+  content: '';
+  width: 0;
+  height: 0;
+  border-top: 6px solid transparent;
+  border-bottom: 6px solid transparent;
+  border-right: 8px solid #fbbf24;
+  transform: translateX(9px);
+  filter: drop-shadow(0 1px 2px rgba(0, 0, 0, 0.85));
+  transition: transform 0.12s ease, filter 0.12s ease;
+}
+.loop-handle--end::after {
+  border-right: 0;
+  border-left: 8px solid #fbbf24;
+  transform: translateX(-9px);
+}
+.loop-handle:hover::after,
+.loop-handle:active::after {
+  filter: drop-shadow(0 0 5px rgba(251, 191, 36, 0.9));
+}
 .loop-move-hit { top: 0; height: 100%; transform: none; cursor: grab; z-index: 6; }
 </style>

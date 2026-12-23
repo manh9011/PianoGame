@@ -429,6 +429,10 @@ export const en = {
     loopSnap: "Snap to",
     loopMeasure: "Bar",
     loopBeat: 'Beat',
+    clearLoop: "Clear Loop",
+    loopQuickExpand: "Show loop options",
+    loopQuickCollapse: "Hide loop options",
+    loopQuickDragHint: "Drag {handles} to snap bars, gold box to shift, or tap 2 bars.",
   },
   loopStats: {
     title: "Loop history",

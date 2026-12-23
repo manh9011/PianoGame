@@ -10,7 +10,15 @@ import { generateSheetMusic } from '../../modules/sheet/sheetMusicClient'
 import { decompressMxlBase64 } from '../../modules/musicxml/musicXmlLyrics'
 import { isEffectiveFingerHintMode, rewriteMusicXmlWithNoteLabels } from '../../modules/sheet/sheetNoteLabels'
 import { loadVerovio } from '../../modules/sheet/verovioLoader'
-import { SheetTimemapCursor, normalizeVerovioTimemap, stripRepeatSuffix } from '../../modules/sheet/sheetPlaybackIndex'
+import {
+  SheetTimemapCursor,
+  buildSheetTimeAligner,
+  extractVerovioMidiOnsets,
+  groupOnsetFrames,
+  normalizeVerovioTimemap,
+  stripRepeatSuffix,
+} from '../../modules/sheet/sheetPlaybackIndex'
+import type { SheetOnsetFrame, SheetTimeAligner } from '../../modules/sheet/sheetPlaybackIndex'
 import { getSheetTrackIds, getSheetTrackSelectionKey } from '../../modules/game/trackProperties'
 import { SheetMusicError, toSheetMusicError } from '../../modules/sheet/sheetTypes'
 import type { SheetErrorCode, SheetGenerationProgress, SheetMessageValues, SheetMusicArtifact } from '../../modules/sheet/sheetTypes'
@@ -173,6 +181,8 @@ let activeNoteElements = new Map<string, Element>()
 let noteIndexMap = new Map<string, IndexedNote>()
 let measureBoundsMap = new WeakMap<Element, IndexedMeasure>()
 let timemapCursor: SheetTimemapCursor | null = null
+let verovioOnsetFrames: SheetOnsetFrame[] = []
+let timeAligner: SheetTimeAligner | null = null
 let elementTimeCache = new Map<string, number>()
 let lastQueriedMs = Number.NaN
 let currentMeasureElement: Element | null = null
@@ -322,6 +332,24 @@ function getCachedElementTime(id: string, baseId: string): number {
   return onset
 }
 
+function rebuildTimeAligner() {
+  const session = player.session
+  if (!session || !verovioOnsetFrames.length) {
+    timeAligner = null
+    return
+  }
+  const includedIds = new Set(includedSheetTrackIds.value)
+  const filterByTrack = includedIds.size > 0 && !player.song?.hasMusicXmlSource
+  const sessionNotes = []
+  for (const note of session.notes) {
+    if (note.channel === 9) continue
+    if (filterByTrack && !includedIds.has(note.trackId)) continue
+    sessionNotes.push({ startMs: note.start / 1000, pitch: note.noteId })
+  }
+  const sessionFrames = groupOnsetFrames(sessionNotes)
+  timeAligner = buildSheetTimeAligner(sessionFrames, verovioOnsetFrames)
+}
+
 function updatePlaybackWindow() {
   if (!toolkit || !stageRef.value || !scoreSvgElement || !scoreContentWidth.value) return
   const currentUs = player.session?.currentUs ?? Number.NEGATIVE_INFINITY
@@ -342,12 +370,13 @@ function updatePlaybackWindow() {
   if (!soughtBackward && currentMs === lastQueriedMs) return
   lastQueriedMs = currentMs
 
+  const sheetMs = timeAligner ? Math.round(timeAligner.toSheetMs(currentMs)) : currentMs
   const onsetToleranceMs = 3
   const timedElements: Array<{ indexed: IndexedNote; onset: number }> = []
   const nextActiveElements = new Map<string, Element>()
 
   if (timemapCursor) {
-    const { changed, active } = timemapCursor.advanceTo(currentMs, onsetToleranceMs)
+    const { changed, active } = timemapCursor.advanceTo(sheetMs, onsetToleranceMs)
     if (!changed && !soughtBackward) return
     if (active.size === 0) {
       clearHighlights()
@@ -364,7 +393,7 @@ function updatePlaybackWindow() {
       nextActiveElements.set(item.baseId, indexed.element)
     }
   } else {
-    const currentElements = toolkit.getElementsAtTime(currentMs)
+    const currentElements = toolkit.getElementsAtTime(sheetMs)
     if (!currentElements || currentElements.page === 0 || !currentElements.notes?.length) {
       clearHighlights()
       hideMeasureHighlight()
@@ -378,7 +407,7 @@ function updatePlaybackWindow() {
       const indexed = resolveIndexedNote(baseId)
       if (!indexed) continue
       const onset = getCachedElementTime(id, baseId)
-      if (!Number.isFinite(onset) || onset < 0 || onset > currentMs + onsetToleranceMs) continue
+      if (!Number.isFinite(onset) || onset < 0 || onset > sheetMs + onsetToleranceMs) continue
       timedElements.push({ indexed, onset })
       nextActiveElements.set(baseId, indexed.element)
     }
@@ -710,6 +739,8 @@ async function renderArtifact(nextArtifact: SheetMusicArtifact, token: number) {
   noteIndexMap.clear()
   measureBoundsMap = new WeakMap()
   timemapCursor = null
+  verovioOnsetFrames = []
+  timeAligner = null
   elementTimeCache.clear()
   symbolColumns = []
   headerSymbols.value = []
@@ -748,7 +779,9 @@ async function renderArtifact(nextArtifact: SheetMusicArtifact, token: number) {
   } else {
     toolkit.loadData(nextArtifact.musicXml)
   }
-  toolkit.renderToMIDI()
+  const renderedMidi = toolkit.renderToMIDI()
+  verovioOnsetFrames = extractVerovioMidiOnsets(renderedMidi)
+  rebuildTimeAligner()
   try {
     const rawTimemap = toolkit.renderToTimemap?.({ includeMeasures: false, includeRests: false })
     const normalized = normalizeVerovioTimemap(rawTimemap)
@@ -777,6 +810,8 @@ async function loadSheet() {
   noteIndexMap.clear()
   measureBoundsMap = new WeakMap()
   timemapCursor = null
+  verovioOnsetFrames = []
+  timeAligner = null
   elementTimeCache.clear()
   symbolColumns = []
   headerSymbols.value = []
@@ -849,6 +884,17 @@ watch(
   () => {
     if (!loadedArtifact || loading.value || hasError.value) return
     void renderArtifact(loadedArtifact, ++requestToken)
+  },
+)
+
+watch(
+  () => player.session?.notes,
+  () => {
+    if (!verovioOnsetFrames.length) return
+    rebuildTimeAligner()
+    resetFollowState()
+    updatePlaybackWindow()
+    updateSheetFollow(true)
   },
 )
 
