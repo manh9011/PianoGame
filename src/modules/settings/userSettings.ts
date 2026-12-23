@@ -28,6 +28,19 @@ import {
   createDefaultVirtualPianoInputConfig,
   migrateMusicDeviceSettings,
 } from './musicDevices'
+import {
+  clampHand3dCameraTilt,
+  clampHand3dDynamics,
+  clampHand3dOpacity,
+  clampHand3dRestCurl,
+  clampHand3dScale,
+  HAND3D_DEFAULTS,
+  normalizeHand3dFingerRing,
+  normalizeHand3dQuality,
+  normalizeHand3dSkinTone,
+  normalizeHand3dVisibleHands,
+  normalizeHand3dWristAccessory,
+} from '../hand3d/types'
 
 export const defaultSettings: UserSettings = {
   locale: 'en',
@@ -74,6 +87,7 @@ export const defaultSettings: UserSettings = {
   fingerBadgeOffsetY: 0,
   showGrid: true,
   showFallingNotes: true,
+  ...HAND3D_DEFAULTS,
   showSheetMusic: false,
   sheetMusicCentered: false,
   sheetMusicZoomPercent: 100,
@@ -237,6 +251,17 @@ function normalizeSettings(value?: Partial<UserSettings> | null): UserSettings {
     fingerBadgeShape: normalizeFingerBadgeShape(value?.fingerBadgeShape),
     fingerBadgeSize: clampFingerBadgeSizeOffset(value?.fingerBadgeSize),
     fingerBadgeOffsetY: clampFingerBadgeOffsetY(value?.fingerBadgeOffsetY),
+    show3dHands: Boolean(value?.show3dHands),
+    hand3dOpacity: clampHand3dOpacity(value?.hand3dOpacity),
+    hand3dVisibleHands: normalizeHand3dVisibleHands(value?.hand3dVisibleHands),
+    hand3dSkinTone: normalizeHand3dSkinTone(value?.hand3dSkinTone),
+    hand3dWristAccessory: normalizeHand3dWristAccessory(value?.hand3dWristAccessory),
+    hand3dFingerRing: normalizeHand3dFingerRing(value?.hand3dFingerRing),
+    hand3dScale: clampHand3dScale(value?.hand3dScale),
+    hand3dRestCurl: clampHand3dRestCurl(value?.hand3dRestCurl),
+    hand3dDynamics: clampHand3dDynamics(value?.hand3dDynamics),
+    hand3dCameraTilt: clampHand3dCameraTilt(value?.hand3dCameraTilt),
+    hand3dQuality: normalizeHand3dQuality(value?.hand3dQuality),
   }
 }
 

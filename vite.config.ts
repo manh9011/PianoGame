@@ -25,6 +25,7 @@ export default defineConfig(({ mode }) => {
                 'instruments/*.png',
                 'keys/*.svg',
                 'keys/*.png',
+                'models/hands/*.glb',
                 'sounds/*.mid',
                 'favicon.ico',
               ],
@@ -62,7 +63,7 @@ export default defineConfig(({ mode }) => {
                 skipWaiting: true,
                 navigateFallback: 'index.html',
                 globPatterns: [
-                  '**/*.{js,css,html,ico,png,svg,mid,woff,woff2}',
+                  '**/*.{js,css,html,ico,png,svg,mid,woff,woff2,glb}',
                 ],
                 maximumFileSizeToCacheInBytes: 5 * 1024 * 1024,
                 runtimeCaching: [
@@ -87,7 +88,7 @@ export default defineConfig(({ mode }) => {
         : []),
     ],
 
-    assetsInclude: ['**/*.mid', '**/*.sf2', '**/*.sf3'],
+    assetsInclude: ['**/*.mid', '**/*.sf2', '**/*.sf3', '**/*.glb'],
 
     clearScreen: false,
 

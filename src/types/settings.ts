@@ -2,6 +2,21 @@ import type { SupportedLocale } from '../i18n'
 import { ShortcutCategory } from '../modules/settings/defaultShortcuts'
 import type { SampleAudioConfig } from '../modules/audio/sampleAudioSettings'
 import type { SoundFontPresetMode } from '../modules/audio/sf2Synth'
+import type {
+  Hand3dFingerRing,
+  Hand3dQuality,
+  Hand3dSkinTone,
+  Hand3dVisibleHands,
+  Hand3dWristAccessory,
+} from '../modules/hand3d/types'
+
+export type {
+  Hand3dFingerRing,
+  Hand3dQuality,
+  Hand3dSkinTone,
+  Hand3dVisibleHands,
+  Hand3dWristAccessory,
+}
 
 export type LabelMode =
   | 'octaves'
@@ -104,6 +119,17 @@ export interface UserSettings {
   fingerBadgeOffsetY: number
   showGrid: boolean
   showFallingNotes: boolean
+  show3dHands: boolean
+  hand3dOpacity: number
+  hand3dVisibleHands: Hand3dVisibleHands
+  hand3dSkinTone: Hand3dSkinTone
+  hand3dWristAccessory: Hand3dWristAccessory
+  hand3dFingerRing: Hand3dFingerRing
+  hand3dScale: number
+  hand3dRestCurl: number
+  hand3dDynamics: number
+  hand3dCameraTilt: number
+  hand3dQuality: Hand3dQuality
   showSheetMusic: boolean
   sheetMusicCentered: boolean
   sheetMusicZoomPercent: number

@@ -139,6 +139,45 @@ function visibleInputTrackId(session: NonNullable<typeof player.session>, noteId
 
 let cachedFreePlayFrameTime = -1
 const cachedFreePlayNotes = new Map<number, SessionNote[]>()
+let cachedTimelineSession: object | null = null
+let cachedTimelineKey = ''
+const cachedTimelineNotes = new Map<number, SessionNote[]>()
+
+function shouldPreviewTimelineNotes(session: NonNullable<typeof player.session>) {
+  if (props.previewActiveFromTimeline) return true
+  return Boolean(session.paused && !session.finished && !session.melodyWaitNoteId && session.currentUs >= 0 && session.notes.length > 0)
+}
+
+function ensureTimelineNotesMap(session: NonNullable<typeof player.session>) {
+  if (!shouldPreviewTimelineNotes(session)) {
+    if (cachedTimelineKey !== '' || cachedTimelineSession !== null) {
+      cachedTimelineSession = null
+      cachedTimelineKey = ''
+      cachedTimelineNotes.clear()
+    }
+    return cachedTimelineNotes
+  }
+
+  const trackKey = session.tracks.map(t => `${t.trackId}:${t.mode}:${t.color}`).join(',')
+  const key = `${session.notes.length}:${Math.round(session.currentUs)}:${trackKey}`
+  if (cachedTimelineSession === session && key === cachedTimelineKey) return cachedTimelineNotes
+
+  cachedTimelineSession = session
+  cachedTimelineKey = key
+  cachedTimelineNotes.clear()
+  const nowUs = session.currentUs
+  for (const note of session.notes) {
+    if (note.start > nowUs || note.end <= nowUs) continue
+    if (!isVisibleTrackId(note.trackId)) continue
+    let list = cachedTimelineNotes.get(note.noteId)
+    if (!list) {
+      list = []
+      cachedTimelineNotes.set(note.noteId, list)
+    }
+    list.push(note)
+  }
+  return cachedTimelineNotes
+}
 
 function prepareFreePlayNotes(nowMs: number) {
   if (player.session?.mode !== 'listen') return
@@ -173,20 +212,11 @@ function freePlayTimelineNotesAt(noteId: number): SessionNote[] {
 function visibleTimelineNotesAt(noteId: number) {
   const session = player.session
   if (!session) return []
-  const list: SessionNote[] = []
-  
-  if (props.previewActiveFromTimeline) {
-    list.push(...session.notes.filter(note => {
-      if (note.noteId !== noteId) return false
-      if (note.start > session.currentUs || note.end < session.currentUs) return false
-      return isVisibleTrackId(note.trackId)
-    }))
-  }
-  
-  if (session.mode === 'listen') {
-    list.push(...freePlayTimelineNotesAt(noteId))
-  }
-  return list
+  const timelineList = ensureTimelineNotesMap(session).get(noteId)
+  const freePlayList = session.mode === 'listen' ? freePlayTimelineNotesAt(noteId) : undefined
+  if (!timelineList?.length) return freePlayList ?? []
+  if (!freePlayList?.length) return timelineList
+  return [...timelineList, ...freePlayList]
 }
 
 function timelineNoteFor(noteId: number) {
@@ -831,6 +861,9 @@ function currentUpcomingPreviews(waitingNoteIds?: Set<number>): UpcomingKeyPrevi
   for (const noteId of session.autoActiveNotes) {
     if (isVisibleTrackId(session.autoActiveNoteTrackIds.get(noteId))) exclude.add(noteId)
   }
+  for (const noteId of ensureTimelineNotesMap(session).keys()) {
+    exclude.add(noteId)
+  }
 
   const windowUs = 3_250_000 / (session.zoomPercent / 100)
   return computeUpcomingKeyPreviews({
@@ -1121,11 +1154,12 @@ function keyboardVisualKey() {
 
   return [
     session.keyboardVisualVersion,
+    session.paused ? 1 : 0,
     session.melodyWaitNoteId,
     settings.waitModeRolledChords ? session.melodyWaitLatchedNoteIds.size : 0,
     [...reachedLabels.value].map(([id, label]) => `${id}:${label.text}:${label.color}`).join(';'),
     upcomingKey,
-    props.previewActiveFromTimeline ? Math.round(session.currentUs) : '',
+    shouldPreviewTimelineNotes(session) ? Math.round(session.currentUs) : '',
     freePlayKey,
     settings.keyLabelMode === 'finger-hint' ? session.fingeringVersion : 0,
     settings.keyLabelMode === 'finger-hint' ? settings.visibleFingers.join(',') : '',

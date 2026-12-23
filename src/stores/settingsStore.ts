@@ -2,7 +2,7 @@ import { acceptHMRUpdate, defineStore } from 'pinia'
 import type { SupportedLocale } from '../i18n'
 import { setI18nLocale } from '../i18n'
 import { parseCustomNoteNames } from '../modules/render/pianoLabels'
-import type { FingerBadgeShape, FingeringOverflowVoiceMode, FloatingControllerLayout, KeyIndicatorShape, KeyOpacityPreviewMode, LabelMode, KeyboardRange, KeyboardRangeMode, MusicInputDeviceConfig, MusicOutputDeviceConfig, RecordVideoOrientation, RecordVideoSize, SheetMusicNoteLabelMode, UserSettings } from '../types/settings'
+import type { FingerBadgeShape, FingeringOverflowVoiceMode, FloatingControllerLayout, Hand3dFingerRing, Hand3dQuality, Hand3dSkinTone, Hand3dVisibleHands, Hand3dWristAccessory, KeyIndicatorShape, KeyOpacityPreviewMode, LabelMode, KeyboardRange, KeyboardRangeMode, MusicInputDeviceConfig, MusicOutputDeviceConfig, RecordVideoOrientation, RecordVideoSize, SheetMusicNoteLabelMode, UserSettings } from '../types/settings'
 import { loadSettings, saveSettings, defaultSettings } from '../modules/settings/userSettings'
 import {
   createDefaultBuiltInSynthOutputConfig,
@@ -30,6 +30,19 @@ import { clampFloatingRatio, clampFloatingScale } from '../modules/render/floati
 import { cloneSampleAudioConfig, createDefaultSampleAudioConfig, type SampleAudioConfig } from '../modules/audio/sampleAudioSettings'
 import type { SoundFontPresetMode } from '../modules/audio/sf2Synth'
 import { BUILTIN_SOUNDFONT_ID } from '../modules/audio/soundfontSource'
+import {
+  clampHand3dCameraTilt,
+  clampHand3dDynamics,
+  clampHand3dOpacity,
+  clampHand3dRestCurl,
+  clampHand3dScale,
+  HAND3D_DEFAULTS,
+  normalizeHand3dFingerRing,
+  normalizeHand3dQuality,
+  normalizeHand3dSkinTone,
+  normalizeHand3dVisibleHands,
+  normalizeHand3dWristAccessory,
+} from '../modules/hand3d/types'
 
 function updateThemeMetaColor(theme: 'dark' | 'light') {
   const meta = document.querySelector('meta[name="theme-color"]')
@@ -333,6 +346,55 @@ export const useSettingsStore = defineStore('settings', {
     },
     resetSoundFontAudio() {
       this.soundFontAudio = createDefaultSampleAudioConfig()
+      this.persist()
+    },
+    setShow3dHands(enabled: boolean) {
+      this.show3dHands = enabled
+      this.persist()
+    },
+    setHand3dOpacity(value: number) {
+      this.hand3dOpacity = clampHand3dOpacity(value)
+      this.persist()
+    },
+    setHand3dVisibleHands(mode: Hand3dVisibleHands) {
+      this.hand3dVisibleHands = normalizeHand3dVisibleHands(mode)
+      this.persist()
+    },
+    setHand3dSkinTone(tone: Hand3dSkinTone) {
+      this.hand3dSkinTone = normalizeHand3dSkinTone(tone)
+      this.persist()
+    },
+    setHand3dWristAccessory(acc: Hand3dWristAccessory) {
+      this.hand3dWristAccessory = normalizeHand3dWristAccessory(acc)
+      this.persist()
+    },
+    setHand3dFingerRing(ring: Hand3dFingerRing) {
+      this.hand3dFingerRing = normalizeHand3dFingerRing(ring)
+      this.persist()
+    },
+    setHand3dScale(scale: number) {
+      this.hand3dScale = clampHand3dScale(scale)
+      this.persist()
+    },
+    setHand3dRestCurl(curl: number) {
+      this.hand3dRestCurl = clampHand3dRestCurl(curl)
+      this.persist()
+    },
+    setHand3dDynamics(dynamics: number) {
+      this.hand3dDynamics = clampHand3dDynamics(dynamics)
+      this.persist()
+    },
+    setHand3dCameraTilt(deg: number) {
+      this.hand3dCameraTilt = clampHand3dCameraTilt(deg)
+      this.persist()
+    },
+    setHand3dQuality(quality: Hand3dQuality) {
+      this.hand3dQuality = normalizeHand3dQuality(quality)
+      this.persist()
+    },
+    resetHand3dSettings() {
+      const enabled = this.show3dHands
+      Object.assign(this.$state, HAND3D_DEFAULTS, { show3dHands: enabled })
       this.persist()
     },
     setShortcutAction(category: ShortcutCategory, actionName: string, keys: string[]) {

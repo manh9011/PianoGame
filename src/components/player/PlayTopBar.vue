@@ -24,6 +24,7 @@ const props = defineProps<{
   bookmarksDialogOpen?: boolean
   loopDialogOpen?: boolean
   fingerDialogOpen?: boolean
+  hand3dDialogOpen?: boolean
   sheetMusicDialogOpen?: boolean
   soundFontDialogOpen?: boolean
   helpOverlayOpen?: boolean
@@ -37,6 +38,7 @@ const emit = defineEmits<{
   openTrackConfig: [event: MouseEvent]
   openKeyboardRange: [event: MouseEvent]
   openFinger: [event: MouseEvent]
+  openHand3d: [event: MouseEvent]
   openLabels: [event: MouseEvent]
   openBookmarks: []
   openLoop: [event: MouseEvent]
@@ -339,6 +341,7 @@ defineExpose({
         <BaseButton variant="icon" data-help-anchor="track-config" :title="t('play.trackConfig')" :aria-label="t('play.trackConfig')" @click="(e) => emit('openTrackConfig', e)"><i class="fas fa-sliders-h"></i></BaseButton>
         <BaseButton variant="icon" data-help-anchor="keyboard-range" :title="t('play.keyboardRange')" :aria-label="t('play.keyboardRange')" @click="(e) => emit('openKeyboardRange', e)"><i class="fas fa-keyboard"></i></BaseButton>
         <BaseButton variant="icon" data-help-anchor="finger-hints" :active="fingerDialogOpen" :title="t('play.fingerHints')" :aria-label="t('play.fingerHints')" @click="(e) => emit('openFinger', e)"><i class="fas fa-hand"></i></BaseButton>
+        <BaseButton variant="icon" data-help-anchor="hand-3d" :active="settings.show3dHands || hand3dDialogOpen" :title="t('hand3d.title')" :aria-label="t('hand3d.title')" @click="(e) => emit('openHand3d', e)"><i class="fas fa-hands"></i></BaseButton>
         <BaseButton variant="icon" data-help-anchor="bookmarks" :active="bookmarksDialogOpen" :title="t('play.bookmarks')" :aria-label="t('play.bookmarks')" @click="emit('openBookmarks')"><i class="fas fa-bookmark"></i></BaseButton>
         <BaseButton variant="icon" data-help-anchor="note-labels" :title="t('play.noteLabels')" :aria-label="t('play.noteLabels')" @click="(e) => emit('openLabels', e)"><i class="fas fa-tags"></i></BaseButton>
         <BaseButton variant="icon" data-help-anchor="looping" :active="loopActive || loopDialogOpen" :title="t('play.loop')" :aria-label="t('play.loop')" @click="(e) => emit('openLoop', e)"><i class="fas fa-repeat"></i></BaseButton>
@@ -353,19 +356,28 @@ defineExpose({
 <style scoped>
 .play-top-bar {
   min-height: 48px;
+  min-width: 0;
+  max-width: 100%;
   display: flex;
   flex-direction: column;
   gap: 0.5rem;
   padding: 0.5rem 0.75rem;
   background: var(--color-bg-tertiary);
   border-bottom: 1px solid var(--color-border-default);
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+.play-top-bar::-webkit-scrollbar {
+  display: none;
 }
 
 .top-main-row {
   display: grid;
   grid-template-columns: auto 1fr auto;
-  gap: 1rem;
+  gap: 0.75rem;
   align-items: center;
+  min-width: 0;
 }
 
 .left-controls,
@@ -521,6 +533,19 @@ defineExpose({
   font-size: 0.7rem;
   color: var(--color-text-secondary);
   margin-top: 0.05rem;
+}
+
+@media (max-width: 1680px) {
+  .top-main-row {
+    gap: 0.45rem;
+  }
+
+  .left-controls,
+  .center-controls,
+  .right-controls,
+  .playback-dock-group {
+    gap: 0.35rem;
+  }
 }
 
 @media (max-width: 900px) {

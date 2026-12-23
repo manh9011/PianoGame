@@ -4,6 +4,7 @@ import SettingsRow from '../../components/settings/ui/SettingsRow.vue'
 import SettingsSection from '../../components/settings/ui/SettingsSection.vue'
 import SettingsToggle from '../../components/settings/ui/SettingsToggle.vue'
 import CustomNoteNamesSettings from '../../components/settings/CustomNoteNamesSettings.vue'
+import Hand3dSettingsPanel from '../../components/player/Hand3dSettingsPanel.vue'
 import BaseInput from '../../components/ui/BaseInput.vue'
 import BaseSelect from '../../components/ui/BaseSelect.vue'
 import BaseSlider from '../../components/ui/BaseSlider.vue'
@@ -93,6 +94,10 @@ const labelModes: Array<{ value: LabelMode; labelKey: string }> = [
       <SettingsRow :title="t('settings.hideKeyboardInSheetOnly')" :description="t('settings.hideKeyboardInSheetOnlyDescription')">
         <SettingsToggle :model-value="settings.hideKeyboardInSheetOnly" @change="settings.setHideKeyboardInSheetOnly($event)" />
       </SettingsRow>
+    </SettingsSection>
+
+    <SettingsSection :title="t('hand3d.title')">
+      <Hand3dSettingsPanel />
     </SettingsSection>
 
     <SettingsSection :title="t('settings.labels')">

@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { computed, onBeforeUnmount, onMounted, ref, watch, nextTick } from 'vue'
+import { computed, defineAsyncComponent, onBeforeUnmount, onMounted, ref, watch, nextTick } from 'vue'
 import { useRoute, useRouter } from 'vue-router'
 import { useI18n } from 'vue-i18n'
 import { useConfirmDialog } from '../composables/useConfirmDialog'
@@ -41,6 +41,9 @@ import SoundFontDialog from '../components/player/dialogs/SoundFontDialog.vue'
 import TrackConfigDialog from '../components/player/dialogs/TrackConfigDialog.vue'
 import FingerDialog from '../components/player/dialogs/FingerDialog.vue'
 import FingerPickerDialog from '../components/player/dialogs/FingerPickerDialog.vue'
+import Hand3dDialog from '../components/player/dialogs/Hand3dDialog.vue'
+
+const Hand3dOverlay = defineAsyncComponent(() => import('../components/player/Hand3dOverlay.vue'))
 import { freezePlaybackProfiler, resumePlaybackProfiler, setPlaybackProfilerMode, type PlaybackProfilerSnapshot } from '../modules/perf/playbackProfiler'
 import type { HandSizePreset } from '../modules/fingering/fingeringTypes'
 import {
@@ -72,6 +75,7 @@ let unbindMidi: (() => void) | undefined
 let disposed = false
 
 const playLayoutRef = ref<HTMLElement>()
+const keyboardShellRef = ref<HTMLElement | null>(null)
 const topBarRef = ref<InstanceType<typeof PlayTopBar> | null>(null)
 const floatingControllerRef = ref<InstanceType<typeof FloatingPlaybackController> | null>(null)
 const floatingDragActive = ref(false)
@@ -90,6 +94,7 @@ const showFingerDialog = ref(false)
 const showSettingsDialog = ref(false)
 const showSheetMusicDialog = ref(false)
 const showSoundFontDialog = ref(false)
+const showHand3dDialog = ref(false)
 const showFingerPicker = ref(false)
 const selectedFingerNote = ref<SessionNote | null>(null)
 const fingerPickerStyle = ref({ top: '0px', left: '0px' })
@@ -148,6 +153,10 @@ const isSheetOnly = computed(() => settings.showSheetMusic && (settings.sheetMus
 const effectiveSheetOnly = computed(() => isSheetOnly.value && !showFingerDialog.value)
 const showSheetPanel = computed(() => settings.showSheetMusic && !showFingerDialog.value)
 const showKeyboard = computed(() => !(effectiveSheetOnly.value && settings.hideKeyboardInSheetOnly))
+const showHand3dOverlay = computed(() => settings.show3dHands && showKeyboard.value)
+const handApronHeight = computed(() =>
+  showHand3dOverlay.value ? Math.round(Math.min(156, Math.max(88, keyboardHeight.value * 0.74))) : 0,
+)
 const showFloatingController = computed(() => settings.floatingPlaybackController && !showHelpOverlay.value)
 const playbackBlocked = computed(() => (settings.showSheetMusic && !sheetReady.value) || player.interactionLocked)
 const performanceMode = computed(() => settings.advancedEnableDebugOverlay)
@@ -182,6 +191,10 @@ const sheetMusicArrowPlacement = ref<'left' | 'right'>('right')
 const soundFontPopupStyle = ref({ top: '0px', left: '0px' })
 const soundFontArrowStyle = ref<{ top: string; left?: string; right?: string }>({ top: '0px', right: '-7px' })
 const soundFontArrowPlacement = ref<'left' | 'right'>('right')
+
+const hand3dPopupStyle = ref({ top: '0px', left: '0px' })
+const hand3dArrowStyle = ref<{ top: string; left?: string; right?: string }>({ top: '0px', right: '-7px' })
+const hand3dArrowPlacement = ref<'left' | 'right'>('right')
 
 function calculatePopupPosition(element: HTMLElement, popupWidth: number, popupHeight: number) {
   const rect = element.getBoundingClientRect()
@@ -267,7 +280,7 @@ function handleWheel(e: WheelEvent) {
 
 function updateKeyboardHeight() {
   if (!playLayoutRef.value) return
-  const containerWidth = playLayoutRef.value.offsetWidth
+  const containerWidth = keyboardShellRef.value?.clientWidth || playLayoutRef.value.clientWidth || playLayoutRef.value.offsetWidth
   if (containerWidth === 0) return // DOM chưa render xong
   const range = player.session?.keyboardRange ?? getKeyboardRange(settings.keyboardRangeMode, player.session?.notes ?? [], settings.customKeyboardRange)
   const visibleWhiteCount = getKeyboardViewport(range, settings.zoomKeyboardToRange).whiteKeyCount || WHITE_KEY_COUNT
@@ -347,6 +360,7 @@ function closeAllDialogs() {
   showSettingsDialog.value = false
   showSheetMusicDialog.value = false
   showSoundFontDialog.value = false
+  showHand3dDialog.value = false
 }
 
 function openMetronome(event?: MouseEvent) {
@@ -617,6 +631,22 @@ function openSoundFont(event?: MouseEvent) {
     soundFontArrowPlacement.value = arrowPlacement
   }
   showSoundFontDialog.value = true
+}
+
+function openHand3d(event?: MouseEvent) {
+  if (showHand3dDialog.value) {
+    showHand3dDialog.value = false
+    return
+  }
+  closeAllDialogs()
+  if (event) {
+    const element = event.currentTarget as HTMLElement
+    const { popupStyle, arrowStyle, arrowPlacement } = calculatePopupPosition(element, 340, 580)
+    hand3dPopupStyle.value = popupStyle
+    hand3dArrowStyle.value = arrowStyle
+    hand3dArrowPlacement.value = arrowPlacement
+  }
+  showHand3dDialog.value = true
 }
 
 function toggleBenchmark() {
@@ -1062,8 +1092,8 @@ watch(() => player.stats, stats => {
     v-if="player.session && player.song"
     ref="playLayoutRef"
     class="play-layout"
-    :class="{ 'with-sheet': showSheetPanel && !effectiveSheetOnly, 'sheet-only': effectiveSheetOnly, 'no-keyboard': !showKeyboard }"
-    :style="{ '--keyboard-height': `${keyboardHeight}px`, '--black-key-height': `${blackKeyHeight}px` }"
+    :class="{ 'with-sheet': showSheetPanel && !effectiveSheetOnly, 'sheet-only': effectiveSheetOnly, 'no-keyboard': !showKeyboard, 'with-hand-apron': showHand3dOverlay }"
+    :style="{ '--keyboard-height': `${keyboardHeight}px`, '--black-key-height': `${blackKeyHeight}px`, '--hand-apron-height': `${handApronHeight}px` }"
   >
     <PlayTopBar
       ref="topBarRef"
@@ -1075,6 +1105,7 @@ watch(() => player.stats, stats => {
       :bookmarks-dialog-open="showBookmarksDialog"
       :loop-dialog-open="showLoopControl"
       :finger-dialog-open="showFingerDialog"
+      :hand3d-dialog-open="showHand3dDialog"
       :sheet-music-dialog-open="showSheetMusicDialog"
       :sound-font-dialog-open="showSoundFontDialog"
       :help-overlay-open="showHelpOverlay"
@@ -1085,6 +1116,7 @@ watch(() => player.stats, stats => {
       @open-track-config="openTrackConfig"
       @open-keyboard-range="openKeyboardRange"
       @open-finger="openFinger"
+      @open-hand3d="openHand3d"
       @open-labels="openLabels"
       @open-bookmarks="openBookmarks"
       @open-loop="openLoop"
@@ -1134,9 +1166,23 @@ watch(() => player.stats, stats => {
       <LoopPerformanceOverlay />
       <GameplayFeedbackOverlay :notice="shortcutNotice" />
     </section>
-    <section v-if="showKeyboard" class="keyboard-shell">
+    <section v-if="showKeyboard" ref="keyboardShellRef" class="keyboard-shell">
       <PianoKeyboard />
     </section>
+    <div v-if="showHand3dOverlay" class="hand-apron" :class="{ 'reduce-motion': settings.advancedReduceAnimations }" aria-hidden="true">
+      <div class="hand-apron-brand">
+        <span class="hand-apron-brand-title">Piano Game × vPiano 3D</span>
+        <span class="hand-apron-brand-divider" />
+        <span class="hand-apron-brand-author">by manh9011</span>
+      </div>
+    </div>
+    <Hand3dOverlay
+      v-if="showHand3dOverlay"
+      :keyboard-height="keyboardHeight"
+      :apron-height="handApronHeight"
+      :keyboard-el="keyboardShellRef"
+      :finger-dialog-open="showFingerDialog"
+    />
     <div class="finger-control-layer">
       <FingerDialog
         :show="showFingerDialog"
@@ -1200,6 +1246,13 @@ watch(() => player.stats, stats => {
       :arrow-placement="soundFontArrowPlacement"
       @close="showSoundFontDialog = false"
     />
+    <Hand3dDialog
+      :show="showHand3dDialog"
+      :popup-style="hand3dPopupStyle"
+      :arrow-style="hand3dArrowStyle"
+      :arrow-placement="hand3dArrowPlacement"
+      @close="showHand3dDialog = false"
+    />
     <MetronomeDialog
       :show="showMetronomeDialog"
       :popup-style="metronomePopupStyle"
@@ -1239,6 +1292,7 @@ watch(() => player.stats, stats => {
   position: relative;
   height: var(--app-viewport-height, 100dvh);
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   grid-template-rows: auto auto minmax(0, 1fr) var(--keyboard-height);
   background: var(--color-bg-tertiary);
   overflow: hidden;
@@ -1248,8 +1302,20 @@ watch(() => player.stats, stats => {
   grid-template-rows: auto auto auto minmax(0, 1fr) var(--keyboard-height);
 }
 
+.play-layout.with-hand-apron {
+  grid-template-rows: auto auto minmax(0, 1fr) var(--keyboard-height) var(--hand-apron-height);
+}
+
+.play-layout.with-sheet.with-hand-apron {
+  grid-template-rows: auto auto auto minmax(0, 1fr) var(--keyboard-height) var(--hand-apron-height);
+}
+
 .play-layout.sheet-only {
   grid-template-rows: auto auto minmax(0, 1fr) var(--keyboard-height);
+}
+
+.play-layout.sheet-only.with-hand-apron {
+  grid-template-rows: auto auto minmax(0, 1fr) var(--keyboard-height) var(--hand-apron-height);
 }
 
 .play-layout.sheet-only.no-keyboard {
@@ -1295,10 +1361,129 @@ watch(() => player.stats, stats => {
   min-height: 0;
 }
 
+.hand-apron {
+  position: relative;
+  height: var(--hand-apron-height);
+  min-height: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(180deg, #171920 0%, #101217 100%);
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: inset 0 6px 14px rgba(0, 0, 0, 0.45);
+  overflow: hidden;
+  user-select: none;
+  pointer-events: none;
+}
+
+.hand-apron-brand {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  text-align: center;
+  padding: 0 20px;
+}
+
+.hand-apron-brand-title,
+.hand-apron-brand-author {
+  font-family: Georgia, 'Times New Roman', serif;
+  line-height: 1.18;
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+  -webkit-background-clip: text;
+  background-clip: text;
+  background-size: 260% 100%;
+  background-position: 100% 50%;
+  animation: hand-apron-mirror-sheen 5.2s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+}
+
+.hand-apron-brand-title {
+  font-size: clamp(20px, 2.25vw, 31px);
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  background-image: linear-gradient(
+    112deg,
+    #b79558 0%,
+    #dfc082 26%,
+    #f6e5b8 40%,
+    #ffffff 49%,
+    #fff7dc 53%,
+    #d6b26f 64%,
+    #9f7d43 100%
+  );
+  filter: drop-shadow(0 1px 4px rgba(0, 0, 0, 0.78)) drop-shadow(0 0 10px rgba(246, 224, 168, 0.18));
+}
+
+.hand-apron-brand-divider {
+  width: clamp(92px, 11vw, 156px);
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(232, 204, 144, 0.45) 25%,
+    rgba(255, 248, 224, 0.92) 50%,
+    rgba(232, 204, 144, 0.45) 75%,
+    transparent 100%
+  );
+  background-size: 220% 100%;
+  background-position: 100% 50%;
+  animation: hand-apron-mirror-sheen 5.2s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+  opacity: 0.78;
+}
+
+.hand-apron-brand-author {
+  font-size: clamp(13px, 1.3vw, 17px);
+  font-style: italic;
+  font-weight: 500;
+  letter-spacing: 0.18em;
+  background-image: linear-gradient(
+    112deg,
+    #9c804d 0%,
+    #ccb077 28%,
+    #efe0b5 42%,
+    #ffffff 50%,
+    #f7e8be 55%,
+    #be9e62 68%,
+    #8c7040 100%
+  );
+  filter: drop-shadow(0 1px 3px rgba(0, 0, 0, 0.78));
+  animation-delay: 0.14s;
+}
+
+@keyframes hand-apron-mirror-sheen {
+  0%, 16% {
+    background-position: 105% 50%;
+  }
+  44% {
+    background-position: -15% 50%;
+  }
+  100% {
+    background-position: -15% 50%;
+  }
+}
+
+.hand-apron.reduce-motion .hand-apron-brand-title,
+.hand-apron.reduce-motion .hand-apron-brand-divider,
+.hand-apron.reduce-motion .hand-apron-brand-author {
+  animation: none;
+  background-position: 50% 50%;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hand-apron-brand-title,
+  .hand-apron-brand-divider,
+  .hand-apron-brand-author {
+    animation: none;
+    background-position: 50% 50%;
+  }
+}
+
 .finger-control-layer {
   position: absolute;
   z-index: 30;
-  top: calc(100% - var(--keyboard-height) + 8px);
+  top: calc(100% - var(--keyboard-height) - var(--hand-apron-height, 0px) + 8px);
   left: 50%;
   transform: translateX(-50%);
   width: fit-content;
