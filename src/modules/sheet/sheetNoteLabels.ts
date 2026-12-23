@@ -13,7 +13,6 @@ export interface FormatSheetNoteLabelOptions {
   customNamesText?: string
   customNamesEnabled?: boolean
   sessionNotes?: readonly SheetNoteFingerInput[]
-  visibleFingers?: readonly number[]
 }
 
 export function isEffectiveFingerHintMode(mode: SheetMusicNoteLabelMode, noteLabelMode?: LabelMode): boolean {
@@ -147,13 +146,11 @@ interface FingerLookup {
 function buildFingerLookup(options: FormatSheetNoteLabelOptions): FingerLookup {
   const byPitchAndHand = new Map<string, AssignedFingerEntry[]>()
   const byPitch = new Map<number, AssignedFingerEntry[]>()
-  const visible = options.visibleFingers ? new Set(options.visibleFingers) : null
   let count = 0
 
   for (const note of options.sessionNotes ?? []) {
     const finger = note.finger ? Math.round(note.finger) : 0
     if (finger < 1 || finger > 5) continue
-    if (visible && !visible.has(finger)) continue
     const entry: AssignedFingerEntry = { start: note.start, finger, used: false }
     count += 1
 

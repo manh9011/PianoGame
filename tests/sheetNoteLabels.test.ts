@@ -100,7 +100,7 @@ test('rewriteMusicXmlWithNoteLabels replaces old fingerings, preserves notations
   assert.match(out, /<notations><technical><fingering placement="above">&lt;D&gt;<\/fingering><\/technical><\/notations><lyric number="1">/)
 })
 
-test('rewriteMusicXmlWithNoteLabels supports finger-hint mode with session notes, visibleFingers filter, and preserves existing XML fingerings', () => {
+test('rewriteMusicXmlWithNoteLabels supports finger-hint mode with session notes and preserves existing XML fingerings', () => {
   const xml = `
     <score-partwise>
       <part id="P1">
@@ -143,17 +143,6 @@ test('rewriteMusicXmlWithNoteLabels supports finger-hint mode with session notes
   // Left-hand note injected below; tie-stop skipped
   assert.match(out, /<step>C<\/step><octave>3<\/octave><\/pitch><duration>2<\/duration><staff>2<\/staff><notations><technical><fingering placement="below">5<\/fingering>/)
   assert.match(out, /<tie type="stop"\/><staff>2<\/staff><\/note>/)
-
-  // visibleFingers filter excludes unlisted fingers
-  const filtered = rewriteMusicXmlWithNoteLabels(xml, 'finger-hint', {
-    sessionNotes: [
-      { start: 500_000, noteId: 72, hand: 'right', finger: 5 },
-      { start: 500_000, noteId: 64, hand: 'right', finger: 1 },
-    ],
-    visibleFingers: [1],
-  })
-  assert.match(filtered, /<fingering placement="above">1<\/fingering>/)
-  assert.doesNotMatch(filtered, /<fingering placement="above">5<\/fingering>/)
 })
 
 test('auto sheet label mode mirrors noteLabelMode including octaves, virtual-piano, solfege, scale-number, simple, simple-all, and finger-hint', () => {

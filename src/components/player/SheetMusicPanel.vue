@@ -589,7 +589,6 @@ async function renderArtifact(nextArtifact: SheetMusicArtifact, token: number) {
         customNamesEnabled: settings.customNoteNamesEnabled,
         customNamesText: settings.customNoteNamesText,
         sessionNotes: player.session?.notes,
-        visibleFingers: settings.visibleFingers,
       })
       toolkit.loadData(labeledXml)
     } else if (nextArtifact.compressedMusicXmlData) {
@@ -693,7 +692,7 @@ watch(
 )
 
 watch(
-  () => [player.session?.fingeringVersion, settings.visibleFingers.join(',')],
+  () => player.session?.fingeringVersion,
   () => {
     if (!loadedArtifact || loading.value || hasError.value) return
     if (!settings.showSheetMusicNoteLabels || !isEffectiveFingerHintMode(settings.sheetMusicNoteLabelMode, settings.noteLabelMode)) return
