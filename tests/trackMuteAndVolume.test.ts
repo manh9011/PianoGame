@@ -328,3 +328,86 @@ test('AutoNotePlayer scales synth noteOn volumeScale by track volume', () => {
   autoPlayer.tick(session)
   assert.deepEqual(noteOns, [{ key: 'L1', volumeScale: 0.35 }])
 })
+
+test('muting background track 0 in listen mode keeps unmuted tracks playing and input audible', () => {
+  withRafStub(() => {
+    setActivePinia(createPinia())
+    const settings = useSettingsStore()
+    settings.keyboardRangeMode = '88-keys'
+    const player = usePlayerStore()
+    const inputCalls: Array<{ key: string; noteId: number; volumeScale?: number }> = []
+    const autoNoteOns: Array<{ key: string; volumeScale?: number }> = []
+
+    ;(player.inputSynth as unknown as Record<string, unknown>).noteOn = async (
+      key: string,
+      noteId: number,
+      _velocity: number,
+      _instrument?: string,
+      volumeScale?: number,
+    ) => {
+      inputCalls.push({ key, noteId, volumeScale })
+    }
+    ;(player.inputSynth as unknown as Record<string, unknown>).noteOff = () => {}
+    ;(player.inputSynth as unknown as Record<string, unknown>).allNotesOff = () => {}
+    ;(player.autoPlayer as unknown as { synth: unknown }).synth = {
+      start: async () => {},
+      setMasterVolume: () => {},
+      noteOn: async (key: string, _noteId: number, _velocity: number, _instrument?: string, volumeScale?: number) => {
+        autoNoteOns.push({ key, volumeScale })
+      },
+      noteOff: () => {},
+      allNotesOff: () => {},
+    }
+    ;(player.autoPlayer as unknown as { usingSynth: boolean }).usingSynth = true
+
+    const tracks = createDefaultTrackProperties([
+      { trackId: 0, role: 'background' },
+      { trackId: 1, role: 'left' },
+      { trackId: 2, role: 'right' },
+    ])
+    const notes: SessionNote[] = [
+      makeNote({ id: 'BG1', trackId: 0, channel: 1, hand: 'unknown', noteId: 55, start: 0 }),
+      makeNote({ id: 'L1', trackId: 1, channel: 0, hand: 'left', noteId: 48, start: 0 }),
+      makeNote({ id: 'R1', trackId: 2, channel: 0, hand: 'right', noteId: 64, start: 0 }),
+    ]
+
+    player.session = createPlaySession(notes, [], tracks, {
+      mode: 'listen',
+      handSelection: 'both',
+      speed: 100,
+      leadInDuration: 0,
+      zoomPercent: 100,
+      octaveShift: 0,
+      durationUs: 2_000_000,
+    })
+    player.session.setupComplete = true
+    player.session.currentUs = 100_000
+
+    // Mute track 0 (Nền / Kênh 2) while leaving Left and Right at 100%
+    player.setTrackMuted(0, true)
+
+    // Auto-playback skips muted track 0 and still plays tracks 1 & 2 at full volume
+    player.autoPlayer.tick(player.session)
+    assert.deepEqual(autoNoteOns, [
+      { key: 'L1', volumeScale: 1 },
+      { key: 'R1', volumeScale: 1 },
+    ])
+
+    // Manual input in listen mode falls back to an unmuted track instead of muted track 0
+    player.noteInput(60, true, { source: 'pointer' })
+    player.noteInput(60, false, { source: 'pointer' })
+    player.noteInput(62, true, { source: 'midi' })
+    player.noteInput(62, false, { source: 'midi' })
+    assert.deepEqual(inputCalls, [
+      { key: '60', noteId: 60, volumeScale: 1 },
+      { key: '62', noteId: 62, volumeScale: 1 },
+    ])
+    assert.equal(player.session.activeNoteTrackIds.size, 0)
+
+    // When ALL tracks are muted in listen mode, input is silent
+    player.setTrackMuted(1, true)
+    player.setTrackMuted(2, true)
+    player.noteInput(64, true, { source: 'pointer' })
+    assert.equal(inputCalls.length, 2)
+  })
+})

@@ -222,7 +222,7 @@ function resolveInputTrackForPlayback(session: PlaySession, hit: SessionNote | n
       return practicedTracks.find(track => !isTrackMuted(track)) ?? practicedTracks[0]
     }
   }
-  return session.tracks[0]
+  return session.tracks.find(track => !isTrackMuted(track)) ?? session.tracks[0]
 }
 
 function updateTrack(session: PlaySession | null, trackId: number, updater: (track: TrackProperties) => void) {
@@ -1691,7 +1691,7 @@ export const usePlayerStore = defineStore('player', {
       if (this.playbackOutputBlocked || this.interactionLocked) return
       if (!session?.setupComplete) return
       if ((session.finished || this.stats) && session.mode !== 'listen') return
-      const inputTrackId = options.trackId ?? session.tracks[0]?.trackId
+      const inputTrackId = options.trackId ?? resolveInputTrackForPlayback(session, null)?.trackId ?? session.tracks[0]?.trackId
 
       const effectiveOctaveShift = source === 'pointer' ? 0 : session.octaveShift
       const playableNoteId = noteId - effectiveOctaveShift * 12
