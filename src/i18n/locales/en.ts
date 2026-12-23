@@ -718,6 +718,7 @@ export const en = {
       english: "English (C, D, E)",
       solfege: "Solfege (Do, Re, Mi)",
       scaleNumber: "Scale (1, 2, 3)",
+      fingerHint: "Finger numbers (1–5)",
     },
     sheetMusicZoomDescription: 'Scale the notation size for easier reading.',
     sheetMusicOnly: 'Sheet music only mode',

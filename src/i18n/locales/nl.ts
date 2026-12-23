@@ -725,6 +725,7 @@ export const nl = {
       english: "Engels (C, D, E)",
       solfege: "Solfege (Do, Re, Mi)",
       scaleNumber: "Toonladder (1, 2, 3)",
+      fingerHint: "Vingerzetting (1–5)",
     },
     sheetMusicZoomDescription: "Schaal de grootte van de notatie voor beter leesgemak.",
     sheetMusicOnly: "Alleen bladmuziek-modus",

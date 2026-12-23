@@ -144,7 +144,7 @@ function normalizeFloatingControllerLayout(value: unknown): FloatingControllerLa
 }
 
 function normalizeSheetMusicNoteLabelMode(value: unknown): SheetMusicNoteLabelMode {
-  return value === 'english' || value === 'solfege' || value === 'scale-number' ? value : 'auto'
+  return value === 'english' || value === 'solfege' || value === 'scale-number' || value === 'finger-hint' ? value : 'auto'
 }
 
 function normalizeSettings(value?: Partial<UserSettings> | null): UserSettings {

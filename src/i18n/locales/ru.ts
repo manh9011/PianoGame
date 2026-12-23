@@ -725,6 +725,7 @@ export const ru = {
       english: "Английский (C, D, E)",
       solfege: "Сольфеджио (Do, Re, Mi)",
       scaleNumber: "Ступени (1, 2, 3)",
+      fingerHint: "Аппликатура (1–5)",
     },
     sheetMusicZoomDescription: "Изменяет размер нот для более удобного чтения.",
     sheetMusicOnly: "Режим «Только ноты»",

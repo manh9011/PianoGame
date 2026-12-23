@@ -725,6 +725,7 @@ export const fr = {
       english: "Anglais (C, D, E)",
       solfege: "Solfège (Do, Re, Mi)",
       scaleNumber: "Degrés (1, 2, 3)",
+      fingerHint: "Doigtés (1–5)",
     },
     sheetMusicZoomDescription: "Ajuster la taille de la notation pour faciliter la lecture.",
     sheetMusicOnly: "Mode partition uniquement",

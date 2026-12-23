@@ -725,6 +725,7 @@ export const sl = {
       english: "Angleško (C, D, E)",
       solfege: "Solfeggio (Do, Re, Mi)",
       scaleNumber: "Lestvica (1, 2, 3)",
+      fingerHint: "Prstni red (1–5)",
     },
     sheetMusicZoomDescription: "Prilagodi velikost notnega zapisa za lažje branje.",
     sheetMusicOnly: "Način samo notni zapis",

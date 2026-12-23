@@ -725,6 +725,7 @@ export const ca = {
       english: "Anglès (C, D, E)",
       solfege: "Solfeig (Do, Re, Mi)",
       scaleNumber: "Números d'escala (1, 2, 3)",
+      fingerHint: "Números de dit (1–5)",
     },
     sheetMusicZoomDescription: "Escala la mida de la notació per facilitar-ne la lectura.",
     sheetMusicOnly: "Mode només partitura",

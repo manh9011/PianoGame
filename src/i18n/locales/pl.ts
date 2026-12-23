@@ -725,6 +725,7 @@ export const pl = {
       english: "Angielski (C, D, E)",
       solfege: "Solfeż (Do, Re, Mi)",
       scaleNumber: "Stopnie (1, 2, 3)",
+      fingerHint: "Palcowanie (1–5)",
     },
     sheetMusicZoomDescription: "Skaluj rozmiar zapisu nutowego dla łatwiejszego czytania.",
     sheetMusicOnly: "Tryb samych nut",

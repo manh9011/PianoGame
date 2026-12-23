@@ -725,6 +725,7 @@ export const ar = {
       english: "الإنجليزية (C, D, E)",
       solfege: "صولفيج (Do, Re, Mi)",
       scaleNumber: "أرقام السلم (1, 2, 3)",
+      fingerHint: "أرقام الأصابع (1–5)",
     },
     sheetMusicZoomDescription: "تغيير حجم التدوين الموسيقي لتسهيل القراءة.",
     sheetMusicOnly: "وضع النوتة الموسيقية فقط",

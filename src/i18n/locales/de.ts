@@ -725,6 +725,7 @@ export const de = {
       english: "Englisch (C, D, E)",
       solfege: "Solmisation (Do, Re, Mi)",
       scaleNumber: "Tonstufen (1, 2, 3)",
+      fingerHint: "Fingersatz (1–5)",
     },
     sheetMusicZoomDescription: "Größe der Notendarstellung für besseres Lesen anpassen.",
     sheetMusicOnly: "Nur-Notenblatt-Modus",

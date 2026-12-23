@@ -725,6 +725,7 @@ export const hi = {
       english: "अंग्रेज़ी (C, D, E)",
       solfege: "सोल्फेज (Do, Re, Mi)",
       scaleNumber: "स्केल संख्या (1, 2, 3)",
+      fingerHint: "उंगली संख्या (1–5)",
     },
     sheetMusicZoomDescription: "आसान पढ़ने के लिए नोटेशन का आकार स्केल करें।",
     sheetMusicOnly: "केवल शीट संगीत मोड",

@@ -724,6 +724,7 @@ export const tr = {
       english: "İngilizce (C, D, E)",
       solfege: "Solfej (Do, Re, Mi)",
       scaleNumber: "Gam (1, 2, 3)",
+      fingerHint: "Parmak numaraları (1–5)",
     },
     sheetMusicZoomDescription: "Daha kolay okumak için nota boyutunu ölçeklendirin.",
     sheetMusicOnly: "Yalnızca nota kağıdı modu",

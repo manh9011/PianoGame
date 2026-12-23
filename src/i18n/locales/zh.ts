@@ -725,6 +725,7 @@ export const zh = {
       english: "英文（C, D, E）",
       solfege: "唱名（Do, Re, Mi）",
       scaleNumber: "简谱数字（1, 2, 3）",
+      fingerHint: "指法数字（1–5）",
     },
     sheetMusicZoomDescription: "调整记谱大小以便于阅读。",
     sheetMusicOnly: "仅乐谱模式",

@@ -725,6 +725,7 @@ export const pt = {
       english: "Inglês (C, D, E)",
       solfege: "Solfejo (Do, Re, Mi)",
       scaleNumber: "Escala (1, 2, 3)",
+      fingerHint: "Dedilhado (1–5)",
     },
     sheetMusicZoomDescription: "Ajustar o tamanho da notação para facilitar a leitura.",
     sheetMusicOnly: "Modo somente partitura",

@@ -510,6 +510,7 @@ function stopPlaybackLoop() {
 
 function verovioOptions() {
   const showLabels = settings.showSheetMusicNoteLabels
+  const isFingerMode = showLabels && settings.sheetMusicNoteLabelMode === 'finger-hint'
   return {
     pageHeight: 800,
     pageWidth: 60000,
@@ -523,8 +524,8 @@ function verovioOptions() {
     pageMarginLeft: 100,
     pageMarginRight: 100,
     ...(showLabels ? {
-      fingeringScale: 0.72,
-      spacingLinear: 0.34,
+      fingeringScale: isFingerMode ? 0.75 : 0.72,
+      spacingLinear: isFingerMode ? 0.28 : 0.34,
       spacingStaff: 14,
     } : {}),
   }
@@ -586,6 +587,8 @@ async function renderArtifact(nextArtifact: SheetMusicArtifact, token: number) {
       const labeledXml = rewriteMusicXmlWithNoteLabels(xml, settings.sheetMusicNoteLabelMode, {
         customNamesEnabled: settings.customNoteNamesEnabled,
         customNamesText: settings.customNoteNamesText,
+        sessionNotes: player.session?.notes,
+        visibleFingers: settings.visibleFingers,
       })
       toolkit.loadData(labeledXml)
     } else if (nextArtifact.compressedMusicXmlData) {
@@ -683,6 +686,15 @@ watch(
   ],
   () => {
     if (!loadedArtifact || loading.value || hasError.value) return
+    void renderArtifact(loadedArtifact, ++requestToken)
+  },
+)
+
+watch(
+  () => [player.session?.fingeringVersion, settings.visibleFingers.join(',')],
+  () => {
+    if (!loadedArtifact || loading.value || hasError.value) return
+    if (!settings.showSheetMusicNoteLabels || settings.sheetMusicNoteLabelMode !== 'finger-hint') return
     void renderArtifact(loadedArtifact, ++requestToken)
   },
 )

@@ -725,6 +725,7 @@ export const vi = {
       english: "Tiếng Anh (C, D, E)",
       solfege: "Xướng âm (Do, Re, Mi)",
       scaleNumber: "Số bậc (1, 2, 3)",
+      fingerHint: "Số ngón tay (1–5)",
     },
     sheetMusicZoomDescription: "Điều chỉnh kích thước khuông nhạc để dễ đọc hơn.",
     sheetMusicOnly: "Chế độ chỉ hiển thị bản nhạc",

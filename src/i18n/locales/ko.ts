@@ -725,6 +725,7 @@ export const ko = {
       english: "영어 (C, D, E)",
       solfege: "계이름 (Do, Re, Mi)",
       scaleNumber: "숫자 (1, 2, 3)",
+      fingerHint: "손가락 번호 (1–5)",
     },
     sheetMusicZoomDescription: "읽기 편하도록 악보 크기를 조절합니다.",
     sheetMusicOnly: "악보만 보기 모드",

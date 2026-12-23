@@ -725,6 +725,7 @@ export const th = {
       english: "อังกฤษ (C, D, E)",
       solfege: "ซอลเฟจ (Do, Re, Mi)",
       scaleNumber: "ตัวเลขสเกล (1, 2, 3)",
+      fingerHint: "เลขนิ้ว (1–5)",
     },
     sheetMusicZoomDescription: "ปรับขนาดตัวโน้ตให้อ่านง่ายขึ้น",
     sheetMusicOnly: "โหมดแสดงเฉพาะโน้ตเพลง",

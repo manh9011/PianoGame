@@ -35,6 +35,7 @@ import BookmarksDialog from '../components/player/dialogs/BookmarksDialog.vue'
 import LoopPerformanceOverlay from '../components/player/LoopPerformanceOverlay.vue'
 import KaraokeSubtitle from '../components/player/KaraokeSubtitle.vue'
 import SettingsDialog from '../components/player/dialogs/SettingsDialog.vue'
+import SheetMusicDialog from '../components/player/dialogs/SheetMusicDialog.vue'
 import TrackConfigDialog from '../components/player/dialogs/TrackConfigDialog.vue'
 import FingerDialog from '../components/player/dialogs/FingerDialog.vue'
 import FingerPickerDialog from '../components/player/dialogs/FingerPickerDialog.vue'
@@ -85,6 +86,7 @@ const showBookmarksDialog = ref(false)
 const showLoopControl = ref(false)
 const showFingerDialog = ref(false)
 const showSettingsDialog = ref(false)
+const showSheetMusicDialog = ref(false)
 const showFingerPicker = ref(false)
 const selectedFingerNote = ref<SessionNote | null>(null)
 const fingerPickerStyle = ref({ top: '0px', left: '0px' })
@@ -135,6 +137,7 @@ const hasBlockingOverlay = computed(() =>
   showFingerDialog.value ||
   showFingerPicker.value ||
   showSettingsDialog.value ||
+  showSheetMusicDialog.value ||
   showHelpOverlay.value ||
   showPerformanceDetail.value
 )
@@ -168,6 +171,10 @@ const labelsArrowPlacement = ref<'left' | 'right'>('right')
 const settingsPopupStyle = ref({ top: '0px', left: '0px' })
 const settingsArrowStyle = ref<{ top: string; left?: string; right?: string }>({ top: '0px', right: '-7px' })
 const settingsArrowPlacement = ref<'left' | 'right'>('right')
+
+const sheetMusicPopupStyle = ref({ top: '0px', left: '0px' })
+const sheetMusicArrowStyle = ref<{ top: string; left?: string; right?: string }>({ top: '0px', right: '-7px' })
+const sheetMusicArrowPlacement = ref<'left' | 'right'>('right')
 
 function calculatePopupPosition(element: HTMLElement, popupWidth: number, popupHeight: number) {
   const rect = element.getBoundingClientRect()
@@ -331,6 +338,7 @@ function closeAllDialogs() {
   showFingerDialog.value = false
   showFingerPicker.value = false
   showSettingsDialog.value = false
+  showSheetMusicDialog.value = false
 }
 
 function openMetronome(event?: MouseEvent) {
@@ -563,12 +571,28 @@ function openSettings(event?: MouseEvent) {
   closeAllDialogs()
   if (event) {
     const element = event.currentTarget as HTMLElement
-    const { popupStyle, arrowStyle, arrowPlacement } = calculatePopupPosition(element, 280, 460)
+    const { popupStyle, arrowStyle, arrowPlacement } = calculatePopupPosition(element, 280, 300)
     settingsPopupStyle.value = popupStyle
     settingsArrowStyle.value = arrowStyle
     settingsArrowPlacement.value = arrowPlacement
   }
   showSettingsDialog.value = true
+}
+
+function openSheetMusic(event?: MouseEvent) {
+  if (showSheetMusicDialog.value) {
+    showSheetMusicDialog.value = false
+    return
+  }
+  closeAllDialogs()
+  if (event) {
+    const element = event.currentTarget as HTMLElement
+    const { popupStyle, arrowStyle, arrowPlacement } = calculatePopupPosition(element, 320, 420)
+    sheetMusicPopupStyle.value = popupStyle
+    sheetMusicArrowStyle.value = arrowStyle
+    sheetMusicArrowPlacement.value = arrowPlacement
+  }
+  showSheetMusicDialog.value = true
 }
 
 function toggleBenchmark() {
@@ -1013,6 +1037,7 @@ watch(() => player.stats, stats => {
       :bookmarks-dialog-open="showBookmarksDialog"
       :loop-dialog-open="showLoopControl"
       :finger-dialog-open="showFingerDialog"
+      :sheet-music-dialog-open="showSheetMusicDialog"
       :help-overlay-open="showHelpOverlay"
       :benchmark-mode="performanceMode"
       :performance-auto-play="player.performanceAutoPlay"
@@ -1025,6 +1050,7 @@ watch(() => player.stats, stats => {
       @open-bookmarks="openBookmarks"
       @open-loop="openLoop"
       @open-settings="openSettings"
+      @open-sheet-music="openSheetMusic"
       @toggle-benchmark="toggleBenchmark"
       @toggle-performance-auto-play="togglePerformanceAutoPlay"
       @toggle-help="toggleHelpOverlay"
@@ -1117,6 +1143,13 @@ watch(() => player.stats, stats => {
       :arrow-style="settingsArrowStyle"
       :arrow-placement="settingsArrowPlacement"
       @close="showSettingsDialog = false"
+    />
+    <SheetMusicDialog
+      :show="showSheetMusicDialog"
+      :popup-style="sheetMusicPopupStyle"
+      :arrow-style="sheetMusicArrowStyle"
+      :arrow-placement="sheetMusicArrowPlacement"
+      @close="showSheetMusicDialog = false"
     />
     <MetronomeDialog
       :show="showMetronomeDialog"

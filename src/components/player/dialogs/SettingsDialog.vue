@@ -1,11 +1,8 @@
 ﻿<script setup lang="ts">
-import { computed } from 'vue'
 import { useI18n } from 'vue-i18n'
-import type { SheetMusicNoteLabelMode } from '../../../types/settings'
 import { useSettingsStore } from '../../../stores/settingsStore'
 import { usePlayerStore } from '../../../stores/playerStore'
 import BaseToggle from '../../ui/BaseToggle.vue'
-import BaseSlider from '../../ui/BaseSlider.vue'
 
 interface Props {
   show: boolean
@@ -27,12 +24,6 @@ const emit = defineEmits<{
 const { t } = useI18n()
 const settings = useSettingsStore()
 const player = usePlayerStore()
-const sheetNoteLabelModes = computed<Array<{ value: SheetMusicNoteLabelMode; label: string }>>(() => [
-  { value: 'auto', label: t('settings.sheetMusicNoteLabelModes.auto') },
-  { value: 'english', label: t('settings.sheetMusicNoteLabelModes.english') },
-  { value: 'solfege', label: t('settings.sheetMusicNoteLabelModes.solfege') },
-  { value: 'scale-number', label: t('settings.sheetMusicNoteLabelModes.scaleNumber') },
-])
 
 function handleClickOutside(event: MouseEvent) {
   const target = event.target as HTMLElement
@@ -59,54 +50,6 @@ function handleClickOutside(event: MouseEvent) {
             <div class="setting-item">
               <span class="setting-label">{{ t('settings.fallingMeasureLines') }}</span>
               <BaseToggle :model-value="settings.showGrid" @update:model-value="(v) => { settings.showGrid = v; settings.persist() }" />
-            </div>
-
-            <div class="setting-item">
-              <span class="setting-label">{{ t('settings.sheetMusic') }}</span>
-              <BaseToggle :model-value="settings.showSheetMusic" @update:model-value="(v) => settings.patchSettings({ showSheetMusic: v })" />
-            </div>
-
-            <div v-if="settings.showSheetMusic" class="setting-item">
-              <span class="setting-label">{{ t('settings.sheetMusicCentered') }}</span>
-              <BaseToggle :model-value="settings.sheetMusicCentered" @update:model-value="(v) => { settings.sheetMusicCentered = v; settings.persist() }" />
-            </div>
-
-            <div v-if="settings.showSheetMusic" class="setting-item setting-item--stack">
-              <div class="setting-row-top">
-                <span class="setting-label">{{ t('settings.sheetMusicZoom') }}</span>
-                <span class="setting-value">{{ settings.sheetMusicZoomPercent }}%</span>
-              </div>
-              <BaseSlider class="compact" :min="70" :max="220" :step="10" :model-value="settings.sheetMusicZoomPercent" @update:model-value="settings.setSheetMusicZoomPercent($event)" />
-            </div>
-
-            <div v-if="settings.showSheetMusic" class="setting-item">
-              <span class="setting-label">{{ t('settings.sheetMusicNoteLabels') }}</span>
-              <BaseToggle :model-value="settings.showSheetMusicNoteLabels" @update:model-value="(v) => settings.setShowSheetMusicNoteLabels(v)" />
-            </div>
-
-            <div v-if="settings.showSheetMusic && settings.showSheetMusicNoteLabels" class="setting-item setting-item--stack">
-              <span class="setting-label">{{ t('settings.sheetMusicNoteLabelMode') }}</span>
-              <div class="sheet-label-modes" role="group" :aria-label="t('settings.sheetMusicNoteLabelMode')">
-                <button
-                  v-for="mode in sheetNoteLabelModes"
-                  :key="mode.value"
-                  type="button"
-                  class="sheet-label-mode-btn"
-                  :class="{ active: settings.sheetMusicNoteLabelMode === mode.value }"
-                  :aria-pressed="settings.sheetMusicNoteLabelMode === mode.value"
-                  @click="settings.setSheetMusicNoteLabelMode(mode.value)"
-                >{{ mode.label }}</button>
-              </div>
-            </div>
-
-            <div class="setting-item">
-              <span class="setting-label">{{ t('settings.sheetMusicOnly') }}</span>
-              <BaseToggle :model-value="settings.sheetMusicOnly" @update:model-value="settings.setSheetMusicOnly($event)" />
-            </div>
-
-            <div v-if="settings.showSheetMusic && (settings.sheetMusicOnly || !settings.showFallingNotes)" class="setting-item">
-              <span class="setting-label">{{ t('settings.hideKeyboardInSheetOnly') }}</span>
-              <BaseToggle :model-value="settings.hideKeyboardInSheetOnly" @update:model-value="settings.setHideKeyboardInSheetOnly($event)" />
             </div>
 
             <div class="setting-item">
@@ -197,30 +140,6 @@ function handleClickOutside(event: MouseEvent) {
   color: var(--color-text-secondary);
   font-size: 0.85rem;
   font-weight: 600;
-}
-
-.sheet-label-modes {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 0.35rem;
-}
-
-.sheet-label-mode-btn {
-  padding: 0.35rem 0.45rem;
-  border-radius: 6px;
-  border: 1px solid var(--color-border-default);
-  background: var(--color-bg-elevated);
-  color: var(--color-text-secondary);
-  font-size: 0.78rem;
-  font-weight: 600;
-  cursor: pointer;
-  transition: background 0.15s ease, color 0.15s ease, border-color 0.15s ease;
-}
-
-.sheet-label-mode-btn.active {
-  background: var(--color-accent-primary, #2563eb);
-  border-color: var(--color-accent-primary, #2563eb);
-  color: #ffffff;
 }
 
 

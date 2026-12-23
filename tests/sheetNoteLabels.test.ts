@@ -98,3 +98,59 @@ test('rewriteMusicXmlWithNoteLabels replaces old fingerings, preserves notations
   // <notations> injected before <lyric>
   assert.match(out, /<notations><technical><fingering placement="above">&lt;D&gt;<\/fingering><\/technical><\/notations><lyric number="1">/)
 })
+
+test('rewriteMusicXmlWithNoteLabels supports finger-hint mode with session notes, visibleFingers filter, and preserves existing XML fingerings', () => {
+  const xml = `
+    <score-partwise>
+      <part id="P1">
+        <measure number="1">
+          <attributes><divisions>2</divisions><staves>2</staves></attributes>
+          <direction><sound tempo="120"/></direction>
+          <note><rest/><duration>2</duration><staff>1</staff></note>
+          <note><pitch><step>C</step><octave>5</octave></pitch><duration>2</duration><staff>1</staff></note>
+          <note><chord/><pitch><step>E</step><octave>4</octave></pitch><duration>2</duration><staff>1</staff></note>
+          <note><chord/><pitch><step>G</step><octave>4</octave></pitch><duration>2</duration><staff>1</staff></note>
+          <note><chord/><pitch><step>B</step><octave>4</octave></pitch><duration>2</duration><staff>1</staff></note>
+          <backup><duration>4</duration></backup>
+          <note><pitch><step>C</step><octave>3</octave></pitch><duration>2</duration><staff>2</staff></note>
+          <note><pitch><step>C</step><octave>3</octave></pitch><duration>2</duration><tie type="stop"/><staff>2</staff></note>
+        </measure>
+      </part>
+    </score-partwise>
+  `
+
+  // When no assigned fingers exist, keep original XML intact
+  const xmlWithOrig = xml.replace('<staff>1</staff>', '<staff>1</staff><notations><technical><fingering placement="above">4</fingering></technical></notations>')
+  assert.equal(rewriteMusicXmlWithNoteLabels(xmlWithOrig, 'finger-hint', { sessionNotes: [] }), xmlWithOrig)
+
+  // Beat 2 at 120 BPM = 500_000 us
+  const out = rewriteMusicXmlWithNoteLabels(xml, 'finger-hint', {
+    sessionNotes: [
+      { start: 500_000, noteId: 72, hand: 'right', finger: 5 }, // C5
+      { start: 500_000, noteId: 71, hand: 'right', finger: 4 }, // B4
+      { start: 500_000, noteId: 67, hand: 'right', finger: 2 }, // G4
+      { start: 500_000, noteId: 64, hand: 'right', finger: 1 }, // E4
+      { start: 0, noteId: 48, hand: 'left', finger: 5 }, // C3
+    ],
+  })
+
+  // All 4 right-hand fingers injected above (not capped at 3)
+  assert.match(out, /<step>C<\/step><octave>5<\/octave><\/pitch><duration>2<\/duration><staff>1<\/staff><notations><technical><fingering placement="above">5<\/fingering>/)
+  assert.match(out, /<step>B<\/step><octave>4<\/octave><\/pitch><duration>2<\/duration><staff>1<\/staff><notations><technical><fingering placement="above">4<\/fingering>/)
+  assert.match(out, /<step>G<\/step><octave>4<\/octave><\/pitch><duration>2<\/duration><staff>1<\/staff><notations><technical><fingering placement="above">2<\/fingering>/)
+  assert.match(out, /<step>E<\/step><octave>4<\/octave><\/pitch><duration>2<\/duration><staff>1<\/staff><notations><technical><fingering placement="above">1<\/fingering>/)
+  // Left-hand note injected below; tie-stop skipped
+  assert.match(out, /<step>C<\/step><octave>3<\/octave><\/pitch><duration>2<\/duration><staff>2<\/staff><notations><technical><fingering placement="below">5<\/fingering>/)
+  assert.match(out, /<tie type="stop"\/><staff>2<\/staff><\/note>/)
+
+  // visibleFingers filter excludes unlisted fingers
+  const filtered = rewriteMusicXmlWithNoteLabels(xml, 'finger-hint', {
+    sessionNotes: [
+      { start: 500_000, noteId: 72, hand: 'right', finger: 5 },
+      { start: 500_000, noteId: 64, hand: 'right', finger: 1 },
+    ],
+    visibleFingers: [1],
+  })
+  assert.match(filtered, /<fingering placement="above">1<\/fingering>/)
+  assert.doesNotMatch(filtered, /<fingering placement="above">5<\/fingering>/)
+})

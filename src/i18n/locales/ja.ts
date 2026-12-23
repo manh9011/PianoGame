@@ -725,6 +725,7 @@ export const ja = {
       english: "英語（C, D, E）",
       solfege: "階名（Do, Re, Mi）",
       scaleNumber: "数字譜（1, 2, 3）",
+      fingerHint: "運指番号（1〜5）",
     },
     sheetMusicZoomDescription: "読みやすいように楽譜の表示サイズを調整します。",
     sheetMusicOnly: "楽譜のみ表示モード",

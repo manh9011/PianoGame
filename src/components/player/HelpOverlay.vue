@@ -40,14 +40,15 @@ const topHints: HintDefinition[] = [
   { key: 'speed-down', anchor: 'speed-down', labelKey: 'play.speedDown', shortcutCategory: 'songNavigation', shortcutAction: 'speedDown', group: 'main', row: 3 },
   { key: 'speed-up', anchor: 'speed-up', labelKey: 'play.speedUp', shortcutCategory: 'songNavigation', shortcutAction: 'speedUp', group: 'main', row: 3 },
   { key: 'settings', anchor: 'settings', labelKey: 'common.settings', group: 'right', row: 0 },
-  { key: 'metronome', anchor: 'metronome', labelKey: 'play.metronome', group: 'right', row: 1 },
-  { key: 'track-config', anchor: 'track-config', labelKey: 'play.trackConfig', group: 'right', row: 2 },
-  { key: 'keyboard-range', anchor: 'keyboard-range', labelKey: 'play.keyboardRange', group: 'right', row: 3 },
-  { key: 'finger-hints', anchor: 'finger-hints', labelKey: 'play.fingerHints', shortcutCategory: 'playControls', shortcutAction: 'toggleFingerHintEditingMode', group: 'right', row: 4 },
-  { key: 'bookmarks', anchor: 'bookmarks', labelKey: 'play.bookmarks', shortcutCategory: 'playControls', shortcutAction: 'toggleBookmarkEditingMode', group: 'right', row: 5 },
-  { key: 'note-labels', anchor: 'note-labels', labelKey: 'play.noteLabels', group: 'right', row: 6 },
-  { key: 'looping', anchor: 'looping', labelKey: 'play.loop', shortcutCategory: 'playControls', shortcutAction: 'toggleLoopEditingMode', group: 'right', row: 7 },
-  { key: 'fullscreen', anchor: 'fullscreen', labelKey: 'play.fullscreen', shortcutCategory: 'advanced', shortcutAction: 'toggleFullScreen', group: 'right', row: 8 },
+  { key: 'sheet-music', anchor: 'sheet-music', labelKey: 'settings.sheetMusic', shortcutCategory: 'playControls', shortcutAction: 'toggleSheetMusic', group: 'right', row: 1 },
+  { key: 'metronome', anchor: 'metronome', labelKey: 'play.metronome', group: 'right', row: 2 },
+  { key: 'track-config', anchor: 'track-config', labelKey: 'play.trackConfig', group: 'right', row: 3 },
+  { key: 'keyboard-range', anchor: 'keyboard-range', labelKey: 'play.keyboardRange', group: 'right', row: 4 },
+  { key: 'finger-hints', anchor: 'finger-hints', labelKey: 'play.fingerHints', shortcutCategory: 'playControls', shortcutAction: 'toggleFingerHintEditingMode', group: 'right', row: 5 },
+  { key: 'bookmarks', anchor: 'bookmarks', labelKey: 'play.bookmarks', shortcutCategory: 'playControls', shortcutAction: 'toggleBookmarkEditingMode', group: 'right', row: 6 },
+  { key: 'note-labels', anchor: 'note-labels', labelKey: 'play.noteLabels', group: 'right', row: 7 },
+  { key: 'looping', anchor: 'looping', labelKey: 'play.loop', shortcutCategory: 'playControls', shortcutAction: 'toggleLoopEditingMode', group: 'right', row: 8 },
+  { key: 'fullscreen', anchor: 'fullscreen', labelKey: 'play.fullscreen', shortcutCategory: 'advanced', shortcutAction: 'toggleFullScreen', group: 'right', row: 9 },
 ]
 
 const placements = ref<Record<string, HintPlacement>>({})

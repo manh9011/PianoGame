@@ -34,7 +34,7 @@ export type KeyIndicatorShape = 'circle' | 'square'
 export type FingerBadgeShape = 'auto' | 'circle' | 'square'
 export type KeyOpacityPreviewMode = 'distance' | 'arpeggio'
 export type FloatingControllerLayout = 'grid' | 'horizontal'
-export type SheetMusicNoteLabelMode = 'auto' | 'english' | 'solfege' | 'scale-number'
+export type SheetMusicNoteLabelMode = 'auto' | 'english' | 'solfege' | 'scale-number' | 'finger-hint'
 
 export interface UserSettings {
   locale: SupportedLocale
