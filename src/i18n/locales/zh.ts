@@ -721,7 +721,7 @@ export const zh = {
     sheetMusicNoteLabels: "在乐谱上显示音名",
     sheetMusicNoteLabelMode: "音名格式",
     sheetMusicNoteLabelModes: {
-      auto: "自动（自定义）",
+      auto: "与音符标签一致",
       english: "英文（C, D, E）",
       solfege: "唱名（Do, Re, Mi）",
       scaleNumber: "简谱数字（1, 2, 3）",

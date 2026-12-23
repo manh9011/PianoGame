@@ -721,7 +721,7 @@ export const sl = {
     sheetMusicNoteLabels: "Imena not na notnem zapisu",
     sheetMusicNoteLabelMode: "Slog imen not",
     sheetMusicNoteLabelModes: {
-      auto: "Samodejno (po meri)",
+      auto: "Enako kot oznake not",
       english: "Angleško (C, D, E)",
       solfege: "Solfeggio (Do, Re, Mi)",
       scaleNumber: "Lestvica (1, 2, 3)",

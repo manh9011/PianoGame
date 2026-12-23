@@ -721,7 +721,7 @@ export const vi = {
     sheetMusicNoteLabels: "Hiển thị tên nốt trên bản nhạc",
     sheetMusicNoteLabelMode: "Kiểu tên nốt",
     sheetMusicNoteLabelModes: {
-      auto: "Tự động (tùy chỉnh)",
+      auto: "Như nhãn nốt",
       english: "Tiếng Anh (C, D, E)",
       solfege: "Xướng âm (Do, Re, Mi)",
       scaleNumber: "Số bậc (1, 2, 3)",

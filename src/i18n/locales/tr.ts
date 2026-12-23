@@ -720,7 +720,7 @@ export const tr = {
     sheetMusicNoteLabels: "Nota kağıdında nota adları",
     sheetMusicNoteLabelMode: "Nota adı stili",
     sheetMusicNoteLabelModes: {
-      auto: "Otomatik (özel)",
+      auto: "Nota etiketleriyle aynı",
       english: "İngilizce (C, D, E)",
       solfege: "Solfej (Do, Re, Mi)",
       scaleNumber: "Gam (1, 2, 3)",

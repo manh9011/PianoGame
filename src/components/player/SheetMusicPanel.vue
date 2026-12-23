@@ -8,7 +8,7 @@ import { normalizeWheelDeltaY } from '../../modules/render/pianoRollLayout'
 import { base64ToBuffer, loadSongCompressedMusicXmlData, loadSongMidiData, loadSongMusicXmlData } from '../../modules/library/songLibrary'
 import { generateSheetMusic } from '../../modules/sheet/sheetMusicClient'
 import { decompressMxlBase64 } from '../../modules/musicxml/musicXmlLyrics'
-import { rewriteMusicXmlWithNoteLabels } from '../../modules/sheet/sheetNoteLabels'
+import { isEffectiveFingerHintMode, rewriteMusicXmlWithNoteLabels } from '../../modules/sheet/sheetNoteLabels'
 import { loadVerovio } from '../../modules/sheet/verovioLoader'
 import { getSheetTrackIds, getSheetTrackSelectionKey } from '../../modules/game/trackProperties'
 import { SheetMusicError, toSheetMusicError } from '../../modules/sheet/sheetTypes'
@@ -510,7 +510,7 @@ function stopPlaybackLoop() {
 
 function verovioOptions() {
   const showLabels = settings.showSheetMusicNoteLabels
-  const isFingerMode = showLabels && settings.sheetMusicNoteLabelMode === 'finger-hint'
+  const isFingerMode = showLabels && isEffectiveFingerHintMode(settings.sheetMusicNoteLabelMode, settings.noteLabelMode)
   return {
     pageHeight: 800,
     pageWidth: 60000,
@@ -585,6 +585,7 @@ async function renderArtifact(nextArtifact: SheetMusicArtifact, token: number) {
     }
     if (xml) {
       const labeledXml = rewriteMusicXmlWithNoteLabels(xml, settings.sheetMusicNoteLabelMode, {
+        noteLabelMode: settings.noteLabelMode,
         customNamesEnabled: settings.customNoteNamesEnabled,
         customNamesText: settings.customNoteNamesText,
         sessionNotes: player.session?.notes,
@@ -681,6 +682,7 @@ watch(
   () => [
     settings.showSheetMusicNoteLabels,
     settings.sheetMusicNoteLabelMode,
+    settings.noteLabelMode,
     settings.customNoteNamesEnabled,
     settings.customNoteNamesText,
   ],
@@ -694,7 +696,7 @@ watch(
   () => [player.session?.fingeringVersion, settings.visibleFingers.join(',')],
   () => {
     if (!loadedArtifact || loading.value || hasError.value) return
-    if (!settings.showSheetMusicNoteLabels || settings.sheetMusicNoteLabelMode !== 'finger-hint') return
+    if (!settings.showSheetMusicNoteLabels || !isEffectiveFingerHintMode(settings.sheetMusicNoteLabelMode, settings.noteLabelMode)) return
     void renderArtifact(loadedArtifact, ++requestToken)
   },
 )

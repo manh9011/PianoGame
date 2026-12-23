@@ -721,7 +721,7 @@ export const pl = {
     sheetMusicNoteLabels: "Nazwy nut na pięciolinii",
     sheetMusicNoteLabelMode: "Styl nazw nut",
     sheetMusicNoteLabelModes: {
-      auto: "Auto (własne)",
+      auto: "Jak etykiety nut",
       english: "Angielski (C, D, E)",
       solfege: "Solfeż (Do, Re, Mi)",
       scaleNumber: "Stopnie (1, 2, 3)",

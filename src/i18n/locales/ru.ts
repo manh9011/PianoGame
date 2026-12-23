@@ -721,7 +721,7 @@ export const ru = {
     sheetMusicNoteLabels: "Названия нот на нотном стане",
     sheetMusicNoteLabelMode: "Стиль названий нот",
     sheetMusicNoteLabelModes: {
-      auto: "Авто (свои)",
+      auto: "Как подписи нот",
       english: "Английский (C, D, E)",
       solfege: "Сольфеджио (Do, Re, Mi)",
       scaleNumber: "Ступени (1, 2, 3)",

@@ -721,7 +721,7 @@ export const nl = {
     sheetMusicNoteLabels: "Nootnamen op de bladmuziek",
     sheetMusicNoteLabelMode: "Stijl van nootnamen",
     sheetMusicNoteLabelModes: {
-      auto: "Auto (aangepast)",
+      auto: "Zelfde als nootlabels",
       english: "Engels (C, D, E)",
       solfege: "Solfege (Do, Re, Mi)",
       scaleNumber: "Toonladder (1, 2, 3)",

@@ -721,7 +721,7 @@ export const ca = {
     sheetMusicNoteLabels: "Noms de notes a la partitura",
     sheetMusicNoteLabelMode: "Estil de noms de notes",
     sheetMusicNoteLabelModes: {
-      auto: "Auto (personalitzat)",
+      auto: "Igual que les etiquetes de notes",
       english: "Anglès (C, D, E)",
       solfege: "Solfeig (Do, Re, Mi)",
       scaleNumber: "Números d'escala (1, 2, 3)",

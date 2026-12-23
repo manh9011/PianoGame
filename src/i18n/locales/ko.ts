@@ -721,7 +721,7 @@ export const ko = {
     sheetMusicNoteLabels: "악보에 음이름 표시",
     sheetMusicNoteLabelMode: "음이름 형식",
     sheetMusicNoteLabelModes: {
-      auto: "자동 (사용자 지정)",
+      auto: "노트 라벨과 동일",
       english: "영어 (C, D, E)",
       solfege: "계이름 (Do, Re, Mi)",
       scaleNumber: "숫자 (1, 2, 3)",

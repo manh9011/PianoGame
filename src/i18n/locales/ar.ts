@@ -721,7 +721,7 @@ export const ar = {
     sheetMusicNoteLabels: "أسماء النوتات على النوتة الموسيقية",
     sheetMusicNoteLabelMode: "نمط أسماء النوتات",
     sheetMusicNoteLabelModes: {
-      auto: "تلقائي (مخصص)",
+      auto: "مثل تسميات النوتات",
       english: "الإنجليزية (C, D, E)",
       solfege: "صولفيج (Do, Re, Mi)",
       scaleNumber: "أرقام السلم (1, 2, 3)",

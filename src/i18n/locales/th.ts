@@ -721,7 +721,7 @@ export const th = {
     sheetMusicNoteLabels: "แสดงชื่อโน้ตบนโน้ตเพลง",
     sheetMusicNoteLabelMode: "รูปแบบชื่อโน้ต",
     sheetMusicNoteLabelModes: {
-      auto: "อัตโนมัติ (กำหนดเอง)",
+      auto: "เหมือนป้ายชื่อโน้ต",
       english: "อังกฤษ (C, D, E)",
       solfege: "ซอลเฟจ (Do, Re, Mi)",
       scaleNumber: "ตัวเลขสเกล (1, 2, 3)",

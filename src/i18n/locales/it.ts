@@ -721,7 +721,7 @@ export const it = {
     sheetMusicNoteLabels: "Nomi delle note sullo spartito",
     sheetMusicNoteLabelMode: "Stile etichette note",
     sheetMusicNoteLabelModes: {
-      auto: "Auto (personalizzato)",
+      auto: "Come le etichette delle note",
       english: "Inglese (C, D, E)",
       solfege: "Solfeggio (Do, Re, Mi)",
       scaleNumber: "Scala (1, 2, 3)",

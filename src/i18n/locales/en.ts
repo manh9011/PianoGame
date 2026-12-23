@@ -714,7 +714,7 @@ export const en = {
     sheetMusicNoteLabels: "Sheet music note labels",
     sheetMusicNoteLabelMode: "Note label style",
     sheetMusicNoteLabelModes: {
-      auto: "Auto (Custom)",
+      auto: "Same as note labels",
       english: "English (C, D, E)",
       solfege: "Solfege (Do, Re, Mi)",
       scaleNumber: "Scale (1, 2, 3)",

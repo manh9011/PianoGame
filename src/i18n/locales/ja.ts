@@ -721,7 +721,7 @@ export const ja = {
     sheetMusicNoteLabels: "楽譜に音名を表示",
     sheetMusicNoteLabelMode: "音名の形式",
     sheetMusicNoteLabelModes: {
-      auto: "自動（カスタム）",
+      auto: "音符ラベルと同じ",
       english: "英語（C, D, E）",
       solfege: "階名（Do, Re, Mi）",
       scaleNumber: "数字譜（1, 2, 3）",

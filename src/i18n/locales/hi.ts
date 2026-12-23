@@ -721,7 +721,7 @@ export const hi = {
     sheetMusicNoteLabels: "शीट म्यूज़िक पर स्वर नाम",
     sheetMusicNoteLabelMode: "स्वर नाम शैली",
     sheetMusicNoteLabelModes: {
-      auto: "ऑटो (कस्टम)",
+      auto: "नोट लेबल के समान",
       english: "अंग्रेज़ी (C, D, E)",
       solfege: "सोल्फेज (Do, Re, Mi)",
       scaleNumber: "स्केल संख्या (1, 2, 3)",

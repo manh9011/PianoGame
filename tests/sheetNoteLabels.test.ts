@@ -2,6 +2,7 @@ import test from 'node:test'
 import assert from 'node:assert/strict'
 import {
   formatMusicXmlPitchLabel,
+  isEffectiveFingerHintMode,
   rewriteMusicXmlWithNoteLabels,
 } from '../src/modules/sheet/sheetNoteLabels'
 
@@ -153,4 +154,50 @@ test('rewriteMusicXmlWithNoteLabels supports finger-hint mode with session notes
   })
   assert.match(filtered, /<fingering placement="above">1<\/fingering>/)
   assert.doesNotMatch(filtered, /<fingering placement="above">5<\/fingering>/)
+})
+
+test('auto sheet label mode mirrors noteLabelMode including octaves, virtual-piano, solfege, scale-number, simple, simple-all, and finger-hint', () => {
+  assert.equal(isEffectiveFingerHintMode('auto', 'finger-hint'), true)
+  assert.equal(isEffectiveFingerHintMode('auto', 'english'), false)
+  assert.equal(isEffectiveFingerHintMode('finger-hint', 'english'), true)
+
+  assert.equal(formatMusicXmlPitchLabel('C', 0, 4, 'auto', { noteLabelMode: 'octaves' }), 'C4')
+  assert.equal(formatMusicXmlPitchLabel('D', 0, 4, 'auto', { noteLabelMode: 'octaves' }), '')
+
+  assert.equal(formatMusicXmlPitchLabel('C', 0, 4, 'auto', { noteLabelMode: 'virtual-piano' }), 'a')
+  assert.equal(formatMusicXmlPitchLabel('C', 1, 4, 'auto', { noteLabelMode: 'virtual-piano' }), 'w')
+  assert.equal(formatMusicXmlPitchLabel('C', 0, 2, 'auto', { noteLabelMode: 'virtual-piano' }), '')
+
+  assert.equal(formatMusicXmlPitchLabel('G', -1, 4, 'auto', { noteLabelMode: 'fixed-do' }), 'Sol♭')
+  assert.equal(formatMusicXmlPitchLabel('G', 0, 4, 'auto', { noteLabelMode: 'movable-do' }), 'So')
+  assert.equal(formatMusicXmlPitchLabel('G', 1, 4, 'auto', { noteLabelMode: 'movable-do' }), '')
+  assert.equal(formatMusicXmlPitchLabel('B', 0, 4, 'auto', { noteLabelMode: 'scale-number' }), '7')
+  assert.equal(formatMusicXmlPitchLabel('B', -1, 4, 'auto', { noteLabelMode: 'scale-number' }), '')
+
+  const custom7 = { noteLabelMode: 'simple' as const, customNamesEnabled: true, customNamesText: '도,레,미,파,솔,라,시' }
+  assert.equal(formatMusicXmlPitchLabel('F', 0, 4, 'auto', custom7), '파')
+  assert.equal(formatMusicXmlPitchLabel('F', 1, 4, 'auto', custom7), '')
+
+  const custom7All = { noteLabelMode: 'simple-all' as const, customNamesEnabled: true, customNamesText: '도,레,미,파,솔,라,시' }
+  assert.equal(formatMusicXmlPitchLabel('F', 1, 4, 'auto', custom7All), '파♯')
+
+  const custom12Simple = { noteLabelMode: 'simple' as const, customNamesEnabled: true, customNamesText: 'N0,N1,N2,N3,N4,N5,N6,N7,N8,N9,N10,N11' }
+  assert.equal(formatMusicXmlPitchLabel('C', 0, 4, 'auto', custom12Simple), 'N0')
+  assert.equal(formatMusicXmlPitchLabel('C', 1, 4, 'auto', custom12Simple), '')
+
+  const xml = `
+    <score-partwise>
+      <part id="P1">
+        <measure number="1">
+          <attributes><divisions>1</divisions></attributes>
+          <note><pitch><step>C</step><octave>4</octave></pitch><duration>1</duration></note>
+        </measure>
+      </part>
+    </score-partwise>
+  `
+  const autoFingerOut = rewriteMusicXmlWithNoteLabels(xml, 'auto', {
+    noteLabelMode: 'finger-hint',
+    sessionNotes: [{ start: 0, noteId: 60, hand: 'right', finger: 2 }],
+  })
+  assert.match(autoFingerOut, /<fingering placement="above">2<\/fingering>/)
 })
