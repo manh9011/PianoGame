@@ -1,12 +1,14 @@
 <script setup lang="ts">
+import { computed, ref, watch } from 'vue'
 import { useI18n } from 'vue-i18n'
+import { toProxiedScoreImageUrl } from '../../modules/scoreLibrary/scoreLibraryApi'
 import type { ScoreLibraryItem } from '../../types/scoreLibrary'
 
 interface Props {
   score: ScoreLibraryItem
 }
 
-defineProps<Props>()
+const props = defineProps<Props>()
 
 const { t } = useI18n()
 
@@ -18,11 +20,24 @@ const PLACEHOLDER_SVG = 'data:image/svg+xml,' + encodeURIComponent(
   '<svg xmlns="http://www.w3.org/2000/svg" width="300" height="400" fill="%23333"><rect width="300" height="400" fill="%23333"/><text x="150" y="200" text-anchor="middle" fill="%23666" font-size="18" font-family="sans-serif">No Image</text></svg>'
 )
 
-function onImgError(e: Event) {
-  const img = e.target as HTMLImageElement
-  if (img.src !== PLACEHOLDER_SVG) {
-    img.src = PLACEHOLDER_SVG
+const imgStage = ref<'direct' | 'proxy' | 'placeholder'>('direct')
+
+watch(() => props.score.image, () => {
+  imgStage.value = 'direct'
+})
+
+const imgSrc = computed(() => {
+  if (imgStage.value === 'placeholder') return PLACEHOLDER_SVG
+  if (imgStage.value === 'proxy') return toProxiedScoreImageUrl(props.score.image) ?? PLACEHOLDER_SVG
+  return props.score.image || PLACEHOLDER_SVG
+})
+
+function onImgError() {
+  if (imgStage.value === 'direct' && toProxiedScoreImageUrl(props.score.image)) {
+    imgStage.value = 'proxy'
+    return
   }
+  imgStage.value = 'placeholder'
 }
 </script>
 
@@ -33,10 +48,11 @@ function onImgError(e: Event) {
   >
     <div class="sc-card-img-wrap">
       <img
-        :src="score.image"
+        :src="imgSrc"
         :alt="score.title"
         class="sc-card-img"
         loading="lazy"
+        referrerpolicy="no-referrer"
         @error="onImgError"
       />
     </div>

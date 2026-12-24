@@ -5,6 +5,7 @@ import BaseDialog from '../ui/BaseDialog.vue'
 import BaseButton from '../ui/BaseButton.vue'
 import ScoreMidiPlayer from './ScoreMidiPlayer.vue'
 import { formatDateTime } from '../../i18n/formatters'
+import { toProxiedScoreImageUrl } from '../../modules/scoreLibrary/scoreLibraryApi'
 import type { ScoreLibraryItem } from '../../types/scoreLibrary'
 import type { SupportedLocale } from '../../i18n'
 
@@ -46,6 +47,32 @@ const emit = defineEmits<{
 
 const midiPlayerRef = ref<InstanceType<typeof ScoreMidiPlayer> | null>(null)
 const copiedLabel = ref<string | null>(null)
+
+const PLACEHOLDER_SVG = 'data:image/svg+xml,' + encodeURIComponent(
+  '<svg xmlns="http://www.w3.org/2000/svg" width="300" height="400" fill="%23333"><rect width="300" height="400" fill="%23333"/><text x="150" y="200" text-anchor="middle" fill="%23666" font-size="18" font-family="sans-serif">No Image</text></svg>'
+)
+
+const imgStage = ref<'direct' | 'proxy' | 'placeholder'>('direct')
+
+watch(() => props.score?.image, () => {
+  imgStage.value = 'direct'
+})
+
+const imgSrc = computed(() => {
+  const raw = props.score?.image ?? ''
+  if (imgStage.value === 'placeholder') return PLACEHOLDER_SVG
+  if (imgStage.value === 'proxy') return toProxiedScoreImageUrl(raw) ?? PLACEHOLDER_SVG
+  return raw || PLACEHOLDER_SVG
+})
+
+function onImgError() {
+  const raw = props.score?.image ?? ''
+  if (imgStage.value === 'direct' && toProxiedScoreImageUrl(raw)) {
+    imgStage.value = 'proxy'
+    return
+  }
+  imgStage.value = 'placeholder'
+}
 
 function onClose() {
   midiPlayerRef.value?.stopPlayback()
@@ -95,7 +122,7 @@ onBeforeUnmount(() => {
     </div>
     <div v-else-if="score" class="sd-body">
       <div class="sd-left">
-        <img :src="score.image" :alt="score.title" class="sd-image" />
+        <img :src="imgSrc" :alt="score.title" class="sd-image" referrerpolicy="no-referrer" @error="onImgError" />
       </div>
       <div class="sd-right">
         <div class="sd-meta">

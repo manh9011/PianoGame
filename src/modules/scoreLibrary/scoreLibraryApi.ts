@@ -1,4 +1,20 @@
 const BASE_URL = 'https://scorelibrary.manh9011.qzz.io'
+const SCORE_IMAGE_PROXY_BASE = 'https://proxy.manh9011.workers.dev'
+
+export function toProxiedScoreImageUrl(url: string): string | null {
+  if (!url) return null
+  try {
+    const parsed = new URL(url)
+    if (parsed.protocol !== 'http:' && parsed.protocol !== 'https:') return null
+    const host = parsed.hostname.toLowerCase()
+    if (host === 'musescore.com' || host.endsWith('.musescore.com')) {
+      return `${SCORE_IMAGE_PROXY_BASE}/${parsed.hostname}${parsed.pathname}${parsed.search}`
+    }
+    return null
+  } catch {
+    return null
+  }
+}
 
 import type {
   ScoreListResponse,
