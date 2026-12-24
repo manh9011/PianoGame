@@ -37,6 +37,8 @@ interface SentTargetNote {
 }
 
 const DEFAULT_SYNTH_MASTER_VOLUME = 0.72
+const AUTO_OUTPUT_ECHO_WINDOW_MS = 250
+const CROSS_PORT_ECHO_WINDOW_MS = 180
 const MELODIC_MIDI_CHANNELS = [0, 1, 2, 3, 4, 5, 6, 7, 8, 10, 11, 12, 13, 14, 15] as const
 
 export function getMelodicMidiChannel(trackIndex: number): number {
@@ -91,6 +93,8 @@ export class AutoNotePlayer {
   private midiTargets: ActiveMidiTargetState[] = []
   private targetManualVoices = new Map<string, SentTargetNote[]>()
   private targetActiveNotes = new Map<string, SentTargetNote[]>()
+  private recentAutoMidiOn = new Map<number, Array<{ velocity: number; sentAtMs: number; targetName: string }>>()
+  private suppressedAutoEchoCount = new Map<number, number>()
   private metronomeTimers = new Set<ReturnType<typeof setTimeout>>()
   private sessionState: {
     session: PlaySession
@@ -116,6 +120,8 @@ export class AutoNotePlayer {
     for (const voiceId of [...this.manualVoices.keys()]) this.noteOffVoice(voiceId)
     for (const voiceId of [...this.targetManualVoices.keys()]) this.noteOffVoiceExternal(voiceId)
     this.clearKeyLights()
+    this.recentAutoMidiOn.clear()
+    this.suppressedAutoEchoCount.clear()
 
     if (options?.routing) {
       const routing = options.routing
@@ -381,6 +387,7 @@ export class AutoNotePlayer {
   private shouldAutoPlayNote(session: PlaySession, trackLookup: Map<number, TrackProperties>, note: SessionNote): boolean {
     const track = trackLookup.get(note.trackId)
     if (!track || track.mode === 'notPlayed' || track.mode === 'playedButHidden' || getEffectiveTrackVolume(track) <= 0) return false
+    if (track.mode === 'youPlay' && !isTrackVisible(track)) return true
     if (session.mode === 'listen') return true
     if (track.mode === 'playedAutomatically') return true
     if (track.mode === 'youPlay' && !isNoteInKeyboardRange(note, session)) return true
@@ -401,7 +408,7 @@ export class AutoNotePlayer {
     const shouldKeyLight = this.zeroVolumeKeyLights
       ? (note: SessionNote) => {
           const track = trackLookup.get(note.trackId)
-          if (!track || track.mode !== 'youPlay') return false
+          if (!track || track.mode !== 'youPlay' || !isTrackVisible(track)) return false
           if (!isNoteInKeyboardRange(note, session)) return false
           if (session.mode === 'listen') return false
           // both-hands mode: guide both hands
@@ -415,7 +422,7 @@ export class AutoNotePlayer {
       session.mode,
       session.handSelection,
       session.keyboardRange ? `${session.keyboardRange.lowNote}:${session.keyboardRange.highNote}` : '',
-      session.tracks.map(track => `${track.trackId}:${track.mode}:${getEffectiveTrackVolume(track)}`).join('|'),
+      session.tracks.map(track => `${track.trackId}:${track.mode}:${isTrackVisible(track) ? 1 : 0}:${getEffectiveTrackVolume(track)}`).join('|'),
     ].join('|')
     let state = this.sessionState
     if (!state || state.session !== session || state.notes !== session.notes || state.key !== autoKey || state.lastUs > session.currentUs) {
@@ -500,12 +507,68 @@ export class AutoNotePlayer {
   private _keyLightNoteIds = new Set<number>()
   private lightPitchSentAtMs = new Map<number, number>()
 
+  private recordExternalAutoNoteOn(targetName: string, noteId: number, velocity: number, nowMs = performance.now()) {
+    const entries = (this.recentAutoMidiOn.get(noteId) ?? []).filter(entry => nowMs - entry.sentAtMs <= AUTO_OUTPUT_ECHO_WINDOW_MS)
+    entries.push({ velocity, sentAtMs: nowMs, targetName })
+    this.recentAutoMidiOn.set(noteId, entries)
+  }
+
   /** Nhận diện note-on do đàn echo lại tín hiệu đèn hướng dẫn (velocity=1, mới gửi gần đây)
    * để không tính nhầm thành phím người chơi bấm. */
   isKeyLightEcho(note: number, velocity: number, nowMs = performance.now()): boolean {
     if (velocity > 1) return false
     const sentAtMs = this.lightPitchSentAtMs.get(note)
     return sentAtMs !== undefined && nowMs - sentAtMs < 300 && this._keyLightNoteIds.has(note)
+  }
+
+  /** Nhận diện và tiêu thụ cặp note-on/note-off echo từ cổng MIDI output (bao gồm cả đèn hướng dẫn
+   * lẫn nốt tự phát của track ẩn) để tránh vòng lặp MIDI làm sáng nhầm phím trên đàn ảo. */
+  consumeExternalOutputEcho(
+    noteId: number,
+    velocity: number,
+    on: boolean,
+    deviceName?: string,
+    nowMs = performance.now(),
+  ): boolean {
+    if (on) {
+      if (this.isKeyLightEcho(noteId, velocity, nowMs)) {
+        this.suppressedAutoEchoCount.set(noteId, (this.suppressedAutoEchoCount.get(noteId) ?? 0) + 1)
+        return true
+      }
+      const entries = this.recentAutoMidiOn.get(noteId)
+      if (!entries?.length) return false
+      const fresh = entries.filter(entry => nowMs - entry.sentAtMs <= AUTO_OUTPUT_ECHO_WINDOW_MS)
+      if (!fresh.length) {
+        this.recentAutoMidiOn.delete(noteId)
+        return false
+      }
+      let matchIndex = -1
+      if (deviceName) {
+        matchIndex = fresh.findIndex(entry => entry.velocity === velocity && entry.targetName === deviceName)
+      }
+      if (matchIndex < 0) {
+        matchIndex = fresh.findIndex(entry =>
+          entry.velocity === velocity && nowMs - entry.sentAtMs <= CROSS_PORT_ECHO_WINDOW_MS,
+        )
+      }
+      if (matchIndex < 0) {
+        this.recentAutoMidiOn.set(noteId, fresh)
+        return false
+      }
+      fresh.splice(matchIndex, 1)
+      if (fresh.length) this.recentAutoMidiOn.set(noteId, fresh)
+      else this.recentAutoMidiOn.delete(noteId)
+      this.suppressedAutoEchoCount.set(noteId, (this.suppressedAutoEchoCount.get(noteId) ?? 0) + 1)
+      return true
+    }
+
+    const count = this.suppressedAutoEchoCount.get(noteId) ?? 0
+    if (count > 0) {
+      if (count <= 1) this.suppressedAutoEchoCount.delete(noteId)
+      else this.suppressedAutoEchoCount.set(noteId, count - 1)
+      return true
+    }
+    return false
   }
 
   pauseForMelodyWait(session: PlaySession, waitUs: number) {
@@ -553,6 +616,8 @@ export class AutoNotePlayer {
     this.active.clear()
     this.activeByPitch.clear()
     this.targetActiveNotes.clear()
+    this.recentAutoMidiOn.clear()
+    this.suppressedAutoEchoCount.clear()
     for (const voiceId of [...this.manualVoices.keys()]) this.noteOffVoice(voiceId)
     this.manualVoices.clear()
     for (const voiceId of [...this.targetManualVoices.keys()]) this.noteOffVoiceExternal(voiceId)
@@ -583,7 +648,10 @@ export class AutoNotePlayer {
    * nên cần chủ động gửi guide light cho chord đang chờ. */
   sendKeyLightsForNotes(notes: SessionNote[]) {
     if (!this.zeroVolumeKeyLights) return
-    for (const note of notes) this.syncKeyLight(note, true)
+    for (const note of notes) {
+      if (this.currentSession && !this.isTrackVisibleInSession(this.currentSession, note.trackId)) continue
+      this.syncKeyLight(note, true)
+    }
   }
 
   /** Tắt key light cho danh sách nốt cho trước (gọi khi player đã bấm xong chord). */
@@ -747,6 +815,7 @@ export class AutoNotePlayer {
         }
         const velocity = Math.max(1, Math.min(127, Math.round(baseVelocity * combinedScale)))
         sendNote(this.midiAccess, target.id, note.noteId, velocity, true, targetChannel)
+        this.recordExternalAutoNoteOn(target.name, note.noteId, velocity)
         sent.push({ targetId: target.id, noteId: note.noteId, channel: targetChannel })
       }
       if (sent.length > 0) {
@@ -772,6 +841,8 @@ export class AutoNotePlayer {
       ? baseVelocity
       : Math.max(1, Math.min(127, Math.round(baseVelocity * combinedScale)))
     sendNote(this.midiAccess, this.midiOutputId, note.noteId, velocity, true, channel)
+    const targetName = this.midiAccess?.outputs.get(this.midiOutputId)?.name || this.midiOutputId
+    this.recordExternalAutoNoteOn(targetName, note.noteId, velocity)
   }
 
   private noteOff(note: SessionNote) {

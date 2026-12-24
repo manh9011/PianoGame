@@ -1,5 +1,6 @@
 import type { LabelMode, SheetMusicNoteLabelMode } from '../../types/settings'
 import { getNoteLabel, parseCustomNoteNames } from '../render/pianoLabels'
+import { stripIllegalXmlChars } from './xmlSanitize'
 
 export interface SheetNoteFingerInput {
   start: number
@@ -48,7 +49,7 @@ function accidentalGlyphForAlter(alter: number): string {
 }
 
 function escapeXml(text: string): string {
-  return text
+  return stripIllegalXmlChars(text)
     .replace(/&/g, '&amp;')
     .replace(/</g, '&lt;')
     .replace(/>/g, '&gt;')
@@ -184,7 +185,14 @@ function injectFingering(noteXml: string, label: string, placement: 'above' | 'b
     return noteXml.replace(/<\/technical>/i, `${fingeringTag}</technical>`)
   }
   if (/<\/notations>/i.test(noteXml)) {
-    return noteXml.replace(/<\/notations>/i, `<technical>${fingeringTag}</technical></notations>`)
+    const technicalBlock = `<technical>${fingeringTag}</technical>`
+    if (/<(articulations|dynamics|fermata|arpeggiate)\b/i.test(noteXml)) {
+      return noteXml.replace(/<notations\b([^>]*)>([\s\S]*?)<\/notations>/i, (_full, attrs: string, body: string) => {
+        const updatedBody = body.replace(/<(articulations|dynamics|fermata|arpeggiate)\b/i, `${technicalBlock}<$1`)
+        return `<notations${attrs}>${updatedBody}</notations>`
+      })
+    }
+    return noteXml.replace(/<\/notations>/i, `${technicalBlock}</notations>`)
   }
 
   const notationsBlock = `<notations><technical>${fingeringTag}</technical></notations>`
@@ -397,15 +405,16 @@ export function rewriteMusicXmlWithNoteLabels(
   mode: SheetMusicNoteLabelMode,
   options: FormatSheetNoteLabelOptions = {},
 ): string {
-  if (!musicXml) return musicXml
+  const sanitized = stripIllegalXmlChars(musicXml)
+  if (!sanitized) return sanitized
   const useFingerHints = isEffectiveFingerHintMode(mode, options.noteLabelMode)
   const fingerLookup = useFingerHints ? buildFingerLookup(options) : null
   if (useFingerHints && (!fingerLookup || fingerLookup.count === 0)) {
-    return musicXml
+    return sanitized
   }
 
   let partIndex = 0
-  return musicXml.replace(/<part\b[^>]*>[\s\S]*?<\/part>/gi, partXml => {
+  return sanitized.replace(/<part\b[^>]*>[\s\S]*?<\/part>/gi, partXml => {
     const currentPartIndex = partIndex++
     const partHasMultipleStaves =
       /<staves>\s*[2-9]\d*\s*<\/staves>/i.test(partXml) ||

@@ -128,7 +128,7 @@ function isVisibleTrackId(trackId: number | undefined) {
 function visibleAutoTrackId(session: NonNullable<typeof player.session>, noteId: number) {
   if (!session.autoActiveNotes.has(noteId)) return undefined
   const trackId = session.autoActiveNoteTrackIds.get(noteId)
-  return isVisibleTrackId(trackId) ? trackId : undefined
+  return trackId !== undefined && isVisibleTrackId(trackId) ? trackId : undefined
 }
 
 function visibleInputTrackId(session: NonNullable<typeof player.session>, noteId: number) {
@@ -227,7 +227,7 @@ function active(noteId: number) {
   const session = player.session
   return Boolean(
     (session?.activeNotes.has(noteId) && isVisibleTrackId(session.activeNoteTrackIds.get(noteId))) ||
-    (session?.autoActiveNotes.has(noteId) && isVisibleTrackId(session.autoActiveNoteTrackIds.get(noteId))) ||
+    (session && visibleAutoTrackId(session, noteId) !== undefined) ||
     visibleTimelineNotesAt(noteId).length
   )
 }
@@ -238,7 +238,7 @@ function notePressCount(noteId: number) {
   const inputPressCount = isVisibleTrackId(session.activeNoteTrackIds.get(noteId))
     ? session.activeNotePressCounts.get(noteId) ?? 0
     : 0
-  const autoPressCount = isVisibleTrackId(session.autoActiveNoteTrackIds.get(noteId))
+  const autoPressCount = visibleAutoTrackId(session, noteId) !== undefined
     ? session.autoActiveNotePressCounts.get(noteId) ?? 0
     : 0
   return inputPressCount + autoPressCount + visibleTimelineNotesAt(noteId).length
@@ -859,7 +859,7 @@ function currentUpcomingPreviews(waitingNoteIds?: Set<number>): UpcomingKeyPrevi
     if (isVisibleTrackId(session.activeNoteTrackIds.get(noteId))) exclude.add(noteId)
   }
   for (const noteId of session.autoActiveNotes) {
-    if (isVisibleTrackId(session.autoActiveNoteTrackIds.get(noteId))) exclude.add(noteId)
+    if (visibleAutoTrackId(session, noteId) !== undefined) exclude.add(noteId)
   }
   for (const noteId of ensureTimelineNotesMap(session).keys()) {
     exclude.add(noteId)
@@ -1154,6 +1154,7 @@ function keyboardVisualKey() {
 
   return [
     session.keyboardVisualVersion,
+    session.tracks.map(t => `${t.trackId}:${t.mode}:${t.color}`).join(','),
     session.paused ? 1 : 0,
     session.melodyWaitNoteId,
     settings.waitModeRolledChords ? session.melodyWaitLatchedNoteIds.size : 0,

@@ -2,26 +2,16 @@
 
 import { createSheetSource, filterSheetSourceTracks } from '../modules/sheet/sheetSource'
 import { createVoicePlans } from '../modules/sheet/voiceStaffPartition'
-import { serializeVoiceShard } from '../modules/sheet/midiShardSerializer'
-import { mergeShardMusicXml } from '../modules/sheet/musicXmlMerge'
+import { buildMusicXmlFromVoicePlans } from '../modules/sheet/voicePlansToMusicXml'
 import { SheetMusicError, toSheetMusicError } from '../modules/sheet/sheetTypes'
-import type { SheetErrorCode, SheetGenerationStage, SheetMusicArtifact, SheetMessageValues, SheetProgressCode } from '../modules/sheet/sheetTypes'
-import WebMscore from 'webmscore'
-import { loadSettings } from '../modules/settings/userSettings'
+import type { SheetControlEvent, SheetErrorCode, SheetGenerationStage, SheetMusicArtifact, SheetMessageValues, SheetProgressCode, SheetSourceModel, SheetVoicePlan } from '../modules/sheet/sheetTypes'
 
 declare const self: DedicatedWorkerGlobalScope
 
-type PyodideRuntime = {
-  loadPackage(packages: string[]): Promise<void>
-  pyimport(name: string): { install(packageName: string): Promise<void> }
-  FS: {
-    writeFile(path: string, data: Uint8Array): void
-    unlink(path: string): void
-  }
-  runPythonAsync<T = unknown>(code: string): Promise<T>
+interface SheetPedalOverrideEvent {
+  timeUs: number
+  value: number
 }
-
-type LoadPyodide = (options?: { indexURL?: string }) => Promise<PyodideRuntime>
 
 interface SheetWorkerRequest {
   type: 'generate'
@@ -29,6 +19,7 @@ interface SheetWorkerRequest {
   cacheKey: string
   buffer: ArrayBuffer
   includedTrackIds?: number[]
+  pedalOverride?: SheetPedalOverrideEvent[] | null
 }
 
 interface SheetWorkerProgress {
@@ -54,9 +45,6 @@ interface SheetWorkerError {
   values?: SheetMessageValues
 }
 
-let pyodidePromise: Promise<PyodideRuntime> | null = null
-let music21Ready: Promise<void> | null = null
-
 function postProgress(
   requestId: number,
   stage: SheetGenerationStage,
@@ -68,101 +56,67 @@ function postProgress(
   self.postMessage(payload)
 }
 
-async function ensurePyodide(requestId: number) {
-  if (!pyodidePromise) {
-    postProgress(requestId, 'loading-pyodide', 'sheetMusic.progress.loadingPyodide', 'loadingPyodide')
-    const pyodideUrl = 'https://cdn.jsdelivr.net/pyodide/v0.27.7/full/pyodide.mjs'
-    const pyodideModule = await import(/* @vite-ignore */ pyodideUrl) as unknown as { loadPyodide: LoadPyodide }
-    pyodidePromise = pyodideModule.loadPyodide({ indexURL: 'https://cdn.jsdelivr.net/pyodide/v0.27.7/full/' })
+function convertPedalOverrideToControls(
+  source: SheetSourceModel,
+  pedalOverride: readonly SheetPedalOverrideEvent[],
+): SheetControlEvent[] {
+  const ppq = source.ppq || 480
+  const sortedTempos = (source.tempos.length
+    ? [...source.tempos]
+    : [{ tick: 0, bpm: 120, microsecondsPerQuarter: 500_000 }]
+  ).sort((a, b) => a.tick - b.tick)
+
+  const tempoPoints: Array<{ tick: number; us: number; usPerQuarter: number }> = []
+  let accUs = 0
+  let prevTick = 0
+  let prevUsPerQuarter = sortedTempos[0].microsecondsPerQuarter > 0 ? sortedTempos[0].microsecondsPerQuarter : 500_000
+  if (sortedTempos[0].tick > 0) {
+    tempoPoints.push({ tick: 0, us: 0, usPerQuarter: prevUsPerQuarter })
+  }
+  for (const t of sortedTempos) {
+    const usPerQuarter = t.microsecondsPerQuarter > 0 ? t.microsecondsPerQuarter : prevUsPerQuarter
+    accUs += ((t.tick - prevTick) * prevUsPerQuarter) / ppq
+    tempoPoints.push({ tick: t.tick, us: accUs, usPerQuarter })
+    prevTick = t.tick
+    prevUsPerQuarter = usPerQuarter
   }
 
-  const pyodide = await pyodidePromise
-  if (!music21Ready) {
-    music21Ready = (async () => {
-      postProgress(requestId, 'installing-music21', 'sheetMusic.progress.installingMusic21', 'installingMusic21')
-      await pyodide.loadPackage(['micropip', 'numpy'])
-      const micropip = pyodide.pyimport('micropip')
-      await micropip.install('music21')
-    })()
-  }
-  await music21Ready
-  return pyodide
-}
-
-const SHARD_TO_MUSICXML = String.raw`
-from music21 import converter, tempo
-from music21.musicxml.m21ToXml import GeneralObjectExporter
-
-score = converter.parse(shard_path)
-for mark in list(score.recurse().getElementsByClass(tempo.MetronomeMark)):
-    try:
-        mark.style.hideObjectOnPrint = True
-    except Exception:
-        pass
-xml_bytes = GeneralObjectExporter(score).parse()
-xml_bytes.decode('utf-8')
-`
-
-function cleanupFile(pyodide: PyodideRuntime, path: string) {
-  try {
-    pyodide.FS.unlink(path)
-  } catch {
-    // File tạm có thể đã được Pyodide dọn, bỏ qua.
-  }
-}
-
-async function convertShard(pyodide: PyodideRuntime, path: string, bytes: Uint8Array) {
-  pyodide.FS.writeFile(path, bytes)
-  try {
-    return String(await pyodide.runPythonAsync(SHARD_TO_MUSICXML.replace('shard_path', JSON.stringify(path))))
-  } finally {
-    cleanupFile(pyodide, path)
-  }
-}
-
-/** Giới hạn tối đa `limit` request cloud đồng thời để tránh 429 rate limit. */
-function makeConcurrencyLimiter(limit: number) {
-  let active = 0
-  const queue: (() => void)[] = []
-  return async function<T>(fn: () => Promise<T>): Promise<T> {
-    if (active >= limit) {
-      await new Promise<void>(resolve => queue.push(resolve))
+  const usToTick = (timeUs: number): number => {
+    const safeUs = Math.max(0, timeUs)
+    let point = tempoPoints[0]
+    for (let i = 1; i < tempoPoints.length; i += 1) {
+      if (tempoPoints[i].us <= safeUs) point = tempoPoints[i]
+      else break
     }
-    active++
-    try {
-      return await fn()
-    } finally {
-      active--
-      if (queue.length > 0) queue.shift()!()
-    }
+    return Math.max(0, Math.round(point.tick + ((safeUs - point.us) * ppq) / point.usPerQuarter))
+  }
+
+  return pedalOverride
+    .map(ev => ({
+      tick: usToTick(ev.timeUs),
+      controller: 64,
+      value: ev.value > 0 ? 127 : 0,
+      channel: 0,
+    }))
+    .sort((a, b) => a.tick - b.tick || a.value - b.value)
+}
+
+function applyPedalOverrideToSource(source: SheetSourceModel, overrideControls: readonly SheetControlEvent[]) {
+  for (const track of source.tracks) {
+    track.controls = [
+      ...track.controls.filter(control => control.controller !== 64),
+      ...overrideControls,
+    ].sort((a, b) => a.tick - b.tick || a.controller - b.controller || a.value - b.value)
   }
 }
 
-const CLOUD_CONVERT_URL = 'https://pianogame.manh9011.qzz.io/api/convert'
-const CLOUD_MAX_CONCURRENCY = 5
-const CLOUD_MAX_RETRIES = 3
-
-async function fetchConvertShard(bytes: Uint8Array): Promise<string> {
-  // Rate limit window của server là 10s, dùng làm fallback khi không có Retry-After header
-  const RATE_LIMIT_WINDOW_MS = 10_000
-  for (let attempt = 0; attempt <= CLOUD_MAX_RETRIES; attempt++) {
-    const response = await fetch(CLOUD_CONVERT_URL, {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/octet-stream' },
-      body: bytes as unknown as BodyInit,
-    })
-    if (response.ok) {
-      return response.text()
-    }
-    if (response.status === 429 && attempt < CLOUD_MAX_RETRIES) {
-      const retryAfterHeader = Number(response.headers.get('Retry-After') ?? 0) * 1000
-      const waitMs = retryAfterHeader > 0 ? retryAfterHeader : RATE_LIMIT_WINDOW_MS
-      await new Promise(r => setTimeout(r, waitMs))
-      continue
-    }
-    throw new Error(`Cloud converter HTTP ${response.status}: ${response.statusText}`)
+function applyPedalOverrideToPlans(plans: SheetVoicePlan[], overrideControls: readonly SheetControlEvent[]) {
+  for (let i = 0; i < plans.length; i += 1) {
+    const nonSustain = plans[i].controls.filter(control => control.controller !== 64)
+    plans[i].controls = i === 0
+      ? [...nonSustain, ...overrideControls].sort((a, b) => a.tick - b.tick || a.controller - b.controller || a.value - b.value)
+      : nonSustain
   }
-  throw new Error('Cloud converter: max retries exceeded')
 }
 
 async function handleGenerate(request: SheetWorkerRequest) {
@@ -170,8 +124,17 @@ async function handleGenerate(request: SheetWorkerRequest) {
 
   postProgress(requestId, 'building-model', 'sheetMusic.progress.analyzingMidi', 'analyzingMidi')
   const source = filterSheetSourceTracks(createSheetSource(buffer), request.includedTrackIds)
+  const overrideControls = Array.isArray(request.pedalOverride)
+    ? convertPedalOverrideToControls(source, request.pedalOverride)
+    : null
+  if (overrideControls) {
+    applyPedalOverrideToSource(source, overrideControls)
+  }
   const plans = createVoicePlans(source)
   if (!plans.length) throw new SheetMusicError('sheetMusic.errors.noVoices', 'noVoices')
+  if (overrideControls) {
+    applyPedalOverrideToPlans(plans, overrideControls)
+  }
 
   const artifactStats = {
     staffCount: new Set(plans.map(plan => plan.staff)).size,
@@ -179,99 +142,16 @@ async function handleGenerate(request: SheetWorkerRequest) {
     noteCount: plans.reduce((sum, plan) => sum + plan.events.reduce((eventSum, event) => eventSum + event.pitches.length, 0), 0),
   }
 
-  // Polyfill `document` for webmscore if it's missing in WebWorker
-  if (typeof (self as any).document === 'undefined') {
-    ;(self as any).document = {
-      baseURI: self.location?.href || '',
-      createElement: () => ({}),
-    }
+  postProgress(requestId, 'converting', 'sheetMusic.progress.generatingMusicXml', 'generatingMusicXml')
+  const musicXml = buildMusicXmlFromVoicePlans(source, plans)
+  const artifact: SheetMusicArtifact = {
+    cacheKey,
+    musicXml,
+    warnings: [],
+    stats: artifactStats,
   }
-
-  const settings = await loadSettings()
-  let useFallback = false
-
-  if (settings.advancedConverterMidiToMusicXml === 'webmscore') {
-    try {
-      await WebMscore.ready
-      const bytesCopy = new Uint8Array(buffer.byteLength)
-      bytesCopy.set(new Uint8Array(buffer))
-      const score = await WebMscore.load('midi', bytesCopy, [], false)
-      const musicXml = await score.saveXml()
-      score.destroy()
-      
-      const artifact: SheetMusicArtifact = {
-        cacheKey,
-        musicXml,
-        warnings: [],
-        stats: artifactStats,
-      }
-      const result: SheetWorkerResult = { type: 'result', requestId, artifact }
-      self.postMessage(result)
-      return
-    } catch (webmscoreError) {
-      console.warn('[SheetWorker] webmscore fallback to music21 due to error:', webmscoreError)
-      useFallback = true
-    }
-  } else if (settings.advancedConverterMidiToMusicXml === 'music21-cloud') {
-    try {
-      const shards = plans.map(plan => serializeVoiceShard(source, plan))
-      postProgress(requestId, 'converting', 'sheetMusic.progress.convertingVoiceShards', 'convertingVoiceShards', { count: shards.length })
-
-      const limit = makeConcurrencyLimiter(CLOUD_MAX_CONCURRENCY)
-      let completedCount = 0
-      const shardXmls = await Promise.all(
-        shards.map(shard =>
-          limit(async () => {
-            const musicXml = await fetchConvertShard(shard.midiBytes)
-            completedCount++
-            postProgress(requestId, 'converting', 'sheetMusic.progress.convertingVoiceShard', 'convertingVoiceShard', { current: completedCount, total: shards.length })
-            return { shard, musicXml }
-          })
-        )
-      )
-
-      const musicXml = mergeShardMusicXml(shardXmls)
-      const artifact: SheetMusicArtifact = {
-        cacheKey,
-        musicXml,
-        warnings: [],
-        stats: artifactStats,
-      }
-      const result: SheetWorkerResult = { type: 'result', requestId, artifact }
-      self.postMessage(result)
-      return
-    } catch (cloudError) {
-      console.warn('[SheetWorker] music21-cloud failed, falling back to local Pyodide music21:', cloudError)
-      useFallback = true
-    }
-  } else {
-    useFallback = true
-  }
-    
-  if (useFallback) {
-    // Fallback logic
-    const shards = plans.map(plan => serializeVoiceShard(source, plan))
-    const pyodide = await ensurePyodide(requestId)
-    postProgress(requestId, 'converting', 'sheetMusic.progress.convertingVoiceShards', 'convertingVoiceShards', { count: shards.length })
-    
-    const shardXmls: { shard: any; musicXml: string }[] = []
-    for (let index = 0; index < shards.length; index++) {
-      const shard = shards[index]
-      postProgress(requestId, 'converting', 'sheetMusic.progress.convertingVoiceShard', 'convertingVoiceShard', { current: index + 1, total: shards.length })
-      const musicXml = await convertShard(pyodide, `/tmp/pianogame-shard-${requestId}-${index}.mid`, shard.midiBytes)
-      shardXmls.push({ shard, musicXml })
-    }
-
-    const musicXml = mergeShardMusicXml(shardXmls)
-    const artifact: SheetMusicArtifact = {
-      cacheKey,
-      musicXml,
-      warnings: [],
-      stats: artifactStats,
-    }
-    const result: SheetWorkerResult = { type: 'result', requestId, artifact }
-    self.postMessage(result)
-  }
+  const result: SheetWorkerResult = { type: 'result', requestId, artifact }
+  self.postMessage(result)
 }
 
 self.onmessage = event => {

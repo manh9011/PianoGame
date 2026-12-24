@@ -1,6 +1,7 @@
 import { Midi } from '@tonejs/midi'
 import { parseMidi as parseRawMidi } from 'midi-file'
 import type { MidiBookmarkEvent, MidiFile, MidiKeySignatureEvent, MidiLyricEvent, MidiTrackInfo, RawMidiEvent } from './midiTypes'
+import { extractMidiAndMetadataBookmarks } from './midiBookmarks'
 import { getInstrumentByProgram } from '../audio/gmInstrumentCatalog'
 
 function titleCaseScale(scale?: string) {
@@ -171,15 +172,16 @@ export function parseMidi(buffer: ArrayBuffer): MidiFile {
 
   midi.header.meta.forEach(meta => {
     const pulse = Math.round(meta.ticks)
-    if (meta.type === 'marker') {
-      pushBookmark(bookmarks, { pulse, source: 'midiMarker', label: meta.text, metaType: meta.type })
-    } else if (meta.type === 'lyrics') {
-      if (meta.text.trim()) lyrics.push({ pulse, text: meta.text })
-    } else if (meta.type === 'text' || meta.type === 'cuePoint') {
-      pushBookmark(bookmarks, { pulse, source: 'metadata', label: meta.text, metaType: meta.type })
+    if (meta.type === 'lyrics' && meta.text.trim()) {
+      lyrics.push({ pulse, text: meta.text })
     }
     durationPulse = Math.max(durationPulse, pulse)
   })
+
+  for (const extra of extractMidiAndMetadataBookmarks(buffer, midi, durationPulse)) {
+    pushBookmark(bookmarks, extra)
+    durationPulse = Math.max(durationPulse, extra.pulse)
+  }
 
   events.sort((a, b) => a.pulse - b.pulse || a.trackId - b.trackId)
   keySignatures.sort((a, b) => a.pulse - b.pulse || a.label.localeCompare(b.label))

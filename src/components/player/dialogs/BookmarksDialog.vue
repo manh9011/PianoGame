@@ -24,6 +24,10 @@ const editingId = ref<string | null>(null)
 const editingLabel = ref('')
 
 const userBookmarks = computed(() => player.session?.userBookmarks ?? [])
+const myCount = computed(() => userBookmarks.value.length)
+const metadataCount = computed(() => (player.session?.bookmarks ?? []).filter(b => b.source === 'metadata').length)
+const keySigCount = computed(() => (player.session?.bookmarks ?? []).filter(b => b.source === 'keySignature').length)
+const midiMarkerCount = computed(() => (player.session?.bookmarks ?? []).filter(b => b.source === 'midiMarker').length)
 
 function formatTime(timeUs: number) {
   const totalSeconds = Math.max(0, timeUs / 1_000_000)
@@ -78,24 +82,28 @@ function clearAllUserBookmarks() {
               <div class="bookmark-item my">
                 <i class="fa fa-bookmark"></i>
                 <span class="bookmark-label">{{ t('dialogs.myBookmarks') }}</span>
+                <span v-if="myCount > 0" class="bookmark-count">{{ myCount }}</span>
                 <BaseToggle :model-value="settings.showMyBookmarks" @update:model-value="(v) => settings.setShowMyBookmarks(v)" />
               </div>
 
               <div class="bookmark-item metadata">
                 <i class="fa fa-bookmark"></i>
                 <span class="bookmark-label">{{ t('dialogs.metadataBookmarks') }}</span>
+                <span v-if="metadataCount > 0" class="bookmark-count">{{ metadataCount }}</span>
                 <BaseToggle :model-value="settings.showMetadataBookmarks" @update:model-value="(v) => settings.setShowMetadataBookmarks(v)" />
               </div>
 
               <div class="bookmark-item key-signature">
                 <i class="fa fa-bookmark"></i>
                 <span class="bookmark-label">{{ t('dialogs.keySignatures') }}</span>
+                <span v-if="keySigCount > 0" class="bookmark-count">{{ keySigCount }}</span>
                 <BaseToggle :model-value="settings.showKeySignatureBookmarks" @update:model-value="(v) => settings.setShowKeySignatureBookmarks(v)" />
               </div>
 
               <div class="bookmark-item midi-marker">
                 <i class="fa fa-bookmark"></i>
                 <span class="bookmark-label">{{ t('dialogs.midiMarkers') }}</span>
+                <span v-if="midiMarkerCount > 0" class="bookmark-count">{{ midiMarkerCount }}</span>
                 <BaseToggle :model-value="settings.showMidiMarkers" @update:model-value="(v) => settings.setShowMidiMarkers(v)" />
               </div>
             </div>
@@ -224,6 +232,35 @@ function clearAllUserBookmarks() {
   color: var(--color-text-primary);
   font-size: 0.95rem;
   font-weight: 500;
+}
+
+.bookmark-count {
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 0.1rem 0.5rem;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.08);
+  color: var(--color-text-secondary);
+}
+
+.bookmark-item.my .bookmark-count {
+  background: rgba(255, 187, 50, 0.18);
+  color: #FFBB32;
+}
+
+.bookmark-item.metadata .bookmark-count {
+  background: rgba(255, 127, 0, 0.18);
+  color: #FF7F00;
+}
+
+.bookmark-item.key-signature .bookmark-count {
+  background: rgba(168, 85, 247, 0.18);
+  color: #c084fc;
+}
+
+.bookmark-item.midi-marker .bookmark-count {
+  background: rgba(34, 211, 238, 0.18);
+  color: #22d3ee;
 }
 
 

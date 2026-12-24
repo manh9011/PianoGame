@@ -29,7 +29,7 @@ const settings = useSettingsStore()
 const seekBarRef = ref<HTMLElement | null>(null)
 const progressCanvasRef = ref<HTMLCanvasElement | null>(null)
 const popoverRef = ref<HTMLElement | null>(null)
-const hoverPopover = ref({ visible: false, left: 0, timeUs: 0, measure: 1 })
+const hoverPopover = ref({ visible: false, left: 0, timeUs: 0, measure: 1, bookmarkLabel: '', bookmarkColor: '' })
 const hoverPopoverLeftPx = ref(0)
 const SEEK_PRE_ROLL_US = 3_000_000
 const totalUs = computed(() => player.clock?.seekableDurationUs ?? 0)
@@ -383,13 +383,28 @@ function clampPopoverPosition(anchorX: number) {
 
 function updateHoverPopover(event: MouseEvent) {
   const rect = (event.currentTarget as HTMLElement).getBoundingClientRect()
-  const ratio = Math.max(0, Math.min(1, (event.clientX - rect.left) / rect.width))
+  const hoverX = event.clientX - rect.left
+  const ratio = Math.max(0, Math.min(1, hoverX / rect.width))
   const timeUs = seekStartUs.value + ratio * seekSpanUs.value
+  let nearestLabel = ''
+  let nearestColor = ''
+  let nearestDist = 12
+  for (const bm of bookmarkMarkers.value) {
+    const bmX = (bm.left / 100) * rect.width
+    const dist = Math.abs(bmX - hoverX)
+    if (dist <= nearestDist) {
+      nearestDist = dist
+      nearestLabel = bm.label
+      nearestColor = bm.color
+    }
+  }
   hoverPopover.value = {
     visible: true,
     left: ratio * 100,
     timeUs,
     measure: measureAt(timeUs),
+    bookmarkLabel: nearestLabel,
+    bookmarkColor: nearestColor,
   }
   hoverPopoverLeftPx.value = ratio * rect.width
   nextTick(() => clampPopoverPosition(ratio * rect.width))
@@ -506,6 +521,10 @@ function seekFromPointer(event: MouseEvent) {
       >
         <span>{{ t('progress.time') }} <strong>{{ hoverTime }}</strong></span>
         <span>{{ t('progress.measure') }} <strong>{{ hoverPopover.measure }}</strong></span>
+        <span v-if="hoverPopover.bookmarkLabel" class="hover-bookmark">
+          <i class="hover-bookmark-dot" :style="{ background: hoverPopover.bookmarkColor }" />
+          {{ hoverPopover.bookmarkLabel }}
+        </span>
       </div>
       <div class="time-display">
         <span class="time-left">{{ currentTime }}</span>
@@ -752,6 +771,22 @@ function seekFromPointer(event: MouseEvent) {
 .hover-popover strong {
   color: #8df172;
   font-weight: 700;
+}
+.hover-bookmark {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding-left: 10px;
+  border-left: 1px solid rgba(255, 255, 255, 0.16);
+  max-width: 180px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.hover-bookmark-dot {
+  flex-shrink: 0;
+  width: 8px;
+  height: 8px;
+  border-radius: 999px;
 }
 .time-display {
   position: absolute;

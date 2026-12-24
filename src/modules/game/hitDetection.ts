@@ -1,4 +1,4 @@
-import type { TrackProperties } from './trackProperties'
+import { isTrackVisible, type TrackProperties } from './trackProperties'
 import type { HandSelection, PlayMode, PlaySession, SessionNote } from './playSession'
 import { addActivePlaybackCounter, isPlaybackProfilerEnabled, setActivePlaybackGauge } from '../perf/playbackProfiler'
 export const HIT_WINDOW_US = 330000
@@ -47,7 +47,7 @@ function playableKey(tracks: TrackProperties[], handSelection: HandSelection, se
   return [
     handSelection,
     range ? `${range.lowNote}:${range.highNote}` : '',
-    tracks.map(track => `${track.trackId}:${track.mode}`).join('|'),
+    tracks.map(track => `${track.trackId}:${track.mode}:${isTrackVisible(track) ? 1 : 0}`).join('|'),
   ].join('|')
 }
 
@@ -62,7 +62,7 @@ export function isNoteInKeyboardRange(note: SessionNote, session: PlaySession): 
 
 export function isPlayableNote(note: SessionNote, tracks: TrackProperties[], handSelection: HandSelection, session?: PlaySession) {
   const track = trackById(tracks).get(note.trackId)
-  if (!track || track.mode !== 'youPlay' || !handMatches(handSelection, note)) return false
+  if (!track || track.mode !== 'youPlay' || !isTrackVisible(track) || !handMatches(handSelection, note)) return false
   if (session && !isNoteInKeyboardRange(note, session)) return false
   return true
 }

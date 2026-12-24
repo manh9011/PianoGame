@@ -1,4 +1,4 @@
-export type SheetGenerationStage = 'idle' | 'loading-pyodide' | 'installing-music21' | 'building-model' | 'converting' | 'rendering' | 'ready' | 'error'
+export type SheetGenerationStage = 'idle' | 'building-model' | 'converting' | 'rendering' | 'ready' | 'error'
 
 export type SheetMessageValues = Record<string, string | number>
 
@@ -8,11 +8,8 @@ export type SheetProgressCode =
   | 'loadingMidiData'
   | 'loadingMusicXmlData'
   | 'convertingMusicXmlToMidi'
-  | 'loadingPyodide'
-  | 'installingMusic21'
   | 'analyzingMidi'
-  | 'convertingVoiceShards'
-  | 'convertingVoiceShard'
+  | 'generatingMusicXml'
   | 'renderingVerovio'
   | 'cacheReady'
   | 'ready'
@@ -24,8 +21,6 @@ export type SheetErrorCode =
   | 'missingGeneratedMidi'
   | 'generationFailed'
   | 'noVoices'
-  | 'noVoiceShard'
-  | 'noMusicXmlPart'
   | 'verovioLoadFailed'
   | 'verovioInitTimeout'
   | 'verovioUnavailable'
@@ -116,8 +111,31 @@ export interface SheetNoteEvent {
   staff: number
 }
 
+export interface SheetLyricEvent {
+  tick: number
+  text: string
+  trackIndex: number
+}
+
+export interface SheetHarmonyEvent {
+  tick: number
+  symbol: string
+  rootStep: string
+  rootAlter: number
+  kind: string
+  kindText: string
+  bassStep?: string
+  bassAlter?: number
+}
+
+export interface SheetGraceNote {
+  pitch: number
+  slash: boolean
+}
+
 export interface SheetSourceTrack {
   index: number
+  isChordTrack?: boolean
   name: string
   channel: number
   instrument: {
@@ -139,6 +157,8 @@ export interface SheetSourceModel {
   timeSignatures: SheetTimeSignatureEvent[]
   keySignatures: SheetKeySignatureEvent[]
   tracks: SheetSourceTrack[]
+  lyrics?: SheetLyricEvent[]
+  harmonies?: SheetHarmonyEvent[]
 }
 
 export interface SheetVoiceEvent {
@@ -148,6 +168,11 @@ export interface SheetVoiceEvent {
   velocity: number
   pitches: number[]
   sourceTrackIndexes: number[]
+  arpeggiate?: 'up' | 'down'
+  graceNotes?: SheetGraceNote[]
+  staccato?: boolean
+  accent?: boolean
+  legatoToNext?: boolean
 }
 
 export interface SheetVoicePlan {
@@ -161,14 +186,4 @@ export interface SheetVoicePlan {
   controls: SheetControlEvent[]
   programs: SheetProgramEvent[]
   pitchBends: SheetPitchBendEvent[]
-}
-
-export interface SheetShard {
-  id: string
-  staff: number
-  voice: number
-  clef: 'treble' | 'bass'
-  name: string
-  midiBytes: Uint8Array
-  eventCount: number
 }

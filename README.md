@@ -39,7 +39,7 @@ Anyone can jump in and play a song right away: falling-line visuals guide your h
 - **Web MIDI support** - connect any MIDI input/output device with auto-connect
 - **Dual audio path:** direct MIDI output device preferred, with a built-in General MIDI synth fallback (FluidR3_GM soundfont, 128 instruments)
 - **AI audio-to-MIDI transcription** - convert recordings (`.wav`, `.mp3`, `.ogg`, `.flac`, `.m4a`) into playable MIDI files, entirely in-browser via ONNX Runtime (detects sustain and soft pedals)
-- **Realtime sheet music** - rendered as SVG via a music21 (Pyodide) → MusicXML → Verovio pipeline running in a Web Worker
+- **Realtime sheet music** - rendered as SVG via a native TypeScript MIDI → MusicXML → Verovio (WASM) pipeline running in a Web Worker
 - **Karaoke lyrics** synced to playback from MIDI lyric events
 - **Realtime chord detection** with key-signature awareness
 
@@ -83,7 +83,7 @@ All release artifacts are built automatically via GitHub Actions.
 | CSS | Vanilla CSS + CSS variables (dark/light themes) |
 | Audio | Web Audio API, Web MIDI, soundfont-player |
 | MIDI parsing | @tonejs/midi |
-| Sheet music | Verovio (WASM), music21 (Python via Pyodide WASM) |
+| Sheet music | Native TypeScript MIDI→MusicXML, Verovio (WASM) |
 | AI transcription | ONNX Runtime Web |
 | Video export | mp4-muxer, webm-muxer (Web Workers) |
 | Storage | IndexedDB |

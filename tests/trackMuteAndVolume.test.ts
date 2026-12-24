@@ -7,7 +7,8 @@ import { useSettingsStore } from '../src/stores/settingsStore'
 import { AutoNotePlayer } from '../src/modules/audio/autoNotePlayer'
 import { createPlaySession, type HandSelection, type SessionNote } from '../src/modules/game/playSession'
 import { clampTrackVolume, createDefaultTrackProperties, getEffectiveTrackVolume, isTrackMuted, isTrackSounded, isTrackVisible, TRACK_INVISIBLE_COLOR } from '../src/modules/game/trackProperties'
-import { findPlayableWaitingNoteDueBy, isPlayableNote } from '../src/modules/game/hitDetection'
+import { collectChordAtStart, findPlayableWaitingNoteDueBy, isPlayableNote } from '../src/modules/game/hitDetection'
+import { resolveWaitGuideNotes } from '../src/modules/hand3d/sessionChoreographyAdapter'
 import { MidiPlayerClock } from '../src/modules/midi/midiPlayerClock'
 
 function makeNote(partial: Partial<SessionNote> & Pick<SessionNote, 'id' | 'trackId' | 'noteId' | 'start' | 'hand'>): SessionNote {
@@ -545,4 +546,186 @@ test('setTrackColor refreshes active keyboard visuals and listen input prefers v
     assert.equal(player.session.activeNoteTrackIds.get(64), 1)
     player.noteInput(64, false, { source: 'pointer' })
   })
+})
+
+test('unmuting a hidden-color chord/background track plays audio without populating autoActiveNotes', () => {
+  withRafStub(() => {
+    setActivePinia(createPinia())
+    const player = usePlayerStore()
+    const synthNoteOns: string[] = []
+    ;(player.inputSynth as unknown as Record<string, unknown>).noteOn = async () => {}
+    ;(player.inputSynth as unknown as Record<string, unknown>).noteOff = () => {}
+    ;(player.autoPlayer as unknown as { usingSynth: boolean }).usingSynth = true
+    ;(player.autoPlayer as unknown as { synth: unknown }).synth = {
+      noteOn: async (key: string) => { synthNoteOns.push(key) },
+      noteOff: () => {},
+      allNotesOff: () => {},
+    }
+
+    const tracks = createDefaultTrackProperties([
+      { trackId: 0, role: 'right' },
+      { trackId: 1, role: 'background' },
+    ])
+    tracks[0].mode = 'playedAutomatically'
+    tracks[1].mode = 'playedAutomatically'
+    tracks[1].color = TRACK_INVISIBLE_COLOR
+    tracks[1].muted = true
+
+    const notes: SessionNote[] = [
+      makeNote({ id: 'R1', trackId: 0, hand: 'right', noteId: 64, start: 0, end: 1_000_000 }),
+      makeNote({ id: 'CHORD1', trackId: 1, hand: 'unknown', noteId: 60, start: 0, end: 1_000_000 }),
+    ]
+    player.session = createPlaySession(notes, [], tracks, {
+      mode: 'listen',
+      handSelection: 'both',
+      speed: 100,
+      leadInDuration: 0,
+      zoomPercent: 100,
+      octaveShift: 0,
+      durationUs: 2_000_000,
+    })
+    player.session.setupComplete = true
+    player.session.currentUs = 100_000
+
+    player.autoPlayer.tick(player.session)
+    assert.deepEqual(synthNoteOns, ['R1'])
+    assert.equal(player.session.autoActiveNotes.has(64), true)
+    assert.equal(player.session.autoActiveNotes.has(60), false)
+
+    // Unmute hidden chord track -> audio plays, visible track untouched, autoActiveNotes stays clear for chord pitch
+    player.setTrackMuted(1, false)
+    player.autoPlayer.tick(player.session)
+    assert.deepEqual(synthNoteOns, ['R1', 'CHORD1'])
+    assert.equal(player.session.autoActiveNotes.has(64), true)
+    assert.equal(player.session.autoActiveNoteTrackIds.get(64), 0)
+    assert.equal(player.session.autoActiveNotes.has(60), false)
+    assert.equal(player.session.autoActiveNoteTrackIds.has(60), false)
+  })
+})
+
+test('hiding a youPlay track with sound ON skips playability, key lights, and wait guides while still playing audio', () => {
+  withRafStub(() => {
+    const { player, synthLog } = setupPracticePlayer('right')
+    try {
+      const session = player.session!
+      const rightTrack = session.tracks.find(t => t.trackId === 1)!
+      const r1 = session.notes.find(n => n.id === 'R1')!
+
+      // Enable key-light path with a stubbed MIDI output port
+      const sentKeyLights: Array<{ note: number; velocity: number; on: boolean; channel: number }> = []
+      const fakeMidiAccess = {
+        outputs: new Map([
+          ['out-1', {
+            id: 'out-1',
+            name: 'Fake Piano',
+            send: (data: number[]) => {
+              const status = data[0] ?? 0
+              const type = status & 0xf0
+              const channel = status & 0x0f
+              const note = data[1] ?? 0
+              const velocity = data[2] ?? 0
+              sentKeyLights.push({ note, velocity, on: type === 0x90 && velocity > 0, channel })
+            },
+          }],
+        ]),
+      }
+      ;(player.autoPlayer as unknown as { midiAccess: unknown }).midiAccess = fakeMidiAccess
+      ;(player.autoPlayer as unknown as { midiOutputId: string }).midiOutputId = 'out-1'
+      ;(player.autoPlayer as unknown as { usingSynth: boolean }).usingSynth = false
+      ;(player.autoPlayer as unknown as { alsoUseSynth: boolean }).alsoUseSynth = true
+      ;(player.autoPlayer as unknown as { zeroVolumeKeyLights: boolean }).zeroVolumeKeyLights = true
+
+      // Enter wait mode on visible R1 first
+      session.currentUs = 1_000_000
+      player.enterMelodyWait(session, r1, 100)
+      assert.equal(session.melodyWaitNoteId, 'R1')
+      assert.equal(resolveWaitGuideNotes(session).right?.some(n => n.midi === 64), true)
+      assert.equal(sentKeyLights.some(e => e.note === 64 && e.on && e.velocity === 1), true)
+
+      // Hide right track via color while keeping it unmuted/youPlay
+      sentKeyLights.length = 0
+      player.setTrackColor(1, TRACK_INVISIBLE_COLOR)
+      assert.equal(rightTrack.mode, 'youPlay')
+      assert.equal(isPlayableNote(r1, session.tracks, session.handSelection, session), false)
+      assert.equal(collectChordAtStart(session.notes, session.tracks, session.handSelection, r1.start, session).length, 0)
+      assert.equal(session.melodyWaitNoteId, undefined)
+
+      // resolveWaitGuideNotes skips hidden-color notes even if melodyWaitNoteId points at one
+      session.melodyWaitNoteId = 'R1'
+      assert.equal(resolveWaitGuideNotes(session).right, null)
+      session.melodyWaitNoteId = undefined
+
+      // sendKeyLightsForNotes skips hidden-color notes
+      sentKeyLights.length = 0
+      player.autoPlayer.sendKeyLightsForNotes([r1])
+      assert.equal(sentKeyLights.length, 0)
+
+      // During tick, hidden youPlay track still plays audio without autoActiveNotes or key lights
+      session.currentUs = 1_100_000
+      player.autoPlayer.tick(session)
+      assert.equal(synthLog.noteOns.some(n => n.key === 'R1'), true)
+      assert.equal(session.autoActiveNotes.has(64), false)
+      assert.equal(sentKeyLights.some(e => e.note === 64 && e.velocity === 1 && e.on), false)
+    } finally {
+      player.clock?.stop()
+    }
+  })
+})
+
+test('consumeExternalOutputEcho suppresses hidden-track MIDI output echo without dropping user input', () => {
+  const tracks = createDefaultTrackProperties([
+    { trackId: 0, role: 'left' },
+    { trackId: 1, role: 'background' },
+  ])
+  tracks[0].mode = 'playedAutomatically'
+  tracks[1].mode = 'playedAutomatically'
+  tracks[1].color = TRACK_INVISIBLE_COLOR
+
+  const notes: SessionNote[] = [
+    makeNote({ id: 'CHORD-DB2', trackId: 1, hand: 'unknown', noteId: 37, channel: 0, velocity: 72, start: 0, end: 1_000_000 }),
+    makeNote({ id: 'CHORD-AB4', trackId: 1, hand: 'unknown', noteId: 68, channel: 0, velocity: 65, start: 0, end: 1_000_000 }),
+  ]
+  const session = createPlaySession(notes, [], tracks, {
+    mode: 'listen',
+    handSelection: 'both',
+    speed: 100,
+    leadInDuration: 0,
+    zoomPercent: 100,
+    octaveShift: 0,
+    durationUs: 2_000_000,
+  })
+  session.setupComplete = true
+  session.currentUs = 100_000
+
+  const autoPlayer = new AutoNotePlayer()
+  const fakeMidiAccess = {
+    outputs: new Map([
+      ['out-loop', { id: 'out-loop', name: 'LoopMIDI Out', send: () => {} }],
+    ]),
+  }
+  ;(autoPlayer as unknown as { midiAccess: unknown }).midiAccess = fakeMidiAccess
+  ;(autoPlayer as unknown as { midiOutputId: string }).midiOutputId = 'out-loop'
+  ;(autoPlayer as unknown as { usingSynth: boolean }).usingSynth = false
+  ;(autoPlayer as unknown as { alsoUseSynth: boolean }).alsoUseSynth = false
+
+  const baseNow = performance.now()
+  autoPlayer.tick(session)
+  assert.equal(session.autoActiveNotes.size, 0)
+
+  // Same-name loopback echo of Db2 (noteOn + noteOff) is suppressed
+  assert.equal(autoPlayer.consumeExternalOutputEcho(37, 72, true, 'LoopMIDI Out', baseNow + 10), true)
+  assert.equal(autoPlayer.consumeExternalOutputEcho(37, 0, false, 'LoopMIDI Out', baseNow + 200), true)
+
+  // Cross-port loopback echo of Ab4 within window is suppressed (different port name)
+  assert.equal(autoPlayer.consumeExternalOutputEcho(68, 65, true, 'LoopMIDI In', baseNow + 20), true)
+
+  // Genuine user noteOn with a different velocity while auto echo is suppressed is NOT swallowed,
+  // and only the suppressed echo's noteOff is consumed (user noteOff still passes through)
+  assert.equal(autoPlayer.consumeExternalOutputEcho(68, 100, true, 'USB Piano', baseNow + 30), false)
+  assert.equal(autoPlayer.consumeExternalOutputEcho(68, 0, false, 'LoopMIDI In', baseNow + 120), true)
+  assert.equal(autoPlayer.consumeExternalOutputEcho(68, 0, false, 'USB Piano', baseNow + 240), false)
+
+  // After echo window expires, matching velocity is treated as genuine user input
+  autoPlayer.tick(session)
+  assert.equal(autoPlayer.consumeExternalOutputEcho(37, 72, true, 'LoopMIDI Out', baseNow + 1000), false)
 })

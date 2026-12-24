@@ -1,8 +1,10 @@
+import { stripIllegalXmlChars } from '../sheet/xmlSanitize'
+
 const PIANOGAME_NAME = 'PianoGame'
-const PIANOGAME_COPYRIGHT = 'pianogame.vercel.io'
+const PIANOGAME_COPYRIGHT = 'pianogame.vercel.app'
 
 function escapeXmlText(text: string) {
-  return text
+  return stripIllegalXmlChars(text)
     .replace(/&/g, '&amp;')
     .replace(/</g, '&lt;')
     .replace(/>/g, '&gt;')

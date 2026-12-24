@@ -4,7 +4,7 @@ import type { StoredFingeringAssignment } from '../types/profile'
 import { base64ToBuffer, loadSongMidiData, loadSongMusicXmlData, loadSongCompressedMusicXmlData } from '../modules/library/songLibrary'
 import { parseMidi } from '../modules/midi/midiParser'
 import { translateControlChanges, translateNotes } from '../modules/midi/midiNoteTranslator'
-import type { MidiBookmarkSource } from '../modules/midi/midiTypes'
+import type { MidiBookmarkSource, TranslatedControlChange } from '../modules/midi/midiTypes'
 import { buildTempoMap, pulseToMicroseconds } from '../modules/midi/midiTempo'
 import { clampTrackVolume, createDefaultTrackProperties, DEFAULT_TRACK_VOLUME, getEffectiveTrackVolume, isTrackMuted, isTrackRoleComplete, isTrackVisible, resolveTrackModeForSession, roleToHandAssignment, roleToTrackMode, TRACK_ROLE_COLORS, type TrackMode, type TrackProperties, type TrackRole } from '../modules/game/trackProperties'
 import { PLAY_MODE_CONFIGS, clampLeadInDuration, clampOctaveShift, clampZoomPercent, clampSpeed, createBackgroundScores, createPlaySession, type BackgroundScoreHand, type ConfigureSessionOptions, type FailureReason, type LoopState, type PlaySession, type SessionNote } from '../modules/game/playSession'
@@ -15,6 +15,7 @@ import { CHORD_START_TOLERANCE_US, collectChordAtStart, evaluateChordCompletion,
 import { awardHoldPoints, createScoreState, recordHit, recordMiss, recordMisses, recordPassiveRealTime, recordStray, resetSpeedTrackingAnchor, stopHoldsForInput, summarizeScoreWithinRange, trimScoreAfter, updateSpeedTracking, type ScoreState } from '../modules/game/scoring'
 import { summarizeStats, type SongPlayStats } from '../modules/game/songStatistics'
 import { assignHands } from '../modules/game/handAssignment'
+import { generateAutoPedalEvents, mergeTemporarySustainPedal, type AutoPedalMode } from '../modules/game/autoPedal'
 import { buildLoopGrid, nearestLoopGridIndex, moveLoopRange } from '../modules/game/loopGrid'
 import { buildKaraokeLines, buildKaraokeLinesFromSyllables, type KaraokeLine } from '../modules/game/karaokeLyrics'
 import { decompressMxlBase64, extractTimedLyrics } from '../modules/musicxml/musicXmlLyrics'
@@ -415,11 +416,20 @@ function clampLoopRegion(startUs: number, endUs: number, durationUs: number) {
 }
 
 function getBookmarkSeekPoints(session: PlaySession) {
+  const settings = useSettingsStore()
   const durationUs = Math.max(0, session.loopState.durationUs)
-  const points = [
-    ...session.bookmarks.map(bookmark => bookmark.timeUs),
-    ...session.userBookmarks.map(bookmark => bookmark.timeUs),
-  ]
+  const visibleSessionPoints = session.bookmarks
+    .filter(bookmark => {
+      if (bookmark.source === 'metadata') return settings.showMetadataBookmarks
+      if (bookmark.source === 'keySignature') return settings.showKeySignatureBookmarks
+      if (bookmark.source === 'midiMarker') return settings.showMidiMarkers
+      return settings.showMyBookmarks
+    })
+    .map(bookmark => bookmark.timeUs)
+  const visibleUserPoints = settings.showMyBookmarks
+    ? session.userBookmarks.map(bookmark => bookmark.timeUs)
+    : []
+  const points = [...visibleSessionPoints, ...visibleUserPoints]
     .filter(timeUs => timeUs >= 0 && timeUs <= durationUs)
     .sort((a, b) => a - b)
 
@@ -480,6 +490,9 @@ export const usePlayerStore = defineStore('player', {
     loopAttemptCounter: 0,
     pedalState: { sustain: false, sostenuto: false, soft: false },
     pedalEventIndex: 0,
+    originalControlChanges: [] as TranslatedControlChange[],
+    temporaryPedalMode: 'original' as AutoPedalMode,
+    temporaryPedalVersion: 0,
     loopSnapByBeat: false,
   }),
   getters: {
@@ -612,6 +625,65 @@ export const usePlayerStore = defineStore('player', {
       this.pedalState[type] = isPressed
       sharedSoundFontEngine.setPedal(this.pedalState.sustain ? 1 : 0, this.pedalState.soft ? 1 : 0)
     },
+    syncPedalStateAtCurrentUs() {
+      const session = this.session
+      this.pedalEventIndex = 0
+      this.pedalState.sustain = false
+      this.pedalState.sostenuto = false
+      this.pedalState.soft = false
+      const currentUs = session?.currentUs ?? 0
+      if (session?.controlChanges?.length) {
+        while (
+          this.pedalEventIndex < session.controlChanges.length &&
+          session.controlChanges[this.pedalEventIndex].timeUs <= currentUs
+        ) {
+          const cc = session.controlChanges[this.pedalEventIndex]
+          if (cc.controllerNumber === 64) this.pedalState.sustain = cc.value > 0
+          else if (cc.controllerNumber === 66) this.pedalState.sostenuto = cc.value > 0
+          else if (cc.controllerNumber === 67) this.pedalState.soft = cc.value > 0
+          this.pedalEventIndex += 1
+        }
+      }
+      sharedSoundFontEngine.setPedal(this.pedalState.sustain ? 1 : 0, this.pedalState.soft ? 1 : 0)
+    },
+    applyTemporaryPedal(mode: AutoPedalMode, options: { persist?: boolean } = {}): {
+      applied: boolean
+      pressCount: number
+      reason?: 'no-session' | 'no-left-pinky' | 'no-notes'
+    } {
+      const session = this.session
+      if (!session) return { applied: false, pressCount: 0, reason: 'no-session' }
+      const shouldPersist = options.persist !== false && Boolean(this.song?.id)
+
+      if (mode === 'original') {
+        session.controlChanges = this.originalControlChanges.map(cc => ({ ...cc }))
+        this.temporaryPedalMode = 'original'
+        this.temporaryPedalVersion += 1
+        this.syncPedalStateAtCurrentUs()
+        if (shouldPersist && this.song?.id) {
+          useProfileStore().saveAutoPedal(this.song.id, 'original')
+        }
+        return { applied: true, pressCount: 0 }
+      }
+
+      const result = generateAutoPedalEvents(session, mode)
+      if (!result.events.length) {
+        return {
+          applied: false,
+          pressCount: 0,
+          reason: mode === 'left-pinky' ? 'no-left-pinky' : 'no-notes',
+        }
+      }
+
+      session.controlChanges = mergeTemporarySustainPedal(this.originalControlChanges, result.events)
+      this.temporaryPedalMode = mode
+      this.temporaryPedalVersion += 1
+      this.syncPedalStateAtCurrentUs()
+      if (shouldPersist && this.song?.id) {
+        useProfileStore().saveAutoPedal(this.song.id, mode)
+      }
+      return { applied: true, pressCount: result.pressCount }
+    },
     subscribeNoteInput(listener: NoteInputListener) {
       noteInputListeners.add(listener)
       return () => noteInputListeners.delete(listener)
@@ -624,6 +696,9 @@ export const usePlayerStore = defineStore('player', {
       this.song = null
       this.loadedProfileId = ''
       this.karaokeLines = []
+      this.originalControlChanges = []
+      this.temporaryPedalMode = 'original'
+      this.temporaryPedalVersion += 1
       const track = createDefaultTrackProperties([{ trackId: monitorTrack.trackId ?? 0, role: 'background', instrumentProgram: monitorTrack.instrumentProgram ?? 0 }])[0]
       if (monitorTrack.color) track.color = monitorTrack.color
       this.session = createPlaySession([], [], [track], {
@@ -678,6 +753,9 @@ export const usePlayerStore = defineStore('player', {
       const keySignatures = createSessionKeySignatures(midi, tempoMap)
       this.song = song
       this.loadedProfileId = useProfileStore().activeProfile.id
+      this.originalControlChanges = controlChanges.map(cc => ({ ...cc }))
+      this.temporaryPedalMode = 'original'
+      this.temporaryPedalVersion += 1
       this.karaokeLines = buildKaraokeLines(midi, duration)
       this.session = createPlaySession(notes, controlChanges, tracks, { speed, leadInDuration, zoomPercent, octaveShift, tempoMap, measureGridUs, metronomeBeatGrid, bookmarks, keySignatures, needsTrackConfiguration: needsManualAssignment && tracks.some(track => !isTrackRoleComplete(track)), durationUs: duration })
       if (song.musicXmlData || song.compressedMusicXmlData || song.hasMusicXmlSource) {
@@ -705,6 +783,10 @@ export const usePlayerStore = defineStore('player', {
       this.restoreSavedUserBookmarks(song.id)
       this.restoreSavedLoopRegion(song.id)
       restoreSavedFingering(song.id, this.session)
+      const savedPedalMode = useProfileStore().autoPedalFor(song.id)
+      if (savedPedalMode !== 'original') {
+        this.applyTemporaryPedal(savedPedalMode, { persist: false })
+      }
       this.clock?.stop()
       this.metronome.restart()
       this.clock = new MidiPlayerClock(duration, () => this.session?.speed ?? 100, state => {
@@ -1531,6 +1613,7 @@ export const usePlayerStore = defineStore('player', {
         }
       })) return
       if (muted) this.autoPlayer.stopNotesForTrack(trackId, session)
+      this.autoPlayer.refreshAutoActiveVisuals(session)
       markKeyboardVisualChanged(session)
       persistSessionTrackSettings(this.song?.id, session)
     },
@@ -1547,6 +1630,7 @@ export const usePlayerStore = defineStore('player', {
         }
       })) return
       if (clamped <= 0) this.autoPlayer.stopNotesForTrack(trackId, session)
+      this.autoPlayer.refreshAutoActiveVisuals(session)
       markKeyboardVisualChanged(session)
       persistSessionTrackSettings(this.song?.id, session)
     },
@@ -1554,6 +1638,7 @@ export const usePlayerStore = defineStore('player', {
       const session = this.session
       if (!session || !updateTrack(session, trackId, track => { track.color = color })) return
       this.autoPlayer.refreshAutoActiveVisuals(session)
+      this.reconcileMelodyWaitState(session)
       markKeyboardVisualChanged(session)
       persistSessionTrackSettings(this.song?.id, session)
     },

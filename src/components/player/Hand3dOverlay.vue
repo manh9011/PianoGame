@@ -253,6 +253,7 @@ watch(
   () => [
     player.session,
     player.session?.notes,
+    player.session?.controlChanges,
     player.session?.fingeringVersion,
     trackVisibilityKey.value,
     props.fingerDialogOpen,

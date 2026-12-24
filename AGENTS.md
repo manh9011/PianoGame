@@ -19,7 +19,7 @@ PianoGame là ứng dụng học và luyện tập piano đa nền tảng, lấy
 | CSS          | Thuần CSS + CSS variables (dark/light theme)     |
 | Audio        | Web Audio API, SF2/SF3 (MS_Basic.sf3), SimpleSynth |
 | MIDI parse   | @tonejs/midi                                     |
-| Sheet music  | Verovio (SVG), music21 (Python qua Pyodide WASM) |
+| Sheet music  | Native TypeScript MIDI→MusicXML, Verovio (WASM/SVG) |
 | Video export | mp4-muxer, webm-muxer (Web Workers)              |
 | Storage      | IndexedDB                                        |
 
@@ -179,12 +179,13 @@ PianoGame/
 │   │   ├── sheet/                    # Sheet music pipeline
 │   │   │   ├── sheetTypes.ts         #    Sheet generation types/stages/errors
 │   │   │   ├── sheetSource.ts        #    Data loading
-│   │   │   ├── sheetPipeline.ts      #    ⭐ Pipeline orchestration
 │   │   │   ├── sheetMusicClient.ts   #    Client for worker communication
 │   │   │   ├── voiceStaffPartition.ts#    MIDI → voice/staff partition
-│   │   │   ├── midiShardSerializer.ts#    MIDI shard serialization
-│   │   │   ├── verovioLoader.ts      #    Verovio WASM loader
-│   │   │   └── musicXmlMerge.ts      #    MusicXML merging
+│   │   │   ├── voicePlansToMusicXml.ts#   Native TS MusicXML generation
+│   │   │   ├── sheetTempoQuantizer.ts#    Tempo quantization for engraving
+│   │   │   ├── sheetHarmony.ts       #    Chord track harmony detection
+│   │   │   ├── sheetNoteLabels.ts    #    Note labels & fingering injection
+│   │   │   └── verovioLoader.ts      #    Verovio WASM loader
 │   │   │
 │   │   ├── musicxml/                 # MusicXML utilities
 │   │   │   ├── musicXmlCompression.ts#    MXL compression/decompression
@@ -230,7 +231,7 @@ PianoGame/
 │   │
 │   ├── workers/                      # Web Workers (offload CPU-heavy work)
 │   │   ├── fingeringWorker.ts        # Fingering computation
-│   │   ├── sheetMusicWorker.ts       # Sheet music generation (Pyodide + music21)
+│   │   ├── sheetMusicWorker.ts       # Sheet music generation (native TS MIDI → MusicXML)
 │   │   └── renderExportWorker.ts     # Video encoding
 │   │
 │   └── composables/                  # Vue composables
@@ -287,7 +288,7 @@ PianoGame/
 ```
 File MIDI → @tonejs/midi → RawMidiEvent[] → translateNotes → assignHands → PlaySession
 ```
-- Sheet music nhánh riêng: MIDI → music21 (Pyodide WASM) → MusicXML → Verovio (WASM) → SVG
+- Sheet music nhánh riêng: MIDI → voice/staff partition → native TS MusicXML → Verovio (WASM) → SVG
 
 ### 5. Free Play
 - Ghi âm realtime (MIDI note on/off → timeline)
@@ -305,8 +306,8 @@ File MIDI → @tonejs/midi → RawMidiEvent[] → translateNotes → assignHands
 - File System Access API: import folder MIDI hàng loạt
 
 ### 8. Sheet Music Pipeline
-- Web Worker chạy Pyodide (Python WASM) + music21
-- MIDI → voice/staff partition → music21 shard → MusicXML → Verovio → SVG
+- Web Worker chạy pipeline TypeScript thuần để chuyển MIDI sang MusicXML
+- MIDI → voice/staff partition → MusicXML → Verovio → SVG
 - Cache kết quả để tránh regenerate
 
 ## Scripts
@@ -351,7 +352,6 @@ freePlayStore ←── orchestrate ──→ freePlayMidiImport, editor
 | @tonejs/midi                   | MIDI file parsing               |
 | SF2/SF3 engine (pure TS)       | SoundFont playback (`MS_Basic.sf3` + custom `.sf2`/`.sf3`) |
 | verovio (WASM)                 | Sheet music SVG rendering       |
-| music21 (Pyodide)              | MusicXML generation từ MIDI     |
 | @tauri-apps/api + cli          | Tauri v2 desktop bridge         |
 | vite-plugin-pwa                | PWA + service worker            |
 | mp4-muxer + webm-muxer         | Video muxing cho render export  |

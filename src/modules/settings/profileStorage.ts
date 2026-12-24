@@ -1,5 +1,6 @@
 import type { HandSelection, PlayMode } from '../game/playSession'
-import type { ModeScoreEntry, StoredModeSelection, UserProfile } from '../../types/profile'
+import type { AutoPedalMode } from '../game/autoPedal'
+import type { ModeScoreEntry, StoredModeSelection, StoredSongAutoPedal, UserProfile } from '../../types/profile'
 import { achievementFromHistory } from '../game/achievementScoring'
 import { isBetterModeScore, LEGACY_TRACK_SELECTION_KEY, normalizeTrackSelectionKey, scoreBucketKey, trackSelectionKeyForTracks } from '../game/scoreKeys'
 import { get, getAll, put } from '../storage/indexedDb'
@@ -20,11 +21,28 @@ export function createDefaultProfile(name = 'Người chơi'): UserProfile {
     trackSettingsBySongId: {},
     userBookmarksBySongId: {},
     modeSelectionsBySongId: {},
+    autoPedalsBySongId: {},
   }
 }
 
 const VALID_PLAY_MODES = new Set<PlayMode>(['listen', 'noteMemory', 'practice', 'performance'])
 const VALID_HAND_SELECTIONS = new Set<HandSelection>(['left', 'right', 'both'])
+const VALID_SAVED_AUTO_PEDAL_MODES = new Set<AutoPedalMode>(['measure', 'left-pinky', 'smart-harmony'])
+
+function normalizeAutoPedalsBySongId(
+  map: UserProfile['autoPedalsBySongId'] | undefined,
+): Record<string, StoredSongAutoPedal> {
+  if (!map || typeof map !== 'object') return {}
+  const normalized: Record<string, StoredSongAutoPedal> = {}
+  for (const [songId, entry] of Object.entries(map)) {
+    if (!entry || !VALID_SAVED_AUTO_PEDAL_MODES.has(entry.mode)) continue
+    normalized[songId] = {
+      mode: entry.mode,
+      updatedAt: typeof entry.updatedAt === 'number' && Number.isFinite(entry.updatedAt) ? entry.updatedAt : Date.now(),
+    }
+  }
+  return normalized
+}
 
 export function normalizeModeSelection(entry: Partial<StoredModeSelection> | undefined): StoredModeSelection | undefined {
   if (!entry || !VALID_PLAY_MODES.has(entry.mode as PlayMode)) return undefined
@@ -129,6 +147,7 @@ function normalizeProfile(profile: Partial<UserProfile>): UserProfile {
     userBookmarksBySongId: normalizeUserBookmarksBySongId(profile.userBookmarksBySongId),
     lastModeSelection: normalizeModeSelection(profile.lastModeSelection),
     modeSelectionsBySongId: normalizeModeSelectionsBySongId(profile.modeSelectionsBySongId),
+    autoPedalsBySongId: normalizeAutoPedalsBySongId(profile.autoPedalsBySongId),
   }
 }
 

@@ -3,12 +3,17 @@ import { computed, nextTick, onBeforeUnmount, onMounted, ref, watch } from 'vue'
 import { useI18n } from 'vue-i18n'
 import { usePlayerStore } from '../../stores/playerStore'
 import { useSettingsStore } from '../../stores/settingsStore'
+import { useToastStore } from '../../stores/toastStore'
 import { getTempoPointAtMicroseconds, microsecondsPerQuarterToBpm } from '../../modules/midi/midiTempo'
 import { normalizeWheelDeltaY } from '../../modules/render/pianoRollLayout'
 import { base64ToBuffer, loadSongCompressedMusicXmlData, loadSongMidiData, loadSongMusicXmlData } from '../../modules/library/songLibrary'
-import { generateSheetMusic } from '../../modules/sheet/sheetMusicClient'
+import { deleteSheetMusicCacheEntry, generateSheetMusic } from '../../modules/sheet/sheetMusicClient'
+import type { AutoPedalMode } from '../../modules/game/autoPedal'
 import { decompressMxlBase64 } from '../../modules/musicxml/musicXmlLyrics'
+import { applyMusicXmlExportMetadata } from '../../modules/musicxml/musicXmlExportMetadata'
+import { applyPedalOverrideToMusicXml, dedupeMusicXmlMetronomeDirections, filterMusicXmlByIncludedTracks } from '../../modules/musicxml/musicXmlSheetTransforms'
 import { isEffectiveFingerHintMode, rewriteMusicXmlWithNoteLabels } from '../../modules/sheet/sheetNoteLabels'
+import { stripIllegalXmlChars } from '../../modules/sheet/xmlSanitize'
 import { loadVerovio } from '../../modules/sheet/verovioLoader'
 import {
   SheetTimemapCursor,
@@ -34,11 +39,15 @@ const emit = defineEmits<{
 const { t } = useI18n()
 const player = usePlayerStore()
 const settings = useSettingsStore()
+const toast = useToastStore()
 const panelRef = ref<HTMLElement | null>(null)
 const viewportRef = ref<HTMLElement | null>(null)
 const stageRef = ref<HTMLElement | null>(null)
 const headerSvgRef = ref<SVGSVGElement | null>(null)
 const measureHighlightRef = ref<HTMLElement | null>(null)
+const contextMenuRef = ref<HTMLElement | null>(null)
+const contextMenu = ref<{ x: number; y: number } | null>(null)
+let currentCacheKey = ''
 const svgMarkup = ref('')
 const status = ref<SheetGenerationProgress>({ stage: 'idle', message: 'sheetMusic.progress.preparing', code: 'preparing' })
 const errorCode = ref<SheetErrorCode | null>(null)
@@ -140,6 +149,21 @@ function indexStaffHeaders() {
     }
     return rows
   })
+  // Shift measure 1's tempo mark right of firstHeaderEnd so its quarter-note glyph is not clipped by clipPath
+  if (first && firstHeaderEnd.value > 0) {
+    for (const tempoEl of first.querySelectorAll<SVGGElement>('.tempo')) {
+      tempoEl.removeAttribute('transform')
+      const rect = tempoEl.getBoundingClientRect()
+      const ctm = tempoEl.getScreenCTM()
+      if (!rect.width || !ctm || !ctm.a) continue
+      const tempoLeft = (rect.left - origin.left) / scale
+      if (tempoLeft < firstHeaderEnd.value + 6) {
+        const deltaCss = (firstHeaderEnd.value + 8) - tempoLeft
+        const dxSvg = Math.ceil((deltaCss * scale) / ctm.a)
+        tempoEl.setAttribute('transform', `translate(${dxSvg}, 0)`)
+      }
+    }
+  }
   updateStaffHeader(0)
 }
 
@@ -339,7 +363,7 @@ function rebuildTimeAligner() {
     return
   }
   const includedIds = new Set(includedSheetTrackIds.value)
-  const filterByTrack = includedIds.size > 0 && !player.song?.hasMusicXmlSource
+  const filterByTrack = includedIds.size > 0
   const sessionNotes = []
   for (const note of session.notes) {
     if (note.channel === 9) continue
@@ -551,7 +575,119 @@ function previewSheetFollowAt(timeUs: number, durationUs: number) {
   updateStaffLines(target)
 }
 
+function closeContextMenu() {
+  contextMenu.value = null
+}
+
+function openContextMenu(event: MouseEvent) {
+  const menuW = 264
+  const menuH = 278
+  const pad = 8
+  const x = Math.max(pad, Math.min(event.clientX, window.innerWidth - menuW - pad))
+  const y = Math.max(pad, Math.min(event.clientY, window.innerHeight - menuH - pad))
+  contextMenu.value = { x, y }
+  void nextTick(() => {
+    const el = contextMenuRef.value
+    if (!el || !contextMenu.value) return
+    const rect = el.getBoundingClientRect()
+    const clampedX = Math.max(pad, Math.min(contextMenu.value.x, window.innerWidth - rect.width - pad))
+    const clampedY = Math.max(pad, Math.min(contextMenu.value.y, window.innerHeight - rect.height - pad))
+    if (clampedX !== contextMenu.value.x || clampedY !== contextMenu.value.y) {
+      contextMenu.value = { x: clampedX, y: clampedY }
+    }
+  })
+}
+
+function handleGlobalPointerDown(event: PointerEvent) {
+  if (!contextMenu.value) return
+  if (contextMenuRef.value && contextMenuRef.value.contains(event.target as Node)) return
+  closeContextMenu()
+}
+
+function handleGlobalKeyDown(event: KeyboardEvent) {
+  if (event.key === 'Escape' && contextMenu.value) {
+    closeContextMenu()
+  }
+}
+
+async function handleClearCacheAndRerender() {
+  closeContextMenu()
+  if (currentCacheKey) {
+    deleteSheetMusicCacheEntry(currentCacheKey)
+  }
+  await loadSheet({ forceRegenerate: true })
+  if (!hasError.value) {
+    toast.showSuccess(t('sheetMusic.contextMenu.cacheClearedToast'))
+  }
+}
+
+async function handleDownloadMusicXml() {
+  closeContextMenu()
+  const song = player.song
+  const artifact = loadedArtifact
+  if (!song || !artifact) return
+
+  try {
+    let rawXml = artifact.musicXml
+    if (!rawXml && artifact.compressedMusicXmlData) {
+      rawXml = (await decompressMxlBase64(artifact.compressedMusicXmlData)) ?? ''
+    }
+    if (!rawXml) {
+      toast.showError(t('library.musicXmlDownloadFailed', { message: t('sheetMusic.errors.missingMidiData') }))
+      return
+    }
+    const title = song.title || t('library.downloadFallbackName')
+    const baseName = title.replace(/[\\/:*?"<>|]/g, '_').trim() || 'sheet'
+    const exportXml = applyMusicXmlExportMetadata(stripIllegalXmlChars(rawXml), title)
+    const url = URL.createObjectURL(new Blob([exportXml], { type: 'application/vnd.recordare.musicxml+xml' }))
+    const link = document.createElement('a')
+    link.href = url
+    link.download = `${baseName}.musicxml`
+    link.click()
+    URL.revokeObjectURL(url)
+    toast.showSuccess(t('library.musicXmlDownloadSuccess'))
+  } catch (error) {
+    const sheetError = toSheetMusicError(error)
+    const message = sheetError.code ? t(`sheetMusic.errors.${sheetError.code}`, sheetError.values) : sheetError.message
+    toast.showError(t('library.musicXmlDownloadFailed', { message }))
+  }
+}
+
+async function handleApplyAutoPedal(mode: AutoPedalMode) {
+  closeContextMenu()
+  if (!player.session) return
+
+  if (mode === 'left-pinky') {
+    const hasLeftPinky = player.session.notes.some(note => note.hand === 'left' && note.finger === 5 && note.channel !== 9)
+    if (!hasLeftPinky) {
+      toast.showLoading(t('sheetMusic.contextMenu.pedalAutoFingeringLoading'))
+      await player.autoAssignFingers()
+      if (player.fingeringError) {
+        toast.showError(t('fingerDialog.autoAssignError', { message: player.fingeringError }))
+        return
+      }
+    }
+  }
+
+  const result = player.applyTemporaryPedal(mode)
+  if (!result.applied) {
+    if (result.reason === 'no-left-pinky') {
+      toast.showError(t('sheetMusic.contextMenu.pedalNoLeftPinky'))
+    } else if (result.reason === 'no-notes') {
+      toast.showError(t('sheetMusic.contextMenu.pedalNoNotes'))
+    }
+    return
+  }
+
+  if (mode === 'original') {
+    toast.showSuccess(t('sheetMusic.contextMenu.pedalRestored'))
+  } else {
+    toast.showSuccess(t('sheetMusic.contextMenu.pedalApplied', { count: result.pressCount }))
+  }
+}
+
 function handleSheetWheel(event: WheelEvent) {
+  closeContextMenu()
   if (event.ctrlKey) {
     event.preventDefault()
     event.stopPropagation()
@@ -691,7 +827,7 @@ function verovioOptions() {
     header: 'none',
     footer: 'none',
     adjustPageHeight: true,
-    pageMarginTop: showLabels ? 20 : 10,
+    pageMarginTop: showLabels ? 30 : 20,
     pageMarginBottom: showLabels ? 20 : 10,
     pageMarginLeft: 100,
     pageMarginRight: 100,
@@ -764,7 +900,9 @@ async function renderArtifact(nextArtifact: SheetMusicArtifact, token: number) {
       if (xml) nextArtifact.musicXml = xml
     }
     if (xml) {
-      const labeledXml = rewriteMusicXmlWithNoteLabels(xml, settings.sheetMusicNoteLabelMode, {
+      const cleanXml = dedupeMusicXmlMetronomeDirections(stripIllegalXmlChars(xml))
+      nextArtifact.musicXml = cleanXml
+      const labeledXml = rewriteMusicXmlWithNoteLabels(cleanXml, settings.sheetMusicNoteLabelMode, {
         noteLabelMode: settings.noteLabelMode,
         customNamesEnabled: settings.customNoteNamesEnabled,
         customNamesText: settings.customNoteNamesText,
@@ -775,9 +913,19 @@ async function renderArtifact(nextArtifact: SheetMusicArtifact, token: number) {
       toolkit.loadZipDataBase64(nextArtifact.compressedMusicXmlData)
     }
   } else if (nextArtifact.compressedMusicXmlData) {
-    toolkit.loadZipDataBase64(nextArtifact.compressedMusicXmlData)
+    const decompressed = await decompressMxlBase64(nextArtifact.compressedMusicXmlData)
+    if (token !== requestToken) return
+    if (decompressed) {
+      const cleanXml = dedupeMusicXmlMetronomeDirections(stripIllegalXmlChars(decompressed))
+      nextArtifact.musicXml = cleanXml
+      toolkit.loadData(cleanXml)
+    } else {
+      toolkit.loadZipDataBase64(nextArtifact.compressedMusicXmlData)
+    }
   } else {
-    toolkit.loadData(nextArtifact.musicXml)
+    const cleanXml = dedupeMusicXmlMetronomeDirections(stripIllegalXmlChars(nextArtifact.musicXml))
+    nextArtifact.musicXml = cleanXml
+    toolkit.loadData(cleanXml)
   }
   const renderedMidi = toolkit.renderToMIDI()
   verovioOnsetFrames = extractVerovioMidiOnsets(renderedMidi)
@@ -795,7 +943,22 @@ async function renderArtifact(nextArtifact: SheetMusicArtifact, token: number) {
   await applySvgRender(token)
 }
 
-async function loadSheet() {
+function hashPedalOverride(events: ReadonlyArray<{ timeUs: number; value: number }> | null): string {
+  if (!events?.length) return '0'
+  let hash = 0x811c9dc5
+  for (const ev of events) {
+    const tMs = Math.round(ev.timeUs / 1000)
+    const state = ev.value > 0 ? 1 : 0
+    const token = `${tMs}:${state};`
+    for (let i = 0; i < token.length; i += 1) {
+      hash ^= token.charCodeAt(i)
+      hash = Math.imul(hash, 0x01000193)
+    }
+  }
+  return (hash >>> 0).toString(16)
+}
+
+async function loadSheet(options: { forceRegenerate?: boolean } = {}) {
   const song = player.song
   if (!song) return
   const token = ++requestToken
@@ -834,8 +997,50 @@ async function loadSheet() {
       const musicXml = song.musicXmlData ?? await loadSongMusicXmlData(song.id)
       const compressedMusicXmlData = musicXml ? undefined : song.compressedMusicXmlData ?? await loadSongCompressedMusicXmlData(song.id)
       if (musicXml || compressedMusicXmlData) {
+        const noteCountsByTrack = new Map<number, number>()
+        for (const note of player.session?.notes ?? []) {
+          noteCountsByTrack.set(note.trackId, (noteCountsByTrack.get(note.trackId) ?? 0) + 1)
+        }
+        const allTracks = (player.session?.tracks ?? []).map(tr => ({
+          trackId: tr.trackId,
+          noteCount: noteCountsByTrack.get(tr.trackId) ?? 0,
+        }))
+        const includedTrackIds = includedSheetTrackIds.value
+        const pedalMode = player.temporaryPedalMode
+        const needsTrackFilter = allTracks.length > 0 && includedTrackIds.length < allTracks.length
+        const needsPedalOverride = pedalMode !== 'original'
+        const pedalOverride = !needsPedalOverride
+          ? null
+          : (player.session?.controlChanges ?? [])
+              .filter(cc => cc.controllerNumber === 64)
+              .map(cc => ({ timeUs: cc.timeUs, value: cc.value }))
+        const pedalSig = needsPedalOverride ? hashPedalOverride(pedalOverride) : 'orig'
+        currentCacheKey = `${song.id}:sheet-source:musicxml:${song.notationHash ?? 'unknown'}:tracks=${sheetTrackSignature.value || 'none'}:pedal=${pedalMode}:ps=${pedalSig}`
+        if (needsTrackFilter || needsPedalOverride) {
+          let xml = musicXml ?? (compressedMusicXmlData ? await decompressMxlBase64(compressedMusicXmlData) : null)
+          if (token !== requestToken) return
+          if (xml) {
+            xml = stripIllegalXmlChars(xml)
+            if (needsTrackFilter) {
+              xml = filterMusicXmlByIncludedTracks(xml, allTracks, includedTrackIds)
+            }
+            if (needsPedalOverride && pedalOverride) {
+              const firstTempo = player.session?.tempoMap?.[0]
+              const fallbackBpm = firstTempo ? microsecondsPerQuarterToBpm(firstTempo.microsecondsPerQuarter) : 120
+              xml = applyPedalOverrideToMusicXml(xml, pedalOverride, fallbackBpm)
+            }
+            await renderArtifact({
+              cacheKey: currentCacheKey,
+              musicXml: xml,
+              compressedMusicXmlData: undefined,
+              warnings: [],
+              stats: { staffCount: 0, voiceCount: 0, noteCount: song.noteCount },
+            }, token)
+            return
+          }
+        }
         await renderArtifact({
-          cacheKey: `${song.id}:sheet-source:musicxml:${song.notationHash ?? 'unknown'}`,
+          cacheKey: currentCacheKey,
           musicXml: musicXml ?? '',
           compressedMusicXmlData,
           warnings: [],
@@ -848,10 +1053,18 @@ async function loadSheet() {
     const data = song.data ?? song.midiData ?? await loadSongMidiData(song.id)
     if (!data) throw new SheetMusicError('sheetMusic.errors.missingMidiData', 'missingMidiData')
     const includedTrackIds = includedSheetTrackIds.value
-    const cacheKey = `${song.playbackHash ?? song.hash}:sheet-v20:tracks=${sheetTrackSignature.value || 'none'}`
+    const pedalMode = player.temporaryPedalMode
+    const pedalOverride = pedalMode === 'original'
+      ? null
+      : (player.session?.controlChanges ?? [])
+          .filter(cc => cc.controllerNumber === 64)
+          .map(cc => ({ timeUs: cc.timeUs, value: cc.value }))
+    const pedalSig = pedalMode === 'original' ? 'orig' : hashPedalOverride(pedalOverride)
+    const cacheKey = `${song.playbackHash ?? song.hash}:sheet-v32:tracks=${sheetTrackSignature.value || 'none'}:pedal=${pedalMode}:ps=${pedalSig}`
+    currentCacheKey = cacheKey
     const generated = await generateSheetMusic(cacheKey, base64ToBuffer(data), progress => {
       if (token === requestToken) status.value = progress
-    }, { includedTrackIds })
+    }, { includedTrackIds, pedalOverride, forceRegenerate: options.forceRegenerate })
     if (token !== requestToken) return
     await renderArtifact(generated, token)
   } catch (error) {
@@ -864,7 +1077,7 @@ async function loadSheet() {
   }
 }
 
-watch(() => [player.song?.playbackHash ?? player.song?.hash, player.song?.notationHash, sheetTrackSignature.value], () => {
+watch(() => [player.song?.playbackHash ?? player.song?.hash, player.song?.notationHash, sheetTrackSignature.value, player.temporaryPedalVersion], () => {
   void loadSheet()
 }, { immediate: true })
 
@@ -909,6 +1122,9 @@ watch(
 
 onMounted(() => {
   window.addEventListener('resize', updateViewportHeight)
+  window.addEventListener('pointerdown', handleGlobalPointerDown, true)
+  window.addEventListener('keydown', handleGlobalKeyDown)
+  window.addEventListener('blur', closeContextMenu)
   if (!viewportRef.value) return
   resizeObserver = new ResizeObserver(([entry]) => {
     sheetViewportHeight.value = entry.contentRect.height
@@ -923,6 +1139,10 @@ startPlaybackLoop()
 
 onBeforeUnmount(() => {
   window.removeEventListener('resize', updateViewportHeight)
+  window.removeEventListener('pointerdown', handleGlobalPointerDown, true)
+  window.removeEventListener('keydown', handleGlobalKeyDown)
+  window.removeEventListener('blur', closeContextMenu)
+  closeContextMenu()
   requestToken++
   resizePointerId = null
   stopPlaybackLoop()
@@ -987,6 +1207,7 @@ onBeforeUnmount(() => {
       @pointercancel="endSheetDrag"
       @lostpointercapture="endSheetDrag"
       @wheel="handleSheetWheel"
+      @contextmenu.prevent="openContextMenu"
     >
       <div v-if="loading" class="sheet-message">
         <span class="spinner" />
@@ -994,7 +1215,7 @@ onBeforeUnmount(() => {
       </div>
       <div v-else-if="errorMessage" class="sheet-message error">
         <span>{{ t('sheetMusic.errorDisplay', { message: errorMessage }) }}</span>
-        <button type="button" @click="loadSheet">{{ t('sheetMusic.retry') }}</button>
+        <button type="button" @click="() => loadSheet()">{{ t('sheetMusic.retry') }}</button>
       </div>
       <div v-else class="sheet-stage" dir="ltr" :style="{
         width: scoreContentWidth ? `${scoreContentWidth * sheetScale}px` : undefined,
@@ -1050,6 +1271,80 @@ onBeforeUnmount(() => {
       @keydown.end.stop.prevent="adjustPanelHeight(maxPanelHeight - displayedPanelHeight)"
       @keydown.enter.stop.prevent="resetPanelSize"
     />
+    <Teleport to="body">
+      <div
+        v-if="contextMenu"
+        ref="contextMenuRef"
+        class="sheet-context-menu"
+        role="menu"
+        :style="{ left: `${contextMenu.x}px`, top: `${contextMenu.y}px` }"
+        @contextmenu.prevent
+      >
+        <button type="button" class="sheet-ctx-item" role="menuitem" @click="handleClearCacheAndRerender">
+          <i class="fa-solid fa-rotate-right sheet-ctx-icon" aria-hidden="true" />
+          <span>{{ t('sheetMusic.contextMenu.clearCacheRerender') }}</span>
+        </button>
+        <button
+          type="button"
+          class="sheet-ctx-item"
+          :disabled="loading || hasError || !svgMarkup"
+          role="menuitem"
+          @click="handleDownloadMusicXml"
+        >
+          <i class="fa-solid fa-download sheet-ctx-icon" aria-hidden="true" />
+          <span>{{ t('sheetMusic.contextMenu.downloadMusicXml') }}</span>
+        </button>
+        <div class="sheet-ctx-divider" />
+        <div class="sheet-ctx-header">{{ t('sheetMusic.contextMenu.autoPedalSection') }}</div>
+        <button
+          type="button"
+          class="sheet-ctx-item"
+          :class="{ active: player.temporaryPedalMode === 'measure' }"
+          role="menuitemradio"
+          :aria-checked="player.temporaryPedalMode === 'measure'"
+          @click="handleApplyAutoPedal('measure')"
+        >
+          <i class="fa-solid fa-table-columns sheet-ctx-icon" aria-hidden="true" />
+          <span class="sheet-ctx-label">{{ t('sheetMusic.contextMenu.pedalMeasure') }}</span>
+          <i v-if="player.temporaryPedalMode === 'measure'" class="fa-solid fa-check sheet-ctx-check" aria-hidden="true" />
+        </button>
+        <button
+          type="button"
+          class="sheet-ctx-item"
+          :class="{ active: player.temporaryPedalMode === 'left-pinky' }"
+          role="menuitemradio"
+          :aria-checked="player.temporaryPedalMode === 'left-pinky'"
+          @click="handleApplyAutoPedal('left-pinky')"
+        >
+          <i class="fa-solid fa-hand sheet-ctx-icon" aria-hidden="true" />
+          <span class="sheet-ctx-label">{{ t('sheetMusic.contextMenu.pedalLeftPinky') }}</span>
+          <i v-if="player.temporaryPedalMode === 'left-pinky'" class="fa-solid fa-check sheet-ctx-check" aria-hidden="true" />
+        </button>
+        <button
+          type="button"
+          class="sheet-ctx-item"
+          :class="{ active: player.temporaryPedalMode === 'smart-harmony' }"
+          role="menuitemradio"
+          :aria-checked="player.temporaryPedalMode === 'smart-harmony'"
+          @click="handleApplyAutoPedal('smart-harmony')"
+        >
+          <i class="fa-solid fa-wand-magic-sparkles sheet-ctx-icon" aria-hidden="true" />
+          <span class="sheet-ctx-label">{{ t('sheetMusic.contextMenu.pedalSmart') }}</span>
+          <i v-if="player.temporaryPedalMode === 'smart-harmony'" class="fa-solid fa-check sheet-ctx-check" aria-hidden="true" />
+        </button>
+        <div class="sheet-ctx-divider" />
+        <button
+          type="button"
+          class="sheet-ctx-item"
+          :disabled="player.temporaryPedalMode === 'original'"
+          role="menuitem"
+          @click="handleApplyAutoPedal('original')"
+        >
+          <i class="fa-solid fa-clock-rotate-left sheet-ctx-icon" aria-hidden="true" />
+          <span>{{ t('sheetMusic.contextMenu.pedalOriginal') }}</span>
+        </button>
+      </div>
+    </Teleport>
   </section>
 </template>
 
@@ -1377,11 +1672,6 @@ onBeforeUnmount(() => {
   stroke: #0b84d8 !important;
 }
 
-.sheet-stage :deep(.tempo),
-.sheet-stage :deep(.tempo *) {
-  display: none !important;
-}
-
 .sheet-message {
   width: 100%;
   height: 100%;
@@ -1420,5 +1710,89 @@ onBeforeUnmount(() => {
 
 @keyframes spin {
   to { transform: rotate(360deg); }
+}
+
+.sheet-context-menu {
+  position: fixed;
+  z-index: 2500;
+  min-width: 248px;
+  max-width: 320px;
+  padding: 6px;
+  border-radius: 10px;
+  background: var(--color-bg-elevated-2, #1f2937);
+  border: 1px solid var(--color-border-default, rgba(255, 255, 255, 0.14));
+  box-shadow: var(--shadow-lg, 0 12px 32px rgba(0, 0, 0, 0.45));
+  color: var(--color-text-primary, #f8fafc);
+  font-size: 13px;
+  user-select: none;
+}
+
+.sheet-ctx-header {
+  padding: 5px 10px 4px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  color: var(--color-text-secondary, #94a3b8);
+}
+
+.sheet-ctx-divider {
+  height: 1px;
+  margin: 5px 4px;
+  background: var(--color-border-subtle, rgba(255, 255, 255, 0.1));
+}
+
+.sheet-ctx-item {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 8px 10px;
+  border: 0;
+  border-radius: 6px;
+  background: transparent;
+  color: var(--color-text-primary, #f8fafc);
+  font-size: 13px;
+  font-weight: 500;
+  text-align: left;
+  cursor: pointer;
+  transition: background-color 110ms ease, color 110ms ease;
+}
+
+.sheet-ctx-item:hover:not(:disabled) {
+  background: rgba(56, 189, 248, 0.18);
+}
+
+.sheet-ctx-item.active {
+  background: rgba(56, 189, 248, 0.24);
+  color: var(--color-text-primary, #f8fafc);
+}
+
+.sheet-ctx-item:disabled {
+  opacity: 0.42;
+  cursor: not-allowed;
+}
+
+.sheet-ctx-icon {
+  width: 15px;
+  text-align: center;
+  flex-shrink: 0;
+  color: var(--color-text-secondary, #94a3b8);
+}
+
+.sheet-ctx-item.active .sheet-ctx-icon,
+.sheet-ctx-check {
+  color: #38bdf8;
+}
+
+.sheet-ctx-label {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+.sheet-ctx-check {
+  margin-left: auto;
+  flex-shrink: 0;
+  font-size: 12px;
 }
 </style>

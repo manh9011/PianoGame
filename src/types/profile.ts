@@ -1,5 +1,6 @@
 import type { TrackMode, TrackRole, HandAssignment } from '../modules/game/trackProperties'
 import type { FailureReason, HandSelection, PlayMode } from '../modules/game/playSession'
+import type { AutoPedalMode } from '../modules/game/autoPedal'
 
 export interface AchievementBreakdownScore {
   notes: number
@@ -94,6 +95,11 @@ export interface StoredModeSelection {
   updatedAt: number
 }
 
+export interface StoredSongAutoPedal {
+  mode: AutoPedalMode
+  updatedAt: number
+}
+
 export interface UserProfile {
   id: string
   name: string
@@ -107,4 +113,5 @@ export interface UserProfile {
   userBookmarksBySongId: Record<string, StoredSongUserBookmarks>
   lastModeSelection?: StoredModeSelection
   modeSelectionsBySongId: Record<string, StoredModeSelection>
+  autoPedalsBySongId?: Record<string, StoredSongAutoPedal>
 }

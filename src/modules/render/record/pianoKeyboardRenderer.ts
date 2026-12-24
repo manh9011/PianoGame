@@ -306,9 +306,10 @@ export function renderPianoKeyboard({
   images,
 }: PianoKeyboardRenderInput) {
   ctx.clearRect(0, 0, width, height)
+  const visibleActiveNotes = activeNotes.filter(note => isRecordTrackVisible(note.trackId, scene))
 
   for (const key of whiteKeys) {
-    drawWhiteKey(ctx, keyRect(key, width, height), scene, visuals, activeNotes, keySignatureAccidentals)
+    drawWhiteKey(ctx, keyRect(key, width, height), scene, visuals, visibleActiveNotes, keySignatureAccidentals)
   }
 
   for (const key of blackKeys) {
@@ -324,7 +325,7 @@ export function renderPianoKeyboard({
 
   drawHitLine(ctx, width)
   for (const key of blackKeys) {
-    drawBlackKey(ctx, keyRect(key, width, height), scene, visuals, activeNotes, keySignatureAccidentals, images)
+    drawBlackKey(ctx, keyRect(key, width, height), scene, visuals, visibleActiveNotes, keySignatureAccidentals, images)
   }
 
   drawReachedLabels({ ctx, width, height, currentUs, scene, visuals, keySignatureAccidentals })

@@ -35,12 +35,23 @@ function getWorker() {
   return worker
 }
 
+export interface SheetPedalOverrideEvent {
+  timeUs: number
+  value: number
+}
+
+export function deleteSheetMusicCacheEntry(cacheKey: string) {
+  artifactCache.delete(cacheKey)
+}
+
 export function clearSheetMusicCache() {
   artifactCache.clear()
 }
 
 export interface GenerateSheetMusicOptions {
   includedTrackIds?: number[]
+  pedalOverride?: SheetPedalOverrideEvent[] | null
+  forceRegenerate?: boolean
 }
 
 export function generateSheetMusic(
@@ -49,10 +60,14 @@ export function generateSheetMusic(
   onProgress?: (progress: SheetGenerationProgress) => void,
   options: GenerateSheetMusicOptions = {},
 ) {
-  const cached = artifactCache.get(cacheKey)
-  if (cached) {
-    onProgress?.({ stage: 'ready', message: 'sheetMusic.progress.cacheReady', code: 'cacheReady' })
-    return Promise.resolve(cached)
+  if (options.forceRegenerate) {
+    artifactCache.delete(cacheKey)
+  } else {
+    const cached = artifactCache.get(cacheKey)
+    if (cached) {
+      onProgress?.({ stage: 'ready', message: 'sheetMusic.progress.cacheReady', code: 'cacheReady' })
+      return Promise.resolve(cached)
+    }
   }
 
   const requestId = nextRequestId++
@@ -91,6 +106,13 @@ export function generateSheetMusic(
     sheetWorker.addEventListener('message', handleMessage)
     sheetWorker.addEventListener('error', handleError)
     onProgress?.({ stage: 'building-model', message: 'sheetMusic.progress.preparingData', code: 'preparingData' })
-    sheetWorker.postMessage({ type: 'generate', requestId, cacheKey, buffer, includedTrackIds: options.includedTrackIds }, [buffer])
+    sheetWorker.postMessage({
+      type: 'generate',
+      requestId,
+      cacheKey,
+      buffer,
+      includedTrackIds: options.includedTrackIds,
+      pedalOverride: options.pedalOverride ?? null,
+    }, [buffer])
   })
 }

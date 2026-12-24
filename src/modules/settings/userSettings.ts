@@ -142,7 +142,6 @@ export const defaultSettings: UserSettings = {
   advancedMidiPedal: true,
   advancedMidiZeroVolumeKeyLights: true,
   advancedMidiForceUniqueTrackChannels: true,
-  advancedConverterMidiToMusicXml: 'music21',
   advancedConverterMusicXmlToMidi: 'webmscore',
 }
 
@@ -206,9 +205,12 @@ function normalizeSettings(value?: Partial<UserSettings> | null): UserSettings {
   const migratedDevices = migrateMusicDeviceSettings(value)
   const firstEnabledInputId = Object.entries(migratedDevices.musicInputDevices).find(([, cfg]) => cfg.enabled)?.[0] ?? ''
   const firstEnabledOutputId = Object.entries(migratedDevices.musicOutputDevices).find(([, cfg]) => cfg.enabled)?.[0] ?? ''
+  const { advancedConverterMidiToMusicXml: _legacyMidiConverter, ...cleanValue } = (value ?? {}) as Partial<UserSettings> & {
+    advancedConverterMidiToMusicXml?: unknown
+  }
   return {
     ...defaultSettings,
-    ...value,
+    ...cleanValue,
     locale,
     midiInputId: firstEnabledInputId,
     midiOutputId: firstEnabledOutputId,

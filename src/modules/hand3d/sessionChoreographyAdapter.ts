@@ -306,8 +306,10 @@ export function resolveWaitGuideNotes(session: PlaySession): {
   const effectiveChord = pending.length ? pending : chord
   if (!effectiveChord.length) return { left: null, right: null }
 
+  const visibleTracks = buildTrackVisibilityMap(session.tracks)
   const byHand: Record<Hand3dSide, SessionNote[]> = { left: [], right: [] }
   for (const note of effectiveChord) {
+    if (visibleTracks.get(note.trackId) === false) continue
     if (note.hand === 'left' || note.hand === 'right') {
       if (isHandNotePlayableOnKey(note.noteId)) byHand[note.hand].push(note)
     }

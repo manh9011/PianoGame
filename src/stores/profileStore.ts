@@ -1,5 +1,6 @@
 import { defineStore } from 'pinia'
 import type { HandSelection, PlayMode } from '../modules/game/playSession'
+import type { AutoPedalMode } from '../modules/game/autoPedal'
 import type { ModeScoreEntry, StoredFingeringAssignment, StoredTrackProperties, StoredUserBookmark, UserProfile } from '../types/profile'
 import { achievementFromHistory } from '../modules/game/achievementScoring'
 import { isBetterModeScore, isSameScoreBucket, LEGACY_TRACK_SELECTION_KEY, normalizeTrackSelectionKey, scoreBucketKey, trackSelectionKeyForTracks } from '../modules/game/scoreKeys'
@@ -148,6 +149,23 @@ export const useProfileStore = defineStore('profiles', {
     },
     userBookmarksFor(songId: string) {
       return this.activeProfile.userBookmarksBySongId?.[songId]
+    },
+    autoPedalFor(songId: string): AutoPedalMode {
+      return this.activeProfile.autoPedalsBySongId?.[songId]?.mode ?? 'original'
+    },
+    saveAutoPedal(songId: string, mode: AutoPedalMode) {
+      const p = this.activeProfile
+      p.autoPedalsBySongId ??= {}
+      if (mode === 'original') {
+        if (p.autoPedalsBySongId[songId]) {
+          delete p.autoPedalsBySongId[songId]
+          this.persist()
+        }
+        return
+      }
+      if (p.autoPedalsBySongId[songId]?.mode === mode) return
+      p.autoPedalsBySongId[songId] = { mode, updatedAt: Date.now() }
+      this.persist()
     },
     saveUserBookmarks(songId: string, bookmarks: StoredUserBookmark[]) {
       const p = this.activeProfile

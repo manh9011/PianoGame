@@ -916,7 +916,7 @@ onMounted(async () => {
     midiAccess,
     enabledInputIds,
     (note, velocity, on, deviceId, deviceName) => {
-      if (on && player.autoPlayer.isKeyLightEcho(note, velocity)) return
+      if (player.autoPlayer.consumeExternalOutputEcho(note, velocity, on, deviceName)) return
       const inputCfg = settings.musicInputDevices[deviceId]
       if (on && inputCfg?.noteRange && (note < inputCfg.noteRange.lowNote || note > inputCfg.noteRange.highNote)) return
       const scaledVelocity = on ? scaleVelocity(velocity, inputCfg?.volumeScale ?? 100) : 0
