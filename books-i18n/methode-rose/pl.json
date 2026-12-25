@@ -1,0 +1,3378 @@
+{
+  "locale": "pl",
+  "book": {
+    "title": "Méthode Rose",
+    "subtitle": "Piano dla początkujących",
+    "author": "Ernest Van de Velde",
+    "levelLabel": "Podstawy → Poziom początkujący",
+    "description": "Kompletny zestaw klasycznej metody nauki gry na pianinie dla początkujących (6 poziomów + 29 gam) prowadzi początkujących krok po kroku przez przystępną teorię, ćwiczenia techniczne, rytm, grę na cztery ręce i ponadczasowe utwory."
+  },
+  "chapters": {
+    "ch-intro": {
+      "title": "Przedmowa",
+      "subtitle": "Historia fortepianu i mistrzowie muzyki"
+    },
+    "ch-l1-basics": {
+      "title": "Poziom 1 — Klucz wiolinowy i pięć palców",
+      "subtitle": "Prawidłowa postawa przy pianinie, mapa klawiatury, ćwiczenia pięciopalcowe i interwały (s. 11–13)"
+    },
+    "ch-l1-rhythm": {
+      "title": "Poziom 1 — Rytm i gra na cztery ręce",
+      "subtitle": "Metrum 2/4, 3/4, 4/4, C oraz pierwsze utwory na cztery ręce (s. 14–15)"
+    },
+    "ch-l1-g-bass": {
+      "title": "Poziom 1 — Pozycja G i klucz basowy",
+      "subtitle": "Pozycja G, utwór na cztery ręce Ronde enfantine i schemat klucza basowego (s. 16–17)"
+    },
+    "ch-l2-c-pos": {
+      "title": "Poziom 2 — Pozycja C w obu kluczach",
+      "subtitle": "Jednoczesne czytanie w kluczu wiolinowym i basowym, łuk legato oraz 5 miniatur (s. 18–21)"
+    },
+    "ch-l2-g-mixed": {
+      "title": "Poziom 2 — Pozycja G i pozycje mieszane",
+      "subtitle": "Pozycja G w obu kluczach, połączenie C–G i 4 miniatury (s. 22–25)"
+    },
+    "ch-l3-sixths-dots": {
+      "title": "Poziom 3 — Seksty i kropka przedłużająca wartość nuty",
+      "subtitle": "Seksta, oznaczenie D.C. al FIN, kropka przedłużająca i 4 miniatury (s. 26–29)"
+    },
+    "ch-l3-sharps-rests": {
+      "title": "Poziom 3 — Krzyżyk (♯) i pauzy",
+      "subtitle": "Krzyżyk, tonacja G-dur, pauzy całonutowa, półnutowa i ćwierćnutowa oraz 4 miniatury (s. 30–33)"
+    },
+    "ch-l4-eighths-dots": {
+      "title": "Poziom 4 — Ósemki i łuk łączący",
+      "subtitle": "Ósemki, łuk przedłużający, długie wartości nut, kropka przedłużająca i 6 miniatur (s. 34–39)"
+    },
+    "ch-l4-flats-compound-thumb": {
+      "title": "Poziom 4 — Bemol (♭), metrum 3/8–6/8 i zmiana palcowania",
+      "subtitle": "Tonacja F-dur, metra 3/8–6/8, przełożenie kciuka i 6 miniatur (s. 40–45)"
+    },
+    "ch-l5-stretch-minor": {
+      "title": "Poziom 5 — Rozszerzanie palców, akordy i tonacje molowe",
+      "subtitle": "Rozszerzanie i zwężanie palców, akordy dwudźwiękowe, tonacje a-moll i g-moll oraz 4 miniatury (s. 46–50)"
+    },
+    "ch-l5-natural-dminor-repeat": {
+      "title": "Poziom 5 — Kasownik (♮), d-moll i powtarzane nuty",
+      "subtitle": "Kasownik, tonacja d-moll, kanon, powtarzane nuty i 5 miniatur (s. 51–55)"
+    },
+    "ch-l6-dynamics-sub": {
+      "title": "Poziom 6 — Znaki chromatyczne, palcowanie i utwór końcowy",
+      "subtitle": "Oznaczenia dynamiczne p/mf/f, układy palców, akordy trójdźwiękowe, gamy w ruchu przeciwnym i 8 miniatur (s. 56–63)"
+    },
+    "ch-scales-major": {
+      "title": "Dodatek — 12 gam durowych",
+      "subtitle": "Wszystkie 12 gam durowych (2 oktawy) z palcowaniem obu rąk (s. 64)"
+    },
+    "ch-scales-minor": {
+      "title": "Dodatek — 12 melodycznych gam molowych",
+      "subtitle": "Wszystkie 12 melodycznych gam molowych (2 oktawy) z palcowaniem obu rąk (s. 65)"
+    }
+  },
+  "lessons": {
+    "intro-history": {
+      "title": "Fortepian i mistrzowie",
+      "subtitle": "Od klawesynu do współczesnego fortepianu koncertowego",
+      "summary": "Krótkie wprowadzenie do wielkich kompozytorów, którzy od epoki baroku po XX wiek kształtowali sztukę gry na instrumentach klawiszowych.",
+      "theoryBlocks": [
+        {
+          "kind": "paragraph",
+          "text": "Współczesny fortepian jest owocem wielowiekowych poszukiwań rzemieślników i muzyków. Zanim fortepian zyskał popularność, klawesyn był związany z wieloma arcydziełami epoki baroku i klasycyzmu."
+        },
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Epoki i najważniejsi kompozytorzy"
+        },
+        {
+          "kind": "timeline",
+          "items": [
+            {
+              "era": "Barok (1602–1759)",
+              "title": "Couperin, Rameau, Scarlatti, J.S. Bach i Händel",
+              "description": "Francuska (Couperin, Rameau) i włoska (Frescobaldi, Scarlatti) szkoła klawesynowa rozwijały się prężnie. J.S. Bach (1685–1750) osiągnął mistrzostwo dzięki Le Clavecin bien tempéré, Inventions à 2 & 3 voix oraz Little Notebook for Anna Magdalena Bach."
+            },
+            {
+              "era": "Klasycyzm (1732–1827)",
+              "title": "Haydn, Mozart i Beethoven",
+              "description": "Mozart (1756–1791) pisał przejrzyste sonaty już od najmłodszych lat. Haydn (1732–1809) udoskonalił formę sonaty i koncertu. Beethoven (1770–1827) stworzył pomost między klasycyzmem a romantyzmem dzięki 32 ponadczasowym sonatom."
+            },
+            {
+              "era": "Romantyzm (1786–1897)",
+              "title": "Schubert, Schumann, Chopin, Liszt i Brahms",
+              "description": "Schumann pozostawił Albums pour la jeunesse i Scènes d'Enfants. Chopin (1810–1849) zyskał miano „poety fortepianu”. Liszt (1811–1886) wyniósł technikę wykonawczą na nowy poziom."
+            },
+            {
+              "era": "Impresjonizm i modernizm (1845–XX)",
+              "title": "Fauré, Debussy, Ravel, Rachmaninow i Prokofiew",
+              "description": "Debussy (1862–1918) i Ravel (1875–1937) zrewolucjonizowali barwę harmoniczną (Clair de Lune, Jeux d'Eau). W tym samym czasie szkoły rosyjska (Rachmaninow, Prokofiew), hiszpańska (Albéniz, Granados) i norweska (Grieg) nadały repertuarowi fortepianowemu wielobarwny charakter."
+            }
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Przesłanie Méthode Rose",
+          "text": "Gdy zaczynasz poznawać fortepian, pomyśl o radości odkrywania muzyki, której doświadczysz po pokonaniu pierwszych trudności. Muzyka każdego dnia otwiera duszę i wzbogaca ją."
+        }
+      ]
+    },
+    "l1-posture-treble": {
+      "title": "Postawa przy pianinie i lekcja klucza wiolinowego",
+      "subtitle": "Prawidłowe ułożenie rąk i związek między klawiaturą a pięciolinią",
+      "summary": "Zanim zagrasz pierwsze nuty, opanuj wygodną postawę i poznaj położenie 15 białych klawiszy od G3 do G5 w kluczu wiolinowym.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Postawa przy pianinie"
+        },
+        {
+          "kind": "diagram",
+          "diagramId": "posture-tips",
+          "caption": "Trzy złote zasady, zanim położysz ręce na klawiaturze",
+          "rows": [
+            {
+              "name": "Usiądź na środku pianina",
+              "desc": "Ustaw twarz naprzeciw środkowego E, a obie stopy oprzyj swobodnie i stabilnie."
+            },
+            {
+              "name": "Głowa prosto, ramiona rozluźnione",
+              "desc": "Ramiona powinny być rozluźnione; nie napinaj barków ani nadgarstków."
+            },
+            {
+              "name": "Dłoń zaokrąglona",
+              "desc": "Kciuk na wysokości małego palca; palce naturalnie zgięte nad klawiszami."
+            }
+          ]
+        },
+        {
+          "kind": "paragraph",
+          "text": "Usiądź dokładnie na środku pianina, tak aby twarz była naprzeciw środkowego E. Opuść swobodnie obie stopy, trzymaj głowę prosto, a ramiona rozluźnione. Rozluźnij dłonie, nie napinaj ich; ułóż je tak, aby kciuk znajdował się na wysokości małego palca. Palce powinny być naturalnie zgięte, a kciuk nigdy nie może znajdować się poza klawiaturą."
+        },
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Mapa klucza wiolinowego na klawiaturze"
+        },
+        {
+          "kind": "diagram",
+          "diagramId": "treble-keyboard",
+          "caption": "Powiązanie nut od G3 do G5 między klawiaturą fortepianu a pięciolinią w kluczu wiolinowym"
+        },
+        {
+          "kind": "callout",
+          "tone": "note",
+          "title": "Oznaczenia palców w Méthode Rose",
+          "text": "Cyfry nad pięciolinią oznaczają palce prawej ręki, a pod pięciolinią — lewej: kciuk = 1, palec wskazujący = 2, środkowy = 3, serdeczny = 4, mały = 5. W ćwiczeniach pięciopalcowych lewa ręka gra o 1 lub 2 oktawy niżej niż prawa."
+        }
+      ]
+    },
+    "l1-5finger-1": {
+      "title": "Ćwiczenie pięciopalcowe nr 1 (C)",
+      "subtitle": "Kolejne stopnie w górę i w dół od dźwięku C",
+      "summary": "Najpierw ćwicz każdą rękę osobno, a potem połącz obie ręce, grając jednocześnie równym, pełnym dźwiękiem.",
+      "practiceTips": [
+        "Nadgarstek trzymaj swobodnie, a palce naturalnie zaokrąglone.",
+        "Ćwicz równo prawą ręką (1–2–3–4–5–4–3–2), a następnie lewą (5–4–3–2–1–2–3–4).",
+        "Zwiększaj tempo dopiero wtedy, gdy wszystkie 4 uderzenia w takcie są równe."
+      ]
+    },
+    "l1-5finger-2": {
+      "title": "Ćwiczenie pięciopalcowe nr 2 (D)",
+      "subtitle": "Rozpocznij palcem 2 prawej ręki i palcem 4 lewej ręki",
+      "summary": "Ćwicz zwinność, rozpoczynając pochód kolejnych dźwięków od drugiego stopnia (D).",
+      "practiceTips": [
+        "Rozpocznij od D palcem 2 (prawa ręka) i palcem 4 (lewa ręka).",
+        "Nie akcentuj kciuka ani małego palca — utrzymuj równą głośność."
+      ]
+    },
+    "l1-5finger-3": {
+      "title": "Ćwiczenie pięciopalcowe nr 3 (E)",
+      "subtitle": "Rozpocznij palcem 3 w obu rękach",
+      "summary": "Utrzymuj równowagę dłoni, obracając ją wokół palca środkowego (E).",
+      "practiceTips": [
+        "Trzymaj palec 3 stabilnie jako oś podczas przejścia do G i powrotu do C.",
+        "Zwróć uwagę, że obie ręce używają palca 3 zarówno na pierwszym, jak i na ostatnim dźwięku."
+      ]
+    },
+    "l1-5finger-4": {
+      "title": "Ćwiczenie pięciopalcowe nr 4 (F)",
+      "subtitle": "Ćwicz niezależność palca serdecznego (palec 4) i małego (palec 5)",
+      "summary": "Wzmocnij naturalnie słabsze u początkujących palce 4 i 5.",
+      "practiceTips": [
+        "Podczas unoszenia palec 4 nie powinien unosić się wraz z palcem 3 ani 5.",
+        "Graj powoli, wsłuchując się w płynne połączenie (legato) między dźwiękami."
+      ]
+    },
+    "l1-5finger-5": {
+      "title": "Ćwiczenie pięciopalcowe nr 5 (G)",
+      "subtitle": "Zejdź od dźwięku G do C, a następnie wróć do G",
+      "summary": "Uzupełnij zestaw 5 podstawowych ćwiczeń, schodząc od palca 5 prawej ręki / palca 1 lewej ręki.",
+      "practiceTips": [
+        "Przed naciśnięciem klawisza umieść palec 5 prawej ręki bezpośrednio nad klawiszem G.",
+        "Przytrzymaj ostatnią całą nutę przez pełne 4 uderzenia."
+      ]
+    },
+    "l1-p12-ex-01": {
+      "title": "Ćwiczenia pięciopalcowe — nr 1 (C)",
+      "subtitle": "Utrwal pary palców 1–2, 3–4 i 5–4 w układzie pięciopalcowym C–G",
+      "summary": "Poniższe ćwiczenia wykonuj powoli i z mocą. Palce wciskają klawisze głęboko.",
+      "practiceTips": [
+        "Graj powoli, równo i wciskaj klawisze do samego dna.",
+        "Ćwicz najpierw prawą i lewą rękę osobno, a potem połącz obie ręce (lewa ręka o 2 oktawy niżej niż prawa)."
+      ]
+    },
+    "l1-p12-ex-02": {
+      "title": "Ćwiczenia pięciopalcowe — nr 2 (C)",
+      "subtitle": "Ćwicz naprzemiennie, poruszając się od C do G i z powrotem, używając równej siły palców.",
+      "summary": "Poniższe ćwiczenia wykonuj powoli i z mocą. Palce wciskają klawisze głęboko.",
+      "practiceTips": [
+        "Graj powoli, równo i wciskaj klawisze do samego dna.",
+        "Ćwicz najpierw prawą i lewą rękę osobno, a potem połącz obie ręce (lewa ręka o 2 oktawy niżej niż prawa)."
+      ]
+    },
+    "l1-p12-ex-03": {
+      "title": "Ćwiczenia pięciopalcowe — nr 3 (C)",
+      "subtitle": "Czterodźwiękowy pochód w górę, ze zmianą kierunku na palcach 3–2",
+      "summary": "Poniższe ćwiczenia wykonuj powoli i z mocą. Palce wciskają klawisze głęboko.",
+      "practiceTips": [
+        "Graj powoli, równo i wciskaj klawisze do samego dna.",
+        "Ćwicz najpierw prawą i lewą rękę osobno, a potem połącz obie ręce (lewa ręka o 2 oktawy niżej niż prawa)."
+      ]
+    },
+    "l1-p12-ex-04": {
+      "title": "Ćwiczenia pięciopalcowe — nr 4 (C)",
+      "subtitle": "Ćwicz pewne użycie pary palców 4–5 przy osiąganiu najwyższego dźwięku G.",
+      "summary": "Poniższe ćwiczenia wykonuj powoli i z mocą. Palce wciskają klawisze głęboko.",
+      "practiceTips": [
+        "Graj powoli, równo i wciskaj klawisze do samego dna.",
+        "Ćwicz najpierw prawą i lewą rękę osobno, a potem połącz obie ręce (lewa ręka o 2 oktawy niżej niż prawa)."
+      ]
+    },
+    "l1-p12-ex-05": {
+      "title": "Ćwiczenia pięciopalcowe — nr 5 (E)",
+      "subtitle": "Zacznij od E palcem 3, powoli i głęboko wciskając każdy klawisz",
+      "summary": "Poniższe ćwiczenia wykonuj powoli i z mocą. Palce wciskają klawisze głęboko.",
+      "practiceTips": [
+        "Graj powoli, równo i wciskaj klawisze do samego dna.",
+        "Ćwicz najpierw prawą i lewą rękę osobno, a potem połącz obie ręce (lewa ręka o 2 oktawy niżej niż prawa)."
+      ]
+    },
+    "l1-p12-ex-06": {
+      "title": "Ćwiczenia pięciopalcowe — nr 6 (E)",
+      "subtitle": "Zejdź od E do C, a następnie płynnie przejdź w górę do G.",
+      "summary": "Poniższe ćwiczenia wykonuj powoli i z mocą. Palce wciskają klawisze głęboko.",
+      "practiceTips": [
+        "Graj powoli, równo i wciskaj klawisze do samego dna.",
+        "Ćwicz najpierw prawą i lewą rękę osobno, a potem połącz obie ręce (lewa ręka o 2 oktawy niżej niż prawa)."
+      ]
+    },
+    "l1-p12-ex-07": {
+      "title": "Ćwiczenia pięciopalcowe — nr 7 (E)",
+      "subtitle": "Obracaj dłoń wokół palca 3, zarówno podczas ruchu w górę, jak i w dół.",
+      "summary": "Poniższe ćwiczenia wykonuj powoli i z mocą. Palce wciskają klawisze głęboko.",
+      "practiceTips": [
+        "Graj powoli, równo i wciskaj klawisze do samego dna.",
+        "Ćwicz najpierw prawą i lewą rękę osobno, a potem połącz obie ręce (lewa ręka o 2 oktawy niżej niż prawa)."
+      ]
+    },
+    "l1-p12-ex-08": {
+      "title": "Ćwiczenia pięciopalcowe — nr 8 (E)",
+      "subtitle": "Łącz motywy E–F–G–F oraz C–D–E–D",
+      "summary": "Poniższe ćwiczenia wykonuj powoli i z mocą. Palce wciskają klawisze głęboko.",
+      "practiceTips": [
+        "Graj powoli, równo i wciskaj klawisze do samego dna.",
+        "Ćwicz najpierw prawą i lewą rękę osobno, a potem połącz obie ręce (lewa ręka o 2 oktawy niżej niż prawa)."
+      ]
+    },
+    "l1-p12-ex-09": {
+      "title": "Ćwiczenia pięciopalcowe — nr 9 (G)",
+      "subtitle": "Zacznij od G (palec 5 prawej ręki / palec 1 lewej ręki) i zejdź po kolejnych stopniach",
+      "summary": "Poniższe ćwiczenia wykonuj powoli i z mocą. Palce wciskają klawisze głęboko.",
+      "practiceTips": [
+        "Graj powoli, równo i wciskaj klawisze do samego dna.",
+        "Ćwicz najpierw prawą i lewą rękę osobno, a potem połącz obie ręce (lewa ręka o 2 oktawy niżej niż prawa)."
+      ]
+    },
+    "l1-p12-ex-10": {
+      "title": "Ćwiczenia pięciopalcowe — nr 10 (G)",
+      "subtitle": "Zejdź po kolejnych dźwiękach, a potem zawróć w stronę G",
+      "summary": "Poniższe ćwiczenia wykonuj powoli i z mocą. Palce wciskają klawisze głęboko.",
+      "practiceTips": [
+        "Graj powoli, równo i wciskaj klawisze do samego dna.",
+        "Ćwicz najpierw prawą i lewą rękę osobno, a potem połącz obie ręce (lewa ręka o 2 oktawy niżej niż prawa)."
+      ]
+    },
+    "l1-p12-ex-11": {
+      "title": "Ćwiczenia pięciopalcowe — nr 11 (G)",
+      "subtitle": "Ćwicz wytrzymałość palców 5–4–3, zmieniając kierunek wokół G i E",
+      "summary": "Poniższe ćwiczenia wykonuj powoli i z mocą. Palce wciskają klawisze głęboko.",
+      "practiceTips": [
+        "Graj powoli, równo i wciskaj klawisze do samego dna.",
+        "Ćwicz najpierw prawą i lewą rękę osobno, a potem połącz obie ręce (lewa ręka o 2 oktawy niżej niż prawa)."
+      ]
+    },
+    "l1-p13-intervals-theory": {
+      "title": "Interwały: tercje, kwarty i kwinty",
+      "subtitle": "Poznaj dźwięki nieleżące obok siebie w układzie pięciopalcowym C–G",
+      "summary": "Naucz się rozpoznawać i dokładnie grać skoki interwałowe (tercje, kwarty, kwinty), utrzymując rozluźnioną dłoń na środku klawiatury.",
+      "theoryBlocks": [
+        {
+          "kind": "callout",
+          "tone": "note",
+          "title": "Postawa podczas ćwiczeń",
+          "text": "Usiądź pośrodku klawiatury i zachowaj wyprostowaną postawę. Ułóż wcześniej 5 palców na 5 białych klawiszach C–D–E–F–G, aby wyczuć odległości między palcami."
+        },
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Rozróżnianie interwałów w zakresie pięciu palców"
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Sekunda (dźwięki sąsiednie): 2 sąsiadujące dźwięki — na przykład C–D (palce 1–2).",
+            "Tercja (odległość trzech stopni): pomiń 1 biały klawisz między palcami — na przykład C–E (1–3), D–F (2–4), E–G (3–5).",
+            "Kwarta (odległość czterech stopni): pomiń 2 białe klawisze między palcami — na przykład C–F (1–4), D–G (2–5).",
+            "Kwinta (odległość pięciu stopni): rozstaw od kciuka do małego palca — C–G (1–5)."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Wskazówki do szybkiego czytania nut",
+          "text": "Na pięciolinii tercja przechodzi od pola do następnego pola (lub od linii do następnej linii); kwarta i kwinta mają wyraźnie większy skok — przed naciśnięciem klawisza odczytaj nazwę nuty."
+        }
+      ]
+    },
+    "l1-p13-ex-01": {
+      "title": "Ćwiczenie tercji — nr 1",
+      "subtitle": "Zacznij od C–E, stopniowo rozszerzając układ do D–F i E–G",
+      "summary": "Ćwicz skoki o tercję (pomiń 1 biały klawisz między palcami).",
+      "practiceTips": [
+        "Odczytaj nazwę nuty i wyobraź sobie odległość między klawiszami, zanim uniesiesz palec.",
+        "Przy kwartach i kwintach nie napinaj nadgarstka — dłoń powinna pozostać rozluźniona."
+      ]
+    },
+    "l1-p13-ex-02": {
+      "title": "Ćwiczenie tercji — nr 2",
+      "subtitle": "Skoki tercji w dół: E–C, F–D i G–E",
+      "summary": "Utrzymuj stabilne ułożenie dłoni przy wykonywaniu tercji w dół.",
+      "practiceTips": [
+        "Odczytaj nazwę nuty i wyobraź sobie odległość między klawiszami, zanim uniesiesz palec.",
+        "Przy kwartach i kwintach nie napinaj nadgarstka — dłoń powinna pozostać rozluźniona."
+      ]
+    },
+    "l1-p13-ex-03": {
+      "title": "Ćwiczenie tercji — nr 3",
+      "subtitle": "Kolejne tercje na trzech parach palców: 1–3, 2–4 i 3–5",
+      "summary": "Lekko poruszaj nadgarstkiem między parami palców oddalonymi od siebie o 1 stopień.",
+      "practiceTips": [
+        "Odczytaj nazwę nuty i wyobraź sobie odległość między klawiszami, zanim uniesiesz palec.",
+        "Przy kwartach i kwintach nie napinaj nadgarstka — dłoń powinna pozostać rozluźniona."
+      ]
+    },
+    "l1-p13-ex-04": {
+      "title": "Ćwiczenie tercji — nr 4",
+      "subtitle": "Łącz tercje z dźwiękami sąsiednimi, aby rozluźnić napięcie",
+      "summary": "Zwróć uwagę, że ćwiczenie ma 9 taktów — utrzymuj równe tempo w taktach 5–8 przed powrotem do C.",
+      "practiceTips": [
+        "Odczytaj nazwę nuty i wyobraź sobie odległość między klawiszami, zanim uniesiesz palec.",
+        "Przy kwartach i kwintach nie napinaj nadgarstka — dłoń powinna pozostać rozluźniona."
+      ]
+    },
+    "l1-p13-ex-05": {
+      "title": "Ćwiczenie kwarty — nr 5",
+      "subtitle": "Skok kwarty w górę od C do F (palce 1–4 prawej ręki / 5–2 lewej ręki)",
+      "summary": "W oryginalnym wydaniu zastosowano 6 miar w każdym takcie (bez oznaczenia metrum); końcowe F brzmi przez pełne 3 miary, aby wypełnić cały takt 6/4.",
+      "practiceTips": [
+        "Odczytaj nazwę nuty i wyobraź sobie odległość między klawiszami, zanim uniesiesz palec.",
+        "Przy kwartach i kwintach nie napinaj nadgarstka — dłoń powinna pozostać rozluźniona."
+      ]
+    },
+    "l1-p13-ex-06": {
+      "title": "Ćwiczenie interwału kwarty — nr 6",
+      "subtitle": "Skok o kwartę z G w dół do D (palce 5–2 prawej ręki / 1–4 lewej ręki)",
+      "summary": "Ćwicz równe i wyraźne skoki G–D obiema rękami.",
+      "practiceTips": [
+        "Odczytaj nazwę nuty i wyobraź sobie odległość między klawiszami, zanim uniesiesz palec.",
+        "Przy kwartach i kwintach nie napinaj nadgarstka — dłoń powinna pozostać rozluźniona."
+      ]
+    },
+    "l1-p13-ex-07": {
+      "title": "Ćwiczenie interwału kwinty — nr 7",
+      "subtitle": "Skok o kwintę między C i G (palce 1–5 obu rąk)",
+      "summary": "Podczas skoku o kwintę C–G utrzymuj zaokrąglone palce 1 i 5.",
+      "practiceTips": [
+        "Odczytaj nazwę nuty i wyobraź sobie odległość między klawiszami, zanim uniesiesz palec.",
+        "Przy kwartach i kwintach nie napinaj nadgarstka — dłoń powinna pozostać rozluźniona."
+      ]
+    },
+    "l1-p13-ex-08": {
+      "title": "Ćwiczenie interwału kwinty — nr 8",
+      "subtitle": "Połącz kwintę C–G z krokami w obrębie ręki.",
+      "summary": "Słuchaj, czy kciuk i mały palec są dobrze zrównoważone podczas skoków C–G.",
+      "practiceTips": [
+        "Odczytaj nazwę nuty i wyobraź sobie odległość między klawiszami, zanim uniesiesz palec.",
+        "Przy kwartach i kwintach nie napinaj nadgarstka — dłoń powinna pozostać rozluźniona."
+      ]
+    },
+    "l1-p13-ex-09": {
+      "title": "Powtórzenie interwałów sekundowych, tercjowych, kwartowych i kwintowych",
+      "subtitle": "Ćwiczenia skoków od sekundy do kwinty w górę od C i w dół od G",
+      "summary": "Porównaj bezpośrednio rozpiętość dłoni przy interwałach sekundy, tercji, kwarty i kwinty, zanim przejdziesz do lekcji rytmu.",
+      "practiceTips": [
+        "Odczytaj nazwę nuty i wyobraź sobie odległość między klawiszami, zanim uniesiesz palec.",
+        "Przy kwartach i kwintach nie napinaj nadgarstka — dłoń powinna pozostać rozluźniona."
+      ]
+    },
+    "l1-p14-meter-theory": {
+      "title": "Lekcja rytmu: 2/4, 3/4 i 4/4",
+      "subtitle": "Poznaj liczbę miar w każdym takcie oraz wartości półnuty, półnuty z kropką i całej nuty.",
+      "summary": "Opanuj równe liczenie miar w metrach 2/4, 3/4 i 4/4, zanim przejdziesz do ćwiczeń praktycznych na stronie 14.",
+      "theoryBlocks": [
+        {
+          "kind": "diagram",
+          "diagramId": "rhythm-values",
+          "caption": "Wartości nut i liczenie miar",
+          "rows": [
+            {
+              "name": "Cała nuta",
+              "desc": "",
+              "beats": "4 miary"
+            },
+            {
+              "name": "Półnuta",
+              "desc": "",
+              "beats": "2 miary"
+            },
+            {
+              "name": "Ćwierćnuta",
+              "desc": "",
+              "beats": "1 miara"
+            }
+          ],
+          "meters": [
+            "4 miary w takcie (licz: 1 – 2 – 3 – 4)",
+            "3 miary w takcie (licz: 1 – 2 – 3)"
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Wskazówki przed grą na pianinie",
+          "text": "Przed grą odczytaj nazwy nut i zaśpiewaj każde ćwiczenie."
+        },
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Trzy podstawowe metra"
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Metrum 2/4 (2 miary): obejmuje 2 ćwierćnuty albo 1 półnutę. Każda ćwierćnuta trwa 1 miarę, a półnuta 2 miary. Licz: 1 – 2.",
+            "Metrum 3/4 (3 miary): w metrum 3/4 półnuta z kropką (𝅗𝅥.) trwa 3 miary. Kropka przedłuża wartość poprzedzającej ją nuty o połowę. Licz: 1 – 2 – 3.",
+            "Metrum 4/4 (4 miary): w metrum 4/4 cała nuta (𝅝) trwa 4 miary. Licz: 1 – 2 – 3 – 4."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "info",
+          "title": "Szybka kontrola podczas przytrzymywania długiej nuty",
+          "text": "Przy półnutach, półnutach z kropką i całych nutach trzymaj klawisz wciśnięty przez wszystkie miary aż do końca taktu, a dopiero potem przejdź do następnej nuty."
+        }
+      ]
+    },
+    "l1-p14-ex-01": {
+      "title": "Metrum 2/4 — nr 1",
+      "subtitle": "Połącz ćwierćnuty i półnutę w ruchu po sąsiednich stopniach.",
+      "summary": "Równo licz „1 – 2” przez wszystkie 16 taktów i utrzymuj każdą półnutę przez pełne 2 miary.",
+      "practiceTips": [
+        "Głośno licz w metrum 2/4 i utrzymuj równe tempo.",
+        "Przed położeniem rąk na klawiaturze odczytaj nazwy nut i zaśpiewaj je."
+      ]
+    },
+    "l1-p14-ex-02": {
+      "title": "Metrum 2/4 — nr 2",
+      "subtitle": "Zmieniaj kierunek: od E do C oraz w dół od G, w metrum dwumiarowym.",
+      "summary": "Ćwicz lekkie akcentowanie pierwszej miary każdego taktu 2/4.",
+      "practiceTips": [
+        "Głośno licz w metrum 2/4 i utrzymuj równe tempo.",
+        "Przed położeniem rąk na klawiaturze odczytaj nazwy nut i zaśpiewaj je."
+      ]
+    },
+    "l1-p14-ex-03": {
+      "title": "Metrum 3/4 — nr 3",
+      "subtitle": "Poznaj metrum trzymiarowe i półnutę z kropką w takcie końcowym.",
+      "summary": "Licz „1 – 2 – 3” i utrzymaj końcową półnutę z kropką F przez pełne 3 miary.",
+      "practiceTips": [
+        "Głośno licz w metrum 3/4 i utrzymuj równe tempo.",
+        "Przed położeniem rąk na klawiaturze odczytaj nazwy nut i zaśpiewaj je."
+      ]
+    },
+    "l1-p14-ex-04": {
+      "title": "Metrum 3/4 — nr 4",
+      "subtitle": "Ćwicz wzór półnuty (2 miary) połączonej z ćwierćnutą (1 miara).",
+      "summary": "W metrum 3/4 wyraźnie rozróżniaj półnutę (2 miary) i ćwierćnutę (1 miara).",
+      "practiceTips": [
+        "Głośno licz w metrum 3/4 i utrzymuj równe tempo.",
+        "Przed położeniem rąk na klawiaturze odczytaj nazwy nut i zaśpiewaj je."
+      ]
+    },
+    "l1-p14-ex-05": {
+      "title": "Metrum 3/4 — nr 5",
+      "subtitle": "Ćwicz kolejne półnuty z kropką w taktach 2, 4 i 8.",
+      "summary": "Utrzymuj przez pełne 3 miary półnuty z kropką E, D i C.",
+      "practiceTips": [
+        "Głośno licz w metrum 3/4 i utrzymuj równe tempo.",
+        "Przed położeniem rąk na klawiaturze odczytaj nazwy nut i zaśpiewaj je."
+      ]
+    },
+    "l1-p14-ex-06": {
+      "title": "Metrum 4/4 — nr 6",
+      "subtitle": "Połącz ćwierćnuty i półnuty z całą nutą trwającą 4 miary na końcu utworu.",
+      "summary": "Wyraźnie licz „1 – 2 – 3 – 4” i utrzymaj końcową całą nutę C przez pełne 4 miary.",
+      "practiceTips": [
+        "Głośno licz w metrum 4/4 i utrzymuj równe tempo.",
+        "Przed położeniem rąk na klawiaturze odczytaj nazwy nut i zaśpiewaj je."
+      ]
+    },
+    "l1-p14-ex-07": {
+      "title": "Metrum 4/4 — nr 7",
+      "subtitle": "Rozpoczynaj każdy takt półnutą (2 miary), schodząc w dół od G.",
+      "summary": "Przytrzymaj pierwszą półnutę taktu przez pełne 2 miary, zanim zejdziesz do dwóch kolejnych ćwierćnut.",
+      "practiceTips": [
+        "Głośno licz w metrum 4/4 i utrzymuj równe tempo.",
+        "Przed położeniem rąk na klawiaturze odczytaj nazwy nut i zaśpiewaj je."
+      ]
+    },
+    "l1-p14-ex-08": {
+      "title": "Metrum 4/4 — nr 8",
+      "subtitle": "Zakończ frazę półnutą na miarach 3–4, zanim przejdziesz do całej nuty C.",
+      "summary": "Powtórz wszystkie trzy wartości: ćwierćnutę, półnutę i całą nutę, w układzie pięciopalcowym C–G.",
+      "practiceTips": [
+        "Głośno licz w metrum 4/4 i utrzymuj równe tempo.",
+        "Przed położeniem rąk na klawiaturze odczytaj nazwy nut i zaśpiewaj je."
+      ]
+    },
+    "l1-rhythm-theory": {
+      "title": "Lekcja rytmu (4/4, C i 3/4)",
+      "subtitle": "Rozróżniaj metrum czteromiarowe i trzymiarowe, licząc na głos.",
+      "summary": "Poznaj wartości całej nuty, półnuty i ćwierćnuty oraz sposób utrzymywania stałego pulsu w metrum 4/4 (lub C) i 3/4.",
+      "theoryBlocks": [
+        {
+          "kind": "diagram",
+          "diagramId": "rhythm-values",
+          "caption": "Porównaj wartości podstawowych nut i liczbę miar w metrum 4/4 (C) oraz 3/4.",
+          "rows": [
+            {
+              "name": "Cała nuta",
+              "desc": "",
+              "beats": "4 miary"
+            },
+            {
+              "name": "Półnuta",
+              "desc": "",
+              "beats": "2 miary"
+            },
+            {
+              "name": "Ćwierćnuta",
+              "desc": "",
+              "beats": "1 miara"
+            }
+          ],
+          "meters": [
+            "4 miary w takcie (licz: 1 – 2 – 3 – 4)",
+            "3 miary w takcie (licz: 1 – 2 – 3)"
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "info",
+          "title": "Szybka powtórka",
+          "text": "Metrum 4/4 zapisuje się także symbolem C (common time, czyli metrum zwykłe). Graj wolno lub szybko, ale licz miary równo i lekko mocniej akcentuj pierwszą miarę każdego taktu."
+        },
+        {
+          "kind": "list",
+          "ordered": true,
+          "items": [
+            "Metrum 4/4 (lub C): licz w każdym takcie 1 – 2 – 3 – 4.",
+            "Metrum 3/4: licz 1 – 2 – 3, nadając muzyce płynny, walcowy charakter.",
+            "Półnuta z kropką (𝅗𝅥.) w metrum 3/4 trwa pełne 3 miary."
+          ]
+        }
+      ]
+    },
+    "l1-rhythm-1": {
+      "title": "Ćwiczenie rytmiczne w metrum 4/4 — nr 1",
+      "subtitle": "Połącz ćwierćnuty i półnuty w układach wymagających rozciągnięcia palców.",
+      "summary": "Podczas ćwiczenia głośno licz „1 – 2 – 3 – 4”, aby dokładnie wyczuć wartość półnuty na końcu każdej frazy.",
+      "practiceTips": [
+        "Utrzymaj półnuty w taktach 2, 6 i 8 przez pełne 2 miary.",
+        "Trzymaj rękę w prawidłowej pozycji pięciopalcowej C–G."
+      ]
+    },
+    "l1-rhythm-2": {
+      "title": "Ćwiczenie rytmiczne w metrum C (4/4) — nr 2",
+      "subtitle": "Poznaj oznaczenie metrum C i skoki tercjowe.",
+      "summary": "Ćwicz skoki o tercję (1–3, 2–4, 3–5) w metrum C (4/4).",
+      "practiceTips": [
+        "Oznaczenie C ma dokładnie takie samo znaczenie jak metrum 4/4.",
+        "Zwróć uwagę na powtarzające się nuty w taktach 2, 4 i 6 — utrzymuj rozluźniony nadgarstek."
+      ]
+    },
+    "l1-rhythm-3": {
+      "title": "Ćwiczenie rytmiczne w metrum 3/4 — nr 3",
+      "subtitle": "Przejście do metrum 3/4 z półnutą z kropką",
+      "summary": "Ćwiczenie obejmuje 24 takty i rozwija płynne poczucie metrum 3/4 w układzie pięciopalcowym.",
+      "practiceTips": [
+        "Lekko akcentuj pierwszą miarę każdego taktu: RAZ – dwa – trzy.",
+        "W półnutach z kropką wytrzymuj pełne 3 miary (takty 8, 16, 24)."
+      ]
+    },
+    "l1-duet-les-petits-amis": {
+      "title": "Les petits amis (Mali przyjaciele)",
+      "subtitle": "Utwór na cztery ręce dla dwóch wykonawców (Uczeń i Nauczyciel)",
+      "summary": "Wykonujesz partię Ucznia (główną melodię), a PianoGame automatycznie odtwarza akompaniament Nauczyciela.",
+      "practiceTips": [
+        "Słuchaj akompaniamentu Nauczyciela, aby pewnie utrzymać pierwszą miarę.",
+        "Przed grą posłuchaj raz przykładu, aby poczuć melodię."
+      ]
+    },
+    "l1-duet-la-valse-rose": {
+      "title": "La valse rose (Różowy walc)",
+      "subtitle": "Łagodny walc 3/4 na cztery ręce dla początkujących",
+      "summary": "Lekko akcentuj pierwszą miarę każdego taktu, aby walc płynnie współbrzmiał z akompaniamentem Nauczyciela.",
+      "practiceTips": [
+        "Partia Nauczyciela gra bas na pierwszą miarę, a akordy na miary 2–3, zgodnie z charakterem walca.",
+        "Rozluźnij ramiona i wybrzmij półnutę z kropką na końcu utworu."
+      ]
+    },
+    "l1-p16-gpos-theory": {
+      "title": "Pozycja G (układ pięciopalcowy G–A–H–C–D)",
+      "subtitle": "Przesuń dłoń do pozycji G",
+      "summary": "Poznaj nowy układ pięciopalcowy na klawiszach G–A–H–C–D dla obu rąk.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Ustawienie dłoni w pozycji G"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Kciuk (1) prawej ręki i mały palec (5) lewej ręki spoczywają na tym samym dźwięku G (w ćwiczeniach w kluczu wiolinowym na tej stronie dzielą je dwie oktawy). Pięć palców kolejno obsługuje pięć sąsiednich białych klawiszy: G – A – H – C – D."
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Prawa ręka: 1 = G4, 2 = A4, 3 = B4, 4 = C5, 5 = D5.",
+            "Lewa ręka: 5 = G2, 4 = A2, 3 = B2, 2 = C3, 1 = D3.",
+            "Rozluźniaj nadgarstek i równo licz każdą miarę w metrum C (4/4) oraz 3/4."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Wskazówki do szybkiego czytania nut",
+          "text": "Przechodząc z pozycji C do pozycji G, nie patrz bez przerwy na klawisze — wyczuj odległość od dźwięku G (druga linia klucza wiolinowego) i zachowaj naturalnie zaokrąglony kształt pięciu palców."
+        }
+      ]
+    },
+    "l1-p16-ex-01": {
+      "title": "Pozycja G — ćwiczenie 1",
+      "subtitle": "Ruch krokowy w górę i w dół w układzie pięciopalcowym G",
+      "summary": "Ćwicz równe liczenie 1–2–3–4; powtórz pierwsze 4 takty, a na końcu zagraj całą nutę G.",
+      "practiceTips": [
+        "Przygotuj palec 1 prawej ręki i palec 5 lewej ręki na klawiszu G.",
+        "Powtórz pierwsze 4 takty zgodnie ze znakiem repetycji, a następnie wytrzymaj całą nutę G w takcie 5."
+      ]
+    },
+    "l1-p16-ex-02": {
+      "title": "Pozycja G — ćwiczenie 2",
+      "subtitle": "Wznoszące tercje w układzie pięciopalcowym G",
+      "summary": "Ćwicz skoki tercji (G–B, A–C, B–D), przeplatane półnutami w taktach 4 i 8.",
+      "practiceTips": [
+        "Utrzymuj elastyczny nadgarstek, przechodząc od pary palców 1–3 do 2–4 i 3–5.",
+        "Wytrzymuj półnutę przez pełne 2 miary w taktach 4 i 8."
+      ]
+    },
+    "l1-p16-ex-03": {
+      "title": "Pozycja G — ćwiczenie 3",
+      "subtitle": "Połączenie półnut, ćwierćnut i końcowej całej nuty",
+      "summary": "Zwróć uwagę na skok tercji z C5 do A4 w taktach 4 i 7.",
+      "practiceTips": [
+        "Wyraźnie licz miary 1–2 dla półnuty D5 w taktach 2, 3 i 6.",
+        "Zwróć uwagę na palcowanie 4–2 (prawa ręka) / 2–4 (lewa ręka) w takcie 7."
+      ]
+    },
+    "l1-p16-ex-04": {
+      "title": "Pozycja G — ćwiczenie 4",
+      "subtitle": "Melodia pytająca i odpowiadająca w układzie pięciopalcowym G",
+      "summary": "Ćwiczenie rozwija kontrolę długości półnut na miarach 3–4 oraz skoku A4–D5 w takcie 7.",
+      "practiceTips": [
+        "Zacznij pewnie palcem 3 obu rąk na dźwięku B.",
+        "Zwróć uwagę na skok kwarty w górę z A4 do D5 (prawa ręka) w takcie 7."
+      ]
+    },
+    "l1-p16-ex-05": {
+      "title": "Pozycja G — ćwiczenie 5 (metrum 3/4)",
+      "subtitle": "Ćwicz poczucie rytmu walca 3/4 w pozycji G",
+      "summary": "Ćwiczenie obejmuje 20 taktów i łączy półnuty, ćwierćnuty oraz półnuty z kropką na końcu każdej frazy.",
+      "practiceTips": [
+        "Równo licz 1–2–3 i lekko akcentuj pierwszą miarę każdego taktu.",
+        "Wytrzymuj półnuty z kropką przez pełne 3 miary w taktach 16, 18 i 20."
+      ]
+    },
+    "l1-p16-duet-ronde-enfantine": {
+      "title": "Ronde enfantine (Pulchne niemowlę)",
+      "subtitle": "Utwór na cztery ręce dla dwóch wykonawców (Uczeń i Nauczyciel)",
+      "summary": "Grasz partię Ucznia w pozycji G, a PianoGame odtwarza łagodny akompaniament Nauczyciela w kluczu basowym.",
+      "practiceTips": [
+        "W takcie 12 ćwicz płynną zmianę palców na tym samym dźwięku A4 (2–3–2 prawa ręka / 4–3–4 lewa ręka).",
+        "Słuchaj basowego F# w partii Nauczyciela w taktach 3, 7, 9, 12 i 15, aby pewnie utrzymać harmonię."
+      ]
+    },
+    "l1-p17-bass-clef-theory": {
+      "title": "Lekcja klucza basowego",
+      "subtitle": "Rozpoznawanie położenia niskich dźwięków na klawiaturze i pięciolinii w kluczu basowym",
+      "summary": "Naucz się czytać klucz basowy od F2 do F4 i powiązać go z 15 białymi klawiszami w niskim rejestrze fortepianu.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Mapa klucza basowego na klawiaturze"
+        },
+        {
+          "kind": "diagram",
+          "diagramId": "bass-keyboard",
+          "caption": "Powiązanie dźwięków od F2 do F4 między klawiaturą fortepianu a pięciolinią w kluczu basowym"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Klucz basowy wskazuje, że czwarta linia od dołu to dźwięk F3. Na tej podstawie rozpoznasz sąsiednie dźwięki: druga przestrzeń to C3, trzecia linia to D3, trzecia przestrzeń to E3, czwarta przestrzeń to G3."
+        },
+        {
+          "kind": "callout",
+          "tone": "note",
+          "title": "Jak ćwiczyć utwory 1–6 na stronie 17",
+          "text": "Lewa ręka gra dokładnie dźwięki zapisane w kluczu basowym. Prawa ręka gra o oktawę wyżej niż lewa (numery palców nad zapisem dotyczą prawej ręki, a pod nim — lewej). Ćwicz każdą rękę osobno, a potem połącz obie."
+        }
+      ]
+    },
+    "l1-p17-ex-01": {
+      "title": "Klucz basowy — ćwiczenie 1 (F – G – E)",
+      "subtitle": "Ćwicz każdą rękę osobno, a następnie połącz obie (prawa ręka o 1 oktawę wyżej)",
+      "summary": "Rozpoznaj 3 sąsiednie dźwięki wokół linii klucza basowego: E – F – G.",
+      "practiceTips": [
+        "Lewa ręka gra dokładnie wysokości zapisane w kluczu basowym; prawa ręka gra o 1 oktawę wyżej.",
+        "Podczas ćwiczeń głośno wypowiadaj nazwy dźwięków F, G, E."
+      ]
+    },
+    "l1-p17-ex-02": {
+      "title": "Klucz basowy — ćwiczenie 2 (rozszerzenie w dół do D)",
+      "subtitle": "Ćwicz każdą rękę osobno, a następnie połącz obie (prawa ręka o 1 oktawę wyżej)",
+      "summary": "Ćwicz czytanie i granie krokami F – E – D – E – G w kluczu basowym.",
+      "practiceTips": [
+        "Zwróć uwagę, że dźwięk D3 leży bezpośrednio na trzeciej linii (środkowej) klucza basowego.",
+        "Rozluźniaj nadgarstek podczas powtarzania półnut."
+      ]
+    },
+    "l1-p17-ex-03": {
+      "title": "Klucz basowy — ćwiczenie 3 (kwarta F–C)",
+      "subtitle": "Ćwicz każdą rękę osobno, a następnie połącz obie (prawa ręka o 1 oktawę wyżej)",
+      "summary": "Uzupełnij układ pięciopalcowy C–G w kluczu basowym, ćwicząc skok F–C.",
+      "practiceTips": [
+        "Zapamiętaj, że C3 leży w drugiej przestrzeni od dołu.",
+        "Pewnie ćwicz skok w dół z F3 do C3 w taktach 2 i 6."
+      ]
+    },
+    "l1-p17-ex-04": {
+      "title": "Klucz basowy — Ćwiczenie 4 (Układ pięciopalcowy, ruch sekundami)",
+      "subtitle": "Ćwicz każdą rękę osobno, a następnie połącz obie (prawa ręka o 1 oktawę wyżej)",
+      "summary": "W górę i w dół przez dźwięki C – D – E – F – G.",
+      "practiceTips": [
+        "Piąty palec lewej ręki pewnie spoczywa na klawiszu C3.",
+        "Przy zmianie fraz w taktach 3, 5 i 7 unoś palce sprawnie i z wyczuciem."
+      ]
+    },
+    "l1-p17-ex-05": {
+      "title": "Klucz basowy — Ćwiczenie 5 (Pasaż C – E – G)",
+      "subtitle": "Ćwicz każdą rękę osobno, a następnie połącz obie (prawa ręka o 1 oktawę wyżej)",
+      "summary": "Ćwicz skoki o tercję i kwintę na trzech dźwiękach podstawowych: C – E – G.",
+      "practiceTips": [
+        "Szybko odczytuj dźwięki C – G – E – G, aby poprawić refleks w czytaniu klucza basowego.",
+        "W takcie 8 ostatnim dźwiękiem jest półnuta G3 — nie spiesz się z powrotem do C."
+      ]
+    },
+    "l1-p17-ex-06": {
+      "title": "Klucz basowy — Ćwiczenie 6 (Utrzymanie dźwięku G jako punktu odniesienia)",
+      "subtitle": "Ćwicz każdą rękę osobno, a następnie połącz obie (prawa ręka o 1 oktawę wyżej)",
+      "summary": "Regularnie powracający dźwięk G na drugą i czwartą miarę taktu pomaga rozwijać niezależność palców.",
+      "practiceTips": [
+        "Lewa ręka lekko opiera pierwszy palec na klawiszu G3.",
+        "Zwróć uwagę na różnicę między taktem 4 (zakończenie na E) a taktem 8 (zakończenie na C)."
+      ]
+    },
+    "l1-p17-ex-07": {
+      "title": "Ćwiczenie rozrywkowe — nr 7",
+      "subtitle": "Naprzemienna gra obu rąk: 4 takty prawą ręką, 4 takty lewą ręką",
+      "summary": "Prawa ręka gra pierwsze 4 takty w kluczu wiolinowym, a następnie lewa ręka przejmuje grę w kolejnych 4 taktach w kluczu basowym.",
+      "practiceTips": [
+        "Utrzymuj nieprzerwany rytm podczas przekazania partii między taktem 4 (prawa ręka) a taktem 5 (lewa ręka).",
+        "Po zagraniu całego ćwiczenia naprzemiennie wróć na początek, aby dalej ćwiczyć grę obiema rękami jednocześnie (zgodnie z uwagą w książce)."
+      ]
+    },
+    "l1-p17-ex-08": {
+      "title": "Ćwiczenie rozrywkowe — nr 8",
+      "subtitle": "Naprzemienna gra obu rąk: 4 takty prawą ręką, 4 takty lewą ręką",
+      "summary": "Płynne przekazywanie partii między prawą i lewą ręką w metrum 4/4, z żywą wymianą pytań i odpowiedzi.",
+      "practiceTips": [
+        "Utrzymuj nieprzerwany rytm podczas przekazania partii między taktem 4 (prawa ręka) a taktem 5 (lewa ręka).",
+        "Po zagraniu całego ćwiczenia naprzemiennie wróć na początek, aby dalej ćwiczyć grę obiema rękami jednocześnie (zgodnie z uwagą w książce)."
+      ]
+    },
+    "l1-p17-ex-09": {
+      "title": "Ćwiczenie rozrywkowe — nr 9",
+      "subtitle": "Naprzemienna gra obu rąk: 4 takty prawą ręką, 4 takty lewą ręką",
+      "summary": "Fraza muzyczna zaczyna się od dźwięku Mi, granego trzecim palcem w obu rękach; ręce płynnie grają naprzemiennie po 4 takty każda.",
+      "practiceTips": [
+        "Utrzymuj nieprzerwany rytm podczas przekazania partii między taktem 4 (prawa ręka) a taktem 5 (lewa ręka).",
+        "Po zagraniu całego ćwiczenia naprzemiennie wróć na początek, aby dalej ćwiczyć grę obiema rękami jednocześnie (zgodnie z uwagą w książce)."
+      ]
+    },
+    "l2-p18-grandstaff-theory": {
+      "title": "Klucz basowy i wielka pięciolinia (grand staff)",
+      "subtitle": "Początek poziomu 2 — prawa ręka w kluczu wiolinowym, lewa ręka w kluczu basowym",
+      "summary": "Poznaj układ podręcznika na poziomie 2 oraz sposób odczytywania położenia dźwięku C na obu pięcioliniach: w kluczu wiolinowym i basowym.",
+      "theoryBlocks": [
+        {
+          "kind": "paragraph",
+          "text": "Od poziomu 2 będziesz używać klucza basowego (dolna pięciolinia) dla lewej ręki równolegle z kluczem wiolinowym (górna pięciolinia) dla prawej ręki. Ćwiczenia podzielono na dwie części do nauki gry obiema rękami jednocześnie:"
+        },
+        {
+          "kind": "list",
+          "ordered": true,
+          "items": [
+            "Lewa strona zawiera ćwiczenia techniczne rozwijające sprawność palców oraz lekcje rozwijające umiejętność gry i stopniowo wprowadzające metrum.",
+            "Prawa strona zawiera krótkie, łatwe do zagrania i zapamiętania utwory rozrywkowe — dzięki nim ćwiczenie staje się przyjemne i interesujące."
+          ]
+        },
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Położenie dźwięku Do w obu kluczach"
+        },
+        {
+          "kind": "callout",
+          "tone": "info",
+          "title": "Zasady ustawienia obu rąk w pozycji Do",
+          "text": "Prawa ręka gra w kluczu wiolinowym (górna pięciolinia): pierwszy palec (kciuk) spoczywa na dźwięku C5 (trzecia przestrzeń), a palce 2–5 kolejno na D5–E5–F5–G5. Lewa ręka gra w kluczu basowym (dolna pięciolinia): piąty palec (mały palec) spoczywa na dźwięku C3 (druga przestrzeń), a palce 4–1 kolejno na D3–E3–F3–G3."
+        }
+      ]
+    },
+    "l2-p18-ex-01": {
+      "title": "Położenie dźwięku C w obu kluczach — ćwiczenie 1",
+      "subtitle": "Naprzemienne czytanie klucza wiolinowego i basowego, z całymi nutami i ćwierćnutami",
+      "summary": "Jedna ręka trzyma całą nutę przez 4 miary, podczas gdy druga równo gra ćwierćnuty; na końcu obie ręce grają razem.",
+      "practiceTips": [
+        "Licz równo: 1 – 2 – 3 – 4, aby cała nuta grana przez rękę podtrzymującą dźwięk trwała pełną wartość.",
+        "Rozluźniaj nadgarstek i wyraźnie zmieniaj ręce w takcie 9."
+      ]
+    },
+    "l2-p18-ex-02": {
+      "title": "Położenie dźwięku C w obu kluczach — ćwiczenie 2",
+      "subtitle": "Szybka wymiana między prawą a lewą ręką w obu kluczach",
+      "summary": "Ćwicz szybkie czytanie obu pięciolinii, gdy fraza muzyczna nieustannie przechodzi z taktu na takt między prawą a lewą ręką.",
+      "practiceTips": [
+        "Odczytuj wzrokiem następny takt z wyprzedzeniem, aby zdążyć zmienić rękę.",
+        "W taktach z ruchem przeciwnym lub równoległym (5, 10, 15) dopilnuj, aby oba palce naciskały klawisze z jednakową siłą."
+      ]
+    },
+    "l2-p19-je-commence": {
+      "title": "Je commence (Zaczynam)",
+      "subtitle": "Spokojnie, umiarkowanie — pierwszy utwór w obu kluczach",
+      "summary": "Utwór o długości 18 taktów pozwala poznać bogatą melodię prawej ręki na solidnym akompaniamencie lewej ręki, opartym na dźwiękach C3–G3.",
+      "practiceTips": [
+        "Najpierw osobno opanuj melodię prawą ręką, a dopiero potem dołącz lewą rękę.",
+        "W końcowym fragmencie (takty 15–17) lewa ręka przechodzi na półnuty co 2 miary — utrzymuj stabilne tempo."
+      ]
+    },
+    "l2-p19-les-premiers-pas": {
+      "title": "Les premiers pas (Pierwsze kroki)",
+      "subtitle": "Bardzo rytmicznie — pewny krok obu rąk",
+      "summary": "Utwór o długości 12 taktów rozwija rytmiczną płynność między lekkimi skokami prawej ręki a równym akompaniamentem półnutami lewej ręki.",
+      "practiceTips": [
+        "Naciskaj klawisze głęboko i pewnie, zgodnie z przypomnieniem na końcu strony.",
+        "Niech melodia prawej ręki brzmi jasno i płynniej niż akompaniament lewej ręki."
+      ]
+    },
+    "l2-p20-legato-theory": {
+      "title": "Łuk frazowy i technika legato",
+      "subtitle": "Płynne łączenie dźwięków o różnej wysokości",
+      "summary": "Poznaj znaczenie oznaczenia łuku frazowego (slur) oraz zasadę unoszenia palca we właściwym momencie, aby dźwięki brzmiały płynnie (legato).",
+      "theoryBlocks": [
+        {
+          "kind": "paragraph",
+          "text": "Łuk frazowy to znak w kształcie łuku łączący dźwięki o różnej wysokości. Gdy podczas gry napotkasz łuk frazowy, zagraj wszystkie dźwięki objęte tym łukiem płynnie (legato)."
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Złota zasada gry legato",
+          "text": "Aby połączyć dźwięki płynnie, unoś jeden palec dopiero wtedy, gdy inny palec naciśnie już klawisz."
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Nie unoś ręki zbyt wysoko między dźwiękami objętymi tym samym łukiem frazowym.",
+            "Na ostatnim dźwięku łuku frazowego lekko unieś nadgarstek, zanim zaczniesz nową frazę.",
+            "Zwróć uwagę na niezależne łuki frazowe w obu rękach — każda ręka „oddycha” zgodnie z własnym łukiem."
+          ]
+        }
+      ]
+    },
+    "l2-p20-ex-01": {
+      "title": "Frazy muzyczne na przemian",
+      "subtitle": "Pozycja C — płynne przekazywanie frazy między prawą a lewą ręką",
+      "summary": "Ćwicz płynną wymianę między rękami: jedna ręka gra frazę legato z 4 ćwierćnutami i 1 całą nutą, podczas gdy druga podtrzymuje akompaniament.",
+      "practiceTips": [
+        "Zwróć uwagę na dźwięki G (takt 2) i E (takt 6) w lewej ręce — to punkty oparcia, od których pewnie rozpoczniesz frazę odpowiadającą.",
+        "Zachowuj pełne legato od pierwszej nuty aż do całej nuty kończącej każdą frazę oznaczoną łukiem."
+      ]
+    },
+    "l2-p20-ex-02": {
+      "title": "Oddzielnie każdą ręką",
+      "subtitle": "Koordynacja niezależnych łuków frazowych w prawej i lewej ręce",
+      "summary": "Ćwiczenie w 12 taktach rozwija niezależność: prawa ręka gra krótkie frazy pod łukiem (1–2 takty), podczas gdy lewa ręka utrzymuje dłuższe frazy.",
+      "practiceTips": [
+        "Nuta D (takt 3) w lewej ręce wyznacza miejsce przejścia z C na D (palec 4).",
+        "Gdy prawa ręka lekko unosi się na końcu każdego taktu 1–6, lewa ręka nadal musi grać płynnie, bez przerwy, przez kreskę taktową."
+      ]
+    },
+    "l2-p20-ex-03": {
+      "title": "Ćwiczenie 3 — Koordynacja obu rąk i łuków frazowych",
+      "subtitle": "Porównanie równych ćwierćnut w lewej ręce z półnutami połączonymi łukiem w prawej ręce",
+      "summary": "Pierwsze cztery takty ćwiczą równoległą grę obu rąk ćwierćnutami; dalsza część (takty 5–12, ze znakiem repetycji) ćwiczy grę półnutami legato prawą ręką nad ćwierćnutami lewej ręki.",
+      "practiceTips": [
+        "Prawidłowo wykonaj repetycję od taktu 5 do taktu 12.",
+        "W drugiej połowie graj prawą ręką lekko, łącząc każdą parę 2 półnut, podczas gdy lewa ręka gra równo i zwięźle."
+      ]
+    },
+    "l2-p21-dance-villageoise": {
+      "title": "Dance villageoise (Wiejski taniec)",
+      "subtitle": "Radośnie — metrum 3/4, fraza muzyczna długości 4 taktów",
+      "summary": "Krótki, 8-taktowy taniec (ze znakiem repetycji) ma radosny charakter metrum 3/4; lekko akcentuj pierwszą miarę każdego taktu.",
+      "practiceTips": [
+        "Zacznij ćwiczyć bardzo powoli, a dopiero potem stopniowo zwiększaj tempo do radosnego.",
+        "Zachowuj płynne legato w dwóch czterotaktowych frazach oznaczonych łukami; lekko akcentuj pierwszą miarę, by nadać utworowi taneczny charakter."
+      ]
+    },
+    "l2-p21-berceuse": {
+      "title": "Berceuse (Kołysanka)",
+      "subtitle": "Łagodnie, śpiewnie — równy akompaniament pod melodią z półnut",
+      "summary": "Łagodna, 8-taktowa kołysanka z płynną melodią półnutową prawej ręki na kołyszącym akompaniamencie lewej ręki.",
+      "practiceTips": [
+        "Graj lewą ręką ciszej i równiej, by melodia półnutowa prawej ręki wybrzmiewała jak kołysanka.",
+        "Ćwicz płynną zmianę palców 2 i 4 lewej ręki w taktach 3 i 7 (F3–G3–D3–G3)."
+      ]
+    },
+    "l2-p21-contentement": {
+      "title": "Contentement (Zadowolenie)",
+      "subtitle": "Spokojnie, bez pośpiechu — połączenie krótkich i długich fraz oznaczonych łukami",
+      "summary": "Jasny, 12-taktowy utwór kończący stronę 21 płynnie łączy frazy oznaczone łukami, długości 1 i 2 taktów, z elastycznym, rozłożonym akompaniamentem lewej ręki.",
+      "practiceTips": [
+        "Zacznij ćwiczyć bardzo powoli, a dopiero potem stopniowo zwiększaj tempo.",
+        "Zwróć uwagę na palec 5 prawej ręki na początku taktu 7 (G5), by nie pomylić go z taktem 3 (F5, palec 4)."
+      ]
+    },
+    "l2-p22-ex-01": {
+      "title": "Ćwiczenie w pozycji G — nr 1",
+      "subtitle": "Ćwiczenie pięcioma palcami w pozycji G (G–D)",
+      "summary": "Prawa ręka gra G4–D5 (1–5), lewa ręka równolegle, o 2 oktawy niżej, G2–D3 (5–1).",
+      "practiceTips": [
+        "Utrzymuj zaokrągloną dłoń nad 5 białymi klawiszami: G–A–B–C–D.",
+        "Ćwicz najpierw każdą rękę osobno, zanim połączysz obie ręce."
+      ]
+    },
+    "l2-p22-ex-02": {
+      "title": "Ćwiczenie w pozycji G — nr 2",
+      "subtitle": "Wznoszące tercje i opadające kolejne stopnie w pozycji G",
+      "summary": "Ćwicz kolejne tercje wznoszące (1–3, 2–4, 3–5) w metrum C w pozycji G.",
+      "practiceTips": [
+        "Zwróć uwagę: w takcie 7, na 4. miarę, schodzi się do nuty A (A4), inaczej niż w takcie 3, gdzie jest B."
+      ]
+    },
+    "l2-p22-ex-03": {
+      "title": "Ćwiczenie w pozycji G — nr 3",
+      "subtitle": "Rozłożony akord molowy w pozycji G",
+      "summary": "Ćwicz nieprzerwany wzór rozłożony z 4 nutami przez 8 taktów i zakończ całą nutą G.",
+      "practiceTips": [
+        "Utrzymuj rozluźniony nadgarstek przy przejściu między palcami 3–5 i 4–5."
+      ]
+    },
+    "l2-p22-ex-04": {
+      "title": "Lekcja nr 4 — Ćwierćnuty i całe nuty",
+      "subtitle": "Porównanie płynnego ciągu ćwierćnut z całą nutą trwającą pełne 4 miary",
+      "summary": "Każda ręka na zmianę przytrzymuje całą nutę (G, D), podczas gdy druga ręka gra melodię z ćwierćnutami legato.",
+      "practiceTips": [
+        "W takcie 8 znajduje się znak repetycji do początku utworu, a zakończenie przypada na całą nutę G (takt 9).",
+        "Wyraźnie słuchaj, jak długo wybrzmiewa cała nuta trzymana przez rękę — pełne 4 miary."
+      ]
+    },
+    "l2-p22-ex-05": {
+      "title": "Lekcja nr 5 — Ćwierćnuty i półnuty",
+      "subtitle": "Ćwierćnuty legato w prawej ręce, akompaniament półnutami G–D w lewej ręce",
+      "summary": "Ćwicz równe granie lewej ręki co 2 miary, podczas gdy prawa ręka płynnie prowadzi każdą dwutaktową frazę.",
+      "practiceTips": [
+        "W takcie 4 lewa ręka gra dwie ćwierćnuty G–D, a następnie wraca do półnuty G."
+      ]
+    },
+    "l2-p22-ex-06": {
+      "title": "Lekcja nr 6 — Półnuty w obu rękach",
+      "subtitle": "Niezależność rąk przy przeciwnym ruchu półnut",
+      "summary": "Ćwicz równoczesne czytanie nut w kluczu wiolinowym i basowym, gdy obie ręce grają różne nuty w pozycji G.",
+      "practiceTips": [
+        "Wyraźnie licz 1–2 na każdą półnutę i zwróć uwagę, że lewa ręka kończy utwór nutami B–D–G (takt 8)."
+      ]
+    },
+    "l2-p22-ex-07": {
+      "title": "Lekcja nr 7 — Bez pośpiechu",
+      "subtitle": "Utrzymywanie równego tempa między półnutami a ciągiem ćwierćnut",
+      "summary": "Graj spokojnie i nie przyspieszaj przy przejściu od taktów z półnutami do ciągów ćwierćnut w taktach 4 i 7.",
+      "practiceTips": [
+        "W lewej ręce w pozycji G trzymaj palec 3 na nucie B (B2), a palec 5 na nucie G (G2) w taktach 1 i 5.",
+        "Utrzymuj równe liczenie 1–2–3–4 przez cały utwór."
+      ]
+    },
+    "l2-p23-bourree": {
+      "title": "Bourrée (Taniec bourrée)",
+      "subtitle": "Taniec ludowy w metrum 3/4 w pozycji G",
+      "summary": "Żwawy utwór w metrum 3/4 z regularnym basem G–D, który stanowi tło dla wdzięcznej melodii prawej ręki.",
+      "practiceTips": [
+        "Lekko akcentuj pierwszą miarę każdego taktu: RAZ – dwa – trzy.",
+        "Zwróć uwagę na lekkie oddzielenie fraz pod łukami w prawej ręce, by melodia miała wyraźny podział na frazy."
+      ]
+    },
+    "l2-p23-petite-abeille": {
+      "title": "Petite abeille bourdonne (Mała pszczółka bzyczy)",
+      "subtitle": "Ćwiczenie bardzo płynnego legato w obu rękach",
+      "summary": "Utwór 12-taktowy ćwiczy płynne łączenie palców zarówno w melodii, jak i w brzęczącym akompaniamencie.",
+      "practiceTips": [
+        "Podnoś palec z klawisza dopiero wtedy, gdy inny palec naciśnie już kolejny klawisz.",
+        "Słuchaj dialogu między obiema rękami w taktach 1–4 i 5–8."
+      ]
+    },
+    "l2-p24-mixed-pos-theory": {
+      "title": "Pozycje mieszane (pozycja C i pozycja G)",
+      "subtitle": "Łączenie dwóch różnych ułożeń dłoni w jednym utworze",
+      "summary": "Poznaj sposób ustawienia jednej ręki w pozycji C, a drugiej w pozycji G, oraz wskazówkę, jak ćwiczyć fragmenty z łukami przerywanymi.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Dwa różne ułożenia dłoni jednocześnie"
+        },
+        {
+          "kind": "paragraph",
+          "text": "W lekcjach na stronach 24–25 obie ręce nie grają już w tej samej pozycji: gdy prawa ręka jest w pozycji C (C–G), lewa znajduje się w pozycji G (G–D), lub odwrotnie — gdy prawa ręka jest w pozycji G, lewa jest w pozycji C. Pomaga to mózgowi wyraźnie rozróżniać numery palców każdej ręki, zamiast polegać wyłącznie na odruchu symetrycznym."
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Ćwiczenia 3, 5, 7: prawa ręka w pozycji C (C5–G5), lewa ręka w pozycji G (G2–D3).",
+            "Ćwiczenia 4, 6: prawa ręka w pozycji G (G4–D5), lewa ręka w pozycji C (C3–G3).",
+            "Przed położeniem rąk na klawiaturze uważnie przeczytaj etykietę „Pozycja C / Pozycja G” przy każdej pięciolinii."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Wskazówka dotycząca ułożenia dłoni",
+          "text": "Unikaj podkurczania palców, zwłaszcza małego. Rozluźnij ręce od nadgarstków aż po ramiona."
+        },
+        {
+          "kind": "callout",
+          "tone": "note",
+          "title": "Uwaga dotycząca łuków przerywanych",
+          "text": "Fragmenty oznaczone łukiem z przerywaną linią (na przykład „3 razy”, „4 razy”, „5 razy”) są trudniejsze technicznie i wymagają uwagi: ćwicz je osobno, powtarzając wiele razy, zanim połączysz je z całością utworu."
+        }
+      ]
+    },
+    "l2-p24-ex-01": {
+      "title": "Ćwiczenie pozycji mieszanych — nr 1 (pozycja C)",
+      "subtitle": "Szybka rozgrzewka w pozycji C (C5–G5 / C3–G3)",
+      "summary": "Ćwicz trafianie we właściwe dźwięki C i G przy naprzemiennych skokach do palca 5 prawej ręki i palca 1 lewej ręki.",
+      "practiceTips": [
+        "Unikaj podkurczania palców, zwłaszcza małego.",
+        "Na końcu utworu znajduje się znak repetycji."
+      ]
+    },
+    "l2-p24-ex-02": {
+      "title": "Ćwiczenie pozycji mieszanych — nr 2 (pozycja G)",
+      "subtitle": "Szybka rozgrzewka w pozycji G (G4–D5 / G2–D3)",
+      "summary": "Przed rozpoczęciem ćwiczeń pozycji mieszanych przećwicz w pozycji G następujące po sobie pary tercji (1–3, 2–4, 3–5).",
+      "practiceTips": [
+        "Rozluźnij ręce od nadgarstków aż po ramiona.",
+        "Zwróć uwagę na takt 4, w którym półfraza kończy się na dźwięku C (C5)."
+      ]
+    },
+    "l2-p24-ex-03": {
+      "title": "Lekcja nr 3 — prawa ręka C, lewa ręka G",
+      "subtitle": "Pierwsza pozycja mieszana (prawa ręka: C5–G5, lewa ręka: G2–D3)",
+      "summary": "Zwróć uwagę: palec 2 lewej ręki gra dźwięk C (C3), podczas gdy palec 1 prawej ręki gra dźwięk C (C5).",
+      "practiceTips": [
+        "Przed zagraniem pierwszej miary sprawdź pozycję obu rąk.",
+        "Powoli śledź oba kciuki: prawa ręka gra C5, lewa ręka D3."
+      ]
+    },
+    "l2-p24-ex-04": {
+      "title": "Lekcja nr 4 — prawa ręka G, lewa ręka C",
+      "subtitle": "Odwrócona pozycja mieszana (RH: G4–D5, LH: C3–G3)",
+      "summary": "Przed połączeniem całego utworu przećwicz osobno fragmenty oznaczone „4 razy” (takt 4 oraz takty 7–8).",
+      "practiceTips": [
+        "Takt 4 oraz takty 7–8 mają łuk przerywany — powtórz każdy fragment 4 razy."
+      ]
+    },
+    "l2-p24-ex-05": {
+      "title": "Lekcja nr 5 — prawa ręka C, lewa ręka G",
+      "subtitle": "Melodia złożona z ćwierćnut prawej ręki na tle basu G",
+      "summary": "Prawa ręka gra w pozycji C frazy z ćwierćnutami poruszającymi się sekundami i tercjami, podczas gdy lewa ręka utrzymuje harmonię C–B–G.",
+      "practiceTips": [
+        "W takcie 4 lewa ręka wykonuje skok G2–C3–G2 palcami 5–2–5."
+      ]
+    },
+    "l2-p24-ex-06": {
+      "title": "Lekcja nr 6 — prawa ręka G, lewa ręka C",
+      "subtitle": "Rytmiczny dialog obu rąk w pozycjach mieszanych",
+      "summary": "Przećwicz osobno dwa końcowe takty (takty 7–8), oznaczone „3 razy”, aby opanować niezależną koordynację obu rąk.",
+      "practiceTips": [
+        "Takty 7–8 mają łuk przerywany — powtórz je 3 razy z rzędu, aż gra stanie się zupełnie równa."
+      ]
+    },
+    "l2-p24-ex-07": {
+      "title": "Lekcja nr 7 — prawa ręka C, lewa ręka G",
+      "subtitle": "Lekkie akcentowanie synkopy w rytmie ćwierćnuta–półnuta–ćwierćnuta",
+      "summary": "Prawa ręka ćwiczy synkopowany rytm (ćwierćnuta–półnuta–ćwierćnuta) w pozycji C oraz osobno fragmenty oznaczone „5 razy”.",
+      "practiceTips": [
+        "Takty 3–4 oraz 6–8 mają łuki przerywane — ćwicz każdy fragment osobno 5 razy.",
+        "Zwróć uwagę, by półnuta prawej ręki, trwająca na miary 2–3, nie przesunęła trzeciej miary lewej ręki."
+      ]
+    },
+    "l2-p25-boute-en-train": {
+      "title": "Boute-en-train (Wodzirej)",
+      "subtitle": "Wesoły utwór (prawa ręka G, lewa ręka C)",
+      "summary": "Żywy rytm w 8 taktach ze znakiem repetycji, z prawą ręką w pozycji G i lewą ręką w pozycji C.",
+      "practiceTips": [
+        "Ustaw prawą rękę w pozycji G4–D5 (1–5), a lewą w pozycji C3–G3 (5–1).",
+        "Graj zdecydowanie i równo dwie ćwierćnuty oraz końcową półnutę każdej frazy (takty 2, 4, 6)."
+      ]
+    },
+    "l2-p25-conte-de-grand-mere": {
+      "title": "Conte de grand-mère (Opowieść babci)",
+      "subtitle": "Utwór narracyjny w 20 taktach (prawa ręka w pozycji C, lewa ręka w wyższej pozycji G)",
+      "summary": "Uroczy utwór w trzech częściach: prawa ręka w pozycji C (C5–G5), lewa ręka w pozycji G (G3–D4), z palcem 2 na środkowym C (C4).",
+      "practiceTips": [
+        "Nie wysuwaj kciuka poza klawiaturę.",
+        "Zanim zagrasz cały utwór bez przerwy, przećwicz osobno część środkową (takty 11–12 z łukiem przerywanym „4 razy”)."
+      ]
+    },
+    "l3-p26-sixths-theory": {
+      "title": "Poziom 3 — seksta i D.C. al FIN",
+      "subtitle": "Rozszerzenie dłoni do seksty i odczytywanie oznaczenia powrotu na początek utworu",
+      "summary": "Wprowadzenie do poziomu 3: granie seksty (rozszerzenie dłoni: kciuk do B4 / mały palec do B2), znaczenie łuków przerywanych oraz sposób wykonania D.C. al FIN.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Wprowadzenie do poziomu 3"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Ćwiczenia na poziomie 3 będą nieco trudniejsze. Najpierw poćwiczysz grę dźwięków w większych odległościach (zwłaszcza lewą ręką); następnie poznasz kolejno krzyżyki, kropkę przedłużającą wartość nuty i pauzy. Od tej części książka rzadziej podaje nazwy pozycji nut — rozpoznawaj pozycję dłoni na klawiaturze na podstawie numerów palców."
+        },
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Seksta (odległość sześciu stopni)"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Z pozycji pięciopalcowej C–G (kwinta) lekko rozszerz dłoń o jeden klawisz w lewo (prawa ręka: palec 1 sięga w dół do B4, podczas gdy palec 5 pozostaje na G5; lewa ręka: palec 5 sięga w dół do B2, podczas gdy palec 1 pozostaje na G3), tworząc sekstę B–G. Utrzymuj nadgarstek rozluźniony; nie napinaj się przy wyciąganiu palca."
+        },
+        {
+          "kind": "callout",
+          "tone": "note",
+          "title": "Łuki przerywane",
+          "text": "Fragmenty oznaczone przerywanymi łukami są dość trudne. Ćwicz je osobno wiele razy, aż zagrasz je płynnie, a dopiero potem połącz je z całością utworu."
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Oznaczenie D.C. (Da Capo) i FIN",
+          "text": "D.C. (Da Capo) oznacza powrót na początek utworu i granie aż do napisu FIN, który oznacza koniec utworu."
+        }
+      ]
+    },
+    "l3-p26-ex-01": {
+      "title": "Ćwiczenie: seksta — nr 1",
+      "subtitle": "Rozgrzej kwintę (C–G), zanim rozszerzysz ją do seksty.",
+      "summary": "Ćwiczenie na 8 taktów w metrum 4/4: graj obiema rękami równolegle, w odległości 2 oktaw, aby oswoić się z utrzymywaniem pozycji na klawiaturze.",
+      "practiceTips": [
+        "Utrzymuj dłonie zaokrąglone i rozluźnij nadgarstki.",
+        "Na końcu utworu znajduje się znak repetycji."
+      ]
+    },
+    "l3-p26-ex-02": {
+      "title": "Ćwiczenie seksty — nr 2",
+      "subtitle": "Rozciągnij kciuk prawej ręki do B4 (mały palec lewej ręki do B2).",
+      "summary": "Ćwicz szybkie przejścia między kwintą (C–G) a sekstą (B–G). Dokładnie przećwicz łuk przerywany w taktach 6–8.",
+      "practiceTips": [
+        "Powtarzaj osobno takty 6–8 (łuk przerywany), aby oswoić ruch palca z C do B.",
+        "Zwróć uwagę, by mały palec prawej ręki / kciuk lewej ręki pewnie trzymał dźwięk G."
+      ]
+    },
+    "l3-p26-ex-03": {
+      "title": "Ćwiczenie seksty — nr 3",
+      "subtitle": "Arpeggio trójdźwięków połączone z sekstą w metrum 3/4",
+      "summary": "Graj arpeggia akordów C (C–E–G), G7 (B–F–G) i G/B (B–D–G) obiema rękami równolegle. Zwróć uwagę na łuk przerywany w taktach 6–8.",
+      "practiceTips": [
+        "Ćwicz osobno takty 6–8, aby płynnie przejść od C–E–G do B–D–G (palce 1–2–5 / 5–4–1).",
+        "Wyraźnie zaznaczaj lekki akcent na pierwszej mierze każdego taktu 3/4."
+      ]
+    },
+    "l3-p26-ex-04": {
+      "title": "Ćwiczenie seksty — nr 4 (D.C. al FIN)",
+      "subtitle": "Ćwicz sekstę lewą ręką w metrum 3/4, w układzie da capo.",
+      "summary": "Lewa ręka na przemian gra C3–G3 (kwintę) i B2–G3 (sekstę), akompaniując legatowej melodii prawej ręki. Po takcie 16 wróć na początek (D.C.) i zakończ przy napisie FIN (takt 8).",
+      "practiceTips": [
+        "Równo licz 1–2–3 w części A (takty 1–8) i części B (takty 9–16).",
+        "Na końcu taktu 16 (D.C.) wróć do taktu 1 i zakończ przy napisie FIN na końcu taktu 8."
+      ]
+    },
+    "l3-p26-ex-05": {
+      "title": "Ćwiczenie seksty — nr 5",
+      "subtitle": "Rozłożony akompaniament akordów C i G7 z sekstami w lewej ręce",
+      "summary": "Prawa ręka prowadzi długą, płynnie łączoną melodię na tle arpeggiów C3–E3–G3 i B2–F3–G3 granych lewą ręką.",
+      "practiceTips": [
+        "Graj prawą ręką bardzo płynnie, zgodnie z dwiema długimi frazami legato (takty 1–4 i 5–8).",
+        "Graj lewą ręką lekko na miarach 2–3, aby nie zagłuszała melodii."
+      ]
+    },
+    "l3-p27-petite-valse": {
+      "title": "Petite valse (Mały walc)",
+      "subtitle": "Legato i z wdziękiem",
+      "summary": "Łagodny walc w 24 taktach, w tonacji C-dur, wykorzystujący sekstę lewej ręki w części środkowej (takty 9–16). W taktach 14–16 znajduje się łuk przerywany.",
+      "practiceTips": [
+        "Graj legato i z wdziękiem, lekko akcentując pierwszą miarę każdego taktu 3/4.",
+        "Ćwicz osobno takty 14–16 (łuk przerywany), ponieważ ręce poruszają się w przeciwnych kierunkach."
+      ]
+    },
+    "l3-p27-au-clair-de-la-lune": {
+      "title": "Au clair de la lune (W świetle księżyca)",
+      "subtitle": "Bardzo prosto i łagodnie",
+      "summary": "Znana francuska melodia ludowa łączy zmianę pozycji prawej ręki (pozycja C → pozycja G w takcie 9 → pozycja C w takcie 13) z sekstą lewej ręki w takcie 9.",
+      "practiceTips": [
+        "W taktach 8 i 12 wykorzystaj pauzę trwającą 2 miary, aby lekko unieść prawą rękę i płynnie zmienić pozycję.",
+        "Ćwicz osobno przejście lewej ręki między taktami 8–9 (łuk przerywany, zmiana palcowania 1–2 na G3–E3, następnie C3–B2).",
+        "Utrzymuj obie ręce stabilnie, palce zaokrąglone."
+      ]
+    },
+    "l3-p28-dotted-theory": {
+      "title": "Lekcja o kropce przedłużającej",
+      "subtitle": "Kropka po nucie przedłuża ją o połowę jej wartości.",
+      "summary": "Naucz się dokładnie liczyć półnutę z kropką (3 miary) w metrum 4/4.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Zasada kropki przedłużającej"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Kropka umieszczona bezpośrednio po nucie przedłuża ją o połowę jej wartości, czyli sprawia, że nuta trwa półtora raza (1,5 raza) dłużej niż pierwotnie."
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Półnuta = 2 miary → półnuta z kropką = 2 + 1 = 3 miary.",
+            "W metrum C (4/4): półnuta z kropką trwa przez miary 1–2–3, a następująca po niej ćwierćnuta przypada dokładnie na miarę 4 (liczenie: 1–2–3–4).",
+            "Ćwierćnuta = 1 miara → ćwierćnuta z kropką = 1 + 0,5 = 1,5 miary."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Wskazówka, jak utrzymać stałe tempo podczas ćwiczeń",
+          "text": "Głośno i równo licz „1 – 2 – 3 – 4”, przytrzymaj półnutę z kropką przez pełne 3 miary i nie zaczynaj ćwierćnuty na miarę 4 przed właściwym momentem."
+        }
+      ]
+    },
+    "l3-p28-ex-01": {
+      "title": "Ćwiczenie z kropką przedłużającą — nr 1",
+      "subtitle": "Równo licz 1–2–3–4 z półnutą z kropką na pierwszej mierze.",
+      "summary": "Ćwicz prawidłowe przytrzymywanie półnuty z kropką przez 3 miary (takty 2, 4, 6) i precyzyjne rozpoczęcie ćwierćnuty na miarę 4.",
+      "practiceTips": [
+        "Głośno licz 1–2–3–4 w taktach 1–2, aby dobrze poczuć trwanie 3 miar."
+      ]
+    },
+    "l3-p28-ex-02": {
+      "title": "Ćwiczenie z kropką przedłużającą — nr 2",
+      "subtitle": "Kolejne takty z półnutą z kropką, po której następuje ćwierćnuta",
+      "summary": "Pewnie utrzymuj miary 1–2–3 na półnutach z kropką, zanim przejdziesz do ciągu ćwierćnut w taktach 3–4 i 7.",
+      "practiceTips": [
+        "Zwróć uwagę na palcowanie w takcie 7 (5–4–2–3 / lewa ręka 1–2–4–3)."
+      ]
+    },
+    "l3-p28-ex-03": {
+      "title": "Lekcja o kropce przedłużającej — nr 3 (D.C. al FIN)",
+      "subtitle": "Półnuta z kropką na tle akompaniamentu Alberti w lewej ręce",
+      "summary": "Prawa ręka przytrzymuje dźwięk przez pierwsze 3 miary, a następnie gra na miarę 4 dokładnie razem z lewą ręką. W taktach 11–12 znajduje się łuk przerywany, a utwór ma strukturę D.C. al FIN.",
+      "practiceTips": [
+        "Przytrzymaj klawisz prawą ręką przez pierwsze 3 dźwięki lewej ręki.",
+        "Ćwicz osobno takty 11–12 (łuk przerywany). Po takcie 16 (D.C.) wróć na początek i zakończ przy napisie FIN (takt 8)."
+      ]
+    },
+    "l3-p28-ex-04": {
+      "title": "Lekcja o kropce przedłużającej — nr 4 (D.C. al FIN)",
+      "subtitle": "Pozycja G lewej ręki (G2–D3) połączona z pozycją C prawej ręki",
+      "summary": "Ćwicz koordynację półnut z kropką w obu rękach (półnuta z kropką w lewej ręce w takcie 3) oraz strukturę D.C. al FIN.",
+      "practiceTips": [
+        "Zwróć uwagę, by lewa ręka przyjęła pozycję G (mały palec na G2, palec 2 na C3).",
+        "W taktach 11 i 15 lewa ręka wyciąga kciuk do E3 (seksta od G2), a następnie swobodnie wraca."
+      ]
+    },
+    "l3-p28-ex-05": {
+      "title": "Lekcja o kropce przedłużającej — nr 5",
+      "subtitle": "Półnuta z kropką w lewej ręce akompaniuje ruchliwej prawej ręce.",
+      "summary": "Zamiana ról: lewa ręka pewnie przytrzymuje półnutę z kropką (miary 1–2–3) i gra dźwięk G2 na miarę 4. W taktach 3–4 znajduje się łuk przerywany.",
+      "practiceTips": [
+        "Ćwicz osobno takty 3–4 (łuk przerywany w obu rękach).",
+        "Lewa ręka przytrzymuje C3 / D3 przez pełne 3 miary i dopiero potem zwalnia klawisz, gdy gra G2 na miarę 4."
+      ]
+    },
+    "l3-p29-suzon": {
+      "title": "Suzon (Mała Suzon)",
+      "subtitle": "Bardzo łagodnie i melodyjnie",
+      "summary": "Krótki utwór o długości 11 taktów, łączący kropkowane półnuty w prawej ręce z łagodnym skokiem seksty B2–G3 w lewej ręce.",
+      "practiceTips": [
+        "Graj lewą ręką lekko, pozwalając melodii z kropkowanych półnut w prawej ręce długo i śpiewnie wybrzmiewać.",
+        "Zwróć uwagę na skok seksty B2–G3 w taktach 5–6 oraz w takcie 10."
+      ]
+    },
+    "l3-p29-petit-papa": {
+      "title": "Petit Papa (Kochany tatuś)",
+      "subtitle": "Czuło — tonacja G-dur (1 krzyżyk: F♯)",
+      "summary": "Nastrojowy utwór w tonacji G-dur (F♯, obie ręce w pozycji G), łączący kropki przy nutach z oznaczeniem D.C. al FIN.",
+      "practiceTips": [
+        "Pamiętaj o jednym krzyżyku w tonacji (F♯ — choć cały utwór grany jest w pięciopalcowej pozycji G–D).",
+        "Nigdy nie pozwalaj, by kciuk wychodził poza klawiaturę.",
+        "Po zagraniu do końca taktu 16 (D.C.) wróć na początek utworu i zakończ przy słowie FIN na końcu taktu 8."
+      ]
+    },
+    "l3-p30-sharp-theory": {
+      "title": "Lekcja o krzyżyku (♯)",
+      "subtitle": "Poznajemy krzyżyki chromatyczne i tonację G-dur (F♯).",
+      "summary": "Krzyżyk (♯) podwyższa dźwięk o pół tonu. Od ćwiczenia 4 znak F♯ umieszczony na początku pięciolinii obowiązuje wszystkie dźwięki F w utworze.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Czym jest krzyżyk (♯)?"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Krzyżyk (♯) podwyższa dźwięk o pół tonu (do klawisza bezpośrednio po prawej, zwykle najbliższego czarnego klawisza)."
+        },
+        {
+          "kind": "diagram",
+          "diagramId": "accidentals",
+          "caption": "Ilustracja działania krzyżyka (♯), bemola (♭) i kasownika (♮) na klawiaturze fortepianu.",
+          "rows": [
+            {
+              "name": "Krzyżyk",
+              "desc": "Podwyższa dźwięk o pół tonu."
+            },
+            {
+              "name": "Bemol",
+              "desc": "Obniża dźwięk o pół tonu."
+            },
+            {
+              "name": "Kasownik",
+              "desc": "Przywraca dźwiękowi jego naturalną wysokość."
+            }
+          ]
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Krzyżyk chromatyczny w takcie: wszystkie dźwięki o tej samej nazwie od miejsca jego wystąpienia do końca taktu są podwyższone o pół tonu.",
+            "Po przejściu do nowego taktu działanie krzyżyka chromatycznego automatycznie wygasa (chyba że krzyżyk należy do znaków przykluczowych).",
+            "Od ćwiczenia nr 4 znak F♯ pojawia się na początku pięciolinii (tonacja G-dur): wszystkie dźwięki F we wszystkich oktawach utworu trzeba grać jako F♯."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Wskazówka do ćwiczenia F♯",
+          "text": "Gdy kciuk lub mały palec musi zagrać czarny klawisz F♯, przesuń całą dłoń nieco głębiej na klawiaturę, aby nadgarstek pozostał prosty i rozluźniony."
+        }
+      ]
+    },
+    "l3-p30-ex-01": {
+      "title": "Ćwiczenie z krzyżykiem — nr 1",
+      "subtitle": "Poznajemy dźwięk F♯ (czarny klawisz) w obu rękach",
+      "summary": "Ćwiczenie w metrum 4/4 (C), długości 5 taktów, wprowadzające krzyżyk chromatyczny przy dźwiękach F♯4/F♯2 w samym takcie 2.",
+      "practiceTips": [
+        "W takcie 2 krzyżyk przy pierwszym dźwięku F obowiązuje również ostatni dźwięk F w tym takcie.",
+        "Ćwicz najpierw każdą rękę osobno, a potem połącz obie ręce (lewa ręka gra o 2 oktawy niżej)."
+      ]
+    },
+    "l3-p30-ex-02": {
+      "title": "Ćwiczenie z krzyżykiem — nr 2",
+      "subtitle": "Odruchowe zejście z G do F♯",
+      "summary": "Ćwicz przytrzymywanie dźwięku D na przemian ze schodzącymi dźwiękami C–B–A–G–F♯, z ponownie zapisanym krzyżykiem w taktach 3 i 4.",
+      "practiceTips": [
+        "Zachowaj elastyczny nadgarstek przy przejściu z białego klawisza G na czarny klawisz F♯."
+      ]
+    },
+    "l3-p30-ex-03": {
+      "title": "Ćwiczenie z krzyżykiem — nr 3",
+      "subtitle": "Rozróżnianie F♯ (w takcie z krzyżykiem) i naturalnego F",
+      "summary": "Ćwiczenie 8-taktowe rozwijające słuchowe rozróżnianie F♯5 (takty 1–2 i 5–6) oraz naturalnego F5 (takty 3–4 i 7).",
+      "practiceTips": [
+        "Zwróć uwagę, że działanie krzyżyka wygasa po przejściu do taktu 3 i taktu 7.",
+        "Zwróć uwagę, by palec 4 prawej ręki (i palec 2 lewej ręki) sięgał swobodnie do czarnego klawisza F♯."
+      ]
+    },
+    "l3-p30-ex-04": {
+      "title": "Ćwiczenie w tonacji G-dur — nr 4 (D.C. al FIN)",
+      "subtitle": "Ćwicz lewą rękę wielokrotnie, zwracając uwagę na F♯ przykluczowe",
+      "summary": "Pierwszy utwór ze znakiem F♯ przy kluczu (tonacja G-dur), w metrum 3/4, złożony z dwóch części; zawiera wskazówki dotyczące zwolnienia tempa oraz powrotu na początek aż do FIN (D.C. al FIN).",
+      "practiceTips": [
+        "Najpierw ćwicz osobno lewą rękę, aby przyzwyczaić się do zejścia małym palcem 5 z G2 na czarny klawisz F♯2 (takty 3, 7, 11, 16).",
+        "W takcie 16 zwolnij, następnie wróć na początek utworu i zakończ przy słowie FIN (takt 8)."
+      ]
+    },
+    "l3-p30-ex-05": {
+      "title": "Lekcja pozycji D — nr 5 (F♯ w obu rękach)",
+      "subtitle": "Pozycja pięciopalcowa D–E–F♯–G–A",
+      "summary": "Ćwicz pozycję pięciopalcową D–E–F♯–G–A, z palcem środkowym (palec 3 obu rąk) ustawionym na czarnym klawiszu F♯.",
+      "practiceTips": [
+        "Trzymaj palec 3 naturalnie na czarnym klawiszu F♯; nie zginaj nadgarstka podczas przejścia między E–F♯–G.",
+        "Dokładnie przećwicz 2 ostatnie takty (15–16), zanim powtórzysz całą część 2."
+      ]
+    },
+    "l3-p30-ex-06": {
+      "title": "Kanon — dialog",
+      "subtitle": "Dialog obu rąk w pozycji D (F♯ w obu rękach)",
+      "summary": "8-taktowe ćwiczenie w formie dialogowego kanonu: obie ręce w pozycji D–A, z palcem 3 na czarnym klawiszu F♯.",
+      "practiceTips": [
+        "Pamiętaj, by grać F♯ we wszystkich dźwiękach F (palcem 3 zarówno prawej, jak i lewej ręki).",
+        "Słuchaj rytmicznej wymiany fraz między górnym a dolnym głosem."
+      ]
+    },
+    "l3-p31-soldats-de-bois": {
+      "title": "Les petits soldats de bois (Drewniane żołnierzyki)",
+      "subtitle": "Dzielnie — tonacja G-dur (metrum C)",
+      "summary": "Radosny, 18-taktowy marsz w tonacji G-dur. Ćwicz słuchanie, zapamiętywanie i wyraźne granie każdej nuty, jakby drewniane żołnierzyki maszerowały.",
+      "practiceTips": [
+        "Ustaw ręce we właściwej pozycji G-dur (F♯ przy kluczu), graj każdą nutę wyraźnie i zdecydowanie.",
+        "Dokładnie ćwicz takty 3–4 (prawa ręka) oraz takty 9–10 (lewa ręka sięga do F♯2–D3–A2–D3).",
+        "Spróbuj zapamiętać ten fragment po powolnym ćwiczeniu z pewnym pulsem."
+      ]
+    },
+    "l3-p31-le-coucou": {
+      "title": "Le coucou (Kukułka)",
+      "subtitle": "Uroczo — tonacja G-dur (metrum 3/4)",
+      "summary": "16-taktowy utwór w tonacji G-dur, naśladujący śpiew kukułki (D–B) w łagodnym, płynnym metrum 3/4.",
+      "practiceTips": [
+        "Utrzymuj lekkie, kołyszące metrum 3/4: delikatnie akcentuj pierwszą miarę (D), a trzecią (B) zagraj miękko.",
+        "Zwróć uwagę, że lewa ręka przechodzi do czarnego klawisza F♯2 w taktach 9, 10 i 15."
+      ]
+    },
+    "l3-p32-rests-theory": {
+      "title": "Lekcja o pauzach",
+      "subtitle": "Pauza całotaktowa (cały takt), półnutowa (2 miary) i ćwierćnutowa (1 miara).",
+      "summary": "Naucz się rozpoznawać pauzę całotaktową, półnutową i ćwierćnutową oraz zachowywać ciszę przez odpowiednią wartość rytmiczną podczas gry obiema rękami.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Podstawowe pauzy"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Cała nuta pauzy widoczna w tym utworze ma wartość 4 miar (lub całego taktu w metrum 3/4 i 2/4). Półnuta pauzy odpowiada półnucie (2 miary), a ćwierćnuta pauzy — ćwierćnucie (1 miara)."
+        },
+        {
+          "kind": "diagram",
+          "diagramId": "rests-values",
+          "caption": "Tabela porównująca kształty i wartości rytmiczne najczęściej spotykanych pauz.",
+          "rows": [
+            {
+              "name": "Pauza całonutowa",
+              "desc": "Wisi bezpośrednio pod czwartą linią",
+              "beats": "4 miary lub cały takt"
+            },
+            {
+              "name": "Pauza półnutowa",
+              "desc": "Leży bezpośrednio nad trzecią linią",
+              "beats": "2 miary"
+            },
+            {
+              "name": "Pauza ćwierćnutowa",
+              "desc": "Unieś rękę znad klawiszy na 1 miarę",
+              "beats": "1 miara"
+            }
+          ]
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Pauza całonutowa: zwisa pod czwartą linią — pauzuj przez cały takt (4 miary w 4/4, 3 miary w 3/4, 2 miary w 2/4).",
+            "Pauza półnutowa: leży nad trzecią linią — pauzuj przez 2 miary.",
+            "Pauza ćwierćnutowa: mały znak przypominający błyskawicę pośrodku pięciolinii — pauzuj przez 1 miarę."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "note",
+          "title": "Złota zasada dotycząca pauz",
+          "text": "Przez cały czas trwania pauzy unieś rękę i nie dotykaj palcami klawiszy. Gdy występuje kilka pauz z rzędu, licz miary równo, aby nie przyspieszać."
+        }
+      ]
+    },
+    "l3-p32-ex-01": {
+      "title": "Ćwiczenie z pauzami — nr 1 (pauza całonutowa w 4/4)",
+      "subtitle": "Metrum czteromiarowe — pauza na 4 miary",
+      "summary": "Ręce na zmianę grają przez 1 takt i pauzują przez cały takt (pauza całonutowa na 4 miary).",
+      "practiceTips": [
+        "Gdy jedna ręka pauzuje, całkowicie unieś palce znad klawiszy i licz równo 1–2–3–4.",
+        "Zwróć uwagę na ostatni takt (takt 8): obie ręce grają jednocześnie."
+      ]
+    },
+    "l3-p32-ex-02": {
+      "title": "Ćwiczenie z pauzami — nr 2 (pauza na cały takt w 3/4, D.C. al FIN)",
+      "subtitle": "Metrum trzymiarowe — pauza całonutowa na cały takt",
+      "summary": "Ćwiczenie na 16 taktów w metrum 3/4 z oznaczeniem D.C. al FIN: pauza całonutowa obejmuje wszystkie 3 miary taktu.",
+      "practiceTips": [
+        "W każdym takcie z pauzą całonutową licz równo 1–2–3.",
+        "Po zagraniu taktu 16 (D.C.) wróć na początek utworu i zakończ przy napisie FIN (takt 8)."
+      ]
+    },
+    "l3-p32-ex-03": {
+      "title": "Ćwiczenie z pauzami — nr 3 (pauza na cały takt w 2/4)",
+      "subtitle": "Metrum dwumiarowe — pauza na 2 miary",
+      "summary": "Ćwicz szybkie i płynne przechodzenie między prawą a lewą ręką w metrum 2/4, z pauzą całonutową na cały takt (2 miary).",
+      "practiceTips": [
+        "Licz równo 1–2 i zachowuj ciągłość między taktami podczas zmiany rąk."
+      ]
+    },
+    "l3-p32-ex-04": {
+      "title": "Ćwiczenie z pauzami — nr 4 (pauza półnutowa)",
+      "subtitle": "Pauza półnutowa ma taką samą wartość jak półnuta (2 miary).",
+      "summary": "W każdym takcie 4/4 lewa ręka gra przez pierwsze 2 miary, po czym pauzuje przez pół nuty; zaraz potem prawa ręka gra w miarach 3–4.",
+      "practiceTips": [
+        "Pamiętaj, by unieść lewą rękę dokładnie w 3. mierze, gdy prawa ręka zaczyna grać."
+      ]
+    },
+    "l3-p32-ex-05": {
+      "title": "Ćwiczenie z pauzami — nr 5 (pauza ćwierćnutowa, G-dur)",
+      "subtitle": "Pauza ćwierćnutowa ma taką samą wartość jak ćwierćnuta (1 miara).",
+      "summary": "Tonacja G-dur (Fis w znakach przykluczowych): lewa ręka gra pierwszą nutę w 1. mierze, po czym pauzuje przez 3 miary; prawa ręka ma pauzę ćwierćnutową w 1. mierze, po czym wchodzi w miarach 2–3–4.",
+      "practiceTips": [
+        "Licz głośno 1–2–3–4: lewa ręka uderza dokładnie na 1 i od razu unosi się na 2, gdy wchodzi prawa ręka.",
+        "Zwróć uwagę na nutę Fis3 (palec 2 lewej ręki) w taktach 2 i 6."
+      ]
+    },
+    "l3-p33-demande-reponse": {
+      "title": "Demande & Réponse (Pytanie i odpowiedź)",
+      "subtitle": "Akcentowanie palców — dialog parami taktów",
+      "summary": "Utwór na 16 taktów w pozycji C: prawa ręka zadaje pytanie (2 takty), lewa odpowiada dokładnie tą samą linią melodyczną, podczas gdy prawa ręka pauzuje przez całe 2 takty.",
+      "practiceTips": [
+        "Licz równo 1–2–3–4 przez cały utwór; całkowicie unoś rękę, która pauzuje, znad klawiszy.",
+        "Zagraj takt końcowy (takt 16) obiema rękami jednocześnie, pełnym dźwiękiem."
+      ]
+    },
+    "l3-p33-marionnettes": {
+      "title": "Ainsi font les marionnettes (Tak robią marionetki)",
+      "subtitle": "Spokojnie, powoli — przedtakt na 2 miary (3–4)",
+      "summary": "Znana francuska piosenka ludowa z przedtaktem na 2 miary (licz 3–4), łącząca w obu rękach pauzy całonutowe, półnutowe i ćwierćnutowe.",
+      "practiceTips": [
+        "Pierwszy takt jest przedtaktem: policz w myślach 1–2, a następnie zacznij grać dwie nuty E5 w miarach 3–4.",
+        "Trzymaj palce zaokrąglone; unoś rękę dokładnie w miejscach pauz."
+      ]
+    },
+    "l4-p34-eighths-theory": {
+      "title": "Lekcja o ósemkach",
+      "subtitle": "Dwie ósemki mają łączną wartość jednej ćwierćnuty",
+      "summary": "Poznaj ósemki i trzy popularne sposoby liczenia w metrum 2/4 i 3/4, aby utrzymać równe tempo podczas gry obiema rękami.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Wartość rytmiczna ósemki"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Poziom 4 poświęcony jest nauce ósemek. Dwie ósemki mają łączną wartość jednej ćwierćnuty (1/2 miary w metrum 2/4, 3/4, 4/4). Gdy dwie lub więcej ósemek następują po sobie, ich chorągiewki zwykle łączy się poziomą kreską (belką)."
+        },
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Trzy sposoby liczenia"
+        },
+        {
+          "kind": "list",
+          "ordered": true,
+          "items": [
+            "Liczenie ósemkami (każdą ósemkę licz jako 1 miarę): w metrum 2/4 licz 1 – 2 – 3 – 4; w metrum 3/4 licz 1 – 2 – 3 – 4 – 5 – 6.",
+            "Liczenie ćwierćnutami (każdą ćwierćnutę licz jako 1 miarę): w metrum 2/4 licz 1 – 2; w metrum 3/4 licz 1 – 2 – 3 (równomiernie rozciągaj każdą ćwierćnutę na 2 ósemki).",
+            "Liczenie naprzemienne ze słowem „i”: w metrum 2/4 licz „1 i 2”; w metrum 3/4 licz „1 i 2 i 3 i”."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Najpierw zaśpiewaj, potem graj",
+          "text": "Zanim położysz ręce na klawiszach, klaszcz i wypowiadaj nazwy nut w rytmie każdego taktu, aby poczuć równy podział ćwierćnuty na dwie części."
+        }
+      ]
+    },
+    "l4-p34-ex-01": {
+      "title": "Ćwiczenie z ósemkami — nr 1",
+      "subtitle": "Metrum 2/4 — poznawanie par ósemek",
+      "summary": "Najpierw zaśpiewaj rytm, potem graj. Równo licz „1 i 2” w każdym takcie 2/4 w pozycji C (C–G).",
+      "practiceTips": [
+        "Zwróć uwagę na skok C5–D5–E5–G5 w takcie 5.",
+        "Trzymaj nadgarstek rozluźniony, a ósemki graj równo."
+      ]
+    },
+    "l4-p34-ex-02": {
+      "title": "Ćwiczenie z ósemkami — nr 2",
+      "subtitle": "Metrum 2/4 — para ósemek przeniesiona na 2. miarę",
+      "summary": "Ćwicz równe przejście od ćwierćnuty w 1. mierze do pary ósemek w 2. mierze obiema rękami.",
+      "practiceTips": [
+        "W taktach 1, 3, 5 i 7 licz „1 – 2 i”.",
+        "W takcie 8 zagraj kolejno 4 ósemki E–D–E–D przed końcową półnutą."
+      ]
+    },
+    "l4-p34-ex-03": {
+      "title": "Ćwiczenie z ósemkami — nr 3",
+      "subtitle": "Metrum 3/4 — ósemki w połączeniu z półnutą",
+      "summary": "Po dwóch ósemkach w metrum 3/4 utrzymaj półnutę przez pełne 2 miary.",
+      "practiceTips": [
+        "Licz „1 i – 2 – 3”, żeby nie unosić zbyt wcześnie białej nuty."
+      ]
+    },
+    "l4-p34-ex-04": {
+      "title": "Ćwiczenie z ósemkami — nr 4",
+      "subtitle": "Metrum 3/4 — ciąg 6 kolejnych ósemek",
+      "summary": "Ćwicz równą pracę palców podczas grania ciągów 4 i 6 kolejnych ósemek w metrum 3/4.",
+      "practiceTips": [
+        "W takcie 5 znajduje się łuk przerywany — ćwicz ten fragment osobno, powoli i wielokrotnie.",
+        "Zwróć uwagę na różnicę między taktem 5 (zakończenie E–D) a taktem 6 (zakończenie F–D)."
+      ]
+    },
+    "l4-p34-ex-05": {
+      "title": "Ćwiczenie na dwie ręce — nr 5",
+      "subtitle": "Metrum 3/4 — lewa ręka gra rozłożone akordy",
+      "summary": "Połącz melodię z ósemkami w prawej ręce z regularnym akompaniamentem złożonym z 3 ćwierćnut w lewej ręce.",
+      "practiceTips": [
+        "Zwróć uwagę, że w taktach 5–8 lewa ręka przechodzi z C3–E3–G3 na B2–F3–G3."
+      ]
+    },
+    "l4-p35-menuet-rose": {
+      "title": "Menuet różany (Różany menuet)",
+      "subtitle": "Umiarkowane tempo — menuet w metrum 3/4",
+      "summary": "Przez pierwsze dwa takty lewa ręka gra lekki akompaniament, zanim w prawej ręce pojawi się wdzięczna melodia menueta.",
+      "practiceTips": [
+        "Wyraźnie licz „1 – 2 – 3” w 2 taktach wstępu.",
+        "Zwróć uwagę, że w takcie 13 lewa ręka kończy na dźwięku Mi (E3, palec 3)."
+      ]
+    },
+    "l4-p35-cest-gentil": {
+      "title": "C'est gentil ! (To miłe!)",
+      "subtitle": "Wesoło — metrum 3/4, D.C. al FIN",
+      "summary": "Wesoły utwór składa się z 2 części, zawiera w środkowym fragmencie tymczasowy krzyżyk F# i wraca do początku (D.C.), kończąc się w miejscu oznaczonym FIN.",
+      "practiceTips": [
+        "Trzymaj palce zaokrąglone, nie załamuj stawów palców.",
+        "W środkowym fragmencie (takty 9–16) zwróć uwagę na dźwięki Fis (F#5) w prawej ręce."
+      ]
+    },
+    "l4-p36-tie-theory": {
+      "title": "Łuk łączący i długie przytrzymanie nuty",
+      "subtitle": "Poznaj łuk łączący (tie) i technikę przytrzymywania dźwięku (tenue)",
+      "summary": "Odróżniaj łuk łączący dwie nuty o tej samej wysokości od ćwiczeń z długim przytrzymaniem nuty, które rozwijają niezależność i elastyczność każdego palca.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Łuk łączący (tie)"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Łuk łączący to łuk łączący sąsiadujące nuty o tej samej nazwie i wysokości. Gdy go napotkasz, zagraj tylko pierwszą nutę i przytrzymaj ją, nie uderzając ponownie połączonych nut."
+        },
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Długie przytrzymanie nuty (tenue)"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Ćwiczenia długiego przytrzymywania nuty (tenue), czyli przytrzymywania palcem, mają rozwijać niezależność palców oraz zwiększać ich elastyczność, swobodę i siłę."
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Ułożenie dłoni podczas przytrzymywania nuty",
+          "text": "Podczas przytrzymywania nuty trzymaj palce zaokrąglone, a nadgarstek rozluźniony i ułożony naturalnie."
+        }
+      ]
+    },
+    "l4-p36-ex-01": {
+      "title": "Ćwiczenie rytmiczne — nr 1",
+      "subtitle": "Metrum C — pozycja G (G–D)",
+      "summary": "Ćwicz rytm łączący ćwierćnuty z parami ósemek w pozycji G.",
+      "practiceTips": [
+        "Prawa ręka: G4–D5 (1–5); lewa ręka: G2–D3 (5–1)."
+      ]
+    },
+    "l4-p36-ex-02": {
+      "title": "Ćwiczenie rytmiczne — nr 2",
+      "subtitle": "Metrum C — początek od małego palca (G–D)",
+      "summary": "Ćwicz zmianę kierunku melodii: schodzenie od D5 (palec 5) i powrót w górę w pozycji G.",
+      "practiceTips": [
+        "Zwróć uwagę na równą siłę palców 5 i 4."
+      ]
+    },
+    "l4-p36-ex-03": {
+      "title": "Ćwiczenie rytmiczne — nr 3",
+      "subtitle": "Metrum C — grupa 4 ósemek i skok o tercję",
+      "summary": "Połącz kolejny ciąg 4 ósemek poruszających się krokami z dwiema ćwierćnutami rozdzielonymi skokiem o tercję.",
+      "practiceTips": [
+        "Utrzymuj równe tempo na miarach 1 i 2, zanim zagrasz ćwierćnuty na miarach 3–4."
+      ]
+    },
+    "l4-p36-ex-04": {
+      "title": "Ćwiczenie na dwie ręce — nr 4",
+      "subtitle": "Metrum C — licz 1 – 2 – 3 – 4",
+      "summary": "Ćwicz płynną frazę legato w prawej ręce na tle powolnego akompaniamentu albertiowskiego w lewej ręce.",
+      "practiceTips": [
+        "Zwróć uwagę, by zachować legato w każdym łuku frazowym prawej ręki."
+      ]
+    },
+    "l4-p36-ex-05": {
+      "title": "Ćwiczenie z łukiem łączącym — nr 5 (G-dur)",
+      "subtitle": "Metrum 3/4 — ćwiczenie łuku łączącego w lewej ręce",
+      "summary": "Pierwszy utwór wykorzystujący łuk łączący (tie) przez kreskę taktową, w tonacji G-dur (1 krzyżyk F#).",
+      "practiceTips": [
+        "W taktach 1→2, 3→4 i 5→6 lewa ręka uderza tylko pierwszą nutę, a następnie przytrzymuje ją przez pierwszą miarę następnego taktu.",
+        "Zwróć uwagę na dźwięk Fis (F#3) w tonacji G-dur."
+      ]
+    },
+    "l4-p36-ex-06": {
+      "title": "Długie przytrzymanie nuty — nr 6",
+      "subtitle": "Przytrzymuj dźwięk Sol (palec 5 prawej ręki / palec 1 lewej ręki) przez cały utwór",
+      "summary": "Ćwiczenie wielogłosowe rozwija niezależność palców: stale przytrzymuj całą nutę Sol połączoną łukiem, podczas gdy pozostałe palce się poruszają.",
+      "practiceTips": [
+        "Prawa ręka przytrzymuje G4 (palec 5), lewa ręka G3 (palec 1) przez wszystkie 11 taktów, bez ponownego uderzania.",
+        "Trzymaj dłoń zaokrągloną, nadgarstek rozluźniony i nie napinaj ramion."
+      ]
+    },
+    "l4-p37-cadets-gascogne": {
+      "title": "Les cadets de Gascogne (Kadeci z Gaskonii)",
+      "subtitle": "Wesoło i rytmicznie — marsz w metrum C",
+      "summary": "Żwawy utwór marszowy z ożywionymi dialogami ósemkowymi w lewej ręce (takty 4 i 12).",
+      "practiceTips": [
+        "Takty 10–12 zawierają łuk przerywany — ćwicz tę zmianę palców osobno, powoli.",
+        "Zwróć uwagę na ciąg 4 ósemek w lewej ręce w takcie 4 (C–G–E–D) i w takcie 12 (G–F–E–D)."
+      ]
+    },
+    "l4-p37-hiver-adieu": {
+      "title": "Hiver, adieu! (Żegnaj, zimo!)",
+      "subtitle": "Z wdziękiem i legato — metrum 3/4, rall.",
+      "summary": "Klasyczna pieśń ludowa (Zimo, żegnaj!) w tonacji C-dur ćwiczy łagodne legato oraz delikatne zwalnianie (rall.) pod koniec utworu. (Przywrócono prawidłową tonację C-dur z oryginalnej wersji Ernesta Van de Veldego, ponieważ wietnamski PDF, strona 37, zawierał błąd w tłumaczeniu linii pięciolinii.)",
+      "practiceTips": [
+        "rall. (rallentando): graj coraz wolniej od taktu 13.",
+        "Staraj się jak najmniej patrzeć na ręce. Im rzadziej patrzysz, tym lepiej."
+      ]
+    },
+    "l4-p38-ex-01": {
+      "title": "Ćwiczenie z kropką przedłużającą — nr 1",
+      "subtitle": "Metrum 3/4 — kropkowana ćwierćnuta + ósemka",
+      "summary": "Akcentuj nutę z kropką i pilnuj dokładnego rytmu: kropkowana ćwierćnuta trwa półtorej miary (licz 1 – 2 i – 3).",
+      "practiceTips": [
+        "Kropkowana ćwierćnuta trwa przez miarę 1 i pierwszą połowę miary 2; ósemka przypada dokładnie na „i” miary 2."
+      ]
+    },
+    "l4-p38-ex-02": {
+      "title": "Ćwiczenie z kropką przedłużającą — nr 2",
+      "subtitle": "Metrum 3/4 — kropkowana ćwierćnuta, po której następują 3 ósemki",
+      "summary": "Ćwicz płynne przejście od kropkowanej ćwierćnuty do trzech kolejnych ósemek w takcie 3/4.",
+      "practiceTips": [
+        "Powtórz pierwsze 4 takty, a następnie zakończ kropkowaną półnutą C5 w takcie 5."
+      ]
+    },
+    "l4-p38-ex-03": {
+      "title": "Ćwiczenie z kropką — nr 3",
+      "subtitle": "Metrum C — grupa 4 ósemek + kropkowana ćwierćnuta",
+      "summary": "Płynnie przejdź od 4 ósemek na miarach 1–2 do rytmu kropkowana ćwierćnuta–ósemka na miarach 3–4.",
+      "practiceTips": [
+        "W nieparzystych taktach licz „1 i 2 i 3 – 4 i”."
+      ]
+    },
+    "l4-p38-ex-04": {
+      "title": "Ćwiczenie melodyczne — nr 4",
+      "subtitle": "Metrum 3/4 — połącz kropkowaną ćwierćnutę z równym pulsem lewej ręki",
+      "summary": "Równe zagranie 3 ćwierćnut lewą ręką ułatwi prawej ręce umieszczenie ósemki po drugiej mierze.",
+      "practiceTips": [
+        "Wyraźnie usłysz ósemkę prawej ręki, wybrzmiewającą dokładnie między 2. a 3. miarą lewej ręki."
+      ]
+    },
+    "l4-p38-ex-05": {
+      "title": "Lekcja melodii — nr 5",
+      "subtitle": "Metrum C — para ćwierćnut z kropką i ciąg 8 ósemek",
+      "summary": "Ćwicz wesoły, skoczny rytm, przechodząc między ćwierćnutą z kropką a płynnymi przebiegami ósemkowymi.",
+      "practiceTips": [
+        "Zwróć uwagę na wyraźną kwintę C5–G5 na pierwszej miarze taktów 8–9."
+      ]
+    },
+    "l4-p38-ex-06": {
+      "title": "Lekcja melodii — nr 6 (G-dur)",
+      "subtitle": "Metrum 3/4 — liryczna melodia w tonacji G-dur",
+      "summary": "Skoordynuj rytm ćwierćnuty z kropką w prawej ręce z pauzą ćwierćnutową i parą ósemek w lewej ręce, w tonacji G-dur.",
+      "practiceTips": [
+        "Zwróć uwagę na Fis (F#3) w lewej ręce w takcie 4 i zachowaj płynność frazy w każdym łuku łączącym."
+      ]
+    },
+    "l4-p38-ex-07": {
+      "title": "Długie dźwięki — nr 7",
+      "subtitle": "Przytrzymaj dźwięk C od początku do końca",
+      "summary": "Prawa ręka trzyma dźwięk C4 kciukiem (1), a lewa ręka dźwięk C3 małym palcem (5) przez wszystkie 9 taktów, podczas gdy pozostałe palce się poruszają.",
+      "practiceTips": [
+        "Przytrzymuj dźwięk C przez cały czas, nie uderzając go ponownie; pozostałe palce poruszają się lekko i zdecydowanie."
+      ]
+    },
+    "l4-p39-la-tour-prends-garde": {
+      "title": "La tour prends garde! (Uważaj na wieżę!)",
+      "subtitle": "Bardzo mocno i zdecydowanie — metrum 3/4 (przedtakt na 1 miarę)",
+      "summary": "Podniosła francuska melodia ludowa z przedtaktem na 1 miarę (E5) i zdecydowanym rytmem ćwierćnuty z kropką i ósemki.",
+      "practiceTips": [
+        "Pierwszy takt to przedtakt (miara 3), więc zacznij grać od razu na słowie „trzy”, zanim lewa ręka zagra pierwszą miarę.",
+        "Zwróć uwagę na łuk przedłużający C5 przez kreskę taktową w taktach 8→9 i 16→17."
+      ]
+    },
+    "l4-p39-chant-du-soir": {
+      "title": "Chant du soir (Wieczorna pieśń)",
+      "subtitle": "Wolno i bardzo uczuciowo — G-dur, metrum C",
+      "summary": "Łagodny, pełen emocji utwór kończący rozdział, w tonacji G-dur, z wieloma długimi łukami frazowymi i parą ósemek w lewej ręce w takcie 4.",
+      "practiceTips": [
+        "Nie podwijaj kciuka podczas naciskania klawisza małym palcem.",
+        "W taktach 4–5 znajduje się przerywany łuk — ćwicz osobno zmianę palców w obu rękach."
+      ]
+    },
+    "l4-p40-flat-theory": {
+      "title": "Lekcja o bemolu (B♭)",
+      "subtitle": "Poznaj znak bemola i tonację F-dur",
+      "summary": "Bemol (♭) obniża wysokość dźwięku o pół tonu; gdy B♭ pojawia się na początku pięciolinii, wszystkie dźwięki B w utworze gra się na czarnym klawiszu B♭.",
+      "theoryBlocks": [
+        {
+          "kind": "diagram",
+          "diagramId": "accidentals",
+          "caption": "Bemol (♭) obniża dźwięk o pół tonu.",
+          "rows": [
+            {
+              "name": "Krzyżyk",
+              "desc": "Podwyższa dźwięk o pół tonu."
+            },
+            {
+              "name": "Bemol",
+              "desc": "Obniża dźwięk o pół tonu."
+            },
+            {
+              "name": "Kasownik",
+              "desc": "Przywraca dźwiękowi jego naturalną wysokość."
+            }
+          ]
+        },
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Działanie bemola (♭)"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Bemol (♭) obniża dźwięk o pół tonu (gra się na klawiszu bezpośrednio po lewej stronie na pianinie). W tej lekcji poznajemy dźwięk B♭ — czarny klawisz po lewej stronie białego klawisza B."
+        },
+        {
+          "kind": "callout",
+          "tone": "note",
+          "title": "Tonacja F-dur (1 bemol: B♭)",
+          "text": "Gdy bemol (B♭) jest zapisany na początku pięciolinii (znak przykluczowy F-dur), wszystkie dźwięki B we wszystkich oktawach utworu należy obniżyć o pół tonu do B♭."
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Ustaw ręce w pozycji F-dur: F – G – A – B♭ – C.",
+            "Prawa ręka: 1=F, 2=G, 3=A, 4=B♭ (czarny klawisz), 5=C.",
+            "Lewa ręka: 5=F, 4=G, 3=A, 2=B♭ (czarny klawisz), 1=C.",
+            "Gdy w środku utworu widzisz znak (♭) w nawiasie, jest to przypomnienie, aby nie zapomnieć grać B♭."
+          ]
+        }
+      ]
+    },
+    "l4-p40-ex-01": {
+      "title": "Technika palcowa i rytm — ćwiczenie 1",
+      "subtitle": "Równe ósemki w pozycji C (C–G)",
+      "summary": "Ćwicz grupy 8 ósemek, naprzemiennie grając tercje oraz płynne przebiegi sekundowe w górę i w dół, w metrum C.",
+      "practiceTips": [
+        "Rozluźnij nadgarstek i graj ósemki równo, bez przyspieszania rytmu.",
+        "Ćwicz osobno prawą ręką, a potem lewą ręką 2 oktawy niżej."
+      ]
+    },
+    "l4-p40-ex-02": {
+      "title": "Technika palcowa i rytm — ćwiczenie 2",
+      "subtitle": "Zacznij od palca 5 (G) i schodź w dół",
+      "summary": "Ćwicz sprawność palców 5–4–3 w ruchu w dół, kończąc na półnucie D5.",
+      "practiceTips": [
+        "Pamiętaj, by zaokrąglić mały palec (prawa ręka) i kciuk (lewa ręka) przy uderzaniu klawisza G."
+      ]
+    },
+    "l4-p40-ex-03": {
+      "title": "Technika palcowa i rytm — ćwiczenie 3",
+      "subtitle": "Powtarzane kwinty na dźwiękach G i C",
+      "summary": "Ćwicz rozciągnięcie dłoni między palcami 1 i 5, przeplatając je krokami wykonywanymi naprzemiennie obiema rękami.",
+      "practiceTips": [
+        "Nie napinaj nadgarstka podczas powtarzania dźwięku G (palec 5 prawej ręki / palec 1 lewej ręki)."
+      ]
+    },
+    "l4-p40-ex-04": {
+      "title": "Właściwe ułożenie palców",
+      "subtitle": "Prawa ręka gra płynne ósemki, lewa ręka trzyma półnutę",
+      "summary": "Ćwiczenie równowagi głośności: prawa ręka gra delikatnie w obrębie każdej frazy, lewa ręka zapewnia stabilny akompaniament półnutami.",
+      "practiceTips": [
+        "Lewa ręka gra miękko i pełnym brzmieniem, łącząc takty zgodnie z łukami frazowymi prawej ręki."
+      ]
+    },
+    "l4-p40-ex-05": {
+      "title": "Ćwiczenie w tonacji F-dur (B♭) — nr 5",
+      "subtitle": "Poznaj użycie palca 4 prawej ręki i palca 2 lewej ręki na czarnym klawiszu B♭",
+      "summary": "Ćwicz przebiegi sekundowe w górę i w dół oraz rozłożony akord F-dur z jednym bemolem w znaku przykluczowym: B♭.",
+      "practiceTips": [
+        "Przesuń dłoń nieco głębiej, aby palec 4 (prawa ręka) i palec 2 (lewa ręka) naturalnie dosięgały czarnego klawisza B♭.",
+        "Zwróć uwagę na dźwięk E (E4 / E2) w takcie 4 — jest o pół tonu niższy od F."
+      ]
+    },
+    "l4-p40-ex-06": {
+      "title": "Ćwiczenie w tonacji F-dur (B♭) — nr 6",
+      "subtitle": "Zacznij od dźwięku C, z powtarzającym się B♭",
+      "summary": "Utrwal wyczucie czarnego klawisza B♭ palcem 4 (prawa ręka) i palcem 2 (lewa ręka), łącząc tercje w akordzie F.",
+      "practiceTips": [
+        "Wsłuchaj się w ciepłe brzmienie tonacji F-dur i pamiętaj, by każdy dźwięk B grać jako B♭."
+      ]
+    },
+    "l4-p40-ex-07": {
+      "title": "Lekcja w tonacji F-dur (B♭) — nr 7",
+      "subtitle": "Niezależność obu rąk z B♭ w obu pięcioliniach",
+      "summary": "Pełne ćwiczenie obu rąk w tonacji F-dur (B♭); lewa ręka gra akompaniament ćwierćnutami, utrzymując pozycję na dźwięku C4.",
+      "practiceTips": [
+        "Trzymaj kciuk lewej ręki lekko na środkowym klawiszu C (C4).",
+        "Zwróć uwagę na znaki przypominające (♭) w prawej ręce w takcie 1 i lewej ręce w takcie 3."
+      ]
+    },
+    "l4-p40-ex-08": {
+      "title": "Długie dźwięki (przytrzymaj dźwięki C i G)",
+      "subtitle": "Każda ręka przytrzymuje 2 długie dźwięki (C i G), a 3 środkowe palce poruszają się niezależnie",
+      "summary": "Zaawansowane ćwiczenie niezależności palców: przytrzymuj klawisze C i G palcami 1 i 5, podczas gdy palce 2–3–4 grają powtarzany wzór w każdym takcie.",
+      "practiceTips": [
+        "Graj każdy takt wielokrotnie, rozluźniając nadgarstek i nie wciskając klawiszy na siłę.",
+        "Dopilnuj, by dźwięki C i G brzmiały nieprzerwanie, a środkowe palce unosiły się lekko."
+      ]
+    },
+    "l4-p41-jai-du-bon-tabac": {
+      "title": "J'ai du bon tabac (Mam dobrą tabakę)",
+      "subtitle": "Stanowczo, zdecydowanie — radosna francuska melodia ludowa",
+      "summary": "Utwór w metrum C, z 2 ósemkami w przedtakcie, wyraźnym dialogiem między prawą a lewą ręką oraz mocnym, szybszym zakończeniem.",
+      "practiceTips": [
+        "Utrzymuj wyraźny, precyzyjny puls w początkowych grupach ósemek każdego frazu.",
+        "Zwróć uwagę na końcowy fragment od taktu 13, oznaczony „Bardzo mocno i szybko”."
+      ]
+    },
+    "l4-p41-dodo-lenfant-do": {
+      "title": "Dodo, l'enfant do! (Śpij, dzieciątko, śpij!)",
+      "subtitle": "Spokojnie i bardzo legato — tonacja F-dur (B♭)",
+      "summary": "Delikatna kołysanka w tonacji F-dur, z wysoką melodią (F5–C6) i długimi, płynnymi łukami frazowymi.",
+      "practiceTips": [
+        "Przed grą odczytaj nazwy nut i zaśpiewaj je, aby oswoić się z górnymi liniami dodanymi (A5, B♭5, C6).",
+        "W taktach 9–10 znajduje się oznaczenie „Znacznie ciszej”; stopniowo ściszaj dźwięk, jak w kołysance."
+      ]
+    },
+    "l4-p42-compound-theory": {
+      "title": "Metrum 3/8 i metrum 6/8",
+      "subtitle": "Liczenie uderzeń według ósemek w metrum, w którym ósemka jest jednostką miary",
+      "summary": "W metrum 3/8 każdy takt zawiera 3 ósemki; w metrum 6/8 każdy takt zawiera 6 ósemek. Każda ósemka odpowiada 1 liczonemu uderzeniu.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Budowa metrum 3/8 i 6/8"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Gdy dolna liczba oznaczenia metrum wynosi 8, podstawową jednostką wartości rytmicznej jest ósemka (♪). Na początku nauki przyjmujemy, że każda ósemka odpowiada 1 liczonemu uderzeniu."
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Metrum 3/8: każdy takt zawiera 3 ósemki — licz 1 – 2 – 3.",
+            "Metrum 6/8: każdy takt zawiera 6 ósemek — licz 1 – 2 – 3 – 4 – 5 – 6.",
+            "Ćwierćnuta (♩) = 2 uderzenia (2 ósemki).",
+            "Ćwierćnuta z kropką (♩.) = 3 uderzenia (3 ósemki — cały takt 3/8).",
+            "Półnuta z kropką (𝅗𝅥.) = 6 uderzeń (6 ósemek — cały takt 6/8)."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Jak ćwiczyć równe tempo",
+          "text": "Głośno i równo licz „1 – 2 – 3” albo „1 – 2 – 3 – 4 – 5 – 6” przed zwiększeniem tempa, szczególnie przy ćwierćnutach z kropką i półnutach z kropką."
+        }
+      ]
+    },
+    "l4-p42-ex-01": {
+      "title": "Ćwiczenie rytmiczne w metrum 3/8 — Ćwiczenie 1",
+      "subtitle": "Równo licz 1–2–3 w każdym takcie 3/8",
+      "summary": "Ćwicz grupę 3 ósemek, układ ćwierćnuta + ósemka oraz ćwierćnutę z kropką w metrum 3/8.",
+      "practiceTips": [
+        "Głośno licz „1 – 2 – 3” w każdym takcie; ćwierćnutę z kropką przytrzymaj przez pełne 3 uderzenia."
+      ]
+    },
+    "l4-p42-ex-02": {
+      "title": "Ćwiczenie rytmiczne w metrum 6/8 — Ćwiczenie 2",
+      "subtitle": "Równo licz 1–2–3–4–5–6 w pozycji C",
+      "summary": "Połącz grupę 6 ósemek, układ ćwierćnuta + ósemka oraz półnutę z kropką w metrum 6/8.",
+      "practiceTips": [
+        "Półnutę z kropką w taktach 4 i 8 przytrzymaj przez pełne 6 liczonych uderzeń."
+      ]
+    },
+    "l4-p42-ex-03": {
+      "title": "Ćwiczenie rytmiczne w metrum 6/8 — Ćwiczenie 3",
+      "subtitle": "Metrum 6/8 w pozycji G (G–D)",
+      "summary": "Ćwicz zmianę pozycji ręki na G (G–D), bez znaków przykluczowych, w rytmie 6/8.",
+      "practiceTips": [
+        "Zwróć uwagę, by ręka pozostała rozluźniona podczas przejścia do układu 3 ósemek + ćwierćnuta z kropką w taktach 5–6."
+      ]
+    },
+    "l4-p42-ex-04": {
+      "title": "Lekcja w metrum 3/8 — Ćwiczenie 4",
+      "subtitle": "Obie ręce w metrum 3/8 z rozłożonym akordem C-dur",
+      "summary": "Prawa ręka gra melodię z łukiem frazowym, lewa ręka regularnie akompaniuje trzema ósemkami (C–E–G).",
+      "practiceTips": [
+        "Zrób lekką przerwę przed taktem 5, a następnie graj legato aż do końca utworu."
+      ]
+    },
+    "l4-p42-ex-05": {
+      "title": "Lekcja w metrum 6/8 — Ćwiczenie 5 (G-dur)",
+      "subtitle": "Obie ręce w metrum 6/8 w tonacji G-dur (F#)",
+      "summary": "Lewa ręka akompaniuje sześcioma ósemkami arpeggia w tonacji G-dur; prawa ręka gra łagodnie legato w każdym takcie.",
+      "practiceTips": [
+        "Zwróć uwagę na 1 krzyżyk przykluczowy (F♯), szczególnie w lewej ręce w taktach 2 i 6.",
+        "Równo licz 1–2–3–4–5–6 i prowadź płynnie każdą frazę zgodnie z łukiem w danym takcie."
+      ]
+    },
+    "l4-p42-ex-06": {
+      "title": "Długie przytrzymanie nut (przytrzymaj 2 nuty C i D)",
+      "subtitle": "Każda ręka przytrzymuje 2 sąsiednie nuty C i D, ćwicząc słabsze palce 3–4–5",
+      "summary": "Pewnie przytrzymuj sąsiednie klawisze C i D, poruszając niezależnie palcami 3–4–5 (prawa ręka) lub 1–2–3 (lewa ręka).",
+      "practiceTips": [
+        "Rozluźnij grzbiet dłoni i ramiona; do przytrzymania C i D używaj jedynie naturalnego ciężaru ręki.",
+        "Ćwicz powoli każdy takt wielokrotnie, zanim przejdziesz do następnego."
+      ]
+    },
+    "l4-p43-aubade-printaniere": {
+      "title": "Aubade printanière (Wiosenna pieśń poranna)",
+      "subtitle": "Z wdziękiem — metrum 6/8, tonacja C-dur",
+      "summary": "Lekki, radosny poranny utwór w metrum 6/8, z falującym akompaniamentem arpeggio w lewej ręce.",
+      "practiceTips": [
+        "W pierwszym takcie równo licz 1–2–3–4–5–6, aby zachować właściwe kołysanie metrum 6/8.",
+        "Zwróć uwagę na fragment oznaczony linią przerywaną w takcie 7, gdzie obie ręce poruszają się w przeciwnych kierunkach."
+      ]
+    },
+    "l4-p43-chanson-bretonne": {
+      "title": "Chanson Bretonne (Pieśń bretońska)",
+      "subtitle": "Swobodnie — metrum 3/8, tonacja G-dur (F#)",
+      "summary": "Żywiołowa melodia ludowa z Bretanii, wyróżniająca się mocnymi akcentami na ćwierćnutach (>) granych unisono przez obie ręce w środkowej części utworu.",
+      "practiceTips": [
+        "Mocno akcentuj klawisze oznaczone akcentem (>) i pewnie utrzymuj metrum 3/8.",
+        "Zwróć uwagę na znaki przykluczowe G-dur (F♯ w takcie 7 lewej ręki)."
+      ]
+    },
+    "l4-p44-thumb-theory": {
+      "title": "Przekładanie palców przez kciuk",
+      "subtitle": "Technika przekładania palca 2 przez kciuk (1) przy stabilnym nadgarstku",
+      "summary": "Podczas przekładania palców przez kciuk utrzymuj ramię i nadgarstek nieruchomo, aby płynnie przechodzić między nutami; to przygotowanie do gry gam.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Technika przekładania palców przez kciuk"
+        },
+        {
+          "kind": "paragraph",
+          "text": "W ćwiczeniach na stronach 44–45 palec 2 lekko przechodzi nad kciukiem (1) na sąsiedni klawisz (np. prawa ręka: G4(1)–F♯4(2)–G4(1) lub C5(1)–B4(2)–C5(1)). To bezpośrednie przygotowanie do techniki gry gam."
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Ważna uwaga z książki",
+          "text": "Podczas przekładania palców przez kciuk należy utrzymywać ramię i nadgarstek nieruchomo. Obracaj lekko palec 2, prowadząc go nad palcem 1; nie odchylaj łokcia na zewnątrz."
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Ćwiczenie 1 i Ćwiczenie 2: powtórz każdy wzór 4 razy, aby oswoić się z przekładaniem palca 2 przez palec 1.",
+            "Ćwiczenie 3 (G-dur): połącz przekładanie palca z chromatycznymi krzyżykami (A♯4 w taktach 5 i 7).",
+            "Ćwiczenie 4 (C-dur): osobno ćwicz przerywane łuki 4 razy (takty 7–8 i 15–16)."
+          ]
+        }
+      ]
+    },
+    "l4-p44-ex-01": {
+      "title": "Przekładanie palca przez kciuk — Ćwiczenie 1",
+      "subtitle": "Powtórz 4 razy — przekładanie palca 2 przez palec 1 na czarnym klawiszu F♯",
+      "summary": "Krótki wzór powtórz 4 razy, ćwicząc jednoczesne przełożenie palca 2 nad kciukiem w obu rękach.",
+      "practiceTips": [
+        "Utrzymuj ramię i nadgarstek nieruchomo; tylko palec 2 zgrabnie przełóż nad kciukiem na czarny klawisz F♯."
+      ]
+    },
+    "l4-p44-ex-02": {
+      "title": "Przekładanie palca nad kciukiem — ćwiczenie 2",
+      "subtitle": "Powtórz 4 razy — przełożenie palca 2 nad kciukiem na białym klawiszu",
+      "summary": "Powtarzany wzór na białym klawiszu rozwija elastyczność i precyzję palca 2 podczas przekładania go nad kciukiem.",
+      "practiceTips": [
+        "Utrzymuj równe tempo 4/4 i nie napinaj nadgarstka podczas 4 powtórzeń."
+      ]
+    },
+    "l4-p44-ex-03": {
+      "title": "Przekładanie palca nad kciukiem — ćwiczenie 3 (G-dur)",
+      "subtitle": "Zastosowanie przekładania palca nad kciukiem z nietypowymi F♯ i A♯",
+      "summary": "Ćwiczenie w tonacji G-dur rozwija odruch przekładania palca 2 nad kciukiem i grania nietypowego dźwięku chromatycznego A♯4.",
+      "practiceTips": [
+        "Licz równo 1–2–3–4 w pierwszym takcie.",
+        "Zwróć uwagę na A♯4 (czarny klawisz) w taktach 5 i 7."
+      ]
+    },
+    "l4-p44-ex-04": {
+      "title": "Przekładanie palca nad kciukiem — ćwiczenie 4 (C-dur)",
+      "subtitle": "Obie ręce w metrum C — takty 7–8 i 15–16 ćwicz 4 razy",
+      "summary": "Ćwiczenie podsumowujące łączy przebiegi ósemkowe i przekładanie palców 2–1/3–1 przy równym pulsie ćwierćnut w lewej ręce.",
+      "practiceTips": [
+        "Przed połączeniem całego utworu ćwicz osobno oba oznaczone fragmenty „4 razy” (takty 7–8 i 15–16)."
+      ]
+    },
+    "l4-p45-meunier-tu-dors": {
+      "title": "Meunier, tu dors! (Śpisz, młynarzu!)",
+      "subtitle": "Nieco ciężko — metrum 3/4 z przedtaktem na 1 miarę",
+      "summary": "Francuska pieśń ludowa naśladuje miarowy obrót wiatraka i łączy go z przekładaniem palca 2 nad kciukiem w taktach 3 i 7.",
+      "practiceTips": [
+        "Lewa ręka równo podtrzymuje długo brzmiący dźwięk basowy C3 przez cały takt, podczas gdy E3 grane jest na miarach 2 i 3.",
+        "Płynnie przełóż palec 2 (B4) nad kciukiem (C5) w taktach 3 i 7."
+      ]
+    },
+    "l4-p45-petite-berceuse": {
+      "title": "Petite berceuse (Mała kołysanka)",
+      "subtitle": "Bardzo łagodnie — G-dur (F♯), metrum 6/8, zmiana klucza wiolinowego w lewej ręce",
+      "summary": "Poetycka kołysanka w metrum 6/8 i tonacji G-dur, ze znakiem fermaty (𝄐), równoległym kontrapunktem obu rąk oraz zmianą na klucz wiolinowy w lewej ręce w takcie 17.",
+      "practiceTips": [
+        "Przedłuż dźwięk oznaczony fermatą (𝄐) w takcie 13 (dwunasty takt po przedtakcie).",
+        "Zwróć uwagę, że lewa ręka przechodzi na klucz wiolinowy od taktu 17, a w ostatnich 4 taktach zwalnia (rall.)."
+      ]
+    },
+    "l5-p46-level5-theory": {
+      "title": "Poziom 5 — rozszerzanie i zwężanie układu palców oraz akordy",
+      "subtitle": "Rozwijanie techniki dłoni, by grać pewniej i bogaciej",
+      "summary": "Na poziomie 5 uczniowie poznają trzy kluczowe techniki: rozszerzanie układu palców (wykraczanie poza pozycję pięciopalcową), zwężanie układu palców oraz jednoczesne uderzanie kilku dźwięków akordu.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Wprowadzenie do poziomu 5"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Na poziomie 5 poznacie techniki rozszerzania i zwężania układu palców oraz granie akordów wielodźwiękowych. Ćwiczenia będą trudniejsze, aby rozwijać elastyczność i sprawność palców oraz stworzyć solidne podstawy do bogatszej gry."
+        },
+        {
+          "kind": "callout",
+          "tone": "note",
+          "title": "Jak ćwiczyć dwudźwięki",
+          "text": "Naciśnij jednocześnie dwoma palcami dwa klawisze, mocno i głęboko — zadbaj, by oba dźwięki zabrzmiały równo, bez opóźnienia i bez napinania nadgarstka."
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Rozszerzanie układu palców: rozluźnij dłoń i zwiększ odległość między dwoma palcami (np. 1–2 lub 1–5), zamiast trzymać je w pozycji obejmującej 5 sąsiednich klawiszy.",
+            "Zwężanie układu palców: zbliż palce do siebie (grupy 1–2–3, 2–3–4, 3–4–5), aby płynnie zmieniać pozycję dłoni.",
+            "Poświęć więcej czasu na dokładne ćwiczenie fragmentów oznaczonych kropkami staccato oraz taktów powtarzanych „4 razy”.",
+            "Nadal śpiewaj nazwy nut, wysokości dźwięków i rytm jednocześnie."
+          ]
+        }
+      ]
+    },
+    "l5-p46-ex-01": {
+      "title": "Ćwiczenie rozszerzania układu palców — ćwiczenie 1",
+      "subtitle": "Rozszerzenie o septymę (G4–F5) — zagraj 4 razy",
+      "summary": "Ćwicz rozszerzanie dłoni od dźwięku G (palec 1 prawej ręki / palec 5 lewej ręki) do F o septymę wyżej, a następnie wracaj do sąsiednich stopni.",
+      "practiceTips": [
+        "Rozluźnij nadgarstek podczas skoku z G4 do F5; nie skręcaj łokcia.",
+        "Powtórz 4 razy w równym tempie, a następnie połącz obie ręce oddalone o 2 oktawy."
+      ]
+    },
+    "l5-p46-ex-02": {
+      "title": "Ćwiczenie rozszerzania układu palców — ćwiczenie 2",
+      "subtitle": "Rozszerzenie w dół do G — zagraj 4 razy",
+      "summary": "Ruch w dół w ćwiczeniu rozszerzania: od F5 schodź sekundami, a następnie rozszerz układ do G4.",
+      "practiceTips": [
+        "Pewnie trzymaj palec 5 (prawa ręka) i palec 1 (lewa ręka), rozpoczynając od dźwięku F5/E5.",
+        "Powtórz 4 razy, bardzo równo."
+      ]
+    },
+    "l5-p46-ex-03": {
+      "title": "Ćwiczenie dwudźwięków — ćwiczenie 3",
+      "subtitle": "Tercje w górę i w dół w metrum 3/4",
+      "summary": "Ćwicz jednoczesne, mocne i głębokie naciskanie dwóch klawiszy parami palców 1–3, 2–4, 3–5.",
+      "practiceTips": [
+        "Równomiernie przenieś ciężar ramienia na oba klawisze, aby oba dźwięki zabrzmiały w tej samej chwili.",
+        "Posłuchaj, czy któryś dźwięk nie odzywa się później niż drugi."
+      ]
+    },
+    "l5-p46-ex-04": {
+      "title": "Ćwiczenie dwudźwięków — ćwiczenie 4",
+      "subtitle": "Płynne łączenie kolejnych tercji — 4 razy",
+      "summary": "Płynnie przechodź między dwiema sąsiednimi parami tercji, pod jednym łukiem legato.",
+      "practiceTips": [
+        "Naciśnij głęboko oba klawisze, a przy przejściu do następnej pary lekko unieś palce jednocześnie.",
+        "Ćwicz każdą ręką 4 razy, zanim połączysz obie ręce."
+      ]
+    },
+    "l5-p46-ex-05": {
+      "title": "Ćwiczenie akompaniamentu — ćwiczenie 5",
+      "subtitle": "Pojedynczy bas na przemian z dwudźwiękiem",
+      "summary": "Naśladuj podstawowy rytm akompaniamentu walcowego: miara 1 — pojedynczy dźwięk basowy, miary 2–3 — tercja (E–G) lub sekunda (F–G).",
+      "practiceTips": [
+        "Wyraźnie odróżniaj mocny pojedynczy dźwięk na pierwszej mierze od zwartego, równego dwudźwięku na miarach 2–3.",
+        "Zwróć uwagę na łagodne zejście do B3 w taktach 4 i 6."
+      ]
+    },
+    "l5-p46-ex-06": {
+      "title": "Rozszerzanie układu palców i akompaniament akordowy — ćwiczenie 6",
+      "subtitle": "Ćwiczenie na obie ręce w metrum 3/4 — długo wybrzmiewające akordy akompaniamentu",
+      "summary": "Prawa ręka ćwiczy rozszerzenie o sekstę (E5–G4) w płynnej linii melodycznej, a lewa akompaniuje dwudźwiękami trwającymi 3 miary i oznaczonymi akcentem (>).",
+      "practiceTips": [
+        "Lekko akcentuj pierwszą miarę w lewej ręce w pierwszych 4 taktach, zgodnie z oznaczeniem akcentu (>).",
+        "Zachowaj dużą elastyczność nadgarstka prawej ręki podczas skoków między G4 a E5/D5."
+      ]
+    },
+    "l5-p46-ex-07": {
+      "title": "Rozszerzanie układu palców i akompaniament akordowy — ćwiczenie 7",
+      "subtitle": "Dwie partie w lewej ręce: długo wybrzmiewający dźwięk basowy C3 + dwudźwięk",
+      "summary": "Lewa ręka utrzymuje dźwięk podstawowy C3 przez cały takt, podczas gdy dwa górne palce akompaniują akordami opartymi na tercjach/sekundach na 2. i 3. miarę.",
+      "practiceTips": [
+        "Nie odrywaj palca 5 (C3) lewej ręki, grając akord E3–G3 lub F3–G3 na 2.–3. miarę.",
+        "Zwróć uwagę: w takcie 4 lewa ręka ma pauzę ćwierćnutową na 3. miarę."
+      ]
+    },
+    "l5-p47-cyrano": {
+      "title": "Cyrano de Bergerac",
+      "subtitle": "Wesoło — C-dur, metrum C z przedtaktem na 1 miarę",
+      "summary": "Żywiołowy utwór: lewa ręka akompaniuje dwudźwiękowymi akordami marszowymi, a część środkowa przechodzi do dwugłosowych akordów G-dur / D7 (z dźwiękiem F♯3).",
+      "practiceTips": [
+        "Graj wesoło i zwięźle pary przedtaktowych ósemek.",
+        "Część środkowa (po podwójnej kresce taktowej): lewa ręka długo przytrzymuje dźwięk podstawowy G3 / F♯3, podczas gdy palce 1–2–3 grają akordy powyżej.",
+        "Uwaga: w wietnamskim wydaniu nutowym błędnie umieszczono basowe G3 na 5. linii (A3) w dwóch pierwszych/ostatnich taktach części środkowej; wersja cyfrowa zachowuje prawidłowy dźwięk oryginału G3, współbrzmiący z H3–D4."
+      ]
+    },
+    "l5-p47-valse-alsacienne": {
+      "title": "Valse Alsacienne (Walc z Alzacji)",
+      "subtitle": "Bardzo rytmicznie — G-dur (F♯), zakończenie 1./2.",
+      "summary": "Uroczy walc w tonacji G-dur, z wyraźnym akcentem na 1. miarę, zakończeniem 1./2. oraz trójdźwiękowym akordem G–H–D w lewej ręce.",
+      "practiceTips": [
+        "Ściśle przestrzegaj numeracji palców, aby prawidłowo wykonać technikę akordową.",
+        "Wyraźnie akcentuj 1. miarę każdego taktu walca, a 2. i 3. graj lżej."
+      ]
+    },
+    "l5-p48-ex-01": {
+      "title": "Ćwiczenie ciągłego rozciągania palców",
+      "subtitle": "Rozciągnięcie tercji między palcami 1–2 (w górę) i 5–4 (w dół)",
+      "summary": "Ćwiczenie w stylu Hanona: ruch w górę od C4 do B4, a następnie w dół od G5 do C4; rozwija elastyczność między palcami 1–2 prawej ręki i 5–4 lewej ręki.",
+      "practiceTips": [
+        "Graj ósemki idealnie równo, nie zatrzymując się przy rozciągnięciu o tercję.",
+        "Ćwicz osobno prawą i lewą ręką (lewą o 2 oktawy niżej), zanim połączysz ręce."
+      ]
+    },
+    "l5-p48-ex-02": {
+      "title": "Ćwiczenie rozciągania palców z naprzemienną grą obu rąk",
+      "subtitle": "Naprzemiennie 6 ósemek i półnuta z kropką — (3 razy)",
+      "summary": "Obie ręce na przemian grają grupę 6 połączonych ósemek, po której następuje półnuta z kropką; rozciągnięcie tercji między palcami 1–3 (prawa ręka) i 3–5 (lewa ręka).",
+      "practiceTips": [
+        "Przytrzymaj półnutę z kropką przez pełne 3 miary, podczas gdy druga ręka gra grupę 6 ósemek.",
+        "Powtórz 3 razy bez przerwy w pulsie."
+      ]
+    },
+    "l5-p48-ex-03": {
+      "title": "Pozycja a-moll — ćwiczenie",
+      "subtitle": "Układ palców a-moll (A–H–C–D–E) z rozciągnięciem w dół do F4 i G♯4",
+      "summary": "Poznaj charakterystyczne melancholijne brzmienie a-moll w pięciopalcowym układzie A–H–C–D–E; część B ćwiczy sięganie palcem 1/5 w dół do białego klawisza F i czarnego klawisza G♯.",
+      "practiceTips": [
+        "Lewa ręka gra 2 oktawy niżej niż prawa.",
+        "Zwróć uwagę na G♯4 (czarny klawisz) w ostatnim takcie części B."
+      ]
+    },
+    "l5-p48-ex-04": {
+      "title": "Pozycja a-moll — lekcja melodyczna",
+      "subtitle": "Przytrzymaj basowe A2 przez cały takt; G♯4 na zakończenie",
+      "summary": "Łagodna lekcja melodyczna w a-moll, ćwicząca podtrzymanie basowego dźwięku całego taktu (A2) w lewej ręce, frazowanie legato prawej ręki oraz G♯4 prowadzące do toniki A.",
+      "practiceTips": [
+        "Wyraźnie licz „1 – 2 – 3 – 4” w dwóch pierwszych taktach i mocno przytrzymuj A2 (palec 5 lewej ręki) przez pełne 4 miary.",
+        "Zwróć uwagę na G♯4 (czarny klawisz) w ostatnim takcie."
+      ]
+    },
+    "l5-p49-valsons-toujours": {
+      "title": "Valsons toujours (Tańczmy walca każdego dnia)",
+      "subtitle": "Z werwą — C-dur, zmiana na G-dur (takt 17), D.C. al FIN",
+      "summary": "Żywiołowy walc o trzyczęściowej formie (ABA): pierwsza część w C-dur, środkowa zmienia tonację na G-dur (F♯) od taktu 17, po czym następuje powrót do początku i zakończenie przy FIN.",
+      "practiceTips": [
+        "Od taktu 17 zwróć uwagę na zmianę tonacji na G-dur (graj każde F jako F♯).",
+        "Graj długie frazy legato w prawej ręce, utrzymując lekki, radosny puls walca."
+      ]
+    },
+    "l5-p49-chant-arabe": {
+      "title": "Chant Arabe (Pieśń arabska)",
+      "subtitle": "a-moll — metrum 3/4, akcentuj znak (>), D.C. al FIN",
+      "summary": "Głęboko wschodnia melodia w a-moll, w metrum 3/4 (zgodnie z oryginalnym wydaniem), na tle regularnie wybijanego niskiego kwintu A2–E3, przypominającego bęben; po D.C. graj od początku do FIN.",
+      "practiceTips": [
+        "Podnoś palec z klawisza dopiero wtedy, gdy inny palec naciśnie następny klawisz (legato).",
+        "Graj mocno i wyraźnie nuty z akcentem (>) na 1. miarę."
+      ]
+    },
+    "l5-p50-ex-01": {
+      "title": "Ćwiczenie zwężania układu palców — palce 1–2–3",
+      "subtitle": "Metrum 6/8 — zwężanie układu grupy trzech palców 1–2–3",
+      "summary": "Ćwicz zwężanie układu palców w górę i w dół w grupach po 3 ósemki w metrum 6/8, palcami 1–2–3 (prawa ręka) i 3–2–1 (lewa ręka).",
+      "practiceTips": [
+        "Przesuwaj dłoń płynnie, gdy zbliżasz palec 1 do palca 3.",
+        "Poczuj 2 główne miary w każdym takcie 6/8."
+      ]
+    },
+    "l5-p50-ex-02": {
+      "title": "Ćwiczenie zwężania układu palców — palce 2–3–4",
+      "subtitle": "Metrum 6/8 — zwężanie układu grupy trzech palców 2–3–4",
+      "summary": "Ta sama melodia co w ćwiczeniu 1, ale grana środkową grupą palców 2–3–4, aby zwiększyć ich niezależność i elastyczność.",
+      "practiceTips": [
+        "Utrzymuj zaokrąglenie czubków palców 3 i 4; nie załamuj stawów przy opuszkach."
+      ]
+    },
+    "l5-p50-ex-03": {
+      "title": "Ćwiczenie zwężania układu palców — palce 3–4–5",
+      "subtitle": "Metrum 6/8 — zwężanie układu słabszej grupy trzech palców 3–4–5",
+      "summary": "Ta sama melodia co w ćwiczeniu 1, ale grana palcami 3–4–5, aby rozwijać siłę i kontrolę palca serdecznego oraz małego.",
+      "practiceTips": [
+        "Ćwicz w umiarkowanym, wygodnym tempie, utrzymując jednakową głośność dźwięków palców 3, 4 i 5."
+      ]
+    },
+    "l5-p50-ex-04": {
+      "title": "Ćwiczenie rozciągania prawej ręki i zwężania układu palców lewej ręki",
+      "subtitle": "Obie ręce w metrum C — porównanie rozciągania (PR) i zwężania układu palców (LR)",
+      "summary": "Podczas gdy prawa ręka szeroko rozstawia palce 1–2–5, a następnie przytrzymuje całą nutę, lewa ręka przesuwa się w górę i zwęża układ palców 1–3, by przejść do następnej pozycji.",
+      "practiceTips": [
+        "Ćwicz osobno prawą rękę; pamiętaj o rozciągnięciu tercji między palcami 1–2 i kwarty między palcami 2–5.",
+        "W lewej ręce zwróć uwagę na ruch zwężający od palca 1 do palca 3 w parzystych taktach."
+      ]
+    },
+    "l5-p50-ex-05": {
+      "title": "Pozycja g-moll — ćwiczenie",
+      "subtitle": "Przykluczowe znaki: 2 bemole (B♭, E♭) — w utworze używane jest tylko B♭",
+      "summary": "Ćwicz pięciopalcowy układ g-moll (G–A–B♭–C–D). Standardowy zapis przykluczowy zawiera 2 bemole (B♭, E♭), ale w tym ćwiczeniu używany jest wyłącznie czarny klawisz B♭.",
+      "practiceTips": [
+        "Pewnie trzymaj palec 3 na czarnym klawiszu B♭ w obu rękach.",
+        "Ćwicz osobno prawą ręką, a potem lewą ręką 2 oktawy niżej."
+      ]
+    },
+    "l5-p50-ex-06": {
+      "title": "Pozycja g-moll — lekcja",
+      "subtitle": "Obie ręce, 3/4, tonacja g-moll (2 bemole: B♭, E♭)",
+      "summary": "Lekcja dialogu melodycznego między obiema rękami w tonacji g-moll: przez pierwsze 4 takty melodię prowadzi prawa ręka, w taktach 5–6 odpowiada lewa ręka, a następnie obie ręce łączą się aż do końca utworu.",
+      "practiceTips": [
+        "Wyraźnie licz „1 – 2 – 3” w pierwszym takcie, aby lewa ręka precyzyjnie weszła na trzecią miarę.",
+        "Zwróć uwagę, że znaki (♭) przypominające w takcie 1 (PR) i takcie 3 (LR) dotyczą dźwięku B♭."
+      ]
+    },
+    "l5-p51-bon-voyage": {
+      "title": "Bon voyage! (Szczęśliwej podróży)",
+      "subtitle": "Umiarkowanie, z zapałem — C-dur, takt C",
+      "summary": "Wesoła, ożywiona miniatura w rytmie marszowym, w C-dur; ćwiczy współgranie ćwierćnut i ósemek w dialogu obu rąk.",
+      "practiceTips": [
+        "Utrzymuj równy rytm w parach ósemek lewej ręki (G3–F3).",
+        "Wyraźnie realizuj legato zgodnie z każdym długim łukiem frazowym w prawej ręce."
+      ]
+    },
+    "l5-p51-air-dautrefois": {
+      "title": "Air d'autrefois (Pieśń dawnych lat)",
+      "subtitle": "Powoli, jasno — g-moll (B♭, E♭), znak F♯",
+      "summary": "Łagodny utwór klasyczny w tonacji g-moll (2 bemole: B♭, E♭), z nietypowym dźwiękiem prowadzącym F♯ w lewej ręce; rozpoczyna się dialogiem obu rąk.",
+      "practiceTips": [
+        "Zwróć uwagę na 2 bemole w tonacji (B♭, E♭) oraz czarny klawisz F♯ w taktach 6, 10 i 12 lewej ręki.",
+        "Graj powoli i jasno, utrzymując równe wybrzmienie półnut."
+      ]
+    },
+    "l5-p52-natural-theory": {
+      "title": "Kasownik (♮), pozycja d-moll i kanon",
+      "subtitle": "Jak przywrócić nutom wysokość naturalną i wprowadzenie do formy kanonu",
+      "summary": "Kasownik (♮) unieważnia działanie bemola (♭) lub krzyżyka (♯), przywracając nucie naturalny biały klawisz. Ta strona przedstawia też pozycję d-moll (z C♯) i formę kanonu.",
+      "theoryBlocks": [
+        {
+          "kind": "diagram",
+          "diagramId": "accidentals",
+          "caption": "Kasownik (♮) unieważnia działanie krzyżyka lub bemola.",
+          "rows": [
+            {
+              "name": "Krzyżyk",
+              "desc": "Podwyższa dźwięk o pół tonu."
+            },
+            {
+              "name": "Bemol",
+              "desc": "Obniża dźwięk o pół tonu."
+            },
+            {
+              "name": "Kasownik",
+              "desc": "Przywraca dźwiękowi jego naturalną wysokość."
+            }
+          ]
+        },
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Kasownik (♮)"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Kasownik (♮) przywraca nucie jej naturalną wysokość — unieważnia krzyżyk (♯) lub bemol (♭) z tonacji albo wcześniejszy znak chromatyczny w tym samym takcie."
+        },
+        {
+          "kind": "callout",
+          "tone": "note",
+          "title": "Przykład w F-dur (Lekcja 3)",
+          "text": "Znaki przykluczowe F-dur oznaczają, że wszystkie dźwięki B są obniżone do B♭ (czarny klawisz). Gdy pojawi się symbol B♮ (B naturalne), graj naturalne B na białym klawiszu; obowiązuje do końca taktu."
+        },
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Pozycja d-moll i kanon"
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Pozycja d-moll: tonacja z 1 bemolem (B♭); często używa się też dźwięku prowadzącego C♯, aby stworzyć dążenie do toniki D.",
+            "Kanon: forma muzyczna, w której obie ręce kolejno grają tę samą melodię, z przesunięciem w czasie (na przykład w Lekcji 7 lewa ręka wchodzi 3 ósemki po prawej).",
+            "Zawsze dokładnie ćwicz legato zgodnie z łukami, aby nadać utworowi więcej wyrazu."
+          ]
+        }
+      ]
+    },
+    "l5-p52-ex-01": {
+      "title": "Ćwiczenie legato w F-dur — Lekcja 1",
+      "subtitle": "Pozycja F (F–C), ćwiczenie legato pod łukiem",
+      "summary": "Ćwicz grę legato na ciągu ćwierćnut i ósemek w tonacji F-dur (B♭).",
+      "practiceTips": [
+        "Płynnie łącz palce; w obrębie łuku nie odrywaj ich od klawiszy.",
+        "Ćwicz osobno prawą ręką, a potem lewą ręką 2 oktawy niżej."
+      ]
+    },
+    "l5-p52-ex-02": {
+      "title": "Ćwiczenie równych ósemek w F-dur — Lekcja 2",
+      "subtitle": "Pozycja F (F–C), ciągły rytm ósemkowy",
+      "summary": "Ćwicz równość palców podczas ciągłej gry ósemkami z czarnym klawiszem B♭.",
+      "practiceTips": [
+        "Rozluźnij nadgarstek i graj równo palcami 3 i 4 na dźwięku B♭."
+      ]
+    },
+    "l5-p52-ex-03": {
+      "title": "Ćwiczenie kasownika (♮) — Lekcja 3",
+      "subtitle": "Ćwiczenie B♮ unieważniającego bemol B♭ w takcie",
+      "summary": "Wprowadzenie kasownika (♮) bezpośrednio przy dźwięku B (B♮) w tonacji F-dur; obowiązuje do końca taktu.",
+      "practiceTips": [
+        "Wyraźnie odróżniaj B♭ (czarny klawisz) w takcie 1 od B♮ (biały klawisz) w taktach 2 i 3.",
+        "Zwróć uwagę, że kasownik na początku taktów 2 i 3 obowiązuje także dla dźwięku B na czwartej mierze."
+      ]
+    },
+    "l5-p52-ex-04": {
+      "title": "Lekcja — 3/4 w F-dur (Lekcja 4)",
+      "subtitle": "Równo — ósemki pod łukiem nad akordami lewej ręki",
+      "summary": "Ćwicz równe grupy 6 ósemek w wysokim rejestrze prawej ręki, na tle akordów tercjowych i dźwięku C4 lewej ręki w metrum 3/4.",
+      "practiceTips": [
+        "Wyraźnie licz 1 - 2 - 3 w każdym takcie, aby utrzymać równą grę.",
+        "Płynnie przechodź między akordami F3–A3 i E3–G3 w lewej ręce."
+      ]
+    },
+    "l5-p52-ex-05": {
+      "title": "Lekcja — 6/8 w F-dur (Lekcja 5)",
+      "subtitle": "Powoli — rozłożona melodia nad podtrzymaną kwintą lub sekstą",
+      "summary": "Ćwicz płynny przebieg prawej ręki C5–A5 w metrum 6/8, na tle półnut z kropką w lewej ręce (w takcie 5 są dwa głosy).",
+      "practiceTips": [
+        "Podtrzymuj dźwięk F3 przez cały takt 5 w dolnym głosie lewej ręki, podczas gdy górny głos schodzi z A3 do G3."
+      ]
+    },
+    "l5-p52-ex-06": {
+      "title": "Pozycja d-moll — ćwiczenie (Lekcja 6)",
+      "subtitle": "Pozycja d-moll (D–A) z dźwiękiem prowadzącym C♯",
+      "summary": "Poznaj pozycję pięciopalcową d-moll (D–A) z bemolem B♭ w tonacji i przypadkowym krzyżykiem C♯.",
+      "practiceTips": [
+        "Kciuk prawej ręki i mały palec lewej ręki lekko podwiń, aby dosięgnąć czarnego klawisza C♯ w taktach 4 i 6."
+      ]
+    },
+    "l5-p52-ex-07": {
+      "title": "Kanon (Lekcja 7)",
+      "subtitle": "d-moll, 6/8 — dwa głosy ścigające się",
+      "summary": "Lekcja formy kanonu: lewa ręka wchodzi pół taktu po prawej (3 ósemki), naśladując melodię prawej ręki.",
+      "practiceTips": [
+        "Pewnie licz 1-2-3-4-5-6, aby lewa ręka weszła dokładnie na czwartą miarę pierwszego taktu.",
+        "Wsłuchuj się w zrównoważony dialog głosu prawej i lewej ręki."
+      ]
+    },
+    "l5-p53-souvenir-de-bale": {
+      "title": "Souvenir de Bâle (Wspomnienie z Bazylei)",
+      "subtitle": "Elegancko — F-dur, metrum 3/4",
+      "summary": "Elegancki walc w F-dur, z kadencją w takcie 7, w której kolejno występują B♮ (B naturalne) i B♭ (B obniżone).",
+      "practiceTips": [
+        "Takt 7, prawa ręka: wyraźnie zagraj B♮ (biały klawisz), a następnie wróć do B♭ (czarny klawisz).",
+        "Zagraj lekko i ciepło pierwszą miarę lewej ręki, aby podkreślić elegancki charakter melodii."
+      ]
+    },
+    "l5-p53-madelon": {
+      "title": "Madelon",
+      "subtitle": "Rytmicznie — F-dur, metrum 6/8, przedtakt: 1 ósemka",
+      "summary": "Radosny utwór ludowy w metrum 6/8, z przedtaktem złożonym z 1 ósemki, akcentem (>) na pierwszą miarę i basowym akompaniamentem lewej ręki wybrzmiewającym przez cały takt.",
+      "practiceTips": [
+        "Lekko odlicz szóstą miarę przedtaktu, a w taktach z akcentem (>) wyraźnie zaakcentuj pierwszą miarę.",
+        "Ostatni takt zawiera 5 ósemek (uzupełniają one 1 ósemkę przedtaktu na początku utworu)."
+      ]
+    },
+    "l5-p53-ma-tendre-musette": {
+      "title": "O ma tendre musette! (Och, moja ukochana dudko!)",
+      "subtitle": "Bardzo uczuciowo — d-moll, metrum 6/8, z fermatą (𝄐)",
+      "summary": "Ekspresyjny, liryczny utwór w tonacji d-moll, z rozłożonymi akordami w lewej ręce, dźwiękiem prowadzącym C♯ i fermatą (𝄐) na końcu taktu 8.",
+      "practiceTips": [
+        "Zwolnij w takcie 7 i swobodnie wydłuż dźwięk przy fermacie (𝄐) w takcie 8.",
+        "Zwróć uwagę: 5. palec lewej ręki przytrzymuje dźwięk basowy A3, podczas gdy wyższe palce grają w dół F4–E4–D4–C♯4 w takcie 7."
+      ]
+    },
+    "l5-p54-ex-01": {
+      "title": "Rozciąganie palców — rozszerzanie interwałów seksty i septymy (ćwiczenie 1)",
+      "subtitle": "Rozciągaj dłoń w górę od G4 do E5/F5",
+      "summary": "Ćwiczenie rozciągające palce uelastycznia dłoń, ćwicząc zasięg między 1. i 5. palcem w interwale seksty (G–E) i septymy (G–F).",
+      "practiceTips": [
+        "Zacznij bardzo wolno, a potem stopniowo przyspieszaj, gdy ruch stanie się płynny.",
+        "Nie usztywniaj nadgarstka podczas szerokiego rozstawiania 1. i 5. palca."
+      ]
+    },
+    "l5-p54-ex-02": {
+      "title": "Rozciąganie palców — ruch w dół przez interwały seksty i septymy (ćwiczenie 2)",
+      "subtitle": "Odwróć kierunek rozciągania palców i schodź w dół do G4",
+      "summary": "Ćwiczenie będące odwrotnością ćwiczenia 1: zacznij od wysokiego dźwięku i rozciągaj dłoń w dół do dźwięku G (1. palec prawej ręki / 5. palec lewej ręki).",
+      "practiceTips": [
+        "Powtarzaj wiele razy bardzo wolno, aby dłonie przyzwyczaiły się do odległości między klawiszami bez napinania mięśni."
+      ]
+    },
+    "l5-p54-ex-03": {
+      "title": "Powtarzane dźwięki w parach — metrum 2/4 (ćwiczenie 3)",
+      "subtitle": "Zmiana palców na powtarzanym dźwięku (1–2, 2–3, 3–4)",
+      "summary": "Ćwicz szybką i zdecydowaną zmianę palców na każdym powtarzanym dźwięku w parach, w ruchu sekundowym w górę i w dół.",
+      "practiceTips": [
+        "Wypróbuj kolejno wszystkie 3 zestawy palcowania podane w książce: prawa ręka (1–2, 2–3, 3–4 przy ruchu w górę; 2–1, 3–2, 4–3 przy ruchu w dół)."
+      ]
+    },
+    "l5-p54-ex-04": {
+      "title": "Powtarzane dźwięki w grupach po 3 — metrum 6/8 (ćwiczenie 4)",
+      "subtitle": "Zmiana palców 3–2–1 / 4–3–2 na tym samym klawiszu",
+      "summary": "Ćwicz sprężystość, wyrazistość i zręczność opuszków, grając 3 kolejne powtarzane dźwięki różnymi palcami.",
+      "practiceTips": [
+        "Ćwicz kolejno układ palców 3–2–1, a następnie 4–3–2, obiema rękami.",
+        "Po każdym uderzeniu lekko podwiń opuszek w stronę wnętrza dłoni, aby dźwięk zabrzmiał jasno."
+      ]
+    },
+    "l5-p54-ex-05": {
+      "title": "Lekcja — dialog powtarzanych dźwięków (ćwiczenie 5)",
+      "subtitle": "Równo — F-dur, metrum 6/8",
+      "summary": "Zastosuj technikę powtarzanych dźwięków 3–2–1 naprzemiennie w prawej ręce (takty 1–4) i lewej ręce (takty 5–7), łącząc ją z rozłożonymi akordami. (Uwaga: w przedruku takty 5–8 lewej ręki są zapisane o stopień za wysoko jako G3/F3; skorygowano je do F3/E3, zgodnie z harmonią F-dur).",
+      "practiceTips": [
+        "Utrzymuj nieprzerwane tempo przy przekazywaniu partii między rękami — od grupy 3 ósemek w rozłożonym akordzie do grupy 3 powtarzanych dźwięków."
+      ]
+    },
+    "l5-p54-ex-06": {
+      "title": "Lekcja — gra z mocą w C-dur (ćwiczenie 6)",
+      "subtitle": "Graj z mocą — powrót do C-dur, metrum 3/4",
+      "summary": "Przejście z F-dur z powrotem do C-dur (bez znaków przykluczowych); ćwicz zdecydowane, energiczne brzmienie w szerokich rozłożonych akordach i wstępujących ciągach ósemek.",
+      "practiceTips": [
+        "Graj wyraźnie i z mocą, pewnie, lecz zachowuj elastyczny nadgarstek podczas wstępujących ciągów ósemek."
+      ]
+    },
+    "l5-p54-ex-07": {
+      "title": "Lekcja — dialog opadający z voltą 1./2. (ćwiczenie 7)",
+      "subtitle": "Powoli — C-dur, metrum 3/4, volta 1 i volta 2",
+      "summary": "Równomierny, opadający dialog melodii między rękami w C-dur (w druku bez krzyżyków), z zastosowaniem zmiany palców 5–4 na powtarzanym dźwięku E5 w volcie 1, aby wrócić do początku.",
+      "practiceTips": [
+        "Za pierwszym razem zagraj voltę 1 (zmień palec z 5 na 4 na dźwięku E5, aby wrócić do palca 3 w takcie 1); za drugim razem przejdź do volty 2 i zakończ utwór."
+      ]
+    },
+    "l5-p55-chant-des-montagnes": {
+      "title": "Chant des montagnes (Pieśń gór)",
+      "subtitle": "Lekko i z wdziękiem — C-dur, metrum 3/8, przedtakt złożony z 1 ósemki",
+      "summary": "Przejrzysty miniaturowy utwór o górskim charakterze w C-dur i metrum 3/8, wykorzystujący zmianę palców 3–2–1 na powtarzanych dźwiękach E5 i F5.",
+      "practiceTips": [
+        "Graj układy palców 3–2–1 bardzo lekko i wyraźnie przy każdej grupie 3 powtarzanych dźwięków E5 i F5.",
+        "Poczuj lekki, płynny ruch miar 1–2–3 w metrum 3/8."
+      ]
+    },
+    "l5-p55-marie-trempton-pain": {
+      "title": "Marie tremp'ton pain (Marie moczy chleb)",
+      "subtitle": "Wesoło — F-dur, metrum 6/8, D.C. al FIN",
+      "summary": "Skoczny utwór ludowy w F-dur i metrum 6/8, o strukturze A–B–A (D.C. al FIN), ćwiczący równy akompaniament arpeggiowy lewej ręki i radosne motywy powtarzanych dźwięków.",
+      "practiceTips": [
+        "Po zagraniu taktu 16, gdy napotkasz oznaczenie D.C., wróć na początek utworu i zakończ przy oznaczeniu FIN (na końcu taktu 8).",
+        "Zawsze przestrzegaj podanych w utworze oznaczeń palcowania, zwłaszcza w partii prawej ręki w taktach 13–15."
+      ]
+    },
+    "l6-p56-dynamics-theory": {
+      "title": "Oznaczenia dynamiki (niuanse)",
+      "subtitle": "f, mf, p, crescendo i decrescendo / diminuendo",
+      "summary": "Zmiana barwy brzmienia przez mocniejsze lub lżejsze naciskanie klawiszy palcami pomaga nadać grze na fortepianie indywidualny, ekspresyjny charakter.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Podstawowe stopnie dynamiki"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Na 6. poziomie pianista powinien umieć zmieniać barwę brzmienia (niuanse), zamiast grać stale z jednakową siłą. Brzmienie fortepianu zmienia się zależnie od tego, jak mocno lub lekko palce naciskają klawisze, a także od tego, czy dźwięki są łączone, czy oddzielane."
+        },
+        {
+          "kind": "diagram",
+          "diagramId": "dynamics-scale",
+          "caption": "Skala dynamiki obejmuje poziomy od cicho (p — piano), przez średnio głośno (mf — mezzo-forte), po głośno (f — forte), a także dwa oznaczenia stopniowej zmiany dynamiki: crescendo i decrescendo.",
+          "rows": [
+            {
+              "name": "Piano",
+              "desc": "Cicho i bardzo delikatnie"
+            },
+            {
+              "name": "Mezzo-forte",
+              "desc": "Średnio głośno, umiarkowanie"
+            },
+            {
+              "name": "Forte",
+              "desc": "Głośno, zdecydowanym dźwiękiem"
+            },
+            {
+              "name": "Crescendo",
+              "desc": "Stopniowo coraz głośniej"
+            },
+            {
+              "name": "Decrescendo",
+              "desc": "Stopniowo coraz ciszej"
+            }
+          ]
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "f (forte — głośno): mocno i zdecydowanie naciśnij klawisz, unikając ciężkiego lub sztywnego brzmienia.",
+            "mf (mezzo-forte — średnio głośno): naciskaj klawisze lżej niż przy forte.",
+            "p (piano — cicho): graj tak cicho, jak to możliwe.",
+            "Crescendo (cresc. / <): stopniowo zwiększaj głośność.",
+            "Decrescendo lub diminuendo (decresc., dim. / >): stopniowe zmniejszanie głośności."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Zasada ogólna",
+          "text": "Gdy wysokość dźwięków wzrasta, zwykle rośnie też ich głośność; gdy wysokość dźwięków opada, głośność maleje."
+        }
+      ]
+    },
+    "l6-p56-ex-01": {
+      "title": "Zmiany dynamiki — ćwiczenie 1 (f / p)",
+      "subtitle": "Powtórz 10 razy — kontrast między głośno (f) a cicho (p)",
+      "summary": "Ćwiczenie różnych stopni nacisku na tym samym klawiszu G (G4), powtarzane każdym z palców: 2, 3 i 4.",
+      "practiceTips": [
+        "Powtórz ćwiczenie 10 razy, kolejno zmieniając palce na 2, 3 i 4, zgodnie z oznaczeniami w książce.",
+        "Naciskaj zdecydowanie w dynamice f, ale zachowaj rozluźniony nadgarstek; następnie przejdź jak najłagodniej do p."
+      ]
+    },
+    "l6-p56-ex-02": {
+      "title": "Zmiany dynamiki — ćwiczenie 2 (p / mf / f)",
+      "subtitle": "Powtórz 5 razy — stopniowe zwiększanie dynamiki p → mf → f",
+      "summary": "Ćwicz wyraźne trzy poziomy głośności na klawiszu G: od cicho (p), przez średnio głośno (mf), do głośno (f).",
+      "practiceTips": [
+        "Zachowaj wyraźną różnicę głośności między p, mf i f.",
+        "Powtórz ćwiczenie palcami 2, 3 i 4 w obu rękach."
+      ]
+    },
+    "l6-p56-ex-03": {
+      "title": "Zmiany dynamiki — ćwiczenie 3 (f / mf / p)",
+      "subtitle": "Powtórz 5 razy — stopniowe zmniejszanie dynamiki f → mf → p",
+      "summary": "Ćwicz stopniowe zmniejszanie siły nacisku w trzech etapach: od głośno (f), przez średnio głośno (mf), do cicho (p).",
+      "practiceTips": [
+        "Kontroluj ciężar ramienia, aby ostatni dźwięk (p) zabrzmiał łagodnie, bez stłumienia."
+      ]
+    },
+    "l6-p56-ex-04": {
+      "title": "Zmiany dynamiki — ćwiczenie 4 (crescendo i decrescendo)",
+      "subtitle": "Zastosuj zasadę: wznosząca się melodia → stopniowo głośniej, opadająca → stopniowo ciszej",
+      "summary": "Ćwicz płynne łączenie frazy obejmującej 2 takty z dynamicznymi znakami w kształcie rombu p < f >, a następnie zakończeniem p → mf → p.",
+      "practiceTips": [
+        "Stopniowo zwiększaj głośność, gdy melodia wznosi się, i zmniejszaj nacisk, gdy opada."
+      ]
+    },
+    "l6-p56-ex-05": {
+      "title": "Zmiany dynamiki — ćwiczenie 5 (dialog obu rąk p < f)",
+      "subtitle": "Ręce kolejno wykonują crescendo od p do f według wzoru wznoszącego się stopniowo",
+      "summary": "Prawa i lewa ręka na przemian przytrzymują przedłużoną półnutę, podczas gdy druga ręka gra 3 ósemki crescendo od p do f.",
+      "practiceTips": [
+        "Pewnie przytrzymuj w każdej ręce półnutę z łukiem przedłużającym, podczas gdy druga ręka wyraźnie zwiększa dynamikę od p do f."
+      ]
+    },
+    "l6-p56-ex-06": {
+      "title": "Zmiany dynamiki — ćwiczenie 6 (fala w metrum 6/8)",
+      "subtitle": "Powtórz 4 razy — ciągłe zwiększanie i zmniejszanie dynamiki nad długo wybrzmiewającą nutą akompaniamentu",
+      "summary": "Prawa ręka gra ósemki w metrum 6/8 z przejściowymi krzyżykami (D#, F#, A#), kształtując crescendo i decrescendo jak falę; lewa ręka przytrzymuje kwintę C–G.",
+      "practiceTips": [
+        "Powtórz 4 razy, zwracając uwagę na wyraźny szczyt F5–E5 w taktach 4–5.",
+        "Uważaj na znaki chromatyczne D♯, F♯, A♯ w drugiej połowie każdego taktu."
+      ]
+    },
+    "l6-p57-carnaval-venise": {
+      "title": "Carnaval de Venise (Karnawał w Wenecji)",
+      "subtitle": "W rytmie kołysania łodzi — barcarola w metrum 6/8",
+      "summary": "Słynny utwór w metrum 6/8 z przedtaktem jednej ósemki; ćwicz ekspresyjne, łagodne crescenda i decrescenda, kołyszące się jak łódź.",
+      "practiceTips": [
+        "Graj rozłożony akompaniament lewej ręki bardzo cicho i równo, jak szum fal.",
+        "Zwróć uwagę na krzyżyk F♯5 i kasownik F♮5 w taktach 12 i 16."
+      ]
+    },
+    "l6-p57-petite-brebis": {
+      "title": "Petite brebis (Mała owieczka)",
+      "subtitle": "Spokojnie, niespiesznie — G-dur (F#), metrum 2/4",
+      "summary": "Uroczy utwór w tonacji G-dur, rozwijający umiejętność dostrzegania i dokładnego wykonywania oznaczeń dynamiki p, f, crescendo i decrescendo.",
+      "practiceTips": [
+        "Zwróć uwagę na tonację G-dur z jednym krzyżykiem F♯.",
+        "Śpiewaj lekko melodię, aby naturalnie wyczuć miejsca stopniowego zwiększania głośności (cresc.) i jej zmniejszania (dim.)."
+      ]
+    },
+    "l6-p58-substitution-theory": {
+      "title": "Technika podmiany palców",
+      "subtitle": "Zmiana palca na tym samym klawiszu bez przerywania dźwięku",
+      "summary": "Podmiana palców polega na naciśnięciu klawisza jednym palcem, a następnie zastąpieniu go innym, przytrzymując klawisz, aby dźwięk brzmiał bez przerwy i umożliwić płynne poruszanie ręką.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Na czym polega podmiana palców?"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Podmiana palców (finger substitution) to technika, w której jeden palec naciska klawisz, a następnie szybko i płynnie zastępuje go inny, nie pozwalając klawiszowi wrócić do góry, dzięki czemu nuta nadal wybrzmiewa."
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Typowe oznaczenia: 4-1, 3-1, 3-2, 2-1 (zmiana z pierwszego palca na następny na tym samym przytrzymywanym klawiszu).",
+            "Zastosowanie: pomaga łączyć dźwięki legato i zwiększa swobodę zasięgu ręki.",
+            "Podczas ćwiczenia 6 i 7 na stronie 58 wypróbuj każdą parę palców wskazaną w ćwiczeniu."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Rada Marmontela",
+          "text": "„Sukces zależy w dużej mierze od starannego opracowywania lekcji, a nie od liczby godzin spędzonych przy fortepianie.”"
+        }
+      ]
+    },
+    "l6-p58-ex-01": {
+      "title": "Technika palców — ćwiczenie 1 (ćwiczenie nadgarstka i równomierności palców)",
+      "subtitle": "Ósemki w metrum C w pozycji G–E",
+      "summary": "Ćwiczenie sprawnego grania ósemek: kciuk utrzymuje punkt oparcia na G (G4), a pozostałe palce płynnie poruszają się po kolejnych stopniach.",
+      "practiceTips": [
+        "Utrzymuj równe tempo ósemek i nie usztywniaj nadgarstka przy przejściu do kciuka (prawa ręka) lub małego palca (lewa ręka)."
+      ]
+    },
+    "l6-p58-ex-02": {
+      "title": "Technika palców — ćwiczenie 2 (utrzymanie pozycji na sekście)",
+      "subtitle": "Ósemki na przemian ze stałym wysokim dźwiękiem E5",
+      "summary": "Ćwicz lekkie rozciągnięcie między kciukiem a małym palcem (seksta G–E), przeplatając je wznoszącymi i opadającymi przebiegami krokowymi.",
+      "practiceTips": [
+        "Rozluźnij dłoń, gdy tylko mały palec zwolni klawisz, aby uniknąć zmęczenia nadgarstka."
+      ]
+    },
+    "l6-p58-ex-03": {
+      "title": "Technika palców — ćwiczenie 3 (grupy trzech nut w metrum 6/8)",
+      "subtitle": "Ćwicz palcowaniem 1-2-3, następnie 2-3-4 i 3-4-5",
+      "summary": "Sekwencja motywów złożonych z 3 ósemek, wznoszących się i opadających przez oktawę w metrum 6/8.",
+      "practiceTips": [
+        "Graj kolejno palcowaniem 1-2-3 (PP) / 3-2-1 (LR), następnie zmień na 2-3-4 / 4-3-2 oraz 3-4-5 / 5-4-3."
+      ]
+    },
+    "l6-p58-ex-04": {
+      "title": "Lekcja — ćwiczenie 4 (dialog z dynamiką)",
+      "subtitle": "Obie ręce kolejno prowadzą opadającą melodię krokami",
+      "summary": "Ćwiczenie dialogu obu rąk z niewielkimi crescendami i decrescendami na początku każdego taktu.",
+      "practiceTips": [
+        "Łącz płynnie każdą frazę złożoną z 4 ósemek z następującą po niej półnutą, zachowując miękki nadgarstek."
+      ]
+    },
+    "l6-p58-ex-05": {
+      "title": "Lekcja — ćwiczenie 5 (fala w metrum 6/8)",
+      "subtitle": "Obie ręce w metrum 6/8; lewa ręka przytrzymuje długo brzmiącą oktawę",
+      "summary": "Prawa ręka wykonuje faliste przebiegi po 6 ósemek ze stopniowym crescendo i decrescendo; lewa ręka stabilnie utrzymuje oktawę G/A.",
+      "practiceTips": [
+        "Zmieniaj pozycję palców 1–3 sprawnie na początku każdego taktu i zachowuj pełne brzmienie."
+      ]
+    },
+    "l6-p58-ex-06": {
+      "title": "Zmiana palców — Ćwiczenie 6 (metrum 2/4)",
+      "subtitle": "Nie unoś klawisza podczas zmiany palców 4–1, 3–1, 3–2, 2–1",
+      "summary": "Podstawowe ćwiczenie zmiany palców na każdej białej nucie w górę, a następnie w dół, przez całą gamę C-dur.",
+      "practiceTips": [
+        "Ćwicz kolejno zapisane w książce kombinacje zmian palców: w górę 4–1, 3–1, 3–2, 2–1; w dół 1–4, 1–3, 2–3, 1–2.",
+        "Dopilnuj, by klawisz nie odbijał podczas zmiany palca, dzięki czemu dźwięk będzie wybrzmiewał bez przerwy."
+      ]
+    },
+    "l6-p58-ex-07": {
+      "title": "Zmiana palców — Ćwiczenie 7 (metrum C)",
+      "subtitle": "Zmiana palców na szerokim odcinku od G3 do A4 i z powrotem do G3",
+      "summary": "Utrwalaj płynną zmianę palców (4–1, 3–1, 2–1 przy grze w górę oraz 1–4, 1–3, 1–2 przy grze w dół).",
+      "practiceTips": [
+        "Rozluźnij nadgarstek i utrzymuj go na umiarkowanie niskiej wysokości, aby zmieniający palec lekko wsunął się na miejsce poprzedniego."
+      ]
+    },
+    "l6-p59-bergere": {
+      "title": "Il était une bergère (Historia pastereczki)",
+      "subtitle": "Lekko przesuwaj się po klawiszach — F-dur (B♭), zmiana klucza w partii lewej ręki",
+      "summary": "Wesoła francuska melodia ludowa w F-dur, w metrum 6/8, z jedną ósemką przedtaktową; lewa ręka zmienia klucz basowy → wiolinowy → basowy.",
+      "practiceTips": [
+        "Zwróć uwagę na znak przykluczowy F-dur (B♭) oraz na zmianę partii lewej ręki na klucz wiolinowy w takcie 4.",
+        "W dwóch ostatnich taktach obie ręce łagodnie wracają do klucza basowego (p)."
+      ]
+    },
+    "l6-p59-melodie-irlandaise": {
+      "title": "Mélodie Irlandaise (Melodia irlandzka)",
+      "subtitle": "Powoli i bardzo starannie — zastosowanie zmian palców",
+      "summary": "Nastrojowy utwór w C-dur, bezpośrednio wykorzystujący technikę zmiany palców 1–3 i 2–3 na białych klawiszach melodii.",
+      "practiceTips": [
+        "Stosuj płynne zmiany palców w takcie 2 (1–3), 3 (2–3), 6 (1–3) i 14 (1–3), aby zachować ciągłość melodii.",
+        "Zwróć uwagę na wyraźny kontrast f > p w taktach 9–12."
+      ]
+    },
+    "l6-p60-ex-01": {
+      "title": "Rozciąganie palców — Ćwiczenie 1",
+      "subtitle": "Rozciąganie ręki od G4 do F5 wokół osi wyznaczonej przez kciuk",
+      "summary": "Ćwicz naturalne rozciąganie dłoni, utrzymując oś na G4 i stopniowo sięgając palcami 3–4–5 do F5.",
+      "practiceTips": [
+        "Rozluźnij nadgarstek; sięgając do Fa5, nie napinaj stawu małego palca."
+      ]
+    },
+    "l6-p60-ex-02": {
+      "title": "Rozciąganie palców — Ćwiczenie 2",
+      "subtitle": "Ćwicz rozpiętość kwinty, seksty i septymy wokół G4",
+      "summary": "Utrwalaj rozciąganie palców w obu rękach, sięgając od G do D, E i F.",
+      "practiceTips": [
+        "Zwróć uwagę na przejście od palca 5 na F5 do palców 4–3 na końcu taktu 4."
+      ]
+    },
+    "l6-p60-ex-03": {
+      "title": "Rozciąganie palców — Ćwiczenie 3",
+      "subtitle": "Połącz rozciągnięcie na sekstę ze zbliżeniem ręki do pozycji C–G",
+      "summary": "Ćwicz płynne przechodzenie między pozycją rozszerzoną (G–E/F) a powtarzanym skupiskiem nut wokół G.",
+      "practiceTips": [
+        "Utrzymuj równe tempo powtarzanych nut G między skokami."
+      ]
+    },
+    "l6-p60-ex-04": {
+      "title": "Trójdźwięki",
+      "subtitle": "Graj powoli i mocno zagłębiaj klawisze (f)",
+      "summary": "Ćwicz podstawowe trójdźwięki w C-dur (C, F, przewrót G7), naciskając wszystkie trzy palce jednocześnie i równomiernie.",
+      "practiceTips": [
+        "Najpierw ćwicz każdą rękę osobno, a dopiero potem połącz obie ręce.",
+        "Wszystkie 3 opuszki palców dotykają klawiszy jednocześnie i zdecydowanie, aby brzmienie było pełne i mocne."
+      ]
+    },
+    "l6-p60-ex-05": {
+      "title": "Akordy durowe i molowe",
+      "subtitle": "Porównaj barwę C-dur i c-moll (E♭, A♭)",
+      "summary": "Pierwsza połowa (takty 1–8) jest w jasnym C-dur; druga połowa (takty 9–16) przechodzi w c-moll z E♭ i A♭, po czym zdecydowanie wraca do E♮.",
+      "practiceTips": [
+        "Wsłuchaj się w wyraźną zmianę barwy między akordem durowym (jasnym) a molowym (ciepłym, ciemniejszym).",
+        "Zwróć uwagę na kasownik przy E♮ w ostatnim takcie, takcie 16."
+      ]
+    },
+    "l6-p60-ex-06": {
+      "title": "Dialog",
+      "subtitle": "Dwie ręce prowadzą płynny dialog w F-dur",
+      "summary": "Dwugłosowy utwór kontrapunktyczny w F-dur (B♭); ćwicz słuchanie i równe podtrzymywanie każdej półnuty z kropką, gdy druga ręka się porusza.",
+      "practiceTips": [
+        "Czytaj uważnie oba głosy, aby ręce następowały po sobie naturalnie jak dwa śpiewające głosy."
+      ]
+    },
+    "l6-p60-ex-07": {
+      "title": "Zbliżanie palców",
+      "subtitle": "Zbliżaj palce z szerokiego rozstawienia do zwartej pozycji pięciopalcowej",
+      "summary": "Ćwicz technikę zmniejszania rozstawu palców naprzemiennie w obu rękach, na całych nutach z łukiem przedłużającym.",
+      "practiceTips": [
+        "Pewnie podtrzymuj związaną całą nutę, podczas gdy druga ręka gra równe ósemki."
+      ]
+    },
+    "l6-p61-tyrolienne": {
+      "title": "Tyrolienne",
+      "subtitle": "Styl muzyki wiejskiej — F-dur (B♭), metrum 3/4",
+      "summary": "Wesoły taniec wiejski w metrum 3/4 z dwiema ósemkami przedtaktowymi, wyróżniający się powtórzeniem o oktawę wyżej i dwoma głosami w partii lewej ręki.",
+      "practiceTips": [
+        "Wyraźnie akcentuj pierwszą miarę taktu (>), aby podkreślić skoczny, wiejski charakter muzyki.",
+        "Zwróć uwagę, że lewa ręka przechodzi na klucz wiolinowy od taktu 10, a w takcie 20 wraca do klucza basowego."
+      ]
+    },
+    "l6-p61-air-populaire": {
+      "title": "Air populaire (Melodia ludowa)",
+      "subtitle": "Graj bardzo legato — D.C. al FIN",
+      "summary": "Melodia ludowa w metrum C składa się z dwóch części A–B, z oznaczeniem powrotu na początek (D.C.) i zakończenia przy FIN; utrzymuj stabilne ułożenie dłoni i zaokrąglone palce.",
+      "practiceTips": [
+        "Zwróć uwagę na nuty F♯5 w części B oraz oznaczenie zmiany palców 3–5 w ostatnim takcie przed D.C.",
+        "Po zagraniu całej części B wróć na początek utworu (takt 1) i zakończ przy oznaczeniu FIN (takt 8)."
+      ]
+    },
+    "l6-p62-contrary-theory": {
+      "title": "Gamy w ruchu przeciwnym i gamy powtarzane",
+      "subtitle": "Rozpocznij ćwiczenie gam dwiema rękami symetrycznie względem środka, a następnie graj je kolejno przez 3 oktawy",
+      "summary": "Poznaj powody, dla których warto ćwiczyć 5 podstawowych gam durowych (C, G, D, A, E) w ruchu przeciwnym przed połączeniem ich w ruchu równoległym, oraz wzór ćwiczenia powtarzanych gam przez 3 oktawy.",
+      "theoryBlocks": [
+        {
+          "kind": "callout",
+          "tone": "note",
+          "title": "Dlaczego zaczynać od ruchu przeciwnego?",
+          "text": "Gdy obie ręce poruszają się symetrycznie (obie oddalają się od siebie albo zbliżają), palce obu rąk wykonują identyczne układy palcowania. To bardzo dobre przygotowanie do ćwiczenia zwykłych gam równoległych."
+        },
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Metoda ćwiczenia w szarym obszarze (1 oktawa)"
+        },
+        {
+          "kind": "list",
+          "ordered": true,
+          "items": [
+            "Najpierw graj gamę tylko w zakresie 1 oktawy, w szarym prostokącie (takty 3–6), aby uniknąć dezorientacji i dobrze opanować punkt zawracania.",
+            "Gdy gra będzie równa i pewna, rozszerz zakres gamy od początku do końca każdego ćwiczenia — odpowiada to 2 kolejnym oktawom.",
+            "Trzymaj ramię i nadgarstek całkowicie rozluźnione; podczas przekładania palca nad kciukiem nie unoś łokcia ani nie podkurczaj palców."
+          ]
+        },
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Gamy powtarzane przez 3 oktawy"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Wszystkie gamy durowe i molowe można ćwiczyć w rozszerzonym, powtarzanym schemacie: graj w górę przez 1 oktawę, płynnie przechodząc do 2 oktaw, a następnie do 3 oktaw; potem zejdź w dół w odwrotnej kolejności (3 oktawy → 2 oktawy → 1 oktawa), utrzymując równe tempo."
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Wskazówki techniczne dotyczące przekładania kciuka",
+          "text": "Przygotuj kciuk pod dłonią już na poprzednim dźwięku, trzymaj łokieć stabilnie i nie szarp nadgarstkiem przy każdym przejściu palców 3–1 lub 4–1."
+        }
+      ]
+    },
+    "scale-contrary-c": {
+      "title": "Gama przeciwbieżna — C-dur",
+      "subtitle": "C-dur · bez znaków przykluczowych",
+      "summary": "Graj gamę przez 2 oktawy, prowadząc obie ręce symetrycznie w przeciwnych kierunkach (spotykają się na dźwięku toniki w środku, w takcie 5). Palcowanie obu rąk jest identyczne.",
+      "practiceTips": [
+        "Ćwicz osobno odcinek taktów 3–6 (szary obszar, 1 oktawa), aż zagrasz go płynnie, zanim zagrasz pełne 2 oktawy.",
+        "Trzymaj nadgarstek swobodnie, a ramię nieruchomo podczas przekładania kciuka pod palcem 3 lub 4.",
+        "Zwróć uwagę, że obie ręce trafiają na tonikę palcem 1 w takcie 5 i kończą palcem 5."
+      ]
+    },
+    "scale-contrary-g": {
+      "title": "Gama przeciwbieżna — G-dur",
+      "subtitle": "G-dur · 1 krzyżyk (F#)",
+      "summary": "Graj gamę przez 2 oktawy, prowadząc obie ręce symetrycznie w przeciwnych kierunkach (spotykają się na dźwięku toniki w środku, w takcie 5). Palcowanie obu rąk jest identyczne.",
+      "practiceTips": [
+        "Ćwicz osobno odcinek taktów 3–6 (szary obszar, 1 oktawa), aż zagrasz go płynnie, zanim zagrasz pełne 2 oktawy.",
+        "Trzymaj nadgarstek swobodnie, a ramię nieruchomo podczas przekładania kciuka pod palcem 3 lub 4.",
+        "Zwróć uwagę, że obie ręce trafiają na tonikę palcem 1 w takcie 5 i kończą palcem 5."
+      ]
+    },
+    "scale-contrary-d": {
+      "title": "Gama przeciwbieżna — D-dur",
+      "subtitle": "D-dur · 2 krzyżyki (F#, C#)",
+      "summary": "Graj gamę przez 2 oktawy, prowadząc obie ręce symetrycznie w przeciwnych kierunkach (spotykają się na dźwięku toniki w środku, w takcie 5). Palcowanie obu rąk jest identyczne.",
+      "practiceTips": [
+        "Ćwicz osobno odcinek taktów 3–6 (szary obszar, 1 oktawa), aż zagrasz go płynnie, zanim zagrasz pełne 2 oktawy.",
+        "Trzymaj nadgarstek swobodnie, a ramię nieruchomo podczas przekładania kciuka pod palcem 3 lub 4.",
+        "Zwróć uwagę, że obie ręce trafiają na tonikę palcem 1 w takcie 5 i kończą palcem 5."
+      ]
+    },
+    "scale-contrary-a": {
+      "title": "Gama przeciwbieżna — A-dur",
+      "subtitle": "A-dur · 3 krzyżyki (F#, C#, G#)",
+      "summary": "Graj gamę przez 2 oktawy, prowadząc obie ręce symetrycznie w przeciwnych kierunkach (spotykają się na dźwięku toniki w środku, w takcie 5). Palcowanie obu rąk jest identyczne.",
+      "practiceTips": [
+        "Ćwicz osobno odcinek taktów 3–6 (szary obszar, 1 oktawa), aż zagrasz go płynnie, zanim zagrasz pełne 2 oktawy.",
+        "Trzymaj nadgarstek swobodnie, a ramię nieruchomo podczas przekładania kciuka pod palcem 3 lub 4.",
+        "Zwróć uwagę, że obie ręce trafiają na tonikę palcem 1 w takcie 5 i kończą palcem 5."
+      ]
+    },
+    "scale-contrary-e": {
+      "title": "Gama przeciwbieżna — E-dur",
+      "subtitle": "E-dur · 4 krzyżyki (F#, C#, G#, D#)",
+      "summary": "Graj gamę przez 2 oktawy, prowadząc obie ręce symetrycznie w przeciwnych kierunkach (spotykają się na dźwięku toniki w środku, w takcie 5). Palcowanie obu rąk jest identyczne.",
+      "practiceTips": [
+        "Ćwicz osobno odcinek taktów 3–6 (szary obszar, 1 oktawa), aż zagrasz go płynnie, zanim zagrasz pełne 2 oktawy.",
+        "Trzymaj nadgarstek swobodnie, a ramię nieruchomo podczas przekładania kciuka pod palcem 3 lub 4.",
+        "Zwróć uwagę, że obie ręce trafiają na tonikę palcem 1 w takcie 5 i kończą palcem 5."
+      ]
+    },
+    "l6-p63-etoile-du-soir": {
+      "title": "Étoile du soir (Wieczorna gwiazda)",
+      "subtitle": "Bardzo wdzięcznie · metrum 3/4 · tonacja g-moll (2 bemole)",
+      "summary": "Nastrojowy utwór zamykający główną część ćwiczeniową książki. Łączy nuty przechodzące przez kreskę taktową, długie łuki legato, dynamikę p–mf–f oraz crescendo i diminuendo (< >) na tle delikatnych akordów lewej ręki.",
+      "practiceTips": [
+        "Wyraźnie podkreśl kontrast między p, f, mf oraz parami oznaczeń cresc./dim. (< >).",
+        "Zwróć uwagę na przypadkowy krzyżyk przy dźwięku F# w lewej ręce, od taktu 6 do taktu 8.",
+        "Prowadź prawą rękę miękko i z wdziękiem, podtrzymując dźwięki objęte łukami legato."
+      ]
+    },
+    "l6-p63-le-roi-dagobert": {
+      "title": "Le roi Dagobert (Król Dagobert)",
+      "subtitle": "Rytm polowania · metrum 6/8 · tonacja G-dur (1 krzyżyk)",
+      "summary": "Wesoły utwór w metrum 6/8 z 2 powtórzeniami, fermatą, łagodnym przejściem do pp pod koniec oraz przypomnieniem o utrzymaniu stałego pulsu.",
+      "practiceTips": [
+        "Wyraźnie licz 2 główne miary w każdym takcie 6/8, aby zachować sprężysty rytm polowania.",
+        "Zwróć uwagę na fermatę w takcie 13 i ostatni dźwięk lewej ręki.",
+        "Wyraźnie skontrastuj przejście do pp w takcie 14 i utrzymuj stały puls w zakończeniu."
+      ]
+    },
+    "scale-maj-c": {
+      "title": "Gama C-dur",
+      "subtitle": "Bez znaków przykluczowych",
+      "summary": "Gama durowa przez 2 oktawy, grana równolegle (bez znaków przykluczowych), z pełnym, standardowym palcowaniem podanym w książce dla obu rąk.",
+      "practiceTips": [
+        "Ćwicz powoli każdą ręką osobno, zgodnie z palcowaniem wydrukowanym w nutach, szczególnie przy przejściu kciukiem pod palcami na czarnych klawiszach.",
+        "Utrzymuj jednakową głośność i równe odstępy czasowe między wszystkimi stopniami gamy podczas wznoszenia i opadania."
+      ]
+    },
+    "scale-maj-g": {
+      "title": "Gama G-dur",
+      "subtitle": "1 krzyżyk (F#)",
+      "summary": "Gama durowa przez 2 oktawy, grana równolegle (1 krzyżyk (F#)), z pełnym, standardowym palcowaniem podanym w książce dla obu rąk.",
+      "practiceTips": [
+        "Ćwicz powoli każdą ręką osobno, zgodnie z palcowaniem wydrukowanym w nutach, szczególnie przy przejściu kciukiem pod palcami na czarnych klawiszach.",
+        "Utrzymuj jednakową głośność i równe odstępy czasowe między wszystkimi stopniami gamy podczas wznoszenia i opadania."
+      ]
+    },
+    "scale-maj-d": {
+      "title": "Gama D-dur",
+      "subtitle": "2 krzyżyki (F#, C#)",
+      "summary": "Gama durowa przez 2 oktawy, grana równolegle (2 krzyżyki (F#, C#)), z pełnym, standardowym palcowaniem podanym w książce dla obu rąk.",
+      "practiceTips": [
+        "Ćwicz powoli każdą ręką osobno, zgodnie z palcowaniem wydrukowanym w nutach, szczególnie przy przejściu kciukiem pod palcami na czarnych klawiszach.",
+        "Utrzymuj jednakową głośność i równe odstępy czasowe między wszystkimi stopniami gamy podczas wznoszenia i opadania."
+      ]
+    },
+    "scale-maj-a": {
+      "title": "Gama A-dur",
+      "subtitle": "3 krzyżyki (F#, C#, G#)",
+      "summary": "Gama durowa przez 2 oktawy, grana równolegle (3 krzyżyki (F#, C#, G#)), z pełnym, standardowym palcowaniem podanym w książce dla obu rąk.",
+      "practiceTips": [
+        "Ćwicz powoli każdą ręką osobno, zgodnie z palcowaniem wydrukowanym w nutach, szczególnie przy przejściu kciukiem pod palcami na czarnych klawiszach.",
+        "Utrzymuj jednakową głośność i równe odstępy czasowe między wszystkimi stopniami gamy podczas wznoszenia i opadania."
+      ]
+    },
+    "scale-maj-e": {
+      "title": "Gama E-dur",
+      "subtitle": "4 krzyżyki (F#, C#, G#, D#)",
+      "summary": "Gama durowa przez 2 oktawy, grana równolegle (4 krzyżyki (F#, C#, G#, D#)), z pełnym, standardowym palcowaniem podanym w książce dla obu rąk.",
+      "practiceTips": [
+        "Ćwicz powoli każdą ręką osobno, zgodnie z palcowaniem wydrukowanym w nutach, szczególnie przy przejściu kciukiem pod palcami na czarnych klawiszach.",
+        "Utrzymuj jednakową głośność i równe odstępy czasowe między wszystkimi stopniami gamy podczas wznoszenia i opadania."
+      ]
+    },
+    "scale-maj-b": {
+      "title": "Gama H-dur",
+      "subtitle": "5 krzyżyków (lub 7 bemoli w Ces-dur)",
+      "summary": "Gama durowa przez 2 oktawy, grana równolegle (5 krzyżyków (lub 7 bemoli w Ces-dur)), z pełnym standardowym palcowaniem podanym w książce dla obu rąk.",
+      "practiceTips": [
+        "Ćwicz powoli każdą ręką osobno, zgodnie z palcowaniem wydrukowanym w nutach, szczególnie przy przejściu kciukiem pod palcami na czarnych klawiszach.",
+        "Utrzymuj jednakową głośność i równe odstępy czasowe między wszystkimi stopniami gamy podczas wznoszenia i opadania."
+      ]
+    },
+    "scale-maj-fsharp": {
+      "title": "Gama F#-dur",
+      "subtitle": "6 krzyżyków (albo Ges-dur, 6♭)",
+      "summary": "Gama durowa przez 2 oktawy, grana równolegle (6 krzyżyków (albo Ges-dur, 6♭)), z pełnym, standardowym palcowaniem podanym w książce dla obu rąk.",
+      "practiceTips": [
+        "Ćwicz powoli każdą ręką osobno, zgodnie z palcowaniem wydrukowanym w nutach, szczególnie przy przejściu kciukiem pod palcami na czarnych klawiszach.",
+        "Utrzymuj jednakową głośność i równe odstępy czasowe między wszystkimi stopniami gamy podczas wznoszenia i opadania."
+      ]
+    },
+    "scale-maj-f": {
+      "title": "Gama F-dur",
+      "subtitle": "1 bemol (B♭)",
+      "summary": "Gama durowa przez 2 oktawy, grana równolegle (1 bemol (B♭)), z pełnym, standardowym palcowaniem podanym w książce dla obu rąk.",
+      "practiceTips": [
+        "Ćwicz powoli każdą ręką osobno, zgodnie z palcowaniem wydrukowanym w nutach, szczególnie przy przejściu kciukiem pod palcami na czarnych klawiszach.",
+        "Utrzymuj jednakową głośność i równe odstępy czasowe między wszystkimi stopniami gamy podczas wznoszenia i opadania."
+      ]
+    },
+    "scale-maj-bb": {
+      "title": "Gama B♭-dur",
+      "subtitle": "2 bemole (B♭, E♭)",
+      "summary": "Gama durowa przez 2 oktawy, grana równolegle (2 bemole (B♭, E♭)), z pełnym, standardowym palcowaniem podanym w książce dla obu rąk.",
+      "practiceTips": [
+        "Ćwicz powoli każdą ręką osobno, zgodnie z palcowaniem wydrukowanym w nutach, szczególnie przy przejściu kciukiem pod palcami na czarnych klawiszach.",
+        "Utrzymuj jednakową głośność i równe odstępy czasowe między wszystkimi stopniami gamy podczas wznoszenia i opadania."
+      ]
+    },
+    "scale-maj-eb": {
+      "title": "Gama E♭-dur",
+      "subtitle": "3 bemole (B♭, E♭, A♭)",
+      "summary": "Gama durowa przez 2 oktawy, grana równolegle (3 bemole (B♭, E♭, A♭)), z pełnym, standardowym palcowaniem podanym w książce dla obu rąk.",
+      "practiceTips": [
+        "Ćwicz powoli każdą ręką osobno, zgodnie z palcowaniem wydrukowanym w nutach, szczególnie przy przejściu kciukiem pod palcami na czarnych klawiszach.",
+        "Utrzymuj jednakową głośność i równe odstępy czasowe między wszystkimi stopniami gamy podczas wznoszenia i opadania."
+      ]
+    },
+    "scale-maj-ab": {
+      "title": "Gama A♭-dur",
+      "subtitle": "4 bemole (B♭, E♭, A♭, D♭)",
+      "summary": "Gama durowa przez 2 oktawy, grana równolegle (4 bemole (B♭, E♭, A♭, D♭)), z pełnym, standardowym palcowaniem podanym w książce dla obu rąk.",
+      "practiceTips": [
+        "Ćwicz powoli każdą ręką osobno, zgodnie z palcowaniem wydrukowanym w nutach, szczególnie przy przejściu kciukiem pod palcami na czarnych klawiszach.",
+        "Utrzymuj jednakową głośność i równe odstępy czasowe między wszystkimi stopniami gamy podczas wznoszenia i opadania."
+      ]
+    },
+    "scale-maj-db": {
+      "title": "Gama D♭-dur",
+      "subtitle": "5 bemoli (lub 7 krzyżyków w Cis-dur)",
+      "summary": "Gama durowa przez 2 oktawy, grana równolegle (5 bemoli (lub 7 krzyżyków w Cis-dur)), z pełnym standardowym palcowaniem podanym w książce dla obu rąk.",
+      "practiceTips": [
+        "Ćwicz powoli każdą ręką osobno, zgodnie z palcowaniem wydrukowanym w nutach, szczególnie przy przejściu kciukiem pod palcami na czarnych klawiszach.",
+        "Utrzymuj jednakową głośność i równe odstępy czasowe między wszystkimi stopniami gamy podczas wznoszenia i opadania."
+      ]
+    },
+    "scale-min-a": {
+      "title": "Gama a-moll melodyczna",
+      "subtitle": "Bez znaków przykluczowych",
+      "summary": "Gama molowa melodyczna w dwóch oktawach (bez znaków przykluczowych): podwyższaj VI i VII stopień przy wchodzeniu, a przy schodzeniu przywracaj dźwięki naturalne.",
+      "practiceTips": [
+        "Pamiętaj, aby podwyższać VI i VII stopień przy wchodzeniu, a następnie przy schodzeniu przywrócić znaki zgodne z tonacją.",
+        "Ćwicz powoli każdą ręką osobno, zgodnie z wydrukowanym palcowaniem, zanim połączysz obie ręce."
+      ]
+    },
+    "scale-min-e": {
+      "title": "Gama e-moll melodyczna (E)",
+      "subtitle": "1 krzyżyk (F#)",
+      "summary": "Gama molowa melodyczna w dwóch oktawach (1 krzyżyk (F#)): podwyższaj VI i VII stopień przy wchodzeniu, a przy schodzeniu przywracaj dźwięki naturalne.",
+      "practiceTips": [
+        "Pamiętaj, aby podwyższać VI i VII stopień przy wchodzeniu, a następnie przy schodzeniu przywrócić znaki zgodne z tonacją.",
+        "Ćwicz powoli każdą ręką osobno, zgodnie z wydrukowanym palcowaniem, zanim połączysz obie ręce."
+      ]
+    },
+    "scale-min-b": {
+      "title": "Gama h-moll melodyczna (B)",
+      "subtitle": "2 krzyżyki (F#, C#)",
+      "summary": "Gama molowa melodyczna w dwóch oktawach (2 krzyżyki (F#, C#)): podwyższaj VI i VII stopień przy wchodzeniu, a przy schodzeniu przywracaj dźwięki naturalne.",
+      "practiceTips": [
+        "Pamiętaj, aby podwyższać VI i VII stopień przy wchodzeniu, a następnie przy schodzeniu przywrócić znaki zgodne z tonacją.",
+        "Ćwicz powoli każdą ręką osobno, zgodnie z wydrukowanym palcowaniem, zanim połączysz obie ręce."
+      ]
+    },
+    "scale-min-fsharp": {
+      "title": "Gama fis-moll melodyczna (F#)",
+      "subtitle": "3 krzyżyki (F#, C#, G#)",
+      "summary": "Gama molowa melodyczna w dwóch oktawach (3 krzyżyki (F#, C#, G#)): podwyższaj VI i VII stopień przy wchodzeniu, a przy schodzeniu przywracaj dźwięki naturalne.",
+      "practiceTips": [
+        "Pamiętaj, aby podwyższać VI i VII stopień przy wchodzeniu, a następnie przy schodzeniu przywrócić znaki zgodne z tonacją.",
+        "Ćwicz powoli każdą ręką osobno, zgodnie z wydrukowanym palcowaniem, zanim połączysz obie ręce."
+      ]
+    },
+    "scale-min-csharp": {
+      "title": "Gama cis-moll melodyczna (C#)",
+      "subtitle": "4 krzyżyki (F#, C#, G#, D#)",
+      "summary": "Gama molowa melodyczna w dwóch oktawach (4 krzyżyki (F#, C#, G#, D#)): podwyższaj VI i VII stopień przy wchodzeniu, a przy schodzeniu przywracaj dźwięki naturalne.",
+      "practiceTips": [
+        "Pamiętaj, aby podwyższać VI i VII stopień przy wchodzeniu, a następnie przy schodzeniu przywrócić znaki zgodne z tonacją.",
+        "Ćwicz powoli każdą ręką osobno, zgodnie z wydrukowanym palcowaniem, zanim połączysz obie ręce."
+      ]
+    },
+    "scale-min-gsharp": {
+      "title": "Gama gis-moll melodyczna (G#)",
+      "subtitle": "5 krzyżyków (lub as-moll, 7♭)",
+      "summary": "Gama molowa melodyczna w dwóch oktawach (5 krzyżyków (lub as-moll, 7♭)): podwyższaj VI i VII stopień przy wchodzeniu, a przy schodzeniu przywracaj dźwięki naturalne.",
+      "practiceTips": [
+        "Pamiętaj, aby podwyższać VI i VII stopień przy wchodzeniu, a następnie przy schodzeniu przywrócić znaki zgodne z tonacją.",
+        "Ćwicz powoli każdą ręką osobno, zgodnie z wydrukowanym palcowaniem, zanim połączysz obie ręce."
+      ]
+    },
+    "scale-min-d": {
+      "title": "Gama d-moll melodyczna (D)",
+      "subtitle": "1 bemol (B♭)",
+      "summary": "Gama molowa melodyczna w dwóch oktawach (1 bemol (B♭)): podwyższaj VI i VII stopień przy wchodzeniu, a przy schodzeniu przywracaj dźwięki naturalne.",
+      "practiceTips": [
+        "Pamiętaj, aby podwyższać VI i VII stopień przy wchodzeniu, a następnie przy schodzeniu przywrócić znaki zgodne z tonacją.",
+        "Ćwicz powoli każdą ręką osobno, zgodnie z wydrukowanym palcowaniem, zanim połączysz obie ręce."
+      ]
+    },
+    "scale-min-g": {
+      "title": "Gama g-moll melodyczna (G)",
+      "subtitle": "2 bemole (B♭, E♭)",
+      "summary": "Gama molowa melodyczna w dwóch oktawach (2 bemole (B♭, E♭)): podwyższaj VI i VII stopień przy wchodzeniu, a przy schodzeniu przywracaj dźwięki naturalne.",
+      "practiceTips": [
+        "Pamiętaj, aby podwyższać VI i VII stopień przy wchodzeniu, a następnie przy schodzeniu przywrócić znaki zgodne z tonacją.",
+        "Ćwicz powoli każdą ręką osobno, zgodnie z wydrukowanym palcowaniem, zanim połączysz obie ręce."
+      ]
+    },
+    "scale-min-c": {
+      "title": "Gama c-moll melodyczna (C)",
+      "subtitle": "3 bemole (B♭, E♭, A♭)",
+      "summary": "Gama molowa melodyczna w dwóch oktawach (3 bemole (B♭, E♭, A♭)): podwyższaj VI i VII stopień przy wchodzeniu, a przy schodzeniu przywracaj dźwięki naturalne.",
+      "practiceTips": [
+        "Pamiętaj, aby podwyższać VI i VII stopień przy wchodzeniu, a następnie przy schodzeniu przywrócić znaki zgodne z tonacją.",
+        "Ćwicz powoli każdą ręką osobno, zgodnie z wydrukowanym palcowaniem, zanim połączysz obie ręce."
+      ]
+    },
+    "scale-min-f": {
+      "title": "Gama f-moll melodyczna (F)",
+      "subtitle": "4 bemole (B♭, E♭, A♭, D♭)",
+      "summary": "Gama molowa melodyczna w dwóch oktawach (4 bemole (B♭, E♭, A♭, D♭)): podwyższaj VI i VII stopień przy wchodzeniu, a przy schodzeniu przywracaj dźwięki naturalne.",
+      "practiceTips": [
+        "Pamiętaj, aby podwyższać VI i VII stopień przy wchodzeniu, a następnie przy schodzeniu przywrócić znaki zgodne z tonacją.",
+        "Ćwicz powoli każdą ręką osobno, zgodnie z wydrukowanym palcowaniem, zanim połączysz obie ręce."
+      ]
+    },
+    "scale-min-bb": {
+      "title": "Gama b-moll melodyczna (B♭)",
+      "subtitle": "5 bemoli (lub ais-moll, 7#)",
+      "summary": "Gama molowa melodyczna w dwóch oktawach (5 bemoli (lub ais-moll, 7#)): podwyższaj VI i VII stopień przy wchodzeniu, a przy schodzeniu przywracaj dźwięki naturalne.",
+      "practiceTips": [
+        "Pamiętaj, aby podwyższać VI i VII stopień przy wchodzeniu, a następnie przy schodzeniu przywrócić znaki zgodne z tonacją.",
+        "Ćwicz powoli każdą ręką osobno, zgodnie z wydrukowanym palcowaniem, zanim połączysz obie ręce."
+      ]
+    },
+    "scale-min-eb": {
+      "title": "Gama es-moll melodyczna (E♭)",
+      "subtitle": "6 bemoli (lub dis-moll, 6#)",
+      "summary": "Gama molowa melodyczna w dwóch oktawach (6 bemoli (lub dis-moll, 6#)): podwyższaj VI i VII stopień przy wchodzeniu, a przy schodzeniu przywracaj dźwięki naturalne.",
+      "practiceTips": [
+        "Pamiętaj, aby podwyższać VI i VII stopień przy wchodzeniu, a następnie przy schodzeniu przywrócić znaki zgodne z tonacją.",
+        "Ćwicz powoli każdą ręką osobno, zgodnie z wydrukowanym palcowaniem, zanim połączysz obie ręce."
+      ]
+    }
+  },
+  "scoreText": {
+    "(3 lần)": "(3 razy)",
+    "10 lần": "10 razy",
+    "3 lần": "3 razy",
+    "4 lần": "4 razy",
+    "5 lần": "5 razy",
+    "Bình tĩnh, chậm rãi": "Spokojnie, powoli",
+    "Chậm rãi": "Powoli",
+    "Chậm, trong sáng": "Powoli, jasno",
+    "Dứt khoát, quả quyết": "Stanowczo, zdecydowanie",
+    "Giới hạn 1 quãng 8": "Zakres jednej oktawy",
+    "Giữ nốt La trọn 1 ô nhịp": "Przytrzymaj A przez cały takt",
+    "Giữ vững nhịp": "Utrzymuj stałe tempo",
+    "Hơi nặng nề": "Nieco ciężko",
+    "Liên tiếng và duyên dáng": "Legato i z wdziękiem",
+    "Nhấn mạnh các nốt đen": "Akcentuj ćwierćnuty",
+    "Nhấn mạnh ngón tay": "Akcentuj palcowanie",
+    "Nhấn mạnh phách thứ nhất": "Akcentuj pierwszą miarę taktu",
+    "Nhẹ nhàng, du dương": "Lekko, melodyjnie",
+    "Nhẹ nhàng, duyên dáng": "Lekko, z wdziękiem",
+    "Nhịp 2 phách": "Metrum na 2 miary",
+    "Nhịp 3 phách": "Metrum na 3 miary",
+    "Nhịp 4 phách": "Metrum na 4 miary",
+    "Nhịp nhàng": "Rytmicznie",
+    "Nhịp điệu đi săn": "Rytm myśliwski",
+    "Phấn khởi": "Z ożywieniem",
+    "Riêng tay phải": "Tylko prawą ręką",
+    "Rất duyên dáng": "Bardzo z wdziękiem",
+    "Rất liền tiếng": "Bardzo legato",
+    "Rất mạnh và nhanh": "Bardzo mocno i szybko",
+    "Rất nhẹ nhàng, du dương": "Bardzo łagodnie i melodyjnie",
+    "Rất nhịp nhàng": "Bardzo rytmicznie",
+    "Rất tình cảm": "Bardzo uczuciowo",
+    "Rất đơn sơ, nhẹ nhàng": "Bardzo prosto i łagodnie",
+    "Tay phải": "Prawa ręka",
+    "Tay trái chơi cách tay phải 2 quãng 8": "Lewa ręka gra dwie oktawy niżej niż prawa",
+    "Thong thả và thật liền tiếng": "Swobodnie i bardzo legato",
+    "Thong thả, vừa phải": "Swobodnie, umiarkowanie",
+    "Thoải mái": "Swobodnie",
+    "Thầy (Đệm)": "Nauczyciel (akompaniament)",
+    "Thật nhẹ nhàng": "Bardzo lekko",
+    "Thật êm dịu": "Bardzo łagodnie",
+    "Trò (Tay phải)": "Uczeń (prawa ręka)",
+    "Vui tươi": "Żywo",
+    "Vui vẻ": "Wesoło",
+    "Vị trí Do": "Pozycja C-dur",
+    "Vị trí Sol": "Pozycja G-dur",
+    "Vừa phải, hăng say": "Umiarkowanie, z zapałem",
+    "chậm lại": "zwolnij",
+    "dịu dàng": "łagodnie",
+    "nhấc tay": "unieś rękę",
+    "rall. (chậm lại)": "rall. (zwolnij)",
+    "Âu yếm": "Czuło",
+    "Đàn 4 lần": "Zagraj 4 razy",
+    "Đàn mạnh": "Graj mocno",
+    "Đàn mạnh các dấu nhấn (>)": "Graj mocno akcentowane nuty (>)",
+    "Đàn mỗi ô nhịp nhiều lần": "Graj każdy takt wielokrotnie",
+    "ĐẾM: 1 - 2 - 3 - 4": "LICZ: 1 - 2 - 3 - 4",
+    "ĐẾM: 1-2-3-4": "LICZ: 1-2-3-4",
+    "Đếm: 1 2 3 4": "Licz: 1 2 3 4",
+    "Đều đặn": "Równo",
+    "Đừng dồn dập": "Nie przyspieszaj",
+    "Trò (Tay trái)": "Uczeń (lewa ręka)",
+    "Quãng 2": "Sekunda",
+    "Quãng 3": "Tercja",
+    "Quãng 4": "Kwarta",
+    "Quãng 5": "Kwinta",
+    "Riêng tay trái": "Tylko lewą ręką",
+    "Tay trái": "Lewa ręka",
+    "Ung dung, khoan thai": "Swobodnie i spokojnie",
+    "Duyên dáng": "Z wdziękiem",
+    "Hiên ngang": "Dumnie i pewnie",
+    "Thanh nhã": "Elegancko",
+    "Right Hand": "Prawa ręka",
+    "Left Hand": "Lewa ręka"
+  }
+}

@@ -1,0 +1,3378 @@
+{
+  "locale": "nl",
+  "book": {
+    "title": "Méthode Rose",
+    "subtitle": "Piano voor beginners",
+    "author": "Ernest Van de Velde",
+    "levelLabel": "Basis → beginnersniveau",
+    "description": "De complete klassieke pianomethode voor beginners (6 niveaus + 29 toonladders) helpt beginners stap voor stap een stevige basis op de piano op te bouwen met heldere theorie, technische oefeningen, maatsoorten, vierhandige duetten en tijdloze werken."
+  },
+  "chapters": {
+    "ch-intro": {
+      "title": "Voorwoord",
+      "subtitle": "De geschiedenis van de piano en grote meesters van de muziek"
+    },
+    "ch-l1-basics": {
+      "title": "Niveau 1 — G-sleutel & vijfvingerpositie",
+      "subtitle": "Zithouding aan de piano, toetsenbordkaart, vijfvingeroefeningen en intervallen (p.11–13)"
+    },
+    "ch-l1-rhythm": {
+      "title": "Niveau 1 — Maatsoorten & vierhandig samenspel",
+      "subtitle": "Maatsoorten 2/4, 3/4, 4/4, C en het eerste vierhandige duet (p.14–15)"
+    },
+    "ch-l1-g-bass": {
+      "title": "Niveau 1 — G-positie & F-sleutel",
+      "subtitle": "G-positie, het vierhandige duet Ronde enfantine en kaart van de F-sleutel (p.16–17)"
+    },
+    "ch-l2-c-pos": {
+      "title": "Niveau 2 — C-positie in beide sleutels",
+      "subtitle": "Tegelijk lezen in de G- en F-sleutel, legatoboog en 5 korte stukken (p.18–21)"
+    },
+    "ch-l2-g-mixed": {
+      "title": "Niveau 2 — G-positie & gemengde posities",
+      "subtitle": "G-positie in beide sleutels, combinatie C–G en 4 korte stukken (p.22–25)"
+    },
+    "ch-l3-sixths-dots": {
+      "title": "Niveau 3 — Sexten & gepunte noten",
+      "subtitle": "Sexten, D.C. al FIN, gepunte noten en 4 korte stukken (p.26–29)"
+    },
+    "ch-l3-sharps-rests": {
+      "title": "Niveau 3 — Kruisteken (♯) & rusten",
+      "subtitle": "Kruisteken, G majeur, hele, halve en kwartrust en 4 korte stukken (p.30–33)"
+    },
+    "ch-l4-eighths-dots": {
+      "title": "Niveau 4 — Achtste noten & overbinding",
+      "subtitle": "Achtste noten, overbinding, lange noten, gepunte noten en 6 korte stukken (p.34–39)"
+    },
+    "ch-l4-flats-compound-thumb": {
+      "title": "Niveau 4 — Molteken (♭), maatsoorten 3/8–6/8 & duimdoorgang",
+      "subtitle": "F majeur, samengestelde maatsoorten 3/8–6/8, duimdoorgang en 6 korte stukken (p.40–45)"
+    },
+    "ch-l5-stretch-minor": {
+      "title": "Niveau 5 — Vingerstrekking, akkoorden & mineurtoonsoorten",
+      "subtitle": "Vingers spreiden en samentrekken, akkoorden van 2 noten, A mineur, G mineur en 4 korte stukken (p.46–50)"
+    },
+    "ch-l5-natural-dminor-repeat": {
+      "title": "Niveau 5 — Herstellingsteken (♮), D mineur & herhaalde noten",
+      "subtitle": "Herstellingsteken, D mineur, canon, herhaalde noten en 5 korte stukken (p.51–55)"
+    },
+    "ch-l6-dynamics-sub": {
+      "title": "Niveau 6 — Dynamiek, vingerzetting & slotstukken",
+      "subtitle": "Dynamiek p/mf/f, vingerzetting, akkoorden van 3 noten, toonladders in tegengestelde richting en 8 korte stukken (p.56–63)"
+    },
+    "ch-scales-major": {
+      "title": "Bijlage — 12 majeurtoonladders",
+      "subtitle": "Alle 12 majeurtoonladders (2 octaven) met vingerzetting voor beide handen (p.64)"
+    },
+    "ch-scales-minor": {
+      "title": "Bijlage — 12 melodische mineurtoonladders",
+      "subtitle": "Alle 12 melodische mineurtoonladders (2 octaven) met vingerzetting voor beide handen (p.65)"
+    }
+  },
+  "lessons": {
+    "intro-history": {
+      "title": "De piano en haar meesters",
+      "subtitle": "De ontwikkeling van het klavecimbel tot de moderne vleugel",
+      "summary": "Een korte kennismaking met de grote componisten die van de barok tot de twintigste eeuw de basis legden voor de klavierkunst.",
+      "theoryBlocks": [
+        {
+          "kind": "paragraph",
+          "text": "De moderne piano is het resultaat van eeuwenlange vernieuwing door ambachtslieden en musici. Voordat de piano algemeen verbreid raakte, was het klavecimbel verbonden met vele meesterwerken uit de barok en de klassieke periode."
+        },
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Tijdperken en belangrijke componisten"
+        },
+        {
+          "kind": "timeline",
+          "items": [
+            {
+              "era": "Barok (1602–1759)",
+              "title": "Couperin, Rameau, Scarlatti, J.S. Bach & Händel",
+              "description": "De Franse klavecimbelschool (Couperin, Rameau) en de Italiaanse (Frescobaldi, Scarlatti) bloeiden op. J.S. Bach (1685–1750) bereikte een hoogtepunt met Le Clavecin bien tempéré, Inventions à 2 & 3 voix en Little Notebook for Anna Magdalena Bach."
+            },
+            {
+              "era": "Klassieke periode (1732–1827)",
+              "title": "Haydn, Mozart & Beethoven",
+              "description": "Mozart (1756–1791) schreef al op jonge leeftijd heldere sonates. Haydn (1732–1809) vervolmaakte de vorm van de sonate en het concerto. Beethoven (1770–1827) sloeg met zijn 32 tijdloze sonates een brug tussen de klassieke en de romantische periode."
+            },
+            {
+              "era": "Romantiek (1786–1897)",
+              "title": "Schubert, Schumann, Chopin, Liszt & Brahms",
+              "description": "Schumann liet Albums pour la jeunesse en Scènes d'Enfants na. Chopin (1810–1849) wordt de ‘dichter van de piano’ genoemd. Liszt (1811–1886) tilde de speeltechniek naar een hoger niveau."
+            },
+            {
+              "era": "Impressionisme & moderne periode (1845–XX)",
+              "title": "Fauré, Debussy, Ravel, Rachmaninoff & Prokofiev",
+              "description": "Debussy (1862–1918) en Ravel (1875–1937) brachten een revolutie teweeg in de harmonische kleuren (Clair de Lune, Jeux d'Eau). In dezelfde tijd gaven ook de Russische school (Rachmaninoff, Prokofiev), de Spaanse (Albéniz, Granados) en de Noorse (Grieg) het pianorepertoire een veelzijdig gezicht."
+            }
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Een boodschap van Méthode Rose",
+          "text": "Wanneer je begint met piano spelen, denk dan aan het plezier van het ontdekken van muziek dat je te wachten staat zodra je de eerste stappen hebt gezet. Muziek verruimt en verrijkt je geest elke dag."
+        }
+      ]
+    },
+    "l1-posture-treble": {
+      "title": "Zithouding & les over de G-sleutel",
+      "subtitle": "De juiste handhouding en het verband tussen de pianotoetsen en de notenbalk",
+      "summary": "Voordat je de eerste noten speelt, leer je eerst een comfortabele zithouding aan te nemen en de plaats te herkennen van de 15 witte toetsen van G3 tot G5 in de G-sleutel.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Zithouding aan de piano"
+        },
+        {
+          "kind": "diagram",
+          "diagramId": "posture-tips",
+          "caption": "Drie gouden regels voordat je je handen op de toetsen zet",
+          "rows": [
+            {
+              "name": "Midden voor de piano zitten",
+              "desc": "Met je gezicht tegenover de centrale E, beide voeten stevig en natuurlijk op de grond."
+            },
+            {
+              "name": "Hoofd recht, schouders ontspannen",
+              "desc": "Armen soepel, zonder spanning in schouders of polsen."
+            },
+            {
+              "name": "Handen rond en licht gebogen",
+              "desc": "Duim op gelijke hoogte met pink, vingers natuurlijk gebogen boven de toetsen."
+            }
+          ]
+        },
+        {
+          "kind": "paragraph",
+          "text": "Ga midden voor de piano zitten, met je gezicht tegenover de centrale E. Laat beide voeten op natuurlijke wijze rusten, houd je hoofd recht en je armen soepel. Ontspan je handen en span ze niet aan; plaats ze zo dat je duim op gelijke hoogte ligt met je pink. Houd je vingers natuurlijk gebogen en laat je duim nooit buiten de toetsen rusten."
+        },
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Kaart van de G-sleutel op het toetsenbord"
+        },
+        {
+          "kind": "diagram",
+          "diagramId": "treble-keyboard",
+          "caption": "Verband tussen G3 en G5 op het pianotoetsenbord en de notenbalk in de G-sleutel"
+        },
+        {
+          "kind": "callout",
+          "tone": "note",
+          "title": "Vingerzettingsnummers in Méthode Rose",
+          "text": "De cijfers boven de notenbalk zijn voor de rechterhand, die eronder voor de linkerhand: duim = 1, wijsvinger = 2, middelvinger = 3, ringvinger = 4, pink = 5. Bij de vijfvingeroefeningen speelt de linkerhand 1 of 2 octaven lager dan de rechterhand."
+        }
+      ]
+    },
+    "l1-5finger-1": {
+      "title": "Vijfvingeroefening nr. 1 (C)",
+      "subtitle": "Stapsgewijze intervallen omhoog en omlaag vanaf de noot C",
+      "summary": "Oefen eerst elke hand afzonderlijk en speel daarna beide handen tegelijk, met een gelijkmatige, volle klank.",
+      "practiceTips": [
+        "Houd de polsen ontspannen en de vingers natuurlijk gekromd.",
+        "Oefen gelijkmatig met de rechterhand (1–2–3–4–5–4–3–2), daarna met de linkerhand (5–4–3–2–1–2–3–4).",
+        "Verhoog het tempo pas wanneer alle 4 tellen in de maat gelijkmatig zijn."
+      ]
+    },
+    "l1-5finger-2": {
+      "title": "Vijfvingeroefening nr. 2 (D)",
+      "subtitle": "Begin met vinger 2 van de rechterhand en vinger 4 van de linkerhand",
+      "summary": "Oefen de beweeglijkheid door een reeks opeenvolgende noten vanaf de tweede trap (D) te beginnen.",
+      "practiceTips": [
+        "Begin op D met vinger 2 (rechterhand) en vinger 4 (linkerhand).",
+        "Druk niet harder met de duim of pink — houd het volume gelijkmatig."
+      ]
+    },
+    "l1-5finger-3": {
+      "title": "Vijfvingeroefening nr. 3 (E)",
+      "subtitle": "Begin in beide handen met vinger 3",
+      "summary": "Houd het gewicht van de hand in balans rond de middelvinger (E).",
+      "practiceTips": [
+        "Houd vinger 3 stevig als spil wanneer je omhoog naar G gaat en terug naar C.",
+        "Let erop dat beide handen de eerste en laatste noot met vinger 3 spelen."
+      ]
+    },
+    "l1-5finger-4": {
+      "title": "Vijfvingeroefening nr. 4 (F)",
+      "subtitle": "Oefen de onafhankelijkheid van de ringvinger (vinger 4) en de pink (vinger 5)",
+      "summary": "Versterk de natuurlijke kracht van vingers 4 en 5, die bij beginners zwakker zijn.",
+      "practiceTips": [
+        "Laat vinger 4 bij het optillen niet aan vinger 3 of 5 vastzitten.",
+        "Beweeg langzaam en luister of de noten vloeiend (legato) met elkaar verbonden zijn."
+      ]
+    },
+    "l1-5finger-5": {
+      "title": "Vijfvingeroefening nr. 5 (G)",
+      "subtitle": "Daal vanaf G af naar C en keer dan terug naar G",
+      "summary": "Voltooi de reeks van 5 basisoefeningen met een dalende beweging vanaf vinger 5 van de rechterhand / vinger 1 van de linkerhand.",
+      "practiceTips": [
+        "Plaats vinger 5 van de rechterhand vlak boven de toets G voordat je deze aanslaat.",
+        "Houd de laatste hele noot alle 4 tellen aan."
+      ]
+    },
+    "l1-p12-ex-01": {
+      "title": "Vijfvingeroefening — nr. 1 (C)",
+      "subtitle": "Versterk de vingerparen 1–2, 3–4 en 5–4 in de vijfvingerpositie C–G",
+      "summary": "Oefen de volgende oefeningen langzaam en krachtig. Druk de vingers diep op de toetsen.",
+      "practiceTips": [
+        "Speel langzaam en gelijkmatig en druk de toetsen helemaal in.",
+        "Oefen eerst de rechter- en linkerhand apart voordat je ze samenvoegt (linkerhand 2 octaven lager)."
+      ]
+    },
+    "l1-p12-ex-02": {
+      "title": "Vijfvingeroefening — nr. 2 (C)",
+      "subtitle": "Oefen afwisselend van C naar G en terug, met gelijkmatige vingerkracht",
+      "summary": "Oefen de volgende oefeningen langzaam en krachtig. Druk de vingers diep op de toetsen.",
+      "practiceTips": [
+        "Speel langzaam en gelijkmatig en druk de toetsen helemaal in.",
+        "Oefen eerst de rechter- en linkerhand apart voordat je ze samenvoegt (linkerhand 2 octaven lager)."
+      ]
+    },
+    "l1-p12-ex-03": {
+      "title": "Vijfvingeroefening — nr. 3 (C)",
+      "subtitle": "Beweeg 4 opeenvolgende noten omhoog en verander van richting bij vingers 3–2",
+      "summary": "Oefen de volgende oefeningen langzaam en krachtig. Druk de vingers diep op de toetsen.",
+      "practiceTips": [
+        "Speel langzaam en gelijkmatig en druk de toetsen helemaal in.",
+        "Oefen eerst de rechter- en linkerhand apart voordat je ze samenvoegt (linkerhand 2 octaven lager)."
+      ]
+    },
+    "l1-p12-ex-04": {
+      "title": "Vijfvingeroefening — nr. 4 (C)",
+      "subtitle": "Oefen het paar vingers 4–5 stevig wanneer je de topnoot G bereikt",
+      "summary": "Oefen de volgende oefeningen langzaam en krachtig. Druk de vingers diep op de toetsen.",
+      "practiceTips": [
+        "Speel langzaam en gelijkmatig en druk de toetsen helemaal in.",
+        "Oefen eerst de rechter- en linkerhand apart voordat je ze samenvoegt (linkerhand 2 octaven lager)."
+      ]
+    },
+    "l1-p12-ex-05": {
+      "title": "Vijfvingeroefening — nr. 5 (E)",
+      "subtitle": "Begin op E met vinger 3 en druk elke toets langzaam diep in",
+      "summary": "Oefen de volgende oefeningen langzaam en krachtig. Druk de vingers diep op de toetsen.",
+      "practiceTips": [
+        "Speel langzaam en gelijkmatig en druk de toetsen helemaal in.",
+        "Oefen eerst de rechter- en linkerhand apart voordat je ze samenvoegt (linkerhand 2 octaven lager)."
+      ]
+    },
+    "l1-p12-ex-06": {
+      "title": "Vijfvingeroefening — nr. 6 (E)",
+      "subtitle": "Daal vanaf E af naar C en speel daarna gelijkmatig omhoog naar G",
+      "summary": "Oefen de volgende oefeningen langzaam en krachtig. Druk de vingers diep op de toetsen.",
+      "practiceTips": [
+        "Speel langzaam en gelijkmatig en druk de toetsen helemaal in.",
+        "Oefen eerst de rechter- en linkerhand apart voordat je ze samenvoegt (linkerhand 2 octaven lager)."
+      ]
+    },
+    "l1-p12-ex-07": {
+      "title": "Vijfvingeroefening — nr. 7 (E)",
+      "subtitle": "Draai rond vinger 3, zowel omhoog als omlaag",
+      "summary": "Oefen de volgende oefeningen langzaam en krachtig. Druk de vingers diep op de toetsen.",
+      "practiceTips": [
+        "Speel langzaam en gelijkmatig en druk de toetsen helemaal in.",
+        "Oefen eerst de rechter- en linkerhand apart voordat je ze samenvoegt (linkerhand 2 octaven lager)."
+      ]
+    },
+    "l1-p12-ex-08": {
+      "title": "Vijfvingeroefening — nr. 8 (E)",
+      "subtitle": "Combineer de motieven E–F–G–F en C–D–E–D",
+      "summary": "Oefen de volgende oefeningen langzaam en krachtig. Druk de vingers diep op de toetsen.",
+      "practiceTips": [
+        "Speel langzaam en gelijkmatig en druk de toetsen helemaal in.",
+        "Oefen eerst de rechter- en linkerhand apart voordat je ze samenvoegt (linkerhand 2 octaven lager)."
+      ]
+    },
+    "l1-p12-ex-09": {
+      "title": "Vijfvingeroefening — nr. 9 (G)",
+      "subtitle": "Begin op G (vinger 5 van de rechterhand / vinger 1 van de linkerhand) en daal stapsgewijs af",
+      "summary": "Oefen de volgende oefeningen langzaam en krachtig. Druk de vingers diep op de toetsen.",
+      "practiceTips": [
+        "Speel langzaam en gelijkmatig en druk de toetsen helemaal in.",
+        "Oefen eerst de rechter- en linkerhand apart voordat je ze samenvoegt (linkerhand 2 octaven lager)."
+      ]
+    },
+    "l1-p12-ex-10": {
+      "title": "Vijfvingeroefening — nr. 10 (G)",
+      "subtitle": "Een reeks opeenvolgende dalende noten keert terug naar G",
+      "summary": "Oefen de volgende oefeningen langzaam en krachtig. Druk de vingers diep op de toetsen.",
+      "practiceTips": [
+        "Speel langzaam en gelijkmatig en druk de toetsen helemaal in.",
+        "Oefen eerst de rechter- en linkerhand apart voordat je ze samenvoegt (linkerhand 2 octaven lager)."
+      ]
+    },
+    "l1-p12-ex-11": {
+      "title": "Vijfvingeroefening — nr. 11 (G)",
+      "subtitle": "Oefen het uithoudingsvermogen van vingers 5–4–3 door van richting te veranderen rond G en E",
+      "summary": "Oefen de volgende oefeningen langzaam en krachtig. Druk de vingers diep op de toetsen.",
+      "practiceTips": [
+        "Speel langzaam en gelijkmatig en druk de toetsen helemaal in.",
+        "Oefen eerst de rechter- en linkerhand apart voordat je ze samenvoegt (linkerhand 2 octaven lager)."
+      ]
+    },
+    "l1-p13-intervals-theory": {
+      "title": "Sprongintervallen: terts, kwart en kwint",
+      "subtitle": "Maak kennis met noten die niet naast elkaar liggen in de vijfvingerpositie C–G",
+      "summary": "Leer sprongintervallen (terts, kwart, kwint) herkennen en nauwkeurig spelen terwijl je hand ontspannen in het midden van het klavier blijft.",
+      "theoryBlocks": [
+        {
+          "kind": "callout",
+          "tone": "note",
+          "title": "Houding tijdens het oefenen",
+          "text": "Ga midden voor het klavier zitten en houd een rechte houding aan. Plaats je 5 vingers alvast op de 5 witte toetsen C–D–E–F–G om de afstand tussen de vingers te voelen."
+        },
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Intervallen binnen de vijfvingerpositie onderscheiden"
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Secunde (stapsgewijs): 2 aangrenzende noten — bijvoorbeeld C–D (vingers 1–2).",
+            "Terts (3 noten uit elkaar): sla 1 witte toets over — bijvoorbeeld C–E (1–3), D–F (2–4), E–G (3–5).",
+            "Kwart (4 noten uit elkaar): sla 2 witte toetsen over — bijvoorbeeld C–F (1–4), D–G (2–5).",
+            "Kwint (5 noten uit elkaar): strek van de duim tot de pink — C–G (1–5)."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Tip om noten snel te lezen",
+          "text": "Op de notenbalk gaat een terts van de ene ruimte naar de volgende ruimte (of van de ene lijn naar de volgende lijn); een kwart en een kwint maken een grotere sprong — benoem de noot voordat je de toets aanslaat."
+        }
+      ]
+    },
+    "l1-p13-ex-01": {
+      "title": "Tertsoefening — nr. 1",
+      "subtitle": "Begin met C–E en breid geleidelijk uit naar D–F en E–G",
+      "summary": "Oefen tertssprongen (sla 1 witte toets tussen de vingers over).",
+      "practiceTips": [
+        "Benoem de noten en stel je de afstand tussen de toetsen voor voordat je je vingers optilt.",
+        "Span je pols niet aan bij kwarten en kwinten — houd je hand soepel."
+      ]
+    },
+    "l1-p13-ex-02": {
+      "title": "Tertsoefening — nr. 2",
+      "subtitle": "Dalende tertssprongen vanaf E–C, F–D en G–E",
+      "summary": "Houd je hand stabiel wanneer je van richting verandert bij dalende tertsen.",
+      "practiceTips": [
+        "Benoem de noten en stel je de afstand tussen de toetsen voor voordat je je vingers optilt.",
+        "Span je pols niet aan bij kwarten en kwinten — houd je hand soepel."
+      ]
+    },
+    "l1-p13-ex-03": {
+      "title": "Tertsoefening — nr. 3",
+      "subtitle": "Een reeks opeenvolgende tertsen met de drie vingerparen 1–3, 2–4 en 3–5",
+      "summary": "Beweeg je pols lichtjes tussen de vingerparen met één toets ertussen.",
+      "practiceTips": [
+        "Benoem de noten en stel je de afstand tussen de toetsen voor voordat je je vingers optilt.",
+        "Span je pols niet aan bij kwarten en kwinten — houd je hand soepel."
+      ]
+    },
+    "l1-p13-ex-04": {
+      "title": "Tertsoefening — nr. 4",
+      "subtitle": "Combineer tertsen met opeenvolgende noten om de spanning te verlichten",
+      "summary": "Let op: deze oefening heeft 9 maten — houd het tempo gelijkmatig in maten 5–8 voordat je terugkeert naar C.",
+      "practiceTips": [
+        "Benoem de noten en stel je de afstand tussen de toetsen voor voordat je je vingers optilt.",
+        "Span je pols niet aan bij kwarten en kwinten — houd je hand soepel."
+      ]
+    },
+    "l1-p13-ex-05": {
+      "title": "Kwartoefening — nr. 5",
+      "subtitle": "Sprong van een kwart van C naar F (vingers 1–4 rechterhand / 5–2 linkerhand)",
+      "summary": "De oorspronkelijke druk gebruikt 6 tellen per maat (zonder maatsoort aan te geven); de laatste Fa-noot wordt 3 tellen aangehouden om de maat van 6/4 vol te maken.",
+      "practiceTips": [
+        "Benoem de noten en stel je de afstand tussen de toetsen voor voordat je je vingers optilt.",
+        "Span je pols niet aan bij kwarten en kwinten — houd je hand soepel."
+      ]
+    },
+    "l1-p13-ex-06": {
+      "title": "Oefening: kwart — nummer 6",
+      "subtitle": "Sprong van een kwart van Sol omlaag naar Ré (vingers 5–2 rechterhand / 1–4 linkerhand)",
+      "summary": "Oefen de sprong Sol–Ré gelijkmatig en met een heldere klank in beide handen.",
+      "practiceTips": [
+        "Benoem de noten en stel je de afstand tussen de toetsen voor voordat je je vingers optilt.",
+        "Span je pols niet aan bij kwarten en kwinten — houd je hand soepel."
+      ]
+    },
+    "l1-p13-ex-07": {
+      "title": "Oefening: kwint — nummer 7",
+      "subtitle": "Sprong van een kwint tussen Do en Sol (vingers 1–5 in beide handen)",
+      "summary": "Houd vingers 1 en 5 licht gekromd bij de kwintsprong Do–Sol.",
+      "practiceTips": [
+        "Benoem de noten en stel je de afstand tussen de toetsen voor voordat je je vingers optilt.",
+        "Span je pols niet aan bij kwarten en kwinten — houd je hand soepel."
+      ]
+    },
+    "l1-p13-ex-08": {
+      "title": "Oefening: kwint — nummer 8",
+      "subtitle": "Combineer de kwint Do–Sol met bewegingen binnen de handpositie",
+      "summary": "Luister naar de balans tussen duim en pink bij de sprongen Do–Sol.",
+      "practiceTips": [
+        "Benoem de noten en stel je de afstand tussen de toetsen voor voordat je je vingers optilt.",
+        "Span je pols niet aan bij kwarten en kwinten — houd je hand soepel."
+      ]
+    },
+    "l1-p13-ex-09": {
+      "title": "Herhaling van secunden, tertsen, kwarten en kwinten",
+      "subtitle": "Combineer sprongen van een secunde tot een kwint: omhoog vanaf Do en omlaag vanaf Sol",
+      "summary": "Vergelijk rechtstreeks hoe ver je hand zich spreidt bij secunden, tertsen, kwarten en kwinten voordat je doorgaat naar de les over maatsoorten.",
+      "practiceTips": [
+        "Benoem de noten en stel je de afstand tussen de toetsen voor voordat je je vingers optilt.",
+        "Span je pols niet aan bij kwarten en kwinten — houd je hand soepel."
+      ]
+    },
+    "l1-p14-meter-theory": {
+      "title": "Les over maatsoorten: 2/4, 3/4 en 4/4",
+      "subtitle": "Maak kennis met het aantal tellen per maat en met de duur van halve noten, gepunte halve noten en hele noten",
+      "summary": "Beheers het gelijkmatig tellen in 2/4, 3/4 en 4/4 voordat je aan de oefeningen op pagina 14 begint.",
+      "theoryBlocks": [
+        {
+          "kind": "diagram",
+          "diagramId": "rhythm-values",
+          "caption": "Notenwaarden en tellen",
+          "rows": [
+            {
+              "name": "Hele noot",
+              "desc": "",
+              "beats": "4 tellen"
+            },
+            {
+              "name": "Halve noot",
+              "desc": "",
+              "beats": "2 tellen"
+            },
+            {
+              "name": "Kwartnoot",
+              "desc": "",
+              "beats": "1 tel"
+            }
+          ],
+          "meters": [
+            "4 tellen per maat (tellen: 1 – 2 – 3 – 4)",
+            "3 tellen per maat (tellen: 1 – 2 – 3)"
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Advies voordat je gaat pianospelen",
+          "text": "Lees de notennamen en zing elke oefening op toon vóór je gaat pianospelen. Oefen met hardop en gelijkmatig tellen: “1 – 2”, “1 – 2 – 3” of “1 – 2 – 3 – 4”."
+        },
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Drie basismaatsoorten"
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Maatsoort 2/4 (2 tellen): bestaat uit 2 kwartnoten of 1 halve noot. Elke kwartnoot duurt 1 tel, een halve noot 2 tellen. Tellen: 1 – 2.",
+            "Maatsoort 3/4 (3 tellen): in 3/4 duurt een gepunte halve noot (𝅗𝅥.) 3 tellen. De punt verlengt de duur van de voorafgaande noot met de helft. Tellen: 1 – 2 – 3.",
+            "Maatsoort 4/4 (4 tellen): in 4/4 duurt een hele noot (𝅝) 4 tellen. Tellen: 1 – 2 – 3 – 4."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "info",
+          "title": "Snelle controle bij het aanhouden van lange noten",
+          "text": "Houd bij halve noten, gepunte halve noten en hele noten de toets volledig ingedrukt totdat je de laatste tel van de maat hebt geteld; speel daarna pas de volgende noot."
+        }
+      ]
+    },
+    "l1-p14-ex-01": {
+      "title": "Maatsoort 2/4 — nummer 1",
+      "subtitle": "Combineer 2 kwartnoten en 1 halve noot op opeenvolgende tonen",
+      "summary": "Tel gelijkmatig “1 – 2” door alle 16 maten en houd elke halve noot 2 tellen aan.",
+      "practiceTips": [
+        "Tel hardop in 2/4 en houd een gelijkmatig tempo aan.",
+        "Lees de notennamen en zing ze één keer op toon voordat je je handen op de piano zet."
+      ]
+    },
+    "l1-p14-ex-02": {
+      "title": "Maatsoort 2/4 — nummer 2",
+      "subtitle": "Verander van richting van Mi naar Do en daal vanaf Sol in een maat met 2 tellen",
+      "summary": "Oefen een licht accent op tel 1 van elke 2/4-maat.",
+      "practiceTips": [
+        "Tel hardop in 2/4 en houd een gelijkmatig tempo aan.",
+        "Lees de notennamen en zing ze één keer op toon voordat je je handen op de piano zet."
+      ]
+    },
+    "l1-p14-ex-03": {
+      "title": "Maatsoort 3/4 — nummer 3",
+      "subtitle": "Maak kennis met de maat met 3 tellen en de gepunte halve noot in de slotmaat",
+      "summary": "Tel “1 – 2 – 3” en houd de gepunte halve Fa aan het einde van het stuk de volle 3 tellen aan.",
+      "practiceTips": [
+        "Tel hardop in 3/4 en houd een gelijkmatig tempo aan.",
+        "Lees de notennamen en zing ze één keer op toon voordat je je handen op de piano zet."
+      ]
+    },
+    "l1-p14-ex-04": {
+      "title": "Maatsoort 3/4 — nummer 4",
+      "subtitle": "Oefen het patroon van een halve noot (2 tellen) gevolgd door een kwartnoot (1 tel)",
+      "summary": "Let erop dat je de halve noot (2 tellen) duidelijk onderscheidt van de kwartnoot (1 tel) in 3/4.",
+      "practiceTips": [
+        "Tel hardop in 3/4 en houd een gelijkmatig tempo aan.",
+        "Lees de notennamen en zing ze één keer op toon voordat je je handen op de piano zet."
+      ]
+    },
+    "l1-p14-ex-05": {
+      "title": "Maatsoort 3/4 — nummer 5",
+      "subtitle": "Oefen meerdere opeenvolgende gepunte halve noten in maten 2, 4 en 8",
+      "summary": "Houd de gepunte halve noten Mi, Ré en Do elk de volle 3 tellen aan.",
+      "practiceTips": [
+        "Tel hardop in 3/4 en houd een gelijkmatig tempo aan.",
+        "Lees de notennamen en zing ze één keer op toon voordat je je handen op de piano zet."
+      ]
+    },
+    "l1-p14-ex-06": {
+      "title": "Maatsoort 4/4 — nummer 6",
+      "subtitle": "Combineer kwartnoten, halve noten en een hele noot van 4 tellen aan het einde van het stuk",
+      "summary": "Tel duidelijk “1 – 2 – 3 – 4” en houd de laatste hele Do 4 tellen aan.",
+      "practiceTips": [
+        "Tel hardop in 4/4 en houd een gelijkmatig tempo aan.",
+        "Lees de notennamen en zing ze één keer op toon voordat je je handen op de piano zet."
+      ]
+    },
+    "l1-p14-ex-07": {
+      "title": "Maatsoort 4/4 — nummer 7",
+      "subtitle": "Begin elke maat met een halve noot (2 tellen) die vanaf Sol omlaag gaat",
+      "summary": "Houd de halve noot aan het begin van de maat 2 volle tellen aan voordat je naar de volgende twee kwartnoten daalt.",
+      "practiceTips": [
+        "Tel hardop in 4/4 en houd een gelijkmatig tempo aan.",
+        "Lees de notennamen en zing ze één keer op toon voordat je je handen op de piano zet."
+      ]
+    },
+    "l1-p14-ex-08": {
+      "title": "Maatsoort 4/4 — nummer 8",
+      "subtitle": "Eindig de frase met een halve noot op tel 3–4 voordat je terugkeert naar de hele noot Do.",
+      "summary": "Herhaal alle drie notenwaarden: kwartnoot, halve noot en hele noot, in de vijfvingerpositie Do–Sol.",
+      "practiceTips": [
+        "Tel hardop in 4/4 en houd een gelijkmatig tempo aan.",
+        "Lees de notennamen en zing ze één keer op toon voordat je je handen op de piano zet."
+      ]
+    },
+    "l1-rhythm-theory": {
+      "title": "Les over maatsoorten (4/4, C en 3/4)",
+      "subtitle": "Onderscheid de maat met 4 tellen van die met 3 tellen door hardop te tellen",
+      "summary": "Begrijp de duur van hele, halve en kwartnoten en hoe je een stabiele puls houdt in maatsoort 4/4 (of C) en 3/4.",
+      "theoryBlocks": [
+        {
+          "kind": "diagram",
+          "diagramId": "rhythm-values",
+          "caption": "Vergelijk de duur van de basisnoten en het aantal tellen in maatsoort 4/4 (C) en 3/4",
+          "rows": [
+            {
+              "name": "Hele noot",
+              "desc": "",
+              "beats": "4 tellen"
+            },
+            {
+              "name": "Halve noot",
+              "desc": "",
+              "beats": "2 tellen"
+            },
+            {
+              "name": "Kwartnoot",
+              "desc": "",
+              "beats": "1 tel"
+            }
+          ],
+          "meters": [
+            "4 tellen per maat (tellen: 1 – 2 – 3 – 4)",
+            "3 tellen per maat (tellen: 1 – 2 – 3)"
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "info",
+          "title": "Snel onthouden",
+          "text": "Maatsoort 4/4 wordt ook aangegeven met de letter C (Common time). Oefen, langzaam of snel, met gelijkmatig tellen en leg iets meer nadruk op tel 1 van elke maat."
+        },
+        {
+          "kind": "list",
+          "ordered": true,
+          "items": [
+            "Maatsoort 4/4 (of C): tel 1 – 2 – 3 – 4 in elke maat.",
+            "Maatsoort 3/4: tel 1 – 2 – 3 en creëer een soepele walsbeweging.",
+            "De gepunte halve noot (𝅗𝅥.) in 3/4 wordt de volle 3 tellen aangehouden."
+          ]
+        }
+      ]
+    },
+    "l1-rhythm-1": {
+      "title": "Oefening maatsoort 4/4 — nummer 1",
+      "subtitle": "Combineer kwartnoten en halve noten met sprongen tussen vingers.",
+      "summary": "Tel hardop “1 – 2 – 3 – 4” tijdens het oefenen, zodat je de duur van de halve noot aan het einde van elke frase precies voelt.",
+      "practiceTips": [
+        "Houd de halve noten in maten 2, 6 en 8 elk 2 tellen aan.",
+        "Houd je hand in de juiste vijfvingerpositie Do–Sol."
+      ]
+    },
+    "l1-rhythm-2": {
+      "title": "Oefening maatsoort C (4/4) — nummer 2",
+      "subtitle": "Maak kennis met maatsoort C en sprongen van een terts",
+      "summary": "Oefen tertssprongen (1–3, 2–4, 3–5) in maatsoort C (4/4).",
+      "practiceTips": [
+        "Het C-teken heeft precies dezelfde waarde als maatsoort 4/4.",
+        "Let op de herhaalde noten in maten 2, 4 en 6 — houd je pols soepel."
+      ]
+    },
+    "l1-rhythm-3": {
+      "title": "Ritmeoefening in 3/4 — Nr. 3",
+      "subtitle": "Overgang naar de maatsoort 3/4 met gepunte halve noten",
+      "summary": "Oefening van 24 maten om een vloeiend gevoel voor 3/4 te ontwikkelen in de vijfvingerpositie.",
+      "practiceTips": [
+        "Leg lichte nadruk op tel 1 van elke maat: EEN – twee – drie.",
+        "Houd de gepunte halve noten alle 3 tellen aan (maat 8, 16 en 24)."
+      ]
+    },
+    "l1-duet-les-petits-amis": {
+      "title": "Les petits amis (De kleine vriendjes)",
+      "subtitle": "Duet voor 2 pianisten (Leerling & Leraar)",
+      "summary": "Je speelt de leerlingpartij (hoofdmelo­die), terwijl PianoGame automatisch de begeleidingspartij van de leraar speelt.",
+      "practiceTips": [
+        "Luister naar de begeleiding van de leraar om tel 1 goed vast te houden.",
+        "Luister eerst één keer naar het voorbeeld om de melodie te leren kennen."
+      ]
+    },
+    "l1-duet-la-valse-rose": {
+      "title": "La valse rose (De roze wals)",
+      "subtitle": "Een zacht duet in 3/4 voor beginners",
+      "summary": "Leg lichte nadruk op de eerste tel van elke maat, zodat de wals mooi gelijkmatig klinkt met de begeleiding van de leraar.",
+      "practiceTips": [
+        "De leraar speelt op tel 1 een bastoon en op tel 2–3 een akkoord, helemaal in walsstijl.",
+        "Ontspan je schouders en laat de gepunte halve noot aan het einde van het stuk mooi uitklinken."
+      ]
+    },
+    "l1-p16-gpos-theory": {
+      "title": "G-positie (vijfvingerpositie G–A–B–C–D)",
+      "subtitle": "Verplaats je hand naar de G-positie",
+      "summary": "Maak voor beide handen kennis met de nieuwe vijfvingerpositie op de witte toetsen G–A–B–C–D.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Handpositie in de G-positie"
+        },
+        {
+          "kind": "paragraph",
+          "text": "De duim (1) van de rechterhand en de pink (5) van de linkerhand staan allebei op G (in de oefeningen in de G-sleutel op deze pagina liggen ze 2 octaven uit elkaar). De vijf vingers bespelen achtereenvolgens vijf aangrenzende witte toetsen: G – A – B – C – D."
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Rechterhand: 1 = G4, 2 = A4, 3 = B4, 4 = C5, 5 = D5.",
+            "Linkerhand: 5 = G2, 4 = A2, 3 = B2, 2 = C3, 1 = D3.",
+            "Houd je pols ontspannen en tel elke tel gelijkmatig in de maat C (4/4) en in 3/4."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Tip om noten snel te lezen",
+          "text": "Kijk bij het verplaatsen van de C-positie naar de G-positie niet voortdurend naar de toetsen. Voel de afstand tot G (de tweede lijn van onderen in de G-sleutel) en behoud de natuurlijke kromming van je vijf vingers."
+        }
+      ]
+    },
+    "l1-p16-ex-01": {
+      "title": "G-positie — Oefening 1",
+      "subtitle": "Op- en neergaande stapjes in de vijfvingerpositie G",
+      "summary": "Oefen gelijkmatig tellen: 1–2–3–4. Herhaal de eerste 4 maten voordat je afsluit met de hele noot G.",
+      "practiceTips": [
+        "Zet de duim van je rechterhand en de pink van je linkerhand alvast op de G-toets.",
+        "Herhaal de eerste 4 maten volgens het herhalingsteken voordat je in maat 5 de hele noot G aanhoudt."
+      ]
+    },
+    "l1-p16-ex-02": {
+      "title": "G-positie — Oefening 2",
+      "subtitle": "Opgaande tertsen in de vijfvingerpositie G",
+      "summary": "Oefen de tertssprongen (G–B, A–C, B–D), afgewisseld met halve noten in maat 4 en 8.",
+      "practiceTips": [
+        "Houd je pols soepel bij de overgang van vingerpaar 1–3 naar 2–4 en 3–5.",
+        "Houd de halve noten in maat 4 en maat 8 allebei 2 tellen aan."
+      ]
+    },
+    "l1-p16-ex-03": {
+      "title": "G-positie — Oefening 3",
+      "subtitle": "Combinatie van halve noten, kwartnoten en een afsluitende hele noot",
+      "summary": "Let in maat 4 en maat 7 op de neerwaartse tertssprong van C5 naar A4.",
+      "practiceTips": [
+        "Tel de tellen 1–2 duidelijk bij de halve noot D5 in maat 2, 3 en 6.",
+        "Let in maat 7 op de vingerzetting 4–2 (rechterhand) / 2–4 (linkerhand)."
+      ]
+    },
+    "l1-p16-ex-04": {
+      "title": "G-positie — Oefening 4",
+      "subtitle": "Vraag-en-antwoordmelodie in de vijfvingerpositie G",
+      "summary": "Oefening om de duur van de halve noot op tel 3–4 en de sprong A4–D5 in maat 7 te beheersen.",
+      "practiceTips": [
+        "Begin stevig met vinger 3 van beide handen op de noot B.",
+        "Let in maat 7 op de kwartsprong van A4 naar D5 (rechterhand)."
+      ]
+    },
+    "l1-p16-ex-05": {
+      "title": "G-positie — Oefening 5 (maatsoort 3/4)",
+      "subtitle": "Ontwikkel een walsgevoel in 3/4 in de G-positie",
+      "summary": "Oefening van 20 maten met halve noten, kwartnoten en aan het einde van elke muzikale frase een gepunte halve noot.",
+      "practiceTips": [
+        "Tel gelijkmatig 1–2–3 en leg lichte nadruk op tel 1 van elke maat.",
+        "Houd de gepunte halve noten in maat 16, 18 en 20 alle 3 tellen aan."
+      ]
+    },
+    "l1-p16-duet-ronde-enfantine": {
+      "title": "Ronde enfantine (Het mollige kindje)",
+      "subtitle": "Duet voor 2 pianisten (Leerling & Leraar)",
+      "summary": "Je speelt de leerlingpartij in de G-positie, terwijl PianoGame de zachte begeleiding van de leraar in de F-sleutel speelt.",
+      "practiceTips": [
+        "Oefen in maat 12 een vloeiende vingerwisseling op dezelfde noot A4 (2–3–2 rechterhand / 4–3–4 linkerhand).",
+        "Luister in maat 3, 7, 9, 12 en 15 naar de F#-basnoot van de leraar om de harmonie stevig vast te houden."
+      ]
+    },
+    "l1-p17-bass-clef-theory": {
+      "title": "Les over de F-sleutel",
+      "subtitle": "Herken de ligging van de lage noten op het toetsenbord en de notenbalk in de F-sleutel",
+      "summary": "Leer de F-sleutel lezen van F2 tot F4 en de relatie met de 15 witte toetsen in het lage register van de piano.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Kaart van de F-sleutel op het toetsenbord"
+        },
+        {
+          "kind": "diagram",
+          "diagramId": "bass-keyboard",
+          "caption": "Verband tussen F2 en F4 op het pianoklavier en de notenbalk in de F-sleutel"
+        },
+        {
+          "kind": "paragraph",
+          "text": "In de F-sleutel geeft de vierde lijn van onderen de noot F3 aan. Daaruit kun je de aangrenzende noten afleiden: tweede tussenruimte is C3, derde lijn is D3, derde tussenruimte is E3 en vierde tussenruimte is G3."
+        },
+        {
+          "kind": "callout",
+          "tone": "note",
+          "title": "Zo oefen je de oefeningen 1–6 op pagina 17",
+          "text": "De linkerhand speelt precies de noten die in de F-sleutel staan. De rechterhand speelt precies 1 octaaf hoger dan de linkerhand (de vingerzettingen boven de noten zijn voor de rechterhand, die eronder voor de linkerhand). Oefen eerst elke hand apart en speel daarna met beide handen samen."
+        }
+      ]
+    },
+    "l1-p17-ex-01": {
+      "title": "F-sleutel — Oefening 1 (F – G – E)",
+      "subtitle": "Oefen eerst elke hand apart en speel daarna met beide handen samen (rechterhand 1 octaaf hoger)",
+      "summary": "Herken de 3 aangrenzende noten rond de F-sleutellijn: E – F – G.",
+      "practiceTips": [
+        "De linkerhand speelt de genoteerde toonhoogte in de F-sleutel; de rechterhand speelt 1 octaaf hoger.",
+        "Spreek tijdens het oefenen de namen van de noten F, G en E hardop uit."
+      ]
+    },
+    "l1-p17-ex-02": {
+      "title": "F-sleutel — Oefening 2 (uitbreiding naar beneden tot D)",
+      "subtitle": "Oefen eerst elke hand apart en speel daarna met beide handen samen (rechterhand 1 octaaf hoger)",
+      "summary": "Oefen het lezen en spelen van de stapjes F – E – D – E – G in de F-sleutel.",
+      "practiceTips": [
+        "Let op de ligging van D3: direct op de derde lijn van de F-sleutel, de middelste lijn.",
+        "Houd je pols ontspannen terwijl je de halve noten herhaalt."
+      ]
+    },
+    "l1-p17-ex-03": {
+      "title": "F-sleutel — Oefening 3 (kwart F–C)",
+      "subtitle": "Oefen eerst elke hand apart en speel daarna met beide handen samen (rechterhand 1 octaaf hoger)",
+      "summary": "Voltooi de vijfvingerpositie C–G in de F-sleutel met de sprong F–C.",
+      "practiceTips": [
+        "Onthoud dat C3 in de tweede tussenruimte van onderen staat.",
+        "Oefen de sprong omlaag van F3 naar C3 in maat 2 en 6 goed."
+      ]
+    },
+    "l1-p17-ex-04": {
+      "title": "Bassleutel — Oefening 4 (Aaneengesloten vijfvingerpatroon)",
+      "subtitle": "Oefen eerst elke hand apart en speel daarna met beide handen samen (rechterhand 1 octaaf hoger)",
+      "summary": "Zowel omhoog als omlaag ga je stap voor stap langs de noten C – D – E – F – G.",
+      "practiceTips": [
+        "De 5e vinger van de linkerhand rust stevig op de toets C3.",
+        "Til je vingers netjes op bij de overgang tussen de frases in maat 3, 5 en 7."
+      ]
+    },
+    "l1-p17-ex-05": {
+      "title": "Bassleutel — Oefening 5 (C – E – G-gebroken akkoord)",
+      "subtitle": "Oefen eerst elke hand apart en speel daarna met beide handen samen (rechterhand 1 octaaf hoger)",
+      "summary": "Oefen de sprongen van een terts en een kwint op de drie steunnoten C – E – G.",
+      "practiceTips": [
+        "Lees de noten C – G – E – G snel om je leesreflex in de bassleutel te verbeteren.",
+        "In maat 8 is de laatste noot een halve G3 — haast je niet om terug te gaan naar C."
+      ]
+    },
+    "l1-p17-ex-06": {
+      "title": "Bassleutel — Oefening 6 (De noot G als anker)",
+      "subtitle": "Oefen eerst elke hand apart en speel daarna met beide handen samen (rechterhand 1 octaaf hoger)",
+      "summary": "De noot G keert regelmatig terug op tel 2 en tel 4; zo oefen je je vingeronafhankelijkheid.",
+      "practiceTips": [
+        "De linkerhand houdt de 1e vinger licht op de toets G3 als steunpunt.",
+        "Let op het verschil tussen maat 4 (eindigt op E) en maat 8 (eindigt op C)."
+      ]
+    },
+    "l1-p17-ex-07": {
+      "title": "Speeloefening — nr. 7",
+      "subtitle": "Om en om met beide handen: 4 maten rechterhand, 4 maten linkerhand",
+      "summary": "De rechterhand speelt de eerste 4 maten in de G-sleutel; daarna neemt de linkerhand de volgende 4 maten over in de F-sleutel.",
+      "practiceTips": [
+        "Houd de maat ononderbroken aan bij de overgang tussen maat 4 (rechterhand) en maat 5 (linkerhand).",
+        "Speel de om-en-om-oefening eenmaal helemaal door en begin daarna opnieuw om extra met beide handen tegelijk te oefenen (zoals in het boek staat)."
+      ]
+    },
+    "l1-p17-ex-08": {
+      "title": "Speeloefening — nr. 8",
+      "subtitle": "Om en om met beide handen: 4 maten rechterhand, 4 maten linkerhand",
+      "summary": "Een vloeiende wisseling tussen rechter- en linkerhand in 4/4-maat, met een levendige vraag-en-antwoordfrase.",
+      "practiceTips": [
+        "Houd de maat ononderbroken aan bij de overgang tussen maat 4 (rechterhand) en maat 5 (linkerhand).",
+        "Speel de om-en-om-oefening eenmaal helemaal door en begin daarna opnieuw om extra met beide handen tegelijk te oefenen (zoals in het boek staat)."
+      ]
+    },
+    "l1-p17-ex-09": {
+      "title": "Speeloefening — nr. 9",
+      "subtitle": "Om en om met beide handen: 4 maten rechterhand, 4 maten linkerhand",
+      "summary": "De muzikale frase begint op E met vinger 3 in beide handen; speel om en om steeds 4 maten per hand.",
+      "practiceTips": [
+        "Houd de maat ononderbroken aan bij de overgang tussen maat 4 (rechterhand) en maat 5 (linkerhand).",
+        "Speel de om-en-om-oefening eenmaal helemaal door en begin daarna opnieuw om extra met beide handen tegelijk te oefenen (zoals in het boek staat)."
+      ]
+    },
+    "l2-p18-grandstaff-theory": {
+      "title": "Bassleutel & groot notenbalksysteem",
+      "subtitle": "Begin van niveau 2 — rechterhand in de G-sleutel, linkerhand in de bassleutel",
+      "summary": "Maak kennis met de opbouw van niveau 2 en leer de positie van C op beide notenbalken, in de G- en F-sleutel.",
+      "theoryBlocks": [
+        {
+          "kind": "paragraph",
+          "text": "Vanaf niveau 2 gebruik je de bassleutel (onderste notenbalk) voor de linkerhand, naast de G-sleutel (bovenste notenbalk) voor de rechterhand. De oefeningen zijn verdeeld in twee onderdelen waarin je beide handen tegelijk leert te coördineren:"
+        },
+        {
+          "kind": "list",
+          "ordered": true,
+          "items": [
+            "De linkerpagina bevat technische oefeningen om je vingers te trainen en lessen die je spelvaardigheid ontwikkelen en je geleidelijk vertrouwd maken met het ritme.",
+            "De rechterpagina bevat korte, gemakkelijk te spelen en te onthouden recreatieve muziekstukken — voor plezier en ontspanning tijdens het oefenen."
+          ]
+        },
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "De positie van C in beide sleutels"
+        },
+        {
+          "kind": "callout",
+          "tone": "info",
+          "title": "Regels voor de plaatsing van beide handen in de C-positie",
+          "text": "Rechterhand in de G-sleutel (bovenste notenbalk): zet vinger 1 (duim) op C5 (de 3e tussenruimte); de vingers 2–5 spelen achtereenvolgens D5–E5–F5–G5. Linkerhand in de F-sleutel (onderste notenbalk): zet vinger 5 (pink) op C3 (de 2e tussenruimte); de vingers 4–1 spelen achtereenvolgens D3–E3–F3–G3."
+        }
+      ]
+    },
+    "l2-p18-ex-01": {
+      "title": "De positie van C in beide sleutels — Oefening 1",
+      "subtitle": "Lees afwisselend in de G- en F-sleutel, met hele en kwartnoten",
+      "summary": "De ene hand houdt een hele noot 4 tellen aan terwijl de andere gelijkmatig kwartnoten speelt; aan het einde spelen beide handen samen.",
+      "practiceTips": [
+        "Tel gelijkmatig 1 – 2 – 3 – 4, zodat de hele noot in de aanhoudende hand de volledige duur krijgt.",
+        "Houd je polsen soepel en wissel duidelijk van hand in maat 9."
+      ]
+    },
+    "l2-p18-ex-02": {
+      "title": "De positie van C in beide sleutels — Oefening 2",
+      "subtitle": "Snel vraag-en-antwoord tussen rechter- en linkerhand in beide muzieksleutels",
+      "summary": "Oefen het snel lezen van beide notenbalken wanneer de frase voortdurend per maat tussen rechter- en linkerhand wisselt.",
+      "practiceTips": [
+        "Lees de volgende maat alvast met je ogen, zodat je op tijd van hand kunt wisselen.",
+        "Let er in de maten met tegengestelde of parallelle beweging (maat 5, 10 en 15) op dat je beide toetsen even gelijkmatig aanslaat."
+      ]
+    },
+    "l2-p19-je-commence": {
+      "title": "Je commence (Ik begin)",
+      "subtitle": "Rustig, gematigd — Het eerste muziekstuk in twee sleutels",
+      "summary": "Dit muziekstuk van 18 maten laat je kennismaken met de rijke melodie van de rechterhand boven de stevige C3–G3-harmonie van de linkerhand.",
+      "practiceTips": [
+        "Oefen eerst de rechterhand apart tot je de melodie uit je hoofd kent; voeg daarna de linkerhand toe.",
+        "In het slotgedeelte (maat 15–17) speelt de linkerhand om de 2 tellen een halve noot — houd het tempo stabiel."
+      ]
+    },
+    "l2-p19-les-premiers-pas": {
+      "title": "Les premiers pas (De eerste stappen)",
+      "subtitle": "Heel ritmisch — Stevige stappen van beide handen",
+      "summary": "Dit muziekstuk van 12 maten traint de coördinatie tussen de kleine sprongen in de rechterhand en de gelijkmatige begeleiding met halve noten in de linkerhand.",
+      "practiceTips": [
+        "Druk de pianotoetsen diep en stevig in, zoals de herinnering onderaan de pagina aangeeft.",
+        "Houd de melodie van de rechterhand helder en vloeiender dan de begeleiding van de linkerhand."
+      ]
+    },
+    "l2-p20-legato-theory": {
+      "title": "Frasebogen & legatotechniek",
+      "subtitle": "Noten van verschillende toonhoogte vloeiend verbinden",
+      "summary": "Leer de betekenis van het teken voor een fraseboog (slur) en hoe je je vingers op het juiste moment optilt om een vloeiend geluid (legato) te maken.",
+      "theoryBlocks": [
+        {
+          "kind": "paragraph",
+          "text": "Een fraseboog is een boogvormig teken dat noten van verschillende toonhoogte verbindt. Als je een fraseboog tegenkomt, speel je de noten eronder zo vloeiend mogelijk (legato)."
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Gouden regel voor legato spelen",
+          "text": "Om noten vloeiend te verbinden, til je een vinger pas op wanneer een andere vinger al op de toets is neergedrukt."
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Til je hand niet te hoog op tussen noten onder dezelfde fraseboog.",
+            "Til je pols licht op bij de laatste noot van een fraseboog, voordat je aan een nieuwe frase begint.",
+            "Let op wanneer beide handen elk een eigen fraseboog hebben — laat elke hand afzonderlijk ‘ademen’ volgens haar eigen boog."
+          ]
+        }
+      ]
+    },
+    "l2-p20-ex-01": {
+      "title": "Tegenfrasen",
+      "subtitle": "C-positie — vloeiende fraseovergang tussen rechter- en linkerhand",
+      "summary": "Oefen een vloeiende vraag-en-antwoordwisseling tussen beide handen: de ene hand speelt een frase van 4 kwartnoten + 1 hele noot terwijl de andere de harmonische begeleiding aanhoudt.",
+      "practiceTips": [
+        "Let op de ankernoten G (maat 2) en E (maat 6) in de linkerhand om de antwoordfrase stevig in te zetten.",
+        "Houd de legatoverbinding ononderbroken vanaf de eerste noot tot en met de afsluitende hele noot van elke boog."
+      ]
+    },
+    "l2-p20-ex-02": {
+      "title": "Afzonderlijke handen",
+      "subtitle": "Coördinatie van onafhankelijke fraseringsbogen in de rechter- en linkerhand",
+      "summary": "Deze oefening van 12 maten traint de onafhankelijkheid: de rechterhand speelt korte fraseringsbogen (1–2 maten), terwijl de linkerhand langere fraseringsbogen aanhoudt.",
+      "practiceTips": [
+        "De anker-noot D (maat 3) in de linkerhand is het punt waar je van C naar D wisselt (vinger 4).",
+        "Wanneer de rechterhand aan het einde van elke maat 1–6 licht wordt opgetild, moet de linkerhand de klank toch ononderbroken laten doorgaan naar de volgende maat."
+      ]
+    },
+    "l2-p20-ex-03": {
+      "title": "Oefening 3 — Coördinatie van beide handen en fraseringsbogen",
+      "subtitle": "Vergelijk de gelijkmatige kwartnoten in de linkerhand met de gebonden halve noten in de rechterhand",
+      "summary": "De eerste vier maten trainen het parallel spelen van kwartnoten met beide handen; het vervolg (maat 5–12, met herhalingstekens) oefent het aanhouden van legato halve noten in de rechterhand boven kwartnoten in de linkerhand.",
+      "practiceTips": [
+        "Voer de herhalingstekens van maat 5 tot en met maat 12 correct uit.",
+        "Speel in de tweede helft de rechterhand licht en verbind elk paar halve noten, terwijl de linkerhand gelijkmatig en helder doorgaat."
+      ]
+    },
+    "l2-p21-dance-villageoise": {
+      "title": "Dance villageoise (Dorpsdans)",
+      "subtitle": "Vrolijk — Maatsoort 3/4 met frasen van 4 maten",
+      "summary": "Een vrolijk dansje van 8 maten (met herhalingstekens) in de opgetogen sfeer van de maatsoort 3/4; leg lichte nadruk op de eerste tel van elke maat.",
+      "practiceTips": [
+        "Begin heel langzaam te oefenen en verhoog daarna geleidelijk het tempo tot een vrolijke snelheid.",
+        "Houd de twee fraseringsbogen van 4 maten ononderbroken aan en accentueer de eerste tel licht om het danskarakter vorm te geven."
+      ]
+    },
+    "l2-p21-berceuse": {
+      "title": "Berceuse (Wiegelied)",
+      "subtitle": "Zacht en melodieus — Gelijkmatige gebroken begeleiding onder de melodie in halve noten",
+      "summary": "Een zacht wiegelied van 8 maten, met een vloeiende melodie in halve noten in de rechterhand boven de deinende begeleiding van de linkerhand.",
+      "practiceTips": [
+        "Speel de linkerhand zachter en gelijkmatiger, zodat de melodie in halve noten van de rechterhand als een wiegelied klinkt.",
+        "Oefen de soepele vingerwisseling tussen vinger 2 en vinger 4 van de linkerhand in maten 3 en 7 (F3–G3–D3–G3)."
+      ]
+    },
+    "l2-p21-contentement": {
+      "title": "Contentement (Tevredenheid)",
+      "subtitle": "Rustig en kalm — Combinatie van korte en lange fraseringsbogen",
+      "summary": "Dit opgewekte stuk van 12 maten sluit pagina 21 af en combineert vloeiend fraseringsbogen van 1 en 2 maten met een beweeglijke gebroken begeleiding in de linkerhand.",
+      "practiceTips": [
+        "Begin heel langzaam te oefenen en verhoog daarna geleidelijk het tempo.",
+        "Let op de positie van vinger 5 van de rechterhand aan het begin van maat 7 (G5), zodat je die niet verwart met maat 3 (F5, vinger 4)."
+      ]
+    },
+    "l2-p22-ex-01": {
+      "title": "Oefening in de G-positie — Nummer 1",
+      "subtitle": "Vijfvingeroefening in de G-positie (G–D)",
+      "summary": "Plaats de rechterhand op G4–D5 (1–5) en de linkerhand parallel, 2 octaven lager, op G2–D3 (5–1).",
+      "practiceTips": [
+        "Houd je hand mooi rond boven de 5 witte toetsen G–A–B–C–D.",
+        "Oefen eerst elke hand afzonderlijk en speel daarna met beide handen samen."
+      ]
+    },
+    "l2-p22-ex-02": {
+      "title": "Oefening in de G-positie — Nummer 2",
+      "subtitle": "Opwaartse tertssprongen en neerwaartse stapjes in de G-positie",
+      "summary": "Oefen opeenvolgende tertssprongen (1–3, 2–4, 3–5) in de G-positie en in de maatsoort C.",
+      "practiceTips": [
+        "Let op: in maat 7 daalt de melodie op tel 4 naar A (A4), anders dan in maat 3, waar ze naar B gaat."
+      ]
+    },
+    "l2-p22-ex-03": {
+      "title": "Oefening in de G-positie — Nummer 3",
+      "subtitle": "Gebroken mineurakkoord in de G-positie",
+      "summary": "Oefen het ononderbroken patroon van 4 gebroken akkoordnoten gedurende 8 maten en eindig met de hele noot G.",
+      "practiceTips": [
+        "Houd je pols soepel bij de overgang tussen vinger 3–5 en 4–5."
+      ]
+    },
+    "l2-p22-ex-04": {
+      "title": "Les 4 — Kwartnoten en hele noten",
+      "subtitle": "Vergelijk doorlopende kwartnoten met een hele noot die 4 tellen aanhoudt",
+      "summary": "Beide handen houden om beurten een hele noot aan (G, D), terwijl de andere hand een legato-melodie in kwartnoten speelt.",
+      "practiceTips": [
+        "In maat 8 staan herhalingstekens terug naar het begin van het stuk, waarna het eindigt op de hele noot G (maat 9).",
+        "Luister goed hoe de hele noot in de aanhoudende hand de volle 4 tellen klinkt."
+      ]
+    },
+    "l2-p22-ex-05": {
+      "title": "Les 5 — Kwartnoten en halve noten",
+      "subtitle": "Legato kwartnoten in de rechterhand, begeleiding met halve noten G–D in de linkerhand",
+      "summary": "Oefen de linkerhand gelijkmatig om de 2 tellen te laten spelen, terwijl de rechterhand vloeiend door frasen van 2 maten beweegt.",
+      "practiceTips": [
+        "In maat 4 speelt de linkerhand twee kwartnoten G–D en keert daarna terug naar een halve noot G."
+      ]
+    },
+    "l2-p22-ex-06": {
+      "title": "Les 6 — Halve noten in beide handen",
+      "subtitle": "Onafhankelijke handen met tegengestelde beweging in halve noten",
+      "summary": "Train het gelijktijdig lezen van de vioolsleutel en de bassleutel terwijl beide handen verschillende noten in de G-positie spelen.",
+      "practiceTips": [
+        "Tel duidelijk 1–2 bij elke halve noot en let op het slot van de linkerhand met B–D–G (maat 8)."
+      ]
+    },
+    "l2-p22-ex-07": {
+      "title": "Les 7 — Niet haasten",
+      "subtitle": "Houd het tempo stabiel tussen halve noten en passages met kwartnoten",
+      "summary": "Speel rustig en versnel niet bij de overgang van maten met halve noten naar reeksen kwartnoten in maten 4 en 7.",
+      "practiceTips": [
+        "Houd in de linkerhand in de G-positie vinger 3 op B (B2) en vinger 5 op G (G2) in maat 1 en 5.",
+        "Houd gedurende het hele stuk de tel gelijkmatig aan: 1–2–3–4."
+      ]
+    },
+    "l2-p23-bourree": {
+      "title": "Bourrée (Bourrédans)",
+      "subtitle": "Volksdans in 3/4-maat in de G-positie",
+      "summary": "Een levendig stuk in 3/4-maat, met een gelijkmatige bastoon G–D als basis voor de sierlijke melodie in de rechterhand.",
+      "practiceTips": [
+        "Accentueer de eerste tel van elke maat licht: ÉÉN – twee – drie.",
+        "Let op een korte onderbreking tussen de fraseringsbogen in de rechterhand, zodat de melodie duidelijk gearticuleerd klinkt."
+      ]
+    },
+    "l2-p23-petite-abeille": {
+      "title": "Petite abeille bourdonne (Kleine bij zoemt)",
+      "subtitle": "Oefen een zeer verbonden legato spel met beide handen",
+      "summary": "Dit stuk van 12 maten traint de soepele verbinding tussen de vingers in zowel de melodie als de zoemende begeleiding.",
+      "practiceTips": [
+        "Til een vinger pas van de toets wanneer een andere vinger de volgende toets al heeft ingedrukt.",
+        "Luister naar de vraag-en-antwoordfrase tussen beide handen in maat 1–4 en 5–8."
+      ]
+    },
+    "l2-p24-mixed-pos-theory": {
+      "title": "Gemengde posities (C-positie & G-positie)",
+      "subtitle": "Combineer twee verschillende handposities in hetzelfde stuk",
+      "summary": "Maak kennis met het plaatsen van de ene hand in de C-positie en de andere in de G-positie, en met oefentips voor passages met stippelbogen.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Twee verschillende handposities tegelijk"
+        },
+        {
+          "kind": "paragraph",
+          "text": "In de lessen op pagina 24–25 spelen beide handen niet langer in dezelfde positie: wanneer de rechterhand in de C-positie (C–G) staat, staat de linkerhand in de G-positie (G–D), of omgekeerd: wanneer de rechterhand in de G-positie staat, staat de linkerhand in de C-positie. Zo leert het brein de vinger­nummers van elke hand duidelijk afzonderlijk te onderscheiden, in plaats van alleen op symmetrische reflexen te vertrouwen."
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Les 3, 5, 7: rechterhand in de C-positie (C5–G5), linkerhand in de G-positie (G2–D3).",
+            "Les 4, 6: rechterhand in de G-positie (G4–D5), linkerhand in de C-positie (C3–G3).",
+            "Lees vóór je je handen op de toetsen zet zorgvuldig het label ‘C-positie / G-positie’ bij elke notenbalk."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Tip voor de handhouding",
+          "text": "Voorkom dat je vingers te veel krommen, vooral de pink. Houd je arm ontspannen en soepel, van pols tot schouder."
+        },
+        {
+          "kind": "callout",
+          "tone": "note",
+          "title": "Opmerking over de gestippelde bogen",
+          "text": "Delen met een boog van streepjes (bijvoorbeeld ‘3 keer’, ‘4 keer’, ‘5 keer’) zijn technisch lastig en vragen extra aandacht. Oefen ze apart en herhaal ze meerdere keren achter elkaar voordat je de hele les speelt."
+        }
+      ]
+    },
+    "l2-p24-ex-01": {
+      "title": "Oefening gemengde posities — nr. 1 (C-positie)",
+      "subtitle": "Korte warming-up in de C-positie (C5–G5 / C3–G3)",
+      "summary": "Oefen de reflex om de noten C en G goed te raken wanneer je afwisselend naar vinger 5 springt (linkerhand: vinger 1).",
+      "practiceTips": [
+        "Voorkom dat je vingers te veel krommen, vooral de pink.",
+        "Aan het einde staat een herhalingsteken."
+      ]
+    },
+    "l2-p24-ex-02": {
+      "title": "Oefening gemengde posities — nr. 2 (G-positie)",
+      "subtitle": "Korte warming-up in de G-positie (G4–D5 / G2–D3)",
+      "summary": "Oefen de opeenvolgende tertsenparen (1–3, 2–4, 3–5) in de G-positie voordat je aan de oefeningen met gemengde posities begint.",
+      "practiceTips": [
+        "Houd je arm ontspannen en soepel, van pols tot schouder.",
+        "Let op: maat 4 sluit de halve frase af op de noot C (C5)."
+      ]
+    },
+    "l2-p24-ex-03": {
+      "title": "Les nr. 3 — rechterhand C, linkerhand G",
+      "subtitle": "Eerste gemengde positie (RH: C5–G5, LH: G2–D3)",
+      "summary": "Let erop dat vinger 2 van de linkerhand op C (C3) staat, terwijl vinger 1 van de rechterhand op C (C5) staat.",
+      "practiceTips": [
+        "Controleer de positie van beide handen voordat je tel 1 speelt.",
+        "Volg langzaam beide duimen: RH is C5, LH is D3."
+      ]
+    },
+    "l2-p24-ex-04": {
+      "title": "Les nr. 4 — rechterhand G, linkerhand C",
+      "subtitle": "Gemengde positie met omgekeerde handen (RH: G4–D5, LH: C3–G3)",
+      "summary": "Oefen de gedeelten met de aanduiding ‘4 keer’ apart (maat 4 en 7–8) voordat je de hele les speelt.",
+      "practiceTips": [
+        "Maat 4 en maten 7–8 hebben een gestippelde boog — herhaal elk gedeelte 4 keer."
+      ]
+    },
+    "l2-p24-ex-05": {
+      "title": "Les nr. 5 — rechterhand C, linkerhand G",
+      "subtitle": "Melodie met kwartnoten in de rechterhand boven een G-bas",
+      "summary": "De rechterhand speelt in de C-positie opeenvolgende kwartnoten en tertsen, terwijl de linkerhand de harmonie C–B–G aanhoudt.",
+      "practiceTips": [
+        "In maat 4 maakt de linkerhand de sprong G2–C3–G2 met vingers 5–2–5."
+      ]
+    },
+    "l2-p24-ex-06": {
+      "title": "Les nr. 6 — rechterhand G, linkerhand C",
+      "subtitle": "Beide handen voeren ritmisch een dialoog in gemengde posities",
+      "summary": "Oefen de twee slotmaten (maten 7–8), aangeduid met ‘3 keer’, apart om de onafhankelijke coördinatie van beide handen onder de knie te krijgen.",
+      "practiceTips": [
+        "Maten 7–8 hebben een gestippelde boog — herhaal ze 3 keer achter elkaar totdat je ze volledig gelijkmatig speelt."
+      ]
+    },
+    "l2-p24-ex-07": {
+      "title": "Les nr. 7 — rechterhand C, linkerhand G",
+      "subtitle": "Licht syncopisch accent met het ritmepatroon kwartnoot–halve noot–kwartnoot",
+      "summary": "De rechterhand oefent in de C-positie het syncopische ritmepatroon (q–h–q), met gedeelten die apart ‘5 keer’ geoefend moeten worden.",
+      "practiceTips": [
+        "Maten 3–4 en maten 6–8 hebben een gestippelde boog — oefen elk gedeelte apart 5 keer.",
+        "Let erop dat de halve noot op tel 2–3 in de rechterhand tel 3 van de linkerhand niet verschuift."
+      ]
+    },
+    "l2-p25-boute-en-train": {
+      "title": "Boute-en-train (Gangmaker)",
+      "subtitle": "Vrolijk stuk (rechterhand G, linkerhand C)",
+      "summary": "Een opgewekt ritme in 8 maten met een herhalingsteken, met de rechterhand in de G-positie en de linkerhand in de C-positie.",
+      "practiceTips": [
+        "Plaats de rechterhand correct op G4–D5 (1–5) en de linkerhand op C3–G3 (5–1).",
+        "Speel de twee kwartnoten en de halve noot aan het einde van elke frase (maten 2, 4, 6) beslist en gelijkmatig."
+      ]
+    },
+    "l2-p25-conte-de-grand-mere": {
+      "title": "Conte de grand-mère (Oma vertelt)",
+      "subtitle": "Verhalend stuk van 20 maten (rechterhand C, linkerhand hoge G)",
+      "summary": "Een charmant stuk in drie delen met de rechterhand in de C-positie (C5–G5) en de linkerhand in de G-positie (G3–D4, vinger 2 op de centrale C4).",
+      "practiceTips": [
+        "Laat je duim niet buiten de toetsen vallen.",
+        "Oefen het middengedeelte apart (maat 11–12 met de gestippelde boog ‘4 keer’) voordat je het hele stuk zonder onderbreking speelt."
+      ]
+    },
+    "l3-p26-sixths-theory": {
+      "title": "Niveau 3 — Sexten & D.C. al FIN",
+      "subtitle": "De hand uitbreiden tot een sext en het teken voor terugkeer naar het begin van het stuk lezen",
+      "summary": "Introductie van niveau 3: sexten spelen (duim uitstrekken naar B4 / pink uitstrekken naar B2), de betekenis van gestippelde bogen en hoe je D.C. al FIN uitvoert.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Introductie van Niveau 3"
+        },
+        {
+          "kind": "paragraph",
+          "text": "De lessen op niveau 3 zijn iets moeilijker. Eerst oefen je het spelen van noten die verder uit elkaar liggen (vooral met de linkerhand); daarna leer je achtereenvolgens het kruisteken, het punt achter een noot en de rusttekens. Vanaf dit gedeelte vermeldt het boek de namen van de handposities minder vaak — kijk naar de vingernummers om te bepalen waar je je handen op de toetsen moet plaatsen."
+        },
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Sext (afstand van zes noten)"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Vanuit de vijfvingerpositie C–G (kwint) spreid je je hand lichtjes één toets naar links (rechterhand: vinger 1 reikt omlaag naar B4 terwijl vinger 5 op G5 blijft; linkerhand: vinger 5 reikt omlaag naar B2 terwijl vinger 1 op G3 blijft) om de sext B–G te vormen. Houd je pols soepel en span niet aan wanneer je je vinger uitstrekt."
+        },
+        {
+          "kind": "callout",
+          "tone": "note",
+          "title": "Gestippelde bogen",
+          "text": "Gedeelten met stippellijnen (een boog van streepjes) zijn betrekkelijk moeilijk. Oefen zulke gedeelten meerdere keren apart totdat ze soepel gaan; speel daarna pas het hele stuk."
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Toelichting bij D.C. (Da Capo) en FIN",
+          "text": "D.C. (Da Capo) betekent dat je teruggaat naar het begin van het muziekstuk en doorspeelt tot je FIN tegenkomt; daar eindigt het stuk."
+        }
+      ]
+    },
+    "l3-p26-ex-01": {
+      "title": "Oefening: sext — nr. 1",
+      "subtitle": "Begin met de kwint (C–G) om op te warmen voordat je de sext uitbreidt",
+      "summary": "Oefening van 8 maten in 4/4, met beide handen parallel en twee octaven uit elkaar, om vertrouwd te raken met het vasthouden van een positie op de toetsen.",
+      "practiceTips": [
+        "Houd je handen mooi rond en je polsen ontspannen.",
+        "Aan het einde staat een herhalingsteken."
+      ]
+    },
+    "l3-p26-ex-02": {
+      "title": "Oefening Sext — nr. 2",
+      "subtitle": "Strek vinger 1 van de rechterhand omlaag naar B4 (vinger 5 van de linkerhand omlaag naar B2).",
+      "summary": "Oefen de snelle overgang tussen de kwint (C–G) en de sext (B–G). De gestippelde boog in maten 6–8 vraagt extra oefening.",
+      "practiceTips": [
+        "Oefen maten 6–8 (gestippelde boog) meerdere keren apart, zodat je vertrouwd raakt met de vingerverplaatsing van C naar B.",
+        "Let erop dat vinger 5 (rechterhand) / vinger 1 (linkerhand) stevig op de G-toon blijft."
+      ]
+    },
+    "l3-p26-ex-03": {
+      "title": "Oefening Sext — nr. 3",
+      "subtitle": "Arpeggio's van drie noten gecombineerd met een sext in 3/4",
+      "summary": "Speel de akkoorden C (C–E–G), G7 (B–F–G) en G/B (B–D–G) gebroken in beide handen parallel. Let op de gestippelde boog in maten 6–8.",
+      "practiceTips": [
+        "Oefen maten 6–8 apart om soepel over te gaan van C–E–G naar B–D–G (vingers 1–2–5 / 5–4–1).",
+        "Let goed op het lichte accent op tel 1 van elke maat in 3/4."
+      ]
+    },
+    "l3-p26-ex-04": {
+      "title": "Oefening Sext — nr. 4 (D.C. al FIN)",
+      "subtitle": "Oefen de sext in de linkerhand in 3/4, met een Da Capo-structuur.",
+      "summary": "De linkerhand wisselt af tussen C3–G3 (kwint) en B2–G3 (sext) als begeleiding van de verbonden melodie in de rechterhand. Na maat 16 ga je terug naar het begin (D.C.) en stop je bij FIN (maat 8).",
+      "practiceTips": [
+        "Tel gelijkmatig 1–2–3 in zowel deel A (maten 1–8) als deel B (maten 9–16).",
+        "Aan het einde van maat 16 (D.C.) ga je terug naar maat 1 en eindig je bij FIN aan het einde van maat 8."
+      ]
+    },
+    "l3-p26-ex-05": {
+      "title": "Oefening Sext — nr. 5",
+      "subtitle": "Gebroken C- en G7-akkoorden als begeleiding, met een sext in de linkerhand",
+      "summary": "Laat de rechterhand een lange, verbonden melodie zingen boven de gebroken C3–E3–G3- en B2–F3–G3-akkoorden in de linkerhand.",
+      "practiceTips": [
+        "Houd de klank van de rechterhand heel vloeiend onder de twee grote fraseringsbogen (maten 1–4 en 5–8).",
+        "Speel de linkerhand licht op tel 2–3, zodat die de melodie niet overheerst."
+      ]
+    },
+    "l3-p27-petite-valse": {
+      "title": "Petite valse (Klein walsje)",
+      "subtitle": "Legato en gracieus",
+      "summary": "Een lichte wals van 24 maten in C majeur, waarin de sext in de linkerhand wordt toegepast in het middendeel (maten 9–16). Maten 14–16 hebben een gestippelde boog.",
+      "practiceTips": [
+        "Speel legato en gracieus, met een licht accent op tel 1 van elke maat in 3/4.",
+        "Oefen maten 14–16 (gestippelde boog) apart, omdat beide handen in tegengestelde richting bewegen."
+      ]
+    },
+    "l3-p27-au-clair-de-la-lune": {
+      "title": "Au clair de la lune (Bij het maanlicht)",
+      "subtitle": "Heel eenvoudig en licht",
+      "summary": "Het bekende Franse volkslied combineert een positiewisseling van de rechterhand (C-positie → G-positie in maat 9 → C-positie in maat 13) met een sext in de linkerhand in maat 9.",
+      "practiceTips": [
+        "Gebruik in maten 8 en 12 de rust van twee tellen om de rechterhand rustig op te tillen en van positie te laten wisselen.",
+        "Oefen de overgang in de linkerhand van maten 8–9 apart (gestippelde boog; wissel van vinger 1–2 op G3–E3 naar C3–B2).",
+        "Houd beide handen stabiel en je vingers mooi rond."
+      ]
+    },
+    "l3-p28-dotted-theory": {
+      "title": "Les over de gepunte noot",
+      "subtitle": "Een punt achter een noot verlengt de duur met de helft",
+      "summary": "Leer de gepunte halve noot precies te tellen (3 tellen) in 4/4.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Regel voor de gepunte noot"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Een punt direct na een noot verlengt die met de helft van haar oorspronkelijke duur; de noot duurt dus anderhalf keer zo lang (1,5 keer) als de oorspronkelijke waarde."
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Halve noot = 2 tellen → gepunte halve noot = 2 + 1 = 3 tellen.",
+            "In C-maat (4/4): de gepunte halve noot klinkt door op tel 1–2–3; de volgende kwartnoot valt precies op tel 4 (tellen: 1–2–3–4).",
+            "Kwartnoot = 1 tel → gepunte kwartnoot = 1 + 0,5 = 1,5 tel."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Tip om tijdens het oefenen de maat gelijk te houden",
+          "text": "Tel hardop en gelijkmatig “1 – 2 – 3 – 4”, houd de gepunte halve noot de volle 3 tellen aan en speel de kwartnoot op tel 4 niet te vroeg."
+        }
+      ]
+    },
+    "l3-p28-ex-01": {
+      "title": "Oefening Gepunte noot — nr. 1",
+      "subtitle": "Tel gelijkmatig 1–2–3–4 met een gepunte halve noot op tel 1",
+      "summary": "Oefen om de gepunte halve noot precies 3 tellen aan te houden (maten 2, 4, 6) en de kwartnoot precies op tel 4 te plaatsen.",
+      "practiceTips": [
+        "Tel hardop 1–2–3–4 in maten 1–2 om het gevoel van een noot die 3 tellen aanhoudt goed te krijgen."
+      ]
+    },
+    "l3-p28-ex-02": {
+      "title": "Oefening Gepunte noot — nr. 2",
+      "subtitle": "Opeenvolgende maten met een gepunte halve noot + kwartnoot",
+      "summary": "Houd tel 1–2–3 stevig vast bij de gepunte halve noten voordat je aansluit op de reeks kwartnoten in maten 3–4 en maat 7.",
+      "practiceTips": [
+        "Let op de vingerzetting in maat 7 (5–4–2–3 / linkerhand 1–2–4–3)."
+      ]
+    },
+    "l3-p28-ex-03": {
+      "title": "Les over de gepunte noot — nr. 3 (D.C. al FIN)",
+      "subtitle": "Gepunte halve noot boven een Alberti-begeleiding in de linkerhand",
+      "summary": "Houd de gepunte halve noot in de rechterhand gedurende de eerste 3 tellen aan en speel dan op tel 4 precies tegelijk met tel 4 van de linkerhand. Er staat een gestippelde boog in maten 11–12 en de vorm is D.C. al FIN.",
+      "practiceTips": [
+        "Houd de toets met de rechtervinger ingedrukt gedurende de eerste 3 noten van de linkerhand.",
+        "Oefen maten 11–12 (gestippelde boog) apart. Na maat 16 (D.C.) ga je terug naar het begin en stop je bij FIN (maat 8)."
+      ]
+    },
+    "l3-p28-ex-04": {
+      "title": "Les Gepunte noot — nr. 4 (D.C. al FIN)",
+      "subtitle": "Linkerhand in G-positie (G2–D3) gecombineerd met rechterhand in C-positie",
+      "summary": "Oefen de coördinatie van gepunte halve noten in beide handen (gepunte halve noot in linkerhand in maat 3) en de vorm D.C. al FIN.",
+      "practiceTips": [
+        "Let erop dat de linkerhand in G-positie staat (vinger 5 op G2, vinger 2 op C3).",
+        "In maten 11 en 15 strekt vinger 1 van de linkerhand zich omhoog naar E3 (een sext vanaf G2) en keert daarna vanzelf terug."
+      ]
+    },
+    "l3-p28-ex-05": {
+      "title": "Les Gepunte noot — nr. 5",
+      "subtitle": "Gepunte halve noot in de linkerhand als begeleiding van de beweging in de rechterhand",
+      "summary": "Wissel de rollen om: houd in de linkerhand de gepunte halve noot stevig aan (tel 1–2–3) en speel op tel 4 de begeleidende G2. Maten 3–4 hebben een gestippelde boog.",
+      "practiceTips": [
+        "Oefen maten 3–4 apart (gestippelde boog in beide handen).",
+        "Houd C3 / D3 in de linkerhand de volle 3 tellen aan en laat pas los wanneer je op tel 4 G2 speelt."
+      ]
+    },
+    "l3-p29-suzon": {
+      "title": "Suzon (Kleine Suzon)",
+      "subtitle": "Heel zacht en welluidend",
+      "summary": "Kort stuk van 11 maten met gepunte halve noten in de rechterhand en zachte sexten B2–G3 in de linkerhand.",
+      "practiceTips": [
+        "Speel de linkerhand zacht, zodat de gepunte halve noten in de rechterhand lang en melodieus doorklinken.",
+        "Let op de sext B2–G3 in maat 5–6 en maat 10."
+      ]
+    },
+    "l3-p29-petit-papa": {
+      "title": "Petit Papa (Lieve papa)",
+      "subtitle": "Teder — G majeur (1 kruis: F♯)",
+      "summary": "Een gevoelig stuk in G majeur (F♯, beide handen in de G-positie), met gepunte ritmes en de structuur D.C. al FIN.",
+      "practiceTips": [
+        "Onthoud de toonsoort met 1 kruis (F♯ — hoewel dit stuk helemaal in de vijfvingerpositie G–D wordt gespeeld).",
+        "Laat je duim nooit buiten de toetsen vallen.",
+        "Speel tot en met maat 16 (D.C.), ga dan terug naar het begin en eindig bij FIN aan het einde van maat 8."
+      ]
+    },
+    "l3-p30-sharp-theory": {
+      "title": "Les over het kruis (♯)",
+      "subtitle": "Maak kennis met het toevallige kruis en de toonsoort G majeur (F♯).",
+      "summary": "Een kruis (♯) verhoogt de toonhoogte van een noot met een halve toon. Vanaf les 4 staat F♯ aan het begin van de notenbalk als voorteken; het geldt voor elke F in het stuk.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Wat is een kruis (♯)?"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Een kruis (♯) verhoogt de toonhoogte van een noot met een halve toon (naar de toets direct rechts, meestal de dichtstbijzijnde zwarte toets)."
+        },
+        {
+          "kind": "diagram",
+          "diagramId": "accidentals",
+          "caption": "Illustratie van de werking van het kruis (♯), de mol (♭) en het herstellingsteken (♮) op het pianoklavier.",
+          "rows": [
+            {
+              "name": "Kruis",
+              "desc": "Verhoogt de toonhoogte van een noot met een halve toon."
+            },
+            {
+              "name": "Mol",
+              "desc": "Verlaagt de toonhoogte van een noot met een halve toon."
+            },
+            {
+              "name": "Herstellingsteken",
+              "desc": "Brengt de noot terug naar zijn oorspronkelijke, natuurlijke toonhoogte."
+            }
+          ]
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Een toevallig kruis binnen een maat: alle noten met dezelfde naam vanaf dat teken tot het einde van de maat worden met een halve toon verhoogd.",
+            "Bij een nieuwe maat vervalt de werking van een toevallig kruis automatisch (behalve wanneer het kruis in de toonsoort staat).",
+            "Vanaf les 4 staat F♯ aan het begin van de notenbalk als voorteken (toonsoort G majeur): alle F-noten in alle octaven moeten als F♯ worden gespeeld."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Tip voor het oefenen van F♯",
+          "text": "Wanneer je duim of pink een zwarte toets F♯ moet raken, schuif dan je hele hand iets verder over de toetsen, zodat je pols recht en ontspannen blijft."
+        }
+      ]
+    },
+    "l3-p30-ex-01": {
+      "title": "Kruisoefening — nr. 1",
+      "subtitle": "Maak in beide handen kennis met F♯ (zwarte toets).",
+      "summary": "Oefening van 5 maten in 4/4 (C), met een toevallig kruis bij F♯4/F♯2 in maat 2.",
+      "practiceTips": [
+        "In maat 2 blijft het kruis bij de eerste F gelden voor de laatste F van die maat.",
+        "Oefen eerst elke hand afzonderlijk en speel daarna met beide handen samen (linkerhand 2 octaven lager)."
+      ]
+    },
+    "l3-p30-ex-02": {
+      "title": "Kruisoefening — nr. 2",
+      "subtitle": "Oefen de neerwaartse beweging van G naar F♯.",
+      "summary": "Oefen het aanhouden van D, afgewisseld met de dalende reeks C–B–A–G–F♯, met herhaalde kruisen in maat 3 en 4.",
+      "practiceTips": [
+        "Houd je pols soepel wanneer je van de witte toets G naar de zwarte toets F♯ gaat."
+      ]
+    },
+    "l3-p30-ex-03": {
+      "title": "Kruisoefening — nr. 3",
+      "subtitle": "Onderscheid F♯ (in een maat met een kruis) van F naturel.",
+      "summary": "Oefening van 8 maten om goed te horen wat het verschil is tussen F♯5 (maat 1–2, 5–6) en F5 naturel (maat 3–4, 7).",
+      "practiceTips": [
+        "Luister hoe het kruis zijn werking verliest bij het begin van maat 3 en maat 7.",
+        "Let op de vierde vinger van de rechterhand (en de tweede vinger van de linkerhand) die soepel naar de zwarte toets F♯ reiken."
+      ]
+    },
+    "l3-p30-ex-04": {
+      "title": "G-majeuroefening — nr. 4 (D.C. al FIN)",
+      "subtitle": "Oefen de linkerhand meerdere keren en let op F♯ in de toonsoort.",
+      "summary": "Eerste stuk met F♯ als voorteken (toonsoort G majeur) in 3/4, met twee delen en aanwijzingen om te vertragen en vanaf het begin terug te spelen tot FIN (D.C. al FIN).",
+      "practiceTips": [
+        "Oefen eerst de linkerhand afzonderlijk om vertrouwd te raken met de neerwaartse beweging van vinger 5 van G2 naar de zwarte toets F♯2 (maat 3, 7, 11, 16).",
+        "Speel in maat 16 langzamer, ga dan terug naar het begin en eindig bij FIN (maat 8)."
+      ]
+    },
+    "l3-p30-ex-05": {
+      "title": "Les in de D-positie — nr. 5 (F♯ in beide handen)",
+      "subtitle": "Vijfvingerpositie D–E–F♯–G–A",
+      "summary": "Oefen de vijfvingerpositie in D/G majeur, met de middelvinger (vinger 3 van beide handen) steeds op de zwarte toets F♯.",
+      "practiceTips": [
+        "Houd vinger 3 natuurlijk op de zwarte toets F♯ en buig je pols niet wanneer je tussen E–F♯–G speelt.",
+        "Oefen de laatste 2 maten (15–16) goed voordat je deel 2 helemaal opnieuw samen speelt."
+      ]
+    },
+    "l3-p30-ex-06": {
+      "title": "Canon - Antifoon",
+      "subtitle": "Beide handen antwoorden elkaar in de D-positie (F♯ in beide handen).",
+      "summary": "Oefening van 8 maten in canonvorm: beide handen staan in de positie D–A, met vinger 3 op de zwarte toets F♯.",
+      "practiceTips": [
+        "Vergeet niet alle F-noten als F♯ te spelen (vinger 3 in zowel de rechter- als linkerhand).",
+        "Luister naar de gelijkmatige muzikale dialoog tussen de boven- en onderstem."
+      ]
+    },
+    "l3-p31-soldats-de-bois": {
+      "title": "Les petits soldats de bois (De kleine houten soldaatjes)",
+      "subtitle": "Fier — G majeur (maatsoort C)",
+      "summary": "Een vrolijke mars van 18 maten in de G-majeurpositie. Oefen met luisteren, onthouden en elke noot duidelijk spelen, alsof houten soldaatjes marcheren.",
+      "practiceTips": [
+        "Plaats je handen correct in de G-majeurpositie (F♯ in de toonsoort) en speel elke noot helder en beslist.",
+        "Oefen maat 3–4 (rechterhand) en maat 9–10 (linkerhand, reikend naar F♯2–D3–A2–D3) goed.",
+        "Probeer het stuk uit het hoofd te spelen nadat je het langzaam en met een vaste puls hebt geoefend."
+      ]
+    },
+    "l3-p31-le-coucou": {
+      "title": "Le coucou (De koekoek)",
+      "subtitle": "Sierlijk — G majeur (3/4)",
+      "summary": "Een stuk van 16 maten dat in een soepele, vloeiende 3/4-maat het geluid van een koekoek (D–B) nabootst, in G majeur.",
+      "practiceTips": [
+        "Houd het 3/4-ritme licht deinend: geef tel 1 (D) een klein accent en laat tel 3 (B) zacht los.",
+        "Let erop dat de linkerhand in maat 9, 10 en 15 naar de zwarte toets F♯2 gaat."
+      ]
+    },
+    "l3-p32-rests-theory": {
+      "title": "Les over rusten",
+      "subtitle": "Hele rust (een hele maat), halve rust (2 tellen) en kwartrust (1 tel)",
+      "summary": "Leer hele, halve en kwartrusten herkennen en houd tijdens het spelen met beide handen de stilte precies de aangegeven duur aan.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "De basisrusten"
+        },
+        {
+          "kind": "paragraph",
+          "text": "De hele rust die je in dit stuk ziet, heeft een duur van 4 tellen (of een hele maat in de maatsoorten 3/4 en 2/4). De halve rust duurt even lang als een halve noot (2 tellen) en de kwartrust even lang als een kwartnoot (1 tel)."
+        },
+        {
+          "kind": "diagram",
+          "diagramId": "rests-values",
+          "caption": "Overzicht van de vorm en duur van veelvoorkomende rusten.",
+          "rows": [
+            {
+              "name": "Hele rust",
+              "desc": "Hangt direct onder de vierde lijn",
+              "beats": "4 tellen of een hele maat"
+            },
+            {
+              "name": "Halve rust",
+              "desc": "Ligt direct boven de derde lijn",
+              "beats": "2 tellen"
+            },
+            {
+              "name": "Kwartrust",
+              "desc": "Haal je hand 1 tel van de toetsen",
+              "beats": "1 tel"
+            }
+          ]
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Hele rust: hangt onder de vierde lijn — rust een hele maat (4 tellen in 4/4, 3 tellen in 3/4, 2 tellen in 2/4).",
+            "Halve rust: ligt op de derde lijn — rust 2 tellen.",
+            "Kwartrust: een klein bliksemsymbool midden in de notenbalk — rust 1 tel."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "note",
+          "title": "Gouden regel bij een rust",
+          "text": "Haal tijdens de hele duur van de rust je hand op en raak de toetsen niet aan met je vingers. Tel bij meerdere opeenvolgende rusten gelijkmatig door, zodat je niet uit de maat raakt."
+        }
+      ]
+    },
+    "l3-p32-ex-01": {
+      "title": "Rustenoefening — nr. 1 (hele rust in 4/4)",
+      "subtitle": "Vierkwartsmaat — rust van 4 tellen",
+      "summary": "De handen spelen om de beurt 1 maat en rusten vervolgens een hele maat (hele rust, 4 tellen).",
+      "practiceTips": [
+        "Wanneer een hand rust, til je je vingers helemaal van de toetsen en tel je gelijkmatig 1–2–3–4.",
+        "Let op: in de laatste maat (maat 8) spelen beide handen tegelijk."
+      ]
+    },
+    "l3-p32-ex-02": {
+      "title": "Rustenoefening — nr. 2 (hele maat rust in 3/4, D.C. al FIN)",
+      "subtitle": "Driekwartsmaat — hele rust voor een volledige maat",
+      "summary": "Oefening van 16 maten in 3/4 met de aanwijzing D.C. al FIN: de hele rust staat voor alle 3 tellen van de maat.",
+      "practiceTips": [
+        "Tel in elke maat met een hele rust gelijkmatig 1–2–3.",
+        "Speel tot en met maat 16 (D.C.), ga dan terug naar het begin van het stuk en eindig bij FIN (maat 8)."
+      ]
+    },
+    "l3-p32-ex-03": {
+      "title": "Rustenoefening — nr. 3 (hele maat rust in 2/4)",
+      "subtitle": "Tweekwartsmaat — rust van 2 tellen",
+      "summary": "Oefen vlotte wisselingen tussen rechter- en linkerhand in 2/4, met een hele rust voor de volledige maat (2 tellen).",
+      "practiceTips": [
+        "Tel gelijkmatig 1–2 en houd de maatstroom gaande wanneer je van de ene hand naar de andere wisselt."
+      ]
+    },
+    "l3-p32-ex-04": {
+      "title": "Rustenoefening — nr. 4 (halve rust)",
+      "subtitle": "Een halve rust duurt even lang als een halve noot (2 tellen).",
+      "summary": "In elke maat van 4/4 speelt de linkerhand de eerste 2 tellen en rust dan 2 tellen; direct daarna speelt de rechterhand op tel 3–4.",
+      "practiceTips": [
+        "Let erop dat je je linkerhand op tel 3 optilt, precies wanneer de rechterhand begint te spelen."
+      ]
+    },
+    "l3-p32-ex-05": {
+      "title": "Rustenoefening — nr. 5 (kwartrust, G majeur)",
+      "subtitle": "Een kwartrust duurt even lang als een kwartnoot (1 tel).",
+      "summary": "Toonsoort G majeur (F♯ in de voortekening): de linkerhand speelt de eerste noot op tel 1 en rust daarna 3 tellen; de rechterhand rust op tel 1 en valt in op tel 2–3–4.",
+      "practiceTips": [
+        "Tel hardop 1–2–3–4: de linkerhand speelt precies op tel 1 en tilt haar hand meteen op tel 2 op, wanneer de rechterhand inzet.",
+        "Let op F♯3 (vinger 2 van de linkerhand) in maat 2 en maat 6."
+      ]
+    },
+    "l3-p33-demande-reponse": {
+      "title": "Vraag en antwoord (Demande & Réponse)",
+      "subtitle": "Vingers accentueren — vraag en antwoord per paar van 2 maten",
+      "summary": "Stuk van 16 maten in C-positie: de rechterhand stelt een vraag (2 maten); de linkerhand antwoordt met precies dezelfde melodische lijn, terwijl de rechterhand 2 volledige maten rust.",
+      "practiceTips": [
+        "Tel steeds gelijkmatig 1–2–3–4 en til de rustende hand helemaal van de toetsen.",
+        "Speel de slotmaat (maat 16) met beide handen tegelijk en een volle klank."
+      ]
+    },
+    "l3-p33-marionnettes": {
+      "title": "Ainsi font les marionnettes (Zo doen de marionetten het)",
+      "subtitle": "Rustig en langzaam — inzetmaat van 2 tellen (3–4)",
+      "summary": "Bekend Frans kinderliedje met een inzetmaat van 2 tellen (tel 3–4), waarin hele, halve en kwart rusten soepel in beide handen worden toegepast.",
+      "practiceTips": [
+        "De eerste maat is de opmaat: tel in gedachten 1–2 en begin daarna op tel 3–4 met de twee noten E5.",
+        "Houd je vingers gebogen en til je hand op waar een rust staat."
+      ]
+    },
+    "l4-p34-eighths-theory": {
+      "title": "Les over achtste noten",
+      "subtitle": "Twee achtste noten duren samen even lang als één kwartnoot",
+      "summary": "Maak kennis met achtste noten en drie gangbare manieren om te tellen in 2/4 en 3/4, zodat je een gelijk tempo houdt wanneer je beide handen samenvoegt.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "De duur van de achtste noot"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Niveau 4 is volledig gewijd aan het leren van achtste noten. Twee achtste noten duren samen even lang als één kwartnoot (1/2 tel in 2/4, 3/4 en 4/4). Wanneer twee of meer achtste noten achter elkaar staan, worden de vlaggetjes meestal met een horizontale balk verbonden (waardestreep)."
+        },
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Drie manieren om te tellen"
+        },
+        {
+          "kind": "list",
+          "ordered": true,
+          "items": [
+            "Tellen in achtste noten (klap op elke achtste noot): tel in 2/4 1 – 2 – 3 – 4; tel in 3/4 1 – 2 – 3 – 4 – 5 – 6.",
+            "Tellen in kwartnoten (klap op elke kwartnoot): tel in 2/4 1 – 2; tel in 3/4 1 – 2 – 3 (houd elke kwartnoot gelijkmatig aan over 2 achtste noten).",
+            "Afwisselend tellen met het woord ‘en’: tel in 2/4 ‘1 en 2’; tel in 3/4 ‘1 en 2 en 3 en’."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Eerst zingen, daarna pas spelen",
+          "text": "Klap voordat je je handen op de toetsen zet en spreek de nootnamen uit in het ritme van elke maat, zodat je de gelijkmatige onderverdeling van elke kwartnoot in twee achtste noten voelt."
+        }
+      ]
+    },
+    "l4-p34-ex-01": {
+      "title": "Achtstenoefening — nr. 1",
+      "subtitle": "Tweekwartsmaat — kennismaking met paren achtste noten",
+      "summary": "Zing eerst de noten en speel ze daarna pas. Tel in elke maat van 2/4 in C-positie (C–G) gelijkmatig ‘1 en 2’.",
+      "practiceTips": [
+        "Let op de sprong C5–D5–E5–G5 in maat 5.",
+        "Houd je pols soepel en speel de achtste noten gelijkmatig."
+      ]
+    },
+    "l4-p34-ex-02": {
+      "title": "Achtstenoefening — nr. 2",
+      "subtitle": "Tweekwartsmaat — paar achtste noten verplaatst naar tel 2",
+      "summary": "Oefen in beide handen de gelijkmatige overgang van een kwartnoot op tel 1 naar een paar achtste noten op tel 2.",
+      "practiceTips": [
+        "Tel ‘1 – 2 en’ in de maten 1, 3, 5 en 7.",
+        "Maat 8 verbindt 4 achtste noten E–D–E–D, gevolgd door de slot-halve noot."
+      ]
+    },
+    "l4-p34-ex-03": {
+      "title": "Achtstenoefening — nr. 3",
+      "subtitle": "Driekwartsmaat — achtste noten gecombineerd met een halve noot",
+      "summary": "Houd de halve noot na de twee achtste noten in 3/4 de volle 2 tellen aan.",
+      "practiceTips": [
+        "Tel ‘1 en – 2 – 3’ om de halve noot niet te vroeg los te laten."
+      ]
+    },
+    "l4-p34-ex-04": {
+      "title": "Oefening met achtste noten — Nr. 4",
+      "subtitle": "Maatsoort 3/4 — reeks van 6 opeenvolgende achtste noten",
+      "summary": "Oefen een gelijkmatige vingerzetting bij reeksen van 4 en 6 opeenvolgende achtste noten in 3/4-maat.",
+      "practiceTips": [
+        "Maat 5 heeft een onderbroken boog — oefen dit afzonderlijk, langzaam en herhaal het vaak.",
+        "Let op het verschil tussen maat 5 (eindigt op E–D) en maat 6 (eindigt op F–D)."
+      ]
+    },
+    "l4-p34-ex-05": {
+      "title": "Oefening voor beide handen — Nr. 5",
+      "subtitle": "Maatsoort 3/4 — gebroken akkoordbegeleiding in de linkerhand",
+      "summary": "Combineer de melodie met achtste noten in de rechterhand met drie gelijkmatige kwartnoten als begeleiding in de linkerhand.",
+      "practiceTips": [
+        "Let op de overgang van C3–E3–G3 naar B2–F3–G3 in maten 5–8 in de linkerhand."
+      ]
+    },
+    "l4-p35-menuet-rose": {
+      "title": "Menuet rose (Roze menuet)",
+      "subtitle": "Matig tempo — menuet in 3/4-maat",
+      "summary": "De linkerhand begeleidt zachtjes gedurende de eerste 2 maten, voordat de sierlijke menuetmelodie in de rechterhand inzet.",
+      "practiceTips": [
+        "Tel duidelijk ‘1 – 2 – 3’ in de 2 inleidende maten.",
+        "Let op: de linkerhand eindigt in maat 13 op Mi (E3, vinger 3)."
+      ]
+    },
+    "l4-p35-cest-gentil": {
+      "title": "C'est gentil ! (Wat aardig!)",
+      "subtitle": "Vrolijk — 3/4-maat, D.C. al FIN",
+      "summary": "Vrolijk stuk in 2 delen, met een tijdelijk F#-kruis in het middendeel; keer terug naar het begin (D.C.) en eindig bij FIN.",
+      "practiceTips": [
+        "Houd de vingers mooi gebogen; laat de vingerkootjes niet doorzakken.",
+        "Let in het middendeel (maten 9–16) op de Fis-noten (F#5) in de rechterhand."
+      ]
+    },
+    "l4-p36-tie-theory": {
+      "title": "Overbinding en lange aangehouden noten",
+      "subtitle": "De overbinding (tie) en de techniek van het aanhouden van noten (tenue) begrijpen",
+      "summary": "Maak onderscheid tussen de overbinding die twee noten van dezelfde toonhoogte verbindt en het doel van oefeningen met lange aangehouden noten: elke vinger onafhankelijk en soepel maken.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Overbinding (tie)"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Een overbinding is een boog die opeenvolgende noten met dezelfde naam en toonhoogte verbindt. Speel bij dit teken alleen de eerste noot en houd de toets ingedrukt zonder de verbonden noten opnieuw aan te slaan."
+        },
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Lang aangehouden noot (tenue)"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Oefeningen met lang aangehouden noten (tenue), of met vastgehouden toetsen, zijn bedoeld om de vingers onafhankelijk van elkaar te trainen en ze soepeler, losser en sterker te maken."
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Handhouding bij het vasthouden van een toets",
+          "text": "Houd bij het vasthouden van een toets je vingers gebogen en je pols natuurlijk ontspannen."
+        }
+      ]
+    },
+    "l4-p36-ex-01": {
+      "title": "Ritmeoefening — Nr. 1",
+      "subtitle": "Maatsoort C — G-positie (G–D)",
+      "summary": "Oefen ritmes met kwartnoten en paren achtste noten in de G-positie.",
+      "practiceTips": [
+        "Rechterhand op G4–D5 (1–5), linkerhand op G2–D3 (5–1)."
+      ]
+    },
+    "l4-p36-ex-02": {
+      "title": "Ritmeoefening — Nr. 2",
+      "subtitle": "Maatsoort C — Begin met de pink (G–D)",
+      "summary": "Train de dalende melodiebeweging vanaf D5 (vinger 5) en de terugkeer omhoog in de G-positie.",
+      "practiceTips": [
+        "Let op een gelijkmatige aanslag met vinger 5 en vinger 4."
+      ]
+    },
+    "l4-p36-ex-03": {
+      "title": "Ritmeoefening — Nr. 3",
+      "subtitle": "Maatsoort C — Groep van 4 achtste noten en sprong van een terts",
+      "summary": "Combineer een reeks van 4 opeenvolgende achtste noten in stapbeweging met twee kwartnoten die een terts overslaan.",
+      "practiceTips": [
+        "Houd de puls van tel 1 en tel 2 gelijkmatig aan voordat je de kwartnoten op tel 3–4 speelt."
+      ]
+    },
+    "l4-p36-ex-04": {
+      "title": "Oefening voor beide handen — Nr. 4",
+      "subtitle": "Maatsoort C — Tel 1 – 2 – 3 – 4",
+      "summary": "Oefen de vloeiende frase in de rechterhand boven een langzame Alberti-basbegeleiding in de linkerhand.",
+      "practiceTips": [
+        "Let erop dat elke fraseboog in de rechterhand legato wordt gespeeld."
+      ]
+    },
+    "l4-p36-ex-05": {
+      "title": "Les overbinding — Nr. 5 (G majeur)",
+      "subtitle": "Maatsoort 3/4 — overbinding oefenen in de linkerhand",
+      "summary": "Eerste oefening met een overbinding (tie) over de maatstreep in G majeur (1 kruis: F#).",
+      "practiceTips": [
+        "In maten 1→2, 3→4 en 5→6 slaat de linkerhand alleen de eerste noot aan en houdt deze aan tot en met tel 1 van de volgende maat.",
+        "Let op de Fis (F#3) in de toonsoort G majeur."
+      ]
+    },
+    "l4-p36-ex-06": {
+      "title": "Lang aangehouden noot — Nr. 6",
+      "subtitle": "Houd de G-noot (vinger 5 van de rechterhand / vinger 1 van de linkerhand) het hele stuk aan.",
+      "summary": "Deze meerstemmige oefening traint de onafhankelijkheid van de vingers: houd de hele G-noot voortdurend aan met overbindingen terwijl de andere vingers bewegen.",
+      "practiceTips": [
+        "Houd G4 in de rechterhand (vinger 5) en G3 in de linkerhand (vinger 1) gedurende alle 11 maten aan, zonder opnieuw aan te slaan.",
+        "Houd je handen rond, je polsen soepel en span je schouders niet aan."
+      ]
+    },
+    "l4-p37-cadets-gascogne": {
+      "title": "Les cadets de Gascogne (De cadetten van Gascogne)",
+      "subtitle": "Vrolijk en ritmisch — mars in maatsoort C",
+      "summary": "Een levendig marsachtig stuk met energieke vraag-en-antwoordfiguren van achtste noten in de linkerhand (maten 4 en 12).",
+      "practiceTips": [
+        "Maten 10–12 hebben een onderbroken boog — oefen deze vingerwissel afzonderlijk en langzaam.",
+        "Let op de reeks van 4 achtste noten in de linkerhand in maat 4 (C–G–E–D) en maat 12 (G–F–E–D)."
+      ]
+    },
+    "l4-p37-hiver-adieu": {
+      "title": "Hiver, adieu! (Vaarwel, winter!)",
+      "subtitle": "Sierlijk en legato — maatsoort 3/4, rall.",
+      "summary": "Klassiek volksliedje (Winter, ade!) in C majeur: oefen zacht legato en vertraag tegen het einde geleidelijk en soepel (rall.). (De oorspronkelijke, correcte C-majeurtoonhoogte van Ernest Van de Veldes werk is hersteld, omdat de notenbalkregel op pagina 37 van de Vietnamese pdf-druk verkeerd was vertaald.)",
+      "practiceTips": [
+        "rall. (rallentando): speel vanaf maat 13 geleidelijk langzamer; verlaag het tempo stap voor stap.",
+        "Probeer zo min mogelijk naar je handen te kijken. Hoe minder je kijkt, hoe beter."
+      ]
+    },
+    "l4-p38-ex-01": {
+      "title": "Oefening Gepunte noot — nr. 1",
+      "subtitle": "Maatsoort 3/4 — gepunteerde kwartnoot + achtste noot",
+      "summary": "Benadruk de gepunteerde noot en houd het ritme nauwkeurig aan: een gepunteerde kwartnoot duurt anderhalve tel (tel 1 – 2-en – 3).",
+      "practiceTips": [
+        "De gepunteerde kwartnoot duurt tel 1 en de eerste helft van tel 2; de achtste noot valt precies op ‘en’ van tel 2."
+      ]
+    },
+    "l4-p38-ex-02": {
+      "title": "Oefening Gepunte noot — nr. 2",
+      "subtitle": "Maatsoort 3/4 — gepunteerde kwartnoot gevolgd door 3 achtste noten",
+      "summary": "Oefen de vloeiende overgang van een gepunteerde kwartnoot naar drie opeenvolgende achtste noten in 3/4-maat.",
+      "practiceTips": [
+        "Herhaal de eerste 4 maten voordat je eindigt met de gepunteerde halve noot C5 in maat 5."
+      ]
+    },
+    "l4-p38-ex-03": {
+      "title": "Oefening met gepunteerde noten — Nr. 3",
+      "subtitle": "Maatsoort C — groep van 4 achtste noten + gepunteerde kwartnoot",
+      "summary": "Maak een soepele overgang van 4 achtste noten op tel 1–2 naar het ritme gepunteerde kwartnoot – achtste noot op tel 3–4.",
+      "practiceTips": [
+        "Tel ‘1 en 2 en 3 – 4 en’ in de oneven maten."
+      ]
+    },
+    "l4-p38-ex-04": {
+      "title": "Melodieles — Nr. 4",
+      "subtitle": "Maatsoort 3/4 — gepunteerde kwartnoot combineren met gelijkmatige linkerhand",
+      "summary": "De linkerhand speelt precies 3 kwartnoten, zodat de rechterhand de achtste noot na tel 2 gemakkelijk kan plaatsen.",
+      "practiceTips": [
+        "Hoor de achtste noten van de rechterhand duidelijk klinken precies midden tussen tel 2 en tel 3 van de linkerhand."
+      ]
+    },
+    "l4-p38-ex-05": {
+      "title": "Melodieles — Nr. 5",
+      "subtitle": "Maatsoort C — Gepunteerde kwartnoten en reeksen van 8 achtste noten",
+      "summary": "Oefen het vrolijke springende ritme tussen gepunteerde kwartnoten en vloeiende loopjes van 8 achtste noten.",
+      "practiceTips": [
+        "Let op maat 8–9: een duidelijke kwint C5–G5 op tel 1."
+      ]
+    },
+    "l4-p38-ex-06": {
+      "title": "Melodieles — Nr. 6 (G-majeur)",
+      "subtitle": "Maatsoort 3/4 — Lyrische melodie in G-majeur",
+      "summary": "Combineer het ritme van gepunteerde kwartnoten in de rechterhand met een kwartrust en een paar achtste noten in de linkerhand, in G-majeur.",
+      "practiceTips": [
+        "Let op de Fis (F#3) in maat 4 van de linkerhand en speel elke frase binnen de boog legato."
+      ]
+    },
+    "l4-p38-ex-07": {
+      "title": "Lange aangehouden noten — Nr. 7",
+      "subtitle": "Houd de C-noot van begin tot eind aan",
+      "summary": "Houd in de rechterhand C4 aan met de duim (1) en in de linkerhand C3 met de pink (5) gedurende alle 9 maten, terwijl de overige vingers bewegen.",
+      "practiceTips": [
+        "Houd de C-noot onafgebroken aan zonder opnieuw aan te slaan; beweeg de vingers soepel en beslist."
+      ]
+    },
+    "l4-p39-la-tour-prends-garde": {
+      "title": "La tour prends garde! (Verdediging in de toren)",
+      "subtitle": "Zeer krachtig en vastberaden — maatsoort 3/4 (opmaat van 1 tel)",
+      "summary": "Een heroïsch Frans volkslied met een opmaat van 1 tel (E5) en een vastberaden ritme van gepunteerde kwartnoot–achtste noot.",
+      "practiceTips": [
+        "De eerste maat is de opmaat (tel 3), dus begin meteen op tel 'drie', voordat de linkerhand tel 1 speelt.",
+        "Let op de overbinding van C5 over maat 8→9 en 16→17."
+      ]
+    },
+    "l4-p39-chant-du-soir": {
+      "title": "Chant du soir (Avondlied)",
+      "subtitle": "Langzaam en zeer gevoelig — G-majeur, maatsoort C",
+      "summary": "Een zachte, expressieve afsluiting van het hoofdstuk in G-majeur, met veel lange frasen onder een boog en een paar achtste noten in de linkerhand in maat 4.",
+      "practiceTips": [
+        "Krul de duim niet op wanneer je met de pink een toets aanslaat.",
+        "Maat 4–5 heeft een gestippelde boog — oefen de overgang met vingerwissel afzonderlijk in beide handen."
+      ]
+    },
+    "l4-p40-flat-theory": {
+      "title": "Les over het molteken (Si♭)",
+      "subtitle": "Kennismaking met het molteken en de toonsoort van F-majeur",
+      "summary": "Het molteken (♭) verlaagt de toonhoogte van een noot met een halve toon; wanneer Bes (B♭) aan het begin van de notenbalk staat, speel je alle B-noten in het stuk als Bes op de zwarte toets.",
+      "theoryBlocks": [
+        {
+          "kind": "diagram",
+          "diagramId": "accidentals",
+          "caption": "Het molteken (♭) verlaagt een noot met een halve toon.",
+          "rows": [
+            {
+              "name": "Kruis",
+              "desc": "Verhoogt de toonhoogte van een noot met een halve toon."
+            },
+            {
+              "name": "Mol",
+              "desc": "Verlaagt de toonhoogte van een noot met een halve toon."
+            },
+            {
+              "name": "Herstellingsteken",
+              "desc": "Brengt de noot terug naar zijn oorspronkelijke, natuurlijke toonhoogte."
+            }
+          ]
+        },
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "De werking van het molteken (♭)"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Het molteken (♭) verlaagt een noot met een halve toon (speel de toets direct links op de piano). In deze les maken we kennis met Bes (B♭) — de zwarte toets links van de witte B-toets."
+        },
+        {
+          "kind": "callout",
+          "tone": "note",
+          "title": "Toonsoort F-majeur (1 mol: Bes)",
+          "text": "Wanneer het molteken (Bes) aan het begin van de notenbalk staat (de toonsoort F-majeur), moeten alle B-noten in alle octaven van het stuk een halve toon lager worden gespeeld, als Bes."
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Plaats je handen in de positie van F-majeur: F – G – A – B♭ – C.",
+            "Rechterhand: 1=F, 2=G, 3=A, 4=B♭ (zwarte toets), 5=C.",
+            "Linkerhand: 5=F, 4=G, 3=A, 2=B♭ (zwarte toets), 1=C.",
+            "Wanneer je het teken (♭) tussen haakjes midden in het stuk ziet, is dat een herinnering zodat je niet vergeet Bes te spelen."
+          ]
+        }
+      ]
+    },
+    "l4-p40-ex-01": {
+      "title": "Vingertechniek en ritme — Oefening 1",
+      "subtitle": "Gelijkmatige achtste noten in C-positie (C–G)",
+      "summary": "Oefen groepen van 8 achtsten met afwisselende tertssprongen en vloeiende, stapgewijze loopjes omhoog en omlaag in de C-maat.",
+      "practiceTips": [
+        "Houd de polsen ontspannen en speel de achtsten gelijkmatig, zonder te haasten.",
+        "Oefen eerst afzonderlijk met de rechterhand en daarna met de linkerhand, 2 octaven lager."
+      ]
+    },
+    "l4-p40-ex-02": {
+      "title": "Vingertechniek en ritme — Oefening 2",
+      "subtitle": "Begin op vinger 5 (G) en ga omlaag",
+      "summary": "Oefen de beweeglijkheid van vingers 5–4–3 omlaag en eindig op de halve noot D5.",
+      "practiceTips": [
+        "Let erop dat je de pink (rechterhand) en duim (linkerhand) rond houdt wanneer je de G-toets aanslaat."
+      ]
+    },
+    "l4-p40-ex-03": {
+      "title": "Vingertechniek en ritme — Oefening 3",
+      "subtitle": "Herhaalde kwinten op G en C",
+      "summary": "Oefen de handspreiding tussen vingers 1 en 5, afgewisseld met middenhandposities.",
+      "practiceTips": [
+        "Span je pols niet aan wanneer je de G-noot herhaalt (vinger 5 rechterhand / vinger 1 linkerhand)."
+      ]
+    },
+    "l4-p40-ex-04": {
+      "title": "Vingers op de juiste plaats",
+      "subtitle": "Rechterhand speelt vloeiende achtste noten, linkerhand houdt een halve noot aan",
+      "summary": "Oefening in volumebalans: speel de rechterhand zacht en volg elke boog; de linkerhand vormt met halve noten een stevige basis.",
+      "practiceTips": [
+        "Houd de linkerhand zacht en rond van klank; verbind elke maat volgens de boog in de rechterhand."
+      ]
+    },
+    "l4-p40-ex-05": {
+      "title": "Oefening in F-majeur (Bes) — Oefening 5",
+      "subtitle": "Kennismaking met vinger 4 van de rechterhand / vinger 2 van de linkerhand op de zwarte B♭-toets",
+      "summary": "Speel stapgewijze loopjes omhoog en omlaag en arpeggio's van F-majeur met de toonsoort van 1 mol (Bes).",
+      "practiceTips": [
+        "Schuif de hand iets verder naar binnen zodat vinger 4 (rechterhand) en vinger 2 (linkerhand) de zwarte Bes-toets op natuurlijke wijze raken.",
+        "Let op maat 4: de E-noot (E4 / E2) ligt een halve toon lager dan F."
+      ]
+    },
+    "l4-p40-ex-06": {
+      "title": "Oefening in F-majeur (Bes) — Oefening 6",
+      "subtitle": "Begin op C met Bes telkens opnieuw.",
+      "summary": "Versterk het gevoel voor de zwarte B♭-toets onder vinger 4 (rechterhand) en vinger 2 (linkerhand), gecombineerd met tertsen in het F-akkoord.",
+      "practiceTips": [
+        "Luister goed naar de warme klankkleur van F-majeur en onthoud dat je elke B als Bes moet spelen."
+      ]
+    },
+    "l4-p40-ex-07": {
+      "title": "Les in F-majeur (Bes) — Oefening 7",
+      "subtitle": "Onafhankelijke handen met Bes in beide notenbalken",
+      "summary": "Volledig tweehandsstuk in F-majeur (Bes); de linkerhand speelt begeleidende kwartnoten op de vastgehouden C4 in vaste positie.",
+      "practiceTips": [
+        "Houd de linkerduim licht op de middelste C-toets (C4).",
+        "Let op de herinneringstekens (♭) in de rechterhand in maat 1 en in de linkerhand in maat 3."
+      ]
+    },
+    "l4-p40-ex-08": {
+      "title": "Lange aangehouden noten (houd 2 noten aan: C & G)",
+      "subtitle": "Elke hand houdt 2 lange noten aan (C & G); de 3 middelste vingers bewegen onafhankelijk.",
+      "summary": "Gevorderde oefening in vingeronafhankelijkheid: houd de C- en G-toetsen aan met vingers 1 en 5 terwijl vingers 2–3–4 elke maat herhaaldelijk spelen.",
+      "practiceTips": [
+        "Speel elke maat meerdere keren; houd de polsen ontspannen en druk de toetsen niet hard in.",
+        "Zorg dat de C- en G-noten onafgebroken blijven klinken terwijl de middelste vingers licht worden opgetild."
+      ]
+    },
+    "l4-p41-jai-du-bon-tabac": {
+      "title": "J'ai du bon tabac (Ik heb goede tabak)",
+      "subtitle": "Beslist en vastberaden — Vrolijk Frans volksliedje",
+      "summary": "Stuk in C-maat met 2 achtsten als opmaat, een duidelijke dialoog tussen rechter- en linkerhand en een krachtige, snellere afsluiting.",
+      "practiceTips": [
+        "Houd het ritme duidelijk en scherp in de eerste groepjes achtsten van elke frase.",
+        "Let op het slot vanaf maat 13, aangeduid met ‘Zeer krachtig en snel’."
+      ]
+    },
+    "l4-p41-dodo-lenfant-do": {
+      "title": "Dodo, l'enfant do! (Slaap, kindje, slaap)",
+      "subtitle": "Rustig en zeer gebonden — F majeur (Bes)",
+      "summary": "Een zacht slaapliedje in F majeur met een hoge melodie (F5–C6) en lange, vloeiende fraseringsbogen.",
+      "practiceTips": [
+        "Lees de nootnamen en zing ze eerst om vertrouwd te raken met de hoge hulplijnen (A5, B♭5, C6).",
+        "In maat 9–10 staat ‘Veel zachter’; laat het volume geleidelijk afnemen als een slaapliedje."
+      ]
+    },
+    "l4-p42-compound-theory": {
+      "title": "Maatsoorten 3/8 en 6/8",
+      "subtitle": "Tel de tellen in achtsten in maatsoorten waarin de achtste als teleenheid geldt",
+      "summary": "In 3/8 heeft elke maat 3 achtsten; in 6/8 heeft elke maat 6 achtsten. Elke achtste komt overeen met 1 tel.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Opbouw van de maatsoorten 3/8 en 6/8"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Wanneer het onderste getal van de maatsoort 8 is, is de basiseenheid de achtste noot (♪). In de eerste oefenfase beschouwen we elke achtste als 1 tel."
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "3/8: elke maat heeft 3 achtsten — tel 1 – 2 – 3.",
+            "6/8: elke maat heeft 6 achtsten — tel 1 – 2 – 3 – 4 – 5 – 6.",
+            "Kwartnoot (♩) = 2 tellen (2 achtsten).",
+            "Gepunteerde kwartnoot (♩.) = 3 tellen (3 achtsten — precies 1 maat 3/8).",
+            "Gepunteerde halve noot (𝅗𝅥.) = 6 tellen (6 achtsten — precies 1 maat 6/8)."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Zo oefen je een gelijkmatige maat",
+          "text": "Tel luid en gelijkmatig ‘1 – 2 – 3’ of ‘1 – 2 – 3 – 4 – 5 – 6’ voordat je het tempo verhoogt, vooral bij gepunteerde kwartnoten en halve noten."
+        }
+      ]
+    },
+    "l4-p42-ex-01": {
+      "title": "Ritmeoefening in 3/8 — Oefening 1",
+      "subtitle": "Tel gelijkmatig 1–2–3 voor elke maat in 3/8.",
+      "summary": "Oefen groepjes van 3 achtsten, het patroon kwartnoot + achtste en de gepunteerde kwartnoot in 3/8.",
+      "practiceTips": [
+        "Tel luid '1 – 2 – 3' voor elke maat; houd de gepunteerde kwartnoot alle 3 tellen aan."
+      ]
+    },
+    "l4-p42-ex-02": {
+      "title": "Ritmeoefening in 6/8 — Oefening 2",
+      "subtitle": "Tel gelijkmatig 1–2–3–4–5–6 in de Do-positie.",
+      "summary": "Combineer groepjes van 6 achtsten, het patroon kwartnoot + achtste en de gepunteerde halve noot in 6/8.",
+      "practiceTips": [
+        "Houd de gepunteerde halve noot in maat 4 en maat 8 alle 6 tellen aan."
+      ]
+    },
+    "l4-p42-ex-03": {
+      "title": "Ritmeoefening in 6/8 — Oefening 3",
+      "subtitle": "6/8 in de Sol-positie (G–D)",
+      "summary": "Oefen het verplaatsen van de hand naar de Sol-positie (G–D), zonder voortekening, in 6/8.",
+      "practiceTips": [
+        "Let erop dat je hand ontspannen blijft bij de overgang naar het patroon van 3 achtsten + gepunteerde kwartnoot in maat 5–6."
+      ]
+    },
+    "l4-p42-ex-04": {
+      "title": "Les in 3/8 — Oefening 4",
+      "subtitle": "Beide handen in 3/8 met een gebroken Do-majeurakkoord als begeleiding.",
+      "summary": "De rechterhand speelt een melodie met fraseringsbogen; de linkerhand begeleidt gelijkmatig met een gebroken akkoord van 3 achtsten (Do–Mi–Sol).",
+      "practiceTips": [
+        "Maak een lichte onderbreking vóór maat 5 en speel daarna gebonden tot het einde van het stuk."
+      ]
+    },
+    "l4-p42-ex-05": {
+      "title": "Les in 6/8 — Oefening 5 (Sol majeur)",
+      "subtitle": "Beide handen in 6/8 in Sol majeur (Fis).",
+      "summary": "De linkerhand begeleidt met een arpeggio van 6 achtsten in Sol majeur; de rechterhand speelt elke maat soepel gebonden.",
+      "practiceTips": [
+        "Let op de voortekening met 1 kruis (Fis), vooral in de linkerhand in maat 2 en 6.",
+        "Tel gelijkmatig 1–2–3–4–5–6 en speel elke boog per maat netjes gebonden."
+      ]
+    },
+    "l4-p42-ex-06": {
+      "title": "Lang aangehouden noten (houd 2 noten Do en Ré vast)",
+      "subtitle": "Elke hand houdt 2 aangrenzende noten C en D vast; oefen met de zwakkere vingers 3–4–5.",
+      "summary": "Houd de aangrenzende toetsen Do en Ré stevig ingedrukt terwijl vingers 3–4–5 (rechterhand) of 1–2–3 (linkerhand) onafhankelijk bewegen.",
+      "practiceTips": [
+        "Ontspan de handrug en schouders; gebruik alleen het natuurlijke gewicht om C en D vast te houden.",
+        "Oefen elke maat langzaam meerdere keren voordat je naar de volgende maat gaat."
+      ]
+    },
+    "l4-p43-aubade-printaniere": {
+      "title": "Aubade printanière (Lente-ochtendlied)",
+      "subtitle": "Sierlijk — 6/8 in Do majeur",
+      "summary": "Een licht en levendig ochtendstuk in 6/8, met een golvende arpeggiobegeleiding in de linkerhand.",
+      "practiceTips": [
+        "Tel gelijkmatig 1–2–3–4–5–6 in de eerste maat om het juiste deinende gevoel van 6/8 te behouden.",
+        "Let op het gedeelte met stippellijn in maat 7, waar beide handen in tegengestelde richting bewegen."
+      ]
+    },
+    "l4-p43-chanson-bretonne": {
+      "title": "Chanson Bretonne (Bretons lied)",
+      "subtitle": "Ontspannen — 3/8 in Sol majeur (Fis)",
+      "summary": "Een krachtige volksmelodie uit Bretagne, met in het midden van het stuk een opvallend accent op de gelijktijdig gespeelde kwartnoten (>) in beide handen.",
+      "practiceTips": [
+        "Accentueer de toetsen met het accentteken (>) krachtig en houd de 3/8-maat stevig aan.",
+        "Let op de voortekening van Sol majeur (Fis in maat 7 in de linkerhand)."
+      ]
+    },
+    "l4-p44-thumb-theory": {
+      "title": "Duimonderzetting",
+      "subtitle": "Techniek om vinger 2 over de duim (1) te laten gaan terwijl de pols stabiel blijft.",
+      "summary": "Houd bij het overzetten van vingers over de duim de arm en pols stil om vloeiend naar de volgende noot te bewegen; dit bereidt voor op het spelen van toonladders.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Techniek om vingers over de duim te laten gaan"
+        },
+        {
+          "kind": "paragraph",
+          "text": "In de oefeningen op pagina 44–45 gaat vinger 2 licht over de duim (1) naar de naastgelegen toets (bijvoorbeeld rechterhand: G4(1)–Fis4(2)–G4(1), of C5(1)–B4(2)–C5(1)). Dit is een directe voorbereiding op toonladders spelen."
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Belangrijke opmerking uit het boek",
+          "text": "Bij het overzetten van vingers over de duim moeten arm en pols stil blijven. Draai alleen het gewricht van vinger 2 licht over vinger 1; zwaai je elleboog niet naar buiten."
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Oefening 1 en Oefening 2: herhaal elk patroon 4 keer om vertrouwd te raken met het gevoel van vinger 2 over vinger 1 brengen.",
+            "Oefening 3 (Sol majeur): combineer het overzetten van vingers met het toevallige kruis (Ais4 in maat 5 en 7).",
+            "Oefening 4 (Do majeur): oefen de afzonderlijke gedeelten met stippelboog 4 keer (maat 7–8 en 15–16)."
+          ]
+        }
+      ]
+    },
+    "l4-p44-ex-01": {
+      "title": "Vinger over de duim brengen — Oefening 1",
+      "subtitle": "Herhaal 4 keer — breng vinger 2 over vinger 1 op de zwarte toets Fis",
+      "summary": "Kort patroon, 4 keer herhalen om in beide handen tegelijk de beweging van vinger 2 over duim 1 te oefenen.",
+      "practiceTips": [
+        "Houd arm en pols stil; laat alleen vinger 2 soepel over duim 1 gaan naar de zwarte toets F♯."
+      ]
+    },
+    "l4-p44-ex-02": {
+      "title": "Duimdoorgang — Oefening 2",
+      "subtitle": "4 keer herhalen — Duimdoorgang met vinger 2 over duim 1 op witte toetsen",
+      "summary": "Het herhaalde patroon op witte toetsen oefent de soepelheid en nauwkeurigheid van vinger 2 wanneer die over de duim gaat.",
+      "practiceTips": [
+        "Houd de maat 4/4 gelijkmatig aan en span je pols niet aan tijdens de 4 herhalingen."
+      ]
+    },
+    "l4-p44-ex-03": {
+      "title": "Duimdoorgang — Oefening 3 (G majeur)",
+      "subtitle": "Duimdoorgang toepassen — met F♯ en de afwijkende A♯",
+      "summary": "Oefening in G majeur, om de duimdoorgang met vinger 2 over duim 1 te trainen en de afwijkende chromatische noot A♯4 te spelen.",
+      "practiceTips": [
+        "Tel in de eerste maat gelijkmatig 1–2–3–4.",
+        "Let op A♯4 (zwarte toets) in maat 5 en 7."
+      ]
+    },
+    "l4-p44-ex-04": {
+      "title": "Duimdoorgang — Oefening 4 (C majeur)",
+      "subtitle": "Beide handen, C-maat — Maten 7–8 en 15–16 4 keer oefenen",
+      "summary": "Gecombineerde oefening met vloeiende achtsten en duimdoorgangen 2–1/3–1, boven gelijkmatige kwartnoten in de linkerhand.",
+      "practiceTips": [
+        "Oefen de twee passages gemarkeerd met '4 keer' (maten 7–8 en 15–16) afzonderlijk voordat je het hele stuk speelt."
+      ]
+    },
+    "l4-p45-meunier-tu-dors": {
+      "title": "Meunier, tu dors! (Molenaar, slaap je?)",
+      "subtitle": "Een beetje zwaar — Maatsoort 3/4 met 1 tel als opmaat",
+      "summary": "Frans volksliedje dat het gelijkmatige draaien van een windmolen uitbeeldt, met de duimdoorgang van vinger 2 over duim 1 in maat 3 en 7.",
+      "practiceTips": [
+        "De linkerhand houdt de lage C3 gelijkmatig aan, gedurende de hele maat, terwijl E3 op tel 2 en 3 wordt gespeeld.",
+        "Let erop dat vinger 2 (B4) soepel over vinger 1 (C5) gaat in maat 3 en 7."
+      ]
+    },
+    "l4-p45-petite-berceuse": {
+      "title": "Petite berceuse (Wiegeliedje)",
+      "subtitle": "Heel zacht — G majeur (F♯), maatsoort 6/8, linkerhand wisselt naar de g-sleutel",
+      "summary": "Poëtisch wiegelied in 6/8 en G majeur, met fermate (𝄐), een tegenmelodie met beide handen parallel en een wisseling naar de g-sleutel in de linkerhand in maat 17.",
+      "practiceTips": [
+        "Houd de noot met fermate (𝄐) in maat 13 langer aan (de 12e maat na de opmaat).",
+        "Let erop dat de linkerhand vanaf maat 17 naar de g-sleutel wisselt en vertraag (rall.) in de laatste 4 maten."
+      ]
+    },
+    "l5-p46-level5-theory": {
+      "title": "Niveau 5 — Vingerspreiding, vingers sluiten en akkoorden",
+      "subtitle": "Breid je handtechniek uit voor een steviger en rijker spel",
+      "summary": "Op niveau 5 leer je drie belangrijke technieken: vingers spreiden (verder reiken dan de vijfvingerpositie), vingers sluiten (de vingerpositie verkleinen) en meerdere tonen tegelijk aanslaan als akkoord.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Introductie tot niveau 5"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Op niveau 5 leer je de technieken vingers spreiden, vingers sluiten en akkoorden met meerdere tonen. De oefeningen worden moeilijker om je vingers soepeler en vaardiger te maken en een stevige basis te leggen voor een rijkere speelstijl."
+        },
+        {
+          "kind": "callout",
+          "tone": "note",
+          "title": "Hoe je akkoorden van 2 noten (dyades) oefent",
+          "text": "Druk 2 vingers tegelijk stevig en diep op 2 toetsen. Zorg dat beide tonen gelijk klinken, zonder ritmische afwijking of gespannen pols."
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Vingers spreiden: houd je hand ontspannen en vergroot de afstand tussen twee vingers (bijvoorbeeld vinger 1–2 of vinger 1–5), in plaats van vast te houden aan vijf opeenvolgende toetsen.",
+            "Vingers sluiten: breng je vingers dichter bij elkaar (groepen 1–2–3, 2–3–4, 3–4–5) om soepel van handpositie te wisselen.",
+            "Neem extra tijd om passages met staccatopuntjes en de maten gemarkeerd met '4 keer' zorgvuldig te oefenen.",
+            "Blijf notennamen, toonhoogten en ritme tegelijk correct hardop zingen."
+          ]
+        }
+      ]
+    },
+    "l5-p46-ex-01": {
+      "title": "Vingerspreidingsoefening — Oefening 1",
+      "subtitle": "Septiemspreiding (G4–F5) — 4 keer spelen",
+      "summary": "Oefen het openen van je hand van G (vinger 1 van de rechterhand / vinger 5 van de linkerhand) naar de hogere F en keer vervolgens stapsgewijs terug.",
+      "practiceTips": [
+        "Ontspan je pols wanneer je van G4 naar F5 springt; draai je elleboog niet.",
+        "Herhaal 4 keer in een gelijkmatig tempo en speel daarna beide handen met een afstand van 2 octaven."
+      ]
+    },
+    "l5-p46-ex-02": {
+      "title": "Vingerspreidingsoefening — Oefening 2",
+      "subtitle": "Dalend terug naar G — 4 keer spelen",
+      "summary": "Dalende variant van de spreidoefening: speel vanaf F5 stapsgewijs omlaag en spreid vervolgens naar G4.",
+      "practiceTips": [
+        "Houd vinger 5 (rechterhand) en vinger 1 (linkerhand) stevig bij het begin vanaf F5/E5.",
+        "Herhaal 4 keer heel gelijkmatig."
+      ]
+    },
+    "l5-p46-ex-03": {
+      "title": "Oefening met akkoorden van 2 noten — Oefening 3",
+      "subtitle": "Op- en neergaande tertsen in maatsoort 3/4",
+      "summary": "Oefen het tegelijk stevig en diep aanslaan van 2 toetsen met de vingerparen 1–3, 2–4, 3–5.",
+      "practiceTips": [
+        "Laat het gewicht van je arm gelijkmatig op beide toetsen rusten, zodat de 2 tonen op hetzelfde moment klinken.",
+        "Luister of één toon later klinkt dan de andere."
+      ]
+    },
+    "l5-p46-ex-04": {
+      "title": "Oefening met akkoorden van 2 noten — Oefening 4",
+      "subtitle": "Legato verbonden tertsen — 4 keer",
+      "summary": "Wissel soepel tussen twee aangrenzende tertsenparen binnen één legatoboog.",
+      "practiceTips": [
+        "Druk beide toetsen diep in en til ze tegelijk licht op wanneer je naar het volgende paar gaat.",
+        "Oefen elke hand 4 keer voordat je beide handen samen speelt."
+      ]
+    },
+    "l5-p46-ex-05": {
+      "title": "Begeleidingsakkoorden — Oefening 5",
+      "subtitle": "Afwisselend een losse bastoon en een tweeklank",
+      "summary": "Oefen het basiswalsbegeleidingsritme: op tel 1 een losse bastoon, op tel 2–3 een terts (E–G) of secunde (F–G).",
+      "practiceTips": [
+        "Maak duidelijk onderscheid tussen de stevige losse noot op tel 1 en de korte, gelijkmatige tweeklanken op tel 2–3.",
+        "Let op de lichte beweging omlaag naar B3 in maat 4 en 6."
+      ]
+    },
+    "l5-p46-ex-06": {
+      "title": "Vingerspreiding en akkoordbegeleiding — Oefening 6",
+      "subtitle": "Oefening voor beide handen in maatsoort 3/4 — Begeleidingsakkoorden lang aanhouden",
+      "summary": "De rechterhand oefent een sextspreiding (E5–G4) in een legatomelodie; de linkerhand begeleidt met tweeklanken die 3 tellen worden aangehouden en een accentteken (>) hebben.",
+      "practiceTips": [
+        "Accentueer tel 1 licht in de linkerhand gedurende de eerste 4 maten, volgens het accentteken (>).",
+        "Houd de pols van je rechterhand soepel wanneer je tussen G4 en E5/D5 springt."
+      ]
+    },
+    "l5-p46-ex-07": {
+      "title": "Vingerspreiding en akkoordbegeleiding — Oefening 7",
+      "subtitle": "Twee stemmen in de linkerhand: aangehouden lage C3 + tweeklank",
+      "summary": "Linkerhand houdt de bastoon C3 gedurende de hele maat aan, terwijl de bovenste twee vingers op tel 2 en 3 een akkoord met een terts/seconde begeleiden.",
+      "practiceTips": [
+        "Til vinger 5 (C3) van de linkerhand niet op terwijl je op tel 2–3 het akkoord E3–G3 of F3–G3 speelt.",
+        "Let op: in maat 4 staat in de linkerhand op tel 3 een kwartrust."
+      ]
+    },
+    "l5-p47-cyrano": {
+      "title": "Cyrano de Bergerac",
+      "subtitle": "Vrolijk — C majeur, C-maat met 1 tel opmaat",
+      "summary": "Een levendig stuk met marsachtige tweeklanken als begeleiding in de linkerhand; het middendeel schakelt over op tweestemmige akkoorden van G majeur / D7 (met F♯3).",
+      "practiceTips": [
+        "Speel de vrolijke opmaatparen van achtsten vlot en strak.",
+        "Middendeel (na de dubbele maatstreep): linkerhand houdt de lange bastoon G3 / F♯3 aan, terwijl vingers 1–2–3 de akkoorden erboven spelen.",
+        "Let op: in de Vietnamese druk staat de bastoon G3 in de eerste en laatste twee maten van het middendeel verkeerd op de vijfde lijn (A3); de gedigitaliseerde partituur behoudt de juiste oorspronkelijke toon G3, in harmonie met B3–D4."
+      ]
+    },
+    "l5-p47-valse-alsacienne": {
+      "title": "Valse Alsacienne (Wals uit de Elzas)",
+      "subtitle": "Zeer ritmisch — G majeur (F♯), herhalingsvolta 1./2.",
+      "summary": "Een sierlijke wals in G majeur, met een duidelijk accent op tel 1, volta’s 1./2. en een drieklank G–B–D in de linkerhand.",
+      "practiceTips": [
+        "Volg de vingerzettingen nauwkeurig voor een correcte akkoordtechniek.",
+        "Accentueer tel 1 van elke walsmaat duidelijk; speel tel 2–3 lichter."
+      ]
+    },
+    "l5-p48-ex-01": {
+      "title": "Doorlopende vingerstrekoefening",
+      "subtitle": "Vergroot de terts tussen vingers 1–2 (omhoog) en 5–4 (omlaag)",
+      "summary": "Een Hanon-achtige vingerstrekoefening loopt omhoog van C4 tot B4 en daarna omlaag van G5 terug naar C4; ze traint de soepelheid tussen vingers 1–2 van de rechterhand en 5–4 van de linkerhand.",
+      "practiceTips": [
+        "Houd de achtsten volkomen gelijkmatig; onderbreek de beweging niet bij de tertsafstand.",
+        "Oefen eerst de rechter- en linkerhand afzonderlijk (de linkerhand 2 octaven lager) voordat je ze samenvoegt."
+      ]
+    },
+    "l5-p48-ex-02": {
+      "title": "Tegenbewegende vingerstrekoefening voor beide handen",
+      "subtitle": "Afwisselend 6 achtsten en een gepunte halve noot — (3 keer)",
+      "summary": "Beide handen wisselen groepen van 6 gebonden achtsten af, gevolgd door een gepunte halve noot; spreid een terts tussen vingers 1–3 (rechterhand) en 3–5 (linkerhand).",
+      "practiceTips": [
+        "Houd de gepunte halve noot alle 3 tellen aan terwijl de andere hand de groep van 6 achtsten speelt.",
+        "Herhaal dit 3 keer achter elkaar zonder het tempo te onderbreken."
+      ]
+    },
+    "l5-p48-ex-03": {
+      "title": "A-mineurpositie — Oefening",
+      "subtitle": "A-mineurhandpositie (A–B–C–D–E) met uitstrekking omlaag naar F4 en G♯4",
+      "summary": "Maak kennis met de kenmerkende weemoedige klank van A mineur in de vijfvingerpositie A–E; deel B oefent het uitstrekken van vinger 1/5 omlaag naar de witte toets F en de zwarte toets G♯.",
+      "practiceTips": [
+        "De linkerhand speelt 2 octaven lager dan de rechterhand.",
+        "Let op de noot G♯4 (zwarte toets) in de laatste maat van deel B."
+      ]
+    },
+    "l5-p48-ex-04": {
+      "title": "A-mineurpositie — Melodische les",
+      "subtitle": "Houd de bastoon A2 gedurende de hele maat aan; G♯4 aan het slot",
+      "summary": "Een zachte melodische les in A mineur, voor het oefenen van een een hele maat aangehouden bastoon (A2) in de linkerhand, legatospel in de rechterhand en de leidtoon G♯4 die naar de tonica A leidt.",
+      "practiceTips": [
+        "Tel in de eerste twee maten duidelijk ‘1 – 2 – 3 – 4’ en houd de noot A2 (vinger 5 van de linkerhand) alle 4 tellen stevig aan.",
+        "Let op de noot G♯4 (zwarte toets) in de laatste maat."
+      ]
+    },
+    "l5-p49-valsons-toujours": {
+      "title": "Valsons toujours (Laten we elke dag walsen)",
+      "subtitle": "Opgewekt — C majeur, overgang naar G majeur (maat 17), D.C. al FIN",
+      "summary": "Een levendige wals in ABA-vorm: het eerste deel staat in C majeur, het middendeel schakelt vanaf maat 17 over naar de toonsoort van G majeur (F♯), waarna het stuk vanaf het begin wordt herhaald en eindigt bij FIN.",
+      "practiceTips": [
+        "Let vanaf maat 17 op de verandering naar de toonsoort van G majeur (speel elke F als F♯).",
+        "Speel de lange frasen met legatobogen in de rechterhand gebonden en houd het walsritme licht en opgewekt."
+      ]
+    },
+    "l5-p49-chant-arabe": {
+      "title": "Chant Arabe (Arabisch lied)",
+      "subtitle": "A mineur — 3/4-maat, accenten (>) benadrukken, D.C. al FIN",
+      "summary": "Een melodie met een uitgesproken oosterse sfeer in A mineur, in 3/4-maat (volgens de oorspronkelijke druk), boven een gelijkmatige lage kwint A2–E3 als trommelritme; speel vanaf het begin tot FIN na D.C.",
+      "practiceTips": [
+        "Til een vinger pas van de toets wanneer een andere vinger de volgende toets heeft ingedrukt (legato).",
+        "Speel de noten met accentteken (>) op tel 1 krachtig en duidelijk."
+      ]
+    },
+    "l5-p50-ex-01": {
+      "title": "Vingerinschuifoefening — vingers 1–2–3",
+      "subtitle": "6/8-maat — Handpositie verkleinen met de groep van 3 vingers 1–2–3",
+      "summary": "Oefen het inschuiven van vingers omhoog en omlaag in groepjes van 3 achtsten in 6/8, met vingers 1–2–3 (rechterhand) en 3–2–1 (linkerhand).",
+      "practiceTips": [
+        "Verplaats de hand soepel wanneer je vinger 1 dicht bij vinger 3 inschuift.",
+        "Voel de 2 hoofdtellen in elke 6/8-maat."
+      ]
+    },
+    "l5-p50-ex-02": {
+      "title": "Vingerinschuifoefening — vingers 2–3–4",
+      "subtitle": "6/8-maat — Handpositie verkleinen met de groep van 3 vingers 2–3–4",
+      "summary": "Dezelfde melodie als oefening 1, maar uitgevoerd met de middelste vingergroep 2–3–4 om onafhankelijkheid en soepelheid te vergroten.",
+      "practiceTips": [
+        "Houd de vingertoppen van vingers 3 en 4 rond; laat de bovenste vingerkootjes niet knikken."
+      ]
+    },
+    "l5-p50-ex-03": {
+      "title": "Vingerinschuifoefening — vingers 3–4–5",
+      "subtitle": "6/8-maat — Handpositie verkleinen met de zwakkere groep van 3 vingers 3–4–5",
+      "summary": "Dezelfde melodie als oefening 1, maar uitgevoerd met vingergroep 3–4–5 om kracht en controle van ringvinger en pink te trainen.",
+      "practiceTips": [
+        "Oefen in een beheerst, gematigd tempo om het volume van vingers 3, 4 en 5 gelijk te houden."
+      ]
+    },
+    "l5-p50-ex-04": {
+      "title": "Vingerstrekoefening rechterhand en vingerinschuifoefening linkerhand",
+      "subtitle": "Beide handen in C-maat — contrast tussen vingerstrekken (RH) en vingerinschuiven (LH)",
+      "summary": "Terwijl de rechterhand vingers 1–2–5 wijd spreidt en de hele noot aanhoudt, gaat de linkerhand stap voor stap omhoog en schuift vinger 1 naar vinger 3 om verder te gaan naar de volgende handpositie.",
+      "practiceTips": [
+        "Oefen de rechterhand apart en denk eraan de terts tussen vingers 1–2 en de kwart tussen vingers 2–5 te spreiden.",
+        "Let in de linkerhand op de inschuifbeweging van vinger 1 naar vinger 3 in de even maten."
+      ]
+    },
+    "l5-p50-ex-05": {
+      "title": "G-mineurpositie — Oefening",
+      "subtitle": "Toonsoort met 2 mollen (B♭, E♭) — In dit stuk wordt alleen de noot B♭ gebruikt",
+      "summary": "Oefen de vijfvingerpositie in G mineur (G–A–B♭–C–D). De gedrukte toonsoort heeft de standaard 2 mollen (B♭, E♭), maar in dit stuk wordt alleen de zwarte toets B♭ gebruikt.",
+      "practiceTips": [
+        "Houd vinger 3 stevig op de zwarte toets B♭ in beide handen.",
+        "Oefen eerst afzonderlijk met de rechterhand en daarna met de linkerhand, 2 octaven lager."
+      ]
+    },
+    "l5-p50-ex-06": {
+      "title": "Positie G klein — Les",
+      "subtitle": "Beide handen, maatsoort 3/4, in g klein (2 mollen: B♭, E♭)",
+      "summary": "Les in vraag-en-antwoordspel tussen de melodieën van beide handen in g klein: de eerste 4 maten leidt de rechterhand de melodie, in maat 5–6 antwoordt de linkerhand, daarna vloeien ze samen tot het einde.",
+      "practiceTips": [
+        "Tel in de eerste maat duidelijk ‘1 – 2 – 3’ om de linkerhand precies op tel 3 in te zetten.",
+        "Let op: de mollen (♭) in maat 1 (RH) en maat 3 (LH) herinneren eraan dat het in beide gevallen om B♭ gaat."
+      ]
+    },
+    "l5-p51-bon-voyage": {
+      "title": "Bon voyage! (Goede reis!)",
+      "subtitle": "Gemiddeld tempo, levendig — C majeur, maatsoort C",
+      "summary": "Vrolijk, bruisend marsachtig stuk in C majeur, om de coördinatie van kwartnoten en achtste noten in vraag-en-antwoordspel tussen beide handen te oefenen.",
+      "practiceTips": [
+        "Houd het tempo stabiel in de paren achtste noten van de linkerhand (G3–F3).",
+        "Laat het legato duidelijk horen binnen elke lange legato-boog in de rechterhand."
+      ]
+    },
+    "l5-p51-air-dautrefois": {
+      "title": "Air d'autrefois (Lied van weleer)",
+      "subtitle": "Langzaam, helder — g klein (B♭, E♭), met F♯",
+      "summary": "Een licht klassiek stuk in g klein (2 mollen: B♭, E♭), met een ongebruikelijke leidtoon F♯ in de linkerhand, dat begint met een vraag-en-antwoordzin tussen beide handen.",
+      "practiceTips": [
+        "Let op de toonsoort met 2 mollen (B♭, E♭) en de zwarte F♯-toets in maten 6, 10 en 12 van de linkerhand.",
+        "Speel langzaam en helder, en houd de halve noten gelijkmatig aan."
+      ]
+    },
+    "l5-p52-natural-theory": {
+      "title": "Herstellingsteken (♮), d-mineurpositie en canon",
+      "subtitle": "Hoe je noten naar hun natuurlijke toonhoogte terugbrengt en kennismaakt met de canon als muziekvorm",
+      "summary": "Een herstellingsteken (♮) heft de werking van een mol (♭) of kruis (♯) op en brengt de noot terug naar de natuurlijke witte toets. Deze pagina introduceert ook de positie van d mineur (met C♯) en de canon als muziekvorm.",
+      "theoryBlocks": [
+        {
+          "kind": "diagram",
+          "diagramId": "accidentals",
+          "caption": "Een herstellingsteken (♮) heft de werking van een kruis of mol op.",
+          "rows": [
+            {
+              "name": "Kruis",
+              "desc": "Verhoogt de toonhoogte van een noot met een halve toon."
+            },
+            {
+              "name": "Mol",
+              "desc": "Verlaagt de toonhoogte van een noot met een halve toon."
+            },
+            {
+              "name": "Herstellingsteken",
+              "desc": "Brengt de noot terug naar zijn oorspronkelijke, natuurlijke toonhoogte."
+            }
+          ]
+        },
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Herstellingsteken (♮)"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Een herstellingsteken (♮) brengt een noot terug naar zijn natuurlijke toonhoogte en heft een kruis (♯) of mol (♭) uit de toonsoort of een eerder voorteken in dezelfde maat op."
+        },
+        {
+          "kind": "callout",
+          "tone": "note",
+          "title": "Voorbeeld in F majeur (les 3)",
+          "text": "De toonsoort van F majeur bepaalt dat alle B's B♭ zijn (zwarte toets). Bij het teken B♮ (B hersteld) speel je de natuurlijke B op de witte toets; dit blijft van kracht tot het einde van die maat."
+        },
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Positie van d klein en canon"
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Positie van d mineur: toonsoort met 1 mol (B♭); vaak wordt ook de leidtoon C♯ gebruikt om een aantrekkingskracht naar de tonica D te creëren.",
+            "Canon: muziekgenre waarin beide handen achtereenvolgens dezelfde melodie spelen, met een tijdsverschil ertussen (bijvoorbeeld: de linkerhand komt in Les 7 3 achtste tellen na de rechterhand in).",
+            "Oefen legato (gebonden spel) altijd volgens de legatoboog, zodat het stuk expressiever klinkt."
+          ]
+        }
+      ]
+    },
+    "l5-p52-ex-01": {
+      "title": "Legato-oefening in F majeur — Les 1",
+      "subtitle": "F-positie (F–C), oefenen met legatobogen",
+      "summary": "Oefen legato door een reeks kwartnoten en achtste noten te spelen met de toonsoort van F majeur (B♭).",
+      "practiceTips": [
+        "Laat de vingers soepel op elkaar aansluiten en til binnen de legatoboog je vingers niet van de toetsen.",
+        "Oefen eerst afzonderlijk met de rechterhand en daarna met de linkerhand, 2 octaven lager."
+      ]
+    },
+    "l5-p52-ex-02": {
+      "title": "Oefening met gelijkmatige achtste noten in F majeur — Les 2",
+      "subtitle": "F-positie (F–C), onafgebroken achtstenritme",
+      "summary": "Oefen gelijkmatigheid tussen de vingers bij het onafgebroken spelen van achtste noten met de zwarte toets Bes.",
+      "practiceTips": [
+        "Houd de pols ontspannen en speel gelijkmatig met vingers 3 en 4 over de toets Bes."
+      ]
+    },
+    "l5-p52-ex-03": {
+      "title": "Oefening met het herstellingsteken (♮) — Les 3",
+      "subtitle": "Oefen B♮ als opheffing van de Bes uit de toonsoort binnen de maat",
+      "summary": "Maak kennis met het herstellingsteken (♮) op de noot B (B♮) in de toonsoort van F majeur; het blijft geldig tot het einde van de maat.",
+      "practiceTips": [
+        "Maak duidelijk onderscheid tussen B♭ (zwarte toets) in maat 1 en B♮ (witte toets) in maten 2 en 3.",
+        "Let op: het herstellingsteken aan het begin van maat 2 en 3 blijft gelden voor elke B-noot op tel 4."
+      ]
+    },
+    "l5-p52-ex-04": {
+      "title": "Les — Maatsoort 3/4 in F majeur (Les 4)",
+      "subtitle": "Gelijkmatig — Legato gespeelde achtsten boven akkoorden in de linkerhand",
+      "summary": "Oefen een gelijkmatige groep van 6 achtste noten in het hoge register van de rechterhand, boven tertsakkoorden en de noot C4 in de linkerhand, in maatsoort 3/4.",
+      "practiceTips": [
+        "Tel in elke maat duidelijk 1 - 2 - 3 om gelijkmatig te blijven spelen.",
+        "Wissel soepel tussen de akkoorden F3–A3 en E3–G3 in de linkerhand."
+      ]
+    },
+    "l5-p52-ex-05": {
+      "title": "Les — Maatsoort 6/8 in F majeur (Les 5)",
+      "subtitle": "Langzaam — Gespreide melodie boven aangehouden kwint/sext",
+      "summary": "Oefen de rechterhand met een vloeiend gebroken akkoord C5–A5 in maatsoort 6/8, boven dubbele gepunteerde halve noten in de linkerhand (met 2 stemmen in maat 5).",
+      "practiceTips": [
+        "Houd de noot F3 in de onderste stem van de linkerhand gedurende heel maat 5 aan, terwijl de bovenste stem van A3 naar G3 daalt."
+      ]
+    },
+    "l5-p52-ex-06": {
+      "title": "D-mineurpositie — Oefening (les 6)",
+      "subtitle": "D-mineurpositie (D–A) met leidtoon C♯",
+      "summary": "Maak kennis met de vijfvingerpositie in d mineur (D–A), met de toonsoort met 1 mol (B♭) en de ongebruikelijke zwarte toets C♯.",
+      "practiceTips": [
+        "Buig de duim (rechterhand) en de pink (linkerhand) licht naar beneden op de zwarte toets C♯ in maat 4 en 6."
+      ]
+    },
+    "l5-p52-ex-07": {
+      "title": "Canon — canon (les 7)",
+      "subtitle": "D mineur, maatsoort 6/8 — Twee stemmen die elkaar imiteren",
+      "summary": "Les over de canon: de linkerhand valt een halve maat later in dan de rechterhand (3 achtste noten) en imiteert de melodie van de rechterhand.",
+      "practiceTips": [
+        "Tel stevig 1-2-3-4-5-6, zodat de linkerhand in de eerste maat precies op tel 4 inzet.",
+        "Luister naar de evenwichtige dialoog tussen de stemmen van rechter- en linkerhand."
+      ]
+    },
+    "l5-p53-souvenir-de-bale": {
+      "title": "Souvenir de Bâle (Herinnering aan Bazel)",
+      "subtitle": "Sierlijk — F majeur, maatsoort 3/4",
+      "summary": "Een sierlijke wals in F majeur, met een slotfrase waarin B♮ (B-natuurlijk) en B♭ (B-mol) direct na elkaar voorkomen in maat 7.",
+      "practiceTips": [
+        "Maat 7, rechterhand: speel eerst duidelijk B♮ (witte toets) en keer daarna terug naar B♭ (zwarte toets).",
+        "Houd tel 1 in de linkerhand warm en zacht, zodat de sierlijke melodielijn opvalt."
+      ]
+    },
+    "l5-p53-madelon": {
+      "title": "Madelon",
+      "subtitle": "Ritmisch — F majeur, maatsoort 6/8, met één achtste noot als opmaat",
+      "summary": "Vrolijk volksmuziekje in 6/8, met een opmaat van 1 achtste noot, accenten (>) op tel 1 en een aangehouden basakkoord in de linkerhand gedurende de hele maat.",
+      "practiceTips": [
+        "Tel de opmaat op tel 6 licht; geef tel 1 in de maten met een accentteken (>) een duidelijk accent.",
+        "De laatste maat heeft 5 achtste noten (samen met de opmaat van 1 achtste noot aan het begin vormt dit een volledige maat)."
+      ]
+    },
+    "l5-p53-ma-tendre-musette": {
+      "title": "O ma tendre musette! (O, mijn geliefde doedelzak!)",
+      "subtitle": "Zeer gevoelig — d klein, 6/8, met fermate (𝄐)",
+      "summary": "Een lyrisch en expressief stuk in d klein (D minor), met gebroken akkoorden in de linkerhand, een leidtoon C♯ en een fermate (𝄐) aan het einde van maat 8.",
+      "practiceTips": [
+        "Vertraag in maat 7 en rek de duur vrij uit bij de fermate (𝄐) in maat 8.",
+        "Let erop dat de 5e vinger van de linkerhand de bastoon A3 aanhoudt terwijl de hogere vingers in maat 7 omlaag bewegen via F4–E4–D4–C♯4."
+      ]
+    },
+    "l5-p54-ex-01": {
+      "title": "Vingerstrekking — de sext en septiem overbruggen (oefening 1)",
+      "subtitle": "Strek de hand omhoog van G4 naar E5/F5",
+      "summary": "Deze vingerstrekoefening helpt de hand soepel te reiken met vinger 1 en vinger 5 over een sext (G–E) en een septiem (G–F).",
+      "practiceTips": [
+        "Begin heel langzaam en voer het tempo geleidelijk op zodra de beweging gelijkmatig verloopt.",
+        "Span de pols niet aan wanneer je met vinger 1 en vinger 5 ver reikt."
+      ]
+    },
+    "l5-p54-ex-02": {
+      "title": "Vingerstrekking — omlaag over een sext of septiem (oefening 2)",
+      "subtitle": "Omgekeerde vingerstrekking: omlaag richting G4",
+      "summary": "Tegenhanger van oefening 1: begin op de hoge noot en strek omlaag naar de G (vinger 1 van de rechterhand / vinger 5 van de linkerhand).",
+      "practiceTips": [
+        "Oefen dit vaak en heel langzaam, zodat je hand de afstand tussen de toetsen leert zonder spieren aan te spannen."
+      ]
+    },
+    "l5-p54-ex-03": {
+      "title": "Herhaalde noten in paren — 2/4 (oefening 3)",
+      "subtitle": "Wissel van vinger op herhaalde noten (1–2, 2–3, 3–4)",
+      "summary": "Oefen snel en beslist van vinger te wisselen op elke herhaalde noot in een paar, stapsgewijs omhoog en omlaag.",
+      "practiceTips": [
+        "Probeer achtereenvolgens alle 3 vingerzettingen uit het boek: rechterhand (1–2, 2–3, 3–4 omhoog; 2–1, 3–2, 4–3 omlaag)."
+      ]
+    },
+    "l5-p54-ex-04": {
+      "title": "Herhaalde noten in groepjes van 3 — 6/8 (oefening 4)",
+      "subtitle": "Wissel vingers 3–2–1 / 4–3–2 op dezelfde toets",
+      "summary": "Oefen de veerkracht, helderheid en soepelheid van de vingertoppen door 3 opeenvolgende herhaalde noten met 3 verschillende vingers te spelen.",
+      "practiceTips": [
+        "Oefen achtereenvolgens de vingerzetting 3–2–1 en daarna 4–3–2 met beide handen.",
+        "Trek na elke aanslag de vingertop lichtjes naar binnen, richting handpalm, zodat de noot helder klinkt."
+      ]
+    },
+    "l5-p54-ex-05": {
+      "title": "Les — herhaalde noten als vraag en antwoord (oefening 5)",
+      "subtitle": "Gelijkmatig — F groot, 6/8",
+      "summary": "Pas de techniek van herhaalde noten 3–2–1 beurtelings toe in de rechterhand (maten 1–4) en linkerhand (maten 5–7), gecombineerd met gebroken akkoorden. (Let op: in de herdruk staan in maten 5–8 de noten van de linkerhand een toon te hoog als G3/F3; deze zijn aangepast naar F3/E3, passend bij de harmonie van F groot.)",
+      "practiceTips": [
+        "Houd de puls tussen beide handen onafgebroken vast bij de overgang van een groepje van 3 gebroken achtste noten naar een groepje van 3 herhaalde noten."
+      ]
+    },
+    "l5-p54-ex-06": {
+      "title": "Les — krachtig spelen in C groot (oefening 6)",
+      "subtitle": "Krachtig spelen — terug naar C groot, 3/4",
+      "summary": "Ga van F groot terug naar C groot (geen voortekening) en oefen een krachtige klank met reeksen gebroken akkoorden over een groot bereik en oplopende achtstenoten.",
+      "practiceTips": [
+        "Speel krachtig en met een stevige aanslag, maar houd de pols soepel bij oplopende achtstenoten."
+      ]
+    },
+    "l5-p54-ex-07": {
+      "title": "Les — dalende vraag en antwoord met 1e/2e slot (oefening 7)",
+      "subtitle": "Rustig — C groot, 3/4, met 1e en 2e slot",
+      "summary": "Een gelijkmatige, afdalende vraag-en-antwoordmelodie tussen beide handen in C groot (geen kruisen in de gedrukte versie), met vingerwisseling 5–4 op de herhaalde E5 in het 1e slot om terug te keren naar het begin van het stuk.",
+      "practiceTips": [
+        "Speel de 1e keer het 1e slot (wissel op de E5 van vinger 5 naar 4 om terug te keren naar vinger 3 in maat 1); spring de 2e keer naar het 2e slot om te eindigen."
+      ]
+    },
+    "l5-p55-chant-des-montagnes": {
+      "title": "Chant des montagnes (Lied van de bergen)",
+      "subtitle": "Licht en sierlijk — C groot, 3/8, opmaat van 1 achtste noot",
+      "summary": "Een helder miniatuurtje met bergachtige sfeer in C groot en 3/8, waarin vingerwisseling 3–2–1 op de herhaalde noten E5 en F5 wordt toegepast.",
+      "practiceTips": [
+        "Speel 3–2–1 heel licht en duidelijk op elke groep van 3 herhaalde E5- en F5-noten.",
+        "Voel de licht vloeiende beweging van tel 1–2–3 in 3/8."
+      ]
+    },
+    "l5-p55-marie-trempton-pain": {
+      "title": "Marie tremp'ton pain (Marie doopt haar brood)",
+      "subtitle": "Vrolijk — F groot, 6/8, D.C. al FIN",
+      "summary": "Een levendig volksmuziekje in F groot en 6/8 met de vorm A–B–A (D.C. al FIN), als oefening voor een gelijkmatige gebroken-akkoordbegeleiding in de linkerhand en vrolijke motieven met herhaalde noten.",
+      "practiceTips": [
+        "Speel tot en met maat 16; bij D.C. keer je terug naar het begin van het stuk en eindig je bij FIN (einde van maat 8).",
+        "Volg steeds de aangegeven vingerzettingen, vooral in de beweging van de rechterhand in maten 13–15."
+      ]
+    },
+    "l6-p56-dynamics-theory": {
+      "title": "Dynamische tekens (Nuance)",
+      "subtitle": "f, mf, p, crescendo en decrescendo / diminuendo",
+      "summary": "Verander de klanksterkte door de toetsen met de vingers harder of zachter aan te slaan. Zo geef je je pianospel een eigen expressieve stijl.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Basisdynamiek"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Op niveau 6 moet je de klanksterkte kunnen variëren in plaats van steeds met dezelfde kracht te spelen. De klank van de piano verandert afhankelijk van hoe hard of zacht je de toetsen met je vingers aanslaat, in combinatie met legato of staccato."
+        },
+        {
+          "kind": "diagram",
+          "diagramId": "dynamics-scale",
+          "caption": "De dynamische niveaus lopen van zacht (p - piano), via matig sterk (mf - mezzo-forte) tot sterk (f - forte), met daarnaast de twee tekens voor geleidelijke dynamiekverandering: crescendo en decrescendo.",
+          "rows": [
+            {
+              "name": "Piano",
+              "desc": "Zacht en heel rustig"
+            },
+            {
+              "name": "Mezzo-forte",
+              "desc": "Matig sterk"
+            },
+            {
+              "name": "Forte",
+              "desc": "Sterk en vol"
+            },
+            {
+              "name": "Crescendo",
+              "desc": "Geleidelijk sterker"
+            },
+            {
+              "name": "Decrescendo",
+              "desc": "Geleidelijk zachter"
+            }
+          ]
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "f (forte — sterk): sla de toets krachtig en beslist aan; vermijd een zware of stijve klank.",
+            "mf (mezzo-forte — matig sterk): sla de toets zachter aan dan bij forte.",
+            "p (piano — zacht): speel zo zacht mogelijk.",
+            "Crescendo (cresc. / <): geleidelijk sterker worden.",
+            "Decrescendo of diminuendo (decresc., dim. / >): geleidelijke afname van de dynamiek."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Algemene regel",
+          "text": "Wanneer de noten in toonhoogte stijgen, neemt de dynamiek meestal toe; omgekeerd neemt de dynamiek af wanneer de noten dalen."
+        }
+      ]
+    },
+    "l6-p56-ex-01": {
+      "title": "Dynamiek — Oefening 1 (f / p)",
+      "subtitle": "10 keer herhalen — Contrast tussen sterk (f) en zacht (p)",
+      "summary": "Oefening in verschillende aanslagsterktes op dezelfde Sol-toets (G4); herhaal met elke vinger: 2, 3 en 4.",
+      "practiceTips": [
+        "Speel 10 keer en wissel achtereenvolgens van vinger 2, 3 en 4, zoals in het boek aangegeven.",
+        "Sla de toets stevig aan met f, maar houd de pols soepel; ga daarna zo zacht mogelijk over naar p."
+      ]
+    },
+    "l6-p56-ex-02": {
+      "title": "Dynamiek — Oefening 2 (p / mf / f)",
+      "subtitle": "5 keer herhalen — Dynamiek stapsgewijs opvoeren: p → mf → f",
+      "summary": "Oefen 3 duidelijk onderscheiden dynamische niveaus op de Sol-toets: zacht (p), matig sterk (mf) en sterk (f).",
+      "practiceTips": [
+        "Houd het volumeverschil tussen p, mf en f duidelijk.",
+        "Herhaal de oefening met vinger 2, 3 en 4 in beide handen."
+      ]
+    },
+    "l6-p56-ex-03": {
+      "title": "Dynamiek — Oefening 3 (f / mf / p)",
+      "subtitle": "5 keer herhalen — Dynamiek stapsgewijs afbouwen: f → mf → p",
+      "summary": "Oefen de aanslagsterkte in 3 stappen geleidelijk te verminderen: van sterk (f) via matig sterk (mf) naar zacht (p).",
+      "practiceTips": [
+        "Beheers het armgewicht zodat de laatste noot (p) zacht doorklinkt zonder afgekapt te worden."
+      ]
+    },
+    "l6-p56-ex-04": {
+      "title": "Dynamiek — Oefening 4 (Crescendo & Decrescendo)",
+      "subtitle": "Pas de regel toe: stijgende toonhoogte → geleidelijk sterker; dalende toonhoogte → geleidelijk zachter",
+      "summary": "Oefen een vloeiende muzikale frase van 2 maten met de dynamische vorm p < f > en als slot p → mf → p.",
+      "practiceTips": [
+        "Verhoog geleidelijk het volume wanneer de melodie stijgt en verminder de aanslag licht wanneer ze daalt."
+      ]
+    },
+    "l6-p56-ex-05": {
+      "title": "Dynamiek — Oefening 5 (Vraag en antwoord tussen beide handen p < f)",
+      "subtitle": "Beide handen laten na elkaar een crescendo van p → f horen volgens een trapsgewijs patroon",
+      "summary": "De rechter- en linkerhand houden om beurten een halve noot aan, terwijl de andere hand 3 achtsten speelt in een crescendo van p naar f.",
+      "practiceTips": [
+        "Houd in elke hand de gebonden halve noot stevig aan terwijl de andere hand de geleidelijke dynamische toename p < f duidelijk laat horen."
+      ]
+    },
+    "l6-p56-ex-06": {
+      "title": "Dynamiek — Oefening 6 (Golfbeweging in 6/8)",
+      "subtitle": "4 keer herhalen — De dynamiek voortdurend laten aanzwellen en afnemen boven een lang aangehouden begeleidingsnoot",
+      "summary": "De rechterhand speelt achtsten in 6/8 met passerende kruisen (D#, F#, A#) in een crescendo-/decrescendo-golf; de linkerhand houdt de kwint Do–Sol aan.",
+      "practiceTips": [
+        "Speel 4 keer en let op het duidelijke accent op de top F5–E5 in maten 4–5.",
+        "Let goed op de voortekens D♯, F♯, A♯ in de tweede helft van elke maat."
+      ]
+    },
+    "l6-p57-carnaval-venise": {
+      "title": "Carnaval de Venise (Maskerfeest in Venetië)",
+      "subtitle": "Op het ritme van de roeiers — barcarolle in 6/8",
+      "summary": "Een beroemd stuk in 6/8 met een opmaat van 1 achtste noot; oefen de expressieve, vloeiende crescendo-/decrescendo-bewegingen op het ritme van de roeiers.",
+      "practiceTips": [
+        "Houd de gebroken-akkoordenbegeleiding in de linkerhand heel zacht en gelijkmatig, als het kabbelen van de golven.",
+        "Let op het kruis F♯5 en het herstellingsteken F♮5 in maten 12 en 16."
+      ]
+    },
+    "l6-p57-petite-brebis": {
+      "title": "Petite brebis (Klein schaapje)",
+      "subtitle": "Vredig en rustig — G majeur (F#), maatsoort 2/4",
+      "summary": "Een charmant kort stuk in G majeur; oefen het nauwkeurig lezen en volgen van de dynamiekaanduidingen p, f, crescendo en decrescendo.",
+      "practiceTips": [
+        "Let op de toonsoort van G majeur met 1 kruis: F♯.",
+        "Zing de melodische frase zachtjes om vanzelf aan te voelen waar de dynamiek toeneemt (cresc.) en waar ze afneemt (dim.)."
+      ]
+    },
+    "l6-p58-substitution-theory": {
+      "title": "Vingerwisseltechniek",
+      "subtitle": "Van vinger wisselen op dezelfde toets zonder de klank te onderbreken",
+      "summary": "Een vingerwissel betekent dat je één vinger op een pianotoets zet en die vervolgens door een andere vinger vervangt, terwijl je de toets ingedrukt houdt. Zo blijft de klank doorlopen en kan de hand soepel bewegen.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Wat is een vingerwissel?"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Een vingerwissel (finger substitution) is de techniek waarbij je een toets indrukt met één vinger en die vervolgens snel en soepel vervangt door een andere vinger, zonder de toets los te laten, zodat de noot blijft doorklinken."
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Veelvoorkomende aanduidingen: 4-1, 3-1, 3-2, 2-1 (wissel van de eerste naar de volgende vinger op dezelfde ingedrukte toets).",
+            "Doel: de klank vloeiend verbinden (legato) en het bereik van de hand vergroten.",
+            "Probeer bij het oefenen van oefeningen 6 en 7 op pagina 58 elk vingerpaar dat in de oefening staat aangegeven."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Advies van Marmontel",
+          "text": "“Je succes hangt grotendeels af van de zorgvuldige aandacht die je aan je lessen besteedt, niet van de hoeveelheid tijd die je achter de piano zit.”"
+        }
+      ]
+    },
+    "l6-p58-ex-01": {
+      "title": "Vingertechniek — Oefening 1 (Pols en vingers gelijkmatig trainen)",
+      "subtitle": "Achtsten in C-positie op Sol–Mi",
+      "summary": "Een oefening met soepele achtsten: de duim houdt Sol (G4) als ankerpunt terwijl de overige vingers stapsgewijs spelen.",
+      "practiceTips": [
+        "Houd de achtsten gelijkmatig; span je pols niet aan bij de sprong naar de duim (rechterhand) of de pink (linkerhand)."
+      ]
+    },
+    "l6-p58-ex-02": {
+      "title": "Vingertechniek — Oefening 2 (Vast anker op een sext)",
+      "subtitle": "Afwisselende achtsten met de vaste hoge noot Mi5",
+      "summary": "Oefen een lichte spreiding tussen duim en pink (sext Sol–Mi), afgewisseld met stapsgewijze loopjes omhoog en omlaag.",
+      "practiceTips": [
+        "Ontspan de hand zodra vinger 5 de toets loslaat, zodat je pols niet vermoeid raakt."
+      ]
+    },
+    "l6-p58-ex-03": {
+      "title": "Vingertechniek — Oefening 3 (Groepjes van 3 noten in 6/8)",
+      "subtitle": "Oefen met 1-2-3, daarna 2-3-4 en 3-4-5",
+      "summary": "Reeksen van motieven met 3 achtsten, stijgend en dalend over één octaaf in 6/8.",
+      "practiceTips": [
+        "Speel achtereenvolgens 1-2-3 (RH) / 3-2-1 (LH), wissel daarna naar 2-3-4 / 4-3-2 en 3-4-5 / 5-4-3."
+      ]
+    },
+    "l6-p58-ex-04": {
+      "title": "Les — Oefening 4 (Vraag en antwoord met dynamiek)",
+      "subtitle": "Beide handen spelen na elkaar een stapsgewijs dalende melodie",
+      "summary": "Een vraag-en-antwoordoefening voor beide handen, met kleine crescendo-/decrescendo-golven aan het begin van elke maat.",
+      "practiceTips": [
+        "Speel elke frase van 4 achtsten vloeiend over in de halve noot, met een soepele pols."
+      ]
+    },
+    "l6-p58-ex-05": {
+      "title": "Les — Oefening 5 (Golfbeweging in 6/8)",
+      "subtitle": "Beide handen in 6/8, met de linkerhand een lang aangehouden octaaf",
+      "summary": "Rechterhand speelt golvende frasen met boog over 6 achtsten, met crescendo/decrescendo; linkerhand houdt het octaaf G/A stabiel.",
+      "practiceTips": [
+        "Verplaats vinger 1 naar vinger 3 soepel aan het begin van elke maat en houd de toon vol."
+      ]
+    },
+    "l6-p58-ex-06": {
+      "title": "Vingerzetting — Oefening 6 (Maatsoort 2/4)",
+      "subtitle": "Houd de toets ingedrukt bij de vingerwissels 4-1, 3-1, 3-2 en 2-1.",
+      "summary": "Basisoefening in vingerzetting op elke witte noot, omhoog en omlaag door de hele toonladder van C majeur.",
+      "practiceTips": [
+        "Oefen achtereenvolgens de vingerzettingen zoals in het boek gedrukt: omhoog 4-1, 3-1, 3-2, 2-1; omlaag 1-4, 1-3, 2-3, 1-2.",
+        "Zorg dat de pianotoets bij het wisselen van vinger niet omhoogkomt, zodat de toon blijft doorklinken."
+      ]
+    },
+    "l6-p58-ex-07": {
+      "title": "Vingerzetting — Oefening 7 (Maatsoort C)",
+      "subtitle": "Vingerzetting over een grote afstand, van G3 naar A4 en terug naar G3",
+      "summary": "Versterk de techniek van vloeiende vingerzettingen (4-1, 3-1, 2-1 omhoog en 1-4, 1-3, 1-2 omlaag).",
+      "practiceTips": [
+        "Houd de pols soepel en matig laag, zodat de vervangende vinger licht naar de plaats van de vorige vinger glijdt."
+      ]
+    },
+    "l6-p59-bergere": {
+      "title": "Il était une bergère (Het herderinnetje)",
+      "subtitle": "Licht over de pianotoetsen — F majeur (Bb), linkerhand wisselt van sleutel",
+      "summary": "Vrolijk Frans volksliedje in F majeur, maatsoort 6/8 met 1 achtste als opmaat; linkerhand wisselt van bassleutel → vioolsleutel → bassleutel.",
+      "practiceTips": [
+        "Let op de voortekening van F majeur (Bes) en de overgang van de linkerhand naar de vioolsleutel in maat 4.",
+        "In de laatste twee maten keren beide handen soepel terug naar de bassleutel (p)."
+      ]
+    },
+    "l6-p59-melodie-irlandaise": {
+      "title": "Mélodie Irlandaise (Ierse melodie)",
+      "subtitle": "Langzaam en zeer verzorgd — vingerzettingen toepassen",
+      "summary": "Expressief stuk in C majeur, waarin de vingerzetting 1-3 en 2-3 direct wordt toegepast op de witte toetsen van de melodie.",
+      "practiceTips": [
+        "Gebruik vloeiende vingerzettingen in maat 2 (1-3), 3 (2-3), 6 (1-3) en 14 (1-3) om de melodie verbonden te houden.",
+        "Let op het duidelijke contrast f > p in maat 9–12."
+      ]
+    },
+    "l6-p60-ex-01": {
+      "title": "Vingers spreiden — Oefening 1",
+      "subtitle": "Spreid de hand van G4 naar F5 rond de duim als spil",
+      "summary": "Oefen de natuurlijke spreiding van de hand door G4 als spil te houden en vingers 3–4–5 geleidelijk naar F5 te strekken.",
+      "practiceTips": [
+        "Houd de pols ontspannen en span het pinkgewricht niet bij het uitstrekken naar F5."
+      ]
+    },
+    "l6-p60-ex-02": {
+      "title": "Vingers spreiden — Oefening 2",
+      "subtitle": "Oefen het vergroten van de afstand met een kwint–sext–septiem vanaf G4",
+      "summary": "Versterk de spreidbeweging in beide handen bij het uitstrekken van G naar D, E en F.",
+      "practiceTips": [
+        "Let op de overgang van vinger 5 op F5 naar vingers 4–3 aan het einde van maat 4."
+      ]
+    },
+    "l6-p60-ex-03": {
+      "title": "Vingers spreiden — Oefening 3",
+      "subtitle": "Combineer een sext spreiden met terugkeren naar de C–G-positie",
+      "summary": "Oefen een vloeiende overgang tussen de gespreide positie (G–E/F) en de herhaalde notengroep op G.",
+      "practiceTips": [
+        "Houd het tempo gelijk bij de herhaalde G-noten tussen de sprongen."
+      ]
+    },
+    "l6-p60-ex-04": {
+      "title": "Drieklanken",
+      "subtitle": "Speel langzaam en druk de toetsen stevig in (f)",
+      "summary": "Oefen de basisdrieklanken in C majeur (C, F, G7-omkering) en speel alle drie noten tegelijk.",
+      "practiceTips": [
+        "Oefen eerst elke hand afzonderlijk en speel daarna pas met beide handen samen.",
+        "Laat alle 3 vingertoppen tegelijk en beslist de toetsen raken, voor een volle, stevige klank."
+      ]
+    },
+    "l6-p60-ex-05": {
+      "title": "Majeur- en mineurakkoorden",
+      "subtitle": "Vergelijk de klankkleur van C majeur en C mineur (Eb, Ab)",
+      "summary": "De eerste helft (maat 1–8) staat in het heldere C majeur; de tweede helft (maat 9–16) gaat over naar C mineur met Es en As, en keert daarna krachtig terug naar E♮.",
+      "practiceTips": [
+        "Luister goed naar het verschil in klankkleur tussen het majeurakkoord (helder) en het mineurakkoord (warm en donker).",
+        "Let op het herstellingsteken E♮ in de laatste maat 16."
+      ]
+    },
+    "l6-p60-ex-06": {
+      "title": "Vraag en antwoord",
+      "subtitle": "Beide handen voeren soepel een dialoog in F majeur",
+      "summary": "Tweedelig contrapunt in F majeur (Bes); oefen met luisteren en houd elke gepunteerde halve noot gelijkmatig aan, terwijl de andere hand beweegt.",
+      "practiceTips": [
+        "Speel beide stemmen duidelijk, zodat de handen elkaar natuurlijk afwisselen als twee zangstemmen."
+      ]
+    },
+    "l6-p60-ex-07": {
+      "title": "Vingers samentrekken",
+      "subtitle": "Trek de vingers van een ruime spreiding netjes terug naar de vijfvingerpositie",
+      "summary": "Oefen het afwisselend verkleinen van de afstand tussen de vingers van beide handen op hele noten met een overbindingsboog.",
+      "practiceTips": [
+        "Houd de gebonden hele noot stevig aan terwijl de andere hand gelijkmatig 8 achtsten speelt."
+      ]
+    },
+    "l6-p61-tyrolienne": {
+      "title": "Tyrolienne",
+      "subtitle": "Landelijke muziekstijl — F majeur (Bb), maatsoort 3/4",
+      "summary": "Vrolijke landelijke dans in 3/4 met 2 achtsten als opmaat, met een herhaald gedeelte een octaaf hoger en twee stemmen in de linkerhand.",
+      "practiceTips": [
+        "Benadruk de accenttekens (>) duidelijk op tel 1 voor het landelijke danskarakter.",
+        "Let op: de linkerhand wisselt vanaf maat 10 naar de vioolsleutel en keert in maat 20 terug naar de bassleutel."
+      ]
+    },
+    "l6-p61-air-populaire": {
+      "title": "Air populaire (Volkswijsje)",
+      "subtitle": "Speel zeer legato — D.C. al FIN",
+      "summary": "Volkswijsje in maatsoort C, verdeeld in twee delen A–B, met de aanwijzing om vanaf het begin te herhalen (D.C.) en te eindigen bij FIN; houd de hand stabiel en de vingers mooi gebogen.",
+      "practiceTips": [
+        "Let op de F♯5-noten in deel B en de vingerzetting 3-5 in de laatste maat vóór D.C.",
+        "Speel na deel B terug naar het begin van het stuk (maat 1) en eindig bij FIN (maat 8)."
+      ]
+    },
+    "l6-p62-contrary-theory": {
+      "title": "Tegenbeweging en herhaalde toonladders",
+      "subtitle": "Begin met toonladders in twee handen, symmetrisch rond het midden, en speel door over 3 octaven",
+      "summary": "Ontdek waarom je eerst de 5 basismajeurtoonladders (C, G, D, A, E) in tegenbeweging oefent voordat je ze parallel speelt, en oefen ook het patroon van herhaalde toonladders over 3 octaven.",
+      "theoryBlocks": [
+        {
+          "kind": "callout",
+          "tone": "note",
+          "title": "Waarom beginnen met tegenbeweging?",
+          "text": "Als beide handen symmetrisch bewegen (beide naar buiten of beide naar binnen), gebruiken ze in beide handen precies dezelfde vingerzettingen. Dit is een uitstekende voorbereiding op het oefenen van gewone parallelle toonladders."
+        },
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Oefenmethode met het grijze gebied (1 octaaf)"
+        },
+        {
+          "kind": "list",
+          "ordered": true,
+          "items": [
+            "Speel eerst de toonladder alleen binnen 1 octaaf in het grijze rechthoekige gebied (maat 3 tot en met 6), om verwarring te voorkomen en het keerpunt goed onder de knie te krijgen.",
+            "Als het gelijkmatig en stabiel gaat, breid je het bereik uit van het begin tot het einde van elke oefening — dat komt overeen met 2 opeenvolgende octaven.",
+            "Houd je arm en pols volledig ontspannen; til je elleboog niet op en krul je vingers niet wanneer je je duim onder je hand doorhaalt."
+          ]
+        },
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Toonladder in herhaling over 3 octaven"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Alle majeur- en mineurtoonladders kun je uitgebreider oefenen met dit herhalingspatroon: speel stijgend 1 octaaf, ga zonder onderbreking verder tot 2 octaven en vervolgens 3 octaven; speel daarna in omgekeerde richting dalend (1 octaaf → 2 octaven → 3 octaven), in een gelijkmatig tempo."
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Technische aandachtspunten bij het onderzetten van de duim",
+          "text": "Houd je duim vanaf de voorgaande noot alvast onder je handpalm klaar, houd je elleboog stabiel en ruk niet met je pols bij elke vingerwisseling 3–1 of 4–1."
+        }
+      ]
+    },
+    "scale-contrary-c": {
+      "title": "Tegenbeweging van de toonladder — C majeur",
+      "subtitle": "C majeur · geen voortekens",
+      "summary": "Speel de toonladder over 2 octaven met beide handen symmetrisch in tegenbeweging (de handen komen samen op de centrale tonica in maat 5). De vingerzetting is voor beide handen precies hetzelfde.",
+      "practiceTips": [
+        "Oefen eerst het gedeelte maat 3–6 (grijs gebied, 1 octaaf) afzonderlijk tot het soepel gaat, voordat je de volledige 2 octaven speelt.",
+        "Houd je pols soepel en je arm stil wanneer je duim onder vinger 3 of vinger 4 doorhaalt.",
+        "Let erop dat beide handen in maat 5 tegelijk met vinger 1 de tonica aanslaan en allebei eindigen met vinger 5."
+      ]
+    },
+    "scale-contrary-g": {
+      "title": "Tegenbeweging van de toonladder — G majeur",
+      "subtitle": "G majeur · 1 kruis (F#)",
+      "summary": "Speel de toonladder over 2 octaven met beide handen symmetrisch in tegenbeweging (de handen komen samen op de centrale tonica in maat 5). De vingerzetting is voor beide handen precies hetzelfde.",
+      "practiceTips": [
+        "Oefen eerst het gedeelte maat 3–6 (grijs gebied, 1 octaaf) afzonderlijk tot het soepel gaat, voordat je de volledige 2 octaven speelt.",
+        "Houd je pols soepel en je arm stil wanneer je duim onder vinger 3 of vinger 4 doorhaalt.",
+        "Let erop dat beide handen in maat 5 tegelijk met vinger 1 de tonica aanslaan en allebei eindigen met vinger 5."
+      ]
+    },
+    "scale-contrary-d": {
+      "title": "Tegenbeweging van de toonladder — D majeur",
+      "subtitle": "D majeur · 2 kruisen (F#, C#)",
+      "summary": "Speel de toonladder over 2 octaven met beide handen symmetrisch in tegenbeweging (de handen komen samen op de centrale tonica in maat 5). De vingerzetting is voor beide handen precies hetzelfde.",
+      "practiceTips": [
+        "Oefen eerst het gedeelte maat 3–6 (grijs gebied, 1 octaaf) afzonderlijk tot het soepel gaat, voordat je de volledige 2 octaven speelt.",
+        "Houd je pols soepel en je arm stil wanneer je duim onder vinger 3 of vinger 4 doorhaalt.",
+        "Let erop dat beide handen in maat 5 tegelijk met vinger 1 de tonica aanslaan en allebei eindigen met vinger 5."
+      ]
+    },
+    "scale-contrary-a": {
+      "title": "Tegenbeweging van de toonladder — A majeur",
+      "subtitle": "A majeur · 3 kruisen (F#, C#, G#)",
+      "summary": "Speel de toonladder over 2 octaven met beide handen symmetrisch in tegenbeweging (de handen komen samen op de centrale tonica in maat 5). De vingerzetting is voor beide handen precies hetzelfde.",
+      "practiceTips": [
+        "Oefen eerst het gedeelte maat 3–6 (grijs gebied, 1 octaaf) afzonderlijk tot het soepel gaat, voordat je de volledige 2 octaven speelt.",
+        "Houd je pols soepel en je arm stil wanneer je duim onder vinger 3 of vinger 4 doorhaalt.",
+        "Let erop dat beide handen in maat 5 tegelijk met vinger 1 de tonica aanslaan en allebei eindigen met vinger 5."
+      ]
+    },
+    "scale-contrary-e": {
+      "title": "Tegenbeweging van de toonladder — E majeur",
+      "subtitle": "E majeur · 4 kruisen (F#, C#, G#, D#)",
+      "summary": "Speel de toonladder over 2 octaven met beide handen symmetrisch in tegenbeweging (de handen komen samen op de centrale tonica in maat 5). De vingerzetting is voor beide handen precies hetzelfde.",
+      "practiceTips": [
+        "Oefen eerst het gedeelte maat 3–6 (grijs gebied, 1 octaaf) afzonderlijk tot het soepel gaat, voordat je de volledige 2 octaven speelt.",
+        "Houd je pols soepel en je arm stil wanneer je duim onder vinger 3 of vinger 4 doorhaalt.",
+        "Let erop dat beide handen in maat 5 tegelijk met vinger 1 de tonica aanslaan en allebei eindigen met vinger 5."
+      ]
+    },
+    "l6-p63-etoile-du-soir": {
+      "title": "Étoile du soir (Avondster)",
+      "subtitle": "Zeer gracieus · maatsoort 3/4 · toonsoort G mineur (2 mollen)",
+      "summary": "Dit poëtische miniatuurstuk sluit het hoofdgedeelte van het boek af. Het combineert noten die over de tel worden aangehouden, lange legatobogen, de dynamiek p–mf–f en crescendo- en diminuendotekens (< >), met een zachte akkoordbegeleiding in de linkerhand.",
+      "practiceTips": [
+        "Laat het contrast tussen p, f en mf en tussen de paren crescendo- en diminuendotekens (< >) duidelijk horen.",
+        "Let op het toevallige kruis bij de F# in de linkerhand, van maat 6 tot en met maat 8.",
+        "Houd je rechterhand soepel en gracieus terwijl je de noten onder de legatobogen aan elkaar verbindt."
+      ]
+    },
+    "l6-p63-le-roi-dagobert": {
+      "title": "Le roi Dagobert (Koning Dagobert)",
+      "subtitle": "Jachtritme · maatsoort 6/8 · toonsoort G majeur (1 kruis)",
+      "summary": "Een vrolijk stuk in 6/8 met 2 herhalingen, een fermateken (fermata), een zachte overgang naar pp aan het einde en de aanwijzing om de maat vast te houden.",
+      "practiceTips": [
+        "Tel duidelijk 2 grote tellen in elke maat van 6/8 om het levendige jachtritme vast te houden.",
+        "Let op het fermateken (fermata) in maat 13 en op de allerlaatste noot van de linkerhand.",
+        "Maak het contrast duidelijk bij de overgang naar pp in maat 14 en houd de maat vast in het slotgedeelte."
+      ]
+    },
+    "scale-maj-c": {
+      "title": "Toonladder van C majeur",
+      "subtitle": "Geen voortekens",
+      "summary": "Majeurtoonladder over 2 octaven in parallelle beweging (geen voortekens), met de volledige standaardvingerzetting uit het boek voor beide handen.",
+      "practiceTips": [
+        "Oefen langzaam, eerst elke hand afzonderlijk, met de vingerzetting zoals die op de bladmuziek staat aangegeven, vooral op de plekken waar de duim onder een zwarte toets doorschuift.",
+        "Houd het volume en de tijdsafstand tussen alle toontrappen gelijk, zowel stijgend als dalend."
+      ]
+    },
+    "scale-maj-g": {
+      "title": "Toonladder van G majeur",
+      "subtitle": "1 kruis (F#)",
+      "summary": "Majeurtoonladder over 2 octaven in parallelle beweging (1 kruis (F#)), met de volledige standaardvingerzetting uit het boek voor beide handen.",
+      "practiceTips": [
+        "Oefen langzaam, eerst elke hand afzonderlijk, met de vingerzetting zoals die op de bladmuziek staat aangegeven, vooral op de plekken waar de duim onder een zwarte toets doorschuift.",
+        "Houd het volume en de tijdsafstand tussen alle toontrappen gelijk, zowel stijgend als dalend."
+      ]
+    },
+    "scale-maj-d": {
+      "title": "Toonladder van D majeur",
+      "subtitle": "2 kruisen (F#, C#)",
+      "summary": "Majeurtoonladder over 2 octaven in parallelle beweging (2 kruisen (F#, C#)), met de volledige standaardvingerzetting uit het boek voor beide handen.",
+      "practiceTips": [
+        "Oefen langzaam, eerst elke hand afzonderlijk, met de vingerzetting zoals die op de bladmuziek staat aangegeven, vooral op de plekken waar de duim onder een zwarte toets doorschuift.",
+        "Houd het volume en de tijdsafstand tussen alle toontrappen gelijk, zowel stijgend als dalend."
+      ]
+    },
+    "scale-maj-a": {
+      "title": "Toonladder van A majeur",
+      "subtitle": "3 kruisen (F#, C#, G#)",
+      "summary": "Majeurtoonladder over 2 octaven in parallelle beweging (3 kruisen (F#, C#, G#)), met de volledige standaardvingerzetting uit het boek voor beide handen.",
+      "practiceTips": [
+        "Oefen langzaam, eerst elke hand afzonderlijk, met de vingerzetting zoals die op de bladmuziek staat aangegeven, vooral op de plekken waar de duim onder een zwarte toets doorschuift.",
+        "Houd het volume en de tijdsafstand tussen alle toontrappen gelijk, zowel stijgend als dalend."
+      ]
+    },
+    "scale-maj-e": {
+      "title": "Toonladder van E majeur",
+      "subtitle": "4 kruisen (F#, C#, G#, D#)",
+      "summary": "Majeurtoonladder over 2 octaven in parallelle beweging (4 kruisen (F#, C#, G#, D#)), met de volledige standaardvingerzetting uit het boek voor beide handen.",
+      "practiceTips": [
+        "Oefen langzaam, eerst elke hand afzonderlijk, met de vingerzetting zoals die op de bladmuziek staat aangegeven, vooral op de plekken waar de duim onder een zwarte toets doorschuift.",
+        "Houd het volume en de tijdsafstand tussen alle toontrappen gelijk, zowel stijgend als dalend."
+      ]
+    },
+    "scale-maj-b": {
+      "title": "Toonladder van B majeur",
+      "subtitle": "5 kruisen (of C♭ majeur, 7 mollen)",
+      "summary": "Majeurtoonladder over 2 octaven in parallelle beweging (5 kruisen (of C♭ majeur, 7 mollen)), met de volledige standaardvingerzetting uit het boek voor beide handen.",
+      "practiceTips": [
+        "Oefen langzaam, eerst elke hand afzonderlijk, met de vingerzetting zoals die op de bladmuziek staat aangegeven, vooral op de plekken waar de duim onder een zwarte toets doorschuift.",
+        "Houd het volume en de tijdsafstand tussen alle toontrappen gelijk, zowel stijgend als dalend."
+      ]
+    },
+    "scale-maj-fsharp": {
+      "title": "Toonladder van F# majeur",
+      "subtitle": "6 kruisen (of G♭ majeur, 6 mollen)",
+      "summary": "Majeurtoonladder over 2 octaven in parallelle beweging (6 kruisen (of G♭ majeur, 6 mollen)), met de volledige standaardvingerzetting uit het boek voor beide handen.",
+      "practiceTips": [
+        "Oefen langzaam, eerst elke hand afzonderlijk, met de vingerzetting zoals die op de bladmuziek staat aangegeven, vooral op de plekken waar de duim onder een zwarte toets doorschuift.",
+        "Houd het volume en de tijdsafstand tussen alle toontrappen gelijk, zowel stijgend als dalend."
+      ]
+    },
+    "scale-maj-f": {
+      "title": "Toonladder van F majeur",
+      "subtitle": "1 mol (B♭)",
+      "summary": "Majeurtoonladder over 2 octaven in parallelle beweging (1 mol (B♭)), met de volledige standaardvingerzetting uit het boek voor beide handen.",
+      "practiceTips": [
+        "Oefen langzaam, eerst elke hand afzonderlijk, met de vingerzetting zoals die op de bladmuziek staat aangegeven, vooral op de plekken waar de duim onder een zwarte toets doorschuift.",
+        "Houd het volume en de tijdsafstand tussen alle toontrappen gelijk, zowel stijgend als dalend."
+      ]
+    },
+    "scale-maj-bb": {
+      "title": "Toonladder van B♭ majeur",
+      "subtitle": "2 mollen (B♭, E♭)",
+      "summary": "Majeurtoonladder over 2 octaven in parallelle beweging (2 mollen (B♭, E♭)), met de volledige standaardvingerzetting uit het boek voor beide handen.",
+      "practiceTips": [
+        "Oefen langzaam, eerst elke hand afzonderlijk, met de vingerzetting zoals die op de bladmuziek staat aangegeven, vooral op de plekken waar de duim onder een zwarte toets doorschuift.",
+        "Houd het volume en de tijdsafstand tussen alle toontrappen gelijk, zowel stijgend als dalend."
+      ]
+    },
+    "scale-maj-eb": {
+      "title": "Toonladder van E♭ majeur",
+      "subtitle": "3 mollen (B♭, E♭, A♭)",
+      "summary": "Majeurtoonladder over 2 octaven in parallelle beweging (3 mollen (B♭, E♭, A♭)), met de volledige standaardvingerzetting uit het boek voor beide handen.",
+      "practiceTips": [
+        "Oefen langzaam, eerst elke hand afzonderlijk, met de vingerzetting zoals die op de bladmuziek staat aangegeven, vooral op de plekken waar de duim onder een zwarte toets doorschuift.",
+        "Houd het volume en de tijdsafstand tussen alle toontrappen gelijk, zowel stijgend als dalend."
+      ]
+    },
+    "scale-maj-ab": {
+      "title": "Toonladder van A♭ majeur",
+      "subtitle": "4 mollen (B♭, E♭, A♭, D♭)",
+      "summary": "Majeurtoonladder over 2 octaven in parallelle beweging (4 mollen (B♭, E♭, A♭, D♭)), met de volledige standaardvingerzetting uit het boek voor beide handen.",
+      "practiceTips": [
+        "Oefen langzaam, eerst elke hand afzonderlijk, met de vingerzetting zoals die op de bladmuziek staat aangegeven, vooral op de plekken waar de duim onder een zwarte toets doorschuift.",
+        "Houd het volume en de tijdsafstand tussen alle toontrappen gelijk, zowel stijgend als dalend."
+      ]
+    },
+    "scale-maj-db": {
+      "title": "Toonladder van D♭ majeur",
+      "subtitle": "5 mollen (of C# majeur, 7 kruisen)",
+      "summary": "Majeurtoonladder over 2 octaven in parallelle beweging (5 mollen (of C# majeur, 7 kruisen)), met de volledige standaardvingerzetting uit het boek voor beide handen.",
+      "practiceTips": [
+        "Oefen langzaam, eerst elke hand afzonderlijk, met de vingerzetting zoals die op de bladmuziek staat aangegeven, vooral op de plekken waar de duim onder een zwarte toets doorschuift.",
+        "Houd het volume en de tijdsafstand tussen alle toontrappen gelijk, zowel stijgend als dalend."
+      ]
+    },
+    "scale-min-a": {
+      "title": "Melodische A-mineurtoonladder",
+      "subtitle": "Geen voortekens",
+      "summary": "Melodische mineurtoonladder over 2 octaven (geen voortekens): verhoog de 6e en 7e trap bij het stijgen; speel ze bij het dalen weer natuurlijk.",
+      "practiceTips": [
+        "Let op: verhoog de 6e en 7e trap bij het stijgen en herstel bij het dalen de voortekens van de toonsoort.",
+        "Oefen langzaam eerst elke hand afzonderlijk met de vingerzetting zoals die in het boek staat, voordat je beide handen samenvoegt."
+      ]
+    },
+    "scale-min-e": {
+      "title": "Melodische E-mineurtoonladder (E)",
+      "subtitle": "1 kruis (F#)",
+      "summary": "Melodische mineurtoonladder over 2 octaven (1 kruis (F#)): verhoog de 6e en 7e trap bij het stijgen; speel ze bij het dalen weer natuurlijk.",
+      "practiceTips": [
+        "Let op: verhoog de 6e en 7e trap bij het stijgen en herstel bij het dalen de voortekens van de toonsoort.",
+        "Oefen langzaam eerst elke hand afzonderlijk met de vingerzetting zoals die in het boek staat, voordat je beide handen samenvoegt."
+      ]
+    },
+    "scale-min-b": {
+      "title": "Melodische B-mineurtoonladder (B)",
+      "subtitle": "2 kruisen (F#, C#)",
+      "summary": "Melodische mineurtoonladder over 2 octaven (2 kruisen (F#, C#)): verhoog de 6e en 7e trap bij het stijgen; speel ze bij het dalen weer natuurlijk.",
+      "practiceTips": [
+        "Let op: verhoog de 6e en 7e trap bij het stijgen en herstel bij het dalen de voortekens van de toonsoort.",
+        "Oefen langzaam eerst elke hand afzonderlijk met de vingerzetting zoals die in het boek staat, voordat je beide handen samenvoegt."
+      ]
+    },
+    "scale-min-fsharp": {
+      "title": "Melodische F#-mineurtoonladder (F#)",
+      "subtitle": "3 kruisen (F#, C#, G#)",
+      "summary": "Melodische mineurtoonladder over 2 octaven (3 kruisen (F#, C#, G#)): verhoog de 6e en 7e trap bij het stijgen; speel ze bij het dalen weer natuurlijk.",
+      "practiceTips": [
+        "Let op: verhoog de 6e en 7e trap bij het stijgen en herstel bij het dalen de voortekens van de toonsoort.",
+        "Oefen langzaam eerst elke hand afzonderlijk met de vingerzetting zoals die in het boek staat, voordat je beide handen samenvoegt."
+      ]
+    },
+    "scale-min-csharp": {
+      "title": "Melodische C#-mineurtoonladder (C#)",
+      "subtitle": "4 kruisen (F#, C#, G#, D#)",
+      "summary": "Melodische mineurtoonladder over 2 octaven (4 kruisen (F#, C#, G#, D#)): verhoog de 6e en 7e trap bij het stijgen; speel ze bij het dalen weer natuurlijk.",
+      "practiceTips": [
+        "Let op: verhoog de 6e en 7e trap bij het stijgen en herstel bij het dalen de voortekens van de toonsoort.",
+        "Oefen langzaam eerst elke hand afzonderlijk met de vingerzetting zoals die in het boek staat, voordat je beide handen samenvoegt."
+      ]
+    },
+    "scale-min-gsharp": {
+      "title": "Melodische G#-mineurtoonladder (G#)",
+      "subtitle": "5 kruisen (of A♭ mineur, 7 mollen)",
+      "summary": "Melodische mineurtoonladder over 2 octaven (5 kruisen (of A♭ mineur, 7♭)): verhoog de 6e en 7e trap bij het stijgen; speel ze bij het dalen weer natuurlijk.",
+      "practiceTips": [
+        "Let op: verhoog de 6e en 7e trap bij het stijgen en herstel bij het dalen de voortekens van de toonsoort.",
+        "Oefen langzaam eerst elke hand afzonderlijk met de vingerzetting zoals die in het boek staat, voordat je beide handen samenvoegt."
+      ]
+    },
+    "scale-min-d": {
+      "title": "Melodische D-mineurtoonladder (D)",
+      "subtitle": "1 mol (B♭)",
+      "summary": "Melodische mineurtoonladder over 2 octaven (1 mol (B♭)): verhoog de 6e en 7e trap bij het stijgen; speel ze bij het dalen weer natuurlijk.",
+      "practiceTips": [
+        "Let op: verhoog de 6e en 7e trap bij het stijgen en herstel bij het dalen de voortekens van de toonsoort.",
+        "Oefen langzaam eerst elke hand afzonderlijk met de vingerzetting zoals die in het boek staat, voordat je beide handen samenvoegt."
+      ]
+    },
+    "scale-min-g": {
+      "title": "Melodische G-mineurtoonladder (G)",
+      "subtitle": "2 mollen (B♭, E♭)",
+      "summary": "Melodische mineurtoonladder over 2 octaven (2 mollen (B♭, E♭)): verhoog de 6e en 7e trap bij het stijgen; speel ze bij het dalen weer natuurlijk.",
+      "practiceTips": [
+        "Let op: verhoog de 6e en 7e trap bij het stijgen en herstel bij het dalen de voortekens van de toonsoort.",
+        "Oefen langzaam eerst elke hand afzonderlijk met de vingerzetting zoals die in het boek staat, voordat je beide handen samenvoegt."
+      ]
+    },
+    "scale-min-c": {
+      "title": "Melodische C-mineurtoonladder (C)",
+      "subtitle": "3 mollen (B♭, E♭, A♭)",
+      "summary": "Melodische mineurtoonladder over 2 octaven (3 mollen (B♭, E♭, A♭)): verhoog de 6e en 7e trap bij het stijgen; speel ze bij het dalen weer natuurlijk.",
+      "practiceTips": [
+        "Let op: verhoog de 6e en 7e trap bij het stijgen en herstel bij het dalen de voortekens van de toonsoort.",
+        "Oefen langzaam eerst elke hand afzonderlijk met de vingerzetting zoals die in het boek staat, voordat je beide handen samenvoegt."
+      ]
+    },
+    "scale-min-f": {
+      "title": "Melodische F-mineurtoonladder (F)",
+      "subtitle": "4 mollen (B♭, E♭, A♭, D♭)",
+      "summary": "Melodische mineurtoonladder over 2 octaven (4 mollen (B♭, E♭, A♭, D♭)): verhoog de 6e en 7e trap bij het stijgen; speel ze bij het dalen weer natuurlijk.",
+      "practiceTips": [
+        "Let op: verhoog de 6e en 7e trap bij het stijgen en herstel bij het dalen de voortekens van de toonsoort.",
+        "Oefen langzaam eerst elke hand afzonderlijk met de vingerzetting zoals die in het boek staat, voordat je beide handen samenvoegt."
+      ]
+    },
+    "scale-min-bb": {
+      "title": "Melodische B♭-mineurtoonladder (B♭)",
+      "subtitle": "5 mollen (of A# mineur, 7 kruisen)",
+      "summary": "Melodische mineurtoonladder over 2 octaven (5 mollen (of A# mineur, 7#)): verhoog de 6e en 7e trap bij het stijgen; speel ze bij het dalen weer natuurlijk.",
+      "practiceTips": [
+        "Let op: verhoog de 6e en 7e trap bij het stijgen en herstel bij het dalen de voortekens van de toonsoort.",
+        "Oefen langzaam eerst elke hand afzonderlijk met de vingerzetting zoals die in het boek staat, voordat je beide handen samenvoegt."
+      ]
+    },
+    "scale-min-eb": {
+      "title": "Melodische E♭-mineurtoonladder (E♭)",
+      "subtitle": "6 mollen (of D# mineur, 6#)",
+      "summary": "Melodische mineurtoonladder over 2 octaven (6 mollen (of D# mineur, 6#)): verhoog de 6e en 7e trap bij het stijgen; speel ze bij het dalen weer natuurlijk.",
+      "practiceTips": [
+        "Let op: verhoog de 6e en 7e trap bij het stijgen en herstel bij het dalen de voortekens van de toonsoort.",
+        "Oefen langzaam eerst elke hand afzonderlijk met de vingerzetting zoals die in het boek staat, voordat je beide handen samenvoegt."
+      ]
+    }
+  },
+  "scoreText": {
+    "(3 lần)": "(3 keer)",
+    "10 lần": "10 keer",
+    "3 lần": "3 keer",
+    "4 lần": "4 keer",
+    "5 lần": "5 keer",
+    "Bình tĩnh, chậm rãi": "Kalm, rustig aan",
+    "Chậm rãi": "Rustig",
+    "Chậm, trong sáng": "Langzaam, helder",
+    "Dứt khoát, quả quyết": "Beslist, vastberaden",
+    "Giới hạn 1 quãng 8": "Beperk tot 1 octaaf",
+    "Giữ nốt La trọn 1 ô nhịp": "Houd de A een hele maat aan",
+    "Giữ vững nhịp": "Houd de maat vast",
+    "Hơi nặng nề": "Een beetje zwaar",
+    "Liên tiếng và duyên dáng": "Legato en gracieus",
+    "Nhấn mạnh các nốt đen": "Benadruk de zwarte toetsen",
+    "Nhấn mạnh ngón tay": "Benadruk de vingers",
+    "Nhấn mạnh phách thứ nhất": "Benadruk de eerste tel",
+    "Nhẹ nhàng, du dương": "Zacht, melodieus",
+    "Nhẹ nhàng, duyên dáng": "Zacht, sierlijk",
+    "Nhịp 2 phách": "Maatsoort met 2 tellen",
+    "Nhịp 3 phách": "Maatsoort met 3 tellen",
+    "Nhịp 4 phách": "Maatsoort met 4 tellen",
+    "Nhịp nhàng": "Ritmisch",
+    "Nhịp điệu đi săn": "Jachtritme",
+    "Phấn khởi": "Opgewekt",
+    "Riêng tay phải": "Alleen rechterhand",
+    "Rất duyên dáng": "Zeer sierlijk",
+    "Rất liền tiếng": "Zeer gebonden",
+    "Rất mạnh và nhanh": "Zeer krachtig en snel",
+    "Rất nhẹ nhàng, du dương": "Heel zacht en welluidend",
+    "Rất nhịp nhàng": "Zeer ritmisch",
+    "Rất tình cảm": "Zeer expressief",
+    "Rất đơn sơ, nhẹ nhàng": "Heel eenvoudig en licht",
+    "Tay phải": "Rechterhand",
+    "Tay trái chơi cách tay phải 2 quãng 8": "Linkerhand speelt 2 octaven lager dan de rechterhand",
+    "Thong thả và thật liền tiếng": "Rustig en zeer gebonden",
+    "Thong thả, vừa phải": "Rustig, gematigd",
+    "Thoải mái": "Vrijuit",
+    "Thầy (Đệm)": "Leraar (begeleiding)",
+    "Thật nhẹ nhàng": "Heel zacht",
+    "Thật êm dịu": "Heel mild",
+    "Trò (Tay phải)": "Leerling (rechterhand)",
+    "Vui tươi": "Vrolijk",
+    "Vui vẻ": "Opgewekt",
+    "Vị trí Do": "C-positie",
+    "Vị trí Sol": "G-positie",
+    "Vừa phải, hăng say": "Gematigd, met vuur",
+    "chậm lại": "vertragen",
+    "dịu dàng": "teder",
+    "nhấc tay": "de hand optillen",
+    "rall. (chậm lại)": "rall. (vertragen)",
+    "Âu yếm": "Teder",
+    "Đàn 4 lần": "4 keer spelen",
+    "Đàn mạnh": "Krachtig spelen",
+    "Đàn mạnh các dấu nhấn (>)": "De accenten (>) krachtig spelen",
+    "Đàn mỗi ô nhịp nhiều lần": "Speel elke maat meerdere keren",
+    "ĐẾM: 1 - 2 - 3 - 4": "TELLEN: 1 - 2 - 3 - 4",
+    "ĐẾM: 1-2-3-4": "TELLEN: 1-2-3-4",
+    "Đếm: 1 2 3 4": "Tellen: 1 2 3 4",
+    "Đều đặn": "Gelijkmatig",
+    "Đừng dồn dập": "Niet haasten",
+    "Trò (Tay trái)": "Leerling (linkerhand)",
+    "Quãng 2": "Secunde",
+    "Quãng 3": "Terts",
+    "Quãng 4": "Kwart",
+    "Quãng 5": "Kwint",
+    "Riêng tay trái": "Alleen met de linkerhand",
+    "Tay trái": "Linkerhand",
+    "Ung dung, khoan thai": "Op je gemak, rustig",
+    "Duyên dáng": "Sierlijk",
+    "Hiên ngang": "Statig",
+    "Thanh nhã": "Elegant",
+    "Right Hand": "Rechterhand",
+    "Left Hand": "Linkerhand"
+  }
+}

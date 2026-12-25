@@ -1,0 +1,3378 @@
+{
+  "locale": "fr",
+  "book": {
+    "title": "Méthode Rose",
+    "subtitle": "Piano pour débutants",
+    "author": "Ernest Van de Velde",
+    "levelLabel": "Débutant → Élémentaire",
+    "description": "L’intégralité de la méthode de piano pour débutants classique (6 niveaux + 29 gammes) accompagne pas à pas les nouveaux pianistes grâce à une théorie illustrée, des exercices techniques, l’étude du rythme, des morceaux à quatre mains et des œuvres intemporelles."
+  },
+  "chapters": {
+    "ch-intro": {
+      "title": "Avant-propos",
+      "subtitle": "Histoire du piano et grands maîtres de la musique"
+    },
+    "ch-l1-basics": {
+      "title": "Niveau 1 — Clé de sol et cinq doigts",
+      "subtitle": "Position au piano, repérage du clavier, exercices à cinq doigts et intervalles (p. 11–13)"
+    },
+    "ch-l1-rhythm": {
+      "title": "Niveau 1 — Mesure et jeu à quatre mains",
+      "subtitle": "Mesures à 2/4, 3/4, 4/4, C et première pièce à quatre mains (p. 14–15)"
+    },
+    "ch-l1-g-bass": {
+      "title": "Niveau 1 — Position de sol et clé de fa",
+      "subtitle": "Position de sol, duo Ronde enfantine et repérage de la clé de fa (p. 16–17)"
+    },
+    "ch-l2-c-pos": {
+      "title": "Niveau 2 — Position de do dans les deux clés",
+      "subtitle": "Lecture simultanée en clés de sol et de fa, liaison de phrasé legato et cinq pièces brèves (p. 18–21)"
+    },
+    "ch-l2-g-mixed": {
+      "title": "Niveau 2 — Position de sol et positions mixtes",
+      "subtitle": "Niveau 2 — Position de sol dans les deux clés, positions mixtes"
+    },
+    "ch-l3-sixths-dots": {
+      "title": "Niveau 3 — Sixte et notes pointées",
+      "subtitle": "Sixte, indication D.C. al FIN, notes pointées et quatre pièces brèves (p. 26–29)"
+    },
+    "ch-l3-sharps-rests": {
+      "title": "Niveau 3 — Dièse (♯) et silences",
+      "subtitle": "Dièse, tonalité de sol majeur, pauses, demi-pauses et soupirs, et quatre pièces brèves (p. 30–33)"
+    },
+    "ch-l4-eighths-dots": {
+      "title": "Niveau 4 — Croches et liaison",
+      "subtitle": "Croches, liaison de prolongation, notes tenues, notes pointées et six pièces brèves (p. 34–39)"
+    },
+    "ch-l4-flats-compound-thumb": {
+      "title": "Niveau 4 — Bémol (♭), mesures à 3/8–6/8 et passage du pouce",
+      "subtitle": "Tonalité de fa majeur, mesures composées à 3/8–6/8, passage du pouce et six pièces brèves (p. 40–45)"
+    },
+    "ch-l5-stretch-minor": {
+      "title": "Niveau 5 — Extensions, accords et tonalités mineures",
+      "subtitle": "Extensions et resserrements des doigts, accords de deux notes, la mineur, sol mineur et quatre pièces brèves (p. 46–50)"
+    },
+    "ch-l5-natural-dminor-repeat": {
+      "title": "Niveau 5 — Bécarre (♮), ré mineur et notes répétées",
+      "subtitle": "Bécarre, tonalité de ré mineur, canon, notes répétées et cinq pièces brèves (p. 51–55)"
+    },
+    "ch-l6-dynamics-sub": {
+      "title": "Niveau 6 — Nuances, positions des doigts et pièces de conclusion",
+      "subtitle": "Nuances p/mf/f, positions des doigts, accords de trois notes, gammes en mouvement contraire et huit pièces brèves (p. 56–63)"
+    },
+    "ch-scales-major": {
+      "title": "Annexe — 12 gammes majeures",
+      "subtitle": "Les 12 gammes majeures complètes (2 octaves), avec doigtés pour les deux mains (p. 64)"
+    },
+    "ch-scales-minor": {
+      "title": "Annexe — 12 gammes mineures mélodiques",
+      "subtitle": "Les 12 gammes mineures mélodiques complètes (2 octaves), avec doigtés pour les deux mains (p. 65)"
+    }
+  },
+  "lessons": {
+    "intro-history": {
+      "title": "Le piano et les grands maîtres",
+      "subtitle": "Du clavecin au piano à queue moderne",
+      "summary": "Brève présentation des grands compositeurs qui ont posé les fondements de l’art du clavier, de l’époque baroque au XXe siècle.",
+      "theoryBlocks": [
+        {
+          "kind": "paragraph",
+          "text": "Le piano moderne est le fruit de siècles de recherches menées par des artisans et des musiciens. Avant que le piano ne se répande, le clavecin était associé à de nombreux chefs-d’œuvre des périodes baroque et classique."
+        },
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Époques et compositeurs emblématiques"
+        },
+        {
+          "kind": "timeline",
+          "items": [
+            {
+              "era": "Baroque (1602–1759)",
+              "title": "Couperin, Rameau, Scarlatti, J.S. Bach et Händel",
+              "description": "Les écoles française (Couperin, Rameau) et italienne (Frescobaldi, Scarlatti) du clavecin connaissent un grand essor. J.S. Bach (1685–1750) atteint des sommets avec Le Clavecin bien tempéré, les Inventions à 2 et 3 voix et le Petit Livre d’Anna Magdalena Bach."
+            },
+            {
+              "era": "Période classique (1732–1827)",
+              "title": "Haydn, Mozart et Beethoven",
+              "description": "Mozart (1756–1791) compose des sonates lumineuses dès son plus jeune âge. Haydn (1732–1809) perfectionne la forme de la sonate et du concerto. Beethoven (1770–1827) ouvre la voie entre classicisme et romantisme avec ses 32 sonates immortelles."
+            },
+            {
+              "era": "Romantisme (1786–1897)",
+              "title": "Schubert, Schumann, Chopin, Liszt et Brahms",
+              "description": "Schumann nous a laissé l’Album pour la jeunesse et Scènes d’enfants. Chopin (1810–1849) est surnommé le « poète du piano ». Liszt (1811–1886) porte la technique pianistique vers de nouveaux sommets."
+            },
+            {
+              "era": "Impressionnisme et modernité (1845–XXe siècle)",
+              "title": "Fauré, Debussy, Ravel, Rachmaninov et Prokofiev",
+              "description": "Debussy (1862–1918) et Ravel (1875–1937) révolutionnent les couleurs harmoniques (Clair de lune, Jeux d’eau). À la même époque, les écoles russe (Rachmaninov, Prokofiev), espagnole (Albéniz, Granados) et norvégienne (Grieg) enrichissent le répertoire pianistique d’une grande diversité."
+            }
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Un message de Méthode Rose",
+          "text": "Lorsque vous commencerez à découvrir le piano, pensez au plaisir que vous aurez à explorer la musique après avoir franchi les premières étapes. La musique ouvre l’esprit et l’enrichit un peu plus chaque jour."
+        }
+      ]
+    },
+    "l1-posture-treble": {
+      "title": "Position au piano et leçon de clé de sol",
+      "subtitle": "Position correcte des mains et lien entre les touches et la portée",
+      "summary": "Avant de jouer vos premières notes, prenez une position confortable et repérez les 15 touches blanches de sol3 à sol5 en clé de sol.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Position au piano"
+        },
+        {
+          "kind": "diagram",
+          "diagramId": "posture-tips",
+          "caption": "Trois règles d’or avant de poser les mains sur le clavier",
+          "rows": [
+            {
+              "name": "S’asseoir au milieu du clavier",
+              "desc": "Le visage face au mi central, les deux pieds posés naturellement et fermement."
+            },
+            {
+              "name": "Tête droite, épaules détendues",
+              "desc": "Les bras souples, sans crisper les épaules ni les poignets."
+            },
+            {
+              "name": "Mains arrondies",
+              "desc": "Le pouce au même niveau que l’auriculaire, les doigts naturellement courbés au-dessus des touches."
+            }
+          ]
+        },
+        {
+          "kind": "paragraph",
+          "text": "Asseyez-vous exactement au milieu du clavier, le visage face au mi central. Laissez les deux pieds reposer naturellement, gardez la tête droite et les bras souples. Détendez les mains sans les crisper et placez-les de façon que le pouce soit au même niveau que l’auriculaire. Gardez les doigts naturellement courbés et ne laissez jamais le pouce se retrouver en dehors des touches."
+        },
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Repérage de la clé de sol sur le clavier"
+        },
+        {
+          "kind": "diagram",
+          "diagramId": "treble-keyboard",
+          "caption": "Correspondance entre sol3 (G3) et sol5 (G5) sur le clavier du piano et la portée en clé de sol"
+        },
+        {
+          "kind": "callout",
+          "tone": "note",
+          "title": "Convention de numérotation des doigts dans Méthode Rose",
+          "text": "Les chiffres au-dessus de la portée indiquent les doigts de la main droite, ceux au-dessous, ceux de la main gauche : pouce = 1, index = 2, majeur = 3, annulaire = 4, auriculaire = 5. Dans les exercices à cinq doigts, la main gauche joue une ou deux octaves plus bas que la main droite."
+        }
+      ]
+    },
+    "l1-5finger-1": {
+      "title": "Exercice à cinq doigts no 1 (Do)",
+      "subtitle": "Notes conjointes ascendantes et descendantes à partir de Do",
+      "summary": "Travaillez d’abord chaque main séparément, puis les deux mains simultanément, avec un son régulier et plein.",
+      "practiceTips": [
+        "Gardez le poignet détendu et les doigts naturellement arrondis.",
+        "Travaillez régulièrement la main droite (1–2–3–4–5–4–3–2), puis la main gauche (5–4–3–2–1–2–3–4).",
+        "N’augmentez la vitesse que lorsque les 4 temps de chaque mesure sont réguliers."
+      ]
+    },
+    "l1-5finger-2": {
+      "title": "Exercice à cinq doigts no 2 (Ré)",
+      "subtitle": "Commencer avec le doigt 2 à la main droite et le doigt 4 à la main gauche",
+      "summary": "Travaillez la souplesse en commençant un groupe de notes conjointes au deuxième degré (Ré).",
+      "practiceTips": [
+        "Commencez sur Ré avec le doigt 2 (main droite) et le doigt 4 (main gauche).",
+        "N’accentuez ni le pouce ni l’auriculaire : gardez un volume uniforme."
+      ]
+    },
+    "l1-5finger-3": {
+      "title": "Exercice à cinq doigts no 3 (Mi)",
+      "subtitle": "Commencer avec le doigt 3 aux deux mains",
+      "summary": "Équilibrez le poids de la main autour du majeur (Mi).",
+      "practiceTips": [
+        "Gardez le doigt 3 stable comme axe en montant vers Sol et en revenant à Do.",
+        "Remarquez que les deux mains jouent avec le doigt 3 sur la première et la dernière note."
+      ]
+    },
+    "l1-5finger-4": {
+      "title": "Exercice à cinq doigts no 4 (Fa)",
+      "subtitle": "Travaillez l’indépendance de l’annulaire (doigt 4) et de l’auriculaire (doigt 5).",
+      "summary": "Renforcez naturellement les doigts 4 et 5, plus faibles chez les débutants.",
+      "practiceTips": [
+        "Lorsque vous levez le doigt 4, ne le laissez pas coller au doigt 3 ou au doigt 5.",
+        "Avancez lentement et écoutez la continuité (legato) entre les notes."
+      ]
+    },
+    "l1-5finger-5": {
+      "title": "Exercice à cinq doigts no 5 (Sol)",
+      "subtitle": "Descendez de Sol à Do, puis remontez à Sol.",
+      "summary": "Complétez la série des 5 exercices fondamentaux en descendant à partir du doigt 5 de la main droite / du doigt 1 de la main gauche.",
+      "practiceTips": [
+        "Placez le doigt 5 de la main droite juste au-dessus de la touche Sol avant d’appuyer.",
+        "Tenez les 4 temps complets sur la dernière ronde."
+      ]
+    },
+    "l1-p12-ex-01": {
+      "title": "Exercice à cinq doigts — no 1 (Do)",
+      "subtitle": "Renforcez les paires de doigts 1–2, 3–4 et 5–4 dans la position de cinq doigts Do–Sol.",
+      "summary": "Travaillez les exercices suivants lentement et avec force. Enfoncez profondément les touches avec les doigts.",
+      "practiceTips": [
+        "Jouez lentement et régulièrement, en enfonçant les touches jusqu’au fond.",
+        "Travaillez d’abord séparément la main droite et la main gauche avant de les réunir (main gauche deux octaves plus bas)."
+      ]
+    },
+    "l1-p12-ex-02": {
+      "title": "Exercice à cinq doigts — no 2 (Do)",
+      "subtitle": "Alternez la montée de Do à Sol et le retour, en gardant une force égale dans les doigts.",
+      "summary": "Travaillez les exercices suivants lentement et avec force. Enfoncez profondément les touches avec les doigts.",
+      "practiceTips": [
+        "Jouez lentement et régulièrement, en enfonçant les touches jusqu’au fond.",
+        "Travaillez d’abord séparément la main droite et la main gauche avant de les réunir (main gauche deux octaves plus bas)."
+      ]
+    },
+    "l1-p12-ex-03": {
+      "title": "Exercice à cinq doigts — no 3 (Do)",
+      "subtitle": "Mouvement conjoint ascendant de 4 notes, puis changement de direction aux doigts 3–2.",
+      "summary": "Travaillez les exercices suivants lentement et avec force. Enfoncez profondément les touches avec les doigts.",
+      "practiceTips": [
+        "Jouez lentement et régulièrement, en enfonçant les touches jusqu’au fond.",
+        "Travaillez d’abord séparément la main droite et la main gauche avant de les réunir (main gauche deux octaves plus bas)."
+      ]
+    },
+    "l1-p12-ex-04": {
+      "title": "Exercice à cinq doigts — no 4 (Do)",
+      "subtitle": "Travaillez solidement la paire de doigts 4–5 en atteignant le Sol aigu.",
+      "summary": "Travaillez les exercices suivants lentement et avec force. Enfoncez profondément les touches avec les doigts.",
+      "practiceTips": [
+        "Jouez lentement et régulièrement, en enfonçant les touches jusqu’au fond.",
+        "Travaillez d’abord séparément la main droite et la main gauche avant de les réunir (main gauche deux octaves plus bas)."
+      ]
+    },
+    "l1-p12-ex-05": {
+      "title": "Exercice à cinq doigts — no 5 (Mi)",
+      "subtitle": "Commencez sur Mi avec le doigt 3 et enfoncez lentement chaque touche jusqu’au fond.",
+      "summary": "Travaillez les exercices suivants lentement et avec force. Enfoncez profondément les touches avec les doigts.",
+      "practiceTips": [
+        "Jouez lentement et régulièrement, en enfonçant les touches jusqu’au fond.",
+        "Travaillez d’abord séparément la main droite et la main gauche avant de les réunir (main gauche deux octaves plus bas)."
+      ]
+    },
+    "l1-p12-ex-06": {
+      "title": "Exercice à cinq doigts — no 6 (Mi)",
+      "subtitle": "Descendez de Mi à Do, puis remontez régulièrement jusqu’à Sol.",
+      "summary": "Travaillez les exercices suivants lentement et avec force. Enfoncez profondément les touches avec les doigts.",
+      "practiceTips": [
+        "Jouez lentement et régulièrement, en enfonçant les touches jusqu’au fond.",
+        "Travaillez d’abord séparément la main droite et la main gauche avant de les réunir (main gauche deux octaves plus bas)."
+      ]
+    },
+    "l1-p12-ex-07": {
+      "title": "Exercice à cinq doigts — no 7 (Mi)",
+      "subtitle": "Pivotez autour du doigt 3 dans les deux sens, en montant et en descendant.",
+      "summary": "Travaillez les exercices suivants lentement et avec force. Enfoncez profondément les touches avec les doigts.",
+      "practiceTips": [
+        "Jouez lentement et régulièrement, en enfonçant les touches jusqu’au fond.",
+        "Travaillez d’abord séparément la main droite et la main gauche avant de les réunir (main gauche deux octaves plus bas)."
+      ]
+    },
+    "l1-p12-ex-08": {
+      "title": "Exercice à cinq doigts — no 8 (Mi)",
+      "subtitle": "Coordonnez les motifs Mi–Fa–Sol–Fa et Do–Ré–Mi–Ré.",
+      "summary": "Travaillez les exercices suivants lentement et avec force. Enfoncez profondément les touches avec les doigts.",
+      "practiceTips": [
+        "Jouez lentement et régulièrement, en enfonçant les touches jusqu’au fond.",
+        "Travaillez d’abord séparément la main droite et la main gauche avant de les réunir (main gauche deux octaves plus bas)."
+      ]
+    },
+    "l1-p12-ex-09": {
+      "title": "Exercice à cinq doigts — no 9 (Sol)",
+      "subtitle": "Commencez sur Sol (doigt 5 de la main droite / doigt 1 de la main gauche) et descendez par degrés conjoints.",
+      "summary": "Travaillez les exercices suivants lentement et avec force. Enfoncez profondément les touches avec les doigts.",
+      "practiceTips": [
+        "Jouez lentement et régulièrement, en enfonçant les touches jusqu’au fond.",
+        "Travaillez d’abord séparément la main droite et la main gauche avant de les réunir (main gauche deux octaves plus bas)."
+      ]
+    },
+    "l1-p12-ex-10": {
+      "title": "Exercice à cinq doigts — no 10 (Sol)",
+      "subtitle": "Suite descendante de notes conjointes, puis retour en rebond vers Sol.",
+      "summary": "Travaillez les exercices suivants lentement et avec force. Enfoncez profondément les touches avec les doigts.",
+      "practiceTips": [
+        "Jouez lentement et régulièrement, en enfonçant les touches jusqu’au fond.",
+        "Travaillez d’abord séparément la main droite et la main gauche avant de les réunir (main gauche deux octaves plus bas)."
+      ]
+    },
+    "l1-p12-ex-11": {
+      "title": "Exercice à cinq doigts — no 11 (Sol)",
+      "subtitle": "Travaillez l’endurance des doigts 5–4–3 en changeant de direction autour de Sol et Mi.",
+      "summary": "Travaillez les exercices suivants lentement et avec force. Enfoncez profondément les touches avec les doigts.",
+      "practiceTips": [
+        "Jouez lentement et régulièrement, en enfonçant les touches jusqu’au fond.",
+        "Travaillez d’abord séparément la main droite et la main gauche avant de les réunir (main gauche deux octaves plus bas)."
+      ]
+    },
+    "l1-p13-intervals-theory": {
+      "title": "Intervalles avec saut : tierce, quarte et quinte",
+      "subtitle": "Familiarisez-vous avec les notes non conjointes dans la position de cinq doigts Do–Sol.",
+      "summary": "Apprenez à reconnaître et à jouer correctement les intervalles avec saut (tierce, quarte, quinte), tout en gardant la main détendue au milieu du clavier.",
+      "theoryBlocks": [
+        {
+          "kind": "callout",
+          "tone": "note",
+          "title": "Position de travail",
+          "text": "Asseyez-vous au centre du clavier et tenez-vous bien droit. Posez les 5 doigts sur les 5 touches blanches Do–Ré–Mi–Fa–Sol pour sentir l’écart entre les doigts."
+        },
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Distinguer les intervalles dans l’étendue de cinq doigts"
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Seconde (conjointe) : 2 notes voisines — par exemple Do–Ré (doigts 1–2).",
+            "Tierce (écart de 3 notes) : sautez 1 touche blanche — par exemple Do–Mi (1–3), Ré–Fa (2–4), Mi–Sol (3–5).",
+            "Quarte (écart de 4 notes) : sautez 2 touches blanches — par exemple Do–Fa (1–4), Ré–Sol (2–5).",
+            "Quinte (écart de 5 notes) : elle s’étend du pouce à l’auriculaire — Do–Sol (1–5)."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Astuce pour lire rapidement les notes",
+          "text": "Sur la portée, une tierce va d’un interligne à l’interligne suivant (ou d’une ligne à la ligne suivante) ; une quarte et une quinte présentent un saut plus marqué — nommez la note avant d’appuyer sur la touche."
+        }
+      ]
+    },
+    "l1-p13-ex-01": {
+      "title": "Exercice de tierces — no 1",
+      "subtitle": "Commencez par Do–Mi, puis élargissez progressivement aux intervalles Ré–Fa et Mi–Sol.",
+      "summary": "Travaillez le saut de tierce (sautez 1 touche blanche entre les deux doigts).",
+      "practiceTips": [
+        "Lisez le nom de la note et imaginez l’écart entre les touches avant de lever le doigt.",
+        "Ne crispez pas le poignet dans les quartes et les quintes : gardez la main souple."
+      ]
+    },
+    "l1-p13-ex-02": {
+      "title": "Exercice de tierces — no 2",
+      "subtitle": "Sauts de tierce descendants : Mi–Do, Fa–Ré et Sol–Mi.",
+      "summary": "Gardez la main stable lorsque vous changez de direction dans les tierces descendantes.",
+      "practiceTips": [
+        "Lisez le nom de la note et imaginez l’écart entre les touches avant de lever le doigt.",
+        "Ne crispez pas le poignet dans les quartes et les quintes : gardez la main souple."
+      ]
+    },
+    "l1-p13-ex-03": {
+      "title": "Exercice de tierces — no 3",
+      "subtitle": "Enchaînement de tierces sur trois paires de doigts : 1–3, 2–4 et 3–5.",
+      "summary": "Déplacez légèrement le poignet entre les paires de doigts séparées par une touche.",
+      "practiceTips": [
+        "Lisez le nom de la note et imaginez l’écart entre les touches avant de lever le doigt.",
+        "Ne crispez pas le poignet dans les quartes et les quintes : gardez la main souple."
+      ]
+    },
+    "l1-p13-ex-04": {
+      "title": "Exercice de tierces — no 4",
+      "subtitle": "Associez des tierces à des notes conjointes pour relâcher la tension.",
+      "summary": "Notez que cet exercice compte 9 mesures : gardez un rythme régulier aux mesures 5–8 avant de revenir à Do.",
+      "practiceTips": [
+        "Lisez le nom de la note et imaginez l’écart entre les touches avant de lever le doigt.",
+        "Ne crispez pas le poignet dans les quartes et les quintes : gardez la main souple."
+      ]
+    },
+    "l1-p13-ex-05": {
+      "title": "Exercice de quartes — no 5",
+      "subtitle": "Sautez une quarte de Do à Fa (doigts 1–4 à la main droite / 5–2 à la main gauche).",
+      "summary": "L’édition originale utilise 6 temps par mesure (sans indication de mesure) ; le dernier Fa est tenu pendant 3 temps complets pour compléter la mesure à 6/4.",
+      "practiceTips": [
+        "Lisez le nom de la note et imaginez l’écart entre les touches avant de lever le doigt.",
+        "Ne crispez pas le poignet dans les quartes et les quintes : gardez la main souple."
+      ]
+    },
+    "l1-p13-ex-06": {
+      "title": "Exercice sur les intervalles de quarte — n° 6",
+      "subtitle": "Saut de quarte de Sol à Ré (doigts 5–2 à la main droite / 1–4 à la main gauche)",
+      "summary": "Travaillez le saut Sol–Ré régulièrement et avec netteté aux deux mains.",
+      "practiceTips": [
+        "Lisez le nom de la note et imaginez l’écart entre les touches avant de lever le doigt.",
+        "Ne crispez pas le poignet dans les quartes et les quintes : gardez la main souple."
+      ]
+    },
+    "l1-p13-ex-07": {
+      "title": "Exercice sur les intervalles de quinte — n° 7",
+      "subtitle": "Saut de quinte entre Do et Sol (doigts 1–5 aux deux mains)",
+      "summary": "Gardez les doigts 1 et 5 arrondis en exécutant le saut de quinte Do–Sol.",
+      "practiceTips": [
+        "Lisez le nom de la note et imaginez l’écart entre les touches avant de lever le doigt.",
+        "Ne crispez pas le poignet dans les quartes et les quintes : gardez la main souple."
+      ]
+    },
+    "l1-p13-ex-08": {
+      "title": "Exercice sur les intervalles de quinte — n° 8",
+      "subtitle": "Associez le saut de quinte Do–Sol aux déplacements au milieu de la main",
+      "summary": "Écoutez l’équilibre entre le pouce et l’auriculaire lors des sauts Do–Sol.",
+      "practiceTips": [
+        "Lisez le nom de la note et imaginez l’écart entre les touches avant de lever le doigt.",
+        "Ne crispez pas le poignet dans les quartes et les quintes : gardez la main souple."
+      ]
+    },
+    "l1-p13-ex-09": {
+      "title": "Révision des intervalles de seconde, tierce, quarte et quinte",
+      "subtitle": "Ensemble de sauts, de la seconde à la quinte, en montant à partir de Do et en descendant à partir de Sol",
+      "summary": "Comparez directement l’écartement de la main pour les intervalles de seconde, tierce, quarte et quinte avant de passer à la leçon sur le rythme.",
+      "practiceTips": [
+        "Lisez le nom de la note et imaginez l’écart entre les touches avant de lever le doigt.",
+        "Ne crispez pas le poignet dans les quartes et les quintes : gardez la main souple."
+      ]
+    },
+    "l1-p14-meter-theory": {
+      "title": "Leçon sur le rythme : 2/4, 3/4 et 4/4",
+      "subtitle": "Familiarisez-vous avec le nombre de temps par mesure et la durée des blanches, blanches pointées et rondes",
+      "summary": "Maîtrisez le comptage régulier des temps en 2/4, 3/4 et 4/4 avant de commencer les exercices pratiques de la page 14.",
+      "theoryBlocks": [
+        {
+          "kind": "diagram",
+          "diagramId": "rhythm-values",
+          "caption": "Durée des notes et comptage des temps",
+          "rows": [
+            {
+              "name": "Ronde",
+              "desc": "",
+              "beats": "4 temps"
+            },
+            {
+              "name": "Blanche",
+              "desc": "",
+              "beats": "2 temps"
+            },
+            {
+              "name": "Noire",
+              "desc": "",
+              "beats": "1 temps"
+            }
+          ],
+          "meters": [
+            "4 temps par mesure (compter : 1 – 2 – 3 – 4)",
+            "3 temps par mesure (compter : 1 – 2 – 3)"
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Conseil avant de jouer du piano",
+          "text": "Lisez le nom des notes et chantez chaque exercice avant de le jouer au piano. Entraînez-vous à compter à voix haute, régulièrement : « 1 – 2 », « 1 – 2 – 3 » ou « 1 – 2 – 3 – 4 »."
+        },
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Les trois types de mesure de base"
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Mesure à 2/4 (2 temps) : elle comprend 2 noires ou 1 blanche. Chaque noire vaut 1 temps, et la blanche vaut 2 temps. Compter : 1 – 2.",
+            "Mesure à 3/4 (3 temps) : en 3/4, la blanche pointée (𝅗𝅥.) vaut 3 temps. Le point prolonge la durée de la note qui le précède de moitié. Compter : 1 – 2 – 3.",
+            "Mesure à 4/4 (4 temps) : en 4/4, la ronde (𝅝) vaut 4 temps. Compter : 1 – 2 – 3 – 4."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "info",
+          "title": "Vérification rapide pour tenir les notes longues",
+          "text": "Pour les blanches, blanches pointées et rondes, maintenez la touche enfoncée jusqu’à la fin du dernier temps de la mesure, puis seulement passez à la note suivante."
+        }
+      ]
+    },
+    "l1-p14-ex-01": {
+      "title": "Mesure à 2/4 — n° 1",
+      "subtitle": "Associez 2 noires et 1 blanche sur des notes conjointes",
+      "summary": "Comptez régulièrement « 1 – 2 » pendant les 16 mesures et tenez chaque blanche pendant ses 2 temps complets.",
+      "practiceTips": [
+        "Comptez à voix haute en 2/4 et gardez un tempo régulier.",
+        "Lisez le nom des notes et chantez-les une fois avant de poser les mains sur le piano."
+      ]
+    },
+    "l1-p14-ex-02": {
+      "title": "Mesure à 2/4 — n° 2",
+      "subtitle": "Changez de direction de Mi vers Do, puis descendez à partir de Sol, en mesure à 2 temps",
+      "summary": "Travaillez la légère accentuation du premier temps de chaque mesure à 2/4.",
+      "practiceTips": [
+        "Comptez à voix haute en 2/4 et gardez un tempo régulier.",
+        "Lisez le nom des notes et chantez-les une fois avant de poser les mains sur le piano."
+      ]
+    },
+    "l1-p14-ex-03": {
+      "title": "Mesure à 3/4 — n° 3",
+      "subtitle": "Découvrez la mesure à 3 temps et la blanche pointée à la dernière mesure",
+      "summary": "Comptez « 1 – 2 – 3 » et tenez la blanche pointée Fa finale pendant ses 3 temps complets.",
+      "practiceTips": [
+        "Comptez à voix haute en 3/4 et gardez un tempo régulier.",
+        "Lisez le nom des notes et chantez-les une fois avant de poser les mains sur le piano."
+      ]
+    },
+    "l1-p14-ex-04": {
+      "title": "Mesure à 3/4 — n° 4",
+      "subtitle": "Travaillez le motif d’une blanche (2 temps) suivie d’une noire (1 temps)",
+      "summary": "Veillez à bien distinguer la blanche (2 temps) de la noire (1 temps) en 3/4.",
+      "practiceTips": [
+        "Comptez à voix haute en 3/4 et gardez un tempo régulier.",
+        "Lisez le nom des notes et chantez-les une fois avant de poser les mains sur le piano."
+      ]
+    },
+    "l1-p14-ex-05": {
+      "title": "Mesure à 3/4 — n° 5",
+      "subtitle": "Entraînez-vous à jouer plusieurs blanches pointées consécutives aux mesures 2, 4 et 8",
+      "summary": "Tenez chaque blanche pointée Mi, Ré et Do pendant ses 3 temps complets.",
+      "practiceTips": [
+        "Comptez à voix haute en 3/4 et gardez un tempo régulier.",
+        "Lisez le nom des notes et chantez-les une fois avant de poser les mains sur le piano."
+      ]
+    },
+    "l1-p14-ex-06": {
+      "title": "Mesure à 4/4 — n° 6",
+      "subtitle": "Associez noires, blanche et ronde de 4 temps à la fin de l’exercice",
+      "summary": "Comptez clairement « 1 – 2 – 3 – 4 » et tenez la ronde Do finale pendant ses 4 temps complets.",
+      "practiceTips": [
+        "Comptez à voix haute en 4/4 et gardez un tempo régulier.",
+        "Lisez le nom des notes et chantez-les une fois avant de poser les mains sur le piano."
+      ]
+    },
+    "l1-p14-ex-07": {
+      "title": "Mesure à 4/4 — n° 7",
+      "subtitle": "Commencez chaque mesure par une blanche (2 temps) en descendant à partir de Sol",
+      "summary": "Tenez la blanche au début de la mesure pendant 2 temps complets avant de descendre sur les deux noires suivantes.",
+      "practiceTips": [
+        "Comptez à voix haute en 4/4 et gardez un tempo régulier.",
+        "Lisez le nom des notes et chantez-les une fois avant de poser les mains sur le piano."
+      ]
+    },
+    "l1-p14-ex-08": {
+      "title": "Mesure à 4/4 — n° 8",
+      "subtitle": "Terminez la phrase par une blanche sur les temps 3–4 avant de revenir à la ronde Do",
+      "summary": "Révisez les trois figures — noire, blanche et ronde — dans la position de cinq doigts Do–Sol.",
+      "practiceTips": [
+        "Comptez à voix haute en 4/4 et gardez un tempo régulier.",
+        "Lisez le nom des notes et chantez-les une fois avant de poser les mains sur le piano."
+      ]
+    },
+    "l1-rhythm-theory": {
+      "title": "Leçon sur le rythme (4/4, C et 3/4)",
+      "subtitle": "Distinguez la mesure à 4 temps de celle à 3 temps en comptant à voix haute",
+      "summary": "Comprenez la durée de la ronde, de la blanche et de la noire, et apprenez à garder une pulsation stable en 4/4 (ou C) et en 3/4.",
+      "theoryBlocks": [
+        {
+          "kind": "diagram",
+          "diagramId": "rhythm-values",
+          "caption": "Comparez la durée des figures de notes de base et le nombre de temps en 4/4 (C) et en 3/4",
+          "rows": [
+            {
+              "name": "Ronde",
+              "desc": "",
+              "beats": "4 temps"
+            },
+            {
+              "name": "Blanche",
+              "desc": "",
+              "beats": "2 temps"
+            },
+            {
+              "name": "Noire",
+              "desc": "",
+              "beats": "1 temps"
+            }
+          ],
+          "meters": [
+            "4 temps par mesure (compter : 1 – 2 – 3 – 4)",
+            "3 temps par mesure (compter : 1 – 2 – 3)"
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "info",
+          "title": "À retenir rapidement",
+          "text": "La mesure à 4/4 peut aussi s’écrire avec le symbole C (Common time). Que vous jouiez lentement ou rapidement, prenez l’habitude de compter régulièrement les temps et d’accentuer légèrement le premier temps de chaque mesure."
+        },
+        {
+          "kind": "list",
+          "ordered": true,
+          "items": [
+            "Mesure à 4/4 (ou C) : comptez 1 – 2 – 3 – 4 dans chaque mesure.",
+            "Mesure à 3/4 : comptez 1 – 2 – 3, avec une sensation souple comme dans une valse.",
+            "En 3/4, la blanche pointée (𝅗𝅥.) est tenue pendant 3 temps complets."
+          ]
+        }
+      ]
+    },
+    "l1-rhythm-1": {
+      "title": "Exercice rythmique en 4/4 — n° 1",
+      "subtitle": "Associez noires et blanche en effectuant des sauts entre les doigts",
+      "summary": "Comptez à voix haute « 1 – 2 – 3 – 4 » pendant l’exercice afin de bien sentir la durée de la blanche à la fin de chaque phrase.",
+      "practiceTips": [
+        "Tenez les blanches pendant leurs 2 temps complets aux mesures 2, 6 et 8.",
+        "Gardez les mains dans la position de cinq doigts Do–Sol."
+      ]
+    },
+    "l1-rhythm-2": {
+      "title": "Exercice rythmique en C (4/4) — n° 2",
+      "subtitle": "Découvrez le symbole de mesure C et les sauts de tierce",
+      "summary": "Travaillez les sauts de tierce (1–3, 2–4, 3–5) en mesure C (4/4).",
+      "practiceTips": [
+        "Le symbole C a exactement la même valeur que la mesure à 4/4.",
+        "Faites attention aux notes répétées aux mesures 2, 4 et 6 — gardez les poignets souples."
+      ]
+    },
+    "l1-rhythm-3": {
+      "title": "Exercice de rythme à 3/4 — n° 3",
+      "subtitle": "Passage à la mesure à 3 temps avec des blanches pointées",
+      "summary": "Exercice de 24 mesures pour acquérir une pulsation fluide à 3/4 dans la position de cinq doigts.",
+      "practiceTips": [
+        "Accentuez légèrement le premier temps de chaque mesure : UN – deux – trois.",
+        "Tenez les blanches pointées pendant les 3 temps entiers (mesures 8, 16 et 24)."
+      ]
+    },
+    "l1-duet-les-petits-amis": {
+      "title": "Les petits amis",
+      "subtitle": "Morceau à quatre mains pour l’élève et le professeur",
+      "summary": "Vous jouez la partie de l’élève (mélodie principale), tandis que PianoGame joue automatiquement l’accompagnement du professeur.",
+      "practiceTips": [
+        "Écoutez l’accompagnement du professeur pour bien garder le premier temps.",
+        "Écoutez une fois l’extrait avant de jouer pour vous familiariser avec la mélodie."
+      ]
+    },
+    "l1-duet-la-valse-rose": {
+      "title": "La valse rose",
+      "subtitle": "Douce valse à 3/4 à quatre mains pour débutants",
+      "summary": "Accentuez légèrement le premier temps de chaque mesure pour donner à la valse un mouvement régulier avec l’accompagnement du professeur.",
+      "practiceTips": [
+        "La partie du professeur joue une basse sur le premier temps et un accord sur les deuxième et troisième temps, comme dans une valse.",
+        "Détendez les épaules et faites sonner pleinement la blanche pointée à la fin du morceau."
+      ]
+    },
+    "l1-p16-gpos-theory": {
+      "title": "Position de Sol (position de cinq doigts Sol–La–Si–Do–Ré)",
+      "subtitle": "Déplacez la main vers la position de Sol",
+      "summary": "Découvrez cette nouvelle position de cinq doigts sur les touches Sol–La–Si–Do–Ré, pour les deux mains.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Placement des mains en position de Sol"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Le pouce (1) de la main droite et l’auriculaire (5) de la main gauche se placent tous deux sur Sol (à deux octaves d’intervalle dans les exercices en clé de sol de cette page). Les cinq doigts correspondent aux cinq touches blanches consécutives : Sol – La – Si – Do – Ré."
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Main droite : 1 = Sol4, 2 = La4, 3 = Si4, 4 = Do5, 5 = Ré5.",
+            "Main gauche : 5 = Sol2, 4 = La2, 3 = Si2, 2 = Do3, 1 = Ré3.",
+            "Gardez le poignet détendu et comptez régulièrement chaque temps en mesure C (4/4) et en 3/4."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Astuce pour lire rapidement les notes",
+          "text": "En passant de la position de Do à celle de Sol, ne regardez pas sans cesse les touches : repérez Sol (deuxième ligne de la clé de sol) et gardez la courbure naturelle des cinq doigts."
+        }
+      ]
+    },
+    "l1-p16-ex-01": {
+      "title": "Position de Sol — Exercice 1",
+      "subtitle": "Montée et descente conjointes dans la position de cinq doigts de Sol",
+      "summary": "Entraînez-vous à compter régulièrement 1–2–3–4 ; répétez les quatre premières mesures avant de conclure par une ronde sur Sol.",
+      "practiceTips": [
+        "Placez à l’avance le doigt 1 de la main droite et le doigt 5 de la main gauche sur la touche Sol.",
+        "Répétez les quatre premières mesures selon le signe de reprise avant de tenir la ronde sur Sol à la mesure 5."
+      ]
+    },
+    "l1-p16-ex-02": {
+      "title": "Position de Sol — Exercice 2",
+      "subtitle": "Tierces ascendantes dans la position de cinq doigts de Sol",
+      "summary": "Travaillez les sauts de tierce (Sol–Si, La–Do, Si–Ré), alternés avec une blanche aux mesures 4 et 8.",
+      "practiceTips": [
+        "Gardez le poignet souple en passant des paires de doigts 1–3 à 2–4, puis à 3–5.",
+        "Tenez les blanches pendant 2 temps entiers aux mesures 4 et 8."
+      ]
+    },
+    "l1-p16-ex-03": {
+      "title": "Position de Sol — Exercice 3",
+      "subtitle": "Combinaison de blanches et de noires, avec une ronde finale",
+      "summary": "Repérez le saut de tierce de Do5 à La4 aux mesures 4 et 7.",
+      "practiceTips": [
+        "Comptez nettement les temps 1–2 pour la blanche Ré5 aux mesures 2, 3 et 6.",
+        "Faites attention aux doigts 4–2 (main droite) / 2–4 (main gauche) à la mesure 7."
+      ]
+    },
+    "l1-p16-ex-04": {
+      "title": "Position de Sol — Exercice 4",
+      "subtitle": "Mélodie en dialogue dans la position de cinq doigts de Sol",
+      "summary": "Cet exercice aide à maîtriser la durée des blanches sur les troisième et quatrième temps ainsi que le saut La4–Ré5 à la mesure 7.",
+      "practiceTips": [
+        "Commencez avec assurance avec le doigt 3 des deux mains sur Si.",
+        "Repérez le saut de quarte ascendante de La4 à Ré5 (main droite) à la mesure 7."
+      ]
+    },
+    "l1-p16-ex-05": {
+      "title": "Position de Sol — Exercice 5 (mesure à 3/4)",
+      "subtitle": "Travail de la pulsation de valse à 3/4 en position de Sol",
+      "summary": "Exercice de 20 mesures combinant blanches, noires et blanches pointées à la fin de chaque phrase.",
+      "practiceTips": [
+        "Comptez régulièrement 1–2–3 et accentuez légèrement le premier temps de chaque mesure.",
+        "Tenez les blanches pointées pendant les 3 temps entiers aux mesures 16, 18 et 20."
+      ]
+    },
+    "l1-p16-duet-ronde-enfantine": {
+      "title": "Ronde enfantine",
+      "subtitle": "Morceau à quatre mains pour l’élève et le professeur",
+      "summary": "Vous jouez la partie de l’élève en position de Sol, tandis que PianoGame assure le doux accompagnement du professeur en clé de fa.",
+      "practiceTips": [
+        "À la mesure 12, entraînez-vous à changer doucement de doigt sur le même La4 (2–3–2 à la main droite / 4–3–4 à la main gauche).",
+        "Écoutez la basse F# de la partie du professeur aux mesures 3, 7, 9, 12 et 15 pour bien entendre l’harmonie."
+      ]
+    },
+    "l1-p17-bass-clef-theory": {
+      "title": "Leçon sur la clé de fa",
+      "subtitle": "Repérez les notes graves sur le clavier et la portée en clé de fa",
+      "summary": "Apprenez à lire la clé de fa de Fa2 à Fa4 et à relier ces notes aux 15 touches blanches du registre grave du piano.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Repères de la clé de fa sur le clavier"
+        },
+        {
+          "kind": "diagram",
+          "diagramId": "bass-keyboard",
+          "caption": "Correspondance de Fa2 (F2) à Fa4 (F4) entre le clavier du piano et la portée en clé de fa"
+        },
+        {
+          "kind": "paragraph",
+          "text": "En clé de fa, la quatrième ligne en partant du bas correspond à Fa3 (F3). Vous pouvez en déduire les notes voisines : deuxième interligne, Do3 (C3) ; troisième ligne, Ré3 (D3) ; troisième interligne, Mi3 (E3) ; quatrième interligne, Sol3 (G3)."
+        },
+        {
+          "kind": "callout",
+          "tone": "note",
+          "title": "Comment travailler les exercices 1–6 à la page 17",
+          "text": "La main gauche joue exactement les notes écrites sur la portée en clé de fa. La main droite joue une octave au-dessus de la main gauche (les numéros de doigts du haut concernent la main droite, ceux du bas la main gauche). Travaillez chaque main séparément, puis réunissez-les."
+        }
+      ]
+    },
+    "l1-p17-ex-01": {
+      "title": "Clé de fa — Exercice 1 (Fa – Sol – Mi)",
+      "subtitle": "Travaillez chaque main séparément, puis réunissez-les (main droite une octave au-dessus)",
+      "summary": "Repérez les trois notes conjointes autour de la ligne de la clé de fa : Mi – Fa – Sol.",
+      "practiceTips": [
+        "La main gauche joue exactement les hauteurs écrites en clé de fa ; la main droite joue une octave au-dessus.",
+        "Nommez à voix haute les notes Fa, Sol et Mi pendant l’exercice."
+      ]
+    },
+    "l1-p17-ex-02": {
+      "title": "Clé de fa — Exercice 2 (extension vers le bas jusqu’à Ré)",
+      "subtitle": "Travaillez chaque main séparément, puis réunissez-les (main droite une octave au-dessus)",
+      "summary": "Entraînez-vous à lire et à jouer la suite Fa – Mi – Ré – Mi – Sol en clé de fa.",
+      "practiceTips": [
+        "Notez que Ré3 se trouve directement sur la troisième ligne (ligne du milieu) de la portée en clé de fa.",
+        "Gardez le poignet détendu en répétant les blanches."
+      ]
+    },
+    "l1-p17-ex-03": {
+      "title": "Clé de fa — Exercice 3 (quarte Fa – Do)",
+      "subtitle": "Travaillez chaque main séparément, puis réunissez-les (main droite une octave au-dessus)",
+      "summary": "Complétez la position de cinq doigts Do–Sol en clé de fa avec le saut Fa – Do.",
+      "practiceTips": [
+        "Retenez que Do3 se trouve sur le deuxième interligne en partant du bas.",
+        "Travaillez avec assurance le saut descendant de Fa3 à Do3 aux mesures 2 et 6."
+      ]
+    },
+    "l1-p17-ex-04": {
+      "title": "Clé de fa — Exercice 4 (suite conjointe de 5 notes)",
+      "subtitle": "Travaillez chaque main séparément, puis réunissez-les (main droite une octave au-dessus)",
+      "summary": "En montant comme en descendant, passer par les notes Do – Ré – Mi – Fa – Sol.",
+      "practiceTips": [
+        "Le 5 de la main gauche se pose fermement sur la touche Do3.",
+        "Lever les doigts avec précision entre les phrases aux mesures 3, 5 et 7."
+      ]
+    },
+    "l1-p17-ex-05": {
+      "title": "Clé de fa — Exercice 5 (arpège Do – Mi – Sol)",
+      "subtitle": "Travaillez chaque main séparément, puis réunissez-les (main droite une octave au-dessus)",
+      "summary": "S’exercer aux sauts de tierce et de quinte sur les trois notes fondamentales Do – Mi – Sol.",
+      "practiceTips": [
+        "Lire rapidement les notes Do – Sol – Mi – Sol pour améliorer ses réflexes en clé de fa.",
+        "À la mesure 8, la dernière note est un Sol3 blanc — ne pas se précipiter pour revenir à Do."
+      ]
+    },
+    "l1-p17-ex-06": {
+      "title": "Clé de fa — Exercice 6 (garder le repère Sol)",
+      "subtitle": "Travaillez chaque main séparément, puis réunissez-les (main droite une octave au-dessus)",
+      "summary": "Le retour régulier de la note Sol sur les temps 2 et 4 aide à développer l’indépendance des doigts.",
+      "practiceTips": [
+        "La main gauche garde doucement le doigt 1 sur la touche Sol3 comme point d’appui.",
+        "Remarquer la différence entre la mesure 4 (fin sur Mi) et la mesure 8 (fin sur Do)."
+      ]
+    },
+    "l1-p17-ex-07": {
+      "title": "Exercice récréatif — N° 7",
+      "subtitle": "Alterner les deux mains : 4 mesures main droite, 4 mesures main gauche",
+      "summary": "La main droite joue les 4 premières mesures en clé de sol, puis la main gauche enchaîne avec les 4 mesures suivantes en clé de fa.",
+      "practiceTips": [
+        "Garder une pulsation régulière lors du passage entre la mesure 4 (main droite) et la mesure 5 (main gauche).",
+        "Après avoir joué toute la pièce en alternant les mains, reprendre depuis le début pour s’exercer davantage avec les deux mains ensemble (comme indiqué dans le livre)."
+      ]
+    },
+    "l1-p17-ex-08": {
+      "title": "Exercice récréatif — N° 8",
+      "subtitle": "Alterner les deux mains : 4 mesures main droite, 4 mesures main gauche",
+      "summary": "Passage fluide entre la main droite et la main gauche en 4/4, avec un dialogue animé de question-réponse.",
+      "practiceTips": [
+        "Garder une pulsation régulière lors du passage entre la mesure 4 (main droite) et la mesure 5 (main gauche).",
+        "Après avoir joué toute la pièce en alternant les mains, reprendre depuis le début pour s’exercer davantage avec les deux mains ensemble (comme indiqué dans le livre)."
+      ]
+    },
+    "l1-p17-ex-09": {
+      "title": "Exercice récréatif — N° 9",
+      "subtitle": "Alterner les deux mains : 4 mesures main droite, 4 mesures main gauche",
+      "summary": "La phrase musicale commence sur la note Mi avec le doigt 3 dans les deux mains ; alterner régulièrement, 4 mesures par main.",
+      "practiceTips": [
+        "Garder une pulsation régulière lors du passage entre la mesure 4 (main droite) et la mesure 5 (main gauche).",
+        "Après avoir joué toute la pièce en alternant les mains, reprendre depuis le début pour s’exercer davantage avec les deux mains ensemble (comme indiqué dans le livre)."
+      ]
+    },
+    "l2-p18-grandstaff-theory": {
+      "title": "Clé de fa et grande portée (grand staff)",
+      "subtitle": "Début du niveau 2 — Main droite en clé de sol, main gauche en clé de fa",
+      "summary": "Découvrir la structure de la méthode de niveau 2 et apprendre à lire la position du Do sur les deux portées, en clé de sol et en clé de fa.",
+      "theoryBlocks": [
+        {
+          "kind": "paragraph",
+          "text": "À partir du niveau 2, vous utiliserez la clé de fa (portée inférieure) pour la main gauche, parallèlement à la clé de sol (portée supérieure) pour la main droite. Le travail est réparti en deux volets à étudier en coordination :"
+        },
+        {
+          "kind": "list",
+          "ordered": true,
+          "items": [
+            "La page de gauche comprend des exercices techniques pour travailler les doigts et des leçons qui développent les capacités d’interprétation et familiarisent progressivement avec le rythme.",
+            "La page de droite comprend de courtes pièces récréatives, faciles à jouer et à retenir — pour rendre le travail plus agréable et motivant."
+          ]
+        },
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Position du Do sur les deux clés"
+        },
+        {
+          "kind": "callout",
+          "tone": "info",
+          "title": "Règle de placement des deux mains en position de Do",
+          "text": "Main droite, clé de sol (portée supérieure) : le doigt 1 (pouce) se pose sur Do5 (3e interligne) ; les doigts 2 à 5 jouent respectivement Ré5–Mi5–Fa5–Sol5. Main gauche, clé de fa (portée inférieure) : le doigt 5 (auriculaire) se pose sur Do3 (2e interligne) ; les doigts 4 à 1 jouent respectivement Ré3–Mi3–Fa3–Sol3."
+        }
+      ]
+    },
+    "l2-p18-ex-01": {
+      "title": "Position du Do sur les deux clés — Exercice 1",
+      "subtitle": "Lire alternativement en clé de sol et en clé de fa, avec des rondes et des noires",
+      "summary": "Une main tient une ronde pendant 4 temps tandis que l’autre avance régulièrement en noires ; à la fin de l’exercice, les deux mains jouent ensemble.",
+      "practiceTips": [
+        "Compter régulièrement 1 – 2 – 3 – 4 afin que la ronde tenue par une main résonne pendant toute sa durée.",
+        "Garder les poignets souples et marquer nettement l’alternance des mains à la mesure 9."
+      ]
+    },
+    "l2-p18-ex-02": {
+      "title": "Position du Do sur les deux clés — Exercice 2",
+      "subtitle": "Dialogue rapide entre la main droite et la main gauche sur les deux clés",
+      "summary": "S’exercer à lire rapidement les deux portées lorsque la phrase musicale passe continuellement, mesure par mesure, de la main droite à la main gauche.",
+      "practiceTips": [
+        "Lire à l’avance la mesure suivante pour changer de main à temps.",
+        "Dans les mesures où les mouvements sont contraires ou parallèles (mesures 5, 10 et 15), veiller à appuyer sur les touches avec les deux doigts de manière parfaitement régulière."
+      ]
+    },
+    "l2-p19-je-commence": {
+      "title": "Je commence",
+      "subtitle": "Tranquille, modéré — Première pièce sur les deux clés",
+      "summary": "Cette pièce de 18 mesures vous familiarise avec la mélodie variée de la main droite, soutenue par l’harmonie solide Do3–Sol3 de la main gauche.",
+      "practiceTips": [
+        "Travailler séparément la main droite jusqu’à bien connaître la mélodie, puis ajouter la main gauche.",
+        "Dans la section finale (mesures 15–17), la main gauche passe à une blanche toutes les deux pulsations — garder une pulsation stable."
+      ]
+    },
+    "l2-p19-les-premiers-pas": {
+      "title": "Les premiers pas",
+      "subtitle": "Très rythmé — Les deux mains avancent d’un pas assuré",
+      "summary": "Cette pièce de 12 mesures travaille la régularité entre les petits sauts de la main droite et l’accompagnement régulier en blanches de la main gauche.",
+      "practiceTips": [
+        "Enfoncez les touches profondément et fermement, comme le rappelle la consigne en bas de page.",
+        "Garder la mélodie de la main droite claire et plus liée que l’accompagnement de la main gauche."
+      ]
+    },
+    "l2-p20-legato-theory": {
+      "title": "Liaison et technique du legato",
+      "subtitle": "Relier en douceur des notes de hauteurs différentes",
+      "summary": "Comprendre le signe de liaison (liaison de phrasé) et le principe qui consiste à lever le doigt au bon moment pour obtenir un son lié (legato).",
+      "theoryBlocks": [
+        {
+          "kind": "paragraph",
+          "text": "La liaison de phrasé est un signe en forme d’arc qui relie des notes de hauteurs différentes. Quand on rencontre une liaison, on joue les notes qu’elle couvre de manière bien liée (legato)."
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Règle d’or pour jouer lié",
+          "text": "Pour obtenir un son lié, ne lever un doigt que lorsque le doigt suivant a déjà appuyé sur la touche."
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Ne pas lever la main trop haut entre les notes placées sous une même liaison.",
+            "Lever légèrement le poignet sur la dernière note de la liaison avant de commencer une nouvelle phrase musicale.",
+            "Attention lorsque les deux mains ont des liaisons indépendantes : chaque main « respire » selon sa propre liaison."
+          ]
+        }
+      ]
+    },
+    "l2-p20-ex-01": {
+      "title": "Phrases musicales en réponse",
+      "subtitle": "Position du Do — Passage lié d’une phrase d’une main à l’autre",
+      "summary": "S’exercer à un dialogue fluide entre les deux mains : une main joue une phrase liée de 4 noires + 1 ronde tandis que l’autre maintient l’accompagnement harmonique.",
+      "practiceTips": [
+        "Repérer les notes Sol (mesure 2) et Mi (mesure 6) à la main gauche pour commencer la phrase en réponse avec assurance.",
+        "Maintenez une liaison legato continue depuis la première note jusqu’à la ronde qui termine chaque arc."
+      ]
+    },
+    "l2-p20-ex-02": {
+      "title": "Mains séparées",
+      "subtitle": "Coordination des liaisons indépendantes à la main droite et à la main gauche",
+      "summary": "Cet exercice de 12 mesures développe l’indépendance : la main droite joue des phrases liées courtes (1–2 mesures), tandis que la main gauche maintient des phrases liées plus longues.",
+      "practiceTips": [
+        "La note repère Ré (mesure 3) à la main gauche marque le passage de Do à Ré (doigt 4).",
+        "Lorsque la main droite se soulève légèrement à la fin de chaque mesure 1–6, la main gauche doit néanmoins maintenir la continuité du son jusqu’à la mesure suivante."
+      ]
+    },
+    "l2-p20-ex-03": {
+      "title": "Exercice 3 — Coordination des deux mains et liaisons",
+      "subtitle": "Comparer les noires régulières à la main gauche aux blanches liées à la main droite",
+      "summary": "Les quatre premières mesures entraînent les deux mains à jouer en parallèle des noires ; la suite (mesures 5–12, avec reprise) exerce la main droite à maintenir des blanches legato sur les noires de la main gauche.",
+      "practiceTips": [
+        "Respectez le signe de reprise des mesures 5 à 12.",
+        "Dans la seconde moitié, gardez la main droite légère et liez chaque paire de blanches, tandis que la main gauche joue régulièrement et avec précision."
+      ]
+    },
+    "l2-p21-dance-villageoise": {
+      "title": "Dance villageoise (Danse villageoise)",
+      "subtitle": "Enjoué — Mesure à 3/4 avec une phrase de 4 mesures",
+      "summary": "Cette courte danse de 8 mesures (avec reprise) exprime l’entrain du 3/4, avec un léger accent sur le premier temps de chaque mesure.",
+      "practiceTips": [
+        "Commencez à vous entraîner très lentement, puis augmentez progressivement jusqu’à atteindre une allure enjouée.",
+        "Gardez les deux liaisons de 4 mesures continues et accentuez légèrement le premier temps pour donner à la danse son caractère."
+      ]
+    },
+    "l2-p21-berceuse": {
+      "title": "Berceuse",
+      "subtitle": "Doux et mélodieux — Accompagnement régulier en arpèges sous une mélodie en blanches",
+      "summary": "Cette berceuse douce de 8 mesures présente une mélodie fluide en blanches à la main droite, portée par l’accompagnement berçant de la main gauche.",
+      "practiceTips": [
+        "Jouez la main gauche plus doucement et plus régulièrement afin que la mélodie en blanches de la main droite résonne comme une berceuse.",
+        "Entraînez-vous à déplacer doucement les doigts 2 et 4 de la main gauche aux mesures 3 et 7 (Fa3–Sol3–Ré3–Sol3)."
+      ]
+    },
+    "l2-p21-contentement": {
+      "title": "Contentement (Satisfaction)",
+      "subtitle": "Calme et posé — Combinaison de liaisons courtes et longues",
+      "summary": "Cette pièce lumineuse de 12 mesures conclut la page 21 ; elle associe avec fluidité des phrases liées d’une et de deux mesures à un accompagnement arpégé et souple à la main gauche.",
+      "practiceTips": [
+        "Commencez à vous entraîner très lentement, puis augmentez progressivement la vitesse.",
+        "Repérez le doigt 5 de la main droite au début de la mesure 7 (Sol5), pour ne pas le confondre avec la mesure 3 (Fa5, doigt 4)."
+      ]
+    },
+    "l2-p22-ex-01": {
+      "title": "Exercice en position de Sol — N° 1",
+      "subtitle": "Exercice des cinq doigts en position de Sol (G–D)",
+      "summary": "Placez la main droite sur G4–D5 (1–5) et la main gauche deux octaves plus bas, en parallèle, sur G2–D3 (5–1).",
+      "practiceTips": [
+        "Gardez les mains bien arrondies, avec une forme régulière, sur les cinq touches blanches Sol–La–Si–Do–Ré.",
+        "Travaillez d’abord chaque main séparément, puis réunissez les deux mains."
+      ]
+    },
+    "l2-p22-ex-02": {
+      "title": "Exercice en position de Sol — N° 2",
+      "subtitle": "Tierces ascendantes et mouvement conjoint descendant en position de Sol",
+      "summary": "Entraînez-vous aux tierces successives (1–3, 2–4, 3–5) en C, en position de Sol.",
+      "practiceTips": [
+        "À la mesure 7, temps 4, remarquez la descente vers La (A4), différente de celle de la mesure 3 (Si)."
+      ]
+    },
+    "l2-p22-ex-03": {
+      "title": "Exercice en position de Sol — N° 3",
+      "subtitle": "Petit arpège sur une position de Sol",
+      "summary": "Exercez le motif continu de quatre notes pendant 8 mesures et terminez par une ronde sur Sol.",
+      "practiceTips": [
+        "Gardez le poignet souple lors du passage entre les doigts 3–5 et 4–5."
+      ]
+    },
+    "l2-p22-ex-04": {
+      "title": "Leçon n° 4 — Noires et rondes",
+      "subtitle": "Comparer les noires enchaînées à une ronde tenue pendant 4 temps complets",
+      "summary": "Chaque main tient à tour de rôle une ronde (Sol, Ré), tandis que l’autre joue une ligne mélodique legato en noires.",
+      "practiceTips": [
+        "À la mesure 8, le signe de reprise renvoie au début de la pièce avant la conclusion sur la ronde Sol (mesure 9).",
+        "Écoutez la ronde tenue pendant ses 4 temps complets."
+      ]
+    },
+    "l2-p22-ex-05": {
+      "title": "Leçon n° 5 — Noires et blanches",
+      "subtitle": "Noires legato à la main droite, accompagnement en blanches Sol–Ré à la main gauche",
+      "summary": "Entraînez-vous à maintenir la régularité de la main gauche toutes les 2 pulsations, tandis que la main droite avance avec fluidité dans des phrases de 2 mesures.",
+      "practiceTips": [
+        "À la mesure 4, la main gauche joue deux noires Sol–Ré, puis revient à la blanche Sol."
+      ]
+    },
+    "l2-p22-ex-06": {
+      "title": "Leçon n° 6 — Blanches et blanches",
+      "subtitle": "Indépendance des deux mains avec des mouvements contraires en blanches",
+      "summary": "Entraînez-vous à lire simultanément en clé de sol et en clé de fa lorsque les deux mains jouent des notes différentes en position de Sol.",
+      "practiceTips": [
+        "Comptez clairement 1–2 pour chaque blanche et remarquez à la fin Si–Ré–Sol à la main gauche (mesure 8)."
+      ]
+    },
+    "l2-p22-ex-07": {
+      "title": "Leçon n° 7 — Ne vous précipitez pas",
+      "subtitle": "Maintenir une pulsation stable entre les blanches et le passage en noires",
+      "summary": "Jouez calmement, sans accélérer lorsque vous passez des mesures en blanches aux suites de noires des mesures 4 et 7.",
+      "practiceTips": [
+        "En position de Sol à la main gauche, gardez le doigt 3 sur Si (B2) et le doigt 5 sur Sol (G2) aux mesures 1 et 5.",
+        "Gardez un décompte régulier de 1–2–3–4 pendant toute la pièce."
+      ]
+    },
+    "l2-p23-bourree": {
+      "title": "Bourrée",
+      "subtitle": "Danse folklorique en 3/4 en position de Sol",
+      "summary": "Cette pièce entraînante en 3/4 présente une basse Sol–Ré régulière qui accompagne la gracieuse mélodie de la main droite.",
+      "practiceTips": [
+        "Accentuez légèrement le premier temps de chaque mesure : UN – deux – trois.",
+        "Veillez à marquer une légère séparation entre les liaisons à la main droite, afin de bien articuler la mélodie."
+      ]
+    },
+    "l2-p23-petite-abeille": {
+      "title": "Petite abeille bourdonne",
+      "subtitle": "Entraînez-vous à jouer très lié des deux mains (legato).",
+      "summary": "Cette pièce de 12 mesures développe l’enchaînement souple des doigts, dans la mélodie comme dans l’accompagnement bourdonnant.",
+      "practiceTips": [
+        "Ne levez un doigt de sa touche que lorsque l’autre doigt a déjà enfoncé la touche suivante.",
+        "Écoutez le dialogue entre les deux mains aux mesures 1–4 et 5–8."
+      ]
+    },
+    "l2-p24-mixed-pos-theory": {
+      "title": "Positions combinées (position de Do et position de Sol)",
+      "subtitle": "Combiner deux positions de main différentes dans une même pièce",
+      "summary": "Découvrez comment placer une main en position de Do et l’autre en position de Sol, ainsi qu’une astuce pour travailler les passages avec des liaisons en pointillés.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Deux positions de main différentes simultanément"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Dans les leçons des pages 24–25, les deux mains ne jouent plus dans la même position : lorsque la main droite est en position de Do (C–G), la main gauche est en position de Sol (G–D), et inversement, lorsque la main droite est en position de Sol, la main gauche est en position de Do. Cela aide le cerveau à distinguer clairement les numéros de doigts de chaque main, au lieu de s’appuyer uniquement sur un réflexe de symétrie."
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Exercices 3, 5, 7 : main droite en position de Do (C5–G5), main gauche en position de Sol (G2–D3).",
+            "Exercices 4, 6 : main droite en position de Sol (G4–D5), main gauche en position de Do (C3–G3).",
+            "Lisez attentivement l’indication « Position de Do / Position de Sol » sur chaque portée avant de poser les mains sur le clavier."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Conseil pour garder une bonne position de la main",
+          "text": "Évitez de recroqueviller les doigts, surtout l’auriculaire. Gardez le bras détendu et souple, du poignet jusqu’à l’épaule."
+        },
+        {
+          "kind": "callout",
+          "tone": "note",
+          "title": "Remarque sur les arcs en pointillés",
+          "text": "Les passages représentés par un arc en pointillés (par exemple « 3 fois », « 4 fois », « 5 fois ») sont des passages techniques difficiles à travailler : entraînez-vous à les jouer séparément et répétez-les plusieurs fois de suite avant de les intégrer à l’ensemble du morceau."
+        }
+      ]
+    },
+    "l2-p24-ex-01": {
+      "title": "Exercices en positions mixtes — n° 1 (position de Do)",
+      "subtitle": "Échauffement rapide en position de Do (C5–G5 / C3–G3)",
+      "summary": "Entraînez vos réflexes à garder les notes Do et Sol justes tout en alternant avec les sauts vers le doigt 5 (doigt 1 de la main gauche).",
+      "practiceTips": [
+        "Évitez de recroqueviller les doigts, surtout l’auriculaire.",
+        "Reprise à la fin de l’exercice."
+      ]
+    },
+    "l2-p24-ex-02": {
+      "title": "Exercices en positions mixtes — n° 2 (position de Sol)",
+      "subtitle": "Échauffement rapide en position de Sol (G4–D5 / G2–D3)",
+      "summary": "Travaillez les séries de tierces successives (1–3, 2–4, 3–5) en position de Sol avant d’aborder les exercices en positions mixtes.",
+      "practiceTips": [
+        "Gardez le bras détendu et souple, du poignet jusqu’à l’épaule.",
+        "Notez la mesure 4, qui termine la demi-phrase sur la note Do (C5)."
+      ]
+    },
+    "l2-p24-ex-03": {
+      "title": "Leçon n° 3 — Main droite en Do, main gauche en Sol",
+      "subtitle": "Première position mixte (MD : C5–G5, MG : G2–D3)",
+      "summary": "Notez que le doigt 2 de la main gauche est posé sur Do (C3), tandis que le doigt 1 de la main droite est posé sur Do (C5).",
+      "practiceTips": [
+        "Vérifiez la position des deux mains avant d’attaquer le premier temps.",
+        "Suivez lentement les deux pouces : MD sur Do5, MG sur Ré3."
+      ]
+    },
+    "l2-p24-ex-04": {
+      "title": "Leçon n° 4 — Main droite en Sol, main gauche en Do",
+      "subtitle": "Positions mixtes inversées (MD : G4–D5, MG : C3–G3)",
+      "summary": "Travaillez séparément les passages marqués « 4 fois » (mesures 4 et 7–8) avant de jouer le morceau entier.",
+      "practiceTips": [
+        "Les mesures 4 et 7–8 sont indiquées par un arc en pointillés : répétez chaque passage 4 fois."
+      ]
+    },
+    "l2-p24-ex-05": {
+      "title": "Leçon n° 5 — Main droite en Do, main gauche en Sol",
+      "subtitle": "Mélodie en noires à la main droite sur un accompagnement grave en Sol",
+      "summary": "La main droite joue des phrases en noires conjointes et en tierces en position de Do, tandis que la main gauche tient l’harmonie Do–Si–Sol.",
+      "practiceTips": [
+        "À la mesure 4, la main gauche fait le saut Sol2–Do3–Sol2 avec les doigts 5–2–5."
+      ]
+    },
+    "l2-p24-ex-06": {
+      "title": "Leçon n° 6 — Main droite en Sol, main gauche en Do",
+      "subtitle": "Dialogue rythmique entre les deux mains en positions mixtes",
+      "summary": "Travaillez séparément les deux mesures finales (mesures 7–8), marquées « 3 fois », afin de maîtriser la coordination indépendante des deux mains.",
+      "practiceTips": [
+        "Les mesures 7–8 sont indiquées par un arc en pointillés : répétez-les 3 fois de suite, jusqu’à obtenir une grande régularité."
+      ]
+    },
+    "l2-p24-ex-07": {
+      "title": "Leçon n° 7 — Main droite en Do, main gauche en Sol",
+      "subtitle": "Léger accent sur les contretemps avec le motif rythmique noire–blanche–noire",
+      "summary": "La main droite travaille le rythme syncopé (q–h–q) en position de Do, ainsi que les passages à travailler séparément « 5 fois ».",
+      "practiceTips": [
+        "Les mesures 3–4 et 6–8 sont indiquées par un arc en pointillés : travaillez chaque passage séparément 5 fois.",
+        "Veillez à ce que la blanche de la main droite, sur les 2e et 3e temps, ne décale pas le 3e temps de la main gauche."
+      ]
+    },
+    "l2-p25-boute-en-train": {
+      "title": "Boute-en-train (Animateur)",
+      "subtitle": "Morceau enjoué (main droite en Sol, main gauche en Do)",
+      "summary": "Rythme entraînant sur 8 mesures avec reprise, associant la main droite en position de Sol et la main gauche en position de Do.",
+      "practiceTips": [
+        "Placez correctement la main droite sur G4–D5 (1–5) et la main gauche sur C3–G3 (5–1).",
+        "Jouez avec assurance et régularité les deux noires, puis la blanche à la fin de chaque phrase (mesures 2, 4, 6)."
+      ]
+    },
+    "l2-p25-conte-de-grand-mere": {
+      "title": "Conte de grand-mère (Conte de grand-mère)",
+      "subtitle": "Morceau narratif de 20 mesures (main droite en Do, main gauche en Sol aigu)",
+      "summary": "Pièce gracieuse en trois parties, avec la main droite en position de Do (C5–G5) et la main gauche en position de Sol (G3–D4, doigt 2 placé sur le Do central C4).",
+      "practiceTips": [
+        "Ne laissez pas le pouce se trouver à l’extérieur des touches.",
+        "Travaillez séparément la partie centrale (mesures 11–12, marquées par un arc en pointillés « 4 fois ») avant de jouer le morceau entier sans interruption."
+      ]
+    },
+    "l3-p26-sixths-theory": {
+      "title": "Niveau 3 — Sixte et D.C. al FIN",
+      "subtitle": "Étendre la main jusqu’à la sixte et lire l’indication de retour au début du morceau",
+      "summary": "Présentation du chapitre Niveau 3 : jouer des sixtes (étendre le pouce jusqu’à Si4 / l’auriculaire jusqu’à Si2), comprendre la signification des arcs en pointillés et exécuter D.C. al FIN.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Introduction au Niveau 3"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Les leçons du niveau 3 sont un peu plus difficiles. Vous vous entraînerez d’abord à jouer des notes plus éloignées (surtout à la main gauche), puis vous apprendrez successivement le dièse, le point de prolongation et les silences. À partir de cette section, le livre indique moins souvent le nom de la position des notes : repérez la position des mains sur le clavier à l’aide des numéros de doigts."
+        },
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "La sixte (intervalle de six notes)"
+        },
+        {
+          "kind": "paragraph",
+          "text": "À partir de la position à cinq doigts Do–Sol (quinte), élargissez légèrement la main d’une touche vers la gauche (main droite : le doigt 1 s’étend jusqu’à Si4 tandis que le doigt 5 reste sur Sol5 ; main gauche : le doigt 5 s’étend jusqu’à Si2 tandis que le doigt 1 reste sur Sol3) pour former une sixte Si–Sol. Gardez le poignet souple et ne forcez pas en étendant le doigt."
+        },
+        {
+          "kind": "callout",
+          "tone": "note",
+          "title": "Les arcs en pointillés",
+          "text": "Les passages signalés par des pointillés (arc en pointillés) sont relativement difficiles. Travaillez-les plusieurs fois séparément jusqu’à les jouer sans accroc, puis intégrez-les au morceau entier."
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Indications D.C. (Da Capo) et FIN",
+          "text": "D.C. (Da Capo) signifie revenir au début du morceau et jouer jusqu’à ce que l’on rencontre le mot FIN, qui marque la fin du morceau."
+        }
+      ]
+    },
+    "l3-p26-ex-01": {
+      "title": "Exercice sur la sixte — N° 1",
+      "subtitle": "Préparer la quinte (C–G) avant d’élargir à la sixte",
+      "summary": "Exercice de 8 mesures en 4/4, à jouer des deux mains en parallèle avec 2 octaves d’écart, pour s’habituer à garder la main en position sur le clavier.",
+      "practiceTips": [
+        "Gardez les mains bien rondes et les poignets détendus.",
+        "Reprise à la fin de l’exercice."
+      ]
+    },
+    "l3-p26-ex-02": {
+      "title": "Exercice sur la sixte — N° 2",
+      "subtitle": "Étendez le pouce de la main droite jusqu’à B4 (le 5e doigt de la main gauche descend jusqu’à B2).",
+      "summary": "Entraînez-vous à passer rapidement de la quinte (C–G) à la sixte (B–G). La liaison pointillée des mesures 6–8 demande un travail attentif.",
+      "practiceTips": [
+        "Travaillez plusieurs fois les mesures 6–8 (liaison pointillée) séparément pour vous familiariser avec le mouvement de passage de C à B.",
+        "Veillez à garder le 5e doigt (main droite) / le pouce (main gauche) bien stable sur le sol."
+      ]
+    },
+    "l3-p26-ex-03": {
+      "title": "Exercice sur la sixte — N° 3",
+      "subtitle": "Arpèges de trois notes combinés à la sixte en 3/4",
+      "summary": "Jouez en arpèges les accords de C (C–E–G), G7 (B–F–G) et G/B (B–D–G), les deux mains en parallèle. Faites attention à la liaison pointillée des mesures 6–8.",
+      "practiceTips": [
+        "Travaillez séparément les mesures 6–8 pour passer avec souplesse de C–E–G à B–D–G (doigts 1–2–5 / 5–4–1).",
+        "Faites bien entendre un léger accent sur le 1er temps de chaque mesure à 3/4."
+      ]
+    },
+    "l3-p26-ex-04": {
+      "title": "Exercice sur la sixte — N° 4 (D.C. al FIN)",
+      "subtitle": "Travail de la sixte à la main gauche en 3/4, avec la structure Da Capo",
+      "summary": "La main gauche alterne C3–G3 (quinte) et B2–G3 (sixte) pour accompagner la mélodie liée de la main droite. Après la mesure 16, revenez au début (D.C.) et arrêtez-vous à FIN (mesure 8).",
+      "practiceTips": [
+        "Comptez régulièrement 1–2–3 dans les sections A (mesures 1–8) et B (mesures 9–16).",
+        "À la fin de la mesure 16 (D.C.), revenez à la mesure 1 et terminez au mot FIN, à la fin de la mesure 8."
+      ]
+    },
+    "l3-p26-ex-05": {
+      "title": "Exercice sur la sixte — N° 5",
+      "subtitle": "Accompagnement en arpèges des accords de C et G7 avec la sixte à la main gauche",
+      "summary": "La main droite chante une longue mélodie liée, sur les arpèges C3–E3–G3 et B2–F3–G3 de la main gauche.",
+      "practiceTips": [
+        "Jouez la mélodie de la main droite avec beaucoup de douceur, en suivant les deux grandes liaisons (mesures 1–4 et 5–8).",
+        "Jouez légèrement de la main gauche sur les 2e et 3e temps pour ne pas couvrir la mélodie."
+      ]
+    },
+    "l3-p27-petite-valse": {
+      "title": "Petite valse",
+      "subtitle": "Liée et gracieuse",
+      "summary": "Petite valse douce de 24 mesures en do majeur, qui fait appel à la sixte à la main gauche dans la partie centrale (mesures 9–16). Les mesures 14–16 comportent une liaison pointillée.",
+      "practiceTips": [
+        "Jouez de façon liée et gracieuse, en accentuant légèrement le 1er temps de chaque mesure à 3/4.",
+        "Travaillez séparément les mesures 14–16 (liaison pointillée), car les deux mains se déplacent en sens contraire."
+      ]
+    },
+    "l3-p27-au-clair-de-la-lune": {
+      "title": "Au clair de la lune",
+      "subtitle": "Très simplement et avec douceur",
+      "summary": "Cette célèbre mélodie populaire française combine un changement de position de la main droite (position de Do → position de Sol à la mesure 9 → position de Do à la mesure 13) et la sixte à la main gauche à la mesure 9.",
+      "practiceTips": [
+        "Aux mesures 8 et 12, profitez du silence de 2 temps pour lever doucement la main droite et changer de position.",
+        "Travaillez séparément le passage de la main gauche des mesures 8–9 (liaison pointillée, changement de doigts 1–2 sur G3–E3 vers C3–B2).",
+        "Gardez les deux mains stables et les doigts bien arrondis."
+      ]
+    },
+    "l3-p28-dotted-theory": {
+      "title": "Leçon sur le point de prolongation",
+      "subtitle": "Le point placé après une note prolonge sa durée d’une moitié",
+      "summary": "Apprenez à compter précisément la blanche pointée (3 temps) en 4/4.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Règle du point de prolongation"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Le point placé juste après une note prolonge celle-ci de la moitié de sa durée, c’est-à-dire qu’il multiplie sa durée initiale par 1,5."
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Blanche = 2 temps → blanche pointée = 2 + 1 = 3 temps.",
+            "En C (4/4) : la blanche pointée dure pendant les 1er, 2e et 3e temps ; la noire suivante tombe exactement sur le 4e temps (comptez : 1–2–3–4).",
+            "Noire = 1 temps → noire pointée = 1 + 0,5 = 1,5 temps."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Conseil pour garder une pulsation régulière pendant le travail",
+          "text": "Comptez à voix haute « 1 – 2 – 3 – 4 » bien régulièrement, tenez la blanche pointée pendant 3 temps complets et n’attaquez pas la noire du 4e temps en avance."
+        }
+      ]
+    },
+    "l3-p28-ex-01": {
+      "title": "Exercice sur le point de prolongation — N° 1",
+      "subtitle": "Comptez régulièrement 1–2–3–4 avec une blanche pointée sur le 1er temps",
+      "summary": "Entraînez-vous à tenir la blanche pointée pendant exactement 3 temps (mesures 2, 4 et 6) et à placer la noire précisément sur le 4e temps.",
+      "practiceTips": [
+        "Comptez à voix haute 1–2–3–4 aux mesures 1–2 pour bien assimiler la sensation d’une note tenue pendant 3 temps."
+      ]
+    },
+    "l3-p28-ex-02": {
+      "title": "Exercice sur le point de prolongation — N° 2",
+      "subtitle": "Enchaînement de mesures avec blanche pointée + noire",
+      "summary": "Marquez bien les 1er, 2e et 3e temps sur les blanches pointées avant d’enchaîner avec la suite de noires des mesures 3–4 et de la mesure 7.",
+      "practiceTips": [
+        "Faites attention aux doigtés de la mesure 7 (5–4–2–3 / main gauche 1–2–4–3)."
+      ]
+    },
+    "l3-p28-ex-03": {
+      "title": "Leçon sur le point de prolongation — N° 3 (D.C. al FIN)",
+      "subtitle": "Blanche pointée sur l’accompagnement Alberti de la main gauche",
+      "summary": "La main droite tient la blanche pointée pendant les 3 premiers temps, puis joue sur le 4e temps exactement en même temps que la main gauche. Une liaison pointillée apparaît aux mesures 11–12 ; le morceau suit la structure D.C. al FIN.",
+      "practiceTips": [
+        "Gardez le doigt de la main droite enfoncé pendant les 3 premières notes de la main gauche.",
+        "Travaillez séparément les mesures 11–12 (liaison pointillée). Après la mesure 16 (D.C.), revenez au début et arrêtez-vous à FIN (mesure 8)."
+      ]
+    },
+    "l3-p28-ex-04": {
+      "title": "Leçon sur le point de prolongation — N° 4 (D.C. al FIN)",
+      "subtitle": "Main gauche en position de Sol (G2–D3), combinée à la position de Do de la main droite",
+      "summary": "Entraînez-vous à coordonner les blanches pointées aux deux mains (blanche pointée à la main gauche, mesure 3) et à suivre la structure D.C. al FIN.",
+      "practiceTips": [
+        "Veillez à placer la main gauche en position de Sol (5e doigt sur G2, 2e doigt sur C3).",
+        "Aux mesures 11 et 15, étendez le pouce de la main gauche jusqu’à E3 (sixte au-dessus de G2), puis revenez naturellement."
+      ]
+    },
+    "l3-p28-ex-05": {
+      "title": "Leçon sur le point de prolongation — N° 5",
+      "subtitle": "Blanche pointée à la main gauche accompagnant le mouvement de la main droite",
+      "summary": "Inversez les rôles : la main gauche tient fermement la blanche pointée (1er, 2e et 3e temps), puis accompagne avec la note G2 sur le 4e temps. Les mesures 3–4 comportent une liaison pointillée.",
+      "practiceTips": [
+        "Travaillez séparément les mesures 3–4 (liaison pointillée aux deux mains).",
+        "La main gauche garde C3 / D3 enfoncé pendant 3 temps complets, puis relâche au moment de jouer G2 sur le 4e temps."
+      ]
+    },
+    "l3-p29-suzon": {
+      "title": "Suzon",
+      "subtitle": "Très douce et mélodieuse",
+      "summary": "Courte pièce de 11 mesures associant des blanches pointées à la main droite et de doux intervalles de sixte B2–G3 à la main gauche.",
+      "practiceTips": [
+        "Jouez doucement de la main gauche pour laisser résonner longuement et mélodieusement les blanches pointées de la main droite.",
+        "Attention aux sixtes B2–G3 aux mesures 5–6 et 10."
+      ]
+    },
+    "l3-p29-petit-papa": {
+      "title": "Petit Papa",
+      "subtitle": "Tendrement — tonalité de sol majeur (1 dièse : fa♯)",
+      "summary": "Pièce tendre en sol majeur (F♯, les deux mains en position de sol), associant les notes pointées à la structure D.C. al FIN.",
+      "practiceTips": [
+        "N’oubliez pas l’armure à 1 dièse (fa♯ — bien que la pièce se joue entièrement dans la position de cinq doigts sol–ré).",
+        "Ne laissez jamais le pouce dépasser vers l’extérieur du clavier.",
+        "Après avoir joué jusqu’à la mesure 16 (D.C.), revenez au début de la pièce et terminez au mot FIN, à la fin de la mesure 8."
+      ]
+    },
+    "l3-p30-sharp-theory": {
+      "title": "Leçon sur le dièse (♯)",
+      "subtitle": "Comprendre les altérations accidentelles et l’armure de sol majeur (fa♯)",
+      "summary": "Le dièse (♯) élève la hauteur d’une note d’un demi-ton. À partir de la pièce 4, le fa♯ placé au début de la portée s’applique à toutes les notes fa de la pièce.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Qu’est-ce qu’un dièse (♯) ?"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Le dièse (♯) élève la hauteur d’une note d’un demi-ton (vers la touche immédiatement à droite, généralement la touche noire la plus proche)."
+        },
+        {
+          "kind": "diagram",
+          "diagramId": "accidentals",
+          "caption": "Illustration de l’effet du dièse (♯), du bémol (♭) et du bécarre (♮) sur le clavier du piano.",
+          "rows": [
+            {
+              "name": "Dièse",
+              "desc": "Élève la hauteur de la note d’un demi-ton."
+            },
+            {
+              "name": "Bémol",
+              "desc": "Abaisse la hauteur de la note d’un demi-ton."
+            },
+            {
+              "name": "Bécarre",
+              "desc": "Rétablit la hauteur naturelle de la note."
+            }
+          ]
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Altération accidentelle dans une mesure : toutes les notes de même nom à partir de cette altération et jusqu’à la fin de la mesure sont élevées d’un demi-ton.",
+            "En passant à une nouvelle mesure, l’effet de l’altération accidentelle disparaît automatiquement (sauf si le dièse figure à l’armure).",
+            "À partir de la pièce numéro 4, le fa♯ figure au début de la portée (armure de sol majeur) : tous les fa, dans toutes les octaves de la pièce, doivent être joués fa♯."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Conseil pour travailler le fa♯",
+          "text": "Lorsque le pouce ou l’auriculaire doit jouer la touche noire fa♯, avancez un peu toute la main sur le clavier afin de garder le poignet droit et détendu."
+        }
+      ]
+    },
+    "l3-p30-ex-01": {
+      "title": "Exercice sur le dièse — N° 1",
+      "subtitle": "Se familiariser avec la note fa♯ (touche noire) aux deux mains",
+      "summary": "Exercice de 5 mesures en 4/4 (C), présentant une altération accidentelle fa♯4/fa♯2 à la mesure 2.",
+      "practiceTips": [
+        "À la mesure 2, le dièse placé devant le premier fa reste valable pour le dernier fa de la mesure.",
+        "Travaillez d’abord chaque main séparément, puis réunissez les deux mains (la main gauche joue deux octaves plus bas)."
+      ]
+    },
+    "l3-p30-ex-02": {
+      "title": "Exercice sur le dièse — N° 2",
+      "subtitle": "Réflexe de descente de sol vers fa♯",
+      "summary": "Exercez-vous à tenir ré (D) en alternance avec la descente do–si–la–sol–fa♯, avec le dièse répété aux mesures 3 et 4.",
+      "practiceTips": [
+        "Gardez le poignet souple lorsque vous descendez de la touche blanche sol vers la touche noire fa♯."
+      ]
+    },
+    "l3-p30-ex-03": {
+      "title": "Exercice sur le dièse — N° 3",
+      "subtitle": "Distinguer fa♯ (dans une mesure avec dièse) de fa naturel",
+      "summary": "Exercice de 8 mesures pour bien entendre la différence entre fa♯5 (mesures 1–2 et 5–6) et fa5 naturel (mesures 3–4 et 7).",
+      "practiceTips": [
+        "Écoutez l’effet du dièse qui prend fin au passage aux mesures 3 et 7.",
+        "Veillez à ce que le 4e doigt de la main droite (et le 2e de la main gauche) atteigne avec précision la touche noire fa♯."
+      ]
+    },
+    "l3-p30-ex-04": {
+      "title": "Exercice en sol majeur — N° 4 (D.C. al FIN)",
+      "subtitle": "Travaillez plusieurs fois la main gauche, en faisant attention au fa♯ de l’armure",
+      "summary": "Première pièce avec fa♯ à l’armure (tonalité de sol majeur), en 3/4, composée de deux sections avec indications de ralentir et de reprendre au début jusqu’à FIN (D.C. al FIN).",
+      "practiceTips": [
+        "Travaillez d’abord séparément la main gauche pour vous habituer à descendre avec le 5e doigt de sol2 à la touche noire fa♯2 (mesures 3, 7, 11 et 16).",
+        "À la mesure 16, ralentissez, puis revenez au début de la pièce et terminez au mot FIN (mesure 8)."
+      ]
+    },
+    "l3-p30-ex-05": {
+      "title": "Leçon en position de ré — N° 5 (fa♯ aux deux mains)",
+      "subtitle": "Position de cinq doigts ré–mi–fa♯–sol–la",
+      "summary": "Travaillez la position de cinq doigts en ré/sol majeur, avec le majeur (3e doigt des deux mains) posé sur la touche noire fa♯.",
+      "practiceTips": [
+        "Gardez naturellement le 3e doigt sur la touche noire fa♯, sans plier le poignet en passant de mi à fa♯ puis à sol.",
+        "Travaillez soigneusement les 2 dernières mesures (15–16) avant de reprendre toute la deuxième section."
+      ]
+    },
+    "l3-p30-ex-06": {
+      "title": "Canon — dialogue",
+      "subtitle": "Dialogue entre les deux mains en position de ré (fa♯ aux deux mains)",
+      "summary": "Exercice de 8 mesures en forme de canon-dialogue : les deux mains sont en position ré–la, avec le 3e doigt sur la touche noire fa♯.",
+      "practiceTips": [
+        "N’oubliez pas de jouer fa♯ sur toutes les notes fa (3e doigt à la main droite comme à la main gauche).",
+        "Écoutez l’échange régulier des phrases musicales entre la voix supérieure et la voix inférieure."
+      ]
+    },
+    "l3-p31-soldats-de-bois": {
+      "title": "Les petits soldats de bois",
+      "subtitle": "Avec bravoure — tonalité de sol majeur (C)",
+      "summary": "Marche joyeuse de 18 mesures en position de sol majeur. Exercez votre écoute, votre mémoire et le jeu clair de chaque note, comme de petits soldats de bois qui défilent.",
+      "practiceTips": [
+        "Placez les mains correctement en position de sol majeur (fa♯ à l’armure) et jouez chaque note clairement et avec fermeté.",
+        "Travaillez soigneusement les mesures 3–4 (main droite) et 9–10 (main gauche, qui se déplace sur fa♯2–D3–A2–D3).",
+        "Essayez de mémoriser le passage après l’avoir travaillé lentement, en gardant un rythme assuré."
+      ]
+    },
+    "l3-p31-le-coucou": {
+      "title": "Le coucou",
+      "subtitle": "Avec grâce — tonalité de sol majeur (mesure à 3/4)",
+      "summary": "Pièce de 16 mesures évoquant le chant du coucou (ré–si), dansant avec souplesse en 3/4, en sol majeur.",
+      "practiceTips": [
+        "Gardez le balancement léger du 3/4 : accentuez doucement le 1er temps (ré) et relâchez avec souplesse le 3e temps (si).",
+        "Remarquez le déplacement de la main gauche vers la touche noire fa♯2 aux mesures 9, 10 et 15."
+      ]
+    },
+    "l3-p32-rests-theory": {
+      "title": "Leçon sur les silences",
+      "subtitle": "Pause (mesure entière), demi-pause (2 temps) et soupir (1 temps)",
+      "summary": "Apprenez à reconnaître les pauses, demi-pauses et soupirs, et à respecter leur durée exacte en gardant le silence tout en jouant à deux mains.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Les silences fondamentaux"
+        },
+        {
+          "kind": "paragraph",
+          "text": "La pause (ronde) que vous voyez dans ce morceau vaut 4 temps (ou toute la mesure en 3/4 et en 2/4). La demi-pause vaut une blanche (2 temps) et le soupir vaut une noire (1 temps)."
+        },
+        {
+          "kind": "diagram",
+          "diagramId": "rests-values",
+          "caption": "Tableau comparatif de la forme et de la durée des silences les plus courants.",
+          "rows": [
+            {
+              "name": "Pause",
+              "desc": "Posée juste sous la 4e ligne",
+              "beats": "4 temps ou toute la mesure"
+            },
+            {
+              "name": "Demi-pause",
+              "desc": "Posée juste au-dessus de la 3e ligne",
+              "beats": "2 temps"
+            },
+            {
+              "name": "Soupir",
+              "desc": "Lever la main du clavier pendant 1 temps",
+              "beats": "1 temps"
+            }
+          ]
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Pause : suspendue sous la 4e ligne — silence pendant toute la mesure (4 temps en 4/4, 3 temps en 3/4, 2 temps en 2/4).",
+            "Demi-pause : posée sur la 3e ligne — silence de 2 temps.",
+            "Soupir : petit éclair au milieu de la portée — silence de 1 temps."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "note",
+          "title": "La règle d’or quand on rencontre un silence",
+          "text": "Pendant toute la durée du silence, levez la main et ne laissez pas vos doigts toucher les touches. Lorsque plusieurs silences se suivent, comptez les temps régulièrement pour ne pas accélérer."
+        }
+      ]
+    },
+    "l3-p32-ex-01": {
+      "title": "Exercice sur les silences — n° 1 (pause de 4 temps en 4/4)",
+      "subtitle": "Mesure à 4 temps — pause de 4 temps",
+      "summary": "Les deux mains jouent alternativement pendant 1 mesure et se reposent pendant toute la mesure suivante (pause de 4 temps).",
+      "practiceTips": [
+        "Quand une main se repose, levez complètement les doigts des touches et comptez régulièrement 1–2–3–4.",
+        "Attention à la dernière mesure (mesure 8) : les deux mains jouent ensemble."
+      ]
+    },
+    "l3-p32-ex-02": {
+      "title": "Exercice sur les silences — n° 2 (pause occupant toute la mesure en 3/4, D.C. al FIN)",
+      "subtitle": "Mesure à 3 temps — pause occupant toute la mesure",
+      "summary": "Exercice de 16 mesures en 3/4 avec l’indication D.C. al FIN : la pause représente les 3 temps de toute la mesure.",
+      "practiceTips": [
+        "Comptez régulièrement 1–2–3 dans chaque mesure contenant une pause.",
+        "Après avoir joué la mesure 16 (D.C.), revenez au début du morceau et terminez au mot FIN (mesure 8)."
+      ]
+    },
+    "l3-p32-ex-03": {
+      "title": "Exercice sur les silences — n° 3 (pause occupant toute la mesure en 2/4)",
+      "subtitle": "Mesure à 2 temps — pause de 2 temps",
+      "summary": "Entraînez-vous à alterner rapidement et nettement main droite et main gauche en 2/4, avec une pause occupant toute la mesure (2 temps).",
+      "practiceTips": [
+        "Comptez régulièrement 1–2 et gardez un mouvement continu entre les mesures en passant d’une main à l’autre."
+      ]
+    },
+    "l3-p32-ex-04": {
+      "title": "Exercice sur les silences — n° 4 (demi-pause)",
+      "subtitle": "La demi-pause a la même durée qu’une blanche (2 temps).",
+      "summary": "Dans chaque mesure en 4/4, la main gauche joue les 2 premiers temps, puis observe une demi-pause ; la main droite enchaîne aussitôt aux temps 3 et 4.",
+      "practiceTips": [
+        "Veillez à lever la main gauche exactement au 3e temps, au moment où la main droite commence à jouer."
+      ]
+    },
+    "l3-p32-ex-05": {
+      "title": "Exercice sur les silences — n° 5 (soupir, sol majeur)",
+      "subtitle": "Le soupir a la même durée qu’une noire (1 temps).",
+      "summary": "En sol majeur (fa♯ à l’armure) : la main gauche joue la première note au 1er temps, puis se repose pendant 3 temps ; la main droite observe un soupir au 1er temps, puis joue aux temps 2–3–4.",
+      "practiceTips": [
+        "Comptez à voix haute 1–2–3–4 : la main gauche joue précisément sur 1, puis se lève aussitôt sur 2 quand la main droite entre.",
+        "Attention au fa♯3 (doigt 2 de la main gauche) aux mesures 2 et 6."
+      ]
+    },
+    "l3-p33-demande-reponse": {
+      "title": "Question et réponse",
+      "subtitle": "Accentuer les doigts — dialogue par paires de 2 mesures",
+      "summary": "Morceau de 16 mesures en position de do : la main droite pose la question (2 mesures) ; la main gauche reprend exactement la même mélodie pendant que la main droite se repose pendant 2 mesures entières.",
+      "practiceTips": [
+        "Comptez régulièrement 1–2–3–4 tout au long du morceau et levez complètement la main au repos, sans toucher les touches.",
+        "Jouez la mesure finale (mesure 16) à deux mains, avec un son bien plein."
+      ]
+    },
+    "l3-p33-marionnettes": {
+      "title": "Ainsi font les marionnettes (Jeu de marionnettes)",
+      "subtitle": "Calmement, lentement — Anacrouse de 2 temps (3–4)",
+      "summary": "Chanson populaire française bien connue, avec une anacrouse de 2 temps (comptez 3–4), qui combine avec souplesse la pause, la demi-pause et le soupir aux deux mains.",
+      "practiceTips": [
+        "La première mesure est une anacrouse : comptez 1–2 intérieurement, puis commencez à jouer les deux mi5 aux temps 3–4.",
+        "Gardez les doigts arrondis ; levez la main à l’endroit de chaque silence."
+      ]
+    },
+    "l4-p34-eighths-theory": {
+      "title": "Leçon sur les croches",
+      "subtitle": "2 croches ont la même durée qu’une noire.",
+      "summary": "Découvrez la croche et trois façons courantes de compter en 2/4 et en 3/4, afin de garder un tempo régulier en jouant des deux mains.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Valeur rythmique de la croche"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Le niveau 4 est consacré à l’étude des croches. 2 croches ont la même durée qu’une noire (1/2 temps en 2/4, 3/4 et 4/4). Lorsque deux croches ou plus se suivent, leurs crochets sont généralement reliés par une barre (barre de ligature)."
+        },
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Trois façons de compter"
+        },
+        {
+          "kind": "list",
+          "ordered": true,
+          "items": [
+            "En comptant les croches (chaque croche reçoit 1 pulsation) : en 2/4, comptez 1 – 2 – 3 – 4 ; en 3/4, comptez 1 – 2 – 3 – 4 – 5 – 6.",
+            "En comptant les noires (chaque noire reçoit 1 pulsation) : en 2/4, comptez 1 – 2 ; en 3/4, comptez 1 – 2 – 3 (faites durer chaque noire régulièrement sur 2 croches).",
+            "En comptant avec « et » entre les temps : en 2/4, comptez « 1 et 2 » ; en 3/4, comptez « 1 et 2 et 3 et »."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Solfegez d’abord, puis jouez",
+          "text": "Avant de poser les mains sur le clavier, battez la mesure et prononcez le nom des notes au rythme exact de chaque mesure, afin de sentir la division régulière de chaque temps de noire en deux croches."
+        }
+      ]
+    },
+    "l4-p34-ex-01": {
+      "title": "Exercice sur les croches — n° 1",
+      "subtitle": "Mesure à 2/4 — découverte des paires de croches",
+      "summary": "Solfegez d’abord, puis jouez. Comptez régulièrement « 1 et 2 » pour chaque mesure en 2/4 en position de do (C–G).",
+      "practiceTips": [
+        "Attention au saut C5–D5–E5–G5 à la mesure 5.",
+        "Gardez le poignet souple et donnez la même durée à toutes les croches."
+      ]
+    },
+    "l4-p34-ex-02": {
+      "title": "Exercice sur les croches — n° 2",
+      "subtitle": "Mesure à 2/4 — déplacer la paire de croches sur le 2e temps",
+      "summary": "Entraînez-vous à passer régulièrement de la noire du 1er temps à la paire de croches du 2e temps, des deux mains.",
+      "practiceTips": [
+        "Comptez « 1 – 2 et » dans les mesures 1, 3, 5 et 7.",
+        "À la mesure 8, enchaînez les 4 croches E–D–E–D avant la blanche finale."
+      ]
+    },
+    "l4-p34-ex-03": {
+      "title": "Exercice sur les croches — n° 3",
+      "subtitle": "Mesure à 3/4 — croches combinées avec une blanche",
+      "summary": "Tenez la blanche pendant ses 2 temps entiers après les deux croches en 3/4.",
+      "practiceTips": [
+        "Comptez « 1 et – 2 – 3 » pour ne pas lever la blanche trop tôt."
+      ]
+    },
+    "l4-p34-ex-04": {
+      "title": "Exercice sur les croches — n° 4",
+      "subtitle": "Mesure à 3/4 — suite de 6 croches consécutives",
+      "summary": "Travaillez la régularité des doigts en enchaînant des suites de 4 et de 6 croches consécutives en 3/4.",
+      "practiceTips": [
+        "La mesure 5 comporte une liaison en pointillés : travaillez-la lentement, séparément, et répétez-la plusieurs fois.",
+        "Remarquez la différence entre la mesure 5 (fin E–D) et la mesure 6 (fin F–D)."
+      ]
+    },
+    "l4-p34-ex-05": {
+      "title": "Exercice à deux mains — n° 5",
+      "subtitle": "Mesure à 3/4 — accompagnement en arpèges à la main gauche",
+      "summary": "Associez la mélodie en croches à la main droite à l’accompagnement régulier de 3 noires à la main gauche.",
+      "practiceTips": [
+        "Remarquez le passage de la main gauche de C3–E3–G3 à B2–F3–G3 dans les mesures 5–8."
+      ]
+    },
+    "l4-p35-menuet-rose": {
+      "title": "Menuet rose (Menuet rose)",
+      "subtitle": "Modéré — menuet à 3/4",
+      "summary": "Pendant les deux mesures d’introduction, la main gauche accompagne doucement avant l’entrée de la gracieuse mélodie de menuet à la main droite.",
+      "practiceTips": [
+        "Comptez nettement « 1 – 2 – 3 » pendant les 2 mesures d’introduction.",
+        "Remarquez que la main gauche termine la mesure 13 sur un mi (E3, doigt 3)."
+      ]
+    },
+    "l4-p35-cest-gentil": {
+      "title": "C’est gentil ! (C’est très gentil !)",
+      "subtitle": "Enjoué — mesure à 3/4, D.C. al FIN",
+      "summary": "Petite pièce enjouée en 2 parties, avec un fa dièse accidentel (F#) dans la section centrale ; reprenez au début (D.C.) et terminez à FIN.",
+      "practiceTips": [
+        "Gardez les doigts arrondis, sans laisser les articulations s’affaisser.",
+        "Dans la section centrale (mesures 9–16), faites attention aux fa dièse (F#5) à la main droite."
+      ]
+    },
+    "l4-p36-tie-theory": {
+      "title": "Liaisons et notes tenues",
+      "subtitle": "Comprendre la liaison (tie) et la technique de tenue",
+      "summary": "Distinguez la liaison qui relie deux notes de même hauteur des exercices de notes tenues, destinés à rendre chaque doigt indépendant et souple.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Liaison (tie)"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Une liaison est une courbe qui relie deux notes consécutives de même nom et de même hauteur. Lorsqu’elle apparaît, jouez seulement la première note et gardez la touche enfoncée sans rejouer les notes liées."
+        },
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Note tenue (tenue)"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Les exercices de notes tenues (tenue), ou de maintien des doigts, ont pour but d’entraîner l’indépendance des doigts et de les rendre plus souples, plus agiles et plus forts."
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Position de la main pendant la tenue",
+          "text": "Pendant la tenue, gardez les doigts arrondis et le poignet naturellement détendu."
+        }
+      ]
+    },
+    "l4-p36-ex-01": {
+      "title": "Exercice rythmique — n° 1",
+      "subtitle": "Mesure C — position de sol (G–D)",
+      "summary": "Travaillez le rythme combinant des noires et des paires de croches en position de sol.",
+      "practiceTips": [
+        "Main droite : G4–D5 (1–5) ; main gauche : G2–D3 (5–1)."
+      ]
+    },
+    "l4-p36-ex-02": {
+      "title": "Exercice rythmique — n° 2",
+      "subtitle": "Mesure C — départ avec l’auriculaire (G–D)",
+      "summary": "Travaillez le changement de direction de la mélodie : descendez depuis D5 (doigt 5), puis remontez en position de sol.",
+      "practiceTips": [
+        "Veillez à garder une pression régulière avec les doigts 5 et 4."
+      ]
+    },
+    "l4-p36-ex-03": {
+      "title": "Exercice rythmique — n° 3",
+      "subtitle": "Mesure C — groupe de 4 croches et saut de tierce",
+      "summary": "Associez une suite de 4 croches conjointes à deux noires séparées par un saut de tierce.",
+      "practiceTips": [
+        "Gardez une pulsation régulière sur les temps 1 et 2 avant de jouer les noires sur les temps 3–4."
+      ]
+    },
+    "l4-p36-ex-04": {
+      "title": "Leçon à deux mains — n° 4",
+      "subtitle": "Mesure C — comptez 1 – 2 – 3 – 4",
+      "summary": "Travaillez la phrase legato et souple de la main droite sur le lent accompagnement d’Alberti de la main gauche.",
+      "practiceTips": [
+        "Veillez à jouer legato à l’intérieur de chaque liaison de phrasé à la main droite."
+      ]
+    },
+    "l4-p36-ex-05": {
+      "title": "Leçon sur la liaison (tie) — n° 5 (sol majeur)",
+      "subtitle": "Mesure à 3/4 — pratique de la liaison à la main gauche",
+      "summary": "Premier exercice mettant en pratique une liaison (tie) au passage d’une barre de mesure, en sol majeur (1 dièse : F#).",
+      "practiceTips": [
+        "Dans les mesures 1→2, 3→4 et 5→6, la main gauche ne joue que la première note, puis la tient à travers le temps 1 de la mesure suivante.",
+        "Remarquez le fa dièse (F#3) en sol majeur."
+      ]
+    },
+    "l4-p36-ex-06": {
+      "title": "Note tenue — n° 6",
+      "subtitle": "Tenez le sol (doigt 5 de la main droite / doigt 1 de la main gauche) pendant tout le morceau.",
+      "summary": "Cet exercice polyphonique développe l’indépendance des doigts : tenez le sol en ronde sans interruption grâce à la liaison, pendant que les autres doigts se déplacent.",
+      "practiceTips": [
+        "La main droite tient G4 (doigt 5) et la main gauche G3 (doigt 1) pendant 11 mesures, sans rejouer les notes.",
+        "Gardez les mains arrondies, les poignets souples et les épaules détendues."
+      ]
+    },
+    "l4-p37-cadets-gascogne": {
+      "title": "Les cadets de Gascogne (Les officiers de Gascogne)",
+      "subtitle": "Gai et rythmé — marche à 4/4",
+      "summary": "Morceau entraînant de style marche, avec des échanges animés en croches à la main gauche (mesures 4 et 12).",
+      "practiceTips": [
+        "Les mesures 10–12 comportent une liaison en pointillés : travaillez lentement et séparément ce passage de changement de doigt.",
+        "Remarquez la suite de 4 croches à la main gauche dans la mesure 4 (C–G–E–D) et dans la mesure 12 (G–F–E–D)."
+      ]
+    },
+    "l4-p37-hiver-adieu": {
+      "title": "Hiver, adieu ! (Adieu, hiver !)",
+      "subtitle": "Gracieux et legato — mesure à 3/4, rall.",
+      "summary": "Chanson folklorique classique (Winter, ade!) en do majeur, pour travailler un legato doux et un ralentissement (rall.) progressif vers la fin. (Les hauteurs correctes en do majeur de l’original d’Ernest Van de Velde ont été rétablies, car la gravure de la page 37 du PDF vietnamien comporte une erreur de traduction sur les lignes de la portée.)",
+      "practiceTips": [
+        "rall. (rallentando) : ralentissez progressivement à partir de la mesure 13.",
+        "Essayez de regarder le moins possible vos mains. Moins vous les regardez, mieux c’est."
+      ]
+    },
+    "l4-p38-ex-01": {
+      "title": "Exercice sur le point de prolongation — N° 1",
+      "subtitle": "Mesure à 3/4 — noire pointée + croche",
+      "summary": "Mettez la note pointée en valeur et respectez précisément le rythme : une noire pointée vaut 1 temps et demi (comptez 1 – 2 et – 3).",
+      "practiceTips": [
+        "La noire pointée dure le temps 1 et la première moitié du temps 2 ; la croche tombe exactement sur le « et » du temps 2."
+      ]
+    },
+    "l4-p38-ex-02": {
+      "title": "Exercice sur le point de prolongation — N° 2",
+      "subtitle": "Mesure à 3/4 — noire pointée suivie de 3 croches",
+      "summary": "Travaillez l’enchaînement d’une noire pointée avec trois croches consécutives dans une mesure à 3/4.",
+      "practiceTips": [
+        "Répétez les 4 premières mesures avant de conclure par la blanche pointée C5 dans la mesure 5."
+      ]
+    },
+    "l4-p38-ex-03": {
+      "title": "Exercice sur les notes pointées — n° 3",
+      "subtitle": "Mesure C — groupe de 4 croches + noire pointée",
+      "summary": "Passez sans heurt des 4 croches sur les temps 1–2 au rythme noire pointée – croche sur les temps 3–4.",
+      "practiceTips": [
+        "Pour les mesures impaires, comptez « 1 et 2 et 3 – 4 et »."
+      ]
+    },
+    "l4-p38-ex-04": {
+      "title": "Leçon de mélodie — n° 4",
+      "subtitle": "Mesure à 3/4 — associer la noire pointée à l’accompagnement régulier de la main gauche",
+      "summary": "Les 3 noires régulières de la main gauche aident la main droite à placer facilement la croche après le temps 2.",
+      "practiceTips": [
+        "Écoutez clairement la croche de la main droite résonner exactement entre les temps 2 et 3 de la main gauche."
+      ]
+    },
+    "l4-p38-ex-05": {
+      "title": "Leçon mélodique — n° 5",
+      "subtitle": "Mesure C — Noire pointée et groupes de 8 croches",
+      "summary": "Travaillez le rythme sautillant et joyeux alternant entre les noires pointées et les traits fluides de 8 croches.",
+      "practiceTips": [
+        "Remarquez la quinte C5–G5 bien marquée sur le premier temps des mesures 8–9."
+      ]
+    },
+    "l4-p38-ex-06": {
+      "title": "Leçon mélodique — n° 6 (Sol majeur)",
+      "subtitle": "Mesure à 3/4 — Mélodie lyrique en Sol majeur",
+      "summary": "Coordonnez le rythme de la noire pointée à la main droite avec le soupir et la paire de croches à la main gauche, en Sol majeur.",
+      "practiceTips": [
+        "Remarquez le Fa dièse (F#3) à la main gauche, mesure 4, et maintenez chaque phrase liée sous chaque liaison."
+      ]
+    },
+    "l4-p38-ex-07": {
+      "title": "Notes tenues — n° 7",
+      "subtitle": "Tenir la note Do du début à la fin",
+      "summary": "La main droite tient le Do C4 avec le pouce (1), la main gauche tient le Do C3 avec l’auriculaire (5) pendant les 9 mesures, tandis que les autres doigts bougent.",
+      "practiceTips": [
+        "Tenez le Do sans le rejouer ; les doigts se déplacent avec légèreté et netteté."
+      ]
+    },
+    "l4-p39-la-tour-prends-garde": {
+      "title": "La tour prends garde ! (Défense dans la tour)",
+      "subtitle": "Très énergique et résolu — mesure à 3/4 (anacrouse d’un temps)",
+      "summary": "Chant populaire français héroïque, avec une anacrouse d’un temps (E5) et un rythme résolu de noire pointée–croche.",
+      "practiceTips": [
+        "La première mesure est le temps d’anacrouse (temps 3) : commencez à jouer sur le mot « trois », avant que la main gauche ne joue le temps 1.",
+        "Remarquez la liaison de prolongation du C5 à travers les mesures 8→9 et 16→17."
+      ]
+    },
+    "l4-p39-chant-du-soir": {
+      "title": "Chant du soir (Chant du soir)",
+      "subtitle": "Lentement et avec beaucoup de sensibilité — Sol majeur, mesure C",
+      "summary": "Douce pièce de fin de chapitre, riche en émotions, en Sol majeur, avec plusieurs longues liaisons de phrasé et une paire de croches à la main gauche, mesure 4.",
+      "practiceTips": [
+        "Ne repliez pas le pouce lorsque vous jouez une touche avec l’auriculaire.",
+        "Les mesures 4–5 comportent un arc en pointillés — travaillez séparément le passage de doigté aux deux mains."
+      ]
+    },
+    "l4-p40-flat-theory": {
+      "title": "Leçon sur le bémol (Si♭)",
+      "subtitle": "Découverte du signe bémol et de l’armure de Fa majeur (Fa majeur)",
+      "summary": "Le bémol (♭) abaisse la hauteur d’une note d’un demi-ton ; lorsque Si♭ est indiqué au début de la portée, tous les Si de la pièce se jouent sur la touche noire Si♭.",
+      "theoryBlocks": [
+        {
+          "kind": "diagram",
+          "diagramId": "accidentals",
+          "caption": "Le bémol (♭) abaisse une note d’un demi-ton.",
+          "rows": [
+            {
+              "name": "Dièse",
+              "desc": "Élève la hauteur de la note d’un demi-ton."
+            },
+            {
+              "name": "Bémol",
+              "desc": "Abaisse la hauteur de la note d’un demi-ton."
+            },
+            {
+              "name": "Bécarre",
+              "desc": "Rétablit la hauteur naturelle de la note."
+            }
+          ]
+        },
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Effet du bémol (♭)"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Le bémol (♭) abaisse une note d’un demi-ton (jouez la touche immédiatement à gauche sur le piano). Dans cette leçon, nous découvrons le Si♭ (B♭), la touche noire située à gauche de la touche blanche Si."
+        },
+        {
+          "kind": "callout",
+          "tone": "note",
+          "title": "Armure de Fa majeur (un bémol : Si♭)",
+          "text": "Lorsque le bémol (Si♭) est inscrit au début de la portée (armure de Fa majeur), tous les Si, dans toutes les octaves de la pièce, doivent être abaissés d’un demi-ton et devenir des Si♭."
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Placez les mains en position de Fa majeur : Fa – Sol – La – Si♭ – Do.",
+            "Main droite : 1=F, 2=G, 3=A, 4=B♭ (touche noire), 5=C.",
+            "Main gauche : 5=F, 4=G, 3=A, 2=B♭ (touche noire), 1=C.",
+            "Lorsque vous voyez le signe (♭) entre parenthèses au milieu de la pièce, il vous rappelle de ne pas oublier de jouer Si♭."
+          ]
+        }
+      ]
+    },
+    "l4-p40-ex-01": {
+      "title": "Technique des doigts et rythme — exercice 1",
+      "subtitle": "Croches régulières en position de Do (C–G)",
+      "summary": "Travaillez des groupes de 8 croches alternant tierces et traits conjoints ascendants et descendants, en mesure C.",
+      "practiceTips": [
+        "Gardez le poignet détendu et jouez les croches régulièrement, sans précipiter le rythme.",
+        "Travaillez séparément d’abord la main droite, puis la main gauche deux octaves plus bas."
+      ]
+    },
+    "l4-p40-ex-02": {
+      "title": "Technique des doigts et rythme — exercice 2",
+      "subtitle": "Départ du doigt 5 (Sol) en descendant",
+      "summary": "Travaillez l’agilité des doigts 5–4–3 en descendant et terminez sur la blanche D5.",
+      "practiceTips": [
+        "Veillez à garder l’auriculaire (main droite) et le pouce (main gauche) arrondis lorsque vous touchez la touche Sol."
+      ]
+    },
+    "l4-p40-ex-03": {
+      "title": "Technique des doigts et rythme — exercice 3",
+      "subtitle": "Quinte répétée sur les notes Sol et Do",
+      "summary": "Travaillez l’extension de la main entre les doigts 1 et 5, en alternant avec des déplacements conjoints de la main.",
+      "practiceTips": [
+        "Ne crispez pas le poignet en répétant la note Sol (doigt 5 de la main droite / doigt 1 de la main gauche)."
+      ]
+    },
+    "l4-p40-ex-04": {
+      "title": "Doigts bien placés",
+      "subtitle": "La main droite joue des croches liées, la main gauche tient des blanches.",
+      "summary": "Exercice d’équilibre des nuances : la main droite joue doucement sous chaque liaison de phrasé, tandis que la main gauche assure un accompagnement stable en blanches.",
+      "practiceTips": [
+        "Gardez la main gauche douce et ronde, et liez les mesures selon les liaisons de phrasé de la main droite."
+      ]
+    },
+    "l4-p40-ex-05": {
+      "title": "Exercice en Fa majeur (Si♭) — exercice 5",
+      "subtitle": "Découverte du doigt 4 de la main droite / doigt 2 de la main gauche sur la touche noire Si♭",
+      "summary": "Travaillez les mouvements conjoints ascendants et descendants ainsi que l’arpège de Fa majeur avec l’armure d’un bémol, Si♭.",
+      "practiceTips": [
+        "Avancez légèrement la main pour que le doigt 4 (main droite) et le doigt 2 (main gauche) atteignent naturellement la touche noire Si♭.",
+        "Remarquez le Mi (E4 / E2) de la mesure 4, situé un demi-ton sous Fa."
+      ]
+    },
+    "l4-p40-ex-06": {
+      "title": "Exercice en Fa majeur (Si♭) — exercice 6",
+      "subtitle": "Départ de Do avec Si♭ répétés",
+      "summary": "Renforcez la familiarité avec la touche noire Si♭ pour le doigt 4 (main droite) et le doigt 2 (main gauche), en l’associant aux tierces de l’accord de Fa.",
+      "practiceTips": [
+        "Écoutez attentivement la sonorité chaleureuse de Fa majeur et n’oubliez pas de jouer chaque Si en Si♭."
+      ]
+    },
+    "l4-p40-ex-07": {
+      "title": "Leçon en Fa majeur (Si♭) — exercice 7",
+      "subtitle": "Indépendance des deux mains avec Si♭ sur les deux portées",
+      "summary": "Morceau complet pour les deux mains en Fa majeur (Si♭) ; la main gauche joue un accompagnement en noires sur le Do4 tenu en position.",
+      "practiceTips": [
+        "Gardez le pouce de la main gauche posé légèrement sur le Do médian (C4).",
+        "Remarquez les bémols de rappel (♭) à la main droite, mesure 1, et à la main gauche, mesure 3."
+      ]
+    },
+    "l4-p40-ex-08": {
+      "title": "Notes tenues (tenir 2 notes, Do et Sol)",
+      "subtitle": "Chaque main tient deux notes longues (C et G), tandis que les trois doigts du milieu bougent indépendamment.",
+      "summary": "Exercice avancé d’indépendance des doigts : tenez les touches Do et Sol avec les doigts 1 et 5 pendant que les doigts 2–3–4 jouent les motifs répétés dans chaque mesure.",
+      "practiceTips": [
+        "Répétez chaque mesure plusieurs fois, le poignet détendu, sans appuyer avec raideur sur les touches.",
+        "Veillez à ce que Do et Sol résonnent continuellement pendant que les doigts du milieu se soulèvent doucement."
+      ]
+    },
+    "l4-p41-jai-du-bon-tabac": {
+      "title": "J'ai du bon tabac (J'ai du bon tabac)",
+      "subtitle": "Décidé, résolu — Joyeuse mélodie populaire française",
+      "summary": "Pièce en C à 2 temps avec une anacrouse de 2 temps, un dialogue clairement marqué entre la main droite et la main gauche, et une conclusion puissante, plus rapide.",
+      "practiceTips": [
+        "Gardez un rythme clair et net dans les premiers groupes de croches de chaque phrase.",
+        "Attention à la fin, à partir de la mesure 13, indiquée « Très fort et rapide »."
+      ]
+    },
+    "l4-p41-dodo-lenfant-do": {
+      "title": "Dodo, l'enfant do! (Dodo, l'enfant do !)",
+      "subtitle": "Lentement et très lié — En fa majeur (Si♭)",
+      "summary": "Douce berceuse en fa majeur, avec une mélodie aiguë (F5–C6) et de longues liaisons souples.",
+      "practiceTips": [
+        "Lisez le nom des notes et solfiez avant de jouer pour vous familiariser avec les lignes supplémentaires au-dessus de la portée (A5, B♭5, C6).",
+        "Aux mesures 9–10, l’indication « Diminuez beaucoup » invite à baisser progressivement le volume, comme pour une berceuse."
+      ]
+    },
+    "l4-p42-compound-theory": {
+      "title": "Mesures à 3/8 et à 6/8",
+      "subtitle": "Compter les temps en croches dans une mesure où la croche est l’unité de temps",
+      "summary": "En 3/8, chaque mesure comporte 3 croches ; en 6/8, chaque mesure comporte 6 croches. Chaque croche équivaut à 1 temps compté.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Structure des mesures à 3/8 et à 6/8"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Lorsque le dénominateur de l’indication de mesure est 8, l’unité de durée de base est la croche (♪). Au début de l’apprentissage, considérons chaque croche comme équivalant à 1 temps compté."
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Mesure à 3/8 : chaque mesure comporte 3 croches — compter 1 – 2 – 3.",
+            "Mesure à 6/8 : chaque mesure comporte 6 croches — compter 1 – 2 – 3 – 4 – 5 – 6.",
+            "Une noire (♩) = 2 temps (2 croches).",
+            "Une noire pointée (♩.) = 3 temps (3 croches — une mesure entière à 3/8).",
+            "Une blanche pointée (𝅗𝅥.) = 6 temps (6 croches — une mesure entière à 6/8)."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Comment garder une pulsation régulière",
+          "text": "Comptez à voix haute et régulièrement « 1 – 2 – 3 » ou « 1 – 2 – 3 – 4 – 5 – 6 » avant d’augmenter la vitesse, surtout avec les noires pointées et les blanches pointées."
+        }
+      ]
+    },
+    "l4-p42-ex-01": {
+      "title": "Exercice de rythme en 3/8 — Exercice 1",
+      "subtitle": "Compter régulièrement 1–2–3 pour chaque mesure à 3/8",
+      "summary": "Travaillez les groupes de 3 croches, le motif noire + croche et la noire pointée en 3/8.",
+      "practiceTips": [
+        "Comptez à voix haute « 1 – 2 – 3 » pour chaque mesure ; la noire pointée doit durer les 3 temps entiers."
+      ]
+    },
+    "l4-p42-ex-02": {
+      "title": "Exercice de rythme en 6/8 — Exercice 2",
+      "subtitle": "Compter régulièrement 1–2–3–4–5–6 en position de do",
+      "summary": "Combinez les groupes de 6 croches, le motif noire + croche et la blanche pointée en 6/8.",
+      "practiceTips": [
+        "Tenez la blanche pointée des mesures 4 et 8 pendant les 6 temps comptés."
+      ]
+    },
+    "l4-p42-ex-03": {
+      "title": "Exercice de rythme en 6/8 — Exercice 3",
+      "subtitle": "Mesure à 6/8 en position de sol (G–D)",
+      "summary": "Entraînez le déplacement de la main vers la position de sol (G–D), sans armure, dans un rythme à 6/8.",
+      "practiceTips": [
+        "Veillez à garder la main souple lors du passage au motif de 3 croches + noire pointée aux mesures 5–6."
+      ]
+    },
+    "l4-p42-ex-04": {
+      "title": "Leçon en 3/8 — Exercice 4",
+      "subtitle": "Les deux mains en 3/8 avec accompagnement arpégé en do majeur",
+      "summary": "La main droite joue une mélodie avec des liaisons ; la main gauche accompagne régulièrement avec 3 croches arpégées (do–mi–sol).",
+      "practiceTips": [
+        "Faites une légère coupure avant la mesure 5, puis jouez lié jusqu’à la fin du morceau."
+      ]
+    },
+    "l4-p42-ex-05": {
+      "title": "Leçon en 6/8 — Exercice 5 (sol majeur)",
+      "subtitle": "Les deux mains en 6/8 en sol majeur (F♯)",
+      "summary": "La main gauche accompagne avec un arpège de 6 croches en sol majeur ; la main droite joue souplement en liant chaque mesure.",
+      "practiceTips": [
+        "Attention à l’armure, qui comporte 1 dièse (fa♯), notamment à la main gauche aux mesures 2 et 6.",
+        "Comptez régulièrement 1–2–3–4–5–6 et liez proprement chaque motif sous une même liaison par mesure."
+      ]
+    },
+    "l4-p42-ex-06": {
+      "title": "Notes tenues (tenir 2 notes do et ré)",
+      "subtitle": "Chaque main tient 2 notes conjointes do et ré, pour exercer les doigts faibles 3–4–5",
+      "summary": "Maintenez fermement les deux touches voisines do et ré pendant que les doigts 3–4–5 (main droite) ou 1–2–3 (main gauche) bougent indépendamment.",
+      "practiceTips": [
+        "Détendez le dos de la main et les épaules ; utilisez uniquement le poids naturel du bras pour tenir do et ré.",
+        "Travaillez lentement chaque mesure plusieurs fois avant de passer à la suivante."
+      ]
+    },
+    "l4-p43-aubade-printaniere": {
+      "title": "Aubade printanière (Aubade printanière)",
+      "subtitle": "Avec grâce — Mesure à 6/8 en do majeur",
+      "summary": "Mélodie matinale légère et animée en 6/8, avec un accompagnement arpégé ondulant à la main gauche.",
+      "practiceTips": [
+        "Comptez régulièrement 1–2–3–4–5–6 dans la première mesure pour bien garder la sensation de balancement du 6/8.",
+        "Attention au passage en pointillés à la mesure 7, lorsque les deux mains se déplacent en sens contraire."
+      ]
+    },
+    "l4-p43-chanson-bretonne": {
+      "title": "Chanson Bretonne (Chanson bretonne)",
+      "subtitle": "À l’aise — Mesure à 3/8 en sol majeur (F♯)",
+      "summary": "Mélodie populaire bretonne énergique, remarquable par le passage central où les noires sont accentuées (>) à l’unisson des deux mains.",
+      "practiceTips": [
+        "Enfoncez franchement les touches marquées d’un accent (>) et gardez fermement la mesure à 3/8.",
+        "Attention à l’armure de sol majeur (fa♯ à la mesure 7, main gauche)."
+      ]
+    },
+    "l4-p44-thumb-theory": {
+      "title": "Passage du doigt au-dessus du pouce",
+      "subtitle": "Technique consistant à faire passer le doigt 2 au-dessus du pouce (1) tout en gardant le poignet stable",
+      "summary": "Lors du passage des doigts au-dessus du pouce, gardez le bras et le poignet fixes afin de changer de note en douceur, en préparation au jeu des gammes.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Technique de passage des doigts au-dessus du pouce"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Dans les exercices des pages 44–45, le doigt 2 passe légèrement au-dessus du pouce (1) pour rejoindre la touche voisine (par exemple, main droite : G4(1)–F♯4(2)–G4(1), ou C5(1)–B4(2)–C5(1)). C’est une préparation directe à la technique des gammes."
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Remarque importante du livre",
+          "text": "Lors du passage des doigts au-dessus du pouce, le bras et le poignet doivent rester fixes. Faites seulement pivoter légèrement l’articulation du doigt 2 pour le faire passer au-dessus du doigt 1, sans écarter le coude."
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Exercices 1 et 2 : répétez chaque motif 4 fois pour vous familiariser avec le passage du doigt 2 au-dessus du doigt 1.",
+            "Exercice 3 (sol majeur) : combinez le passage du doigt avec des dièses accidentels (A♯4 aux mesures 5 et 7).",
+            "Exercice 4 (do majeur) : travaillez séparément les passages sous liaison en pointillés 4 fois (mesures 7–8 et 15–16)."
+          ]
+        }
+      ]
+    },
+    "l4-p44-ex-01": {
+      "title": "Passage du doigt au-dessus du pouce — Exercice 1",
+      "subtitle": "Répétez 4 fois — Faites passer le doigt 2 au-dessus du doigt 1 sur la touche noire fa♯",
+      "summary": "Court motif répété 4 fois pour travailler simultanément, aux deux mains, le passage du doigt 2 par-dessus le pouce.",
+      "practiceTips": [
+        "Gardez le bras et le poignet immobiles ; seul le doigt 2 passe rapidement par-dessus le doigt 1 pour atteindre la touche noire Fa♯."
+      ]
+    },
+    "l4-p44-ex-02": {
+      "title": "Passage du pouce — Exercice 2",
+      "subtitle": "Répéter 4 fois — Passage du doigt 2 par-dessus le doigt 1 sur les touches blanches",
+      "summary": "Ce motif répété sur les touches blanches développe la souplesse et la précision du doigt 2 lorsqu’il passe par-dessus le pouce.",
+      "practiceTips": [
+        "Marquez régulièrement la mesure à 4/4 et ne crispez pas le poignet pendant les 4 répétitions."
+      ]
+    },
+    "l4-p44-ex-03": {
+      "title": "Passage du pouce — Exercice 3 (Sol majeur)",
+      "subtitle": "Application du passage du pouce avec Fa♯ et La♯ accidentels",
+      "summary": "Exercice en Sol majeur pour entraîner le passage du doigt 2 par-dessus le doigt 1 et jouer l’altération accidentelle A♯4.",
+      "practiceTips": [
+        "Comptez régulièrement 1–2–3–4 dans la première mesure.",
+        "Faites attention au A♯4 (touche noire) dans les mesures 5 et 7."
+      ]
+    },
+    "l4-p44-ex-04": {
+      "title": "Passage du pouce — Exercice 4 (Do majeur)",
+      "subtitle": "Deux mains, mesure C — Mesures 7–8 et 15–16 : répéter 4 fois",
+      "summary": "Exercice récapitulatif pour travailler les passages de doubles croches et les passages 2–1/3–1 sur des noires régulières à la main gauche.",
+      "practiceTips": [
+        "Travaillez séparément les deux passages marqués « 4 fois » (mesures 7–8 et 15–16) avant de jouer tout le morceau."
+      ]
+    },
+    "l4-p45-meunier-tu-dors": {
+      "title": "Meunier, tu dors! (Dors-tu, meunier ?)",
+      "subtitle": "Un peu pesant — Mesure à 3/4 avec 1 temps de levée",
+      "summary": "Cette chanson folklorique française évoque le mouvement régulier du moulin et associe le passage du doigt 2 par-dessus le doigt 1 dans les mesures 3 et 7.",
+      "practiceTips": [
+        "La main gauche maintient régulièrement la basse C3 pendant toute la mesure, tandis que E3 est joué sur les 2e et 3e temps.",
+        "Veillez à faire passer le doigt 2 (B4) en douceur par-dessus le doigt 1 (C5) dans les mesures 3 et 7."
+      ]
+    },
+    "l4-p45-petite-berceuse": {
+      "title": "Petite berceuse (Berceuse)",
+      "subtitle": "Très doux — Sol majeur (F♯), mesure à 6/8, passage en clé de sol à la main gauche",
+      "summary": "Berceuse poétique en Sol majeur à 6/8, avec point d’orgue (𝄐), un passage en contrepoint aux deux mains et passage de la main gauche en clé de sol à la mesure 17.",
+      "practiceTips": [
+        "Prolongez la note portant le point d’orgue (𝄐) à la mesure 13 (12e mesure après la mesure de levée).",
+        "Remarquez le passage de la main gauche en clé de sol à partir de la mesure 17 et le ralentissement (rall.) dans les 4 dernières mesures."
+      ]
+    },
+    "l5-p46-level5-theory": {
+      "title": "Niveau 5 — Extensions, replis des doigts et accords",
+      "subtitle": "Développer la technique des mains pour jouer avec plus d’assurance et de richesse",
+      "summary": "Au niveau 5, l’élève aborde trois techniques essentielles : l’extension des doigts (écarter la main au-delà de la position de cinq doigts), le repli des doigts (resserrer la position de la main) et l’attaque simultanée de plusieurs notes en accord.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Présentation du niveau 5"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Au niveau 5, vous apprendrez les extensions, les replis des doigts et les accords de plusieurs notes. Les exercices deviennent plus difficiles afin d’assouplir les doigts et d’en développer la maîtrise, et de poser des bases solides pour une interprétation plus riche."
+        },
+        {
+          "kind": "callout",
+          "tone": "note",
+          "title": "Comment jouer des accords de 2 notes (dyades)",
+          "text": "Enfoncez simultanément 2 touches avec 2 doigts, fermement et profondément : veillez à ce que les deux notes sonnent ensemble, sans décalage ni crispation du poignet."
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Extension : gardez la main détendue et augmentez l’écartement entre deux doigts (par exemple 1–2 ou 1–5), au lieu de rester dans une position fixe couvrant 5 touches consécutives.",
+            "Repli : rapprochez les doigts (groupes 1–2–3, 2–3–4, 3–4–5) pour passer d’une position de main à l’autre avec souplesse.",
+            "Prenez davantage de temps pour travailler soigneusement les passages marqués d’un point de prolongation et les mesures répétées « 4 fois ».",
+            "Continuez à chanter les notes pour lire correctement, en même temps, leur nom, leur hauteur et leur rythme."
+          ]
+        }
+      ]
+    },
+    "l5-p46-ex-01": {
+      "title": "Exercices d’extension des doigts — Exercice 1",
+      "subtitle": "Extension de septième (G4–F5) — Jouer 4 fois",
+      "summary": "Entraînez-vous à étendre la main de Sol (doigt 1 à la main droite / doigt 5 à la main gauche) jusqu’au Fa à l’octave supérieure, puis à ramener la main en mouvement conjoint.",
+      "practiceTips": [
+        "Détendez le poignet lors du saut de G4 à F5 ; ne tournez pas le coude.",
+        "Répétez 4 fois régulièrement, puis jouez les deux mains séparées de 2 octaves."
+      ]
+    },
+    "l5-p46-ex-02": {
+      "title": "Exercices d’extension des doigts — Exercice 2",
+      "subtitle": "Extension descendante vers Sol — Jouer 4 fois",
+      "summary": "Sens descendant de l’exercice d’extension : partez de F5, descendez en mouvement conjoint, puis étendez la main jusqu’à G4.",
+      "practiceTips": [
+        "Gardez fermement le doigt 5 (main droite) et le doigt 1 (main gauche) au départ de F5/E5.",
+        "Répétez 4 fois avec une régularité parfaite."
+      ]
+    },
+    "l5-p46-ex-03": {
+      "title": "Exercices d’accords de 2 notes — Exercice 3",
+      "subtitle": "Tierces ascendantes et descendantes à 3/4",
+      "summary": "Entraînez-vous à enfoncer simultanément 2 touches, fermement et profondément, avec les paires de doigts 1–3, 2–4, 3–5.",
+      "practiceTips": [
+        "Transférez régulièrement le poids du bras sur les 2 touches afin que les 2 notes sonnent exactement au même instant.",
+        "Écoutez pour vérifier si une note sonne plus tard que l’autre."
+      ]
+    },
+    "l5-p46-ex-04": {
+      "title": "Exercices d’accords de 2 notes — Exercice 4",
+      "subtitle": "Liaison de tierces successives — 4 fois",
+      "summary": "Passez avec souplesse entre deux tierces voisines sous une même liaison legato.",
+      "practiceTips": [
+        "Enfoncez profondément les deux touches, puis relevez-les légèrement et simultanément en passant à la paire suivante.",
+        "Répétez 4 fois à chaque main avant de jouer les deux mains ensemble."
+      ]
+    },
+    "l5-p46-ex-05": {
+      "title": "Exercices d’accompagnement en accords — Exercice 5",
+      "subtitle": "Basse seule alternant avec des accords de 2 notes",
+      "summary": "Reproduisez le rythme d’accompagnement de valse de base : temps 1, une basse seule ; temps 2–3, une tierce (E–G) ou une seconde (F–G).",
+      "practiceTips": [
+        "Distinguez nettement la fermeté de la note seule au 1er temps et la régularité compacte des deux notes de l’accord aux 2e et 3e temps.",
+        "Veillez à descendre doucement vers B3 dans les mesures 4 et 6."
+      ]
+    },
+    "l5-p46-ex-06": {
+      "title": "Extensions et accompagnement en accords — Exercice 6",
+      "subtitle": "Leçon à deux mains en 3/4 — Accords d’accompagnement tenus",
+      "summary": "La main droite travaille l’extension de sixte (E5–G4) dans une ligne mélodique legato ; la main gauche accompagne avec des accords de 2 notes tenus pendant 3 temps et marqués d’un accent (>).",
+      "practiceTips": [
+        "Accentuez légèrement le 1er temps à la main gauche dans les 4 premières mesures, selon le signe d’accent (>).",
+        "Gardez le poignet de la main droite très souple lors des sauts entre G4 et E5/D5."
+      ]
+    },
+    "l5-p46-ex-07": {
+      "title": "Extensions et accompagnement en accords — Exercice 7",
+      "subtitle": "Deux voix à la main gauche : basse C3 tenue + accord de 2 notes",
+      "summary": "La main gauche tient la note de basse Do3 pendant toute la mesure, tandis que les deux doigts supérieurs accompagnent avec des accords de tierce et de seconde sur les 2e et 3e temps.",
+      "practiceTips": [
+        "Ne soulevez pas le doigt 5 (Do3) de la main gauche lorsque vous jouez les accords Mi3–Sol3 ou Fa3–Sol3 sur les 2e et 3e temps.",
+        "Remarquez le soupir sur le 3e temps de la mesure 4 à la main gauche."
+      ]
+    },
+    "l5-p47-cyrano": {
+      "title": "Cyrano de Bergerac",
+      "subtitle": "Gai — Do majeur, mesure C avec une anacrouse d’un temps",
+      "summary": "Morceau entraînant : la main gauche accompagne avec des accords de deux notes à la manière d’une marche, puis la partie centrale passe à des accords de Sol majeur / Ré7 (avec l’altération Fa♯3) à deux voix.",
+      "practiceTips": [
+        "Jouez gaiement et avec précision les groupes de deux croches en anacrouse.",
+        "Partie centrale (après la double barre) : la main gauche tient longuement la note de basse Sol3 / Fa♯3, tandis que les doigts 1–2–3 jouent les accords au-dessus.",
+        "Remarque : l’édition vietnamienne a placé par erreur la basse Sol3 sur la 5e ligne (La3) dans les deux premières/dernières mesures de la partie centrale ; la partition numérisée conserve la note d’origine Sol3, en harmonie avec Si3–Ré4."
+      ]
+    },
+    "l5-p47-valse-alsacienne": {
+      "title": "Valse Alsacienne (Valse alsacienne)",
+      "subtitle": "Très rythmé — Sol majeur (Fa♯), reprises 1./2.",
+      "summary": "Valse gracieuse en Sol majeur, avec une accentuation marquée du 1er temps, des terminaisons 1./2. et un accord de trois notes Sol–Si–Ré à la main gauche.",
+      "practiceTips": [
+        "Respectez exactement les doigtés pour exécuter correctement la technique des accords.",
+        "Accentuez nettement le 1er temps de chaque mesure de valse ; jouez les 2e et 3e temps plus légèrement."
+      ]
+    },
+    "l5-p48-ex-01": {
+      "title": "Exercice continu d’extension des doigts",
+      "subtitle": "Écart de tierce entre les doigts 1–2 (en montant) et 5–4 (en descendant)",
+      "summary": "Modèle d’extension des doigts de type Hanon : montez de Do4 à Si4, puis redescendez de Sol5 à Do4. Il assouplit l’écart entre les doigts 1–2 de la main droite et 5–4 de la main gauche.",
+      "practiceTips": [
+        "Gardez des croches parfaitement régulières, sans hésiter au moment de l’écart de tierce.",
+        "Travaillez séparément la main droite et la main gauche (deux octaves plus bas) avant de les réunir."
+      ]
+    },
+    "l5-p48-ex-02": {
+      "title": "Exercice d’extension en dialogue entre les deux mains",
+      "subtitle": "Alternance de 6 croches et d’une blanche pointée — (3 fois)",
+      "summary": "Les deux mains alternent des groupes liés de 6 croches, enchaînés à une blanche pointée, avec un écart de tierce entre les doigts 1–3 (main droite) et 3–5 (main gauche).",
+      "practiceTips": [
+        "Tenez la blanche pointée pendant 3 temps, tandis que l’autre main joue le groupe de 6 croches.",
+        "Répétez 3 fois de suite sans interrompre la pulsation."
+      ]
+    },
+    "l5-p48-ex-03": {
+      "title": "Position de La mineur — Exercice",
+      "subtitle": "Position de cinq doigts en La mineur (La–Si–Do–Ré–Mi), avec extensions vers le bas jusqu’à Fa4 et Sol♯4.",
+      "summary": "Découvrez la couleur mélancolique caractéristique de La mineur dans la position de cinq doigts La–Mi ; la partie B travaille l’extension du doigt 1/5 vers la touche blanche Fa et la touche noire Sol♯.",
+      "practiceTips": [
+        "La main gauche joue deux octaves plus bas que la main droite.",
+        "Remarquez le Sol♯4 (touche noire) dans la dernière mesure de la partie B."
+      ]
+    },
+    "l5-p48-ex-04": {
+      "title": "Position de La mineur — Leçon mélodique",
+      "subtitle": "Tenez la ronde La2 à la basse pendant toute la mesure ; Sol♯4 à la fin.",
+      "summary": "Douce leçon mélodique en La mineur, qui travaille le maintien de la ronde à la basse (La2) à la main gauche, en même temps que les phrases liées à la main droite et le Sol♯4 qui conduit à la tonique La.",
+      "practiceTips": [
+        "Comptez clairement « 1 – 2 – 3 – 4 » dans les deux premières mesures et tenez fermement la note La2 (doigt 5 de la main gauche) pendant 4 temps.",
+        "Remarquez le Sol♯4 (touche noire) dans la dernière mesure."
+      ]
+    },
+    "l5-p49-valsons-toujours": {
+      "title": "Valsons toujours (Dansons toujours la valse)",
+      "subtitle": "Enjoué — modulation de Do majeur à Sol majeur (mesure 17), D.C. al FIN",
+      "summary": "Valse entraînante de forme ternaire (ABA) : la première partie est en Do majeur, la partie centrale passe à l’armure de Sol majeur (Fa♯) à partir de la mesure 17, puis le morceau reprend depuis le début et se termine à FIN.",
+      "practiceTips": [
+        "À partir de la mesure 17, remarquez le changement d’armure pour Sol majeur (jouez chaque Fa en Fa♯).",
+        "Jouez legato les longues phrases liées à la main droite et gardez une pulsation de valse légère et enjouée."
+      ]
+    },
+    "l5-p49-chant-arabe": {
+      "title": "Chant Arabe (Chant arabe)",
+      "subtitle": "La mineur — Mesure à 3/4, accents marqués (>), D.C. al FIN",
+      "summary": "Mélodie aux accents orientaux en La mineur, à 3/4 (conformément à l’édition originale), sur une basse de quinte La2–Mi3 régulièrement frappée comme un tambour ; jouez depuis le début jusqu’à FIN après le D.C.",
+      "practiceTips": [
+        "Ne soulevez un doigt du clavier que lorsque le doigt suivant appuie sur la touche suivante (legato).",
+        "Jouez fort et nettement les notes accentuées (>) sur le 1er temps."
+      ]
+    },
+    "l5-p50-ex-01": {
+      "title": "Exercice de resserrement des doigts — doigts 1–2–3",
+      "subtitle": "Mesure à 6/8 — resserrement de la position avec le groupe de trois doigts 1–2–3",
+      "summary": "Travaillez le resserrement en montant et en descendant dans des groupes de 3 croches en 6/8, avec les doigts 1–2–3 (main droite) et 3–2–1 (main gauche).",
+      "practiceTips": [
+        "Déplacez la main en douceur en ramenant le doigt 1 près du doigt 3.",
+        "Sentez les 2 temps principaux de chaque mesure à 6/8."
+      ]
+    },
+    "l5-p50-ex-02": {
+      "title": "Exercice de resserrement des doigts — doigts 2–3–4",
+      "subtitle": "Mesure à 6/8 — resserrement de la position avec le groupe de trois doigts 2–3–4",
+      "summary": "Même mélodie que dans l’exercice 1, mais exécutée avec le groupe central de doigts 2–3–4 pour accroître leur indépendance et leur souplesse.",
+      "practiceTips": [
+        "Gardez le bout des doigts 3 et 4 arrondi ; évitez que la première articulation des doigts ne s’affaisse."
+      ]
+    },
+    "l5-p50-ex-03": {
+      "title": "Exercice de resserrement des doigts — doigts 3–4–5",
+      "subtitle": "Mesure à 6/8 — resserrement de la position avec le groupe faible de trois doigts 3–4–5",
+      "summary": "Même mélodie que dans l’exercice 1, mais exécutée avec les doigts 3–4–5 afin de renforcer et de mieux contrôler l’annulaire et l’auriculaire.",
+      "practiceTips": [
+        "Travaillez à une vitesse modérée et adaptée pour garder un volume égal entre les doigts 3, 4 et 5."
+      ]
+    },
+    "l5-p50-ex-04": {
+      "title": "Exercice d’extension à la main droite et de resserrement à la main gauche",
+      "subtitle": "Les deux mains en mesure C — contraste entre extension (MD) et resserrement (MG)",
+      "summary": "Pendant que la main droite étend les doigts 1–2–5 puis tient une ronde, la main gauche avance et resserre les doigts 1–3 pour changer de position et continuer.",
+      "practiceTips": [
+        "Travaillez d’abord la main droite seule ; pensez à ouvrir une tierce entre les doigts 1–2 et une quarte entre les doigts 2–5.",
+        "À la main gauche, remarquez le mouvement de resserrement du doigt 1 au doigt 3 dans les mesures paires."
+      ]
+    },
+    "l5-p50-ex-05": {
+      "title": "Position de Sol mineur — Exercice",
+      "subtitle": "Armure de 2 bémols (Si♭, Mi♭) — seul Si♭ est utilisé dans le morceau",
+      "summary": "Travaillez la position de cinq doigts en Sol mineur (Sol–La–Si♭–Do–Ré). L’armure standard imprimée comporte 2 bémols (Si♭, Mi♭), mais l’exercice n’utilise que la touche noire Si♭.",
+      "practiceTips": [
+        "Maintenez fermement le doigt 3 sur la touche noire Si♭ dans les deux mains.",
+        "Travaillez séparément d’abord la main droite, puis la main gauche deux octaves plus bas."
+      ]
+    },
+    "l5-p50-ex-06": {
+      "title": "Position de sol mineur — Leçon",
+      "subtitle": "Les deux mains, mesure à 3/4, en sol mineur (2 bémols : si♭, mi♭)",
+      "summary": "Leçon de dialogue mélodique entre les deux mains en sol mineur : pendant les 4 premières mesures, la main droite mène la mélodie ; aux mesures 5–6, la main gauche lui répond, puis les deux mains se rejoignent jusqu’à la fin.",
+      "practiceTips": [
+        "Compter clairement « 1 – 2 – 3 » à la première mesure pour que la main gauche entre précisément sur le 3e temps.",
+        "Remarquez que les bémols (♭) de rappel à la mesure 1 (MD) et à la mesure 3 (MG) concernent tous deux la note si♭."
+      ]
+    },
+    "l5-p51-bon-voyage": {
+      "title": "Bon voyage !",
+      "subtitle": "Modéré, avec entrain — do majeur, mesure C",
+      "summary": "Petit morceau joyeux et animé, au rythme de marche en do majeur, pour travailler la coordination des noires et des croches en dialogue entre les deux mains.",
+      "practiceTips": [
+        "Gardez une pulsation régulière dans les paires de croches à la main gauche (sol3–fa3).",
+        "Faites bien ressortir le legato selon chaque longue liaison de phrasé à la main droite."
+      ]
+    },
+    "l5-p51-air-dautrefois": {
+      "title": "Air d'autrefois (Mélodie d'autrefois)",
+      "subtitle": "Lent, limpide — sol mineur (si♭, mi♭), fa♯",
+      "summary": "Morceau classique doux en sol mineur (2 bémols : si♭, mi♭), avec une sensible inhabituelle fa♯ à la main gauche ; il commence par un dialogue entre les deux mains.",
+      "practiceTips": [
+        "Remarquez l’armure à 2 bémols (si♭, mi♭) et la touche noire fa♯ aux mesures 6, 10 et 12 à la main gauche.",
+        "Jouez lentement et avec clarté, en gardant une durée régulière aux blanches."
+      ]
+    },
+    "l5-p52-natural-theory": {
+      "title": "Le bécarre (♮), la position de ré mineur et le canon",
+      "subtitle": "Comment rétablir la hauteur naturelle d’une note et découverte de la forme musicale du canon",
+      "summary": "Le bécarre (♮) annule l’effet d’un bémol (♭) ou d’un dièse (♯) et rétablit la note naturelle, jouée sur une touche blanche. Cette page présente aussi la position de ré mineur (avec do♯) et la forme du canon.",
+      "theoryBlocks": [
+        {
+          "kind": "diagram",
+          "diagramId": "accidentals",
+          "caption": "Le bécarre (♮) annule l’effet d’un dièse ou d’un bémol.",
+          "rows": [
+            {
+              "name": "Dièse",
+              "desc": "Élève la hauteur de la note d’un demi-ton."
+            },
+            {
+              "name": "Bémol",
+              "desc": "Abaisse la hauteur de la note d’un demi-ton."
+            },
+            {
+              "name": "Bécarre",
+              "desc": "Rétablit la hauteur naturelle de la note."
+            }
+          ]
+        },
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Le bécarre (♮)"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Le bécarre (♮) rétablit la hauteur naturelle de la note : il annule un dièse (♯) ou un bémol (♭) indiqué à l’armure ou comme altération accidentelle plus tôt dans la même mesure."
+        },
+        {
+          "kind": "callout",
+          "tone": "note",
+          "title": "Exemple en fa majeur (Leçon 3)",
+          "text": "L’armure de fa majeur indique que toutes les notes si sont des si♭ (touches noires). Avec le signe B♮ (si bécarre), jouez la touche blanche du si naturel ; l’effet dure jusqu’à la fin de cette mesure."
+        },
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Position de ré mineur et canon"
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Position de ré mineur (D minor) : armure à 1 bémol (si♭) ; on emploie souvent aussi la sensible do♯ pour créer une attraction vers la tonique ré.",
+            "Canon : forme musicale dans laquelle les deux mains jouent successivement la même mélodie avec un décalage dans le temps (par exemple, dans la Leçon 7, la main gauche entre 3 croches après la main droite).",
+            "Travaillez toujours soigneusement le legato selon les liaisons pour rendre le morceau plus expressif."
+          ]
+        }
+      ]
+    },
+    "l5-p52-ex-01": {
+      "title": "Exercice de legato en fa majeur — Leçon 1",
+      "subtitle": "Position de fa (F–C), travail des liaisons legato",
+      "summary": "Travaillez le legato à travers une suite de noires et de croches dans l’armure de fa majeur (si♭).",
+      "practiceTips": [
+        "Enchaînez les doigts avec souplesse ; ne soulevez pas les doigts des touches sous la liaison.",
+        "Travaillez séparément d’abord la main droite, puis la main gauche deux octaves plus bas."
+      ]
+    },
+    "l5-p52-ex-02": {
+      "title": "Exercice de croches régulières en fa majeur — Leçon 2",
+      "subtitle": "Position de fa (F–C), rythme continu en croches",
+      "summary": "Travaillez l’égalité entre les doigts en jouant des croches continues avec la touche noire si♭.",
+      "practiceTips": [
+        "Gardez le poignet détendu et jouez régulièrement avec les doigts 3 et 4 sur le si♭."
+      ]
+    },
+    "l5-p52-ex-03": {
+      "title": "Exercice sur le bécarre (♮) — Leçon 3",
+      "subtitle": "Pratique du si♮ annulant le si♭ de l’armure dans la mesure",
+      "summary": "Découverte du bécarre (♮) directement sur la note si (B♮) dans l’armure de fa majeur ; son effet dure jusqu’à la fin de la mesure.",
+      "practiceTips": [
+        "Distinguez bien le si♭ (touche noire) de la mesure 1 du si♮ (touche blanche) aux mesures 2 et 3.",
+        "Remarquez que le bécarre au début des mesures 2 et 3 reste valable pour la note si du 4e temps."
+      ]
+    },
+    "l5-p52-ex-04": {
+      "title": "Leçon — mesure à 3/4 en fa majeur (Leçon 4)",
+      "subtitle": "Régulier — Croches liées sur un accompagnement d’accords à la main gauche",
+      "summary": "Travaillez un groupe régulier de 6 croches dans le registre aigu à la main droite, sur un accompagnement d’accords de tierce et de la note do4 à la main gauche, en mesure à 3/4.",
+      "practiceTips": [
+        "Comptez clairement 1 - 2 - 3 dans chaque mesure pour garder une exécution régulière.",
+        "Passez en douceur de l’accord fa3–la3 à l’accord mi3–sol3 à la main gauche."
+      ]
+    },
+    "l5-p52-ex-05": {
+      "title": "Leçon — mesure à 6/8 en fa majeur (Leçon 5)",
+      "subtitle": "Lentement — Mélodie arpégée sur des quintes et sixtes tenues",
+      "summary": "Travaillez le jeu legato de la main droite sur les notes arpégées do5–la5 en mesure à 6/8, avec des blanches pointées aux deux mains (deux voix à la mesure 5).",
+      "practiceTips": [
+        "À la mesure 5, laissez résonner le fa3 pendant toute la mesure dans la voix inférieure de la main gauche, tandis que la voix supérieure descend de la3 à sol3."
+      ]
+    },
+    "l5-p52-ex-06": {
+      "title": "Ré mineur — Exercice (Leçon 6)",
+      "subtitle": "Position de ré mineur (D–A) avec la sensible do♯",
+      "summary": "Découvrez la position de cinq doigts en ré mineur (D–A), avec une armure à 1 bémol (si♭) et la touche noire do♯ comme altération accidentelle.",
+      "practiceTips": [
+        "Le pouce (main droite) et l’auriculaire (main gauche) se replient légèrement vers la touche noire do♯ aux mesures 4 et 6."
+      ]
+    },
+    "l5-p52-ex-07": {
+      "title": "Canon — (Leçon 7)",
+      "subtitle": "Ré mineur, mesure à 6/8 — Deux voix qui se poursuivent",
+      "summary": "Leçon sur la forme du canon : la main gauche entre après la main droite, à une demi-mesure d’intervalle (3 croches), et imite sa mélodie.",
+      "practiceTips": [
+        "Comptez fermement 1-2-3-4-5-6 pour que la main gauche entre exactement sur le 4e temps de la première mesure.",
+        "Écoutez l’équilibre du dialogue entre les deux voix, main droite et main gauche."
+      ]
+    },
+    "l5-p53-souvenir-de-bale": {
+      "title": "Souvenir de Bâle",
+      "subtitle": "Élégant — fa majeur, mesure à 3/4",
+      "summary": "Valse élégante en fa majeur, dont la phrase finale emploie successivement B♮ (si bécarre) et B♭ (si bémol) à la mesure 7.",
+      "practiceTips": [
+        "Mesure 7, main droite : jouez clairement B♮ (touche blanche) avant de revenir à B♭ (touche noire).",
+        "Jouez doucement et chaleureusement le 1er temps à la main gauche pour faire ressortir l’élégance de la mélodie."
+      ]
+    },
+    "l5-p53-madelon": {
+      "title": "Madelon",
+      "subtitle": "Régulier — fa majeur, mesure à 6/8, anacrouse d’une croche",
+      "summary": "Mélodie folklorique enjouée à 6/8, avec une levée d’une croche, un accent (>) sur le premier temps et un accompagnement d’accords graves à la main gauche, tenus pendant toute la mesure.",
+      "practiceTips": [
+        "Compter légèrement le sixième temps en levée, puis accentuer nettement le premier temps dans les mesures portant le signe d’accent (>).",
+        "La dernière mesure comporte 5 croches (compensant la croche de levée au début du morceau)."
+      ]
+    },
+    "l5-p53-ma-tendre-musette": {
+      "title": "O ma tendre musette! (Ô ma chère musette !)",
+      "subtitle": "Très expressif — ré mineur, à 6/8, avec un point d’orgue (𝄐)",
+      "summary": "Morceau lyrique en ré mineur (D minor), riche en expressivité, avec des accords arpégés à la main gauche, un do♯ sensible et un point d’orgue (𝄐) à la fin de la mesure 8.",
+      "practiceTips": [
+        "Ralentir à la mesure 7 et prolonger librement la durée au point d’orgue (𝄐) de la mesure 8.",
+        "Veiller à ce que le 5 de la main gauche tienne la basse la3 pendant que les doigts supérieurs descendent fa4–mi4–ré4–do♯4 à la mesure 7."
+      ]
+    },
+    "l5-p54-ex-01": {
+      "title": "Écartement des doigts — Extensions de sixte et de septième (Exercice 1)",
+      "subtitle": "Élargir la main en montant de sol4 à mi5/fa5",
+      "summary": "Exercice d’extension des doigts pour assouplir l’écartement entre le 1 et le 5, sur une sixte (sol–mi) et une septième (sol–fa).",
+      "practiceTips": [
+        "Commencer très lentement, puis accélérer progressivement lorsque le mouvement devient régulier.",
+        "Ne pas raidir le poignet en écartant largement le 1 et le 5."
+      ]
+    },
+    "l5-p54-ex-02": {
+      "title": "Écartement des doigts — Descendre par intervalles de sixte et de septième (Exercice 2)",
+      "subtitle": "Inverser l’extension des doigts et redescendre vers sol4",
+      "summary": "Exercice complémentaire de l’exercice 1 : commencer sur la note aiguë et s’écarter en descendant vers sol (1 de la main droite / 5 de la main gauche).",
+      "practiceTips": [
+        "Répéter plusieurs fois, très lentement, pour habituer la main à l’écartement des touches sans tendre les muscles."
+      ]
+    },
+    "l5-p54-ex-03": {
+      "title": "Notes répétées par paires — à 2/4 (Exercice 3)",
+      "subtitle": "Changer de doigt sur les notes répétées (1–2, 2–3, 3–4)",
+      "summary": "Travailler le changement de doigt rapide et net sur chaque paire de notes répétées conjointes, en montant puis en descendant.",
+      "practiceTips": [
+        "Essayer successivement les 3 combinaisons de doigts indiquées dans le livre : main droite (1–2, 2–3, 3–4 en montant ; 2–1, 3–2, 4–3 en descendant)."
+      ]
+    },
+    "l5-p54-ex-04": {
+      "title": "Notes répétées par groupes de 3 — à 6/8 (Exercice 4)",
+      "subtitle": "Changer de doigt 3–2–1 / 4–3–2 sur la même touche",
+      "summary": "Travailler le rebond, la netteté et la souplesse du bout des doigts en jouant 3 notes répétées de suite avec 3 doigts différents.",
+      "practiceTips": [
+        "Essayer successivement les doigtés 3–2–1 puis 4–3–2 aux deux mains.",
+        "Après chaque contact avec la touche, ramener légèrement le bout du doigt vers l’intérieur de la paume pour obtenir un son clair et brillant."
+      ]
+    },
+    "l5-p54-ex-05": {
+      "title": "Leçon — Notes répétées en dialogue (Exercice 5)",
+      "subtitle": "Régulier — fa majeur, à 6/8",
+      "summary": "Mise en pratique du motif de notes répétées 3–2–1, alternant entre la main droite (mesures 1–4) et la main gauche (mesures 5–7), avec des accords arpégés. (Remarque : dans la réimpression, la main gauche des mesures 5–8 est décalée d’un degré vers le haut, devenant sol3/fa3 ; elle a été corrigée en fa3/mi3, conformément à l’harmonie de fa majeur.)",
+      "practiceTips": [
+        "Maintenir une pulsation continue entre les deux mains lors du passage des triolets de croches arpégés aux groupes de 3 notes répétées."
+      ]
+    },
+    "l5-p54-ex-06": {
+      "title": "Leçon — Jouer fort en do majeur (Exercice 6)",
+      "subtitle": "Jouer fort — Retour en do majeur, à 3/4",
+      "summary": "Passer de fa majeur à do majeur (sans armure), en travaillant un jeu puissant et énergique avec de larges arpèges et des traits ascendants de croches.",
+      "practiceTips": [
+        "Jouer avec force et netteté, tout en gardant le poignet souple dans les traits ascendants de croches."
+      ]
+    },
+    "l5-p54-ex-07": {
+      "title": "Leçon — Dialogue descendant avec 1re et 2e fois (Exercice 7)",
+      "subtitle": "Lentement — do majeur, à 3/4, avec 1re et 2e fois",
+      "summary": "Suite mélodique descendante et régulière en dialogue entre les deux mains, en do majeur (sans dièse sur la partition imprimée), avec un changement de doigté 5–4 sur le mi5 répété à la 1re fois pour revenir au début.",
+      "practiceTips": [
+        "À la première reprise, jouer la 1re fois (changer de doigté 5–4 sur mi5 pour revenir au doigt 3 à la mesure 1) ; à la deuxième, passer à la 2e fois pour terminer."
+      ]
+    },
+    "l5-p55-chant-des-montagnes": {
+      "title": "Chant des montagnes",
+      "subtitle": "Léger et gracieux — do majeur, à 3/8, avec une levée d’une croche",
+      "summary": "Petite pièce limpide aux accents montagnards, en do majeur à 3/8, mettant en pratique le changement de doigté 3–2–1 sur les notes répétées mi5 et fa5.",
+      "practiceTips": [
+        "Jouer les doigtés 3–2–1 très légèrement et nettement sur chaque groupe de 3 notes répétées mi5 et fa5.",
+        "Ressentir le léger balancement des temps 1–2–3 en 3/8."
+      ]
+    },
+    "l5-p55-marie-trempton-pain": {
+      "title": "Marie tremp'ton pain (Marie trempe ton pain)",
+      "subtitle": "Joyeux — fa majeur, à 6/8, D.C. al FIN",
+      "summary": "Mélodie folklorique entraînante en fa majeur à 6/8, de forme A–B–A (D.C. al FIN), pour travailler l’accompagnement régulier en arpèges à la main gauche et les motifs de notes répétées enjoués.",
+      "practiceTips": [
+        "À la mesure 16, à l’indication D.C., reprendre le morceau depuis le début et terminer à l’indication FIN (à la fin de la mesure 8).",
+        "Respecter toujours les doigtés indiqués, en particulier le passage de la main droite aux mesures 13–15."
+      ]
+    },
+    "l6-p56-dynamics-theory": {
+      "title": "Les nuances",
+      "subtitle": "f, mf, p, crescendo et decrescendo / diminuendo",
+      "summary": "Faire varier la sonorité en appuyant plus ou moins fort sur les touches avec les doigts permet de créer une interprétation expressive personnelle au piano.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Les principaux degrés de nuance"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Au niveau 6, il faut savoir faire varier les nuances au lieu de jouer toujours avec la même force. La sonorité du piano varie selon la force avec laquelle les doigts appuient sur les touches, en combinant le jeu lié et le jeu détaché."
+        },
+        {
+          "kind": "diagram",
+          "diagramId": "dynamics-scale",
+          "caption": "Échelle de nuances allant du doux (p - piano) au modérément fort (mf - mezzo-forte), puis au fort (f - forte), avec les deux indications de variation crescendo et decrescendo.",
+          "rows": [
+            {
+              "name": "Piano",
+              "desc": "Doux, très délicatement"
+            },
+            {
+              "name": "Mezzo-forte",
+              "desc": "Modérément fort"
+            },
+            {
+              "name": "Forte",
+              "desc": "Fort, avec un son ferme"
+            },
+            {
+              "name": "Crescendo",
+              "desc": "De plus en plus fort"
+            },
+            {
+              "name": "Decrescendo",
+              "desc": "De moins en moins fort"
+            }
+          ]
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "f (forte — fort) : enfoncer la touche avec force et netteté, sans lourdeur ni raideur.",
+            "mf (mezzo-forte — modérément fort) : appuyer plus doucement que pour forte.",
+            "p (piano — doux) : jouer aussi doucement que possible.",
+            "Crescendo (cresc. / <) : augmenter progressivement l’intensité.",
+            "Decrescendo ou diminuendo (decresc., dim. / >) : diminuer progressivement l’intensité."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Règle générale",
+          "text": "Lorsque les notes montent, l’intensité augmente généralement ; inversement, lorsqu’elles descendent, l’intensité diminue."
+        }
+      ]
+    },
+    "l6-p56-ex-01": {
+      "title": "Nuances — Exercice 1 (f / p)",
+      "subtitle": "Répéter 10 fois — Contraste entre fort (f) et doux (p)",
+      "summary": "Exercice pour travailler différentes intensités sur une même touche, Sol (G4), à répéter avec chacun des doigts 2, 3 et 4.",
+      "practiceTips": [
+        "Répéter 10 fois, en alternant les doigts 2, 3 et 4 comme indiqué dans le livre.",
+        "Attaquer fermement en f tout en gardant le poignet souple, puis passer à p aussi doucement que possible."
+      ]
+    },
+    "l6-p56-ex-02": {
+      "title": "Nuances — Exercice 2 (p / mf / f)",
+      "subtitle": "Répéter 5 fois — Augmenter progressivement l’intensité : p → mf → f",
+      "summary": "S’exercer à distinguer clairement 3 niveaux d’intensité sur la touche Sol : doux (p), modérément fort (mf), puis fort (f).",
+      "practiceTips": [
+        "Maintenir une différence de volume bien perceptible entre p, mf et f.",
+        "Répéter l’exercice avec les doigts 2, 3 et 4 des deux mains."
+      ]
+    },
+    "l6-p56-ex-03": {
+      "title": "Nuances — Exercice 3 (f / mf / p)",
+      "subtitle": "Répéter 5 fois — Diminuer progressivement l’intensité : f → mf → p",
+      "summary": "S’exercer à diminuer progressivement la force de frappe en 3 niveaux : de fort (f) à modérément fort (mf), puis à doux (p).",
+      "practiceTips": [
+        "Contrôler le poids du bras pour que la dernière note (p) résonne doucement sans être étouffée."
+      ]
+    },
+    "l6-p56-ex-04": {
+      "title": "Nuances — Exercice 4 (crescendo et decrescendo)",
+      "subtitle": "Appliquer la règle : hauteur ascendante → intensité croissante ; hauteur descendante → intensité décroissante",
+      "summary": "S’exercer à enchaîner une phrase musicale de 2 mesures avec un crescendo puis un decrescendo en forme de losange p < f >, et terminer par p → mf → p.",
+      "practiceTips": [
+        "Augmenter progressivement le volume lorsque la mélodie monte et alléger le toucher lorsqu’elle descend."
+      ]
+    },
+    "l6-p56-ex-05": {
+      "title": "Nuances — Exercice 5 (dialogue entre les deux mains, p < f)",
+      "subtitle": "Les deux mains enchaînent un crescendo de p à f selon un motif en escalier",
+      "summary": "La main droite et la main gauche alternent : l’une tient une blanche prolongée tandis que l’autre joue 3 croches en crescendo de p à f.",
+      "practiceTips": [
+        "Tenir la blanche liée de chaque main tandis que l’autre main fait clairement ressortir le crescendo p < f."
+      ]
+    },
+    "l6-p56-ex-06": {
+      "title": "Nuances — Exercice 6 (vague en 6/8)",
+      "subtitle": "Répéter 4 fois — Faire varier continuellement les nuances sur une note d’accompagnement tenue",
+      "summary": "La main droite joue des croches en 6/8 avec des dièses passagers (D#, F#, A#), en dessinant une vague de crescendo et de decrescendo ; la main gauche tient la quinte Do–Sol.",
+      "practiceTips": [
+        "Répéter 4 fois, en accentuant nettement le sommet F5–E5 aux mesures 4–5.",
+        "Attention aux dièses accidentels D♯, F♯ et A♯ dans la seconde moitié de chaque mesure."
+      ]
+    },
+    "l6-p57-carnaval-venise": {
+      "title": "Carnaval de Venise (Carnaval à Venise)",
+      "subtitle": "Au rythme d’une barque — Barcarolle en 6/8",
+      "summary": "Pièce célèbre en 6/8, avec une levée d’une croche ; travailler avec expressivité les vagues souples de crescendo et de decrescendo au rythme d’une barque.",
+      "practiceTips": [
+        "Jouer l’accompagnement en arpèges de la main gauche très doucement et régulièrement, comme le clapotis des vagues.",
+        "Attention au fa dièse F♯5 et au fa bécarre Fn5 aux mesures 12 et 16."
+      ]
+    },
+    "l6-p57-petite-brebis": {
+      "title": "Petite brebis (Petite brebis)",
+      "subtitle": "Paisible et tranquille — Sol majeur (F#), en 2/4",
+      "summary": "Pièce charmante en sol majeur, pour apprendre à repérer et à respecter précisément les nuances p, f, crescendo et decrescendo.",
+      "practiceTips": [
+        "Attention à l’armure de sol majeur, qui comporte 1 dièse, fa♯.",
+        "Chanter doucement la phrase musicale pour sentir naturellement les passages où l’intensité augmente (cresc.) et ceux où elle s’adoucit (dim.)."
+      ]
+    },
+    "l6-p58-substitution-theory": {
+      "title": "Technique de substitution des doigts",
+      "subtitle": "Changer de doigt sur une même touche sans interrompre le son",
+      "summary": "La substitution consiste à enfoncer une touche avec un doigt, puis à le remplacer par un autre tout en maintenant la touche enfoncée, afin d’assurer la continuité du son et la souplesse du jeu.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Qu’est-ce que la substitution des doigts ?"
+        },
+        {
+          "kind": "paragraph",
+          "text": "La substitution des doigts (finger substitution) consiste à enfoncer une touche avec un doigt, puis à le remplacer rapidement et sans à-coup par un autre, tout en maintenant la touche enfoncée pour que la note continue de résonner."
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Indications courantes : 4-1, 3-1, 3-2, 2-1 (changer de doigt sur la même touche maintenue enfoncée).",
+            "Utilité : assurer un jeu lié (legato) et élargir la portée de la main avec souplesse.",
+            "En travaillant les exercices 6 et 7 à la page 58, essayez chaque paire de doigts indiquée dans l’exercice."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Conseil de Marmontel",
+          "text": "« Votre réussite dépend en grande partie du soin que vous apportez à vos leçons, et non du temps passé devant le piano. »"
+        }
+      ]
+    },
+    "l6-p58-ex-01": {
+      "title": "Technique des doigts — Exercice 1 (poignet souple et doigts réguliers)",
+      "subtitle": "Croches en mesure C sur le motif Sol–Mi",
+      "summary": "Exercice de croches souples et agiles, avec le pouce qui maintient le pivot Sol (G4) tandis que les autres doigts jouent les notes conjointes.",
+      "practiceTips": [
+        "Garder une vitesse régulière dans les croches et ne pas crisper le poignet en revenant au pouce (main droite) ou à l’auriculaire (main gauche)."
+      ]
+    },
+    "l6-p58-ex-02": {
+      "title": "Technique des doigts — Exercice 2 (maintien du pivot à la sixte)",
+      "subtitle": "Croches alternées avec la note aiguë Mi5 tenue",
+      "summary": "S’exercer à écarter légèrement le pouce et l’auriculaire (sixte Sol–Mi), en alternant des traits conjoints ascendants et descendants.",
+      "practiceTips": [
+        "Détendre la main dès que le doigt 5 relâche la touche afin de ne pas fatiguer le poignet."
+      ]
+    },
+    "l6-p58-ex-03": {
+      "title": "Technique des doigts — Exercice 3 (groupes de 3 notes en 6/8)",
+      "subtitle": "Travailler avec 1-2-3, puis 2-3-4 et 3-4-5",
+      "summary": "Enchaîner des motifs de 3 croches ascendants et descendants sur une octave en 6/8.",
+      "practiceTips": [
+        "Jouer successivement 1-2-3 (MD) / 3-2-1 (MG), puis passer à 2-3-4 / 4-3-2 et 3-4-5 / 5-4-3."
+      ]
+    },
+    "l6-p58-ex-04": {
+      "title": "Leçon — Exercice 4 (dialogue avec nuances)",
+      "subtitle": "Les deux mains enchaînent une mélodie descendante par degrés conjoints",
+      "summary": "Exercice en dialogue entre les deux mains, avec de petits crescendos et decrescendos au début de chaque mesure.",
+      "practiceTips": [
+        "Enchaîner chaque phrase de 4 croches avec la blanche, en gardant le poignet souple."
+      ]
+    },
+    "l6-p58-ex-05": {
+      "title": "Leçon — Exercice 5 (vague en 6/8)",
+      "subtitle": "Les deux mains en 6/8, la main gauche tenant une octave prolongée",
+      "summary": "La main droite enchaîne des groupes liés de 6 croches au dessin ondulant, avec crescendo/decrescendo ; la main gauche tient solidement les octaves Sol/La.",
+      "practiceTips": [
+        "Effectuez proprement le changement de position des doigts 1-3 au début de chaque mesure et gardez un son plein."
+      ]
+    },
+    "l6-p58-ex-06": {
+      "title": "Position des doigts — Exercice 6 (mesure à 2/4)",
+      "subtitle": "Gardez la touche enfoncée pendant les changements de doigtés 4-1, 3-1, 3-2, 2-1.",
+      "summary": "Exercice fondamental de position des doigts sur chaque blanche, en montant puis en descendant toute la gamme de Do majeur.",
+      "practiceTips": [
+        "Pratiquez successivement les combinaisons de doigtés indiquées dans le livre : en montant, 4-1, 3-1, 3-2, 2-1 ; en descendant, 1-4, 1-3, 2-3, 1-2.",
+        "Veillez à ne pas laisser remonter la touche pendant le changement de doigt afin que le son se prolonge sans interruption."
+      ]
+    },
+    "l6-p58-ex-07": {
+      "title": "Position des doigts — Exercice 7 (mesure à C)",
+      "subtitle": "Changement de position sur une grande étendue, de Sol3 à La4 puis retour à Sol3",
+      "summary": "Renforcez la technique des changements de doigtés successifs (4-1, 3-1, 2-1 en montant et 1-4, 1-3, 1-2 en descendant).",
+      "practiceTips": [
+        "Gardez le poignet souple et modérément bas afin que le doigt de remplacement glisse doucement à la place du doigt précédent."
+      ]
+    },
+    "l6-p59-bergere": {
+      "title": "Il était une bergère",
+      "subtitle": "Glissez légèrement sur les touches — Fa majeur (Si♭), changement de clef à la main gauche",
+      "summary": "Chanson populaire française joyeuse en Fa majeur, à 6/8, avec 1 croche en anacrouse ; à la main gauche, passage de la clef de Fa à la clef de Sol, puis retour à la clef de Fa.",
+      "practiceTips": [
+        "Faites attention à l’armure de Fa majeur (Si♭) et au passage de la main gauche en clef de Sol à la mesure 4.",
+        "Aux deux dernières mesures, les deux mains reviennent à la clef de Fa et jouent doucement (p)."
+      ]
+    },
+    "l6-p59-melodie-irlandaise": {
+      "title": "Mélodie Irlandaise",
+      "subtitle": "Lentement, avec grand soin — Mise en pratique des changements de doigtés",
+      "summary": "Morceau expressif en Do majeur, mettant directement en pratique les changements de doigtés 1-3 et 2-3 sur les blanches de la mélodie.",
+      "practiceTips": [
+        "Effectuez les changements de doigtés avec douceur à la mesure 2 (1-3), à la mesure 3 (2-3), à la mesure 6 (1-3) et à la mesure 14 (1-3), pour préserver la continuité de la mélodie.",
+        "Remarquez le contraste net entre f et p aux mesures 9–12."
+      ]
+    },
+    "l6-p60-ex-01": {
+      "title": "Extension des doigts — Exercice 1",
+      "subtitle": "Étendez la main de Sol4 à Fa5 en gardant le pouce comme pivot.",
+      "summary": "Exercez l’ouverture naturelle de la main en gardant Sol4 comme pivot et en étendant progressivement les doigts 3–4–5 jusqu’à Fa5.",
+      "practiceTips": [
+        "Gardez le poignet détendu ; ne forcez pas l’articulation de l’auriculaire en vous étendant jusqu’à Fa5."
+      ]
+    },
+    "l6-p60-ex-02": {
+      "title": "Extension des doigts — Exercice 2",
+      "subtitle": "Travaillez les extensions d’intervalles de 5e, 6e et 7e à partir de Sol4.",
+      "summary": "Renforcez le mouvement d’extension des doigts des deux mains en allant de Sol vers Ré, Mi et Fa.",
+      "practiceTips": [
+        "Faites attention au passage du doigt 5 sur Fa5 aux doigts 4–3 à la fin de la mesure 4."
+      ]
+    },
+    "l6-p60-ex-03": {
+      "title": "Extension des doigts — Exercice 3",
+      "subtitle": "Combinez l’extension de 6te et le retour à la position de 5 doigts Do–Sol.",
+      "summary": "Entraînez-vous à passer avec souplesse de la position étendue (Sol–Mi/Fa) au groupe de notes répétées sur Sol.",
+      "practiceTips": [
+        "Gardez un rythme régulier sur les Sol répétés entre les sauts."
+      ]
+    },
+    "l6-p60-ex-04": {
+      "title": "Accords de trois sons",
+      "subtitle": "Jouez lentement et enfoncez profondément les touches (f).",
+      "summary": "Travaillez les accords de trois sons fondamentaux en Do majeur (Do, Fa, Sol7 renversé), en jouant les trois notes simultanément et régulièrement.",
+      "practiceTips": [
+        "Travaillez d’abord chaque main séparément, puis réunissez-les.",
+        "Posez simultanément et fermement le bout des 3 doigts sur les touches pour obtenir un son dense et assuré."
+      ]
+    },
+    "l6-p60-ex-05": {
+      "title": "Accords majeurs et mineurs",
+      "subtitle": "Comparez les couleurs de Do majeur et de Do mineur (Mi♭, La♭).",
+      "summary": "La première moitié (mesures 1–8) est en Do majeur, d’un caractère lumineux ; la seconde (mesures 9–16) passe en Do mineur avec Mi♭ et La♭, puis revient avec force à Mi♮.",
+      "practiceTips": [
+        "Écoutez bien le changement de couleur sonore entre l’accord majeur (lumineux) et l’accord mineur (grave et chaleureux).",
+        "Remarquez le bécarre E♮ à la dernière mesure, mesure 16."
+      ]
+    },
+    "l6-p60-ex-06": {
+      "title": "Dialogue",
+      "subtitle": "Les deux mains dialoguent avec souplesse en Fa majeur.",
+      "summary": "Morceau contrapuntique à deux voix en Fa majeur (Si♭) ; exercez votre écoute et faites sonner régulièrement chaque blanche pointée pendant que l’autre main bouge.",
+      "practiceTips": [
+        "Lisez distinctement les deux voix afin que les mains se répondent naturellement comme deux voix chantées."
+      ]
+    },
+    "l6-p60-ex-07": {
+      "title": "Resserrement des doigts",
+      "subtitle": "Resserrez proprement les doigts, d’une grande extension à la position de 5 doigts.",
+      "summary": "Travaillez le resserrement progressif des doigts, en alternant les deux mains sur les rondes liées par une liaison de prolongation.",
+      "practiceTips": [
+        "Maintenez fermement la ronde prolongée pendant que l’autre main joue régulièrement 8 croches."
+      ]
+    },
+    "l6-p61-tyrolienne": {
+      "title": "Tyrolienne",
+      "subtitle": "Style champêtre — Fa majeur (Si♭), mesure à 3/4",
+      "summary": "Danse champêtre joyeuse à 3/4, avec 2 croches en anacrouse, caractérisée par un passage répété une octave plus haut et deux voix à la main gauche.",
+      "practiceTips": [
+        "Marquez nettement les accents (>) sur le premier temps pour faire ressortir le caractère dansant et champêtre.",
+        "Remarquez que la main gauche passe en clef de Sol à partir de la mesure 10, puis revient en clef de Fa à la mesure 20."
+      ]
+    },
+    "l6-p61-air-populaire": {
+      "title": "Air populaire",
+      "subtitle": "Jouez bien lié — D.C. al FIN",
+      "summary": "Air populaire à C, en deux sections A–B, avec l’indication de reprise depuis le début (D.C.) et la fin à FIN ; gardez la main stable et les doigts arrondis.",
+      "practiceTips": [
+        "Remarquez les notes F♯5 dans la section B et l’indication de doigté 3-5 à la dernière mesure avant le D.C.",
+        "Après avoir joué toute la section B, revenez au début du morceau (mesure 1) et terminez au mot FIN (mesure 8)."
+      ]
+    },
+    "l6-p62-contrary-theory": {
+      "title": "Gammes en mouvement contraire et gammes répétées",
+      "subtitle": "Commencez par travailler les gammes des deux mains en mouvement symétrique autour du centre, puis enchaînez sur 3 octaves.",
+      "summary": "Découvrez pourquoi travailler d’abord les 5 gammes majeures fondamentales (Do, Sol, Ré, La, Mi) en mouvement contraire avant de les jouer en mouvement parallèle, ainsi que le modèle de gamme répétée sur 3 octaves.",
+      "theoryBlocks": [
+        {
+          "kind": "callout",
+          "tone": "note",
+          "title": "Pourquoi commencer par le mouvement contraire ?",
+          "text": "Lorsque les deux mains se déplacent symétriquement (elles s’éloignent ou se rapprochent), les doigts utilisés sont identiques dans les deux mains. C’est une excellente préparation avant de travailler les gammes parallèles habituelles."
+        },
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Méthode de travail avec la zone grisée (1 octave)"
+        },
+        {
+          "kind": "list",
+          "ordered": true,
+          "items": [
+            "Commencez par jouer la gamme sur une étendue d’1 octave seulement, dans la zone rectangulaire grisée (mesures 3 à 6), afin d’éviter toute confusion et de bien maîtriser le point de retournement.",
+            "Lorsque le jeu est régulier et sûr, parcourez le clavier du début à la fin de chaque exercice — soit 2 octaves consécutives.",
+            "Gardez le bras et le poignet complètement détendus ; évitez de lever le coude ou de crisper les doigts lorsque le pouce passe sous la main."
+          ]
+        },
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Gammes répétées sur 3 octaves"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Toutes les gammes majeures et mineures peuvent être travaillées en extension selon le modèle répété suivant : montez sur 1 octave, enchaînez sur 2 octaves, puis sur 3 octaves ; redescendez ensuite de la même manière (1 octave → 2 octaves → 3 octaves), à un tempo régulier."
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Conseil technique pour le passage du pouce",
+          "text": "Préparez le pouce sous la paume dès la note précédente, gardez le coude stable et évitez tout mouvement brusque du poignet à chaque passage 3–1 ou 4–1."
+        }
+      ]
+    },
+    "scale-contrary-c": {
+      "title": "Gammes en mouvement contraire — do majeur (C)",
+      "subtitle": "Do majeur · sans altération à la clé",
+      "summary": "Jouez la gamme sur 2 octaves en mouvement contraire, les deux mains symétriques (elles se rejoignent sur la tonique au milieu, à la mesure 5). Les doigtés sont identiques aux deux mains.",
+      "practiceTips": [
+        "Travaillez séparément les mesures 3–6 (zone grisée, 1 octave) jusqu’à les jouer avec aisance, avant d’exécuter les 2 octaves complètes.",
+        "Gardez le poignet souple et le bras immobile lorsque le pouce passe sous le 3e ou le 4e doigt.",
+        "Notez que les deux mains atteignent la tonique avec le pouce à la mesure 5 et terminent toutes deux avec le 5e doigt."
+      ]
+    },
+    "scale-contrary-g": {
+      "title": "Gammes en mouvement contraire — sol majeur (G)",
+      "subtitle": "Sol majeur · 1 dièse (F#)",
+      "summary": "Jouez la gamme sur 2 octaves en mouvement contraire, les deux mains symétriques (elles se rejoignent sur la tonique au milieu, à la mesure 5). Les doigtés sont identiques aux deux mains.",
+      "practiceTips": [
+        "Travaillez séparément les mesures 3–6 (zone grisée, 1 octave) jusqu’à les jouer avec aisance, avant d’exécuter les 2 octaves complètes.",
+        "Gardez le poignet souple et le bras immobile lorsque le pouce passe sous le 3e ou le 4e doigt.",
+        "Notez que les deux mains atteignent la tonique avec le pouce à la mesure 5 et terminent toutes deux avec le 5e doigt."
+      ]
+    },
+    "scale-contrary-d": {
+      "title": "Gammes en mouvement contraire — ré majeur (D)",
+      "subtitle": "Ré majeur · 2 dièses (F#, C#)",
+      "summary": "Jouez la gamme sur 2 octaves en mouvement contraire, les deux mains symétriques (elles se rejoignent sur la tonique au milieu, à la mesure 5). Les doigtés sont identiques aux deux mains.",
+      "practiceTips": [
+        "Travaillez séparément les mesures 3–6 (zone grisée, 1 octave) jusqu’à les jouer avec aisance, avant d’exécuter les 2 octaves complètes.",
+        "Gardez le poignet souple et le bras immobile lorsque le pouce passe sous le 3e ou le 4e doigt.",
+        "Notez que les deux mains atteignent la tonique avec le pouce à la mesure 5 et terminent toutes deux avec le 5e doigt."
+      ]
+    },
+    "scale-contrary-a": {
+      "title": "Gammes en mouvement contraire — la majeur (A)",
+      "subtitle": "La majeur · 3 dièses (F#, C#, G#)",
+      "summary": "Jouez la gamme sur 2 octaves en mouvement contraire, les deux mains symétriques (elles se rejoignent sur la tonique au milieu, à la mesure 5). Les doigtés sont identiques aux deux mains.",
+      "practiceTips": [
+        "Travaillez séparément les mesures 3–6 (zone grisée, 1 octave) jusqu’à les jouer avec aisance, avant d’exécuter les 2 octaves complètes.",
+        "Gardez le poignet souple et le bras immobile lorsque le pouce passe sous le 3e ou le 4e doigt.",
+        "Notez que les deux mains atteignent la tonique avec le pouce à la mesure 5 et terminent toutes deux avec le 5e doigt."
+      ]
+    },
+    "scale-contrary-e": {
+      "title": "Gammes en mouvement contraire — mi majeur (E)",
+      "subtitle": "Mi majeur · 4 dièses (F#, C#, G#, D#)",
+      "summary": "Jouez la gamme sur 2 octaves en mouvement contraire, les deux mains symétriques (elles se rejoignent sur la tonique au milieu, à la mesure 5). Les doigtés sont identiques aux deux mains.",
+      "practiceTips": [
+        "Travaillez séparément les mesures 3–6 (zone grisée, 1 octave) jusqu’à les jouer avec aisance, avant d’exécuter les 2 octaves complètes.",
+        "Gardez le poignet souple et le bras immobile lorsque le pouce passe sous le 3e ou le 4e doigt.",
+        "Notez que les deux mains atteignent la tonique avec le pouce à la mesure 5 et terminent toutes deux avec le 5e doigt."
+      ]
+    },
+    "l6-p63-etoile-du-soir": {
+      "title": "Étoile du soir",
+      "subtitle": "Très gracieux · mesure à 3/4 · tonalité de sol mineur (2 bémols)",
+      "summary": "Pièce poétique qui clôt la partie principale des exercices du livre. Elle associe des notes prolongées par une liaison au-delà du temps, de longues liaisons d’expression, les nuances p–mf–f et les signes de crescendo et de decrescendo (< >), sur un accompagnement léger à la main gauche.",
+      "practiceTips": [
+        "Faites bien ressortir le contraste entre p, f et mf, ainsi que les signes de crescendo et de decrescendo (< >).",
+        "Remarquez le dièse accidentel sur le fa# à la main gauche, des mesures 6 à 8.",
+        "Gardez la main droite souple et gracieuse lorsque vous prolongez les notes sous les liaisons."
+      ]
+    },
+    "l6-p63-le-roi-dagobert": {
+      "title": "Le roi Dagobert",
+      "subtitle": "Rythme de chasse · mesure à 6/8 · tonalité de sol majeur (1 dièse)",
+      "summary": "Morceau joyeux en 6/8 avec 2 reprises, un point d’orgue (fermata), un passage doux en pp à la fin et un rappel de garder une pulsation stable.",
+      "practiceTips": [
+        "Comptez nettement les 2 temps principaux de chaque mesure à 6/8 pour conserver le caractère vif d’un rythme de chasse.",
+        "Remarquez le point d’orgue (fermata) à la mesure 13 et la toute dernière note de la main gauche.",
+        "Marquez nettement le contraste en passant à la nuance pp à la mesure 14 et gardez une pulsation stable dans la conclusion."
+      ]
+    },
+    "scale-maj-c": {
+      "title": "Gamme de do majeur (C)",
+      "subtitle": "Sans altération à la clé",
+      "summary": "Gamme majeure sur 2 octaves en mouvement parallèle (sans altération à la clé), avec tous les doigtés de référence du livre pour les deux mains.",
+      "practiceTips": [
+        "Travaillez lentement chaque main selon les doigtés imprimés sur la partition, en particulier aux endroits où le pouce passe sur une touche noire.",
+        "Gardez un volume sonore uniforme et des intervalles de temps réguliers entre tous les degrés, en montant comme en descendant."
+      ]
+    },
+    "scale-maj-g": {
+      "title": "Gamme de sol majeur (G)",
+      "subtitle": "1 dièse (F#)",
+      "summary": "Gamme majeure sur 2 octaves en mouvement parallèle (1 dièse (F#)), avec tous les doigtés de référence du livre pour les deux mains.",
+      "practiceTips": [
+        "Travaillez lentement chaque main selon les doigtés imprimés sur la partition, en particulier aux endroits où le pouce passe sur une touche noire.",
+        "Gardez un volume sonore uniforme et des intervalles de temps réguliers entre tous les degrés, en montant comme en descendant."
+      ]
+    },
+    "scale-maj-d": {
+      "title": "Gamme de ré majeur (D)",
+      "subtitle": "2 dièses (F#, C#)",
+      "summary": "Gamme majeure sur 2 octaves en mouvement parallèle (2 dièses (F#, C#)), avec tous les doigtés de référence du livre pour les deux mains.",
+      "practiceTips": [
+        "Travaillez lentement chaque main selon les doigtés imprimés sur la partition, en particulier aux endroits où le pouce passe sur une touche noire.",
+        "Gardez un volume sonore uniforme et des intervalles de temps réguliers entre tous les degrés, en montant comme en descendant."
+      ]
+    },
+    "scale-maj-a": {
+      "title": "Gamme de la majeur (A)",
+      "subtitle": "3 dièses (F#, C#, G#)",
+      "summary": "Gamme majeure sur 2 octaves en mouvement parallèle (3 dièses (F#, C#, G#)), avec tous les doigtés de référence du livre pour les deux mains.",
+      "practiceTips": [
+        "Travaillez lentement chaque main selon les doigtés imprimés sur la partition, en particulier aux endroits où le pouce passe sur une touche noire.",
+        "Gardez un volume sonore uniforme et des intervalles de temps réguliers entre tous les degrés, en montant comme en descendant."
+      ]
+    },
+    "scale-maj-e": {
+      "title": "Gamme de mi majeur (E)",
+      "subtitle": "4 dièses (F#, C#, G#, D#)",
+      "summary": "Gamme majeure sur 2 octaves en mouvement parallèle (4 dièses (F#, C#, G#, D#)), avec tous les doigtés de référence du livre pour les deux mains.",
+      "practiceTips": [
+        "Travaillez lentement chaque main selon les doigtés imprimés sur la partition, en particulier aux endroits où le pouce passe sur une touche noire.",
+        "Gardez un volume sonore uniforme et des intervalles de temps réguliers entre tous les degrés, en montant comme en descendant."
+      ]
+    },
+    "scale-maj-b": {
+      "title": "Gamme de si majeur (B)",
+      "subtitle": "5 dièses (ou do♭ majeur, 7♭)",
+      "summary": "Gamme majeure sur 2 octaves en mouvement parallèle (5 dièses (ou do♭ majeur, 7♭)), avec tous les doigtés de référence du livre pour les deux mains.",
+      "practiceTips": [
+        "Travaillez lentement chaque main selon les doigtés imprimés sur la partition, en particulier aux endroits où le pouce passe sur une touche noire.",
+        "Gardez un volume sonore uniforme et des intervalles de temps réguliers entre tous les degrés, en montant comme en descendant."
+      ]
+    },
+    "scale-maj-fsharp": {
+      "title": "Gamme de fa# majeur (F#)",
+      "subtitle": "6 dièses (ou sol♭ majeur, 6♭)",
+      "summary": "Gamme majeure sur 2 octaves en mouvement parallèle (6 dièses (ou sol♭ majeur, 6♭)), avec tous les doigtés de référence du livre pour les deux mains.",
+      "practiceTips": [
+        "Travaillez lentement chaque main selon les doigtés imprimés sur la partition, en particulier aux endroits où le pouce passe sur une touche noire.",
+        "Gardez un volume sonore uniforme et des intervalles de temps réguliers entre tous les degrés, en montant comme en descendant."
+      ]
+    },
+    "scale-maj-f": {
+      "title": "Gamme de fa majeur (F)",
+      "subtitle": "1 bémol (B♭)",
+      "summary": "Gamme majeure sur 2 octaves en mouvement parallèle (1 bémol (B♭)), avec tous les doigtés de référence du livre pour les deux mains.",
+      "practiceTips": [
+        "Travaillez lentement chaque main selon les doigtés imprimés sur la partition, en particulier aux endroits où le pouce passe sur une touche noire.",
+        "Gardez un volume sonore uniforme et des intervalles de temps réguliers entre tous les degrés, en montant comme en descendant."
+      ]
+    },
+    "scale-maj-bb": {
+      "title": "Gamme de si♭ majeur (B♭)",
+      "subtitle": "2 bémols (B♭, E♭)",
+      "summary": "Gamme majeure sur 2 octaves en mouvement parallèle (2 bémols (B♭, E♭)), avec tous les doigtés de référence du livre pour les deux mains.",
+      "practiceTips": [
+        "Travaillez lentement chaque main selon les doigtés imprimés sur la partition, en particulier aux endroits où le pouce passe sur une touche noire.",
+        "Gardez un volume sonore uniforme et des intervalles de temps réguliers entre tous les degrés, en montant comme en descendant."
+      ]
+    },
+    "scale-maj-eb": {
+      "title": "Gamme de mi♭ majeur (E♭)",
+      "subtitle": "3 bémols (B♭, E♭, A♭)",
+      "summary": "Gamme majeure sur 2 octaves en mouvement parallèle (3 bémols (B♭, E♭, A♭)), avec tous les doigtés de référence du livre pour les deux mains.",
+      "practiceTips": [
+        "Travaillez lentement chaque main selon les doigtés imprimés sur la partition, en particulier aux endroits où le pouce passe sur une touche noire.",
+        "Gardez un volume sonore uniforme et des intervalles de temps réguliers entre tous les degrés, en montant comme en descendant."
+      ]
+    },
+    "scale-maj-ab": {
+      "title": "Gamme de la♭ majeur (A♭)",
+      "subtitle": "4 bémols (B♭, E♭, A♭, D♭)",
+      "summary": "Gamme majeure sur 2 octaves en mouvement parallèle (4 bémols (B♭, E♭, A♭, D♭)), avec tous les doigtés de référence du livre pour les deux mains.",
+      "practiceTips": [
+        "Travaillez lentement chaque main selon les doigtés imprimés sur la partition, en particulier aux endroits où le pouce passe sur une touche noire.",
+        "Gardez un volume sonore uniforme et des intervalles de temps réguliers entre tous les degrés, en montant comme en descendant."
+      ]
+    },
+    "scale-maj-db": {
+      "title": "Gamme de ré♭ majeur (D♭)",
+      "subtitle": "5 bémols (ou do# majeur, 7#)",
+      "summary": "Gamme majeure sur 2 octaves en mouvement parallèle (5 bémols (ou do# majeur, 7#)), avec tous les doigtés de référence du livre pour les deux mains.",
+      "practiceTips": [
+        "Travaillez lentement chaque main selon les doigtés imprimés sur la partition, en particulier aux endroits où le pouce passe sur une touche noire.",
+        "Gardez un volume sonore uniforme et des intervalles de temps réguliers entre tous les degrés, en montant comme en descendant."
+      ]
+    },
+    "scale-min-a": {
+      "title": "Gamme de la mineur mélodique (A)",
+      "subtitle": "Sans altération à la clé",
+      "summary": "Gamme mineure mélodique sur 2 octaves (sans armure) : élever les 6e et 7e degrés en montant, les rétablir à l’état naturel en descendant.",
+      "practiceTips": [
+        "Veillez à élever les 6e et 7e degrés en montant, puis à revenir à l’armure en descendant.",
+        "Travaillez lentement chaque main séparément, en respectant les doigtés imprimés dans le livre, avant de jouer des deux mains ensemble."
+      ]
+    },
+    "scale-min-e": {
+      "title": "Gamme mélodique de mi mineur (E)",
+      "subtitle": "1 dièse (F#)",
+      "summary": "Gamme mineure mélodique sur 2 octaves (1 dièse (F#)) : élever les 6e et 7e degrés en montant, les rétablir à l’état naturel en descendant.",
+      "practiceTips": [
+        "Veillez à élever les 6e et 7e degrés en montant, puis à revenir à l’armure en descendant.",
+        "Travaillez lentement chaque main séparément, en respectant les doigtés imprimés dans le livre, avant de jouer des deux mains ensemble."
+      ]
+    },
+    "scale-min-b": {
+      "title": "Gamme mélodique de si mineur (B)",
+      "subtitle": "2 dièses (F#, C#)",
+      "summary": "Gamme mineure mélodique sur 2 octaves (2 dièses (F#, C#)) : élever les 6e et 7e degrés en montant, les rétablir à l’état naturel en descendant.",
+      "practiceTips": [
+        "Veillez à élever les 6e et 7e degrés en montant, puis à revenir à l’armure en descendant.",
+        "Travaillez lentement chaque main séparément, en respectant les doigtés imprimés dans le livre, avant de jouer des deux mains ensemble."
+      ]
+    },
+    "scale-min-fsharp": {
+      "title": "Gamme mélodique de fa# mineur (F#)",
+      "subtitle": "3 dièses (F#, C#, G#)",
+      "summary": "Gamme mineure mélodique sur 2 octaves (3 dièses (F#, C#, G#)) : élever les 6e et 7e degrés en montant, les rétablir à l’état naturel en descendant.",
+      "practiceTips": [
+        "Veillez à élever les 6e et 7e degrés en montant, puis à revenir à l’armure en descendant.",
+        "Travaillez lentement chaque main séparément, en respectant les doigtés imprimés dans le livre, avant de jouer des deux mains ensemble."
+      ]
+    },
+    "scale-min-csharp": {
+      "title": "Gamme mélodique de do# mineur (C#)",
+      "subtitle": "4 dièses (F#, C#, G#, D#)",
+      "summary": "Gamme mineure mélodique sur 2 octaves (4 dièses (F#, C#, G#, D#)) : élever les 6e et 7e degrés en montant, les rétablir à l’état naturel en descendant.",
+      "practiceTips": [
+        "Veillez à élever les 6e et 7e degrés en montant, puis à revenir à l’armure en descendant.",
+        "Travaillez lentement chaque main séparément, en respectant les doigtés imprimés dans le livre, avant de jouer des deux mains ensemble."
+      ]
+    },
+    "scale-min-gsharp": {
+      "title": "Gamme mélodique de sol# mineur (G#)",
+      "subtitle": "5 dièses (ou la♭ mineur, 7♭)",
+      "summary": "Gamme mineure mélodique sur 2 octaves (5 dièses (ou la♭ mineur, 7♭)) : élever les 6e et 7e degrés en montant, les rétablir à l’état naturel en descendant.",
+      "practiceTips": [
+        "Veillez à élever les 6e et 7e degrés en montant, puis à revenir à l’armure en descendant.",
+        "Travaillez lentement chaque main séparément, en respectant les doigtés imprimés dans le livre, avant de jouer des deux mains ensemble."
+      ]
+    },
+    "scale-min-d": {
+      "title": "Gamme mélodique de ré mineur (D)",
+      "subtitle": "1 bémol (B♭)",
+      "summary": "Gamme mineure mélodique sur 2 octaves (1 bémol (B♭)) : élever les 6e et 7e degrés en montant, les rétablir à l’état naturel en descendant.",
+      "practiceTips": [
+        "Veillez à élever les 6e et 7e degrés en montant, puis à revenir à l’armure en descendant.",
+        "Travaillez lentement chaque main séparément, en respectant les doigtés imprimés dans le livre, avant de jouer des deux mains ensemble."
+      ]
+    },
+    "scale-min-g": {
+      "title": "Gamme mélodique de sol mineur (G)",
+      "subtitle": "2 bémols (B♭, E♭)",
+      "summary": "Gamme mineure mélodique sur 2 octaves (2 bémols (B♭, E♭)) : élever les 6e et 7e degrés en montant, les rétablir à l’état naturel en descendant.",
+      "practiceTips": [
+        "Veillez à élever les 6e et 7e degrés en montant, puis à revenir à l’armure en descendant.",
+        "Travaillez lentement chaque main séparément, en respectant les doigtés imprimés dans le livre, avant de jouer des deux mains ensemble."
+      ]
+    },
+    "scale-min-c": {
+      "title": "Gamme mélodique de do mineur (C)",
+      "subtitle": "3 bémols (B♭, E♭, A♭)",
+      "summary": "Gamme mineure mélodique sur 2 octaves (3 bémols (B♭, E♭, A♭)) : élever les 6e et 7e degrés en montant, les rétablir à l’état naturel en descendant.",
+      "practiceTips": [
+        "Veillez à élever les 6e et 7e degrés en montant, puis à revenir à l’armure en descendant.",
+        "Travaillez lentement chaque main séparément, en respectant les doigtés imprimés dans le livre, avant de jouer des deux mains ensemble."
+      ]
+    },
+    "scale-min-f": {
+      "title": "Gamme mélodique de fa mineur (F)",
+      "subtitle": "4 bémols (B♭, E♭, A♭, D♭)",
+      "summary": "Gamme mineure mélodique sur 2 octaves (4 bémols (B♭, E♭, A♭, D♭)) : élever les 6e et 7e degrés en montant, les rétablir à l’état naturel en descendant.",
+      "practiceTips": [
+        "Veillez à élever les 6e et 7e degrés en montant, puis à revenir à l’armure en descendant.",
+        "Travaillez lentement chaque main séparément, en respectant les doigtés imprimés dans le livre, avant de jouer des deux mains ensemble."
+      ]
+    },
+    "scale-min-bb": {
+      "title": "Gamme mélodique de si♭ mineur (B♭)",
+      "subtitle": "5 bémols (ou la# mineur, 7#)",
+      "summary": "Gamme mineure mélodique sur 2 octaves (5 bémols (ou la# mineur, 7#)) : élever les 6e et 7e degrés en montant, les rétablir à l’état naturel en descendant.",
+      "practiceTips": [
+        "Veillez à élever les 6e et 7e degrés en montant, puis à revenir à l’armure en descendant.",
+        "Travaillez lentement chaque main séparément, en respectant les doigtés imprimés dans le livre, avant de jouer des deux mains ensemble."
+      ]
+    },
+    "scale-min-eb": {
+      "title": "Gamme mélodique de mi♭ mineur (E♭)",
+      "subtitle": "6 bémols (ou ré# mineur, 6#)",
+      "summary": "Gamme mineure mélodique sur 2 octaves (6 bémols (ou ré# mineur, 6#)) : élever les 6e et 7e degrés en montant, les rétablir à l’état naturel en descendant.",
+      "practiceTips": [
+        "Veillez à élever les 6e et 7e degrés en montant, puis à revenir à l’armure en descendant.",
+        "Travaillez lentement chaque main séparément, en respectant les doigtés imprimés dans le livre, avant de jouer des deux mains ensemble."
+      ]
+    }
+  },
+  "scoreText": {
+    "(3 lần)": "(3 fois)",
+    "10 lần": "10 fois",
+    "3 lần": "3 fois",
+    "4 lần": "4 fois",
+    "5 lần": "5 fois",
+    "Bình tĩnh, chậm rãi": "Calmement, lentement",
+    "Chậm rãi": "Lentement",
+    "Chậm, trong sáng": "Lentement, avec clarté",
+    "Dứt khoát, quả quyết": "Avec décision et résolution",
+    "Giới hạn 1 quãng 8": "Sur une seule octave",
+    "Giữ nốt La trọn 1 ô nhịp": "Tenir le la pendant toute une mesure",
+    "Giữ vững nhịp": "Garder une pulsation régulière",
+    "Hơi nặng nề": "Un peu lourdement",
+    "Liên tiếng và duyên dáng": "Liée et gracieuse",
+    "Nhấn mạnh các nốt đen": "Accentuer les noires",
+    "Nhấn mạnh ngón tay": "Accentuer les doigts",
+    "Nhấn mạnh phách thứ nhất": "Accentuer le premier temps",
+    "Nhẹ nhàng, du dương": "Léger, mélodieux",
+    "Nhẹ nhàng, duyên dáng": "Léger, gracieux",
+    "Nhịp 2 phách": "À 2 temps",
+    "Nhịp 3 phách": "À 3 temps",
+    "Nhịp 4 phách": "À 4 temps",
+    "Nhịp nhàng": "Régulièrement",
+    "Nhịp điệu đi săn": "Rythme de chasse",
+    "Phấn khởi": "Enjoué",
+    "Riêng tay phải": "Main droite seulement",
+    "Rất duyên dáng": "Très gracieux",
+    "Rất liền tiếng": "Très lié",
+    "Rất mạnh và nhanh": "Très fort et rapide",
+    "Rất nhẹ nhàng, du dương": "Très douce et mélodieuse",
+    "Rất nhịp nhàng": "Très régulièrement",
+    "Rất tình cảm": "Très expressif",
+    "Rất đơn sơ, nhẹ nhàng": "Très simplement et avec douceur",
+    "Tay phải": "Main droite",
+    "Tay trái chơi cách tay phải 2 quãng 8": "La main gauche joue à 2 octaves de la main droite",
+    "Thong thả và thật liền tiếng": "Sans se presser et très lié",
+    "Thong thả, vừa phải": "Sans se presser, modérément",
+    "Thoải mái": "À l’aise",
+    "Thầy (Đệm)": "Le professeur (accompagnement)",
+    "Thật nhẹ nhàng": "Très doucement",
+    "Thật êm dịu": "Très doucement",
+    "Trò (Tay phải)": "Élève (main droite)",
+    "Vui tươi": "Enjoué",
+    "Vui vẻ": "Gaiement",
+    "Vị trí Do": "Position de do",
+    "Vị trí Sol": "Position de sol",
+    "Vừa phải, hăng say": "Modéré, avec entrain",
+    "chậm lại": "ralentir",
+    "dịu dàng": "doucement",
+    "nhấc tay": "lever la main",
+    "rall. (chậm lại)": "rall. (ralentir)",
+    "Âu yếm": "Tendrement",
+    "Đàn 4 lần": "Jouer 4 fois",
+    "Đàn mạnh": "Jouer fort",
+    "Đàn mạnh các dấu nhấn (>)": "Jouer fort les notes accentuées (>)",
+    "Đàn mỗi ô nhịp nhiều lần": "Jouez chaque mesure plusieurs fois",
+    "ĐẾM: 1 - 2 - 3 - 4": "COMPTEZ : 1 - 2 - 3 - 4",
+    "ĐẾM: 1-2-3-4": "COMPTEZ : 1-2-3-4",
+    "Đếm: 1 2 3 4": "Comptez : 1 2 3 4",
+    "Đều đặn": "Régulièrement",
+    "Đừng dồn dập": "Ne vous précipitez pas",
+    "Trò (Tay trái)": "Élève (main gauche)",
+    "Quãng 2": "Seconde",
+    "Quãng 3": "Tierce",
+    "Quãng 4": "Quarte",
+    "Quãng 5": "Quinte",
+    "Riêng tay trái": "Main gauche seule",
+    "Tay trái": "Main gauche",
+    "Ung dung, khoan thai": "À l’aise, tranquillement",
+    "Duyên dáng": "Avec grâce",
+    "Hiên ngang": "Avec assurance",
+    "Thanh nhã": "Avec élégance",
+    "Right Hand": "Main droite",
+    "Left Hand": "Main gauche"
+  }
+}

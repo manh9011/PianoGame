@@ -5,6 +5,8 @@ const router = createRouter({
   routes: [
     { path: '/', name: 'home', component: () => import('../views/HomeView.vue') },
     { path: '/library', name: 'library', component: () => import('../views/LibraryView.vue') },
+    { path: '/books', name: 'books', component: () => import('../views/BooksView.vue') },
+    { path: '/books/:bookId/:lessonId?', name: 'book-reader', component: () => import('../views/BookReaderView.vue') },
     { path: '/mode-select/:hash?', name: 'mode-select', component: () => import('../views/ModeSelectView.vue') },
     { path: '/track-settings/:hash?', name: 'track-settings', component: () => import('../views/TrackSettingsView.vue') },
     { path: '/play/:hash/:modeId', name: 'play', component: () => import('../views/PlayView.vue') },

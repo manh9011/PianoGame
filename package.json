@@ -14,6 +14,7 @@
         "build": "vue-tsc -b && vite build",
         "typecheck": "vue-tsc -b",
         "preview": "vite preview",
+        "books:pack-i18n": "node scripts/packBookI18n.mjs",
         "tauri": "tauri",
         "tauri:dev": "tauri dev",
         "tauri:build": "tauri build",

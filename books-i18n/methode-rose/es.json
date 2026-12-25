@@ -1,0 +1,3378 @@
+{
+  "locale": "es",
+  "book": {
+    "title": "Méthode Rose",
+    "subtitle": "Piano para principiantes",
+    "author": "Ernest Van de Velde",
+    "levelLabel": "Básico → Elemental",
+    "description": "Curso completo del clásico método de piano para principiantes (6 niveles + 29 escalas) que guía paso a paso a quienes empiezan a tocar el piano, con teoría visual, ejercicios técnicos, ritmo, dúos a 4 manos y obras inmortales."
+  },
+  "chapters": {
+    "ch-intro": {
+      "title": "Prólogo",
+      "subtitle": "Historia del piano y grandes maestros de la música"
+    },
+    "ch-l1-basics": {
+      "title": "Nivel 1 — Clave de sol y cinco dedos",
+      "subtitle": "Postura al piano, mapa del teclado, ejercicios de cinco dedos e intervalos (págs. 11–13)"
+    },
+    "ch-l1-rhythm": {
+      "title": "Nivel 1 — Ritmo y dúo",
+      "subtitle": "Compases de 2/4, 3/4, 4/4, C y primer dúo a 4 manos (págs. 14–15)"
+    },
+    "ch-l1-g-bass": {
+      "title": "Nivel 1 — Posición de Sol y clave de fa",
+      "subtitle": "Posición de Sol, dúo Ronde enfantine y mapa de la clave de fa (págs. 16–17)"
+    },
+    "ch-l2-c-pos": {
+      "title": "Nivel 2 — Posición de Do en ambos pentagramas",
+      "subtitle": "Lectura simultánea en clave de sol y de fa, ligadura de expresión y 5 piezas breves (págs. 18–21)"
+    },
+    "ch-l2-g-mixed": {
+      "title": "Nivel 2 — Posición de Sol y posiciones mixtas",
+      "subtitle": "Posición de Sol en ambos pentagramas, combinación Do–Sol y 4 piezas breves (págs. 22–25)"
+    },
+    "ch-l3-sixths-dots": {
+      "title": "Nivel 3 — Sextas y puntillo",
+      "subtitle": "Sextas, indicación D.C. al FIN, puntillo y 4 piezas breves (págs. 26–29)"
+    },
+    "ch-l3-sharps-rests": {
+      "title": "Nivel 3 — Sostenido (♯) y silencios",
+      "subtitle": "Sostenido, tonalidad de Sol mayor, silencios de redonda, blanca y negra, y 4 piezas breves (págs. 30–33)"
+    },
+    "ch-l4-eighths-dots": {
+      "title": "Nivel 4 — Corcheas y ligadura de unión",
+      "subtitle": "Corcheas, ligadura de unión, notas de larga duración, puntillo y 6 piezas breves (págs. 34–39)"
+    },
+    "ch-l4-flats-compound-thumb": {
+      "title": "Nivel 4 — Bemol (♭), compases de 3/8–6/8 y paso del pulgar",
+      "subtitle": "Tonalidad de Fa mayor, compases compuestos de 3/8–6/8, paso del pulgar y 6 piezas breves (págs. 40–45)"
+    },
+    "ch-l5-stretch-minor": {
+      "title": "Nivel 5 — Extensión de los dedos, acordes y tonalidades menores",
+      "subtitle": "Extensión y contracción de la mano, acordes de 2 notas, tonalidades de La menor y Sol menor, y 4 piezas breves (págs. 46–50)"
+    },
+    "ch-l5-natural-dminor-repeat": {
+      "title": "Nivel 5 — Becuadro (♮), Re menor y notas repetidas",
+      "subtitle": "Becuadro, tonalidad de Re menor, canon, notas repetidas y 5 piezas breves (págs. 51–55)"
+    },
+    "ch-l6-dynamics-sub": {
+      "title": "Nivel 6 — Matices, posiciones de los dedos y piezas finales",
+      "subtitle": "Matices p/mf/f, posiciones de los dedos, acordes de 3 notas, escalas en movimiento contrario y 8 piezas breves (págs. 56–63)"
+    },
+    "ch-scales-major": {
+      "title": "Apéndice — 12 escalas mayores",
+      "subtitle": "Las 12 escalas mayores completas (2 octavas), con digitación de ambas manos (pág. 64)"
+    },
+    "ch-scales-minor": {
+      "title": "Apéndice — 12 escalas menores melódicas",
+      "subtitle": "Las 12 escalas menores melódicas completas (2 octavas), con digitación de ambas manos (pág. 65)"
+    }
+  },
+  "lessons": {
+    "intro-history": {
+      "title": "El piano y sus grandes maestros",
+      "subtitle": "Del clave al piano de cola moderno",
+      "summary": "Breve introducción a los grandes compositores que sentaron las bases del arte de tocar instrumentos de teclado, desde el Barroco hasta el siglo XX.",
+      "theoryBlocks": [
+        {
+          "kind": "paragraph",
+          "text": "El piano moderno es fruto de siglos de exploración por parte de artesanos y músicos. Antes de que el piano se popularizara, el clave estaba ligado a numerosas obras maestras de los períodos Barroco y Clásico."
+        },
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Períodos y compositores destacados"
+        },
+        {
+          "kind": "timeline",
+          "items": [
+            {
+              "era": "Barroco (1602–1759)",
+              "title": "Couperin, Rameau, Scarlatti, J.S. Bach y Händel",
+              "description": "Las escuelas francesa del clave (Couperin, Rameau) e italiana (Frescobaldi, Scarlatti) florecieron. J.S. Bach (1685–1750) alcanzó la cima con Le Clavecin bien tempéré, las Invenciones a 2 y 3 voces y el Pequeño libro de Anna Magdalena Bach."
+            },
+            {
+              "era": "Clasicismo (1732–1827)",
+              "title": "Haydn, Mozart y Beethoven",
+              "description": "Mozart (1756–1791) compuso sonatas luminosas desde muy joven. Haydn (1732–1809) perfeccionó la estructura de la sonata y el concierto. Beethoven (1770–1827) tendió un puente entre el Clasicismo y el Romanticismo con sus 32 sonatas inmortales."
+            },
+            {
+              "era": "Romanticismo (1786–1897)",
+              "title": "Schubert, Schumann, Chopin, Liszt y Brahms",
+              "description": "Schumann dejó Albums pour la jeunesse y Scènes d'Enfants. Chopin (1810–1849) fue llamado «el poeta del piano». Liszt (1811–1886) elevó la técnica interpretativa a nuevas alturas."
+            },
+            {
+              "era": "Impresionismo y modernidad (1845–XX)",
+              "title": "Fauré, Debussy, Ravel, Rachmaninoff y Prokofiev",
+              "description": "Debussy (1862–1918) y Ravel (1875–1937) revolucionaron el color armónico (Clair de Lune, Jeux d'Eau). En la misma época, las escuelas rusa (Rachmaninoff, Prokofiev), española (Albéniz, Granados) y noruega (Grieg) aportaron una gran diversidad al repertorio pianístico."
+            }
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Un mensaje de Méthode Rose",
+          "text": "Al empezar a familiarizarte con el piano, piensa en la alegría de descubrir la música que te espera después de superar los primeros pasos. La música ayuda a que el alma se abra y se enriquezca cada día."
+        }
+      ]
+    },
+    "l1-posture-treble": {
+      "title": "Postura al piano y lección sobre la clave de sol",
+      "subtitle": "Colocación correcta de las manos y relación entre las teclas y el pentagrama",
+      "summary": "Antes de tocar tus primeras notas, aprende bien una postura cómoda y reconoce la ubicación de las 15 teclas blancas, de Sol3 a Sol5, en la clave de sol.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Postura al piano"
+        },
+        {
+          "kind": "diagram",
+          "diagramId": "posture-tips",
+          "caption": "Tres reglas de oro antes de poner las manos sobre el teclado",
+          "rows": [
+            {
+              "name": "Siéntate en el centro del piano",
+              "desc": "Con el rostro frente al Mi central y los pies apoyados con naturalidad."
+            },
+            {
+              "name": "Cabeza erguida, hombros relajados",
+              "desc": "Brazos flexibles, sin tensar los hombros ni las muñecas."
+            },
+            {
+              "name": "Manos redondeadas",
+              "desc": "El pulgar a la altura del meñique; los dedos curvados con naturalidad sobre las teclas."
+            }
+          ]
+        },
+        {
+          "kind": "paragraph",
+          "text": "Siéntate justo en el centro del piano, con el rostro frente al Mi central. Deja que los pies descansen con naturalidad, mantén la cabeza erguida y los brazos flexibles. Relaja las manos, sin tensarlas, y colócalas de modo que el pulgar quede a la altura del meñique. Curva los dedos con naturalidad y nunca dejes que el pulgar quede fuera del teclado."
+        },
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Mapa de la clave de sol en el teclado"
+        },
+        {
+          "kind": "diagram",
+          "diagramId": "treble-keyboard",
+          "caption": "Relación entre Sol3 (G3) y Sol5 (G5) en el teclado del piano y el pentagrama en clave de sol"
+        },
+        {
+          "kind": "callout",
+          "tone": "note",
+          "title": "Convención de numeración de los dedos en Méthode Rose",
+          "text": "Los números sobre el pentagrama corresponden a la mano derecha; los de abajo, a la izquierda: pulgar = 1, índice = 2, medio = 3, anular = 4, meñique = 5. En los ejercicios de cinco dedos, la mano izquierda toca una o dos octavas por debajo de la derecha."
+        }
+      ]
+    },
+    "l1-5finger-1": {
+      "title": "Ejercicio de cinco dedos n.º 1 (Do)",
+      "subtitle": "Grados conjuntos ascendentes y descendentes desde Do",
+      "summary": "Practica primero cada mano por separado; después, toca con ambas manos a la vez, con un sonido uniforme y redondo.",
+      "practiceTips": [
+        "Mantén la muñeca relajada y los dedos curvados de forma natural.",
+        "Practica con regularidad primero la mano derecha (1–2–3–4–5–4–3–2) y después la izquierda (5–4–3–2–1–2–3–4).",
+        "Aumenta la velocidad solo cuando los 4 tiempos de cada compás sean iguales."
+      ]
+    },
+    "l1-5finger-2": {
+      "title": "Ejercicio de cinco dedos n.º 2 (Re)",
+      "subtitle": "Comienza con el dedo 2 de la mano derecha y el dedo 4 de la izquierda",
+      "summary": "Practica la flexibilidad al iniciar una sucesión de notas conjuntas desde el segundo grado (Re).",
+      "practiceTips": [
+        "Empieza en Re con el dedo 2 (mano derecha) y el dedo 4 (mano izquierda).",
+        "No acentúes más el pulgar ni el meñique: mantén el volumen uniforme."
+      ]
+    },
+    "l1-5finger-3": {
+      "title": "Ejercicio de cinco dedos n.º 3 (Mi)",
+      "subtitle": "Comienza con el dedo 3 de ambas manos",
+      "summary": "Equilibra el peso de la mano alrededor del dedo medio (Mi).",
+      "practiceTips": [
+        "Mantén firme el dedo 3 como eje al subir hasta Sol y volver a Do.",
+        "Observa que ambas manos toquen con el dedo 3 la primera y la última nota."
+      ]
+    },
+    "l1-5finger-4": {
+      "title": "Ejercicio de cinco dedos n.º 4 (Fa)",
+      "subtitle": "Practica la independencia del dedo anular (dedo 4) y del meñique (dedo 5)",
+      "summary": "Refuerza la fuerza natural de los dedos 4 y 5, que suelen ser más débiles en quienes empiezan.",
+      "practiceTips": [
+        "Al levantarlo, evita que el dedo 4 se pegue al dedo 3 o al 5.",
+        "Avanza despacio y escucha la continuidad (legato) entre las notas."
+      ]
+    },
+    "l1-5finger-5": {
+      "title": "Ejercicio de cinco dedos n.º 5 (Sol)",
+      "subtitle": "Desciende desde Sol hasta Do y vuelve a Sol",
+      "summary": "Completa la serie de 5 ejercicios básicos con un recorrido descendente desde el dedo 5 de la mano derecha / dedo 1 de la mano izquierda.",
+      "practiceTips": [
+        "Coloca el dedo 5 de la mano derecha justo sobre la tecla Sol antes de tocarla.",
+        "Mantén los 4 tiempos completos en la última redonda."
+      ]
+    },
+    "l1-p12-ex-01": {
+      "title": "Ejercicio de cinco dedos — n.º 1 (Do)",
+      "subtitle": "Refuerza las parejas de dedos 1–2, 3–4 y 5–4 en la posición de cinco dedos Do–Sol",
+      "summary": "Practica despacio y con firmeza los siguientes ejercicios. Presiona los dedos a fondo sobre las teclas.",
+      "practiceTips": [
+        "Toca despacio, con regularidad, y presiona hasta el fondo de las teclas.",
+        "Practica primero cada mano por separado antes de juntarlas (la mano izquierda, 2 octavas más abajo)."
+      ]
+    },
+    "l1-p12-ex-02": {
+      "title": "Ejercicio de cinco dedos — n.º 2 (Do)",
+      "subtitle": "Practica alternando desde Do hasta Sol y de vuelta, con la misma fuerza en todos los dedos",
+      "summary": "Practica despacio y con firmeza los siguientes ejercicios. Presiona los dedos a fondo sobre las teclas.",
+      "practiceTips": [
+        "Toca despacio, con regularidad, y presiona hasta el fondo de las teclas.",
+        "Practica primero cada mano por separado antes de juntarlas (la mano izquierda, 2 octavas más abajo)."
+      ]
+    },
+    "l1-p12-ex-03": {
+      "title": "Ejercicio de cinco dedos — n.º 3 (Do)",
+      "subtitle": "Movimiento conjunto ascendente de 4 notas y cambio de dirección en los dedos 3–2",
+      "summary": "Practica despacio y con firmeza los siguientes ejercicios. Presiona los dedos a fondo sobre las teclas.",
+      "practiceTips": [
+        "Toca despacio, con regularidad, y presiona hasta el fondo de las teclas.",
+        "Practica primero cada mano por separado antes de juntarlas (la mano izquierda, 2 octavas más abajo)."
+      ]
+    },
+    "l1-p12-ex-04": {
+      "title": "Ejercicio de cinco dedos — n.º 4 (Do)",
+      "subtitle": "Practica con firmeza la pareja de dedos 4–5 al llegar al Sol más agudo",
+      "summary": "Practica despacio y con firmeza los siguientes ejercicios. Presiona los dedos a fondo sobre las teclas.",
+      "practiceTips": [
+        "Toca despacio, con regularidad, y presiona hasta el fondo de las teclas.",
+        "Practica primero cada mano por separado antes de juntarlas (la mano izquierda, 2 octavas más abajo)."
+      ]
+    },
+    "l1-p12-ex-05": {
+      "title": "Ejercicio de cinco dedos — n.º 5 (Mi)",
+      "subtitle": "Empieza en Mi con el dedo 3 y presiona cada tecla a fondo, despacio",
+      "summary": "Practica despacio y con firmeza los siguientes ejercicios. Presiona los dedos a fondo sobre las teclas.",
+      "practiceTips": [
+        "Toca despacio, con regularidad, y presiona hasta el fondo de las teclas.",
+        "Practica primero cada mano por separado antes de juntarlas (la mano izquierda, 2 octavas más abajo)."
+      ]
+    },
+    "l1-p12-ex-06": {
+      "title": "Ejercicio de cinco dedos — n.º 6 (Mi)",
+      "subtitle": "Desciende desde Mi hasta Do y luego sube con regularidad hasta Sol",
+      "summary": "Practica despacio y con firmeza los siguientes ejercicios. Presiona los dedos a fondo sobre las teclas.",
+      "practiceTips": [
+        "Toca despacio, con regularidad, y presiona hasta el fondo de las teclas.",
+        "Practica primero cada mano por separado antes de juntarlas (la mano izquierda, 2 octavas más abajo)."
+      ]
+    },
+    "l1-p12-ex-07": {
+      "title": "Ejercicio de cinco dedos — n.º 7 (Mi)",
+      "subtitle": "Gira alrededor del dedo 3 como eje, tanto al subir como al bajar",
+      "summary": "Practica despacio y con firmeza los siguientes ejercicios. Presiona los dedos a fondo sobre las teclas.",
+      "practiceTips": [
+        "Toca despacio, con regularidad, y presiona hasta el fondo de las teclas.",
+        "Practica primero cada mano por separado antes de juntarlas (la mano izquierda, 2 octavas más abajo)."
+      ]
+    },
+    "l1-p12-ex-08": {
+      "title": "Ejercicio de cinco dedos — n.º 8 (Mi)",
+      "subtitle": "Coordina los motivos Mi–Fa–Sol–Fa y Do–Re–Mi–Re",
+      "summary": "Practica despacio y con firmeza los siguientes ejercicios. Presiona los dedos a fondo sobre las teclas.",
+      "practiceTips": [
+        "Toca despacio, con regularidad, y presiona hasta el fondo de las teclas.",
+        "Practica primero cada mano por separado antes de juntarlas (la mano izquierda, 2 octavas más abajo)."
+      ]
+    },
+    "l1-p12-ex-09": {
+      "title": "Ejercicio de cinco dedos — n.º 9 (Sol)",
+      "subtitle": "Empieza en Sol (dedo 5 de la mano derecha / dedo 1 de la mano izquierda) y desciende por grados conjuntos",
+      "summary": "Practica despacio y con firmeza los siguientes ejercicios. Presiona los dedos a fondo sobre las teclas.",
+      "practiceTips": [
+        "Toca despacio, con regularidad, y presiona hasta el fondo de las teclas.",
+        "Practica primero cada mano por separado antes de juntarlas (la mano izquierda, 2 octavas más abajo)."
+      ]
+    },
+    "l1-p12-ex-10": {
+      "title": "Ejercicio de cinco dedos — n.º 10 (Sol)",
+      "subtitle": "Sucesión de notas conjuntas descendentes que vuelve de un salto a Sol",
+      "summary": "Practica despacio y con firmeza los siguientes ejercicios. Presiona los dedos a fondo sobre las teclas.",
+      "practiceTips": [
+        "Toca despacio, con regularidad, y presiona hasta el fondo de las teclas.",
+        "Practica primero cada mano por separado antes de juntarlas (la mano izquierda, 2 octavas más abajo)."
+      ]
+    },
+    "l1-p12-ex-11": {
+      "title": "Ejercicio de cinco dedos — n.º 11 (Sol)",
+      "subtitle": "Practica la resistencia de los dedos 5–4–3 al cambiar de dirección alrededor de Sol y Mi",
+      "summary": "Practica despacio y con firmeza los siguientes ejercicios. Presiona los dedos a fondo sobre las teclas.",
+      "practiceTips": [
+        "Toca despacio, con regularidad, y presiona hasta el fondo de las teclas.",
+        "Practica primero cada mano por separado antes de juntarlas (la mano izquierda, 2 octavas más abajo)."
+      ]
+    },
+    "l1-p13-intervals-theory": {
+      "title": "Intervalos entre dedos: tercera, cuarta y quinta",
+      "subtitle": "Familiarízate con las notas no conjuntas en la posición de cinco dedos Do–Sol",
+      "summary": "Aprende a reconocer y tocar con precisión los saltos de intervalo (terceras, cuartas y quintas), manteniendo la mano relajada en el centro del teclado.",
+      "theoryBlocks": [
+        {
+          "kind": "callout",
+          "tone": "note",
+          "title": "Postura al practicar",
+          "text": "Siéntate en el centro del teclado y mantén una postura bien erguida. Coloca de antemano los 5 dedos sobre las 5 teclas blancas Do–Re–Mi–Fa–Sol para percibir la distancia entre ellos."
+        },
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Distingue los intervalos dentro de la posición de cinco dedos"
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Segunda (por grados conjuntos): 2 notas contiguas; por ejemplo, Do–Re (dedos 1–2).",
+            "Tercera (abarca 3 notas): salta 1 tecla blanca intermedia; por ejemplo, Do–Mi (1–3), Re–Fa (2–4), Mi–Sol (3–5).",
+            "Cuarta (abarca 4 notas): salta 2 teclas blancas intermedias; por ejemplo, Do–Fa (1–4), Re–Sol (2–5).",
+            "Quinta (abarca 5 notas): se extiende del pulgar al meñique: Do–Sol (1–5)."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Truco para leer las notas con rapidez",
+          "text": "En el pentagrama, una tercera va de un espacio al espacio siguiente (o de una línea a la línea siguiente); las cuartas y quintas presentan saltos más amplios. Lee el nombre de la nota antes de tocar la tecla."
+        }
+      ]
+    },
+    "l1-p13-ex-01": {
+      "title": "Ejercicio de terceras — n.º 1",
+      "subtitle": "Empieza con Do–Mi y amplía gradualmente a Re–Fa y Mi–Sol",
+      "summary": "Practica los saltos de tercera (salta 1 tecla blanca entre los dedos).",
+      "practiceTips": [
+        "Lee el nombre de la nota e imagina de antemano la distancia entre las teclas antes de levantar el dedo.",
+        "No tenses la muñeca en las cuartas y quintas; mantén la mano relajada."
+      ]
+    },
+    "l1-p13-ex-02": {
+      "title": "Ejercicio de terceras — n.º 2",
+      "subtitle": "Saltos de tercera descendentes desde Mi–Do, Fa–Re y Sol–Mi",
+      "summary": "Mantén estable la mano al cambiar de dirección en las terceras descendentes.",
+      "practiceTips": [
+        "Lee el nombre de la nota e imagina de antemano la distancia entre las teclas antes de levantar el dedo.",
+        "No tenses la muñeca en las cuartas y quintas; mantén la mano relajada."
+      ]
+    },
+    "l1-p13-ex-03": {
+      "title": "Ejercicio de terceras — n.º 3",
+      "subtitle": "Sucesión de terceras consecutivas en las tres parejas de dedos 1–3, 2–4 y 3–5",
+      "summary": "Mueve suavemente la muñeca entre las parejas de dedos separadas por 1 tecla.",
+      "practiceTips": [
+        "Lee el nombre de la nota e imagina de antemano la distancia entre las teclas antes de levantar el dedo.",
+        "No tenses la muñeca en las cuartas y quintas; mantén la mano relajada."
+      ]
+    },
+    "l1-p13-ex-04": {
+      "title": "Ejercicio de terceras — n.º 4",
+      "subtitle": "Combina terceras con notas conjuntas para liberar la tensión",
+      "summary": "Ten en cuenta que este ejercicio tiene 9 compases: mantén el pulso regular en los compases 5–8 antes de volver a Do.",
+      "practiceTips": [
+        "Lee el nombre de la nota e imagina de antemano la distancia entre las teclas antes de levantar el dedo.",
+        "No tenses la muñeca en las cuartas y quintas; mantén la mano relajada."
+      ]
+    },
+    "l1-p13-ex-05": {
+      "title": "Ejercicio de cuartas — n.º 5",
+      "subtitle": "Salto de cuarta ascendente desde Do hasta Fa (dedos 1–4 de la mano derecha / 5–2 de la mano izquierda)",
+      "summary": "La edición original utiliza 6 pulsos por compás (sin indicar la indicación de compás); el Fa final se sostiene durante 3 pulsos completos para completar el compás de 6/4.",
+      "practiceTips": [
+        "Lee el nombre de la nota e imagina de antemano la distancia entre las teclas antes de levantar el dedo.",
+        "No tenses la muñeca en las cuartas y quintas; mantén la mano relajada."
+      ]
+    },
+    "l1-p13-ex-06": {
+      "title": "Ejercicio de intervalos de cuarta — Número 6",
+      "subtitle": "Salto descendente de cuarta, de Sol a Re (dedos 5–2 de la mano derecha / 1–4 de la mano izquierda).",
+      "summary": "Practica el salto Sol–Re de forma uniforme y con un sonido claro en ambas manos.",
+      "practiceTips": [
+        "Lee el nombre de la nota e imagina de antemano la distancia entre las teclas antes de levantar el dedo.",
+        "No tenses la muñeca en las cuartas y quintas; mantén la mano relajada."
+      ]
+    },
+    "l1-p13-ex-07": {
+      "title": "Ejercicio de intervalos de quinta — Número 7",
+      "subtitle": "Salto de quinta entre Do y Sol (dedos 1–5 en ambas manos)",
+      "summary": "Mantén curvados los dedos 1 y 5 al tocar el salto de quinta Do–Sol.",
+      "practiceTips": [
+        "Lee el nombre de la nota e imagina de antemano la distancia entre las teclas antes de levantar el dedo.",
+        "No tenses la muñeca en las cuartas y quintas; mantén la mano relajada."
+      ]
+    },
+    "l1-p13-ex-08": {
+      "title": "Ejercicio de intervalos de quinta — Número 8",
+      "subtitle": "Combina el intervalo de quinta Do–Sol con pasos intermedios dentro de la mano.",
+      "summary": "Escucha el equilibrio entre el pulgar y el meñique en los saltos Do–Sol.",
+      "practiceTips": [
+        "Lee el nombre de la nota e imagina de antemano la distancia entre las teclas antes de levantar el dedo.",
+        "No tenses la muñeca en las cuartas y quintas; mantén la mano relajada."
+      ]
+    },
+    "l1-p13-ex-09": {
+      "title": "Repaso de los intervalos de segunda, tercera, cuarta y quinta",
+      "subtitle": "Resumen de saltos de segunda a quinta: ascendentes desde Do y descendentes desde Sol.",
+      "summary": "Compara directamente la sensación de apertura de la mano en los intervalos de segunda, tercera, cuarta y quinta antes de pasar a la lección sobre el ritmo.",
+      "practiceTips": [
+        "Lee el nombre de la nota e imagina de antemano la distancia entre las teclas antes de levantar el dedo.",
+        "No tenses la muñeca en las cuartas y quintas; mantén la mano relajada."
+      ]
+    },
+    "l1-p14-meter-theory": {
+      "title": "Lección sobre el ritmo: 2/4, 3/4 y 4/4",
+      "subtitle": "Familiarízate con el número de pulsos de cada compás y la duración de las blancas, las blancas con puntillo y las redondas.",
+      "summary": "Domina el conteo regular de los pulsos en 2/4, 3/4 y 4/4 antes de comenzar los ejercicios prácticos de la página 14.",
+      "theoryBlocks": [
+        {
+          "kind": "diagram",
+          "diagramId": "rhythm-values",
+          "caption": "Duración de las notas y cómo contar el compás",
+          "rows": [
+            {
+              "name": "Redonda",
+              "desc": "",
+              "beats": "4 pulsos"
+            },
+            {
+              "name": "Blanca",
+              "desc": "",
+              "beats": "2 pulsos"
+            },
+            {
+              "name": "Negra",
+              "desc": "",
+              "beats": "1 pulso"
+            }
+          ],
+          "meters": [
+            "4 pulsos por compás (Contar: 1 – 2 – 3 – 4)",
+            "3 pulsos por compás (Contar: 1 – 2 – 3)"
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Consejo antes de tocar el piano",
+          "text": "Lee el nombre de las notas y solfea cada ejercicio antes de tocar. Practica contando en voz alta «1 – 2», «1 – 2 – 3» o «1 – 2 – 3 – 4» de manera regular."
+        },
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Tres tipos básicos de compás"
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Compás de 2/4 (2 pulsos): consta de 2 negras o 1 blanca. Cada negra dura 1 pulso y la blanca, 2 pulsos. Contar: 1 – 2.",
+            "Compás de 3/4 (3 pulsos): en 3/4, la blanca con puntillo (𝅗𝅥.) dura 3 pulsos. El puntillo alarga la duración de la nota anterior en la mitad. Contar: 1 – 2 – 3.",
+            "Compás de 4/4 (4 pulsos): en 4/4, la redonda (𝅝) dura 4 pulsos. Contar: 1 – 2 – 3 – 4."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "info",
+          "title": "Comprobación rápida al sostener notas largas",
+          "text": "En las blancas, las blancas con puntillo y las redondas, mantén la tecla pulsada hasta contar por completo el último pulso del compás; después pasa a la nota siguiente."
+        }
+      ]
+    },
+    "l1-p14-ex-01": {
+      "title": "Compás de 2/4 — Número 1",
+      "subtitle": "Combina 2 negras y 1 blanca en movimiento por grados conjuntos.",
+      "summary": "Cuenta de manera uniforme «1 – 2» durante los 16 compases y sostén cada blanca durante sus 2 pulsos completos.",
+      "practiceTips": [
+        "Cuenta en voz alta siguiendo el compás de 2/4 y mantén un tempo constante.",
+        "Lee los nombres de las notas y solfea una vez antes de poner las manos en el piano."
+      ]
+    },
+    "l1-p14-ex-02": {
+      "title": "Compás de 2/4 — Número 2",
+      "subtitle": "Cambia de dirección desde Mi hacia Do y desde Sol hacia abajo en compás de 2 pulsos.",
+      "summary": "Practica una ligera acentuación en el primer pulso de cada compás de 2/4.",
+      "practiceTips": [
+        "Cuenta en voz alta siguiendo el compás de 2/4 y mantén un tempo constante.",
+        "Lee los nombres de las notas y solfea una vez antes de poner las manos en el piano."
+      ]
+    },
+    "l1-p14-ex-03": {
+      "title": "Compás de 3/4 — Número 3",
+      "subtitle": "Familiarízate con el compás de 3 pulsos y la blanca con puntillo en el compás final.",
+      "summary": "Cuenta «1 – 2 – 3» y sostén la blanca con puntillo Fa final durante los 3 pulsos completos.",
+      "practiceTips": [
+        "Cuenta en voz alta siguiendo el compás de 3/4 y mantén un tempo constante.",
+        "Lee los nombres de las notas y solfea una vez antes de poner las manos en el piano."
+      ]
+    },
+    "l1-p14-ex-04": {
+      "title": "Compás de 3/4 — Número 4",
+      "subtitle": "Practica el patrón de una blanca (2 pulsos) con una negra (1 pulso).",
+      "summary": "Distingue claramente la blanca (2 pulsos) de la negra (1 pulso) en el compás de 3/4.",
+      "practiceTips": [
+        "Cuenta en voz alta siguiendo el compás de 3/4 y mantén un tempo constante.",
+        "Lee los nombres de las notas y solfea una vez antes de poner las manos en el piano."
+      ]
+    },
+    "l1-p14-ex-05": {
+      "title": "Compás de 3/4 — Número 5",
+      "subtitle": "Practica varias blancas con puntillo consecutivas en los compases 2, 4 y 8.",
+      "summary": "Sostén durante los 3 pulsos completos las blancas con puntillo Mi, Re y Do.",
+      "practiceTips": [
+        "Cuenta en voz alta siguiendo el compás de 3/4 y mantén un tempo constante.",
+        "Lee los nombres de las notas y solfea una vez antes de poner las manos en el piano."
+      ]
+    },
+    "l1-p14-ex-06": {
+      "title": "Compás de 4/4 — Número 6",
+      "subtitle": "Combina negras, blancas y una redonda de 4 pulsos al final del ejercicio.",
+      "summary": "Cuenta claramente «1 – 2 – 3 – 4» y sostén la redonda Do final durante los 4 pulsos completos.",
+      "practiceTips": [
+        "Cuenta en voz alta siguiendo el compás de 4/4 y mantén un tempo constante.",
+        "Lee los nombres de las notas y solfea una vez antes de poner las manos en el piano."
+      ]
+    },
+    "l1-p14-ex-07": {
+      "title": "Compás de 4/4 — Número 7",
+      "subtitle": "Comienza cada compás con una blanca (2 pulsos) descendiendo desde Sol.",
+      "summary": "Sostén la blanca al comienzo del compás durante sus 2 pulsos completos antes de bajar a las dos negras siguientes.",
+      "practiceTips": [
+        "Cuenta en voz alta siguiendo el compás de 4/4 y mantén un tempo constante.",
+        "Lee los nombres de las notas y solfea una vez antes de poner las manos en el piano."
+      ]
+    },
+    "l1-p14-ex-08": {
+      "title": "Compás de 4/4 — Número 8",
+      "subtitle": "Termina la frase con una blanca en los pulsos 3–4 antes de volver a la redonda Do.",
+      "summary": "Repasa las tres figuras — negra, blanca y redonda — en la posición de cinco dedos Do–Sol.",
+      "practiceTips": [
+        "Cuenta en voz alta siguiendo el compás de 4/4 y mantén un tempo constante.",
+        "Lee los nombres de las notas y solfea una vez antes de poner las manos en el piano."
+      ]
+    },
+    "l1-rhythm-theory": {
+      "title": "Lección sobre el ritmo (4/4, C y 3/4)",
+      "subtitle": "Distingue el compás de 4 pulsos del compás de 3 pulsos al contar en voz alta.",
+      "summary": "Comprende la duración de la redonda, la blanca y la negra, y cómo mantener un pulso estable con las indicaciones 4/4 (o C) y 3/4.",
+      "theoryBlocks": [
+        {
+          "kind": "diagram",
+          "diagramId": "rhythm-values",
+          "caption": "Compara la duración de las figuras básicas y el número de pulsos en los compases de 4/4 (C) y 3/4.",
+          "rows": [
+            {
+              "name": "Redonda",
+              "desc": "",
+              "beats": "4 pulsos"
+            },
+            {
+              "name": "Blanca",
+              "desc": "",
+              "beats": "2 pulsos"
+            },
+            {
+              "name": "Negra",
+              "desc": "",
+              "beats": "1 pulso"
+            }
+          ],
+          "meters": [
+            "4 pulsos por compás (Contar: 1 – 2 – 3 – 4)",
+            "3 pulsos por compás (Contar: 1 – 2 – 3)"
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "info",
+          "title": "Recuerda rápidamente",
+          "text": "El compás de 4/4 también se escribe con la letra C (compás común). Tanto si tocas lento como rápido, acostúmbrate a contar los pulsos de manera regular y a acentuar ligeramente el primero de cada compás."
+        },
+        {
+          "kind": "list",
+          "ordered": true,
+          "items": [
+            "Compás de 4/4 (o C): cuenta 1 – 2 – 3 – 4 en cada compás.",
+            "Compás de 3/4: cuenta 1 – 2 – 3 para crear una sensación fluida, como en un vals.",
+            "La blanca con puntillo (𝅗𝅥.) en compás de 3/4 se sostiene durante los 3 pulsos completos."
+          ]
+        }
+      ]
+    },
+    "l1-rhythm-1": {
+      "title": "Ejercicio de ritmo en 4/4 — Número 1",
+      "subtitle": "Combina negras y blancas con saltos interválicos entre los dedos.",
+      "summary": "Cuenta en voz alta «1 – 2 – 3 – 4» mientras practicas para sentir con precisión la duración de la blanca al final de cada frase.",
+      "practiceTips": [
+        "Sostén durante 2 pulsos completos las blancas de los compases 2, 6 y 8.",
+        "Mantén la mano en la posición de cinco dedos Do–Sol."
+      ]
+    },
+    "l1-rhythm-2": {
+      "title": "Ejercicio de ritmo en C (4/4) — Número 2",
+      "subtitle": "Familiarízate con la indicación de compás C y los saltos de tercera.",
+      "summary": "Practica los saltos de tercera (1–3, 2–4, 3–5) en compás C (4/4).",
+      "practiceTips": [
+        "La indicación C tiene exactamente el mismo valor que el compás de 4/4.",
+        "Presta atención a las notas repetidas en los compases 2, 4 y 6: mantén la muñeca relajada."
+      ]
+    },
+    "l1-rhythm-3": {
+      "title": "Ejercicio de compás de 3/4 — n.º 3",
+      "subtitle": "Cambio al compás de 3 tiempos con blancas con puntillo",
+      "summary": "Ejercicio de 24 compases para desarrollar una sensación fluida del compás de 3/4 en la posición de cinco dedos.",
+      "practiceTips": [
+        "Acentúa suavemente el primer tiempo de cada compás: UNO – dos – tres.",
+        "Mantén los 3 tiempos completos en las blancas con puntillo (compases 8, 16 y 24)."
+      ]
+    },
+    "l1-duet-les-petits-amis": {
+      "title": "Les petits amis (Los amiguitos)",
+      "subtitle": "Pieza a cuatro manos para 2 pianistas (Alumno y Profesor)",
+      "summary": "Tú tocarás la parte del Alumno (melodía principal), mientras PianoGame toca automáticamente el acompañamiento del Profesor.",
+      "practiceTips": [
+        "Escucha el acompañamiento del Profesor para mantener bien el primer tiempo.",
+        "Prueba a escuchar una vez el ejemplo antes de tocar para familiarizarte con la melodía."
+      ]
+    },
+    "l1-duet-la-valse-rose": {
+      "title": "La valse rose (El vals rosa)",
+      "subtitle": "Vals suave a cuatro manos en 3/4 para principiantes",
+      "summary": "Acentúa suavemente el primer tiempo de cada compás para que el vals suene rítmico junto con el acompañamiento del Profesor.",
+      "practiceTips": [
+        "La parte del Profesor toca una nota grave en el primer tiempo y un acorde en los tiempos 2–3, como corresponde al vals.",
+        "Relaja los hombros y deja sonar plenamente la blanca con puntillo al final de la pieza."
+      ]
+    },
+    "l1-p16-gpos-theory": {
+      "title": "Posición de Sol (posición de cinco dedos Sol–La–Si–Do–Re)",
+      "subtitle": "Desplaza la mano a la posición de Sol",
+      "summary": "Familiarízate con la nueva posición de cinco dedos en las teclas Sol–La–Si–Do–Re para ambas manos.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Colocación de las manos en la posición de Sol"
+        },
+        {
+          "kind": "paragraph",
+          "text": "El pulgar (1) de la mano derecha y el meñique (5) de la mano izquierda se colocan ambos en la nota Sol (separados por 2 octavas en los ejercicios en clave de sol de esta página). Los cinco dedos corresponden, en orden, a cinco teclas blancas consecutivas: Sol – La – Si – Do – Re."
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Mano derecha: 1 = Sol4, 2 = La4, 3 = Si4, 4 = Do5, 5 = Re5.",
+            "Mano izquierda: 5 = Sol2, 4 = La2, 3 = Si2, 2 = Do3, 1 = Re3.",
+            "Mantén la muñeca relajada y cuenta cada tiempo de manera regular en el compás C (4/4) y en el compás de 3/4."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Truco para leer las notas con rapidez",
+          "text": "Al pasar de la posición de Do a la posición de Sol, no mires continuamente hacia las teclas: siente la distancia desde la nota Sol (segunda línea de la clave de sol) y conserva la curvatura natural de los cinco dedos."
+        }
+      ]
+    },
+    "l1-p16-ex-01": {
+      "title": "Posición de Sol — Ejercicio 1",
+      "subtitle": "Ascenso y descenso por grados conjuntos en la posición de cinco dedos de Sol",
+      "summary": "Practica contando 1–2–3–4 con regularidad; repite los primeros 4 compases antes de terminar con la redonda Sol.",
+      "practiceTips": [
+        "Coloca de antemano el dedo 1 de la mano derecha y el dedo 5 de la mano izquierda sobre la tecla Sol.",
+        "Repite los primeros 4 compases según el signo de repetición antes de sostener la redonda Sol en el compás 5."
+      ]
+    },
+    "l1-p16-ex-02": {
+      "title": "Posición de Sol — Ejercicio 2",
+      "subtitle": "Terceras ascendentes en la posición de cinco dedos de Sol",
+      "summary": "Practica los saltos de tercera (Sol–Si, La–Do, Si–Re), alternándolos con blancas en los compases 4 y 8.",
+      "practiceTips": [
+        "Mantén la muñeca flexible al pasar de la pareja de dedos 1–3 a 2–4 y 3–5.",
+        "Mantén durante 2 tiempos completos las blancas de los compases 4 y 8."
+      ]
+    },
+    "l1-p16-ex-03": {
+      "title": "Posición de Sol — Ejercicio 3",
+      "subtitle": "Combinación de blancas, negras y una redonda final",
+      "summary": "Presta atención al salto de tercera de Do5 a La4 en los compases 4 y 7.",
+      "practiceTips": [
+        "Cuenta claramente los tiempos 1–2 de la blanca Re5 en los compases 2, 3 y 6.",
+        "Presta atención a los dedos 4–2 (mano derecha) / 2–4 (mano izquierda) en el compás 7."
+      ]
+    },
+    "l1-p16-ex-04": {
+      "title": "Posición de Sol — Ejercicio 4",
+      "subtitle": "Melodía de pregunta y respuesta en la posición de cinco dedos de Sol",
+      "summary": "Este ejercicio ayuda a controlar la duración de la blanca en los tiempos 3–4 y el salto La4–Re5 en el compás 7.",
+      "practiceTips": [
+        "Empieza con seguridad con el dedo 3 de ambas manos en la nota Si.",
+        "Presta atención al salto de cuarta ascendente de La4 a Re5 (mano derecha) en el compás 7."
+      ]
+    },
+    "l1-p16-ex-05": {
+      "title": "Posición de Sol — Ejercicio 5 (compás de 3/4)",
+      "subtitle": "Practica la sensación del vals en 3/4 en la posición de Sol",
+      "summary": "Ejercicio de 20 compases que combina blancas, negras y blancas con puntillo al final de cada frase.",
+      "practiceTips": [
+        "Cuenta regularmente 1–2–3 y acentúa suavemente el primer tiempo de cada compás.",
+        "Mantén durante los 3 tiempos completos las blancas con puntillo de los compases 16, 18 y 20."
+      ]
+    },
+    "l1-p16-duet-ronde-enfantine": {
+      "title": "Ronde enfantine (El bebé rollizo)",
+      "subtitle": "Pieza a cuatro manos para 2 pianistas (Alumno y Profesor)",
+      "summary": "Tocarás la parte del Alumno en la posición de Sol, mientras PianoGame se encarga del suave acompañamiento del Profesor en clave de fa.",
+      "practiceTips": [
+        "En el compás 12, practica cambiar de dedo suavemente sobre la misma nota La4 (2–3–2 mano derecha / 4–3–4 mano izquierda).",
+        "Escucha el bajo F# de la parte del Profesor en los compases 3, 7, 9, 12 y 15 para mantener firme la armonía."
+      ]
+    },
+    "l1-p17-bass-clef-theory": {
+      "title": "Lección sobre la clave de fa",
+      "subtitle": "Reconoce la posición de las notas graves en el teclado y en el pentagrama en clave de fa",
+      "summary": "Aprende a leer la clave de fa desde Fa2 hasta Fa4 y su relación con las 15 teclas blancas de la zona grave del piano.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Mapa de la clave de fa en el teclado"
+        },
+        {
+          "kind": "diagram",
+          "diagramId": "bass-keyboard",
+          "caption": "Relación entre Fa2 (F2) y Fa4 (F4) en el teclado del piano y el pentagrama en clave de fa"
+        },
+        {
+          "kind": "paragraph",
+          "text": "La clave de fa señala la cuarta línea desde abajo como la nota Fa3 (F3). A partir de ahí, puedes deducir las notas cercanas: segundo espacio, Do3 (C3); tercera línea, Re3 (D3); tercer espacio, Mi3 (E3); cuarto espacio, Sol3 (G3)."
+        },
+        {
+          "kind": "callout",
+          "tone": "note",
+          "title": "Cómo practicar los ejercicios 1–6 de la página 17",
+          "text": "La mano izquierda toca exactamente las notas escritas en el pentagrama en clave de fa. La mano derecha toca exactamente una octava por encima de la izquierda (los números de dedos de arriba corresponden a la mano derecha y los de abajo, a la mano izquierda). Practica primero cada mano por separado y luego junta ambas manos."
+        }
+      ]
+    },
+    "l1-p17-ex-01": {
+      "title": "Clave de fa — Ejercicio 1 (Fa – Sol – Mi)",
+      "subtitle": "Practica primero cada mano por separado y luego junta ambas manos (mano derecha una octava más aguda)",
+      "summary": "Reconoce las 3 notas consecutivas alrededor de la línea de la clave de fa: Mi – Fa – Sol.",
+      "practiceTips": [
+        "La mano izquierda toca exactamente las alturas escritas en clave de fa; la mano derecha toca una octava por encima.",
+        "Di en voz alta los nombres de las notas Fa, Sol y Mi mientras practicas."
+      ]
+    },
+    "l1-p17-ex-02": {
+      "title": "Clave de fa — Ejercicio 2 (ampliación hacia Re)",
+      "subtitle": "Practica primero cada mano por separado y luego junta ambas manos (mano derecha una octava más aguda)",
+      "summary": "Practica la lectura y la digitación por grados conjuntos de Fa – Mi – Re – Mi – Sol en clave de fa.",
+      "practiceTips": [
+        "Presta atención a la posición de la nota Re3, justo sobre la tercera línea (línea central) de la clave de fa.",
+        "Mantén la muñeca relajada al repetir la blanca."
+      ]
+    },
+    "l1-p17-ex-03": {
+      "title": "Clave de fa — Ejercicio 3 (cuarta Fa – Do)",
+      "subtitle": "Practica primero cada mano por separado y luego junta ambas manos (mano derecha una octava más aguda)",
+      "summary": "Completa la posición de cinco dedos Do–Sol en clave de fa con el salto Fa – Do.",
+      "practiceTips": [
+        "Recuerda que Do3 está en el segundo espacio desde abajo.",
+        "Practica con seguridad el salto descendente de Fa3 a Do3 en los compases 2 y 6."
+      ]
+    },
+    "l1-p17-ex-04": {
+      "title": "Clave de fa — Ejercicio 4 (Serie de 5 dedos por grados conjuntos)",
+      "subtitle": "Practica primero cada mano por separado y luego junta ambas manos (mano derecha una octava más aguda)",
+      "summary": "Tanto al subir como al bajar, se recorren las notas Do – Re – Mi – Fa – Sol.",
+      "practiceTips": [
+        "El dedo 5 de la mano izquierda se coloca firmemente sobre la tecla Do3.",
+        "Levanta los dedos con precisión al pasar de una frase a otra en los compases 3, 5 y 7."
+      ]
+    },
+    "l1-p17-ex-05": {
+      "title": "Clave de fa — Ejercicio 5 (Arpegio de Do – Mi – Sol)",
+      "subtitle": "Practica primero cada mano por separado y luego junta ambas manos (mano derecha una octava más aguda)",
+      "summary": "Practica los saltos de tercera y quinta sobre las tres notas de apoyo Do – Mi – Sol.",
+      "practiceTips": [
+        "Lee rápidamente las notas Do – Sol – Mi – Sol para mejorar la lectura en clave de fa.",
+        "En el compás 8, la última nota es un Sol3 blanca; no te apresures a volver a Do."
+      ]
+    },
+    "l1-p17-ex-06": {
+      "title": "Clave de fa — Ejercicio 6 (Mantener el eje de la nota Sol)",
+      "subtitle": "Practica primero cada mano por separado y luego junta ambas manos (mano derecha una octava más aguda)",
+      "summary": "La nota Sol reaparece regularmente en los tiempos 2 y 4 para entrenar la independencia de los dedos.",
+      "practiceTips": [
+        "La mano izquierda mantiene suavemente el dedo 1 sobre la tecla Sol3 como punto de apoyo.",
+        "Fíjate en la diferencia entre el compás 4 (termina en Mi) y el compás 8 (termina en Do)."
+      ]
+    },
+    "l1-p17-ex-07": {
+      "title": "Ejercicio recreativo — N.º 7",
+      "subtitle": "Alternancia de manos: 4 compases con la mano derecha, 4 compases con la mano izquierda",
+      "summary": "La mano derecha toca los primeros 4 compases en clave de sol; después, la mano izquierda continúa con los 4 compases siguientes en clave de fa.",
+      "practiceTips": [
+        "Mantén el pulso continuo al pasar del compás 4 (mano derecha) al compás 5 (mano izquierda).",
+        "Después de tocar toda la pieza alternando las manos, vuelve al principio para practicarla de nuevo con ambas manos a la vez (como se indica en el libro)."
+      ]
+    },
+    "l1-p17-ex-08": {
+      "title": "Ejercicio recreativo — N.º 8",
+      "subtitle": "Alternancia de manos: 4 compases con la mano derecha, 4 compases con la mano izquierda",
+      "summary": "Relevo fluido entre la mano derecha y la izquierda en compás de 4/4, con un animado diálogo de pregunta y respuesta.",
+      "practiceTips": [
+        "Mantén el pulso continuo al pasar del compás 4 (mano derecha) al compás 5 (mano izquierda).",
+        "Después de tocar toda la pieza alternando las manos, vuelve al principio para practicarla de nuevo con ambas manos a la vez (como se indica en el libro)."
+      ]
+    },
+    "l1-p17-ex-09": {
+      "title": "Ejercicio recreativo — N.º 9",
+      "subtitle": "Alternancia de manos: 4 compases con la mano derecha, 4 compases con la mano izquierda",
+      "summary": "La frase musical comienza en la nota Mi con el dedo 3 en ambas manos; alterna con fluidez cada 4 compases entre las manos.",
+      "practiceTips": [
+        "Mantén el pulso continuo al pasar del compás 4 (mano derecha) al compás 5 (mano izquierda).",
+        "Después de tocar toda la pieza alternando las manos, vuelve al principio para practicarla de nuevo con ambas manos a la vez (como se indica en el libro)."
+      ]
+    },
+    "l2-p18-grandstaff-theory": {
+      "title": "Clave de fa y pentagrama doble (gran pentagrama)",
+      "subtitle": "Comienzo del nivel 2 — Mano derecha en clave de sol, mano izquierda en clave de fa",
+      "summary": "Conoce la estructura del método de nivel 2 y cómo leer la posición de Do en los pentagramas de clave de sol y de fa.",
+      "theoryBlocks": [
+        {
+          "kind": "paragraph",
+          "text": "A partir del nivel 2, usarás la clave de fa (pentagrama inferior) para la mano izquierda, en paralelo con la clave de sol (pentagrama superior) para la mano derecha. La práctica se divide en dos partes que se estudian en paralelo:"
+        },
+        {
+          "kind": "list",
+          "ordered": true,
+          "items": [
+            "La página de la izquierda contiene ejercicios técnicos para entrenar los dedos y lecciones para desarrollar la capacidad interpretativa y familiarizarse gradualmente con el ritmo.",
+            "La página de la derecha contiene piezas recreativas breves, fáciles de tocar y de memorizar, que hacen que practicar sea más entretenido y agradable."
+          ]
+        },
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "La posición de Do en ambas claves"
+        },
+        {
+          "kind": "callout",
+          "tone": "info",
+          "title": "Regla para colocar ambas manos en la posición de Do",
+          "text": "La mano derecha toca en clave de sol (pentagrama superior): el dedo 1 (pulgar) se coloca en Do5 (tercer espacio), y los dedos 2–5 corresponden, en orden, a Re5–Mi5–Fa5–Sol5. La mano izquierda toca en clave de fa (pentagrama inferior): el dedo 5 (meñique) se coloca en Do3 (segundo espacio), y los dedos 4–1 corresponden, en orden, a Re3–Mi3–Fa3–Sol3."
+        }
+      ]
+    },
+    "l2-p18-ex-01": {
+      "title": "La posición de Do en las dos claves — Ejercicio 1",
+      "subtitle": "Lee alternativamente en clave de sol y de fa, combinando notas redondas y negras.",
+      "summary": "Una mano mantiene una redonda durante 4 tiempos mientras la otra avanza regularmente con negras; al final, ambas manos tocan al mismo tiempo.",
+      "practiceTips": [
+        "Cuenta regularmente 1 – 2 – 3 – 4 para que la redonda de la mano que la mantiene dure todo su valor.",
+        "Mantén la muñeca flexible y alterna las manos claramente en el compás 9."
+      ]
+    },
+    "l2-p18-ex-02": {
+      "title": "La posición de Do en las dos claves — Ejercicio 2",
+      "subtitle": "Diálogo rápido entre la mano derecha y la izquierda en ambas claves",
+      "summary": "Practica la lectura rápida de los dos pentagramas mientras la frase musical pasa continuamente de una mano a la otra, compás por compás.",
+      "practiceTips": [
+        "Lee con la vista el compás siguiente por adelantado para cambiar de mano a tiempo.",
+        "En los compases con movimientos contrarios o paralelos (5, 10 y 15), procura que ambos dedos presionen las teclas con la misma firmeza."
+      ]
+    },
+    "l2-p19-je-commence": {
+      "title": "Je commence (Empiezo)",
+      "subtitle": "Tranquilo, moderado — Primera pieza en ambas claves",
+      "summary": "Pieza de 18 compases que te permite familiarizarte con una melodía variada en la mano derecha sobre la firme base armónica Do3–Sol3 de la mano izquierda.",
+      "practiceTips": [
+        "Practica la mano derecha por separado hasta memorizar la melodía; después, añade la mano izquierda.",
+        "En el pasaje final (compases 15–17), la mano izquierda pasa a tocar una blanca cada 2 tiempos: mantén estable el pulso."
+      ]
+    },
+    "l2-p19-les-premiers-pas": {
+      "title": "Les premiers pas (Los primeros pasos)",
+      "subtitle": "Muy rítmico — Paso firme de ambas manos",
+      "summary": "Pieza de 12 compases que ejercita la coordinación entre los pequeños saltos de la mano derecha y el acompañamiento regular de blancas de la mano izquierda.",
+      "practiceTips": [
+        "Pulsa las teclas con decisión y firmeza, como recuerda la indicación al final de la página.",
+        "Mantén la melodía de la mano derecha más brillante y ligada que el acompañamiento de la mano izquierda."
+      ]
+    },
+    "l2-p20-legato-theory": {
+      "title": "Ligadura de expresión y técnica de ejecución ligada (legato)",
+      "subtitle": "Cómo enlazar con suavidad notas de distintas alturas",
+      "summary": "Comprende el significado del signo de ligadura de expresión y la regla de levantar el dedo en el momento adecuado para lograr un sonido ligado (legato).",
+      "theoryBlocks": [
+        {
+          "kind": "paragraph",
+          "text": "La ligadura de expresión es un signo en forma de arco que une notas de distintas alturas. Al tocar, si encuentras una ligadura de expresión, debes interpretar de forma muy ligada (legato) las notas que abarca."
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Regla de oro para tocar ligado",
+          "text": "Para que el sonido sea ligado, levanta un dedo solo cuando otro dedo ya haya bajado y presionado la tecla."
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "No levantes demasiado la mano entre las notas que están bajo el mismo arco de ligadura.",
+            "Levanta ligeramente la muñeca en la última nota de la ligadura antes de comenzar una frase nueva.",
+            "Presta atención cuando las dos manos tienen ligaduras de expresión independientes: cada mano debe “respirar” siguiendo su propio arco."
+          ]
+        }
+      ]
+    },
+    "l2-p20-ex-01": {
+      "title": "Frases musicales en diálogo",
+      "subtitle": "Posición de Do — Transición ligada de frase entre la mano derecha y la izquierda",
+      "summary": "Practica un diálogo fluido entre ambas manos: una toca una frase ligada de 4 negras + 1 redonda mientras la otra mantiene la base armónica.",
+      "practiceTips": [
+        "Presta atención a las notas de referencia Sol (compás 2) y Mi (compás 6) en la mano izquierda para iniciar con firmeza la frase de respuesta.",
+        "Mantén el legato ininterrumpido desde la primera nota hasta la redonda que cierra cada ligadura de expresión."
+      ]
+    },
+    "l2-p20-ex-02": {
+      "title": "Manos por separado",
+      "subtitle": "Coordinar las ligaduras de expresión independientes de la mano derecha y la mano izquierda",
+      "summary": "Ejercicio de 12 compases para desarrollar la independencia: la mano derecha divide cada frase en ligaduras cortas (1–2 compases), mientras que la mano izquierda mantiene frases ligadas más largas.",
+      "practiceTips": [
+        "La nota de referencia Re (compás 3) en la mano izquierda marca el cambio de Do a Re (dedo 4).",
+        "Cuando la mano derecha levante ligeramente al final de cada compás del 1 al 6, la mano izquierda debe mantener el sonido ligado sin interrupción hasta el compás siguiente."
+      ]
+    },
+    "l2-p20-ex-03": {
+      "title": "Ejercicio 3 — Coordinación de ambas manos y ligaduras de expresión",
+      "subtitle": "Contrastar las negras regulares de la mano izquierda con las blancas ligadas de la mano derecha",
+      "summary": "En los cuatro primeros compases, practica el movimiento paralelo de ambas manos con negras; en la segunda parte (compases 5–12, con signo de repetición), practica mantener las blancas de la mano derecha en legato sobre las negras de la mano izquierda.",
+      "practiceTips": [
+        "Respeta el signo de repetición desde el compás 5 hasta el 12.",
+        "En la segunda mitad, mantén relajada la mano derecha y enlaza cada pareja de blancas, mientras la mano izquierda toca con regularidad y precisión."
+      ]
+    },
+    "l2-p21-dance-villageoise": {
+      "title": "Dance villageoise (Danza campestre)",
+      "subtitle": "Alegre — Compás de 3/4 con frases musicales de 4 compases",
+      "summary": "Breve danza de 8 compases (con signo de repetición) que transmite el animado espíritu del compás de 3/4; acentúa suavemente el primer tiempo de cada compás.",
+      "practiceTips": [
+        "Empieza a practicar muy despacio y aumenta poco a poco la velocidad hasta alcanzar un tempo alegre.",
+        "Mantén ligadas y continuas las dos frases bajo ligadura de expresión de 4 compases; acentúa suavemente el primer tiempo para dar carácter de danza."
+      ]
+    },
+    "l2-p21-berceuse": {
+      "title": "Berceuse (Canción de cuna)",
+      "subtitle": "Suave y melodiosa — Acompañamiento arpegiado y regular bajo una melodía de blancas",
+      "summary": "Tierna canción de cuna de 8 compases, con una melodía fluida de blancas en la mano derecha sobre el acompañamiento oscilante de la mano izquierda.",
+      "practiceTips": [
+        "Toca la mano izquierda más suavemente y con regularidad para que la melodía de blancas de la mano derecha resuene como una canción de cuna.",
+        "Practica el cambio fluido entre los dedos 2 y 4 de la mano izquierda en los compases 3 y 7 (Fa3–Sol3–Re3–Sol3)."
+      ]
+    },
+    "l2-p21-contentement": {
+      "title": "Contentement (Satisfacción)",
+      "subtitle": "Sereno y pausado — Combina frases ligadas cortas y largas",
+      "summary": "Pieza alegre de 12 compases que cierra la página 21; combina con fluidez frases bajo ligadura de 1 y 2 compases con un acompañamiento arpegiado flexible en la mano izquierda.",
+      "practiceTips": [
+        "Empieza a practicar muy despacio y luego aumenta gradualmente la velocidad.",
+        "Presta atención a la posición del dedo 5 de la mano derecha al inicio del compás 7 (Sol5), para no confundirlo con el compás 3 (Fa5, dedo 4)."
+      ]
+    },
+    "l2-p22-ex-01": {
+      "title": "Ejercicio de posición de Sol — N.º 1",
+      "subtitle": "Práctica de los cinco dedos en la posición de Sol (G–D)",
+      "summary": "Coloca la mano derecha en G4–D5 (1–5) y la izquierda dos octavas más abajo, en paralelo, en G2–D3 (5–1).",
+      "practiceTips": [
+        "Mantén la mano redondeada y uniforme sobre las 5 teclas blancas Sol–La–Si–Do–Re.",
+        "Practica primero cada mano por separado y luego júntalas."
+      ]
+    },
+    "l2-p22-ex-02": {
+      "title": "Ejercicio de posición de Sol — N.º 2",
+      "subtitle": "Terceras ascendentes y movimiento por grados conjuntos descendentes en la posición de Sol",
+      "summary": "Practica terceras consecutivas (1–3, 2–4, 3–5) en compás C y en la posición de Sol.",
+      "practiceTips": [
+        "Fíjate en el cuarto tiempo del compás 7: desciende a La (A4), a diferencia del compás 3 (Si)."
+      ]
+    },
+    "l2-p22-ex-03": {
+      "title": "Ejercicio de posición de Sol — N.º 3",
+      "subtitle": "Pequeño arpegio sobre la base de la posición de Sol",
+      "summary": "Practica el patrón continuo de 4 notas durante 8 compases y termina con una redonda en Sol.",
+      "practiceTips": [
+        "Mantén la muñeca flexible al pasar entre los dedos 3–5 y 4–5."
+      ]
+    },
+    "l2-p22-ex-04": {
+      "title": "Lección n.º 4 — Negras y redondas",
+      "subtitle": "Contrastar negras seguidas con una redonda que dura los 4 tiempos completos",
+      "summary": "Las manos se alternan para sostener una redonda (Sol, Re) mientras la otra toca una línea melódica de negras en legato.",
+      "practiceTips": [
+        "En el compás 8 hay un signo de repetición al principio de la pieza, antes de terminar en la redonda Sol (compás 9).",
+        "Escucha cómo la mano que sostiene la redonda mantiene el sonido durante los 4 tiempos completos."
+      ]
+    },
+    "l2-p22-ex-05": {
+      "title": "Lección n.º 5 — Negras y blancas",
+      "subtitle": "Negras en legato en la mano derecha; acompañamiento de blancas Sol–Re en la izquierda",
+      "summary": "Practica manteniendo regular la mano izquierda cada 2 tiempos, mientras la derecha se mueve con fluidez por frases musicales de 2 compases.",
+      "practiceTips": [
+        "En el compás 4, la mano izquierda toca dos negras Sol–Re antes de volver a la blanca Sol."
+      ]
+    },
+    "l2-p22-ex-06": {
+      "title": "Lección n.º 6 — Blancas en ambas manos",
+      "subtitle": "Independencia de las manos con movimiento contrario de blancas",
+      "summary": "Desarrolla la lectura simultánea en clave de sol y clave de fa cuando ambas manos tocan notas distintas en la posición de Sol.",
+      "practiceTips": [
+        "Cuenta claramente 1–2 por cada blanca y fíjate en el final, donde la mano izquierda toca Si–Re–Sol (compás 8)."
+      ]
+    },
+    "l2-p22-ex-07": {
+      "title": "Lección n.º 7 — No te apresures",
+      "subtitle": "Mantener un pulso estable entre las blancas y los pasajes de negras",
+      "summary": "Toca con calma y no aceleres al pasar de los compases con blancas a las secuencias de negras de los compases 4 y 7.",
+      "practiceTips": [
+        "En la posición de Sol de la mano izquierda, mantén el dedo 3 en Si (B2) y el dedo 5 en Sol (G2) en los compases 1 y 5.",
+        "Mantén regular el conteo 1–2–3–4 durante toda la pieza."
+      ]
+    },
+    "l2-p23-bourree": {
+      "title": "Bourrée (Danza bourrée)",
+      "subtitle": "Danza popular en compás de 3/4 en la posición de Sol",
+      "summary": "Animada pieza en compás de 3/4, con un bajo Sol–Re regular que sirve de base a la elegante melodía de la mano derecha.",
+      "practiceTips": [
+        "Acentúa suavemente el primer tiempo de cada compás: UNO – dos – tres.",
+        "Presta atención a separar ligeramente las ligaduras de expresión de la mano derecha para que la melodía se articule con claridad."
+      ]
+    },
+    "l2-p23-petite-abeille": {
+      "title": "Petite abeille bourdonne (La abejita zumba)",
+      "subtitle": "Practicar un sonido muy ligado (legato) con ambas manos",
+      "summary": "Pieza de 12 compases que desarrolla una transición suave entre los dedos tanto en la melodía como en el zumbante acompañamiento.",
+      "practiceTips": [
+        "Levanta un dedo de la tecla solo cuando otro haya pulsado ya la tecla siguiente.",
+        "Escucha el diálogo entre ambas manos en los compases 1–4 y 5–8."
+      ]
+    },
+    "l2-p24-mixed-pos-theory": {
+      "title": "Posiciones mixtas (posición de Do y posición de Sol)",
+      "subtitle": "Combinar dos posiciones distintas de las manos en una misma pieza",
+      "summary": "Aprende a colocar una mano en la posición de Do y la otra en la posición de Sol, junto con un consejo para practicar los pasajes de ligaduras discontinuas.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Dos posiciones distintas de las manos al mismo tiempo"
+        },
+        {
+          "kind": "paragraph",
+          "text": "En las lecciones de las páginas 24–25, las dos manos ya no tocan en la misma posición: cuando la mano derecha está en posición de Do (C–G), la izquierda está en posición de Sol (G–D), y viceversa: cuando la derecha está en posición de Sol, la izquierda está en posición de Do. Esto ayuda al cerebro a distinguir claramente los dedos de cada mano, en lugar de depender solo del reflejo de simetría."
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Lecciones 3, 5 y 7: mano derecha en posición de Do (C5–G5), mano izquierda en posición de Sol (G2–D3).",
+            "Lecciones 4 y 6: mano derecha en posición de Sol (G4–D5), mano izquierda en posición de Do (C3–G3).",
+            "Lee con atención la indicación «Posición de Do / Posición de Sol» en cada pentagrama antes de colocar las manos sobre las teclas."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Consejo para mantener la posición de la mano",
+          "text": "Evita encorvar los dedos, especialmente el meñique. Mantén el brazo relajado y flexible desde la muñeca hasta el hombro."
+        },
+        {
+          "kind": "callout",
+          "tone": "note",
+          "title": "Nota sobre los arcos discontinuos",
+          "text": "Los pasajes marcados con un arco discontinuo (por ejemplo, «3 veces», «4 veces» o «5 veces») son partes técnicamente difíciles que requieren atención: conviene practicarlos por separado y repetirlos varias veces seguidas antes de tocar la pieza completa."
+        }
+      ]
+    },
+    "l2-p24-ex-01": {
+      "title": "Ejercicio de posiciones mixtas — n.º 1 (posición de Do)",
+      "subtitle": "Calentamiento rápido en posición de Do (C5–G5 / C3–G3)",
+      "summary": "Practica la reacción de mantener las notas Do y Sol correctas al alternarlas con saltos ascendentes hasta el dedo 5 (dedo 1 de la mano izquierda).",
+      "practiceTips": [
+        "Evita encorvar los dedos, especialmente el meñique.",
+        "Hay un signo de repetición al final de la pieza."
+      ]
+    },
+    "l2-p24-ex-02": {
+      "title": "Ejercicio de posiciones mixtas — n.º 2 (posición de Sol)",
+      "subtitle": "Calentamiento rápido en posición de Sol (G4–D5 / G2–D3)",
+      "summary": "Practica los pares de terceras consecutivas (1–3, 2–4, 3–5) en posición de Sol antes de empezar los ejercicios de posiciones mixtas.",
+      "practiceTips": [
+        "Mantén el brazo relajado y flexible desde la muñeca hasta el hombro.",
+        "Observa que el compás 4 termina la semifrase en la nota Do (C5)."
+      ]
+    },
+    "l2-p24-ex-03": {
+      "title": "Lección n.º 3 — mano derecha en posición de Do, mano izquierda en posición de Sol",
+      "subtitle": "Primera posición mixta (MD: C5–G5, MI: G2–D3)",
+      "summary": "Observa que el dedo 2 de la mano izquierda está en la nota Do (C3), mientras que el dedo 1 de la mano derecha está en la nota Do (C5).",
+      "practiceTips": [
+        "Comprueba la posición de ambas manos antes de tocar el primer tiempo.",
+        "Sigue despacio ambos pulgares: MD en Do5, MI en Re3."
+      ]
+    },
+    "l2-p24-ex-04": {
+      "title": "Lección n.º 4 — mano derecha en posición de Sol, mano izquierda en posición de Do",
+      "subtitle": "Posiciones mixtas con las manos invertidas (MD: G4–D5, MI: C3–G3)",
+      "summary": "Practica por separado los pasajes marcados «4 veces» (compás 4 y compases 7–8) antes de unir toda la pieza.",
+      "practiceTips": [
+        "Los compases 4 y 7–8 tienen arcos discontinuos: conviene repetir cada pasaje 4 veces."
+      ]
+    },
+    "l2-p24-ex-05": {
+      "title": "Lección n.º 5 — mano derecha en posición de Do, mano izquierda en posición de Sol",
+      "subtitle": "Melodía de negras en la mano derecha sobre un acompañamiento grave de Sol",
+      "summary": "La mano derecha toca frases de negras por grados conjuntos y terceras en posición de Do, mientras la izquierda mantiene la armonía Do–Si–Sol.",
+      "practiceTips": [
+        "En el compás 4, la mano izquierda da un salto Sol2–Do3–Sol2 con los dedos 5–2–5."
+      ]
+    },
+    "l2-p24-ex-06": {
+      "title": "Lección n.º 6 — mano derecha en posición de Sol, mano izquierda en posición de Do",
+      "subtitle": "Diálogo rítmico entre ambas manos en posiciones mixtas",
+      "summary": "Practica por separado los dos compases finales (compases 7–8), marcados «3 veces», para dominar la coordinación independiente de ambas manos.",
+      "practiceTips": [
+        "Los compases 7–8 tienen un arco discontinuo: repítelos 3 veces seguidas hasta que las manos toquen con mucha regularidad."
+      ]
+    },
+    "l2-p24-ex-07": {
+      "title": "Lección n.º 7 — mano derecha en posición de Do, mano izquierda en posición de Sol",
+      "subtitle": "Acentúa suavemente el contratiempo con el patrón rítmico negra–blanca–negra",
+      "summary": "La mano derecha practica el patrón sincopado (q–h–q) en posición de Do, junto con los pasajes indicados para practicar por separado «5 veces».",
+      "practiceTips": [
+        "Los compases 3–4 y 6–8 tienen arcos discontinuos: practica cada pasaje por separado 5 veces.",
+        "Presta atención a que la blanca de los tiempos 2–3 en la mano derecha no desplace el tiempo 3 de la mano izquierda."
+      ]
+    },
+    "l2-p25-boute-en-train": {
+      "title": "Boute-en-train (Animador)",
+      "subtitle": "Pieza alegre (mano derecha en posición de Sol, mano izquierda en posición de Do)",
+      "summary": "Ritmo animado en 8 compases con signo de repetición, combinando la mano derecha en posición de Sol y la izquierda en posición de Do.",
+      "practiceTips": [
+        "Coloca correctamente la mano derecha en G4–D5 (1–5) y la izquierda en C3–G3 (5–1).",
+        "Toca con decisión y de manera regular las dos negras y la blanca final de cada frase (compases 2, 4 y 6)."
+      ]
+    },
+    "l2-p25-conte-de-grand-mere": {
+      "title": "Conte de grand-mère (Cuento de la abuela)",
+      "subtitle": "Pieza narrativa de 20 compases (mano derecha en posición de Do, mano izquierda en posición de Sol agudo)",
+      "summary": "Obra encantadora en tres secciones, con la mano derecha en posición de Do (C5–G5) y la izquierda en posición de Sol (G3–D4, dedo 2 colocado en el Do central C4).",
+      "practiceTips": [
+        "No coloques el pulgar fuera de las teclas del piano.",
+        "Practica por separado la sección central (compases 11–12, con arco discontinuo «4 veces») antes de tocar la pieza completa sin interrupción."
+      ]
+    },
+    "l3-p26-sixths-theory": {
+      "title": "Nivel 3 — sextas y D.C. al FIN",
+      "subtitle": "Ampliar la mano hasta una sexta y leer la indicación de volver al principio",
+      "summary": "Presentación del capítulo Nivel 3: tocar sextas (extender el pulgar hacia abajo hasta Si4 / el meñique hacia abajo hasta Si2), significado de los arcos discontinuos y cómo realizar D.C. al FIN.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Presentación del Nivel 3"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Las lecciones del Nivel 3 serán un poco más difíciles. Primero practicarás notas separadas por intervalos más amplios (especialmente con la mano izquierda); después aprenderás, en orden, el sostenido, el puntillo y los silencios. A partir de esta sección, el libro indica menos los nombres de las posiciones de las notas: fíjate en los números de los dedos para reconocer dónde colocar las manos en las teclas."
+        },
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Sexta (intervalo de seis notas)"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Desde la posición de cinco dedos Do–Sol (quinta), abre ligeramente la mano una tecla más hacia la izquierda (mano derecha: el dedo 1 se extiende hacia abajo hasta Si4 mientras el dedo 5 permanece en Sol5; mano izquierda: el dedo 5 se extiende hacia abajo hasta Si2 mientras el dedo 1 permanece en Sol3) para formar la sexta Si–Sol. Mantén la muñeca flexible; no la tenses al extender el dedo."
+        },
+        {
+          "kind": "callout",
+          "tone": "note",
+          "title": "Arcos discontinuos",
+          "text": "Los pasajes marcados con arcos discontinuos son relativamente difíciles. Conviene practicarlos por separado muchas veces hasta que salgan con fluidez y, después, unirlos al resto de la pieza."
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Indicaciones D.C. (Da Capo) y FIN",
+          "text": "D.C. (Da Capo) significa volver al principio de la pieza y tocar hasta encontrar la palabra FIN, que marca su final."
+        }
+      ]
+    },
+    "l3-p26-ex-01": {
+      "title": "Ejercicio de sexta — n.º 1",
+      "subtitle": "Calentamiento de la quinta (C–G) antes de ampliar a la sexta",
+      "summary": "Ejercicio de 8 compases en 4/4: tocar con ambas manos en paralelo, separadas por 2 octavas, para acostumbrarse a mantener la posición sobre el teclado.",
+      "practiceTips": [
+        "Mantén las manos redondeadas y las muñecas relajadas.",
+        "Hay un signo de repetición al final de la pieza."
+      ]
+    },
+    "l3-p26-ex-02": {
+      "title": "Ejercicio de sexta — n.º 2",
+      "subtitle": "Extiende el dedo 1 de la mano derecha hacia abajo hasta B4 (el dedo 5 de la mano izquierda, hacia abajo hasta B2).",
+      "summary": "Practica el cambio rápido entre la quinta (C–G) y la sexta (B–G). Presta especial atención a la ligadura de expresión discontinua de los compases 6–8.",
+      "practiceTips": [
+        "Practica varias veces por separado los compases 6–8 (ligadura de expresión discontinua) para familiarizarte con el movimiento de cambio de dedo C–B.",
+        "Procura que el dedo 5 (mano derecha) / dedo 1 (mano izquierda) permanezca firme en la nota Sol."
+      ]
+    },
+    "l3-p26-ex-03": {
+      "title": "Ejercicio de sexta — n.º 3",
+      "subtitle": "Arpegios de 3 notas combinados con sextas en 3/4",
+      "summary": "Arpegia los acordes de C (C–E–G), G7 (B–F–G) y G/B (B–D–G) con ambas manos en paralelo. Presta atención al arco discontinuo de los compases 6–8.",
+      "practiceTips": [
+        "Practica por separado los compases 6–8 para pasar con fluidez de C–E–G a B–D–G (dedos 1–2–5 / 5–4–1).",
+        "Escucha con atención el ligero acento del primer pulso de cada compás de 3/4."
+      ]
+    },
+    "l3-p26-ex-04": {
+      "title": "Ejercicio de sexta — n.º 4 (D.C. al FIN)",
+      "subtitle": "Practica las sextas de la mano izquierda en 3/4 con estructura de Da Capo.",
+      "summary": "La mano izquierda alterna C3–G3 (quinta) y B2–G3 (sexta) para acompañar la melodía ligada de la mano derecha. Al terminar el compás 16, vuelve al principio (D.C.) y detente en FIN (compás 8).",
+      "practiceTips": [
+        "Cuenta regularmente 1–2–3 tanto en la sección A (compases 1–8) como en la sección B (compases 9–16).",
+        "Al final del compás 16 (D.C.), vuelve al compás 1 y termina en la palabra FIN al final del compás 8."
+      ]
+    },
+    "l3-p26-ex-05": {
+      "title": "Ejercicio de sexta — n.º 5",
+      "subtitle": "Acompañamiento con arpegios de C y G7 y sextas en la mano izquierda",
+      "summary": "La mano derecha canta una melodía larga y ligada sobre los arpegios C3–E3–G3 y B2–F3–G3 de la mano izquierda.",
+      "practiceTips": [
+        "Mantén el sonido de la mano derecha muy ligado, en legato, a lo largo de las dos grandes ligaduras de expresión (compases 1–4 y 5–8).",
+        "Toca suavemente con la mano izquierda en los pulsos 2–3 para no tapar la melodía."
+      ]
+    },
+    "l3-p27-petite-valse": {
+      "title": "Petite valse (Vals breve)",
+      "subtitle": "En legato y con gracia",
+      "summary": "Vals ligero de 24 compases en Do mayor, que aplica las sextas de la mano izquierda en la sección central (compases 9–16). Los compases 14–16 tienen una ligadura de expresión discontinua.",
+      "practiceTips": [
+        "Toca en legato y con gracia, acentuando suavemente el primer pulso de cada compás de 3/4.",
+        "Practica por separado los compases 14–16 (ligadura de expresión discontinua), porque las manos se mueven en direcciones opuestas."
+      ]
+    },
+    "l3-p27-au-clair-de-la-lune": {
+      "title": "Au clair de la lune (A la luz de la luna)",
+      "subtitle": "Muy sencillo y suave",
+      "summary": "Conocida melodía popular francesa que combina cambios de posición de la mano derecha (posición de Do → posición de Sol en el compás 9 → posición de Do en el compás 13) con una sexta en la mano izquierda en el compás 9.",
+      "practiceTips": [
+        "En los compases 8 y 12, aprovecha la pausa de 2 pulsos para levantar la mano derecha y cambiar de posición suavemente.",
+        "Practica por separado el enlace de la mano izquierda entre los compases 8–9 (ligadura de expresión discontinua; cambio de dedos 1–2 en G3–E3, descendiendo a C3–B2).",
+        "Mantén ambas manos estables y los dedos curvados."
+      ]
+    },
+    "l3-p28-dotted-theory": {
+      "title": "Lección sobre el puntillo",
+      "subtitle": "El puntillo después de una nota prolonga su duración en la mitad de su valor.",
+      "summary": "Aprende a contar con precisión las blancas con puntillo (3 pulsos) en 4/4.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Regla del puntillo"
+        },
+        {
+          "kind": "paragraph",
+          "text": "El puntillo colocado justo después de una nota añade la mitad de la duración de esa nota; es decir, la prolonga a una vez y media (1,5 veces) su valor original."
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Blanca = 2 pulsos → blanca con puntillo = 2 + 1 = 3 pulsos.",
+            "En compás C (4/4): la blanca con puntillo suena durante los pulsos 1–2–3; la negra siguiente cae exactamente en el pulso 4 (cuenta: 1–2–3–4).",
+            "Negra = 1 pulso → negra con puntillo = 1 + 0,5 = 1,5 pulsos."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Consejo para mantener el pulso al practicar",
+          "text": "Cuenta en voz alta «1 – 2 – 3 – 4» de manera regular, mantén la blanca con puntillo durante los 3 pulsos completos y no toques la negra del pulso 4 antes de tiempo."
+        }
+      ]
+    },
+    "l3-p28-ex-01": {
+      "title": "Ejercicio del puntillo — n.º 1",
+      "subtitle": "Cuenta regularmente 1–2–3–4 con una blanca con puntillo en el pulso 1.",
+      "summary": "Practica mantener la blanca con puntillo durante exactamente 3 pulsos (compases 2, 4 y 6) y coloca la negra con precisión en el pulso 4.",
+      "practiceTips": [
+        "Cuenta en voz alta 1–2–3–4 en los compases 1–2 para afianzar la sensación de sostener durante 3 pulsos."
+      ]
+    },
+    "l3-p28-ex-02": {
+      "title": "Ejercicio del puntillo — n.º 2",
+      "subtitle": "Secuencia de compases con blanca con puntillo + negra",
+      "summary": "Mantén firmes los pulsos 1–2–3 de las blancas con puntillo antes de enlazar con la secuencia de negras de los compases 3–4 y del compás 7.",
+      "practiceTips": [
+        "Presta atención a la digitación del compás 7 (5–4–2–3 / mano izquierda 1–2–4–3)."
+      ]
+    },
+    "l3-p28-ex-03": {
+      "title": "Lección del puntillo — n.º 3 (D.C. al FIN)",
+      "subtitle": "Blanca con puntillo sobre un acompañamiento Alberti de la mano izquierda",
+      "summary": "La mano derecha mantiene la blanca con puntillo durante los 3 primeros pulsos y luego toca en el pulso 4, exactamente a la vez que la mano izquierda. Hay una ligadura de expresión discontinua en los compases 11–12 y estructura D.C. al FIN.",
+      "practiceTips": [
+        "Mantén el dedo de la mano derecha presionado sobre la tecla durante las 3 primeras notas de la mano izquierda.",
+        "Practica por separado los compases 11–12 (arco discontinuo). Después del compás 16 (D.C.), vuelve al principio y detente en FIN (compás 8)."
+      ]
+    },
+    "l3-p28-ex-04": {
+      "title": "Lección del puntillo — n.º 4 (D.C. al FIN)",
+      "subtitle": "Mano izquierda en posición de Sol (G2–D3) combinada con mano derecha en posición de Do",
+      "summary": "Practica la coordinación de blancas con puntillo en ambas manos (blanca con puntillo en la mano izquierda en el compás 3) y la estructura D.C. al FIN.",
+      "practiceTips": [
+        "Presta atención a la posición de la mano izquierda en Sol (dedo 5 en G2, dedo 2 en C3).",
+        "En los compases 11 y 15, extiende el dedo 1 de la mano izquierda hasta E3 (sexta desde G2) y luego vuelve con naturalidad."
+      ]
+    },
+    "l3-p28-ex-05": {
+      "title": "Lección del puntillo — n.º 5",
+      "subtitle": "Blanca con puntillo en la mano izquierda como acompañamiento del movimiento de la mano derecha",
+      "summary": "Invierte los papeles: la mano izquierda mantiene firme la blanca con puntillo (pulsos 1–2–3) y acompaña con la nota G2 en el pulso 4. Los compases 3–4 tienen un arco discontinuo.",
+      "practiceTips": [
+        "Practica por separado los compases 3–4 (ligadura de expresión discontinua en ambas manos).",
+        "Mantén C3 / D3 con la mano izquierda durante los 3 pulsos completos y suelta solo al tocar G2 en el pulso 4."
+      ]
+    },
+    "l3-p29-suzon": {
+      "title": "Suzon (La pequeña Suzon)",
+      "subtitle": "Muy suave y melodiosa",
+      "summary": "Pieza breve de 11 compases que combina una blanca con puntillo en la mano derecha y el suave intervalo de sexta B2–G3 en la mano izquierda.",
+      "practiceTips": [
+        "Toca suavemente con la mano izquierda para que la melodía de blancas con puntillo de la mano derecha resuene larga y melodiosa.",
+        "Presta atención al intervalo de sexta B2–G3 en los compases 5–6 y en el compás 10."
+      ]
+    },
+    "l3-p29-petit-papa": {
+      "title": "Petit Papa (Papá querido)",
+      "subtitle": "Con ternura — Tonalidad de Sol mayor (1 sostenido: Fa♯)",
+      "summary": "Pieza expresiva en Sol mayor (Fa♯; ambas manos en la posición de Sol), que combina puntillos y la estructura D.C. al FIN.",
+      "practiceTips": [
+        "Recuerda la armadura de 1 sostenido (Fa♯; aunque esta pieza se toca por completo en la posición de cinco dedos Sol–Re).",
+        "No dejes nunca que el pulgar quede por fuera de las teclas del piano.",
+        "Al terminar el compás 16 (D.C.), vuelve al principio de la pieza y termina en la palabra FIN al final del compás 8."
+      ]
+    },
+    "l3-p30-sharp-theory": {
+      "title": "Lección sobre el sostenido (♯)",
+      "subtitle": "Comprender el sostenido accidental y la armadura de Sol mayor (Fa♯)",
+      "summary": "El sostenido (♯) eleva la altura de la nota un semitono. Desde la lección 4, el Fa♯ colocado al principio del pentagrama en la armadura se aplica a todas las notas Fa de la pieza.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "¿Qué es un sostenido (♯)?"
+        },
+        {
+          "kind": "paragraph",
+          "text": "El sostenido (♯) eleva la altura de una nota un semitono (hasta la tecla inmediatamente a la derecha, normalmente la tecla negra más cercana)."
+        },
+        {
+          "kind": "diagram",
+          "diagramId": "accidentals",
+          "caption": "Ilustración del efecto del sostenido (♯), el bemol (♭) y el becuadro (♮) en el teclado del piano.",
+          "rows": [
+            {
+              "name": "Sostenido",
+              "desc": "Eleva la altura de la nota un semitono."
+            },
+            {
+              "name": "Bemol",
+              "desc": "Baja la altura de la nota un semitono."
+            },
+            {
+              "name": "Becuadro",
+              "desc": "Devuelve la nota a su altura natural original."
+            }
+          ]
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Sostenido accidental dentro del compás: todas las notas del mismo nombre desde ese signo hasta el final del compás suben un semitono.",
+            "Al pasar al siguiente compás, el efecto del sostenido accidental desaparece automáticamente (salvo que el sostenido forme parte de la armadura).",
+            "Desde la lección número 4, el Fa♯ aparece al principio del pentagrama en la armadura de Sol mayor: todos los Fa de cualquier octava de la pieza deben tocarse como Fa♯."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Consejo para practicar el Fa♯",
+          "text": "Cuando el pulgar o el meñique tenga que tocar la tecla negra Fa♯, desplaza toda la mano un poco más hacia el fondo del teclado para mantener la muñeca recta y relajada."
+        }
+      ]
+    },
+    "l3-p30-ex-01": {
+      "title": "Ejercicio de sostenidos — N.º 1",
+      "subtitle": "Familiarizarse con la nota Fa♯ (tecla negra) en ambas manos",
+      "summary": "Ejercicio de 5 compases en 4/4 (C), que introduce el sostenido accidental en Fa♯4/Fa♯2 en el propio compás 2.",
+      "practiceTips": [
+        "En el compás 2, el sostenido de la primera nota Fa sigue vigente para la última nota Fa del compás.",
+        "Practica primero cada mano por separado y luego júntalas (la mano izquierda está 2 octavas más abajo)."
+      ]
+    },
+    "l3-p30-ex-02": {
+      "title": "Ejercicio de sostenidos — N.º 2",
+      "subtitle": "Respuesta rápida al bajar de Sol a Fa♯",
+      "summary": "Practica mantener la nota Re (D), alternándola con la secuencia descendente Do–Si–La–Sol–Fa♯, con el sostenido repetido en los compases 3 y 4.",
+      "practiceTips": [
+        "Mantén la muñeca flexible al pasar de la tecla blanca Sol a la tecla negra Fa♯."
+      ]
+    },
+    "l3-p30-ex-03": {
+      "title": "Ejercicio de sostenidos — N.º 3",
+      "subtitle": "Distinguir entre Fa♯ (en el compás con sostenido) y Fa natural",
+      "summary": "Ejercicio de 8 compases para practicar la clara diferencia auditiva entre Fa♯5 (compases 1–2 y 5–6) y Fa5 natural (compases 3–4 y 7).",
+      "practiceTips": [
+        "Escucha cómo el efecto del sostenido accidental se anula al pasar a los compases 3 y 7.",
+        "Presta atención al cuarto dedo de la mano derecha (y al segundo de la izquierda), que debe alcanzar con precisión la tecla negra Fa♯."
+      ]
+    },
+    "l3-p30-ex-04": {
+      "title": "Ejercicio en Sol mayor — N.º 4 (D.C. al FIN)",
+      "subtitle": "Practica varias veces con la mano izquierda y presta atención al Fa♯ de la armadura.",
+      "summary": "Primera pieza con Fa♯ en la armadura (tonalidad de Sol mayor), en compás de 3/4, formada por dos secciones e indicaciones para ralentizar y volver al principio hasta FIN (D.C. al FIN).",
+      "practiceTips": [
+        "Practica primero por separado la mano izquierda para acostumbrarte a bajar con el dedo 5 de Sol2 a la tecla negra Fa♯2 (compases 3, 7, 11 y 16).",
+        "En el compás 16, toca más despacio; luego vuelve al principio de la pieza y termina en la palabra FIN (compás 8)."
+      ]
+    },
+    "l3-p30-ex-05": {
+      "title": "Lección de la posición de Re — N.º 5 (Fa♯ en ambas manos)",
+      "subtitle": "Posición de cinco dedos Re–Mi–Fa♯–Sol–La",
+      "summary": "Practica la posición de cinco dedos en las tonalidades de Re y Sol mayor, con los dedos medios (dedo 3 en ambas manos) colocados fijos sobre la tecla negra Fa♯.",
+      "practiceTips": [
+        "Mantén el dedo 3 con naturalidad sobre la tecla negra Fa♯; no dobles la muñeca al pasar entre Mi–Fa♯–Sol.",
+        "Practica bien los 2 últimos compases (15–16) antes de volver a tocar toda la segunda sección."
+      ]
+    },
+    "l3-p30-ex-06": {
+      "title": "Canon — Respuesta coral",
+      "subtitle": "Diálogo entre ambas manos en la posición de Re (Fa♯ en ambas manos)",
+      "summary": "Ejercicio de 8 compases en forma de canon dialogado: ambas manos se colocan en la posición Re–La, con el dedo 3 sobre la tecla negra Fa♯.",
+      "practiceTips": [
+        "Recuerda tocar Fa♯ en todas las notas Fa (dedo 3 tanto en la mano derecha como en la izquierda).",
+        "Escucha el intercambio rítmico y fluido entre la voz superior y la inferior."
+      ]
+    },
+    "l3-p31-soldats-de-bois": {
+      "title": "Les petits soldats de bois (Los soldaditos de madera)",
+      "subtitle": "Con porte marcial — Tonalidad de Sol mayor (compás C)",
+      "summary": "Marcha alegre de 18 compases en la posición de Sol mayor. Practica escuchar, recordar y tocar cada nota con claridad, como los soldaditos de madera desfilando.",
+      "practiceTips": [
+        "Coloca las manos correctamente en la posición de Sol mayor (Fa♯ en la armadura) y toca cada nota con claridad y firmeza.",
+        "Practica bien los compases 3–4 (mano derecha) y 9–10 (la mano izquierda se desplaza a Fa♯2–D3–A2–D3).",
+        "Intenta memorizar la pieza después de practicarla despacio y con un pulso firme."
+      ]
+    },
+    "l3-p31-le-coucou": {
+      "title": "Le coucou (El cuco)",
+      "subtitle": "Con gracia — Tonalidad de Sol mayor (compás de 3/4)",
+      "summary": "Pieza de 16 compases que imita el canto del cuco (Re–Si) en un suave y fluido compás de 3/4, en Sol mayor.",
+      "practiceTips": [
+        "Mantén el balanceo suave del compás de 3/4: acentúa ligeramente el primer tiempo (Re) y deja que el tercero (Si) suene con suavidad.",
+        "Presta atención a la mano izquierda al desplazarse a la tecla negra Fa♯2 en los compases 9, 10 y 15."
+      ]
+    },
+    "l3-p32-rests-theory": {
+      "title": "Lección sobre los silencios",
+      "subtitle": "Silencio de redonda (compás completo), silencio de blanca (2 tiempos) y silencio de negra (1 tiempo)",
+      "summary": "Aprende a reconocer y guardar silencio durante la duración exacta de los silencios de redonda, blanca y negra al tocar con ambas manos.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Silencios básicos"
+        },
+        {
+          "kind": "paragraph",
+          "text": "El silencio de redonda que ven en esta pieza tiene una duración equivalente a 4 pulsos (o a un compás completo en los compases de 3/4 y 2/4). El silencio de blanca equivale a una nota blanca (2 pulsos) y el silencio de negra equivale a una nota negra (1 pulso)."
+        },
+        {
+          "kind": "diagram",
+          "diagramId": "rests-values",
+          "caption": "Tabla comparativa de la forma y la duración de los silencios más comunes.",
+          "rows": [
+            {
+              "name": "Silencio de redonda",
+              "desc": "Colocado justo debajo de la cuarta línea",
+              "beats": "4 pulsos o un compás completo"
+            },
+            {
+              "name": "Silencio de blanca",
+              "desc": "Colocado justo encima de la tercera línea",
+              "beats": "2 pulsos"
+            },
+            {
+              "name": "Silencio de negra",
+              "desc": "Levanta la mano de las teclas durante 1 pulso",
+              "beats": "1 pulso"
+            }
+          ]
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Silencio de redonda: colgado debajo de la cuarta línea — silencio durante todo el compás (4 pulsos en 4/4, 3 pulsos en 3/4, 2 pulsos en 2/4).",
+            "Silencio de blanca: colocado sobre la tercera línea — silencio durante 2 pulsos.",
+            "Silencio de negra: pequeña figura en zigzag en el centro del pentagrama — silencio durante 1 pulso."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "note",
+          "title": "Regla de oro al encontrar un silencio",
+          "text": "Durante toda la duración del silencio, levanta la mano y no dejes que los dedos toquen las teclas. Cuando encuentres varios silencios seguidos, cuenta los pulsos con regularidad para no acelerar."
+        }
+      ]
+    },
+    "l3-p32-ex-01": {
+      "title": "Ejercicio de silencios — n.º 1 (silencio de redonda en 4/4)",
+      "subtitle": "Compás de 4 pulsos — silencio de 4 pulsos",
+      "summary": "Alterna las manos: toca durante 1 compás y descansa durante 1 compás completo (silencio de redonda de 4 pulsos).",
+      "practiceTips": [
+        "Cuando una mano descanse, levanta por completo los dedos de las teclas y cuenta 1–2–3–4 con regularidad.",
+        "Fíjate en el último compás (compás 8): las dos manos tocan a la vez."
+      ]
+    },
+    "l3-p32-ex-02": {
+      "title": "Ejercicio de silencios — n.º 2 (silencio de compás completo en 3/4, D.C. al FIN)",
+      "subtitle": "Compás de 3 pulsos — silencio de redonda durante todo el compás",
+      "summary": "Ejercicio de 16 compases en 3/4 con la indicación D.C. al FIN: el silencio de redonda representa los 3 pulsos completos del compás.",
+      "practiceTips": [
+        "Cuenta 1–2–3 con regularidad en cada compás que tenga un silencio de redonda.",
+        "Al terminar el compás 16 (D.C.), vuelve al principio de la pieza y termina en FIN (compás 8)."
+      ]
+    },
+    "l3-p32-ex-03": {
+      "title": "Ejercicio de silencios — n.º 3 (silencio de compás completo en 2/4)",
+      "subtitle": "Compás de 2 pulsos — silencio de 2 pulsos",
+      "summary": "Practica el cambio ágil entre la mano derecha y la izquierda en 2/4, con un silencio de redonda que ocupa todo el compás (2 pulsos).",
+      "practiceTips": [
+        "Cuenta 1–2 con regularidad y mantén la continuidad entre compases al pasar de una mano a la otra."
+      ]
+    },
+    "l3-p32-ex-04": {
+      "title": "Ejercicio de silencios — n.º 4 (silencio de blanca)",
+      "subtitle": "El silencio de blanca tiene una duración equivalente a una nota blanca (2 pulsos).",
+      "summary": "En cada compás de 4/4, la mano izquierda toca los 2 primeros pulsos y luego descansa durante un silencio de blanca; inmediatamente después, la mano derecha entra en los pulsos 3–4.",
+      "practiceTips": [
+        "Fíjate en levantar la mano izquierda justo en el pulso 3, cuando la mano derecha empieza a tocar."
+      ]
+    },
+    "l3-p32-ex-05": {
+      "title": "Ejercicio de silencios — n.º 5 (silencio de negra, Sol mayor)",
+      "subtitle": "El silencio de negra tiene una duración equivalente a una nota negra (1 pulso).",
+      "summary": "Tonalidad de Sol mayor (Fa♯ en la armadura): la mano izquierda toca la primera nota en el pulso 1 y luego descansa durante 3 pulsos; la mano derecha guarda silencio durante 1 pulso en el pulso 1 y entra en los pulsos 2–3–4.",
+      "practiceTips": [
+        "Cuenta en voz alta 1–2–3–4: la mano izquierda toca exactamente en el pulso 1 y se levanta de inmediato en el 2, cuando entra la mano derecha.",
+        "Fíjate en el Fa♯3 (dedo 2 de la mano izquierda) en los compases 2 y 6."
+      ]
+    },
+    "l3-p33-demande-reponse": {
+      "title": "Demande & Réponse (Pregunta y respuesta)",
+      "subtitle": "Énfasis en los dedos — diálogo por parejas de 2 compases",
+      "summary": "Pieza de 16 compases en posición de Do: la mano derecha plantea la pregunta (2 compases) y la mano izquierda responde con exactamente la misma línea melódica mientras la mano derecha descansa durante 2 compases completos.",
+      "practiceTips": [
+        "Cuenta 1–2–3–4 con regularidad durante toda la pieza y levanta por completo del teclado la mano que descansa.",
+        "Toca el compás final (compás 16) con las dos manos a la vez y con un sonido pleno."
+      ]
+    },
+    "l3-p33-marionnettes": {
+      "title": "Ainsi font les marionnettes (Así hacen las marionetas)",
+      "subtitle": "Con calma y despacio — anacrusa de 2 pulsos (3–4)",
+      "summary": "Canción popular francesa muy conocida, con una anacrusa de 2 pulsos (cuenta 3–4), que combina con flexibilidad silencios de redonda, blanca y negra en ambas manos.",
+      "practiceTips": [
+        "El primer compás es el compás de anacrusa: cuenta mentalmente 1–2 y empieza a tocar las dos notas Mi5 en los pulsos 3–4.",
+        "Mantén los dedos curvados; levanta la mano justo donde aparece un silencio."
+      ]
+    },
+    "l4-p34-eighths-theory": {
+      "title": "Lección sobre las corcheas",
+      "subtitle": "2 corcheas equivalen a 1 negra",
+      "summary": "Familiarízate con las corcheas y con tres formas habituales de contar el pulso en 2/4 y 3/4 para mantener un tempo constante al coordinar las dos manos.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Duración de la corchea"
+        },
+        {
+          "kind": "paragraph",
+          "text": "El nivel 4 está dedicado al estudio de las corcheas. 2 corcheas tienen la duración de 1 negra (1/2 pulso en los compases de 2/4, 3/4 y 4/4). Cuando dos o más corcheas van seguidas, sus plicas suelen unirse mediante una barra (barra de unión)."
+        },
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Tres formas de contar el pulso"
+        },
+        {
+          "kind": "list",
+          "ordered": true,
+          "items": [
+            "Contando corcheas (una palmada por cada corchea): en 2/4 cuenta 1 – 2 – 3 – 4; en 3/4 cuenta 1 – 2 – 3 – 4 – 5 – 6.",
+            "Contando negras (una palmada por cada negra): en 2/4 cuenta 1 – 2; en 3/4 cuenta 1 – 2 – 3 (mantén cada negra durante 2 corcheas).",
+            "Cuenta alternando con la palabra «y»: en 2/4 cuenta «1 y 2»; en 3/4 cuenta «1 y 2 y 3 y»."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Solfea primero; toca después",
+          "text": "Antes de poner las manos sobre las teclas, da palmadas y di los nombres de las notas con el ritmo exacto de cada compás para sentir la división uniforme de cada pulso de negra en dos."
+        }
+      ]
+    },
+    "l4-p34-ex-01": {
+      "title": "Ejercicio de corcheas — n.º 1",
+      "subtitle": "Compás de 2/4 — Primeros pasos con parejas de corcheas",
+      "summary": "Solfea primero y toca después. Cuenta «1 y 2» con regularidad en cada compás de 2/4 en posición de Do (C–G).",
+      "practiceTips": [
+        "Fíjate en el salto del compás 5: C5–D5–E5–G5.",
+        "Mantén las muñecas flexibles y toca todas las corcheas con la misma duración."
+      ]
+    },
+    "l4-p34-ex-02": {
+      "title": "Ejercicio de corcheas — n.º 2",
+      "subtitle": "Compás de 2/4 — Desplazamiento de la pareja de corcheas al segundo pulso",
+      "summary": "Practica con regularidad, en ambas manos, el paso de una negra en el primer pulso a una pareja de corcheas en el segundo.",
+      "practiceTips": [
+        "Cuenta «1 – 2 y» en los compases 1, 3, 5 y 7.",
+        "En el compás 8, toca seguidas las 4 corcheas E–D–E–D antes de la blanca final."
+      ]
+    },
+    "l4-p34-ex-03": {
+      "title": "Ejercicio de corcheas — n.º 3",
+      "subtitle": "Compás de 3/4 — Corcheas combinadas con una blanca",
+      "summary": "Mantén la blanca durante sus 2 pulsos completos después de las dos corcheas en el compás de 3/4.",
+      "practiceTips": [
+        "Cuenta «1 y – 2 – 3» para no levantar la blanca demasiado pronto."
+      ]
+    },
+    "l4-p34-ex-04": {
+      "title": "Ejercicio de corcheas — N.º 4",
+      "subtitle": "Compás de 3/4 — Serie de 6 corcheas seguidas",
+      "summary": "Practica la regularidad de los dedos al tocar series de 4 y 6 corcheas seguidas en compás de 3/4.",
+      "practiceTips": [
+        "El compás 5 tiene una ligadura de fraseo discontinua: practícala despacio por separado y repítela muchas veces.",
+        "Fíjate en la diferencia entre el compás 5 (termina en E–D) y el compás 6 (termina en F–D)."
+      ]
+    },
+    "l4-p34-ex-05": {
+      "title": "Ejercicio de manos juntas — N.º 5",
+      "subtitle": "Compás de 3/4 — Acompañamiento de arpegios en la mano izquierda",
+      "summary": "Combina la melodía con corcheas de la mano derecha con el acompañamiento regular de 3 negras en la mano izquierda.",
+      "practiceTips": [
+        "Fíjate en el cambio de la mano izquierda de C3–E3–G3 a B2–F3–G3 en los compases 5–8."
+      ]
+    },
+    "l4-p35-menuet-rose": {
+      "title": "Menuet rose (Minué rosa)",
+      "subtitle": "Tempo moderado — Minué en compás de 3/4",
+      "summary": "Durante los 2 compases iniciales, la mano izquierda acompaña suavemente antes de que entre la elegante melodía de danza en la mano derecha.",
+      "practiceTips": [
+        "Cuenta claramente «1 – 2 – 3» en los 2 compases de introducción.",
+        "Fíjate en que, en el compás 13, la mano izquierda termina en Mi (E3, dedo 3)."
+      ]
+    },
+    "l4-p35-cest-gentil": {
+      "title": "C'est gentil ! (¡Qué amable!)",
+      "subtitle": "Alegre — Compás de 3/4, D.C. al FIN",
+      "summary": "Pieza alegre de 2 secciones, con un sostenido accidental en F# en la sección central; vuelve al principio (D.C.) y termina en FIN.",
+      "practiceTips": [
+        "Mantén los dedos curvados, sin doblar las articulaciones hacia dentro.",
+        "En la sección central (compases 9–16), presta atención a las notas Fa sostenido (F#5) de la mano derecha."
+      ]
+    },
+    "l4-p36-tie-theory": {
+      "title": "Ligaduras y notas sostenidas",
+      "subtitle": "Comprender la ligadura de prolongación (tie) y la técnica de mantener una nota (tenue)",
+      "summary": "Distingue la ligadura que une dos notas de la misma altura y la finalidad de los ejercicios de notas sostenidas, que ayudan a independizar y flexibilizar cada dedo.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Ligadura de prolongación (tie)"
+        },
+        {
+          "kind": "paragraph",
+          "text": "La ligadura de prolongación es una línea curva que une notas consecutivas del mismo nombre y la misma altura. Al verla, toca solo la primera nota y mantén la tecla pulsada, sin volver a tocar las notas ligadas."
+        },
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Nota sostenida (Tenue)"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Los ejercicios de nota sostenida (tenue), o de mantener una tecla pulsada, sirven para independizar los dedos y hacerlos más flexibles, ágiles y fuertes."
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Posición de la mano al mantener una nota",
+          "text": "Al mantener una nota, conserva los dedos curvados y la muñeca relajada de forma natural."
+        }
+      ]
+    },
+    "l4-p36-ex-01": {
+      "title": "Ejercicio rítmico — N.º 1",
+      "subtitle": "Compás C — Posición de Sol (G–D)",
+      "summary": "Practica ritmos que combinan negras y pares de corcheas en la posición de Sol.",
+      "practiceTips": [
+        "Coloca la mano derecha en G4–D5 (1–5) y la izquierda en G2–D3 (5–1)."
+      ]
+    },
+    "l4-p36-ex-02": {
+      "title": "Ejercicio rítmico — N.º 2",
+      "subtitle": "Compás C — Comienzo con el meñique (G–D)",
+      "summary": "Practica el cambio de dirección: la melodía desciende desde D5 (dedo 5) y vuelve a subir en la posición de Sol.",
+      "practiceTips": [
+        "Presta atención a mantener una fuerza uniforme en los dedos 5 y 4."
+      ]
+    },
+    "l4-p36-ex-03": {
+      "title": "Ejercicio rítmico — N.º 3",
+      "subtitle": "Compás C — Grupo de 4 corcheas y salto de tercera",
+      "summary": "Combina una serie de 4 corcheas por grados conjuntos con 2 negras que saltan una tercera.",
+      "practiceTips": [
+        "Mantén regulares los pulsos 1 y 2 antes de tocar las negras de los pulsos 3–4."
+      ]
+    },
+    "l4-p36-ex-04": {
+      "title": "Lección de manos juntas — N.º 4",
+      "subtitle": "Compás C — Cuenta 1 – 2 – 3 – 4",
+      "summary": "Practica una frase ligada y fluida en la mano derecha sobre el lento acompañamiento de Alberti de la mano izquierda.",
+      "practiceTips": [
+        "Procura mantener el sonido ligado dentro de cada ligadura de fraseo de la mano derecha."
+      ]
+    },
+    "l4-p36-ex-05": {
+      "title": "Lección sobre ligaduras de prolongación — N.º 5 (Sol mayor)",
+      "subtitle": "Compás de 3/4 — Practicar ligaduras de prolongación en la mano izquierda",
+      "summary": "Primer ejercicio que aplica ligaduras de prolongación a través de la barra de compás, en Sol mayor (1 sostenido, F#).",
+      "practiceTips": [
+        "En los compases 1→2, 3→4 y 5→6, la mano izquierda toca solo la primera nota y la mantiene a través del primer pulso del compás siguiente.",
+        "Presta atención a Fa sostenido (F#3) en la tonalidad de Sol mayor."
+      ]
+    },
+    "l4-p36-ex-06": {
+      "title": "Nota sostenida — N.º 6",
+      "subtitle": "Mantén la nota Sol (dedo 5 de la mano derecha / dedo 1 de la mano izquierda) durante toda la pieza.",
+      "summary": "Ejercicio polifónico para independizar los dedos: mantén continuamente la redonda Sol mediante ligaduras mientras los demás dedos se mueven.",
+      "practiceTips": [
+        "La mano derecha mantiene G4 (dedo 5) y la izquierda G3 (dedo 1) durante los 11 compases, sin volver a tocar las notas.",
+        "Mantén la mano redondeada, la muñeca flexible y los hombros relajados."
+      ]
+    },
+    "l4-p37-cadets-gascogne": {
+      "title": "Les cadets de Gascogne (Los cadetes de Gascuña)",
+      "subtitle": "Alegre y rítmico — Marcha en compás C",
+      "summary": "Marcha animada con vigorosos intercambios de corcheas en la mano izquierda (compases 4 y 12).",
+      "practiceTips": [
+        "Los compases 10–12 tienen una ligadura de fraseo discontinua: practica despacio y por separado este cambio de dedos.",
+        "Presta atención a las series de 4 corcheas de la mano izquierda en el compás 4 (C–G–E–D) y en el compás 12 (G–F–E–D)."
+      ]
+    },
+    "l4-p37-hiver-adieu": {
+      "title": "Hiver, adieu! (¡Adiós, invierno!)",
+      "subtitle": "Elegante y ligado — Compás de 3/4, rall.",
+      "summary": "Canción popular clásica (Winter, ade!) en Do mayor, para practicar un legato suave y una disminución gradual y delicada del tempo (rall.) al final. (Se ha restablecido la tonalidad correcta de Do mayor de la obra original de Ernest Van de Velde, ya que en la página 37 de la edición PDF vietnamita se había desplazado por error una línea del pentagrama.)",
+      "practiceTips": [
+        "rall. (rallentando): tocar cada vez más despacio, reduciendo gradualmente el tempo desde el compás 13.",
+        "Procura mirar lo menos posible las manos. Cuanto menos las mires, mejor."
+      ]
+    },
+    "l4-p38-ex-01": {
+      "title": "Ejercicio del puntillo — n.º 1",
+      "subtitle": "Compás de 3/4 — Negra con puntillo + corchea",
+      "summary": "Da énfasis a la nota con puntillo y mantén el pulso exacto: la negra con puntillo dura un pulso y medio (cuenta 1 – 2 y – 3).",
+      "practiceTips": [
+        "La negra con puntillo se prolonga durante el pulso 1 y la primera mitad del pulso 2; la corchea cae exactamente en «y» del pulso 2."
+      ]
+    },
+    "l4-p38-ex-02": {
+      "title": "Ejercicio del puntillo — n.º 2",
+      "subtitle": "Compás de 3/4 — Negra con puntillo seguida de 3 corcheas",
+      "summary": "Practica la transición fluida de una negra con puntillo a 3 corcheas seguidas en compás de 3/4.",
+      "practiceTips": [
+        "Repite los 4 primeros compases antes de terminar con una blanca con puntillo C5 en el compás 5."
+      ]
+    },
+    "l4-p38-ex-03": {
+      "title": "Ejercicio de puntillos — N.º 3",
+      "subtitle": "Compás C — Grupo de 4 corcheas + negra con puntillo",
+      "summary": "Pasa con fluidez de 4 corcheas en los pulsos 1–2 al ritmo de negra con puntillo–corchea en los pulsos 3–4.",
+      "practiceTips": [
+        "Cuenta «1 y 2 y 3 – 4 y» en los compases impares."
+      ]
+    },
+    "l4-p38-ex-04": {
+      "title": "Lección de melodía — N.º 4",
+      "subtitle": "Compás de 3/4 — Combinar una negra con puntillo con un pulso regular en la mano izquierda",
+      "summary": "La mano izquierda toca exactamente 3 negras, lo que ayuda a la derecha a colocar fácilmente la corchea que cae después del pulso 2.",
+      "practiceTips": [
+        "Escucha cómo la corchea de la mano derecha suena exactamente entre los tiempos 2 y 3 de la mano izquierda."
+      ]
+    },
+    "l4-p38-ex-05": {
+      "title": "Lección de melodía — N.º 5",
+      "subtitle": "Compás C — Pareja de negras con puntillo y serie de 8 corcheas",
+      "summary": "Practica el ritmo saltarín y alegre entre las negras con puntillo y los pasajes continuos de 8 corcheas.",
+      "practiceTips": [
+        "Observa el intervalo claro de quinta C5–G5 en el tiempo 1 de los compases 8–9."
+      ]
+    },
+    "l4-p38-ex-06": {
+      "title": "Lección de melodía — N.º 6 (Sol mayor)",
+      "subtitle": "Compás de 3/4 — Melodía lírica en Sol mayor",
+      "summary": "Coordina el ritmo de negra con puntillo de la mano derecha con el silencio de negra y la pareja de corcheas de la mano izquierda en Sol mayor.",
+      "practiceTips": [
+        "Observa el Fa sostenido (F#3) en el compás 4 de la mano izquierda y mantén la frase ligada en cada ligadura de expresión."
+      ]
+    },
+    "l4-p38-ex-07": {
+      "title": "Nota larga — N.º 7",
+      "subtitle": "Mantén el Do desde el principio hasta el final",
+      "summary": "La mano derecha mantiene C4 con el pulgar (1), y la mano izquierda mantiene C3 con el meñique (5) durante los 9 compases, mientras los demás dedos se mueven.",
+      "practiceTips": [
+        "Mantén el Do de forma continua durante toda la pieza, sin volver a tocarlo; mueve los demás dedos con suavidad y decisión."
+      ]
+    },
+    "l4-p39-la-tour-prends-garde": {
+      "title": "La tour prends garde! (¡Cuidado en la torre!)",
+      "subtitle": "Con mucha energía y determinación — Compás de 3/4 (anacrusa de 1 tiempo)",
+      "summary": "Esta heroica canción folclórica francesa tiene una anacrusa de 1 tiempo (E5) y un ritmo decidido de negra con puntillo y corchea.",
+      "practiceTips": [
+        "El primer compás es el tiempo de anacrusa (tiempo 3), así que empieza a tocar en «tres», antes de que la mano izquierda toque el tiempo 1.",
+        "Observa la ligadura de prolongación de C5 a través de los compases 8→9 y 16→17."
+      ]
+    },
+    "l4-p39-chant-du-soir": {
+      "title": "Chant du soir (Canto del atardecer)",
+      "subtitle": "Lento y muy expresivo — Sol mayor, compás C",
+      "summary": "Esta suave y emotiva pieza de cierre de capítulo está en Sol mayor e incluye muchas frases largas ligadas y una pareja de corcheas en la mano izquierda en el compás 4.",
+      "practiceTips": [
+        "No encorves el pulgar al tocar la tecla con el meñique.",
+        "En los compases 4–5 hay un arco discontinuo: practica por separado el cambio de dedos en ambas manos."
+      ]
+    },
+    "l4-p40-flat-theory": {
+      "title": "Lección sobre el bemol (Si♭)",
+      "subtitle": "Conoce el símbolo del bemol y la armadura de Fa mayor (F major)",
+      "summary": "El bemol (♭) baja la altura de una nota un semitono; cuando aparece Si♭ al principio del pentagrama, todas las notas Si de la pieza se tocan en la tecla negra Si♭.",
+      "theoryBlocks": [
+        {
+          "kind": "diagram",
+          "diagramId": "accidentals",
+          "caption": "El bemol (♭) baja la nota un semitono.",
+          "rows": [
+            {
+              "name": "Sostenido",
+              "desc": "Eleva la altura de la nota un semitono."
+            },
+            {
+              "name": "Bemol",
+              "desc": "Baja la altura de la nota un semitono."
+            },
+            {
+              "name": "Becuadro",
+              "desc": "Devuelve la nota a su altura natural original."
+            }
+          ]
+        },
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Efecto del bemol (♭)"
+        },
+        {
+          "kind": "paragraph",
+          "text": "El bemol (♭) baja una nota un semitono (se toca la tecla inmediatamente a la izquierda en el piano). En esta lección, conoceremos la nota Si♭ (B♭), la tecla negra situada a la izquierda de la tecla blanca Si."
+        },
+        {
+          "kind": "callout",
+          "tone": "note",
+          "title": "Armadura de Fa mayor (1 bemol: Si♭)",
+          "text": "Cuando el bemol (Si♭) aparece al principio del pentagrama (armadura de Fa mayor), todas las notas Si de la pieza, en cualquier octava, deben bajarse un semitono y convertirse en Si♭."
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Coloca las manos en la posición de Fa mayor: Fa – Sol – La – Si♭ – Do.",
+            "Mano derecha: 1=F, 2=G, 3=A, 4=B♭ (tecla negra), 5=C.",
+            "Mano izquierda: 5=F, 4=G, 3=A, 2=B♭ (tecla negra), 1=C.",
+            "Cuando veas el signo (♭) entre paréntesis en mitad de la pieza, es un recordatorio para que no olvides tocar Si♭."
+          ]
+        }
+      ]
+    },
+    "l4-p40-ex-01": {
+      "title": "Técnica de dedos y ritmo — Ejercicio 1",
+      "subtitle": "Corcheas regulares en posición de Do (C–G)",
+      "summary": "Practica grupos de 8 corcheas alternando terceras y pasajes conjuntos ascendentes y descendentes en compás C.",
+      "practiceTips": [
+        "Mantén la muñeca relajada y toca las corcheas de manera uniforme, sin acelerar el ritmo.",
+        "Practica primero con la mano derecha y luego con la mano izquierda, 2 octavas más abajo."
+      ]
+    },
+    "l4-p40-ex-02": {
+      "title": "Técnica de dedos y ritmo — Ejercicio 2",
+      "subtitle": "Empieza con el dedo 5 (Sol) y desciende",
+      "summary": "Practica la agilidad de los dedos 5–4–3 al descender y termina en la blanca D5.",
+      "practiceTips": [
+        "Procura mantener curvos el meñique (mano derecha) y el pulgar (mano izquierda) al tocar Sol."
+      ]
+    },
+    "l4-p40-ex-03": {
+      "title": "Técnica de dedos y ritmo — Ejercicio 3",
+      "subtitle": "Quintas repetidas en Sol y Do",
+      "summary": "Practica la extensión de la mano entre los dedos 1 y 5, alternando con pasos intermedios.",
+      "practiceTips": [
+        "No tenses la muñeca al repetir Sol (dedo 5 de la mano derecha / dedo 1 de la mano izquierda)."
+      ]
+    },
+    "l4-p40-ex-04": {
+      "title": "Dedos en la posición correcta",
+      "subtitle": "La mano derecha toca corcheas en legato; la mano izquierda mantiene blancas.",
+      "summary": "Ejercicio de equilibrio de volumen: la mano derecha toca suavemente siguiendo cada arco de fraseo, y la mano izquierda aporta una base firme con blancas.",
+      "practiceTips": [
+        "Mantén la mano izquierda suave y con un sonido redondo; enlaza cada compás siguiendo la ligadura de expresión de la mano derecha."
+      ]
+    },
+    "l4-p40-ex-05": {
+      "title": "Ejercicio en Fa mayor (Si♭) — Ejercicio 5",
+      "subtitle": "Familiarízate con el dedo 4 de la mano derecha y el dedo 2 de la izquierda en la tecla negra Si♭",
+      "summary": "Practica pasajes conjuntos ascendentes y descendentes y el arpegio de Fa mayor con armadura de 1 bemol, Si♭.",
+      "practiceTips": [
+        "Lleva las manos un poco más hacia dentro para que el dedo 4 (mano derecha) y el dedo 2 (mano izquierda) alcancen con naturalidad la tecla negra Si♭.",
+        "Observa que en el compás 4 la nota Mi (E4 / E2) está un semitono por debajo de Fa."
+      ]
+    },
+    "l4-p40-ex-06": {
+      "title": "Ejercicio en Fa mayor (Si♭) — Ejercicio 6",
+      "subtitle": "Empieza en Do con Si♭ de forma continua",
+      "summary": "Refuerza la familiaridad con la tecla negra Si♭ para el dedo 4 (mano derecha) y el dedo 2 (mano izquierda), combinándola con terceras en el acorde de Fa.",
+      "practiceTips": [
+        "Escucha atentamente el cálido color de Fa mayor y recuerda tocar todas las notas Si como Si♭."
+      ]
+    },
+    "l4-p40-ex-07": {
+      "title": "Lección en Fa mayor (Si♭) — Lección 7",
+      "subtitle": "Independencia de ambas manos con Si♭ en los dos pentagramas",
+      "summary": "Pieza completa para ambas manos en Fa mayor (Si♭); la mano izquierda toca el acompañamiento de negras sobre C4, manteniendo la posición.",
+      "practiceTips": [
+        "Mantén el pulgar de la mano izquierda suavemente sobre el Do central (C4).",
+        "Observa los bemoles de recordatorio (♭) en la mano derecha del compás 1 y en la mano izquierda del compás 3."
+      ]
+    },
+    "l4-p40-ex-08": {
+      "title": "Nota larga (mantén 2 notas: Do y Sol)",
+      "subtitle": "Cada mano mantiene 2 notas largas (C y G); los 3 dedos centrales se mueven con independencia.",
+      "summary": "Ejercicio avanzado de independencia de los dedos: mantén pulsadas las teclas Do y Sol con los dedos 1 y 5 mientras los dedos 2–3–4 tocan patrones repetidos en cada compás.",
+      "practiceTips": [
+        "Toca cada compás varias veces; mantén la muñeca relajada y no presiones las teclas con rigidez.",
+        "Asegúrate de que las notas Do y Sol sigan sonando sin interrupción mientras los dedos centrales se elevan suavemente."
+      ]
+    },
+    "l4-p41-jai-du-bon-tabac": {
+      "title": "J'ai du bon tabac (Tengo buen tabaco)",
+      "subtitle": "Con decisión, con firmeza — alegre melodía folclórica francesa",
+      "summary": "Pieza en compás C con 2 tiempos de anacrusa, diálogo claro entre la mano derecha y la izquierda y un final enérgico y más rápido.",
+      "practiceTips": [
+        "Mantén un pulso claro y preciso en los grupos iniciales de corcheas de cada frase.",
+        "Presta atención al pasaje final, desde el compás 13, indicado «Muy fuerte y rápido»."
+      ]
+    },
+    "l4-p41-dodo-lenfant-do": {
+      "title": "Dodo, l'enfant do! (¡Duérmete, niño, duérmete!)",
+      "subtitle": "Con soltura y muy ligado — tonalidad de Fa mayor (Si♭)",
+      "summary": "Dulce canción de cuna en Fa mayor, con melodía aguda (F5–C6) y largos giros melódicos ligados y fluidos.",
+      "practiceTips": [
+        "Lee los nombres de las notas y entónalas antes de tocar para familiarizarte con las líneas adicionales superiores (A5, B♭5, C6).",
+        "En los compases 9–10 aparece la indicación «Disminuir mucho»; reduce gradualmente el volumen como en una canción de cuna."
+      ]
+    },
+    "l4-p42-compound-theory": {
+      "title": "Compases de 3/8 y 6/8",
+      "subtitle": "Cuenta los pulsos en corcheas en los compases cuya unidad de pulso es la corchea",
+      "summary": "En el compás de 3/8 hay 3 corcheas por compás; en el de 6/8, 6 corcheas por compás. Cada corchea equivale a 1 pulso contado.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Estructura de los compases de 3/8 y 6/8"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Cuando el denominador del indicador de compás es 8, la unidad básica de duración es la corchea (♪). En la etapa inicial de aprendizaje, consideramos que cada corchea equivale a 1 pulso contado."
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Compás de 3/8: cada compás tiene 3 corcheas — cuenta 1 – 2 – 3.",
+            "Compás de 6/8: cada compás tiene 6 corcheas — cuenta 1 – 2 – 3 – 4 – 5 – 6.",
+            "Negra (♩) = 2 pulsos (2 corcheas).",
+            "Negra con puntillo (♩.) = 3 pulsos (3 corcheas — un compás completo de 3/8).",
+            "Blanca con puntillo (𝅗𝅥.) = 6 pulsos (6 corcheas — un compás completo de 6/8)."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Cómo practicar para mantener un pulso constante",
+          "text": "Cuenta en voz alta y con regularidad «1 – 2 – 3» o «1 – 2 – 3 – 4 – 5 – 6» antes de aumentar la velocidad, especialmente en las negras con puntillo y las blancas con puntillo."
+        }
+      ]
+    },
+    "l4-p42-ex-01": {
+      "title": "Ejercicio rítmico en compás de 3/8 — Ejercicio 1",
+      "subtitle": "Cuenta de manera constante 1–2–3 en cada compás de 3/8.",
+      "summary": "Practica grupos de 3 corcheas, el patrón negra + corchea y la negra con puntillo en compás de 3/8.",
+      "practiceTips": [
+        "Cuenta en voz alta «1 – 2 – 3» en cada compás; mantén la negra con puntillo durante los 3 pulsos completos."
+      ]
+    },
+    "l4-p42-ex-02": {
+      "title": "Ejercicio rítmico en compás de 6/8 — Ejercicio 2",
+      "subtitle": "Cuenta de manera constante 1–2–3–4–5–6 en la posición de Do.",
+      "summary": "Combina grupos de 6 corcheas, el patrón negra + corchea y la blanca con puntillo en compás de 6/8.",
+      "practiceTips": [
+        "Mantén la blanca con puntillo de los compases 4 y 8 durante los 6 pulsos completos."
+      ]
+    },
+    "l4-p42-ex-03": {
+      "title": "Ejercicio rítmico en compás de 6/8 — Ejercicio 3",
+      "subtitle": "Compás de 6/8 en la posición de Sol (G–D).",
+      "summary": "Practica el cambio de posición de la mano a Sol (G–D), sin armadura, en compás de 6/8.",
+      "practiceTips": [
+        "Mantén la mano relajada al pasar al patrón de 3 corcheas + negra con puntillo en los compases 5–6."
+      ]
+    },
+    "l4-p42-ex-04": {
+      "title": "Lección en compás de 3/8 — Ejercicio 4",
+      "subtitle": "Ambas manos en compás de 3/8 con acompañamiento arpegiado de Do mayor",
+      "summary": "La mano derecha toca una melodía ligada; la mano izquierda acompaña con 3 corcheas arpegiadas (Do–Mi–Sol) de manera regular.",
+      "practiceTips": [
+        "Haz una pequeña pausa antes del compás 5 y luego toca ligado hasta el final de la pieza."
+      ]
+    },
+    "l4-p42-ex-05": {
+      "title": "Lección en compás de 6/8 — Ejercicio 5 (Sol mayor)",
+      "subtitle": "Ambas manos en compás de 6/8 en Sol mayor (Fa♯).",
+      "summary": "La mano izquierda acompaña con un arpegio de 6 corcheas en Sol mayor; la derecha toca ligada con suavidad en cada compás.",
+      "practiceTips": [
+        "Ten en cuenta que la armadura tiene 1 sostenido (Fa♯), especialmente en la mano izquierda en los compases 2 y 6.",
+        "Cuenta de manera constante 1–2–3–4–5–6 y liga con precisión siguiendo cada ligadura de expresión en cada compás."
+      ]
+    },
+    "l4-p42-ex-06": {
+      "title": "Notas tenidas (mantener 2 notas, Do y Re)",
+      "subtitle": "Cada mano mantiene 2 notas contiguas, Do y Re, mientras practica los dedos débiles 3–4–5.",
+      "summary": "Mantén firmemente la pareja de teclas contiguas Do y Re mientras los dedos 3–4–5 (mano derecha) o 1–2–3 (mano izquierda) se mueven de forma independiente.",
+      "practiceTips": [
+        "Relaja el dorso de la mano y los hombros; usa solo el peso natural para mantener Do y Re.",
+        "Practica lentamente cada compás varias veces antes de pasar al siguiente."
+      ]
+    },
+    "l4-p43-aubade-printaniere": {
+      "title": "Aubade printanière (Alborada primaveral)",
+      "subtitle": "Con gracia — compás de 6/8 en Do mayor.",
+      "summary": "Pieza matutina suave y animada en compás de 6/8, con un acompañamiento de arpegios ondulantes en la mano izquierda.",
+      "practiceTips": [
+        "Cuenta regularmente 1–2–3–4–5–6 en el primer compás para mantener la sensación flotante propia del compás de 6/8.",
+        "Presta atención al pasaje marcado con línea discontinua en el compás 7, donde ambas manos avanzan en direcciones opuestas."
+      ]
+    },
+    "l4-p43-chanson-bretonne": {
+      "title": "Chanson Bretonne (Canción bretona)",
+      "subtitle": "Con soltura — compás de 3/8 en Sol mayor (Fa♯).",
+      "summary": "Enérgica melodía folclórica de Bretaña, destacada por el pasaje central con negras acentuadas (>) al unísono en ambas manos.",
+      "practiceTips": [
+        "Presiona con firmeza las teclas marcadas con acento (>) y mantén un pulso sólido de 3/8.",
+        "Presta atención a la armadura de Sol mayor (Fa♯ en el compás 7, mano izquierda)."
+      ]
+    },
+    "l4-p44-thumb-theory": {
+      "title": "Paso del dedo por encima del pulgar",
+      "subtitle": "Técnica de pasar el dedo 2 por encima del pulgar (1) manteniendo estable la muñeca.",
+      "summary": "Al pasar los dedos por encima del pulgar, mantén el brazo y la muñeca estables para cambiar de nota con fluidez; esta técnica prepara para tocar escalas.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Técnica de paso del dedo por encima del pulgar"
+        },
+        {
+          "kind": "paragraph",
+          "text": "En los ejercicios de las páginas 44–45, el dedo 2 pasa suavemente por encima del pulgar (1) hacia la tecla contigua (por ejemplo, mano derecha: G4(1)–F♯4(2)–G4(1), o C5(1)–B4(2)–C5(1)). Este es un paso preparatorio directo para la técnica de ejecución de escalas."
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Nota importante del libro",
+          "text": "Al pasar los dedos por encima del pulgar, es necesario mantener el brazo y la muñeca estables. Gira ligeramente solo la articulación del dedo 2 para que pase por encima del dedo 1; no saques el codo hacia fuera."
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Ejercicios 1 y 2: repite cada patrón 4 veces para familiarizarte con la sensación de pasar el dedo 2 sobre el dedo 1.",
+            "Ejercicio 3 (Sol mayor): combina el paso del dedo con el sostenido accidental (A♯4 en los compases 5 y 7).",
+            "Ejercicio 4 (Do mayor): practica por separado 4 veces cada pasaje con ligadura de expresión discontinua (compases 7–8 y 15–16)."
+          ]
+        }
+      ]
+    },
+    "l4-p44-ex-01": {
+      "title": "Paso del dedo por encima del pulgar — Ejercicio 1",
+      "subtitle": "Repite 4 veces — Pasa el dedo 2 sobre el dedo 1 en la tecla negra Fa♯",
+      "summary": "Patrón breve repetido 4 veces para practicar el cruce del dedo 2 sobre el pulgar con ambas manos a la vez.",
+      "practiceTips": [
+        "Mantén el brazo y la muñeca quietos; solo el dedo 2 debe pasar con precisión sobre el dedo 1 hasta la tecla negra F♯."
+      ]
+    },
+    "l4-p44-ex-02": {
+      "title": "Cruce sobre el pulgar — Ejercicio 2",
+      "subtitle": "Repetir 4 veces — Cruce del dedo 2 sobre el dedo 1 en teclas blancas",
+      "summary": "El patrón repetido en teclas blancas desarrolla la flexibilidad y precisión del dedo 2 al pasar sobre el pulgar.",
+      "practiceTips": [
+        "Mantén un pulso regular de 4/4 y no tenses la muñeca al repetir 4 veces."
+      ]
+    },
+    "l4-p44-ex-03": {
+      "title": "Cruce sobre el pulgar — Ejercicio 3 (Sol mayor)",
+      "subtitle": "Aplicación del cruce con Fa♯ y La♯ accidentales",
+      "summary": "Ejercicio en la tonalidad de Sol mayor para entrenar el cruce del dedo 2 sobre el dedo 1 y tocar la nota accidental A♯4.",
+      "practiceTips": [
+        "Cuenta 1–2–3–4 de forma regular en el primer compás.",
+        "Presta atención a la nota A♯4 (tecla negra) en los compases 5 y 7."
+      ]
+    },
+    "l4-p44-ex-04": {
+      "title": "Cruce sobre el pulgar — Ejercicio 4 (Do mayor)",
+      "subtitle": "Ambas manos en compás C — Practicar 4 veces los compases 7–8 y 15–16",
+      "summary": "Ejercicio de repaso para practicar escalas de corcheas y cruces 2–1/3–1 sobre un acompañamiento regular de negras en la mano izquierda.",
+      "practiceTips": [
+        "Practica por separado los dos pasajes marcados «4 veces» (compases 7–8 y 15–16) antes de tocar la pieza completa."
+      ]
+    },
+    "l4-p45-meunier-tu-dors": {
+      "title": "Meunier, tu dors! (Duerme, molinero)",
+      "subtitle": "Un poco pesado — Compás de 3/4 con 1 pulso de anacrusa",
+      "summary": "Canción popular francesa que imita el giro constante del molino de viento y combina el cruce del dedo 2 sobre el 1 en los compases 3 y 7.",
+      "practiceTips": [
+        "La mano izquierda mantiene un C3 grave y sostenido durante todo el compás, mientras E3 suena en los pulsos 2 y 3.",
+        "Presta atención al cruce fluido del dedo 2 (B4) sobre el dedo 1 (C5) en los compases 3 y 7."
+      ]
+    },
+    "l4-p45-petite-berceuse": {
+      "title": "Petite berceuse (Pequeña canción de cuna)",
+      "subtitle": "Muy suave — Sol mayor (F#), compás de 6/8, cambio a clave de sol en la mano izquierda",
+      "summary": "Poética canción de cuna en compás de 6/8 y en Sol mayor, con calderón (𝄐), pasaje de contrapunto con ambas manos en paralelo y cambio a clave de sol en la mano izquierda en el compás 17.",
+      "practiceTips": [
+        "Mantén durante más tiempo la nota con calderón (𝄐) en el compás 13 (duodécimo compás después de la anacrusa).",
+        "Presta atención al cambio de la mano izquierda a clave de sol desde el compás 17 y al ritardando (rall.) en los 4 últimos compases."
+      ]
+    },
+    "l5-p46-level5-theory": {
+      "title": "Nivel 5 — Extensión, contracción de la mano y acordes",
+      "subtitle": "Ampliar la técnica de las manos para tocar con más firmeza y variedad",
+      "summary": "En el nivel 5, el alumno aborda tres técnicas fundamentales: extensión de los dedos (ampliar la mano más allá de la posición de cinco dedos), contracción de la mano (juntar los dedos) y pulsación simultánea de acordes de varias notas.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Presentación del nivel 5"
+        },
+        {
+          "kind": "paragraph",
+          "text": "En el nivel 5 aprenderás las técnicas de extensión y contracción de la mano, además de acordes de varias notas. Los ejercicios serán más difíciles y desarrollarán flexibilidad y destreza en los dedos, para establecer una base sólida que permita tocar con más variedad."
+        },
+        {
+          "kind": "callout",
+          "tone": "note",
+          "title": "Cómo practicar acordes de 2 notas (díadas)",
+          "text": "Baja con firmeza y profundidad 2 dedos a la vez sobre 2 teclas; asegúrate de que ambas notas suenen por igual, sin desajuste rítmico ni tensión en la muñeca."
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Extensión: mantén la mano relajada y amplía la distancia entre dos dedos (por ejemplo, 1–2 o 1–5), en vez de limitarte a una posición fija de cinco teclas contiguas.",
+            "Contracción: junta los dedos (grupos de 3 dedos: 1–2–3, 2–3–4, 3–4–5) para cambiar de posición con fluidez.",
+            "Dedica más tiempo a practicar con cuidado los pasajes con puntillos de prolongación y los compases repetidos marcados «4 veces».",
+            "Sigue practicando el solfeo para leer correctamente a la vez el nombre de las notas, la altura y el ritmo."
+          ]
+        }
+      ]
+    },
+    "l5-p46-ex-01": {
+      "title": "Ejercicios de extensión de la mano — Ejercicio 1",
+      "subtitle": "Extensión de séptima (G4–F5) — Tocar 4 veces",
+      "summary": "Practica la apertura de la mano desde Sol (dedo 1 de la mano derecha / dedo 5 de la mano izquierda) hasta el Fa superior y luego vuelve a juntar los dedos mediante movimiento conjunto.",
+      "practiceTips": [
+        "Relaja la muñeca al saltar de G4 a F5; no gires el codo.",
+        "Repite 4 veces con pulso uniforme; después, toca las dos manos separadas por 2 octavas."
+      ]
+    },
+    "l5-p46-ex-02": {
+      "title": "Ejercicios de extensión de la mano — Ejercicio 2",
+      "subtitle": "Extensión descendente de regreso a Sol — Tocar 4 veces",
+      "summary": "Movimiento descendente del ejercicio de extensión: desde F5, baja por grados conjuntos y luego amplía la mano hasta G4.",
+      "practiceTips": [
+        "Mantén firmes el dedo 5 (mano derecha) y el dedo 1 (mano izquierda) al comenzar desde F5/E5.",
+        "Repite 4 veces con mucha regularidad."
+      ]
+    },
+    "l5-p46-ex-03": {
+      "title": "Ejercicios de acordes de 2 notas — Ejercicio 3",
+      "subtitle": "Terceras ascendentes y descendentes en compás de 3/4",
+      "summary": "Practica la pulsación simultánea, firme y profunda, de 2 teclas con las parejas de dedos 1–3, 2–4 y 3–5.",
+      "practiceTips": [
+        "Distribuye por igual el peso del brazo sobre las 2 teclas para que ambas notas suenen en el mismo instante.",
+        "Escucha si alguna nota suena más tarde que la otra."
+      ]
+    },
+    "l5-p46-ex-04": {
+      "title": "Ejercicios de acordes de 2 notas — Ejercicio 4",
+      "subtitle": "Terceras ligadas consecutivas — 4 veces",
+      "summary": "Cambia con fluidez entre dos terceras consecutivas dentro de una misma ligadura de expresión legato.",
+      "practiceTips": [
+        "Pulsa profundamente las dos teclas y levanta los dedos suavemente a la vez al pasar a la pareja siguiente.",
+        "Practica cada mano por separado 4 veces antes de tocar con ambas manos."
+      ]
+    },
+    "l5-p46-ex-05": {
+      "title": "Ejercicios de acompañamiento con acordes — Ejercicio 5",
+      "subtitle": "Nota grave individual alternada con acordes de 2 notas",
+      "summary": "Imita el ritmo básico de acompañamiento de vals: pulso 1, una nota grave individual; pulsos 2–3, una tercera (E–G) o una segunda (F–G).",
+      "practiceTips": [
+        "Distingue claramente la firmeza de la nota individual del pulso 1 y la precisión regular de las 2 notas del acorde en los pulsos 2–3.",
+        "Presta atención al descenso suave a B3 en los compases 4 y 6."
+      ]
+    },
+    "l5-p46-ex-06": {
+      "title": "Extensión de la mano y acompañamiento con acordes — Ejercicio 6",
+      "subtitle": "Ejercicio a dos manos en compás de 3/4 — Acordes de acompañamiento sostenidos",
+      "summary": "La mano derecha practica la extensión de sexta (E5–G4) en una melodía ligada; la mano izquierda acompaña con acordes de 2 notas sostenidos durante 3 pulsos y acentuados (>).",
+      "practiceTips": [
+        "Acentúa suavemente el pulso 1 en la mano izquierda durante los 4 primeros compases, siguiendo el signo de acento (>).",
+        "Mantén la muñeca derecha muy flexible al saltar entre G4 y E5/D5."
+      ]
+    },
+    "l5-p46-ex-07": {
+      "title": "Extensión de la mano y acompañamiento con acordes — Ejercicio 7",
+      "subtitle": "Dos voces en la mano izquierda: C3 grave sostenido + acorde de 2 notas",
+      "summary": "La mano izquierda mantiene la nota de bajo Do3 durante todo el compás, mientras los dos dedos superiores acompañan con acordes en intervalos de tercera y segunda en los tiempos 2 y 3.",
+      "practiceTips": [
+        "No levantes el dedo 5 (Do3) de la mano izquierda mientras tocas los acordes Mi3–Sol3 o Fa3–Sol3 en los tiempos 2–3.",
+        "Atención: el compás 4 tiene un silencio de negra en el tiempo 3 de la mano izquierda."
+      ]
+    },
+    "l5-p47-cyrano": {
+      "title": "Cyrano de Bergerac",
+      "subtitle": "Animado — Do mayor, compás C con 1 tiempo de anacrusa",
+      "summary": "Pieza animada, con acordes de dos notas en la mano izquierda a modo de marcha; la sección central pasa a acordes de Sol mayor / Re7 (con Fa♯3) en dos voces.",
+      "practiceTips": [
+        "Tócala con alegría y precisión en los pares de corcheas de anacrusa.",
+        "Sección central (después de la doble barra): la mano izquierda mantiene Sol3 / Fa♯3 como notas largas de bajo mientras los dedos 1–2–3 tocan los acordes superiores.",
+        "Nota: la edición vietnamita impresa coloca por error el Sol3 grave en la quinta línea (La3) en los dos primeros/últimos compases de la sección central; la partitura digital conserva la nota original correcta, Sol3, armonizada con Si3–Re4."
+      ]
+    },
+    "l5-p47-valse-alsacienne": {
+      "title": "Valse Alsacienne (Vals alsaciano)",
+      "subtitle": "Muy rítmico — Sol mayor (Fa♯), casillas de repetición 1./2.",
+      "summary": "Un vals elegante en Sol mayor, con un acento claro en el primer tiempo, casillas de repetición 1./2. y acordes de tres notas Sol–Si–Re en la mano izquierda.",
+      "practiceTips": [
+        "Sigue la digitación exacta para ejecutar correctamente la técnica de acordes.",
+        "Marca claramente el primer tiempo de cada compás de vals; toca los tiempos 2–3 con más suavidad."
+      ]
+    },
+    "l5-p48-ex-01": {
+      "title": "Ejercicio continuo de extensión de dedos",
+      "subtitle": "Extensión de tercera entre los dedos 1–2 (ascendente) y 5–4 (descendente)",
+      "summary": "Patrón de extensión de dedos al estilo Hanon: asciende de Do4 a Si4 y luego desciende de Sol5 a Do4; desarrolla la flexibilidad entre los dedos 1–2 de la mano derecha y 5–4 de la izquierda.",
+      "practiceTips": [
+        "Mantén las corcheas completamente regulares; no te detengas en la extensión de tercera.",
+        "Practica primero cada mano por separado (la izquierda, 2 octavas más abajo) antes de unirlas."
+      ]
+    },
+    "l5-p48-ex-02": {
+      "title": "Ejercicio de extensión de dedos alternando las dos manos",
+      "subtitle": "Alterna 6 corcheas y una blanca con puntillo — (3 veces)",
+      "summary": "Las manos alternan grupos ligados de 6 corcheas, seguidos de una blanca con puntillo; extiende una tercera entre los dedos 1–3 (mano derecha) y 3–5 (mano izquierda).",
+      "practiceTips": [
+        "Mantén la blanca con puntillo durante los 3 tiempos mientras la otra mano toca el grupo de 6 corcheas.",
+        "Repítelo 3 veces seguidas sin interrumpir el pulso."
+      ]
+    },
+    "l5-p48-ex-03": {
+      "title": "Posición de La menor — Ejercicio",
+      "subtitle": "Posición de La menor (La–Si–Do–Re–Mi), con extensiones descendentes a Fa4 y Sol♯4",
+      "summary": "Familiarízate con el característico color melancólico de La menor en la posición de cinco dedos La–Mi; la sección B practica la extensión del dedo 1/5 hacia abajo hasta la tecla blanca Fa y la tecla negra Sol♯.",
+      "practiceTips": [
+        "La mano izquierda toca 2 octavas por debajo de la derecha.",
+        "Atención a la nota Sol♯4 (tecla negra) en el último compás de la sección B."
+      ]
+    },
+    "l5-p48-ex-04": {
+      "title": "Posición de La menor — Lección melódica",
+      "subtitle": "Mantén el bajo La2 durante todo el compás; Sol♯4 al final",
+      "summary": "Lección melódica suave en La menor. Practica mantener la nota redonda del bajo (La2) en la mano izquierda, junto con la ligadura de expresión de la mano derecha y la nota Sol♯4 que conduce a la tónica La.",
+      "practiceTips": [
+        "Cuenta con claridad «1 – 2 – 3 – 4» en los dos primeros compases y mantén la nota La2 (dedo 5 de la mano izquierda) durante los 4 tiempos completos.",
+        "Atención a la nota Sol♯4 (tecla negra) en el último compás."
+      ]
+    },
+    "l5-p49-valsons-toujours": {
+      "title": "Valsons toujours (Bailemos el vals cada día)",
+      "subtitle": "Animado — Do mayor cambia a Sol mayor (compás 17), D.C. al FIN",
+      "summary": "Vals animado de estructura tripartita (ABA): la sección inicial está en Do mayor; la sección central cambia a la armadura de Sol mayor (Fa♯) a partir del compás 17; después vuelve al principio y termina en FIN.",
+      "practiceTips": [
+        "Atención al cambio de armadura a Sol mayor (toca todos los Fa como Fa♯) a partir del compás 17.",
+        "Toca ligadas las frases largas de la mano derecha y mantén un pulso de vals ligero y animado."
+      ]
+    },
+    "l5-p49-chant-arabe": {
+      "title": "Chant Arabe (Canción árabe)",
+      "subtitle": "La menor — Compás de 3/4, acentúa los signos (>), D.C. al FIN",
+      "summary": "Melodía de marcado carácter oriental en La menor y compás de 3/4 (según la edición original), sobre un bajo de quinta La2–Mi3 que suena regularmente como un tambor; toca desde el principio hasta FIN después de D.C.",
+      "practiceTips": [
+        "Levanta un dedo de la tecla solo cuando otro dedo ya haya pulsado la tecla siguiente (legato).",
+        "Toca con fuerza y claridad las notas marcadas con acento (>) en el primer tiempo."
+      ]
+    },
+    "l5-p50-ex-01": {
+      "title": "Ejercicio de contracción de dedos — Dedos 1–2–3",
+      "subtitle": "Compás de 6/8 — Contrae la posición del grupo de 3 dedos 1–2–3",
+      "summary": "Practica la contracción ascendente y descendente con grupos de 3 corcheas en compás de 6/8, usando los dedos 1–2–3 (mano derecha) y 3–2–1 (mano izquierda).",
+      "practiceTips": [
+        "Desplaza la mano suavemente al contraer el dedo 1 hacia el 3.",
+        "Siente los 2 pulsos principales de cada compás de 6/8."
+      ]
+    },
+    "l5-p50-ex-02": {
+      "title": "Ejercicio de contracción de dedos — Dedos 2–3–4",
+      "subtitle": "Compás de 6/8 — Contrae la posición del grupo de 3 dedos 2–3–4",
+      "summary": "La misma melodía del ejercicio 1, pero ejecutada con el grupo central de dedos 2–3–4 para aumentar su independencia y flexibilidad.",
+      "practiceTips": [
+        "Mantén redondeadas las puntas de los dedos 3 y 4; evita que se hundan las articulaciones distales."
+      ]
+    },
+    "l5-p50-ex-03": {
+      "title": "Ejercicio de contracción de dedos — Dedos 3–4–5",
+      "subtitle": "Compás de 6/8 — Contrae la posición del grupo de 3 dedos débiles 3–4–5",
+      "summary": "La misma melodía del ejercicio 1, pero ejecutada con el grupo de dedos 3–4–5 para desarrollar la fuerza y el control del anular y el meñique.",
+      "practiceTips": [
+        "Practica a una velocidad moderada que puedas controlar para mantener el mismo volumen en los dedos 3, 4 y 5."
+      ]
+    },
+    "l5-p50-ex-04": {
+      "title": "Ejercicio de extensión de la mano derecha y contracción de la izquierda",
+      "subtitle": "Ambas manos en compás C — Contraste entre extensión (MD) y contracción (MI)",
+      "summary": "Mientras la mano derecha se extiende ampliamente con los dedos 1–2–5 y luego mantiene una redonda, la izquierda avanza y contrae los dedos 1–3 para cambiar de posición y continuar.",
+      "practiceTips": [
+        "Practica primero solo la mano derecha; recuerda abrir una tercera entre los dedos 1–2 y una cuarta entre los dedos 2–5.",
+        "En la mano izquierda, presta atención al movimiento de contracción del dedo 1 al dedo 3 en los compases pares."
+      ]
+    },
+    "l5-p50-ex-05": {
+      "title": "Posición de Sol menor — Ejercicio",
+      "subtitle": "Armadura de 2 bemoles (Si♭, Mi♭) — En el ejercicio solo se usa la nota Si♭",
+      "summary": "Practica la posición de cinco dedos de Sol menor (Sol–La–Si♭–Do–Re). La armadura impresa correctamente tiene 2 bemoles (Si♭, Mi♭), pero en este ejercicio solo se usa la tecla negra Si♭.",
+      "practiceTips": [
+        "Mantén bien colocado el dedo 3 sobre la tecla negra Si♭ en ambas manos.",
+        "Practica primero con la mano derecha y luego con la mano izquierda, 2 octavas más abajo."
+      ]
+    },
+    "l5-p50-ex-06": {
+      "title": "Posición de Sol menor — Lección",
+      "subtitle": "Ambas manos, compás de 3/4 en Sol menor (2 bemoles: B♭, E♭)",
+      "summary": "Lección de diálogo melódico entre ambas manos en Sol menor: durante los primeros 4 compases, la mano derecha lleva la melodía; en los compases 5–6, la mano izquierda responde y luego ambas se funden hasta el final.",
+      "practiceTips": [
+        "Cuenta claramente «1 – 2 – 3» en el primer compás para que la mano izquierda entre con precisión en el tercer pulso.",
+        "Observa que las alteraciones de cortesía (♭) de los compases 1 (mano derecha) y 3 (mano izquierda) corresponden ambas a Si♭."
+      ]
+    },
+    "l5-p51-bon-voyage": {
+      "title": "Bon voyage! (¡Buen viaje!)",
+      "subtitle": "Moderado, con entusiasmo — Do mayor, compás C",
+      "summary": "Pieza alegre y animada, con ritmo de marcha en Do mayor, que ejercita la coordinación entre negras y corcheas en diálogo entre ambas manos.",
+      "practiceTips": [
+        "Mantén un pulso estable en los pares de corcheas de la mano izquierda (G3–F3).",
+        "Marca claramente el legato siguiendo cada ligadura larga de la mano derecha."
+      ]
+    },
+    "l5-p51-air-dautrefois": {
+      "title": "Air d'autrefois (Aire de antaño)",
+      "subtitle": "Lento, claro — Sol menor (B♭, E♭), alteración F♯",
+      "summary": "Pieza clásica y delicada en Sol menor (2 bemoles: B♭, E♭), con una sensible inusual, F♯, en la mano izquierda; comienza con una frase de diálogo entre ambas manos.",
+      "practiceTips": [
+        "Presta atención a la armadura de 2 bemoles (Si♭, Mi♭) y a la tecla negra F♯ en los compases 6, 10 y 12 de la mano izquierda.",
+        "Toca despacio y con claridad, y mantén uniforme la duración de las blancas."
+      ]
+    },
+    "l5-p52-natural-theory": {
+      "title": "El becuadro (♮), posición de Re menor y Canon",
+      "subtitle": "Cómo devolver las notas a su altura natural e introducción al género del canon",
+      "summary": "El becuadro (♮) anula el efecto del bemol (♭) o del sostenido (♯) y devuelve la nota a su altura natural. Esta página también presenta la posición de Re menor (con C♯) y el género del canon.",
+      "theoryBlocks": [
+        {
+          "kind": "diagram",
+          "diagramId": "accidentals",
+          "caption": "El becuadro (♮) anula el efecto de un sostenido o un bemol.",
+          "rows": [
+            {
+              "name": "Sostenido",
+              "desc": "Eleva la altura de la nota un semitono."
+            },
+            {
+              "name": "Bemol",
+              "desc": "Baja la altura de la nota un semitono."
+            },
+            {
+              "name": "Becuadro",
+              "desc": "Devuelve la nota a su altura natural original."
+            }
+          ]
+        },
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "El becuadro (♮)"
+        },
+        {
+          "kind": "paragraph",
+          "text": "El becuadro (♮) devuelve la nota a su altura natural: anula el sostenido (♯) o el bemol (♭) de la armadura, o una alteración accidental anterior dentro del mismo compás."
+        },
+        {
+          "kind": "callout",
+          "tone": "note",
+          "title": "Ejemplo en Fa mayor (Lección 3)",
+          "text": "La armadura de Fa mayor indica que todas las notas Si son Si♭ (tecla negra). Al encontrar el signo B♮ (Si becuadro), toca la tecla blanca de Si natural; su efecto dura hasta el final del compás."
+        },
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Posición de Re menor y Canon (canon)"
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Posición de Re menor (D minor): armadura de 1 bemol (Si♭); suele usarse también la sensible C♯ (Do sostenido) para crear una sensación de atracción hacia la tónica Re.",
+            "Canon: género musical en el que ambas manos interpretan sucesivamente la misma melodía, separadas por un intervalo de tiempo (por ejemplo, en la Lección 7, la mano izquierda entra 3 corcheas después de la derecha).",
+            "Practica siempre el legato siguiendo las ligaduras para dar más expresividad a la pieza."
+          ]
+        }
+      ]
+    },
+    "l5-p52-ex-01": {
+      "title": "Ejercicio de legato en Fa mayor — Ejercicio 1",
+      "subtitle": "Posición de Fa (F–C), práctica de ligaduras de legato",
+      "summary": "Practica tocar ligado (legato) una sucesión de negras y corcheas con la armadura de Fa mayor (Si♭).",
+      "practiceTips": [
+        "Mantén los dedos enlazados con suavidad; no levantes los dedos de las teclas dentro del alcance de la ligadura.",
+        "Practica primero con la mano derecha y luego con la mano izquierda, 2 octavas más abajo."
+      ]
+    },
+    "l5-p52-ex-02": {
+      "title": "Ejercicio de corcheas regulares en Fa mayor — Ejercicio 2",
+      "subtitle": "Posición de Fa (F–C), ritmo continuo de corcheas",
+      "summary": "Practica la regularidad entre los dedos al tocar corcheas continuas con la tecla negra Si♭.",
+      "practiceTips": [
+        "Mantén la muñeca relajada y toca con regularidad con los dedos 3 y 4 al pasar por Si♭."
+      ]
+    },
+    "l5-p52-ex-03": {
+      "title": "Ejercicio de becuadro (♮) — Ejercicio 3",
+      "subtitle": "Practica cómo B♮ anula el Si♭ de la armadura dentro del compás",
+      "summary": "Introducción del becuadro (♮) directamente sobre la nota Si (B♮) en la armadura de Fa mayor; su efecto se mantiene hasta el final del compás.",
+      "practiceTips": [
+        "Distingue claramente B♭ (tecla negra) en el compás 1 de B♮ (tecla blanca) en los compases 2 y 3.",
+        "Ten en cuenta que el becuadro al inicio de los compases 2 y 3 sigue vigente para la nota Si del cuarto pulso."
+      ]
+    },
+    "l5-p52-ex-04": {
+      "title": "Lección — Compás de 3/4 en Fa mayor (Lección 4)",
+      "subtitle": "Regular — Corcheas ligadas sobre acordes de la mano izquierda",
+      "summary": "Practica grupos regulares de 6 corcheas en el registro agudo de la mano derecha, sobre acordes de tercera y la nota C4 en la mano izquierda, en compás de 3/4.",
+      "practiceTips": [
+        "Cuenta claramente 1 - 2 - 3 en cada compás para mantener un pulso uniforme.",
+        "Cambia suavemente entre los acordes F3–A3 y E3–G3 en la mano izquierda."
+      ]
+    },
+    "l5-p52-ex-05": {
+      "title": "Lección — Compás de 6/8 en Fa mayor (Lección 5)",
+      "subtitle": "Despacio — Melodía arpegiada sobre quintas y sextas sostenidas",
+      "summary": "Practica el pasaje arpegiado y ligado de la mano derecha, C5–A5, en compás de 6/8, sobre blancas con puntillo sostenidas en ambas manos (con 2 voces en el compás 5).",
+      "practiceTips": [
+        "Mantén sonando toda la duración del compás 5 la nota F3 en la voz inferior de la mano izquierda, mientras la voz superior desciende de A3 a G3."
+      ]
+    },
+    "l5-p52-ex-06": {
+      "title": "Posición de Re menor — Ejercicio (Lección 6)",
+      "subtitle": "Posición de Re menor (D–A) con sensible C♯",
+      "summary": "Familiarízate con la posición de cinco dedos de Re menor (D–A), con armadura de Si♭ y la alteración accidental C♯ (tecla negra).",
+      "practiceTips": [
+        "En los compases 4 y 6, curva ligeramente el pulgar (mano derecha) y el meñique (mano izquierda) hacia abajo para tocar la tecla negra C♯."
+      ]
+    },
+    "l5-p52-ex-07": {
+      "title": "Canon — Canon (Lección 7)",
+      "subtitle": "Re menor, compás de 6/8 — Dos voces que se persiguen",
+      "summary": "Lección sobre el canon: la mano izquierda entra después de la derecha, a media medida de distancia (3 corcheas), e imita su melodía.",
+      "practiceTips": [
+        "Cuenta con firmeza 1-2-3-4-5-6 para que la mano izquierda entre correctamente en el pulso 4 del primer compás.",
+        "Escucha el diálogo equilibrado entre las dos voces, de la mano derecha y la mano izquierda."
+      ]
+    },
+    "l5-p53-souvenir-de-bale": {
+      "title": "Souvenir de Bâle (Recuerdo de Basilea)",
+      "subtitle": "Elegante — Fa mayor, compás de 3/4",
+      "summary": "Vals elegante en Fa mayor, con una frase final que usa B♮ (Si becuadro) y B♭ (Si bemol) seguidos en el compás 7.",
+      "practiceTips": [
+        "En el compás 7, mano derecha: toca claramente B♮ (tecla blanca) antes de volver a B♭ (tecla negra).",
+        "Toca suavemente y con calidez el primer pulso de la mano izquierda para realzar la elegancia de la melodía."
+      ]
+    },
+    "l5-p53-madelon": {
+      "title": "Madelon",
+      "subtitle": "Rítmico — Fa mayor, compás de 6/8, anacrusa de 1 corchea",
+      "summary": "Pieza folclórica alegre en compás de 6/8, con anacrusa de 1 corchea, acento (>) en el primer pulso y acompañamiento de acordes graves en la mano izquierda sostenido durante todo el compás.",
+      "practiceTips": [
+        "Cuenta suavemente el pulso 6 de la anacrusa y acentúa claramente el pulso 1 en los compases marcados con acento (>).",
+        "El último compás tiene 5 corcheas (que completan la corchea de anacrusa al comienzo de la pieza)."
+      ]
+    },
+    "l5-p53-ma-tendre-musette": {
+      "title": "O ma tendre musette! (¡Oh, mi querida musette!)",
+      "subtitle": "Muy expresivo — Re menor, compás de 6/8, con calderón (𝄐)",
+      "summary": "Pieza lírica en re menor (D minor), rica en expresión, con acordes arpegiados en la mano izquierda, la sensible C♯ y un calderón (𝄐) al final del compás 8.",
+      "practiceTips": [
+        "Ralentiza en el compás 7 y prolonga libremente la duración en el calderón (𝄐) del compás 8.",
+        "Fíjate en que el dedo 5 de la mano izquierda mantenga la nota pedal A3 mientras los dedos superiores descienden por F4–E4–D4–C♯4 en el compás 7."
+      ]
+    },
+    "l5-p54-ex-01": {
+      "title": "Estiramiento de dedos — Extensión de sexta y séptima (Ejercicio 1)",
+      "subtitle": "Extiende la mano hacia arriba desde G4 hasta E5/F5",
+      "summary": "Ejercicio de extensión que ayuda a la mano a estirarse con flexibilidad entre los dedos 1 y 5, abarcando una sexta (G–E) y una séptima (G–F).",
+      "practiceTips": [
+        "Empieza muy despacio y luego acelera gradualmente cuando el movimiento sea fluido.",
+        "No tenses la muñeca al extender la mano entre los dedos 1 y 5."
+      ]
+    },
+    "l5-p54-ex-02": {
+      "title": "Estiramiento de dedos — Descenso desde la sexta y la séptima (Ejercicio 2)",
+      "subtitle": "Invierte el estiramiento de dedos y desciende hacia G4",
+      "summary": "Ejercicio complementario al Ejercicio 1: empieza en la nota aguda y extiende la mano hacia abajo hasta Sol (dedo 1 de la mano derecha / dedo 5 de la mano izquierda).",
+      "practiceTips": [
+        "Repite muchas veces muy despacio para que la mano se acostumbre a la distancia entre las teclas sin tensar los músculos."
+      ]
+    },
+    "l5-p54-ex-03": {
+      "title": "Notas repetidas por parejas — Compás de 2/4 (Ejercicio 3)",
+      "subtitle": "Cambia de dedo en las notas repetidas (1–2, 2–3, 3–4)",
+      "summary": "Practica el cambio de dedo rápido y preciso en cada par de notas repetidas por grados conjuntos, tanto al subir como al bajar.",
+      "practiceTips": [
+        "Prueba sucesivamente los 3 grupos de digitación indicados en el libro: mano derecha (1–2, 2–3, 3–4 al subir; 2–1, 3–2, 4–3 al bajar)."
+      ]
+    },
+    "l5-p54-ex-04": {
+      "title": "Notas repetidas en grupos de 3 — Compás de 6/8 (Ejercicio 4)",
+      "subtitle": "Cambia de dedo 3–2–1 / 4–3–2 en una misma tecla",
+      "summary": "Practica el rebote, la claridad y la flexibilidad de las yemas al tocar 3 notas repetidas seguidas con 3 dedos distintos.",
+      "practiceTips": [
+        "Practica sucesivamente los grupos de dedos 3–2–1 y luego 4–3–2 con ambas manos.",
+        "Recoge ligeramente la yema hacia la palma después de cada contacto con la tecla para que la nota suene clara y brillante."
+      ]
+    },
+    "l5-p54-ex-05": {
+      "title": "Lección — Notas repetidas en diálogo (Ejercicio 5)",
+      "subtitle": "Con regularidad — Fa mayor, compás de 6/8",
+      "summary": "Aplica la técnica de notas repetidas 3–2–1 alternando entre la mano derecha (compases 1–4) y la mano izquierda (compases 5–7), junto con arpegios de acordes. (Nota: en la reimpresión, los compases 5–8 de la mano izquierda están una nota más altos y aparecen como G3/F3; se han normalizado a F3/E3, correctos para la armonía de Fa mayor).",
+      "practiceTips": [
+        "Mantén un pulso continuo entre ambas manos al pasar de un grupo de 3 corcheas arpegiadas a un grupo de 3 notas repetidas."
+      ]
+    },
+    "l5-p54-ex-06": {
+      "title": "Lección — Tocar fuerte en Do mayor (Ejercicio 6)",
+      "subtitle": "Toca fuerte — Vuelve a Do mayor, compás de 3/4",
+      "summary": "Pasa de Fa mayor a Do mayor (sin armadura), practicando un sonido enérgico con secuencias de arpegios amplias y escalas ascendentes de corcheas.",
+      "practiceTips": [
+        "Toca con fuerza y claridad, con firmeza, pero mantén la muñeca flexible al ejecutar las secuencias ascendentes de corcheas."
+      ]
+    },
+    "l5-p54-ex-07": {
+      "title": "Lección — Diálogo descendente con casillas 1.ª/2.ª (Ejercicio 7)",
+      "subtitle": "Despacio — Do mayor, compás de 3/4, con repetición de la casilla 1.ª y la casilla 2.ª",
+      "summary": "Secuencia melódica descendente y regular en diálogo entre ambas manos en Do mayor (sin sostenidos en la partitura impresa), con cambio de dedo 5–4 en la nota E5 repetida de la casilla 1.ª para volver al comienzo de la pieza.",
+      "practiceTips": [
+        "La primera vez, toca la casilla 1.ª (cambia de dedo 5–4 en la nota E5 para volver al dedo 3 del compás 1); la segunda vez, salta a la casilla 2.ª para terminar."
+      ]
+    },
+    "l5-p55-chant-des-montagnes": {
+      "title": "Chant des montagnes (Canto de las montañas)",
+      "subtitle": "Ligero y elegante — Do mayor, compás de 3/8, con anacrusa de 1 corchea",
+      "summary": "Pieza breve y cristalina con aire montañés, en Do mayor y compás de 3/8, que aplica el cambio de dedos 3–2–1 en las notas repetidas E5 y F5.",
+      "practiceTips": [
+        "Mantén el cambio de dedos 3–2–1 muy ligero y claro en cada grupo de 3 notas repetidas E5 y F5.",
+        "Siente el flujo ligero de los pulsos 1–2–3 en el compás de 3/8."
+      ]
+    },
+    "l5-p55-marie-trempton-pain": {
+      "title": "Marie tremp'ton pain (Marie moja el pan)",
+      "subtitle": "Alegre — Fa mayor, compás de 6/8, D.C. al FIN",
+      "summary": "Pieza folclórica animada en Fa mayor y compás de 6/8, con estructura A–B–A (D.C. al FIN), que ejercita un acompañamiento arpegiado regular en la mano izquierda y motivos alegres de notas repetidas.",
+      "practiceTips": [
+        "Al llegar a la indicación D.C. después de tocar el compás 16, vuelve al comienzo de la pieza y termina en la indicación FIN (al final del compás 8).",
+        "Respeta siempre las digitaciones indicadas en la pieza, sobre todo el pasaje de la mano derecha en los compases 13–15."
+      ]
+    },
+    "l6-p56-dynamics-theory": {
+      "title": "Los matices",
+      "subtitle": "f, mf, p, crescendo y decrescendo / diminuendo",
+      "summary": "Cambiar el matiz del sonido pulsando las teclas con más o menos fuerza con los dedos ayuda a crear un estilo expresivo propio al tocar el piano.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Grados básicos de intensidad"
+        },
+        {
+          "kind": "paragraph",
+          "text": "En el nivel 6, el pianista debe saber cambiar los matices en lugar de tocar siempre con la misma intensidad. El sonido del piano cambia según la fuerza con la que los dedos pulsan las teclas, combinada con una articulación ligada o separada."
+        },
+        {
+          "kind": "diagram",
+          "diagramId": "dynamics-scale",
+          "caption": "La escala de intensidad va de suave (p - piano), moderadamente fuerte (mf - mezzo-forte) a fuerte (f - forte), e incluye los dos signos de cambio gradual de intensidad: crescendo y decrescendo.",
+          "rows": [
+            {
+              "name": "Piano",
+              "desc": "Suave, muy delicado"
+            },
+            {
+              "name": "Mezzo-forte",
+              "desc": "Moderadamente fuerte"
+            },
+            {
+              "name": "Forte",
+              "desc": "Fuerte, con sonido firme"
+            },
+            {
+              "name": "Crescendo",
+              "desc": "Aumenta gradualmente la intensidad"
+            },
+            {
+              "name": "Decrescendo",
+              "desc": "Disminuye gradualmente la intensidad"
+            }
+          ]
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "f (forte — fuerte): pulsa la tecla con fuerza y decisión, evitando un sonido pesado o rígido.",
+            "mf (mezzo-forte — moderadamente fuerte): pulsa la tecla con menos fuerza que en forte.",
+            "p (piano — suave): toca lo más suavemente posible.",
+            "Crescendo (cresc. / <): aumenta gradualmente la intensidad.",
+            "Decrescendo o diminuendo (decresc., dim. / >): disminución gradual de la intensidad."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Regla general",
+          "text": "Cuando las notas ascienden, la intensidad suele aumentar; a la inversa, cuando descienden, la intensidad disminuye."
+        }
+      ]
+    },
+    "l6-p56-ex-01": {
+      "title": "Matices — Ejercicio 1 (f / p)",
+      "subtitle": "Repetir 10 veces — Contraste entre fuerte (f) y suave (p)",
+      "summary": "Ejercicio para practicar distintas intensidades sobre una misma tecla Sol (G4); repetir con cada dedo: 2, 3 y 4.",
+      "practiceTips": [
+        "Tocar 10 veces, alternando los dedos 2, 3 y 4, como se indica en el libro.",
+        "Atacar con firmeza en f, pero manteniendo la muñeca flexible; pasar a p con la mayor suavidad posible."
+      ]
+    },
+    "l6-p56-ex-02": {
+      "title": "Matices — Ejercicio 2 (p / mf / f)",
+      "subtitle": "Repetir 5 veces — Aumentar gradualmente la intensidad: p → mf → f",
+      "summary": "Practicar la sensación de 3 niveles de intensidad bien diferenciados: de suave (p) a medio fuerte (mf) y luego a fuerte (f), sobre la tecla Sol.",
+      "practiceTips": [
+        "Mantener clara la diferencia de volumen entre p, mf y f.",
+        "Repetir el ejercicio con los dedos 2, 3 y 4 en ambas manos."
+      ]
+    },
+    "l6-p56-ex-03": {
+      "title": "Matices — Ejercicio 3 (f / mf / p)",
+      "subtitle": "Repetir 5 veces — Disminuir gradualmente la intensidad: f → mf → p",
+      "summary": "Practicar la disminución gradual de la fuerza de ataque en 3 niveles: de fuerte (f) a medio fuerte (mf) y luego a suave (p).",
+      "practiceTips": [
+        "Controlar el peso del brazo para que la última nota (p) suene suavemente, sin apagarse."
+      ]
+    },
+    "l6-p56-ex-04": {
+      "title": "Matices — Ejercicio 4 (Crescendo y decrescendo)",
+      "subtitle": "Aplicar la regla: al subir la altura, aumentar gradualmente la intensidad; al bajar, disminuirla.",
+      "summary": "Practicar enlazando una frase musical de 2 compases con las figuras dinámicas p < f > y terminar con p → mf → p.",
+      "practiceTips": [
+        "Aumentar gradualmente el volumen cuando la melodía asciende y aligerar el ataque al descender."
+      ]
+    },
+    "l6-p56-ex-05": {
+      "title": "Matices — Ejercicio 5 (Diálogo entre ambas manos: p < f)",
+      "subtitle": "Ambas manos se alternan en un crescendo de p a f, siguiendo un patrón ascendente por grados.",
+      "summary": "La mano derecha y la izquierda se alternan: una mantiene una blanca ligada mientras la otra ejecuta 3 corcheas en crescendo de p a f.",
+      "practiceTips": [
+        "Mantener bien la blanca ligada en cada mano mientras la otra destaca claramente el crescendo p < f."
+      ]
+    },
+    "l6-p56-ex-06": {
+      "title": "Matices — Ejercicio 6 (Oleadas en 6/8)",
+      "subtitle": "Repetir 4 veces — Aumentos y disminuciones continuos de intensidad sobre una nota de acompañamiento sostenida",
+      "summary": "La mano derecha ejecuta corcheas en 6/8 con sostenidos de paso (D#, F#, A#), siguiendo una curva de crescendo/decrescendo; la mano izquierda mantiene la quinta Do–Sol.",
+      "practiceTips": [
+        "Tocar 4 veces, destacando claramente el punto culminante F5–E5 en los compases 4–5.",
+        "Atención a los sostenidos accidentales D♯, F♯, A♯ en la segunda mitad de cada compás."
+      ]
+    },
+    "l6-p57-carnaval-venise": {
+      "title": "Carnaval de Venise (Carnaval de Venecia)",
+      "subtitle": "Al ritmo del remar — Barcarola en 6/8",
+      "summary": "Pieza célebre en 6/8 con anacrusa de 1 corchea; practicar con expresividad las suaves curvas de crescendo/decrescendo al ritmo de una barcarola.",
+      "practiceTips": [
+        "Mantener el acompañamiento arpegiado de la mano izquierda muy suave y uniforme, como el sonido de las olas.",
+        "Atención al sostenido F♯5 y al becuadro F♮5 en los compases 12 y 16."
+      ]
+    },
+    "l6-p57-petite-brebis": {
+      "title": "Petite brebis (Pequeña oveja)",
+      "subtitle": "Apacible y pausado — Sol mayor (F#), compás de 2/4",
+      "summary": "Pieza breve y encantadora en Sol mayor para practicar la observación y el seguimiento preciso de los matices p, f, crescendo y decrescendo.",
+      "practiceTips": [
+        "Atención a la armadura de Sol mayor, con 1 sostenido: Fa♯.",
+        "Cantar suavemente la frase musical para percibir de forma natural dónde aumenta la intensidad (cresc.) y dónde se atenúa (dim.)."
+      ]
+    },
+    "l6-p58-substitution-theory": {
+      "title": "Técnica de sustitución de dedos",
+      "subtitle": "Cambiar de dedo sobre la misma tecla sin interrumpir el sonido",
+      "summary": "La sustitución de dedos consiste en pulsar una tecla con un dedo y reemplazarlo por otro mientras se mantiene la tecla hundida, para que el sonido permanezca ligado y la mano gane flexibilidad.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "¿Qué es la sustitución de dedos?"
+        },
+        {
+          "kind": "paragraph",
+          "text": "La sustitución de dedos (finger substitution) consiste en pulsar una tecla con un dedo y sustituirlo rápida y suavemente por otro, manteniendo la tecla hundida para que la nota siga sonando."
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Notación habitual: 4-1, 3-1, 3-2, 2-1 (cambiar del primer dedo al siguiente sobre la misma tecla que se mantiene pulsada).",
+            "Utilidad: ayuda a enlazar los sonidos (legato) y amplía con flexibilidad el alcance de la mano.",
+            "Al practicar los ejercicios 6 y 7 de la página 58, practica cada pareja de dedos indicada en el ejercicio."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Consejo de Marmontel",
+          "text": "«Vuestro éxito depende en gran medida del cuidado y la atención que dediquéis a las lecciones, no del tiempo que paséis sentados ante el piano.»"
+        }
+      ]
+    },
+    "l6-p58-ex-01": {
+      "title": "Técnica de dedos — Ejercicio 1 (Flexibilidad de muñeca e igualdad de los dedos)",
+      "subtitle": "Corcheas en compás C sobre las notas Sol–Mi",
+      "summary": "Ejercicio de corcheas ágiles, con el pulgar manteniendo como eje Sol (G4) mientras los demás dedos ejecutan una sucesión por grados conjuntos.",
+      "practiceTips": [
+        "Mantener uniforme el ritmo de corcheas; no tensar la muñeca al saltar al pulgar (mano derecha) o al meñique (mano izquierda)."
+      ]
+    },
+    "l6-p58-ex-02": {
+      "title": "Técnica de dedos — Ejercicio 2 (Mantener como eje el intervalo de sexta)",
+      "subtitle": "Corcheas alternas con la nota aguda Mi5 fija",
+      "summary": "Practicar una ligera extensión entre el pulgar y el meñique (sexta Sol–Mi), alternando pasajes por grados conjuntos ascendentes y descendentes.",
+      "practiceTips": [
+        "Relajar la mano en cuanto el dedo 5 suelte la tecla para evitar la fatiga de la muñeca."
+      ]
+    },
+    "l6-p58-ex-03": {
+      "title": "Técnica de dedos — Ejercicio 3 (Grupos de 3 notas en 6/8)",
+      "subtitle": "Practicar con 1-2-3, luego 2-3-4 y 3-4-5",
+      "summary": "Serie de motivos de 3 corcheas ascendentes y descendentes a lo largo de una octava, en compás de 6/8.",
+      "practiceTips": [
+        "Tocar sucesivamente con 1-2-3 (MD) / 3-2-1 (MI); después cambiar a 2-3-4 / 4-3-2 y 3-4-5 / 5-4-3."
+      ]
+    },
+    "l6-p58-ex-04": {
+      "title": "Lección — Ejercicio 4 (Diálogo con matices)",
+      "subtitle": "Ambas manos se alternan en una melodía que desciende por grados conjuntos.",
+      "summary": "Lección de diálogo entre ambas manos con pequeños crescendos/decrescendos al comienzo de cada compás.",
+      "practiceTips": [
+        "Unir cada frase de 4 corcheas con la blanca, manteniendo la muñeca flexible."
+      ]
+    },
+    "l6-p58-ex-05": {
+      "title": "Lección — Ejercicio 5 (Oleadas en 6/8)",
+      "subtitle": "Ambas manos en 6/8, con la mano izquierda manteniendo una octava sostenida",
+      "summary": "La mano derecha recorre grupos ondulantes de 6 corcheas ligadas, con crescendo/decrescendo; la izquierda mantiene firme la octava Sol/La.",
+      "practiceTips": [
+        "Cambiar con precisión entre los dedos 1-3 al comienzo de cada compás y mantener el sonido redondo."
+      ]
+    },
+    "l6-p58-ex-06": {
+      "title": "Cambios de dedos — Ejercicio 6 (Compás de 2/4)",
+      "subtitle": "Mantén la tecla pulsada mientras cambias entre los dedos 4-1, 3-1, 3-2, 2-1",
+      "summary": "Ejercicio fundamental de cambios de dedos en cada nota blanca, ascendiendo y descendiendo por toda la escala de Do mayor.",
+      "practiceTips": [
+        "Practica sucesivamente las combinaciones de cambios de dedos indicadas en el libro: al subir, 4-1, 3-1, 3-2, 2-1; al bajar, 1-4, 1-3, 2-3, 1-2.",
+        "Asegúrate de que la tecla no se levante al cambiar de dedo, para que el sonido continúe sin interrupción."
+      ]
+    },
+    "l6-p58-ex-07": {
+      "title": "Cambios de dedos — Ejercicio 7 (Compás C)",
+      "subtitle": "Cambios de dedos en una extensión amplia, de Sol3 a La4 y de vuelta a Sol3",
+      "summary": "Afianza la técnica de cambio continuo de dedos (4-1, 3-1, 2-1 al subir y 1-4, 1-3, 1-2 al bajar).",
+      "practiceTips": [
+        "Mantén la muñeca flexible y a una altura moderada para que el dedo sustituto se deslice suavemente a la posición del dedo anterior."
+      ]
+    },
+    "l6-p59-bergere": {
+      "title": "Il était une bergère (La pastora)",
+      "subtitle": "Deslizarse suavemente por las teclas — Fa mayor (Bb), cambio de clave en la mano izquierda",
+      "summary": "Alegre canción popular francesa en Fa mayor, compás de 6/8 con 1 corchea de anacrusa; la mano izquierda cambia de clave de Fa a clave de Sol y luego vuelve a clave de Fa.",
+      "practiceTips": [
+        "Presta atención a la armadura de Fa mayor (Si♭) y al cambio de la mano izquierda a clave de Sol en el compás 4.",
+        "En los dos últimos compases, ambas manos vuelven suavemente a la clave de Fa (p)."
+      ]
+    },
+    "l6-p59-melodie-irlandaise": {
+      "title": "Mélodie Irlandaise (Melodía irlandesa)",
+      "subtitle": "Lento, con mucho cuidado — Aplicación de cambios de dedos",
+      "summary": "Pieza expresiva en Do mayor que aplica directamente la técnica de cambios de dedos 1-3 y 2-3 en las notas blancas de la melodía.",
+      "practiceTips": [
+        "Haz cambios de dedos suaves en los compases 2 (1-3), 3 (2-3), 6 (1-3) y 14 (1-3) para mantener la melodía ligada.",
+        "Presta atención al marcado contraste f > p en los compases 9–12."
+      ]
+    },
+    "l6-p60-ex-01": {
+      "title": "Extensión de los dedos — Ejercicio 1",
+      "subtitle": "Extiende la mano de Sol4 a Fa5 sobre el eje del pulgar",
+      "summary": "Practica la apertura natural de la mano manteniendo Sol4 como eje y extendiendo gradualmente los dedos 3–4–5 hasta Fa5.",
+      "practiceTips": [
+        "Mantén la muñeca relajada y no tenses la articulación del meñique al extenderte hasta Fa5."
+      ]
+    },
+    "l6-p60-ex-02": {
+      "title": "Extensión de los dedos — Ejercicio 2",
+      "subtitle": "Practica la extensión de quinta, sexta y séptima desde la nota Sol4",
+      "summary": "Afianza la extensión de los dedos con ambas manos al llegar de Sol a Re, Mi y Fa.",
+      "practiceTips": [
+        "Presta atención al paso del dedo 5 en Fa5 a los dedos 4–3 al final del compás 4."
+      ]
+    },
+    "l6-p60-ex-03": {
+      "title": "Extensión de los dedos — Ejercicio 3",
+      "subtitle": "Combina la extensión de sexta y el retorno de la mano a la posición C–G",
+      "summary": "Practica la transición fluida entre la posición extendida (Sol–Mi/Fa) y el grupo de notas repetidas en Sol.",
+      "practiceTips": [
+        "Mantén un pulso uniforme en las notas Sol repetidas entre los saltos."
+      ]
+    },
+    "l6-p60-ex-04": {
+      "title": "Acordes de tres notas",
+      "subtitle": "Toca despacio y pulsa las teclas con firmeza (f)",
+      "summary": "Practica los acordes básicos de tres notas en Do mayor (C, F, G7 invertido), tocando las tres notas a la vez y con uniformidad.",
+      "practiceTips": [
+        "Practica primero cada mano por separado y luego combina ambas manos.",
+        "Las yemas de los 3 dedos deben tocar las teclas al mismo tiempo y con decisión para producir un sonido pleno y firme."
+      ]
+    },
+    "l6-p60-ex-05": {
+      "title": "Acordes mayores y menores",
+      "subtitle": "Compara el carácter de Do mayor y Do menor (Eb, Ab)",
+      "summary": "La primera mitad (compases 1–8) está en Do mayor, de carácter luminoso; la segunda mitad (compases 9–16) pasa a Do menor con Mi♭ y La♭, y luego vuelve con fuerza a Mi♮.",
+      "practiceTips": [
+        "Escucha claramente el cambio de color entre el acorde mayor (luminoso) y el menor (cálido y sombrío).",
+        "Presta atención al becuadro E♮ del último compás, el compás 16."
+      ]
+    },
+    "l6-p60-ex-06": {
+      "title": "Diálogo",
+      "subtitle": "Las dos manos dialogan con fluidez en Fa mayor",
+      "summary": "Pieza contrapuntística a dos voces en Fa mayor (Si♭); practica la escucha y mantén cada blanca con puntillo sonando de manera uniforme mientras la otra mano se mueve.",
+      "practiceTips": [
+        "Lee con claridad ambas voces para que las manos se enlacen naturalmente, como dos voces cantadas."
+      ]
+    },
+    "l6-p60-ex-07": {
+      "title": "Contracción de la mano",
+      "subtitle": "Recoge los dedos desde una posición extendida hasta una cómoda posición de cinco dedos",
+      "summary": "Practica la técnica de reducir la separación entre los dedos, alternando ambas manos sobre redondas ligadas.",
+      "practiceTips": [
+        "Mantén firme la redonda ligada mientras la otra mano toca 8 corcheas con regularidad."
+      ]
+    },
+    "l6-p61-tyrolienne": {
+      "title": "Tyrolienne",
+      "subtitle": "Estilo de música campesina — Fa mayor (Bb), compás de 3/4",
+      "summary": "Danza campesina alegre en compás de 3/4, con 2 corcheas de anacrusa, que destaca por un pasaje repetido una octava más arriba y dos voces en la mano izquierda.",
+      "practiceTips": [
+        "Marca claramente los acentos (>) en el primer tiempo para dar impulso al carácter de danza campesina.",
+        "Ten en cuenta que la mano izquierda cambia a clave de Sol desde el compás 10 y vuelve a clave de Fa en el compás 20."
+      ]
+    },
+    "l6-p61-air-populaire": {
+      "title": "Air populaire (Aire popular)",
+      "subtitle": "Toca con gran legato — D.C. al FIN",
+      "summary": "Canción popular en compás C, dividida en dos secciones A–B, con indicación de volver al principio (D.C.) y terminar en FIN; mantén la mano estable y los dedos curvados.",
+      "practiceTips": [
+        "Presta atención a las notas F♯5 de la sección B y a la indicación de digitación 3-5 en el último compás antes de D.C.",
+        "Al terminar la sección B, vuelve al principio de la pieza (compás 1) y termina en la palabra FIN (compás 8)."
+      ]
+    },
+    "l6-p62-contrary-theory": {
+      "title": "Escalas en movimiento contrario y escalas repetidas",
+      "subtitle": "Empieza practicando escalas con ambas manos en movimiento simétrico desde el centro y tócalas seguidas a lo largo de 3 octavas",
+      "summary": "Descubre por qué conviene practicar primero las 5 escalas mayores básicas (Do, Sol, Re, La, Mi) en movimiento contrario antes de tocarlas en paralelo, y practica también el patrón de escalas repetidas a lo largo de 3 octavas.",
+      "theoryBlocks": [
+        {
+          "kind": "callout",
+          "tone": "note",
+          "title": "¿Por qué empezar con movimiento contrario?",
+          "text": "Cuando ambas manos se mueven simétricamente (se alejan o se acercan), usan exactamente la misma digitación. Es una preparación excelente antes de practicar las escalas paralelas habituales."
+        },
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Método de práctica con la zona gris (1 octava)"
+        },
+        {
+          "kind": "list",
+          "ordered": true,
+          "items": [
+            "Primero, toca la escala únicamente en el ámbito de 1 octava indicado por el rectángulo gris (compases 3 a 6), para evitar confusiones y afianzar el punto de retorno.",
+            "Cuando el movimiento sea uniforme y seguro, amplía el recorrido desde el principio hasta el final de cada ejercicio: 2 octavas consecutivas.",
+            "Mantén el brazo y la muñeca completamente relajados; evita levantar el codo o encoger los dedos al pasar el pulgar por debajo."
+          ]
+        },
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Escalas repetidas en 3 octavas"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Todas las escalas mayores y menores pueden practicarse ampliándolas con el siguiente patrón repetido: sube 1 octava, enlaza con 2 octavas y luego con 3 octavas; después baja en sentido inverso (1 octava → 2 octavas → 3 octavas) a velocidad constante."
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Observaciones técnicas sobre el paso del pulgar",
+          "text": "Prepara el pulgar bajo la palma desde la nota anterior, mantén el codo estable y no sacudas la muñeca en cada cambio de dedo 3–1 o 4–1."
+        }
+      ]
+    },
+    "scale-contrary-c": {
+      "title": "Escala en movimiento contrario — Do mayor (C)",
+      "subtitle": "Do mayor · sin alteraciones en la armadura",
+      "summary": "Toca la escala a 2 octavas en movimiento contrario y con ambas manos simétricas (se encuentran en la tónica central en el compás 5). La digitación es exactamente igual en ambas manos.",
+      "practiceTips": [
+        "Practica por separado el pasaje de los compases 3–6 (zona sombreada, 1 octava) hasta tocarlo con soltura antes de hacer las 2 octavas completas.",
+        "Mantén la muñeca suelta y el brazo inmóvil al pasar el pulgar por debajo del dedo 3 o del dedo 4.",
+        "Observa que ambas manos llegan a la tónica con el dedo 1 en el compás 5 y terminan con el dedo 5."
+      ]
+    },
+    "scale-contrary-g": {
+      "title": "Escala en movimiento contrario — Sol mayor (G)",
+      "subtitle": "Sol mayor · 1 sostenido (F#)",
+      "summary": "Toca la escala a 2 octavas en movimiento contrario y con ambas manos simétricas (se encuentran en la tónica central en el compás 5). La digitación es exactamente igual en ambas manos.",
+      "practiceTips": [
+        "Practica por separado el pasaje de los compases 3–6 (zona sombreada, 1 octava) hasta tocarlo con soltura antes de hacer las 2 octavas completas.",
+        "Mantén la muñeca suelta y el brazo inmóvil al pasar el pulgar por debajo del dedo 3 o del dedo 4.",
+        "Observa que ambas manos llegan a la tónica con el dedo 1 en el compás 5 y terminan con el dedo 5."
+      ]
+    },
+    "scale-contrary-d": {
+      "title": "Escala en movimiento contrario — Re mayor (D)",
+      "subtitle": "Re mayor · 2 sostenidos (F#, C#)",
+      "summary": "Toca la escala a 2 octavas en movimiento contrario y con ambas manos simétricas (se encuentran en la tónica central en el compás 5). La digitación es exactamente igual en ambas manos.",
+      "practiceTips": [
+        "Practica por separado el pasaje de los compases 3–6 (zona sombreada, 1 octava) hasta tocarlo con soltura antes de hacer las 2 octavas completas.",
+        "Mantén la muñeca suelta y el brazo inmóvil al pasar el pulgar por debajo del dedo 3 o del dedo 4.",
+        "Observa que ambas manos llegan a la tónica con el dedo 1 en el compás 5 y terminan con el dedo 5."
+      ]
+    },
+    "scale-contrary-a": {
+      "title": "Escala en movimiento contrario — La mayor (A)",
+      "subtitle": "La mayor · 3 sostenidos (F#, C#, G#)",
+      "summary": "Toca la escala a 2 octavas en movimiento contrario y con ambas manos simétricas (se encuentran en la tónica central en el compás 5). La digitación es exactamente igual en ambas manos.",
+      "practiceTips": [
+        "Practica por separado el pasaje de los compases 3–6 (zona sombreada, 1 octava) hasta tocarlo con soltura antes de hacer las 2 octavas completas.",
+        "Mantén la muñeca suelta y el brazo inmóvil al pasar el pulgar por debajo del dedo 3 o del dedo 4.",
+        "Observa que ambas manos llegan a la tónica con el dedo 1 en el compás 5 y terminan con el dedo 5."
+      ]
+    },
+    "scale-contrary-e": {
+      "title": "Escala en movimiento contrario — Mi mayor (E)",
+      "subtitle": "Mi mayor · 4 sostenidos (F#, C#, G#, D#)",
+      "summary": "Toca la escala a 2 octavas en movimiento contrario y con ambas manos simétricas (se encuentran en la tónica central en el compás 5). La digitación es exactamente igual en ambas manos.",
+      "practiceTips": [
+        "Practica por separado el pasaje de los compases 3–6 (zona sombreada, 1 octava) hasta tocarlo con soltura antes de hacer las 2 octavas completas.",
+        "Mantén la muñeca suelta y el brazo inmóvil al pasar el pulgar por debajo del dedo 3 o del dedo 4.",
+        "Observa que ambas manos llegan a la tónica con el dedo 1 en el compás 5 y terminan con el dedo 5."
+      ]
+    },
+    "l6-p63-etoile-du-soir": {
+      "title": "Étoile du soir (Estrella de la tarde)",
+      "subtitle": "Muy elegante · compás de 3/4 · tonalidad de Sol menor (2 bemoles)",
+      "summary": "Pieza breve y poética que cierra la parte principal de ejercicios del libro. Combina notas ligadas a través del pulso, ligaduras de expresión largas, matices p–mf–f y reguladores de crescendo y diminuendo (< >), sobre un suave acompañamiento de acordes en la mano izquierda.",
+      "practiceTips": [
+        "Marca claramente el contraste de matices entre p, f y mf, así como cada pareja de reguladores cresc./dim. (< >).",
+        "Presta atención al sostenido accidental en el Fa# de la mano izquierda desde el compás 6 hasta el compás 8.",
+        "Mantén la mano derecha flexible y elegante al prolongar las notas bajo las ligaduras de expresión."
+      ]
+    },
+    "l6-p63-le-roi-dagobert": {
+      "title": "Le roi Dagobert (El rey Dagoberto)",
+      "subtitle": "Ritmo de caza · compás de 6/8 · tonalidad de Sol mayor (1 sostenido)",
+      "summary": "Pieza alegre en compás de 6/8 con 2 repeticiones, una fermata, un pasaje final suave en pp y la indicación de mantener un pulso firme.",
+      "practiceTips": [
+        "Cuenta claramente los 2 pulsos principales de cada compás de 6/8 para conservar el ágil carácter de ritmo de caza.",
+        "Presta atención a la fermata en el compás 13 y a la última nota de la mano izquierda.",
+        "Crea un contraste marcado al pasar al matiz pp en el compás 14 y mantén un pulso firme en el final."
+      ]
+    },
+    "scale-maj-c": {
+      "title": "Escala de Do mayor (C)",
+      "subtitle": "Sin alteraciones en la armadura",
+      "summary": "Escala mayor a 2 octavas en movimiento paralelo (sin alteraciones en la armadura), con la digitación estándar completa del libro para ambas manos.",
+      "practiceTips": [
+        "Practica lentamente cada mano por separado, siguiendo la digitación impresa en la partitura, especialmente al pasar el pulgar por debajo de las teclas negras.",
+        "Mantén el volumen uniforme y la distancia temporal regular entre todos los grados de la escala, al subir y al bajar."
+      ]
+    },
+    "scale-maj-g": {
+      "title": "Escala de Sol mayor (G)",
+      "subtitle": "1 sostenido (F#)",
+      "summary": "Escala mayor a 2 octavas en movimiento paralelo (1 sostenido (F#)), con la digitación estándar completa del libro para ambas manos.",
+      "practiceTips": [
+        "Practica lentamente cada mano por separado, siguiendo la digitación impresa en la partitura, especialmente al pasar el pulgar por debajo de las teclas negras.",
+        "Mantén el volumen uniforme y la distancia temporal regular entre todos los grados de la escala, al subir y al bajar."
+      ]
+    },
+    "scale-maj-d": {
+      "title": "Escala de Re mayor (D)",
+      "subtitle": "2 sostenidos (F#, C#)",
+      "summary": "Escala mayor a 2 octavas en movimiento paralelo (2 sostenidos (F#, C#)), con la digitación estándar completa del libro para ambas manos.",
+      "practiceTips": [
+        "Practica lentamente cada mano por separado, siguiendo la digitación impresa en la partitura, especialmente al pasar el pulgar por debajo de las teclas negras.",
+        "Mantén el volumen uniforme y la distancia temporal regular entre todos los grados de la escala, al subir y al bajar."
+      ]
+    },
+    "scale-maj-a": {
+      "title": "Escala de La mayor (A)",
+      "subtitle": "3 sostenidos (F#, C#, G#)",
+      "summary": "Escala mayor a 2 octavas en movimiento paralelo (3 sostenidos (F#, C#, G#)), con la digitación estándar completa del libro para ambas manos.",
+      "practiceTips": [
+        "Practica lentamente cada mano por separado, siguiendo la digitación impresa en la partitura, especialmente al pasar el pulgar por debajo de las teclas negras.",
+        "Mantén el volumen uniforme y la distancia temporal regular entre todos los grados de la escala, al subir y al bajar."
+      ]
+    },
+    "scale-maj-e": {
+      "title": "Escala de Mi mayor (E)",
+      "subtitle": "4 sostenidos (F#, C#, G#, D#)",
+      "summary": "Escala mayor a 2 octavas en movimiento paralelo (4 sostenidos (F#, C#, G#, D#)), con la digitación estándar completa del libro para ambas manos.",
+      "practiceTips": [
+        "Practica lentamente cada mano por separado, siguiendo la digitación impresa en la partitura, especialmente al pasar el pulgar por debajo de las teclas negras.",
+        "Mantén el volumen uniforme y la distancia temporal regular entre todos los grados de la escala, al subir y al bajar."
+      ]
+    },
+    "scale-maj-b": {
+      "title": "Escala de Si mayor (B)",
+      "subtitle": "5 sostenidos (o Do♭ mayor, 7♭)",
+      "summary": "Escala mayor a 2 octavas en movimiento paralelo (5 sostenidos (o Do♭ mayor, 7♭)), con la digitación estándar completa del libro para ambas manos.",
+      "practiceTips": [
+        "Practica lentamente cada mano por separado, siguiendo la digitación impresa en la partitura, especialmente al pasar el pulgar por debajo de las teclas negras.",
+        "Mantén el volumen uniforme y la distancia temporal regular entre todos los grados de la escala, al subir y al bajar."
+      ]
+    },
+    "scale-maj-fsharp": {
+      "title": "Escala de Fa# mayor (F#)",
+      "subtitle": "6 sostenidos (o Sol♭ mayor, 6♭)",
+      "summary": "Escala mayor a 2 octavas en movimiento paralelo (6 sostenidos (o Sol♭ mayor, 6♭)), con la digitación estándar completa del libro para ambas manos.",
+      "practiceTips": [
+        "Practica lentamente cada mano por separado, siguiendo la digitación impresa en la partitura, especialmente al pasar el pulgar por debajo de las teclas negras.",
+        "Mantén el volumen uniforme y la distancia temporal regular entre todos los grados de la escala, al subir y al bajar."
+      ]
+    },
+    "scale-maj-f": {
+      "title": "Escala de Fa mayor (F)",
+      "subtitle": "1 bemol (Si♭)",
+      "summary": "Escala mayor a 2 octavas en movimiento paralelo (1 bemol (Si♭)), con la digitación estándar completa del libro para ambas manos.",
+      "practiceTips": [
+        "Practica lentamente cada mano por separado, siguiendo la digitación impresa en la partitura, especialmente al pasar el pulgar por debajo de las teclas negras.",
+        "Mantén el volumen uniforme y la distancia temporal regular entre todos los grados de la escala, al subir y al bajar."
+      ]
+    },
+    "scale-maj-bb": {
+      "title": "Escala de Si♭ mayor (B♭)",
+      "subtitle": "2 bemoles (Si♭, Mi♭)",
+      "summary": "Escala mayor a 2 octavas en movimiento paralelo (2 bemoles (Si♭, Mi♭)), con la digitación estándar completa del libro para ambas manos.",
+      "practiceTips": [
+        "Practica lentamente cada mano por separado, siguiendo la digitación impresa en la partitura, especialmente al pasar el pulgar por debajo de las teclas negras.",
+        "Mantén el volumen uniforme y la distancia temporal regular entre todos los grados de la escala, al subir y al bajar."
+      ]
+    },
+    "scale-maj-eb": {
+      "title": "Escala de Mi♭ mayor (E♭)",
+      "subtitle": "3 bemoles (Si♭, Mi♭, La♭)",
+      "summary": "Escala mayor a 2 octavas en movimiento paralelo (3 bemoles (Si♭, Mi♭, La♭)), con la digitación estándar completa del libro para ambas manos.",
+      "practiceTips": [
+        "Practica lentamente cada mano por separado, siguiendo la digitación impresa en la partitura, especialmente al pasar el pulgar por debajo de las teclas negras.",
+        "Mantén el volumen uniforme y la distancia temporal regular entre todos los grados de la escala, al subir y al bajar."
+      ]
+    },
+    "scale-maj-ab": {
+      "title": "Escala de La♭ mayor (A♭)",
+      "subtitle": "4 bemoles (Si♭, Mi♭, La♭, Re♭)",
+      "summary": "Escala mayor a 2 octavas en movimiento paralelo (4 bemoles (Si♭, Mi♭, La♭, Re♭)), con la digitación estándar completa del libro para ambas manos.",
+      "practiceTips": [
+        "Practica lentamente cada mano por separado, siguiendo la digitación impresa en la partitura, especialmente al pasar el pulgar por debajo de las teclas negras.",
+        "Mantén el volumen uniforme y la distancia temporal regular entre todos los grados de la escala, al subir y al bajar."
+      ]
+    },
+    "scale-maj-db": {
+      "title": "Escala de Re♭ mayor (D♭)",
+      "subtitle": "5 bemoles (o Do# mayor, 7#)",
+      "summary": "Escala mayor a 2 octavas en movimiento paralelo (5 bemoles (o Do# mayor, 7#)), con la digitación estándar completa del libro para ambas manos.",
+      "practiceTips": [
+        "Practica lentamente cada mano por separado, siguiendo la digitación impresa en la partitura, especialmente al pasar el pulgar por debajo de las teclas negras.",
+        "Mantén el volumen uniforme y la distancia temporal regular entre todos los grados de la escala, al subir y al bajar."
+      ]
+    },
+    "scale-min-a": {
+      "title": "Escala de La menor melódica (A)",
+      "subtitle": "Sin alteraciones en la armadura",
+      "summary": "Escala menor melódica de 2 octavas (sin alteraciones en la armadura): elevar los grados 6.º y 7.º al subir; volver a su forma natural al bajar.",
+      "practiceTips": [
+        "Atención: subir los grados 6 y 7 al ascender y luego devolverlos a las alteraciones propias de la armadura al descender.",
+        "Practica lentamente cada mano por separado, siguiendo la digitación impresa en el libro, antes de tocar con ambas manos."
+      ]
+    },
+    "scale-min-e": {
+      "title": "Escala melódica de mi menor (E)",
+      "subtitle": "1 sostenido (F#)",
+      "summary": "Escala menor melódica de 2 octavas (1 sostenido (F#)): elevar los grados 6.º y 7.º al subir; volver a su forma natural al bajar.",
+      "practiceTips": [
+        "Atención: subir los grados 6 y 7 al ascender y luego devolverlos a las alteraciones propias de la armadura al descender.",
+        "Practica lentamente cada mano por separado, siguiendo la digitación impresa en el libro, antes de tocar con ambas manos."
+      ]
+    },
+    "scale-min-b": {
+      "title": "Escala melódica de si menor (B)",
+      "subtitle": "2 sostenidos (F#, C#)",
+      "summary": "Escala menor melódica de 2 octavas (2 sostenidos (F#, C#)): elevar los grados 6.º y 7.º al subir; volver a su forma natural al bajar.",
+      "practiceTips": [
+        "Atención: subir los grados 6 y 7 al ascender y luego devolverlos a las alteraciones propias de la armadura al descender.",
+        "Practica lentamente cada mano por separado, siguiendo la digitación impresa en el libro, antes de tocar con ambas manos."
+      ]
+    },
+    "scale-min-fsharp": {
+      "title": "Escala melódica de fa# menor (F#)",
+      "subtitle": "3 sostenidos (F#, C#, G#)",
+      "summary": "Escala menor melódica de 2 octavas (3 sostenidos (F#, C#, G#)): elevar los grados 6.º y 7.º al subir; volver a su forma natural al bajar.",
+      "practiceTips": [
+        "Atención: subir los grados 6 y 7 al ascender y luego devolverlos a las alteraciones propias de la armadura al descender.",
+        "Practica lentamente cada mano por separado, siguiendo la digitación impresa en el libro, antes de tocar con ambas manos."
+      ]
+    },
+    "scale-min-csharp": {
+      "title": "Escala melódica de do# menor (C#)",
+      "subtitle": "4 sostenidos (F#, C#, G#, D#)",
+      "summary": "Escala menor melódica de 2 octavas (4 sostenidos (F#, C#, G#, D#)): elevar los grados 6.º y 7.º al subir; volver a su forma natural al bajar.",
+      "practiceTips": [
+        "Atención: subir los grados 6 y 7 al ascender y luego devolverlos a las alteraciones propias de la armadura al descender.",
+        "Practica lentamente cada mano por separado, siguiendo la digitación impresa en el libro, antes de tocar con ambas manos."
+      ]
+    },
+    "scale-min-gsharp": {
+      "title": "Escala melódica de sol# menor (G#)",
+      "subtitle": "5 sostenidos (o la♭ menor, 7♭)",
+      "summary": "Escala menor melódica de 2 octavas (5 sostenidos (o la♭ menor, 7♭)): elevar los grados 6.º y 7.º al subir; volver a su forma natural al bajar.",
+      "practiceTips": [
+        "Atención: subir los grados 6 y 7 al ascender y luego devolverlos a las alteraciones propias de la armadura al descender.",
+        "Practica lentamente cada mano por separado, siguiendo la digitación impresa en el libro, antes de tocar con ambas manos."
+      ]
+    },
+    "scale-min-d": {
+      "title": "Escala melódica de re menor (D)",
+      "subtitle": "1 bemol (Si♭)",
+      "summary": "Escala menor melódica de 2 octavas (1 bemol (B♭)): elevar los grados 6.º y 7.º al subir; volver a su forma natural al bajar.",
+      "practiceTips": [
+        "Atención: subir los grados 6 y 7 al ascender y luego devolverlos a las alteraciones propias de la armadura al descender.",
+        "Practica lentamente cada mano por separado, siguiendo la digitación impresa en el libro, antes de tocar con ambas manos."
+      ]
+    },
+    "scale-min-g": {
+      "title": "Escala melódica de sol menor (G)",
+      "subtitle": "2 bemoles (Si♭, Mi♭)",
+      "summary": "Escala menor melódica de 2 octavas (2 bemoles (B♭, E♭)): elevar los grados 6.º y 7.º al subir; volver a su forma natural al bajar.",
+      "practiceTips": [
+        "Atención: subir los grados 6 y 7 al ascender y luego devolverlos a las alteraciones propias de la armadura al descender.",
+        "Practica lentamente cada mano por separado, siguiendo la digitación impresa en el libro, antes de tocar con ambas manos."
+      ]
+    },
+    "scale-min-c": {
+      "title": "Escala melódica de do menor (C)",
+      "subtitle": "3 bemoles (Si♭, Mi♭, La♭)",
+      "summary": "Escala menor melódica de 2 octavas (3 bemoles (B♭, E♭, A♭)): elevar los grados 6.º y 7.º al subir; volver a su forma natural al bajar.",
+      "practiceTips": [
+        "Atención: subir los grados 6 y 7 al ascender y luego devolverlos a las alteraciones propias de la armadura al descender.",
+        "Practica lentamente cada mano por separado, siguiendo la digitación impresa en el libro, antes de tocar con ambas manos."
+      ]
+    },
+    "scale-min-f": {
+      "title": "Escala melódica de fa menor (F)",
+      "subtitle": "4 bemoles (Si♭, Mi♭, La♭, Re♭)",
+      "summary": "Escala menor melódica de 2 octavas (4 bemoles (B♭, E♭, A♭, D♭)): elevar los grados 6.º y 7.º al subir; volver a su forma natural al bajar.",
+      "practiceTips": [
+        "Atención: subir los grados 6 y 7 al ascender y luego devolverlos a las alteraciones propias de la armadura al descender.",
+        "Practica lentamente cada mano por separado, siguiendo la digitación impresa en el libro, antes de tocar con ambas manos."
+      ]
+    },
+    "scale-min-bb": {
+      "title": "Escala melódica de si♭ menor (B♭)",
+      "subtitle": "5 bemoles (o la# menor, 7#)",
+      "summary": "Escala menor melódica de 2 octavas (5 bemoles (o la# menor, 7#)): elevar los grados 6.º y 7.º al subir; volver a su forma natural al bajar.",
+      "practiceTips": [
+        "Atención: subir los grados 6 y 7 al ascender y luego devolverlos a las alteraciones propias de la armadura al descender.",
+        "Practica lentamente cada mano por separado, siguiendo la digitación impresa en el libro, antes de tocar con ambas manos."
+      ]
+    },
+    "scale-min-eb": {
+      "title": "Escala melódica de mi♭ menor (E♭)",
+      "subtitle": "6 bemoles (o re# menor, 6#)",
+      "summary": "Escala menor melódica de 2 octavas (6 bemoles (o re# menor, 6#)): elevar los grados 6.º y 7.º al subir; volver a su forma natural al bajar.",
+      "practiceTips": [
+        "Atención: subir los grados 6 y 7 al ascender y luego devolverlos a las alteraciones propias de la armadura al descender.",
+        "Practica lentamente cada mano por separado, siguiendo la digitación impresa en el libro, antes de tocar con ambas manos."
+      ]
+    }
+  },
+  "scoreText": {
+    "(3 lần)": "(3 veces)",
+    "10 lần": "10 veces",
+    "3 lần": "3 veces",
+    "4 lần": "4 veces",
+    "5 lần": "5 veces",
+    "Bình tĩnh, chậm rãi": "Con calma, despacio",
+    "Chậm rãi": "Despacio",
+    "Chậm, trong sáng": "Lento, con claridad",
+    "Dứt khoát, quả quyết": "Con firmeza y decisión",
+    "Giới hạn 1 quãng 8": "Limitar a 1 octava",
+    "Giữ nốt La trọn 1 ô nhịp": "Mantener la nota La durante todo 1 compás",
+    "Giữ vững nhịp": "Mantener el pulso",
+    "Hơi nặng nề": "Un poco pesado",
+    "Liên tiếng và duyên dáng": "En legato y con gracia",
+    "Nhấn mạnh các nốt đen": "Acentuar las negras",
+    "Nhấn mạnh ngón tay": "Acentuar con los dedos",
+    "Nhấn mạnh phách thứ nhất": "Acentuar el primer tiempo",
+    "Nhẹ nhàng, du dương": "Suave, melodioso",
+    "Nhẹ nhàng, duyên dáng": "Suave, gracioso",
+    "Nhịp 2 phách": "Compás de 2 tiempos",
+    "Nhịp 3 phách": "Compás de 3 tiempos",
+    "Nhịp 4 phách": "Compás de 4 tiempos",
+    "Nhịp nhàng": "Con ritmo",
+    "Nhịp điệu đi săn": "Ritmo de caza",
+    "Phấn khởi": "Animado",
+    "Riêng tay phải": "Solo mano derecha",
+    "Rất duyên dáng": "Muy elegante",
+    "Rất liền tiếng": "Muy ligado",
+    "Rất mạnh và nhanh": "Muy fuerte y rápido",
+    "Rất nhẹ nhàng, du dương": "Muy suave y melodiosa",
+    "Rất nhịp nhàng": "Muy rítmico",
+    "Rất tình cảm": "Muy expresivo",
+    "Rất đơn sơ, nhẹ nhàng": "Muy sencillo y suave",
+    "Tay phải": "Mano derecha",
+    "Tay trái chơi cách tay phải 2 quãng 8": "La mano izquierda toca 2 octavas por debajo de la mano derecha",
+    "Thong thả và thật liền tiếng": "Sin prisa y muy ligado",
+    "Thong thả, vừa phải": "Sin prisa, moderado",
+    "Thoải mái": "Con naturalidad",
+    "Thầy (Đệm)": "Profesor (Acompañamiento)",
+    "Thật nhẹ nhàng": "Muy suave",
+    "Thật êm dịu": "Muy dulce",
+    "Trò (Tay phải)": "Alumno (mano derecha)",
+    "Vui tươi": "Alegre",
+    "Vui vẻ": "Alegre",
+    "Vị trí Do": "Posición de Do",
+    "Vị trí Sol": "Posición de Sol",
+    "Vừa phải, hăng say": "Moderado, con energía",
+    "chậm lại": "más despacio",
+    "dịu dàng": "dulcemente",
+    "nhấc tay": "levantar la mano",
+    "rall. (chậm lại)": "rall. (retardar)",
+    "Âu yếm": "Cariñoso",
+    "Đàn 4 lần": "Tocar 4 veces",
+    "Đàn mạnh": "Tocar fuerte",
+    "Đàn mạnh các dấu nhấn (>)": "Tocar con fuerza las notas acentuadas (>)",
+    "Đàn mỗi ô nhịp nhiều lần": "Toca cada compás varias veces",
+    "ĐẾM: 1 - 2 - 3 - 4": "CUENTA: 1 - 2 - 3 - 4",
+    "ĐẾM: 1-2-3-4": "CUENTA: 1-2-3-4",
+    "Đếm: 1 2 3 4": "Cuenta: 1 2 3 4",
+    "Đều đặn": "Con regularidad",
+    "Đừng dồn dập": "No te apresures",
+    "Trò (Tay trái)": "Alumno (mano izquierda)",
+    "Quãng 2": "Intervalo de segunda",
+    "Quãng 3": "Intervalo de tercera",
+    "Quãng 4": "Intervalo de cuarta",
+    "Quãng 5": "Intervalo de quinta",
+    "Riêng tay trái": "Solo con la mano izquierda",
+    "Tay trái": "Mano izquierda",
+    "Ung dung, khoan thai": "Con soltura y calma",
+    "Duyên dáng": "Con gracia",
+    "Hiên ngang": "Con porte majestuoso",
+    "Thanh nhã": "Con elegancia",
+    "Right Hand": "Mano derecha",
+    "Left Hand": "Mano izquierda"
+  }
+}

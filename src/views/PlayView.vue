@@ -9,6 +9,7 @@ import { useProfileStore } from '../stores/profileStore'
 import { useSettingsStore } from '../stores/settingsStore'
 import { useThemeStore } from '../stores/themeStore'
 import { useToastStore } from '../stores/toastStore'
+import { useBookStore } from '../stores/bookStore'
 import { bindMultipleInputs, requestMidiAccess } from '../modules/midi/webMidi'
 import { scaleVelocity } from '../modules/settings/musicDevices'
 import { formatMidiPianoShortcutLabel, createMidiPianoGestureTracker } from '../modules/midi/midiPianoShortcuts'
@@ -74,6 +75,7 @@ const profiles = useProfileStore()
 const settings = useSettingsStore()
 const themeStore = useThemeStore()
 const toast = useToastStore()
+const bookStore = useBookStore()
 const { confirm } = useConfirmDialog()
 let saved = false
 let unbindMidi: (() => void) | undefined
@@ -717,7 +719,9 @@ function startWhenSheetIsReady() {
   player.start()
 }
 
-function handleSheetReady() {
+function handleSheetReady(renderedHash?: string) {
+  const expectedHash = String(route.params.hash ?? '')
+  if (renderedHash && expectedHash && renderedHash !== expectedHash) return
   sheetReady.value = true
   if (shouldStartAfterSheetReady.value) {
     shouldStartAfterSheetReady.value = false
@@ -880,10 +884,13 @@ onMounted(async () => {
     return
   }
 
-  const song = library.songByHash(hash)
+  const isBookFlow = route.query.from === 'book'
+  const song = isBookFlow
+    ? (bookStore.activePlayContext?.expectedHash === hash ? bookStore.activePlayContext.song : undefined)
+    : library.songByHash(hash)
   if (!song) {
     console.warn('Không tìm thấy bài hát với hash:', hash)
-    router.replace('/library')
+    router.replace(isBookFlow ? '/books' : '/library')
     return
   }
 
@@ -905,7 +912,12 @@ onMounted(async () => {
   }
 
   if (!player.song || (player.song.playbackHash ?? player.song.hash) !== hash || player.loadedProfileId !== profiles.activeProfile.id) {
+    sheetReady.value = !settings.showSheetMusic
     await player.loadSong(song, settings.defaultSpeed, settings.leadInDuration, settings.zoomPercent, settings.octaveShift)
+    if (isBookFlow && player.session) {
+      bookStore.applyActiveLessonConfig(player.session)
+      player.refreshKeyboardRange()
+    }
     songTitleIntroStarted.value = false
   }
 
@@ -914,11 +926,16 @@ onMounted(async () => {
     await player.prepareAudio(settings.midiOutputId)
     player.autoPlayer.clearAllHardwareKeyLights()
     player.configureSession({ mode, handSelection, speed: settings.defaultSpeed })
+    if (isBookFlow && player.session) {
+      bookStore.applyActiveLessonConfig(player.session)
+      player.refreshKeyboardRange()
+    }
     songTitleIntroStarted.value = false
   }
-  profiles.saveModeSelection(song.id, mode, handSelection)
+  if (!isBookFlow) {
+    profiles.saveModeSelection(song.id, mode, handSelection)
+  }
 
-  sheetReady.value = !settings.showSheetMusic
   startWhenSheetIsReady()
   const enabledInputIds = settings.enabledMidiInputIds
   const midiAccess = enabledInputIds.length ? await requestMidiAccess() : null
@@ -1096,6 +1113,15 @@ watch(() => player.stats, stats => {
   if (!stats || !player.song || saved) return
   saved = true
   const song = player.song
+  const hash = song.playbackHash ?? song.hash
+  if (route.query.from === 'book' && bookStore.activePlayContext?.expectedHash === hash) {
+    const returnPath = bookStore.recordCompletedPlayStats(stats) ?? '/books'
+    bookStore.clearPlayContext()
+    setTimeout(() => {
+      router.push(returnPath)
+    }, 250)
+    return
+  }
   profiles.recordScores(song.id, player.completedStatsBatch.length ? player.completedStatsBatch : [stats])
   if (stats.mode !== 'listen') library.updateAfterPlay(song.id, stats.score)
 

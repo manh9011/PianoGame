@@ -4,6 +4,7 @@ import { useI18n } from 'vue-i18n'
 import { useRouter } from 'vue-router'
 import { usePlayerStore } from '../../stores/playerStore'
 import { useSettingsStore } from '../../stores/settingsStore'
+import { useBookStore } from '../../stores/bookStore'
 import BaseButton from '../ui/BaseButton.vue'
 import { getTempoPointAtMicroseconds, microsecondsPerQuarterToBpm } from '../../modules/midi/midiTempo'
 import { shouldUndockFromTopBar, type RectLike } from '../../modules/render/floatingControllerPosition'
@@ -14,6 +15,7 @@ const router = useRouter()
 const { t } = useI18n()
 const player = usePlayerStore()
 const settings = useSettingsStore()
+const bookStore = useBookStore()
 
 const props = defineProps<{
   isFullscreen: boolean
@@ -77,6 +79,12 @@ const loopActive = computed(() => player.loopRegionConfigured)
 function back() {
   player.clock?.stop()
   player.autoPlayer.allNotesOff(player.session)
+  if (bookStore.activePlayContext && bookStore.activePlayContext.song.id === player.song?.id) {
+    const target = `/books/${bookStore.activePlayContext.bookId}/${bookStore.activePlayContext.lessonId}`
+    bookStore.clearPlayContext()
+    router.push(target)
+    return
+  }
   const hash = player.song?.playbackHash ?? player.song?.hash
   router.push(hash ? `/mode-select/${hash}` : '/library')
 }

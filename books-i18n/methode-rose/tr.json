@@ -1,0 +1,3378 @@
+{
+  "locale": "tr",
+  "book": {
+    "title": "Méthode Rose",
+    "subtitle": "Piyano öğrenmeye yeni başlayanlar için",
+    "author": "Ernest Van de Velde",
+    "levelLabel": "Temel → Başlangıç",
+    "description": "Yeni başlayanların piyanoyla adım adım sağlam bir başlangıç yapmasını sağlayan klasik piyano başlangıç metodunun tam seti (6 seviye + 29 dizi): görsel anlatımlı teori, teknik alıştırmalar, ölçü ve ritim, dört el düetleri ve ölümsüz eserler."
+  },
+  "chapters": {
+    "ch-intro": {
+      "title": "Önsöz",
+      "subtitle": "Piyanonun tarihi ve müzik ustaları"
+    },
+    "ch-l1-basics": {
+      "title": "1. Seviye — Sol anahtarı ve 5 parmak",
+      "subtitle": "Oturma duruşu, klavye haritası, 5 parmak alıştırmaları ve aralıklar (s.11–13)"
+    },
+    "ch-l1-rhythm": {
+      "title": "1. Seviye — Ölçü ve ritim, dört el düeti",
+      "subtitle": "2/4, 3/4, 4/4, C ölçüleri ve ilk dört el düeti (s.14–15)"
+    },
+    "ch-l1-g-bass": {
+      "title": "1. Seviye — Sol pozisyonu ve Fa anahtarı",
+      "subtitle": "Sol pozisyonu, Ronde enfantine dört el düeti ve Fa anahtarı haritası (s.16–17)"
+    },
+    "ch-l2-c-pos": {
+      "title": "2. Seviye — İki anahtarda Do pozisyonu",
+      "subtitle": "Sol ve Fa anahtarlarını aynı anda okuma, legato bağı ve 5 kısa parça (s.18–21)"
+    },
+    "ch-l2-g-mixed": {
+      "title": "2. Seviye — Sol pozisyonu ve karma pozisyon",
+      "subtitle": "İki anahtarda Sol pozisyonu, Do–Sol birleşimi ve 4 kısa parça (s.22–25)"
+    },
+    "ch-l3-sixths-dots": {
+      "title": "3. Seviye — 6'lı aralık ve noktalı nota",
+      "subtitle": "6'lı aralık, D.C. al FIN işareti, noktalı nota ve 4 kısa parça (s.26–29)"
+    },
+    "ch-l3-sharps-rests": {
+      "title": "3. Seviye — Diyez (♯) ve sus işaretleri",
+      "subtitle": "Diyez, Sol majör tonalitesi, birlik/ikilik/dörtlük suslar ve 4 kısa parça (s.30–33)"
+    },
+    "ch-l4-eighths-dots": {
+      "title": "4. Seviye — Sekizlik nota ve bağ",
+      "subtitle": "Sekizlik nota, bağ, uzun süreli nota, noktalı nota ve 6 kısa parça (s.34–39)"
+    },
+    "ch-l4-flats-compound-thumb": {
+      "title": "4. Seviye — Bemol (♭), 3/8–6/8 ölçüleri ve parmak geçişi",
+      "subtitle": "Fa majör tonalitesi, bileşik 3/8–6/8 ölçüleri, başparmak üzerinden parmak geçişi ve 6 kısa parça (s.40–45)"
+    },
+    "ch-l5-stretch-minor": {
+      "title": "5. Seviye — Parmakları açma ve daraltma, akorlar ve minör tonaliteler",
+      "subtitle": "Parmakları açma ve daraltma, iki sesli akorlar, La minör ve Sol minör tonaliteleri, 4 kısa parça (s.46–50)"
+    },
+    "ch-l5-natural-dminor-repeat": {
+      "title": "5. Seviye — Natürel (♮), Re minör ve yinelenen notalar",
+      "subtitle": "Natürel, Re minör tonalitesi, Kanon, yinelenen notalar ve 5 kısa parça (s.51–55)"
+    },
+    "ch-l6-dynamics-sub": {
+      "title": "6. Seviye — Nüanslar, parmak pozisyonları ve final eserleri",
+      "subtitle": "p/mf/f nüansları, parmak pozisyonları, üç sesli akorlar, karşı yönlü diziler ve 8 kısa parça (s.56–63)"
+    },
+    "ch-scales-major": {
+      "title": "Ek — 12 majör dizi",
+      "subtitle": "12 majör dizinin tamamı (2 oktav), iki elin parmak numaralarıyla (s.64)"
+    },
+    "ch-scales-minor": {
+      "title": "Ek — 12 melodik minör dizi",
+      "subtitle": "12 melodik minör dizinin tamamı (2 oktav), iki elin parmak numaralarıyla (s.65)"
+    }
+  },
+  "lessons": {
+    "intro-history": {
+      "title": "Piyano ve ustaları",
+      "subtitle": "Klavesinden modern kuyruklu piyanoya uzanan yolculuk",
+      "summary": "Barok dönemden 20. yüzyıla kadar klavyeli çalgı icracılığı sanatının temellerini atan büyük bestecileri kısaca tanıyın.",
+      "theoryBlocks": [
+        {
+          "kind": "paragraph",
+          "text": "Modern piyano, zanaatkârların ve müzisyenlerin yüzyıllar süren araştırmalarının sonucudur. Piyano yaygınlaşmadan önce klavsen, Barok ve Klasik dönemlerin pek çok başyapıtında yer alıyordu."
+        },
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Dönemler ve öne çıkan besteciler"
+        },
+        {
+          "kind": "timeline",
+          "items": [
+            {
+              "era": "Barok (1602–1759)",
+              "title": "Couperin, Rameau, Scarlatti, J.S. Bach ve Händel",
+              "description": "Fransız klavsen okulu (Couperin, Rameau) ile İtalyan klavsen okulu (Frescobaldi, Scarlatti) büyük gelişme gösterdi. J.S. Bach (1685–1750), Le Clavecin bien tempéré, 2 ve 3 sesli Inventions ve Little Notebook for Anna Magdalena Bach eserleriyle zirveye ulaştı."
+            },
+            {
+              "era": "Klasik (1732–1827)",
+              "title": "Haydn, Mozart ve Beethoven",
+              "description": "Mozart (1756–1791), daha çocuk yaşta berrak sonatlar yazdı. Haydn (1732–1809), sonat ve konçerto biçimini olgunlaştırdı. Beethoven (1770–1827), ölümsüz 32 sonatıyla Klasik ve Romantik dönemler arasında köprü kurdu."
+            },
+            {
+              "era": "Romantik (1786–1897)",
+              "title": "Schubert, Schumann, Chopin, Liszt ve Brahms",
+              "description": "Schumann, Albums pour la jeunesse ve Scènes d'Enfants eserlerini bıraktı. Chopin (1810–1849), “piyanonun şairi” olarak anılır. Liszt (1811–1886), icra tekniğini yeni bir düzeye taşıdı."
+            },
+            {
+              "era": "Empresyonist ve Modern (1845–XX)",
+              "title": "Fauré, Debussy, Ravel, Rachmaninoff ve Prokofiev",
+              "description": "Debussy (1862–1918) ve Ravel (1875–1937), armoni renklerini kökten değiştirdi (Clair de Lune, Jeux d'Eau). Aynı dönemde Rus okulu (Rachmaninoff, Prokofiev), İspanyol okulu (Albéniz, Granados) ve Norveç okulu (Grieg), piyano repertuvarına çok renkli bir görünüm kazandırdı."
+            }
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Méthode Rose'dan bir mesaj",
+          "text": "Piyanoyla tanışırken, ilk adımları aştıktan sonra yaşayacağınız müziği keşfetme sevincini düşünün. Müzik, ruhunuzu her gün daha açık ve zengin kılar."
+        }
+      ]
+    },
+    "l1-posture-treble": {
+      "title": "Piyano başında oturuş ve Sol anahtarı dersi",
+      "subtitle": "Doğru el duruşu ve klavye ile porte arasındaki ilişki",
+      "summary": "İlk notalara basmadan önce rahat oturuşu iyice öğrenin ve piyano klavyesindeki Sol3'ten Sol5'e kadar 15 beyaz tuşun Sol anahtarındaki yerlerini tanıyın.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Piyano başında oturuş"
+        },
+        {
+          "kind": "diagram",
+          "diagramId": "posture-tips",
+          "caption": "Ellerinizi tuşlara koymadan önce üç altın kural",
+          "rows": [
+            {
+              "name": "Piyanonun ortasına oturun",
+              "desc": "Yüzünüz orta Mi notasına dönük olsun; iki ayağınız doğal biçimde yere sağlam bassın."
+            },
+            {
+              "name": "Baş dik, omuzlar rahat",
+              "desc": "Kollarınız yumuşak olsun; omuzlarınızı veya bileklerinizi kasmayın."
+            },
+            {
+              "name": "Eller yuvarlak biçimde",
+              "desc": "Başparmak serçe parmakla aynı hizada; parmaklar tuşların üzerinde doğal biçimde kıvrık olsun."
+            }
+          ]
+        },
+        {
+          "kind": "paragraph",
+          "text": "Yüzünüz orta Mi notasına dönük olacak şekilde piyanonun tam ortasına oturun. İki ayağınızı doğal biçimde yere bırakın, başınızı dik tutun ve kollarınızı rahat bırakın. Elinizi kasmadan gevşetin; başparmağınız serçe parmağınızla aynı hizada olacak şekilde yerleştirin. Parmaklarınız doğal biçimde kıvrık olsun; başparmağınızı asla tuşların dışına taşırmayın."
+        },
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Klavye üzerinde Sol anahtarı haritası"
+        },
+        {
+          "kind": "diagram",
+          "diagramId": "treble-keyboard",
+          "caption": "Piyano klavyesinde Sol3 (G3) ile Sol5 (G5) arasındaki notaların Sol anahtarlı portedeki karşılıkları"
+        },
+        {
+          "kind": "callout",
+          "tone": "note",
+          "title": "Méthode Rose'da parmak numaralandırması",
+          "text": "Porte üzerindeki rakamlar sağ el için, altındaki rakamlar sol el içindir: başparmak = 1, işaret parmağı = 2, orta parmak = 3, yüzük parmağı = 4, serçe parmak = 5. Beş parmak egzersizlerinde sol el, sağ elden 1 veya 2 oktav aşağıda çalar."
+        }
+      ]
+    },
+    "l1-5finger-1": {
+      "title": "1 numaralı beş parmak egzersizi (Do)",
+      "subtitle": "Do notasından başlayarak çıkıcı ve inici ardışık aralıklar",
+      "summary": "Önce her eli ayrı çalışın, ardından iki eli aynı anda, eşit ve dolgun bir sesle çalın.",
+      "practiceTips": [
+        "Bileği gevşek, parmakları doğal biçimde yuvarlak tutun.",
+        "Önce sağ eli (1–2–3–4–5–4–3–2), ardından sol eli (5–4–3–2–1–2–3–4) eşit tempoda çalışın.",
+        "Yalnızca ölçüdeki 4 vuruşun tamamı eşit olduğunda hızlanın."
+      ]
+    },
+    "l1-5finger-2": {
+      "title": "2 numaralı beş parmak egzersizi (Re)",
+      "subtitle": "Sağ elde 2. parmakla, sol elde 4. parmakla başlayın.",
+      "summary": "İkinci dereceden (Re) başlayan ardışık nota dizilerini çalarken parmak çevikliğini geliştirin.",
+      "practiceTips": [
+        "Re notasından sağ elde 2. parmakla, sol elde 4. parmakla başlayın.",
+        "Başparmak veya serçe parmakla daha kuvvetli basmayın — ses şiddetini eşit tutun."
+      ]
+    },
+    "l1-5finger-3": {
+      "title": "3 numaralı beş parmak egzersizi (Mi)",
+      "subtitle": "Her iki elde de 3. parmakla başlayın.",
+      "summary": "Elin ağırlık merkezini orta parmak (Mi) çevresinde dengeleyin.",
+      "practiceTips": [
+        "Sol'e çıkarken ve Do'ya dönerken 3. parmağı sabit bir eksen olarak tutun.",
+        "İki elin de ilk ve son notaya 3. parmakla bastığına dikkat edin."
+      ]
+    },
+    "l1-5finger-4": {
+      "title": "4 numaralı beş parmak egzersizi (Fa)",
+      "subtitle": "Yüzük parmağı (4. parmak) ve serçe parmağın (5. parmak) bağımsızlığını çalışın.",
+      "summary": "Yeni başlayanlarda daha zayıf olan 4. ve 5. parmakların doğal gücünü pekiştirin.",
+      "practiceTips": [
+        "4. parmağı kaldırırken 3. veya 5. parmağa yapıştırmayın.",
+        "Yavaşça geçiş yapın ve notalar arasındaki legato bağlantıyı dinleyin."
+      ]
+    },
+    "l1-5finger-5": {
+      "title": "5 numaralı beş parmak egzersizi (Sol)",
+      "subtitle": "Sol notasından Do'ya inip yeniden Sol'e çıkın.",
+      "summary": "Temel 5 egzersizlik diziyi, sağ elde 5. parmak / sol elde 1. parmakla başlayan iniş yönüyle tamamlayın.",
+      "practiceTips": [
+        "Basmadan önce sağ elin 5. parmağını Sol tuşunun hemen üzerine yerleştirin.",
+        "Son tam notayı 4 vuruş boyunca tam değerinde tutun."
+      ]
+    },
+    "l1-p12-ex-01": {
+      "title": "Beş parmak egzersizleri — 1 numara (Do)",
+      "subtitle": "Do–Sol beş parmak pozisyonunda 1–2, 3–4 ve 5–4 parmak çiftlerini pekiştirin.",
+      "summary": "Aşağıdaki egzersizleri yavaş ve kuvvetli çalışın. Parmaklar tuşlara derin basmalı.",
+      "practiceTips": [
+        "Yavaş ve eşit çalın, tuşların dibine kadar basın.",
+        "Eller birleştirilmeden önce sağ ve sol eli ayrı çalışın (sol el 2 oktav aşağıda)."
+      ]
+    },
+    "l1-p12-ex-02": {
+      "title": "Beş parmak egzersizleri — 2 numara (Do)",
+      "subtitle": "Parmak gücünü eşit tutarak Do'dan Sol'e çıkıp geri dönmeyi dönüşümlü çalışın.",
+      "summary": "Aşağıdaki egzersizleri yavaş ve kuvvetli çalışın. Parmaklar tuşlara derin basmalı.",
+      "practiceTips": [
+        "Yavaş ve eşit çalın, tuşların dibine kadar basın.",
+        "Eller birleştirilmeden önce sağ ve sol eli ayrı çalışın (sol el 2 oktav aşağıda)."
+      ]
+    },
+    "l1-p12-ex-03": {
+      "title": "Beş parmak egzersizleri — 3 numara (Do)",
+      "subtitle": "Dört notalık çıkıcı ardışık hareket ve 3–2 parmaklarında yön değiştirme",
+      "summary": "Aşağıdaki egzersizleri yavaş ve kuvvetli çalışın. Parmaklar tuşlara derin basmalı.",
+      "practiceTips": [
+        "Yavaş ve eşit çalın, tuşların dibine kadar basın.",
+        "Eller birleştirilmeden önce sağ ve sol eli ayrı çalışın (sol el 2 oktav aşağıda)."
+      ]
+    },
+    "l1-p12-ex-04": {
+      "title": "Beş parmak egzersizleri — 4 numara (Do)",
+      "subtitle": "Sol tepesine ulaşırken 4–5 parmak çiftini sağlamlaştırın.",
+      "summary": "Aşağıdaki egzersizleri yavaş ve kuvvetli çalışın. Parmaklar tuşlara derin basmalı.",
+      "practiceTips": [
+        "Yavaş ve eşit çalın, tuşların dibine kadar basın.",
+        "Eller birleştirilmeden önce sağ ve sol eli ayrı çalışın (sol el 2 oktav aşağıda)."
+      ]
+    },
+    "l1-p12-ex-05": {
+      "title": "Beş parmak egzersizleri — 5 numara (Mi)",
+      "subtitle": "Mi'de 3. parmakla başlayın; her tuşa yavaşça ve derin basın.",
+      "summary": "Aşağıdaki egzersizleri yavaş ve kuvvetli çalışın. Parmaklar tuşlara derin basmalı.",
+      "practiceTips": [
+        "Yavaş ve eşit çalın, tuşların dibine kadar basın.",
+        "Eller birleştirilmeden önce sağ ve sol eli ayrı çalışın (sol el 2 oktav aşağıda)."
+      ]
+    },
+    "l1-p12-ex-06": {
+      "title": "Beş parmak egzersizleri — 6 numara (Mi)",
+      "subtitle": "Mi'den Do'ya inin, ardından Sol'e doğru eşit biçimde çıkın.",
+      "summary": "Aşağıdaki egzersizleri yavaş ve kuvvetli çalışın. Parmaklar tuşlara derin basmalı.",
+      "practiceTips": [
+        "Yavaş ve eşit çalın, tuşların dibine kadar basın.",
+        "Eller birleştirilmeden önce sağ ve sol eli ayrı çalışın (sol el 2 oktav aşağıda)."
+      ]
+    },
+    "l1-p12-ex-07": {
+      "title": "Beş parmak egzersizleri — 7 numara (Mi)",
+      "subtitle": "Çıkarken ve inerken her iki yönde de 3. parmak çevresinde dönün.",
+      "summary": "Aşağıdaki egzersizleri yavaş ve kuvvetli çalışın. Parmaklar tuşlara derin basmalı.",
+      "practiceTips": [
+        "Yavaş ve eşit çalın, tuşların dibine kadar basın.",
+        "Eller birleştirilmeden önce sağ ve sol eli ayrı çalışın (sol el 2 oktav aşağıda)."
+      ]
+    },
+    "l1-p12-ex-08": {
+      "title": "Beş parmak egzersizleri — 8 numara (Mi)",
+      "subtitle": "Mi–Fa–Sol–Fa ve Do–Re–Mi–Re motiflerini eşgüdüm içinde çalın.",
+      "summary": "Aşağıdaki egzersizleri yavaş ve kuvvetli çalışın. Parmaklar tuşlara derin basmalı.",
+      "practiceTips": [
+        "Yavaş ve eşit çalın, tuşların dibine kadar basın.",
+        "Eller birleştirilmeden önce sağ ve sol eli ayrı çalışın (sol el 2 oktav aşağıda)."
+      ]
+    },
+    "l1-p12-ex-09": {
+      "title": "Beş parmak egzersizleri — 9 numara (Sol)",
+      "subtitle": "Sol'den (sağ elde 5. parmak / sol elde 1. parmak) başlayıp ardışık biçimde inin.",
+      "summary": "Aşağıdaki egzersizleri yavaş ve kuvvetli çalışın. Parmaklar tuşlara derin basmalı.",
+      "practiceTips": [
+        "Yavaş ve eşit çalın, tuşların dibine kadar basın.",
+        "Eller birleştirilmeden önce sağ ve sol eli ayrı çalışın (sol el 2 oktav aşağıda)."
+      ]
+    },
+    "l1-p12-ex-10": {
+      "title": "Beş parmak egzersizleri — 10 numara (Sol)",
+      "subtitle": "Ardışık inici nota dizisi çalın, sonra Sol'e geri sıçrayın.",
+      "summary": "Aşağıdaki egzersizleri yavaş ve kuvvetli çalışın. Parmaklar tuşlara derin basmalı.",
+      "practiceTips": [
+        "Yavaş ve eşit çalın, tuşların dibine kadar basın.",
+        "Eller birleştirilmeden önce sağ ve sol eli ayrı çalışın (sol el 2 oktav aşağıda)."
+      ]
+    },
+    "l1-p12-ex-11": {
+      "title": "Beş parmak egzersizleri — 11 numara (Sol)",
+      "subtitle": "Sol ve Mi çevresinde yön değiştirirken 5–4–3 parmaklarının dayanıklılığını çalışın.",
+      "summary": "Aşağıdaki egzersizleri yavaş ve kuvvetli çalışın. Parmaklar tuşlara derin basmalı.",
+      "practiceTips": [
+        "Yavaş ve eşit çalın, tuşların dibine kadar basın.",
+        "Eller birleştirilmeden önce sağ ve sol eli ayrı çalışın (sol el 2 oktav aşağıda)."
+      ]
+    },
+    "l1-p13-intervals-theory": {
+      "title": "Atlamalı aralıklar: üçlü, dörtlü ve beşli",
+      "subtitle": "Do–Sol beş parmak pozisyonunda ardışık olmayan notalara alışın.",
+      "summary": "Elinizi klavyenin ortasında gevşek tutarken atlamalı aralıkları (üçlü, dörtlü, beşli) tanımayı ve doğru çalmayı öğrenin.",
+      "theoryBlocks": [
+        {
+          "kind": "callout",
+          "tone": "note",
+          "title": "Çalışma duruşu",
+          "text": "Klavyenin ortasında oturun ve dik durun. Parmak aralıklarını hissetmek için 5 parmağınızı Do–Re–Mi–Fa–Sol beyaz tuşlarına yerleştirin."
+        },
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Beş parmak aralığındaki aralıkları ayırt etme"
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "İkili (ardışık): yan yana 2 nota — örneğin Do–Re (1–2).",
+            "Üçlü (aralarında 3 nota adı bulunan): aradaki 1 beyaz tuşu atlayın — örneğin Do–Mi (1–3), Re–Fa (2–4), Mi–Sol (3–5).",
+            "Dörtlü (aralarında 4 nota adı bulunan): aradaki 2 beyaz tuşu atlayın — örneğin Do–Fa (1–4), Re–Sol (2–5).",
+            "Beşli (aralarında 5 nota adı bulunan): başparmaktan serçe parmağa kadar açılın — Do–Sol (1–5)."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Notaları hızlı okuma ipucu",
+          "text": "Porte üzerinde üçlü, bir aralıktan sonraki aralığa (veya bir çizgiden sonraki çizgiye) gider; dörtlü ve beşliler daha belirgin atlamalardır — tuşa basmadan önce nota adını okuyun."
+        }
+      ]
+    },
+    "l1-p13-ex-01": {
+      "title": "Üçlü egzersizi — 1 numara",
+      "subtitle": "Do–Mi ile başlayın, ardından Re–Fa ve Mi–Sol'e doğru kademeli genişletin.",
+      "summary": "Üçlü sıçramasını çalışın (iki parmak arasındaki 1 beyaz tuşu atlayın).",
+      "practiceTips": [
+        "Parmağı kaldırmadan önce nota adını okuyun ve tuşlar arasındaki mesafeyi zihninizde canlandırın.",
+        "Dörtlü ve beşlilerde bileğinizi germeyin — elinizi yumuşak tutun."
+      ]
+    },
+    "l1-p13-ex-02": {
+      "title": "Üçlü egzersizi — 2 numara",
+      "subtitle": "Mi–Do, Fa–Re ve Sol–Mi üzerinden aşağı yönlü üçlü sıçramaları",
+      "summary": "Aşağı yönlü üçlülerde yön değiştirirken eli sabit tutun.",
+      "practiceTips": [
+        "Parmağı kaldırmadan önce nota adını okuyun ve tuşlar arasındaki mesafeyi zihninizde canlandırın.",
+        "Dörtlü ve beşlilerde bileğinizi germeyin — elinizi yumuşak tutun."
+      ]
+    },
+    "l1-p13-ex-03": {
+      "title": "Üçlü egzersizi — 3 numara",
+      "subtitle": "1–3, 2–4 ve 3–5 parmak çiftlerinde art arda üçlüler",
+      "summary": "Aralarında 1 tuş bulunan parmak çiftleri arasında bileği hafifçe hareket ettirin.",
+      "practiceTips": [
+        "Parmağı kaldırmadan önce nota adını okuyun ve tuşlar arasındaki mesafeyi zihninizde canlandırın.",
+        "Dörtlü ve beşlilerde bileğinizi germeyin — elinizi yumuşak tutun."
+      ]
+    },
+    "l1-p13-ex-04": {
+      "title": "Üçlü egzersizi — 4 numara",
+      "subtitle": "Gerginliği azaltmak için üçlüleri ardışık notalarla birleştirin.",
+      "summary": "Bu egzersizin 9 ölçü olduğuna dikkat edin — Do'ya dönmeden önce 5–8. ölçülerde tempoyu eşit tutun.",
+      "practiceTips": [
+        "Parmağı kaldırmadan önce nota adını okuyun ve tuşlar arasındaki mesafeyi zihninizde canlandırın.",
+        "Dörtlü ve beşlilerde bileğinizi germeyin — elinizi yumuşak tutun."
+      ]
+    },
+    "l1-p13-ex-05": {
+      "title": "Dörtlü egzersizi — 5 numara",
+      "subtitle": "Do'dan Fa'ya dörtlü sıçrama (sağ elde 1–4 / sol elde 5–2)",
+      "summary": "Özgün baskıda her ölçüde 6 vuruş vardır (ölçü işareti yazılmamıştır); sondaki Fa notası, 6/4 ölçüsünü tamamlamak için tam 3 vuruş boyunca tutulur.",
+      "practiceTips": [
+        "Parmağı kaldırmadan önce nota adını okuyun ve tuşlar arasındaki mesafeyi zihninizde canlandırın.",
+        "Dörtlü ve beşlilerde bileğinizi germeyin — elinizi yumuşak tutun."
+      ]
+    },
+    "l1-p13-ex-06": {
+      "title": "Dörtlü aralık alıştırması — No. 6",
+      "subtitle": "Sol’den Ré’ye doğru dörtlü aralık sıçraması (sağ el 5–2. parmak / sol el 1–4. parmak)",
+      "summary": "Sol–Ré sıçramasını iki elde de eşit ve net sesle çalışın.",
+      "practiceTips": [
+        "Parmağı kaldırmadan önce nota adını okuyun ve tuşlar arasındaki mesafeyi zihninizde canlandırın.",
+        "Dörtlü ve beşlilerde bileğinizi germeyin — elinizi yumuşak tutun."
+      ]
+    },
+    "l1-p13-ex-07": {
+      "title": "Beşli aralık alıştırması — No. 7",
+      "subtitle": "Do ile Sol arasında beşli aralık sıçraması (iki elde 1–5. parmaklar)",
+      "summary": "Do–Sol beşli aralığını çalarken 1. ve 5. parmakları yuvarlak tutun.",
+      "practiceTips": [
+        "Parmağı kaldırmadan önce nota adını okuyun ve tuşlar arasındaki mesafeyi zihninizde canlandırın.",
+        "Dörtlü ve beşlilerde bileğinizi germeyin — elinizi yumuşak tutun."
+      ]
+    },
+    "l1-p13-ex-08": {
+      "title": "Beşli aralık alıştırması — No. 8",
+      "subtitle": "Do–Sol beşli aralığını elin orta bölümündeki adım hareketleriyle birleştirme",
+      "summary": "Do–Sol sıçramalarında başparmakla serçe parmak arasındaki dengeyi dinleyin.",
+      "practiceTips": [
+        "Parmağı kaldırmadan önce nota adını okuyun ve tuşlar arasındaki mesafeyi zihninizde canlandırın.",
+        "Dörtlü ve beşlilerde bileğinizi germeyin — elinizi yumuşak tutun."
+      ]
+    },
+    "l1-p13-ex-09": {
+      "title": "2’li, 3’lü, 4’lü ve 5’li aralıkların tekrarı",
+      "subtitle": "Do’dan yukarı ve Sol’den aşağı doğru 2’liden 5’liye kadar aralık sıçramalarını bir arada çalışma",
+      "summary": "Ritim dersine geçmeden önce 2’li, 3’lü, 4’lü ve 5’li aralıkların el açıklığı hissini doğrudan karşılaştırın.",
+      "practiceTips": [
+        "Parmağı kaldırmadan önce nota adını okuyun ve tuşlar arasındaki mesafeyi zihninizde canlandırın.",
+        "Dörtlü ve beşlilerde bileğinizi germeyin — elinizi yumuşak tutun."
+      ]
+    },
+    "l1-p14-meter-theory": {
+      "title": "Ritim dersi: 2/4, 3/4 ve 4/4",
+      "subtitle": "Her ölçüdeki vuruş sayısını ve ikilik, noktalı ikilik, birlik notaların sürelerini öğrenme",
+      "summary": "Sayfa 14’teki uygulama alıştırmalarına geçmeden önce 2/4, 3/4 ve 4/4 ölçülerinde vuruşları düzenli saymayı öğrenin.",
+      "theoryBlocks": [
+        {
+          "kind": "diagram",
+          "diagramId": "rhythm-values",
+          "caption": "Nota süreleri ve ölçü sayımı",
+          "rows": [
+            {
+              "name": "Birlik nota",
+              "desc": "",
+              "beats": "4 vuruş"
+            },
+            {
+              "name": "İkilik nota",
+              "desc": "",
+              "beats": "2 vuruş"
+            },
+            {
+              "name": "Dörtlük nota",
+              "desc": "",
+              "beats": "1 vuruş"
+            }
+          ],
+          "meters": [
+            "Her ölçüde 4 vuruş (Sayım: 1 – 2 – 3 – 4)",
+            "Her ölçüde 3 vuruş (Sayım: 1 – 2 – 3)"
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Piyano çalmadan önce öneriler",
+          "text": "Piyanoda çalmadan önce her alıştırmanın nota adlarını okuyun ve solfejini söyleyin. “1 – 2”, “1 – 2 – 3” veya “1 – 2 – 3 – 4” diye yüksek sesle, düzenli sayın."
+        },
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Üç temel ölçü türü"
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "2/4’lük ölçü (2 vuruş): 2 dörtlük nota ya da 1 ikilik notadan oluşur. Her dörtlük nota 1, ikilik nota 2 vuruş değerindedir. Sayım: 1 – 2.",
+            "3/4’lük ölçü (3 vuruş): 3/4’lük ölçüde noktalı ikilik nota (𝅗𝅥.) 3 vuruş değerindedir. Nokta, önündeki notanın süresini yarısı kadar uzatır. Sayım: 1 – 2 – 3.",
+            "4/4’lük ölçü (4 vuruş): 4/4’lük ölçüde birlik nota (𝅝) 4 vuruş değerindedir. Sayım: 1 – 2 – 3 – 4."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "info",
+          "title": "Uzun notaları tutarken hızlı kontrol",
+          "text": "İkilik, noktalı ikilik ve birlik notalarda, ölçünün son vuruşu tamamlanana kadar tuşu basılı tutun; ardından sonraki notaya geçin."
+        }
+      ]
+    },
+    "l1-p14-ex-01": {
+      "title": "2/4’lük ölçü — No. 1",
+      "subtitle": "Bitişik seslerde 2 dörtlük nota ile 1 ikilik notayı birleştirme",
+      "summary": "16 ölçünün tamamında düzenli olarak “1 – 2” sayın ve her ikilik notayı 2 vuruş boyunca tutun.",
+      "practiceTips": [
+        "2/4’lük ölçüye göre yüksek sesle sayın ve tempoyu sabit tutun.",
+        "Piyanoya ellerinizi koymadan önce nota adlarını bir kez okuyup solfejini söyleyin."
+      ]
+    },
+    "l1-p14-ex-02": {
+      "title": "2/4’lük ölçü — No. 2",
+      "subtitle": "2 vuruşlu ölçüde Mi’den Do’ya yön değiştirme ve Sol’den aşağı inme",
+      "summary": "Her 2/4’lük ölçünün 1. vuruşundaki hafif vurguyu çalışın.",
+      "practiceTips": [
+        "2/4’lük ölçüye göre yüksek sesle sayın ve tempoyu sabit tutun.",
+        "Piyanoya ellerinizi koymadan önce nota adlarını bir kez okuyup solfejini söyleyin."
+      ]
+    },
+    "l1-p14-ex-03": {
+      "title": "3/4’lük ölçü — No. 3",
+      "subtitle": "3 vuruşlu ölçüyle ve son ölçüdeki noktalı ikilik notayla tanışma",
+      "summary": "“1 – 2 – 3” diye sayın ve parçanın sonundaki noktalı Fa ikilik notasını 3 vuruş boyunca tutun.",
+      "practiceTips": [
+        "3/4’lük ölçüye göre yüksek sesle sayın ve tempoyu sabit tutun.",
+        "Piyanoya ellerinizi koymadan önce nota adlarını bir kez okuyup solfejini söyleyin."
+      ]
+    },
+    "l1-p14-ex-04": {
+      "title": "3/4’lük ölçü — No. 4",
+      "subtitle": "İkilik nota (2 vuruş) ile dörtlük notanın (1 vuruş) birlikte yer aldığı kalıbı çalışma",
+      "summary": "3/4’lük ölçüde ikilik notayı (2 vuruş) dörtlük notadan (1 vuruş) net biçimde ayırmaya dikkat edin.",
+      "practiceTips": [
+        "3/4’lük ölçüye göre yüksek sesle sayın ve tempoyu sabit tutun.",
+        "Piyanoya ellerinizi koymadan önce nota adlarını bir kez okuyup solfejini söyleyin."
+      ]
+    },
+    "l1-p14-ex-05": {
+      "title": "3/4’lük ölçü — No. 5",
+      "subtitle": "2., 4. ve 8. ölçülerde art arda gelen noktalı ikilik notaları çalışma",
+      "summary": "Mi, Ré ve Do noktalı ikilik notalarını tam 3 vuruş boyunca tutun.",
+      "practiceTips": [
+        "3/4’lük ölçüye göre yüksek sesle sayın ve tempoyu sabit tutun.",
+        "Piyanoya ellerinizi koymadan önce nota adlarını bir kez okuyup solfejini söyleyin."
+      ]
+    },
+    "l1-p14-ex-06": {
+      "title": "4/4’lük ölçü — No. 6",
+      "subtitle": "Dörtlük ve ikilik notaları, parçanın sonunda 4 vuruşluk birlik notayla birleştirme",
+      "summary": "“1 – 2 – 3 – 4” diye net sayın ve sondaki Do birlik notasını 4 vuruş boyunca tutun.",
+      "practiceTips": [
+        "4/4’lük ölçüye göre yüksek sesle sayın ve tempoyu sabit tutun.",
+        "Piyanoya ellerinizi koymadan önce nota adlarını bir kez okuyup solfejini söyleyin."
+      ]
+    },
+    "l1-p14-ex-07": {
+      "title": "4/4’lük ölçü — No. 7",
+      "subtitle": "Her ölçüye Sol’den aşağı inen ikilik notayla (2 vuruş) başlama",
+      "summary": "Sonraki iki dörtlük notaya inmeden önce ölçünün başındaki ikilik notayı 2 vuruş boyunca tutun.",
+      "practiceTips": [
+        "4/4’lük ölçüye göre yüksek sesle sayın ve tempoyu sabit tutun.",
+        "Piyanoya ellerinizi koymadan önce nota adlarını bir kez okuyup solfejini söyleyin."
+      ]
+    },
+    "l1-p14-ex-08": {
+      "title": "4/4’lük ölçü — No. 8",
+      "subtitle": "Do birlik notasına dönmeden önce cümleyi 3.–4. vuruşlardaki ikilik notayla bitirme",
+      "summary": "Do–Sol beş parmak pozisyonunda dörtlük, ikilik ve birlik nota biçimlerinin üçünü de tekrarlayın.",
+      "practiceTips": [
+        "4/4’lük ölçüye göre yüksek sesle sayın ve tempoyu sabit tutun.",
+        "Piyanoya ellerinizi koymadan önce nota adlarını bir kez okuyup solfejini söyleyin."
+      ]
+    },
+    "l1-rhythm-theory": {
+      "title": "Ritim dersi (4/4, C ve 3/4)",
+      "subtitle": "Yüksek sesle sayarken 4 vuruşlu ve 3 vuruşlu ölçüleri ayırt etme",
+      "summary": "Birlik, ikilik ve dörtlük notaların süre değerlerini ve 4/4 (ya da C) ile 3/4 işaretlerinde ritmi sabit tutmayı öğrenme",
+      "theoryBlocks": [
+        {
+          "kind": "diagram",
+          "diagramId": "rhythm-values",
+          "caption": "Temel nota biçimlerinin sürelerini ve 4/4 (C) ile 3/4 ölçülerindeki vuruş sayılarını karşılaştırma",
+          "rows": [
+            {
+              "name": "Birlik nota",
+              "desc": "",
+              "beats": "4 vuruş"
+            },
+            {
+              "name": "İkilik nota",
+              "desc": "",
+              "beats": "2 vuruş"
+            },
+            {
+              "name": "Dörtlük nota",
+              "desc": "",
+              "beats": "1 vuruş"
+            }
+          ],
+          "meters": [
+            "Her ölçüde 4 vuruş (Sayım: 1 – 2 – 3 – 4)",
+            "Her ölçüde 3 vuruş (Sayım: 1 – 2 – 3)"
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "info",
+          "title": "Hızlı hatırlatma",
+          "text": "4/4’lük ölçü C harfiyle de gösterilir (Common time). Yavaş ya da hızlı çalarken vuruşları düzenli saymayı alışkanlık edinin ve her ölçünün 1. vuruşunu biraz daha hafif vurgulayın."
+        },
+        {
+          "kind": "list",
+          "ordered": true,
+          "items": [
+            "4/4’lük ölçü (ya da C): her ölçüde 1 – 2 – 3 – 4 diye sayın.",
+            "3/4’lük ölçü: 1 – 2 – 3 diye sayın; vals gibi akıcı bir his yaratın.",
+            "3/4’lük ölçüde noktalı ikilik nota (𝅗𝅥.) tam 3 vuruş boyunca tutulur."
+          ]
+        }
+      ]
+    },
+    "l1-rhythm-1": {
+      "title": "4/4’lük ölçü alıştırması — No. 1",
+      "subtitle": "Parmaklar arası aralıklarda dörtlük ve ikilik notaları birleştirme",
+      "summary": "Her cümlenin sonundaki ikilik notanın süresini doğru hissetmek için çalışırken “1 – 2 – 3 – 4” diye yüksek sesle sayın.",
+      "practiceTips": [
+        "2., 6. ve 8. ölçülerdeki ikilik notaları 2 vuruş boyunca tutun.",
+        "Ellerinizi doğru Do–Sol beş parmak pozisyonunda tutun."
+      ]
+    },
+    "l1-rhythm-2": {
+      "title": "C ölçüsü (4/4) alıştırması — No. 2",
+      "subtitle": "C ölçü işaretiyle ve üçlü aralık sıçramalarıyla tanışma",
+      "summary": "C ölçüsünde (4/4) üçlü aralık sıçramalarını (1–3, 2–4, 3–5) çalışın.",
+      "practiceTips": [
+        "C işareti, 4/4’lük ölçüyle tamamen aynı değerdedir.",
+        "2., 4. ve 6. ölçülerdeki yinelenen notalara dikkat edin — bileğinizi gevşek tutun."
+      ]
+    },
+    "l1-rhythm-3": {
+      "title": "3/4 Ölçü Alıştırması — No. 3",
+      "subtitle": "Noktalı ikilik notalarla 3 vuruşlu ölçüye geçiş",
+      "summary": "24 ölçülük bu alıştırma, 5 parmak pozisyonunda akıcı bir 3/4 ölçü duygusu geliştirmeye yöneliktir.",
+      "practiceTips": [
+        "Her ölçünün 1. vuruşunu hafifçe vurgulayın: BİR – iki – üç.",
+        "Noktalı ikilik notalarda 3 vuruşun tamamını tutun (ölçü 8, 16, 24)."
+      ]
+    },
+    "l1-duet-les-petits-amis": {
+      "title": "Les petits amis (Küçük arkadaşlar)",
+      "subtitle": "2 kişi için düet (Öğrenci ve Öğretmen)",
+      "summary": "Öğretmen eşlik partisini PianoGame otomatik çalarken siz Öğrenci partisini (ana melodi) çalın.",
+      "practiceTips": [
+        "1. vuruşu doğru tutmak için Öğretmen partisinin eşlik sesini dinleyin.",
+        "Melodiyi hissetmek için çalmadan önce örnek kaydı bir kez dinleyin."
+      ]
+    },
+    "l1-duet-la-valse-rose": {
+      "title": "La valse rose (Pembe vals)",
+      "subtitle": "Yeni başlayanlar için hafif bir 3/4 vals düeti",
+      "summary": "Valsin Öğretmen eşliğiyle düzenli duyulması için her ölçünün ilk vuruşunu hafifçe vurgulayın.",
+      "practiceTips": [
+        "Öğretmen partisi, vals havasına uygun olarak 1. vuruşta bas notası, 2–3. vuruşlarda akor çalar.",
+        "Omuzlarınızı gevşetin ve parçanın sonundaki noktalı ikilik notayı tam süresince tutun."
+      ]
+    },
+    "l1-p16-gpos-theory": {
+      "title": "Sol Pozisyonu (Sol–La–Si–Do–Re 5 parmak pozisyonu)",
+      "subtitle": "Elinizi Sol notasının pozisyonuna kaydırın",
+      "summary": "Her iki el için Sol–La–Si–Do–Re tuşlarında yeni 5 parmak pozisyonunu öğrenin.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Sol pozisyonunda el yerleşimi"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Sağ elin başparmağı (1) ve sol elin serçe parmağı (5), Sol notasına yerleşir (bu sayfadaki Sol anahtarlı alıştırmalarda aralarında 2 oktav vardır). Beş parmak, yan yana duran beş beyaz tuşu sırayla çalar: Sol – La – Si – Do – Re."
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Sağ el: 1 = Sol4, 2 = La4, 3 = Si4, 4 = Do5, 5 = Re5.",
+            "Sol el: 5 = Sol2, 4 = La2, 3 = Si2, 2 = Do3, 1 = Re3.",
+            "Bileğinizi gevşek tutun; C ölçüsünde (4/4) ve 3/4 ölçüsünde her vuruşu eşit sayın."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Notaları hızlı okuma ipucu",
+          "text": "Do pozisyonundan Sol pozisyonuna geçerken sürekli tuşlara bakmayın — Sol notasına (Sol anahtarında 2. çizgi) olan mesafeyi hissedin ve 5 parmağınızın doğal kıvrımını koruyun."
+        }
+      ]
+    },
+    "l1-p16-ex-01": {
+      "title": "Sol Pozisyonu — Alıştırma 1",
+      "subtitle": "Sol 5 parmak pozisyonunda basamakları çıkarak ve inerek çalma",
+      "summary": "1–2–3–4'ü düzenli sayın; Sol tam notasına geçmeden önce ilk 4 ölçüyü tekrarlayın.",
+      "practiceTips": [
+        "Sağ el 1. parmağınızı ve sol el 5. parmağınızı Sol tuşuna önceden yerleştirin.",
+        "5. ölçüdeki Sol tam notasını tutmadan önce tekrar işaretine göre ilk 4 ölçüyü tekrarlayın."
+      ]
+    },
+    "l1-p16-ex-02": {
+      "title": "Sol Pozisyonu — Alıştırma 2",
+      "subtitle": "Sol 5 parmak pozisyonunda yukarı çıkan üçlü aralıklar",
+      "summary": "4. ve 8. ölçülerde ikilik notalarla dönüşümlü olarak üçlü aralık sıçramalarını (Sol–Si, La–Do, Si–Re) çalışın.",
+      "practiceTips": [
+        "1–3, 2–4 ve 3–5 parmak çiftleri arasında geçerken bileğinizi esnek tutun.",
+        "4. ve 8. ölçülerdeki ikilik notaları 2 vuruş boyunca tutun."
+      ]
+    },
+    "l1-p16-ex-03": {
+      "title": "Sol Pozisyonu — Alıştırma 3",
+      "subtitle": "İkilik, dörtlük ve bitişte tam nota kombinasyonu",
+      "summary": "4. ve 7. ölçülerde Do5'ten La4'e inen üçlü aralık sıçramasına dikkat edin.",
+      "practiceTips": [
+        "2, 3 ve 6. ölçülerdeki Re5 ikilik notası için 1–2 vuruşlarını net sayın.",
+        "7. ölçüde 4–2 parmaklarına (sağ el) / 2–4 parmaklarına (sol el) dikkat edin."
+      ]
+    },
+    "l1-p16-ex-04": {
+      "title": "Sol Pozisyonu — Alıştırma 4",
+      "subtitle": "Sol 5 parmak pozisyonunda soru-cevap melodisi",
+      "summary": "Bu alıştırma, 3–4. vuruşlardaki ikilik notaların süresini kontrol etmeyi ve 7. ölçüdeki La4–Re5 sıçramasını çalıştırır.",
+      "practiceTips": [
+        "Her iki elde Si notasındaki 3. parmakla sağlam başlayın.",
+        "7. ölçüde La4'ten Re5'e çıkan dörtlü aralık sıçramasına (sağ el) dikkat edin."
+      ]
+    },
+    "l1-p16-ex-05": {
+      "title": "Sol Pozisyonu — Alıştırma 5 (3/4 Ölçü)",
+      "subtitle": "Sol pozisyonunda 3/4 vals ritmini hissetme çalışması",
+      "summary": "20 ölçülük bu alıştırma, her cümlenin sonunda ikilik, dörtlük ve noktalı ikilik notaları birleştirir.",
+      "practiceTips": [
+        "1–2–3'ü düzenli sayın; her ölçünün 1. vuruşunu hafifçe vurgulayın.",
+        "16, 18 ve 20. ölçülerdeki noktalı ikilik notaları 3 vuruş boyunca tutun."
+      ]
+    },
+    "l1-p16-duet-ronde-enfantine": {
+      "title": "Ronde enfantine (Tombul bebek)",
+      "subtitle": "2 kişi için düet (Öğrenci ve Öğretmen)",
+      "summary": "Siz Sol pozisyonunda Öğrenci partisini çalarken PianoGame, Öğretmen'in Fa anahtarlı yumuşak eşliğini çalar.",
+      "practiceTips": [
+        "12. ölçüde aynı La4 notasını yumuşakça parmak değiştirerek çalmayı çalışın (sağ el 2–3–2 / sol el 4–3–4).",
+        "Armoniyi sağlam tutmak için 3, 7, 9, 12 ve 15. ölçülerde Öğretmen partisinin F# bas notasını dinleyin."
+      ]
+    },
+    "l1-p17-bass-clef-theory": {
+      "title": "Fa Anahtarı Dersi",
+      "subtitle": "Klavyedeki ve Fa anahtarlı porte üzerindeki pes notaların yerlerini tanıma",
+      "summary": "Fa anahtarını Fa2'den Fa4'e kadar okumayı ve bunun piyanonun pes bölgesindeki 15 beyaz tuşla ilişkisini öğrenin.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Klavyede Fa anahtarı haritası"
+        },
+        {
+          "kind": "diagram",
+          "diagramId": "bass-keyboard",
+          "caption": "Piyano klavyesi ile Fa anahtarlı porte arasında Fa2 (F2) ile Fa4 (F4) ilişkisi"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Fa anahtarında alttan 4. çizgi Fa3 (F3) notasını gösterir. Buradan komşu notaları bulabilirsiniz: 2. aralık Do3 (C3), 3. çizgi Re3 (D3), 3. aralık Mi3 (E3), 4. aralık Sol3 (G3)."
+        },
+        {
+          "kind": "callout",
+          "tone": "note",
+          "title": "17. sayfadaki 1–6. alıştırmaları çalışma yöntemi",
+          "text": "Sol el, Fa anahtarlı portede yazılı notaları doğru perdeden çalar. Sağ el sol elden tam 1 oktav yukarıdan çalar (üstteki parmak numaraları sağ el, alttakiler sol el içindir). Önce her eli ayrı çalışın, sonra iki eli birleştirin."
+        }
+      ]
+    },
+    "l1-p17-ex-01": {
+      "title": "Fa Anahtarı — Alıştırma 1 (Fa – Sol – Mi)",
+      "subtitle": "Önce her eli ayrı çalışın, sonra iki eli birleştirin (sağ el 1 oktav yukarıda)",
+      "summary": "Fa anahtarındaki çizgi çevresinde yer alan 3 komşu notayı tanıyın: Mi – Fa – Sol.",
+      "practiceTips": [
+        "Sol el, Fa anahtarında yazılı perdeden; sağ el 1 oktav yukarıdan çalar.",
+        "Çalışırken Fa, Sol, Mi nota adlarını sesli söyleyin."
+      ]
+    },
+    "l1-p17-ex-02": {
+      "title": "Fa Anahtarı — Alıştırma 2 (Re'ye doğru aşağı genişleme)",
+      "subtitle": "Önce her eli ayrı çalışın, sonra iki eli birleştirin (sağ el 1 oktav yukarıda)",
+      "summary": "Fa anahtarında Fa – Mi – Re – Mi – Sol dizisini okuyup basamaklı çalmayı çalışın.",
+      "practiceTips": [
+        "Re3 notasının Fa anahtarındaki 3. (orta) çizginin üzerinde değil, tam çizgisi üzerinde bulunduğuna dikkat edin.",
+        "İkilik notaları tekrarlarken bileğinizi rahat tutun."
+      ]
+    },
+    "l1-p17-ex-03": {
+      "title": "Fa Anahtarı — Alıştırma 3 (Fa – Do dörtlü aralığı)",
+      "subtitle": "Önce her eli ayrı çalışın, sonra iki eli birleştirin (sağ el 1 oktav yukarıda)",
+      "summary": "Fa anahtarında Do–Sol 5 parmak pozisyonunu Fa – Do sıçramasıyla pekiştirin.",
+      "practiceTips": [
+        "Alttan 2. aralıktaki Do3 notasını hatırlayın.",
+        "2. ve 6. ölçülerde Fa3'ten Do3'e aşağı sıçramayı sağlam çalışın."
+      ]
+    },
+    "l1-p17-ex-04": {
+      "title": "Fa anahtarı — Alıştırma 4 (Bitişik 5 parmak dizisi)",
+      "subtitle": "Önce her eli ayrı çalışın, sonra iki eli birleştirin (sağ el 1 oktav yukarıda)",
+      "summary": "Yukarı ve aşağı, Do – Re – Mi – Fa – Sol notaları üzerinden ilerler.",
+      "practiceTips": [
+        "Sol elin 5. parmağını Do3 tuşunun üzerine sağlamca yerleştirin.",
+        "3., 5. ve 7. ölçülerdeki cümleler arasında geçerken parmağınızı düzgünce kaldırın."
+      ]
+    },
+    "l1-p17-ex-05": {
+      "title": "Fa anahtarı — Alıştırma 5 (Do – Mi – Sol arpeji)",
+      "subtitle": "Önce her eli ayrı çalışın, sonra iki eli birleştirin (sağ el 1 oktav yukarıda)",
+      "summary": "Do – Mi – Sol temel sesleri üzerinde 3’lü ve 5’li aralık sıçramalarını çalışın.",
+      "practiceTips": [
+        "Fa anahtarını daha iyi tanımak için Do – Sol – Mi – Sol notalarını hızlıca okuyun.",
+        "8. ölçüde son nota Sol3 ikiliktir — acele edip Do’ya dönmeyin."
+      ]
+    },
+    "l1-p17-ex-06": {
+      "title": "Fa anahtarı — Alıştırma 6 (Sol notasını sabit tutma)",
+      "subtitle": "Önce her eli ayrı çalışın, sonra iki eli birleştirin (sağ el 1 oktav yukarıda)",
+      "summary": "Sol notasının 2. ve 4. vuruşlarda düzenli olarak tekrarlanması parmak bağımsızlığını geliştirir.",
+      "practiceTips": [
+        "Sol elinizin 1. parmağını dayanak noktası olarak Sol3 tuşunun üzerinde hafifçe tutun.",
+        "4. ölçünün Mi ile, 8. ölçünün ise Do ile bittiği farka dikkat edin."
+      ]
+    },
+    "l1-p17-ex-07": {
+      "title": "Eğlence Alıştırması — No. 7",
+      "subtitle": "İki el sırayla: sağ el 4 ölçü, sol el 4 ölçü",
+      "summary": "Sağ el ilk 4 ölçüyü Sol anahtarında çalar; ardından sol el Fa anahtarında sonraki 4 ölçüyle devam eder.",
+      "practiceTips": [
+        "4. ölçüde (sağ el) 5. ölçüye (sol el) geçerken ritmi kesintisiz sürdürün.",
+        "Sırayla çalınan parçayı bitirdikten sonra, kitaptaki notta belirtildiği gibi iki eli aynı anda çalarak daha fazla çalışmak için baştan başlayın."
+      ]
+    },
+    "l1-p17-ex-08": {
+      "title": "Eğlence Alıştırması — No. 8",
+      "subtitle": "İki el sırayla: sağ el 4 ölçü, sol el 4 ölçü",
+      "summary": "Canlı soru-cevap cümleleriyle 4/4’lük ölçüde sağ elden sol ele akıcı geçiş.",
+      "practiceTips": [
+        "4. ölçüde (sağ el) 5. ölçüye (sol el) geçerken ritmi kesintisiz sürdürün.",
+        "Sırayla çalınan parçayı bitirdikten sonra, kitaptaki notta belirtildiği gibi iki eli aynı anda çalarak daha fazla çalışmak için baştan başlayın."
+      ]
+    },
+    "l1-p17-ex-09": {
+      "title": "Eğlence Alıştırması — No. 9",
+      "subtitle": "İki el sırayla: sağ el 4 ölçü, sol el 4 ölçü",
+      "summary": "Müzik cümlesi her iki elde de 3. parmakla Mi notasından başlar; her el sırayla 4 ölçü boyunca ritmik biçimde çalar.",
+      "practiceTips": [
+        "4. ölçüde (sağ el) 5. ölçüye (sol el) geçerken ritmi kesintisiz sürdürün.",
+        "Sırayla çalınan parçayı bitirdikten sonra, kitaptaki notta belirtildiği gibi iki eli aynı anda çalarak daha fazla çalışmak için baştan başlayın."
+      ]
+    },
+    "l2-p18-grandstaff-theory": {
+      "title": "Fa anahtarı ve büyük porte (grand staff)",
+      "subtitle": "2. Düzeye Başlangıç — Sağ el Sol anahtarında, sol el Fa anahtarında",
+      "summary": "2. düzey ders kitabının yapısını ve Do notasının Sol ve Fa anahtarlı portelerdeki yerini öğrenin.",
+      "theoryBlocks": [
+        {
+          "kind": "paragraph",
+          "text": "2. düzeyden itibaren sol el için Fa anahtarını (alt porte), sağ el için de Sol anahtarını (üst porte) kullanacaksınız. Çalışmalar, aynı anda birlikte yürütülen iki öğrenme bölümüne ayrılmıştır:"
+        },
+        {
+          "kind": "list",
+          "ordered": true,
+          "items": [
+            "Sol sayfada parmakları çalıştıran teknik alıştırmalar ve yorumlama becerisini geliştirmeye, ritme aşamalı olarak alışmaya yardımcı olan dersler bulunur.",
+            "Sağ sayfada kısa, çalması ve ezberlemesi kolay eğlence parçaları bulunur — bunlar çalışmayı keyifli ve rahat hale getirir."
+          ]
+        },
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "İki anahtarda Do’nun yeri"
+        },
+        {
+          "kind": "callout",
+          "tone": "info",
+          "title": "İki elin Do konumuna yerleştirilmesi",
+          "text": "Sağ el Sol anahtarında (üst porte) çalar: 1. parmak (başparmak) Do5 notasına (3. aralık) yerleştirilir; 2–5. parmaklar sırasıyla Re5–Mi5–Fa5–Sol5 notalarına basar. Sol el Fa anahtarında (alt porte) çalar: 5. parmak (serçe parmak) Do3 notasına (2. aralık) yerleştirilir; 4–1. parmaklar sırasıyla Re3–Mi3–Fa3–Sol3 notalarına basar."
+        }
+      ]
+    },
+    "l2-p18-ex-01": {
+      "title": "İki anahtarda Do’nun yeri — Alıştırma 1",
+      "subtitle": "Sol ve Fa anahtarlarını dönüşümlü olarak birlik ve dörtlük notalarla okuyun.",
+      "summary": "Bir el 4 vuruş süren birlik notayı tutarken diğer el dörtlük notalarla düzenli ilerler; parçanın sonunda iki el birlikte çalar.",
+      "practiceTips": [
+        "Tutan eldeki birlik notanın tam süresi boyunca uzamasını sağlamak için düzenli olarak 1 – 2 – 3 – 4 diye sayın.",
+        "Bileğinizi gevşek tutun; 9. ölçüde elleri belirgin biçimde sırayla değiştirin."
+      ]
+    },
+    "l2-p18-ex-02": {
+      "title": "İki anahtarda Do’nun yeri — Alıştırma 2",
+      "subtitle": "İki anahtar üzerinde sağ ve sol el arasında hızlı soru-cevap",
+      "summary": "Müzik cümlesi her ölçüde sağ ve sol el arasında sürekli geçiş yaparken iki porteyi hızlı okumaya alışın.",
+      "practiceTips": [
+        "Zamanında el değiştirebilmek için sıradaki ölçüyü gözünüzle önceden okuyun.",
+        "Ters yönde veya paralel hareket eden ölçülerde (5., 10. ve 15. ölçüler) iki parmağın tuşlara aynı güçle basmasına dikkat edin."
+      ]
+    },
+    "l2-p19-je-commence": {
+      "title": "Je commence (Başlıyorum)",
+      "subtitle": "Rahat, orta tempoda — İki anahtar üzerindeki ilk parça",
+      "summary": "18 ölçülük parça, sol elin Do3–Sol3 sağlam armonik zemini üzerinde sağ elin zengin melodisine alışmanızı sağlar.",
+      "practiceTips": [
+        "Önce sağ el bölümünü melodiyi ezberleyene kadar ayrı çalışın, ardından sol eli ekleyin.",
+        "Son bölümde (15–17. ölçüler), sol el her 2 vuruşta bir ikilik notaya geçer — tempoyu sabit tutun."
+      ]
+    },
+    "l2-p19-les-premiers-pas": {
+      "title": "Les premiers pas (İlk adımlar)",
+      "subtitle": "Çok ritmik — İki elin sağlam adımları",
+      "summary": "12 ölçülük parça, sağ eldeki hafif aralık sıçramaları ile sol eldeki düzenli ikilik nota eşliğinin ritmik uyumunu çalıştırır.",
+      "practiceTips": [
+        "Kitabın sayfasının sonundaki hatırlatmaya uygun olarak tuşlara derinden ve sağlamca basın.",
+        "Sağ el melodisini sol el eşliğinden daha parlak ve akıcı tutun."
+      ]
+    },
+    "l2-p20-legato-theory": {
+      "title": "Bağ işareti (slur) ve legato tekniği",
+      "subtitle": "Farklı yükseklikteki notaları akıcı biçimde birbirine bağlama",
+      "summary": "Bağ işareti (slur) sembolünün anlamını ve sesin legato duyulması için parmağı doğru zamanda kaldırma ilkesini öğrenin.",
+      "theoryBlocks": [
+        {
+          "kind": "paragraph",
+          "text": "Bağ işareti, farklı yükseklikteki notaları birleştiren yay biçimli bir işarettir. Çalarken bağ işaretiyle kapsanan notaları legato, yani sesleri kesintisiz bağlayarak çalmalıyız."
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Legato çalmanın altın kuralı",
+          "text": "Sesleri kesintisiz bağlamak için bir parmağı, başka bir parmak tuşa bastıktan sonra kaldırın."
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Aynı bağ yayı içindeki notalar arasında elinizi fazla yukarı kaldırmayın.",
+            "Yeni müzik cümlesine başlamadan önce bağ işaretinin son notasını çalarken bileğinizi hafifçe kaldırın.",
+            "İki elde birbirinden bağımsız bağ işaretleri olduğunda dikkat edin — her el kendi yayına göre ayrı “nefes alsın”."
+          ]
+        }
+      ]
+    },
+    "l2-p20-ex-01": {
+      "title": "Karşılıklı müzik cümleleri",
+      "subtitle": "Do konumu — Sağ ve sol el arasında legato cümle geçişi",
+      "summary": "İki el arasında akıcı soru-cevap çalışın: bir el 4 dörtlük nota + 1 birlik notadan oluşan bağlı cümleyi çalarken diğeri armoni temelini tutar.",
+      "practiceTips": [
+        "Karşılık veren cümleye sağlam başlamak için sol eldeki dayanak Sol (2. ölçü) ve Mi (6. ölçü) notalarına dikkat edin.",
+        "İlk notadan her yay grubunun sonundaki birlik notaya kadar legato bağlantıyı kesintisiz koruyun."
+      ]
+    },
+    "l2-p20-ex-02": {
+      "title": "Eller ayrı",
+      "subtitle": "Sağ ve sol eldeki bağımsız bağları eşgüdümleme",
+      "summary": "12 ölçülük alıştırma bağımsızlığı geliştirir: sağ el kısa bağ cümleleri (1–2 ölçü) çalarken sol el daha uzun bağ cümlelerini sürdürür.",
+      "practiceTips": [
+        "Sol eldeki referans Re notası (3. ölçü), Do'dan Re'ye (4. parmak) geçiş noktasıdır.",
+        "Sağ el 1–6. ölçülerin her birinin sonunda hafifçe kalkarken sol el sonraki ölçüye kesintisiz bağlayarak çalmaya devam etmelidir."
+      ]
+    },
+    "l2-p20-ex-03": {
+      "title": "Alıştırma 3 — İki elin eşgüdümü ve bağlar",
+      "subtitle": "Sol elde düzenli dörtlük notalarla sağ elde bağlı ikilik notaları karşılaştırma",
+      "summary": "İlk dört ölçü, iki elin dörtlük notalarla paralel hareketini geliştirir; sonraki bölümde (5–12. ölçüler, tekrar işaretiyle) sağ elin sol elin dörtlük notaları eşliğinde ikilik notaları legato tutması çalışılır.",
+      "practiceTips": [
+        "5. ölçüden 12. ölçüye kadar tekrar işaretine doğru şekilde uyun.",
+        "İkinci yarıda sağ eli yumuşak tutun; sol el düzenli ve net ilerlerken her ikilik nota çiftini kesintisiz bağlayın."
+      ]
+    },
+    "l2-p21-dance-villageoise": {
+      "title": "Dance villageoise (Köy dansı)",
+      "subtitle": "Neşeli — 4 ölçülük müzikal cümlelerle 3/4 ölçü",
+      "summary": "Tekrar işaretli kısa, 8 ölçülük dans parçası; her ölçünün 1. vuruşuna hafif vurgu yaparak 3/4'lük ölçünün canlı havasını taşır.",
+      "practiceTips": [
+        "Önce çok yavaş çalışın, ardından neşeli tempoya doğru kademeli olarak hızlanın.",
+        "4 ölçülük iki bağı kesintisiz sürdürün; dans havası vermek için ilk vuruşu hafifçe vurgulayın."
+      ]
+    },
+    "l2-p21-berceuse": {
+      "title": "Berceuse (Ninni)",
+      "subtitle": "Yumuşak, ezgili — İkilik notalı ezginin altında düzenli arpejli eşlik",
+      "summary": "Sol elin sallanan eşliği üzerinde sağ elin akıcı ikilik notalı ezgisini taşıyan, 8 ölçülük yumuşak bir ninni.",
+      "practiceTips": [
+        "Sağ elin ikilik notalı ezgisi ninni gibi yankılansın diye sol eli daha hafif ve düzenli çalın.",
+        "3. ve 7. ölçülerde sol elde 2. ve 4. parmakların yumuşak geçişini çalışın (Fa3–Sol3–Re3–Sol3)."
+      ]
+    },
+    "l2-p21-contentement": {
+      "title": "Contentement (Memnuniyet)",
+      "subtitle": "Rahat ve sakin — Kısa ve uzun bağ cümlelerini birleştirme",
+      "summary": "21. sayfayı bitiren 12 ölçülük aydınlık parça; 1 ve 2 ölçülük bağ cümlelerini, sol eldeki esnek arpejli eşlikle akıcı biçimde birleştirir.",
+      "practiceTips": [
+        "Önce çok yavaş çalışın, sonra hızı kademeli olarak artırın.",
+        "3. ölçüdeki Fa5 (4. parmak) ile karıştırmamak için 7. ölçünün başında sağ elin 5. parmağının konumuna (Sol5) dikkat edin."
+      ]
+    },
+    "l2-p22-ex-01": {
+      "title": "Sol Konumu Alıştırması — No. 1",
+      "subtitle": "Sol konumunda 5 parmak alıştırması (G–D)",
+      "summary": "Sağ el G4–D5'e (1–5), sol el ise iki oktav aşağıda, paralel olarak G2–D3'e (5–1) yerleştirilir.",
+      "practiceTips": [
+        "Sol–La–Si–Do–Re beyaz tuşlarında elinizi yuvarlak biçimde tutun.",
+        "İki eli birleştirmeden önce her eli ayrı çalışın."
+      ]
+    },
+    "l2-p22-ex-02": {
+      "title": "Sol Konumu Alıştırması — No. 2",
+      "subtitle": "Sol konumunda yukarı çıkan üçlü aralıklar ve aşağı inen bitişik hareket",
+      "summary": "Sol konumunda C ölçü işaretinde ardışık üçlü aralıkları (1–3, 2–4, 3–5) çalışın.",
+      "practiceTips": [
+        "7. ölçünün 4. vuruşunda aşağı inerek La (A4) notasının çalındığına dikkat edin; 3. ölçüde Si çalınır."
+      ]
+    },
+    "l2-p22-ex-03": {
+      "title": "Sol Konumu Alıştırması — No. 3",
+      "subtitle": "Sol konumunda küçük arpej",
+      "summary": "Sekiz ölçü boyunca aralıksız dört notalı arpej kalıbını çalışın ve Sol birlik notayla bitirin.",
+      "practiceTips": [
+        "3–5 ve 4–5. parmaklar arasında geçiş yaparken bileğinizi gevşek tutun."
+      ]
+    },
+    "l2-p22-ex-04": {
+      "title": "Ders No. 4 — Dörtlük ve birlik notalar",
+      "subtitle": "Akıcı dörtlük notalarla 4 vuruş boyunca tam değerinde tutulan birlik notayı karşılaştırma",
+      "summary": "Bir el legato dörtlük notalı ezgi çalarken, eller sırayla birlik notaları (Sol, Re) tutar.",
+      "practiceTips": [
+        "8. ölçüde parçanın başına döndüren tekrar işareti bulunur; parça, 9. ölçüde Sol birlik notayla sona erer.",
+        "Birlik notayı tutan elin 4 vuruşluk tam süresinin net biçimde duyulmasını sağlayın."
+      ]
+    },
+    "l2-p22-ex-05": {
+      "title": "Ders No. 5 — Dörtlük ve ikilik notalar",
+      "subtitle": "Sağ elde legato dörtlük notalar, sol elde Sol–Re ikilik nota eşliği",
+      "summary": "Sağ el her 2 ölçülük müzikal cümlede akıcı hareket ederken sol eli her 2 vuruşta bir düzenli çalmaya çalışın.",
+      "practiceTips": [
+        "4. ölçüde sol elde önce Sol–Re iki dörtlük nota, ardından Sol ikilik nota çalınır."
+      ]
+    },
+    "l2-p22-ex-06": {
+      "title": "Ders No. 6 — İkilik ve ikilik notalar",
+      "subtitle": "Ters yönlerde ikilik nota hareketleriyle iki el bağımsızlığı",
+      "summary": "İki el Sol konumunda farklı notalar çalarken Sol ve Fa anahtarlarını paralel okumayı geliştirin.",
+      "practiceTips": [
+        "Her ikilik nota için 1–2 diye net sayın; eserin sonunda (8. ölçü) sol elde Si–Re–Sol olduğuna dikkat edin."
+      ]
+    },
+    "l2-p22-ex-07": {
+      "title": "Ders No. 7 — Acele etmeyin",
+      "subtitle": "İkilik notalarla dörtlük notalı pasaj arasında sabit tempoyu koruma",
+      "summary": "İkilik notalı ölçülerden 4. ve 7. ölçülerdeki dörtlük nota dizilerine geçerken sakin çalın, hızlanmayın.",
+      "practiceTips": [
+        "Sol konumundaki sol elde 1. ve 5. ölçülerde Si (B2) için 3. parmağı, Sol (G2) için 5. parmağı kullanın.",
+        "Parça boyunca 1–2–3–4 sayımını düzenli sürdürün."
+      ]
+    },
+    "l2-p23-bourree": {
+      "title": "Bourrée (Bourrée dansı)",
+      "subtitle": "Sol konumunda 3/4'lük ölçüde halk dansı",
+      "summary": "Düzenli Sol–Re bas eşliğinin zarif sağ el ezgisine zemin hazırladığı canlı 3/4'lük eser.",
+      "practiceTips": [
+        "Her ölçünün ilk vuruşunu hafifçe vurgulayın: BİR – iki – üç.",
+        "Ezginin cümleleri belirgin olsun diye sağ eldeki bağlar arasında hafifçe ara verin."
+      ]
+    },
+    "l2-p23-petite-abeille": {
+      "title": "Petite abeille bourdonne (Küçük arı vızıldıyor)",
+      "subtitle": "İki elde çok legato çalma çalışması",
+      "summary": "12 ölçülük parça, hem ezgide hem vızıldayan eşlikte parmaklar arasında yumuşak geçişleri geliştirir.",
+      "practiceTips": [
+        "Bir parmağı tuştan yalnızca başka bir parmak sonraki tuşa bastıktan sonra kaldırın.",
+        "1–4. ve 5–8. ölçülerde iki el arasındaki müzikal soru-cevap ilişkisini dinleyin."
+      ]
+    },
+    "l2-p24-mixed-pos-theory": {
+      "title": "Karma konumlar (Do Konumu ve Sol Konumu)",
+      "subtitle": "Aynı parçada iki farklı el konumunu birleştirme",
+      "summary": "Bir eli Do konumuna, diğerini Sol konumuna yerleştirmeyi ve kesik çizgili yay bölümlerini çalışma yöntemini öğrenin.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Aynı anda iki farklı el konumu"
+        },
+        {
+          "kind": "paragraph",
+          "text": "24–25. sayfalardaki derslerde iki el artık aynı konumda çalmıyor: sağ el Do konumundayken (C–G) sol el Sol konumunda (G–D); ya da sağ el Sol konumundayken sol el Do konumunda çalıyor. Bu, beynin yalnızca simetrik reflekslere dayanmak yerine her elin parmak numaralarını ayrı ayrı ayırt etmesine yardımcı olur."
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "3, 5 ve 7. alıştırmalar: Sağ el Do konumunda (C5–G5), sol el Sol konumunda (G2–D3).",
+            "4 ve 6. alıştırmalar: Sağ el Sol konumunda (G4–D5), sol el Do konumunda (C3–G3).",
+            "Ellerinizi tuşlara yerleştirmeden önce her porte üzerindeki “Do konumu / Sol konumu” etiketini dikkatle okuyun."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "El duruşunu koruma ipucu",
+          "text": "Parmaklarınızı özellikle serçe parmağınızı içeri kıvırmaktan kaçının. Kollarınızı bilekten omuza kadar gevşek tutun."
+        },
+        {
+          "kind": "callout",
+          "tone": "note",
+          "title": "Kesik çizgili kavisler hakkında not",
+          "text": "Kesik çizgili kavislerle gösterilen bölümler (örneğin “3 kez”, “4 kez”, “5 kez”) dikkat gerektiren zor teknik kısımlardır. Tüm parçayı birleştirmeden önce bu bölümleri ayrı ayrı, art arda birçok kez çalışın."
+        }
+      ]
+    },
+    "l2-p24-ex-01": {
+      "title": "Karma Konum Alıştırması — No. 1 (Do konumu)",
+      "subtitle": "Do konumunda hızlı ısınma (C5–G5 / C3–G3)",
+      "summary": "5. parmağa (sol elde 1. parmağa) sıçrayarak çalarken Do ve Sol notalarını doğru çalma refleksini geliştirin.",
+      "practiceTips": [
+        "Parmaklarınızı özellikle serçe parmağınızı içeri kıvırmaktan kaçının.",
+        "Parçanın sonunda tekrar işareti vardır."
+      ]
+    },
+    "l2-p24-ex-02": {
+      "title": "Karma Konum Alıştırması — No. 2 (Sol konumu)",
+      "subtitle": "Sol konumunda hızlı ısınma (G4–D5 / G2–D3)",
+      "summary": "Karma parçalara geçmeden önce Sol konumunda art arda üçlü aralık çiftlerini (1–3, 2–4, 3–5) çalışın.",
+      "practiceTips": [
+        "Kollarınızı bilekten omuza kadar yumuşak ve gevşek tutun.",
+        "4. ölçü, cümleyi Do (C5) notasındaki yarım kararla bitirir."
+      ]
+    },
+    "l2-p24-ex-03": {
+      "title": "3. Ders — Sağ el Do, Sol el Sol",
+      "subtitle": "İlk karma konum (RH: C5–G5, LH: G2–D3)",
+      "summary": "Sol elin 2. parmağının Do (C3) notasına, sağ elin 1. parmağının ise Do (C5) notasına bastığına dikkat edin.",
+      "practiceTips": [
+        "1. vuruşa basmadan önce iki elin konumunu yeniden kontrol edin.",
+        "İki başparmağın hareketini yavaşça izleyin: RH Do5, LH Re3."
+      ]
+    },
+    "l2-p24-ex-04": {
+      "title": "4. Ders — Sağ el Sol, Sol el Do",
+      "subtitle": "Ellerin konumları değiştirilmiş karma konum (RH: G4–D5, LH: C3–G3)",
+      "summary": "Tüm parçayı birleştirmeden önce “4 kez” olarak işaretlenmiş bölümleri (4. ölçü ve 7–8. ölçüler) ayrı çalışın.",
+      "practiceTips": [
+        "4. ölçüde ve 7–8. ölçülerde kesik çizgili kavis vardır — her bölümü 4 kez tekrarlayın."
+      ]
+    },
+    "l2-p24-ex-05": {
+      "title": "5. Ders — Sağ el Do, Sol el Sol",
+      "subtitle": "Sol bas eşliği üzerinde sağ elde dörtlük notalardan oluşan melodi",
+      "summary": "Sağ el, Do konumunda ardışık dörtlük notalar ve üçlü aralıklar çalarken sol el Do–Si–Sol armonisini sürdürür.",
+      "practiceTips": [
+        "4. ölçüde sol el 5–2–5 parmaklarıyla Sol2–Do3–Sol2 sıçraması yapar."
+      ]
+    },
+    "l2-p24-ex-06": {
+      "title": "6. Ders — Sağ el Sol, Sol el Do",
+      "subtitle": "Karma konumda iki el arasında ritmik diyalog",
+      "summary": "İki elin bağımsız eşgüdümünü geliştirmek için “3 kez” işaretli son iki ölçüyü (7–8. ölçüler) ayrı çalışın.",
+      "practiceTips": [
+        "7–8. ölçülerde kesik çizgili kavis vardır — elleriniz iyice eşitlenene kadar art arda 3 kez tekrarlayın."
+      ]
+    },
+    "l2-p24-ex-07": {
+      "title": "7. Ders — Sağ el Do, Sol el Sol",
+      "subtitle": "Dörtlük–ikilik–dörtlük ritim kalıbıyla hafif senkop vurgusu",
+      "summary": "Sağ el, Do konumunda senkoplu ritim kalıbını (q–h–q) ve “5 kez” işaretli, ayrı çalışılması gereken bölümleri çalışır.",
+      "practiceTips": [
+        "3–4. ölçülerde ve 6–8. ölçülerde kesik çizgili kavis vardır — her bölümü ayrı ayrı 5 kez çalışın.",
+        "Sağ eldeki 2–3. vuruşları kapsayan ikilik nota, sol elin 3. vuruşunu kaydırmamalı."
+      ]
+    },
+    "l2-p25-boute-en-train": {
+      "title": "Boute-en-train (Neşe kaynağı)",
+      "subtitle": "Neşeli parça (Sağ el Sol, Sol el Do)",
+      "summary": "Tekrar işareti bulunan 8 ölçülük canlı ritim; sağ el Sol konumunda, sol el Do konumunda çalar.",
+      "practiceTips": [
+        "Sağ eli G4–D5 (1–5), sol eli C3–G3 (5–1) konumuna doğru yerleştirin.",
+        "Her cümlenin sonunda yer alan iki dörtlük nota ve ikilik notayı (2, 4 ve 6. ölçüler) kararlı ve eşit tempoda çalın."
+      ]
+    },
+    "l2-p25-conte-de-grand-mere": {
+      "title": "Conte de grand-mère (Büyükannenin Öyküsü)",
+      "subtitle": "20 ölçülük öykü anlatan parça (Sağ el Do, sol el üst Sol)",
+      "summary": "Sağ elin Do konumunda (C5–G5), sol elin ise Sol konumunda (G3–D4; 2. parmak orta Do C4 üzerinde) çaldığı zarif, üç bölümlü eser.",
+      "practiceTips": [
+        "Başparmağınızı piyano tuşlarının dışına taşırmayın.",
+        "Parçanın tamamını kesintisiz çalmadan önce orta bölümü (kesik çizgili kavisle “4 kez” işaretlenmiş 11–12. ölçüler) ayrı çalışın."
+      ]
+    },
+    "l3-p26-sixths-theory": {
+      "title": "3. Seviye — Altılı aralık ve D.C. al FIN",
+      "subtitle": "Altılı aralığa kadar el açılımı ve başa dönme işaretini okuma",
+      "summary": "3. Seviye bölümüne giriş: altılı aralık çalma (başparmağı B4'e, serçe parmağı B2'ye uzatma), kesik çizgili kavislerin anlamı ve D.C. al FIN uygulaması.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "3. Seviyeye giriş"
+        },
+        {
+          "kind": "paragraph",
+          "text": "3. seviyedeki dersler biraz daha zor olacaktır. Önce daha geniş aralıklı notaları (özellikle sol elle) çalmayı çalışacaksınız; ardından diyez işaretini, noktalı notaları ve sus işaretlerini sırayla öğreneceksiniz. Bu bölümden itibaren kitap nota konumlarının adlarını daha seyrek belirtir — ellerinizi tuşlara nereye yerleştireceğinizi anlamak için parmak numaralarına bakın."
+        },
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Altılı aralık (iki nota arasında altı basamak bulunan aralık)"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Do–Sol beş parmak konumundan (beşli aralık), elinizi sola doğru bir tuş daha açın (sağ el: 5. parmak Sol5'te kalırken 1. parmak Si4'e uzanır; sol el: 1. parmak Sol3'te kalırken 5. parmak Si2'ye uzanır); böylece Si–Sol altılı aralığı oluşur. Parmağınızı uzatırken bileğinizi gevşek tutun, kasmayın."
+        },
+        {
+          "kind": "callout",
+          "tone": "note",
+          "title": "Kesik çizgili kavisler",
+          "text": "Kesik çizgili kavislerle gösterilen bölümler görece zordur. Bu bölümleri akıcı hâle gelene kadar birçok kez ayrı çalışın, ardından parçanın tamamına ekleyin."
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "D.C. (Da Capo) ve FIN açıklaması",
+          "text": "D.C. (Da Capo), müziğin başına dönüp FIN yazısına gelene kadar çalmak ve orada bitirmek anlamına gelir."
+        }
+      ]
+    },
+    "l3-p26-ex-01": {
+      "title": "6’lı Aralık Alıştırması — No. 1",
+      "subtitle": "6’lı aralığa geçmeden önce 5’li aralığı (C–G) ısınma çalışması olarak çalın.",
+      "summary": "4/4 ölçüde, iki elin 2 oktav aralıkla paralel çaldığı 8 ölçülük alıştırma; klavyedeki konumu koruma hissini geliştirin.",
+      "practiceTips": [
+        "Ellerinizi yuvarlak tutun, bileklerinizi gevşek bırakın.",
+        "Parçanın sonunda tekrar işareti vardır."
+      ]
+    },
+    "l3-p26-ex-02": {
+      "title": "6’lı Aralık Alıştırması — No. 2",
+      "subtitle": "Sağ elin 1. parmağını B4’e, sol elin 5. parmağını B2’ye doğru uzatın.",
+      "summary": "5’li (C–G) ve 6’lı (B–G) aralıklar arasında hızlı geçiş çalışın. Kesik çizgili bağ bulunan 6–8. ölçüleri dikkatle çalışın.",
+      "practiceTips": [
+        "C–B parmak geçişine alışmak için 6–8. ölçüleri (kesik çizgili bağ) ayrı ayrı birçok kez çalışın.",
+        "Sol notasındaki 5. parmağı (sağ el) / 1. parmağı (sol el) sabit tutmaya dikkat edin."
+      ]
+    },
+    "l3-p26-ex-03": {
+      "title": "6’lı Aralık Alıştırması — No. 3",
+      "subtitle": "3/4 ölçüde, 6’lı aralıkla birleştirilmiş 3 notalı arpejler",
+      "summary": "C (C–E–G), G7 (B–F–G) ve G/B (B–D–G) akorlarını iki elde paralel arpejleyin. 6–8. ölçülerdeki kesik çizgili bağa dikkat edin.",
+      "practiceTips": [
+        "C–E–G’den B–D–G’ye yumuşak geçiş için 6–8. ölçüleri ayrı çalışın (1–2–5 / 5–4–1. parmaklar).",
+        "Her 3/4 ölçünün 1. vuruşundaki hafif vurguyu net duyun."
+      ]
+    },
+    "l3-p26-ex-04": {
+      "title": "6’lı Aralık Alıştırması — No. 4 (D.C. al FIN)",
+      "subtitle": "Da Capo yapısıyla 3/4 ölçüde sol elde 6’lı aralık çalışması",
+      "summary": "Sol el, sağ eldeki bağlı ezgiye eşlik ederek C3–G3 (5’li) ve B2–G3 (6’lı) aralıkları dönüşümlü çalar. 16. ölçünün sonunda başa dönün (D.C.) ve FIN yazısında (8. ölçü) durun.",
+      "practiceTips": [
+        "Hem A bölümünde (1–8. ölçüler) hem B bölümünde (9–16. ölçüler) 1–2–3 diye düzenli sayın.",
+        "16. ölçünün sonunda (D.C.) 1. ölçüye dönün ve 8. ölçünün sonundaki FIN yazısında bitirin."
+      ]
+    },
+    "l3-p26-ex-05": {
+      "title": "6’lı Aralık Alıştırması — No. 5",
+      "subtitle": "Sol elde 6’lı aralıklarla C ve G7 arpejli eşlik",
+      "summary": "Sağ el, sol elin C3–E3–G3 ve B2–F3–G3 arpejleri üzerinde uzun ve bağlı ezgiyi çalar.",
+      "practiceTips": [
+        "Sağ elin sesini iki büyük legato cümlesi boyunca (1–4. ve 5–8. ölçüler) çok akıcı tutun.",
+        "Ezginin önüne geçmemek için sol elde 2. ve 3. vuruşları hafif çalın."
+      ]
+    },
+    "l3-p27-petite-valse": {
+      "title": "Petite valse (Küçük Vals)",
+      "subtitle": "Bağlı ve zarif",
+      "summary": "Do majörde, 24 ölçülük hafif bir vals; orta bölümde (9–16. ölçüler) sol elde 6’lı aralık kullanılır. 14–16. ölçülerde kesik çizgili bağ bulunur.",
+      "practiceTips": [
+        "Bağlı ve zarif çalın; her 3/4 ölçünün 1. vuruşunu hafifçe vurgulayın.",
+        "İki el zıt yönlerde hareket ettiği için 14–16. ölçüleri (kesik çizgili bağ) ayrı çalışın."
+      ]
+    },
+    "l3-p27-au-clair-de-la-lune": {
+      "title": "Au clair de la lune (Ay ışığında)",
+      "subtitle": "Çok sade ve hafif",
+      "summary": "Bilinen Fransız halk ezgisi; sağ elde konum değişimi (Do konumu → 9. ölçüde Sol konumu → 13. ölçüde Do konumu) ve 9. ölçüde sol elde 6’lı aralık içerir.",
+      "practiceTips": [
+        "8. ve 12. ölçülerdeki 2 vuruşluk susları, sağ eli rahatça kaldırıp konum değiştirmek için kullanın.",
+        "Sol elin 8–9. ölçüler arasındaki geçişini (kesik çizgili bağ; G3–E3’ten C3–B2’ye inerken 1–2 parmak değişimi) ayrı çalışın.",
+        "İki eli dengeli tutun, parmaklarınızı yuvarlak biçimde kıvırın."
+      ]
+    },
+    "l3-p28-dotted-theory": {
+      "title": "Noktalı notalar dersi",
+      "subtitle": "Notanın ardından gelen nokta, nota süresini kendi değerinin yarısı kadar uzatır.",
+      "summary": "4/4 ölçüde noktalı ikilik notayı (3 vuruş) doğru saymayı öğrenin.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Nokta kuralı"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Notanın hemen ardından konan nokta, notanın süresine yarısı kadar ekler; böylece nota ilk değerinin bir buçuk katı (1,5 katı) kadar sürer."
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "İkilik nota = 2 vuruş → noktalı ikilik nota = 2 + 1 = 3 vuruş.",
+            "C ölçüsünde (4/4): noktalı ikilik nota 1–2–3. vuruşlar boyunca sürer; ardından gelen dörtlük nota tam 4. vuruşta başlar (Sayım: 1–2–3–4).",
+            "Dörtlük nota = 1 vuruş → noktalı dörtlük nota = 1 + 0,5 = 1,5 vuruş."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Çalışırken ritmi sabit tutma ipucu",
+          "text": "“1 – 2 – 3 – 4” diye yüksek sesle ve düzenli sayın; noktalı ikilik notayı tam 3 vuruş tutun ve 4. vuruştaki dörtlük notaya erken başlamayın."
+        }
+      ]
+    },
+    "l3-p28-ex-01": {
+      "title": "Noktalı Nota Alıştırması — No. 1",
+      "subtitle": "1. vuruştaki noktalı ikilik notayla 1–2–3–4’ü düzenli sayın.",
+      "summary": "Noktalı ikilik notayı (2., 4. ve 6. ölçüler) tam 3 vuruş tutun ve dörtlük notayı tam 4. vuruşta çalın.",
+      "practiceTips": [
+        "3 vuruşluk süre hissini iyice oturtmak için 1–2. ölçülerde yüksek sesle 1–2–3–4 diye sayın."
+      ]
+    },
+    "l3-p28-ex-02": {
+      "title": "Noktalı Nota Alıştırması — No. 2",
+      "subtitle": "Noktalı ikilik nota + dörtlük nota ölçülerini art arda çalma",
+      "summary": "3–4. ve 7. ölçülerde dörtlük notalar dizisine bağlamadan önce noktalı ikilik notalarda 1–2–3. vuruşları sağlam tutun.",
+      "practiceTips": [
+        "7. ölçüdeki parmak numaralarına dikkat edin (5–4–2–3 / sol el 1–2–4–3)."
+      ]
+    },
+    "l3-p28-ex-03": {
+      "title": "Noktalı Nota Dersi — No. 3 (D.C. al FIN)",
+      "subtitle": "Sol elde Alberti bas eşliğinde noktalı ikilik nota",
+      "summary": "Sağ el noktalı ikilik notayı ilk 3 vuruş boyunca tutar, ardından 4. vuruşu sol elin 4. vuruşuyla tam aynı anda çalar. 11–12. ölçülerde kesik çizgili bağ ve D.C. al FIN yapısı bulunur.",
+      "practiceTips": [
+        "Sol elin ilk 3 notası boyunca sağ el parmağını tuşta basılı tutun.",
+        "11–12. ölçüleri (kesik çizgili bağ) ayrı çalışın. 16. ölçüden sonra (D.C.) başa dönün ve FIN yazısında (8. ölçü) durun."
+      ]
+    },
+    "l3-p28-ex-04": {
+      "title": "Noktalı Nota Dersi — No. 4 (D.C. al FIN)",
+      "subtitle": "Sol el Sol konumunda (G2–D3), sağ el Do konumunda",
+      "summary": "İki elde de noktalı ikilik notaların koordinasyonunu çalışın (3. ölçüde sol elde noktalı ikilik nota) ve D.C. al FIN yapısını uygulayın.",
+      "practiceTips": [
+        "Sol elin Sol konumunda olmasına dikkat edin (5. parmak G2’de, 2. parmak C3’te).",
+        "11. ve 15. ölçülerde sol el 1. parmağını E3’e (G2’den 6’lı aralık) uzatıp doğal biçimde geri getirin."
+      ]
+    },
+    "l3-p28-ex-05": {
+      "title": "Noktalı Nota Dersi — No. 5",
+      "subtitle": "Sağ el hareket ederken sol elde noktalı ikilik nota eşliği",
+      "summary": "Rolleri değiştirin: sol el noktalı ikilik notayı sağlamca tutar (1–2–3. vuruşlar) ve 4. vuruşta G2 notasına eşlik eder. 3–4. ölçülerde kesik çizgili bağ bulunur.",
+      "practiceTips": [
+        "3–4. ölçüleri ayrı çalışın (iki eldeki kesik çizgili bağ).",
+        "Sol el C3 / D3 notasını tam 3 vuruş basılı tutun; 4. vuruşta G2’ye geçerken bırakın."
+      ]
+    },
+    "l3-p29-suzon": {
+      "title": "Suzon (Küçük Suzon)",
+      "subtitle": "Çok hafif ve melodik",
+      "summary": "Sağ elde noktalı ikilik notalar, sol elde yumuşak Si2–Sol3 altılısı içeren 11 ölçülük kısa parça.",
+      "practiceTips": [
+        "Sağ eldeki noktalı ikilik notaların uzun ve ezgili biçimde tınlaması için sol elle hafif çalın.",
+        "5–6. ve 10. ölçülerdeki Si2–Sol3 altılısına dikkat edin."
+      ]
+    },
+    "l3-p29-petit-papa": {
+      "title": "Petit Papa (Sevgili Babacığım)",
+      "subtitle": "Şefkatle — Sol majör (1 diyez: Fa♯)",
+      "summary": "Sol majör tonunda yazılmış duygulu parça (Fa♯; iki el de Sol pozisyonunda); noktalı notaları ve D.C. al FIN yapısını içerir.",
+      "practiceTips": [
+        "1 diyezli donanımı (Fa♯) unutmayın — parça baştan sona Sol–Re beş parmak pozisyonunda çalınsa bile.",
+        "Başparmağınızı asla tuşların dış tarafında tutmayın.",
+        "16. ölçüyü çaldıktan sonra (D.C.) parçanın başına dönün ve 8. ölçünün sonundaki FIN işaretinde bitirin."
+      ]
+    },
+    "l3-p30-sharp-theory": {
+      "title": "Diyez (♯) dersi",
+      "subtitle": "Geçici diyezleri ve Sol majör donanımını (Fa♯) öğrenme",
+      "summary": "Diyez (♯), notanın sesini yarım ton yükseltir. 4. dersten itibaren porte başına konan Fa♯, eserdeki tüm Fa notalarına uygulanır.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Diyez (♯) nedir?"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Diyez (♯), notanın sesini yarım ton yükseltir (hemen sağındaki tuşa, genellikle en yakın siyah tuşa)."
+        },
+        {
+          "kind": "diagram",
+          "diagramId": "accidentals",
+          "caption": "Diyez (♯), bemol (♭) ve natürel (♮) işaretlerinin piyano klavyesindeki etkisinin gösterimi.",
+          "rows": [
+            {
+              "name": "Diyez",
+              "desc": "Notanın sesini yarım ton yükseltir."
+            },
+            {
+              "name": "Bemol",
+              "desc": "Notanın sesini yarım ton alçaltır."
+            },
+            {
+              "name": "Natürel",
+              "desc": "Notayı başlangıçtaki doğal sesine döndürür."
+            }
+          ]
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Ölçü içindeki geçici diyez: işaretten sonra gelen aynı adlı tüm notalar, ölçünün sonuna kadar yarım ton yükseltilir.",
+            "Yeni ölçüye geçildiğinde geçici diyez etkisini otomatik olarak yitirir (işaret donanımda değilse).",
+            "4. dersten itibaren porte başında Fa♯ işareti bulunur (Sol majör donanımı): eserdeki tüm oktavlardaki Fa notaları Fa♯ olarak çalınmalıdır."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Fa♯ çalışma ipucu",
+          "text": "Başparmağınızın veya serçe parmağınızın siyah Fa♯ tuşuna basması gerektiğinde, bileğiniz düz ve rahat kalacak şekilde elinizi tuşların biraz daha içine doğru kaydırın."
+        }
+      ]
+    },
+    "l3-p30-ex-01": {
+      "title": "Diyez alıştırması — No. 1",
+      "subtitle": "İki elde Fa♯ notasını (siyah tuş) tanıma",
+      "summary": "4/4 (C) ölçüsünde 5 ölçülük alıştırma; 2. ölçüde Fa♯4/Fa♯2 notasına geçici diyez eklenir.",
+      "practiceTips": [
+        "2. ölçüde ilk Fa notasındaki diyez, ölçünün sonundaki Fa notası için de geçerlidir.",
+        "İki eli birleştirmeden önce her eli ayrı çalışın (sol el iki oktav daha aşağıda)."
+      ]
+    },
+    "l3-p30-ex-02": {
+      "title": "Diyez alıştırması — No. 2",
+      "subtitle": "Sol'den Fa♯'ye iniş refleksi",
+      "summary": "Re (D) notasını tutarken Do–Si–La–Sol–Fa♯ şeklinde inen notaları dönüşümlü çalın; 3. ve 4. ölçülerde diyez işaretini yeniden yazın.",
+      "practiceTips": [
+        "Beyaz Sol tuşundan siyah Fa♯ tuşuna geçerken bileğinizi esnek tutun."
+      ]
+    },
+    "l3-p30-ex-03": {
+      "title": "Diyez alıştırması — No. 3",
+      "subtitle": "Fa♯'yi (diyez işaretli ölçüde) doğal Fa'dan ayırt etme",
+      "summary": "8 ölçülük alıştırmada Fa♯5 (1–2. ve 5–6. ölçüler) ile doğal Fa5 (3–4. ve 7. ölçüler) arasındaki belirgin ses farkını dinleyerek çalışın.",
+      "practiceTips": [
+        "3. ve 7. ölçülere geçildiğinde diyez etkisinin sona erdiğini dinleyin.",
+        "Sağ elde 4. parmağın (sol elde 2. parmağın) siyah Fa♯ tuşuna rahatça uzanmasına dikkat edin."
+      ]
+    },
+    "l3-p30-ex-04": {
+      "title": "Sol majör alıştırması — No. 4 (D.C. al FIN)",
+      "subtitle": "Sol eli birçok kez çalışın; donanımdaki Fa♯ notasına dikkat edin.",
+      "summary": "3/4 ölçüsünde, donanımında Fa♯ bulunan (Sol majör) ilk parça; yavaşlama ve başa dönerek FIN'de bitirme yönergeleri içeren iki bölümden oluşur (D.C. al FIN).",
+      "practiceTips": [
+        "Önce sol eli ayrı çalışarak Sol2'den siyah Fa♯2 tuşuna 5. parmakla inişe alışın (3., 7., 11. ve 16. ölçüler).",
+        "16. ölçüde yavaşlayın, parçanın başına dönün ve FIN işaretinde (8. ölçü) bitirin."
+      ]
+    },
+    "l3-p30-ex-05": {
+      "title": "Re pozisyonu dersi — No. 5 (iki elde Fa♯)",
+      "subtitle": "Re–Mi–Fa♯–Sol–La beş parmak pozisyonu",
+      "summary": "Her iki elde 3. parmak siyah Fa♯ tuşunda sabitken Re/Sol majör tonlarında beş parmak pozisyonunu çalışın.",
+      "practiceTips": [
+        "3. parmağınızı siyah Fa♯ tuşunda doğal biçimde tutun; Mi–Fa♯–Sol arasında geçerken bileğinizi bükmeyin.",
+        "2. bölümü baştan sona tekrar edip birleştirmeden önce son 2 ölçüyü (15–16) iyice çalışın."
+      ]
+    },
+    "l3-p30-ex-06": {
+      "title": "Kanon — Karşılıklı söyleyiş",
+      "subtitle": "Re pozisyonunda iki el karşılıklı çalar (iki elde de Fa♯)",
+      "summary": "Kanon biçiminde karşılıklı çalma alıştırması, 8 ölçü: iki el de Re–La pozisyonunda, 3. parmak siyah Fa♯ tuşunda.",
+      "practiceTips": [
+        "Tüm Fa notalarını Fa♯ çalmayı unutmayın (hem sağ hem sol elde 3. parmakla).",
+        "Üst ve alt seslerin ritmik biçimde birbirine karşılık veren ezgisini dinleyin."
+      ]
+    },
+    "l3-p31-soldats-de-bois": {
+      "title": "Les petits soldats de bois (Tahta Küçük Askerler)",
+      "subtitle": "Görkemli — Sol majör (C ölçüsü)",
+      "summary": "Sol majör pozisyonunda, 18 ölçülük neşeli marş. Tahta askerler geçit yapıyormuş gibi her notayı net biçimde duymayı, hatırlamayı ve çalmayı çalışın.",
+      "practiceTips": [
+        "Ellerinizi doğru Sol majör pozisyonuna yerleştirin (donanımda Fa♯); her notayı net ve kararlı çalın.",
+        "3–4. ölçüleri (sağ el) ve 9–10. ölçüleri (sol el, Fa♯2–Re3–La2–Re3'e uzanış) iyice çalışın.",
+        "Ritmi sağlam biçimde yavaş çalıştıktan sonra parçayı ezberden çalmayı deneyin."
+      ]
+    },
+    "l3-p31-le-coucou": {
+      "title": "Le coucou (Guguk Kuşu)",
+      "subtitle": "Zarif — Sol majör (3/4 ölçüsü)",
+      "summary": "Sol majörde, yumuşak ve akıcı 3/4 ölçüsünde guguk kuşunun sesini (Re–Si) taklit eden 16 ölçülük parça.",
+      "practiceTips": [
+        "3/4 ölçüsünü hafifçe sallanır biçimde tutun: 1. vuruşu (Re) hafifçe vurgulayın, 3. vuruşu (Si) yumuşak bırakın.",
+        "Sol elin 9., 10. ve 15. ölçülerde siyah Fa♯2 tuşuna geçişine dikkat edin."
+      ]
+    },
+    "l3-p32-rests-theory": {
+      "title": "Sus işaretleri dersi",
+      "subtitle": "Tam sus (bir ölçü), ikilik sus (2 vuruş) ve dörtlük sus (1 vuruş)",
+      "summary": "İki elle çalarken tam susun, ikilik susun ve dörtlük susun doğru sürelerini tanımayı ve sessiz kalmayı öğrenin.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Temel sus işaretleri"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Bu parçada gördüğünüz birlik sus işareti, 4 vuruşa (veya 3/4 ve 2/4'lük ölçülerde ölçünün tamamına) karşılık gelen bir süreye sahiptir. İkilik sus, bir ikilik nota (2 vuruş); dörtlük sus ise bir dörtlük nota (1 vuruş) süresindedir."
+        },
+        {
+          "kind": "diagram",
+          "diagramId": "rests-values",
+          "caption": "Yaygın sus işaretlerinin şekil ve süre değerlerini karşılaştıran tablo.",
+          "rows": [
+            {
+              "name": "Birlik sus",
+              "desc": "4. çizginin hemen altında bulunur",
+              "beats": "4 vuruş veya ölçünün tamamı"
+            },
+            {
+              "name": "İkilik sus",
+              "desc": "3. çizginin hemen üstünde bulunur",
+              "beats": "2 vuruş"
+            },
+            {
+              "name": "Dörtlük sus",
+              "desc": "1 vuruş boyunca ellerinizi tuşlardan kaldırın",
+              "beats": "1 vuruş"
+            }
+          ]
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Birlik sus: 4. çizginin altında asılıdır — ölçünün tamamı boyunca susulur (4/4'te 4 vuruş, 3/4'te 3 vuruş, 2/4'te 2 vuruş).",
+            "İkilik sus: 3. çizginin üzerinde bulunur — 2 vuruş susulur.",
+            "Dörtlük sus: porte ortasındaki küçük yıldırım biçimli işaret — 1 vuruş susulur."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "note",
+          "title": "Sus işaretleri için altın kural",
+          "text": "Sus işaretinin süresi boyunca ellerinizi kaldırın; parmaklarınızı tuşlara değdirmeyin. Art arda birden fazla sus işareti varsa ritmin sıkışmaması için vuruşları düzenli sayın."
+        }
+      ]
+    },
+    "l3-p32-ex-01": {
+      "title": "Sus işaretleri alıştırması — No. 1 (4/4 birlik sus)",
+      "subtitle": "4 vuruşlu ölçü — 4 vuruşluk sus",
+      "summary": "İki el sırayla bir ölçü çalar, ardından bir ölçü boyunca tamamen susar (4 vuruşluk birlik sus).",
+      "practiceTips": [
+        "Bir el susarken parmaklarınızı tuşlardan tamamen kaldırın ve 1–2–3–4'ü düzenli sayın.",
+        "Son ölçüye (ölçü 8) dikkat edin: iki el aynı anda çalar."
+      ]
+    },
+    "l3-p32-ex-02": {
+      "title": "Sus işaretleri alıştırması — No. 2 (3/4'te ölçünün tamamı sus, D.C. al FIN)",
+      "subtitle": "3 vuruşlu ölçü — ölçünün tamamını kapsayan birlik sus",
+      "summary": "D.C. al FIN yönergeli, 3/4'lük 16 ölçülük alıştırma: birlik sus, ölçüdeki 3 vuruşun tamamını kapsar.",
+      "practiceTips": [
+        "Birlik sus bulunan her ölçüde 1–2–3'ü düzenli sayın.",
+        "16. ölçüyü (D.C.) çaldıktan sonra parçanın başına dönün ve FIN yazısında (ölçü 8) bitirin."
+      ]
+    },
+    "l3-p32-ex-03": {
+      "title": "Sus işaretleri alıştırması — No. 3 (2/4'te ölçünün tamamı sus)",
+      "subtitle": "2 vuruşlu ölçü — 2 vuruşluk sus",
+      "summary": "Ölçünün tamamını kapsayan birlik susla (2 vuruş) 2/4'lük ölçüde sağ el ile sol el arasında hızlı ve akıcı geçiş çalışın.",
+      "practiceTips": [
+        "1–2'yi düzenli sayın ve el değiştirirken ölçüler arasındaki akışı koruyun."
+      ]
+    },
+    "l3-p32-ex-04": {
+      "title": "Sus işaretleri alıştırması — No. 4 (ikilik sus)",
+      "subtitle": "İkilik sus, bir ikilik nota kadar sürer (2 vuruş).",
+      "summary": "Her 4/4 ölçüde sol el ilk 2 vuruşu çalar ve ardından ikilik sus boyunca susar; 3–4. vuruşlarda sağ el hemen devam eder.",
+      "practiceTips": [
+        "Sağ el çalmaya başladığı 3. vuruşta sol elinizi kaldırmaya dikkat edin."
+      ]
+    },
+    "l3-p32-ex-05": {
+      "title": "Sus işaretleri alıştırması — No. 5 (dörtlük sus, Sol majör)",
+      "subtitle": "Dörtlük sus, bir dörtlük nota kadar sürer (1 vuruş).",
+      "summary": "Sol majör tonunda (donanımda Fa♯): sol el ilk notayı 1. vuruşta çalar, ardından 3 vuruş susar; sağ el 1. vuruşta dörtlük sus yapar, 2–3–4. vuruşlarda çalmaya başlar.",
+      "practiceTips": [
+        "1–2–3–4 diye yüksek sesle sayın: sol el tam 1'de girer ve sağ el başladığında 2'de hemen kalkar.",
+        "2. ve 6. ölçülerdeki Fa♯3 notasına (sol el 2. parmak) dikkat edin."
+      ]
+    },
+    "l3-p33-demande-reponse": {
+      "title": "Demande & Réponse (Soru ve yanıt)",
+      "subtitle": "Parmak vurgusu — İkişer ölçülük soru-cevap",
+      "summary": "Do konumundaki 16 ölçülük parçada sağ el soruyu sorar (2 ölçü); sağ el 2 ölçü boyunca tamamen susarken sol el aynı melodik çizgiyle yanıt verir.",
+      "practiceTips": [
+        "Baştan sona 1–2–3–4'ü düzenli sayın; susan eli tuşlardan tamamen kaldırın.",
+        "Bitiş ölçüsünü (ölçü 16) iki elle birlikte, sesleri dolgun ve temiz çıkararak çalın."
+      ]
+    },
+    "l3-p33-marionnettes": {
+      "title": "Ainsi font les marionnettes (Kuklalar böyle oynar)",
+      "subtitle": "Sakin ve yavaş — 2 vuruşluk eksik ölçü (3–4)",
+      "summary": "2 vuruşluk eksik ölçüyle (3–4 diye sayarak) başlayan, her iki elde birlik, ikilik ve dörtlük sus işaretlerini esnek biçimde birleştiren, tanınmış bir Fransız halk şarkısı.",
+      "practiceTips": [
+        "İlk ölçü eksik ölçüdür: içinizden 1–2 diye sayın, ardından 3–4. vuruşlarda iki Mi5 notasını çalmaya başlayın.",
+        "Parmaklarınızı yuvarlak biçimde kıvırın; sus işareti olan yerde elinizi kaldırın."
+      ]
+    },
+    "l4-p34-eighths-theory": {
+      "title": "Sekizlik notalar dersi",
+      "subtitle": "2 sekizlik nota, 1 dörtlük nota süresindedir",
+      "summary": "İki el birlikte çalarken tempoyu sabit tutmak için sekizlik notaları ve 2/4 ile 3/4 ölçülerinde yaygın üç sayma yöntemini öğrenin.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Sekizlik notanın süre değeri"
+        },
+        {
+          "kind": "paragraph",
+          "text": "4. düzey yalnızca sekizlik notaları öğrenmeye ayrılmıştır. Her 2 sekizlik nota, 1 dörtlük nota süresindedir (2/4, 3/4 ve 4/4 ölçülerinde yarım vuruş). İki veya daha fazla sekizlik nota art arda geldiğinde kuyrukları genellikle yatay bir çizgiyle (kirişle) birleştirilir."
+        },
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Üç sayma yöntemi"
+        },
+        {
+          "kind": "list",
+          "ordered": true,
+          "items": [
+            "Sekizlik notalara göre (her sekizlikte 1 vuruş vurarak): 2/4 ölçüde 1 – 2 – 3 – 4; 3/4 ölçüde 1 – 2 – 3 – 4 – 5 – 6 diye sayın.",
+            "Dörtlük notalara göre (her dörtlükte 1 vuruş vurarak): 2/4 ölçüde 1 – 2; 3/4 ölçüde 1 – 2 – 3 diye sayın (dörtlük vuruşunu 2 sekizlik boyunca eşit biçimde sürdürün).",
+            "“Ve” sözcüğüyle aralara sayım ekleyin: 2/4 ölçüde “1 ve 2”; 3/4 ölçüde “1 ve 2 ve 3 ve” diye sayın."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Önce solfej yapın, sonra çalın",
+          "text": "Ellerinizi tuşlara koymadan önce, her ölçüde notaların adlarını ritmine uygun biçimde okuyup alkışlayın; böylece dörtlük vuruşun eşit olarak ikiye bölünmesini hissedersiniz."
+        }
+      ]
+    },
+    "l4-p34-ex-01": {
+      "title": "Sekizlik nota alıştırması — No. 1",
+      "subtitle": "2/4 ölçü — Sekizlik nota çiftleriyle tanışma",
+      "summary": "Önce solfej yapın, sonra çalın. Do konumundaki (C–G) her 2/4 ölçü için '1 ve 2'yi düzenli sayın.",
+      "practiceTips": [
+        "5. ölçüdeki C5–D5–E5–G5 sıçramasına dikkat edin.",
+        "Bileğinizi gevşek tutun; sekizlik notalar eşit uzunlukta olsun."
+      ]
+    },
+    "l4-p34-ex-02": {
+      "title": "Sekizlik nota alıştırması — No. 2",
+      "subtitle": "2/4 ölçü — Sekizlik nota çiftini 2. vuruşa taşıma",
+      "summary": "Her iki elde de 1. vuruştaki dörtlük notadan 2. vuruştaki sekizlik nota çiftine düzenli geçiş çalışın.",
+      "practiceTips": [
+        "1, 3, 5 ve 7. ölçülerde '1 – 2 ve' diye sayın.",
+        "8. ölçüde, bitişteki ikilik notadan önce E–D–E–D şeklindeki 4 sekizlik nota art arda çalınır."
+      ]
+    },
+    "l4-p34-ex-03": {
+      "title": "Sekizlik nota alıştırması — No. 3",
+      "subtitle": "3/4 ölçü — Sekizlik notalarla ikilik notayı birleştirme",
+      "summary": "3/4 ölçüde, iki sekizlik notanın ardından gelen ikilik notayı tam 2 vuruş boyunca tutun.",
+      "practiceTips": [
+        "Beyaz notayı erken bırakmamak için “1 ve – 2 – 3” diye sayın."
+      ]
+    },
+    "l4-p34-ex-04": {
+      "title": "Sekizlik Nota Alıştırması — No. 4",
+      "subtitle": "3/4 ölçü — Art arda 6 sekizlik nota",
+      "summary": "3/4 ölçüde art arda gelen 4 ve 6 sekizlik notalık dizileri çalarken parmaklarınızı eşit çalıştırın.",
+      "practiceTips": [
+        "5. ölçüde kesik çizgili kavis var — yavaşça ayrı çalışın ve birçok kez tekrarlayın.",
+        "5. ölçünün (E–D ile biter) ve 6. ölçünün (F–D ile biter) farkına dikkat edin."
+      ]
+    },
+    "l4-p34-ex-05": {
+      "title": "İki Eli Birleştirme Alıştırması — No. 5",
+      "subtitle": "3/4 ölçü — Sol elde arpejli eşlik",
+      "summary": "Sağ eldeki sekizlik notalı melodiyi, sol elde düzenli çalınan 3 dörtlük notalı eşlikle birleştirin.",
+      "practiceTips": [
+        "5–8. ölçülerde sol elin C3–E3–G3'ten B2–F3–G3'e geçtiğine dikkat edin."
+      ]
+    },
+    "l4-p35-menuet-rose": {
+      "title": "Menuet rose (Pembe Menuet)",
+      "subtitle": "Orta tempoda — 3/4 ölçülü dans",
+      "summary": "İlk iki ölçüde sol el hafif eşlik eder; ardından sağ elde zarif dans melodisi başlar.",
+      "practiceTips": [
+        "İlk 2 giriş ölçüsünde “1 – 2 – 3” diye net sayın.",
+        "13. ölçüde sol elin Mi (E3, 3. parmak) notasıyla bitişine dikkat edin."
+      ]
+    },
+    "l4-p35-cest-gentil": {
+      "title": "C'est gentil ! (Ne kadar nazik!)",
+      "subtitle": "Canlı — 3/4 ölçü, D.C. al FIN",
+      "summary": "Orta bölümünde geçici F# bulunan, 2 bölümlü canlı bir parça; başa dönün (D.C.) ve FIN'de bitirin.",
+      "practiceTips": [
+        "Parmaklarınızı yuvarlak tutun; parmak eklemleriniz çökmesin.",
+        "Orta bölümde (9–16. ölçüler) sağ eldeki Fa diyez (F#5) notalarına dikkat edin."
+      ]
+    },
+    "l4-p36-tie-theory": {
+      "title": "Uzatma Bağı & Uzun Süre Tutulan Nota",
+      "subtitle": "Bağ işaretini (tie) ve parmağı basılı tutma tekniğini (tenue) anlama",
+      "summary": "Aynı perdedeki iki notayı birleştiren bağı, her parmağı bağımsız ve esnek kılmayı amaçlayan uzun süre tutulan nota alıştırmalarından ayırt edin.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Bağ (Tie)"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Bağ, aynı adlı ve aynı perdedeki, yan yana duran notaları birleştiren kavisli çizgidir. Bu işareti gördüğünüzde yalnızca ilk notaya basın ve bağlı notaları yeniden çalmadan tuşu basılı tutun."
+        },
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Uzun Süre Tutulan Nota (Tenue)"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Uzun süre tutulan nota (tenue) ya da parmağı basılı tutma alıştırmaları, parmakları birbirinden bağımsız çalıştırmayı amaçlar; parmakların daha esnek, yumuşak ve güçlü olmasına yardımcı olur."
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Parmağı Basılı Tutarken El Pozisyonu",
+          "text": "Parmağı basılı tutarken parmaklarınızı yuvarlak, bileğinizi ise doğal ve gevşek tutun."
+        }
+      ]
+    },
+    "l4-p36-ex-01": {
+      "title": "Ritim Alıştırması — No. 1",
+      "subtitle": "C ölçüsü — Sol konumu (G–D)",
+      "summary": "Sol konumunda dörtlük notalar ile sekizlik nota çiftlerini birleştiren ritmi çalışın.",
+      "practiceTips": [
+        "Sağ el G4–D5 (1–5), sol el G2–D3 (5–1) konumunda."
+      ]
+    },
+    "l4-p36-ex-02": {
+      "title": "Ritim Alıştırması — No. 2",
+      "subtitle": "C ölçüsü — Serçe parmaktan başlayın (G–D)",
+      "summary": "Sol konumunda D5'ten (5. parmak) aşağı inen ve yeniden yukarı çıkan melodiyi çalışın.",
+      "practiceTips": [
+        "5. ve 4. parmaklarda eşit kuvveti korumaya dikkat edin."
+      ]
+    },
+    "l4-p36-ex-03": {
+      "title": "Ritim Alıştırması — No. 3",
+      "subtitle": "C ölçüsü — 4 sekizlik notalık grup ve üçlü aralık sıçraması",
+      "summary": "Art arda basamaklı ilerleyen 4 sekizlik notayı, üçlü aralıkla sıçrayan iki dörtlük notayla birleştirin.",
+      "practiceTips": [
+        "3–4. vuruşlardaki dörtlük notaları çalmadan önce 1. ve 2. vuruşları düzenli tutun."
+      ]
+    },
+    "l4-p36-ex-04": {
+      "title": "İki Eli Birleştirme Dersi — No. 4",
+      "subtitle": "C ölçüsü — 1 – 2 – 3 – 4 diye sayın",
+      "summary": "Sağ eldeki yumuşak legato cümleyi, sol elin yavaş Alberti eşliği üzerine çalışın.",
+      "practiceTips": [
+        "Sağ eldeki her bağlı nota grubunda sesleri kesmeden çalmaya dikkat edin."
+      ]
+    },
+    "l4-p36-ex-05": {
+      "title": "Bağ Dersi — No. 5 (Sol majör)",
+      "subtitle": "3/4 ölçü — Sol elde bağ çalışması",
+      "summary": "1 diyezli Sol majör tonunda (F#), ölçü çizgisini aşan bağın (tie) kullanıldığı ilk alıştırma.",
+      "practiceTips": [
+        "1→2, 3→4 ve 5→6. ölçülerde sol el yalnızca ilk notayı çalar; sonraki ölçünün 1. vuruşu boyunca basılı tutar.",
+        "Sol majör tonundaki Fa diyez (F#3) notasına dikkat edin."
+      ]
+    },
+    "l4-p36-ex-06": {
+      "title": "Uzun Süre Tutulan Nota — No. 6",
+      "subtitle": "Sol notasını (sağ elde 5. parmak / sol elde 1. parmak) parça boyunca tutun",
+      "summary": "Bu çok sesli alıştırma parmak bağımsızlığını çalıştırır: diğer parmaklar hareket ederken Sol notasını bağlarla kesintisiz tutun.",
+      "practiceTips": [
+        "Sağ el G4 notasını (5. parmak), sol el G3 notasını (1. parmak) 11 ölçü boyunca yeniden basmadan tutar.",
+        "Elinizi yuvarlak, bileğinizi gevşek tutun; omuzlarınızı kasmayın."
+      ]
+    },
+    "l4-p37-cadets-gascogne": {
+      "title": "Les cadets de Gascogne (Gaskonya'nın genç subayları)",
+      "subtitle": "Neşeli ve ritmik — C ölçüsünde marş",
+      "summary": "Sol elde (4. ve 12. ölçülerde) canlı sekizlik nota karşılıklı söyleşileri içeren coşkulu bir marş tarzı parça.",
+      "practiceTips": [
+        "10–12. ölçülerde kesik çizgili kavis bulunur — bu parmak değiştirme geçişini ayrı olarak yavaşça çalışın.",
+        "Sol eldeki 4 sekizlik notalık dizilere dikkat edin: 4. ölçüde (C–G–E–D), 12. ölçüde (G–F–E–D)."
+      ]
+    },
+    "l4-p37-hiver-adieu": {
+      "title": "Hiver, adieu! (Elveda, kış!)",
+      "subtitle": "Zarif ve bağlı — 3/4 ölçü, rall.",
+      "summary": "Do majör tonundaki klasik halk şarkısı (Winter, ade!), yumuşak legato çalışması ve parçanın sonunda hafifçe yavaşlama (rall.) için. (Vietnamca PDF baskısının 37. sayfasındaki porte satırı çeviri hatası nedeniyle kaydığı için, Ernest Van de Velde'nin özgün eserindeki doğru Do majör ses perdeleri geri yüklendi.)",
+      "practiceTips": [
+        "rall. (rallentando): 13. ölçüden itibaren giderek yavaşlayarak çalın.",
+        "Aşağı bakıp ellere bakmayı olabildiğince azaltın. Ne kadar az bakarsanız o kadar iyi."
+      ]
+    },
+    "l4-p38-ex-01": {
+      "title": "Noktalı Nota Alıştırması — No. 1",
+      "subtitle": "3/4 ölçü — Noktalı dörtlük nota + sekizlik nota",
+      "summary": "Noktalı notayı vurgulayın ve ritmi tam koruyun: noktalı dörtlük nota 1 buçuk vuruş sürer (1 – 2 ve – 3 diye sayın).",
+      "practiceTips": [
+        "Noktalı dörtlük nota 1. vuruş ve 2. vuruşun ilk yarısı boyunca sürer; sekizlik nota 2. vuruşun “ve”sine denk gelir."
+      ]
+    },
+    "l4-p38-ex-02": {
+      "title": "Noktalı Nota Alıştırması — No. 2",
+      "subtitle": "3/4 ölçü — Noktalı dörtlük nota, ardından 3 sekizlik nota",
+      "summary": "3/4 ölçüde noktalı dörtlük notayı art arda gelen üç sekizlik notayla kesintisiz çalmayı çalışın.",
+      "practiceTips": [
+        "5. ölçüde C5 noktalı ikilik notayla bitirmeden önce ilk 4 ölçüyü tekrarlayın."
+      ]
+    },
+    "l4-p38-ex-03": {
+      "title": "Noktalı Nota Alıştırması — No. 3",
+      "subtitle": "C ölçüsü — 4 sekizlik notalık grup + noktalı dörtlük nota",
+      "summary": "1.–2. vuruşlardaki 4 sekizlik notadan 3.–4. vuruşlardaki noktalı dörtlük–sekizlik ritme akıcı biçimde geçin.",
+      "practiceTips": [
+        "Tek numaralı ölçülerde “1 ve 2 ve 3 – 4 ve” diye sayın."
+      ]
+    },
+    "l4-p38-ex-04": {
+      "title": "Melodi Dersi — No. 4",
+      "subtitle": "3/4 ölçü — Noktalı dörtlük notayı düzenli sol elle birleştirme",
+      "summary": "Sol elde tam 3 dörtlük nota çalmak, sağ elde 2. vuruştan sonra gelen sekizlik notayı yerleştirmeyi kolaylaştırır.",
+      "practiceTips": [
+        "Sağ eldeki sekizlik notanın, sol elin 2. ve 3. vuruşlarının tam ortasında net biçimde duyulmasını sağlayın."
+      ]
+    },
+    "l4-p38-ex-05": {
+      "title": "Melodi dersi — No. 5",
+      "subtitle": "C ölçü işareti — iki noktalı dörtlü ve sekiz sekizlik nota dizisi",
+      "summary": "Noktalı dörtlü ile kesintisiz sekizlik nota pasajları arasındaki neşeli sıçramalı ritmi çalışın.",
+      "practiceTips": [
+        "8–9. ölçülerde, 1. vuruştaki belirgin C5–G5 beşlisini fark edin."
+      ]
+    },
+    "l4-p38-ex-06": {
+      "title": "Melodi dersi — No. 6 (Sol Majör)",
+      "subtitle": "3/4 ölçü — Sol Majör tonunda lirik melodi",
+      "summary": "Sol Majör tonunda sağ elde noktalı dörtlü ritmini, sol elde dörtlük es ve sekizlik nota çiftleriyle eşgüdümlü çalın.",
+      "practiceTips": [
+        "Sol elin 4. ölçüsündeki Fa diyez (F#3) notasına dikkat edin ve her bağ işareti içindeki cümleyi kesintisiz çalın."
+      ]
+    },
+    "l4-p38-ex-07": {
+      "title": "Uzun süre tutulan nota — No. 7",
+      "subtitle": "Do notasını baştan sona tutun",
+      "summary": "Diğer parmaklar hareket ederken sağ elde C4 notasını başparmakla (1), sol elde C3 notasını serçe parmakla (5) 9 ölçü boyunca tutun.",
+      "practiceTips": [
+        "Do notasını yeniden basmadan baştan sona tutun; parmaklarınızı hafif ve kararlı biçimde hareket ettirin."
+      ]
+    },
+    "l4-p39-la-tour-prends-garde": {
+      "title": "La tour prends garde! (Kule savunmasına dikkat!)",
+      "subtitle": "Çok güçlü ve kararlı — 3/4 ölçü (1 vuruşluk eksik ölçüyle başlar)",
+      "summary": "1 vuruşluk eksik ölçüyle (E5) başlayan ve kararlı noktalı dörtlü–sekizlik ritmine sahip, coşkulu bir Fransız halk ezgisi.",
+      "practiceTips": [
+        "İlk ölçü eksik ölçüdür (3. vuruş); sol el 1. vuruşu çalmadan önce, 'üç' derken hemen çalmaya başlayın.",
+        "8→9. ve 16→17. ölçüler arasında C5 notasındaki bağ işaretine dikkat edin."
+      ]
+    },
+    "l4-p39-chant-du-soir": {
+      "title": "Chant du soir (Akşam ezgisi)",
+      "subtitle": "Yavaş ve çok duygulu — Sol Majör, C ölçü işareti",
+      "summary": "Sol Majör tonunda, uzun bağlarla ve sol elde 4. ölçüde sekizlik nota çiftleriyle ilerleyen, yumuşak ve duygulu bölüm sonu parçası.",
+      "practiceTips": [
+        "Serçe parmakla tuşa basarken başparmağınızı içeri kıvırmayın.",
+        "4–5. ölçülerde kesik çizgili yay işareti vardır — iki eldeki parmak geçişini ayrı ayrı çalışın."
+      ]
+    },
+    "l4-p40-flat-theory": {
+      "title": "Bemol (Si♭) dersi",
+      "subtitle": "Bemol işaretiyle ve Fa Majör donanımıyla tanışma",
+      "summary": "Bemol (♭), notanın perdesini yarım ses düşürür; porte başında Si♭ yazıyorsa, eserdeki tüm Si notalarını Si♭ siyah tuşunda çalın.",
+      "theoryBlocks": [
+        {
+          "kind": "diagram",
+          "diagramId": "accidentals",
+          "caption": "Bemol (♭), notayı yarım ses düşürür.",
+          "rows": [
+            {
+              "name": "Diyez",
+              "desc": "Notanın sesini yarım ton yükseltir."
+            },
+            {
+              "name": "Bemol",
+              "desc": "Notanın sesini yarım ton alçaltır."
+            },
+            {
+              "name": "Natürel",
+              "desc": "Notayı başlangıçtaki doğal sesine döndürür."
+            }
+          ]
+        },
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Bemolün (♭) etkisi"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Bemol (♭), notayı yarım ses düşürür (piyanoda hemen solundaki tuşta çalın). Bu derste Si♭ (B♭) notasını tanıyoruz — beyaz Si tuşunun solundaki siyah tuş."
+        },
+        {
+          "kind": "callout",
+          "tone": "note",
+          "title": "Fa Majör donanımı (1 bemol: Si♭)",
+          "text": "Bemol (Si♭) porte başında yazıldığında (Fa Majör ton donanımı), eserdeki tüm oktavlardaki Si notaları yarım ses düşürülerek Si♭ çalınmalıdır."
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Ellerinizi Fa Majör pozisyonuna yerleştirin: Fa – Sol – La – Si♭ – Do.",
+            "Sağ el: 1=F, 2=G, 3=A, 4=B♭ (siyah tuş), 5=C.",
+            "Sol el: 5=F, 4=G, 3=A, 2=B♭ (siyah tuş), 1=C.",
+            "Eserin ortasında parantez içinde (♭) işareti görürseniz, bu Si♭ çalmayı unutmamanız için bir hatırlatmadır."
+          ]
+        }
+      ]
+    },
+    "l4-p40-ex-01": {
+      "title": "Parmak tekniği ve ritim — Etüt 1",
+      "subtitle": "Do pozisyonunda eşit sekizlikler (C–G)",
+      "summary": "C ölçü işaretinde, üçlü aralıklarla dönüşümlü 8 sekizlik nota grubunu ve basamak basamak inip çıkan dizileri çalışın.",
+      "practiceTips": [
+        "Bileğinizi gevşek tutun; sekizlikleri eşit aralıklarla çalın, ritmi sıkıştırmayın.",
+        "Önce sağ eli, sonra sol eli 2 oktav daha aşağıda ayrı ayrı çalışın."
+      ]
+    },
+    "l4-p40-ex-02": {
+      "title": "Parmak tekniği ve ritim — Etüt 2",
+      "subtitle": "5. parmaktan (Sol) başlayarak aşağı inin",
+      "summary": "5–4–3. parmakların aşağı yöndeki çevikliğini çalışın ve ikilik nota D5 ile bitirin.",
+      "practiceTips": [
+        "Sol tuşuna basarken serçe parmağı (sağ el) ve başparmağı (sol el) yuvarlak tutmaya dikkat edin."
+      ]
+    },
+    "l4-p40-ex-03": {
+      "title": "Parmak tekniği ve ritim — Etüt 3",
+      "subtitle": "Sol ve Do notalarında yinelenen beşliler",
+      "summary": "1. ve 5. parmaklar arasındaki el açıklığını, eller arasında sırayla yapılan geçişlerle çalışın.",
+      "practiceTips": [
+        "Sol notasını yinelerken bileğinizi germeyin (sağ elde 5. parmak / sol elde 1. parmak)."
+      ]
+    },
+    "l4-p40-ex-04": {
+      "title": "Doğru parmak pozisyonu",
+      "subtitle": "Sağ el bağlı sekizlik dizisini çalarken sol el ikilik notayı tutar",
+      "summary": "Ses dengesi etüdü: Sağ el her bağ cümlesini yumuşakça çalarken sol el ikilik notalarla sağlam bir eşlik sağlar.",
+      "practiceTips": [
+        "Sol eli yumuşak ve dolgun tonda çalın; sağ eldeki bağ işaretlerine göre ölçüleri birbirine bağlayın."
+      ]
+    },
+    "l4-p40-ex-05": {
+      "title": "Fa Majör (Si♭) etüdü — Etüt 5",
+      "subtitle": "Si♭ siyah tuşunda sağ elin 4. / sol elin 2. parmağıyla tanışma",
+      "summary": "1 bemol Si♭ donanımıyla, basamak basamak inip çıkan dizileri ve Fa Majör arpejini çalışın.",
+      "practiceTips": [
+        "Sağ elin 4. ve sol elin 2. parmağının Si♭ siyah tuşuna rahatça ulaşması için elinizi biraz daha içeri uzatın.",
+        "4. ölçüdeki Mi (E4 / E2) notasına dikkat edin; Mi, Fa'dan yarım ses daha alçaktır."
+      ]
+    },
+    "l4-p40-ex-06": {
+      "title": "Fa Majör (Si♭) etüdü — Etüt 6",
+      "subtitle": "Si♭ sürekli kullanılarak Do notasından başlayın",
+      "summary": "Fa akorundaki üçlü aralıklarla birlikte, sağ elin 4. ve sol elin 2. parmağıyla Si♭ siyah tuşunu pekiştirin.",
+      "practiceTips": [
+        "Fa Majör tonunun sıcak tınısını dikkatle dinleyin ve tüm Si notalarını Si♭ çalmayı unutmayın."
+      ]
+    },
+    "l4-p40-ex-07": {
+      "title": "Fa Majör (Si♭) dersi — Etüt 7",
+      "subtitle": "İki elde bağımsız çalma; her iki portede de Si♭",
+      "summary": "Fa Majör (Si♭) tonunda, sol elin C4 notasını sabit pozisyonda tutarak dörtlük eşlik çaldığı, iki el için eksiksiz bir çalışma.",
+      "practiceTips": [
+        "Sol el başparmağınızı orta Do (C4) tuşunda hafifçe tutun.",
+        "1. ölçüde sağ elde ve 3. ölçüde sol elde bulunan hatırlatma bemollerine (♭) dikkat edin."
+      ]
+    },
+    "l4-p40-ex-08": {
+      "title": "Uzun sesli nota (Do ve Sol notalarını tutma)",
+      "subtitle": "Her el iki uzun sesli nota (C ve G) tutar; ortadaki 3 parmak bağımsız hareket eder",
+      "summary": "İleri düzey parmak bağımsızlığı etüdü: 2–3–4. parmaklar her ölçüde yinelenen notaları çalarken, Do ve Sol tuşlarını 1. ve 5. parmaklarla tutun.",
+      "practiceTips": [
+        "Her ölçüyü birkaç kez çalın; bileğinizi gevşek tutun, tuşlara sertçe bastırmayın.",
+        "Orta parmaklarınızı hafifçe kaldırıp indirirken Do ve Sol notalarının ikisinin de kesintisiz duyulmasını sağlayın."
+      ]
+    },
+    "l4-p41-jai-du-bon-tabac": {
+      "title": "J'ai du bon tabac (İyi tütünüm var)",
+      "subtitle": "Kararlı, kesin — Neşeli bir Fransız halk ezgisi",
+      "summary": "C ölçüsündeki eser, 2 vuruşluk bir eksik ölçüyle başlar; sağ ve sol el arasında belirgin bir diyalog ve daha hızlı, güçlü bir bitiş içerir.",
+      "practiceTips": [
+        "Her cümlenin başındaki sekizlik nota gruplarında ritmi net ve keskin tutun.",
+        "13. ölçüden itibaren 'Çok güçlü ve hızlı' yazan son bölüme dikkat edin."
+      ]
+    },
+    "l4-p41-dodo-lenfant-do": {
+      "title": "Dodo, l'enfant do! (Uyu, yavrum, güzelce uyu)",
+      "subtitle": "Ağır ve son derece legato — Fa majör (Si♭)",
+      "summary": "Fa majör tonunda, tiz bir ezgiye (F5–C6) ve uzun, akıcı bağlara sahip yumuşak bir ninni.",
+      "practiceTips": [
+        "Yukarıdaki ek çizgileri tanımak için (A5, B♭5, C6) çalmadan önce nota adlarını okuyup solfej yapın.",
+        "9–10. ölçülerdeki 'Çokça hafiflet' ifadesine dikkat edin; ninni söyler gibi sesi giderek azaltın."
+      ]
+    },
+    "l4-p42-compound-theory": {
+      "title": "3/8 ve 6/8 ölçüleri",
+      "subtitle": "Sekizliği temel vuruş birimi alan ölçülerde vuruşları sekizlik notalara göre sayın",
+      "summary": "3/8 ölçüsünde her ölçüde 3 sekizlik nota, 6/8 ölçüsünde ise 6 sekizlik nota bulunur. Her sekizlik nota 1 sayım vuruşuna karşılık gelir.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "3/8 ve 6/8 ölçülerinin yapısı"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Ölçü işaretinin alt sayısı 8 olduğunda temel süre birimi sekizlik notadır (♪). İlk alıştırmalarda her sekizlik notayı 1 sayım vuruşu olarak kabul edin."
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "3/8 ölçüsü: her ölçüde 3 sekizlik nota — 1 – 2 – 3 diye sayın.",
+            "6/8 ölçüsü: her ölçüde 6 sekizlik nota — 1 – 2 – 3 – 4 – 5 – 6 diye sayın.",
+            "Dörtlük nota (♩) = 2 vuruş (2 sekizlik nota).",
+            "Noktalı dörtlük nota (♩.) = 3 vuruş (3 sekizlik nota — bir 3/8 ölçüsünün tamamı).",
+            "Noktalı ikilik nota (𝅗𝅥.) = 6 vuruş (6 sekizlik nota — bir 6/8 ölçüsünün tamamı)."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Düzenli ritmi koruma yöntemi",
+          "text": "Hızlanmadan önce, özellikle noktalı dörtlük ve noktalı ikilik notalarda, '1 – 2 – 3' ya da '1 – 2 – 3 – 4 – 5 – 6' diye yüksek sesle ve düzenli sayın."
+        }
+      ]
+    },
+    "l4-p42-ex-01": {
+      "title": "3/8 ölçüsünde ritim alıştırması — Alıştırma 1",
+      "subtitle": "Her 3/8 ölçüsü için düzenli olarak 1–2–3 sayın",
+      "summary": "3/8 ölçüsünde 3 sekizlik nota grubunu, dörtlük + sekizlik kalıbını ve noktalı dörtlük notayı çalışın.",
+      "practiceTips": [
+        "Her ölçü için '1 – 2 – 3' diye yüksek sesle sayın; noktalı dörtlük notayı 3 vuruşun tamamı boyunca tutun."
+      ]
+    },
+    "l4-p42-ex-02": {
+      "title": "6/8 ölçüsünde ritim alıştırması — Alıştırma 2",
+      "subtitle": "Do konumunda düzenli olarak 1–2–3–4–5–6 sayın",
+      "summary": "6/8 ölçüsünde 6 sekizlik nota grubunu, dörtlük + sekizlik kalıbını ve noktalı ikilik notayı bir arada çalışın.",
+      "practiceTips": [
+        "4. ve 8. ölçülerde noktalı ikilik notayı 6 sayım vuruşu boyunca tutun."
+      ]
+    },
+    "l4-p42-ex-03": {
+      "title": "6/8 ölçüsünde ritim alıştırması — Alıştırma 3",
+      "subtitle": "Sol konumunda (G–D) 6/8 ölçüsü",
+      "summary": "6/8 ritminde, donanım kullanmadan el konumunu Sol'e (G–D) taşımayı çalışın.",
+      "practiceTips": [
+        "5–6. ölçülerdeki 3 sekizlik nota + noktalı dörtlük kalıbına geçerken elinizi rahat tutmaya dikkat edin."
+      ]
+    },
+    "l4-p42-ex-04": {
+      "title": "3/8 ölçüsünde ders — Alıştırma 4",
+      "subtitle": "Do majör arpej eşliğiyle iki el, 3/8 ölçüsü",
+      "summary": "Sağ el ezgiyi bağlı çalar; sol el düzenli biçimde 3 sekizlik notadan oluşan arpej eşliğini (Do–Mi–Sol) çalar.",
+      "practiceTips": [
+        "5. ölçüden önce hafifçe duraklayın, ardından parçanın sonuna kadar legato çalın."
+      ]
+    },
+    "l4-p42-ex-05": {
+      "title": "6/8 ölçüsünde ders — Alıştırma 5 (Sol majör)",
+      "subtitle": "Sol majör tonunda (F#) iki el, 6/8 ölçüsü",
+      "summary": "Sol majör tonunda sol el 6 sekizlik notalı arpej eşliği çalar; sağ el her ölçüde yumuşakça legato çalar.",
+      "practiceTips": [
+        "Donanımda 1 diyez (Fa♯) bulunduğuna, özellikle sol eldeki 2. ve 6. ölçülerde dikkat edin.",
+        "Düzenli olarak 1–2–3–4–5–6 diye sayın ve her ölçüdeki yay biçimli bağları temizce çalın."
+      ]
+    },
+    "l4-p42-ex-06": {
+      "title": "Uzun tutulan notalar (Do ve Ré'deki 2 notayı tutun)",
+      "subtitle": "Her el bitişik C ve D notalarını tutarken zayıf 3–4–5 parmakları çalıştırın",
+      "summary": "Do ve Ré'deki bitişik tuş çiftini sıkıca basılı tutarken 3–4–5. parmakları (sağ el) ya da 1–2–3. parmakları (sol el) bağımsız hareket ettirin.",
+      "practiceTips": [
+        "Elin üstünü ve omuzları gevşetin; C ve D'yi tutmak için yalnızca doğal ağırlığınızı kullanın.",
+        "Bir sonraki ölçüye geçmeden önce her ölçüyü yavaşça birçok kez çalışın."
+      ]
+    },
+    "l4-p43-aubade-printaniere": {
+      "title": "Aubade printanière (İlkbahar Sabah Ezgisi)",
+      "subtitle": "Zarif — Do majör tonunda 6/8 ölçüsü",
+      "summary": "Sol elde dalgalı arpej eşliği bulunan, 6/8 ölçüsünde hafif ve neşeli bir sabah ezgisi.",
+      "practiceTips": [
+        "6/8 ölçüsünün akıcı hissini korumak için ilk ölçüde düzenli olarak 1–2–3–4–5–6 sayın.",
+        "İki elin zıt yönlerde birlikte hareket ettiği 7. ölçüdeki kesik çizgili bölüme dikkat edin."
+      ]
+    },
+    "l4-p43-chanson-bretonne": {
+      "title": "Chanson Bretonne (Bretanya Ezgisi)",
+      "subtitle": "Rahat — Sol majör tonunda (F#) 3/8 ölçüsü",
+      "summary": "Bretanya yöresinden canlı bir halk ezgisi; parçanın ortasında iki elde aynı anda çalınan vurgulu dörtlük notalar (>) öne çıkar.",
+      "practiceTips": [
+        "Vurgu işareti (>) bulunan tuşlara güçlü basın ve 3/8 ölçüsünün ritmini sağlam tutun.",
+        "Sol majör donanımına dikkat edin (7. ölçüde sol elde Fa♯)."
+      ]
+    },
+    "l4-p44-thumb-theory": {
+      "title": "Parmakları başparmağın üzerinden geçirme",
+      "subtitle": "Bileği sabit tutarak 2. parmağı başparmağın (1) üzerinden geçirme tekniği",
+      "summary": "Parmakları başparmağın üzerinden geçirirken notalar arasında akıcı geçiş için kol ve bileği sabit tutun; bu, gam çalmaya hazırlık sağlar.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Başparmağın üzerinden parmak geçirme tekniği"
+        },
+        {
+          "kind": "paragraph",
+          "text": "44–45. sayfalardaki alıştırmalarda 2. parmak hafifçe başparmağın (1) üzerinden geçerek yan tuşa iner (örneğin sağ el: G4(1)–F♯4(2)–G4(1) veya C5(1)–B4(2)–C5(1)). Bu, gam çalma tekniğine doğrudan hazırlıktır."
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Kitaptan önemli not",
+          "text": "Parmakları başparmağın üzerinden geçirirken kol ve bilek sabit tutulmalıdır. Dirseği dışarı savurmadan, yalnızca 2. parmağın eklemini hafifçe döndürerek 1. parmağın üzerinden geçirin."
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Alıştırma 1 ve Alıştırma 2: 2. parmağı 1. parmağın üzerinden geçirme hissine alışmak için her kalıbı 4 kez tekrarlayın.",
+            "Alıştırma 3 (Sol majör): parmak geçişini geçici diyezlerle birleştirin (5. ve 7. ölçülerde A♯4).",
+            "Alıştırma 4 (Do majör): 7–8. ve 15–16. ölçülerdeki kesik çizgili yay bölümlerini ayrı ayrı 4 kez çalışın."
+          ]
+        }
+      ]
+    },
+    "l4-p44-ex-01": {
+      "title": "Başparmağın üzerinden parmak geçirme — Alıştırma 1",
+      "subtitle": "4 kez tekrarlayın — 2. parmağı 1. parmağın üzerinden Fa♯ siyah tuşuna geçirin",
+      "summary": "Kısa kalıbı, her iki elde aynı anda başparmak üzerinden 2. parmak geçişini çalışmak için 4 kez tekrarlayın.",
+      "practiceTips": [
+        "Kolunuzu ve bileğinizi sabit tutun; yalnızca 2. parmağı başparmağın üzerinden geçirerek F♯ siyah tuşuna basın."
+      ]
+    },
+    "l4-p44-ex-02": {
+      "title": "Başparmak üzerinden parmak geçişi — Alıştırma 2",
+      "subtitle": "4 kez tekrarlayın — Beyaz tuşta 2. parmağı başparmağın üzerinden geçirin",
+      "summary": "Beyaz tuşlardaki tekrar eden kalıp, 2. parmağın başparmak üzerinden geçişindeki esnekliği ve hassasiyeti geliştirir.",
+      "practiceTips": [
+        "4 kez tekrarlarken 4/4 ölçüde eşit vuruşları net duyun ve bileğinizi kasmayın."
+      ]
+    },
+    "l4-p44-ex-03": {
+      "title": "Başparmak üzerinden parmak geçişi — Alıştırma 3 (Sol majör)",
+      "subtitle": "Parmak geçişini alışılmadık Fa♯ ve La♯ ile uygulama",
+      "summary": "Sol majör tonundaki bu alıştırma, 2. parmağı başparmağın üzerinden geçirme refleksini geliştirmeyi ve alışılmadık A♯4 notasını çalmayı çalıştırır.",
+      "practiceTips": [
+        "İlk ölçüde 1–2–3–4 diye eşit aralıklarla sayın.",
+        "5. ve 7. ölçülerdeki A♯4 notasına (siyah tuş) dikkat edin."
+      ]
+    },
+    "l4-p44-ex-04": {
+      "title": "Başparmak üzerinden parmak geçişi — Alıştırma 4 (Do majör)",
+      "subtitle": "C ölçüsünde iki el — 7–8. ve 15–16. ölçüleri 4 kez çalışın",
+      "summary": "Bu karma alıştırma, sol elde eşit siyah tuş notaları eşliğinde sekizliklerle ilerlemeyi ve 2–1/3–1 parmak geçişlerini çalıştırır.",
+      "practiceTips": [
+        "Parçanın tamamını birleştirmeden önce '4 kez' işaretli iki bölümü (7–8. ve 15–16. ölçüler) ayrı ayrı çalışın."
+      ]
+    },
+    "l4-p45-meunier-tu-dors": {
+      "title": "Meunier, tu dors! (Uyu, değirmenci!)",
+      "subtitle": "Biraz ağır — 1 hazırlık vuruşlu 3/4 ölçü",
+      "summary": "Yel değirmeninin düzenli dönüşünü taklit eden Fransız halk ezgisi; 3. ve 7. ölçülerde 2. parmağı başparmağın üzerinden geçirme hareketi içerir.",
+      "practiceTips": [
+        "Sol el, ölçü boyunca uzayan C3 bas notasını düzenli tutarken E3 notasını 2. ve 3. vuruşlarda çalar.",
+        "3. ve 7. ölçülerde B4 notasını 2. parmakla, C5 notasının (1. parmak) üzerinden akıcı biçimde geçirmeye dikkat edin."
+      ]
+    },
+    "l4-p45-petite-berceuse": {
+      "title": "Petite berceuse (Küçük ninni)",
+      "subtitle": "Çok yumuşak — Sol majör (F♯), 6/8 ölçü, sol elde Sol anahtarına geçiş",
+      "summary": "Sol majör tonunda, 6/8 ölçüde şiirsel bir ninni; fermata (𝄐), iki el arasında paralel karşı ezgi ve 17. ölçüde sol elde Sol anahtarına geçiş içerir.",
+      "practiceTips": [
+        "13. ölçüde (hazırlık ölçüsünden sonraki 12. ölçü) fermata (𝄐) işareti bulunan notayı daha uzun tutun.",
+        "Sol elin 17. ölçüden itibaren Sol anahtarına geçtiğine ve son 4 ölçüde yavaşladığına (rall.) dikkat edin."
+      ]
+    },
+    "l5-p46-level5-theory": {
+      "title": "5. Seviye — Parmakları açma, parmakları toplama ve akorlar",
+      "subtitle": "Daha sağlam ve zengin bir icra için el tekniğini genişletme",
+      "summary": "5. seviyede öğrenci üç temel teknikle tanışır: parmakları açma (beş parmak pozisyonunun ötesine uzanma), parmakları toplama (parmak konumunu daraltma) ve aynı anda birden çok notadan oluşan akorları basma.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "5. Seviyeye Giriş"
+        },
+        {
+          "kind": "paragraph",
+          "text": "5. seviyede parmakları açma, parmakları toplama ve birden çok notadan oluşan akor tekniklerini öğreneceksiniz. Parmakları daha esnek ve çevik kılmak, zengin bir icra için sağlam temel oluşturmak üzere alıştırmalar zorlaşacak."
+        },
+        {
+          "kind": "callout",
+          "tone": "note",
+          "title": "İki notalı akorları (dyadları) çalma yöntemi",
+          "text": "2 parmağı aynı anda 2 tuşa güçlü ve derin biçimde bastırın; iki notanın eşit ses vermesini sağlayın, ritim kayması olmasın ve bileğinizi kasmayın."
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Parmakları açma: Elinizi gevşek tutun; beş bitişik tuşluk konumda kalmak yerine iki parmak arasındaki mesafeyi genişletin (örneğin 1–2 veya 1–5).",
+            "Parmakları toplama: El konumunu akıcı biçimde değiştirmek için parmakları birbirine yaklaştırın (1–2–3, 2–3–4, 3–4–5 parmak grupları).",
+            "Noktalı portato işaretleri bulunan bölümlere ve '4 kez' tekrarlanan ölçülere daha fazla zaman ayırın.",
+            "Nota adlarını, perdeleri ve ritmi aynı anda doğru okumak için solfej söylemeyi sürdürün."
+          ]
+        }
+      ]
+    },
+    "l5-p46-ex-01": {
+      "title": "Parmakları açma alıştırması — Alıştırma 1",
+      "subtitle": "7'li aralıkta parmakları açma (G4–F5) — 4 kez çalın",
+      "summary": "Sol notasından (sağ elde 1. parmak / sol elde 5. parmak) üstteki Fa notasına uzanıp ardından bitişik notalara geri dönmeyi çalışın.",
+      "practiceTips": [
+        "G4'ten F5'e sıçrarken bileğinizi gevşek tutun; dirseğinizi çevirmeyin.",
+        "Ritmi eşit tutarak 4 kez tekrarlayın, ardından iki eli 2 oktav arayla birleştirin."
+      ]
+    },
+    "l5-p46-ex-02": {
+      "title": "Parmakları açma alıştırması — Alıştırma 2",
+      "subtitle": "Sol'e doğru aşağı inen parmakları açma — 4 kez çalın",
+      "summary": "Parmakları açma alıştırmasının aşağı yönü: F5'ten başlayıp basamak basamak aşağı inin, sonra G4'e doğru açılın.",
+      "practiceTips": [
+        "F5/E5 notasından başlarken 5. parmağı (sağ el) ve 1. parmağı (sol el) sağlam tutun.",
+        "4 kez, elinizi son derece eşit kullanarak tekrarlayın."
+      ]
+    },
+    "l5-p46-ex-03": {
+      "title": "İki notalı akor alıştırması — Alıştırma 3",
+      "subtitle": "3/4 ölçüde yukarı ve aşağı giden üçlü aralık",
+      "summary": "1–3, 2–4, 3–5 parmak çiftleriyle 2 tuşa aynı anda güçlü ve derin basmayı çalışın.",
+      "practiceTips": [
+        "İki notanın da aynı anda ses vermesi için kol ağırlığını eşit biçimde 2 tuşa aktarın.",
+        "Bir notanın diğerinden daha geç duyulup duyulmadığını dinleyin."
+      ]
+    },
+    "l5-p46-ex-04": {
+      "title": "İki notalı akor alıştırması — Alıştırma 4",
+      "subtitle": "Ardışık üçlü aralıkları legato bağlayın — 4 kez",
+      "summary": "Aynı legato bağı içindeki bitişik iki üçlü aralıklı akor arasında akıcı geçiş yapın.",
+      "practiceTips": [
+        "İki tuşa derin basın, ardından sonraki akor çiftine geçerken ikisini hafifçe ve aynı anda bırakın.",
+        "İki eli birleştirmeden önce her eli ayrı ayrı 4 kez çalışın."
+      ]
+    },
+    "l5-p46-ex-05": {
+      "title": "Eşlik akoru alıştırması — Alıştırma 5",
+      "subtitle": "Tek bas notası ile iki notalı akor dönüşümlü",
+      "summary": "Temel vals eşlik ritmini taklit eder: 1. vuruşta tek bas notası, 2. ve 3. vuruşlarda üçlü aralık (E–G) veya ikili aralık (F–G).",
+      "practiceTips": [
+        "1. vuruştaki tek notanın sağlamlığını, 2. ve 3. vuruşlardaki iki notalı akorun kısa ve düzenli sesinden ayırt edin.",
+        "4. ve 6. ölçülerde B3 notasına hafifçe inin."
+      ]
+    },
+    "l5-p46-ex-06": {
+      "title": "Parmakları açma ve akor eşliği — Alıştırma 6",
+      "subtitle": "İki el için 3/4 ölçü dersi — Uzun tutulan akor eşliği",
+      "summary": "Sağ el, legato melodik çizgide altılı aralığı (E5–G4) açmayı çalışırken sol el vurgu (>) işaretli iki notalı akorlarla eşlik eder; akorları 3 vuruş boyunca tutun.",
+      "practiceTips": [
+        "İlk 4 ölçü boyunca sol elde 1. vuruşu vurgu (>) işaretine göre hafifçe belirginleştirin.",
+        "G4 ile E5/D5 arasında sıçrarken sağ bileğinizi çok esnek tutun."
+      ]
+    },
+    "l5-p46-ex-07": {
+      "title": "Parmakları açma ve akor eşliği — Alıştırma 7",
+      "subtitle": "Sol elde iki sesli doku: uzayan C3 bas notası + iki notalı akor",
+      "summary": "Sol el, ölçü boyunca Do3 bas sesini tutarken üstteki iki parmak 2. ve 3. vuruşlarda 3'lü/2'li akorla eşlik eder.",
+      "practiceTips": [
+        "Sol elde 2. ve 3. vuruşlarda E3–G3 veya F3–G3 akorunu çalarken 5. parmağı (C3) kaldırmayın.",
+        "Sol elde 4. ölçünün 3. vuruşunda dörtlük es bulunduğuna dikkat edin."
+      ]
+    },
+    "l5-p47-cyrano": {
+      "title": "Cyrano de Bergerac",
+      "subtitle": "Neşeli — Do majör, C ölçü işareti, 1 vuruşluk eksik ölçüyle",
+      "summary": "Canlı parçada sol el marş tarzında iki sesli akorlarla eşlik eder; orta bölümde iki partili Sol majör / Re7 akorlarına (Fa♯3 işaretli) geçilir.",
+      "practiceTips": [
+        "Eksik ölçü girişindeki sekizlik çiftlerini neşeli ve temiz çalın.",
+        "Orta bölümde (çift çizgiden sonra): sol el Sol3 / Fa♯3 bas sesini uzun tutarken 1–2–3. parmaklar üstteki akorları çalar.",
+        "Not: Türkçeleştirilmiş baskıda orta bölümün başındaki ve sonundaki iki ölçüde bas Sol3 yanlışlıkla 5. çizgiye (La3) yerleştirilmiş; sayısallaştırılmış nota, Si3–Re4 ile armoni oluşturan özgün Sol3 sesini doğru biçimde korur."
+      ]
+    },
+    "l5-p47-valse-alsacienne": {
+      "title": "Valse Alsacienne (Alsas Valsi)",
+      "subtitle": "Çok ritmik — Sol majör (Fa♯), 1./2. tekrar sonları",
+      "summary": "Sol majör tonundaki zarif vals; belirgin 1. vuruş vurgusu, 1./2. tekrar sonları ve sol elde G–B–D üç sesli akor.",
+      "practiceTips": [
+        "Akor tekniğini doğru uygulamak için parmak numaralarına tam uyun.",
+        "Her vals ölçüsünün 1. vuruşunu belirgin vurgulayın; 2. ve 3. vuruşları daha hafif çalın."
+      ]
+    },
+    "l5-p48-ex-01": {
+      "title": "Sürekli parmak açma egzersizi",
+      "subtitle": "1–2. parmaklar arasında (yukarı) ve 5–4. parmaklar arasında (aşağı) üçlü aralık açma",
+      "summary": "Hanon tarzı açma kalıbı C4'ten B4'e çıkar, ardından G5'ten C4'e iner; sağ elde 1–2. parmaklar, sol elde 5–4. parmaklar arasındaki esnekliği geliştirir.",
+      "practiceTips": [
+        "Üçlü aralık açmalarında duraksamadan sekizlikleri kusursuz eşitlikte çalın.",
+        "Birleştirmeden önce sağ ve sol eli ayrı ayrı çalışın (2 oktav daha pes)."
+      ]
+    },
+    "l5-p48-ex-02": {
+      "title": "İki el arasında karşılıklı parmak açma egzersizi",
+      "subtitle": "6 sekizlik nota ve noktalı ikilik dönüşümlü — (3 kez)",
+      "summary": "İki el, bağlı 6 sekizliklik gruplarla noktalı ikilik arasında dönüşümlü çalar; sağ elde 1–3., sol elde 3–5. parmaklar arasında üçlü aralık açma yapılır.",
+      "practiceTips": [
+        "Diğer el 6 sekizliklik grubu çalarken noktalı ikiliği 3 vuruş boyunca tutun.",
+        "Ritmi kesmeden arka arkaya 3 kez tekrarlayın."
+      ]
+    },
+    "l5-p48-ex-03": {
+      "title": "La minör pozisyonu — Egzersiz",
+      "subtitle": "La minör el pozisyonu (A–B–C–D–E); F4'e ve G♯4'e doğru açılma",
+      "summary": "A–E beş parmak pozisyonunda La minörün karakteristik hüzünlü rengini tanıyın; B bölümü, 1. ve 5. parmakları beyaz F tuşuna ve siyah G♯ tuşuna uzatmayı çalıştırır.",
+      "practiceTips": [
+        "Sol el, sağ elden 2 oktav aşağıda çalar.",
+        "B bölümünün son ölçüsündeki G♯4'e (siyah tuş) dikkat edin."
+      ]
+    },
+    "l5-p48-ex-04": {
+      "title": "La minör pozisyonu — Melodili ders",
+      "subtitle": "La2 bas sesini ölçü boyunca tam nota olarak tutun; eserin sonunda G♯4.",
+      "summary": "Yumuşak La minör melodik ders; sol elde bas La2'yi tam nota olarak tutma tekniğini, sağ elde bağlı ezgi çizgisini ve tonik A'ya yönelen G♯4 notasını çalıştırır.",
+      "practiceTips": [
+        "İlk iki ölçüde “1 – 2 – 3 – 4” diye net sayın ve La2'yi (sol el 5. parmak) 4 vuruş boyunca basılı tutun.",
+        "Son ölçüde Sol♯4'e (siyah tuş) dikkat edin."
+      ]
+    },
+    "l5-p49-valsons-toujours": {
+      "title": "Valsons toujours (Her gün vals yapalım)",
+      "subtitle": "Coşkulu — Do majörden Sol majöre geçiş (17. ölçü), D.C. al FIN",
+      "summary": "Canlı, üç bölümlü (ABA) vals: ilk bölüm Do majörde, orta bölüm 17. ölçüden itibaren Sol majör donanımına (Fa♯) geçer; ardından başa dönüp FIN'de biter.",
+      "practiceTips": [
+        "17. ölçüden itibaren donanımı Sol majöre değiştirin (tüm Fa notalarını Fa♯ çalın).",
+        "Sağ eldeki uzun bağlı cümleleri legato çalın; vals ritmini hafif ve coşkulu tutun."
+      ]
+    },
+    "l5-p49-chant-arabe": {
+      "title": "Chant Arabe (Arap Şarkısı)",
+      "subtitle": "La minör — 3/4 ölçü, vurgu işareti (>) belirgin, D.C. al FIN",
+      "summary": "La minör tonunda, 3/4 ölçülü (özgün baskıya uygun), belirgin Doğu esintili ezgi; düzenli davul vuruşları gibi çalınan pes A2–E3 beşlisi eşlik eder. D.C. işaretinden sonra başa dönüp FIN'e kadar çalın.",
+      "practiceTips": [
+        "Başka bir parmak sonraki tuşa basmadan elinizi tuşlardan kaldırmayın (legato).",
+        "1. vuruştaki vurgu işaretli (>) notaları güçlü ve belirgin çalın."
+      ]
+    },
+    "l5-p50-ex-01": {
+      "title": "Parmak içeri çekme egzersizi — 1–2–3. parmaklar",
+      "subtitle": "6/8 ölçü — 1–2–3. parmaklardan oluşan üçlü grupta el pozisyonunu daraltma",
+      "summary": "6/8 ölçüdeki üç sekizliklik kümelerde 1–2–3. parmaklarla (sağ el) ve 3–2–1. parmaklarla (sol el) yukarı ve aşağı parmak içeri çekme tekniğini çalışın.",
+      "practiceTips": [
+        "1. parmağı 3. parmağa yaklaştırırken eli yumuşakça kaydırın.",
+        "Her 6/8 ölçüdeki 2 büyük vuruşu hissedin."
+      ]
+    },
+    "l5-p50-ex-02": {
+      "title": "Parmak içeri çekme egzersizi — 2–3–4. parmaklar",
+      "subtitle": "6/8 ölçü — 2–3–4. parmaklardan oluşan üçlü grupta el pozisyonunu daraltma",
+      "summary": "1. egzersizdeki aynı ezgiyi bu kez orta parmak grubu 2–3–4 ile çalarak bağımsızlığı ve çevikliği artırın.",
+      "practiceTips": [
+        "3. ve 4. parmak uçlarını yuvarlak tutun; ilk boğumların çökmesine izin vermeyin."
+      ]
+    },
+    "l5-p50-ex-03": {
+      "title": "Parmak içeri çekme egzersizi — 3–4–5. parmaklar",
+      "subtitle": "6/8 ölçü — zayıf 3–4–5. parmak grubunda el pozisyonunu daraltma",
+      "summary": "1. egzersizdeki aynı ezgiyi bu kez 3–4–5. parmak grubuyla çalarak yüzük ve serçe parmakların gücünü ve kontrolünü geliştirin.",
+      "practiceTips": [
+        "3., 4. ve 5. parmaklar arasında eşit ses şiddetini korumak için rahat bir tempoda yavaş çalışın."
+      ]
+    },
+    "l5-p50-ex-04": {
+      "title": "Sağ elde parmak açma, sol elde parmak içeri çekme egzersizi",
+      "subtitle": "İki el, C ölçü işareti — Parmak açma (sağ el) ve içeri çekme (sol el) karşılaştırması",
+      "summary": "Sağ el 1–2–5. parmakları genişçe açıp tam notayı tutarken sol el ileri doğru adım atar ve sonraki el pozisyonuna geçmek için 1. parmağı 3. parmağa doğru içeri çeker.",
+      "practiceTips": [
+        "Sağ eli ayrı çalışın; 1–2. parmaklar arasında üçlü, 2–5. parmaklar arasında dörtlü aralık açmayı unutmayın.",
+        "Sol elde çift numaralı ölçülerde 1. parmaktan 3. parmağa doğru içeri çekme hareketine dikkat edin."
+      ]
+    },
+    "l5-p50-ex-05": {
+      "title": "Sol minör pozisyonu — Egzersiz",
+      "subtitle": "2 bemollü donanım (Si♭, Mi♭) — Egzersizde yalnızca Si♭ kullanılır",
+      "summary": "Sol minörün beş parmak pozisyonunu (G–A–B♭–C–D) çalışın. Standart notada donanımda 2 bemol (Si♭, Mi♭) bulunur; ancak egzersiz aralığında yalnızca siyah Si♭ tuşu kullanılır.",
+      "practiceTips": [
+        "Her iki elde de 3. parmağı siyah Si♭ tuşunda sağlam tutun.",
+        "Önce sağ eli, sonra sol eli 2 oktav daha aşağıda ayrı ayrı çalışın."
+      ]
+    },
+    "l5-p50-ex-06": {
+      "title": "Sol minör konumu — Ders",
+      "subtitle": "Sol minör tonunda, 3/4 ölçüde iki el (2 bemol: Si♭, Mi♭)",
+      "summary": "Sol minör tonunda iki el arasında melodik soru-cevap dersi: İlk 4 ölçüde melodiyi sağ el taşır; 5–6. ölçülerde sol el yanıt verir, ardından eserin sonuna kadar iki el birlikte uyum içinde çalar.",
+      "practiceTips": [
+        "Sol elin 3. vuruşa tam zamanında girmesi için ilk ölçüde “1 – 2 – 3” diye belirgin biçimde sayın.",
+        "1. ölçüde (sağ el) ve 3. ölçüde (sol el) hatırlatma amacıyla kullanılan (♭) işaretlerinin ikisinin de Si♭ notası olduğunu unutmayın."
+      ]
+    },
+    "l5-p51-bon-voyage": {
+      "title": "Bon voyage! (İyi yolculuklar)",
+      "subtitle": "Orta tempoda, coşkulu — Do majör, C ölçü işareti",
+      "summary": "Do majör tonunda, canlı ve neşeli bir marş ritmindeki bu küçük parça, iki el arasında soru-cevap biçiminde dörtlük ve sekizlik notaların koordinasyonunu çalıştırır.",
+      "practiceTips": [
+        "Sol eldeki sekizlik nota çiftlerinde (G3–F3) tempoyu sabit tutun.",
+        "Sağ elde uzun bağ işaretlerinin her biri boyunca legato, yani kesintisiz çalınışı belirgin biçimde uygulayın."
+      ]
+    },
+    "l5-p51-air-dautrefois": {
+      "title": "Air d'autrefois (Eski Zamanlardan Bir Ezgi)",
+      "subtitle": "Yavaş, berrak — Sol minör (Si♭, Mi♭), Fa♯ işareti",
+      "summary": "Sol minör tonunda (2 bemol: Si♭, Mi♭) hafif klasik bir parça; sol elde alışılmadık Fa♯ öncü sesiyle başlar ve iki el arasında soru-cevap cümleleri içerir.",
+      "practiceTips": [
+        "2 bemollü donanımı (Si♭, Mi♭) ve sol eldeki 6., 10. ve 12. ölçülerdeki siyah Fa♯ tuşunu dikkate alın.",
+        "Yavaş ve berrak çalın; ikilik notaların sesini eşit süreyle sürdürün."
+      ]
+    },
+    "l5-p52-natural-theory": {
+      "title": "Natürel işareti (♮), Re minör konumu ve Kanon",
+      "subtitle": "Notaları doğal seslerine döndürme ve kanon türüne giriş",
+      "summary": "Natürel işareti (♮), bemol (♭) ya da diyez (♯) işaretinin etkisini kaldırarak notayı doğal beyaz tuşuna döndürür. Bu sayfa ayrıca Re minör konumunu (Do♯ içerir) ve Kanon türünü tanıtır.",
+      "theoryBlocks": [
+        {
+          "kind": "diagram",
+          "diagramId": "accidentals",
+          "caption": "Natürel işareti (♮), diyez ya da bemolün etkisini kaldırır.",
+          "rows": [
+            {
+              "name": "Diyez",
+              "desc": "Notanın sesini yarım ton yükseltir."
+            },
+            {
+              "name": "Bemol",
+              "desc": "Notanın sesini yarım ton alçaltır."
+            },
+            {
+              "name": "Natürel",
+              "desc": "Notayı başlangıçtaki doğal sesine döndürür."
+            }
+          ]
+        },
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Natürel işareti (♮)"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Natürel işareti (♮), notayı doğal sesine döndürür; aynı ölçüde önceden kullanılmış donanım işaretinin veya arıza işaretinin diyez (♯) ya da bemol (♭) etkisini kaldırır."
+        },
+        {
+          "kind": "callout",
+          "tone": "note",
+          "title": "Fa majör örneği (Ders 3)",
+          "text": "Fa majör donanımı tüm Si notalarını Si♭ (siyah tuş) yapar. B♮ (Si natürel) işaretiyle karşılaşınca doğal Si beyaz tuşuna basın; bu işaret ölçünün sonuna kadar geçerlidir."
+        },
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Re minör konumu ve Kanon"
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Re minör konumu (D minor): 1 bemollü donanım (Si♭); Re tonik sesine çekim duygusu yaratmak için çoğunlukla Do♯ öncü sesi de kullanılır.",
+            "Kanon: İki elin aynı melodiyi belirli bir zaman aralığıyla sırayla çaldığı müzik türüdür (örneğin Ders 7'de sol el, sağ elden 3 sekizlik vuruş sonra girer).",
+            "Müziği daha anlatımlı kılmak için bağ işaretleri boyunca legato (kesintisiz bağlı çalma) tekniğini daima özenle çalışın."
+          ]
+        }
+      ]
+    },
+    "l5-p52-ex-01": {
+      "title": "Fa majörde legato alıştırması — Alıştırma 1",
+      "subtitle": "Fa konumu (F–C), legato bağ işaretlerini çalışma",
+      "summary": "Fa majör donanımında (Si♭), dörtlük ve sekizlik notalar dizisini kesintisiz (legato) çalmayı çalışın.",
+      "practiceTips": [
+        "Bağ işaretinin kapsadığı bölüm boyunca tuşları bırakmadan parmaklarınızı akıcı biçimde birbirine bağlayın.",
+        "Önce sağ eli, sonra sol eli 2 oktav daha aşağıda ayrı ayrı çalışın."
+      ]
+    },
+    "l5-p52-ex-02": {
+      "title": "Fa majörde düzenli sekizlik nota alıştırması — Alıştırma 2",
+      "subtitle": "Fa konumu (F–C), kesintisiz sekizlik nota ritmi",
+      "summary": "Si♭ siyah tuşunu içeren kesintisiz sekizlik notaları çalarken parmaklar arasında eşitliği çalışın.",
+      "practiceTips": [
+        "Bileğinizi gevşek tutun; Si♭ tuşundan geçerken 3. ve 4. parmaklarla eşit çalın."
+      ]
+    },
+    "l5-p52-ex-03": {
+      "title": "Natürel işareti (♮) alıştırması — Alıştırma 3",
+      "subtitle": "Bir ölçü içinde donanımdaki Si♭ işaretini kaldıran B♮ pratiği",
+      "summary": "Fa majör donanımında Si notasına (B♮) doğrudan natürel işareti (♮) eklenmesini tanıtır; işaret ölçünün sonuna kadar geçerlidir.",
+      "practiceTips": [
+        "1. ölçüdeki B♭ (siyah tuş) ile 2. ve 3. ölçülerdeki B♮ (beyaz tuş) arasındaki farkı net biçimde ayırt edin.",
+        "2. ve 3. ölçülerin başındaki natürel işaretinin 4. vuruştaki Si notası için de geçerli olduğunu unutmayın."
+      ]
+    },
+    "l5-p52-ex-04": {
+      "title": "Ders — Fa majörde 3/4 ölçü (Ders 4)",
+      "subtitle": "Düzenli — Sol elde akor eşliğinde bağlı sekizlik notalar",
+      "summary": "3/4 ölçüde, sol elde üçlü aralıklar ve C4 notası eşliğinde, sağ elin üst ses bölgesinde düzenli 6 sekizlik nota grubunu çalışın.",
+      "practiceTips": [
+        "Temponuzu eşit tutmak için her ölçüde 1 - 2 - 3 diye belirgin biçimde sayın.",
+        "Sol elde F3–A3 ve E3–G3 akorları arasında yumuşak geçiş yapın."
+      ]
+    },
+    "l5-p52-ex-05": {
+      "title": "Ders — Fa majörde 6/8 ölçü (Ders 5)",
+      "subtitle": "Yavaşça — Beşli/altılı aralık üzerinde tutulan notalar eşliğinde arpejli ezgi",
+      "summary": "Sol elin noktalı ikilik notaları eşliğinde, sağ elin 6/8 ölçüde C5–A5 notalarını legato arpejlemesini çalışın (5. ölçüde iki ses partisi vardır).",
+      "practiceTips": [
+        "Sol elde alt partideki F3 notasını 5. ölçü boyunca uzatarak tutun; bu sırada üst parti A3'ten G3'e iner."
+      ]
+    },
+    "l5-p52-ex-06": {
+      "title": "Re minör konumu — Alıştırma (Ders 6)",
+      "subtitle": "Öncü ses C♯ içeren Re minör (D–A) konumu",
+      "summary": "Si♭ donanımı ve arıza olarak kullanılan siyah C♯ tuşuyla Re minörün 5 parmak konumunu (D–A) tanıyın.",
+      "practiceTips": [
+        "Sağ el başparmağını ve sol el serçe parmağını 4. ve 6. ölçülerde C♯ siyah tuşuna hafifçe kıvırın."
+      ]
+    },
+    "l5-p52-ex-07": {
+      "title": "Kanon — Taklitli müzik biçimi (Ders 7)",
+      "subtitle": "Re minör, 6/8 ölçü — Birbirini kovalayan iki ses partisi",
+      "summary": "Kanon türünü çalışın: Sol el, sağ elden yarım ölçü (3 sekizlik vuruş) sonra girerek sağ elin melodisini taklit eder.",
+      "practiceTips": [
+        "Sol elin ilk ölçüde tam 4. vuruşta girmesi için 1-2-3-4-5-6 diye sağlam biçimde sayın.",
+        "Sağ ve sol el partileri arasındaki dengeli diyaloğu dinleyin."
+      ]
+    },
+    "l5-p53-souvenir-de-bale": {
+      "title": "Souvenir de Bâle (Basel Anısı)",
+      "subtitle": "Zarif — Fa majör, 3/4 ölçü",
+      "summary": "Fa majör tonundaki zarif valsin 7. ölçüsündeki bitiş cümlesinde B♮ (Si natürel) ile B♭ (Si bemol) art arda kullanılır.",
+      "practiceTips": [
+        "7. ölçüde sağ elle önce B♮ (beyaz tuş), ardından tekrar B♭ (siyah tuş) çalın.",
+        "Zarif melodiyi öne çıkarmak için sol elde 1. vuruşu yumuşak ve sıcak çalın."
+      ]
+    },
+    "l5-p53-madelon": {
+      "title": "Madelon",
+      "subtitle": "Ritmik — Fa majör, 6/8 ölçü, 1 sekizlik notalık eksik ölçüyle",
+      "summary": "6/8 ölçülü, neşeli bir halk ezgisi; 1 sekizlik önelme, 1. vuruşta aksan işareti (>) ve sol elde ölçü boyunca uzayan bas akoru içerir.",
+      "practiceTips": [
+        "Önelmedeki 6. vuruşu hafifçe sayın; aksanlı (>) ölçülerde 1. vuruşu belirgin biçimde vurgulayın.",
+        "Son ölçüde 5 sekizlik nota bulunur (başlangıçtaki 1 sekizlik önelme ile tamamlanır)."
+      ]
+    },
+    "l5-p53-ma-tendre-musette": {
+      "title": "O ma tendre musette! (Ah, sevgili gaydam!)",
+      "subtitle": "Çok duygulu — Re minör, 6/8 ölçü, fermata (𝄐)",
+      "summary": "Re minör (D minor) tonunda, sol elde arpejli akorlar, C♯ öncü sesi ve 8. ölçünün sonunda fermata (𝄐) bulunan, anlatımı güçlü lirik bir parça.",
+      "practiceTips": [
+        "7. ölçüde yavaşlayın; 8. ölçüdeki fermatada (𝄐) süreyi serbestçe uzatın.",
+        "Sol elin 5. parmağı A3 bas notasını tutarken, üst parmakların 7. ölçüde F4–E4–D4–C♯4 yönünde aşağı indiğine dikkat edin."
+      ]
+    },
+    "l5-p54-ex-01": {
+      "title": "Parmak Açma — 6’lı ve 7’li Aralıkları Genişletme (Alıştırma 1)",
+      "subtitle": "G4’ten E5/F5’e doğru eli genişletme",
+      "summary": "Bu parmak açma alıştırması, elin 1. ve 5. parmakları arasında 6’lı (G–E) ve 7’li (G–F) aralıklar boyunca esnekçe uzanmasını sağlar.",
+      "practiceTips": [
+        "Önce çok yavaş başlayın; hareketler düzenli hâle gelince giderek hızlanın.",
+        "1. ve 5. parmaklar arasında genişlerken bileğinizi kasmayın."
+      ]
+    },
+    "l5-p54-ex-02": {
+      "title": "Parmak Açma — 6’lı ve 7’li Aralıklardan Aşağı İnme (Alıştırma 2)",
+      "subtitle": "G4’e doğru aşağı inerek parmak açmayı ters yönde yapma",
+      "summary": "Alıştırma 1’in karşılığı olan bu alıştırmada, yüksek notadan başlayıp aşağı Sol notasına doğru açılın (sağ el 1. parmak / sol el 5. parmak).",
+      "practiceTips": [
+        "Ellerin kasılmadan tuşlar arasındaki mesafeye alışması için alıştırmayı birçok kez çok yavaş tekrarlayın."
+      ]
+    },
+    "l5-p54-ex-03": {
+      "title": "İkişerli Tekrarlanan Notalar — 2/4 Ölçü (Alıştırma 3)",
+      "subtitle": "Tekrarlanan notada parmak değiştirme (1–2, 2–3, 3–4)",
+      "summary": "Ardışık, çıkıcı ve inici, ikişerli tekrarlanan notalarda parmakları hızlı ve kesin biçimde değiştirme tekniğini çalışın.",
+      "practiceTips": [
+        "Kitapta verilen üç parmak dizisini sırayla deneyin: sağ el (çıkarken 1–2, 2–3, 3–4; inerken 2–1, 3–2, 4–3)."
+      ]
+    },
+    "l5-p54-ex-04": {
+      "title": "Üçlü Gruplar Hâlinde Tekrarlanan Notalar — 6/8 Ölçü (Alıştırma 4)",
+      "subtitle": "Aynı tuşta 3–2–1 / 4–3–2 parmak değişimi",
+      "summary": "Farklı üç parmakla art arda tekrarlanan 3 notayı çalarken parmak uçlarının esnekliğini, netliğini ve yaylanmasını geliştirin.",
+      "practiceTips": [
+        "İki el için önce 3–2–1, sonra 4–3–2 parmak dizisini çalışın.",
+        "Notanın parlak tınlaması için tuşa her dokunuştan sonra parmak ucunu avuç içine doğru hafifçe çekin."
+      ]
+    },
+    "l5-p54-ex-05": {
+      "title": "Ders — Karşılıklı Tekrarlanan Notalar (Alıştırma 5)",
+      "subtitle": "Düzenli — Fa majör, 6/8 ölçü",
+      "summary": "Tekrarlanan notalarda 3–2–1 tekniğini uygulayın; arpej eşliğiyle sağ el (1–4. ölçüler) ve sol el (5–7. ölçüler) arasında sırayla kullanın. (Not: yeniden basımda 5–8. ölçülerde sol el notaları bir derece yukarı kaymış ve G3/F3 olmuş; Fa majör armonisine uygun doğru F3/E3 olarak düzeltildi.)",
+      "practiceTips": [
+        "Arpejli üç sekizlik notalık gruptan üç tekrarlanan notalık gruba geçerken iki el arasındaki ritmi kesintisiz koruyun."
+      ]
+    },
+    "l5-p54-ex-06": {
+      "title": "Ders — Do Majör’de Güçlü Çalma (Alıştırma 6)",
+      "subtitle": "Güçlü Çalın — Do majöre dönüş, 3/4 ölçü",
+      "summary": "Fa majörden Do majöre geçiş (donanımda değiştirici işaret yok); geniş aralıklı arpej dizileri ve çıkıcı sekizlik nota pasajlarıyla canlı bir ses şiddeti çalışın.",
+      "practiceTips": [
+        "Çıkıcı sekizlik nota dizilerini çalarken güçlü ve sağlam çalın; bileği esnek tutun."
+      ]
+    },
+    "l5-p54-ex-07": {
+      "title": "Ders — 1. ve 2. bitişlerle İnici Karşılıklı Cümleler (Alıştırma 7)",
+      "subtitle": "Ağırbaşlı — Do majör, 3/4 ölçü, 1. ve 2. bitişleri tekrarlama",
+      "summary": "Do majörde (basılı nüshada diyez yok) iki el arasında düzenli biçimde aşağı inen karşılıklı ezgi dizisi; 1. bitişte başa dönmek için yinelenen E5 notasının 5–4 parmak değişimi kullanılır.",
+      "practiceTips": [
+        "İlk geçişte 1. bitişi çalın (1. ölçüde 3. parmağa dönmek için E5 notasını 5–4 parmaklarıyla değiştirin); ikinci geçişte 2. bitişe atlayıp parçayı bitirin."
+      ]
+    },
+    "l5-p55-chant-des-montagnes": {
+      "title": "Chant des montagnes (Dağların Şarkısı)",
+      "subtitle": "Hafif ve zarif — Do majör, 3/8 ölçü, 1 sekizlik önelme",
+      "summary": "Do majör 3/8 ölçüde, dağ havası taşıyan berrak bir küçük parça; tekrarlanan E5 ve F5 notalarında 3–2–1 parmak değiştirme tekniğini uygular.",
+      "practiceTips": [
+        "Tekrarlanan her üç E5 ve F5 notalık grupta 3–2–1 parmaklarını hafif ve net kullanın.",
+        "3/8 ölçüde 1–2–3 vuruşların hafifçe akışını hissedin."
+      ]
+    },
+    "l5-p55-marie-trempton-pain": {
+      "title": "Marie tremp'ton pain (Marie ekmeğini ıslatıyor)",
+      "subtitle": "Neşeli — Fa majör, 6/8 ölçü, D.C. al FIN",
+      "summary": "Fa majörde 6/8 ölçülü, hareketli bir halk ezgisi; A–B–A yapısında (D.C. al FIN), sol elde düzenli arpej eşliğini ve neşeli tekrarlanan nota motiflerini çalıştırır.",
+      "practiceTips": [
+        "16. ölçünün sonuna kadar çalın; D.C. yazısını görünce parçanın başına dönün ve FIN yazısında (8. ölçünün sonunda) bitirin.",
+        "Parçada yazılı parmak numaralarına her zaman uyun; özellikle 13–15. ölçülerdeki sağ el hareketine dikkat edin."
+      ]
+    },
+    "l6-p56-dynamics-theory": {
+      "title": "Nüans İşaretleri (Nuance)",
+      "subtitle": "f, mf, p, crescendo ve decrescendo / diminuendo",
+      "summary": "Tuşlara parmakla daha güçlü ya da daha hafif basarak ses rengini değiştirmek, piyano çalarken kendinize özgü bir anlatım tarzı oluşturmanıza yardımcı olur.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Temel gürlük dereceleri"
+        },
+        {
+          "kind": "paragraph",
+          "text": "6. seviyede çalanlar, her şeyi aynı şiddette çalmak yerine ses rengini (nüansı) değiştirmeyi bilmelidir. Piyanonun sesi, tuşlara parmaklarla güçlü ya da hafif basılmasına; ayrıca legato ya da staccato çalınmasına göre değişir."
+        },
+        {
+          "kind": "diagram",
+          "diagramId": "dynamics-scale",
+          "caption": "Hafiften (p - piano), orta kuvvette (mf - mezzo-forte) güçlüye (f - forte) uzanan gürlük dereceleri ile crescendo ve decrescendo nüans değiştirme işaretleri.",
+          "rows": [
+            {
+              "name": "Piano",
+              "desc": "Hafifçe, çok yumuşak"
+            },
+            {
+              "name": "Mezzo-forte",
+              "desc": "Orta kuvvette, ölçülü"
+            },
+            {
+              "name": "Forte",
+              "desc": "Güçlü, tok sesle"
+            },
+            {
+              "name": "Crescendo",
+              "desc": "Giderek güçlenerek"
+            },
+            {
+              "name": "Decrescendo",
+              "desc": "Giderek hafifleyerek"
+            }
+          ]
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "f (forte — güçlü): Tuşa güçlü ve kararlı biçimde basın; ağır ya da katı çalmaktan kaçının.",
+            "mf (mezzo-forte — orta kuvvette): Tuşa forte’den daha hafifçe basın.",
+            "p (piano — hafif): Olabildiğince hafif çalın.",
+            "Crescendo (cresc. / <): Giderek güçlenin.",
+            "Decrescendo ya da diminuendo (decresc., dim. / >): ses şiddetini kademeli olarak azaltın."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Genel kural",
+          "text": "Notalar yükselirken ses şiddeti genellikle artar; notalar alçalırken ses şiddeti azalır."
+        }
+      ]
+    },
+    "l6-p56-ex-01": {
+      "title": "Gürlük değişimleri — Alıştırma 1 (f / p)",
+      "subtitle": "10 kez tekrarlayın — Güçlü (f) ve hafif (p) arasındaki karşıtlık",
+      "summary": "Aynı Sol (G4) tuşunda farklı vuruş kuvvetlerini çalışın; 2, 3 ve 4. parmakların her biriyle tekrarlayın.",
+      "practiceTips": [
+        "Kitapta belirtildiği gibi 2, 3 ve 4. parmakları sırayla değiştirerek 10 kez çalın.",
+        "f işaretinde kararlı biçimde basın, ancak bileğinizi yumuşak tutun; p'ye olabildiğince hafif geçin."
+      ]
+    },
+    "l6-p56-ex-02": {
+      "title": "Gürlük değişimleri — Alıştırma 2 (p / mf / f)",
+      "subtitle": "5 kez tekrarlayın — Gürlük basamaklarını p → mf → f şeklinde artırın",
+      "summary": "Sol tuşunda hafiften (p) orta kuvvetliye (mf), ardından güçlüye (f) uzanan 3 belirgin gürlük düzeyini çalışın.",
+      "practiceTips": [
+        "p, mf ve f arasındaki ses yüksekliği farkını belirgin tutun.",
+        "Alıştırmayı her iki elde 2, 3 ve 4. parmaklarla tekrarlayın."
+      ]
+    },
+    "l6-p56-ex-03": {
+      "title": "Gürlük değişimleri — Alıştırma 3 (f / mf / p)",
+      "subtitle": "5 kez tekrarlayın — Gürlük basamaklarını f → mf → p şeklinde azaltın",
+      "summary": "Vuruş kuvvetini 3 basamakta güçlüden (f) orta kuvvetliye (mf), ardından hafife (p) doğru kademeli olarak azaltın.",
+      "practiceTips": [
+        "Kol ağırlığını denetleyin; son nota (p) sesi kesilmeden yumuşakça tınlasın."
+      ]
+    },
+    "l6-p56-ex-04": {
+      "title": "Gürlük değişimleri — Alıştırma 4 (Crescendo ve decrescendo)",
+      "subtitle": "Yükselen ses perdesinde gürlüğü artırın, alçalan ses perdesinde azaltın.",
+      "summary": "p < f > dinamik işaretleriyle 2 ölçülük müzik cümlesini akıcı biçimde çalışın ve p → mf → p ile bitirin.",
+      "practiceTips": [
+        "Melodi yükselirken sesi kademeli olarak artırın, alçalırken kademeli olarak azaltın."
+      ]
+    },
+    "l6-p56-ex-05": {
+      "title": "Gürlük değişimleri — Alıştırma 5 (İki el arasında karşılıklı konuşma, p < f)",
+      "subtitle": "İki el sırayla p → f crescendo yapar; basamaklı çıkış modelini izleyin.",
+      "summary": "Sağ ve sol el sırayla uzatılmış bir ikilik notayı tutarken, diğer el p'den f'ye crescendo yaparak 3 sekizlik nota çalar.",
+      "practiceTips": [
+        "Her elde uzatılmış ikilik notayı sağlamca tutarken, diğer el p < f kademeli gürlük artışını belirgin biçimde çalsın."
+      ]
+    },
+    "l6-p56-ex-06": {
+      "title": "Gürlük değişimleri — Alıştırma 6 (6/8 ölçüsünde dalga)",
+      "subtitle": "4 kez tekrarlayın — Uzatılmış eşlik notasında gürlüğü sürekli artırıp azaltın",
+      "summary": "Sağ el, dalga biçiminde crescendo/decrescendo yaparak 6/8 ölçüsünde diyezli sekizlik notaları (D#, F#, A#) çalar; sol el Do–Sol beşlisini tutar.",
+      "practiceTips": [
+        "4 kez tekrarlayın; 4–5. ölçülerde F5–E5 doruğunu belirgin vurgulayın.",
+        "Her ölçünün ikinci yarısındaki geçici diyezlere D♯, F♯, A♯ dikkat edin."
+      ]
+    },
+    "l6-p57-carnaval-venise": {
+      "title": "Carnaval de Venise (Venedik Karnavalı)",
+      "subtitle": "Kürek çekme ritminde — 6/8 ölçüsünde barcarolle",
+      "summary": "6/8 ölçüsünde, 1 sekizlik girişle başlayan ünlü eser; kürek çekme ritminde yumuşak crescendo/decrescendo dalgalarını ifadeli biçimde çalışın.",
+      "practiceTips": [
+        "Sol elin arpejli eşliğini dalga sesi gibi çok yumuşak ve düzenli çalın.",
+        "12. ve 16. ölçülerde F♯5 diyezine ve Fn5 natürel işaretine dikkat edin."
+      ]
+    },
+    "l6-p57-petite-brebis": {
+      "title": "Petite brebis (Küçük Koyun)",
+      "subtitle": "Huzurlu ve ağırbaşlı — Sol majör (F#), 2/4 ölçüsü",
+      "summary": "Sol majör tonundaki zarif küçük parça, p, f, crescendo ve decrescendo dinamik işaretlerini fark edip doğru uygulama becerisini geliştirir.",
+      "practiceTips": [
+        "Sol majör ton donanımındaki tek diyez olan Fa♯'e dikkat edin.",
+        "Gürlük artışını (cresc.) ve yumuşayışı (dim.) doğal biçimde hissetmek için müzik cümlesini hafifçe mırıldanın."
+      ]
+    },
+    "l6-p58-substitution-theory": {
+      "title": "Parmak değiştirme tekniği",
+      "subtitle": "Sesi kesmeden aynı tuşta parmak değiştirme",
+      "summary": "Parmak değiştirme, bir parmağı tuşa bastıktan sonra, tuşu yukarı bırakmadan başka bir parmakla değiştirmektir; böylece ses kesintisiz ve esnek biçimde sürer.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Parmak değiştirme nedir?"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Parmak değiştirme (finger substitution), bir parmağı tuşa bastıktan sonra, notanın tınlamaya devam etmesi için tuşu yukarı bırakmadan hızlı ve yumuşak biçimde başka bir parmakla değiştirme tekniğidir."
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Yaygın gösterimler: 4-1, 3-1, 3-2, 2-1 (basılı tutulan aynı tuş üzerinde ilk parmaktan sonraki parmağa geçiş).",
+            "İşlevi: sesi legato biçimde kesintisiz sürdürmeye ve elin hareket alanını esnek biçimde genişletmeye yardımcı olur.",
+            "58. sayfadaki 6. ve 7. alıştırmaları çalışırken, alıştırmada belirtilen parmak çiftlerinin her birini deneyin."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Marmontel'in öğüdü",
+          "text": "“Başarınız büyük ölçüde, piyanonun başında geçirdiğiniz süreye değil, derslerinizi özenle çalışmanıza bağlıdır.”"
+        }
+      ]
+    },
+    "l6-p58-ex-01": {
+      "title": "Parmak tekniği — Alıştırma 1 (Bilek ve parmakların eşit çalışması)",
+      "subtitle": "C ölçüsünde Sol–Mi konumunda sekizlik notalar",
+      "summary": "Sol (G4) eksen notasını başparmakla tutarken, diğer parmakların ardışık notaları legato çaldığı çevik bir sekizlik nota alıştırması.",
+      "practiceTips": [
+        "Sekizlik notaların temposunu eşit tutun; başparmağa (sağ el) ya da serçe parmağa (sol el) sıçrarken bileğinizi kasmayın."
+      ]
+    },
+    "l6-p58-ex-02": {
+      "title": "Parmak tekniği — Alıştırma 2 (Altılı aralığı sabit tutma)",
+      "subtitle": "Sabit üst Mi5 notasıyla dönüşümlü sekizlik notalar",
+      "summary": "Başparmak ve serçe parmağı hafifçe açmayı (Sol–Mi altılı aralığı) ve yukarı-aşağı ardışık nota dizilerini dönüşümlü çalışın.",
+      "practiceTips": [
+        "Bileğinizin yorulmaması için 5. parmak tuşu bıraktığı anda elinizi gevşetin."
+      ]
+    },
+    "l6-p58-ex-03": {
+      "title": "Parmak tekniği — Alıştırma 3 (6/8 ölçüsünde üç notalı diziler)",
+      "subtitle": "Önce 1-2-3, ardından 2-3-4 ve 3-4-5 parmak dizileriyle çalışın.",
+      "summary": "6/8 ölçüsünde, bir oktav boyunca yükselip alçalan üç sekizlik notalı motif dizileri.",
+      "practiceTips": [
+        "Sırayla 1-2-3 (TP) / 3-2-1 (TT) ile çalın; ardından 2-3-4 / 4-3-2 ve 3-4-5 / 5-4-3'e geçin."
+      ]
+    },
+    "l6-p58-ex-04": {
+      "title": "Ders — Alıştırma 4 (Dinamik nüanslı karşılıklı konuşma)",
+      "subtitle": "İki el sırayla basamak basamak alçalan melodi çalar",
+      "summary": "Her ölçünün başında küçük crescendo/decrescendo dalgaları içeren iki elli karşılıklı konuşma alıştırması.",
+      "practiceTips": [
+        "Her 4 sekizlik nota dizisini yumuşak bilekle ikilik notaya bağlayarak çalın."
+      ]
+    },
+    "l6-p58-ex-05": {
+      "title": "Ders — Alıştırma 5 (6/8 ölçüsünde dalga)",
+      "subtitle": "6/8 ölçüsünde iki el; sol el uzatılmış oktavı tutar.",
+      "summary": "Sağ el, crescendo/decrescendo ile dalgalı 6 sekizlikten oluşan legato pasajlar çalar; sol el Sol/La oktavını sabit tutar.",
+      "practiceTips": [
+        "Her ölçünün başında 1-3 parmak değişimini temizce yapın ve sesi yuvarlak tutun."
+      ]
+    },
+    "l6-p58-ex-06": {
+      "title": "Parmak Değiştirme — Alıştırma 6 (2/4 ölçü)",
+      "subtitle": "4-1, 3-1, 3-2, 2-1 değişimlerinde tuşu bırakmadan basılı tutun.",
+      "summary": "Do majör dizisi boyunca her beyaz tuşta yukarı ve aşağı çalışılan temel parmak değiştirme alıştırması.",
+      "practiceTips": [
+        "Kitapta gösterilen parmak değiştirme kalıplarını sırayla çalışın: çıkarken 4-1, 3-1, 3-2, 2-1; inerken 1-4, 1-3, 2-3, 1-2.",
+        "Sesin kesintisiz sürmesi için parmak değiştirirken tuşun yukarı kalkmadığından emin olun."
+      ]
+    },
+    "l6-p58-ex-07": {
+      "title": "Parmak Değiştirme — Alıştırma 7 (C ölçü)",
+      "subtitle": "Sol3'ten La4'e geniş aralıkta parmak değiştirme ve Sol3'e dönüş",
+      "summary": "Kesintisiz parmak değiştirme tekniğini pekiştirin (çıkarken 4-1, 3-1, 2-1; inerken 1-4, 1-3, 1-2).",
+      "practiceTips": [
+        "Bileği gevşek ve orta yükseklikte tutun; yeni parmak öncekinin yerine hafifçe kayarak geçsin."
+      ]
+    },
+    "l6-p59-bergere": {
+      "title": "Il était une bergère (Çoban kızın öyküsü)",
+      "subtitle": "Tuşların üzerinde hafifçe süzülün — Fa majör (Bb), sol elde anahtar değişimi",
+      "summary": "Fa majör tonunda, 1 sekizlik eksik ölçüyle başlayan 6/8 ölçülü, neşeli bir Fransız halk ezgisi; sol el bas anahtarından sol anahtarına, ardından yeniden bas anahtarına geçer.",
+      "practiceTips": [
+        "Fa majör donanımına (Si♭) ve 4. ölçüde sol elin sol anahtarına geçişine dikkat edin.",
+        "Son iki ölçüde her iki el de yumuşakça Fa anahtarına döner (p)."
+      ]
+    },
+    "l6-p59-melodie-irlandaise": {
+      "title": "Mélodie Irlandaise (İrlanda Ezgisi)",
+      "subtitle": "Yavaş ve özenli çalın — Parmak değiştirmeyi uygulayın",
+      "summary": "Do majör tonundaki duygulu parça, ezgideki beyaz notalarda 1-3 ve 2-3 parmak değiştirme tekniğini doğrudan uygular.",
+      "practiceTips": [
+        "Ezgiyi kesintisiz tutmak için 2. ölçüde (1-3), 3. ölçüde (2-3), 6. ölçüde (1-3) ve 14. ölçüde (1-3) yumuşak parmak değiştirin.",
+        "9–12. ölçülerdeki belirgin f > p karşıtlığına dikkat edin."
+      ]
+    },
+    "l6-p60-ex-01": {
+      "title": "Parmak Açma — Alıştırma 1",
+      "subtitle": "Başparmak ekseninde Sol4'ten Fa5'e el açıklığı",
+      "summary": "Sol4'ü sabit tutup 3–4–5. parmakları Fa5'e doğru kademeli uzatarak elin doğal açıklığını çalışın.",
+      "practiceTips": [
+        "Bileği gevşek tutun; Fa5'e uzanırken serçe parmak eklemini germeyin."
+      ]
+    },
+    "l6-p60-ex-02": {
+      "title": "Parmak Açma — Alıştırma 2",
+      "subtitle": "Sol4 notasından 5–6–7'li aralıkları açma çalışması",
+      "summary": "Sol'den Re, Mi ve Fa'ya uzanırken iki elde de parmak açma hareketini pekiştirin.",
+      "practiceTips": [
+        "4. ölçünün sonunda Fa5'teki 5. parmaktan 4–3. parmaklara geçişe dikkat edin."
+      ]
+    },
+    "l6-p60-ex-03": {
+      "title": "Parmak Açma — Alıştırma 3",
+      "subtitle": "6'lı aralık açmayı C–G konumuna eli geri toplamayla birleştirme",
+      "summary": "Açık konum (Sol–Mi/Fa) ile Sol'de yinelenen nota grubu arasında akıcı geçiş çalışın.",
+      "practiceTips": [
+        "Atlamalar arasındaki yinelenen Sol notalarında ritmi düzenli tutun."
+      ]
+    },
+    "l6-p60-ex-04": {
+      "title": "Üç sesli akorlar",
+      "subtitle": "Yavaş çalın ve tuşlara güçlü basın (f)",
+      "summary": "Do majördeki temel üç sesli akorları (C, F, G7 çevrimleri) üç parmağın hepsini aynı anda ve eşit biçimde kullanarak çalışın.",
+      "practiceTips": [
+        "Önce her eli ayrı çalışın, sonra iki eli birleştirin.",
+        "Daha dolgun ve sağlam bir ses için üç parmak ucunu da aynı anda ve kararlı biçimde tuşlara değdirin."
+      ]
+    },
+    "l6-p60-ex-05": {
+      "title": "Majör ve minör akorlar",
+      "subtitle": "Do majör ve Do minörün tınılarını karşılaştırın (Eb, Ab)",
+      "summary": "İlk yarı (1–8. ölçüler) parlak Do majördedir; ikinci yarı (9–16. ölçüler) Mi♭ ve La♭ ile Do minöre geçer, ardından güçlü biçimde Mi♮'ye döner.",
+      "practiceTips": [
+        "Majör akorun parlak ve minör akorun sıcak, koyu tınısı arasındaki değişimi dikkatle dinleyin.",
+        "Parçanın sonundaki 16. ölçüde Mi♮ natürel işaretine dikkat edin."
+      ]
+    },
+    "l6-p60-ex-06": {
+      "title": "Soru-cevap",
+      "subtitle": "Fa majör tonunda iki elin akıcı diyaloğu",
+      "summary": "Fa majörde (Si♭) iki sesli kontrpuan alıştırması; bir el hareket ederken diğer elin her noktalı ikilik notayı eşit süreyle sürdürmesini ve dikkatle dinlemeyi çalıştırır.",
+      "practiceTips": [
+        "Her iki sesi de net çalın; iki el doğal biçimde birbirini izleyen iki şarkı sesi gibi olsun."
+      ]
+    },
+    "l6-p60-ex-07": {
+      "title": "Parmakları Toplama",
+      "subtitle": "Geniş aralıktan düzenli beş parmak konumuna eli toplama",
+      "summary": "Uzatma bağıyla bağlanmış birlik notalarda, iki el arasında dönüşümlü olarak parmak aralığını daraltma tekniğini çalışın.",
+      "practiceTips": [
+        "Diğer el düzenli 8 sekizlik çalarken, uzatma bağıyla bağlı birlik notayı sağlamca basılı tutun."
+      ]
+    },
+    "l6-p61-tyrolienne": {
+      "title": "Tyrolienne",
+      "subtitle": "Köy müziği üslubu — Fa majör (Bb), 3/4 ölçü",
+      "summary": "İki sekizlik eksik ölçüyle başlayan neşeli 3/4'lük köy dansı; bir oktav yukarıda yinelenen bölüm ve sol elde iki sesli yazımıyla öne çıkar.",
+      "practiceTips": [
+        "Köy dansı havasını belirginleştirmek için 1. vuruştaki aksan işaretlerini (>) netçe vurgulayın.",
+        "Sol elin 10. ölçüden itibaren sol anahtarına geçmesine ve 20. ölçüde Fa anahtarına dönmesine dikkat edin."
+      ]
+    },
+    "l6-p61-air-populaire": {
+      "title": "Air populaire (Halk Ezgisi)",
+      "subtitle": "Çok bağlı çalın — D.C. al FIN",
+      "summary": "C ölçülü halk ezgisi A–B olarak iki bölüme ayrılır; başa dönme (D.C.) ve FIN'de bitirme işaretlerine uyarak elleri sabit, parmakları yuvarlak tutun.",
+      "practiceTips": [
+        "B bölümündeki F♯5 notalarına ve D.C.'den önceki son ölçüdeki 3-5 parmak değiştirme işaretine dikkat edin.",
+        "B bölümünü bitirdikten sonra parçanın başına (1. ölçü) dönün ve FIN yazısında (8. ölçü) bitirin."
+      ]
+    },
+    "l6-p62-contrary-theory": {
+      "title": "Zıt yönlü diziler ve yinelenen diziler",
+      "subtitle": "İki elin merkez eksene göre simetrik hareket ettiği dizilerle başlayın; ardından kesintisiz 3 oktav çalın.",
+      "summary": "Beş temel majör diziyi (Do, Sol, Re, La, Mi) paralel harekette birleştirmeden önce neden zıt yönlü harekette çalışmak gerektiğini ve 3 oktav boyunca yinelenen dizi alıştırmasını öğrenin.",
+      "theoryBlocks": [
+        {
+          "kind": "callout",
+          "tone": "note",
+          "title": "Neden zıt yönlü hareketle başlanır?",
+          "text": "İki el simetrik hareket ettiğinde (ikisi de dışa ya da içe doğru giderken) her iki elde aynı parmaklar aynı anda basar. Bu, alışılmış paralel dizileri çalışmadan önce çok iyi hazırlık sağlar."
+        },
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Gri alanla çalışma yöntemi (1 oktav)"
+        },
+        {
+          "kind": "list",
+          "ordered": true,
+          "items": [
+            "Önce diziyi yalnızca gri dikdörtgen alan içinde (3–6. ölçüler) 1 oktav boyunca çalın; böylece karışıklığı önler ve dönüş noktasını iyice öğrenirsiniz.",
+            "Eşit ve sağlam çalmaya başladıktan sonra diziyi her alıştırmada baştan sona genişletin — bu, art arda 2 oktava karşılık gelir.",
+            "Başparmağın üzerinden parmak geçirirken kolu ve bileği tamamen gevşek tutun; dirseği kaldırmaktan veya parmakları kasmaktan kaçının."
+          ]
+        },
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "3 oktav boyunca tekrarlanan gam"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Bütün majör ve minör gamlar, tekrarlanan kalıpla genişletilerek çalışılabilir: 1 oktav çıkın, kesintisiz biçimde 2 oktava ve ardından 3 oktava devam edin; sonra düzenli tempoyu koruyarak ters yönde inin (1 oktav → 2 oktav → 3 oktav)."
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Başparmağı parmakların altından geçirirken teknik uyarılar",
+          "text": "Başparmağı önceki notadan itibaren avuç içinin altında hazır tutun; dirseği sabit tutun ve 3–1 ya da 4–1 parmak geçişlerinde bileği aniden oynatmayın."
+        }
+      ]
+    },
+    "scale-contrary-c": {
+      "title": "Karşıt hareketli gam — Do majör (C)",
+      "subtitle": "Do majör · arıza işareti yok",
+      "summary": "İki eli simetrik biçimde zıt yönlerde hareket ettirerek 2 oktavlık gamı çalın (5. ölçüde ortadaki tonikte buluşurlar). İki elde parmak numaraları tamamen aynıdır.",
+      "practiceTips": [
+        "Tam 2 oktavı çalmadan önce 3–6. ölçüler arasındaki bölümü (gri alan, 1 oktav) ayrı çalışıp iyice akıcı hâle getirin.",
+        "Başparmağı 3. ya da 4. parmağın altından geçirirken bileği yumuşak, kolu hareketsiz tutun.",
+        "İki elin de 5. ölçüde 1. parmakla tonik tuşuna aynı anda bastığına ve 5. parmakla bitirdiğine dikkat edin."
+      ]
+    },
+    "scale-contrary-g": {
+      "title": "Karşıt hareketli gam — Sol majör (G)",
+      "subtitle": "Sol majör · 1 diyez (F#)",
+      "summary": "İki eli simetrik biçimde zıt yönlerde hareket ettirerek 2 oktavlık gamı çalın (5. ölçüde ortadaki tonikte buluşurlar). İki elde parmak numaraları tamamen aynıdır.",
+      "practiceTips": [
+        "Tam 2 oktavı çalmadan önce 3–6. ölçüler arasındaki bölümü (gri alan, 1 oktav) ayrı çalışıp iyice akıcı hâle getirin.",
+        "Başparmağı 3. ya da 4. parmağın altından geçirirken bileği yumuşak, kolu hareketsiz tutun.",
+        "İki elin de 5. ölçüde 1. parmakla tonik tuşuna aynı anda bastığına ve 5. parmakla bitirdiğine dikkat edin."
+      ]
+    },
+    "scale-contrary-d": {
+      "title": "Karşıt hareketli gam — Re majör (D)",
+      "subtitle": "Re majör · 2 diyez (F#, C#)",
+      "summary": "İki eli simetrik biçimde zıt yönlerde hareket ettirerek 2 oktavlık gamı çalın (5. ölçüde ortadaki tonikte buluşurlar). İki elde parmak numaraları tamamen aynıdır.",
+      "practiceTips": [
+        "Tam 2 oktavı çalmadan önce 3–6. ölçüler arasındaki bölümü (gri alan, 1 oktav) ayrı çalışıp iyice akıcı hâle getirin.",
+        "Başparmağı 3. ya da 4. parmağın altından geçirirken bileği yumuşak, kolu hareketsiz tutun.",
+        "İki elin de 5. ölçüde 1. parmakla tonik tuşuna aynı anda bastığına ve 5. parmakla bitirdiğine dikkat edin."
+      ]
+    },
+    "scale-contrary-a": {
+      "title": "Karşıt hareketli gam — La majör (A)",
+      "subtitle": "La majör · 3 diyez (F#, C#, G#)",
+      "summary": "İki eli simetrik biçimde zıt yönlerde hareket ettirerek 2 oktavlık gamı çalın (5. ölçüde ortadaki tonikte buluşurlar). İki elde parmak numaraları tamamen aynıdır.",
+      "practiceTips": [
+        "Tam 2 oktavı çalmadan önce 3–6. ölçüler arasındaki bölümü (gri alan, 1 oktav) ayrı çalışıp iyice akıcı hâle getirin.",
+        "Başparmağı 3. ya da 4. parmağın altından geçirirken bileği yumuşak, kolu hareketsiz tutun.",
+        "İki elin de 5. ölçüde 1. parmakla tonik tuşuna aynı anda bastığına ve 5. parmakla bitirdiğine dikkat edin."
+      ]
+    },
+    "scale-contrary-e": {
+      "title": "Karşıt hareketli gam — Mi majör (E)",
+      "subtitle": "Mi majör · 4 diyez (F#, C#, G#, D#)",
+      "summary": "İki eli simetrik biçimde zıt yönlerde hareket ettirerek 2 oktavlık gamı çalın (5. ölçüde ortadaki tonikte buluşurlar). İki elde parmak numaraları tamamen aynıdır.",
+      "practiceTips": [
+        "Tam 2 oktavı çalmadan önce 3–6. ölçüler arasındaki bölümü (gri alan, 1 oktav) ayrı çalışıp iyice akıcı hâle getirin.",
+        "Başparmağı 3. ya da 4. parmağın altından geçirirken bileği yumuşak, kolu hareketsiz tutun.",
+        "İki elin de 5. ölçüde 1. parmakla tonik tuşuna aynı anda bastığına ve 5. parmakla bitirdiğine dikkat edin."
+      ]
+    },
+    "l6-p63-etoile-du-soir": {
+      "title": "Étoile du soir (Akşam yıldızı)",
+      "subtitle": "Çok zarif · 3/4 ölçü · Sol minör (2 bemol)",
+      "summary": "Kitabın ana çalışma bölümünü bitiren şiirsel bir kısa parça; vuruş çizgisini aşan uzatma bağlarını, uzun legato bağlarını, p–mf–f nüanslarını ve hafif sol el akorları eşliğinde crescendo/diminuendo işaretlerini (< >) bir araya getirir.",
+      "practiceTips": [
+        "p, f, mf nüansları ve cresc./dim. çiftleri (< >) arasındaki karşıtlığı belirgin biçimde ifade edin.",
+        "6–8. ölçüler arasında sol eldeki Fa# notasındaki geçici diyez işaretine dikkat edin.",
+        "Uzun legato bağları boyunca sağ eli yumuşak ve zarif tutun."
+      ]
+    },
+    "l6-p63-le-roi-dagobert": {
+      "title": "Le roi Dagobert (Kral Dagobert)",
+      "subtitle": "Av ritmi · 6/8 ölçü · Sol majör (1 diyez)",
+      "summary": "2 tekrar içeren, neşeli 6/8’lik parça; fermata, sonunda yumuşak pp bölümüne geçiş ve tempoyu sabit tutma uyarısı içerir.",
+      "practiceTips": [
+        "Canlı av ritmini korumak için her 6/8’lik ölçüdeki 2 büyük vuruşu belirgin biçimde sayın.",
+        "13. ölçüdeki fermataya ve sol elin son notasına dikkat edin.",
+        "14. ölçüde pp nüansına geçerken belirgin karşıtlık yaratın ve bitiş bölümünde tempoyu sabit tutun."
+      ]
+    },
+    "scale-maj-c": {
+      "title": "Do majör gamı (C)",
+      "subtitle": "Arıza işareti yok",
+      "summary": "İki el için kitabın standart parmak numaralarının tamamını içeren, paralel hareketli 2 oktavlık majör gam (arıza işareti yok).",
+      "practiceTips": [
+        "Her eli yavaşça, notada basılı parmak numaralarına uygun çalışın; özellikle başparmağın siyah tuşların altından geçtiği yerlerde dikkat edin.",
+        "Çıkarken ve inerken her ses basamağında ses düzeyini ve zaman aralıklarını eşit tutun."
+      ]
+    },
+    "scale-maj-g": {
+      "title": "Sol majör gamı (G)",
+      "subtitle": "1 diyez (F#)",
+      "summary": "İki el için kitabın standart parmak numaralarının tamamını içeren, paralel hareketli 2 oktavlık majör gam (1 diyez (F#)).",
+      "practiceTips": [
+        "Her eli yavaşça, notada basılı parmak numaralarına uygun çalışın; özellikle başparmağın siyah tuşların altından geçtiği yerlerde dikkat edin.",
+        "Çıkarken ve inerken her ses basamağında ses düzeyini ve zaman aralıklarını eşit tutun."
+      ]
+    },
+    "scale-maj-d": {
+      "title": "Re majör gamı (D)",
+      "subtitle": "2 diyez (F#, C#)",
+      "summary": "İki el için kitabın standart parmak numaralarının tamamını içeren, paralel hareketli 2 oktavlık majör gam (2 diyez (F#, C#)).",
+      "practiceTips": [
+        "Her eli yavaşça, notada basılı parmak numaralarına uygun çalışın; özellikle başparmağın siyah tuşların altından geçtiği yerlerde dikkat edin.",
+        "Çıkarken ve inerken her ses basamağında ses düzeyini ve zaman aralıklarını eşit tutun."
+      ]
+    },
+    "scale-maj-a": {
+      "title": "La majör gamı (A)",
+      "subtitle": "3 diyez (F#, C#, G#)",
+      "summary": "İki el için kitabın standart parmak numaralarının tamamını içeren, paralel hareketli 2 oktavlık majör gam (3 diyez (F#, C#, G#)).",
+      "practiceTips": [
+        "Her eli yavaşça, notada basılı parmak numaralarına uygun çalışın; özellikle başparmağın siyah tuşların altından geçtiği yerlerde dikkat edin.",
+        "Çıkarken ve inerken her ses basamağında ses düzeyini ve zaman aralıklarını eşit tutun."
+      ]
+    },
+    "scale-maj-e": {
+      "title": "Mi majör gamı (E)",
+      "subtitle": "4 diyez (F#, C#, G#, D#)",
+      "summary": "İki el için kitabın standart parmak numaralarının tamamını içeren, paralel hareketli 2 oktavlık majör gam (4 diyez (F#, C#, G#, D#)).",
+      "practiceTips": [
+        "Her eli yavaşça, notada basılı parmak numaralarına uygun çalışın; özellikle başparmağın siyah tuşların altından geçtiği yerlerde dikkat edin.",
+        "Çıkarken ve inerken her ses basamağında ses düzeyini ve zaman aralıklarını eşit tutun."
+      ]
+    },
+    "scale-maj-b": {
+      "title": "Si majör gamı (B)",
+      "subtitle": "5 diyez (ya da Do♭ majör, 7♭)",
+      "summary": "İki el için kitabın standart parmak numaralarının tamamını içeren, paralel hareketli 2 oktavlık majör gam (5 diyez (ya da Do♭ majör, 7♭)).",
+      "practiceTips": [
+        "Her eli yavaşça, notada basılı parmak numaralarına uygun çalışın; özellikle başparmağın siyah tuşların altından geçtiği yerlerde dikkat edin.",
+        "Çıkarken ve inerken her ses basamağında ses düzeyini ve zaman aralıklarını eşit tutun."
+      ]
+    },
+    "scale-maj-fsharp": {
+      "title": "Fa# majör gamı (F#)",
+      "subtitle": "6 diyez (ya da Sol♭ majör, 6♭)",
+      "summary": "İki el için kitabın standart parmak numaralarının tamamını içeren, paralel hareketli 2 oktavlık majör gam (6 diyez (ya da Sol♭ majör, 6♭)).",
+      "practiceTips": [
+        "Her eli yavaşça, notada basılı parmak numaralarına uygun çalışın; özellikle başparmağın siyah tuşların altından geçtiği yerlerde dikkat edin.",
+        "Çıkarken ve inerken her ses basamağında ses düzeyini ve zaman aralıklarını eşit tutun."
+      ]
+    },
+    "scale-maj-f": {
+      "title": "Fa majör gamı (F)",
+      "subtitle": "1 bemol (B♭)",
+      "summary": "İki el için kitabın standart parmak numaralarının tamamını içeren, paralel hareketli 2 oktavlık majör gam (1 bemol (B♭)).",
+      "practiceTips": [
+        "Her eli yavaşça, notada basılı parmak numaralarına uygun çalışın; özellikle başparmağın siyah tuşların altından geçtiği yerlerde dikkat edin.",
+        "Çıkarken ve inerken her ses basamağında ses düzeyini ve zaman aralıklarını eşit tutun."
+      ]
+    },
+    "scale-maj-bb": {
+      "title": "Si♭ majör gamı (B♭)",
+      "subtitle": "2 bemol (B♭, E♭)",
+      "summary": "İki el için kitabın standart parmak numaralarının tamamını içeren, paralel hareketli 2 oktavlık majör gam (2 bemol (B♭, E♭)).",
+      "practiceTips": [
+        "Her eli yavaşça, notada basılı parmak numaralarına uygun çalışın; özellikle başparmağın siyah tuşların altından geçtiği yerlerde dikkat edin.",
+        "Çıkarken ve inerken her ses basamağında ses düzeyini ve zaman aralıklarını eşit tutun."
+      ]
+    },
+    "scale-maj-eb": {
+      "title": "Mi♭ majör gamı (E♭)",
+      "subtitle": "3 bemol (B♭, E♭, A♭)",
+      "summary": "İki el için kitabın standart parmak numaralarının tamamını içeren, paralel hareketli 2 oktavlık majör gam (3 bemol (B♭, E♭, A♭)).",
+      "practiceTips": [
+        "Her eli yavaşça, notada basılı parmak numaralarına uygun çalışın; özellikle başparmağın siyah tuşların altından geçtiği yerlerde dikkat edin.",
+        "Çıkarken ve inerken her ses basamağında ses düzeyini ve zaman aralıklarını eşit tutun."
+      ]
+    },
+    "scale-maj-ab": {
+      "title": "La♭ majör gamı (A♭)",
+      "subtitle": "4 bemol (B♭, E♭, A♭, D♭)",
+      "summary": "İki el için kitabın standart parmak numaralarının tamamını içeren, paralel hareketli 2 oktavlık majör gam (4 bemol (B♭, E♭, A♭, D♭)).",
+      "practiceTips": [
+        "Her eli yavaşça, notada basılı parmak numaralarına uygun çalışın; özellikle başparmağın siyah tuşların altından geçtiği yerlerde dikkat edin.",
+        "Çıkarken ve inerken her ses basamağında ses düzeyini ve zaman aralıklarını eşit tutun."
+      ]
+    },
+    "scale-maj-db": {
+      "title": "Re♭ majör gamı (D♭)",
+      "subtitle": "5 bemol (ya da Do# majör, 7#)",
+      "summary": "İki el için kitabın standart parmak numaralarının tamamını içeren, paralel hareketli 2 oktavlık majör gam (5 bemol (ya da Do# majör, 7#)).",
+      "practiceTips": [
+        "Her eli yavaşça, notada basılı parmak numaralarına uygun çalışın; özellikle başparmağın siyah tuşların altından geçtiği yerlerde dikkat edin.",
+        "Çıkarken ve inerken her ses basamağında ses düzeyini ve zaman aralıklarını eşit tutun."
+      ]
+    },
+    "scale-min-a": {
+      "title": "La melodik minör gamı (A)",
+      "subtitle": "Arıza işareti yok",
+      "summary": "2 oktav melodik minör gam (Donanımda değişiklik yok): çıkarken 6. ve 7. dereceleri yükseltin, inerken doğal hâline döndürün.",
+      "practiceTips": [
+        "Çıkarken 6. ve 7. dereceleri yükseltmeye, inerken de bunları donanımdaki hâline döndürmeye dikkat edin.",
+        "İki eli birleştirmeden önce, kitapta yazılı doğru parmak numaralarına uyarak her eli yavaşça çalışın."
+      ]
+    },
+    "scale-min-e": {
+      "title": "Mi minör melodik gam (E)",
+      "subtitle": "1 diyez (F#)",
+      "summary": "2 oktav melodik minör gam (1 diyez (F#)): çıkarken 6. ve 7. dereceleri yükseltin, inerken doğal hâline döndürün.",
+      "practiceTips": [
+        "Çıkarken 6. ve 7. dereceleri yükseltmeye, inerken de bunları donanımdaki hâline döndürmeye dikkat edin.",
+        "İki eli birleştirmeden önce, kitapta yazılı doğru parmak numaralarına uyarak her eli yavaşça çalışın."
+      ]
+    },
+    "scale-min-b": {
+      "title": "Si minör melodik gam (B)",
+      "subtitle": "2 diyez (F#, C#)",
+      "summary": "2 oktav melodik minör gam (2 diyez (F#, C#)): çıkarken 6. ve 7. dereceleri yükseltin, inerken doğal hâline döndürün.",
+      "practiceTips": [
+        "Çıkarken 6. ve 7. dereceleri yükseltmeye, inerken de bunları donanımdaki hâline döndürmeye dikkat edin.",
+        "İki eli birleştirmeden önce, kitapta yazılı doğru parmak numaralarına uyarak her eli yavaşça çalışın."
+      ]
+    },
+    "scale-min-fsharp": {
+      "title": "Fa# minör melodik gam (F#)",
+      "subtitle": "3 diyez (F#, C#, G#)",
+      "summary": "2 oktav melodik minör gam (3 diyez (F#, C#, G#)): çıkarken 6. ve 7. dereceleri yükseltin, inerken doğal hâline döndürün.",
+      "practiceTips": [
+        "Çıkarken 6. ve 7. dereceleri yükseltmeye, inerken de bunları donanımdaki hâline döndürmeye dikkat edin.",
+        "İki eli birleştirmeden önce, kitapta yazılı doğru parmak numaralarına uyarak her eli yavaşça çalışın."
+      ]
+    },
+    "scale-min-csharp": {
+      "title": "Do# minör melodik gam (C#)",
+      "subtitle": "4 diyez (F#, C#, G#, D#)",
+      "summary": "2 oktav melodik minör gam (4 diyez (F#, C#, G#, D#)): çıkarken 6. ve 7. dereceleri yükseltin, inerken doğal hâline döndürün.",
+      "practiceTips": [
+        "Çıkarken 6. ve 7. dereceleri yükseltmeye, inerken de bunları donanımdaki hâline döndürmeye dikkat edin.",
+        "İki eli birleştirmeden önce, kitapta yazılı doğru parmak numaralarına uyarak her eli yavaşça çalışın."
+      ]
+    },
+    "scale-min-gsharp": {
+      "title": "Sol# minör melodik gam (G#)",
+      "subtitle": "5 diyez (veya La♭ minör, 7♭)",
+      "summary": "2 oktav melodik minör gam (5 diyez (veya La♭ minör, 7 bemol)): çıkarken 6. ve 7. dereceleri yükseltin, inerken doğal hâline döndürün.",
+      "practiceTips": [
+        "Çıkarken 6. ve 7. dereceleri yükseltmeye, inerken de bunları donanımdaki hâline döndürmeye dikkat edin.",
+        "İki eli birleştirmeden önce, kitapta yazılı doğru parmak numaralarına uyarak her eli yavaşça çalışın."
+      ]
+    },
+    "scale-min-d": {
+      "title": "Re minör melodik gam (D)",
+      "subtitle": "1 bemol (B♭)",
+      "summary": "2 oktav melodik minör gam (1 bemol (B♭)): çıkarken 6. ve 7. dereceleri yükseltin, inerken doğal hâline döndürün.",
+      "practiceTips": [
+        "Çıkarken 6. ve 7. dereceleri yükseltmeye, inerken de bunları donanımdaki hâline döndürmeye dikkat edin.",
+        "İki eli birleştirmeden önce, kitapta yazılı doğru parmak numaralarına uyarak her eli yavaşça çalışın."
+      ]
+    },
+    "scale-min-g": {
+      "title": "Sol minör melodik gam (G)",
+      "subtitle": "2 bemol (B♭, E♭)",
+      "summary": "2 oktav melodik minör gam (2 bemol (B♭, E♭)): çıkarken 6. ve 7. dereceleri yükseltin, inerken doğal hâline döndürün.",
+      "practiceTips": [
+        "Çıkarken 6. ve 7. dereceleri yükseltmeye, inerken de bunları donanımdaki hâline döndürmeye dikkat edin.",
+        "İki eli birleştirmeden önce, kitapta yazılı doğru parmak numaralarına uyarak her eli yavaşça çalışın."
+      ]
+    },
+    "scale-min-c": {
+      "title": "Do minör melodik gam (C)",
+      "subtitle": "3 bemol (B♭, E♭, A♭)",
+      "summary": "2 oktav melodik minör gam (3 bemol (B♭, E♭, A♭)): çıkarken 6. ve 7. dereceleri yükseltin, inerken doğal hâline döndürün.",
+      "practiceTips": [
+        "Çıkarken 6. ve 7. dereceleri yükseltmeye, inerken de bunları donanımdaki hâline döndürmeye dikkat edin.",
+        "İki eli birleştirmeden önce, kitapta yazılı doğru parmak numaralarına uyarak her eli yavaşça çalışın."
+      ]
+    },
+    "scale-min-f": {
+      "title": "Fa minör melodik gam (F)",
+      "subtitle": "4 bemol (B♭, E♭, A♭, D♭)",
+      "summary": "2 oktav melodik minör gam (4 bemol (B♭, E♭, A♭, D♭)): çıkarken 6. ve 7. dereceleri yükseltin, inerken doğal hâline döndürün.",
+      "practiceTips": [
+        "Çıkarken 6. ve 7. dereceleri yükseltmeye, inerken de bunları donanımdaki hâline döndürmeye dikkat edin.",
+        "İki eli birleştirmeden önce, kitapta yazılı doğru parmak numaralarına uyarak her eli yavaşça çalışın."
+      ]
+    },
+    "scale-min-bb": {
+      "title": "Si♭ minör melodik gam (B♭)",
+      "subtitle": "5 bemol (veya La# minör, 7#)",
+      "summary": "2 oktav melodik minör gam (5 bemol (veya La# minör, 7 diyez)): çıkarken 6. ve 7. dereceleri yükseltin, inerken doğal hâline döndürün.",
+      "practiceTips": [
+        "Çıkarken 6. ve 7. dereceleri yükseltmeye, inerken de bunları donanımdaki hâline döndürmeye dikkat edin.",
+        "İki eli birleştirmeden önce, kitapta yazılı doğru parmak numaralarına uyarak her eli yavaşça çalışın."
+      ]
+    },
+    "scale-min-eb": {
+      "title": "Mi♭ minör melodik gam (E♭)",
+      "subtitle": "6 bemol (veya Re# minör, 6 diyez)",
+      "summary": "2 oktav melodik minör gam (6 bemol (veya Re# minör, 6 diyez)): çıkarken 6. ve 7. dereceleri yükseltin, inerken doğal hâline döndürün.",
+      "practiceTips": [
+        "Çıkarken 6. ve 7. dereceleri yükseltmeye, inerken de bunları donanımdaki hâline döndürmeye dikkat edin.",
+        "İki eli birleştirmeden önce, kitapta yazılı doğru parmak numaralarına uyarak her eli yavaşça çalışın."
+      ]
+    }
+  },
+  "scoreText": {
+    "(3 lần)": "(3 kez)",
+    "10 lần": "10 kez",
+    "3 lần": "3 kez",
+    "4 lần": "4 kez",
+    "5 lần": "5 kez",
+    "Bình tĩnh, chậm rãi": "Sakin ve ağırbaşlı",
+    "Chậm rãi": "Yavaşça",
+    "Chậm, trong sáng": "Yavaş ve berrak",
+    "Dứt khoát, quả quyết": "Kararlı ve kesin",
+    "Giới hạn 1 quãng 8": "1 oktavla sınırlı",
+    "Giữ nốt La trọn 1 ô nhịp": "La notasını 1 ölçü boyunca tutun",
+    "Giữ vững nhịp": "Tempoyu koruyun",
+    "Hơi nặng nề": "Biraz ağır",
+    "Liên tiếng và duyên dáng": "Bağlı ve zarif",
+    "Nhấn mạnh các nốt đen": "Dörtlük notaları vurgulayın",
+    "Nhấn mạnh ngón tay": "Parmakları vurgulayın",
+    "Nhấn mạnh phách thứ nhất": "Birinci vuruşu vurgulayın",
+    "Nhẹ nhàng, du dương": "Hafif ve ezgili",
+    "Nhẹ nhàng, duyên dáng": "Hafif ve zarif",
+    "Nhịp 2 phách": "2 zamanlı ölçü",
+    "Nhịp 3 phách": "3 zamanlı ölçü",
+    "Nhịp 4 phách": "4 zamanlı ölçü",
+    "Nhịp nhàng": "Düzenli ritimle",
+    "Nhịp điệu đi săn": "Av ritminde",
+    "Phấn khởi": "Coşkulu",
+    "Riêng tay phải": "Yalnızca sağ el",
+    "Rất duyên dáng": "Çok zarif",
+    "Rất liền tiếng": "Çok bağlı",
+    "Rất mạnh và nhanh": "Çok güçlü ve hızlı",
+    "Rất nhẹ nhàng, du dương": "Çok hafif ve melodik",
+    "Rất nhịp nhàng": "Çok düzenli ritimle",
+    "Rất tình cảm": "Çok duygulu",
+    "Rất đơn sơ, nhẹ nhàng": "Çok sade ve hafif",
+    "Tay phải": "Sağ el",
+    "Tay trái chơi cách tay phải 2 quãng 8": "Sol el, sağ elden 2 oktav aşağıda çalar",
+    "Thong thả và thật liền tiếng": "Ağır ağır ve çok bağlı",
+    "Thong thả, vừa phải": "Ağır ağır, orta tempoda",
+    "Thoải mái": "Rahatça",
+    "Thầy (Đệm)": "Öğretmen (Eşlik)",
+    "Thật nhẹ nhàng": "Çok hafif",
+    "Thật êm dịu": "Çok yumuşak",
+    "Trò (Tay phải)": "Öğrenci (Sağ el)",
+    "Vui tươi": "Neşeli",
+    "Vui vẻ": "Keyifli",
+    "Vị trí Do": "Do pozisyonu",
+    "Vị trí Sol": "Sol pozisyonu",
+    "Vừa phải, hăng say": "Orta tempoda ve coşkulu",
+    "chậm lại": "yavaşlayın",
+    "dịu dàng": "yumuşakça",
+    "nhấc tay": "eli kaldırın",
+    "rall. (chậm lại)": "rall. (yavaşlayarak)",
+    "Âu yếm": "Sevecen",
+    "Đàn 4 lần": "4 kez çalın",
+    "Đàn mạnh": "Güçlü çalın",
+    "Đàn mạnh các dấu nhấn (>)": "Aksan işaretlerini (>) güçlü çalın",
+    "Đàn mỗi ô nhịp nhiều lần": "Her ölçüyü birkaç kez çal",
+    "ĐẾM: 1 - 2 - 3 - 4": "SAY: 1 - 2 - 3 - 4",
+    "ĐẾM: 1-2-3-4": "SAY: 1-2-3-4",
+    "Đếm: 1 2 3 4": "Say: 1 2 3 4",
+    "Đều đặn": "Düzenli",
+    "Đừng dồn dập": "Acele etme",
+    "Trò (Tay trái)": "Öğrenci (Sol el)",
+    "Quãng 2": "İkili aralık",
+    "Quãng 3": "Üçlü aralık",
+    "Quãng 4": "Dörtlü aralık",
+    "Quãng 5": "Beşli aralık",
+    "Riêng tay trái": "Yalnızca sol el",
+    "Tay trái": "Sol el",
+    "Ung dung, khoan thai": "Rahat ve sakin",
+    "Duyên dáng": "Zarif",
+    "Hiên ngang": "Görkemli",
+    "Thanh nhã": "Asil",
+    "Right Hand": "Sağ el",
+    "Left Hand": "Sol el"
+  }
+}

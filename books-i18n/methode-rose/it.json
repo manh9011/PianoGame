@@ -1,0 +1,3378 @@
+{
+  "locale": "it",
+  "book": {
+    "title": "Méthode Rose",
+    "subtitle": "Pianoforte per principianti",
+    "author": "Ernest Van de Velde",
+    "levelLabel": "Base → Principiante",
+    "description": "Il corso completo del celebre metodo per pianoforte per principianti (6 livelli + 29 scale) accompagna passo dopo passo chi si avvicina al pianoforte, con teoria illustrata, esercizi tecnici, ritmo, brani a 4 mani e capolavori immortali."
+  },
+  "chapters": {
+    "ch-intro": {
+      "title": "Prefazione",
+      "subtitle": "La storia del pianoforte e i grandi maestri della musica"
+    },
+    "ch-l1-basics": {
+      "title": "Livello 1 — Chiave di violino e 5 dita",
+      "subtitle": "Posizione al pianoforte, mappa della tastiera, esercizi a 5 dita e intervalli (pp. 11–13)"
+    },
+    "ch-l1-rhythm": {
+      "title": "Livello 1 — Ritmo e brani a 4 mani",
+      "subtitle": "Tempi di 2/4, 3/4, 4/4, C e primo brano a 4 mani (pp. 14–15)"
+    },
+    "ch-l1-g-bass": {
+      "title": "Livello 1 — Posizione di Sol e chiave di basso",
+      "subtitle": "Posizione di Sol, brano a 4 mani Ronde enfantine e mappa della chiave di basso (pp. 16–17)"
+    },
+    "ch-l2-c-pos": {
+      "title": "Livello 2 — Posizione di Do nei due pentagrammi",
+      "subtitle": "Lettura simultanea in chiave di violino e di basso, legatura di frase e 5 pezzi brevi (pp. 18–21)"
+    },
+    "ch-l2-g-mixed": {
+      "title": "Livello 2 — Posizione di Sol e posizioni miste",
+      "subtitle": "Posizione di Sol nei due pentagrammi, combinazione Do–Sol e 4 pezzi brevi (pp. 22–25)"
+    },
+    "ch-l3-sixths-dots": {
+      "title": "Livello 3 — Sesta e punto di valore",
+      "subtitle": "Sesta, indicazione D.C. al FIN, punto di valore e 4 pezzi brevi (pp. 26–29)"
+    },
+    "ch-l3-sharps-rests": {
+      "title": "Livello 3 — Diesis (♯) e pause",
+      "subtitle": "Diesis, tonalità di Sol maggiore, pause di semibreve/minima/semiminima e 4 pezzi brevi (pp. 30–33)"
+    },
+    "ch-l4-eighths-dots": {
+      "title": "Livello 4 — Crome e legatura di valore",
+      "subtitle": "Crome, legatura di valore, note lunghe, punto di valore e 6 pezzi brevi (pp. 34–39)"
+    },
+    "ch-l4-flats-compound-thumb": {
+      "title": "Livello 4 — Bemolle (♭), tempi di 3/8–6/8 e passaggio del pollice",
+      "subtitle": "Tonalità di Fa maggiore, tempi composti di 3/8–6/8, passaggio del pollice sotto la mano e 6 pezzi brevi (pp. 40–45)"
+    },
+    "ch-l5-stretch-minor": {
+      "title": "Livello 5 — Estensione delle dita, accordi e tonalità minori",
+      "subtitle": "Estensione e contrazione delle dita, accordi di 2 note, tonalità di La minore e Sol minore e 4 pezzi brevi (pp. 46–50)"
+    },
+    "ch-l5-natural-dminor-repeat": {
+      "title": "Livello 5 — Bequadro (♮), Re minore e note ribattute",
+      "subtitle": "Bequadro, tonalità di Re minore, canone, note ribattute e 5 pezzi brevi (pp. 51–55)"
+    },
+    "ch-l6-dynamics-sub": {
+      "title": "Livello 6 — Dinamiche, posizioni delle dita e brani conclusivi",
+      "subtitle": "Dinamiche p/mf/f, posizioni delle dita, accordi di 3 note, scale per moto contrario e 8 pezzi brevi (pp. 56–63)"
+    },
+    "ch-scales-major": {
+      "title": "Appendice — 12 scale maggiori",
+      "subtitle": "Tutte le 12 scale maggiori (2 ottave) con diteggiatura per entrambe le mani (p. 64)"
+    },
+    "ch-scales-minor": {
+      "title": "Appendice — 12 scale minori melodiche",
+      "subtitle": "Tutte le 12 scale minori melodiche (2 ottave) con diteggiatura per entrambe le mani (p. 65)"
+    }
+  },
+  "lessons": {
+    "intro-history": {
+      "title": "Il pianoforte e i grandi maestri",
+      "subtitle": "Dal clavicembalo al pianoforte a coda moderno",
+      "summary": "Breve presentazione dei grandi compositori che hanno gettato le basi dell’arte pianistica, dal Barocco al XX secolo.",
+      "theoryBlocks": [
+        {
+          "kind": "paragraph",
+          "text": "Il pianoforte moderno è il risultato di secoli di ricerca da parte di artigiani e musicisti. Prima che il pianoforte si diffondesse, il clavicembalo era legato a molti capolavori del Barocco e del Classicismo."
+        },
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Epoche e compositori rappresentativi"
+        },
+        {
+          "kind": "timeline",
+          "items": [
+            {
+              "era": "Barocco (1602–1759)",
+              "title": "Couperin, Rameau, Scarlatti, J.S. Bach e Händel",
+              "description": "Le scuole clavicembalistiche francese (Couperin, Rameau) e italiana (Frescobaldi, Scarlatti) conobbero grande sviluppo. J.S. Bach (1685–1750) raggiunse vette insuperate con Le Clavecin bien tempéré, le Inventions a 2 e 3 voci e Little Notebook for Anna Magdalena Bach."
+            },
+            {
+              "era": "Classicismo (1732–1827)",
+              "title": "Haydn, Mozart e Beethoven",
+              "description": "Mozart (1756–1791) compose sonate di limpida bellezza fin dall’adolescenza. Haydn (1732–1809) perfezionò la struttura della sonata e del concerto. Beethoven (1770–1827) aprì un ponte tra Classicismo e Romanticismo con 32 immortali sonate."
+            },
+            {
+              "era": "Romanticismo (1786–1897)",
+              "title": "Schubert, Schumann, Chopin, Liszt e Brahms",
+              "description": "Schumann lasciò Albums pour la jeunesse e Scènes d'Enfants. Chopin (1810–1849) è soprannominato «il poeta del pianoforte». Liszt (1811–1886) portò la tecnica esecutiva a nuove vette."
+            },
+            {
+              "era": "Impressionismo e Modernismo (1845–XX)",
+              "title": "Fauré, Debussy, Ravel, Rachmaninoff e Prokofiev",
+              "description": "Debussy (1862–1918) e Ravel (1875–1937) rivoluzionarono il colore armonico (Clair de Lune, Jeux d'Eau). Nello stesso periodo, le scuole russa (Rachmaninoff, Prokofiev), spagnola (Albéniz, Granados) e norvegese (Grieg) arricchirono il repertorio pianistico di una grande varietà di stili."
+            }
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Un messaggio da Méthode Rose",
+          "text": "Quando cominci a conoscere il pianoforte, pensa alla gioia di scoprire la musica che ti attende dopo aver superato i primi passi. La musica apre l’animo e lo arricchisce ogni giorno."
+        }
+      ]
+    },
+    "l1-posture-treble": {
+      "title": "Posizione al pianoforte e lezione sulla chiave di violino",
+      "subtitle": "Come posizionare correttamente le mani e rapporto tra tastiera e pentagramma",
+      "summary": "Prima di premere le prime note, impara la posizione comoda al pianoforte e riconosci le 15 note sui tasti bianchi da Sol3 a Sol5 in chiave di violino.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Posizione al pianoforte"
+        },
+        {
+          "kind": "diagram",
+          "diagramId": "posture-tips",
+          "caption": "Tre regole d’oro prima di appoggiare le mani sulla tastiera",
+          "rows": [
+            {
+              "name": "Siediti al centro del pianoforte",
+              "desc": "Con il viso davanti al Mi centrale e i piedi appoggiati comodamente a terra."
+            },
+            {
+              "name": "Testa dritta, spalle rilassate",
+              "desc": "Braccia morbide; non irrigidire le spalle o i polsi."
+            },
+            {
+              "name": "Mani arrotondate",
+              "desc": "Il pollice è alla stessa altezza del mignolo; le dita sono naturalmente curve sui tasti."
+            }
+          ]
+        },
+        {
+          "kind": "paragraph",
+          "text": "Siediti esattamente al centro del pianoforte, con il viso davanti al Mi centrale. Lascia riposare naturalmente i piedi, tieni la testa dritta e le braccia morbide. Rilassa le mani senza irrigidirle e posizionale in modo che il pollice sia alla stessa altezza del mignolo. Le dita sono naturalmente curve e il pollice non deve mai trovarsi fuori dalla tastiera."
+        },
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Mappa della chiave di violino sulla tastiera"
+        },
+        {
+          "kind": "diagram",
+          "diagramId": "treble-keyboard",
+          "caption": "Corrispondenza da Sol3 (G3) a Sol5 (G5) tra la tastiera del pianoforte e il pentagramma in chiave di violino"
+        },
+        {
+          "kind": "callout",
+          "tone": "note",
+          "title": "Convenzione della diteggiatura in Méthode Rose",
+          "text": "I numeri sopra il pentagramma indicano la mano destra, quelli sotto la mano sinistra: pollice = 1, indice = 2, medio = 3, anulare = 4, mignolo = 5. Negli esercizi a 5 dita, la mano sinistra suona 1 o 2 ottave più in basso della mano destra."
+        }
+      ]
+    },
+    "l1-5finger-1": {
+      "title": "Esercizio a 5 dita n. 1 (Do)",
+      "subtitle": "Gradi congiunti ascendenti e discendenti a partire dal Do",
+      "summary": "Esercitati prima con ciascuna mano separatamente, poi suona con entrambe contemporaneamente, mantenendo un suono uniforme e rotondo.",
+      "practiceTips": [
+        "Tieni il polso rilassato e le dita naturalmente curve.",
+        "Suona in modo uniforme con la mano destra (1–2–3–4–5–4–3–2), poi con la sinistra (5–4–3–2–1–2–3–4).",
+        "Aumenta la velocità solo quando tutte e 4 le pulsazioni della battuta sono regolari."
+      ]
+    },
+    "l1-5finger-2": {
+      "title": "Esercizio a 5 dita n. 2 (Re)",
+      "subtitle": "Inizia con il dito 2 della mano destra e il dito 4 della mano sinistra",
+      "summary": "Allena la flessibilità iniziando una sequenza di note per grado congiunto dal secondo grado (Re).",
+      "practiceTips": [
+        "Inizia dal Re con il dito 2 (mano destra) e il dito 4 (mano sinistra).",
+        "Non accentuare il pollice o il mignolo: mantieni il volume uniforme."
+      ]
+    },
+    "l1-5finger-3": {
+      "title": "Esercizio a 5 dita n. 3 (Mi)",
+      "subtitle": "Inizia con il dito 3 di entrambe le mani",
+      "summary": "Bilancia il peso della mano ruotando attorno al dito medio (Mi).",
+      "practiceTips": [
+        "Mantieni stabile il dito 3 come asse quando sali al Sol e torni al Do.",
+        "Nota che entrambe le mani usano il dito 3 sulla prima e sull’ultima nota."
+      ]
+    },
+    "l1-5finger-4": {
+      "title": "Esercizio a 5 dita n. 4 (Fa)",
+      "subtitle": "Allena l’indipendenza dell’anulare (dito 4) e del mignolo (dito 5)",
+      "summary": "Sviluppa la forza naturale delle dita 4 e 5, generalmente più deboli nei principianti.",
+      "practiceTips": [
+        "Quando sollevi il dito 4, evita che si muova insieme al dito 3 o al dito 5.",
+        "Muoviti lentamente e ascolta la continuità del legato tra le note."
+      ]
+    },
+    "l1-5finger-5": {
+      "title": "Esercizio a 5 dita n. 5 (Sol)",
+      "subtitle": "Scendi dal Sol al Do, poi torna al Sol",
+      "summary": "Completa la serie dei 5 esercizi fondamentali con il movimento discendente dal dito 5 della mano destra / dito 1 della mano sinistra.",
+      "practiceTips": [
+        "Appoggia il dito 5 della mano destra sul tasto Sol prima di suonarlo.",
+        "Tieni la nota intera finale per tutte e 4 le pulsazioni."
+      ]
+    },
+    "l1-p12-ex-01": {
+      "title": "Esercizio a 5 dita — n. 1 (Do)",
+      "subtitle": "Rafforza le coppie di dita 1–2, 3–4 e 5–4 nella posizione a 5 dita Do–Sol",
+      "summary": "Esercitati lentamente e con forza nei seguenti esercizi. Premi a fondo i tasti con le dita.",
+      "practiceTips": [
+        "Suona lentamente e in modo uniforme, premendo i tasti fino in fondo.",
+        "Esercitati prima separatamente con la mano destra e la sinistra, poi uniscile (la mano sinistra è 2 ottave più in basso)."
+      ]
+    },
+    "l1-p12-ex-02": {
+      "title": "Esercizio a 5 dita — n. 2 (Do)",
+      "subtitle": "Esercitati alternando il movimento dal Do al Sol e ritorno, mantenendo uniforme la forza delle dita",
+      "summary": "Esercitati lentamente e con forza nei seguenti esercizi. Premi a fondo i tasti con le dita.",
+      "practiceTips": [
+        "Suona lentamente e in modo uniforme, premendo i tasti fino in fondo.",
+        "Esercitati prima separatamente con la mano destra e la sinistra, poi uniscile (la mano sinistra è 2 ottave più in basso)."
+      ]
+    },
+    "l1-p12-ex-03": {
+      "title": "Esercizio a 5 dita — n. 3 (Do)",
+      "subtitle": "Sequenza congiunta di 4 note ascendenti, con inversione della direzione alle dita 3–2",
+      "summary": "Esercitati lentamente e con forza nei seguenti esercizi. Premi a fondo i tasti con le dita.",
+      "practiceTips": [
+        "Suona lentamente e in modo uniforme, premendo i tasti fino in fondo.",
+        "Esercitati prima separatamente con la mano destra e la sinistra, poi uniscile (la mano sinistra è 2 ottave più in basso)."
+      ]
+    },
+    "l1-p12-ex-04": {
+      "title": "Esercizio a 5 dita — n. 4 (Do)",
+      "subtitle": "Allena la salda coppia di dita 4–5 quando raggiungi il Sol, al culmine",
+      "summary": "Esercitati lentamente e con forza nei seguenti esercizi. Premi a fondo i tasti con le dita.",
+      "practiceTips": [
+        "Suona lentamente e in modo uniforme, premendo i tasti fino in fondo.",
+        "Esercitati prima separatamente con la mano destra e la sinistra, poi uniscile (la mano sinistra è 2 ottave più in basso)."
+      ]
+    },
+    "l1-p12-ex-05": {
+      "title": "Esercizio a 5 dita — n. 5 (Mi)",
+      "subtitle": "Inizia dal Mi con il dito 3, premendo lentamente a fondo ogni tasto",
+      "summary": "Esercitati lentamente e con forza nei seguenti esercizi. Premi a fondo i tasti con le dita.",
+      "practiceTips": [
+        "Suona lentamente e in modo uniforme, premendo i tasti fino in fondo.",
+        "Esercitati prima separatamente con la mano destra e la sinistra, poi uniscile (la mano sinistra è 2 ottave più in basso)."
+      ]
+    },
+    "l1-p12-ex-06": {
+      "title": "Esercizio a 5 dita — n. 6 (Mi)",
+      "subtitle": "Scendi dal Mi al Do, poi risali regolarmente fino al Sol",
+      "summary": "Esercitati lentamente e con forza nei seguenti esercizi. Premi a fondo i tasti con le dita.",
+      "practiceTips": [
+        "Suona lentamente e in modo uniforme, premendo i tasti fino in fondo.",
+        "Esercitati prima separatamente con la mano destra e la sinistra, poi uniscile (la mano sinistra è 2 ottave più in basso)."
+      ]
+    },
+    "l1-p12-ex-07": {
+      "title": "Esercizio a 5 dita — n. 7 (Mi)",
+      "subtitle": "Ruota attorno al dito 3 in entrambe le direzioni, salendo e scendendo",
+      "summary": "Esercitati lentamente e con forza nei seguenti esercizi. Premi a fondo i tasti con le dita.",
+      "practiceTips": [
+        "Suona lentamente e in modo uniforme, premendo i tasti fino in fondo.",
+        "Esercitati prima separatamente con la mano destra e la sinistra, poi uniscile (la mano sinistra è 2 ottave più in basso)."
+      ]
+    },
+    "l1-p12-ex-08": {
+      "title": "Esercizio a 5 dita — n. 8 (Mi)",
+      "subtitle": "Coordina i motivi Mi–Fa–Sol–Fa e Do–Re–Mi–Re",
+      "summary": "Esercitati lentamente e con forza nei seguenti esercizi. Premi a fondo i tasti con le dita.",
+      "practiceTips": [
+        "Suona lentamente e in modo uniforme, premendo i tasti fino in fondo.",
+        "Esercitati prima separatamente con la mano destra e la sinistra, poi uniscile (la mano sinistra è 2 ottave più in basso)."
+      ]
+    },
+    "l1-p12-ex-09": {
+      "title": "Esercizio a 5 dita — n. 9 (Sol)",
+      "subtitle": "Inizia dal Sol (dito 5 della mano destra / dito 1 della mano sinistra) e scendi per grado congiunto",
+      "summary": "Esercitati lentamente e con forza nei seguenti esercizi. Premi a fondo i tasti con le dita.",
+      "practiceTips": [
+        "Suona lentamente e in modo uniforme, premendo i tasti fino in fondo.",
+        "Esercitati prima separatamente con la mano destra e la sinistra, poi uniscile (la mano sinistra è 2 ottave più in basso)."
+      ]
+    },
+    "l1-p12-ex-10": {
+      "title": "Esercizio a 5 dita — n. 10 (Sol)",
+      "subtitle": "Sequenza discendente per grado congiunto, poi risali al Sol",
+      "summary": "Esercitati lentamente e con forza nei seguenti esercizi. Premi a fondo i tasti con le dita.",
+      "practiceTips": [
+        "Suona lentamente e in modo uniforme, premendo i tasti fino in fondo.",
+        "Esercitati prima separatamente con la mano destra e la sinistra, poi uniscile (la mano sinistra è 2 ottave più in basso)."
+      ]
+    },
+    "l1-p12-ex-11": {
+      "title": "Esercizio a 5 dita — n. 11 (Sol)",
+      "subtitle": "Allena la resistenza delle dita 5–4–3 invertendo la direzione attorno al Sol e al Mi",
+      "summary": "Esercitati lentamente e con forza nei seguenti esercizi. Premi a fondo i tasti con le dita.",
+      "practiceTips": [
+        "Suona lentamente e in modo uniforme, premendo i tasti fino in fondo.",
+        "Esercitati prima separatamente con la mano destra e la sinistra, poi uniscile (la mano sinistra è 2 ottave più in basso)."
+      ]
+    },
+    "l1-p13-intervals-theory": {
+      "title": "Intervalli: terze, quarte e quinte",
+      "subtitle": "Familiarizza con le note non congiunte nella posizione a 5 dita Do–Sol",
+      "summary": "Impara a riconoscere e suonare con precisione i salti d’intervallo (terza, quarta, quinta), mantenendo la mano rilassata al centro della tastiera.",
+      "theoryBlocks": [
+        {
+          "kind": "callout",
+          "tone": "note",
+          "title": "Posizione durante l’esercizio",
+          "text": "Siediti al centro della tastiera e mantieni la schiena ben dritta. Appoggia in anticipo le 5 dita sui 5 tasti bianchi Do–Re–Mi–Fa–Sol per percepire la distanza tra le dita."
+        },
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Distinguere gli intervalli nell’estensione di 5 dita"
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Seconda (per grado congiunto): 2 note vicine — per esempio Do–Re (dita 1–2).",
+            "Terza (intervallo di 3 note): salta 1 tasto bianco — per esempio Do–Mi (1–3), Re–Fa (2–4), Mi–Sol (3–5).",
+            "Quarta (intervallo di 4 note): salta 2 tasti bianchi — per esempio Do–Fa (1–4), Re–Sol (2–5).",
+            "Quinta (intervallo di 5 note): si estende dal pollice al mignolo — Do–Sol (1–5)."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Consigli per leggere rapidamente le note",
+          "text": "Sul pentagramma, una terza sale da uno spazio al successivo (o da una linea alla successiva); quarta e quinta presentano salti più ampi: leggi il nome della nota prima di premere il tasto."
+        }
+      ]
+    },
+    "l1-p13-ex-01": {
+      "title": "Esercizio sulle terze — n. 1",
+      "subtitle": "Inizia da Do–Mi, poi amplia gradualmente a Re–Fa e Mi–Sol",
+      "summary": "Esercita il salto di terza (salta 1 tasto bianco tra le due dita).",
+      "practiceTips": [
+        "Leggi il nome della nota e visualizza la distanza tra i tasti prima di sollevare il dito.",
+        "Non irrigidire il polso negli intervalli di quarta e quinta: mantieni la mano morbida."
+      ]
+    },
+    "l1-p13-ex-02": {
+      "title": "Esercizio sulle terze — n. 2",
+      "subtitle": "Salti di terza discendenti da Mi–Do, Fa–Re e Sol–Mi",
+      "summary": "Mantieni stabile la mano quando inverti la direzione nei salti di terza discendenti.",
+      "practiceTips": [
+        "Leggi il nome della nota e visualizza la distanza tra i tasti prima di sollevare il dito.",
+        "Non irrigidire il polso negli intervalli di quarta e quinta: mantieni la mano morbida."
+      ]
+    },
+    "l1-p13-ex-03": {
+      "title": "Esercizio sulle terze — n. 3",
+      "subtitle": "Successione di terze su tre coppie di dita: 1–3, 2–4 e 3–5",
+      "summary": "Muovi delicatamente il polso tra le coppie di dita separate da 1 tasto.",
+      "practiceTips": [
+        "Leggi il nome della nota e visualizza la distanza tra i tasti prima di sollevare il dito.",
+        "Non irrigidire il polso negli intervalli di quarta e quinta: mantieni la mano morbida."
+      ]
+    },
+    "l1-p13-ex-04": {
+      "title": "Esercizio sulle terze — n. 4",
+      "subtitle": "Combina le terze con note per grado congiunto per sciogliere la tensione",
+      "summary": "Nota che questo esercizio ha 9 battute: mantieni un ritmo regolare nelle battute 5–8 prima di tornare al Do.",
+      "practiceTips": [
+        "Leggi il nome della nota e visualizza la distanza tra i tasti prima di sollevare il dito.",
+        "Non irrigidire il polso negli intervalli di quarta e quinta: mantieni la mano morbida."
+      ]
+    },
+    "l1-p13-ex-05": {
+      "title": "Esercizio sulle quarte — n. 5",
+      "subtitle": "Salto di quarta dal Do al Fa (dita 1–4 della mano destra / 5–2 della mano sinistra)",
+      "summary": "L’edizione originale usa 6 pulsazioni per battuta (senza indicazione di tempo); il Fa finale dura 3 pulsazioni intere, per completare la battuta in 6/4.",
+      "practiceTips": [
+        "Leggi il nome della nota e visualizza la distanza tra i tasti prima di sollevare il dito.",
+        "Non irrigidire il polso negli intervalli di quarta e quinta: mantieni la mano morbida."
+      ]
+    },
+    "l1-p13-ex-06": {
+      "title": "Esercizio sull’intervallo di quarta — n. 6",
+      "subtitle": "Salto di quarta da Sol a Ré (dita 5–2 della mano destra / 1–4 della mano sinistra)",
+      "summary": "Esercita il salto Sol–Ré con ritmo regolare e suono limpido in entrambe le mani.",
+      "practiceTips": [
+        "Leggi il nome della nota e visualizza la distanza tra i tasti prima di sollevare il dito.",
+        "Non irrigidire il polso negli intervalli di quarta e quinta: mantieni la mano morbida."
+      ]
+    },
+    "l1-p13-ex-07": {
+      "title": "Esercizio sull’intervallo di quinta — n. 7",
+      "subtitle": "Salto di quinta tra Do e Sol (dita 1–5 di entrambe le mani)",
+      "summary": "Mantieni arrotondate le dita 1 e 5 quando esegui il salto di quinta Do–Sol.",
+      "practiceTips": [
+        "Leggi il nome della nota e visualizza la distanza tra i tasti prima di sollevare il dito.",
+        "Non irrigidire il polso negli intervalli di quarta e quinta: mantieni la mano morbida."
+      ]
+    },
+    "l1-p13-ex-08": {
+      "title": "Esercizio sull’intervallo di quinta — n. 8",
+      "subtitle": "Combina l’intervallo di quinta Do–Sol con i passaggi intermedi della mano",
+      "summary": "Ascolta l’equilibrio tra il pollice e il mignolo nei salti Do–Sol.",
+      "practiceTips": [
+        "Leggi il nome della nota e visualizza la distanza tra i tasti prima di sollevare il dito.",
+        "Non irrigidire il polso negli intervalli di quarta e quinta: mantieni la mano morbida."
+      ]
+    },
+    "l1-p13-ex-09": {
+      "title": "Ripasso degli intervalli di seconda, terza, quarta e quinta",
+      "subtitle": "Riepilogo dei salti dalla seconda alla quinta ascendente da Do e discendente da Sol",
+      "summary": "Confronta direttamente la sensazione di apertura della mano negli intervalli di seconda, terza, quarta e quinta prima di passare alla lezione sul ritmo.",
+      "practiceTips": [
+        "Leggi il nome della nota e visualizza la distanza tra i tasti prima di sollevare il dito.",
+        "Non irrigidire il polso negli intervalli di quarta e quinta: mantieni la mano morbida."
+      ]
+    },
+    "l1-p14-meter-theory": {
+      "title": "Lezione sul ritmo: 2/4, 3/4 e 4/4",
+      "subtitle": "Familiarizza con il numero di pulsazioni per battuta e con la durata delle note da metà, da metà puntate e intere",
+      "summary": "Padroneggia il conteggio regolare delle pulsazioni nei tempi 2/4, 3/4 e 4/4 prima di affrontare gli esercizi pratici a pagina 14.",
+      "theoryBlocks": [
+        {
+          "kind": "diagram",
+          "diagramId": "rhythm-values",
+          "caption": "Durata delle note e conteggio del tempo",
+          "rows": [
+            {
+              "name": "Nota intera",
+              "desc": "",
+              "beats": "4 pulsazioni"
+            },
+            {
+              "name": "Nota da metà",
+              "desc": "",
+              "beats": "2 pulsazioni"
+            },
+            {
+              "name": "Nota da un quarto",
+              "desc": "",
+              "beats": "1 pulsazione"
+            }
+          ],
+          "meters": [
+            "4 pulsazioni per battuta (conta: 1 – 2 – 3 – 4)",
+            "3 pulsazioni per battuta (conta: 1 – 2 – 3)"
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Consiglio prima di suonare",
+          "text": "Leggi il nome delle note e solfeggia ogni esercizio prima di suonare. Esercitati a contare ad alta voce, con regolarità: «1 – 2», «1 – 2 – 3» oppure «1 – 2 – 3 – 4»."
+        },
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Tre tipi fondamentali di tempo"
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Tempo 2/4 (2 pulsazioni): comprende 2 note da un quarto oppure 1 nota da metà. Ogni nota da un quarto vale 1 pulsazione; la nota da metà vale 2 pulsazioni. Conta: 1 – 2.",
+            "Tempo 3/4 (3 pulsazioni): nel tempo 3/4, la nota da metà puntata (𝅗𝅥.) dura 3 pulsazioni. Il punto aumenta la durata della nota che lo precede della metà. Conta: 1 – 2 – 3.",
+            "Tempo 4/4 (4 pulsazioni): nel tempo 4/4, la nota intera (𝅝) dura 4 pulsazioni. Conta: 1 – 2 – 3 – 4."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "info",
+          "title": "Controllo rapido: tenere le note lunghe",
+          "text": "Con le note da metà, da metà puntate e intere, tieni il tasto abbassato per tutta la durata, fino ad aver contato l’ultima pulsazione della battuta; solo allora passa alla nota successiva."
+        }
+      ]
+    },
+    "l1-p14-ex-01": {
+      "title": "Tempo 2/4 — n. 1",
+      "subtitle": "Combina 2 note da un quarto e 1 nota da metà su gradi congiunti",
+      "summary": "Conta regolarmente «1 – 2» per tutte le 16 battute e mantieni ogni nota da metà per 2 pulsazioni intere.",
+      "practiceTips": [
+        "Conta ad alta voce seguendo il tempo 2/4 e mantieni un andamento regolare.",
+        "Leggi i nomi delle note e solfeggia una volta prima di mettere le mani sulla tastiera."
+      ]
+    },
+    "l1-p14-ex-02": {
+      "title": "Tempo 2/4 — n. 2",
+      "subtitle": "Cambia direzione da Mi verso Do e scendi da Sol nel tempo di 2 pulsazioni",
+      "summary": "Esercita la leggera enfasi sulla prima pulsazione di ogni battuta in 2/4.",
+      "practiceTips": [
+        "Conta ad alta voce seguendo il tempo 2/4 e mantieni un andamento regolare.",
+        "Leggi i nomi delle note e solfeggia una volta prima di mettere le mani sulla tastiera."
+      ]
+    },
+    "l1-p14-ex-03": {
+      "title": "Tempo 3/4 — n. 3",
+      "subtitle": "Familiarizza con il tempo di 3 pulsazioni e con la nota da metà puntata nella battuta finale",
+      "summary": "Conta «1 – 2 – 3» e mantieni la nota da metà puntata Fa finale per tutte e 3 le pulsazioni.",
+      "practiceTips": [
+        "Conta ad alta voce seguendo il tempo 3/4 e mantieni un andamento regolare.",
+        "Leggi i nomi delle note e solfeggia una volta prima di mettere le mani sulla tastiera."
+      ]
+    },
+    "l1-p14-ex-04": {
+      "title": "Tempo 3/4 — n. 4",
+      "subtitle": "Esercita il motivo formato da una nota da metà (2 pulsazioni) seguita da una nota da un quarto (1 pulsazione)",
+      "summary": "Distingui con chiarezza la nota da metà (2 pulsazioni) dalla nota da un quarto (1 pulsazione) nel tempo 3/4.",
+      "practiceTips": [
+        "Conta ad alta voce seguendo il tempo 3/4 e mantieni un andamento regolare.",
+        "Leggi i nomi delle note e solfeggia una volta prima di mettere le mani sulla tastiera."
+      ]
+    },
+    "l1-p14-ex-05": {
+      "title": "Tempo 3/4 — n. 5",
+      "subtitle": "Esercita diverse note da metà puntate consecutive nelle battute 2, 4 e 8",
+      "summary": "Mantieni le note da metà puntate Mi, Ré e Do per tutte e 3 le pulsazioni.",
+      "practiceTips": [
+        "Conta ad alta voce seguendo il tempo 3/4 e mantieni un andamento regolare.",
+        "Leggi i nomi delle note e solfeggia una volta prima di mettere le mani sulla tastiera."
+      ]
+    },
+    "l1-p14-ex-06": {
+      "title": "Tempo 4/4 — n. 6",
+      "subtitle": "Combina note da un quarto, note da metà e una nota intera di 4 pulsazioni alla fine",
+      "summary": "Conta chiaramente «1 – 2 – 3 – 4» e mantieni la nota intera Do finale per tutte e 4 le pulsazioni.",
+      "practiceTips": [
+        "Conta ad alta voce seguendo il tempo 4/4 e mantieni un andamento regolare.",
+        "Leggi i nomi delle note e solfeggia una volta prima di mettere le mani sulla tastiera."
+      ]
+    },
+    "l1-p14-ex-07": {
+      "title": "Tempo 4/4 — n. 7",
+      "subtitle": "Inizia ogni battuta con una nota da metà (2 pulsazioni), scendendo da Sol",
+      "summary": "Mantieni la nota da metà all’inizio della battuta per 2 pulsazioni intere prima di scendere alle due note da un quarto successive.",
+      "practiceTips": [
+        "Conta ad alta voce seguendo il tempo 4/4 e mantieni un andamento regolare.",
+        "Leggi i nomi delle note e solfeggia una volta prima di mettere le mani sulla tastiera."
+      ]
+    },
+    "l1-p14-ex-08": {
+      "title": "Tempo 4/4 — n. 8",
+      "subtitle": "Concludi la frase con una nota da metà sulle pulsazioni 3–4 prima di tornare alla nota intera Do",
+      "summary": "Ripassa tutte e tre le figure — note da un quarto, da metà e intere — nella posizione di cinque dita Do–Sol.",
+      "practiceTips": [
+        "Conta ad alta voce seguendo il tempo 4/4 e mantieni un andamento regolare.",
+        "Leggi i nomi delle note e solfeggia una volta prima di mettere le mani sulla tastiera."
+      ]
+    },
+    "l1-rhythm-theory": {
+      "title": "Lezione sul ritmo (4/4, C e 3/4)",
+      "subtitle": "Distingui il tempo di 4 pulsazioni da quello di 3 pulsazioni contando ad alta voce",
+      "summary": "Comprendi la durata delle note intere, da metà e da un quarto e come mantenere un tempo stabile con l’indicazione 4/4 (o C) e 3/4.",
+      "theoryBlocks": [
+        {
+          "kind": "diagram",
+          "diagramId": "rhythm-values",
+          "caption": "Confronta la durata delle figure ritmiche fondamentali e il numero di pulsazioni nei tempi 4/4 (C) e 3/4",
+          "rows": [
+            {
+              "name": "Nota intera",
+              "desc": "",
+              "beats": "4 pulsazioni"
+            },
+            {
+              "name": "Nota da metà",
+              "desc": "",
+              "beats": "2 pulsazioni"
+            },
+            {
+              "name": "Nota da un quarto",
+              "desc": "",
+              "beats": "1 pulsazione"
+            }
+          ],
+          "meters": [
+            "4 pulsazioni per battuta (conta: 1 – 2 – 3 – 4)",
+            "3 pulsazioni per battuta (conta: 1 – 2 – 3)"
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "info",
+          "title": "Da ricordare",
+          "text": "Il tempo 4/4 si indica anche con la lettera C (tempo comune). Sia che tu suoni lentamente sia rapidamente, abituati a contare le pulsazioni con regolarità e ad accentuare leggermente la prima pulsazione di ogni battuta."
+        },
+        {
+          "kind": "list",
+          "ordered": true,
+          "items": [
+            "Tempo 4/4 (o C): conta 1 – 2 – 3 – 4 in ogni battuta.",
+            "Tempo 3/4: conta 1 – 2 – 3, creando una sensazione fluida come in un valzer.",
+            "La nota da metà puntata (𝅗𝅥.) nel tempo 3/4 dura tutte e 3 le pulsazioni."
+          ]
+        }
+      ]
+    },
+    "l1-rhythm-1": {
+      "title": "Esercizio di ritmo in 4/4 — n. 1",
+      "subtitle": "Combina note da un quarto e note da metà negli intervalli tra le dita",
+      "summary": "Conta ad alta voce «1 – 2 – 3 – 4» durante l’esercizio, per percepire con precisione la durata delle note da metà alla fine di ogni frase.",
+      "practiceTips": [
+        "Mantieni per 2 pulsazioni intere le note da metà nelle battute 2, 6 e 8.",
+        "Mantieni la mano nella corretta posizione di cinque dita Do–Sol."
+      ]
+    },
+    "l1-rhythm-2": {
+      "title": "Esercizio di ritmo in C (4/4) — n. 2",
+      "subtitle": "Familiarizza con l’indicazione di tempo C e con i salti di terza",
+      "summary": "Esercita i salti di terza (1–3, 2–4, 3–5) nel tempo C (4/4).",
+      "practiceTips": [
+        "L’indicazione C ha esattamente lo stesso valore del tempo 4/4.",
+        "Fai attenzione alle note ripetute nelle battute 2, 4 e 6: mantieni il polso morbido."
+      ]
+    },
+    "l1-rhythm-3": {
+      "title": "Esercizio in 3/4 — N. 3",
+      "subtitle": "Passaggio al tempo ternario con la minima puntata",
+      "summary": "Esercizio di 24 battute per sviluppare un fluido senso del 3/4 nella posizione delle cinque dita.",
+      "practiceTips": [
+        "Accentua leggermente il primo battito di ogni battuta: UNO – due – tre.",
+        "Mantieni le minime puntate per tutti e 3 i battiti (battute 8, 16, 24)."
+      ]
+    },
+    "l1-duet-les-petits-amis": {
+      "title": "Les petits amis (I piccoli amici)",
+      "subtitle": "Brano a quattro mani per 2 esecutori (Allievo e Maestro)",
+      "summary": "Esegui la parte dell’Allievo (melodia principale), mentre PianoGame suona automaticamente l’accompagnamento del Maestro.",
+      "practiceTips": [
+        "Ascolta l’accompagnamento del Maestro per mantenere saldo il primo battito.",
+        "Prova ad ascoltare una volta il modello prima di suonare, per cogliere la melodia."
+      ]
+    },
+    "l1-duet-la-valse-rose": {
+      "title": "La valse rose (Il valzer rosa)",
+      "subtitle": "Delicato valzer a quattro mani in 3/4 per principianti",
+      "summary": "Accentua leggermente il primo battito di ogni battuta, così il valzer procede con regolarità insieme all’accompagnamento del Maestro.",
+      "practiceTips": [
+        "La parte del Maestro suona una nota grave sul primo battito e un accordo sul secondo e terzo battito, secondo la tipica scansione del valzer.",
+        "Rilassa le spalle e lascia risuonare tutta la minima puntata alla fine del brano."
+      ]
+    },
+    "l1-p16-gpos-theory": {
+      "title": "Posizione di Sol (posizione delle cinque dita Sol–La–Si–Do–Re)",
+      "subtitle": "Spostare la mano nella posizione di Sol",
+      "summary": "Familiarizza con la nuova posizione delle cinque dita sui tasti Sol–La–Si–Do–Re, per entrambe le mani.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Come posizionare le mani nella posizione di Sol"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Il pollice (1) della mano destra e il mignolo (5) della mano sinistra si posizionano entrambi sul Sol (a distanza di 2 ottave negli esercizi in chiave di violino di questa pagina). Le cinque dita corrispondono, nell’ordine, a cinque tasti bianchi adiacenti: Sol – La – Si – Do – Re."
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Mano destra: 1 = Sol4, 2 = La4, 3 = Si4, 4 = Do5, 5 = Re5.",
+            "Mano sinistra: 5 = Sol2, 4 = La2, 3 = Si2, 2 = Do3, 1 = Re3.",
+            "Mantieni il polso rilassato e conta regolarmente ogni battito nel tempo C (4/4) e in 3/4."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Consigli per leggere rapidamente le note",
+          "text": "Quando passi dalla posizione di Do a quella di Sol, non guardare continuamente i tasti: percepisci la distanza dal Sol (seconda linea della chiave di violino) e mantieni la curvatura naturale delle cinque dita."
+        }
+      ]
+    },
+    "l1-p16-ex-01": {
+      "title": "Posizione di Sol — Esercizio 1",
+      "subtitle": "Salita e discesa per gradi congiunti nella posizione delle cinque dita di Sol",
+      "summary": "Esercitati a contare regolarmente 1–2–3–4; ripeti le prime 4 battute prima di concludere con la semibreve Sol.",
+      "practiceTips": [
+        "Prepara il dito 1 della mano destra e il dito 5 della mano sinistra sul tasto Sol.",
+        "Ripeti le prime 4 battute seguendo il segno di ritornello, poi tieni la semibreve Sol nella battuta 5."
+      ]
+    },
+    "l1-p16-ex-02": {
+      "title": "Posizione di Sol — Esercizio 2",
+      "subtitle": "Intervalli di terza ascendenti nella posizione delle cinque dita di Sol",
+      "summary": "Esercita i salti di terza (Sol–Si, La–Do, Si–Re), alternandoli alle minime nelle battute 4 e 8.",
+      "practiceTips": [
+        "Mantieni il polso flessibile quando passi dalle coppie di dita 1–3 a 2–4 e 3–5.",
+        "Tieni le minime per 2 battiti nelle battute 4 e 8."
+      ]
+    },
+    "l1-p16-ex-03": {
+      "title": "Posizione di Sol — Esercizio 3",
+      "subtitle": "Combinazione di minime, semiminime e semibreve finale",
+      "summary": "Fai attenzione al salto di terza discendente da Do5 a La4 nelle battute 4 e 7.",
+      "practiceTips": [
+        "Conta chiaramente i battiti 1–2 per la minima Re5 nelle battute 2, 3 e 6.",
+        "Fai attenzione alle dita 4–2 (mano destra) / 2–4 (mano sinistra) nella battuta 7."
+      ]
+    },
+    "l1-p16-ex-04": {
+      "title": "Posizione di Sol — Esercizio 4",
+      "subtitle": "Melodia a domanda e risposta nella posizione delle cinque dita di Sol",
+      "summary": "L’esercizio aiuta a controllare la durata della minima sui battiti 3–4 e il salto La4–Re5 nella battuta 7.",
+      "practiceTips": [
+        "Inizia con sicurezza con il dito 3 di entrambe le mani sul Si.",
+        "Fai attenzione al salto di quarta da La4 a Re5 (mano destra) nella battuta 7."
+      ]
+    },
+    "l1-p16-ex-05": {
+      "title": "Posizione di Sol — Esercizio 5 (3/4)",
+      "subtitle": "Esercita il senso del ritmo di valzer in 3/4 nella posizione di Sol",
+      "summary": "Esercizio di 20 battute che combina minime, semiminime e minime puntate alla fine di ogni frase.",
+      "practiceTips": [
+        "Conta regolarmente 1–2–3 e accentua leggermente il primo battito di ogni battuta.",
+        "Tieni le minime puntate per tutti e 3 i battiti nelle battute 16, 18 e 20."
+      ]
+    },
+    "l1-p16-duet-ronde-enfantine": {
+      "title": "Ronde enfantine (Bambino paffutello)",
+      "subtitle": "Brano a quattro mani per 2 esecutori (Allievo e Maestro)",
+      "summary": "Suona la parte dell’Allievo nella posizione di Sol, mentre PianoGame esegue il delicato accompagnamento del Maestro in chiave di basso.",
+      "practiceTips": [
+        "Nella battuta 12, esercitati a cambiare dito delicatamente sulla stessa nota La4 (2–3–2 mano destra / 4–3–4 mano sinistra).",
+        "Ascolta il basso F# della parte del Maestro nelle battute 3, 7, 9, 12 e 15 per mantenere salda l’armonia."
+      ]
+    },
+    "l1-p17-bass-clef-theory": {
+      "title": "Lezione sulla chiave di basso",
+      "subtitle": "Riconoscere la posizione delle note gravi sulla tastiera e sul rigo in chiave di basso",
+      "summary": "Impara a leggere la chiave di basso da Fa2 a Fa4 e il rapporto con i 15 tasti bianchi nella regione grave del pianoforte.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Mappa della chiave di basso sulla tastiera"
+        },
+        {
+          "kind": "diagram",
+          "diagramId": "bass-keyboard",
+          "caption": "Corrispondenza da Fa2 (F2) a Fa4 (F4) tra la tastiera del pianoforte e il rigo in chiave di basso"
+        },
+        {
+          "kind": "paragraph",
+          "text": "La chiave di basso indica che la quarta linea dal basso è la nota Fa3 (F3). Da qui puoi ricavare le note vicine: secondo spazio: Do3 (C3), terza linea: Re3 (D3), terzo spazio: Mi3 (E3), quarto spazio: Sol3 (G3)."
+        },
+        {
+          "kind": "callout",
+          "tone": "note",
+          "title": "Come esercitarsi con gli esercizi 1–6 a pagina 17",
+          "text": "La mano sinistra suona le note esatte scritte sul rigo in chiave di basso. La mano destra suona un’ottava sopra la sinistra (i numeri delle dita sopra sono per la mano destra, quelli sotto per la sinistra). Esercitati prima con ciascuna mano separatamente, poi unisci le mani."
+        }
+      ]
+    },
+    "l1-p17-ex-01": {
+      "title": "Chiave di basso — Esercizio 1 (Fa – Sol – Mi)",
+      "subtitle": "Esercitati prima con ciascuna mano separatamente, poi unisci le mani (mano destra un’ottava sopra)",
+      "summary": "Riconosci le 3 note adiacenti attorno alla linea del Fa in chiave di basso: Mi – Fa – Sol.",
+      "practiceTips": [
+        "La mano sinistra suona all’altezza esatta indicata dalla chiave di basso; la mano destra suona un’ottava sopra.",
+        "Pronuncia ad alta voce i nomi delle note Fa, Sol, Mi mentre ti eserciti."
+      ]
+    },
+    "l1-p17-ex-02": {
+      "title": "Chiave di basso — Esercizio 2 (estensione verso il basso fino a Re)",
+      "subtitle": "Esercitati prima con ciascuna mano separatamente, poi unisci le mani (mano destra un’ottava sopra)",
+      "summary": "Esercitati a leggere e suonare la sequenza Fa – Mi – Re – Mi – Sol in chiave di basso.",
+      "practiceTips": [
+        "Fai attenzione alla posizione del Re3, sulla terza linea (linea centrale) della chiave di basso.",
+        "Mantieni il polso comodo mentre ripeti le minime."
+      ]
+    },
+    "l1-p17-ex-03": {
+      "title": "Chiave di basso — Esercizio 3 (quarta Fa – Do)",
+      "subtitle": "Esercitati prima con ciascuna mano separatamente, poi unisci le mani (mano destra un’ottava sopra)",
+      "summary": "Completa la posizione delle cinque dita Do–Sol in chiave di basso con il salto Fa – Do.",
+      "practiceTips": [
+        "Ricorda che Do3 si trova nel secondo spazio dal basso.",
+        "Esercitati con sicurezza nel salto da Fa3 a Do3 nelle battute 2 e 6."
+      ]
+    },
+    "l1-p17-ex-04": {
+      "title": "Chiave di Fa — Esercizio 4 (Successione di 5 dita per grado congiunto)",
+      "subtitle": "Esercitati prima con ciascuna mano separatamente, poi unisci le mani (mano destra un’ottava sopra)",
+      "summary": "Salire e scendere passando sempre per le note Do – Re – Mi – Fa – Sol.",
+      "practiceTips": [
+        "Il 5° dito della mano sinistra poggia saldamente sul tasto Do3.",
+        "Sollevare con precisione il dito nel passaggio tra le frasi alle battute 3, 5 e 7."
+      ]
+    },
+    "l1-p17-ex-05": {
+      "title": "Chiave di Fa — Esercizio 5 (Arpeggio Do – Mi – Sol)",
+      "subtitle": "Esercitati prima con ciascuna mano separatamente, poi unisci le mani (mano destra un’ottava sopra)",
+      "summary": "Esercitare i salti di terza e di quinta sulle tre note fondamentali Do – Mi – Sol.",
+      "practiceTips": [
+        "Leggere rapidamente le note Do – Sol – Mi – Sol per migliorare la prontezza nella lettura in chiave di Fa.",
+        "Alla battuta 8, l’ultima nota è un Sol3 di semibreve — non affrettarsi a tornare al Do."
+      ]
+    },
+    "l1-p17-ex-06": {
+      "title": "Chiave di Fa — Esercizio 6 (Mantenere il Sol come punto di riferimento)",
+      "subtitle": "Esercitati prima con ciascuna mano separatamente, poi unisci le mani (mano destra un’ottava sopra)",
+      "summary": "Il Sol ritorna regolarmente sul secondo e sul quarto movimento, aiutando a sviluppare l’indipendenza delle dita.",
+      "practiceTips": [
+        "La mano sinistra mantiene delicatamente il 1° dito sul tasto Sol3 come punto d’appoggio.",
+        "Notare la differenza tra la battuta 4 (termina con Mi) e la battuta 8 (termina con Do)."
+      ]
+    },
+    "l1-p17-ex-07": {
+      "title": "Esercizio ricreativo — N. 7",
+      "subtitle": "Alternare le mani: 4 battute con la mano destra, 4 battute con la mano sinistra",
+      "summary": "La mano destra suona le prime 4 battute in chiave di Sol, poi la mano sinistra prosegue con le 4 battute successive in chiave di Fa.",
+      "practiceTips": [
+        "Mantenere il tempo senza interruzioni nel passaggio dalla battuta 4 (mano destra) alla battuta 5 (mano sinistra).",
+        "Dopo aver eseguito tutto il brano alternando le mani, ricominciare dall’inizio per esercitarsi ancora con entrambe le mani contemporaneamente (come indicato nel libro)."
+      ]
+    },
+    "l1-p17-ex-08": {
+      "title": "Esercizio ricreativo — N. 8",
+      "subtitle": "Alternare le mani: 4 battute con la mano destra, 4 battute con la mano sinistra",
+      "summary": "Passaggio fluido tra mano destra e mano sinistra in 4/4, con un vivace dialogo musicale.",
+      "practiceTips": [
+        "Mantenere il tempo senza interruzioni nel passaggio dalla battuta 4 (mano destra) alla battuta 5 (mano sinistra).",
+        "Dopo aver eseguito tutto il brano alternando le mani, ricominciare dall’inizio per esercitarsi ancora con entrambe le mani contemporaneamente (come indicato nel libro)."
+      ]
+    },
+    "l1-p17-ex-09": {
+      "title": "Esercizio ricreativo — N. 9",
+      "subtitle": "Alternare le mani: 4 battute con la mano destra, 4 battute con la mano sinistra",
+      "summary": "La frase musicale inizia dalla nota Mi con il 3° dito in entrambe le mani; alternare le mani con regolarità, 4 battute ciascuna.",
+      "practiceTips": [
+        "Mantenere il tempo senza interruzioni nel passaggio dalla battuta 4 (mano destra) alla battuta 5 (mano sinistra).",
+        "Dopo aver eseguito tutto il brano alternando le mani, ricominciare dall’inizio per esercitarsi ancora con entrambe le mani contemporaneamente (come indicato nel libro)."
+      ]
+    },
+    "l2-p18-grandstaff-theory": {
+      "title": "Chiave di Fa e doppio pentagramma (Grand Staff)",
+      "subtitle": "Inizio del livello 2 — Mano destra in chiave di Sol, mano sinistra in chiave di Fa",
+      "summary": "Scoprire la struttura del corso di livello 2 e imparare a leggere la posizione del Do su entrambi i pentagrammi, in chiave di Sol e di Fa.",
+      "theoryBlocks": [
+        {
+          "kind": "paragraph",
+          "text": "A partire dal livello 2, userete la chiave di Fa (pentagramma inferiore) per la mano sinistra, insieme alla chiave di Sol (pentagramma superiore) per la mano destra. Lo studio è suddiviso in due parti da svolgere in parallelo:"
+        },
+        {
+          "kind": "list",
+          "ordered": true,
+          "items": [
+            "La pagina a sinistra contiene gli Esercizi tecnici per allenare le dita e le Lezioni per sviluppare la capacità esecutiva e familiarizzare gradualmente con il ritmo.",
+            "La pagina a destra contiene brevi brani ricreativi, facili da suonare e da memorizzare, per rendere lo studio piacevole e stimolante."
+          ]
+        },
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Posizione del Do nelle due chiavi"
+        },
+        {
+          "kind": "callout",
+          "tone": "info",
+          "title": "Regola per posizionare entrambe le mani sul Do",
+          "text": "Mano destra in chiave di Sol (pentagramma superiore): il 1° dito (pollice) si posa sul Do5 (terzo spazio); le dita 2–5 corrispondono, in ordine, a Re5–Mi5–Fa5–Sol5. Mano sinistra in chiave di Fa (pentagramma inferiore): il 5° dito (mignolo) si posa sul Do3 (secondo spazio); le dita 4–1 corrispondono, in ordine, a Re3–Mi3–Fa3–Sol3."
+        }
+      ]
+    },
+    "l2-p18-ex-01": {
+      "title": "Posizione del Do nelle due chiavi — Esercizio 1",
+      "subtitle": "Lettura alternata in chiave di Sol e di Fa, con semibrevi e semiminime",
+      "summary": "Una mano tiene una semibreve per 4 movimenti mentre l’altra procede regolarmente con le semiminime; alla fine del brano le due mani suonano insieme.",
+      "practiceTips": [
+        "Contare regolarmente 1 – 2 – 3 – 4 affinché la semibreve della mano che tiene la nota duri per tutto il suo valore.",
+        "Mantenere il polso morbido e alternare chiaramente le mani alla battuta 9."
+      ]
+    },
+    "l2-p18-ex-02": {
+      "title": "Posizione del Do nelle due chiavi — Esercizio 2",
+      "subtitle": "Rapido dialogo tra mano destra e mano sinistra nelle due chiavi",
+      "summary": "Allenare la prontezza leggendo rapidamente i due pentagrammi mentre la frase musicale passa continuamente, battuta per battuta, dalla mano destra alla sinistra e viceversa.",
+      "practiceTips": [
+        "Leggere in anticipo con gli occhi la battuta successiva per cambiare mano in tempo.",
+        "Nelle battute in cui le mani procedono in direzioni opposte o parallele (battute 5, 10, 15), fare attenzione a premere i tasti con entrambe le dita in modo uniforme."
+      ]
+    },
+    "l2-p19-je-commence": {
+      "title": "Je commence (Comincio)",
+      "subtitle": "Con calma, moderato — Primo brano sui due pentagrammi",
+      "summary": "Brano di 18 battute che permette di familiarizzare con la ricca melodia della mano destra sul solido accompagnamento armonico Do3–Sol3 della mano sinistra.",
+      "practiceTips": [
+        "Studiare separatamente la mano destra finché la melodia non è memorizzata, poi unirla alla mano sinistra.",
+        "Nella sezione finale (battute 15–17), la mano sinistra passa a minime ogni 2 movimenti — mantenere stabile il tempo."
+      ]
+    },
+    "l2-p19-les-premiers-pas": {
+      "title": "Les premiers pas (I primi passi)",
+      "subtitle": "Molto ritmico — Passi sicuri di entrambe le mani",
+      "summary": "Brano di 12 battute che sviluppa la regolarità tra i leggeri salti della mano destra e l’accompagnamento costante in minime della mano sinistra.",
+      "practiceTips": [
+        "Premere i tasti con decisione e a fondo, come ricorda la nota alla fine della pagina.",
+        "Mantenere la melodia della mano destra brillante e più legata rispetto all’accompagnamento della mano sinistra."
+      ]
+    },
+    "l2-p20-legato-theory": {
+      "title": "Legature di frase e tecnica del legato",
+      "subtitle": "Come collegare con fluidità note di altezza diversa",
+      "summary": "Comprendere il significato del segno di legatura (legatura di frase) e la regola per sollevare il dito al momento giusto, così da ottenere un suono legato (legato).",
+      "theoryBlocks": [
+        {
+          "kind": "paragraph",
+          "text": "La legatura di frase è un segno a forma di arco che collega note di altezza diversa. Quando la incontriamo, dobbiamo suonare le note comprese sotto la legatura in modo molto legato."
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "La regola d’oro per suonare legato",
+          "text": "Per ottenere un suono legato, sollevare un dito solo quando un altro dito ha già premuto il tasto."
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Non sollevare troppo la mano tra le note comprese nello stesso arco di legatura.",
+            "Sollevare leggermente il polso sull’ultima nota della legatura, prima di iniziare una nuova frase musicale.",
+            "Fare attenzione quando le due mani hanno legature indipendenti: ciascuna mano deve “respirare” seguendo il proprio arco."
+          ]
+        }
+      ]
+    },
+    "l2-p20-ex-01": {
+      "title": "Frasi musicali in dialogo",
+      "subtitle": "Posizione del Do — Passaggio legato tra mano destra e mano sinistra",
+      "summary": "Esercitare un dialogo fluido tra le mani: una mano suona una frase legata di 4 semiminime + 1 semibreve mentre l’altra mantiene l’accompagnamento armonico.",
+      "practiceTips": [
+        "Fare attenzione alle note di riferimento Sol (battuta 2) e Mi (battuta 6) nella mano sinistra, per iniziare con sicurezza la frase di risposta.",
+        "Mantieni il legato continuo dalla prima nota fino alla nota intera che conclude ciascuna legatura."
+      ]
+    },
+    "l2-p20-ex-02": {
+      "title": "Mani separate",
+      "subtitle": "Coordinazione delle legature indipendenti nella mano destra e nella mano sinistra",
+      "summary": "Questo esercizio di 12 battute sviluppa l’indipendenza: la mano destra articola brevi frasi legate (1–2 battute), mentre la mano sinistra mantiene frasi legate più lunghe.",
+      "practiceTips": [
+        "La nota di riferimento Re (battuta 3) nella mano sinistra è il punto in cui si passa da Do a Re (dito 4).",
+        "Quando la mano destra si solleva leggermente alla fine di ogni battuta da 1 a 6, la mano sinistra deve continuare senza interruzioni fino alla battuta successiva."
+      ]
+    },
+    "l2-p20-ex-03": {
+      "title": "Esercizio 3 — Coordinazione delle due mani e legature",
+      "subtitle": "Confronto tra le note da un quarto regolari della mano sinistra e le note da due quarti legate della mano destra",
+      "summary": "Le prime quattro battute esercitano il movimento parallelo delle due mani con note da un quarto; la parte successiva (battute 5–12, con ritornello) esercita la mano destra a mantenere note da due quarti legate sopra le note da un quarto della mano sinistra.",
+      "practiceTips": [
+        "Esegui correttamente il ritornello dalla battuta 5 alla battuta 12.",
+        "Nella seconda metà, mantieni leggera la mano destra e lega ogni coppia di note da due quarti, mentre la mano sinistra procede con regolarità e precisione."
+      ]
+    },
+    "l2-p21-dance-villageoise": {
+      "title": "Dance villageoise (Danza campestre)",
+      "subtitle": "Vivace — Metro di 3/4 con frasi di 4 battute",
+      "summary": "Breve danza di 8 battute (con ritornello) dallo spirito vivace in 3/4, con un leggero accento sul primo movimento di ogni battuta.",
+      "practiceTips": [
+        "Comincia a esercitarti molto lentamente, poi aumenta gradualmente fino a raggiungere un tempo vivace.",
+        "Mantieni continue le due legature di 4 battute e accentua leggermente il primo movimento per dare carattere alla danza."
+      ]
+    },
+    "l2-p21-berceuse": {
+      "title": "Berceuse (Ninna nanna)",
+      "subtitle": "Dolce e melodiosa — Accompagnamento regolare sotto la melodia di note da due quarti",
+      "summary": "Dolce ninna nanna di 8 battute, con la morbida melodia di note da due quarti della mano destra sopra l’accompagnamento ondeggiante della mano sinistra.",
+      "practiceTips": [
+        "Suona la mano sinistra più piano e con maggiore regolarità, così che la melodia di note da due quarti della mano destra risuoni come una ninna nanna.",
+        "Esercitati nei delicati cambi tra le dita 2 e 4 della mano sinistra nelle battute 3 e 7 (Fa3–Sol3–Re3–Sol3)."
+      ]
+    },
+    "l2-p21-contentement": {
+      "title": "Contentement (Serenità)",
+      "subtitle": "Calmo e tranquillo — Combinazione di frasi legate brevi e lunghe",
+      "summary": "Brano luminoso di 12 battute che conclude pagina 21, con una fluida combinazione di frasi legate di 1 e 2 battute e un flessibile accompagnamento arpeggiato nella mano sinistra.",
+      "practiceTips": [
+        "Comincia a esercitarti molto lentamente, poi aumenta gradualmente il tempo.",
+        "Presta attenzione alla posizione del dito 5 della mano destra all’inizio della battuta 7 (Sol5), per non confonderla con la battuta 3 (Fa5, dito 4)."
+      ]
+    },
+    "l2-p22-ex-01": {
+      "title": "Esercizio sulla posizione di Sol — N. 1",
+      "subtitle": "Esercizio delle cinque dita nella posizione di Sol (G–D)",
+      "summary": "La mano destra è posizionata su G4–D5 (1–5); la mano sinistra è parallela, due ottave più in basso, su G2–D3 (5–1).",
+      "practiceTips": [
+        "Mantieni la mano ben arrotondata sui cinque tasti bianchi Sol–La–Si–Do–Re.",
+        "Esercitati prima con ciascuna mano separatamente, poi con entrambe insieme."
+      ]
+    },
+    "l2-p22-ex-02": {
+      "title": "Esercizio sulla posizione di Sol — N. 2",
+      "subtitle": "Terze ascendenti e moto per grado congiunto discendente nella posizione di Sol",
+      "summary": "Esercita sequenze di terze (1–3, 2–4, 3–5) in tempo C nella posizione di Sol.",
+      "practiceTips": [
+        "Fai attenzione: nella battuta 7, sul quarto movimento, si scende alla nota La (A4), diversa dalla nota della battuta 3 (Si)."
+      ]
+    },
+    "l2-p22-ex-03": {
+      "title": "Esercizio sulla posizione di Sol — N. 3",
+      "subtitle": "Arpeggio minore sulla base della posizione di Sol",
+      "summary": "Esercita il modello continuo di arpeggio a 4 note per 8 battute e concludi con un Sol di quattro quarti.",
+      "practiceTips": [
+        "Mantieni il polso morbido nei passaggi tra le dita 3–5 e 4–5."
+      ]
+    },
+    "l2-p22-ex-04": {
+      "title": "Lezione N. 4 — Note da un quarto e nota intera",
+      "subtitle": "Confronto tra note da un quarto consecutive e una nota intera tenuta per 4 movimenti",
+      "summary": "Le due mani tengono a turno una nota intera (Sol, Re), mentre l’altra suona una linea melodica legata di note da un quarto.",
+      "practiceTips": [
+        "Nella battuta 8 c’è un ritornello che riporta all’inizio del brano, prima della conclusione sulla nota intera Sol (battuta 9).",
+        "Ascolta la durata completa di 4 movimenti della nota tenuta dalla mano che esegue la nota intera."
+      ]
+    },
+    "l2-p22-ex-05": {
+      "title": "Lezione N. 5 — Note da un quarto e note da due quarti",
+      "subtitle": "Mano destra: note da un quarto legate; mano sinistra: accompagnamento di note da due quarti Sol–Re",
+      "summary": "Esercitati a mantenere regolare la mano sinistra ogni 2 movimenti, mentre la mano destra si muove fluidamente in frasi di 2 battute.",
+      "practiceTips": [
+        "Nella battuta 4, la mano sinistra suona due note da un quarto, Sol–Re, poi torna alla nota da due quarti Sol."
+      ]
+    },
+    "l2-p22-ex-06": {
+      "title": "Lezione N. 6 — Note da due quarti in entrambe le mani",
+      "subtitle": "Indipendenza delle mani con movimento di note da due quarti in direzioni opposte",
+      "summary": "Esercita la lettura simultanea in chiave di violino e in chiave di basso, mentre le due mani suonano note diverse nella posizione di Sol.",
+      "practiceTips": [
+        "Conta chiaramente 1–2 per ogni nota da due quarti e fai attenzione: alla fine, la mano sinistra suona Si–Re–Sol (battuta 8)."
+      ]
+    },
+    "l2-p22-ex-07": {
+      "title": "Lezione N. 7 — Non affrettarti",
+      "subtitle": "Mantieni un tempo stabile tra le note da due quarti e i passaggi di note da un quarto",
+      "summary": "Suona con calma e non accelerare passando dalle battute con note da due quarti alle sequenze di note da un quarto nelle battute 4 e 7.",
+      "practiceTips": [
+        "Nella posizione di Sol della mano sinistra, mantieni il dito 3 sulla nota Si (B2) e il dito 5 sulla nota Sol (G2) nelle battute 1 e 5.",
+        "Mantieni regolare il conteggio 1–2–3–4 per tutto il brano."
+      ]
+    },
+    "l2-p23-bourree": {
+      "title": "Bourrée (Danza bourrée)",
+      "subtitle": "Danza popolare in 3/4 nella posizione di Sol",
+      "summary": "Brano vivace in 3/4 con un regolare basso Sol–Re che accompagna la graziosa melodia della mano destra.",
+      "practiceTips": [
+        "Accentua leggermente il primo movimento di ogni battuta: UNO – due – tre.",
+        "Fai attenzione a separare leggermente le legature della mano destra, così che la frase melodica risulti chiara."
+      ]
+    },
+    "l2-p23-petite-abeille": {
+      "title": "Petite abeille bourdonne (La piccola ape ronza)",
+      "subtitle": "Esercizio per un legato molto fluido con entrambe le mani",
+      "summary": "Brano di 12 battute che esercita il passaggio fluido da un dito all’altro sia nella melodia sia nell’accompagnamento ronzante.",
+      "practiceTips": [
+        "Solleva un dito dal tasto solo quando un altro dito ha già premuto il tasto successivo.",
+        "Ascolta il dialogo tra le due mani nelle battute 1–4 e 5–8."
+      ]
+    },
+    "l2-p24-mixed-pos-theory": {
+      "title": "Posizioni miste (posizione di Do e posizione di Sol)",
+      "subtitle": "Combinazione di due diverse posizioni delle mani nello stesso brano",
+      "summary": "Impara a posizionare una mano nella posizione di Do e l’altra nella posizione di Sol, insieme al suggerimento per esercitare le sezioni contrassegnate da legature tratteggiate.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Due diverse posizioni delle mani contemporaneamente"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Nelle lezioni alle pagine 24–25, le due mani non suonano più nella stessa posizione: quando la mano destra è nella posizione di Do (C–G), la sinistra è nella posizione di Sol (G–D), oppure viceversa, quando la destra è nella posizione di Sol, la sinistra è nella posizione di Do. Questo aiuta il cervello a distinguere chiaramente il numero delle dita di ciascuna mano, invece di affidarsi soltanto al riflesso simmetrico."
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Esercizi 3, 5, 7: mano destra in posizione di Do (C5–G5), mano sinistra in posizione di Sol (G2–D3).",
+            "Esercizi 4, 6: mano destra in posizione di Sol (G4–D5), mano sinistra in posizione di Do (C3–G3).",
+            "Leggete attentamente l’indicazione «Posizione di Do / Posizione di Sol» su ciascun pentagramma prima di mettere le mani sui tasti."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Consiglio per mantenere la giusta postura della mano",
+          "text": "Evitate di incurvare troppo le dita, soprattutto il mignolo."
+        },
+        {
+          "kind": "callout",
+          "tone": "note",
+          "title": "Nota sugli archi tratteggiati",
+          "text": "I passaggi indicati da un arco tratteggiato (per esempio «3 volte», «4 volte», «5 volte») sono punti tecnici difficili a cui prestare attenzione: esercitatevi separatamente e ripeteteli più volte prima di unirli al brano completo."
+        }
+      ]
+    },
+    "l2-p24-ex-01": {
+      "title": "Esercizio di posizioni miste — N. 1 (Posizione di Do)",
+      "subtitle": "Breve riscaldamento in posizione di Do (C5–G5 / C3–G3)",
+      "summary": "Allenate il riflesso per mantenere le note corrette Do e Sol, alternandole ai salti verso il dito 5 (dito 1 della mano sinistra).",
+      "practiceTips": [
+        "Evitate di tenere le dita ripiegate, soprattutto il mignolo.",
+        "Alla fine del brano c’è un segno di ritornello."
+      ]
+    },
+    "l2-p24-ex-02": {
+      "title": "Esercizio di posizioni miste — N. 2 (Posizione di Sol)",
+      "subtitle": "Breve riscaldamento in posizione di Sol (G4–D5 / G2–D3)",
+      "summary": "Esercitatevi nelle coppie consecutive di terze (1–3, 2–4, 3–5) in posizione di Sol prima di passare agli esercizi di posizioni miste.",
+      "practiceTips": [
+        "Mantenete il braccio rilassato e morbido, dal polso alla spalla.",
+        "Fate attenzione alla battuta 4: la semifrase termina sulla nota Do (C5)."
+      ]
+    },
+    "l2-p24-ex-03": {
+      "title": "Lezione n. 3 — Mano destra Do, mano sinistra Sol",
+      "subtitle": "Prima posizione mista (MD: C5–G5, MS: G2–D3)",
+      "summary": "Fate attenzione: il dito 2 della mano sinistra è sul Do (C3), mentre il dito 1 della mano destra è sul Do (C5).",
+      "practiceTips": [
+        "Controllate la posizione di entrambe le mani prima di battere il tempo 1.",
+        "Seguite lentamente i due pollici: MD sul Do5, MS sul Re3."
+      ]
+    },
+    "l2-p24-ex-04": {
+      "title": "Lezione n. 4 — Mano destra Sol, mano sinistra Do",
+      "subtitle": "Posizioni miste con le mani invertite (MD: G4–D5, MS: C3–G3)",
+      "summary": "Esercitate separatamente i passaggi contrassegnati «4 volte» (battuta 4 e battute 7–8) prima di suonare il brano completo.",
+      "practiceTips": [
+        "Le battute 4 e 7–8 hanno un arco tratteggiato: ripetete ciascun passaggio 4 volte."
+      ]
+    },
+    "l2-p24-ex-05": {
+      "title": "Lezione n. 5 — Mano destra Do, mano sinistra Sol",
+      "subtitle": "Melodia di semiminime alla mano destra con accompagnamento di Sol al basso",
+      "summary": "La mano destra esegue frasi di semiminime per grado congiunto e per terze in posizione di Do, mentre la sinistra mantiene l’armonia Do–Si–Sol.",
+      "practiceTips": [
+        "Nella battuta 4, la mano sinistra salta Sol2–Do3–Sol2 con le dita 5–2–5."
+      ]
+    },
+    "l2-p24-ex-06": {
+      "title": "Lezione n. 6 — Mano destra Sol, mano sinistra Do",
+      "subtitle": "Le due mani dialogano ritmicamente in posizione mista",
+      "summary": "Esercitate separatamente le due battute finali (battute 7–8), contrassegnate «3 volte», per padroneggiare la coordinazione indipendente delle mani.",
+      "practiceTips": [
+        "Le battute 7–8 hanno un arco tratteggiato: ripetetele 3 volte di seguito finché il movimento non diventa regolare."
+      ]
+    },
+    "l2-p24-ex-07": {
+      "title": "Lezione n. 7 — Mano destra Do, mano sinistra Sol",
+      "subtitle": "Leggera accentuazione del contrattempo con la figura ritmica semiminima–minima–semiminima",
+      "summary": "La mano destra esercita la figura sincopata (q–h–q) in posizione di Do, insieme ai passaggi da esercitare separatamente «5 volte».",
+      "practiceTips": [
+        "Le battute 3–4 e 6–8 hanno un arco tratteggiato: esercitate separatamente ciascun passaggio 5 volte.",
+        "Fate attenzione: la minima della mano destra sui tempi 2–3 non deve spostare il tempo 3 della mano sinistra."
+      ]
+    },
+    "l2-p25-boute-en-train": {
+      "title": "Boute-en-train (Animatore)",
+      "subtitle": "Brano vivace (mano destra Sol, mano sinistra Do)",
+      "summary": "Ritmo vivace in 8 battute con segno di ritornello, che unisce la mano destra in posizione di Sol e la mano sinistra in posizione di Do.",
+      "practiceTips": [
+        "Mettete correttamente la mano destra su G4–D5 (1–5) e la sinistra su C3–G3 (5–1).",
+        "Suonate con decisione e regolarità le due semiminime + la minima finale di ciascuna frase (battute 2, 4, 6)."
+      ]
+    },
+    "l2-p25-conte-de-grand-mere": {
+      "title": "Conte de grand-mère (Racconto della nonna)",
+      "subtitle": "Brano narrativo di 20 battute (mano destra Do, mano sinistra Sol acuto)",
+      "summary": "Grazioso brano in tre sezioni, con la mano destra in posizione di Do (C5–G5) e la mano sinistra in posizione di Sol (G3–D4, dito 2 sul Do centrale C4).",
+      "practiceTips": [
+        "Non lasciate il pollice all’esterno dei tasti.",
+        "Esercitate separatamente la sezione centrale (battute 11–12, con arco tratteggiato «4 volte») prima di suonare il brano tutto di seguito."
+      ]
+    },
+    "l3-p26-sixths-theory": {
+      "title": "Livello 3 — Seste e D.C. al FIN",
+      "subtitle": "Estendere la mano fino alla sesta e leggere l’indicazione di ritorno all’inizio del brano",
+      "summary": "Introduzione al capitolo Livello 3: suonare le seste (estendere il pollice fino a B4 / il mignolo fino a B2), significato degli archi tratteggiati ed esecuzione di D.C. al FIN.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Introduzione al Livello 3"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Gli esercizi del Livello 3 saranno un po’ più difficili. Per prima cosa, esercitatevi a suonare note più distanti tra loro (soprattutto con la mano sinistra); poi affronterete gradualmente diesis, note puntate e pause. Da questa sezione in poi, il libro indica meno spesso il nome della posizione delle note: osservate i numeri delle dita per riconoscere dove mettere le mani sui tasti."
+        },
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "La sesta (intervallo di sei note)"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Dalla posizione di cinque dita Do–Sol (quinta), allargate leggermente la mano di un tasto verso sinistra (mano destra: il dito 1 si estende fino a Si4 mentre il dito 5 resta su Sol5; mano sinistra: il dito 5 si estende fino a Si2 mentre il dito 1 resta su Sol3) per formare la sesta Si–Sol. Mantenete il polso morbido e non irrigiditevi quando allungate le dita."
+        },
+        {
+          "kind": "callout",
+          "tone": "note",
+          "title": "Gli archi tratteggiati",
+          "text": "I passaggi contrassegnati da una linea puntinata (un arco tratteggiato) sono relativamente difficili. Esercitateli separatamente più volte, finché non risultano fluidi, poi uniteli al brano completo."
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Indicazioni D.C. (Da Capo) e FIN",
+          "text": "D.C. (Da Capo) significa tornare all’inizio del brano e suonare fino a incontrare la scritta FIN, che indica la fine del brano."
+        }
+      ]
+    },
+    "l3-p26-ex-01": {
+      "title": "Esercizio sull’intervallo di sesta — n. 1",
+      "subtitle": "Riscaldare la quinta (C–G) prima di ampliare l’intervallo alla sesta",
+      "summary": "Esercizio di 8 battute in 4/4, da suonare a mani parallele distanti 2 ottave, per abituarsi alla sensazione di mantenere la posizione sulla tastiera.",
+      "practiceTips": [
+        "Mantieni le mani ben arrotondate e i polsi rilassati.",
+        "Alla fine del brano c’è un segno di ritornello."
+      ]
+    },
+    "l3-p26-ex-02": {
+      "title": "Esercizio sull’intervallo di sesta — n. 2",
+      "subtitle": "Allunga il pollice della mano destra verso B4 (il mignolo della mano sinistra verso B2).",
+      "summary": "Esercitati a passare rapidamente dalla quinta (C–G) alla sesta (B–G). La legatura di frase tratteggiata nelle battute 6–8 richiede particolare attenzione.",
+      "practiceTips": [
+        "Esercitati più volte separatamente sulle battute 6–8 (legatura di frase tratteggiata), per familiarizzare con il movimento di cambio delle dita C–B.",
+        "Fai attenzione a mantenere stabile il 5º dito (mano destra) / 1º dito (mano sinistra) sulla nota Sol."
+      ]
+    },
+    "l3-p26-ex-03": {
+      "title": "Esercizio sull’intervallo di sesta — n. 3",
+      "subtitle": "Arpeggi di triadi combinati con l’intervallo di sesta in 3/4",
+      "summary": "Arpeggia gli accordi di C (C–E–G), G7 (B–F–G) e G/B (B–D–G) a mani parallele. Fai attenzione alla legatura di frase tratteggiata nelle battute 6–8.",
+      "practiceTips": [
+        "Esercitati separatamente sulle battute 6–8 per passare con fluidità da C–E–G a B–D–G (dita 1–2–5 / 5–4–1).",
+        "Ascolta il leggero accento sul 1º tempo di ogni battuta in 3/4."
+      ]
+    },
+    "l3-p26-ex-04": {
+      "title": "Esercizio sull’intervallo di sesta — n. 4 (D.C. al FIN)",
+      "subtitle": "Esercitati con le seste alla mano sinistra in 3/4, seguendo la struttura Da Capo.",
+      "summary": "La mano sinistra alterna C3–G3 (quinta) e B2–G3 (sesta), accompagnando la melodia legata della mano destra. Alla fine della battuta 16 torna all’inizio (D.C.) e fermati a FIN (battuta 8).",
+      "practiceTips": [
+        "Conta regolarmente 1–2–3 sia nella sezione A (battute 1–8) sia nella sezione B (battute 9–16).",
+        "Alla fine della battuta 16 (D.C.), torna alla battuta 1 e termina alla scritta FIN, alla fine della battuta 8."
+      ]
+    },
+    "l3-p26-ex-05": {
+      "title": "Esercizio sull’intervallo di sesta — n. 5",
+      "subtitle": "Accompagnamento con arpeggi degli accordi di C e G7 e seste alla mano sinistra",
+      "summary": "La mano destra canta una melodia lunga e legata sopra gli arpeggi C3–E3–G3 e B2–F3–G3 della mano sinistra.",
+      "practiceTips": [
+        "Mantieni il suono della mano destra molto fluido seguendo le due ampie legature di frase (battute 1–4 e 5–8).",
+        "Suona con tocco leggero con la mano sinistra sui tempi 2–3, per non coprire la melodia."
+      ]
+    },
+    "l3-p27-petite-valse": {
+      "title": "Petite valse (Piccolo valzer)",
+      "subtitle": "Legato e con grazia",
+      "summary": "Un delicato valzer di 24 battute in Do maggiore, che applica le seste alla mano sinistra nella sezione centrale (battute 9–16). Le battute 14–16 presentano una legatura di frase tratteggiata.",
+      "practiceTips": [
+        "Suona legato e con grazia, accentuando leggermente il 1º tempo di ogni battuta in 3/4.",
+        "Esercitati separatamente sulle battute 14–16 (legatura di frase tratteggiata), perché le due mani procedono in direzioni opposte."
+      ]
+    },
+    "l3-p27-au-clair-de-la-lune": {
+      "title": "Au clair de la lune (Al chiaro di luna)",
+      "subtitle": "Molto semplice e delicato",
+      "summary": "Una nota melodia popolare francese combina i cambi di posizione della mano destra (posizione di Do → posizione di Sol alla battuta 9 → posizione di Do alla battuta 13) con una sesta alla mano sinistra nella battuta 9.",
+      "practiceTips": [
+        "Alle battute 8 e 12, sfrutta la pausa di 2 tempi per sollevare la mano destra e cambiare posizione con delicatezza.",
+        "Esercitati separatamente sul collegamento della mano sinistra tra le battute 8–9 (legatura di frase tratteggiata, cambio di dita 1–2 scendendo da G3–E3 a C3–B2).",
+        "Mantieni stabili entrambe le mani e le dita ben arrotondate."
+      ]
+    },
+    "l3-p28-dotted-theory": {
+      "title": "Lezione sul punto di valore",
+      "subtitle": "Il punto dopo una nota ne prolunga la durata della metà del suo valore",
+      "summary": "Impara a contare con precisione la minima puntata (3 tempi) in 4/4.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Regola del punto di valore"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Il punto posto subito dopo una nota ne prolunga la durata della metà del valore della nota stessa: la nota dura quindi una volta e mezza (1,5 volte) il suo valore iniziale."
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Minima = 2 tempi → minima puntata = 2 + 1 = 3 tempi.",
+            "Nel tempo comune (4/4): la minima puntata dura per i tempi 1–2–3; la semiminima successiva cade esattamente sul tempo 4 (conta: 1–2–3–4).",
+            "Semiminima = 1 tempo → semiminima puntata = 1 + 0,5 = 1,5 tempi."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Consigli per mantenere il tempo regolare durante lo studio",
+          "text": "Conta ad alta voce «1 – 2 – 3 – 4» con regolarità, tieni la minima puntata per tutti e 3 i tempi e non anticipare l’ingresso della semiminima sul tempo 4."
+        }
+      ]
+    },
+    "l3-p28-ex-01": {
+      "title": "Esercizio sul punto di valore — n. 1",
+      "subtitle": "Conta regolarmente 1–2–3–4 con la minima puntata sul tempo 1.",
+      "summary": "Esercitati a tenere la minima puntata per 3 tempi esatti (battute 2, 4, 6) e fai entrare la semiminima con precisione sul tempo 4.",
+      "practiceTips": [
+        "Conta ad alta voce 1–2–3–4 nelle battute 1–2 per acquisire bene la sensazione di una durata di 3 tempi."
+      ]
+    },
+    "l3-p28-ex-02": {
+      "title": "Esercizio sul punto di valore — n. 2",
+      "subtitle": "Successioni di battute con minima puntata + semiminima",
+      "summary": "Mantieni ben saldi i tempi 1–2–3 sulle minime puntate prima di passare alla sequenza di semiminime nelle battute 3–4 e 7.",
+      "practiceTips": [
+        "Fai attenzione alle diteggiature nella battuta 7 (5–4–2–3 / mano sinistra 1–2–4–3)."
+      ]
+    },
+    "l3-p28-ex-03": {
+      "title": "Lezione sul punto di valore — n. 3 (D.C. al FIN)",
+      "subtitle": "Minima puntata sopra l’accompagnamento Alberti della mano sinistra",
+      "summary": "La mano destra tiene la minima puntata per i primi 3 tempi, poi suona sul tempo 4, esattamente insieme al tempo 4 della mano sinistra. C’è una legatura di frase tratteggiata nelle battute 11–12 e la struttura è D.C. al FIN.",
+      "practiceTips": [
+        "Tieni premuto il tasto con il dito della mano destra durante le prime 3 note della mano sinistra.",
+        "Esercitati separatamente sulle battute 11–12 (legatura di frase tratteggiata). Dopo la battuta 16 (D.C.), torna all’inizio e fermati a FIN (battuta 8)."
+      ]
+    },
+    "l3-p28-ex-04": {
+      "title": "Lezione sul punto di valore — n. 4 (D.C. al FIN)",
+      "subtitle": "Mano sinistra in posizione di Sol (G2–D3), combinata con la mano destra in posizione di Do",
+      "summary": "Esercitati a coordinare le minime puntate in entrambe le mani (minima puntata alla mano sinistra nella battuta 3) e segui la struttura D.C. al FIN.",
+      "practiceTips": [
+        "Fai attenzione a collocare la mano sinistra in posizione di Sol (5º dito su G2, 2º dito su C3).",
+        "Alle battute 11 e 15, allunga il 1º dito della mano sinistra fino a E3 (una sesta sopra G2), poi torna naturalmente."
+      ]
+    },
+    "l3-p28-ex-05": {
+      "title": "Lezione sul punto di valore — n. 5",
+      "subtitle": "Minima puntata alla mano sinistra per accompagnare il movimento della mano destra",
+      "summary": "Inverti i ruoli: la mano sinistra tiene saldamente la minima puntata (tempi 1–2–3) e accompagna con la nota G2 sul tempo 4. Le battute 3–4 presentano una legatura di frase tratteggiata.",
+      "practiceTips": [
+        "Esercitati separatamente sulle battute 3–4 (legatura di frase tratteggiata in entrambe le mani).",
+        "La mano sinistra mantiene C3 / D3 per tutti e 3 i tempi, poi rilascia il tasto mentre suona G2 sul tempo 4."
+      ]
+    },
+    "l3-p29-suzon": {
+      "title": "Suzon (La piccola Suzon)",
+      "subtitle": "Molto delicato e melodioso",
+      "summary": "Breve brano di 11 battute che combina semibreve puntate nella mano destra e una dolce sesta B2–G3 nella mano sinistra.",
+      "practiceTips": [
+        "Suona piano con la mano sinistra, lasciando risuonare a lungo e melodiosamente le semibrevi puntate della mano destra.",
+        "Fai attenzione alla sesta B2–G3 nelle battute 5–6 e 10."
+      ]
+    },
+    "l3-p29-petit-papa": {
+      "title": "Petit Papa (Papà caro)",
+      "subtitle": "Affettuoso — Sol maggiore (1 diesis: Fa♯)",
+      "summary": "Brano espressivo in Sol maggiore (Fa♯), con note puntate e struttura D.C. al FIN.",
+      "practiceTips": [
+        "Ricorda l’armatura di chiave con 1 diesis (Fa♯: anche se questo brano si suona interamente nella posizione di cinque dita Sol–Re).",
+        "Non lasciare mai il pollice all’esterno dei tasti.",
+        "Dopo aver suonato fino alla battuta 16 (D.C.), torna all’inizio del brano e concludi alla parola FIN, alla fine della battuta 8."
+      ]
+    },
+    "l3-p30-sharp-theory": {
+      "title": "Lezione sui diesis (♯)",
+      "subtitle": "Comprendere il diesis accidentale e l’armatura di Sol maggiore (Fa♯)",
+      "summary": "Il diesis (♯) alza l’altezza della nota di un semitono. Dalla lezione 4 in poi, il Fa♯ posto subito dopo la chiave si applica a tutte le note Fa del brano.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Che cos’è il diesis (♯)?"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Il diesis (♯) alza l’altezza della nota di un semitono (al tasto immediatamente a destra, di solito il tasto nero più vicino)."
+        },
+        {
+          "kind": "diagram",
+          "diagramId": "accidentals",
+          "caption": "Illustrazione dell’effetto del diesis (♯), del bemolle (♭) e del bequadro (♮) sulla tastiera del pianoforte.",
+          "rows": [
+            {
+              "name": "Diesis",
+              "desc": "Alza la nota di un semitono."
+            },
+            {
+              "name": "Bemolle",
+              "desc": "Abbassa la nota di un semitono."
+            },
+            {
+              "name": "Bequadro",
+              "desc": "Riporta la nota alla sua altezza naturale originaria."
+            }
+          ]
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Diesis accidentale nella battuta: tutte le note con lo stesso nome, dal punto in cui compare il diesis fino alla fine della battuta, si alzano di un semitono.",
+            "Quando inizia una nuova battuta, l’effetto del diesis accidentale cessa automaticamente (a meno che il diesis non faccia parte dell’armatura di chiave).",
+            "Dalla lezione 4 in poi, il Fa♯ compare subito dopo la chiave (armatura di Sol maggiore): tutte le note Fa, in ogni ottava del brano, vanno suonate come Fa♯."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Consiglio per esercitarsi sul Fa♯",
+          "text": "Quando il pollice o il mignolo devono raggiungere il tasto nero Fa♯, sposta tutta la mano un po’ più in profondità sulla tastiera, così il polso rimane diritto e rilassato."
+        }
+      ]
+    },
+    "l3-p30-ex-01": {
+      "title": "Esercizio sui diesis — N. 1",
+      "subtitle": "Familiarizzare con Fa♯ (tasto nero) in entrambe le mani",
+      "summary": "Esercizio di 5 battute in 4/4 (C), che introduce un diesis accidentale su Fa♯4/Fa♯2 nella battuta 2.",
+      "practiceTips": [
+        "Nella battuta 2, il diesis sulla prima nota Fa resta valido anche per l’ultima nota Fa della battuta.",
+        "Esercitati prima separatamente con ciascuna mano, poi unisci le mani (la mano sinistra è più bassa di 2 ottave)."
+      ]
+    },
+    "l3-p30-ex-02": {
+      "title": "Esercizio sui diesis — N. 2",
+      "subtitle": "Reazione rapida nel discendere da Sol a Fa♯",
+      "summary": "Esercitati a mantenere il Re (D) alternandolo con le note discendenti Do–Si–La–Sol–Fa♯, con il diesis ripetuto nelle battute 3 e 4.",
+      "practiceTips": [
+        "Mantieni il polso flessibile nel passaggio dal tasto bianco Sol al tasto nero Fa♯."
+      ]
+    },
+    "l3-p30-ex-03": {
+      "title": "Esercizio sui diesis — N. 3",
+      "subtitle": "Distinguere Fa♯ (nella battuta con il diesis) da Fa naturale",
+      "summary": "Esercizio di 8 battute per allenare l’orecchio a distinguere chiaramente Fa♯5 (battute 1–2, 5–6) e Fa5 naturale (battute 3–4, 7).",
+      "practiceTips": [
+        "Ascolta attentamente: l’effetto del diesis termina quando si passa alle battute 3 e 7.",
+        "Fai attenzione al dito 4 della mano destra (e al dito 2 della mano sinistra), che si allunga con precisione fino al tasto nero Fa♯."
+      ]
+    },
+    "l3-p30-ex-04": {
+      "title": "Esercizio in Sol maggiore — N. 4 (D.C. al FIN)",
+      "subtitle": "Esercitati più volte con la mano sinistra, facendo attenzione al Fa♯ in armatura di chiave",
+      "summary": "Primo brano con Fa♯ in armatura di chiave (Sol maggiore), in 3/4, articolato in due sezioni con indicazione di rallentare e tornare dall’inizio fino a FIN (D.C. al FIN).",
+      "practiceTips": [
+        "Esercitati prima separatamente con la mano sinistra per abituarti al passaggio discendente del dito 5 da Sol2 al tasto nero Fa♯2 (battute 3, 7, 11, 16).",
+        "Alla battuta 16, rallenta, poi torna all’inizio del brano e concludi alla parola FIN (battuta 8)."
+      ]
+    },
+    "l3-p30-ex-05": {
+      "title": "Lezione sulla posizione di Re — N. 5 (Fa♯ in entrambe le mani)",
+      "subtitle": "Posizione di cinque dita Re–Mi–Fa♯–Sol–La",
+      "summary": "Esercitati nella posizione di cinque dita Re–Mi–Fa♯–Sol–La, con il dito medio (dito 3 di entrambe le mani) fermo sul tasto nero Fa♯.",
+      "practiceTips": [
+        "Mantieni il dito 3 rilassato sul tasto nero Fa♯; non piegare il polso nel passaggio Mi–Fa♯–Sol.",
+        "Esercitati bene sulle ultime 2 battute (15–16) prima di ripetere insieme tutta la seconda sezione."
+      ]
+    },
+    "l3-p30-ex-06": {
+      "title": "Canone — risposta",
+      "subtitle": "Botta e risposta tra le mani nella posizione di Re (Fa♯ in entrambe le mani)",
+      "summary": "Esercizio di 8 battute in forma di canone a botta e risposta: entrambe le mani sono nella posizione Re–La, con il dito 3 sul tasto nero Fa♯.",
+      "practiceTips": [
+        "Ricorda di suonare Fa♯ ogni volta che compare una nota Fa (dito 3 in entrambe le mani).",
+        "Ascolta lo scambio ritmico e regolare tra la voce superiore e quella inferiore."
+      ]
+    },
+    "l3-p31-soldats-de-bois": {
+      "title": "Les petits soldats de bois (I piccoli soldati di legno)",
+      "subtitle": "Marziale — Sol maggiore (tempo C)",
+      "summary": "Marcia vivace di 18 battute nella posizione di Sol maggiore. Allena l’ascolto, la memoria e la precisione di ogni nota, come piccoli soldati di legno in parata.",
+      "practiceTips": [
+        "Metti le mani nella posizione di Sol maggiore (Fa♯ in armatura di chiave) e suona ogni nota con chiarezza e decisione.",
+        "Esercitati bene sulle battute 3–4 (mano destra) e 9–10 (la mano sinistra si estende su Fa♯2–D3–A2–D3).",
+        "Prova a imparare a memoria il brano dopo averlo studiato lentamente e con ritmo preciso."
+      ]
+    },
+    "l3-p31-le-coucou": {
+      "title": "Le coucou (Il cucù)",
+      "subtitle": "Grazioso — Sol maggiore (tempo 3/4)",
+      "summary": "Brano di 16 battute che imita il richiamo del cucù (Re–Si) in un morbido e fluido 3/4, in Sol maggiore.",
+      "practiceTips": [
+        "Mantieni un 3/4 leggero e oscillante: accentua delicatamente il primo movimento (Re) e lascia morbido il terzo (Si).",
+        "Fai attenzione al passaggio della mano sinistra al tasto nero Fa♯2 nelle battute 9, 10 e 15."
+      ]
+    },
+    "l3-p32-rests-theory": {
+      "title": "Lezione sulle pause",
+      "subtitle": "Pausa di semibreve (battuta intera), pausa di minima (2 movimenti) e pausa di semiminima (1 movimento)",
+      "summary": "Impara a riconoscere e rispettare il silenzio per la durata esatta delle pause di semibreve, minima e semiminima mentre suoni con entrambe le mani.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Le pause fondamentali"
+        },
+        {
+          "kind": "paragraph",
+          "text": "La pausa di semibreve che vedete in questo brano ha una durata di 4 battiti (oppure dell’intera battuta nei tempi 3/4 e 2/4). La pausa di minima equivale a una nota di minima (2 battiti) e la pausa di semiminima equivale a una nota di semiminima (1 battito)."
+        },
+        {
+          "kind": "diagram",
+          "diagramId": "rests-values",
+          "caption": "Tabella comparativa della forma e della durata delle pause più comuni.",
+          "rows": [
+            {
+              "name": "Pausa di semibreve",
+              "desc": "Poggia subito sotto la quarta linea",
+              "beats": "4 battiti o un’intera battuta"
+            },
+            {
+              "name": "Pausa di minima",
+              "desc": "Poggia subito sopra la terza linea",
+              "beats": "2 pulsazioni"
+            },
+            {
+              "name": "Pausa di semiminima",
+              "desc": "Sollevare la mano dalla tastiera per 1 battito",
+              "beats": "1 pulsazione"
+            }
+          ]
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Pausa di semibreve: appesa sotto la quarta linea — silenzio per un’intera battuta (4 battiti in 4/4, 3 battiti in 3/4, 2 battiti in 2/4).",
+            "Pausa di minima: si trova sopra la terza linea — silenzio per 2 battiti.",
+            "Pausa di semiminima: piccolo segno a zigzag al centro del pentagramma — silenzio per 1 battito."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "note",
+          "title": "La regola d’oro quando si incontra una pausa",
+          "text": "Per tutta la durata della pausa, sollevate la mano e non lasciate che le dita tocchino i tasti. Quando incontrate più pause consecutive, contate i battiti con regolarità per non accumulare il ritmo."
+        }
+      ]
+    },
+    "l3-p32-ex-01": {
+      "title": "Esercizio sulle pause — n. 1 (pausa di semibreve in 4/4)",
+      "subtitle": "Tempo di 4 battiti — pausa di 4 battiti",
+      "summary": "Le due mani si alternano: suonano per 1 battuta e poi tacciono per un’intera battuta (pausa di semibreve di 4 battiti).",
+      "practiceTips": [
+        "Quando una mano è a riposo, sollevate completamente le dita dai tasti e contate regolarmente 1–2–3–4.",
+        "Attenzione all’ultima battuta (battuta 8): le due mani suonano insieme."
+      ]
+    },
+    "l3-p32-ex-02": {
+      "title": "Esercizio sulle pause — n. 2 (pausa di semibreve per l’intera battuta in 3/4, D.C. al FIN)",
+      "subtitle": "Tempo di 3 battiti — pausa di semibreve per tutta la battuta",
+      "summary": "Esercizio di 16 battute in 3/4 con indicazione D.C. al FIN: la pausa di semibreve rappresenta tutti e 3 i battiti della battuta.",
+      "practiceTips": [
+        "Contate regolarmente 1–2–3 in ogni battuta con una pausa di semibreve.",
+        "Dopo aver suonato fino alla battuta 16 (D.C.), tornate all’inizio del brano e concludete alla scritta FIN (battuta 8)."
+      ]
+    },
+    "l3-p32-ex-03": {
+      "title": "Esercizio sulle pause — n. 3 (pausa di semibreve per l’intera battuta in 2/4)",
+      "subtitle": "Tempo di 2 battiti — pausa di 2 battiti",
+      "summary": "Esercitatevi a passare rapidamente e con precisione dalla mano destra alla sinistra nel tempo 2/4, con una pausa di semibreve per l’intera battuta (2 battiti).",
+      "practiceTips": [
+        "Contate regolarmente 1–2 e mantenete la continuità tra le battute quando passate da una mano all’altra."
+      ]
+    },
+    "l3-p32-ex-04": {
+      "title": "Esercizio sulle pause — n. 4 (pausa di minima)",
+      "subtitle": "La pausa di minima ha una durata pari a una nota di minima (2 battiti).",
+      "summary": "In ogni battuta in 4/4, la mano sinistra suona i primi 2 battiti, poi fa una pausa di minima; subito dopo entra la mano destra sui battiti 3–4.",
+      "practiceTips": [
+        "Fate attenzione a sollevare la mano sinistra esattamente sul battito 3, quando la mano destra comincia a suonare."
+      ]
+    },
+    "l3-p32-ex-05": {
+      "title": "Esercizio sulle pause — n. 5 (pausa di semiminima, Sol maggiore)",
+      "subtitle": "La pausa di semiminima ha una durata pari a una nota di semiminima (1 battito).",
+      "summary": "Tonalità di Sol maggiore (Fa♯ in chiave): la mano sinistra suona la prima nota sul battito 1, poi tace per 3 battiti; la mano destra osserva una pausa di semiminima sul battito 1, poi entra sui battiti 2–3–4.",
+      "practiceTips": [
+        "Contate ad alta voce 1–2–3–4: la mano sinistra attacca esattamente sul battito 1 e si solleva subito sul 2, quando entra la mano destra.",
+        "Attenzione al Fa♯3 (dito 2 della mano sinistra) nelle battute 2 e 6."
+      ]
+    },
+    "l3-p33-demande-reponse": {
+      "title": "Demande & Réponse (Domanda e risposta)",
+      "subtitle": "Dare risalto alle dita — botta e risposta a coppie di 2 battute",
+      "summary": "Brano di 16 battute nella posizione di Do: la mano destra propone la domanda (2 battute), la mano sinistra risponde con la stessa linea melodica mentre la mano destra riposa per 2 battute intere.",
+      "practiceTips": [
+        "Contate regolarmente 1–2–3–4 dall’inizio alla fine e sollevate completamente dalla tastiera la mano che riposa.",
+        "Suonate la battuta conclusiva (battuta 16) con entrambe le mani insieme e con un suono pieno."
+      ]
+    },
+    "l3-p33-marionnettes": {
+      "title": "Ainsi font les marionnettes (Così fanno i burattini)",
+      "subtitle": "Con calma, lentamente — levare di 2 battiti (3–4)",
+      "summary": "Nota canzone popolare francese con una battuta di levare di 2 battiti (contando 3–4), che combina con flessibilità pause di semibreve, di minima e di semiminima in entrambe le mani.",
+      "practiceTips": [
+        "La prima battuta è una battuta di levare: contate mentalmente 1–2, poi iniziate a suonare le due note Mi5 sui battiti 3–4.",
+        "Tenete le dita arrotondate; sollevate la mano esattamente nei punti in cui compare una pausa."
+      ]
+    },
+    "l4-p34-eighths-theory": {
+      "title": "Lezione sulle note di croma",
+      "subtitle": "Due note di croma hanno la durata di una nota di semiminima.",
+      "summary": "Imparate a conoscere le crome e tre modi comuni di contare il tempo in 2/4 e 3/4, per mantenere un’andatura regolare quando unite le mani.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Durata della croma"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Il livello 4 è dedicato allo studio delle crome. Due crome hanno la durata di una semiminima (1/2 battito nei tempi 2/4, 3/4 e 4/4). Quando due o più crome sono consecutive, le loro code sono solitamente unite da una linea orizzontale (tratto di unione)."
+        },
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Tre modi di contare il tempo"
+        },
+        {
+          "kind": "list",
+          "ordered": true,
+          "items": [
+            "Contando le crome (un battito per ogni croma): in 2/4 contate 1 – 2 – 3 – 4; in 3/4 contate 1 – 2 – 3 – 4 – 5 – 6.",
+            "Contando le semiminime (un battito per ogni semiminima): in 2/4 contate 1 – 2; in 3/4 contate 1 – 2 – 3 (mantenete regolare la durata della semiminima su due crome).",
+            "Contando con «e» tra i battiti: in 2/4 contate «1 e 2»; in 3/4 contate «1 e 2 e 3 e»."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Cantare prima, suonare dopo",
+          "text": "Prima di mettere le mani sulla tastiera, battete le mani e pronunciate i nomi delle note seguendo il ritmo esatto di ogni battuta, per percepire la suddivisione regolare in due del battito di semiminima."
+        }
+      ]
+    },
+    "l4-p34-ex-01": {
+      "title": "Esercizio sulle crome — n. 1",
+      "subtitle": "Tempo 2/4 — Familiarizzarsi con le coppie di crome",
+      "summary": "Cantate prima, poi suonate. Contate regolarmente «1 e 2» per ogni battuta in 2/4 nella posizione di Do (C–G).",
+      "practiceTips": [
+        "Attenzione, nella battuta 5, al salto C5–D5–E5–G5.",
+        "Tenete il polso morbido e le crome tutte uguali."
+      ]
+    },
+    "l4-p34-ex-02": {
+      "title": "Esercizio sulle crome — n. 2",
+      "subtitle": "Tempo 2/4 — Spostare la coppia di crome sul secondo battito",
+      "summary": "Esercitatevi con regolarità nel passaggio dalla semiminima sul primo battito alla coppia di crome sul secondo, con entrambe le mani.",
+      "practiceTips": [
+        "Contate «1 – 2 e» nelle battute 1, 3, 5 e 7.",
+        "La battuta 8 unisce senza interruzione 4 crome Mi–Re–Mi–Re prima della semiminima conclusiva."
+      ]
+    },
+    "l4-p34-ex-03": {
+      "title": "Esercizio sulle crome — n. 3",
+      "subtitle": "Tempo 3/4 — Crome combinate con semiminime",
+      "summary": "Mantenete per tutti e 2 i battiti la minima che segue le due crome nel tempo 3/4.",
+      "practiceTips": [
+        "Conta «1 e – 2 – 3» per non sollevare troppo presto la nota bianca."
+      ]
+    },
+    "l4-p34-ex-04": {
+      "title": "Esercizio sulle crome — N. 4",
+      "subtitle": "Tempo 3/4 — Serie di 6 crome consecutive",
+      "summary": "Allena l’uniformità delle dita eseguendo serie consecutive di 4 e 6 crome in 3/4.",
+      "practiceTips": [
+        "La battuta 5 presenta una legatura tratteggiata: esercitala lentamente e separatamente, ripetendola molte volte.",
+        "Nota la differenza tra la battuta 5 (termina con E–D) e la battuta 6 (termina con F–D)."
+      ]
+    },
+    "l4-p34-ex-05": {
+      "title": "Esercizio a due mani — N. 5",
+      "subtitle": "Tempo 3/4 — Accompagnamento con arpeggio alla mano sinistra",
+      "summary": "Unisci la melodia con crome alla mano destra a un accompagnamento regolare di 3 semiminime alla mano sinistra.",
+      "practiceTips": [
+        "Nota il passaggio della mano sinistra da C3–E3–G3 a B2–F3–G3 nelle battute 5–8."
+      ]
+    },
+    "l4-p35-menuet-rose": {
+      "title": "Menuet rose (Minuetto rosa)",
+      "subtitle": "Tempo moderato — Danza in 3/4",
+      "summary": "Nelle prime 2 battute la mano sinistra accompagna piano, prima che entri la graziosa melodia danzante alla mano destra.",
+      "practiceTips": [
+        "Conta chiaramente «1 – 2 – 3» nelle 2 battute introduttive.",
+        "Nota che nella battuta 13 la mano sinistra termina sulla nota Mi (E3, dito 3)."
+      ]
+    },
+    "l4-p35-cest-gentil": {
+      "title": "C'est gentil ! (Che gentile!)",
+      "subtitle": "Vivace — Tempo 3/4, D.C. al FIN",
+      "summary": "Brano vivace in 2 sezioni, con un diesis accidentale F# nella parte centrale; torna all’inizio (D.C.) e termina al FIN.",
+      "practiceTips": [
+        "Mantieni le dita curve, senza piegare le articolazioni all’indietro.",
+        "Nella parte centrale (battute 9–16), fai attenzione ai Fa diesis (F#5) della mano destra."
+      ]
+    },
+    "l4-p36-tie-theory": {
+      "title": "Legature di valore e note tenute",
+      "subtitle": "Distinguere la legatura di valore e la tecnica delle note tenute",
+      "summary": "Distingui la legatura di valore, che unisce due note della stessa altezza, dagli esercizi sulle note tenute, che rendono ogni dito indipendente e flessibile.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Legatura di valore (tie)"
+        },
+        {
+          "kind": "paragraph",
+          "text": "La legatura di valore è una linea curva che unisce note consecutive con lo stesso nome e alla stessa altezza. Quando la incontri, suona solo la prima nota e mantieni il dito premuto senza risuonare le note collegate."
+        },
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Nota tenuta"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Gli esercizi sulle note tenute servono ad allenare l’indipendenza delle dita e a renderle più flessibili, agili e forti."
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Posizione della mano mentre si tiene una nota",
+          "text": "Quando tieni una nota, mantieni le dita arrotondate e il polso naturalmente rilassato."
+        }
+      ]
+    },
+    "l4-p36-ex-01": {
+      "title": "Esercizio ritmico — N. 1",
+      "subtitle": "Tempo C — Posizione di Sol (G–D)",
+      "summary": "Esercita ritmi che combinano semiminime e coppie di crome in posizione di Sol.",
+      "practiceTips": [
+        "Mano destra: G4–D5 (1–5); mano sinistra: G2–D3 (5–1)."
+      ]
+    },
+    "l4-p36-ex-02": {
+      "title": "Esercizio ritmico — N. 2",
+      "subtitle": "Tempo C — Inizio dal mignolo (G–D)",
+      "summary": "Allena il cambio di direzione della melodia: scendi da D5 (dito 5) e risali in posizione di Sol.",
+      "practiceTips": [
+        "Fai attenzione a mantenere uniforme la pressione delle dita 5 e 4."
+      ]
+    },
+    "l4-p36-ex-03": {
+      "title": "Esercizio ritmico — N. 3",
+      "subtitle": "Tempo C — Gruppo di 4 crome e salto di terza",
+      "summary": "Combina una serie congiunta di 4 crome con due semiminime che saltano una terza.",
+      "practiceTips": [
+        "Mantieni regolari i battiti 1 e 2 prima di suonare le semiminime sui battiti 3–4."
+      ]
+    },
+    "l4-p36-ex-04": {
+      "title": "Lezione a due mani — N. 4",
+      "subtitle": "Tempo C — Conta 1 – 2 – 3 – 4",
+      "summary": "Esercita la frase legata e scorrevole della mano destra sopra il lento accompagnamento di Alberti della mano sinistra.",
+      "practiceTips": [
+        "Fai attenzione a mantenere il suono legato all’interno di ogni legatura di frase della mano destra."
+      ]
+    },
+    "l4-p36-ex-05": {
+      "title": "Lezione sulla legatura di valore — N. 5 (Sol maggiore)",
+      "subtitle": "Tempo 3/4 — Esercizio sulla legatura di valore alla mano sinistra",
+      "summary": "Primo esercizio che applica la legatura di valore (tie) oltre la stanghetta di battuta, nella tonalità di Sol maggiore (1 diesis: F#).",
+      "practiceTips": [
+        "Nelle battute 1→2, 3→4 e 5→6, la mano sinistra suona solo la prima nota e la tiene fino al battito 1 della battuta successiva.",
+        "Nota il Fa diesis (F#3) nella tonalità di Sol maggiore."
+      ]
+    },
+    "l4-p36-ex-06": {
+      "title": "Nota tenuta — N. 6",
+      "subtitle": "Tieni il Sol (dito 5 della mano destra / dito 1 della mano sinistra) per tutto il brano.",
+      "summary": "Esercizio polifonico per l’indipendenza delle dita: tieni continuamente il Sol come nota intera legata mentre le altre dita si muovono.",
+      "practiceTips": [
+        "La mano destra tiene G4 (dito 5) e la mano sinistra G3 (dito 1) per tutte le 11 battute, senza risuonare le note.",
+        "Mantieni la mano arrotondata, il polso morbido e le spalle rilassate."
+      ]
+    },
+    "l4-p37-cadets-gascogne": {
+      "title": "Les cadets de Gascogne (I cadetti di Guascogna)",
+      "subtitle": "Vivace e regolare — Marcia in tempo C",
+      "summary": "Marcia vivace, con un energico botta e risposta di crome alla mano sinistra (battute 4 e 12).",
+      "practiceTips": [
+        "Le battute 10–12 hanno una legatura tratteggiata: esercita lentamente e separatamente questo passaggio tra le dita.",
+        "Nota la serie di 4 crome della mano sinistra nella battuta 4 (C–G–E–D) e nella battuta 12 (G–F–E–D)."
+      ]
+    },
+    "l4-p37-hiver-adieu": {
+      "title": "Hiver, adieu! (Addio, inverno!)",
+      "subtitle": "Grazioso e legato — Tempo 3/4, rall.",
+      "summary": "Melodia popolare classica (Winter, ade!) in Do maggiore; esercita un legato morbido e rallenta gradualmente (rall.) verso la fine. (Ripristinata l’altezza corretta in Do maggiore dell’originale di Ernest Van de Velde, poiché nella versione PDF vietnamita, a pagina 37, la trasposizione del rigo è errata.)",
+      "practiceTips": [
+        "rall. (rallentando): rallenta gradualmente a partire dalla battuta 13.",
+        "Cerca di guardare il meno possibile le mani. Meno le guardi, meglio è."
+      ]
+    },
+    "l4-p38-ex-01": {
+      "title": "Esercizio sul punto di valore — n. 1",
+      "subtitle": "Tempo 3/4 — Semiminima puntata + croma",
+      "summary": "Dai rilievo alla nota puntata e mantieni il ritmo esatto: la semiminima puntata dura un battito e mezzo (conta 1 – 2 e – 3).",
+      "practiceTips": [
+        "La semiminima puntata dura il battito 1 e la prima metà del battito 2; la croma cade esattamente su «e» del battito 2."
+      ]
+    },
+    "l4-p38-ex-02": {
+      "title": "Esercizio sul punto di valore — n. 2",
+      "subtitle": "Tempo 3/4 — Semiminima puntata seguita da 3 crome",
+      "summary": "Esercita il collegamento tra la semiminima puntata e tre crome consecutive in una battuta di 3/4.",
+      "practiceTips": [
+        "Ripeti le prime 4 battute, poi concludi con la minima puntata C5 nella battuta 5."
+      ]
+    },
+    "l4-p38-ex-03": {
+      "title": "Esercizio sul punto di valore — N. 3",
+      "subtitle": "Tempo C — Gruppo di 4 crome + semiminima puntata",
+      "summary": "Passa con fluidità dalle 4 crome sui battiti 1–2 al ritmo di semiminima puntata–croma sui battiti 3–4.",
+      "practiceTips": [
+        "Conta «1 e 2 e 3 – 4 e» nelle battute dispari."
+      ]
+    },
+    "l4-p38-ex-04": {
+      "title": "Lezione melodica — N. 4",
+      "subtitle": "Tempo 3/4 — Unire la semiminima puntata alla regolarità della mano sinistra",
+      "summary": "La mano sinistra suona esattamente 3 semiminime, facilitando alla mano destra l’inserimento della croma dopo il battito 2.",
+      "practiceTips": [
+        "Ascolta chiaramente la croma della mano destra risuonare esattamente a metà tra il secondo e il terzo battito della mano sinistra."
+      ]
+    },
+    "l4-p38-ex-05": {
+      "title": "Lezione melodica — N. 5",
+      "subtitle": "Metro C — coppia di semiminime puntate e sequenza di 8 crome",
+      "summary": "Allena il ritmo saltellante e vivace alternando semiminime puntate e passaggi scorrevoli di 8 crome.",
+      "practiceTips": [
+        "Nota nelle battute 8–9 la quinta C5–G5 ben evidente sul primo battito."
+      ]
+    },
+    "l4-p38-ex-06": {
+      "title": "Lezione melodica — N. 6 (Sol maggiore)",
+      "subtitle": "In 3/4 — Melodia lirica in Sol maggiore",
+      "summary": "Coordina il ritmo di semiminima puntata nella mano destra con la pausa di semiminima e la coppia di crome nella mano sinistra, in Sol maggiore.",
+      "practiceTips": [
+        "Fai attenzione al Fa diesis (F#3) nella battuta 4 della mano sinistra e mantieni la continuità della frase sotto ciascuna legatura di frase."
+      ]
+    },
+    "l4-p38-ex-07": {
+      "title": "Note tenute — N. 7",
+      "subtitle": "Tieni il Do dall’inizio alla fine",
+      "summary": "La mano destra tiene il Do C4 con il pollice (1) e la mano sinistra il Do C3 con il mignolo (5) per tutte le 9 battute, mentre le altre dita si muovono.",
+      "practiceTips": [
+        "Tieni il Do senza ribatterlo per tutta la durata; muovi le altre dita con leggerezza e decisione."
+      ]
+    },
+    "l4-p39-la-tour-prends-garde": {
+      "title": "La tour prends garde! (Difesa nella torre)",
+      "subtitle": "Con grande energia e decisione — In 3/4 (anacrusi di 1 battito)",
+      "summary": "Energico brano popolare francese con anacrusi di 1 battito (E5) e ritmo deciso di semiminima puntata e croma.",
+      "practiceTips": [
+        "La prima battuta è un’anacrusi (terzo battito): attacca subito sul «tre», prima che la mano sinistra suoni il primo battito.",
+        "Nota la legatura di valore sul C5 attraverso le battute 8→9 e 16→17."
+      ]
+    },
+    "l4-p39-chant-du-soir": {
+      "title": "Chant du soir (Canto della sera)",
+      "subtitle": "Lento e molto espressivo — Sol maggiore, tempo comune (C)",
+      "summary": "Dolce e intenso brano conclusivo del capitolo in Sol maggiore, con molte lunghe legature di frase e una coppia di crome nella mano sinistra alla battuta 4.",
+      "practiceTips": [
+        "Non piegare il pollice mentre premi il tasto con il mignolo.",
+        "Le battute 4–5 presentano un arco tratteggiato: esercita separatamente il passaggio delle dita in entrambe le mani."
+      ]
+    },
+    "l4-p40-flat-theory": {
+      "title": "Lezione sui bemolli (Si♭)",
+      "subtitle": "Introduzione al simbolo del bemolle e alla tonalità di Fa maggiore",
+      "summary": "Il bemolle (♭) abbassa la nota di un semitono; quando il Si♭ è scritto all’inizio del pentagramma, tutti i Si del brano vanno suonati sul tasto nero del Si♭.",
+      "theoryBlocks": [
+        {
+          "kind": "diagram",
+          "diagramId": "accidentals",
+          "caption": "Il bemolle (♭) abbassa una nota di un semitono.",
+          "rows": [
+            {
+              "name": "Diesis",
+              "desc": "Alza la nota di un semitono."
+            },
+            {
+              "name": "Bemolle",
+              "desc": "Abbassa la nota di un semitono."
+            },
+            {
+              "name": "Bequadro",
+              "desc": "Riporta la nota alla sua altezza naturale originaria."
+            }
+          ]
+        },
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Effetto del bemolle (♭)"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Il bemolle (♭) abbassa una nota di un semitono (si suona il tasto immediatamente a sinistra sul pianoforte). In questa lezione impariamo il Si♭ (B♭), il tasto nero a sinistra del tasto bianco del Si."
+        },
+        {
+          "kind": "callout",
+          "tone": "note",
+          "title": "Armadura di Fa maggiore (un bemolle: Si♭)",
+          "text": "Quando il bemolle (Si♭) è scritto all’inizio del pentagramma (armatura di Fa maggiore), tutti i Si in ogni ottava del brano vanno abbassati di un semitono e diventano Si♭."
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Metti le mani nella posizione di Fa maggiore: Fa – Sol – La – Si♭ – Do.",
+            "Mano destra: 1=F, 2=G, 3=A, 4=B♭ (tasto nero), 5=C.",
+            "Mano sinistra: 5=F, 4=G, 3=A, 2=B♭ (tasto nero), 1=C.",
+            "Quando vedi il simbolo (♭) tra parentesi nel corso del brano, è un richiamo per aiutarti a non dimenticare di suonare il Si♭."
+          ]
+        }
+      ]
+    },
+    "l4-p40-ex-01": {
+      "title": "Tecnica delle dita e ritmo — Esercizio 1",
+      "subtitle": "Crome regolari nella posizione di Do (C–G)",
+      "summary": "Esercita gruppi di 8 crome alternando intervalli di terza e passaggi congiunti ascendenti e discendenti in tempo C.",
+      "practiceTips": [
+        "Tieni il polso rilassato e mantieni le crome regolari, senza accelerare il ritmo.",
+        "Esercita prima la mano destra, poi la mano sinistra due ottave più in basso."
+      ]
+    },
+    "l4-p40-ex-02": {
+      "title": "Tecnica delle dita e ritmo — Esercizio 2",
+      "subtitle": "Inizia dal dito 5 (Sol) e scendi",
+      "summary": "Allena l’agilità delle dita 5–4–3 in discesa e termina sulla minima D5.",
+      "practiceTips": [
+        "Ricordati di mantenere arrotondati il mignolo (mano destra) e il pollice (mano sinistra) quando toccano il tasto Sol."
+      ]
+    },
+    "l4-p40-ex-03": {
+      "title": "Tecnica delle dita e ritmo — Esercizio 3",
+      "subtitle": "Quinte ripetute sulle note Sol e Do",
+      "summary": "Esercita l’estensione della mano tra le dita 1 e 5, alternandola a passaggi tra le dita.",
+      "practiceTips": [
+        "Non irrigidire il polso quando ripeti il Sol (dito 5 della mano destra / dito 1 della mano sinistra)."
+      ]
+    },
+    "l4-p40-ex-04": {
+      "title": "Dita nella posizione corretta",
+      "subtitle": "La mano destra esegue crome legate; la mano sinistra tiene minime",
+      "summary": "Esercizio per bilanciare il volume: la mano destra suona delicatamente seguendo ogni legatura di frase, mentre la mano sinistra sostiene con minime ben ferme.",
+      "practiceTips": [
+        "Tieni la mano sinistra morbida e rotonda nel suono; collega ogni battuta seguendo le legature di frase della mano destra."
+      ]
+    },
+    "l4-p40-ex-05": {
+      "title": "Esercizio in Fa maggiore (Si♭) — Esercizio 5",
+      "subtitle": "Introduzione al dito 4 della mano destra / dito 2 della mano sinistra sul tasto nero del Si♭",
+      "summary": "Esegui passaggi congiunti ascendenti e discendenti e arpeggi di Fa maggiore con armatura di un bemolle, Si♭.",
+      "practiceTips": [
+        "Avvicina un po’ di più la mano alla tastiera, così che il dito 4 (mano destra) e il dito 2 (mano sinistra) raggiungano naturalmente il tasto nero del Si♭.",
+        "Nota nella battuta 4 il Mi (E4 / E2), più basso del Fa di un semitono."
+      ]
+    },
+    "l4-p40-ex-06": {
+      "title": "Esercizio in Fa maggiore (Si♭) — Esercizio 6",
+      "subtitle": "Inizia dal Do con Si♭ costante",
+      "summary": "Consolida la familiarità con il tasto nero del Si♭ per il dito 4 (mano destra) e il dito 2 (mano sinistra), combinandolo con intervalli di terza nell’accordo di Fa.",
+      "practiceTips": [
+        "Ascolta attentamente il timbro caldo della tonalità di Fa maggiore e ricorda di suonare ogni Si come Si♭."
+      ]
+    },
+    "l4-p40-ex-07": {
+      "title": "Lezione in Fa maggiore (Si♭) — Esercizio 7",
+      "subtitle": "Indipendenza delle mani con Si♭ in entrambi i pentagrammi",
+      "summary": "Esercizio completo a due mani in Fa maggiore (Si♭); la mano sinistra suona l’accompagnamento di semiminime sul Do4, mantenendo la posizione.",
+      "practiceTips": [
+        "Tieni leggero il pollice della mano sinistra sul Do centrale (C4).",
+        "Fai attenzione ai bemolli di richiamo (♭) nella battuta 1 della mano destra e nella battuta 3 della mano sinistra."
+      ]
+    },
+    "l4-p40-ex-08": {
+      "title": "Note tenute (tieni 2 note: Do e Sol)",
+      "subtitle": "Ogni mano tiene 2 note lunghe (C e G), mentre le 3 dita centrali si muovono indipendentemente",
+      "summary": "Esercizio avanzato per l’indipendenza delle dita: tieni premuti Do e Sol con le dita 1 e 5 mentre le dita 2–3–4 suonano schemi ripetuti battuta per battuta.",
+      "practiceTips": [
+        "Ripeti ogni battuta più volte, mantenendo il polso rilassato senza premere con forza sui tasti.",
+        "Assicurati che Do e Sol continuino a risuonare senza interruzioni mentre le dita centrali si sollevano delicatamente."
+      ]
+    },
+    "l4-p41-jai-du-bon-tabac": {
+      "title": "J'ai du bon tabac (Ho del buon tabacco)",
+      "subtitle": "Deciso, risoluto — Allegra melodia popolare francese",
+      "summary": "Brano in tempo C con 2 battiti di levare, chiaro dialogo tra mano destra e mano sinistra e finale energico, più rapido.",
+      "practiceTips": [
+        "Mantieni un ritmo chiaro e incisivo nei gruppi iniziali di crome di ogni frase.",
+        "Fai attenzione alla sezione finale dalla battuta 13, indicata «Molto forte e veloce»."
+      ]
+    },
+    "l4-p41-dodo-lenfant-do": {
+      "title": "Dodo, l'enfant do! (Dormi, bimbo, dormi!)",
+      "subtitle": "Con calma e molto legato — Tonalità di Fa maggiore (Si♭)",
+      "summary": "Ninna nanna dolce in Fa maggiore, con melodia acuta (F5–C6) e ampie legature di fraseggio fluide.",
+      "practiceTips": [
+        "Leggi i nomi delle note e cantale prima di suonare, per familiarizzare con i tagli addizionali superiori (A5, B♭5, C6).",
+        "Alle battute 9–10, dove è indicato «Diminuendo molto», riduci gradualmente il volume come in una ninna nanna."
+      ]
+    },
+    "l4-p42-compound-theory": {
+      "title": "Tempo 3/8 e tempo 6/8",
+      "subtitle": "Conta i battiti in crome nei tempi in cui la croma è l’unità di riferimento",
+      "summary": "Nel tempo 3/8 ogni battuta contiene 3 crome; nel tempo 6/8 ogni battuta contiene 6 crome. Ogni croma equivale a 1 battito.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Struttura dei tempi 3/8 e 6/8"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Quando il numero inferiore dell’indicazione di tempo è 8, l’unità fondamentale di durata è la croma (♪). Nella fase iniziale dello studio, consideriamo ogni croma equivalente a 1 battito."
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Tempo 3/8: ogni battuta contiene 3 crome — conta 1 – 2 – 3.",
+            "Tempo 6/8: ogni battuta contiene 6 crome — conta 1 – 2 – 3 – 4 – 5 – 6.",
+            "Semiminima (♩) = 2 battiti (2 crome).",
+            "Semiminima puntata (♩.) = 3 battiti (3 crome — un’intera battuta in 3/8).",
+            "Minima puntata (𝅗𝅥.) = 6 battiti (6 crome — un’intera battuta in 6/8)."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Come esercitarsi a mantenere un ritmo regolare",
+          "text": "Conta ad alta voce in modo regolare «1 – 2 – 3» oppure «1 – 2 – 3 – 4 – 5 – 6» prima di aumentare la velocità, soprattutto con le semiminime puntate e le minime puntate."
+        }
+      ]
+    },
+    "l4-p42-ex-01": {
+      "title": "Esercizio ritmico in 3/8 — Esercizio 1",
+      "subtitle": "Conta regolarmente 1–2–3 per ogni battuta in 3/8",
+      "summary": "Esercitati con gruppi di 3 crome, coppie di semiminima + croma e semiminime puntate nel tempo 3/8.",
+      "practiceTips": [
+        "Conta ad alta voce «1 – 2 – 3» per ogni battuta; mantieni la semiminima puntata per tutti e 3 i battiti."
+      ]
+    },
+    "l4-p42-ex-02": {
+      "title": "Esercizio ritmico in 6/8 — Esercizio 2",
+      "subtitle": "Conta regolarmente 1–2–3–4–5–6 nella posizione di Do",
+      "summary": "Combina gruppi di 6 crome, il modello semiminima + croma e la minima puntata nel tempo 6/8.",
+      "practiceTips": [
+        "Mantieni la minima puntata nelle battute 4 e 8 per tutti e 6 i battiti."
+      ]
+    },
+    "l4-p42-ex-03": {
+      "title": "Esercizio ritmico in 6/8 — Esercizio 3",
+      "subtitle": "Tempo 6/8 nella posizione di Sol (G–D)",
+      "summary": "Esercitati a spostare la mano nella posizione di Sol (G–D), senza armatura di chiave, nel tempo 6/8.",
+      "practiceTips": [
+        "Fai attenzione a mantenere la mano morbida nel passaggio al modello di 3 crome + semiminima puntata nelle battute 5–6."
+      ]
+    },
+    "l4-p42-ex-04": {
+      "title": "Lezione in 3/8 — Esercizio 4",
+      "subtitle": "Entrambe le mani in 3/8 con accompagnamento di arpeggio di Do maggiore",
+      "summary": "La mano destra suona la melodia legata, mentre la sinistra accompagna con 3 crome arpeggiate regolari (Do–Mi–Sol).",
+      "practiceTips": [
+        "Fai una breve pausa prima della battuta 5, poi suona legato fino alla fine del brano."
+      ]
+    },
+    "l4-p42-ex-05": {
+      "title": "Lezione in 6/8 — Esercizio 5 (Sol maggiore)",
+      "subtitle": "Entrambe le mani in 6/8 nella tonalità di Sol maggiore (Fa♯)",
+      "summary": "La mano sinistra accompagna con un arpeggio di 6 crome nella tonalità di Sol maggiore; la mano destra suona dolcemente legato battuta per battuta.",
+      "practiceTips": [
+        "Fai attenzione all’armatura di chiave con 1 diesis (Fa♯), soprattutto nella mano sinistra alle battute 2 e 6.",
+        "Conta regolarmente 1–2–3–4–5–6 e suona legato con precisione seguendo ogni legatura di fraseggio in ciascuna battuta."
+      ]
+    },
+    "l4-p42-ex-06": {
+      "title": "Note tenute (Tenere 2 note Do e Ré)",
+      "subtitle": "Ogni mano tiene 2 note adiacenti, Do e Re, esercitando le dita deboli 3–4–5.",
+      "summary": "Tieni saldamente premuta la coppia di tasti adiacenti Do e Ré mentre le dita 3–4–5 (mano destra) o 1–2–3 (mano sinistra) si muovono indipendentemente.",
+      "practiceTips": [
+        "Rilassa il dorso della mano e le spalle; usa solo il peso naturale per tenere Do e Re.",
+        "Esercitati lentamente su ogni battuta più volte prima di passare a quella successiva."
+      ]
+    },
+    "l4-p43-aubade-printaniere": {
+      "title": "Aubade printanière (Alba di primavera)",
+      "subtitle": "Grazioso — Tempo 6/8 in Do maggiore",
+      "summary": "Brano mattutino lieve e vivace in 6/8, con accompagnamento di arpeggi ondeggianti alla mano sinistra.",
+      "practiceTips": [
+        "Conta regolarmente 1–2–3–4–5–6 nella prima battuta per mantenere la giusta sensazione ondeggiante del 6/8.",
+        "Fai attenzione al passaggio tratteggiato alla battuta 7, quando le due mani procedono in direzioni opposte."
+      ]
+    },
+    "l4-p43-chanson-bretonne": {
+      "title": "Chanson Bretonne (Canzone bretone)",
+      "subtitle": "Con agio — Tempo 3/8 in Sol maggiore (Fa♯)",
+      "summary": "Melodia popolare vivace della Bretagna, caratterizzata da un passaggio centrale con accenti marcati sulle semiminime (>), all’unisono nelle due mani.",
+      "practiceTips": [
+        "Dai un accento deciso ai tasti contrassegnati con il segno di accento (>) e mantieni saldamente il tempo 3/8.",
+        "Fai attenzione all’armatura di chiave di Sol maggiore (Fa♯ nella mano sinistra alla battuta 7)."
+      ]
+    },
+    "l4-p44-thumb-theory": {
+      "title": "Passaggio del pollice",
+      "subtitle": "Tecnica di passaggio del 2° dito sopra il pollice (1), mantenendo stabile il polso",
+      "summary": "Quando fai passare il 2° dito sopra il pollice, mantieni fermo il braccio e il polso per passare fluidamente da una nota all’altra, preparandoti a suonare le scale.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Tecnica di passaggio del 2° dito sopra il pollice"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Negli esercizi alle pagine 44–45, il 2° dito passa leggermente sopra il pollice (1) sul tasto adiacente (per esempio, mano destra: G4(1)–F♯4(2)–G4(1), oppure C5(1)–B4(2)–C5(1)). Questo è un passaggio preparatorio diretto alla tecnica delle scale."
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Nota importante dal libro",
+          "text": "Quando fai passare il 2° dito sopra il pollice, devi mantenere fermo il braccio e il polso. Ruota leggermente solo l’articolazione del 2° dito oltre il pollice (1); non spingere il gomito verso l’esterno."
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Esercizi 1 e 2: ripeti ogni modello 4 volte per familiarizzare con il passaggio del 2° dito sopra il 1°.",
+            "Esercizio 3 (Sol maggiore): combina il passaggio con un diesis accidentale (A♯4 alle battute 5 e 7).",
+            "Esercizio 4 (Do maggiore): esercitati separatamente sui passaggi con legatura tratteggiata 4 volte (battute 7–8 e 15–16)."
+          ]
+        }
+      ]
+    },
+    "l4-p44-ex-01": {
+      "title": "Passaggio sopra il pollice — Esercizio 1",
+      "subtitle": "Ripeti 4 volte — Passa il 2° dito sopra il 1° sul tasto nero Fa♯",
+      "summary": "Schema breve da ripetere 4 volte per esercitare contemporaneamente in entrambe le mani il passaggio del dito 2 sopra il pollice.",
+      "practiceTips": [
+        "Mantieni fermo il braccio e il polso; solo il dito 2 scavalca con precisione il dito 1 per raggiungere il tasto nero F♯."
+      ]
+    },
+    "l4-p44-ex-02": {
+      "title": "Passaggio del pollice — Esercizio 2",
+      "subtitle": "Ripeti 4 volte — Passaggio del dito 2 sopra il dito 1 sui tasti bianchi",
+      "summary": "Lo schema ripetuto sui tasti bianchi esercita l’elasticità e la precisione del dito 2 quando passa sopra il pollice.",
+      "practiceTips": [
+        "Mantieni regolare il ritmo in 4/4 e non irrigidire il polso durante le 4 ripetizioni."
+      ]
+    },
+    "l4-p44-ex-03": {
+      "title": "Passaggio del pollice — Esercizio 3 (Sol maggiore)",
+      "subtitle": "Applicazione del passaggio del pollice con Fa♯ e La♯ accidentale",
+      "summary": "Esercizio in Sol maggiore per allenare il passaggio del dito 2 sopra il dito 1 e gestire la nota alterata A♯4.",
+      "practiceTips": [
+        "Conta regolarmente 1–2–3–4 nella prima battuta.",
+        "Fai attenzione alla nota A♯4 (tasto nero) nelle battute 5 e 7."
+      ]
+    },
+    "l4-p44-ex-04": {
+      "title": "Passaggio del pollice — Esercizio 4 (Do maggiore)",
+      "subtitle": "A due mani in tempo C — Esercita 4 volte le battute 7–8 e 15–16",
+      "summary": "Esercizio riepilogativo per allenare le sequenze di crome e il passaggio 2–1/3–1, con note nere regolari nella mano sinistra.",
+      "practiceTips": [
+        "Esercita separatamente i due passaggi contrassegnati «4 volte» (battute 7–8 e 15–16) prima di eseguire tutto il brano insieme."
+      ]
+    },
+    "l4-p45-meunier-tu-dors": {
+      "title": "Meunier, tu dors! (Dormi, mugnaio!)",
+      "subtitle": "Un po’ pesante — Tempo 3/4 con 1 movimento di levare",
+      "summary": "Canzone popolare francese che imita il movimento regolare del mulino a vento, con il passaggio del dito 2 sopra il dito 1 nelle battute 3 e 7.",
+      "practiceTips": [
+        "La mano sinistra mantiene regolare il basso C3, tenuto per l’intera battuta, mentre E3 si suona sul secondo e terzo movimento.",
+        "Fai attenzione al passaggio fluido del dito 2 (B4) sopra il dito 1 (C5) nelle battute 3 e 7."
+      ]
+    },
+    "l4-p45-petite-berceuse": {
+      "title": "Petite berceuse (Ninna nanna)",
+      "subtitle": "Molto dolce — Sol maggiore (Fa♯), tempo 6/8, passaggio alla chiave di violino nella mano sinistra",
+      "summary": "Poetica ninna nanna in Sol maggiore e tempo 6/8, con corona (𝄐), passaggio contrappuntistico a mani parallele e passaggio alla chiave di violino nella mano sinistra alla battuta 17.",
+      "practiceTips": [
+        "Tieni più a lungo la nota con la corona (𝄐) alla battuta 13 (dodicesima battuta dopo quella di levare).",
+        "Fai attenzione al passaggio della mano sinistra alla chiave di violino dalla battuta 17 e al rallentando (rall.) nelle ultime 4 battute."
+      ]
+    },
+    "l5-p46-level5-theory": {
+      "title": "Livello 5 — Estensione, contrazione e accordi",
+      "subtitle": "Ampliare la tecnica della mano per suonare con maggiore sicurezza e ricchezza espressiva",
+      "summary": "Al livello 5 si affrontano tre tecniche fondamentali: l’estensione delle dita (allargare la mano oltre la posizione di cinque dita), la contrazione delle dita (avvicinare le dita) e la pressione simultanea di più note negli accordi.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Introduzione al livello 5"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Al livello 5 imparerete le tecniche di estensione e contrazione delle dita e gli accordi di più note. Gli esercizi saranno più difficili, per rendere le dita più flessibili e agili e creare solide basi per un’esecuzione più ricca."
+        },
+        {
+          "kind": "callout",
+          "tone": "note",
+          "title": "Come suonare accordi di 2 note (dyad)",
+          "text": "Premi contemporaneamente 2 tasti con 2 dita, con decisione e a fondo: assicurati che le due note suonino uniformi, senza sfasarsi e senza irrigidire il polso."
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Estensione: mantieni la mano rilassata e allarga la distanza tra due dita (per esempio, dita 1–2 oppure 1–5), invece di mantenerla fissa nella posizione di cinque tasti consecutivi.",
+            "Contrazione: avvicina le dita (gruppi di 3 dita: 1–2–3, 2–3–4, 3–4–5) per cambiare posizione della mano con fluidità.",
+            "Dedica più tempo a esercitare con cura i passaggi contrassegnati dal punto di staccato e le battute ripetute «4 volte».",
+            "Continua a esercitarti nel solfeggio per leggere correttamente, contemporaneamente, i nomi delle note, le altezze e il ritmo."
+          ]
+        }
+      ]
+    },
+    "l5-p46-ex-01": {
+      "title": "Esercizi di estensione delle dita — Esercizio 1",
+      "subtitle": "Estensione di settima (G4–F5) — Suona 4 volte",
+      "summary": "Esercita l’apertura della mano dalla nota Sol (dito 1 della mano destra / dito 5 della mano sinistra) alla nota Fa superiore, quindi riporta la mano alla posizione ravvicinata per grado congiunto.",
+      "practiceTips": [
+        "Rilassa il polso nel salto da G4 a F5; non ruotare il gomito.",
+        "Ripeti 4 volte a tempo regolare, poi unisci le mani a distanza di 2 ottave."
+      ]
+    },
+    "l5-p46-ex-02": {
+      "title": "Esercizi di estensione delle dita — Esercizio 2",
+      "subtitle": "Estensione discendente verso Sol — Suona 4 volte",
+      "summary": "Movimento discendente dell’esercizio di estensione: da F5 scendi per gradi congiunti, poi allarga la mano tornando a G4.",
+      "practiceTips": [
+        "Mantieni saldi il dito 5 (mano destra) e il dito 1 (mano sinistra) quando inizi dalle note F5/E5.",
+        "Ripeti 4 volte con grande regolarità."
+      ]
+    },
+    "l5-p46-ex-03": {
+      "title": "Esercizi di accordi di 2 note — Esercizio 3",
+      "subtitle": "Terze ascendenti e discendenti in tempo 3/4",
+      "summary": "Esercita la pressione simultanea, decisa e profonda, di 2 tasti con le coppie di dita 1–3, 2–4, 3–5.",
+      "practiceTips": [
+        "Distribuisci uniformemente il peso del braccio su entrambi i tasti, così che le 2 note suonino nello stesso istante.",
+        "Ascolta se una nota suona in ritardo rispetto all’altra."
+      ]
+    },
+    "l5-p46-ex-04": {
+      "title": "Esercizi di accordi di 2 note — Esercizio 4",
+      "subtitle": "Terze legate consecutive — 4 volte",
+      "summary": "Passa con fluidità tra due coppie di terze adiacenti all’interno della stessa legatura di frase.",
+      "practiceTips": [
+        "Premi a fondo entrambi i tasti, poi sollevali delicatamente insieme mentre passi alla coppia successiva.",
+        "Esercita ogni mano 4 volte prima di unire le mani."
+      ]
+    },
+    "l5-p46-ex-05": {
+      "title": "Esercizi di accompagnamento con accordi — Esercizio 5",
+      "subtitle": "Nota grave singola alternata con accordo di 2 note",
+      "summary": "Imita il ritmo del valzer di base: sul primo movimento suona una singola nota grave, sul secondo e terzo una terza (E–G) oppure una seconda (F–G).",
+      "practiceTips": [
+        "Distingui chiaramente la solidità della nota singola sul primo movimento dalla regolarità compatta delle 2 note dell’accordo sui movimenti 2–3.",
+        "Fai attenzione a scendere leggermente a B3 nelle battute 4 e 6."
+      ]
+    },
+    "l5-p46-ex-06": {
+      "title": "Estensione e accompagnamento con accordi — Esercizio 6",
+      "subtitle": "Esercizio per entrambe le mani in tempo 3/4 — Accordi di accompagnamento tenuti",
+      "summary": "La mano destra esercita l’estensione di sesta (E5–G4) in una linea melodica legata; la mano sinistra accompagna con accordi di 2 note tenuti per 3 movimenti e contrassegnati dall’accento (>).",
+      "practiceTips": [
+        "Nelle prime 4 battute, accentua leggermente il primo movimento nella mano sinistra, seguendo il segno di accento (>).",
+        "Mantieni molto flessibile il polso destro nei salti tra G4 ed E5/D5."
+      ]
+    },
+    "l5-p46-ex-07": {
+      "title": "Estensione e accompagnamento con accordi — Esercizio 7",
+      "subtitle": "Due voci nella mano sinistra: basso C3 tenuto + accordo di 2 note",
+      "summary": "La mano sinistra tiene il basso Do3 per tutta la battuta, mentre le due dita superiori accompagnano con accordi di terza/seconda sul secondo e terzo movimento.",
+      "practiceTips": [
+        "Non sollevare il dito 5 (C3) della mano sinistra mentre premi gli accordi Mi3–Sol3 o Fa3–Sol3 sui movimenti 2–3.",
+        "Attenzione: nella battuta 4 la mano sinistra ha una pausa di semiminima sul terzo movimento."
+      ]
+    },
+    "l5-p47-cyrano": {
+      "title": "Cyrano de Bergerac",
+      "subtitle": "Vivace — Do maggiore, tempo C con 1 movimento in levare",
+      "summary": "Brano vivace, con la mano sinistra che accompagna con accordi di 2 note in stile marcia; la sezione centrale passa agli accordi Sol maggiore / Re7 (con Fa♯3) a due voci.",
+      "practiceTips": [
+        "Suona con vivacità e precisione le coppie di crome in levare.",
+        "Sezione centrale (dopo la doppia stanghetta): la mano sinistra tiene a lungo il basso Sol3 / Fa♯3 mentre le dita 1–2–3 suonano gli accordi superiori.",
+        "Nota: la versione vietnamita a stampa colloca per errore il basso Sol3 sulla quinta riga (La3) nelle due battute, quella iniziale e quella finale della sezione centrale; la partitura digitalizzata conserva la nota originale corretta Sol3, in armonia con Si3–Re4."
+      ]
+    },
+    "l5-p47-valse-alsacienne": {
+      "title": "Valse Alsacienne (Valzer alsaziano)",
+      "subtitle": "Molto ritmico — Sol maggiore (Fa♯), sezioni di ritornello 1./2.",
+      "summary": "Grazioso valzer in Sol maggiore, con un accento marcato sul primo movimento, finali 1./2. e accordo di 3 note Sol–Si–Re alla mano sinistra.",
+      "practiceTips": [
+        "Rispetta con precisione le diteggiature per eseguire correttamente la tecnica degli accordi.",
+        "Accentua chiaramente il primo movimento di ogni battuta del valzer; alleggerisci il secondo e il terzo."
+      ]
+    },
+    "l5-p48-ex-01": {
+      "title": "Esercizio continuo di estensione delle dita",
+      "subtitle": "Apertura di terza tra le dita 1–2 (salita) e 5–4 (discesa)",
+      "summary": "Schema di estensione delle dita in stile Hanon: sale da Do4 a Si4, poi scende da Sol5 a Do4, allenando la flessibilità tra le dita 1–2 della mano destra e 5–4 della sinistra.",
+      "practiceTips": [
+        "Mantieni le crome perfettamente regolari, senza fermarti sull’intervallo di terza.",
+        "Esercita separatamente la mano destra e la mano sinistra (2 ottave più in basso) prima di unirle."
+      ]
+    },
+    "l5-p48-ex-02": {
+      "title": "Esercizio di estensione alternata delle dita a due mani",
+      "subtitle": "Alternanza di 6 crome e una minima puntata — (3 volte)",
+      "summary": "Le due mani si alternano eseguendo gruppi legati di 6 crome seguiti da una minima puntata, con un’estensione di terza tra le dita 1–3 (mano destra) e 3–5 (mano sinistra).",
+      "practiceTips": [
+        "Tieni la minima puntata per tutti e 3 i movimenti mentre l’altra mano esegue il gruppo di 6 crome.",
+        "Ripeti 3 volte di seguito, senza interrompere il tempo."
+      ]
+    },
+    "l5-p48-ex-03": {
+      "title": "Posizione di La minore — Esercizio",
+      "subtitle": "Posizione della mano in La minore (A–B–C–D–E), con estensione discendente a Fa4 e Sol♯4",
+      "summary": "Familiarizza con il caratteristico colore malinconico della tonalità di La minore nella posizione di 5 dita A–E; la sezione B esercita l’estensione del dito 1/5 verso il tasto bianco Fa e il tasto nero Sol♯.",
+      "practiceTips": [
+        "La mano sinistra suona 2 ottave più in basso rispetto alla mano destra.",
+        "Fai attenzione alla nota Sol♯4 (tasto nero) nell’ultima battuta della sezione B."
+      ]
+    },
+    "l5-p48-ex-04": {
+      "title": "Posizione di La minore — Lezione melodica",
+      "subtitle": "Mantieni il basso La2 per tutta la battuta; Sol♯4 alla fine del brano",
+      "summary": "Lezione melodica e delicata in La minore, per esercitare la tenuta della nota intera al basso (La2) con la mano sinistra, insieme alla legatura di frase della mano destra e alla nota Sol♯4 che conduce alla tonica La.",
+      "practiceTips": [
+        "Conta chiaramente «1 – 2 – 3 – 4» nelle prime due battute e tieni il La2 (dito 5 della mano sinistra) per tutti e 4 i movimenti.",
+        "Fai attenzione alla nota Sol♯4 (tasto nero) nell’ultima battuta."
+      ]
+    },
+    "l5-p49-valsons-toujours": {
+      "title": "Valsons toujours (Facciamo valzer ogni giorno)",
+      "subtitle": "Vivace — passaggio da Do maggiore a Sol maggiore (battuta 17), D.C. al FIN",
+      "summary": "Valzer vivace in struttura tripartita (ABA): la prima sezione è in Do maggiore, quella centrale passa alla tonalità di Sol maggiore (Fa♯) dalla battuta 17, poi si torna all’inizio e si conclude al FIN.",
+      "practiceTips": [
+        "Fai attenzione al cambio di armatura in Sol maggiore (suona ogni Fa come Fa♯) dalla battuta 17.",
+        "Suona legato le lunghe frasi melodiche della mano destra, mantenendo un ritmo di valzer leggero e vivace."
+      ]
+    },
+    "l5-p49-chant-arabe": {
+      "title": "Chant Arabe (Canto arabo)",
+      "subtitle": "La minore — tempo 3/4, accenti marcati (>), D.C. al FIN",
+      "summary": "Melodia dal carattere orientale in La minore, tempo 3/4 (secondo la partitura originale), sopra un basso di quinta La2–Mi3 che pulsa regolarmente come un tamburo; suona dall’inizio fino al FIN dopo aver incontrato il D.C.",
+      "practiceTips": [
+        "Solleva un dito dal tasto soltanto quando un altro dito ha già premuto il tasto successivo (legato).",
+        "Suona con forza e chiarezza le note accentate (>) sul primo movimento."
+      ]
+    },
+    "l5-p50-ex-01": {
+      "title": "Esercizio di contrazione delle dita — dita 1–2–3",
+      "subtitle": "Tempo 6/8 — Contrazione della posizione della mano con il gruppo di 3 dita 1–2–3",
+      "summary": "Esercita la contrazione delle dita in salita e in discesa attraverso gruppi di 3 crome in 6/8, usando le dita 1–2–3 (mano destra) e 3–2–1 (mano sinistra).",
+      "practiceTips": [
+        "Sposta la mano con leggerezza quando avvicini il dito 1 al dito 3.",
+        "Percepisci i 2 movimenti principali in ogni battuta di 6/8."
+      ]
+    },
+    "l5-p50-ex-02": {
+      "title": "Esercizio di contrazione delle dita — dita 2–3–4",
+      "subtitle": "Tempo 6/8 — Contrazione della posizione della mano con il gruppo di 3 dita 2–3–4",
+      "summary": "Stessa melodia dell’esercizio 1, ma eseguita con il gruppo centrale di dita 2–3–4 per sviluppare maggiore indipendenza e agilità.",
+      "practiceTips": [
+        "Mantieni arrotondate le dita 3 e 4, evitando che si pieghi l’articolazione dell’ultima falange."
+      ]
+    },
+    "l5-p50-ex-03": {
+      "title": "Esercizio di contrazione delle dita — dita 3–4–5",
+      "subtitle": "Tempo 6/8 — Contrazione della posizione della mano con il debole gruppo di 3 dita 3–4–5",
+      "summary": "Stessa melodia dell’esercizio 1, ma eseguita con il gruppo di dita 3–4–5 per allenare la forza e il controllo dell’anulare e del mignolo.",
+      "practiceTips": [
+        "Esercitati a una velocità moderata e sostenibile per mantenere uniforme il volume delle dita 3, 4 e 5."
+      ]
+    },
+    "l5-p50-ex-04": {
+      "title": "Esercizio di estensione della mano destra e contrazione della sinistra",
+      "subtitle": "Entrambe le mani in tempo C — Contrasto tra estensione (MD) e contrazione (MS)",
+      "summary": "Mentre la mano destra si estende con le dita 1–2–5 e poi tiene una nota intera, la mano sinistra procede e contrae le dita 1–3 per spostarsi alla posizione successiva.",
+      "practiceTips": [
+        "Esercita separatamente la mano destra, ricordando di aprire una terza tra le dita 1–2 e una quarta tra le dita 2–5.",
+        "Alla mano sinistra, fai attenzione al passaggio di contrazione dal dito 1 al dito 3 nelle battute pari."
+      ]
+    },
+    "l5-p50-ex-05": {
+      "title": "Posizione di Sol minore — Esercizio",
+      "subtitle": "Armatura di 2 bemolli (Si♭, Mi♭) — Nel brano si usa solo la nota Si♭",
+      "summary": "Esercita la posizione di 5 dita in Sol minore (G–A–B♭–C–D). L’armatura di chiave corretta ha 2 bemolli (Si♭, Mi♭), ma nell’estensione del brano si usa soltanto il tasto nero Si♭.",
+      "practiceTips": [
+        "Tieni ben saldo il dito 3 sul tasto nero Si♭ in entrambe le mani.",
+        "Esercita prima la mano destra, poi la mano sinistra due ottave più in basso."
+      ]
+    },
+    "l5-p50-ex-06": {
+      "title": "Posizione di Sol minore — Lezione",
+      "subtitle": "Due mani in 3/4 in Sol minore (2 bemolli: Si♭, Mi♭)",
+      "summary": "Lezione di dialogo melodico tra le due mani in Sol minore: nelle prime 4 battute la mano destra guida la melodia; alle battute 5–6 risponde la mano sinistra, poi le due mani si fondono fino alla fine.",
+      "practiceTips": [
+        "Contare chiaramente «1 – 2 – 3» nella prima battuta, per entrare con precisione sul terzo movimento con la mano sinistra.",
+        "Attenzione: i bemolli (♭) di richiamo nella battuta 1 (MD) e nella battuta 3 (MS) indicano entrambi la nota Si♭."
+      ]
+    },
+    "l5-p51-bon-voyage": {
+      "title": "Bon voyage! (Buon viaggio!)",
+      "subtitle": "Moderato, con brio — Do maggiore, metro C",
+      "summary": "Pezzo allegro e vivace, dal ritmo di marcia in Do maggiore; esercita il coordinamento tra le due mani con dialoghi di semiminime e crome.",
+      "practiceTips": [
+        "Mantenere il tempo regolare nelle coppie di crome della mano sinistra (Sol3–Fa3).",
+        "Rendere ben evidente il legato seguendo ogni legatura lunga nella mano destra."
+      ]
+    },
+    "l5-p51-air-dautrefois": {
+      "title": "Air d'autrefois (Aria di un tempo)",
+      "subtitle": "Lento, limpido — Sol minore (Si♭, Mi♭), con Fa♯",
+      "summary": "Delicato brano classico in Sol minore (2 bemolli: Si♭, Mi♭), con l’insolita sensibile Fa♯ nella mano sinistra, che si apre con un dialogo tra le due mani.",
+      "practiceTips": [
+        "Attenzione all’armatura di chiave con 2 bemolli (Si♭, Mi♭) e ai tasti neri Fa♯ nelle battute 6, 10 e 12 della mano sinistra.",
+        "Suonare lentamente e con limpidezza, mantenendo regolare il suono tenuto delle minime."
+      ]
+    },
+    "l5-p52-natural-theory": {
+      "title": "Il bequadro (♮), posizione di Re minore e canone",
+      "subtitle": "Come riportare le note alla loro altezza naturale e introduzione alla forma del canone",
+      "summary": "Il bequadro (♮) annulla l’effetto di un bemolle (♭) o di un diesis (♯), riportando la nota al tasto bianco naturale. Questa pagina introduce anche la posizione di Re minore (con Do♯) e la forma del canone.",
+      "theoryBlocks": [
+        {
+          "kind": "diagram",
+          "diagramId": "accidentals",
+          "caption": "Il bequadro (♮) annulla l’effetto del diesis o del bemolle.",
+          "rows": [
+            {
+              "name": "Diesis",
+              "desc": "Alza la nota di un semitono."
+            },
+            {
+              "name": "Bemolle",
+              "desc": "Abbassa la nota di un semitono."
+            },
+            {
+              "name": "Bequadro",
+              "desc": "Riporta la nota alla sua altezza naturale originaria."
+            }
+          ]
+        },
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Il bequadro (♮)"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Il bequadro (♮) riporta la nota alla sua altezza naturale: annulla il diesis (♯) o il bemolle (♭) dell’armatura di chiave o un’alterazione precedente nella stessa battuta."
+        },
+        {
+          "kind": "callout",
+          "tone": "note",
+          "title": "Esempio in Fa maggiore (Lezione 3)",
+          "text": "L’armatura di chiave di Fa maggiore stabilisce che tutte le note Si siano Si♭ (tasto nero). Quando compare il simbolo Si♮ (bequadro), si suona il Si naturale sul tasto bianco; l’effetto dura fino alla fine della battuta."
+        },
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Posizione di Re minore e canone"
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Posizione di Re minore (D minor): armatura di chiave con 1 bemolle (Si♭); spesso si usa anche la sensibile Do♯ per creare una spinta verso la tonica Re.",
+            "Canone: forma musicale in cui le due mani eseguono in successione la stessa melodia, a una certa distanza temporale (per esempio, nella Lezione 7 la mano sinistra entra dopo la destra, a distanza di 3 crome).",
+            "Esercitare sempre con cura il legato seguendo le legature, per rendere il brano più espressivo."
+          ]
+        }
+      ]
+    },
+    "l5-p52-ex-01": {
+      "title": "Esercizio di legato in Fa maggiore — Lezione 1",
+      "subtitle": "Posizione di Fa (Fa–Do), esercizio sulle legature di legato",
+      "summary": "Esercitare il legato attraverso una sequenza di semiminime e crome nell’armatura di chiave di Fa maggiore (Si♭).",
+      "practiceTips": [
+        "Mantenere le dita collegate con movimento fluido, senza staccarle dai tasti entro l’arco della legatura.",
+        "Esercita prima la mano destra, poi la mano sinistra due ottave più in basso."
+      ]
+    },
+    "l5-p52-ex-02": {
+      "title": "Esercizio di crome regolari in Fa maggiore — Lezione 2",
+      "subtitle": "Posizione di Fa (Fa–Do), ritmo continuo di crome",
+      "summary": "Esercitare l’uniformità delle dita suonando crome continue con il Si♭ sul tasto nero.",
+      "practiceTips": [
+        "Tenere il polso rilassato e suonare con regolarità con le dita 3 e 4 nel passaggio sul Si♭."
+      ]
+    },
+    "l5-p52-ex-03": {
+      "title": "Esercizio sul bequadro (♮) — Lezione 3",
+      "subtitle": "Esercitazione sul Si♮ che annulla il Si♭ dell’armatura di chiave nella battuta",
+      "summary": "Introduzione del bequadro (♮) direttamente sulla nota Si (Si♮) nell’armatura di chiave di Fa maggiore; mantiene il suo effetto fino alla fine della battuta.",
+      "practiceTips": [
+        "Distinguere chiaramente il Si♭ (tasto nero) nella battuta 1 dal Si♮ (tasto bianco) nelle battute 2 e 3.",
+        "Attenzione: il bequadro all’inizio delle battute 2 e 3 resta valido anche per la nota Si sul quarto movimento."
+      ]
+    },
+    "l5-p52-ex-04": {
+      "title": "Lezione — 3/4 in Fa maggiore (Lezione 4)",
+      "subtitle": "Regolare — Crome legate sopra gli accordi della mano sinistra",
+      "summary": "Esercitare gruppi regolari di 6 crome nel registro acuto della mano destra sopra gli accordi di terza e la nota Do4 della mano sinistra in 3/4.",
+      "practiceTips": [
+        "Contare chiaramente 1 - 2 - 3 in ogni battuta per mantenere la regolarità.",
+        "Passare delicatamente tra gli accordi Fa3–La3 e Mi3–Sol3 nella mano sinistra."
+      ]
+    },
+    "l5-p52-ex-05": {
+      "title": "Lezione — 6/8 in Fa maggiore (Lezione 5)",
+      "subtitle": "Con calma — Melodia arpeggiata sopra quinte e seste tenute",
+      "summary": "Esercitare il passaggio legato della mano destra sulle note arpeggiate Do5–La5 in 6/8, sopra le minime puntate tenute dalla mano sinistra (con 2 voci nella battuta 5).",
+      "practiceTips": [
+        "Tenere risuonare la nota Fa3 per l’intera battuta 5 nella voce inferiore della mano sinistra, mentre la voce superiore scende da La3 a Sol3."
+      ]
+    },
+    "l5-p52-ex-06": {
+      "title": "Posizione di Re minore — Esercizio (Lezione 6)",
+      "subtitle": "Posizione di Re minore (Re–La) con la sensibile Do♯",
+      "summary": "Familiarizzare con la posizione a 5 dita di Re minore (Re–La), con l’armatura di chiave Si♭ e il tasto nero Do♯ come alterazione accidentale.",
+      "practiceTips": [
+        "Il pollice (mano destra) e il mignolo (mano sinistra) si incurvano leggermente verso il tasto nero Do♯ nelle battute 4 e 6."
+      ]
+    },
+    "l5-p52-ex-07": {
+      "title": "Canone — Canone (Lezione 7)",
+      "subtitle": "Re minore, 6/8 — Due voci in imitazione",
+      "summary": "Lezione sulla forma del canone: la mano sinistra entra dopo la destra, a metà battuta (3 crome), imitando la melodia della mano destra.",
+      "practiceTips": [
+        "Contare con sicurezza 1-2-3-4-5-6, affinché la mano sinistra entri sul quarto movimento della prima battuta.",
+        "Ascoltare il dialogo equilibrato tra le due voci della mano destra e della mano sinistra."
+      ]
+    },
+    "l5-p53-souvenir-de-bale": {
+      "title": "Souvenir de Bâle (Ricordo di Basilea)",
+      "subtitle": "Elegante — Fa maggiore, 3/4",
+      "summary": "Elegante valzer in Fa maggiore, con una frase conclusiva che usa in successione Si♮ e Si♭ nella battuta 7.",
+      "practiceTips": [
+        "Battuta 7, mano destra: suonare chiaramente Si♮ (tasto bianco) prima di tornare a Si♭ (tasto nero).",
+        "Mantenere morbido e caldo il primo movimento della mano sinistra, per mettere in risalto la melodia elegante."
+      ]
+    },
+    "l5-p53-madelon": {
+      "title": "Madelon",
+      "subtitle": "Ritmico — Fa maggiore, 6/8, con levare di 1 croma",
+      "summary": "Brano popolare vivace in 6/8, con un levare di 1 croma, l’accento (>) sul primo battito e l’accordo di basso della mano sinistra tenuto per tutta la battuta.",
+      "practiceTips": [
+        "Contare leggermente il levare sul sesto battito, poi accentuare chiaramente il primo battito nelle battute con il segno di accento (>).",
+        "L’ultima battuta contiene 5 crome (in compensazione della croma in levare all’inizio del brano)."
+      ]
+    },
+    "l5-p53-ma-tendre-musette": {
+      "title": "O ma tendre musette! (Oh, la mia cara cornamusa)",
+      "subtitle": "Molto espressivo — Re minore, 6/8, con corona (𝄐)",
+      "summary": "Brano lirico ed espressivo in Re minore (D minor), con arpeggi alla mano sinistra, sensibile Do♯ e corona (𝄐) alla fine della battuta 8.",
+      "practiceTips": [
+        "Rallentare alla battuta 7 e allargare liberamente il tempo alla corona (𝄐) della battuta 8.",
+        "Attenzione: il 5° dito della mano sinistra tiene la nota di basso A3 mentre le dita superiori scendono su F4–E4–D4–C♯4 alla battuta 7."
+      ]
+    },
+    "l5-p54-ex-01": {
+      "title": "Estensione delle dita — Estendere la mano su intervalli di 6ª–7ª (Esercizio 1)",
+      "subtitle": "Estendere la mano verso l’alto da G4 a E5/F5",
+      "summary": "Esercizio di estensione delle dita per rendere flessibile l’allungamento della mano tra il 1° e il 5° dito, su una 6ª (G–E) e una 7ª (G–F).",
+      "practiceTips": [
+        "Iniziare molto lentamente, poi accelerare quando il movimento è diventato regolare.",
+        "Non irrigidire il polso quando si allunga la mano tra il 1° e il 5° dito."
+      ]
+    },
+    "l5-p54-ex-02": {
+      "title": "Estensione delle dita — Discesa su intervalli di 6ª–7ª (Esercizio 2)",
+      "subtitle": "Invertire il movimento di estensione, scendendo verso G4",
+      "summary": "Esercizio complementare all’Esercizio 1: iniziare dalla nota più alta ed estendersi verso il basso fino al Sol4 (1° dito della mano destra / 5° dito della mano sinistra).",
+      "practiceTips": [
+        "Ripetere molte volte molto lentamente, per abituare la mano alla distanza tra i tasti senza tensione muscolare."
+      ]
+    },
+    "l5-p54-ex-03": {
+      "title": "Note ripetute a coppie — 2/4 (Esercizio 3)",
+      "subtitle": "Cambiare dito sulle note ripetute (1–2, 2–3, 3–4)",
+      "summary": "Esercitare il cambio di dito, rapido e deciso, su ogni coppia di note ripetute su gradi congiunti, in salita e in discesa.",
+      "practiceTips": [
+        "Provare in successione tutte e 3 le combinazioni di dita indicate nel libro: mano destra (1–2, 2–3, 3–4 in salita; 2–1, 3–2, 4–3 in discesa)."
+      ]
+    },
+    "l5-p54-ex-04": {
+      "title": "Gruppi di 3 note ripetute — 6/8 (Esercizio 4)",
+      "subtitle": "Cambiare dita 3–2–1 / 4–3–2 sullo stesso tasto",
+      "summary": "Esercitare elasticità, chiarezza e agilità della punta delle dita suonando 3 note ripetute consecutive con 3 dita diverse.",
+      "practiceTips": [
+        "Provare in successione la diteggiatura 3–2–1, poi 4–3–2, con entrambe le mani.",
+        "Ritrarre leggermente la punta del dito verso il palmo dopo ogni tocco del tasto, per ottenere un suono brillante."
+      ]
+    },
+    "l5-p54-ex-05": {
+      "title": "Brano — Dialogo a note ripetute (Esercizio 5)",
+      "subtitle": "Regolare — Fa maggiore, 6/8",
+      "summary": "Applicazione della tecnica delle note ripetute 3–2–1 alternata tra mano destra (battute 1–4) e mano sinistra (battute 5–7), combinata con arpeggi. (Nota: nella ristampa, la parte della mano sinistra nelle battute 5–8 è trascritta un grado più in alto come G3/F3; è stata normalizzata a F3/E3, corretti per l’armonia di Fa maggiore).",
+      "practiceTips": [
+        "Mantenere il ritmo continuo tra le due mani nel passaggio dai gruppi di 3 crome arpeggiate ai gruppi di 3 note ripetute."
+      ]
+    },
+    "l5-p54-ex-06": {
+      "title": "Brano — Suonare forte in Do maggiore (Esercizio 6)",
+      "subtitle": "Suonare forte — Ritorno a Do maggiore, 3/4",
+      "summary": "Passaggio da Fa maggiore a Do maggiore (senza alterazioni in chiave); esercitare un volume energico con sequenze di arpeggi ad ampio intervallo e passaggi ascendenti di crome.",
+      "practiceTips": [
+        "Suonare con chiarezza e decisione, mantenendo però il polso flessibile nelle sequenze ascendenti di crome."
+      ]
+    },
+    "l5-p54-ex-07": {
+      "title": "Brano — Dialogo discendente con 1ª/2ª volta (Esercizio 7)",
+      "subtitle": "Con calma — Do maggiore, 3/4, con 1ª e 2ª volta",
+      "summary": "Sequenza melodica discendente e regolare, in dialogo tra le due mani, in Do maggiore (senza diesis nella partitura stampata), con cambio di dito 5–4 sulla nota E5 ripetuta nella 1ª volta per tornare all’inizio del brano.",
+      "practiceTips": [
+        "La prima volta suonare la 1ª volta (cambiare dito da 5 a 4 sulla nota E5 per tornare al 3° dito nella battuta 1); la seconda volta saltare alla 2ª volta e concludere."
+      ]
+    },
+    "l5-p55-chant-des-montagnes": {
+      "title": "Chant des montagnes (Canto delle montagne)",
+      "subtitle": "Leggero e grazioso — Do maggiore, 3/8, levare di 1 croma",
+      "summary": "Brano limpido dal carattere montano in Do maggiore, 3/8, che applica il cambio di dita 3–2–1 sulle note ripetute E5 e F5.",
+      "practiceTips": [
+        "Eseguire con leggerezza e chiarezza il cambio di dita 3–2–1 su ogni gruppo di 3 note ripetute E5 e F5.",
+        "Percepire il lieve scorrere dei battiti 1–2–3 nel tempo di 3/8."
+      ]
+    },
+    "l5-p55-marie-trempton-pain": {
+      "title": "Marie tremp'ton pain (Marie inzuppa il pane)",
+      "subtitle": "Allegro — Fa maggiore, 6/8, D.C. al FIN",
+      "summary": "Brano popolare vivace in 6/8 in Fa maggiore, in forma A–B–A (D.C. al FIN), che esercita un accompagnamento regolare ad arpeggi alla mano sinistra e allegri motivi a note ripetute.",
+      "practiceTips": [
+        "Dopo aver suonato fino alla battuta 16, al segno D.C. tornare all’inizio del brano e concludere al segno FIN (fine della battuta 8).",
+        "Rispettare sempre la diteggiatura indicata nel brano, soprattutto nel passaggio della mano destra alle battute 13–15."
+      ]
+    },
+    "l6-p56-dynamics-theory": {
+      "title": "Le indicazioni dinamiche (Nuance)",
+      "subtitle": "f, mf, p, crescendo e decrescendo / diminuendo",
+      "summary": "Cambiare il colore del suono premendo i tasti con le dita più o meno forte aiuta a creare uno stile espressivo personale al pianoforte.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Livelli dinamici fondamentali"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Al livello 6, chi suona deve saper variare le sfumature sonore (nuance), invece di suonare sempre con la stessa intensità. Il suono del pianoforte cambia a seconda della forza con cui le dita premono i tasti, più o meno forte, insieme al legato o allo staccato."
+        },
+        {
+          "kind": "diagram",
+          "diagramId": "dynamics-scale",
+          "caption": "La scala dinamica va dal piano (p - piano), al moderatamente forte (mf - mezzo-forte), fino al forte (f - forte), con i due segni di variazione graduale crescendo e decrescendo.",
+          "rows": [
+            {
+              "name": "Piano",
+              "desc": "Piano, molto dolcemente"
+            },
+            {
+              "name": "Mezzo-forte",
+              "desc": "Moderatamente forte"
+            },
+            {
+              "name": "Forte",
+              "desc": "Forte, con suono deciso"
+            },
+            {
+              "name": "Crescendo",
+              "desc": "Aumentare gradualmente l’intensità."
+            },
+            {
+              "name": "Decrescendo",
+              "desc": "Diminuire gradualmente l’intensità."
+            }
+          ]
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "f (forte — forte): abbassare il tasto con forza e decisione, evitando un suono pesante o rigido.",
+            "mf (mezzo-forte — moderatamente forte): premere il tasto con meno forza che nel forte.",
+            "p (piano — piano): suonare il più piano possibile.",
+            "Crescendo (cresc. / <): aumentare gradualmente la forza.",
+            "Decrescendo o diminuendo (decresc., dim. / >): diminuzione graduale dell’intensità."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Regola generale",
+          "text": "Quando le note salgono di altezza, l’intensità di solito aumenta; al contrario, quando scendono, l’intensità diminuisce."
+        }
+      ]
+    },
+    "l6-p56-ex-01": {
+      "title": "Sfumature dinamiche — Esercizio 1 (f / p)",
+      "subtitle": "Ripetere 10 volte — Contrasto tra forte (f) e piano (p)",
+      "summary": "Esercizio per allenare diversi livelli di pressione sullo stesso tasto Sol (G4), da ripetere con ciascuna delle dita 2, 3 e 4.",
+      "practiceTips": [
+        "Suonare l’esercizio 10 volte, alternando le dita 2, 3 e 4 come indicato nel libro.",
+        "Premere con decisione in f, mantenendo però il polso morbido; passare a p con la massima delicatezza."
+      ]
+    },
+    "l6-p56-ex-02": {
+      "title": "Sfumature dinamiche — Esercizio 2 (p / mf / f)",
+      "subtitle": "Ripetere 5 volte — Aumento graduale dell’intensità p → mf → f",
+      "summary": "Allenare la percezione di 3 livelli distinti d’intensità: da piano (p) a moderatamente forte (mf), poi forte (f), sul tasto Sol.",
+      "practiceTips": [
+        "Mantenere ben distinto il livello di volume tra p, mf e f.",
+        "Ripetere l’esercizio con le dita 2, 3 e 4 di entrambe le mani."
+      ]
+    },
+    "l6-p56-ex-03": {
+      "title": "Sfumature dinamiche — Esercizio 3 (f / mf / p)",
+      "subtitle": "Ripetere 5 volte — Diminuzione graduale dell’intensità f → mf → p",
+      "summary": "Allenare la diminuzione graduale della pressione in 3 livelli: da forte (f) a moderatamente forte (mf), poi piano (p).",
+      "practiceTips": [
+        "Controllare il peso del braccio affinché l’ultima nota (p) risuoni dolcemente senza spegnersi."
+      ]
+    },
+    "l6-p56-ex-04": {
+      "title": "Sfumature dinamiche — Esercizio 4 (Crescendo e decrescendo)",
+      "subtitle": "Applicare la regola: salire di altezza → aumentare gradualmente l’intensità; scendere → diminuirla gradualmente",
+      "summary": "Esercitarsi a collegare una frase musicale di 2 battute con i segni dinamici a rombo p < f > e concludere con p → mf → p.",
+      "practiceTips": [
+        "Aumentare gradualmente il volume quando la melodia sale e alleggerire il tocco quando scende."
+      ]
+    },
+    "l6-p56-ex-05": {
+      "title": "Sfumature dinamiche — Esercizio 5 (Dialogo tra le due mani p < f)",
+      "subtitle": "Le due mani si alternano nel crescendo p → f, seguendo il modello ascendente",
+      "summary": "La mano destra e la mano sinistra si alternano nel tenere una semibreve prolungata, mentre l’altra mano esegue 3 crome in crescendo da p a f.",
+      "practiceTips": [
+        "Tenere premuta la semibreve legata in ciascuna mano, mentre l’altra mette in evidenza il crescendo p < f."
+      ]
+    },
+    "l6-p56-ex-06": {
+      "title": "Sfumature dinamiche — Esercizio 6 (Onda in 6/8)",
+      "subtitle": "Ripetere 4 volte — Variazioni dinamiche continue sulla nota d’accompagnamento tenuta",
+      "summary": "La mano destra esegue crome in 6/8 con diesis di passaggio (D#, F#, A#) secondo un profilo a onda di crescendo/decrescendo; la mano sinistra tiene l’intervallo di quinta Do–Sol.",
+      "practiceTips": [
+        "Suonare l’esercizio 4 volte, mettendo in risalto il culmine F5–E5 nelle battute 4–5.",
+        "Fare attenzione ai diesis accidentali D♯, F♯, A♯ nella seconda metà di ciascuna battuta."
+      ]
+    },
+    "l6-p57-carnaval-venise": {
+      "title": "Carnaval de Venise (Carnevale di Venezia)",
+      "subtitle": "Al ritmo dei remi — Barcarola in 6/8",
+      "summary": "Celebre brano in 6/8 con anacrusi di 1 croma; esercitarsi a esprimere con morbidezza i cicli di crescendo/decrescendo al ritmo del remare.",
+      "practiceTips": [
+        "Mantenere l’accompagnamento arpeggiato della mano sinistra molto dolce e regolare, come il suono delle onde.",
+        "Fare attenzione al diesis F♯5 e al bequadro Fn5 nelle battute 12 e 16."
+      ]
+    },
+    "l6-p57-petite-brebis": {
+      "title": "Petite brebis (Piccola pecorella)",
+      "subtitle": "Tranquillo e disteso — Sol maggiore (F#), 2/4",
+      "summary": "Grazioso pezzo in Sol maggiore, per esercitarsi a osservare e rispettare con precisione le indicazioni dinamiche p, f, crescendo e decrescendo.",
+      "practiceTips": [
+        "Fare attenzione alla tonalità di Sol maggiore, con 1 diesis in chiave: Fa♯.",
+        "Cantare dolcemente la frase musicale per percepire in modo naturale i punti in cui l’intensità aumenta (cresc.) e si attenua (dim.)."
+      ]
+    },
+    "l6-p58-substitution-theory": {
+      "title": "Tecnica della sostituzione delle dita",
+      "subtitle": "Cambiare dito sullo stesso tasto senza interrompere il suono",
+      "summary": "La sostituzione delle dita consiste nel premere un tasto con un dito e poi sostituirlo con un altro, mantenendo il tasto abbassato, così da collegare le note e rendere fluido il movimento.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Che cos’è la sostituzione delle dita?"
+        },
+        {
+          "kind": "paragraph",
+          "text": "La sostituzione delle dita (finger substitution) è la tecnica che consiste nel premere un tasto con un dito e sostituirlo poi rapidamente e delicatamente con un altro, mantenendo il tasto abbassato affinché la nota continui a risuonare."
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Notazioni comuni: 4-1, 3-1, 3-2, 2-1 (passare dal primo dito indicato al successivo sullo stesso tasto tenuto premuto).",
+            "Funzione: aiuta a collegare i suoni (legato) e ad ampliare con flessibilità l’estensione della mano.",
+            "Quando studiate gli esercizi 6 e 7 a pagina 58, provate ciascuna coppia di dita indicata nell’esercizio."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Consiglio di Marmontel",
+          "text": "«Il vostro successo dipende in gran parte dalla cura scrupolosa che dedicate agli esercizi, non dal tempo trascorso seduti al pianoforte.»"
+        }
+      ]
+    },
+    "l6-p58-ex-01": {
+      "title": "Tecnica delle dita — Esercizio 1 (Allenamento del polso e regolarità delle dita)",
+      "subtitle": "Crome in tempo C nella posizione Sol–Mi",
+      "summary": "Esercizio di crome agili, con il pollice che mantiene il perno su Sol (G4) e le altre dita che procedono per grado congiunto.",
+      "practiceTips": [
+        "Mantenere regolare il ritmo delle crome, senza irrigidire il polso quando si torna al pollice (mano destra) o al mignolo (mano sinistra)."
+      ]
+    },
+    "l6-p58-ex-02": {
+      "title": "Tecnica delle dita — Esercizio 2 (Mantenere l’intervallo di sesta)",
+      "subtitle": "Crome alternate con Mi5 come nota acuta fissa",
+      "summary": "Esercitarsi ad allargare delicatamente il pollice e il mignolo (sesta Sol–Mi), alternando passaggi per grado congiunto ascendenti e discendenti.",
+      "practiceTips": [
+        "Rilassare la mano appena il 5° dito lascia il tasto, per evitare di affaticare il polso."
+      ]
+    },
+    "l6-p58-ex-03": {
+      "title": "Tecnica delle dita — Esercizio 3 (Sequenze di 3 note in 6/8)",
+      "subtitle": "Esercitarsi con 1-2-3, poi 2-3-4 e 3-4-5",
+      "summary": "Sequenza di motivi di 3 crome ascendenti e discendenti per un’intera ottava in 6/8.",
+      "practiceTips": [
+        "Suonare in successione 1-2-3 (mano destra) / 3-2-1 (mano sinistra), poi passare a 2-3-4 / 4-3-2 e 3-4-5 / 5-4-3."
+      ]
+    },
+    "l6-p58-ex-04": {
+      "title": "Lezione — Esercizio 4 (Dialogo con sfumature dinamiche)",
+      "subtitle": "Le due mani si alternano in una melodia discendente per gradi",
+      "summary": "Esercizio di dialogo tra le due mani, con piccoli crescendo/decrescendo all’inizio di ogni battuta.",
+      "practiceTips": [
+        "Collegare ogni frase di 4 crome alla semibreve con il polso morbido."
+      ]
+    },
+    "l6-p58-ex-05": {
+      "title": "Lezione — Esercizio 5 (Ondeggiamento in 6/8)",
+      "subtitle": "Le due mani in 6/8, con la mano sinistra che tiene un’ottava prolungata",
+      "summary": "La mano destra esegue gruppi ondulati di 6 crome legate, con crescendo/decrescendo; la mano sinistra mantiene saldi gli intervalli di ottava Sol/La.",
+      "practiceTips": [
+        "Cambio di posizione delle dita 1-3 pulito all’inizio di ogni battuta, mantenendo il suono pieno."
+      ]
+    },
+    "l6-p58-ex-06": {
+      "title": "Posizione delle dita — Esercizio 6 (Metro 2/4)",
+      "subtitle": "Tenere abbassato il tasto durante i cambi di dito 4-1, 3-1, 3-2, 2-1.",
+      "summary": "Esercizio fondamentale sulla posizione delle dita su ogni tasto bianco, salendo e scendendo lungo tutta la scala di Do maggiore.",
+      "practiceTips": [
+        "Eseguire in successione le combinazioni di diteggiatura indicate nello spartito: salendo 4-1, 3-1, 3-2, 2-1; scendendo 1-4, 1-3, 2-3, 1-2.",
+        "Assicurarsi che il tasto non si rialzi durante il cambio di dito, così il suono rimane continuo."
+      ]
+    },
+    "l6-p58-ex-07": {
+      "title": "Posizione delle dita — Esercizio 7 (Metro C)",
+      "subtitle": "Cambio di posizione su un ampio intervallo, da Sol3 a La4 e ritorno a Sol3.",
+      "summary": "Consolidare la tecnica dei cambi di dito continui (4-1, 3-1, 2-1 salendo e 1-4, 1-3, 1-2 scendendo).",
+      "practiceTips": [
+        "Tenere il polso morbido e moderatamente basso, così il dito che subentra scivola leggermente nella posizione del dito precedente."
+      ]
+    },
+    "l6-p59-bergere": {
+      "title": "Il était une bergère (C’era una pastorella)",
+      "subtitle": "Scivolare dolcemente sui tasti — Fa maggiore (Bb), cambio di chiave nella mano sinistra",
+      "summary": "Allegra canzone popolare francese in Fa maggiore, metro 6/8 con 1 croma in levare; la mano sinistra passa dalla chiave di basso a quella di violino e poi torna a quella di basso.",
+      "practiceTips": [
+        "Fare attenzione alla tonalità di Fa maggiore (Si♭) e al passaggio della mano sinistra alla chiave di violino nella battuta 4.",
+        "Nelle ultime due battute entrambe le mani tornano dolcemente alla chiave di basso (p)."
+      ]
+    },
+    "l6-p59-melodie-irlandaise": {
+      "title": "Mélodie Irlandaise (Melodia irlandese)",
+      "subtitle": "Con calma e grande cura — Applicazione dei cambi di dito",
+      "summary": "Brano espressivo in Do maggiore, applicazione diretta dei cambi di dito 1-3 e 2-3 sulle note bianche della melodia.",
+      "practiceTips": [
+        "Cambio di dito fluido nelle battute 2 (1-3), 3 (2-3), 6 (1-3) e 14 (1-3), per mantenere la melodia legata.",
+        "Fare attenzione al netto contrasto f > p nelle battute 9–12."
+      ]
+    },
+    "l6-p60-ex-01": {
+      "title": "Estensione delle dita — Esercizio 1",
+      "subtitle": "Estendere la mano da Sol4 a Fa5 sull’asse del pollice",
+      "summary": "Allenare l’apertura naturale della mano mantenendo Sol4 come perno e allungando gradualmente le dita 3–4–5 fino a Fa5.",
+      "practiceTips": [
+        "Tenere il polso rilassato, senza tendere l’articolazione del mignolo quando si raggiunge Fa5."
+      ]
+    },
+    "l6-p60-ex-02": {
+      "title": "Estensione delle dita — Esercizio 2",
+      "subtitle": "Allenare l’estensione dell’intervallo di quinta–sesta–settima su Sol4",
+      "summary": "Consolidare l’estensione delle dita in entrambe le mani, allungandosi da Sol verso Re, Mi, Fa.",
+      "practiceTips": [
+        "Fare attenzione al passaggio dal dito 5 su Fa5 alle dita 4–3 alla fine della battuta 4."
+      ]
+    },
+    "l6-p60-ex-03": {
+      "title": "Estensione delle dita — Esercizio 3",
+      "subtitle": "Abbinare l’estensione dell’intervallo di sesta al ritorno alla posizione C–G",
+      "summary": "Allenare il passaggio fluido tra la posizione estesa (Sol–Mi/Fa) e il gruppo di note ripetute su Sol.",
+      "practiceTips": [
+        "Mantenere un ritmo regolare sulle note Sol ripetute tra i salti."
+      ]
+    },
+    "l6-p60-ex-04": {
+      "title": "Accordi di tre note",
+      "subtitle": "Suonare lentamente e premere a fondo i tasti (f)",
+      "summary": "Esercitarsi sugli accordi fondamentali di tre note in Do maggiore (C, F, G7 rivoltato), suonando insieme tutte e tre le dita.",
+      "practiceTips": [
+        "Esercitarsi prima separatamente con ciascuna mano, poi unire le due mani.",
+        "Tutte e tre le punte delle dita devono toccare i tasti simultaneamente e con decisione, per ottenere un suono pieno e saldo."
+      ]
+    },
+    "l6-p60-ex-05": {
+      "title": "Accordi maggiori e minori",
+      "subtitle": "Confrontare i colori di Do maggiore e Do minore (Eb, Ab)",
+      "summary": "La prima metà (battute 1–8) è in Do maggiore, luminosa; la seconda metà (battute 9–16) passa a Do minore, con Mi♭ e La♭, poi ritorna con decisione a Mi♮.",
+      "practiceTips": [
+        "Ascoltare attentamente il cambiamento di colore sonoro tra l’accordo maggiore (luminoso) e quello minore (caldo e cupo).",
+        "Fare attenzione al bequadro su E♮ nell’ultima battuta, la 16."
+      ]
+    },
+    "l6-p60-ex-06": {
+      "title": "Dialogo",
+      "subtitle": "Le due mani dialogano con fluidità in Fa maggiore",
+      "summary": "Brano contrappuntistico a due voci in Fa maggiore (Si♭), per allenare l’ascolto e mantenere il suono uniforme di ogni minima puntata mentre l’altra mano si muove.",
+      "practiceTips": [
+        "Leggere con chiarezza entrambe le voci, così che le mani si alternino naturalmente come due voci che cantano."
+      ]
+    },
+    "l6-p60-ex-07": {
+      "title": "Contrazione delle dita",
+      "subtitle": "Ritirare le dita dagli intervalli ampi a una compatta posizione di cinque dita",
+      "summary": "Allenare la tecnica di restringimento della distanza tra le dita, alternando le mani sulle note intere legate con una legatura di valore.",
+      "practiceTips": [
+        "Tenere salda la nota intera legata mentre l’altra mano esegue regolarmente 8 crome."
+      ]
+    },
+    "l6-p61-tyrolienne": {
+      "title": "Tyrolienne",
+      "subtitle": "Stile di musica campestre — Fa maggiore (Bb), metro 3/4",
+      "summary": "Vivace danza campestre in metro 3/4, con 2 crome in levare, caratterizzata da una sezione ripetuta un’ottava più in alto e da due voci nella mano sinistra.",
+      "practiceTips": [
+        "Evidenziare gli accenti (>) sul primo battito per dare slancio al carattere di danza campestre.",
+        "Fare attenzione al passaggio della mano sinistra alla chiave di violino dalla battuta 10 e al ritorno alla chiave di basso nella battuta 20."
+      ]
+    },
+    "l6-p61-air-populaire": {
+      "title": "Air populaire (Melodia popolare)",
+      "subtitle": "Suonare con grande legato — D.C. al FIN",
+      "summary": "Melodia popolare in metro C, divisa in due sezioni A–B, con indicazione di ripetere dall’inizio (D.C.) e terminare a FIN; mantenere stabile la mano e le dita curve.",
+      "practiceTips": [
+        "Fare attenzione alle note F♯5 nella sezione B e all’indicazione di diteggiatura 3-5 nell’ultima battuta prima del D.C.",
+        "Dopo aver suonato tutta la sezione B, tornare all’inizio del brano (battuta 1) e concludere alla dicitura FIN (battuta 8)."
+      ]
+    },
+    "l6-p62-contrary-theory": {
+      "title": "Moto contrario e scale ripetute",
+      "subtitle": "Avviare l’esercizio delle scale con le due mani simmetriche rispetto al centro e proseguire per 3 ottave consecutive",
+      "summary": "Scoprire perché esercitare dapprima le 5 scale maggiori fondamentali (Do, Sol, Re, La, Mi) a moto contrario prima di unirle a moto parallelo, e studiare il modello di scala ripetuta su 3 ottave.",
+      "theoryBlocks": [
+        {
+          "kind": "callout",
+          "tone": "note",
+          "title": "Perché iniziare a moto contrario?",
+          "text": "Quando le due mani si muovono simmetricamente (entrambe verso l’esterno o entrambe verso l’interno), le dita suonano esattamente allo stesso modo in entrambe le mani. È un’ottima preparazione prima di esercitare le scale parallele tradizionali."
+        },
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Metodo di studio con la zona grigia (1 ottava)"
+        },
+        {
+          "kind": "list",
+          "ordered": true,
+          "items": [
+            "Per prima cosa, eseguire la scala solo nell’estensione di 1 ottava entro il rettangolo grigio (battute 3–6), per evitare confusione e fissare bene il punto di inversione.",
+            "Quando l’esecuzione è uniforme e sicura, ampliare l’estensione dall’inizio alla fine di ogni esercizio, fino a coprire 2 ottave consecutive.",
+            "Tieni il braccio e il polso completamente rilassati; evita di sollevare il gomito o di contrarre le dita quando il pollice passa sotto le altre dita."
+          ]
+        },
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Scale ripetute su 3 ottave"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Tutte le scale maggiori e minori possono essere esercitate per esteso secondo questo schema ripetuto: sali di 1 ottava, prosegui senza interruzione per 2 ottave e poi per 3; quindi scendi in senso inverso (1 ottava → 2 ottave → 3 ottave) mantenendo un tempo regolare."
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Nota tecnica sul passaggio del pollice",
+          "text": "Prepara il pollice sotto il palmo già dalla nota precedente, tieni fermo il gomito e non strattonare il polso a ogni passaggio 3–1 o 4–1."
+        }
+      ]
+    },
+    "scale-contrary-c": {
+      "title": "Scala contraria — Do maggiore (C)",
+      "subtitle": "Do maggiore · nessuna alterazione",
+      "summary": "Esegui la scala su 2 ottave in moto contrario e simmetrico delle due mani (si incontrano sulla tonica centrale nella battuta 5). La diteggiatura è identica per entrambe le mani.",
+      "practiceTips": [
+        "Esercita separatamente la sezione delle battute 3–6 (zona grigia, 1 ottava) finché non risulta scorrevole, prima di eseguire tutte e 2 le ottave.",
+        "Tieni il polso morbido e il braccio immobile quando il pollice passa sotto il 3° o il 4° dito.",
+        "Nota che entrambe le mani raggiungono la tonica con il 1° dito nella battuta 5 e terminano entrambe con il 5° dito."
+      ]
+    },
+    "scale-contrary-g": {
+      "title": "Scala contraria — Sol maggiore (G)",
+      "subtitle": "Sol maggiore · 1 diesis (F#)",
+      "summary": "Esegui la scala su 2 ottave in moto contrario e simmetrico delle due mani (si incontrano sulla tonica centrale nella battuta 5). La diteggiatura è identica per entrambe le mani.",
+      "practiceTips": [
+        "Esercita separatamente la sezione delle battute 3–6 (zona grigia, 1 ottava) finché non risulta scorrevole, prima di eseguire tutte e 2 le ottave.",
+        "Tieni il polso morbido e il braccio immobile quando il pollice passa sotto il 3° o il 4° dito.",
+        "Nota che entrambe le mani raggiungono la tonica con il 1° dito nella battuta 5 e terminano entrambe con il 5° dito."
+      ]
+    },
+    "scale-contrary-d": {
+      "title": "Scala contraria — Re maggiore (D)",
+      "subtitle": "Re maggiore · 2 diesis (F#, C#)",
+      "summary": "Esegui la scala su 2 ottave in moto contrario e simmetrico delle due mani (si incontrano sulla tonica centrale nella battuta 5). La diteggiatura è identica per entrambe le mani.",
+      "practiceTips": [
+        "Esercita separatamente la sezione delle battute 3–6 (zona grigia, 1 ottava) finché non risulta scorrevole, prima di eseguire tutte e 2 le ottave.",
+        "Tieni il polso morbido e il braccio immobile quando il pollice passa sotto il 3° o il 4° dito.",
+        "Nota che entrambe le mani raggiungono la tonica con il 1° dito nella battuta 5 e terminano entrambe con il 5° dito."
+      ]
+    },
+    "scale-contrary-a": {
+      "title": "Scala contraria — La maggiore (A)",
+      "subtitle": "La maggiore · 3 diesis (F#, C#, G#)",
+      "summary": "Esegui la scala su 2 ottave in moto contrario e simmetrico delle due mani (si incontrano sulla tonica centrale nella battuta 5). La diteggiatura è identica per entrambe le mani.",
+      "practiceTips": [
+        "Esercita separatamente la sezione delle battute 3–6 (zona grigia, 1 ottava) finché non risulta scorrevole, prima di eseguire tutte e 2 le ottave.",
+        "Tieni il polso morbido e il braccio immobile quando il pollice passa sotto il 3° o il 4° dito.",
+        "Nota che entrambe le mani raggiungono la tonica con il 1° dito nella battuta 5 e terminano entrambe con il 5° dito."
+      ]
+    },
+    "scale-contrary-e": {
+      "title": "Scala contraria — Mi maggiore (E)",
+      "subtitle": "Mi maggiore · 4 diesis (F#, C#, G#, D#)",
+      "summary": "Esegui la scala su 2 ottave in moto contrario e simmetrico delle due mani (si incontrano sulla tonica centrale nella battuta 5). La diteggiatura è identica per entrambe le mani.",
+      "practiceTips": [
+        "Esercita separatamente la sezione delle battute 3–6 (zona grigia, 1 ottava) finché non risulta scorrevole, prima di eseguire tutte e 2 le ottave.",
+        "Tieni il polso morbido e il braccio immobile quando il pollice passa sotto il 3° o il 4° dito.",
+        "Nota che entrambe le mani raggiungono la tonica con il 1° dito nella battuta 5 e terminano entrambe con il 5° dito."
+      ]
+    },
+    "l6-p63-etoile-du-soir": {
+      "title": "Étoile du soir (Stella della sera)",
+      "subtitle": "Molto grazioso · tempo 3/4 · tonalità di Sol minore (2 bemolli)",
+      "summary": "Pezzo poetico che conclude la parte principale degli esercizi del libro; combina note legate oltre il movimento, legature di frase lunghe, dinamiche p–mf–f e forcelle di crescendo e diminuendo (< >) su un delicato accompagnamento di accordi della mano sinistra.",
+      "practiceTips": [
+        "Rendi chiaramente contrastanti le dinamiche p, f e mf e le coppie di forcelle cresc./dim. (< >).",
+        "Fai attenzione al diesis accidentale sul Fa# della mano sinistra, dalle battute 6 a 8.",
+        "Mantieni la mano destra morbida ed elegante mentre esegui le note legate sotto le legature di frase."
+      ]
+    },
+    "l6-p63-le-roi-dagobert": {
+      "title": "Le roi Dagobert (Il re Dagoberto)",
+      "subtitle": "Ritmo di caccia · tempo 6/8 · tonalità di Sol maggiore (1 diesis)",
+      "summary": "Brano vivace in 6/8 con 2 ritornelli, una corona (fermata), un passaggio finale delicato in pp e l’indicazione di mantenere salda la pulsazione.",
+      "practiceTips": [
+        "Conta chiaramente 2 pulsazioni principali in ogni battuta di 6/8 per mantenere agile il ritmo di caccia.",
+        "Fai attenzione alla corona (fermata) nella battuta 13 e all’ultima nota della mano sinistra.",
+        "Crea un netto contrasto passando al pp nella battuta 14 e mantieni salda la pulsazione nel finale."
+      ]
+    },
+    "scale-maj-c": {
+      "title": "Scala di Do maggiore (C)",
+      "subtitle": "Nessuna alterazione",
+      "summary": "Scala maggiore su 2 ottave a moto parallelo (nessuna alterazione), con la diteggiatura standard completa del libro per entrambe le mani.",
+      "practiceTips": [
+        "Esercitati lentamente, una mano alla volta, seguendo la diteggiatura stampata sullo spartito, soprattutto nei passaggi del pollice sotto i tasti neri.",
+        "Mantieni uniforme il volume e regolare la distanza temporale tra tutti i gradi della scala, sia in salita sia in discesa."
+      ]
+    },
+    "scale-maj-g": {
+      "title": "Scala di Sol maggiore (G)",
+      "subtitle": "1 diesis (F#)",
+      "summary": "Scala maggiore su 2 ottave a moto parallelo (1 diesis (F#)), con la diteggiatura standard completa del libro per entrambe le mani.",
+      "practiceTips": [
+        "Esercitati lentamente, una mano alla volta, seguendo la diteggiatura stampata sullo spartito, soprattutto nei passaggi del pollice sotto i tasti neri.",
+        "Mantieni uniforme il volume e regolare la distanza temporale tra tutti i gradi della scala, sia in salita sia in discesa."
+      ]
+    },
+    "scale-maj-d": {
+      "title": "Scala di Re maggiore (D)",
+      "subtitle": "2 diesis (F#, C#)",
+      "summary": "Scala maggiore su 2 ottave a moto parallelo (2 diesis (F#, C#)), con la diteggiatura standard completa del libro per entrambe le mani.",
+      "practiceTips": [
+        "Esercitati lentamente, una mano alla volta, seguendo la diteggiatura stampata sullo spartito, soprattutto nei passaggi del pollice sotto i tasti neri.",
+        "Mantieni uniforme il volume e regolare la distanza temporale tra tutti i gradi della scala, sia in salita sia in discesa."
+      ]
+    },
+    "scale-maj-a": {
+      "title": "Scala di La maggiore (A)",
+      "subtitle": "3 diesis (F#, C#, G#)",
+      "summary": "Scala maggiore su 2 ottave a moto parallelo (3 diesis (F#, C#, G#)), con la diteggiatura standard completa del libro per entrambe le mani.",
+      "practiceTips": [
+        "Esercitati lentamente, una mano alla volta, seguendo la diteggiatura stampata sullo spartito, soprattutto nei passaggi del pollice sotto i tasti neri.",
+        "Mantieni uniforme il volume e regolare la distanza temporale tra tutti i gradi della scala, sia in salita sia in discesa."
+      ]
+    },
+    "scale-maj-e": {
+      "title": "Scala di Mi maggiore (E)",
+      "subtitle": "4 diesis (F#, C#, G#, D#)",
+      "summary": "Scala maggiore su 2 ottave a moto parallelo (4 diesis (F#, C#, G#, D#)), con la diteggiatura standard completa del libro per entrambe le mani.",
+      "practiceTips": [
+        "Esercitati lentamente, una mano alla volta, seguendo la diteggiatura stampata sullo spartito, soprattutto nei passaggi del pollice sotto i tasti neri.",
+        "Mantieni uniforme il volume e regolare la distanza temporale tra tutti i gradi della scala, sia in salita sia in discesa."
+      ]
+    },
+    "scale-maj-b": {
+      "title": "Scala di Si maggiore (B)",
+      "subtitle": "5 diesis (oppure Do♭ maggiore, 7♭)",
+      "summary": "Scala maggiore su 2 ottave a moto parallelo (5 diesis (oppure Do♭ maggiore, 7♭)), con la diteggiatura standard completa del libro per entrambe le mani.",
+      "practiceTips": [
+        "Esercitati lentamente, una mano alla volta, seguendo la diteggiatura stampata sullo spartito, soprattutto nei passaggi del pollice sotto i tasti neri.",
+        "Mantieni uniforme il volume e regolare la distanza temporale tra tutti i gradi della scala, sia in salita sia in discesa."
+      ]
+    },
+    "scale-maj-fsharp": {
+      "title": "Scala di Fa# maggiore (F#)",
+      "subtitle": "6 diesis (oppure Sol♭ maggiore, 6♭)",
+      "summary": "Scala maggiore su 2 ottave a moto parallelo (6 diesis (oppure Sol♭ maggiore, 6♭)), con la diteggiatura standard completa del libro per entrambe le mani.",
+      "practiceTips": [
+        "Esercitati lentamente, una mano alla volta, seguendo la diteggiatura stampata sullo spartito, soprattutto nei passaggi del pollice sotto i tasti neri.",
+        "Mantieni uniforme il volume e regolare la distanza temporale tra tutti i gradi della scala, sia in salita sia in discesa."
+      ]
+    },
+    "scale-maj-f": {
+      "title": "Scala di Fa maggiore (F)",
+      "subtitle": "1 bemolle (B♭)",
+      "summary": "Scala maggiore su 2 ottave a moto parallelo (1 bemolle (B♭)), con la diteggiatura standard completa del libro per entrambe le mani.",
+      "practiceTips": [
+        "Esercitati lentamente, una mano alla volta, seguendo la diteggiatura stampata sullo spartito, soprattutto nei passaggi del pollice sotto i tasti neri.",
+        "Mantieni uniforme il volume e regolare la distanza temporale tra tutti i gradi della scala, sia in salita sia in discesa."
+      ]
+    },
+    "scale-maj-bb": {
+      "title": "Scala di Si♭ maggiore (B♭)",
+      "subtitle": "2 bemolli (B♭, E♭)",
+      "summary": "Scala maggiore su 2 ottave a moto parallelo (2 bemolli (B♭, E♭)), con la diteggiatura standard completa del libro per entrambe le mani.",
+      "practiceTips": [
+        "Esercitati lentamente, una mano alla volta, seguendo la diteggiatura stampata sullo spartito, soprattutto nei passaggi del pollice sotto i tasti neri.",
+        "Mantieni uniforme il volume e regolare la distanza temporale tra tutti i gradi della scala, sia in salita sia in discesa."
+      ]
+    },
+    "scale-maj-eb": {
+      "title": "Scala di Mi♭ maggiore (E♭)",
+      "subtitle": "3 bemolli (B♭, E♭, A♭)",
+      "summary": "Scala maggiore su 2 ottave a moto parallelo (3 bemolli (B♭, E♭, A♭)), con la diteggiatura standard completa del libro per entrambe le mani.",
+      "practiceTips": [
+        "Esercitati lentamente, una mano alla volta, seguendo la diteggiatura stampata sullo spartito, soprattutto nei passaggi del pollice sotto i tasti neri.",
+        "Mantieni uniforme il volume e regolare la distanza temporale tra tutti i gradi della scala, sia in salita sia in discesa."
+      ]
+    },
+    "scale-maj-ab": {
+      "title": "Scala di La♭ maggiore (A♭)",
+      "subtitle": "4 bemolli (B♭, E♭, A♭, D♭)",
+      "summary": "Scala maggiore su 2 ottave a moto parallelo (4 bemolli (B♭, E♭, A♭, D♭)), con la diteggiatura standard completa del libro per entrambe le mani.",
+      "practiceTips": [
+        "Esercitati lentamente, una mano alla volta, seguendo la diteggiatura stampata sullo spartito, soprattutto nei passaggi del pollice sotto i tasti neri.",
+        "Mantieni uniforme il volume e regolare la distanza temporale tra tutti i gradi della scala, sia in salita sia in discesa."
+      ]
+    },
+    "scale-maj-db": {
+      "title": "Scala di Re♭ maggiore (D♭)",
+      "subtitle": "5 bemolli (oppure Do# maggiore, 7#)",
+      "summary": "Scala maggiore su 2 ottave a moto parallelo (5 bemolli (oppure Do# maggiore, 7#)), con la diteggiatura standard completa del libro per entrambe le mani.",
+      "practiceTips": [
+        "Esercitati lentamente, una mano alla volta, seguendo la diteggiatura stampata sullo spartito, soprattutto nei passaggi del pollice sotto i tasti neri.",
+        "Mantieni uniforme il volume e regolare la distanza temporale tra tutti i gradi della scala, sia in salita sia in discesa."
+      ]
+    },
+    "scale-min-a": {
+      "title": "Scala di La minore melodica (A)",
+      "subtitle": "Nessuna alterazione",
+      "summary": "Scala minore melodica su 2 ottave (senza alterazioni in chiave): alzare il VI e il VII grado in salita, riportarli allo stato naturale in discesa.",
+      "practiceTips": [
+        "Attenzione: alzare il VI e il VII grado in salita, poi riportarli allo stato previsto dall’armatura di chiave in discesa.",
+        "Esercitarsi lentamente a mani separate, rispettando le diteggiature già stampate nel libro, prima di unire le mani."
+      ]
+    },
+    "scale-min-e": {
+      "title": "Scala melodica di Mi minore (E)",
+      "subtitle": "1 diesis (F#)",
+      "summary": "Scala minore melodica su 2 ottave (1 diesis (F#)): alzare il VI e il VII grado in salita, riportarli allo stato naturale in discesa.",
+      "practiceTips": [
+        "Attenzione: alzare il VI e il VII grado in salita, poi riportarli allo stato previsto dall’armatura di chiave in discesa.",
+        "Esercitarsi lentamente a mani separate, rispettando le diteggiature già stampate nel libro, prima di unire le mani."
+      ]
+    },
+    "scale-min-b": {
+      "title": "Scala melodica di Si minore (B)",
+      "subtitle": "2 diesis (F#, C#)",
+      "summary": "Scala minore melodica su 2 ottave (2 diesis (F#, C#)): alzare il VI e il VII grado in salita, riportarli allo stato naturale in discesa.",
+      "practiceTips": [
+        "Attenzione: alzare il VI e il VII grado in salita, poi riportarli allo stato previsto dall’armatura di chiave in discesa.",
+        "Esercitarsi lentamente a mani separate, rispettando le diteggiature già stampate nel libro, prima di unire le mani."
+      ]
+    },
+    "scale-min-fsharp": {
+      "title": "Scala melodica di Fa# minore (F#)",
+      "subtitle": "3 diesis (F#, C#, G#)",
+      "summary": "Scala minore melodica su 2 ottave (3 diesis (F#, C#, G#)): alzare il VI e il VII grado in salita, riportarli allo stato naturale in discesa.",
+      "practiceTips": [
+        "Attenzione: alzare il VI e il VII grado in salita, poi riportarli allo stato previsto dall’armatura di chiave in discesa.",
+        "Esercitarsi lentamente a mani separate, rispettando le diteggiature già stampate nel libro, prima di unire le mani."
+      ]
+    },
+    "scale-min-csharp": {
+      "title": "Scala melodica di Do# minore (C#)",
+      "subtitle": "4 diesis (F#, C#, G#, D#)",
+      "summary": "Scala minore melodica su 2 ottave (4 diesis (F#, C#, G#, D#)): alzare il VI e il VII grado in salita, riportarli allo stato naturale in discesa.",
+      "practiceTips": [
+        "Attenzione: alzare il VI e il VII grado in salita, poi riportarli allo stato previsto dall’armatura di chiave in discesa.",
+        "Esercitarsi lentamente a mani separate, rispettando le diteggiature già stampate nel libro, prima di unire le mani."
+      ]
+    },
+    "scale-min-gsharp": {
+      "title": "Scala melodica di Sol# minore (G#)",
+      "subtitle": "5 diesis (oppure La♭ minore, 7♭)",
+      "summary": "Scala minore melodica su 2 ottave (5 diesis (oppure La♭ minore, 7♭)): alzare il VI e il VII grado in salita, riportarli allo stato naturale in discesa.",
+      "practiceTips": [
+        "Attenzione: alzare il VI e il VII grado in salita, poi riportarli allo stato previsto dall’armatura di chiave in discesa.",
+        "Esercitarsi lentamente a mani separate, rispettando le diteggiature già stampate nel libro, prima di unire le mani."
+      ]
+    },
+    "scale-min-d": {
+      "title": "Scala melodica di Re minore (D)",
+      "subtitle": "1 bemolle (B♭)",
+      "summary": "Scala minore melodica su 2 ottave (1 bemolle (B♭)): alzare il VI e il VII grado in salita, riportarli allo stato naturale in discesa.",
+      "practiceTips": [
+        "Attenzione: alzare il VI e il VII grado in salita, poi riportarli allo stato previsto dall’armatura di chiave in discesa.",
+        "Esercitarsi lentamente a mani separate, rispettando le diteggiature già stampate nel libro, prima di unire le mani."
+      ]
+    },
+    "scale-min-g": {
+      "title": "Scala melodica di Sol minore (G)",
+      "subtitle": "2 bemolli (B♭, E♭)",
+      "summary": "Scala minore melodica su 2 ottave (2 bemolli (B♭, E♭)): alzare il VI e il VII grado in salita, riportarli allo stato naturale in discesa.",
+      "practiceTips": [
+        "Attenzione: alzare il VI e il VII grado in salita, poi riportarli allo stato previsto dall’armatura di chiave in discesa.",
+        "Esercitarsi lentamente a mani separate, rispettando le diteggiature già stampate nel libro, prima di unire le mani."
+      ]
+    },
+    "scale-min-c": {
+      "title": "Scala melodica di Do minore (C)",
+      "subtitle": "3 bemolli (B♭, E♭, A♭)",
+      "summary": "Scala minore melodica su 2 ottave (3 bemolli (B♭, E♭, A♭)): alzare il VI e il VII grado in salita, riportarli allo stato naturale in discesa.",
+      "practiceTips": [
+        "Attenzione: alzare il VI e il VII grado in salita, poi riportarli allo stato previsto dall’armatura di chiave in discesa.",
+        "Esercitarsi lentamente a mani separate, rispettando le diteggiature già stampate nel libro, prima di unire le mani."
+      ]
+    },
+    "scale-min-f": {
+      "title": "Scala melodica di Fa minore (F)",
+      "subtitle": "4 bemolli (B♭, E♭, A♭, D♭)",
+      "summary": "Scala minore melodica su 2 ottave (4 bemolli (B♭, E♭, A♭, D♭)): alzare il VI e il VII grado in salita, riportarli allo stato naturale in discesa.",
+      "practiceTips": [
+        "Attenzione: alzare il VI e il VII grado in salita, poi riportarli allo stato previsto dall’armatura di chiave in discesa.",
+        "Esercitarsi lentamente a mani separate, rispettando le diteggiature già stampate nel libro, prima di unire le mani."
+      ]
+    },
+    "scale-min-bb": {
+      "title": "Scala melodica di Si♭ minore (B♭)",
+      "subtitle": "5 bemolli (oppure La# minore, 7#)",
+      "summary": "Scala minore melodica su 2 ottave (5 bemolli (oppure La# minore, 7#)): alzare il VI e il VII grado in salita, riportarli allo stato naturale in discesa.",
+      "practiceTips": [
+        "Attenzione: alzare il VI e il VII grado in salita, poi riportarli allo stato previsto dall’armatura di chiave in discesa.",
+        "Esercitarsi lentamente a mani separate, rispettando le diteggiature già stampate nel libro, prima di unire le mani."
+      ]
+    },
+    "scale-min-eb": {
+      "title": "Scala melodica di Mi♭ minore (E♭)",
+      "subtitle": "6 bemolli (oppure Re# minore, 6#)",
+      "summary": "Scala minore melodica su 2 ottave (6 bemolli (oppure Re# minore, 6#)): alzare il VI e il VII grado in salita, riportarli allo stato naturale in discesa.",
+      "practiceTips": [
+        "Attenzione: alzare il VI e il VII grado in salita, poi riportarli allo stato previsto dall’armatura di chiave in discesa.",
+        "Esercitarsi lentamente a mani separate, rispettando le diteggiature già stampate nel libro, prima di unire le mani."
+      ]
+    }
+  },
+  "scoreText": {
+    "(3 lần)": "(3 volte)",
+    "10 lần": "10 volte",
+    "3 lần": "3 volte",
+    "4 lần": "4 volte",
+    "5 lần": "5 volte",
+    "Bình tĩnh, chậm rãi": "Calmo, lento",
+    "Chậm rãi": "Lentamente",
+    "Chậm, trong sáng": "Lento, limpido",
+    "Dứt khoát, quả quyết": "Deciso, risoluto",
+    "Giới hạn 1 quãng 8": "Estendersi su un’ottava",
+    "Giữ nốt La trọn 1 ô nhịp": "Tenere il La per un'intera battuta",
+    "Giữ vững nhịp": "Mantenere il tempo",
+    "Hơi nặng nề": "Un po' pesante",
+    "Liên tiếng và duyên dáng": "Legato e con grazia",
+    "Nhấn mạnh các nốt đen": "Accentuare le note nere",
+    "Nhấn mạnh ngón tay": "Dare risalto alle dita",
+    "Nhấn mạnh phách thứ nhất": "Mettere in risalto il primo battito",
+    "Nhẹ nhàng, du dương": "Dolcemente, melodioso",
+    "Nhẹ nhàng, duyên dáng": "Dolcemente, con grazia",
+    "Nhịp 2 phách": "In 2/4",
+    "Nhịp 3 phách": "In 3/4",
+    "Nhịp 4 phách": "In 4/4",
+    "Nhịp nhàng": "Regolare",
+    "Nhịp điệu đi săn": "Ritmo di caccia",
+    "Phấn khởi": "Vivace",
+    "Riêng tay phải": "Solo mano destra",
+    "Rất duyên dáng": "Molto graziosamente",
+    "Rất liền tiếng": "Molto legato",
+    "Rất mạnh và nhanh": "Molto forte e rapidamente",
+    "Rất nhẹ nhàng, du dương": "Molto delicato e melodioso",
+    "Rất nhịp nhàng": "Con ritmo molto regolare",
+    "Rất tình cảm": "Molto espressivo",
+    "Rất đơn sơ, nhẹ nhàng": "Molto semplice e delicato",
+    "Tay phải": "Mano destra",
+    "Tay trái chơi cách tay phải 2 quãng 8": "La mano sinistra suona a 2 ottave dalla mano destra",
+    "Thong thả và thật liền tiếng": "Comodamente e molto legato",
+    "Thong thả, vừa phải": "Con calma, a tempo moderato",
+    "Thoải mái": "Con agio",
+    "Thầy (Đệm)": "Maestro (Accompagnamento)",
+    "Thật nhẹ nhàng": "Molto dolcemente",
+    "Thật êm dịu": "Molto delicato",
+    "Trò (Tay phải)": "Allievo (mano destra)",
+    "Vui tươi": "Allegro",
+    "Vui vẻ": "Allegro",
+    "Vị trí Do": "Posizione di Do",
+    "Vị trí Sol": "Posizione di Sol",
+    "Vừa phải, hăng say": "Moderato, con brio",
+    "chậm lại": "rallentare",
+    "dịu dàng": "dolcemente",
+    "nhấc tay": "sollevare la mano",
+    "rall. (chậm lại)": "rall. (rallentando)",
+    "Âu yếm": "Affettuoso",
+    "Đàn 4 lần": "Suonare 4 volte",
+    "Đàn mạnh": "Suonare forte",
+    "Đàn mạnh các dấu nhấn (>)": "Suonare con forza i segni d’accento (>)",
+    "Đàn mỗi ô nhịp nhiều lần": "Suonare ogni battuta più volte",
+    "ĐẾM: 1 - 2 - 3 - 4": "CONTARE: 1 - 2 - 3 - 4",
+    "ĐẾM: 1-2-3-4": "CONTARE: 1-2-3-4",
+    "Đếm: 1 2 3 4": "Contare: 1 2 3 4",
+    "Đều đặn": "Regolarmente",
+    "Đừng dồn dập": "Non affrettare",
+    "Trò (Tay trái)": "Allievo (mano sinistra)",
+    "Quãng 2": "Seconda",
+    "Quãng 3": "Terza",
+    "Quãng 4": "Quarta",
+    "Quãng 5": "Quinta",
+    "Riêng tay trái": "Solo mano sinistra",
+    "Tay trái": "Mano sinistra",
+    "Ung dung, khoan thai": "Con calma, senza fretta",
+    "Duyên dáng": "Con grazia",
+    "Hiên ngang": "Maestoso",
+    "Thanh nhã": "Elegante",
+    "Right Hand": "Mano destra",
+    "Left Hand": "Mano sinistra"
+  }
+}

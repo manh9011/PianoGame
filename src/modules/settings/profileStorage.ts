@@ -3,6 +3,7 @@ import type { AutoPedalMode } from '../game/autoPedal'
 import type { ModeScoreEntry, StoredModeSelection, StoredSongAutoPedal, UserProfile } from '../../types/profile'
 import type { StoredSongThemeAssignment } from '../theme/themeTypes'
 import { normalizeWallpaperConfig } from '../theme/themeEngine'
+import { normalizeBookProgressByBookId } from '../books/bookProgress'
 import { achievementFromHistory } from '../game/achievementScoring'
 import { isBetterModeScore, LEGACY_TRACK_SELECTION_KEY, normalizeTrackSelectionKey, scoreBucketKey, trackSelectionKeyForTracks } from '../game/scoreKeys'
 import { get, getAll, put } from '../storage/indexedDb'
@@ -25,6 +26,7 @@ export function createDefaultProfile(name = 'Người chơi'): UserProfile {
     modeSelectionsBySongId: {},
     autoPedalsBySongId: {},
     songThemesBySongId: {},
+    bookProgressByBookId: {},
   }
 }
 
@@ -176,6 +178,7 @@ function normalizeProfile(profile: Partial<UserProfile>): UserProfile {
     modeSelectionsBySongId: normalizeModeSelectionsBySongId(profile.modeSelectionsBySongId),
     autoPedalsBySongId: normalizeAutoPedalsBySongId(profile.autoPedalsBySongId),
     songThemesBySongId: normalizeSongThemesBySongId(profile.songThemesBySongId),
+    bookProgressByBookId: normalizeBookProgressByBookId(profile.bookProgressByBookId),
   }
 }
 

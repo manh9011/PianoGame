@@ -2,6 +2,7 @@ import type { TrackMode, TrackRole, HandAssignment } from '../modules/game/track
 import type { FailureReason, HandSelection, PlayMode } from '../modules/game/playSession'
 import type { AutoPedalMode } from '../modules/game/autoPedal'
 import type { StoredSongThemeAssignment } from '../modules/theme/themeTypes'
+import type { BookProgressState } from './book'
 
 export interface AchievementBreakdownScore {
   notes: number
@@ -116,4 +117,5 @@ export interface UserProfile {
   modeSelectionsBySongId: Record<string, StoredModeSelection>
   autoPedalsBySongId?: Record<string, StoredSongAutoPedal>
   songThemesBySongId?: Record<string, StoredSongThemeAssignment>
+  bookProgressByBookId?: Record<string, BookProgressState>
 }

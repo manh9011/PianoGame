@@ -3,6 +3,8 @@ import type { HandSelection, PlayMode } from '../modules/game/playSession'
 import type { AutoPedalMode } from '../modules/game/autoPedal'
 import type { ModeScoreEntry, StoredFingeringAssignment, StoredTrackProperties, StoredUserBookmark, UserProfile } from '../types/profile'
 import type { StoredSongThemeAssignment } from '../modules/theme/themeTypes'
+import type { BookDifficulty, BookProgressState, BookStudyMode } from '../types/book'
+import { createEmptyBookProgressState, DEFAULT_BOOK_PASS_SCORE, normalizeBookProgressState } from '../modules/books/bookProgress'
 import { normalizeWallpaperConfig } from '../modules/theme/themeEngine'
 import { achievementFromHistory } from '../modules/game/achievementScoring'
 import { isBetterModeScore, isSameScoreBucket, LEGACY_TRACK_SELECTION_KEY, normalizeTrackSelectionKey, scoreBucketKey, trackSelectionKeyForTracks } from '../modules/game/scoreKeys'
@@ -399,6 +401,105 @@ export const useProfileStore = defineStore('profiles', {
         }
       }
       if (changed) this.persist()
+    },
+    bookProgressFor(bookId: string): BookProgressState {
+      return normalizeBookProgressState(this.activeProfile.bookProgressByBookId?.[bookId])
+    },
+    setBookActiveMode(bookId: string, mode: BookStudyMode) {
+      if (!bookId) return
+      const p = this.activeProfile
+      p.bookProgressByBookId ??= {}
+      const state = normalizeBookProgressState(p.bookProgressByBookId[bookId])
+      if (state.activeMode === mode && p.bookProgressByBookId[bookId]) return
+      state.activeMode = mode
+      state.updatedAt = Date.now()
+      p.bookProgressByBookId[bookId] = state
+      this.persist()
+    },
+    setBookLastLesson(bookId: string, difficulty: BookDifficulty, lessonId: string) {
+      if (!bookId || !lessonId) return
+      const p = this.activeProfile
+      p.bookProgressByBookId ??= {}
+      const state = normalizeBookProgressState(p.bookProgressByBookId[bookId])
+      if (state.byDifficulty[difficulty].lastLessonId === lessonId && p.bookProgressByBookId[bookId]) return
+      const now = Date.now()
+      state.byDifficulty[difficulty].lastLessonId = lessonId
+      state.byDifficulty[difficulty].updatedAt = now
+      state.updatedAt = now
+      p.bookProgressByBookId[bookId] = state
+      this.persist()
+    },
+    recordBookLessonAttempt(
+      bookId: string,
+      difficulty: BookDifficulty,
+      lessonId: string,
+      score10: number,
+      passScore = DEFAULT_BOOK_PASS_SCORE,
+    ): { passed: boolean; newlyPassed: boolean; bestScore: number } {
+      const normalizedScore = Math.max(0, Math.min(10, Math.round(score10 * 10) / 10))
+      const passed = normalizedScore >= passScore
+      const now = Date.now()
+      const p = this.activeProfile
+      p.bookProgressByBookId ??= {}
+      const state = normalizeBookProgressState(p.bookProgressByBookId[bookId])
+      const diffState = state.byDifficulty[difficulty]
+      const prev = diffState.lessons[lessonId]
+      const wasPassed = Boolean(prev?.passed)
+      const bestScore = Math.max(prev?.bestScore ?? 0, normalizedScore)
+      const newlyPassed = passed && !wasPassed
+
+      diffState.lessons[lessonId] = {
+        bestScore,
+        passed: wasPassed || passed,
+        attempts: (prev?.attempts ?? 0) + 1,
+        lastScore: normalizedScore,
+        lastPlayedAt: now,
+        passedAt: wasPassed ? prev?.passedAt : (passed ? now : undefined),
+      }
+      diffState.lastLessonId = lessonId
+      diffState.updatedAt = now
+      state.updatedAt = now
+      p.bookProgressByBookId[bookId] = state
+      this.persist()
+      return { passed, newlyPassed, bestScore }
+    },
+    markBookTheoryCompleted(
+      bookId: string,
+      difficulty: BookDifficulty,
+      lessonId: string,
+    ): { newlyPassed: boolean } {
+      const now = Date.now()
+      const p = this.activeProfile
+      p.bookProgressByBookId ??= {}
+      const state = normalizeBookProgressState(p.bookProgressByBookId[bookId])
+      const diffState = state.byDifficulty[difficulty]
+      const prev = diffState.lessons[lessonId]
+      const wasPassed = Boolean(prev?.passed)
+      const newlyPassed = !wasPassed
+
+      diffState.lessons[lessonId] = {
+        bestScore: Math.max(prev?.bestScore ?? 0, 10),
+        passed: true,
+        attempts: Math.max(1, prev?.attempts ?? 0),
+        lastScore: 10,
+        lastPlayedAt: now,
+        passedAt: wasPassed ? prev?.passedAt : now,
+      }
+      diffState.lastLessonId = lessonId
+      diffState.updatedAt = now
+      state.updatedAt = now
+      p.bookProgressByBookId[bookId] = state
+      this.persist()
+      return { newlyPassed }
+    },
+    resetBookDifficultyProgress(bookId: string, difficulty: BookDifficulty) {
+      const p = this.activeProfile
+      if (!p.bookProgressByBookId?.[bookId]) return
+      const state = normalizeBookProgressState(p.bookProgressByBookId[bookId])
+      state.byDifficulty[difficulty] = createEmptyBookProgressState().byDifficulty[difficulty]
+      state.updatedAt = Date.now()
+      p.bookProgressByBookId[bookId] = state
+      this.persist()
     },
   },
 })

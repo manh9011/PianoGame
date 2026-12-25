@@ -1,0 +1,3378 @@
+{
+  "locale": "vi",
+  "book": {
+    "title": "Méthode Rose",
+    "subtitle": "Piano vỡ lòng cho người mới bắt đầu",
+    "author": "Ernest Van de Velde",
+    "levelLabel": "Cơ bản → Sơ cấp",
+    "description": "Trọn bộ giáo trình piano vỡ lòng kinh điển (6 trình độ + 29 âm giai) giúp người mới làm quen với đàn piano từng bước vững chắc qua lý thuyết trực quan, bài tập kỹ thuật, nhịp phách, song tấu 4 tay và các tác phẩm bất hủ."
+  },
+  "chapters": {
+    "ch-intro": {
+      "title": "Lời mở đầu",
+      "subtitle": "Lịch sử cây đàn piano và những bậc thầy âm nhạc"
+    },
+    "ch-l1-basics": {
+      "title": "Trình độ 1 — Khóa Sol & 5 ngón tay",
+      "subtitle": "Tư thế ngồi đàn, bản đồ phím đàn, bài tập 5 ngón và các quãng (tr.11–13)"
+    },
+    "ch-l1-rhythm": {
+      "title": "Trình độ 1 — Nhịp phách & Song tấu",
+      "subtitle": "Nhịp 2/4, 3/4, 4/4, C và song tấu 4 tay đầu tiên (tr.14–15)"
+    },
+    "ch-l1-g-bass": {
+      "title": "Trình độ 1 — Vị trí Sol & Khóa Fa",
+      "subtitle": "Vị trí Sol, song tấu Ronde enfantine và bản đồ khóa Fa (tr.16–17)"
+    },
+    "ch-l2-c-pos": {
+      "title": "Trình độ 2 — Vị trí Do trên hai khóa",
+      "subtitle": "Đọc đồng thời khóa Sol & Fa, dấu luyến legato và 5 tiểu phẩm (tr.18–21)"
+    },
+    "ch-l2-g-mixed": {
+      "title": "Trình độ 2 — Vị trí Sol & Vị trí hỗn hợp",
+      "subtitle": "Vị trí Sol trên hai khóa, kết hợp Do–Sol và 4 tiểu phẩm (tr.22–25)"
+    },
+    "ch-l3-sixths-dots": {
+      "title": "Trình độ 3 — Quãng 6 & Dấu chấm dôi",
+      "subtitle": "Quãng 6, ký hiệu D.C. al FIN, dấu chấm dôi và 4 tiểu phẩm (tr.26–29)"
+    },
+    "ch-l3-sharps-rests": {
+      "title": "Trình độ 3 — Dấu thăng (♯) & Dấu lặng",
+      "subtitle": "Dấu thăng, giọng Sol trưởng, dấu lặng tròn/trắng/đen và 4 tiểu phẩm (tr.30–33)"
+    },
+    "ch-l4-eighths-dots": {
+      "title": "Trình độ 4 — Nốt móc đơn & Dấu nối",
+      "subtitle": "Nốt móc đơn, dấu nối, nốt ngân dài, chấm dôi và 6 tiểu phẩm (tr.34–39)"
+    },
+    "ch-l4-flats-compound-thumb": {
+      "title": "Trình độ 4 — Dấu giáng (♭), Nhịp 3/8–6/8 & Đảo ngón",
+      "subtitle": "Giọng Fa trưởng, nhịp phức 3/8–6/8, đảo ngón qua ngón cái và 6 tiểu phẩm (tr.40–45)"
+    },
+    "ch-l5-stretch-minor": {
+      "title": "Trình độ 5 — Giãn ngón, Hợp âm & Giọng thứ",
+      "subtitle": "Giãn/rút ngón, hợp âm 2 nốt, giọng La thứ, Sol thứ và 4 tiểu phẩm (tr.46–50)"
+    },
+    "ch-l5-natural-dminor-repeat": {
+      "title": "Trình độ 5 — Dấu bình (♮), Rê thứ & Nốt lặp",
+      "subtitle": "Dấu bình, giọng Rê thứ, Canon, nốt lặp lại và 5 tiểu phẩm (tr.51–55)"
+    },
+    "ch-l6-dynamics-sub": {
+      "title": "Trình độ 6 — Biến cường, Thế ngón & Tác phẩm cuối",
+      "subtitle": "Sắc thái p/mf/f, thế ngón tay, hợp âm 3 nốt, âm giai ngược chiều và 8 tiểu phẩm (tr.56–63)"
+    },
+    "ch-scales-major": {
+      "title": "Phụ lục — 12 Âm giai trưởng",
+      "subtitle": "Đầy đủ 12 âm giai trưởng (2 quãng tám) kèm số ngón 2 tay (tr.64)"
+    },
+    "ch-scales-minor": {
+      "title": "Phụ lục — 12 Âm giai thứ giai điệu",
+      "subtitle": "Đầy đủ 12 âm giai thứ giai điệu (2 quãng tám) kèm số ngón 2 tay (tr.65)"
+    }
+  },
+  "lessons": {
+    "intro-history": {
+      "title": "Đàn Piano và những bậc thầy",
+      "subtitle": "Hành trình từ cây đàn Clavecin đến đại dương cầm hiện đại",
+      "summary": "Tìm hiểu ngắn gọn về các nhà soạn nhạc vĩ đại đã đặt nền móng cho nghệ thuật biểu diễn đàn phím từ thời Baroque đến thế kỷ XX.",
+      "theoryBlocks": [
+        {
+          "kind": "paragraph",
+          "text": "Đàn piano hiện đại là kết quả của nhiều thế kỷ tìm tòi của nghệ nhân và nhạc sĩ. Trước khi piano trở nên phổ biến, đàn clavecin đã gắn liền với nhiều kiệt tác thời Baroque và Cổ điển."
+        },
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Các thời kỳ và nhà soạn nhạc tiêu biểu"
+        },
+        {
+          "kind": "timeline",
+          "items": [
+            {
+              "era": "Baroque (1602–1759)",
+              "title": "Couperin, Rameau, Scarlatti, J.S. Bach & Händel",
+              "description": "Trường phái clavecin Pháp (Couperin, Rameau) và Ý (Frescobaldi, Scarlatti) phát triển mạnh mẽ. J.S. Bach (1685–1750) giữ vị trí đỉnh cao với Le Clavecin bien tempéré (Đàn clavecin bình quân luật), Inventions 2 & 3 bè và Notenbüchlein für Anna Magdalena Bach (Sổ tay nhỏ dành cho Anna Magdalena Bach)."
+            },
+            {
+              "era": "Cổ điển (1732–1827)",
+              "title": "Haydn, Mozart & Beethoven",
+              "description": "Mozart (1756–1791) viết những bản sonate trong sáng từ thuở thiếu thời. Haydn (1732–1809) hoàn thiện cấu trúc sonate và concerto. Beethoven (1770–1827) mở ra cầu nối giữa Cổ điển và Lãng mạn với 32 bản sonate bất hủ."
+            },
+            {
+              "era": "Lãng mạn (1786–1897)",
+              "title": "Schubert, Schumann, Chopin, Liszt & Brahms",
+              "description": "Schumann để lại Albums pour la jeunesse (Album dành cho tuổi trẻ) và Scènes d'enfants (Cảnh thơ ấu). Chopin (1810–1849) được mệnh danh là “thi sĩ của cây đàn piano”. Liszt (1811–1886) đưa kỹ thuật biểu diễn lên tầm cao mới."
+            },
+            {
+              "era": "Ấn tượng & Hiện đại (1845–XX)",
+              "title": "Fauré, Debussy, Ravel, Rachmaninoff & Prokofiev",
+              "description": "Debussy (1862–1918) và Ravel (1875–1937) cách mạng hóa màu sắc hòa âm (Clair de lune — Ánh trăng; Jeux d'eau — Trò chơi nước). Cùng thời đó, trường phái Nga (Rachmaninoff, Prokofiev), Tây Ban Nha (Albéniz, Granados) và Na Uy (Grieg) mang đến diện mạo đa sắc cho kho tàng piano."
+            }
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Lời nhắn gửi từ Méthode Rose",
+          "text": "Khi bắt đầu làm quen với cây đàn piano, hãy nghĩ đến niềm vui khám phá âm nhạc mà bạn sẽ có được sau khi vượt qua những bước đầu tiên. Âm nhạc giúp tâm hồn rộng mở và phong phú hơn mỗi ngày."
+        }
+      ]
+    },
+    "l1-posture-treble": {
+      "title": "Tư thế ngồi đàn & Bài học về khóa Sol",
+      "subtitle": "Cách đặt tay chuẩn và mối liên hệ giữa phím đàn với khuông nhạc",
+      "summary": "Trước khi bấm những nốt đầu tiên, hãy nắm chắc tư thế ngồi thoải mái và nhận biết vị trí 15 phím trắng từ Sol3 đến Sol5 trên khóa Sol.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Tư thế ngồi đàn"
+        },
+        {
+          "kind": "diagram",
+          "diagramId": "posture-tips",
+          "caption": "Ba nguyên tắc vàng trước khi đặt tay lên phím đàn",
+          "rows": [
+            {
+              "name": "Ngồi giữa đàn",
+              "desc": "Mặt đối diện nốt Mi trung tâm, hai chân đặt vững tự nhiên."
+            },
+            {
+              "name": "Đầu thẳng, vai thả lỏng",
+              "desc": "Hai cánh tay mềm mại, không gồng cứng vai hoặc cổ tay."
+            },
+            {
+              "name": "Bàn tay khum tròn",
+              "desc": "Ngón cái ngang hàng ngón út, các ngón cong tự nhiên trên phím."
+            }
+          ]
+        },
+        {
+          "kind": "paragraph",
+          "text": "Ngồi vào chính giữa đàn sao cho mặt đối diện với nốt Mi trung tâm. Hai chân buông tự nhiên, đầu thẳng và hai cánh tay mềm mại. Thả lỏng bàn tay không gồng cứng, đặt tay sao cho ngón cái nằm ngang hàng với ngón út. Các ngón tay cong tự nhiên và không bao giờ để ngón cái nằm ra ngoài các phím đàn."
+        },
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Bản đồ khóa Sol trên bàn phím"
+        },
+        {
+          "kind": "diagram",
+          "diagramId": "treble-keyboard",
+          "caption": "Liên hệ từ Sol3 (G3) đến Sol5 (G5) giữa bàn phím piano và khuông khóa Sol"
+        },
+        {
+          "kind": "callout",
+          "tone": "note",
+          "title": "Quy ước số ngón tay trong Méthode Rose",
+          "text": "Chữ số phía trên khuông nhạc dành cho tay phải, phía dưới dành cho tay trái: ngón cái = 1, trỏ = 2, giữa = 3, áp út = 4, út = 5. Ở bài tập 5 ngón, tay trái chơi thấp hơn tay phải 1 hoặc 2 quãng tám."
+        }
+      ]
+    },
+    "l1-5finger-1": {
+      "title": "Bài tập 5 ngón số 1 (Do)",
+      "subtitle": "Các quãng liền ngón đi lên và đi xuống từ nốt Do",
+      "summary": "Tập từng tay riêng trước, sau đó kết hợp hai tay cùng lúc với tiếng đàn đều và tròn.",
+      "practiceTips": [
+        "Giữ cổ tay thả lỏng và các ngón khum tự nhiên.",
+        "Tập đều tay phải (1–2–3–4–5–4–3–2), sau đó tay trái (5–4–3–2–1–2–3–4).",
+        "Chỉ tăng tốc khi cả 4 phách trong ô nhịp đều nhau."
+      ]
+    },
+    "l1-5finger-2": {
+      "title": "Bài tập 5 ngón số 2 (Ré)",
+      "subtitle": "Khởi đầu từ ngón 2 tay phải và ngón 4 tay trái",
+      "summary": "Luyện sự linh hoạt khi bắt đầu cụm nốt liền bậc từ bậc hai (Ré).",
+      "practiceTips": [
+        "Bắt đầu ở Ré với ngón 2 (tay phải) và ngón 4 (tay trái).",
+        "Đừng nhấn mạnh hơn ở ngón cái hoặc ngón út — giữ âm lượng đồng đều."
+      ]
+    },
+    "l1-5finger-3": {
+      "title": "Bài tập 5 ngón số 3 (Mi)",
+      "subtitle": "Khởi đầu từ ngón 3 ở cả hai tay",
+      "summary": "Cân bằng trọng tâm bàn tay xoay quanh ngón giữa (Mi).",
+      "practiceTips": [
+        "Giữ ngón 3 vững vàng làm trục khi chuyển lên Sol và lùi về Do.",
+        "Chú ý hai tay cùng bấm ngón 3 ở nốt đầu và nốt kết."
+      ]
+    },
+    "l1-5finger-4": {
+      "title": "Bài tập 5 ngón số 4 (Fa)",
+      "subtitle": "Luyện độc lập ngón áp út (ngón 4) và ngón út (ngón 5)",
+      "summary": "Củng cố sức mạnh tự nhiên cho ngón 4 và ngón 5 vốn yếu hơn ở người mới học.",
+      "practiceTips": [
+        "Không để ngón 4 bị dính vào ngón 3 hoặc ngón 5 khi nhấc lên.",
+        "Chuyển chậm rãi, lắng nghe độ nối liền (legato) giữa các nốt."
+      ]
+    },
+    "l1-5finger-5": {
+      "title": "Bài tập 5 ngón số 5 (Sol)",
+      "subtitle": "Đi xuống từ nốt Sol về Do rồi trở lại Sol",
+      "summary": "Hoàn thiện bộ 5 bài tập nền tảng bằng hướng đi xuống từ ngón 5 tay phải / ngón 1 tay trái.",
+      "practiceTips": [
+        "Đặt ngón 5 tay phải ngay trên mặt phím Sol trước khi bấm.",
+        "Ngân đủ 4 phách ở nốt tròn cuối cùng."
+      ]
+    },
+    "l1-p12-ex-01": {
+      "title": "Bài tập 5 ngón — Số 1 (Do)",
+      "subtitle": "Củng cố cặp ngón 1–2, 3–4 và 5–4 trên thế 5 ngón Do–Sol",
+      "summary": "Luyện các bài tập sau đây một cách chậm rãi và mạnh. Các ngón tay nhấn sâu xuống phím đàn.",
+      "practiceTips": [
+        "Đánh chậm, đều và nhấn sâu xuống đáy phím.",
+        "Tập tay phải và tay trái riêng trước khi ghép hai tay (tay trái thấp hơn 2 quãng tám)."
+      ]
+    },
+    "l1-p12-ex-02": {
+      "title": "Bài tập 5 ngón — Số 2 (Do)",
+      "subtitle": "Luyện luân phiên từ Do lên Sol và trở về với lực ngón đều nhau",
+      "summary": "Luyện các bài tập sau đây một cách chậm rãi và mạnh. Các ngón tay nhấn sâu xuống phím đàn.",
+      "practiceTips": [
+        "Đánh chậm, đều và nhấn sâu xuống đáy phím.",
+        "Tập tay phải và tay trái riêng trước khi ghép hai tay (tay trái thấp hơn 2 quãng tám)."
+      ]
+    },
+    "l1-p12-ex-03": {
+      "title": "Bài tập 5 ngón — Số 3 (Do)",
+      "subtitle": "Chuyển động liền bậc 4 nốt đi lên và đổi hướng ở ngón 3–2",
+      "summary": "Luyện các bài tập sau đây một cách chậm rãi và mạnh. Các ngón tay nhấn sâu xuống phím đàn.",
+      "practiceTips": [
+        "Đánh chậm, đều và nhấn sâu xuống đáy phím.",
+        "Tập tay phải và tay trái riêng trước khi ghép hai tay (tay trái thấp hơn 2 quãng tám)."
+      ]
+    },
+    "l1-p12-ex-04": {
+      "title": "Bài tập 5 ngón — Số 4 (Do)",
+      "subtitle": "Luyện cặp ngón 4–5 chắc chắn khi chạm đỉnh Sol",
+      "summary": "Luyện các bài tập sau đây một cách chậm rãi và mạnh. Các ngón tay nhấn sâu xuống phím đàn.",
+      "practiceTips": [
+        "Đánh chậm, đều và nhấn sâu xuống đáy phím.",
+        "Tập tay phải và tay trái riêng trước khi ghép hai tay (tay trái thấp hơn 2 quãng tám)."
+      ]
+    },
+    "l1-p12-ex-05": {
+      "title": "Bài tập 5 ngón — Số 5 (Mi)",
+      "subtitle": "Khởi đầu từ ngón 3 ở Mi, nhấn sâu từng phím một cách chậm rãi",
+      "summary": "Luyện các bài tập sau đây một cách chậm rãi và mạnh. Các ngón tay nhấn sâu xuống phím đàn.",
+      "practiceTips": [
+        "Đánh chậm, đều và nhấn sâu xuống đáy phím.",
+        "Tập tay phải và tay trái riêng trước khi ghép hai tay (tay trái thấp hơn 2 quãng tám)."
+      ]
+    },
+    "l1-p12-ex-06": {
+      "title": "Bài tập 5 ngón — Số 6 (Mi)",
+      "subtitle": "Đi xuống từ Mi về Do rồi quét đều lên Sol",
+      "summary": "Luyện các bài tập sau đây một cách chậm rãi và mạnh. Các ngón tay nhấn sâu xuống phím đàn.",
+      "practiceTips": [
+        "Đánh chậm, đều và nhấn sâu xuống đáy phím.",
+        "Tập tay phải và tay trái riêng trước khi ghép hai tay (tay trái thấp hơn 2 quãng tám)."
+      ]
+    },
+    "l1-p12-ex-07": {
+      "title": "Bài tập 5 ngón — Số 7 (Mi)",
+      "subtitle": "Xoay trục quanh ngón 3 ở cả hai hướng đi lên và đi xuống",
+      "summary": "Luyện các bài tập sau đây một cách chậm rãi và mạnh. Các ngón tay nhấn sâu xuống phím đàn.",
+      "practiceTips": [
+        "Đánh chậm, đều và nhấn sâu xuống đáy phím.",
+        "Tập tay phải và tay trái riêng trước khi ghép hai tay (tay trái thấp hơn 2 quãng tám)."
+      ]
+    },
+    "l1-p12-ex-08": {
+      "title": "Bài tập 5 ngón — Số 8 (Mi)",
+      "subtitle": "Phối hợp các mô-típ Mi–Fa–Sol–Fa và Do–Ré–Mi–Ré",
+      "summary": "Luyện các bài tập sau đây một cách chậm rãi và mạnh. Các ngón tay nhấn sâu xuống phím đàn.",
+      "practiceTips": [
+        "Đánh chậm, đều và nhấn sâu xuống đáy phím.",
+        "Tập tay phải và tay trái riêng trước khi ghép hai tay (tay trái thấp hơn 2 quãng tám)."
+      ]
+    },
+    "l1-p12-ex-09": {
+      "title": "Bài tập 5 ngón — Số 9 (Sol)",
+      "subtitle": "Bắt đầu từ Sol (ngón 5 tay phải / ngón 1 tay trái) đi xuống liền bậc",
+      "summary": "Luyện các bài tập sau đây một cách chậm rãi và mạnh. Các ngón tay nhấn sâu xuống phím đàn.",
+      "practiceTips": [
+        "Đánh chậm, đều và nhấn sâu xuống đáy phím.",
+        "Tập tay phải và tay trái riêng trước khi ghép hai tay (tay trái thấp hơn 2 quãng tám)."
+      ]
+    },
+    "l1-p12-ex-10": {
+      "title": "Bài tập 5 ngón — Số 10 (Sol)",
+      "subtitle": "Chuỗi nốt liền bậc đi xuống rồi bật lại về Sol",
+      "summary": "Luyện các bài tập sau đây một cách chậm rãi và mạnh. Các ngón tay nhấn sâu xuống phím đàn.",
+      "practiceTips": [
+        "Đánh chậm, đều và nhấn sâu xuống đáy phím.",
+        "Tập tay phải và tay trái riêng trước khi ghép hai tay (tay trái thấp hơn 2 quãng tám)."
+      ]
+    },
+    "l1-p12-ex-11": {
+      "title": "Bài tập 5 ngón — Số 11 (Sol)",
+      "subtitle": "Luyện sức bền ngón 5–4–3 khi đảo chiều quanh Sol và Mi",
+      "summary": "Luyện các bài tập sau đây một cách chậm rãi và mạnh. Các ngón tay nhấn sâu xuống phím đàn.",
+      "practiceTips": [
+        "Đánh chậm, đều và nhấn sâu xuống đáy phím.",
+        "Tập tay phải và tay trái riêng trước khi ghép hai tay (tay trái thấp hơn 2 quãng tám)."
+      ]
+    },
+    "l1-p13-intervals-theory": {
+      "title": "Các quãng cách ngón: Quãng 3, Quãng 4 & Quãng 5",
+      "subtitle": "Làm quen các nốt không liền bậc trên thế 5 ngón Do–Sol",
+      "summary": "Tìm hiểu cách nhận diện và bấm chính xác các quãng nhảy bậc (quãng 3, quãng 4, quãng 5) trong khi vẫn giữ bàn tay thả lỏng ở giữa đàn.",
+      "theoryBlocks": [
+        {
+          "kind": "callout",
+          "tone": "note",
+          "title": "Tư thế khi luyện tập",
+          "text": "Ngồi ở chính giữa đàn và giữ tư thế thật ngay ngắn. Đặt sẵn 5 ngón lên 5 phím trắng Do–Ré–Mi–Fa–Sol để cảm nhận khoảng cách giữa các ngón."
+        },
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Phân biệt các quãng trong phạm vi 5 ngón"
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Quãng 2 (liền bậc): 2 nốt sát nhau — ví dụ Do–Ré (ngón 1–2).",
+            "Quãng 3 (cách nhau 3 nốt nhạc): bỏ qua 1 phím trắng ở giữa — ví dụ Do–Mi (1–3), Ré–Fa (2–4), Mi–Sol (3–5).",
+            "Quãng 4 (cách nhau 4 nốt nhạc): bỏ qua 2 phím trắng ở giữa — ví dụ Do–Fa (1–4), Ré–Sol (2–5).",
+            "Quãng 5 (cách nhau 5 nốt nhạc): trải rộng từ ngón cái tới ngón út — Do–Sol (1–5)."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Mẹo đọc nốt nhanh",
+          "text": "Trên khuông nhạc, quãng 3 đi từ khe lên khe (hoặc dòng lên dòng) kế tiếp; quãng 4 và quãng 5 có bước nhảy rõ rệt hơn — hãy đọc tên nốt trước khi bấm phím."
+        }
+      ]
+    },
+    "l1-p13-ex-01": {
+      "title": "Bài tập Quãng 3 — Số 1",
+      "subtitle": "Bắt đầu từ Do–Mi, mở rộng dần lên Ré–Fa và Mi–Sol",
+      "summary": "Luyện bước nhảy quãng 3 (bỏ qua 1 phím trắng giữa hai ngón).",
+      "practiceTips": [
+        "Đọc tên nốt và hình dung trước khoảng cách phím trước khi nhấc ngón.",
+        "Không căng cổ tay ở các quãng 4 và quãng 5 — giữ bàn tay mềm mại."
+      ]
+    },
+    "l1-p13-ex-02": {
+      "title": "Bài tập Quãng 3 — Số 2",
+      "subtitle": "Bước nhảy quãng 3 đi xuống từ Mi–Do, Fa–Ré và Sol–Mi",
+      "summary": "Giữ bàn tay ổn định khi đảo chiều quãng 3 đi xuống.",
+      "practiceTips": [
+        "Đọc tên nốt và hình dung trước khoảng cách phím trước khi nhấc ngón.",
+        "Không căng cổ tay ở các quãng 4 và quãng 5 — giữ bàn tay mềm mại."
+      ]
+    },
+    "l1-p13-ex-03": {
+      "title": "Bài tập Quãng 3 — Số 3",
+      "subtitle": "Chuỗi quãng 3 liên tiếp trên ba cặp ngón 1–3, 2–4 và 3–5",
+      "summary": "Chuyển nhẹ cổ tay giữa các cặp ngón cách nhau 1 phím.",
+      "practiceTips": [
+        "Đọc tên nốt và hình dung trước khoảng cách phím trước khi nhấc ngón.",
+        "Không căng cổ tay ở các quãng 4 và quãng 5 — giữ bàn tay mềm mại."
+      ]
+    },
+    "l1-p13-ex-04": {
+      "title": "Bài tập Quãng 3 — Số 4",
+      "subtitle": "Kết hợp quãng 3 với các nốt liền bậc để giải tỏa độ căng",
+      "summary": "Chú ý bài này có 9 ô nhịp — giữ nhịp đều ở ô nhịp 5–8 trước khi về Do.",
+      "practiceTips": [
+        "Đọc tên nốt và hình dung trước khoảng cách phím trước khi nhấc ngón.",
+        "Không căng cổ tay ở các quãng 4 và quãng 5 — giữ bàn tay mềm mại."
+      ]
+    },
+    "l1-p13-ex-05": {
+      "title": "Bài tập Quãng 4 — Số 5",
+      "subtitle": "Nhảy quãng 4 từ Do lên Fa (ngón 1–4 tay phải / 5–2 tay trái)",
+      "summary": "Bản in gốc dùng 6 phách mỗi ô nhịp (không ghi số chỉ nhịp); nốt Fa cuối được ngân tròn 3 phách cho đủ ô nhịp 6/4.",
+      "practiceTips": [
+        "Đọc tên nốt và hình dung trước khoảng cách phím trước khi nhấc ngón.",
+        "Không căng cổ tay ở các quãng 4 và quãng 5 — giữ bàn tay mềm mại."
+      ]
+    },
+    "l1-p13-ex-06": {
+      "title": "Bài tập Quãng 4 — Số 6",
+      "subtitle": "Nhảy quãng 4 từ Sol xuống Ré (ngón 5–2 tay phải / 1–4 tay trái)",
+      "summary": "Luyện bước nhảy Sol–Ré đều và rõ tiếng ở cả hai tay.",
+      "practiceTips": [
+        "Đọc tên nốt và hình dung trước khoảng cách phím trước khi nhấc ngón.",
+        "Không căng cổ tay ở các quãng 4 và quãng 5 — giữ bàn tay mềm mại."
+      ]
+    },
+    "l1-p13-ex-07": {
+      "title": "Bài tập Quãng 5 — Số 7",
+      "subtitle": "Nhảy quãng 5 giữa Do và Sol (ngón 1–5 hai tay)",
+      "summary": "Giữ ngón 1 và ngón 5 khum tròn khi bật quãng 5 Do–Sol.",
+      "practiceTips": [
+        "Đọc tên nốt và hình dung trước khoảng cách phím trước khi nhấc ngón.",
+        "Không căng cổ tay ở các quãng 4 và quãng 5 — giữ bàn tay mềm mại."
+      ]
+    },
+    "l1-p13-ex-08": {
+      "title": "Bài tập Quãng 5 — Số 8",
+      "subtitle": "Kết hợp quãng 5 Do–Sol với các bước di chuyển ở giữa bàn tay",
+      "summary": "Lắng nghe độ cân bằng giữa ngón cái và ngón út trong các bước nhảy Do–Sol.",
+      "practiceTips": [
+        "Đọc tên nốt và hình dung trước khoảng cách phím trước khi nhấc ngón.",
+        "Không căng cổ tay ở các quãng 4 và quãng 5 — giữ bàn tay mềm mại."
+      ]
+    },
+    "l1-p13-ex-09": {
+      "title": "Ôn tập các quãng 2, 3, 4 và 5",
+      "subtitle": "Tổng hợp bước nhảy từ quãng 2 đến quãng 5 đi lên từ Do và đi xuống từ Sol",
+      "summary": "So sánh trực tiếp cảm giác giãn tay của quãng 2, 3, 4 và 5 trước khi chuyển sang bài học về nhịp.",
+      "practiceTips": [
+        "Đọc tên nốt và hình dung trước khoảng cách phím trước khi nhấc ngón.",
+        "Không căng cổ tay ở các quãng 4 và quãng 5 — giữ bàn tay mềm mại."
+      ]
+    },
+    "l1-p14-meter-theory": {
+      "title": "Bài học về nhịp: 2/4, 3/4 và 4/4",
+      "subtitle": "Làm quen số phách trong mỗi ô nhịp và trường độ nốt trắng, trắng chấm dôi, nốt tròn",
+      "summary": "Nắm vững cách đếm phách đều đặn trong nhịp 2/4, 3/4 và 4/4 trước khi bước vào các bài tập thực hành trang 14.",
+      "theoryBlocks": [
+        {
+          "kind": "diagram",
+          "diagramId": "rhythm-values",
+          "caption": "Trường độ các nốt và cách đếm nhịp",
+          "rows": [
+            {
+              "name": "Nốt tròn",
+              "desc": "",
+              "beats": "4 phách"
+            },
+            {
+              "name": "Nốt trắng",
+              "desc": "",
+              "beats": "2 phách"
+            },
+            {
+              "name": "Nốt đen",
+              "desc": "",
+              "beats": "1 phách"
+            }
+          ],
+          "meters": [
+            "4 phách mỗi ô nhịp (Đếm: 1 – 2 – 3 – 4)",
+            "3 phách mỗi ô nhịp (Đếm: 1 – 2 – 3)"
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Lời khuyên trước khi chơi đàn",
+          "text": "Hãy đọc tên nốt và xướng âm mỗi bài tập trước khi chơi đàn. Tập đếm lớn tiếng “1 – 2”, “1 – 2 – 3” hoặc “1 – 2 – 3 – 4” thật đều đặn."
+        },
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Ba loại nhịp cơ bản"
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Nhịp 2/4 (2 phách): gồm 2 nốt đen hoặc 1 nốt trắng. Mỗi nốt đen bằng 1 phách, nốt trắng bằng 2 phách. Đếm: 1 – 2.",
+            "Nhịp 3/4 (3 phách): trong nhịp 3/4, nốt trắng chấm dôi (𝅗𝅥.) có trường độ bằng 3 phách. Dấu chấm dôi có tác dụng kéo dài gấp rưỡi trường độ của nốt đứng trước nó. Đếm: 1 – 2 – 3.",
+            "Nhịp 4/4 (4 phách): trong nhịp 4/4, nốt tròn (𝅝) có trường độ bằng 4 phách. Đếm: 1 – 2 – 3 – 4."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "info",
+          "title": "Kiểm tra nhanh khi giữ nốt dài",
+          "text": "Ở các nốt trắng, trắng chấm dôi và nốt tròn, vẫn giữ phím xuống trọn vẹn cho tới khi đếm hết phách cuối cùng của ô nhịp rồi mới sang nốt kế tiếp."
+        }
+      ]
+    },
+    "l1-p14-ex-01": {
+      "title": "Nhịp 2/4 — Số 1",
+      "subtitle": "Kết hợp 2 nốt đen và 1 nốt trắng trên quãng liền bậc",
+      "summary": "Đếm đều “1 – 2” qua toàn bộ 16 ô nhịp và ngân đủ 2 phách ở mỗi nốt trắng.",
+      "practiceTips": [
+        "Đếm lớn tiếng theo nhịp 2/4 và giữ đều tốc độ.",
+        "Đọc tên nốt và xướng âm một lượt trước khi đặt tay lên đàn."
+      ]
+    },
+    "l1-p14-ex-02": {
+      "title": "Nhịp 2/4 — Số 2",
+      "subtitle": "Đổi hướng từ Mi về Do và từ Sol đi xuống trong nhịp 2 phách",
+      "summary": "Luyện cảm giác trọng âm nhẹ ở phách 1 của từng ô nhịp 2/4.",
+      "practiceTips": [
+        "Đếm lớn tiếng theo nhịp 2/4 và giữ đều tốc độ.",
+        "Đọc tên nốt và xướng âm một lượt trước khi đặt tay lên đàn."
+      ]
+    },
+    "l1-p14-ex-03": {
+      "title": "Nhịp 3/4 — Số 3",
+      "subtitle": "Làm quen nhịp 3 phách và nốt trắng chấm dôi ở ô nhịp kết",
+      "summary": "Đếm “1 – 2 – 3” và giữ đủ 3 phách ở nốt trắng chấm dôi Fa cuối bài.",
+      "practiceTips": [
+        "Đếm lớn tiếng theo nhịp 3/4 và giữ đều tốc độ.",
+        "Đọc tên nốt và xướng âm một lượt trước khi đặt tay lên đàn."
+      ]
+    },
+    "l1-p14-ex-04": {
+      "title": "Nhịp 3/4 — Số 4",
+      "subtitle": "Tập mẫu hình nốt trắng (2 phách) đi kèm nốt đen (1 phách)",
+      "summary": "Chú ý phân biệt rõ nốt trắng (2 phách) với nốt đen (1 phách) trong nhịp 3/4.",
+      "practiceTips": [
+        "Đếm lớn tiếng theo nhịp 3/4 và giữ đều tốc độ.",
+        "Đọc tên nốt và xướng âm một lượt trước khi đặt tay lên đàn."
+      ]
+    },
+    "l1-p14-ex-05": {
+      "title": "Nhịp 3/4 — Số 5",
+      "subtitle": "Thực hành nhiều nốt trắng chấm dôi liên tiếp ở ô 2, 4 và 8",
+      "summary": "Ngân trọn vẹn 3 phách cho các nốt trắng chấm dôi Mi, Ré và Do.",
+      "practiceTips": [
+        "Đếm lớn tiếng theo nhịp 3/4 và giữ đều tốc độ.",
+        "Đọc tên nốt và xướng âm một lượt trước khi đặt tay lên đàn."
+      ]
+    },
+    "l1-p14-ex-06": {
+      "title": "Nhịp 4/4 — Số 6",
+      "subtitle": "Kết hợp nốt đen, nốt trắng và nốt tròn 4 phách ở cuối bài",
+      "summary": "Đếm rõ “1 – 2 – 3 – 4” và ngân đủ 4 phách ở nốt tròn Do cuối cùng.",
+      "practiceTips": [
+        "Đếm lớn tiếng theo nhịp 4/4 và giữ đều tốc độ.",
+        "Đọc tên nốt và xướng âm một lượt trước khi đặt tay lên đàn."
+      ]
+    },
+    "l1-p14-ex-07": {
+      "title": "Nhịp 4/4 — Số 7",
+      "subtitle": "Khởi đầu mỗi ô nhịp bằng nốt trắng (2 phách) đi xuống từ Sol",
+      "summary": "Giữ nốt trắng đầu ô nhịp đủ 2 phách trước khi bước xuống hai nốt đen tiếp theo.",
+      "practiceTips": [
+        "Đếm lớn tiếng theo nhịp 4/4 và giữ đều tốc độ.",
+        "Đọc tên nốt và xướng âm một lượt trước khi đặt tay lên đàn."
+      ]
+    },
+    "l1-p14-ex-08": {
+      "title": "Nhịp 4/4 — Số 8",
+      "subtitle": "Kết thúc câu bằng nốt trắng ở phách 3–4 trước khi về nốt tròn Do",
+      "summary": "Ôn tập cả ba hình nốt đen, trắng và tròn trên thế 5 ngón Do–Sol.",
+      "practiceTips": [
+        "Đếm lớn tiếng theo nhịp 4/4 và giữ đều tốc độ.",
+        "Đọc tên nốt và xướng âm một lượt trước khi đặt tay lên đàn."
+      ]
+    },
+    "l1-rhythm-theory": {
+      "title": "Bài học về nhịp (4/4, C và 3/4)",
+      "subtitle": "Phân biệt nhịp 4 phách và nhịp 3 phách khi đếm lớn tiếng",
+      "summary": "Hiểu giá trị trường độ nốt tròn, nốt trắng, nốt đen và cách giữ nhịp ổn định với ký hiệu 4/4 (hoặc C) và 3/4.",
+      "theoryBlocks": [
+        {
+          "kind": "diagram",
+          "diagramId": "rhythm-values",
+          "caption": "So sánh trường độ các hình nốt cơ bản và số phách trong nhịp 4/4 (C) và 3/4",
+          "rows": [
+            {
+              "name": "Nốt tròn",
+              "desc": "",
+              "beats": "4 phách"
+            },
+            {
+              "name": "Nốt trắng",
+              "desc": "",
+              "beats": "2 phách"
+            },
+            {
+              "name": "Nốt đen",
+              "desc": "",
+              "beats": "1 phách"
+            }
+          ],
+          "meters": [
+            "4 phách mỗi ô nhịp (Đếm: 1 – 2 – 3 – 4)",
+            "3 phách mỗi ô nhịp (Đếm: 1 – 2 – 3)"
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "info",
+          "title": "Ghi nhớ nhanh",
+          "text": "Nhịp 4/4 còn được viết bằng ký hiệu chữ C (Common time). Dù chơi chậm hay nhanh, hãy tập thói quen đếm phách đều đặn và nhấn nhẹ hơn một chút ở phách 1 của mỗi ô nhịp."
+        },
+        {
+          "kind": "list",
+          "ordered": true,
+          "items": [
+            "Nhịp 4/4 (hoặc C): đếm 1 – 2 – 3 – 4 trong mỗi ô nhịp.",
+            "Nhịp 3/4: đếm 1 – 2 – 3, tạo cảm giác uyển chuyển như điệu valse.",
+            "Nốt trắng chấm dôi (𝅗𝅥.) trong nhịp 3/4 ngân đủ trọn vẹn 3 phách."
+          ]
+        }
+      ]
+    },
+    "l1-rhythm-1": {
+      "title": "Bài tập nhịp 4/4 — Số 1",
+      "subtitle": "Kết hợp nốt đen và nốt trắng trên các quãng cách ngón",
+      "summary": "Đếm to “1 – 2 – 3 – 4” khi luyện tập để cảm nhận chính xác trường độ nốt trắng ở cuối mỗi câu.",
+      "practiceTips": [
+        "Ngân đủ 2 phách cho các nốt trắng ở ô nhịp 2, 6 và 8.",
+        "Giữ tay ở đúng vị trí 5 ngón Do–Sol."
+      ]
+    },
+    "l1-rhythm-2": {
+      "title": "Bài tập nhịp C (4/4) — Số 2",
+      "subtitle": "Làm quen ký hiệu nhịp C và các quãng nhảy bậc 3",
+      "summary": "Thực hành các bước nhảy quãng 3 (1–3, 2–4, 3–5) trong nhịp C (4/4).",
+      "practiceTips": [
+        "Ký hiệu C có giá trị giống hệt nhịp 4/4.",
+        "Chú ý các nốt lặp lại ở ô nhịp 2, 4 và 6 — giữ cổ tay mềm."
+      ]
+    },
+    "l1-rhythm-3": {
+      "title": "Bài tập nhịp 3/4 — Số 3",
+      "subtitle": "Chuyển đổi sang nhịp 3 phách với nốt trắng chấm dôi",
+      "summary": "Bài tập 24 ô nhịp rèn luyện cảm giác nhịp 3/4 mượt mà trên thế 5 ngón tay.",
+      "practiceTips": [
+        "Nhấn nhẹ phách 1 của mỗi ô nhịp: MỘT – hai – ba.",
+        "Giữ đủ 3 phách ở các nốt trắng chấm dôi (ô 8, 16, 24)."
+      ]
+    },
+    "l1-duet-les-petits-amis": {
+      "title": "Les petits amis (Những người bạn nhỏ)",
+      "subtitle": "Bản nhạc song tấu cho 2 người đàn (Trò & Thầy)",
+      "summary": "Bạn đảm nhận phần Trò (giai điệu chính) trong khi PianoGame tự động chơi phần đệm Thầy.",
+      "practiceTips": [
+        "Lắng nghe tiếng đàn đệm của phần Thầy để giữ đúng phách 1.",
+        "Thử nghe mẫu một lần trước khi chơi để cảm nhận giai điệu."
+      ]
+    },
+    "l1-duet-la-valse-rose": {
+      "title": "La valse rose (Điệu valse màu hồng)",
+      "subtitle": "Điệu valse 3/4 song tấu nhẹ nhàng cho người mới học",
+      "summary": "Nhấn mạnh nhẹ phách đầu tiên của mỗi ô nhịp để điệu valse vang lên nhịp nhàng cùng phần đệm của Thầy.",
+      "practiceTips": [
+        "Phần Thầy chơi nốt trầm ở phách 1 và hợp âm ở phách 2–3 đúng chất điệu valse.",
+        "Hãy thả lỏng vai và ngân tròn nốt trắng chấm dôi ở cuối bài."
+      ]
+    },
+    "l1-p16-gpos-theory": {
+      "title": "Vị trí Sol (Thế 5 ngón Sol–La–Si–Do–Ré)",
+      "subtitle": "Dịch chuyển bàn tay lên vị trí nốt Sol",
+      "summary": "Làm quen thế 5 ngón mới trên các phím Sol–La–Si–Do–Ré cho cả hai tay.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Cách đặt tay ở vị trí Sol"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Ngón cái (1) của tay phải và ngón út (5) của tay trái cùng đặt trên nốt Sol (cách nhau 2 quãng tám trong các bài tập khóa Sol ở trang này). Năm ngón tay lần lượt phụ trách năm phím trắng liền kề: Sol – La – Si – Do – Ré."
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Tay phải: 1 = Sol4, 2 = La4, 3 = Si4, 4 = Do5, 5 = Ré5.",
+            "Tay trái: 5 = Sol2, 4 = La2, 3 = Si2, 2 = Do3, 1 = Ré3.",
+            "Giữ cổ tay thả lỏng và đếm đều từng phách ở nhịp C (4/4) và nhịp 3/4."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Mẹo đọc nốt nhanh",
+          "text": "Khi chuyển từ vị trí Do sang vị trí Sol, đừng nhìn xuống phím liên tục — hãy cảm nhận khoảng cách từ nốt Sol (dòng thứ 2 khóa Sol) và giữ nguyên độ cong tự nhiên của 5 ngón tay."
+        }
+      ]
+    },
+    "l1-p16-ex-01": {
+      "title": "Vị trí Sol — Bài 1",
+      "subtitle": "Đi lên và đi xuống liền bậc trong thế 5 ngón Sol",
+      "summary": "Tập đếm 1–2–3–4 đều đặn, lặp lại 4 ô nhịp đầu trước khi kết bằng nốt tròn Sol.",
+      "practiceTips": [
+        "Đặt sẵn ngón 1 tay phải và ngón 5 tay trái trên phím Sol.",
+        "Lặp lại 4 ô nhịp đầu theo dấu nhắc lại trước khi giữ nốt tròn Sol ở ô nhịp 5."
+      ]
+    },
+    "l1-p16-ex-02": {
+      "title": "Vị trí Sol — Bài 2",
+      "subtitle": "Các quãng 3 đi lên trong thế 5 ngón Sol",
+      "summary": "Luyện bước nhảy quãng 3 (Sol–Si, La–Do, Si–Ré) xen kẽ với nốt trắng ở ô nhịp 4 và 8.",
+      "practiceTips": [
+        "Giữ cổ tay linh hoạt khi chuyển từ cặp ngón 1–3 lên 2–4 và 3–5.",
+        "Ngân đủ 2 phách ở nốt trắng ô nhịp 4 và ô nhịp 8."
+      ]
+    },
+    "l1-p16-ex-03": {
+      "title": "Vị trí Sol — Bài 3",
+      "subtitle": "Kết hợp nốt trắng, nốt đen và nốt tròn kết thúc",
+      "summary": "Chú ý bước nhảy quãng 3 từ Do5 về La4 ở ô nhịp 4 và ô nhịp 7.",
+      "practiceTips": [
+        "Đếm rõ phách 1–2 cho nốt trắng Ré5 ở các ô nhịp 2, 3 và 6.",
+        "Chú ý ngón 4–2 (tay phải) / 2–4 (tay trái) ở ô nhịp 7."
+      ]
+    },
+    "l1-p16-ex-04": {
+      "title": "Vị trí Sol — Bài 4",
+      "subtitle": "Giai điệu đối đáp trong thế 5 ngón Sol",
+      "summary": "Bài tập giúp kiểm soát trường độ nốt trắng ở phách 3–4 và bước nhảy La4–Ré5 ở ô nhịp 7.",
+      "practiceTips": [
+        "Khởi đầu chắc chắn bằng ngón 3 ở cả hai tay trên nốt Si.",
+        "Chú ý bước nhảy quãng 4 từ La4 lên Ré5 (tay phải) ở ô nhịp 7."
+      ]
+    },
+    "l1-p16-ex-05": {
+      "title": "Vị trí Sol — Bài 5 (Nhịp 3/4)",
+      "subtitle": "Luyện cảm giác nhịp valse 3/4 ở vị trí Sol",
+      "summary": "Bài tập 20 ô nhịp kết hợp nốt trắng, nốt đen và nốt trắng chấm dôi ở cuối mỗi câu.",
+      "practiceTips": [
+        "Đếm đều 1–2–3, nhấn nhẹ vào phách 1 của mỗi ô nhịp.",
+        "Ngân đủ 3 phách cho các nốt trắng chấm dôi ở ô nhịp 16, 18 và 20."
+      ]
+    },
+    "l1-p16-duet-ronde-enfantine": {
+      "title": "Ronde enfantine (Em bé bụ bẫm)",
+      "subtitle": "Bản nhạc song tấu cho 2 người đàn (Trò & Thầy)",
+      "summary": "Bạn chơi phần Trò ở vị trí Sol trong khi PianoGame đảm nhận phần đệm khóa Fa êm ái của Thầy.",
+      "practiceTips": [
+        "Ở ô nhịp 12, tập đổi ngón nhẹ nhàng trên cùng một nốt La4 (2–3–2 tay phải / 4–3–4 tay trái).",
+        "Lắng nghe tiếng bass F# của phần Thầy ở ô nhịp 3, 7, 9, 12 và 15 để giữ chắc hòa âm."
+      ]
+    },
+    "l1-p17-bass-clef-theory": {
+      "title": "Bài học về khóa Fa",
+      "subtitle": "Nhận diện vị trí các nốt trầm trên bàn phím và khuông khóa Fa",
+      "summary": "Học cách đọc khóa Fa từ Fa2 đến Fa4 và mối liên hệ với 15 phím trắng ở quãng trầm trên đàn piano.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Bản đồ khóa Fa trên bàn phím"
+        },
+        {
+          "kind": "diagram",
+          "diagramId": "bass-keyboard",
+          "caption": "Liên hệ từ Fa2 (F2) đến Fa4 (F4) giữa bàn phím piano và khuông khóa Fa"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Khóa Fa đánh dấu dòng kẻ thứ 4 từ dưới lên là nốt Fa3 (F3). Từ đó bạn suy ra các nốt lân cận: khe thứ 2 là Do3 (C3), dòng thứ 3 là Ré3 (D3), khe thứ 3 là Mi3 (E3), khe thứ 4 là Sol3 (G3)."
+        },
+        {
+          "kind": "callout",
+          "tone": "note",
+          "title": "Cách tập các bài 1–6 trên trang 17",
+          "text": "Tay trái đàn đúng các nốt ghi trên khuông khóa Fa. Tay phải đàn cao hơn tay trái đúng một quãng 8 (số ngón phía trên dành cho tay phải, phía dưới dành cho tay trái). Hãy tập riêng từng tay rồi mới ghép hai tay."
+        }
+      ]
+    },
+    "l1-p17-ex-01": {
+      "title": "Khóa Fa — Bài 1 (Fa – Sol – Mi)",
+      "subtitle": "Tập riêng từng tay rồi ghép hai tay (tay phải cao hơn 1 quãng 8)",
+      "summary": "Nhận diện 3 nốt liền kề quanh dòng khóa Fa: Mi – Fa – Sol.",
+      "practiceTips": [
+        "Tay trái đàn đúng cao độ ghi ở khóa Fa; tay phải đàn cao hơn 1 quãng tám.",
+        "Đọc tên nốt Fa, Sol, Mi thành tiếng khi tập."
+      ]
+    },
+    "l1-p17-ex-02": {
+      "title": "Khóa Fa — Bài 2 (Mở rộng xuống Ré)",
+      "subtitle": "Tập riêng từng tay rồi ghép hai tay (tay phải cao hơn 1 quãng 8)",
+      "summary": "Luyện đọc và bấm liền bậc Fa – Mi – Ré – Mi – Sol trên khóa Fa.",
+      "practiceTips": [
+        "Chú ý vị trí nốt Ré3 nằm ngay trên dòng kẻ thứ 3 (dòng giữa) của khóa Fa.",
+        "Giữ cổ tay thoải mái khi lặp nốt trắng."
+      ]
+    },
+    "l1-p17-ex-03": {
+      "title": "Khóa Fa — Bài 3 (Quãng 4 Fa – Do)",
+      "subtitle": "Tập riêng từng tay rồi ghép hai tay (tay phải cao hơn 1 quãng 8)",
+      "summary": "Hoàn thiện thế 5 ngón Do–Sol trên khóa Fa với bước nhảy Fa – Do.",
+      "practiceTips": [
+        "Ghi nhớ nốt Do3 ở khe thứ 2 từ dưới lên.",
+        "Tập chắc quãng nhảy Fa3 xuống Do3 ở ô nhịp 2 và 6."
+      ]
+    },
+    "l1-p17-ex-04": {
+      "title": "Khóa Fa — Bài 4 (Chuỗi 5 ngón liền bậc)",
+      "subtitle": "Tập riêng từng tay rồi ghép hai tay (tay phải cao hơn 1 quãng 8)",
+      "summary": "Đi lên và đi xuống đều qua các nốt Do – Ré – Mi – Fa – Sol.",
+      "practiceTips": [
+        "Ngón 5 tay trái đặt vững trên phím Do3.",
+        "Nhấc ngón gọn gàng khi chuyển giữa các câu ở ô nhịp 3, 5 và 7."
+      ]
+    },
+    "l1-p17-ex-05": {
+      "title": "Khóa Fa — Bài 5 (Hợp âm rải Do – Mi – Sol)",
+      "subtitle": "Tập riêng từng tay rồi ghép hai tay (tay phải cao hơn 1 quãng 8)",
+      "summary": "Luyện bước nhảy quãng 3 và quãng 5 trên ba nốt trụ Do – Mi – Sol.",
+      "practiceTips": [
+        "Đọc nhanh các nốt Do – Sol – Mi – Sol để phản xạ khóa Fa tốt hơn.",
+        "Ở ô nhịp 8, nốt Sol3 cuối cùng là nốt trắng — không vội chuyển về Do."
+      ]
+    },
+    "l1-p17-ex-06": {
+      "title": "Khóa Fa — Bài 6 (Giữ trục nốt Sol)",
+      "subtitle": "Tập riêng từng tay rồi ghép hai tay (tay phải cao hơn 1 quãng 8)",
+      "summary": "Nốt Sol trở lại đều đặn ở phách 2 và phách 4 giúp rèn độc lập ngón.",
+      "practiceTips": [
+        "Tay trái giữ ngón 1 nhẹ nhàng trên phím Sol3 làm điểm tựa.",
+        "Chú ý sự khác biệt giữa ô nhịp 4 (kết Mi) và ô nhịp 8 (kết Do)."
+      ]
+    },
+    "l1-p17-ex-07": {
+      "title": "Bài tập giải trí — Số 7",
+      "subtitle": "Luân phiên hai tay: 4 ô nhịp tay phải, 4 ô nhịp tay trái",
+      "summary": "Tay phải chơi 4 ô nhịp đầu ở khóa Sol, sau đó tay trái nối tiếp 4 ô nhịp sau ở khóa Fa.",
+      "practiceTips": [
+        "Giữ nhịp liên tục khi chuyển từ ô nhịp 4 (tay phải) sang ô nhịp 5 (tay trái).",
+        "Sau khi chơi hết bài luân phiên, hãy trở lại từ đầu để luyện thêm với hai tay cùng lúc (như ghi chú ở sách)."
+      ]
+    },
+    "l1-p17-ex-08": {
+      "title": "Bài tập giải trí — Số 8",
+      "subtitle": "Luân phiên hai tay: 4 ô nhịp tay phải, 4 ô nhịp tay trái",
+      "summary": "Chuyển giao mượt mà giữa tay phải và tay trái trên nhịp 4/4 với câu hỏi – đáp sinh động.",
+      "practiceTips": [
+        "Giữ nhịp liên tục khi chuyển từ ô nhịp 4 (tay phải) sang ô nhịp 5 (tay trái).",
+        "Sau khi chơi hết bài luân phiên, hãy trở lại từ đầu để luyện thêm với hai tay cùng lúc (như ghi chú ở sách)."
+      ]
+    },
+    "l1-p17-ex-09": {
+      "title": "Bài tập giải trí — Số 9",
+      "subtitle": "Luân phiên hai tay: 4 ô nhịp tay phải, 4 ô nhịp tay trái",
+      "summary": "Câu nhạc bắt đầu từ nốt Mi bằng ngón 3 ở cả hai tay, luân phiên nhịp nhàng 4 ô nhịp mỗi tay.",
+      "practiceTips": [
+        "Giữ nhịp liên tục khi chuyển từ ô nhịp 4 (tay phải) sang ô nhịp 5 (tay trái).",
+        "Sau khi chơi hết bài luân phiên, hãy trở lại từ đầu để luyện thêm với hai tay cùng lúc (như ghi chú ở sách)."
+      ]
+    },
+    "l2-p18-grandstaff-theory": {
+      "title": "Khóa Fa & Khuông nhạc kép (Grand Staff)",
+      "subtitle": "Bắt đầu trình độ 2 — Tay phải khóa Sol, tay trái khóa Fa",
+      "summary": "Tìm hiểu cấu trúc giáo trình trình độ 2 và cách đọc vị trí Do trên cả hai khuông nhạc khóa Sol và khóa Fa.",
+      "theoryBlocks": [
+        {
+          "kind": "paragraph",
+          "text": "Bắt đầu từ trình độ 2, các bạn sẽ sử dụng khóa Fa (dòng dưới) cho tay trái song song với khóa Sol (dòng trên) cho tay phải. Việc luyện tập được chia thành hai phần học phối hợp cùng lúc:"
+        },
+        {
+          "kind": "list",
+          "ordered": true,
+          "items": [
+            "Trang bên trái gồm các Bài tập kỹ thuật dùng để luyện ngón và Bài học giúp phát triển khả năng diễn tấu, làm quen dần với nhịp.",
+            "Trang bên phải gồm các Bản nhạc giải trí ngắn, dễ chơi, dễ thuộc — mang lại sự hứng thú và thoải mái khi luyện tập."
+          ]
+        },
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Vị trí Do trên hai khóa"
+        },
+        {
+          "kind": "callout",
+          "tone": "info",
+          "title": "Quy tắc đặt hai tay ở vị trí Do",
+          "text": "Tay phải đàn khóa Sol (dòng trên): ngón 1 (ngón cái) đặt ở nốt Do5 (khe thứ 3), các ngón 2–5 lần lượt là Rê5–Mi5–Fa5–Sol5. Tay trái đàn khóa Fa (dòng dưới): ngón 5 (ngón út) đặt ở nốt Do3 (khe thứ 2), các ngón 4–1 lần lượt là Rê3–Mi3–Fa3–Sol3."
+        }
+      ]
+    },
+    "l2-p18-ex-01": {
+      "title": "Vị trí Do trên hai khóa — Bài 1",
+      "subtitle": "Đọc khóa Sol và khóa Fa xen kẽ nốt tròn và nốt đen",
+      "summary": "Một tay giữ nốt tròn kéo dài 4 phách trong khi tay kia bước đều theo nốt đen; cuối bài hai tay cùng phối hợp.",
+      "practiceTips": [
+        "Đếm đều 1 – 2 – 3 – 4 để giữ nốt tròn đủ trường độ.",
+        "Giữ cổ tay mềm mại, chuyển tay luân phiên rõ ràng ở ô nhịp 9."
+      ]
+    },
+    "l2-p18-ex-02": {
+      "title": "Vị trí Do trên hai khóa — Bài 2",
+      "subtitle": "Đối đáp nhanh giữa tay phải và tay trái trên hai khóa",
+      "summary": "Luyện phản xạ đọc nhanh hai khuông nhạc khi phần nhạc chuyển liên tục từng ô nhịp giữa tay phải và tay trái.",
+      "practiceTips": [
+        "Đọc trước ô nhịp kế tiếp bằng mắt để chuyển tay kịp thời.",
+        "Ở các ô nhịp đi ngược nhau hoặc song song (ô 5, 10, 15), chú ý giữ hai ngón nhấn phím thật đồng đều."
+      ]
+    },
+    "l2-p19-je-commence": {
+      "title": "Je commence (Tôi bắt đầu)",
+      "subtitle": "Thong thả, vừa phải — Bản nhạc đầu tiên trên hai khóa",
+      "summary": "Bản nhạc 18 ô nhịp giúp bạn làm quen với giai điệu tay phải phong phú trên nền hòa âm Do3–Sol3 vững chắc của tay trái.",
+      "practiceTips": [
+        "Tập riêng tay phải cho thuộc giai điệu rồi mới ghép tay trái.",
+        "Ở đoạn cuối (ô 15–17), tay trái chuyển sang nốt trắng mỗi 2 phách — giữ nhịp ổn định."
+      ]
+    },
+    "l2-p19-les-premiers-pas": {
+      "title": "Les premiers pas (Những bước chân đầu tiên)",
+      "subtitle": "Rất nhịp nhàng — Bước đi vững vàng của hai tay",
+      "summary": "Bản nhạc 12 ô nhịp rèn sự nhịp nhàng giữa các quãng nhảy nhẹ ở tay phải và phần đệm nốt trắng đều đặn ở tay trái.",
+      "practiceTips": [
+        "Hãy nhấn thật sâu và chắc các phím đàn như lời nhắc cuối trang sách.",
+        "Giữ giai điệu tay phải sáng và liền mạch hơn phần đệm tay trái."
+      ]
+    },
+    "l2-p20-legato-theory": {
+      "title": "Dấu luyến & Kỹ thuật liền tiếng (Legato)",
+      "subtitle": "Cách nối mượt mà các nốt nhạc khác cao độ",
+      "summary": "Hiểu ý nghĩa ký hiệu dấu luyến (slur) và nguyên tắc nhấc ngón đúng lúc để âm thanh vang liền tiếng (legato).",
+      "theoryBlocks": [
+        {
+          "kind": "paragraph",
+          "text": "Dấu luyến là ký hiệu hình vòng cung nối các nốt không cùng cao độ. Khi chơi đàn, nếu gặp dấu luyến, chúng ta phải chơi các nốt trong phạm vi dấu luyến sao cho thật liền tiếng (legato)."
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Nguyên tắc vàng để đàn liền tiếng",
+          "text": "Để âm được liền tiếng, chỉ nhấc ngón tay này lên khi ngón tay khác đã được nhấn xuống phím đàn."
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Không nhấc tay quá cao giữa các nốt nằm chung trong một vòng cung luyến.",
+            "Hơi nhấc nhẹ cổ tay ở nốt cuối cùng của dấu luyến trước khi bắt đầu câu nhạc mới.",
+            "Chú ý khi hai tay có dấu luyến độc lập — mỗi tay tự “thở” đúng theo vòng cung của riêng mình."
+          ]
+        }
+      ]
+    },
+    "l2-p20-ex-01": {
+      "title": "Những câu nhạc đối đáp",
+      "subtitle": "Vị trí Do — Chuyển câu liền tiếng giữa tay phải và tay trái",
+      "summary": "Luyện tập đối đáp mượt mà giữa hai tay: một tay chơi câu luyến 4 nốt đen + 1 nốt tròn trong khi tay kia giữ nền hòa âm.",
+      "practiceTips": [
+        "Chú ý các nốt mốc Sol (ô 2) và Mi (ô 6) ở tay trái để bắt đầu câu đối đáp thật chắc chắn.",
+        "Giữ legato liền mạch từ nốt đầu tiên đến nốt tròn ở cuối mỗi dấu luyến."
+      ]
+    },
+    "l2-p20-ex-02": {
+      "title": "Hai tay riêng biệt",
+      "subtitle": "Phối hợp các dấu luyến độc lập ở tay phải và tay trái",
+      "summary": "Bài tập 12 ô nhịp rèn tính độc lập: tay phải chia từng câu luyến ngắn (1–2 ô), trong khi tay trái giữ những câu luyến dài hơn.",
+      "practiceTips": [
+        "Nốt mốc Rê (ô 3) ở tay trái là nơi đổi từ Do sang Rê (ngón 4).",
+        "Khi tay phải nhấc nhẹ cuối mỗi ô 1–6, tay trái vẫn phải giữ liền tiếng xuyên suốt sang ô tiếp theo."
+      ]
+    },
+    "l2-p20-ex-03": {
+      "title": "Bài tập 3 — Phối hợp hai tay và dấu luyến",
+      "subtitle": "Đối chiếu nốt đen đều ở tay trái với nốt trắng luyến ở tay phải",
+      "summary": "Bốn ô nhịp đầu rèn hai tay đi song song bằng nốt đen; phần sau (ô 5–12, có dấu lặp lại) tập tay phải giữ nốt trắng legato trên nền nốt đen của tay trái.",
+      "practiceTips": [
+        "Thực hiện đúng dấu nhắc lại từ ô 5 đến ô 12.",
+        "Ở nửa sau, giữ tay phải nhẹ nhàng, nối liền từng cặp 2 nốt trắng trong khi tay trái đi đều và gọn."
+      ]
+    },
+    "l2-p21-dance-villageoise": {
+      "title": "Dance villageoise (Vũ khúc đồng quê)",
+      "subtitle": "Vui tươi — Nhịp 3/4 với câu nhạc dài 4 ô nhịp",
+      "summary": "Vũ khúc ngắn 8 ô nhịp (có dấu lặp lại) mang tinh thần rộn ràng của nhịp 3/4, nhấn nhẹ phách 1 của mỗi ô nhịp.",
+      "practiceTips": [
+        "Bắt đầu tập thật chậm rãi rồi mới tăng dần lên tốc độ vui tươi.",
+        "Giữ liền mạch hai dấu luyến, mỗi dấu dài 4 ô nhịp; nhấn nhẹ phách đầu để tạo dáng điệu vũ khúc."
+      ]
+    },
+    "l2-p21-berceuse": {
+      "title": "Berceuse (Khúc hát ru)",
+      "subtitle": "Nhẹ nhàng, du dương — Đệm rải đều dưới giai điệu nốt trắng",
+      "summary": "Khúc hát ru êm dịu 8 ô nhịp với giai điệu nốt trắng mượt mà của tay phải trên nền đệm đung đưa của tay trái.",
+      "practiceTips": [
+        "Chơi tay trái nhỏ và đều hơn để giai điệu nốt trắng của tay phải ngân vang như lời ru.",
+        "Tập chuyển nhẹ ngón 2 và ngón 4 tay trái ở các ô 3 và 7 (Fa3–Sol3–Rê3–Sol3)."
+      ]
+    },
+    "l2-p21-contentement": {
+      "title": "Contentement (Hài lòng)",
+      "subtitle": "Ung dung, khoan thai — Kết hợp câu luyến ngắn và dài",
+      "summary": "Bản nhạc 12 ô nhịp tươi sáng kết thúc trang 21, phối hợp mượt mà giữa các câu luyến 1 ô, 2 ô và nền đệm rải linh hoạt ở tay trái.",
+      "practiceTips": [
+        "Bắt đầu luyện tập thật chậm rãi, sau đó mới tăng dần tốc độ.",
+        "Chú ý vị trí ngón 5 tay phải ở đầu ô 7 (Sol5) để tránh nhầm với ô 3 (Fa5, ngón 4)."
+      ]
+    },
+    "l2-p22-ex-01": {
+      "title": "Bài tập Vị trí Sol — Số 1",
+      "subtitle": "Luyện 5 ngón tay ở vị trí Sol (G–D)",
+      "summary": "Tay phải đặt ở G4–D5 (1–5), tay trái song song thấp hơn 2 quãng tám ở G2–D3 (5–1).",
+      "practiceTips": [
+        "Giữ bàn tay tròn đều trên 5 phím trắng Sol–La–Si–Do–Rê.",
+        "Tập từng tay riêng trước khi ghép 2 tay."
+      ]
+    },
+    "l2-p22-ex-02": {
+      "title": "Bài tập Vị trí Sol — Số 2",
+      "subtitle": "Quãng 3 đi lên và bước liền đi xuống ở vị trí Sol",
+      "summary": "Luyện chuyển quãng 3 liên tiếp (1–3, 2–4, 3–5) trong nhịp C ở vị trí Sol.",
+      "practiceTips": [
+        "Chú ý ô nhịp 7 phách 4 đi xuống nốt La (A4), khác với ô nhịp 3 (Si)."
+      ]
+    },
+    "l2-p22-ex-03": {
+      "title": "Bài tập Vị trí Sol — Số 3",
+      "subtitle": "Hợp âm rải nhỏ trên nền vị trí Sol",
+      "summary": "Thực hành mẫu rải 4 nốt liên tục trong 8 ô nhịp và kết bằng nốt tròn Sol.",
+      "practiceTips": [
+        "Giữ cổ tay mềm khi chuyển giữa các ngón 3–5 và 4–5."
+      ]
+    },
+    "l2-p22-ex-04": {
+      "title": "Bài học số 4 — Nốt đen và nốt tròn",
+      "subtitle": "Đối chiếu nốt đen chạy liền với nốt tròn ngân đủ 4 phách",
+      "summary": "Hai tay lần lượt giữ nốt tròn (Sol, Ré) trong khi tay kia chơi nét giai điệu nốt đen legato.",
+      "practiceTips": [
+        "Ô nhịp 8 có dấu nhắc lại về đầu bài trước khi kết thúc ở nốt tròn Sol (ô nhịp 9).",
+        "Nghe rõ độ ngân trọn vẹn 4 phách của tay giữ nốt tròn."
+      ]
+    },
+    "l2-p22-ex-05": {
+      "title": "Bài học số 5 — Nốt đen và nốt trắng",
+      "subtitle": "Tay phải chơi nốt đen legato, tay trái đệm nốt trắng Sol–Rê.",
+      "summary": "Tập giữ đều tay trái mỗi 2 phách trong khi tay phải chuyển động mượt theo từng câu nhạc 2 ô nhịp.",
+      "practiceTips": [
+        "Ở ô nhịp 4 tay trái có hai nốt đen Sol–Ré rồi mới về nốt trắng Sol."
+      ]
+    },
+    "l2-p22-ex-06": {
+      "title": "Bài học số 6 — Nốt trắng và nốt trắng",
+      "subtitle": "Hai tay độc lập với chuyển động nốt trắng ngược chiều",
+      "summary": "Rèn khả năng đọc song song khóa Sol và khóa Fa khi hai tay đi các nốt khác nhau ở vị trí Sol.",
+      "practiceTips": [
+        "Đếm rõ 1–2 cho mỗi nốt trắng và chú ý kết bài tay trái có Si–Ré–Sol (ô nhịp 8)."
+      ]
+    },
+    "l2-p22-ex-07": {
+      "title": "Bài học số 7 — Đừng dồn dập",
+      "subtitle": "Giữ nhịp ổn định giữa nốt trắng và đoạn chạy nốt đen",
+      "summary": "Chơi bình tĩnh, không tăng tốc khi chuyển từ các ô nhịp nốt trắng sang chuỗi nốt đen ở ô nhịp 4 và 7.",
+      "practiceTips": [
+        "Ở tay trái vị trí Sol, giữ ngón 3 ở nốt Si (B2) và ngón 5 ở nốt Sol (G2) ở ô nhịp 1 và 5.",
+        "Duy trì đều nhịp đếm 1–2–3–4 xuyên suốt bài."
+      ]
+    },
+    "l2-p23-bourree": {
+      "title": "Bourrée (Vũ điệu bourrée)",
+      "subtitle": "Điệu vũ dân gian nhịp 3/4 ở vị trí Sol",
+      "summary": "Tác phẩm nhịp 3/4 sôi nổi với bè trầm Sol–Ré đều đặn làm nền cho giai điệu tay phải duyên dáng.",
+      "practiceTips": [
+        "Nhấn mạnh nhẹ phách thứ nhất của mỗi ô nhịp: MỘT – hai – ba.",
+        "Chú ý ngắt nhẹ giữa các dấu luyến ở tay phải để giai điệu rõ câu."
+      ]
+    },
+    "l2-p23-petite-abeille": {
+      "title": "Petite abeille bourdonne (Chú ong nhỏ hát vo ve)",
+      "subtitle": "Luyện tiếng đàn rất liền tiếng (legato) hai tay",
+      "summary": "Bản nhạc 12 ô nhịp rèn sự nối tiếp êm ái giữa các ngón ở cả giai điệu và bè đệm vo ve.",
+      "practiceTips": [
+        "Chỉ nhấc ngón tay khỏi phím đàn khi ngón khác đã nhấn xuống phím tiếp theo.",
+        "Lắng nghe câu đối đáp giữa hai tay ở ô nhịp 1–4 và 5–8."
+      ]
+    },
+    "l2-p24-mixed-pos-theory": {
+      "title": "Các vị trí hỗn hợp (Vị trí Do & Vị trí Sol)",
+      "subtitle": "Kết hợp hai thế tay khác nhau trên cùng một bản nhạc",
+      "summary": "Làm quen cách đặt một tay ở vị trí Do và tay kia ở vị trí Sol, cùng mẹo luyện các đoạn có dấu luyến nét đứt.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Hai thế tay khác nhau cùng lúc"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Ở các bài học trang 24–25, hai tay không còn chơi ở cùng một tên vị trí nữa: khi tay phải ở vị trí Do (C–G) thì tay trái ở vị trí Sol (G–D), hoặc ngược lại khi tay phải ở vị trí Sol thì tay trái ở vị trí Do. Điều này giúp não bộ tách biệt rõ số ngón tay của từng bàn tay thay vì chỉ dựa vào phản xạ đối xứng."
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Bài 3, 5, 7: Tay phải ở vị trí Do (C5–G5), tay trái ở vị trí Sol (G2–D3).",
+            "Bài 4, 6: Tay phải ở vị trí Sol (G4–D5), tay trái ở vị trí Do (C3–G3).",
+            "Hãy đọc kỹ nhãn “Vị trí Do / Vị trí Sol” trên từng khuông nhạc trước khi đặt tay lên phím."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Mẹo giữ dáng bàn tay",
+          "text": "Tránh để các ngón tay bị quắp lại, đặc biệt là ngón út. Cánh tay hãy thả lỏng mềm mại từ cổ tay tới vai."
+        },
+        {
+          "kind": "callout",
+          "tone": "note",
+          "title": "Ghi chú về các vòng cung nét đứt",
+          "text": "Những đoạn có hình vòng cung với các nét đứt (ví dụ “3 lần”, “4 lần”, “5 lần”) là chỗ kỹ thuật khó cần lưu ý: các bạn nên tập riêng và tập liên tục nhiều lần trước khi ghép toàn bài."
+        }
+      ]
+    },
+    "l2-p24-ex-01": {
+      "title": "Bài tập Vị trí hỗn hợp — Số 1 (Vị trí Do)",
+      "subtitle": "Khởi động nhanh ở vị trí Do (C5–G5 / C3–G3)",
+      "summary": "Luyện phản xạ giữ đúng nốt Do và Sol khi xen kẽ các bước nhảy lên ngón 5 (ngón 1 tay trái).",
+      "practiceTips": [
+        "Tránh để các ngón tay bị quắp lại, đặc biệt là ngón út.",
+        "Có dấu nhắc lại ở cuối bài."
+      ]
+    },
+    "l2-p24-ex-02": {
+      "title": "Bài tập Vị trí hỗn hợp — Số 2 (Vị trí Sol)",
+      "subtitle": "Khởi động nhanh ở vị trí Sol (G4–D5 / G2–D3)",
+      "summary": "Tập các cặp quãng 3 liên tiếp (1–3, 2–4, 3–5) trong vị trí Sol trước khi bước vào các bài hỗn hợp.",
+      "practiceTips": [
+        "Cánh tay thả lỏng mềm mại từ cổ tay tới vai.",
+        "Chú ý ô nhịp 4 kết nửa câu ở nốt Do (C5)."
+      ]
+    },
+    "l2-p24-ex-03": {
+      "title": "Bài học số 3 — Tay phải Do, Tay trái Sol",
+      "subtitle": "Vị trí hỗn hợp đầu tiên (RH: C5–G5, LH: G2–D3)",
+      "summary": "Chú ý ngón 2 tay trái đặt ở nốt Do (C3) trong khi ngón 1 tay phải đặt ở nốt Do (C5).",
+      "practiceTips": [
+        "Kiểm tra lại vị trí hai tay trước khi bấm phách 1.",
+        "Chậm rãi theo dõi hai ngón cái: RH là Do5, LH là Ré3."
+      ]
+    },
+    "l2-p24-ex-04": {
+      "title": "Bài học số 4 — Tay phải Sol, Tay trái Do",
+      "subtitle": "Vị trí hỗn hợp đảo tay (RH: G4–D5, LH: C3–G3)",
+      "summary": "Tập riêng các đoạn được đánh dấu “4 lần” (ô nhịp 4 và 7–8) trước khi ghép cả bài.",
+      "practiceTips": [
+        "Ô nhịp 4 và ô nhịp 7–8 có vòng cung nét đứt — nên lặp lại 4 lần mỗi đoạn."
+      ]
+    },
+    "l2-p24-ex-05": {
+      "title": "Bài học số 5 — Tay phải Do, Tay trái Sol",
+      "subtitle": "Giai điệu nốt đen tay phải trên nền bè trầm Sol",
+      "summary": "Tay phải chạy các câu nốt đen liền bậc và quãng 3 ở vị trí Do trong khi tay trái giữ hòa âm Do–Si–Sol.",
+      "practiceTips": [
+        "Ở ô nhịp 4 tay trái có bước nhảy Sol2–Do3–Sol2 bằng ngón 5–2–5."
+      ]
+    },
+    "l2-p24-ex-06": {
+      "title": "Bài học số 6 — Tay phải Sol, Tay trái Do",
+      "subtitle": "Hai tay đối thoại nhịp nhàng ở vị trí hỗn hợp",
+      "summary": "Tập riêng hai ô nhịp kết (ô 7–8) có đánh dấu “3 lần” để làm chủ sự phối hợp độc lập giữa hai tay.",
+      "practiceTips": [
+        "Ô nhịp 7–8 có vòng cung nét đứt — lặp lại 3 lần liên tiếp cho tới khi thật đều tay."
+      ]
+    },
+    "l2-p24-ex-07": {
+      "title": "Bài học số 7 — Tay phải Do, Tay trái Sol",
+      "subtitle": "Nhấn phách đảo nhẹ với hình tiết tấu đen–trắng–đen",
+      "summary": "Tay phải luyện hình tiết tấu đảo phách (q–h–q) ở vị trí Do cùng các đoạn tập riêng “5 lần”.",
+      "practiceTips": [
+        "Ô nhịp 3–4 và ô nhịp 6–8 có vòng cung nét đứt — hãy tập riêng mỗi đoạn 5 lần.",
+        "Chú ý nốt trắng phách 2–3 ở tay phải không làm xô lệch phách 3 của tay trái."
+      ]
+    },
+    "l2-p25-boute-en-train": {
+      "title": "Boute-en-train (Hoạt náo viên)",
+      "subtitle": "Bản nhạc vui nhộn (Tay phải Sol, Tay trái Do)",
+      "summary": "Tiết tấu rộn ràng trong 8 ô nhịp có dấu nhắc lại, kết hợp tay phải vị trí Sol và tay trái vị trí Do.",
+      "practiceTips": [
+        "Đặt đúng tay phải ở G4–D5 (1–5) và tay trái ở C3–G3 (5–1).",
+        "Chơi dứt khoát và đều ở hai nốt đen + nốt trắng cuối mỗi câu (ô nhịp 2, 4, 6)."
+      ]
+    },
+    "l2-p25-conte-de-grand-mere": {
+      "title": "Conte de grand-mère (Bà kể chuyện)",
+      "subtitle": "Bản nhạc kể chuyện 20 ô nhịp (Tay phải Do, Tay trái Sol cao)",
+      "summary": "Tác phẩm ba đoạn duyên dáng với tay phải ở vị trí Do (C5–G5) và tay trái ở vị trí Sol (G3–D4, ngón 2 đặt tại Do giữa C4).",
+      "practiceTips": [
+        "Không để ngón cái nằm ở phía ngoài các phím đàn.",
+        "Tập riêng đoạn giữa (ô nhịp 11–12 có vòng cung nét đứt “4 lần”) trước khi chơi liền mạch cả bài."
+      ]
+    },
+    "l3-p26-sixths-theory": {
+      "title": "Trình độ 3 — Quãng 6 & D.C. al FIN",
+      "subtitle": "Mở rộng bàn tay tới quãng 6 và đọc ký hiệu quay lại đầu bài",
+      "summary": "Giới thiệu chương Trình độ 3: chơi quãng 6 (mở rộng ngón cái xuống B4 / ngón út xuống B2), ý nghĩa các vòng cung nét đứt và cách thực hiện D.C. al FIN.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Giới thiệu Trình độ 3"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Các bài học trong trình độ 3 sẽ khó hơn một chút. Trước tiên, các bạn tập luyện chơi các nốt nhạc ở các quãng xa hơn (đặc biệt là tay trái); sau đó lần lượt học về dấu thăng, dấu chấm dôi và các dấu lặng. Từ phần này, sách hạn chế ghi chú tên vị trí nốt — hãy nhìn số ngón tay để nhận biết vị trí đặt tay trên phím."
+        },
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Quãng 6 (quãng cách nhau 6 nốt nhạc)"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Từ thế 5 ngón Do–Sol (quãng 5), bàn tay mở rộng nhẹ thêm một phím sang trái (tay phải: ngón 1 vươn xuống Si4 trong khi ngón 5 giữ Sol5; tay trái: ngón 5 vươn xuống Si2 trong khi ngón 1 giữ Sol3) để tạo thành quãng 6 Si–Sol. Giữ cổ tay mềm mại, không gồng khi vươn ngón."
+        },
+        {
+          "kind": "callout",
+          "tone": "note",
+          "title": "Các vòng cung nét đứt",
+          "text": "Các đoạn có nét chấm lướt (hình vòng cung với các nét đứt) là những đoạn tương đối khó. Các bạn nên tập riêng những đoạn này nhiều lần cho đến khi trơn tru rồi mới ghép cả bài."
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Chú thích D.C. (Da Capo) và FIN",
+          "text": "D.C. (Da Capo) có nghĩa là quay lại từ đầu bản nhạc và chơi cho tới khi nào gặp chữ FIN thì kết thúc bản nhạc."
+        }
+      ]
+    },
+    "l3-p26-ex-01": {
+      "title": "Bài tập Quãng 6 — Số 1",
+      "subtitle": "Khởi động quãng 5 (C–G) trước khi mở rộng quãng 6",
+      "summary": "Bài tập 8 ô nhịp nhịp 4/4 chơi hai tay song song cách nhau 2 quãng tám, làm quen cảm giác giữ vị trí trên phím.",
+      "practiceTips": [
+        "Giữ bàn tay tròn đều và thả lỏng cổ tay.",
+        "Có dấu nhắc lại ở cuối bài."
+      ]
+    },
+    "l3-p26-ex-02": {
+      "title": "Bài tập Quãng 6 — Số 2",
+      "subtitle": "Mở rộng ngón 1 tay phải xuống B4 (ngón 5 tay trái xuống B2)",
+      "summary": "Luyện chuyển đổi nhanh giữa quãng 5 (C–G) và quãng 6 (B–G). Ô nhịp 6–8 có vòng cung nét đứt cần tập kỹ.",
+      "practiceTips": [
+        "Tập riêng ô nhịp 6–8 (vòng cung nét đứt) nhiều lần cho quen động tác chuyển ngón C–B.",
+        "Chú ý ngón 5 (tay phải) / ngón 1 (tay trái) giữ vững ở nốt Sol."
+      ]
+    },
+    "l3-p26-ex-03": {
+      "title": "Bài tập Quãng 6 — Số 3",
+      "subtitle": "Hợp âm rải 3 nốt kết hợp quãng 6 trong nhịp 3/4",
+      "summary": "Rải các hợp âm C (C–E–G), G7 (B–F–G) và G/B (B–D–G) ở hai tay song song. Chú ý vòng cung nét đứt ở ô nhịp 6–8.",
+      "practiceTips": [
+        "Luyện riêng ô nhịp 6–8 để chuyển mượt từ C–E–G sang B–D–G (ngón 1–2–5 / 5–4–1).",
+        "Nghe rõ trọng âm nhẹ ở phách 1 mỗi ô nhịp 3/4."
+      ]
+    },
+    "l3-p26-ex-04": {
+      "title": "Bài tập Quãng 6 — Số 4 (D.C. al FIN)",
+      "subtitle": "Luyện quãng 6 tay trái trong nhịp 3/4 với cấu trúc Da Capo",
+      "summary": "Tay trái luân phiên C3–G3 (quãng 5) và B2–G3 (quãng 6) đệm cho giai điệu nối liền tay phải. Hết ô 16 quay lại đầu (D.C.) và dừng ở FIN (ô 8).",
+      "practiceTips": [
+        "Đếm đều 1–2–3 ở cả đoạn A (ô 1–8) và đoạn B (ô 9–16).",
+        "Ở cuối ô 16 (D.C.), quay lại ô 1 và kết thúc ở chữ FIN cuối ô 8."
+      ]
+    },
+    "l3-p26-ex-05": {
+      "title": "Bài tập Quãng 6 — Số 5",
+      "subtitle": "Bè đệm rải hợp âm C và G7 với quãng 6 tay trái",
+      "summary": "Tay phải hát giai điệu dài liền tiếng trên nền rải C3–E3–G3 và B2–F3–G3 của tay trái.",
+      "practiceTips": [
+        "Giữ tiếng đàn tay phải thật mượt theo hai câu luyến lớn (ô 1–4 và 5–8).",
+        "Tay trái nhẹ tay ở phách 2–3 để không lấn giai điệu."
+      ]
+    },
+    "l3-p27-petite-valse": {
+      "title": "Petite valse (Bản valse ngắn)",
+      "subtitle": "Liên tiếng và duyên dáng",
+      "summary": "Bản valse 24 ô nhịp nhẹ nhàng ở giọng Do trưởng, ứng dụng quãng 6 tay trái ở đoạn giữa (ô 9–16). Ô 14–16 có vòng cung nét đứt.",
+      "practiceTips": [
+        "Chơi liên tiếng và duyên dáng, nhấn nhẹ phách 1 của từng ô nhịp 3/4.",
+        "Tập riêng ô 14–16 (vòng cung nét đứt) vì hai tay đi ngược chiều."
+      ]
+    },
+    "l3-p27-au-clair-de-la-lune": {
+      "title": "Au clair de la lune (Dưới ánh trăng)",
+      "subtitle": "Rất đơn sơ, nhẹ nhàng",
+      "summary": "Giai điệu dân ca Pháp quen thuộc kết hợp chuyển thế tay phải (Vị trí Do → Vị trí Sol ở ô 9 → Vị trí Do ở ô 13) và quãng 6 tay trái ở ô 9.",
+      "practiceTips": [
+        "Ở ô 8 và ô 12, tận dụng khoảng lặng 2 phách để nhấc tay phải chuyển vị trí nhẹ nhàng.",
+        "Tập riêng đoạn nối tay trái ô 8–9 (vòng cung nét đứt, đổi ngón 1–2 ở G3–E3 xuống C3–B2).",
+        "Giữ hai tay ổn định, các ngón tay khum tròn."
+      ]
+    },
+    "l3-p28-dotted-theory": {
+      "title": "Bài học về dấu chấm dôi",
+      "subtitle": "Dấu chấm sau nốt nhạc kéo dài gấp rưỡi trường độ",
+      "summary": "Học cách đếm chính xác nốt trắng chấm dôi (3 phách) trong nhịp 4/4.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Quy tắc dấu chấm dôi"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Dấu chấm đặt ngay sau nốt nhạc sẽ kéo dài thêm một nửa trường độ của nốt đó, tức là làm nốt nhạc dài gấp rưỡi (1,5 lần) giá trị ban đầu."
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Nốt trắng = 2 phách → Nốt trắng chấm dôi = 2 + 1 = 3 phách.",
+            "Trong nhịp C (4/4): nốt trắng chấm dôi ngân qua phách 1–2–3, nốt đen tiếp theo rơi đúng vào phách 4 (Đếm: 1–2–3–4).",
+            "Nốt đen = 1 phách → Nốt đen chấm dôi = 1 + 0,5 = 1,5 phách."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Mẹo giữ đều nhịp khi tập",
+          "text": "Hãy đếm to “1 – 2 – 3 – 4” thật đều, giữ nốt trắng chấm dôi đủ 3 phách và đừng vào nốt đen ở phách 4 sớm hơn nhịp."
+        }
+      ]
+    },
+    "l3-p28-ex-01": {
+      "title": "Bài tập Dấu chấm dôi — Số 1",
+      "subtitle": "Đếm đều 1–2–3–4 với nốt trắng chấm dôi ở phách 1",
+      "summary": "Tập giữ đúng 3 phách cho nốt trắng chấm dôi (ô 2, 4, 6) và đặt nốt đen chính xác vào phách 4.",
+      "practiceTips": [
+        "Đếm to 1–2–3–4 ở ô 1–2 để bắt chắc cảm giác ngân 3 phách."
+      ]
+    },
+    "l3-p28-ex-02": {
+      "title": "Bài tập Dấu chấm dôi — Số 2",
+      "subtitle": "Liên tiếp các ô nhịp trắng chấm dôi + đen",
+      "summary": "Giữ chắc phách 1–2–3 trên các nốt trắng chấm dôi trước khi nối vào chuỗi nốt đen ở ô 3–4 và ô 7.",
+      "practiceTips": [
+        "Chú ý số ngón tay ở ô 7 (5–4–2–3 / tay trái 1–2–4–3)."
+      ]
+    },
+    "l3-p28-ex-03": {
+      "title": "Bài học Dấu chấm dôi — Số 3 (D.C. al FIN)",
+      "subtitle": "Nốt trắng chấm dôi trên nền Alberti tay trái",
+      "summary": "Tay phải giữ nốt trắng chấm dôi qua 3 phách đầu rồi đánh phách 4 khớp chính xác với phách 4 của tay trái. Có vòng cung nét đứt ở ô 11–12 và cấu trúc D.C. al FIN.",
+      "practiceTips": [
+        "Giữ ngón tay phải xuống phím trong suốt 3 nốt đầu của tay trái.",
+        "Tập riêng ô 11–12 (vòng cung nét đứt). Sau ô 16 (D.C.), quay lại đầu và dừng ở FIN (ô 8)."
+      ]
+    },
+    "l3-p28-ex-04": {
+      "title": "Bài học Dấu chấm dôi — Số 4 (D.C. al FIN)",
+      "subtitle": "Tay trái vị trí Sol (G2–D3) kết hợp tay phải vị trí Do",
+      "summary": "Luyện phối hợp trắng chấm dôi ở cả hai tay (tay trái trắng chấm dôi ở ô 3) và cấu trúc D.C. al FIN.",
+      "practiceTips": [
+        "Chú ý tay trái đặt ở vị trí Sol (ngón 5 trên G2, ngón 2 trên C3).",
+        "Ở ô 11 và 15, tay trái vươn ngón 1 lên E3 (quãng 6 từ G2) rồi quay lại tự nhiên."
+      ]
+    },
+    "l3-p28-ex-05": {
+      "title": "Bài học Dấu chấm dôi — Số 5",
+      "subtitle": "Nốt trắng chấm dôi ở tay trái đệm cho tay phải chuyển động",
+      "summary": "Đảo vai trò: tay trái giữ nốt trắng chấm dôi vững vàng (phách 1–2–3) và đệm nốt G2 ở phách 4. Ô 3–4 có vòng cung nét đứt.",
+      "practiceTips": [
+        "Tập riêng ô 3–4 (vòng cung nét đứt ở cả hai tay).",
+        "Tay trái giữ nguyên C3 / D3 đủ 3 phách rồi mới nhả khi chạm G2 ở phách 4."
+      ]
+    },
+    "l3-p29-suzon": {
+      "title": "Suzon (Bé Suzon)",
+      "subtitle": "Rất nhẹ nhàng, du dương",
+      "summary": "Bản nhạc ngắn 11 ô nhịp kết hợp nốt trắng chấm dôi ở tay phải và quãng 6 B2–G3 êm ái ở tay trái.",
+      "practiceTips": [
+        "Đàn nhẹ tay trái để giai điệu nốt trắng chấm dôi tay phải ngân dài, du dương.",
+        "Chú ý quãng 6 B2–G3 ở ô 5–6 và ô 10."
+      ]
+    },
+    "l3-p29-petit-papa": {
+      "title": "Petit Papa (Bố yêu)",
+      "subtitle": "Âu yếm — Giọng Sol trưởng (1 dấu thăng Fa♯)",
+      "summary": "Bản nhạc tình cảm viết ở giọng Sol trưởng (F#, cả hai tay ở vị trí Sol), kết hợp dấu chấm dôi và cấu trúc D.C. al FIN.",
+      "practiceTips": [
+        "Ghi nhớ hóa biểu 1 dấu thăng (Fa♯ — dù bài này chơi trọn trong thế 5 ngón Sol–Ré).",
+        "Không bao giờ để ngón cái nằm ra phía ngoài các phím đàn.",
+        "Chơi hết ô 16 (D.C.) thì quay lại đầu bài và kết thúc ở chữ FIN cuối ô 8."
+      ]
+    },
+    "l3-p30-sharp-theory": {
+      "title": "Bài học về dấu thăng (♯)",
+      "subtitle": "Hiểu dấu hóa thăng tạm thời và hóa biểu Sol trưởng (Fa♯)",
+      "summary": "Dấu thăng (♯) làm tăng cao độ của nốt nhạc thêm nửa cung. Từ bài 4 trở đi, dấu Fa♯ đặt ngay đầu khóa nhạc áp dụng cho mọi nốt Fa trong bản nhạc.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Dấu thăng (♯) là gì?"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Dấu thăng (♯) làm tăng cao độ của nốt nhạc thêm nửa cung (lên phím ngay bên phải, thường là phím đen gần nhất)."
+        },
+        {
+          "kind": "diagram",
+          "diagramId": "accidentals",
+          "caption": "Minh họa tác dụng của dấu thăng (♯), dấu giáng (♭) và dấu bình (♮) trên bàn phím piano.",
+          "rows": [
+            {
+              "name": "Dấu thăng",
+              "desc": "Nâng cao độ nốt nhạc lên nửa cung."
+            },
+            {
+              "name": "Dấu giáng",
+              "desc": "Hạ cao độ nốt nhạc xuống nửa cung."
+            },
+            {
+              "name": "Dấu bình",
+              "desc": "Trả nốt nhạc về cao độ tự nhiên ban đầu."
+            }
+          ]
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Dấu thăng tạm thời trong ô nhịp: tất cả các nốt cùng tên tính từ dấu đó cho đến cuối ô nhịp đều tăng thêm nửa cung.",
+            "Khi sang ô nhịp mới, hiệu lực của dấu thăng tạm thời tự động mất đi (trừ khi dấu nằm ở hóa biểu).",
+            "Từ bài số 4 trở đi, dấu Fa♯ xuất hiện ngay đầu khóa nhạc (hóa biểu Sol trưởng): tất cả các nốt Fa ở mọi quãng tám trong bản nhạc đều phải đánh là Fa♯."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Mẹo luyện Fa♯",
+          "text": "Khi ngón cái hoặc ngón út cần chạm phím đen Fa♯, hãy đẩy cả bàn tay vào sâu hơn một chút trên phím đàn để cổ tay luôn thẳng và thoải mái."
+        }
+      ]
+    },
+    "l3-p30-ex-01": {
+      "title": "Bài tập dấu thăng — Số 1",
+      "subtitle": "Làm quen nốt Fa♯ (phím đen) ở cả hai tay",
+      "summary": "Bài tập 5 ô nhịp trong nhịp 4/4 (C), giới thiệu dấu thăng tạm thời ở nốt Fa♯4/Fa♯2 ngay trong ô nhịp 2.",
+      "practiceTips": [
+        "Ở ô nhịp 2, dấu thăng ở nốt Fa đầu tiên vẫn giữ hiệu lực cho nốt Fa cuối ô nhịp.",
+        "Tập từng tay riêng trước khi ghép 2 tay (tay trái thấp hơn 2 quãng tám)."
+      ]
+    },
+    "l3-p30-ex-02": {
+      "title": "Bài tập dấu thăng — Số 2",
+      "subtitle": "Phản xạ bước xuống từ Sol về Fa♯",
+      "summary": "Luyện giữ nốt Ré (D) xen kẽ các nốt đi xuống Do–Si–La–Sol–Fa♯ với dấu thăng lặp lại ở ô nhịp 3 và 4.",
+      "practiceTips": [
+        "Giữ cổ tay linh hoạt khi chuyển từ phím trắng Sol xuống phím đen Fa♯."
+      ]
+    },
+    "l3-p30-ex-03": {
+      "title": "Bài tập dấu thăng — Số 3",
+      "subtitle": "Phân biệt Fa♯ (trong ô nhịp có dấu) và Fa thường",
+      "summary": "Bài tập 8 ô nhịp luyện nghe sự khác nhau rõ rệt giữa Fa♯5 (ô nhịp 1–2, 5–6) và Fa5 tự nhiên (ô nhịp 3–4, 7).",
+      "practiceTips": [
+        "Lắng nghe hiệu lực dấu thăng tự hết khi bước sang ô nhịp 3 và ô nhịp 7.",
+        "Chú ý ngón 4 tay phải (và ngón 2 tay trái) vươn gọn lên phím đen Fa♯."
+      ]
+    },
+    "l3-p30-ex-04": {
+      "title": "Bài tập Sol trưởng — Số 4 (D.C. al FIN)",
+      "subtitle": "Tập tay trái nhiều lần, chú ý nốt Fa♯ ở hóa biểu",
+      "summary": "Bài đầu tiên có dấu Fa♯ ở hóa biểu (giọng Sol trưởng) trong nhịp 3/4, gồm hai đoạn với chỉ dẫn chậm lại và quay lại từ đầu đến FIN (D.C. al FIN).",
+      "practiceTips": [
+        "Tập riêng tay trái trước cho quen bước xuống ngón 5 từ Sol2 sang phím đen Fa♯2 (ô nhịp 3, 7, 11, 16).",
+        "Ở ô nhịp 16, chơi chậm lại rồi quay về đầu bài và kết thúc ở chữ FIN (ô nhịp 8)."
+      ]
+    },
+    "l3-p30-ex-05": {
+      "title": "Bài học Vị trí Ré — Số 5 (Fa♯ ở cả hai tay)",
+      "subtitle": "Vị trí 5 ngón Ré–Mi–Fa♯–Sol–La",
+      "summary": "Luyện thế 5 ngón trên giọng Ré/Sol trưởng với ngón giữa (ngón 3 ở cả hai tay) đặt cố định trên phím đen Fa♯.",
+      "practiceTips": [
+        "Giữ ngón 3 tự nhiên trên phím đen Fa♯, không gập cổ tay khi chuyển giữa Mi–Fa♯–Sol.",
+        "Luyện kỹ 2 ô nhịp cuối (15–16) trước khi ghép lặp lại cả đoạn 2."
+      ]
+    },
+    "l3-p30-ex-06": {
+      "title": "Luân khúc - Đáp ca",
+      "subtitle": "Hai tay đối đáp ở vị trí Ré (Fa♯ cả hai tay)",
+      "summary": "Bài tập 8 ô nhịp kiểu luân khúc đối đáp: cả hai tay đều đặt ở vị trí Ré–La với ngón 3 trên phím đen Fa♯.",
+      "practiceTips": [
+        "Nhớ đánh Fa♯ ở tất cả các nốt Fa (ngón 3 ở cả tay phải lẫn tay trái).",
+        "Lắng nghe câu nhạc trao đổi nhịp nhàng giữa bè trên và bè dưới."
+      ]
+    },
+    "l3-p31-soldats-de-bois": {
+      "title": "Les petits soldats de bois (Những chú lính gỗ)",
+      "subtitle": "Hiên ngang — Giọng Sol trưởng (nhịp C)",
+      "summary": "Bản hành khúc vui tươi 18 ô nhịp ở vị trí Sol trưởng. Luyện cảm giác nghe, nhớ và chơi từng nốt thật rõ ràng như những chú lính gỗ diễu hành.",
+      "practiceTips": [
+        "Đặt tay đúng vị trí Sol trưởng (Fa♯ ở hóa biểu), đàn từng nốt rõ ràng và dứt khoát.",
+        "Tập kỹ ô nhịp 3–4 (tay phải) và ô nhịp 9–10 (tay trái vươn Fa♯2–D3–A2–D3).",
+        "Hãy thử thuộc lòng đoạn nhạc sau khi tập chậm chắc nhịp."
+      ]
+    },
+    "l3-p31-le-coucou": {
+      "title": "Le coucou (Chim cúc cu)",
+      "subtitle": "Duyên dáng — Giọng Sol trưởng (nhịp 3/4)",
+      "summary": "Bản nhạc 16 ô nhịp mô phỏng tiếng chim cúc cu (Ré–Si) trong nhịp 3/4 mềm mại, uyển chuyển trên giọng Sol trưởng.",
+      "practiceTips": [
+        "Giữ nhịp 3/4 đung đưa nhẹ nhàng: nhấn nhẹ phách 1 (Ré) và buông mềm phách 3 (Si).",
+        "Chú ý tay trái chuyển về phím đen Fa♯2 ở ô nhịp 9, 10 và 15."
+      ]
+    },
+    "l3-p32-rests-theory": {
+      "title": "Bài học về dấu lặng",
+      "subtitle": "Dấu lặng tròn (trọn ô nhịp), dấu lặng trắng (2 phách) và dấu lặng đen (1 phách)",
+      "summary": "Học cách nhận biết và giữ yên lặng đúng trường độ của dấu lặng tròn, dấu lặng trắng và dấu lặng đen khi chơi hai tay.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Các dấu lặng cơ bản"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Dấu lặng tròn mà các bạn thấy trong bài này có trường độ tương ứng với 4 phách (hoặc trọn cả ô nhịp trong các nhịp 3/4 và 2/4). Dấu lặng trắng tương đương 1 nốt trắng (2 phách) và dấu lặng đen tương đương 1 nốt đen (1 phách)."
+        },
+        {
+          "kind": "diagram",
+          "diagramId": "rests-values",
+          "caption": "Bảng so sánh hình dạng và giá trị trường độ của các dấu lặng thường gặp.",
+          "rows": [
+            {
+              "name": "Lặng tròn",
+              "desc": "Nằm ngay dưới dòng kẻ thứ 4",
+              "beats": "4 phách hoặc trọn ô nhịp"
+            },
+            {
+              "name": "Lặng trắng",
+              "desc": "Nằm ngay trên dòng kẻ thứ 3",
+              "beats": "2 phách"
+            },
+            {
+              "name": "Lặng đen",
+              "desc": "Nhấc tay khỏi phím trong 1 phách",
+              "beats": "1 phách"
+            }
+          ]
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Dấu lặng tròn: treo dưới dòng kẻ thứ 4 — nghỉ trọn ô nhịp (4 phách ở 4/4, 3 phách ở 3/4, 2 phách ở 2/4).",
+            "Dấu lặng trắng: nằm trên dòng kẻ thứ 3 — nghỉ 2 phách.",
+            "Dấu lặng đen: hình tia sét nhỏ ở giữa khuông — nghỉ 1 phách."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "note",
+          "title": "Quy tắc vàng khi gặp dấu lặng",
+          "text": "Trong suốt trường độ của dấu lặng, hãy nhấc tay lên, đừng để ngón tay chạm vào phím đàn. Khi gặp nhiều dấu lặng liên tiếp, hãy đếm nhịp thật đều đặn để không bị dồn nhịp."
+        }
+      ]
+    },
+    "l3-p32-ex-01": {
+      "title": "Bài tập dấu lặng — Số 1 (Lặng tròn 4/4)",
+      "subtitle": "Nhịp 4 phách — Dấu lặng 4 phách",
+      "summary": "Hai tay luân phiên đánh 1 ô nhịp và nghỉ trọn 1 ô nhịp (dấu lặng tròn 4 phách).",
+      "practiceTips": [
+        "Khi tay này nghỉ, hãy nhấc hẳn ngón khỏi phím và đếm 1–2–3–4 đều đặn.",
+        "Chú ý ô nhịp cuối (ô nhịp 8) hai tay chơi cùng lúc."
+      ]
+    },
+    "l3-p32-ex-02": {
+      "title": "Bài tập dấu lặng — Số 2 (Lặng trọn ô 3/4, D.C. al FIN)",
+      "subtitle": "Nhịp 3 phách — Dấu lặng tròn trọn ô nhịp",
+      "summary": "Bài tập 16 ô nhịp nhịp 3/4 có chỉ dẫn D.C. al FIN: dấu lặng tròn đại diện cho toàn bộ 3 phách của ô nhịp.",
+      "practiceTips": [
+        "Đếm đều 1–2–3 ở mọi ô nhịp có dấu lặng tròn.",
+        "Chơi hết ô nhịp 16 (D.C.) thì quay lại đầu bài và kết ở chữ FIN (ô nhịp 8)."
+      ]
+    },
+    "l3-p32-ex-03": {
+      "title": "Bài tập dấu lặng — Số 3 (Lặng trọn ô 2/4)",
+      "subtitle": "Nhịp 2 phách — Dấu lặng 2 phách",
+      "summary": "Luyện chuyển đổi tay phải – tay trái nhanh gọn trong nhịp 2/4 với dấu lặng tròn trọn ô nhịp (2 phách).",
+      "practiceTips": [
+        "Đếm đều 1–2 và giữ liền mạch giữa các ô nhịp khi chuyển từ tay này sang tay kia."
+      ]
+    },
+    "l3-p32-ex-04": {
+      "title": "Bài tập dấu lặng — Số 4 (Dấu lặng trắng)",
+      "subtitle": "Dấu lặng trắng có trường độ tương đương một nốt trắng (2 phách)",
+      "summary": "Trong mỗi ô nhịp 4/4, tay trái chơi 2 phách đầu rồi nghỉ lặng trắng, tiếp nối ngay bởi tay phải ở phách 3–4.",
+      "practiceTips": [
+        "Chú ý nhấc tay trái lên đúng phách 3 khi tay phải bắt đầu đàn."
+      ]
+    },
+    "l3-p32-ex-05": {
+      "title": "Bài tập dấu lặng — Số 5 (Dấu lặng đen, Sol trưởng)",
+      "subtitle": "Dấu lặng đen có trường độ tương đương một nốt đen (1 phách)",
+      "summary": "Giọng Sol trưởng (Fa♯ ở hóa biểu): tay trái đánh nốt đầu tiên ở phách 1 rồi nghỉ 3 phách, tay phải nghỉ dấu lặng đen ở phách 1 rồi vào phách 2–3–4.",
+      "practiceTips": [
+        "Đếm to 1–2–3–4: tay trái rơi đúng số 1 rồi nhấc ngay ở số 2 khi tay phải vào.",
+        "Chú ý nốt Fa♯3 (ngón 2 tay trái) ở ô nhịp 2 và ô nhịp 6."
+      ]
+    },
+    "l3-p33-demande-reponse": {
+      "title": "Demande & Réponse (Hỏi và đáp)",
+      "subtitle": "Nhấn mạnh ngón tay — Đối đáp từng cặp 2 ô nhịp",
+      "summary": "Bản nhạc 16 ô nhịp ở vị trí Đô: tay phải nêu câu hỏi (2 ô nhịp), tay trái đáp lại đúng nét giai điệu đó trong khi tay phải nghỉ trọn 2 ô nhịp.",
+      "practiceTips": [
+        "Đếm đều 1–2–3–4 xuyên suốt, nhấc hẳn bàn tay đang nghỉ khỏi phím đàn.",
+        "Chơi ô nhịp kết (ô nhịp 16) hai tay cùng lúc thật tròn tiếng."
+      ]
+    },
+    "l3-p33-marionnettes": {
+      "title": "Ainsi font les marionnettes (Trò múa rối)",
+      "subtitle": "Bình tĩnh, chậm rãi — Lấy đà 2 phách (3–4)",
+      "summary": "Bài dân ca Pháp quen thuộc với ô nhịp lấy đà 2 phách (đếm 3–4), kết hợp linh hoạt dấu lặng tròn, lặng trắng và lặng đen ở cả hai tay.",
+      "practiceTips": [
+        "Ô nhịp đầu là ô lấy đà: đếm 1–2 trong đầu rồi bắt đầu đàn hai nốt Mi5 ở phách 3–4.",
+        "Giữ các ngón tay khum tròn; nhấc bàn tay lên đúng chỗ có dấu lặng."
+      ]
+    },
+    "l4-p34-eighths-theory": {
+      "title": "Bài học về Nốt móc đơn",
+      "subtitle": "Cứ 2 nốt móc đơn thì có trường độ bằng 1 nốt đen",
+      "summary": "Làm quen với nốt móc đơn và ba cách đếm nhịp thông dụng ở nhịp 2/4 và 3/4 để giữ đều tốc độ khi ghép hai tay.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Giá trị trường độ của nốt móc đơn"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Trình độ 4 dành riêng để học về nốt móc đơn. Cứ 2 nốt móc đơn có trường độ bằng 1 nốt đen (1/2 phách trong nhịp 2/4, 3/4, 4/4). Khi hai hay nhiều nốt móc đơn đi liền nhau, đuôi móc thường được nối lại bằng một vạch ngang (dầm nối)."
+        },
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Ba cách đếm nhịp"
+        },
+        {
+          "kind": "list",
+          "ordered": true,
+          "items": [
+            "Theo nốt móc đơn (mỗi móc đơn gõ 1 phách): nhịp 2/4 đếm 1 – 2 – 3 – 4; nhịp 3/4 đếm 1 – 2 – 3 – 4 – 5 – 6.",
+            "Theo nốt đen (mỗi nốt đen gõ 1 phách): nhịp 2/4 đếm 1 – 2; nhịp 3/4 đếm 1 – 2 – 3 (kéo đều nốt đen qua 2 móc đơn).",
+            "Đếm xen kẽ bằng chữ “và”: nhịp 2/4 đếm “1 và 2”; nhịp 3/4 đếm “1 và 2 và 3 và”."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Xướng âm trước, rồi mới đàn sau",
+          "text": "Trước khi đặt tay lên phím đàn, hãy vỗ tay và đọc tên nốt đúng tiết tấu của từng ô nhịp để cảm nhận sự chia đôi đều đặn của phách đen."
+        }
+      ]
+    },
+    "l4-p34-ex-01": {
+      "title": "Bài tập Nốt móc đơn — Số 1",
+      "subtitle": "Nhịp 2/4 — Làm quen cặp nốt móc đơn",
+      "summary": "Xướng âm trước rồi mới đàn. Đếm đều '1 và 2' cho từng ô nhịp 2/4 ở vị trí Đô (C–G).",
+      "practiceTips": [
+        "Chú ý ô nhịp 5 nhảy C5–D5–E5–G5.",
+        "Giữ cổ tay mềm, các móc đơn đều bằng nhau."
+      ]
+    },
+    "l4-p34-ex-02": {
+      "title": "Bài tập Nốt móc đơn — Số 2",
+      "subtitle": "Nhịp 2/4 — Đảo cặp móc đơn sang phách 2",
+      "summary": "Rèn chuyển từ nốt đen phách 1 sang cặp móc đơn phách 2 đều đặn hai tay.",
+      "practiceTips": [
+        "Đếm '1 – 2 và' cho các ô nhịp 1, 3, 5, 7.",
+        "Ô nhịp 8 nối liền 4 móc đơn E–D–E–D trước nốt trắng kết thúc."
+      ]
+    },
+    "l4-p34-ex-03": {
+      "title": "Bài tập Nốt móc đơn — Số 3",
+      "subtitle": "Nhịp 3/4 — Nốt móc đơn kết hợp nốt trắng",
+      "summary": "Giữ trọn 2 phách của nốt trắng sau hai nốt móc đơn ở nhịp 3/4.",
+      "practiceTips": [
+        "Đếm '1 và – 2 – 3' để không vội nhấc nốt trắng."
+      ]
+    },
+    "l4-p34-ex-04": {
+      "title": "Bài tập Nốt móc đơn — Số 4",
+      "subtitle": "Nhịp 3/4 — Chuỗi 6 nốt móc đơn liên tiếp",
+      "summary": "Luyện ngón đều khi chạy chuỗi 4 và 6 nốt móc đơn liên tiếp ở nhịp 3/4.",
+      "practiceTips": [
+        "Ô nhịp 5 có vòng cung nét đứt — hãy tập riêng chậm và lặp lại nhiều lần.",
+        "Chú ý sự khác biệt giữa ô nhịp 5 (kết E–D) và ô nhịp 6 (kết F–D)."
+      ]
+    },
+    "l4-p34-ex-05": {
+      "title": "Bài tập ghép 2 tay — Số 5",
+      "subtitle": "Nhịp 3/4 — Đệm hợp âm rải tay trái",
+      "summary": "Ghép giai điệu có móc đơn ở tay phải với bè đệm 3 nốt đen đều đặn ở tay trái.",
+      "practiceTips": [
+        "Chú ý tay trái chuyển từ C3–E3–G3 sang B2–F3–G3 ở ô nhịp 5–8."
+      ]
+    },
+    "l4-p35-menuet-rose": {
+      "title": "Menuet rose (Vũ khúc hồng)",
+      "subtitle": "Nhịp vừa phải — Vũ khúc nhịp 3/4",
+      "summary": "Hai ô nhịp mở đầu tay trái đệm nhẹ trước khi giai điệu vũ khúc duyên dáng ở tay phải bước vào.",
+      "practiceTips": [
+        "Đếm rõ '1 – 2 – 3' ở 2 ô nhịp dạo đầu.",
+        "Chú ý kết thúc tay trái ở ô nhịp 13 là nốt Mi (E3, ngón 3)."
+      ]
+    },
+    "l4-p35-cest-gentil": {
+      "title": "C'est gentil ! (Thật tốt bụng)",
+      "subtitle": "Vui tươi — Nhịp 3/4, D.C. al FIN",
+      "summary": "Tiểu phẩm vui tươi gồm 2 phần với dấu thăng F# tạm thời ở đoạn giữa, quay lại từ đầu (D.C.) và kết tại FIN.",
+      "practiceTips": [
+        "Hãy giữ các ngón tay khum tròn, các đốt ngón tay không bị gãy gập.",
+        "Ở đoạn giữa (ô nhịp 9–16), chú ý các nốt Fa thăng (F#5) ở tay phải."
+      ]
+    },
+    "l4-p36-tie-theory": {
+      "title": "Dấu nối & Nốt ngân dài",
+      "subtitle": "Hiểu dấu nối (tie) và kỹ thuật giữ ngón (tenue)",
+      "summary": "Phân biệt dấu nối nối hai nốt cùng cao độ và mục đích của các bài tập nốt ngân dài giúp từng ngón tay độc lập, dẻo dai.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Dấu nối (Tie)"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Dấu nối là một đường vòng cung nối các nốt cùng tên, cùng cao độ và đứng cạnh nhau. Khi gặp dấu này, chỉ đánh nốt đầu tiên và giữ ngón mà không đánh lại các nốt được nối."
+        },
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Nốt ngân dài (Tenue)"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Những bài tập Nốt ngân dài (tenue) hay nốt giữ ngón có mục đích tập luyện cho các ngón tay độc lập với nhau, giúp chúng được dẻo dai, mềm mại và khỏe hơn."
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Tư thế bàn tay khi giữ ngón",
+          "text": "Khi giữ ngón, hãy giữ các ngón tay luôn khum tròn và cổ tay thả lỏng tự nhiên."
+        }
+      ]
+    },
+    "l4-p36-ex-01": {
+      "title": "Bài tập tiết tấu — Số 1",
+      "subtitle": "Nhịp C — Vị trí Sol (G–D)",
+      "summary": "Luyện tiết tấu kết hợp nốt đen và cặp móc đơn ở vị trí Sol.",
+      "practiceTips": [
+        "Tay phải đặt G4–D5 (1–5), tay trái G2–D3 (5–1)."
+      ]
+    },
+    "l4-p36-ex-02": {
+      "title": "Bài tập tiết tấu — Số 2",
+      "subtitle": "Nhịp C — Bắt đầu từ ngón út (G–D)",
+      "summary": "Rèn đảo chiều giai điệu đi xuống từ D5 (ngón 5) và quay lên ở vị trí Sol.",
+      "practiceTips": [
+        "Chú ý giữ lực đều ở ngón 5 và ngón 4."
+      ]
+    },
+    "l4-p36-ex-03": {
+      "title": "Bài tập tiết tấu — Số 3",
+      "subtitle": "Nhịp C — Chùm 4 móc đơn và bước nhảy quãng 3",
+      "summary": "Kết hợp chuỗi 4 nốt móc đơn liền bậc với hai nốt đen nhảy quãng 3.",
+      "practiceTips": [
+        "Giữ nhịp phách 1 và phách 2 đều đặn trước khi đánh nốt đen phách 3–4."
+      ]
+    },
+    "l4-p36-ex-04": {
+      "title": "Bài học ghép 2 tay — Số 4",
+      "subtitle": "Nhịp C — Đếm 1 – 2 – 3 – 4",
+      "summary": "Rèn câu nhạc luyến mềm mại ở tay phải trên nền đệm Alberti chậm của tay trái.",
+      "practiceTips": [
+        "Chú ý giữ liền tiếng trong từng dấu luyến của tay phải."
+      ]
+    },
+    "l4-p36-ex-05": {
+      "title": "Bài học dấu nối — Số 5 (Sol trưởng)",
+      "subtitle": "Nhịp 3/4 — Thực hành dấu nối ở tay trái",
+      "summary": "Bài đầu tiên ứng dụng dấu nối (tie) qua vạch ô nhịp ở giọng Sol trưởng (1 dấu thăng F#).",
+      "practiceTips": [
+        "Ở ô nhịp 1→2, 3→4, 5→6, tay trái chỉ đánh nốt đầu tiên rồi giữ xuyên qua phách 1 ô nhịp kế tiếp.",
+        "Chú ý nốt Fa thăng (F#3) trong khóa Sol trưởng."
+      ]
+    },
+    "l4-p36-ex-06": {
+      "title": "Nốt ngân dài — Số 6",
+      "subtitle": "Giữ nốt Sol (ngón 5 tay phải / ngón 1 tay trái) suốt bài",
+      "summary": "Bài tập đa bè rèn sự độc lập của các ngón tay: giữ nốt tròn Sol liên tục bằng dấu nối trong khi các ngón còn lại di chuyển.",
+      "practiceTips": [
+        "Tay phải giữ G4 (ngón 5), tay trái giữ G3 (ngón 1) xuyên suốt 11 ô nhịp không đánh lại.",
+        "Giữ bàn tay tròn, cổ tay mềm và không gồng vai."
+      ]
+    },
+    "l4-p37-cadets-gascogne": {
+      "title": "Les cadets de Gascogne (Viên sĩ quan xứ Gascogne)",
+      "subtitle": "Vui vẻ, nhịp nhàng — Hành khúc nhịp C",
+      "summary": "Bản nhạc rộn ràng kiểu hành khúc với đối đáp móc đơn sôi nổi ở tay trái (ô nhịp 4 và 12).",
+      "practiceTips": [
+        "Ô nhịp 10–12 có vòng cung nét đứt — hãy tập chậm riêng đoạn chuyển ngón này.",
+        "Chú ý chuỗi 4 móc đơn tay trái ở ô nhịp 4 (C–G–E–D) và ô nhịp 12 (G–F–E–D)."
+      ]
+    },
+    "l4-p37-hiver-adieu": {
+      "title": "Hiver, adieu! (Tạm biệt mùa đông)",
+      "subtitle": "Duyên dáng và liền tiếng — Nhịp 3/4, rall.",
+      "summary": "Dân ca cổ điển Hiver, adieu! ở giọng Đô trưởng, luyện legato êm dịu và giảm tốc độ (rall.) nhẹ nhàng về cuối bài. (Đã khôi phục cao độ Đô trưởng chuẩn của bản gốc Ernest Van de Velde do bản in PDF tiếng Việt trang 37 bị lỗi dịch dòng khuông.)",
+      "practiceTips": [
+        "rall. (rallentando): chơi chậm lại, giảm tốc độ dần từ ô nhịp 13.",
+        "Cố gắng hạn chế nhìn xuống tay. Càng ít nhìn càng tốt."
+      ]
+    },
+    "l4-p38-ex-01": {
+      "title": "Bài tập Dấu chấm dôi — Số 1",
+      "subtitle": "Nhịp 3/4 — Nốt đen chấm dôi + móc đơn",
+      "summary": "Hãy nhấn mạnh nốt có chấm và giữ thật đúng nhịp: nốt đen chấm dôi bằng 1 phách rưỡi (đếm 1 – 2 và – 3).",
+      "practiceTips": [
+        "Nốt đen chấm dôi ngân qua phách 1 và nửa đầu phách 2, móc đơn rơi đúng chữ 'và' của phách 2."
+      ]
+    },
+    "l4-p38-ex-02": {
+      "title": "Bài tập Dấu chấm dôi — Số 2",
+      "subtitle": "Nhịp 3/4 — Đen chấm dôi nối tiếp 3 móc đơn",
+      "summary": "Rèn nối liền nốt đen chấm dôi với ba nốt móc đơn liên tiếp trong ô nhịp 3/4.",
+      "practiceTips": [
+        "Lặp lại 4 ô nhịp đầu trước khi kết bằng nốt trắng chấm dôi C5 ở ô nhịp 5."
+      ]
+    },
+    "l4-p38-ex-03": {
+      "title": "Bài tập Dấu chấm dôi — Số 3",
+      "subtitle": "Nhịp C — Chùm 4 móc đơn + đen chấm dôi",
+      "summary": "Chuyển mượt từ 4 móc đơn phách 1–2 sang tiết tấu đen chấm dôi – móc đơn ở phách 3–4.",
+      "practiceTips": [
+        "Đếm '1 và 2 và 3 – 4 và' cho các ô nhịp lẻ."
+      ]
+    },
+    "l4-p38-ex-04": {
+      "title": "Bài học giai điệu — Số 4",
+      "subtitle": "Nhịp 3/4 — Ghép nốt đen chấm dôi với tay trái đều",
+      "summary": "Tay trái đánh đúng 3 nốt đen giúp tay phải dễ đặt nốt móc đơn rơi sau phách 2.",
+      "practiceTips": [
+        "Nghe rõ nốt móc đơn của tay phải vang lên chính giữa phách 2 và phách 3 của tay trái."
+      ]
+    },
+    "l4-p38-ex-05": {
+      "title": "Bài học giai điệu — Số 5",
+      "subtitle": "Nhịp C — Cặp đen chấm dôi và chuỗi 8 móc đơn",
+      "summary": "Rèn tiết tấu nhảy vui vẻ giữa nốt đen chấm dôi và các đoạn chạy 8 móc đơn liền mạch.",
+      "practiceTips": [
+        "Chú ý ô nhịp 8–9 có quãng 5 C5–G5 rõ nét ở phách 1."
+      ]
+    },
+    "l4-p38-ex-06": {
+      "title": "Bài học giai điệu — Số 6 (Sol trưởng)",
+      "subtitle": "Nhịp 3/4 — Giai điệu trữ tình giọng Sol trưởng",
+      "summary": "Phối hợp tiết tấu đen chấm dôi ở tay phải với dấu lặng đen và cặp móc đơn ở tay trái giọng Sol trưởng.",
+      "practiceTips": [
+        "Chú ý nốt Fa thăng (F#3) ở ô nhịp 4 tay trái và giữ liền câu trong từng dấu luyến."
+      ]
+    },
+    "l4-p38-ex-07": {
+      "title": "Nốt ngân dài — Số 7",
+      "subtitle": "Giữ nốt Do suốt từ đầu tới cuối",
+      "summary": "Tay phải giữ nốt C4 bằng ngón cái (1), tay trái giữ nốt C3 bằng ngón út (5) suốt 9 ô nhịp trong khi các ngón còn lại vận động.",
+      "practiceTips": [
+        "Giữ nốt Do xuyên suốt không đánh lại, các ngón di chuyển nhẹ nhàng và dứt khoát."
+      ]
+    },
+    "l4-p39-la-tour-prends-garde": {
+      "title": "La tour prends garde! (Phòng thủ trong ngọn tháp)",
+      "subtitle": "Rất mạnh mẽ, cương quyết — Nhịp 3/4 (lấy đà 1 phách)",
+      "summary": "Bản nhạc dân ca Pháp hào hùng với ô nhịp lấy đà 1 phách (E5) và tiết tấu đen chấm dôi – móc đơn dứt khoát.",
+      "practiceTips": [
+        "Ô nhịp đầu là phách lấy đà (phách 3) nên vào đàn ngay ở chữ 'ba' trước khi tay trái chơi phách 1.",
+        "Chú ý dấu nối C5 qua ô nhịp 8→9 và 16→17."
+      ]
+    },
+    "l4-p39-chant-du-soir": {
+      "title": "Chant du soir (Khúc chiều tà)",
+      "subtitle": "Chậm và thật tình cảm — Sol trưởng, nhịp C",
+      "summary": "Bản nhạc kết chương dịu dàng, giàu cảm xúc ở giọng Sol trưởng với nhiều câu luyến dài và cặp móc đơn tay trái ô nhịp 4.",
+      "practiceTips": [
+        "Không quắp ngón cái lại khi bấm phím đàn bằng ngón út.",
+        "Ô nhịp 4–5 có vòng cung nét đứt — hãy tập riêng câu chuyển ngón ở cả hai tay."
+      ]
+    },
+    "l4-p40-flat-theory": {
+      "title": "Bài học về dấu giáng (Si♭)",
+      "subtitle": "Làm quen ký hiệu dấu giáng và hóa biểu Fa trưởng (F major)",
+      "summary": "Dấu giáng (♭) làm giảm cao độ nốt nhạc xuống nửa cung; khi ghi Si♭ ở đầu khuông nhạc, tất cả các nốt Si trong bài đều đàn phím đen Si♭.",
+      "theoryBlocks": [
+        {
+          "kind": "diagram",
+          "diagramId": "accidentals",
+          "caption": "Dấu giáng (♭) hạ nốt nhạc xuống nửa cung.",
+          "rows": [
+            {
+              "name": "Dấu thăng",
+              "desc": "Nâng cao độ nốt nhạc lên nửa cung."
+            },
+            {
+              "name": "Dấu giáng",
+              "desc": "Hạ cao độ nốt nhạc xuống nửa cung."
+            },
+            {
+              "name": "Dấu bình",
+              "desc": "Trả nốt nhạc về cao độ tự nhiên ban đầu."
+            }
+          ]
+        },
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Tác dụng của dấu giáng (♭)"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Dấu giáng (♭) sẽ giảm nốt nhạc xuống nửa cung (chơi phím ngay bên trái trên đàn piano). Trong bài học này, chúng ta làm quen với nốt Si♭ (B♭) — phím đen nằm bên trái phím Si trắng."
+        },
+        {
+          "kind": "callout",
+          "tone": "note",
+          "title": "Hóa biểu Fa trưởng (1 dấu giáng Si♭)",
+          "text": "Khi dấu giáng (Si♭) được ghi ở đầu khuông nhạc (hóa biểu giọng Fa trưởng), tất cả các nốt Si ở mọi quãng tám trong bài đều phải giảm nửa cung thành Si♭."
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Đặt tay ở vị trí Fa trưởng: Fa – Sol – La – Si♭ – Do.",
+            "Tay phải: 1=F, 2=G, 3=A, 4=B♭ (phím đen), 5=C.",
+            "Tay trái: 5=F, 4=G, 3=A, 2=B♭ (phím đen), 1=C.",
+            "Khi thấy dấu (♭) đặt trong ngoặc ở giữa bài, đó là dấu nhắc nhở giúp bạn không quên chơi Si♭."
+          ]
+        }
+      ]
+    },
+    "l4-p40-ex-01": {
+      "title": "Kỹ thuật ngón và tiết tấu — Bài 1",
+      "subtitle": "Móc đơn đều ở vị trí Do (C–G)",
+      "summary": "Luyện nhóm 8 móc đơn xen kẽ quãng 3 và chạy liền bậc đi lên–xuống trong nhịp C.",
+      "practiceTips": [
+        "Giữ cổ tay thả lỏng, các móc đơn đều nhau không dồn nhịp.",
+        "Tập riêng tay phải rồi tay trái thấp hơn 2 quãng tám."
+      ]
+    },
+    "l4-p40-ex-02": {
+      "title": "Kỹ thuật ngón và tiết tấu — Bài 2",
+      "subtitle": "Khởi đầu từ ngón 5 (Sol) đi xuống",
+      "summary": "Luyện độ linh hoạt của ngón 5–4–3 đi xuống và kết thúc ở nốt trắng D5.",
+      "practiceTips": [
+        "Chú ý giữ tròn ngón út (tay phải) và ngón cái (tay trái) khi chạm phím Sol."
+      ]
+    },
+    "l4-p40-ex-03": {
+      "title": "Kỹ thuật ngón và tiết tấu — Bài 3",
+      "subtitle": "Quãng 5 lặp lại trên nốt Sol và nốt Do",
+      "summary": "Luyện độ vươn bàn tay giữa ngón 1 và ngón 5 xen kẽ các bước đi giữa tay.",
+      "practiceTips": [
+        "Đừng căng cổ tay khi lặp lại nốt Sol (ngón 5 tay phải / ngón 1 tay trái)."
+      ]
+    },
+    "l4-p40-ex-04": {
+      "title": "Ngón tay đúng vị trí",
+      "subtitle": "Tay phải chạy móc đơn liền tiếng, tay trái giữ nốt trắng",
+      "summary": "Bài luyện cân bằng âm lượng: tay phải nhẹ nhàng theo từng vòng luyến, tay trái nền vững bằng nốt trắng.",
+      "practiceTips": [
+        "Giữ tay trái êm và tròn tiếng, nối liền từng ô nhịp theo dấu luyến tay phải."
+      ]
+    },
+    "l4-p40-ex-05": {
+      "title": "Bài tập giọng Fa trưởng (Si♭) — Bài 5",
+      "subtitle": "Làm quen ngón 4 tay phải / ngón 2 tay trái trên phím đen Si♭",
+      "summary": "Chạy liền bậc đi lên–xuống và rải hợp âm Fa trưởng với hóa biểu 1 dấu giáng Si♭.",
+      "practiceTips": [
+        "Đẩy bàn tay vào sâu hơn một chút để ngón 4 (tay phải) và ngón 2 (tay trái) chạm phím đen Si♭ tự nhiên.",
+        "Chú ý ô nhịp 4 có nốt Mi (E4 / E2) thấp hơn Fa một nửa cung."
+      ]
+    },
+    "l4-p40-ex-06": {
+      "title": "Bài tập giọng Fa trưởng (Si♭) — Bài 6",
+      "subtitle": "Khởi đầu từ nốt Do với Si♭ liên tục",
+      "summary": "Củng cố cảm giác phím đen Si♭ cho ngón 4 (tay phải) và ngón 2 (tay trái) kết hợp quãng 3 trong hợp âm Fa.",
+      "practiceTips": [
+        "Nghe kỹ âm sắc ấm của giọng Fa trưởng và nhớ đánh mọi nốt Si thành Si♭."
+      ]
+    },
+    "l4-p40-ex-07": {
+      "title": "Bài học giọng Fa trưởng (Si♭) — Bài 7",
+      "subtitle": "Hai tay độc lập với Si♭ ở cả hai khuông nhạc",
+      "summary": "Bài ghép 2 tay hoàn chỉnh trong giọng Fa trưởng (Si♭), tay trái chơi bè đệm nốt đen trên nốt C4 giữ vị trí.",
+      "practiceTips": [
+        "Giữ ngón cái tay trái nhẹ nhàng trên phím Do giữa (C4).",
+        "Chú ý các dấu nhắc (♭) ở tay phải ô nhịp 1 và tay trái ô nhịp 3."
+      ]
+    },
+    "l4-p40-ex-08": {
+      "title": "Nốt ngân dài (Giữ 2 nốt Do & Sol)",
+      "subtitle": "Mỗi tay giữ 2 nốt ngân dài (C & G), 3 ngón giữa di chuyển độc lập",
+      "summary": "Bài luyện độc lập ngón tay nâng cao: giữ phím Do và Sol bằng ngón 1 và 5 trong khi các ngón 2–3–4 đánh từng ô nhịp lặp lại.",
+      "practiceTips": [
+        "Đàn mỗi ô nhịp nhiều lần, cổ tay thả lỏng không đè cứng xuống phím.",
+        "Bảo đảm hai nốt Do và Sol luôn vang liên tục trong khi ngón giữa nâng nhẹ nhàng."
+      ]
+    },
+    "l4-p41-jai-du-bon-tabac": {
+      "title": "J'ai du bon tabac (Tôi có thuốc lá ngon)",
+      "subtitle": "Dứt khoát, quả quyết — Điệu dân ca Pháp vui tươi",
+      "summary": "Tác phẩm nhịp C có 2 phách lấy đà, đối thoại rõ nét giữa tay phải và tay trái cùng đoạn kết mạnh mẽ, nhanh hơn.",
+      "practiceTips": [
+        "Giữ nhịp rõ ràng, sắc nét ở các nhóm móc đơn đầu mỗi câu.",
+        "Chú ý đoạn cuối từ ô nhịp 13 ghi 'Rất mạnh và nhanh'."
+      ]
+    },
+    "l4-p41-dodo-lenfant-do": {
+      "title": "Dodo, l'enfant do! (Ngủ đi, bé ngủ ngon nhé)",
+      "subtitle": "Thong thả và thật liền tiếng — Giọng Fa trưởng (Si♭)",
+      "summary": "Bài hát ru dịu dàng ở giọng Fa trưởng với giai điệu cao (F5–C6) và các vòng luyến dài mượt mà.",
+      "practiceTips": [
+        "Đọc tên nốt và xướng âm trước khi đàn để quen dòng kẻ phụ trên cao (A5, B♭5, C6).",
+        "Ở ô nhịp 9–10 có chữ 'Giảm nhẹ thật nhiều', hãy nhẹ dần âm lượng như lời ru."
+      ]
+    },
+    "l4-p42-compound-theory": {
+      "title": "Nhịp 3/8 và nhịp 6/8",
+      "subtitle": "Đếm phách theo nốt móc đơn trong nhịp lấy móc đơn làm đơn vị",
+      "summary": "Trong nhịp 3/8 mỗi ô nhịp có 3 nốt móc đơn; trong nhịp 6/8 mỗi ô nhịp có 6 nốt móc đơn. Mỗi nốt móc đơn tương đương với 1 phách đếm.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Cấu tạo nhịp 3/8 và 6/8"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Khi số dưới của số chỉ nhịp là số 8, đơn vị trường độ cơ bản là nốt móc đơn (♪). Ở giai đoạn luyện tập ban đầu, ta xem mỗi nốt móc đơn tương đương với 1 phách đếm."
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Nhịp 3/8: mỗi ô nhịp có 3 nốt móc đơn — đếm 1 – 2 – 3.",
+            "Nhịp 6/8: mỗi ô nhịp có 6 nốt móc đơn — đếm 1 – 2 – 3 – 4 – 5 – 6.",
+            "Nốt đen (♩) = 2 phách (2 móc đơn).",
+            "Nốt đen chấm dôi (♩.) = 3 phách (3 móc đơn — đủ 1 ô nhịp 3/8).",
+            "Nốt trắng chấm dôi (𝅗𝅥.) = 6 phách (6 móc đơn — đủ 1 ô nhịp 6/8)."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Cách tập giữ nhịp đều",
+          "text": "Đếm to đều '1 – 2 – 3' hoặc '1 – 2 – 3 – 4 – 5 – 6' trước khi tăng tốc độ, đặc biệt ở các nốt đen chấm dôi và trắng chấm dôi."
+        }
+      ]
+    },
+    "l4-p42-ex-01": {
+      "title": "Bài tập tiết tấu nhịp 3/8 — Bài 1",
+      "subtitle": "Đếm đều 1–2–3 cho mỗi ô nhịp 3/8",
+      "summary": "Luyện nhóm 3 móc đơn, cặp đen + móc đơn và nốt đen chấm dôi trong nhịp 3/8.",
+      "practiceTips": [
+        "Đếm to '1 – 2 – 3' cho mỗi ô nhịp; nốt đen chấm dôi giữ đủ cả 3 phách."
+      ]
+    },
+    "l4-p42-ex-02": {
+      "title": "Bài tập tiết tấu nhịp 6/8 — Bài 2",
+      "subtitle": "Đếm đều 1–2–3–4–5–6 ở vị trí Đô",
+      "summary": "Kết hợp nhóm 6 móc đơn, mẫu đen + móc đơn và nốt trắng chấm dôi trong nhịp 6/8.",
+      "practiceTips": [
+        "Giữ nốt trắng chấm dôi ở ô nhịp 4 và 8 đủ 6 phách đếm."
+      ]
+    },
+    "l4-p42-ex-03": {
+      "title": "Bài tập tiết tấu nhịp 6/8 — Bài 3",
+      "subtitle": "Nhịp 6/8 ở vị trí Sol (G–D)",
+      "summary": "Luyện chuyển vị trí tay sang Sol (G–D) không hóa biểu trong tiết tấu nhịp 6/8.",
+      "practiceTips": [
+        "Chú ý giữ tay mềm mại khi chuyển sang mẫu 3 móc đơn + đen chấm dôi ở ô nhịp 5–6."
+      ]
+    },
+    "l4-p42-ex-04": {
+      "title": "Bài học nhịp 3/8 — Bài 4",
+      "subtitle": "Hai tay nhịp 3/8 với bè rải hợp âm Đô trưởng",
+      "summary": "Tay phải đánh giai điệu có vòng luyến, tay trái đệm rải 3 móc đơn (Đô–Mi–Sol) đều đặn.",
+      "practiceTips": [
+        "Ngắt nhẹ trước ô nhịp 5 rồi luyến liền tiếng cho tới cuối bài."
+      ]
+    },
+    "l4-p42-ex-05": {
+      "title": "Bài học nhịp 6/8 — Bài 5 (Sol trưởng)",
+      "subtitle": "Hai tay nhịp 6/8 ở giọng Sol trưởng (Fa♯)",
+      "summary": "Tay trái đệm arpeggio 6 móc đơn theo giọng Sol trưởng; tay phải luyến mềm mại theo từng ô nhịp.",
+      "practiceTips": [
+        "Chú ý hóa biểu có 1 dấu thăng (Fa♯), đặc biệt ở tay trái ô nhịp 2 và 6.",
+        "Đếm đều 1–2–3–4–5–6 và luyến gọn theo từng vòng cung mỗi ô nhịp."
+      ]
+    },
+    "l4-p42-ex-06": {
+      "title": "Nốt ngân dài (Giữ 2 nốt Đô & Rê)",
+      "subtitle": "Mỗi tay giữ 2 nốt liền kề C & D, luyện ngón yếu 3–4–5",
+      "summary": "Giữ chắc cặp phím liền kề Đô và Rê trong khi các ngón 3–4–5 (tay phải) hoặc 1–2–3 (tay trái) vận động độc lập.",
+      "practiceTips": [
+        "Thả lỏng mu bàn tay và vai; chỉ dùng sức nặng tự nhiên để giữ C và D.",
+        "Tập chậm từng ô nhịp nhiều lần trước khi chuyển sang ô kế tiếp."
+      ]
+    },
+    "l4-p43-aubade-printaniere": {
+      "title": "Aubade printanière (Khúc hát bình minh mùa xuân)",
+      "subtitle": "Duyên dáng — Nhịp 6/8 giọng Đô trưởng",
+      "summary": "Khúc nhạc buổi sáng nhẹ nhàng, rộn ràng trong nhịp 6/8 với phần đệm arpeggio lượn sóng ở tay trái.",
+      "practiceTips": [
+        "Đếm đều 1–2–3–4–5–6 ở ô nhịp đầu để giữ đúng cảm giác bồng bềnh của nhịp 6/8.",
+        "Chú ý đoạn nét đứt ở ô nhịp 7 khi hai tay cùng đi ngược hướng nhau."
+      ]
+    },
+    "l4-p43-chanson-bretonne": {
+      "title": "Chanson Bretonne (Khúc ca Bretagne)",
+      "subtitle": "Thoải mái — Nhịp 3/8 giọng Sol trưởng (Fa♯)",
+      "summary": "Dân ca vùng Bretagne khỏe khoắn, nổi bật với đoạn nhấn mạnh các nốt đen (>) đồng âm hai tay ở giữa bài.",
+      "practiceTips": [
+        "Nhấn thật sâu các phím đàn có dấu nhấn (>) và giữ chắc nhịp 3/8.",
+        "Chú ý hóa biểu giọng Sol trưởng (Fa♯ ở ô nhịp 7 tay trái)."
+      ]
+    },
+    "l4-p44-thumb-theory": {
+      "title": "Đảo ngón qua ngón cái",
+      "subtitle": "Kỹ thuật bắt ngón 2 qua ngón cái (1) mà vẫn giữ cổ tay ổn định",
+      "summary": "Khi đảo ngón qua ngón cái, cần giữ cánh tay và cổ tay cố định để chuyển nốt mượt mà, chuẩn bị cho việc chơi âm giai.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Kỹ thuật đảo ngón qua ngón cái"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Ở các bài tập trang 44–45, ngón 2 sẽ đảo nhẹ qua phía trên ngón cái (1) xuống phím bên cạnh (ví dụ tay phải: G4(1)–F♯4(2)–G4(1), hoặc C5(1)–B4(2)–C5(1)). Đây là bước chuẩn bị trực tiếp cho kỹ thuật chạy âm giai."
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Lưu ý quan trọng từ sách",
+          "text": "Khi đảo ngón qua ngón cái, cần giữ cánh tay và cổ tay cố định. Chỉ xoay nhẹ khớp ngón 2 vượt qua ngón 1, không hất khuỷu tay ra ngoài."
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Bài 1 và Bài 2: lặp lại mỗi mẫu 4 lần để quen cảm giác bắt ngón 2 qua ngón 1.",
+            "Bài 3 (Sol trưởng): kết hợp đảo ngón với dấu thăng bất thường (A♯4 ở ô nhịp 5 và 7).",
+            "Bài 4 (Đô trưởng): tập riêng các đoạn vòng cung nét đứt 4 lần (ô nhịp 7–8 và 15–16)."
+          ]
+        }
+      ]
+    },
+    "l4-p44-ex-01": {
+      "title": "Đảo ngón qua ngón cái — Bài 1",
+      "subtitle": "Lặp 4 lần — Đảo ngón 2 qua ngón 1 trên phím đen Fa♯",
+      "summary": "Mẫu ngắn lặp lại 4 lần luyện động tác đảo ngón 2 qua ngón cái ở cả hai tay cùng lúc.",
+      "practiceTips": [
+        "Giữ cánh tay và cổ tay yên vị, chỉ ngón 2 bắt gọn qua ngón 1 lên phím đen F♯."
+      ]
+    },
+    "l4-p44-ex-02": {
+      "title": "Đảo ngón qua ngón cái — Bài 2",
+      "subtitle": "Lặp 4 lần — Đảo ngón 2 qua ngón 1 trên phím trắng",
+      "summary": "Mẫu lặp lại trên phím trắng luyện độ dẻo và chính xác của ngón 2 khi vắt qua ngón cái.",
+      "practiceTips": [
+        "Nghe rõ nhịp 4/4 đều nhau và không gồng cổ tay khi lặp 4 lần."
+      ]
+    },
+    "l4-p44-ex-03": {
+      "title": "Đảo ngón qua ngón cái — Bài 3 (Sol trưởng)",
+      "subtitle": "Ứng dụng đảo ngón với Fa♯ và La♯ bất thường",
+      "summary": "Bài thực hành trong giọng Sol trưởng, rèn phản xạ đảo ngón 2 qua ngón 1 và xử lý nốt hóa bất thường A♯4.",
+      "practiceTips": [
+        "Đếm 1–2–3–4 đều ở ô nhịp đầu tiên.",
+        "Chú ý nốt A♯4 (phím đen) ở ô nhịp 5 và 7."
+      ]
+    },
+    "l4-p44-ex-04": {
+      "title": "Đảo ngón qua ngón cái — Bài 4 (Do trưởng)",
+      "subtitle": "Hai tay nhịp C — Ô nhịp 7–8 và 15–16 tập 4 lần",
+      "summary": "Bài tổng hợp luyện chạy móc đơn và đảo ngón 2–1/3–1 trên nền nốt đen đều ở tay trái.",
+      "practiceTips": [
+        "Chú ý tập riêng hai đoạn đánh dấu '4 lần' (ô nhịp 7–8 và 15–16) trước khi ghép toàn bài."
+      ]
+    },
+    "l4-p45-meunier-tu-dors": {
+      "title": "Meunier, tu dors! (Ngủ đi, ông chủ cối xay gió ơi)",
+      "subtitle": "Hơi nặng — Nhịp 3/4 có 1 phách lấy đà",
+      "summary": "Bản nhạc dân ca Pháp mô phỏng nhịp quay đều đặn của cối xay gió, kết hợp động tác đảo ngón 2 qua 1 ở ô nhịp 3 và 7.",
+      "practiceTips": [
+        "Tay trái giữ đều âm nền C3 ngân dài cả ô nhịp trong khi E3 đánh phách 2 và 3.",
+        "Chú ý đảo ngón 2 (B4) qua ngón 1 (C5) mượt mà ở ô nhịp 3 và 7."
+      ]
+    },
+    "l4-p45-petite-berceuse": {
+      "title": "Petite berceuse (Khúc hát ru)",
+      "subtitle": "Thật êm dịu — Sol trưởng (F#), nhịp 6/8, đổi khóa Sol tay trái",
+      "summary": "Khúc hát ru giàu chất thơ ở nhịp 6/8, giọng Sol trưởng, có dấu mắt ngỗng (𝄐), đoạn hai tay chơi đối âm song song và tay trái đổi sang khóa Sol ở ô nhịp 17.",
+      "practiceTips": [
+        "Giữ trường độ lâu hơn ở nốt có dấu mắt ngỗng (𝄐) tại ô nhịp 13 (ô nhịp thứ 12 tính sau ô lấy đà).",
+        "Chú ý tay trái chuyển sang khóa Sol từ ô nhịp 17 và chậm dần (rall.) ở 4 ô nhịp cuối."
+      ]
+    },
+    "l5-p46-level5-theory": {
+      "title": "Trình độ 5 — Giãn ngón, rút ngón và hợp âm",
+      "subtitle": "Mở rộng kỹ thuật bàn tay để diễn tấu vững chắc và phong phú hơn",
+      "summary": "Ở trình độ 5, người học tiếp cận ba kỹ thuật cốt lõi: giãn ngón tay (vươn rộng quá thế 5 ngón), rút ngón tay (thu gọn vị trí ngón) và nhấn hợp âm nhiều nốt cùng lúc.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Giới thiệu Trình độ 5"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Ở trình độ 5, các bạn sẽ học thêm các kỹ thuật giãn ngón, rút ngón và các hợp âm nhiều nốt. Các bài tập sẽ khó hơn để rèn cho ngón tay mềm dẻo, điêu luyện hơn, tạo nền tảng căn bản vững chắc cho việc diễn tấu phong phú."
+        },
+        {
+          "kind": "callout",
+          "tone": "note",
+          "title": "Cách tập hợp âm 2 nốt (dyads)",
+          "text": "Nhấn cùng lúc 2 ngón tay xuống 2 phím đàn, mạnh và sâu — đảm bảo hai nốt phát âm đồng đều, không bị lệch nhịp hay gồng cổ tay."
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Giãn ngón: giữ bàn tay thả lỏng, mở rộng khoảng cách giữa hai ngón (ví dụ ngón 1–2 hoặc ngón 1–5) thay vì cố định ở vị trí 5 phím liền kề.",
+            "Rút ngón: thu gọn các ngón về gần nhau (nhóm 3 ngón 1–2–3, 2–3–4, 3–4–5) để chuyển thế tay mượt mà.",
+            "Dành thêm thời gian tập kỹ các đoạn có dấu chấm lướt và các ô nhịp lặp '4 lần'.",
+            "Tiếp tục duy trì xướng âm để đọc đúng tên nốt, cao độ và tiết tấu cùng một lúc."
+          ]
+        }
+      ]
+    },
+    "l5-p46-ex-01": {
+      "title": "Bài tập giãn ngón tay — Bài 1",
+      "subtitle": "Giãn ngón quãng 7 thứ (G4–F5) — Đàn 4 lần",
+      "summary": "Luyện mở rộng bàn tay từ nốt Sol (ngón 1 tay phải / ngón 5 tay trái) lên nốt Fa cao hơn rồi thu tay về liền bậc.",
+      "practiceTips": [
+        "Thả lỏng cổ tay khi nhảy từ G4 lên F5, không vặn khuỷu tay.",
+        "Tập lặp lại 4 lần đều nhịp, sau đó ghép hai tay cách nhau 2 quãng tám."
+      ]
+    },
+    "l5-p46-ex-02": {
+      "title": "Bài tập giãn ngón tay — Bài 2",
+      "subtitle": "Giãn ngón đi xuống về Sol — Đàn 4 lần",
+      "summary": "Chiều đi xuống của bài tập giãn ngón: từ F5 đi liền bậc xuống rồi mở rộng về G4.",
+      "practiceTips": [
+        "Giữ chắc ngón 5 (tay phải) và ngón 1 (tay trái) khi khởi đầu từ nốt F5/E5.",
+        "Lặp lại 4 lần thật đều tay."
+      ]
+    },
+    "l5-p46-ex-03": {
+      "title": "Bài tập hợp âm 2 nốt — Bài 3",
+      "subtitle": "Quãng 3 đi lên–xuống ở nhịp 3/4",
+      "summary": "Luyện nhấn đồng thời 2 phím đàn mạnh và sâu với các cặp ngón 1–3, 2–4, 3–5.",
+      "practiceTips": [
+        "Hạ trọng lượng cánh tay đều xuống cả 2 phím để 2 nốt vang lên cùng một khoảnh khắc.",
+        "Lắng nghe xem có nốt nào bị kêu trễ hơn nốt kia không."
+      ]
+    },
+    "l5-p46-ex-04": {
+      "title": "Bài tập hợp âm 2 nốt — Bài 4",
+      "subtitle": "Luyến nối quãng 3 liên tiếp — 4 lần",
+      "summary": "Chuyển đổi mượt mà giữa hai cặp quãng 3 liền kề trong cùng một dấu luyến (legato).",
+      "practiceTips": [
+        "Nhấn sâu hai phím đàn rồi nhấc nhẹ đồng thời khi chuyển sang cặp tiếp theo.",
+        "Tập lặp 4 lần mỗi tay trước khi ghép hai tay."
+      ]
+    },
+    "l5-p46-ex-05": {
+      "title": "Bài tập hợp âm đệm — Bài 5",
+      "subtitle": "Nốt trầm đơn xen kẽ hợp âm 2 nốt",
+      "summary": "Mô phỏng tiết tấu đệm valse cơ bản: phách 1 là nốt trầm đơn, phách 2–3 là quãng 3 (E–G) hoặc quãng 2 (F–G).",
+      "practiceTips": [
+        "Phân biệt rõ độ chắc của nốt đơn phách 1 và độ gọn đều của 2 nốt hợp âm phách 2–3.",
+        "Chú ý hạ nhẹ xuống B3 ở ô nhịp 4 và 6."
+      ]
+    },
+    "l5-p46-ex-06": {
+      "title": "Giãn ngón và đệm hợp âm — Bài 6",
+      "subtitle": "Bài học hai tay nhịp 3/4 — Đệm hợp âm ngân dài",
+      "summary": "Tay phải luyện giãn quãng 6 (E5–G4) trong nét giai điệu liền tiếng, tay trái đệm các hợp âm 2 nốt ngân 3 phách có dấu nhấn (>).",
+      "practiceTips": [
+        "Nhấn nhẹ phách 1 ở tay trái trong 4 ô nhịp đầu theo dấu nhấn (>).",
+        "Giữ cổ tay tay phải thật linh hoạt khi nhảy giữa G4 và E5/D5."
+      ]
+    },
+    "l5-p46-ex-07": {
+      "title": "Giãn ngón và đệm hợp âm — Bài 7",
+      "subtitle": "Hai bè tay trái: âm nền C3 ngân dài + hợp âm 2 nốt",
+      "summary": "Tay trái giữ âm nền Do3 suốt ô nhịp trong khi hai ngón trên đệm hợp âm quãng 3/2 ở phách 2 và 3.",
+      "practiceTips": [
+        "Đừng nhấc ngón 5 (C3) ở tay trái trong khi nhấn hợp âm E3–G3 hay F3–G3 ở phách 2–3.",
+        "Chú ý ô nhịp 4 tay trái có dấu lặng đen ở phách 3."
+      ]
+    },
+    "l5-p47-cyrano": {
+      "title": "Cyrano de Bergerac",
+      "subtitle": "Vui tươi — Đô trưởng, nhịp C có 1 phách lấy đà",
+      "summary": "Bản nhạc rộn ràng với tay trái đệm hợp âm 2 nốt kiểu hành khúc và đoạn giữa chuyển sang hợp âm Sol trưởng / Rê 7 (có dấu hóa F♯3) hai bè.",
+      "practiceTips": [
+        "Đàn vui tươi, gọn gàng ở các cặp móc đơn lấy đà.",
+        "Đoạn giữa (sau vạch kép): tay trái giữ nốt nền Sol3 / Fa♯3 ngân dài trong khi ngón 1–2–3 chơi hợp âm phía trên.",
+        "Lưu ý: bản in Việt hóa đặt nhầm nốt trầm Sol3 lên dòng kẻ 5 (La3) ở hai ô nhịp đầu/cuối đoạn giữa; bản nhạc số hóa giữ đúng âm gốc Sol3 hòa âm với Si3–Rê4."
+      ]
+    },
+    "l5-p47-valse-alsacienne": {
+      "title": "Valse Alsacienne (Bản valse miền Alsacienne)",
+      "subtitle": "Rất nhịp nhàng — Sol trưởng (F♯), khung lặp 1./2.",
+      "summary": "Bản valse duyên dáng ở giọng Sol trưởng với dấu nhấn phách 1 rõ nét, khung kết 1./2. và hợp âm 3 nốt G–B–D ở tay trái.",
+      "practiceTips": [
+        "Tuân thủ đúng số ngón tay để xử lý kỹ thuật hợp âm chính xác.",
+        "Nhấn rõ phách 1 của mỗi ô nhịp valse, phách 2–3 thả nhẹ hơn."
+      ]
+    },
+    "l5-p48-ex-01": {
+      "title": "Bài tập giãn ngón liên tục",
+      "subtitle": "Mở quãng 3 giữa ngón 1–2 (lên) và 5–4 (xuống)",
+      "summary": "Mẫu giãn ngón kiểu Hanon chạy đi lên từ C4 đến B4 rồi đi xuống từ G5 về C4, rèn độ dẻo giữa ngón 1–2 tay phải và 5–4 tay trái.",
+      "practiceTips": [
+        "Giữ các móc đơn đều tuyệt đối, không khựng lại ở khoảng giãn quãng 3.",
+        "Tập riêng tay phải và tay trái (thấp hơn 2 quãng tám) trước khi ghép."
+      ]
+    },
+    "l5-p48-ex-02": {
+      "title": "Bài tập giãn ngón đối đáp hai tay",
+      "subtitle": "Luân phiên 6 móc đơn và nốt trắng chấm dôi — (3 lần)",
+      "summary": "Hai tay luân phiên chạy nhóm 6 móc đơn liền tiếng nối sang nốt trắng chấm dôi, giãn quãng 3 giữa ngón 1–3 (tay phải) và 3–5 (tay trái).",
+      "practiceTips": [
+        "Giữ nốt trắng chấm dôi đủ 3 phách trong khi tay kia chạy nhóm 6 móc đơn.",
+        "Lặp lại 3 lần liên tục không ngắt nhịp."
+      ]
+    },
+    "l5-p48-ex-03": {
+      "title": "Vị trí La thứ — Bài tập",
+      "subtitle": "Thế tay La thứ (A–B–C–D–E) có giãn xuống F4 và G♯4",
+      "summary": "Làm quen màu sắc u buồn đặc trưng của giọng La thứ ở vị trí 5 ngón A–E; đoạn B luyện vươn ngón 1/5 xuống phím trắng F và phím đen G♯.",
+      "practiceTips": [
+        "Tay trái chơi cách tay phải 2 quãng tám.",
+        "Chú ý nốt G♯4 (phím đen) ở ô nhịp cuối đoạn B."
+      ]
+    },
+    "l5-p48-ex-04": {
+      "title": "Vị trí La thứ — Bài học có giai điệu",
+      "subtitle": "Giữ âm nền La2 tròn trọn ô nhịp, nốt G♯4 ở kết bài",
+      "summary": "Bài học giai điệu giọng La thứ mềm mại, rèn kỹ thuật giữ nốt tròn âm nền (A2) tay trái cùng nét luyến tay phải và nốt G♯4 dẫn về chủ âm A.",
+      "practiceTips": [
+        "Đếm rõ '1 – 2 – 3 – 4' ở hai ô nhịp đầu và giữ chặt nốt La2 (ngón 5 tay trái) đủ 4 phách.",
+        "Chú ý nốt Sol♯4 (phím đen) ở ô nhịp cuối."
+      ]
+    },
+    "l5-p49-valsons-toujours": {
+      "title": "Valsons toujours (Hãy nhảy valse mỗi ngày)",
+      "subtitle": "Phấn khởi — Đô trưởng chuyển Sol trưởng (ô 17), D.C. al FIN",
+      "summary": "Bản valse rộn rã theo cấu trúc 3 phần (ABA): phần đầu ở Đô trưởng, phần giữa chuyển sang hóa biểu Sol trưởng (F♯) từ ô nhịp 17 rồi quay lại đầu bài kết thúc ở FIN.",
+      "practiceTips": [
+        "Chú ý đổi hóa biểu sang Sol trưởng (chơi mọi nốt Fa thành Fa♯) từ ô nhịp 17.",
+        "Chơi liền tiếng các câu luyến dài ở tay phải, giữ nhịp valse nhẹ nhàng phấn khởi."
+      ]
+    },
+    "l5-p49-chant-arabe": {
+      "title": "Chant Arabe (Khúc hát Ả-rập)",
+      "subtitle": "La thứ — Nhịp 3/4, nhấn mạnh dấu (>), D.C. al FIN",
+      "summary": "Giai điệu đậm chất phương Đông ở giọng La thứ nhịp 3/4 (theo đúng bản in gốc), trên nền quãng 5 trầm A2–E3 gõ đều như tiếng trống; chơi từ đầu đến FIN sau khi gặp D.C.",
+      "practiceTips": [
+        "Chỉ nhấc ngón tay khỏi phím đàn khi ngón khác đã nhấn xuống phím tiếp theo (legato).",
+        "Đàn mạnh và rõ các nốt có dấu nhấn (>) ở phách 1."
+      ]
+    },
+    "l5-p50-ex-01": {
+      "title": "Bài tập rút ngón — Ngón 1–2–3",
+      "subtitle": "Nhịp 6/8 — Thu gọn thế tay nhóm 3 ngón 1–2–3",
+      "summary": "Luyện kỹ thuật rút ngón đi lên và đi xuống qua các cụm 3 móc đơn nhịp 6/8 bằng ngón 1–2–3 (tay phải) và 3–2–1 (tay trái).",
+      "practiceTips": [
+        "Dịch chuyển bàn tay êm nhẹ khi rút ngón 1 về sát ngón 3.",
+        "Cảm nhận 2 phách lớn trong mỗi ô nhịp 6/8."
+      ]
+    },
+    "l5-p50-ex-02": {
+      "title": "Bài tập rút ngón — Ngón 2–3–4",
+      "subtitle": "Nhịp 6/8 — Thu gọn thế tay nhóm 3 ngón 2–3–4",
+      "summary": "Cùng giai điệu bài 1 nhưng thực hiện bằng nhóm ngón giữa 2–3–4 để tăng độ độc lập và linh hoạt.",
+      "practiceTips": [
+        "Giữ tròn đầu ngón 3 và 4, tránh gãy khớp đốt đầu ngón."
+      ]
+    },
+    "l5-p50-ex-03": {
+      "title": "Bài tập rút ngón — Ngón 3–4–5",
+      "subtitle": "Nhịp 6/8 — Thu gọn thế tay nhóm 3 ngón yếu 3–4–5",
+      "summary": "Cùng giai điệu bài 1 nhưng thực hiện bằng nhóm ngón 3–4–5 để rèn sức mạnh và sự kiểm soát cho ngón áp út và ngón út.",
+      "practiceTips": [
+        "Tập chậm vừa sức để giữ âm lượng đều nhau giữa các ngón 3, 4 và 5."
+      ]
+    },
+    "l5-p50-ex-04": {
+      "title": "Bài tập giãn ngón tay phải và rút ngón tay trái",
+      "subtitle": "Hai tay nhịp C — Đối chiếu giãn ngón (TP) & rút ngón (TT)",
+      "summary": "Trong khi tay phải vươn rộng ngón 1–2–5 rồi giữ nốt tròn, tay trái bước tiến lên và rút ngón 1–3 để chuyển thế tay đi tiếp.",
+      "practiceTips": [
+        "Tập riêng tay phải nhớ mở quãng 3 giữa ngón 1–2 và quãng 4 giữa ngón 2–5.",
+        "Ở tay trái, chú ý bước rút từ ngón 1 xuống ngón 3 ở các ô nhịp chẵn."
+      ]
+    },
+    "l5-p50-ex-05": {
+      "title": "Vị trí Sol thứ — Bài tập",
+      "subtitle": "Hóa biểu 2 dấu giáng (B♭, E♭) — Trong bài chỉ dùng nốt Si♭",
+      "summary": "Luyện thế tay 5 ngón giọng Sol thứ (G–A–B♭–C–D). Hóa biểu in chuẩn 2 dấu giáng (Si♭, Mi♭) nhưng phạm vi bài chỉ sử dụng phím đen Si♭.",
+      "practiceTips": [
+        "Giữ chắc ngón 3 trên phím đen Si♭ ở cả hai tay.",
+        "Tập riêng tay phải rồi tay trái thấp hơn 2 quãng tám."
+      ]
+    },
+    "l5-p50-ex-06": {
+      "title": "Vị trí Sol thứ — Bài học",
+      "subtitle": "Hai tay nhịp 3/4 giọng Sol thứ (2 dấu giáng B♭, E♭)",
+      "summary": "Bài học đối đáp giai điệu giữa hai tay trong giọng Sol thứ: 4 ô nhịp đầu tay phải dẫn giai điệu, ô nhịp 5–6 tay trái đáp lời rồi cùng hòa quyện đến kết bài.",
+      "practiceTips": [
+        "Đếm rõ '1 – 2 – 3' ở ô nhịp đầu để vào phách 3 tay trái chính xác.",
+        "Chú ý các dấu (♭) nhắc nhở ở ô nhịp 1 (TP) và ô nhịp 3 (TT) đều là nốt Si♭."
+      ]
+    },
+    "l5-p51-bon-voyage": {
+      "title": "Bon voyage! (Chúc thượng lộ bình an)",
+      "subtitle": "Vừa phải, hăng say — Đô trưởng, nhịp C",
+      "summary": "Tiểu phẩm vui tươi, rộn ràng nhịp hành khúc trong Đô trưởng, rèn phối hợp nốt đen và móc đơn đối đáp giữa hai tay.",
+      "practiceTips": [
+        "Giữ nhịp ổn định ở các cặp móc đơn tay trái (G3–F3).",
+        "Thể hiện rõ nét liền tiếng (legato) theo từng dấu luyến dài trên tay phải."
+      ]
+    },
+    "l5-p51-air-dautrefois": {
+      "title": "Air d'autrefois (Khúc hát ngày xưa)",
+      "subtitle": "Chậm, trong sáng — Sol thứ (B♭, E♭), dấu F♯",
+      "summary": "Bản nhạc cổ điển nhẹ nhàng giọng Sol thứ (2 dấu giáng B♭, E♭) có nốt dẫn F♯ bất thường ở tay trái, mở đầu bằng câu đối đáp giữa hai tay.",
+      "practiceTips": [
+        "Chú ý hóa biểu 2 dấu giáng (Si♭, Mi♭) và phím đen F♯ ở các ô nhịp 6, 10, 12 tay trái.",
+        "Chơi chậm rãi, trong sáng và giữ đều tiếng ngân nốt trắng."
+      ]
+    },
+    "l5-p52-natural-theory": {
+      "title": "Dấu bình (♮), vị trí Rê thứ và Canon",
+      "subtitle": "Cách trả nốt nhạc về cao độ tự nhiên và giới thiệu thể loại luân khúc",
+      "summary": "Dấu bình (♮) hủy bỏ tác dụng của dấu giáng (♭) hoặc dấu thăng (♯), trả nốt nhạc về phím trắng tự nhiên. Trang này cũng giới thiệu vị trí Rê thứ (có C♯) và thể loại Canon (luân khúc).",
+      "theoryBlocks": [
+        {
+          "kind": "diagram",
+          "diagramId": "accidentals",
+          "caption": "Dấu bình (♮) hủy tác dụng của dấu thăng hoặc giáng.",
+          "rows": [
+            {
+              "name": "Dấu thăng",
+              "desc": "Nâng cao độ nốt nhạc lên nửa cung."
+            },
+            {
+              "name": "Dấu giáng",
+              "desc": "Hạ cao độ nốt nhạc xuống nửa cung."
+            },
+            {
+              "name": "Dấu bình",
+              "desc": "Trả nốt nhạc về cao độ tự nhiên ban đầu."
+            }
+          ]
+        },
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Dấu bình (♮)"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Dấu bình (♮) sẽ trả nốt nhạc về cao độ tự nhiên của nó — hủy bỏ dấu thăng (♯) hoặc dấu giáng (♭) từ hóa biểu hoặc dấu hóa bất thường trước đó trong cùng ô nhịp."
+        },
+        {
+          "kind": "callout",
+          "tone": "note",
+          "title": "Ví dụ trong Fa trưởng (Bài 3)",
+          "text": "Hóa biểu giọng Fa trưởng quy định mọi nốt Si đều là Si♭ (phím đen). Khi gặp ký hiệu B♮ (Si bình), ta đàn phím trắng Si tự nhiên; hiệu lực kéo dài cho đến hết ô nhịp đó."
+        },
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Vị trí Rê thứ & Canon (luân khúc)"
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Vị trí Rê thứ (D minor): hóa biểu 1 dấu giáng (Si♭), thường dùng thêm nốt dẫn C♯ (Đô thăng) để tạo cảm giác hút về âm chủ Rê.",
+            "Canon (luân khúc): là thể loại âm nhạc trong đó hai tay lần lượt chơi cùng một giai điệu lệch nhau một khoảng thời gian (ví dụ tay trái vào sau tay phải 3 phách móc đơn trong Bài 7).",
+            "Luôn luyện kỹ thuật legato (nối liền tiếng) theo dấu luyến để bài nhạc biểu cảm hơn."
+          ]
+        }
+      ]
+    },
+    "l5-p52-ex-01": {
+      "title": "Bài tập legato ở giọng Fa trưởng — Bài 1",
+      "subtitle": "Vị trí Fa (F–C), luyện dấu luyến legato",
+      "summary": "Luyện chơi liền tiếng (legato) qua chuỗi nốt đen và móc đơn trong hóa biểu Fa trưởng (Si♭).",
+      "practiceTips": [
+        "Giữ ngón tay nối nhau nhịp nhàng, không nhấc rời phím trong phạm vi dấu luyến.",
+        "Tập riêng tay phải rồi tay trái thấp hơn 2 quãng tám."
+      ]
+    },
+    "l5-p52-ex-02": {
+      "title": "Bài tập móc đơn đều ở Fa trưởng — Bài 2",
+      "subtitle": "Vị trí Fa (F–C), tiết tấu móc đơn liên tục",
+      "summary": "Luyện độ đồng đều giữa các ngón tay khi chơi móc đơn liên tục có phím đen Si♭.",
+      "practiceTips": [
+        "Giữ cổ tay thả lỏng và đánh đều tay ở ngón 3 và 4 qua phím Si♭."
+      ]
+    },
+    "l5-p52-ex-03": {
+      "title": "Bài tập dấu bình (♮) — Bài 3",
+      "subtitle": "Thực hành B♮ hủy hóa biểu Si♭ trong ô nhịp",
+      "summary": "Giới thiệu dấu bình (♮) trực tiếp trên nốt Si (B♮) trong hóa biểu Fa trưởng, giữ hiệu lực đến hết ô nhịp.",
+      "practiceTips": [
+        "Phân biệt rõ B♭ (phím đen) ở ô nhịp 1 với B♮ (phím trắng) ở các ô nhịp 2 và 3.",
+        "Chú ý dấu bình ở đầu ô nhịp 2 và 3 giữ hiệu lực cho cả nốt Si ở phách 4."
+      ]
+    },
+    "l5-p52-ex-04": {
+      "title": "Bài học — Nhịp 3/4 ở Fa trưởng (Bài 4)",
+      "subtitle": "Đều đặn — Các móc đơn liền tiếng trên nền hợp âm tay trái",
+      "summary": "Luyện nhóm 6 móc đơn đều đặn ở âm khu cao tay phải trên nền hợp âm quãng 3 và nốt C4 tay trái trong nhịp 3/4.",
+      "practiceTips": [
+        "Đếm rõ 1 - 2 - 3 trong từng ô nhịp để giữ đều tay.",
+        "Nhẹ nhàng chuyển giữa hợp âm F3–A3 và E3–G3 ở tay trái."
+      ]
+    },
+    "l5-p52-ex-05": {
+      "title": "Bài học — Nhịp 6/8 ở Fa trưởng (Bài 5)",
+      "subtitle": "Chậm rãi — Giai điệu rải quãng trên nền quãng 5 và quãng 6 ngân dài",
+      "summary": "Luyện tay phải chơi liền tiếng các nốt rải từ C5 đến A5 trong nhịp 6/8, trên nền các nốt trắng chấm dôi ở tay trái (có 2 bè ở ô nhịp 5).",
+      "practiceTips": [
+        "Giữ nốt F3 ngân đủ cả ô nhịp 5 ở bè dưới tay trái trong khi bè trên đi từ A3 xuống G3."
+      ]
+    },
+    "l5-p52-ex-06": {
+      "title": "Vị trí Rê thứ — Bài tập (Bài 6)",
+      "subtitle": "Vị trí D minor (D–A) có nốt dẫn C♯",
+      "summary": "Làm quen vị trí 5 ngón Rê thứ (D–A) với hóa biểu Si♭ và phím đen C♯ bất thường.",
+      "practiceTips": [
+        "Hạ nhẹ ngón cái (tay phải) và ngón út (tay trái) xuống phím đen C♯ ở các ô nhịp 4 và 6."
+      ]
+    },
+    "l5-p52-ex-07": {
+      "title": "Canon — Luân khúc (Bài 7)",
+      "subtitle": "Rê thứ, nhịp 6/8 — Hai bè đuổi nhau",
+      "summary": "Bài học về thể loại Canon (luân khúc): tay trái đi vào sau tay phải nửa ô nhịp (3 phách móc đơn), bắt chước giai điệu của tay phải.",
+      "practiceTips": [
+        "Đếm chắc 1-2-3-4-5-6 để tay trái vào đúng phách 4 ở ô nhịp đầu.",
+        "Lắng nghe sự đối thoại cân bằng giữa hai bè tay phải và tay trái."
+      ]
+    },
+    "l5-p53-souvenir-de-bale": {
+      "title": "Souvenir de Bâle (Kỷ niệm xứ Bâle)",
+      "subtitle": "Thanh nhã — Fa trưởng, nhịp 3/4",
+      "summary": "Bản valse thanh nhã giọng Fa trưởng, có câu kết sử dụng cả B♮ (Si bình) và B♭ (Si giáng) liền nhau ở ô nhịp 7.",
+      "practiceTips": [
+        "Ô nhịp 7 tay phải: đánh rõ B♮ (phím trắng) trước khi trả về B♭ (phím đen).",
+        "Đánh nhẹ nhàng, ấm áp phách 1 ở tay trái để làm nổi bật nét giai điệu thanh nhã."
+      ]
+    },
+    "l5-p53-madelon": {
+      "title": "Madelon",
+      "subtitle": "Nhịp nhàng — Fa trưởng, nhịp 6/8, lấy đà 1 móc đơn",
+      "summary": "Khúc nhạc dân gian vui tươi nhịp 6/8 lấy đà 1 móc đơn, có dấu nhấn (>) ở phách 1 và nền hợp âm trầm tay trái ngân suốt ô nhịp.",
+      "practiceTips": [
+        "Đếm lấy đà phách 6 nhẹ rồi nhấn rõ phách 1 ở các ô nhịp có dấu nhấn (>).",
+        "Ô nhịp cuối có 5 móc đơn (bù với 1 móc đơn lấy đà ở đầu bài)."
+      ]
+    },
+    "l5-p53-ma-tendre-musette": {
+      "title": "O ma tendre musette! (Ôi cây kèn mến yêu của tôi)",
+      "subtitle": "Rất tình cảm — Rê thứ, nhịp 6/8, có dấu ngân (𝄐)",
+      "summary": "Bản nhạc trữ tình giọng Rê thứ (D minor) giàu biểu cảm với hợp âm rải tay trái, nốt dẫn C♯ và dấu ngân (𝄐) ở cuối ô nhịp 8.",
+      "practiceTips": [
+        "Chậm lại ở ô nhịp 7 và tự do kéo dài trường độ tại dấu ngân (𝄐) ở ô nhịp 8.",
+        "Chú ý ngón 5 tay trái giữ nốt nền A3 khi các ngón trên chạy xuống F4–E4–D4–C♯4 ở ô nhịp 7."
+      ]
+    },
+    "l5-p54-ex-01": {
+      "title": "Giãn ngón — Mở rộng quãng 6–7 (Bài 1)",
+      "subtitle": "Mở rộng bàn tay đi lên từ G4 tới E5/F5",
+      "summary": "Bài tập giãn ngón giúp bàn tay vươn linh hoạt giữa ngón 1 và ngón 5 qua quãng 6 (G–E) và quãng 7 (G–F).",
+      "practiceTips": [
+        "Bắt đầu thật chậm sau đó nhanh dần khi chuyển động đã nhịp nhàng.",
+        "Đừng gồng cổ tay khi vươn rộng giữa ngón 1 và ngón 5."
+      ]
+    },
+    "l5-p54-ex-02": {
+      "title": "Giãn ngón — Đi xuống từ quãng 6–7 (Bài 2)",
+      "subtitle": "Đảo chiều giãn ngón đi xuống về G4",
+      "summary": "Bài tập đối ứng với Bài 1: khởi đầu ở nốt cao và mở rộng xuống nốt Sol (ngón 1 tay phải / ngón 5 tay trái).",
+      "practiceTips": [
+        "Tập lặp lại nhiều lần thật chậm để tay quen khoảng cách phím mà không căng cơ."
+      ]
+    },
+    "l5-p54-ex-03": {
+      "title": "Nốt lặp lại theo cặp — Nhịp 2/4 (Bài 3)",
+      "subtitle": "Đổi ngón trên nốt lặp lại (1–2, 2–3, 3–4)",
+      "summary": "Luyện kỹ thuật đổi ngón nhanh, dứt khoát trên từng nốt lặp lại theo cặp liền bậc đi lên và đi xuống.",
+      "practiceTips": [
+        "Thử lần lượt cả 3 bộ số ngón ghi trong sách: tay phải (1–2, 2–3, 3–4 khi lên; 2–1, 3–2, 4–3 khi xuống)."
+      ]
+    },
+    "l5-p54-ex-04": {
+      "title": "Nốt lặp lại nhóm 3 — Nhịp 6/8 (Bài 4)",
+      "subtitle": "Đổi ngón 3–2–1 / 4–3–2 trên cùng một phím đàn",
+      "summary": "Luyện độ nảy, rõ và linh hoạt của đầu ngón tay khi đánh 3 nốt lặp lại liên tiếp bằng 3 ngón khác nhau.",
+      "practiceTips": [
+        "Tập lần lượt bộ ngón 3–2–1 rồi 4–3–2 cho cả hai tay.",
+        "Rút nhẹ đầu ngón vào trong lòng bàn tay sau mỗi lần chạm phím để nốt vang sáng."
+      ]
+    },
+    "l5-p54-ex-05": {
+      "title": "Bài học — Nốt lặp lại đối đáp (Bài 5)",
+      "subtitle": "Đều đặn — Fa trưởng, nhịp 6/8",
+      "summary": "Ứng dụng kỹ thuật nốt lặp lại 3–2–1 luân phiên giữa tay phải (ô 1–4) và tay trái (ô 5–7) kết hợp rải hợp âm. (Lưu ý: bản in lại m5–m8 tay trái bị lệch cao 1 bậc thành G3/F3, đã chuẩn hóa về F3/E3 đúng hòa âm Fa trưởng).",
+      "practiceTips": [
+        "Giữ nhịp liên tục giữa hai tay khi chuyển giao từ chùm 3 móc đơn rải sang chùm 3 nốt lặp lại."
+      ]
+    },
+    "l5-p54-ex-06": {
+      "title": "Bài học — Đàn mạnh ở Đô trưởng (Bài 6)",
+      "subtitle": "Đàn mạnh — Trở về Đô trưởng, nhịp 3/4",
+      "summary": "Chuyển từ Fa trưởng về Đô trưởng (không hóa biểu), luyện âm lượng khỏe khoắn với các chuỗi rải quãng rộng và chạy móc đơn đi lên.",
+      "practiceTips": [
+        "Đàn rõ lực, chắc tay nhưng vẫn giữ cổ tay linh hoạt khi chạy chuỗi móc đơn đi lên."
+      ]
+    },
+    "l5-p54-ex-07": {
+      "title": "Bài học — Đối đáp đi xuống với khung 1./2. (Bài 7)",
+      "subtitle": "Chậm rãi — Đô trưởng, nhịp 3/4, nhắc lại khung 1 và khung 2",
+      "summary": "Chuỗi giai điệu đối đáp đi xuống đều đặn giữa hai tay trong Đô trưởng (không dấu thăng trên bản in), có kỹ thuật đổi ngón 5–4 trên nốt E5 lặp lại ở khung 1 để quay về đầu bài.",
+      "practiceTips": [
+        "Lần 1 chơi khung 1 (đổi ngón 5–4 trên nốt E5 để quay lại ngón 3 ở ô nhịp 1); lần 2 nhảy sang khung 2 kết thúc."
+      ]
+    },
+    "l5-p55-chant-des-montagnes": {
+      "title": "Chant des montagnes (Khúc ca miền sơn cước)",
+      "subtitle": "Nhẹ nhàng, duyên dáng — Đô trưởng, nhịp 3/8, lấy đà 1 móc đơn",
+      "summary": "Tiểu phẩm trong trẻo mang âm hưởng miền núi ở nhịp 3/8 Đô trưởng, ứng dụng kỹ thuật đổi ngón 3–2–1 trên các nốt lặp lại E5 và F5.",
+      "practiceTips": [
+        "Giữ ngón 3–2–1 thật nhẹ nhàng và rõ nét trên mỗi chùm 3 nốt E5 và F5 lặp lại.",
+        "Cảm nhận nhịp lướt nhẹ nhàng của phách 1–2–3 trong nhịp 3/8."
+      ]
+    },
+    "l5-p55-marie-trempton-pain": {
+      "title": "Marie tremp'ton pain (Marie làm ỉu bánh mì)",
+      "subtitle": "Vui vẻ — Fa trưởng, nhịp 6/8, D.C. al FIN",
+      "summary": "Bản nhạc dân gian rộn ràng ở nhịp 6/8 giọng Fa trưởng theo cấu trúc A–B–A (D.C. al FIN), rèn nền đệm rải đều tay trái và các mô-típ nốt lặp vui tươi.",
+      "practiceTips": [
+        "Chơi hết ô nhịp 16 gặp chữ D.C. thì quay lại từ đầu bài và kết thúc tại chữ FIN (cuối ô nhịp 8).",
+        "Luôn tuân thủ số ngón đã ghi trong bài, nhất là đoạn chuyển động tay phải ở ô nhịp 13–15."
+      ]
+    },
+    "l6-p56-dynamics-theory": {
+      "title": "Các dấu biến cường (Nuance)",
+      "subtitle": "f, mf, p, crescendo và decrescendo / diminuendo",
+      "summary": "Thay đổi sắc độ âm thanh bằng lực ngón tay nhấn xuống phím mạnh hay nhẹ giúp tạo phong cách biểu cảm riêng khi chơi piano.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Các mức cường độ cơ bản"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Ở trình độ 6, người chơi cần biết thay đổi sắc độ âm thanh (nuance) thay vì đánh đều đều một lực. Tiếng đàn piano thay đổi tùy thuộc vào lực ngón tay nhấn xuống phím mạnh hay nhẹ, kết hợp với liền tiếng hoặc ngắt tiếng."
+        },
+        {
+          "kind": "diagram",
+          "diagramId": "dynamics-scale",
+          "caption": "Thang cường độ từ nhẹ (p - piano), hơi mạnh (mf - mezzo-forte) đến mạnh (f - forte) cùng hai ký hiệu chuyển sắc độ crescendo và decrescendo.",
+          "rows": [
+            {
+              "name": "Piano",
+              "desc": "Nhẹ nhàng, thật êm ái"
+            },
+            {
+              "name": "Mezzo-forte",
+              "desc": "Hơi mạnh, vừa phải"
+            },
+            {
+              "name": "Forte",
+              "desc": "Mạnh, chắc tiếng"
+            },
+            {
+              "name": "Crescendo",
+              "desc": "Mạnh dần lên"
+            },
+            {
+              "name": "Decrescendo",
+              "desc": "Nhẹ dần xuống"
+            }
+          ]
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "f (forte — mạnh): nhấn phím xuống mạnh và dứt khoát, tránh nặng nề hoặc cứng nhắc.",
+            "mf (mezzo-forte — hơi mạnh): nhấn phím nhẹ nhàng hơn forte.",
+            "p (piano — nhẹ): chơi nhẹ nhàng hết sức có thể.",
+            "Crescendo (cresc. / <): tăng dần độ mạnh.",
+            "Decrescendo hay diminuendo (decresc., dim. / >): giảm dần độ mạnh."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Quy tắc chung",
+          "text": "Khi các nốt tăng cao độ lên thì cường độ thường tăng theo; ngược lại khi các nốt giảm cao độ xuống thì cường độ giảm theo."
+        }
+      ]
+    },
+    "l6-p56-ex-01": {
+      "title": "Biến cường — Bài 1 (f / p)",
+      "subtitle": "Lặp 10 lần — Đối lập mạnh (f) và nhẹ (p)",
+      "summary": "Bài tập luyện lực nhấn khác nhau trên cùng một phím Sol (G4), lặp lại với từng ngón 2, 3, 4.",
+      "practiceTips": [
+        "Đàn lặp lại 10 lần, đổi lần lượt giữa ngón 2, 3 và 4 như ghi chú trong sách.",
+        "Nhấn f chắc chắn nhưng cổ tay vẫn mềm mại, chuyển sang p nhẹ nhàng hết sức."
+      ]
+    },
+    "l6-p56-ex-02": {
+      "title": "Biến cường — Bài 2 (p / mf / f)",
+      "subtitle": "Lặp 5 lần — Tăng bậc cường độ p → mf → f",
+      "summary": "Luyện cảm giác 3 nấc cường độ rõ rệt từ nhẹ (p) lên hơi mạnh (mf) rồi mạnh (f) trên phím Sol.",
+      "practiceTips": [
+        "Giữ rõ khoảng cách âm lượng giữa p, mf và f.",
+        "Lặp lại bài với ngón 2, 3 và 4 ở cả hai tay."
+      ]
+    },
+    "l6-p56-ex-03": {
+      "title": "Biến cường — Bài 3 (f / mf / p)",
+      "subtitle": "Lặp 5 lần — Giảm bậc cường độ f → mf → p",
+      "summary": "Luyện giảm dần lực nhấn qua 3 nấc từ mạnh (f) về hơi mạnh (mf) rồi nhẹ (p).",
+      "practiceTips": [
+        "Kiểm soát trọng lượng cánh tay để nốt cuối (p) vang êm mà không bị tắt tiếng."
+      ]
+    },
+    "l6-p56-ex-04": {
+      "title": "Biến cường — Bài 4 (Crescendo & Decrescendo)",
+      "subtitle": "Áp dụng quy tắc cao độ tăng → mạnh dần, giảm → nhẹ dần",
+      "summary": "Luyện nối liền câu nhạc 2 ô nhịp với các hình quả trám động học p < f > và kết thúc p → mf → p.",
+      "practiceTips": [
+        "Tăng dần âm lượng khi giai điệu đi lên và thả nhẹ lực khi đi xuống."
+      ]
+    },
+    "l6-p56-ex-05": {
+      "title": "Biến cường — Bài 5 (Hai tay đối đáp p < f)",
+      "subtitle": "Hai tay nối tiếp crescendo p → f theo mẫu leo bậc",
+      "summary": "Tay phải và tay trái luân phiên giữ nốt trắng nối dài trong khi tay kia chạy 3 móc đơn crescendo từ p lên f.",
+      "practiceTips": [
+        "Giữ chắc nốt trắng có dấu nối ở mỗi tay trong khi tay còn lại làm rõ sắc độ tăng dần p < f."
+      ]
+    },
+    "l6-p56-ex-06": {
+      "title": "Biến cường — Bài 6 (Làn sóng nhịp 6/8)",
+      "subtitle": "Lặp 4 lần — Tăng giảm sắc độ liên tục trên nốt đệm ngân dài",
+      "summary": "Tay phải chạy các móc đơn nhịp 6/8 có dấu thăng lướt (D#, F#, A#) theo hình sóng crescendo/decrescendo; tay trái giữ quãng 5 Do–Sol.",
+      "practiceTips": [
+        "Đàn lặp lại 4 lần, chú ý nhấn rõ đỉnh F5–E5 ở ô nhịp 4–5.",
+        "Cẩn thận các dấu thăng bất thường D♯, F♯, A♯ ở nửa sau mỗi ô nhịp."
+      ]
+    },
+    "l6-p57-carnaval-venise": {
+      "title": "Carnaval de Venise (Ngày hội giả trang ở Venice)",
+      "subtitle": "Theo nhịp chèo thuyền — Điệu barcarolle nhịp 6/8",
+      "summary": "Tác phẩm nổi tiếng ở nhịp 6/8 lấy đà 1 móc đơn, luyện diễn cảm các vòng crescendo/decrescendo mềm mại theo nhịp chèo thuyền.",
+      "practiceTips": [
+        "Giữ phần đệm rải hợp âm tay trái thật êm và đều như tiếng sóng vỗ.",
+        "Chú ý dấu thăng F♯5 và dấu bình Fn5 ở ô nhịp 12 và 16."
+      ]
+    },
+    "l6-p57-petite-brebis": {
+      "title": "Petite brebis (Chú cừu non)",
+      "subtitle": "Yên bình, thong thả — Sol trưởng (F#), nhịp 2/4",
+      "summary": "Tiểu phẩm duyên dáng ở giọng Sol trưởng, rèn luyện quan sát và tuân thủ chính xác các dấu biến cường p, f, crescendo và decrescendo.",
+      "practiceTips": [
+        "Chú ý hóa biểu Sol trưởng có 1 dấu thăng Fa♯.",
+        "Hát nhẹ câu nhạc để tự nhiên cảm nhận chỗ tăng cường độ (cresc.) và chỗ dịu xuống (dim.)."
+      ]
+    },
+    "l6-p58-substitution-theory": {
+      "title": "Kỹ thuật thế ngón tay",
+      "subtitle": "Chuyển đổi ngón trên cùng một phím mà không để tiếng đàn bị ngắt",
+      "summary": "Thế ngón tay là bấm một ngón xuống phím đàn, rồi thay thế bằng một ngón khác trong khi vẫn giữ phím đó không trồi lên, giúp tiếng đàn nối liền và linh động.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Thế ngón tay là gì?"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Thế ngón tay (finger substitution) là kỹ thuật bấm một ngón tay xuống phím đàn, sau đó nhanh chóng và êm ái thay thế bằng một ngón khác mà vẫn giữ cho phím đàn đó không trồi lên để nốt nhạc tiếp tục ngân vang."
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Ký hiệu thường gặp: 4-1, 3-1, 3-2, 2-1 (đổi từ ngón đầu sang ngón sau ngay trên cùng phím đang giữ).",
+            "Tác dụng: giúp tiếng đàn nối liền (legato) và mở rộng tầm với linh động cho bàn tay.",
+            "Khi tập bài 6 và bài 7 trang 58, hãy thử từng cặp ngón được ghi trong bài."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Lời khuyên của Marmontel",
+          "text": "“Thành công của các bạn phụ thuộc phần nhiều vào sự chăm chút kỹ càng cho các bài học chứ không phải số thời gian ngồi trước cây đàn.”"
+        }
+      ]
+    },
+    "l6-p58-ex-01": {
+      "title": "Kỹ thuật ngón — Bài 1 (Luyện cổ tay & ngón đều)",
+      "subtitle": "Móc đơn nhịp C trên vị trí Sol–Mi",
+      "summary": "Bài tập chạy móc đơn linh hoạt phối hợp ngón cái giữ trục Sol (G4) và các ngón trên chạy liền bậc.",
+      "practiceTips": [
+        "Giữ đều tốc độ móc đơn, không gồng cổ tay khi nhảy về ngón cái (tay phải) hoặc ngón út (tay trái)."
+      ]
+    },
+    "l6-p58-ex-02": {
+      "title": "Kỹ thuật ngón — Bài 2 (Giữ trục quãng 6)",
+      "subtitle": "Móc đơn luân phiên với nốt cao cố định Mi5",
+      "summary": "Luyện giãn nhẹ ngón cái và ngón út (quãng 6 Sol–Mi), xen kẽ các câu chạy liền bậc đi lên–xuống.",
+      "practiceTips": [
+        "Thả lỏng bàn tay ngay khi ngón 5 buông phím để không mỏi cổ tay."
+      ]
+    },
+    "l6-p58-ex-03": {
+      "title": "Kỹ thuật ngón — Bài 3 (Chuỗi 3 nốt nhịp 6/8)",
+      "subtitle": "Luyện với 1-2-3, rồi 2-3-4 và 3-4-5",
+      "summary": "Chuỗi mô-típ 3 móc đơn đi lên và đi xuống suốt quãng một quãng tám trong nhịp 6/8.",
+      "practiceTips": [
+        "Đàn lần lượt với 1-2-3 (TP) / 3-2-1 (TT), sau đó đổi sang 2-3-4 / 4-3-2 và 3-4-5 / 5-4-3."
+      ]
+    },
+    "l6-p58-ex-04": {
+      "title": "Bài học — Bài 4 (Đối đáp có sắc độ)",
+      "subtitle": "Hai tay nối tiếp giai điệu đi xuống theo bậc",
+      "summary": "Bài học đối đáp 2 tay với các vòng crescendo/decrescendo nhỏ ở đầu mỗi ô nhịp.",
+      "practiceTips": [
+        "Đàn nối liền từng câu 4 móc đơn sang nốt trắng bằng cổ tay mềm mại."
+      ]
+    },
+    "l6-p58-ex-05": {
+      "title": "Bài học — Bài 5 (Lượn sóng nhịp 6/8)",
+      "subtitle": "Hai tay nhịp 6/8 với tay trái giữ quãng 8 ngân dài",
+      "summary": "Tay phải chơi các nhóm 6 móc đơn luyến láy theo đường lượn sóng, kèm crescendo/decrescendo; tay trái giữ vững quãng tám Sol/La.",
+      "practiceTips": [
+        "Chuyển vị trí ngón 1-3 gọn gàng ở đầu mỗi ô nhịp và giữ tròn âm."
+      ]
+    },
+    "l6-p58-ex-06": {
+      "title": "Thế ngón tay — Bài 6 (Nhịp 2/4)",
+      "subtitle": "Giữ phím đàn luôn được nhấn khi đổi ngón 4-1, 3-1, 3-2, 2-1.",
+      "summary": "Bài tập nền tảng về thế ngón tay trên từng nốt trắng đi lên rồi đi xuống suốt âm giai Do trưởng.",
+      "practiceTips": [
+        "Thực hành lần lượt các tổ hợp thế ngón in trong sách: đi lên 4-1, 3-1, 3-2, 2-1; đi xuống 1-4, 1-3, 2-3, 1-2.",
+        "Khi đổi ngón, không nhấc phím đàn để âm thanh ngân liên tục."
+      ]
+    },
+    "l6-p58-ex-07": {
+      "title": "Thế ngón tay — Bài 7 (Nhịp C)",
+      "subtitle": "Thế ngón trên quãng rộng từ Sol3 lên La4 và về Sol3",
+      "summary": "Củng cố kỹ thuật thế ngón tay liên tục (4-1, 3-1, 2-1 khi đi lên và 1-4, 1-3, 1-2 khi đi xuống).",
+      "practiceTips": [
+        "Giữ cổ tay mềm và thấp vừa phải để ngón thay thế trượt nhẹ vào vị trí ngón trước."
+      ]
+    },
+    "l6-p59-bergere": {
+      "title": "Il était une bergère (Chuyện cô gái chăn cừu)",
+      "subtitle": "Lướt nhẹ trên các phím đàn — Fa trưởng (Bb), đổi khóa tay trái",
+      "summary": "Bản dân ca Pháp vui tươi ở giọng Fa trưởng, nhịp 6/8, có 1 móc đơn lấy đà; tay trái chuyển từ khóa Fa sang khóa Sol rồi trở lại khóa Fa.",
+      "practiceTips": [
+        "Chú ý hóa biểu Fa trưởng (Si♭) và chỗ tay trái đổi sang khóa Sol ở ô nhịp 4.",
+        "Ở hai ô nhịp cuối, cả hai tay nhẹ nhàng trở về khóa Fa (p)."
+      ]
+    },
+    "l6-p59-melodie-irlandaise": {
+      "title": "Mélodie Irlandaise (Giai điệu Ai-len)",
+      "subtitle": "Chậm rãi, thật trau chuốt — Áp dụng thế ngón tay",
+      "summary": "Bản nhạc giàu cảm xúc ở giọng Do trưởng, áp dụng trực tiếp kỹ thuật thế ngón 1-3 và 2-3 trên các nốt trắng của giai điệu.",
+      "practiceTips": [
+        "Thế ngón êm ái ở ô nhịp 2 (1-3), 3 (2-3), 6 (1-3) và 14 (1-3) để giữ liền mạch giai điệu.",
+        "Chú ý sự đối lập f > p rõ nét ở ô nhịp 9–12."
+      ]
+    },
+    "l6-p60-ex-01": {
+      "title": "Giãn ngón — Bài 1",
+      "subtitle": "Giãn tay từ Sol4 lên Fa5 trên trục ngón cái",
+      "summary": "Luyện độ mở tự nhiên của bàn tay khi giữ trục Sol4 và vươn dần các ngón 3–4–5 lên Fa5.",
+      "practiceTips": [
+        "Giữ cổ tay thả lỏng, không căng khớp ngón út khi vươn lên nốt Fa5."
+      ]
+    },
+    "l6-p60-ex-02": {
+      "title": "Giãn ngón — Bài 2",
+      "subtitle": "Luyện mở rộng quãng 5–6–7 trên nốt Sol4",
+      "summary": "Củng cố động tác giãn ngón ở cả hai tay khi vươn từ Sol lên Ré, Mi, Fa.",
+      "practiceTips": [
+        "Chú ý chuyển từ ngón 5 trên Fa5 về các ngón 4–3 ở cuối ô nhịp 4."
+      ]
+    },
+    "l6-p60-ex-03": {
+      "title": "Giãn ngón — Bài 3",
+      "subtitle": "Kết hợp giãn quãng 6 và thu tay về vị trí C–G",
+      "summary": "Luyện chuyển đổi mượt giữa thế mở rộng (Sol–Mi/Fa) và cụm nốt lặp tại Sol.",
+      "practiceTips": [
+        "Giữ nhịp đều ở các nốt Sol lặp lại giữa các bước nhảy."
+      ]
+    },
+    "l6-p60-ex-04": {
+      "title": "Hợp âm 3 nốt",
+      "subtitle": "Đàn chậm rãi và nhấn sâu các phím đàn (f)",
+      "summary": "Tập các hợp âm 3 nốt cơ bản ở giọng Do trưởng (C, F, G7 đảo) đều cả ba ngón cùng lúc.",
+      "practiceTips": [
+        "Tập riêng từng tay trước, sau đó mới kết hợp hai tay.",
+        "Cả 3 đầu ngón chạm phím đồng thời và dứt khoát để âm thanh dày, chắc."
+      ]
+    },
+    "l6-p60-ex-05": {
+      "title": "Hợp âm trưởng và thứ",
+      "subtitle": "So sánh màu sắc Do trưởng và Do thứ (Eb, Ab)",
+      "summary": "Nửa đầu (ô nhịp 1–8) ở giọng Do trưởng tươi sáng; nửa sau (ô nhịp 9–16) chuyển sang Do thứ với Mi♭ và La♭ rồi trở về Mi♮ mạnh mẽ.",
+      "practiceTips": [
+        "Lắng nghe rõ sự thay đổi màu âm giữa hợp âm trưởng (sáng) và hợp âm thứ (trầm ấm).",
+        "Chú ý dấu bình E♮ ở ô nhịp 16 cuối bài."
+      ]
+    },
+    "l6-p60-ex-06": {
+      "title": "Đối đáp",
+      "subtitle": "Hai tay đối thoại mượt mà trong giọng Fa trưởng",
+      "summary": "Bài đối âm hai bè ở giọng Fa trưởng (Si♭), luyện lắng nghe và giữ ngân đều từng nốt trắng chấm dôi khi tay kia chuyển động.",
+      "practiceTips": [
+        "Đọc rõ cả hai bè để hai tay nối tiếp nhau tự nhiên như hai giọng hát."
+      ]
+    },
+    "l6-p60-ex-07": {
+      "title": "Rút ngón",
+      "subtitle": "Rút ngón tay từ quãng rộng về thế 5 ngón gọn gàng",
+      "summary": "Luyện kỹ thuật thu hẹp khoảng cách giữa các ngón tay, luân phiên hai tay, trên các nốt tròn được nối bằng dấu nối trường độ.",
+      "practiceTips": [
+        "Giữ chắc nốt tròn được nối bằng dấu nối trường độ trong khi tay kia chơi đều 8 móc đơn."
+      ]
+    },
+    "l6-p61-tyrolienne": {
+      "title": "Tyrolienne",
+      "subtitle": "Phong cách nhạc đồng quê — Fa trưởng (Bb), nhịp 3/4",
+      "summary": "Vũ khúc đồng quê nhịp 3/4 vui tươi có 2 móc đơn lấy đà, nổi bật với đoạn lặp cao hơn một quãng tám và hai bè ở tay trái.",
+      "practiceTips": [
+        "Nhấn rõ các dấu nhấn (>) ở phách 1 để làm nổi bật tính chất vũ khúc đồng quê.",
+        "Chú ý tay trái chuyển sang khóa Sol từ ô nhịp 10 và trở lại khóa Fa ở ô nhịp 20."
+      ]
+    },
+    "l6-p61-air-populaire": {
+      "title": "Air populaire (Điệu nhạc dân gian)",
+      "subtitle": "Đàn thật liền tiếng — D.C. al FIN",
+      "summary": "Điệu dân ca nhịp C chia hai đoạn A–B với chỉ dẫn quay lại từ đầu (D.C.) và kết tại FIN; giữ bàn tay ổn định, ngón tay khum tròn.",
+      "practiceTips": [
+        "Chú ý các nốt F♯5 ở đoạn B và dấu thế ngón 3-5 ở ô nhịp cuối trước D.C.",
+        "Chơi hết đoạn B thì quay về đầu bài (ô nhịp 1) và kết ở chữ FIN (ô nhịp 8)."
+      ]
+    },
+    "l6-p62-contrary-theory": {
+      "title": "Âm giai chuyển động ngược chiều & Âm giai lặp lại",
+      "subtitle": "Khởi đầu luyện âm giai hai tay đối xứng qua tâm và chạy liên tiếp 3 quãng tám",
+      "summary": "Tìm hiểu lý do nên tập 5 âm giai trưởng cơ bản (Đô, Sol, Rê, La, Mi) theo chuyển động ngược chiều trước khi ghép song song, cùng mẫu luyện âm giai lặp lại trên 3 quãng tám.",
+      "theoryBlocks": [
+        {
+          "kind": "callout",
+          "tone": "note",
+          "title": "Vì sao bắt đầu bằng chuyển động ngược chiều?",
+          "text": "Khi hai tay cùng chuyển động đối xứng (cùng đi ra hoặc cùng đi vào), các ngón bấm giống hệt nhau ở cả hai bàn tay. Đây là bước chuẩn bị rất tốt trước khi luyện âm giai song song thông thường."
+        },
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Phương pháp tập với vùng xám (1 quãng 8)"
+        },
+        {
+          "kind": "list",
+          "ordered": true,
+          "items": [
+            "Trước tiên, chỉ chạy âm giai trong phạm vi 1 quãng 8 ở vùng chữ nhật màu xám (ô nhịp 3 đến 6) để tránh bối rối và nắm chắc điểm quay đầu.",
+            "Khi đã đều và vững, mở rộng đàn từ đầu đến cuối mỗi bài — tương ứng 2 quãng tám liên tiếp.",
+            "Giữ cánh tay và cổ tay hoàn toàn thả lỏng, tránh nâng khuỷu tay hoặc co quắp ngón tay khi vắt ngón qua ngón cái."
+          ]
+        },
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Âm giai lặp lại trên 3 quãng 8"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Tất cả các âm giai trưởng và thứ đều có thể luyện mở rộng theo mẫu lặp lại: chạy lên 1 quãng 8, nối liền thành 2 quãng 8 rồi 3 quãng 8; sau đó đi xuống ngược lại (1 quãng 8 → 2 quãng 8 → 3 quãng 8) với tốc độ đều đặn."
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Lưu ý kỹ thuật khi luồn ngón cái",
+          "text": "Hãy chuẩn bị sẵn ngón cái dưới lòng bàn tay từ nốt trước đó, giữ khuỷu tay ổn định và không giật cổ tay tại mỗi điểm chuyển ngón 3–1 hoặc 4–1."
+        }
+      ]
+    },
+    "scale-contrary-c": {
+      "title": "Âm giai ngược chiều — Đô trưởng (C)",
+      "subtitle": "C trưởng · không dấu hóa",
+      "summary": "Chạy âm giai 2 quãng tám chuyển động ngược chiều hai tay đối xứng (gặp nhau tại chủ âm giữa ở ô nhịp 5). Ngón bấm hai tay hoàn toàn giống nhau.",
+      "practiceTips": [
+        "Tập riêng đoạn ô nhịp 3–6 (vùng xám, 1 quãng tám) cho thật trơn tru trước khi chạy đủ 2 quãng tám.",
+        "Giữ cổ tay êm và cánh tay bất động khi luồn ngón cái qua ngón 3 hoặc ngón 4.",
+        "Chú ý hai tay cùng chạm chủ âm bằng ngón 1 tại ô nhịp 5 và cùng kết thúc bằng ngón 5."
+      ]
+    },
+    "scale-contrary-g": {
+      "title": "Âm giai ngược chiều — Sol trưởng (G)",
+      "subtitle": "G trưởng · 1 dấu thăng (F#)",
+      "summary": "Chạy âm giai 2 quãng tám chuyển động ngược chiều hai tay đối xứng (gặp nhau tại chủ âm giữa ở ô nhịp 5). Ngón bấm hai tay hoàn toàn giống nhau.",
+      "practiceTips": [
+        "Tập riêng đoạn ô nhịp 3–6 (vùng xám, 1 quãng tám) cho thật trơn tru trước khi chạy đủ 2 quãng tám.",
+        "Giữ cổ tay êm và cánh tay bất động khi luồn ngón cái qua ngón 3 hoặc ngón 4.",
+        "Chú ý hai tay cùng chạm chủ âm bằng ngón 1 tại ô nhịp 5 và cùng kết thúc bằng ngón 5."
+      ]
+    },
+    "scale-contrary-d": {
+      "title": "Âm giai ngược chiều — Rê trưởng (D)",
+      "subtitle": "D trưởng · 2 dấu thăng (F#, C#)",
+      "summary": "Chạy âm giai 2 quãng tám chuyển động ngược chiều hai tay đối xứng (gặp nhau tại chủ âm giữa ở ô nhịp 5). Ngón bấm hai tay hoàn toàn giống nhau.",
+      "practiceTips": [
+        "Tập riêng đoạn ô nhịp 3–6 (vùng xám, 1 quãng tám) cho thật trơn tru trước khi chạy đủ 2 quãng tám.",
+        "Giữ cổ tay êm và cánh tay bất động khi luồn ngón cái qua ngón 3 hoặc ngón 4.",
+        "Chú ý hai tay cùng chạm chủ âm bằng ngón 1 tại ô nhịp 5 và cùng kết thúc bằng ngón 5."
+      ]
+    },
+    "scale-contrary-a": {
+      "title": "Âm giai ngược chiều — La trưởng (A)",
+      "subtitle": "A trưởng · 3 dấu thăng (F#, C#, G#)",
+      "summary": "Chạy âm giai 2 quãng tám chuyển động ngược chiều hai tay đối xứng (gặp nhau tại chủ âm giữa ở ô nhịp 5). Ngón bấm hai tay hoàn toàn giống nhau.",
+      "practiceTips": [
+        "Tập riêng đoạn ô nhịp 3–6 (vùng xám, 1 quãng tám) cho thật trơn tru trước khi chạy đủ 2 quãng tám.",
+        "Giữ cổ tay êm và cánh tay bất động khi luồn ngón cái qua ngón 3 hoặc ngón 4.",
+        "Chú ý hai tay cùng chạm chủ âm bằng ngón 1 tại ô nhịp 5 và cùng kết thúc bằng ngón 5."
+      ]
+    },
+    "scale-contrary-e": {
+      "title": "Âm giai ngược chiều — Mi trưởng (E)",
+      "subtitle": "E trưởng · 4 dấu thăng (F#, C#, G#, D#)",
+      "summary": "Chạy âm giai 2 quãng tám chuyển động ngược chiều hai tay đối xứng (gặp nhau tại chủ âm giữa ở ô nhịp 5). Ngón bấm hai tay hoàn toàn giống nhau.",
+      "practiceTips": [
+        "Tập riêng đoạn ô nhịp 3–6 (vùng xám, 1 quãng tám) cho thật trơn tru trước khi chạy đủ 2 quãng tám.",
+        "Giữ cổ tay êm và cánh tay bất động khi luồn ngón cái qua ngón 3 hoặc ngón 4.",
+        "Chú ý hai tay cùng chạm chủ âm bằng ngón 1 tại ô nhịp 5 và cùng kết thúc bằng ngón 5."
+      ]
+    },
+    "l6-p63-etoile-du-soir": {
+      "title": "Étoile du soir (Ánh sao đêm)",
+      "subtitle": "Rất duyên dáng · nhịp 3/4 · giọng Sol thứ (2 dấu giáng)",
+      "summary": "Tiểu phẩm giàu chất thơ kết thúc phần luyện tập chính của sách, kết hợp nốt nối qua phách, dấu luyến dài, sắc thái p–mf–f và dấu to nhỏ dần (< >) trên nền hợp âm tay trái nhẹ nhàng.",
+      "practiceTips": [
+        "Thể hiện rõ sắc thái tương phản giữa p, f, mf và các cặp dấu cresc./dim. (< >).",
+        "Chú ý dấu thăng bất thường ở nốt Fa# tay trái từ ô nhịp 6 đến ô nhịp 8.",
+        "Giữ bàn tay phải mềm mại, duyên dáng khi nối dài qua các đường luyến."
+      ]
+    },
+    "l6-p63-le-roi-dagobert": {
+      "title": "Le roi Dagobert (Vua Dagobert)",
+      "subtitle": "Nhịp điệu đi săn · nhịp 6/8 · giọng Sol trưởng (1 dấu thăng)",
+      "summary": "Bản nhạc vui tươi theo nhịp 6/8 có 2 lần nhắc lại, dấu ngân tự do (fermata), đoạn chuyển sang pp êm dịu ở cuối bài và nhắc nhở giữ vững nhịp.",
+      "practiceTips": [
+        "Đếm rõ 2 phách lớn trong mỗi ô nhịp 6/8 để giữ chất nhịp điệu đi săn linh hoạt.",
+        "Chú ý dấu ngân (fermata) ở ô nhịp 13 và nốt kết cuối cùng của tay trái.",
+        "Tạo tương phản rõ rệt khi chuyển sang sắc thái pp ở ô nhịp 14 và giữ vững nhịp ở đoạn kết."
+      ]
+    },
+    "scale-maj-c": {
+      "title": "Âm giai Đô trưởng (C)",
+      "subtitle": "Không có dấu hóa",
+      "summary": "Âm giai trưởng 2 quãng tám chuyển động song song (Không có dấu hóa) với đầy đủ ngón bấm chuẩn của sách cho cả hai tay.",
+      "practiceTips": [
+        "Tập chậm từng tay theo đúng ngón bấm in sẵn trên bản nhạc, đặc biệt ở các vị trí luồn ngón cái qua phím đen.",
+        "Giữ đều âm lượng và khoảng cách thời gian giữa mọi bậc âm khi đi lên và đi xuống."
+      ]
+    },
+    "scale-maj-g": {
+      "title": "Âm giai Sol trưởng (G)",
+      "subtitle": "1 dấu thăng (F#)",
+      "summary": "Âm giai trưởng 2 quãng tám chuyển động song song (1 dấu thăng (F#)) với đầy đủ ngón bấm chuẩn của sách cho cả hai tay.",
+      "practiceTips": [
+        "Tập chậm từng tay theo đúng ngón bấm in sẵn trên bản nhạc, đặc biệt ở các vị trí luồn ngón cái qua phím đen.",
+        "Giữ đều âm lượng và khoảng cách thời gian giữa mọi bậc âm khi đi lên và đi xuống."
+      ]
+    },
+    "scale-maj-d": {
+      "title": "Âm giai Rê trưởng (D)",
+      "subtitle": "2 dấu thăng (F#, C#)",
+      "summary": "Âm giai trưởng 2 quãng tám chuyển động song song (2 dấu thăng (F#, C#)) với đầy đủ ngón bấm chuẩn của sách cho cả hai tay.",
+      "practiceTips": [
+        "Tập chậm từng tay theo đúng ngón bấm in sẵn trên bản nhạc, đặc biệt ở các vị trí luồn ngón cái qua phím đen.",
+        "Giữ đều âm lượng và khoảng cách thời gian giữa mọi bậc âm khi đi lên và đi xuống."
+      ]
+    },
+    "scale-maj-a": {
+      "title": "Âm giai La trưởng (A)",
+      "subtitle": "3 dấu thăng (F#, C#, G#)",
+      "summary": "Âm giai trưởng 2 quãng tám chuyển động song song (3 dấu thăng (F#, C#, G#)) với đầy đủ ngón bấm chuẩn của sách cho cả hai tay.",
+      "practiceTips": [
+        "Tập chậm từng tay theo đúng ngón bấm in sẵn trên bản nhạc, đặc biệt ở các vị trí luồn ngón cái qua phím đen.",
+        "Giữ đều âm lượng và khoảng cách thời gian giữa mọi bậc âm khi đi lên và đi xuống."
+      ]
+    },
+    "scale-maj-e": {
+      "title": "Âm giai Mi trưởng (E)",
+      "subtitle": "4 dấu thăng (F#, C#, G#, D#)",
+      "summary": "Âm giai trưởng 2 quãng tám chuyển động song song (4 dấu thăng (F#, C#, G#, D#)) với đầy đủ ngón bấm chuẩn của sách cho cả hai tay.",
+      "practiceTips": [
+        "Tập chậm từng tay theo đúng ngón bấm in sẵn trên bản nhạc, đặc biệt ở các vị trí luồn ngón cái qua phím đen.",
+        "Giữ đều âm lượng và khoảng cách thời gian giữa mọi bậc âm khi đi lên và đi xuống."
+      ]
+    },
+    "scale-maj-b": {
+      "title": "Âm giai Si trưởng (B)",
+      "subtitle": "5 dấu thăng (hay Đô♭ trưởng, 7♭)",
+      "summary": "Âm giai trưởng 2 quãng tám chuyển động song song (5 dấu thăng (hay Đô♭ trưởng, 7♭)) với đầy đủ ngón bấm chuẩn của sách cho cả hai tay.",
+      "practiceTips": [
+        "Tập chậm từng tay theo đúng ngón bấm in sẵn trên bản nhạc, đặc biệt ở các vị trí luồn ngón cái qua phím đen.",
+        "Giữ đều âm lượng và khoảng cách thời gian giữa mọi bậc âm khi đi lên và đi xuống."
+      ]
+    },
+    "scale-maj-fsharp": {
+      "title": "Âm giai Fa# trưởng (F#)",
+      "subtitle": "6 dấu thăng (hay Sol♭ trưởng, 6♭)",
+      "summary": "Âm giai trưởng 2 quãng tám chuyển động song song (6 dấu thăng (hay Sol♭ trưởng, 6♭)) với đầy đủ ngón bấm chuẩn của sách cho cả hai tay.",
+      "practiceTips": [
+        "Tập chậm từng tay theo đúng ngón bấm in sẵn trên bản nhạc, đặc biệt ở các vị trí luồn ngón cái qua phím đen.",
+        "Giữ đều âm lượng và khoảng cách thời gian giữa mọi bậc âm khi đi lên và đi xuống."
+      ]
+    },
+    "scale-maj-f": {
+      "title": "Âm giai Fa trưởng (F)",
+      "subtitle": "1 dấu giáng (B♭)",
+      "summary": "Âm giai trưởng 2 quãng tám chuyển động song song (1 dấu giáng (B♭)) với đầy đủ ngón bấm chuẩn của sách cho cả hai tay.",
+      "practiceTips": [
+        "Tập chậm từng tay theo đúng ngón bấm in sẵn trên bản nhạc, đặc biệt ở các vị trí luồn ngón cái qua phím đen.",
+        "Giữ đều âm lượng và khoảng cách thời gian giữa mọi bậc âm khi đi lên và đi xuống."
+      ]
+    },
+    "scale-maj-bb": {
+      "title": "Âm giai Si♭ trưởng (B♭)",
+      "subtitle": "2 dấu giáng (B♭, E♭)",
+      "summary": "Âm giai trưởng 2 quãng tám chuyển động song song (2 dấu giáng (B♭, E♭)) với đầy đủ ngón bấm chuẩn của sách cho cả hai tay.",
+      "practiceTips": [
+        "Tập chậm từng tay theo đúng ngón bấm in sẵn trên bản nhạc, đặc biệt ở các vị trí luồn ngón cái qua phím đen.",
+        "Giữ đều âm lượng và khoảng cách thời gian giữa mọi bậc âm khi đi lên và đi xuống."
+      ]
+    },
+    "scale-maj-eb": {
+      "title": "Âm giai Mi♭ trưởng (E♭)",
+      "subtitle": "3 dấu giáng (B♭, E♭, A♭)",
+      "summary": "Âm giai trưởng 2 quãng tám chuyển động song song (3 dấu giáng (B♭, E♭, A♭)) với đầy đủ ngón bấm chuẩn của sách cho cả hai tay.",
+      "practiceTips": [
+        "Tập chậm từng tay theo đúng ngón bấm in sẵn trên bản nhạc, đặc biệt ở các vị trí luồn ngón cái qua phím đen.",
+        "Giữ đều âm lượng và khoảng cách thời gian giữa mọi bậc âm khi đi lên và đi xuống."
+      ]
+    },
+    "scale-maj-ab": {
+      "title": "Âm giai La♭ trưởng (A♭)",
+      "subtitle": "4 dấu giáng (B♭, E♭, A♭, D♭)",
+      "summary": "Âm giai trưởng 2 quãng tám chuyển động song song (4 dấu giáng (B♭, E♭, A♭, D♭)) với đầy đủ ngón bấm chuẩn của sách cho cả hai tay.",
+      "practiceTips": [
+        "Tập chậm từng tay theo đúng ngón bấm in sẵn trên bản nhạc, đặc biệt ở các vị trí luồn ngón cái qua phím đen.",
+        "Giữ đều âm lượng và khoảng cách thời gian giữa mọi bậc âm khi đi lên và đi xuống."
+      ]
+    },
+    "scale-maj-db": {
+      "title": "Âm giai Rê♭ trưởng (D♭)",
+      "subtitle": "5 dấu giáng (hay Đô# trưởng, 7#)",
+      "summary": "Âm giai trưởng 2 quãng tám chuyển động song song (5 dấu giáng (hay Đô# trưởng, 7#)) với đầy đủ ngón bấm chuẩn của sách cho cả hai tay.",
+      "practiceTips": [
+        "Tập chậm từng tay theo đúng ngón bấm in sẵn trên bản nhạc, đặc biệt ở các vị trí luồn ngón cái qua phím đen.",
+        "Giữ đều âm lượng và khoảng cách thời gian giữa mọi bậc âm khi đi lên và đi xuống."
+      ]
+    },
+    "scale-min-a": {
+      "title": "Âm giai La thứ giai điệu (A)",
+      "subtitle": "Không có dấu hóa",
+      "summary": "Âm giai thứ giai điệu trong 2 quãng tám (Không có dấu hóa): nâng bậc 6 và 7 khi đi lên, khi đi xuống dùng các nốt theo hóa biểu.",
+      "practiceTips": [
+        "Chú ý nâng bậc 6 và bậc 7 khi đi lên, sau đó trở về các nốt theo hóa biểu khi đi xuống.",
+        "Tập chậm từng tay theo đúng ngón bấm in sẵn trong sách trước khi ghép hai tay."
+      ]
+    },
+    "scale-min-e": {
+      "title": "Âm giai Mi thứ giai điệu (E)",
+      "subtitle": "1 dấu thăng (F#)",
+      "summary": "Âm giai thứ giai điệu trong 2 quãng tám (1 dấu thăng (F#)): nâng bậc 6 và 7 khi đi lên, khi đi xuống dùng các nốt theo hóa biểu.",
+      "practiceTips": [
+        "Chú ý nâng bậc 6 và bậc 7 khi đi lên, sau đó trở về các nốt theo hóa biểu khi đi xuống.",
+        "Tập chậm từng tay theo đúng ngón bấm in sẵn trong sách trước khi ghép hai tay."
+      ]
+    },
+    "scale-min-b": {
+      "title": "Âm giai Si thứ giai điệu (B)",
+      "subtitle": "2 dấu thăng (F#, C#)",
+      "summary": "Âm giai thứ giai điệu trong 2 quãng tám (2 dấu thăng (F#, C#)): nâng bậc 6 và 7 khi đi lên, khi đi xuống dùng các nốt theo hóa biểu.",
+      "practiceTips": [
+        "Chú ý nâng bậc 6 và bậc 7 khi đi lên, sau đó trở về các nốt theo hóa biểu khi đi xuống.",
+        "Tập chậm từng tay theo đúng ngón bấm in sẵn trong sách trước khi ghép hai tay."
+      ]
+    },
+    "scale-min-fsharp": {
+      "title": "Âm giai Fa# thứ giai điệu (F#)",
+      "subtitle": "3 dấu thăng (F#, C#, G#)",
+      "summary": "Âm giai thứ giai điệu trong 2 quãng tám (3 dấu thăng (F#, C#, G#)): nâng bậc 6 và 7 khi đi lên, khi đi xuống dùng các nốt theo hóa biểu.",
+      "practiceTips": [
+        "Chú ý nâng bậc 6 và bậc 7 khi đi lên, sau đó trở về các nốt theo hóa biểu khi đi xuống.",
+        "Tập chậm từng tay theo đúng ngón bấm in sẵn trong sách trước khi ghép hai tay."
+      ]
+    },
+    "scale-min-csharp": {
+      "title": "Âm giai Đô# thứ giai điệu (C#)",
+      "subtitle": "4 dấu thăng (F#, C#, G#, D#)",
+      "summary": "Âm giai thứ giai điệu trong 2 quãng tám (4 dấu thăng (F#, C#, G#, D#)): nâng bậc 6 và 7 khi đi lên, khi đi xuống dùng các nốt theo hóa biểu.",
+      "practiceTips": [
+        "Chú ý nâng bậc 6 và bậc 7 khi đi lên, sau đó trở về các nốt theo hóa biểu khi đi xuống.",
+        "Tập chậm từng tay theo đúng ngón bấm in sẵn trong sách trước khi ghép hai tay."
+      ]
+    },
+    "scale-min-gsharp": {
+      "title": "Âm giai Sol# thứ giai điệu (G#)",
+      "subtitle": "5 dấu thăng (hoặc 7 dấu giáng: La♭ thứ)",
+      "summary": "Âm giai thứ giai điệu trong 2 quãng tám (5 dấu thăng (hoặc 7 dấu giáng: La♭ thứ)): nâng bậc 6 và 7 khi đi lên, khi đi xuống dùng các nốt theo hóa biểu.",
+      "practiceTips": [
+        "Chú ý nâng bậc 6 và bậc 7 khi đi lên, sau đó trở về các nốt theo hóa biểu khi đi xuống.",
+        "Tập chậm từng tay theo đúng ngón bấm in sẵn trong sách trước khi ghép hai tay."
+      ]
+    },
+    "scale-min-d": {
+      "title": "Âm giai Rê thứ giai điệu (D)",
+      "subtitle": "1 dấu giáng (B♭)",
+      "summary": "Âm giai thứ giai điệu trong 2 quãng tám (1 dấu giáng (B♭)): nâng bậc 6 và 7 khi đi lên, khi đi xuống dùng các nốt theo hóa biểu.",
+      "practiceTips": [
+        "Chú ý nâng bậc 6 và bậc 7 khi đi lên, sau đó trở về các nốt theo hóa biểu khi đi xuống.",
+        "Tập chậm từng tay theo đúng ngón bấm in sẵn trong sách trước khi ghép hai tay."
+      ]
+    },
+    "scale-min-g": {
+      "title": "Âm giai Sol thứ giai điệu (G)",
+      "subtitle": "2 dấu giáng (B♭, E♭)",
+      "summary": "Âm giai thứ giai điệu trong 2 quãng tám (2 dấu giáng (B♭, E♭)): nâng bậc 6 và 7 khi đi lên, khi đi xuống dùng các nốt theo hóa biểu.",
+      "practiceTips": [
+        "Chú ý nâng bậc 6 và bậc 7 khi đi lên, sau đó trở về các nốt theo hóa biểu khi đi xuống.",
+        "Tập chậm từng tay theo đúng ngón bấm in sẵn trong sách trước khi ghép hai tay."
+      ]
+    },
+    "scale-min-c": {
+      "title": "Âm giai Đô thứ giai điệu (C)",
+      "subtitle": "3 dấu giáng (B♭, E♭, A♭)",
+      "summary": "Âm giai thứ giai điệu trong 2 quãng tám (3 dấu giáng (B♭, E♭, A♭)): nâng bậc 6 và 7 khi đi lên, khi đi xuống dùng các nốt theo hóa biểu.",
+      "practiceTips": [
+        "Chú ý nâng bậc 6 và bậc 7 khi đi lên, sau đó trở về các nốt theo hóa biểu khi đi xuống.",
+        "Tập chậm từng tay theo đúng ngón bấm in sẵn trong sách trước khi ghép hai tay."
+      ]
+    },
+    "scale-min-f": {
+      "title": "Âm giai Fa thứ giai điệu (F)",
+      "subtitle": "4 dấu giáng (B♭, E♭, A♭, D♭)",
+      "summary": "Âm giai thứ giai điệu trong 2 quãng tám (4 dấu giáng (B♭, E♭, A♭, D♭)): nâng bậc 6 và 7 khi đi lên, khi đi xuống dùng các nốt theo hóa biểu.",
+      "practiceTips": [
+        "Chú ý nâng bậc 6 và bậc 7 khi đi lên, sau đó trở về các nốt theo hóa biểu khi đi xuống.",
+        "Tập chậm từng tay theo đúng ngón bấm in sẵn trong sách trước khi ghép hai tay."
+      ]
+    },
+    "scale-min-bb": {
+      "title": "Âm giai Si♭ thứ giai điệu (B♭)",
+      "subtitle": "5 dấu giáng (hoặc 7 dấu thăng: La# thứ)",
+      "summary": "Âm giai thứ giai điệu trong 2 quãng tám (5 dấu giáng (hoặc 7 dấu thăng: La# thứ)): nâng bậc 6 và 7 khi đi lên, khi đi xuống dùng các nốt theo hóa biểu.",
+      "practiceTips": [
+        "Chú ý nâng bậc 6 và bậc 7 khi đi lên, sau đó trở về các nốt theo hóa biểu khi đi xuống.",
+        "Tập chậm từng tay theo đúng ngón bấm in sẵn trong sách trước khi ghép hai tay."
+      ]
+    },
+    "scale-min-eb": {
+      "title": "Âm giai Mi♭ thứ giai điệu (E♭)",
+      "subtitle": "6 dấu giáng (hoặc 6 dấu thăng: Rê# thứ)",
+      "summary": "Âm giai thứ giai điệu trong 2 quãng tám (6 dấu giáng (hoặc 6 dấu thăng: Rê# thứ)): nâng bậc 6 và 7 khi đi lên, khi đi xuống dùng các nốt theo hóa biểu.",
+      "practiceTips": [
+        "Chú ý nâng bậc 6 và bậc 7 khi đi lên, sau đó trở về các nốt theo hóa biểu khi đi xuống.",
+        "Tập chậm từng tay theo đúng ngón bấm in sẵn trong sách trước khi ghép hai tay."
+      ]
+    }
+  },
+  "scoreText": {
+    "Right Hand": "Tay phải",
+    "Left Hand": "Tay trái",
+    "(3 lần)": "(3 lần)",
+    "10 lần": "10 lần",
+    "3 lần": "3 lần",
+    "4 lần": "4 lần",
+    "5 lần": "5 lần",
+    "Bình tĩnh, chậm rãi": "Bình tĩnh, chậm rãi",
+    "Chậm rãi": "Chậm rãi",
+    "Chậm, trong sáng": "Chậm, trong sáng",
+    "Dứt khoát, quả quyết": "Dứt khoát, quả quyết",
+    "Giới hạn 1 quãng 8": "Giới hạn 1 quãng 8",
+    "Giữ nốt La trọn 1 ô nhịp": "Giữ nốt La trọn 1 ô nhịp",
+    "Giữ vững nhịp": "Giữ vững nhịp",
+    "Hơi nặng nề": "Hơi nặng nề",
+    "Liên tiếng và duyên dáng": "Liên tiếng và duyên dáng",
+    "Nhấn mạnh các nốt đen": "Nhấn mạnh các nốt đen",
+    "Nhấn mạnh ngón tay": "Nhấn mạnh ngón tay",
+    "Nhấn mạnh phách thứ nhất": "Nhấn mạnh phách thứ nhất",
+    "Nhẹ nhàng, du dương": "Nhẹ nhàng, du dương",
+    "Nhẹ nhàng, duyên dáng": "Nhẹ nhàng, duyên dáng",
+    "Nhịp 2 phách": "Nhịp 2 phách",
+    "Nhịp 3 phách": "Nhịp 3 phách",
+    "Nhịp 4 phách": "Nhịp 4 phách",
+    "Nhịp nhàng": "Nhịp nhàng",
+    "Nhịp điệu đi săn": "Nhịp điệu đi săn",
+    "Phấn khởi": "Phấn khởi",
+    "Riêng tay phải": "Riêng tay phải",
+    "Rất duyên dáng": "Rất duyên dáng",
+    "Rất liền tiếng": "Rất liền tiếng",
+    "Rất mạnh và nhanh": "Rất mạnh và nhanh",
+    "Rất nhẹ nhàng, du dương": "Rất nhẹ nhàng, du dương",
+    "Rất nhịp nhàng": "Rất nhịp nhàng",
+    "Rất tình cảm": "Rất tình cảm",
+    "Rất đơn sơ, nhẹ nhàng": "Rất đơn sơ, nhẹ nhàng",
+    "Tay phải": "Tay phải",
+    "Tay trái chơi cách tay phải 2 quãng 8": "Tay trái chơi cách tay phải 2 quãng 8",
+    "Thong thả và thật liền tiếng": "Thong thả và thật liền tiếng",
+    "Thong thả, vừa phải": "Thong thả, vừa phải",
+    "Thoải mái": "Thoải mái",
+    "Thầy (Đệm)": "Thầy (Đệm)",
+    "Thật nhẹ nhàng": "Thật nhẹ nhàng",
+    "Thật êm dịu": "Thật êm dịu",
+    "Trò (Tay phải)": "Trò (Tay phải)",
+    "Vui tươi": "Vui tươi",
+    "Vui vẻ": "Vui vẻ",
+    "Vị trí Do": "Vị trí Do",
+    "Vị trí Sol": "Vị trí Sol",
+    "Vừa phải, hăng say": "Vừa phải, hăng say",
+    "chậm lại": "chậm lại",
+    "dịu dàng": "dịu dàng",
+    "nhấc tay": "nhấc tay",
+    "rall. (chậm lại)": "rall. (chậm lại)",
+    "Âu yếm": "Âu yếm",
+    "Đàn 4 lần": "Đàn 4 lần",
+    "Đàn mạnh": "Đàn mạnh",
+    "Đàn mạnh các dấu nhấn (>)": "Đàn mạnh các dấu nhấn (>)",
+    "Đàn mỗi ô nhịp nhiều lần": "Đàn mỗi ô nhịp nhiều lần",
+    "ĐẾM: 1 - 2 - 3 - 4": "ĐẾM: 1 - 2 - 3 - 4",
+    "ĐẾM: 1-2-3-4": "ĐẾM: 1-2-3-4",
+    "Đếm: 1 2 3 4": "Đếm: 1 2 3 4",
+    "Đều đặn": "Đều đặn",
+    "Đừng dồn dập": "Đừng dồn dập",
+    "Trò (Tay trái)": "Trò (Tay trái)",
+    "Quãng 2": "Quãng 2",
+    "Quãng 3": "Quãng 3",
+    "Quãng 4": "Quãng 4",
+    "Quãng 5": "Quãng 5",
+    "Riêng tay trái": "Riêng tay trái",
+    "Tay trái": "Tay trái",
+    "Ung dung, khoan thai": "Ung dung, khoan thai",
+    "Duyên dáng": "Duyên dáng",
+    "Hiên ngang": "Hiên ngang",
+    "Thanh nhã": "Thanh nhã"
+  }
+}

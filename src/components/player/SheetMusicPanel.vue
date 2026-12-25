@@ -46,7 +46,7 @@ const props = defineProps<{
 }>()
 
 const emit = defineEmits<{
-  ready: []
+  ready: [songHash: string]
 }>()
 
 const { t } = useI18n()
@@ -826,7 +826,7 @@ async function applyCanvasRender(svgText: string, token: number) {
   drawCanvasIfNeeded()
   if (!hasEmittedReadyForLoad) {
     hasEmittedReadyForLoad = true
-    emit('ready')
+    emit('ready', player.song?.playbackHash ?? player.song?.hash ?? '')
   }
 }
 

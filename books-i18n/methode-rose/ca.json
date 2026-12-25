@@ -1,0 +1,3378 @@
+{
+  "locale": "ca",
+  "book": {
+    "title": "Méthode Rose",
+    "subtitle": "Piano per a principiants",
+    "author": "Ernest Van de Velde",
+    "levelLabel": "Bàsic → Elemental",
+    "description": "El mètode clàssic complet de piano per a principiants (6 nivells + 29 escales) acompanya els nous pianistes pas a pas amb una base sòlida, mitjançant teoria visual, exercicis tècnics, ritmes, duets a 4 mans i obres immortals."
+  },
+  "chapters": {
+    "ch-intro": {
+      "title": "Pròleg",
+      "subtitle": "Història del piano i dels grans mestres de la música"
+    },
+    "ch-l1-basics": {
+      "title": "Nivell 1 — Clau de sol i cinc dits",
+      "subtitle": "Posició asseguda al piano, mapa del teclat, exercicis de cinc dits i intervals (p. 11–13)"
+    },
+    "ch-l1-rhythm": {
+      "title": "Nivell 1 — Ritmes i duet",
+      "subtitle": "Compassos de 2/4, 3/4, 4/4, C i primer duet a 4 mans (p. 14–15)"
+    },
+    "ch-l1-g-bass": {
+      "title": "Nivell 1 — Posició de sol i clau de fa",
+      "subtitle": "Posició de sol, duet Ronde enfantine i mapa de la clau de fa (p. 16–17)"
+    },
+    "ch-l2-c-pos": {
+      "title": "Nivell 2 — Posició de do en les dues claus",
+      "subtitle": "Lectura simultània en clau de sol i de fa, lligadura d'expressió legato i 5 peces breus (p. 18–21)"
+    },
+    "ch-l2-g-mixed": {
+      "title": "Nivell 2 — Posició de sol i posicions mixtes",
+      "subtitle": "Posició de sol en les dues claus, combinació do–sol i 4 peces breus (p. 22–25)"
+    },
+    "ch-l3-sixths-dots": {
+      "title": "Nivell 3 — Intervals de sisena i puntet",
+      "subtitle": "Intervals de sisena, indicació D.C. al FIN, puntet i 4 peces breus (p. 26–29)"
+    },
+    "ch-l3-sharps-rests": {
+      "title": "Nivell 3 — Sostingut (♯) i silencis",
+      "subtitle": "Sostingut, tonalitat de sol major, silencis de rodona, blanca i negra, i 4 peces breus (p. 30–33)"
+    },
+    "ch-l4-eighths-dots": {
+      "title": "Nivell 4 — Corxeres i lligadura d'unió",
+      "subtitle": "Corxeres, lligadura d'unió, notes llargues, puntet i 6 peces breus (p. 34–39)"
+    },
+    "ch-l4-flats-compound-thumb": {
+      "title": "Nivell 4 — Bemoll (♭), compassos de 3/8–6/8 i pas del polze",
+      "subtitle": "Tonalitat de fa major, compassos compostos de 3/8–6/8, pas del polze i 6 peces breus (p. 40–45)"
+    },
+    "ch-l5-stretch-minor": {
+      "title": "Nivell 5 — Obertura i tancament de la mà, acords i tonalitats menors",
+      "subtitle": "Obertura i tancament de la mà, acords de 2 notes, tonalitats de la menor i sol menor, i 4 peces breus (p. 46–50)"
+    },
+    "ch-l5-natural-dminor-repeat": {
+      "title": "Nivell 5 — Becaire (♮), re menor i notes repetides",
+      "subtitle": "Becaire, tonalitat de re menor, cànon, notes repetides i 5 peces breus (p. 51–55)"
+    },
+    "ch-l6-dynamics-sub": {
+      "title": "Nivell 6 — Dinàmica, digitació i peces finals",
+      "subtitle": "Matisos p/mf/f, digitació, acords de 3 notes, escales en moviment contrari i 8 peces breus (p. 56–63)"
+    },
+    "ch-scales-major": {
+      "title": "Apèndix — 12 escales majors",
+      "subtitle": "Les 12 escales majors completes (2 octaves), amb digitació per a les dues mans (p. 64)"
+    },
+    "ch-scales-minor": {
+      "title": "Apèndix — 12 escales menors melòdiques",
+      "subtitle": "Les 12 escales menors melòdiques completes (2 octaves), amb digitació per a les dues mans (p. 65)"
+    }
+  },
+  "lessons": {
+    "intro-history": {
+      "title": "El piano i els grans mestres",
+      "subtitle": "Viatge del clavicèmbal al piano de cua modern",
+      "summary": "Una breu introducció als grans compositors que van establir les bases de l'art pianístic, des del Barroc fins al segle XX.",
+      "theoryBlocks": [
+        {
+          "kind": "paragraph",
+          "text": "El piano modern és el resultat de segles d'experimentació per part d'artesans i músics. Abans que el piano es popularitzés, el clavicèmbal ja estava vinculat a moltes obres mestres del Barroc i del Classicisme."
+        },
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Èpoques i compositors destacats"
+        },
+        {
+          "kind": "timeline",
+          "items": [
+            {
+              "era": "Barroc (1602–1759)",
+              "title": "Couperin, Rameau, Scarlatti, J.S. Bach i Händel",
+              "description": "Les escoles francesa (Couperin, Rameau) i italiana (Frescobaldi, Scarlatti) del clavicèmbal van florir. J.S. Bach (1685–1750) ocupa el cim amb Le Clavecin bien tempéré, Inventions 2 & 3 bèus i Little Notebook for Anna Magdalena Bach."
+            },
+            {
+              "era": "Classicisme (1732–1827)",
+              "title": "Haydn, Mozart i Beethoven",
+              "description": "Mozart (1756–1791) va escriure sonates de gran claredat des de ben jove. Haydn (1732–1809) va perfeccionar l'estructura de la sonata i del concert. Beethoven (1770–1827) va obrir un pont entre el Classicisme i el Romanticisme amb 32 sonates immortals."
+            },
+            {
+              "era": "Romanticisme (1786–1897)",
+              "title": "Schubert, Schumann, Chopin, Liszt i Brahms",
+              "description": "Schumann va deixar Albums pour la jeunesse i Scènes d'Enfants. Chopin (1810–1849) és conegut com «el poeta del piano». Liszt (1811–1886) va portar la tècnica pianística a un nou nivell."
+            },
+            {
+              "era": "Impressionisme i modernitat (1845–XX)",
+              "title": "Fauré, Debussy, Ravel, Rachmaninoff i Prokofiev",
+              "description": "Debussy (1862–1918) i Ravel (1875–1937) van revolucionar el color harmònic (Clair de Lune, Jeux d'Eau). Al mateix temps, les escoles russa (Rachmaninoff, Prokofiev), espanyola (Albéniz, Granados) i noruega (Grieg) van donar una gran varietat al repertori pianístic."
+            }
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Un missatge de Méthode Rose",
+          "text": "Quan comencis a familiaritzar-te amb el piano, pensa en l'alegria de descobrir la música que t'espera un cop hagis superat els primers passos. La música ajuda l'ànima a obrir-se i a enriquir-se cada dia."
+        }
+      ]
+    },
+    "l1-posture-treble": {
+      "title": "Posició asseguda al piano i lliçó de clau de sol",
+      "subtitle": "Com col·locar bé les mans i relació entre el teclat i el pentagrama",
+      "summary": "Abans de tocar les primeres notes, aprèn bé una posició asseguda còmoda i identifica les 15 tecles blanques des de Sol3 fins a Sol5 en clau de sol.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Posició asseguda al piano"
+        },
+        {
+          "kind": "diagram",
+          "diagramId": "posture-tips",
+          "caption": "Tres principis d'or abans de posar les mans al teclat",
+          "rows": [
+            {
+              "name": "Seu al centre del piano",
+              "desc": "Amb la cara davant del Mi central i els dos peus ben recolzats de manera natural."
+            },
+            {
+              "name": "Cap recte, espatlles relaxades",
+              "desc": "Braços relaxats, sense tensar les espatlles ni els canells."
+            },
+            {
+              "name": "Mà arrodonida",
+              "desc": "El polze a la mateixa alçada que el dit petit, amb els dits corbats de manera natural sobre les tecles."
+            }
+          ]
+        },
+        {
+          "kind": "paragraph",
+          "text": "Seu al centre exacte del piano, amb la cara davant del Mi central. Deixa les cames reposar de manera natural, mantén el cap recte i els braços relaxats. Relaxa les mans, sense tensar-les, i col·loca-les de manera que el polze quedi a la mateixa alçada que el dit petit. Corba els dits de manera natural i no deixis mai el polze fora del teclat."
+        },
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Mapa de la clau de sol al teclat"
+        },
+        {
+          "kind": "diagram",
+          "diagramId": "treble-keyboard",
+          "caption": "Correspondència de Sol3 (G3) a Sol5 (G5) entre el teclat del piano i el pentagrama en clau de sol"
+        },
+        {
+          "kind": "callout",
+          "tone": "note",
+          "title": "Sistema de numeració dels dits de Méthode Rose",
+          "text": "Els números damunt del pentagrama corresponen a la mà dreta; els de sota, a la mà esquerra: polze = 1, índex = 2, dit del mig = 3, anular = 4, petit = 5. En els exercicis de cinc dits, la mà esquerra toca una o dues octaves per sota de la mà dreta."
+        }
+      ]
+    },
+    "l1-5finger-1": {
+      "title": "Exercici de cinc dits núm. 1 (Do)",
+      "subtitle": "Graus conjunts ascendents i descendents a partir de Do",
+      "summary": "Practiqueu primer cada mà per separat; després, combineu-les alhora, amb un so uniforme i ple.",
+      "practiceTips": [
+        "Manteniu el canell relaxat i els dits corbats de manera natural.",
+        "Practiqueu amb regularitat amb la mà dreta (1–2–3–4–5–4–3–2) i després amb l’esquerra (5–4–3–2–1–2–3–4).",
+        "Augmenteu la velocitat només quan els 4 temps del compàs siguin iguals."
+      ]
+    },
+    "l1-5finger-2": {
+      "title": "Exercici de cinc dits núm. 2 (Re)",
+      "subtitle": "Comenceu amb el dit 2 de la mà dreta i el dit 4 de la mà esquerra",
+      "summary": "Practiqueu l’agilitat en començar una seqüència de notes conjuntes des del segon grau (Re).",
+      "practiceTips": [
+        "Comenceu a Re amb el dit 2 (mà dreta) i el dit 4 (mà esquerra).",
+        "No accentueu més el polze ni el dit petit: manteniu el volum uniforme."
+      ]
+    },
+    "l1-5finger-3": {
+      "title": "Exercici de cinc dits núm. 3 (Mi)",
+      "subtitle": "Comenceu amb el dit 3 de totes dues mans",
+      "summary": "Equilibreu el pes de la mà al voltant del dit del mig (Mi).",
+      "practiceTips": [
+        "Manteniu ferm el dit 3 com a eix en pujar fins a Sol i tornar a Do.",
+        "Fixeu-vos que totes dues mans toquen amb el dit 3 la nota inicial i la final."
+      ]
+    },
+    "l1-5finger-4": {
+      "title": "Exercici de cinc dits núm. 4 (Fa)",
+      "subtitle": "Practiqueu la independència del dit anular (dit 4) i del dit petit (dit 5)",
+      "summary": "Reforceu la força natural dels dits 4 i 5, que en els principiants solen ser més febles.",
+      "practiceTips": [
+        "En aixecar el dit 4, eviteu que s’enganxi al dit 3 o al dit 5.",
+        "Avanceu a poc a poc i escolteu la continuïtat (legato) entre les notes."
+      ]
+    },
+    "l1-5finger-5": {
+      "title": "Exercici de cinc dits núm. 5 (Sol)",
+      "subtitle": "Baixeu de Sol a Do i torneu a Sol",
+      "summary": "Completeu la sèrie dels 5 exercicis fonamentals amb el moviment descendent des del dit 5 de la mà dreta / dit 1 de la mà esquerra.",
+      "practiceTips": [
+        "Col·loqueu el dit 5 de la mà dreta just damunt de la tecla Sol abans de tocar-la.",
+        "Manteniu durant els 4 temps la darrera nota rodona."
+      ]
+    },
+    "l1-p12-ex-01": {
+      "title": "Exercici de cinc dits — núm. 1 (Do)",
+      "subtitle": "Reforceu les parelles de dits 1–2, 3–4 i 5–4 en la posició de cinc dits Do–Sol",
+      "summary": "Practiqueu els exercicis següents a poc a poc i amb força. Enfonseu bé els dits a les tecles.",
+      "practiceTips": [
+        "Toqueu a poc a poc, amb regularitat, i premeu fins al fons de les tecles.",
+        "Practiqueu primer cada mà per separat i després ajunteu-les (la mà esquerra, dues octaves més avall)."
+      ]
+    },
+    "l1-p12-ex-02": {
+      "title": "Exercici de cinc dits — núm. 2 (Do)",
+      "subtitle": "Practiqueu alternant de Do a Sol i tornant, amb la mateixa força a tots els dits",
+      "summary": "Practiqueu els exercicis següents a poc a poc i amb força. Enfonseu bé els dits a les tecles.",
+      "practiceTips": [
+        "Toqueu a poc a poc, amb regularitat, i premeu fins al fons de les tecles.",
+        "Practiqueu primer cada mà per separat i després ajunteu-les (la mà esquerra, dues octaves més avall)."
+      ]
+    },
+    "l1-p12-ex-03": {
+      "title": "Exercici de cinc dits — núm. 3 (Do)",
+      "subtitle": "Moviment conjunt ascendent de 4 notes i canvi de direcció als dits 3–2",
+      "summary": "Practiqueu els exercicis següents a poc a poc i amb força. Enfonseu bé els dits a les tecles.",
+      "practiceTips": [
+        "Toqueu a poc a poc, amb regularitat, i premeu fins al fons de les tecles.",
+        "Practiqueu primer cada mà per separat i després ajunteu-les (la mà esquerra, dues octaves més avall)."
+      ]
+    },
+    "l1-p12-ex-04": {
+      "title": "Exercici de cinc dits — núm. 4 (Do)",
+      "subtitle": "Practiqueu amb fermesa la parella de dits 4–5 en arribar al Sol més agut",
+      "summary": "Practiqueu els exercicis següents a poc a poc i amb força. Enfonseu bé els dits a les tecles.",
+      "practiceTips": [
+        "Toqueu a poc a poc, amb regularitat, i premeu fins al fons de les tecles.",
+        "Practiqueu primer cada mà per separat i després ajunteu-les (la mà esquerra, dues octaves més avall)."
+      ]
+    },
+    "l1-p12-ex-05": {
+      "title": "Exercici de cinc dits — núm. 5 (Mi)",
+      "subtitle": "Comenceu a Mi amb el dit 3 i premeu cada tecla a poc a poc i fins al fons",
+      "summary": "Practiqueu els exercicis següents a poc a poc i amb força. Enfonseu bé els dits a les tecles.",
+      "practiceTips": [
+        "Toqueu a poc a poc, amb regularitat, i premeu fins al fons de les tecles.",
+        "Practiqueu primer cada mà per separat i després ajunteu-les (la mà esquerra, dues octaves més avall)."
+      ]
+    },
+    "l1-p12-ex-06": {
+      "title": "Exercici de cinc dits — núm. 6 (Mi)",
+      "subtitle": "Baixeu de Mi a Do i després pugeu amb regularitat fins a Sol",
+      "summary": "Practiqueu els exercicis següents a poc a poc i amb força. Enfonseu bé els dits a les tecles.",
+      "practiceTips": [
+        "Toqueu a poc a poc, amb regularitat, i premeu fins al fons de les tecles.",
+        "Practiqueu primer cada mà per separat i després ajunteu-les (la mà esquerra, dues octaves més avall)."
+      ]
+    },
+    "l1-p12-ex-07": {
+      "title": "Exercici de cinc dits — núm. 7 (Mi)",
+      "subtitle": "Gireu al voltant del dit 3 tant en sentit ascendent com descendent",
+      "summary": "Practiqueu els exercicis següents a poc a poc i amb força. Enfonseu bé els dits a les tecles.",
+      "practiceTips": [
+        "Toqueu a poc a poc, amb regularitat, i premeu fins al fons de les tecles.",
+        "Practiqueu primer cada mà per separat i després ajunteu-les (la mà esquerra, dues octaves més avall)."
+      ]
+    },
+    "l1-p12-ex-08": {
+      "title": "Exercici de cinc dits — núm. 8 (Mi)",
+      "subtitle": "Combineu els motius Mi–Fa–Sol–Fa i Do–Re–Mi–Re",
+      "summary": "Practiqueu els exercicis següents a poc a poc i amb força. Enfonseu bé els dits a les tecles.",
+      "practiceTips": [
+        "Toqueu a poc a poc, amb regularitat, i premeu fins al fons de les tecles.",
+        "Practiqueu primer cada mà per separat i després ajunteu-les (la mà esquerra, dues octaves més avall)."
+      ]
+    },
+    "l1-p12-ex-09": {
+      "title": "Exercici de cinc dits — núm. 9 (Sol)",
+      "subtitle": "Comenceu a Sol (dit 5 de la mà dreta / dit 1 de la mà esquerra) i baixeu per graus conjunts",
+      "summary": "Practiqueu els exercicis següents a poc a poc i amb força. Enfonseu bé els dits a les tecles.",
+      "practiceTips": [
+        "Toqueu a poc a poc, amb regularitat, i premeu fins al fons de les tecles.",
+        "Practiqueu primer cada mà per separat i després ajunteu-les (la mà esquerra, dues octaves més avall)."
+      ]
+    },
+    "l1-p12-ex-10": {
+      "title": "Exercici de cinc dits — núm. 10 (Sol)",
+      "subtitle": "Sèrie descendent de notes conjuntes que torna a pujar fins a Sol",
+      "summary": "Practiqueu els exercicis següents a poc a poc i amb força. Enfonseu bé els dits a les tecles.",
+      "practiceTips": [
+        "Toqueu a poc a poc, amb regularitat, i premeu fins al fons de les tecles.",
+        "Practiqueu primer cada mà per separat i després ajunteu-les (la mà esquerra, dues octaves més avall)."
+      ]
+    },
+    "l1-p12-ex-11": {
+      "title": "Exercici de cinc dits — núm. 11 (Sol)",
+      "subtitle": "Practiqueu la resistència dels dits 5–4–3 canviant de direcció al voltant de Sol i Mi",
+      "summary": "Practiqueu els exercicis següents a poc a poc i amb força. Enfonseu bé els dits a les tecles.",
+      "practiceTips": [
+        "Toqueu a poc a poc, amb regularitat, i premeu fins al fons de les tecles.",
+        "Practiqueu primer cada mà per separat i després ajunteu-les (la mà esquerra, dues octaves més avall)."
+      ]
+    },
+    "l1-p13-intervals-theory": {
+      "title": "Salts d’interval: tercera, quarta i quinta",
+      "subtitle": "Familiaritzeu-vos amb les notes no consecutives en la posició de cinc dits Do–Sol",
+      "summary": "Apreneu a reconèixer i tocar amb precisió els salts d’interval (tercera, quarta, quinta), mantenint la mà relaxada al centre del teclat.",
+      "theoryBlocks": [
+        {
+          "kind": "callout",
+          "tone": "note",
+          "title": "Posició per practicar",
+          "text": "Seieu al centre del piano i manteniu una postura ben dreta. Col·loqueu els 5 dits sobre les 5 tecles blanques Do–Re–Mi–Fa–Sol per percebre la distància entre els dits."
+        },
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Distingir els intervals dins de l’àmbit de cinc dits"
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Segona (conjunta): 2 notes consecutives — per exemple, Do–Re (dits 1–2).",
+            "Tercera (amb 3 notes de distància): salteu-vos 1 tecla blanca al mig — per exemple, Do–Mi (1–3), Re–Fa (2–4), Mi–Sol (3–5).",
+            "Quarta (amb 4 notes de distància): salteu-vos 2 tecles blanques al mig — per exemple, Do–Fa (1–4), Re–Sol (2–5).",
+            "Quinta (amb 5 notes de distància): s’estén del polze al dit petit — Do–Sol (1–5)."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Consell per llegir les notes de pressa",
+          "text": "Al pentagrama, una tercera va d’un espai al següent espai (o d’una línia a la següent línia); la quarta i la quinta fan salts més evidents: llegiu el nom de la nota abans de tocar la tecla."
+        }
+      ]
+    },
+    "l1-p13-ex-01": {
+      "title": "Exercici de terceres — núm. 1",
+      "subtitle": "Comenceu amb Do–Mi i amplieu gradualment a Re–Fa i Mi–Sol",
+      "summary": "Practiqueu el salt de tercera (salteu-vos 1 tecla blanca entre els dits).",
+      "practiceTips": [
+        "Llegiu el nom de la nota i imagineu la distància entre les tecles abans d’aixecar el dit.",
+        "No tenseu el canell en les quartes i les quintes: manteniu la mà flexible."
+      ]
+    },
+    "l1-p13-ex-02": {
+      "title": "Exercici de terceres — núm. 2",
+      "subtitle": "Salts descendents de tercera des de Mi–Do, Fa–Re i Sol–Mi",
+      "summary": "Manteniu la mà estable quan canvieu de direcció en les terceres descendents.",
+      "practiceTips": [
+        "Llegiu el nom de la nota i imagineu la distància entre les tecles abans d’aixecar el dit.",
+        "No tenseu el canell en les quartes i les quintes: manteniu la mà flexible."
+      ]
+    },
+    "l1-p13-ex-03": {
+      "title": "Exercici de terceres — núm. 3",
+      "subtitle": "Seqüència de terceres consecutives amb les tres parelles de dits 1–3, 2–4 i 3–5",
+      "summary": "Feu un moviment suau de canell entre les parelles de dits separades per 1 tecla.",
+      "practiceTips": [
+        "Llegiu el nom de la nota i imagineu la distància entre les tecles abans d’aixecar el dit.",
+        "No tenseu el canell en les quartes i les quintes: manteniu la mà flexible."
+      ]
+    },
+    "l1-p13-ex-04": {
+      "title": "Exercici de terceres — núm. 4",
+      "subtitle": "Combineu terceres amb notes conjuntes per alleujar la tensió",
+      "summary": "Fixeu-vos que aquest exercici té 9 compassos: manteniu el pols regular als compassos 5–8 abans de tornar a Do.",
+      "practiceTips": [
+        "Llegiu el nom de la nota i imagineu la distància entre les tecles abans d’aixecar el dit.",
+        "No tenseu el canell en les quartes i les quintes: manteniu la mà flexible."
+      ]
+    },
+    "l1-p13-ex-05": {
+      "title": "Exercici de quartes — núm. 5",
+      "subtitle": "Salteu una quarta de Do a Fa (dits 1–4 de la mà dreta / 5–2 de la mà esquerra)",
+      "summary": "L’edició original fa servir 6 temps per compàs (sense indicar el signe de compàs); el Fa final es manté durant 3 temps sencers per completar el compàs de 6/4.",
+      "practiceTips": [
+        "Llegiu el nom de la nota i imagineu la distància entre les tecles abans d’aixecar el dit.",
+        "No tenseu el canell en les quartes i les quintes: manteniu la mà flexible."
+      ]
+    },
+    "l1-p13-ex-06": {
+      "title": "Exercici d’intervals de quarta — Núm. 6",
+      "subtitle": "Salt de quarta de Sol cap a Re (digitació 5–2 a la mà dreta / 1–4 a la mà esquerra)",
+      "summary": "Practiqueu el salt Sol–Re amb regularitat i claredat amb totes dues mans.",
+      "practiceTips": [
+        "Llegiu el nom de la nota i imagineu la distància entre les tecles abans d’aixecar el dit.",
+        "No tenseu el canell en les quartes i les quintes: manteniu la mà flexible."
+      ]
+    },
+    "l1-p13-ex-07": {
+      "title": "Exercici d’intervals de quinta — Núm. 7",
+      "subtitle": "Salt de quinta entre Do i Sol (digitació 1–5 a totes dues mans)",
+      "summary": "Manteniu arrodonits els dits 1 i 5 en tocar el salt de quinta Do–Sol.",
+      "practiceTips": [
+        "Llegiu el nom de la nota i imagineu la distància entre les tecles abans d’aixecar el dit.",
+        "No tenseu el canell en les quartes i les quintes: manteniu la mà flexible."
+      ]
+    },
+    "l1-p13-ex-08": {
+      "title": "Exercici d’intervals de quinta — Núm. 8",
+      "subtitle": "Combineu l’interval de quinta Do–Sol amb passos de desplaçament dins la mà",
+      "summary": "Escolteu l’equilibri entre el polze i el dit petit en els salts Do–Sol.",
+      "practiceTips": [
+        "Llegiu el nom de la nota i imagineu la distància entre les tecles abans d’aixecar el dit.",
+        "No tenseu el canell en les quartes i les quintes: manteniu la mà flexible."
+      ]
+    },
+    "l1-p13-ex-09": {
+      "title": "Repàs dels intervals de segona, tercera, quarta i quinta",
+      "subtitle": "Combinació de salts d’intervals de segona a quinta, ascendint des de Do i descendint des de Sol",
+      "summary": "Compareu directament la sensació d’obertura de la mà en els intervals de segona, tercera, quarta i quinta abans de passar a la lliçó sobre el ritme.",
+      "practiceTips": [
+        "Llegiu el nom de la nota i imagineu la distància entre les tecles abans d’aixecar el dit.",
+        "No tenseu el canell en les quartes i les quintes: manteniu la mà flexible."
+      ]
+    },
+    "l1-p14-meter-theory": {
+      "title": "Lliçó sobre el ritme: 2/4, 3/4 i 4/4",
+      "subtitle": "Familiaritzeu-vos amb el nombre de temps de cada compàs i amb la durada de les blanques, les blanques amb punt i les rodones",
+      "summary": "Domineu el recompte regular dels temps en els compassos de 2/4, 3/4 i 4/4 abans de començar els exercicis pràctics de la pàgina 14.",
+      "theoryBlocks": [
+        {
+          "kind": "diagram",
+          "diagramId": "rhythm-values",
+          "caption": "Durada de les notes i manera de comptar el compàs",
+          "rows": [
+            {
+              "name": "Nota rodona",
+              "desc": "",
+              "beats": "4 temps"
+            },
+            {
+              "name": "Nota blanca",
+              "desc": "",
+              "beats": "2 temps"
+            },
+            {
+              "name": "Nota negra",
+              "desc": "",
+              "beats": "1 temps"
+            }
+          ],
+          "meters": [
+            "4 temps per compàs (compteu: 1 – 2 – 3 – 4)",
+            "3 temps per compàs (compteu: 1 – 2 – 3)"
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Consell abans de tocar el piano",
+          "text": "Llegiu el nom de les notes i solfegeu cada exercici abans de tocar el piano. Practiqueu comptant en veu alta «1 – 2», «1 – 2 – 3» o «1 – 2 – 3 – 4» amb regularitat."
+        },
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Tres tipus de compàs bàsics"
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Compàs de 2/4 (2 temps): consta de 2 negres o 1 blanca. Cada negra val 1 temps i la blanca, 2 temps. Compteu: 1 – 2.",
+            "Compàs de 3/4 (3 temps): en el compàs de 3/4, la blanca amb punt (𝅗𝅥.) dura 3 temps. El punt augmenta en la meitat la durada de la nota que el precedeix. Compteu: 1 – 2 – 3.",
+            "Compàs de 4/4 (4 temps): en el compàs de 4/4, la rodona (𝅝) dura 4 temps. Compteu: 1 – 2 – 3 – 4."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "info",
+          "title": "Comprovació ràpida en mantenir notes llargues",
+          "text": "Amb les blanques, les blanques amb punt i les rodones, manteniu la tecla premuda fins que hàgiu comptat l’últim temps del compàs; només aleshores passeu a la nota següent."
+        }
+      ]
+    },
+    "l1-p14-ex-01": {
+      "title": "Compàs de 2/4 — Núm. 1",
+      "subtitle": "Combineu 2 negres i 1 blanca amb notes conjuntes",
+      "summary": "Compteu «1 – 2» regularment durant els 16 compassos i manteniu cada blanca durant els 2 temps sencers.",
+      "practiceTips": [
+        "Compteu en veu alta seguint el compàs de 2/4 i manteniu un tempo constant.",
+        "Llegiu el nom de les notes i solfegeu-les una vegada abans de posar les mans al piano."
+      ]
+    },
+    "l1-p14-ex-02": {
+      "title": "Compàs de 2/4 — Núm. 2",
+      "subtitle": "Canvieu de direcció de Mi cap a Do i descendiu des de Sol dins el compàs de 2 temps",
+      "summary": "Practiqueu la sensació d’un accent lleuger en el primer temps de cada compàs de 2/4.",
+      "practiceTips": [
+        "Compteu en veu alta seguint el compàs de 2/4 i manteniu un tempo constant.",
+        "Llegiu el nom de les notes i solfegeu-les una vegada abans de posar les mans al piano."
+      ]
+    },
+    "l1-p14-ex-03": {
+      "title": "Compàs de 3/4 — Núm. 3",
+      "subtitle": "Familiaritzeu-vos amb el compàs de 3 temps i amb la blanca amb punt al compàs final",
+      "summary": "Compteu «1 – 2 – 3» i manteniu la blanca amb punt del Fa final durant els 3 temps sencers.",
+      "practiceTips": [
+        "Compteu en veu alta seguint el compàs de 3/4 i manteniu un tempo constant.",
+        "Llegiu el nom de les notes i solfegeu-les una vegada abans de posar les mans al piano."
+      ]
+    },
+    "l1-p14-ex-04": {
+      "title": "Compàs de 3/4 — Núm. 4",
+      "subtitle": "Practiqueu el patró de blanca (2 temps) seguida d’una negra (1 temps)",
+      "summary": "Fixeu-vos a distingir clarament la blanca (2 temps) de la negra (1 temps) dins el compàs de 3/4.",
+      "practiceTips": [
+        "Compteu en veu alta seguint el compàs de 3/4 i manteniu un tempo constant.",
+        "Llegiu el nom de les notes i solfegeu-les una vegada abans de posar les mans al piano."
+      ]
+    },
+    "l1-p14-ex-05": {
+      "title": "Compàs de 3/4 — Núm. 5",
+      "subtitle": "Practiqueu diverses blanques amb punt consecutives als compassos 2, 4 i 8",
+      "summary": "Manteniu durant els 3 temps sencers les blanques amb punt de Mi, Re i Do.",
+      "practiceTips": [
+        "Compteu en veu alta seguint el compàs de 3/4 i manteniu un tempo constant.",
+        "Llegiu el nom de les notes i solfegeu-les una vegada abans de posar les mans al piano."
+      ]
+    },
+    "l1-p14-ex-06": {
+      "title": "Compàs de 4/4 — Núm. 6",
+      "subtitle": "Combineu negres, blanques i una rodona de 4 temps al final de l’exercici",
+      "summary": "Compteu clarament «1 – 2 – 3 – 4» i manteniu la rodona de Do final durant els 4 temps sencers.",
+      "practiceTips": [
+        "Compteu en veu alta seguint el compàs de 4/4 i manteniu un tempo constant.",
+        "Llegiu el nom de les notes i solfegeu-les una vegada abans de posar les mans al piano."
+      ]
+    },
+    "l1-p14-ex-07": {
+      "title": "Compàs de 4/4 — Núm. 7",
+      "subtitle": "Comenceu cada compàs amb una blanca (2 temps), descendint des de Sol",
+      "summary": "Manteniu la blanca inicial del compàs durant 2 temps sencers abans de baixar a les dues negres següents.",
+      "practiceTips": [
+        "Compteu en veu alta seguint el compàs de 4/4 i manteniu un tempo constant.",
+        "Llegiu el nom de les notes i solfegeu-les una vegada abans de posar les mans al piano."
+      ]
+    },
+    "l1-p14-ex-08": {
+      "title": "Compàs de 4/4 — Núm. 8",
+      "subtitle": "Acabeu la frase amb una blanca als temps 3 i 4 abans de tornar a la rodona de Do",
+      "summary": "Repasseu les tres figures —negra, blanca i rodona— en la posició de cinc dits de Do a Sol.",
+      "practiceTips": [
+        "Compteu en veu alta seguint el compàs de 4/4 i manteniu un tempo constant.",
+        "Llegiu el nom de les notes i solfegeu-les una vegada abans de posar les mans al piano."
+      ]
+    },
+    "l1-rhythm-theory": {
+      "title": "Lliçó sobre el ritme (4/4, C i 3/4)",
+      "subtitle": "Distingiu el compàs de 4 temps del de 3 temps comptant en veu alta",
+      "summary": "Enteneu la durada de la rodona, la blanca i la negra, i com mantenir un pols estable en els compassos indicats com a 4/4 (o C) i 3/4.",
+      "theoryBlocks": [
+        {
+          "kind": "diagram",
+          "diagramId": "rhythm-values",
+          "caption": "Compareu la durada de les figures rítmiques bàsiques i el nombre de temps dels compassos de 4/4 (C) i 3/4",
+          "rows": [
+            {
+              "name": "Nota rodona",
+              "desc": "",
+              "beats": "4 temps"
+            },
+            {
+              "name": "Nota blanca",
+              "desc": "",
+              "beats": "2 temps"
+            },
+            {
+              "name": "Nota negra",
+              "desc": "",
+              "beats": "1 temps"
+            }
+          ],
+          "meters": [
+            "4 temps per compàs (compteu: 1 – 2 – 3 – 4)",
+            "3 temps per compàs (compteu: 1 – 2 – 3)"
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "info",
+          "title": "Recordatori ràpid",
+          "text": "El compàs de 4/4 també s’escriu amb el símbol C (compàs comú). Tant si toqueu a poc a poc com de pressa, acostumeu-vos a comptar els temps regularment i a donar un accent una mica més marcat al primer temps de cada compàs."
+        },
+        {
+          "kind": "list",
+          "ordered": true,
+          "items": [
+            "Compàs de 4/4 (o C): compteu 1 – 2 – 3 – 4 a cada compàs.",
+            "Compàs de 3/4: compteu 1 – 2 – 3, amb una sensació lleugera i fluida com la d’un vals.",
+            "La blanca amb punt (𝅗𝅥.) en el compàs de 3/4 es manté durant els 3 temps sencers."
+          ]
+        }
+      ]
+    },
+    "l1-rhythm-1": {
+      "title": "Exercici de ritme en 4/4 — Núm. 1",
+      "subtitle": "Combineu negres i blanques amb salts d’interval entre dits",
+      "summary": "Compteu en veu alta «1 – 2 – 3 – 4» mentre practiqueu per percebre amb precisió la durada de la blanca al final de cada frase.",
+      "practiceTips": [
+        "Manteniu les blanques dels compassos 2, 6 i 8 durant els 2 temps sencers.",
+        "Manteniu les mans en la posició correcta de cinc dits de Do a Sol."
+      ]
+    },
+    "l1-rhythm-2": {
+      "title": "Exercici de ritme en C (4/4) — Núm. 2",
+      "subtitle": "Familiaritzeu-vos amb el símbol de compàs C i amb els salts de tercera",
+      "summary": "Practiqueu els salts de tercera (1–3, 2–4, 3–5) en compàs C (4/4).",
+      "practiceTips": [
+        "El símbol C té exactament el mateix valor que el compàs de 4/4.",
+        "Fixeu-vos en les notes repetides als compassos 2, 4 i 6 — manteniu el canell relaxat."
+      ]
+    },
+    "l1-rhythm-3": {
+      "title": "Exercici de ritme en 3/4 — Núm. 3",
+      "subtitle": "Canvi al compàs de 3 temps amb blanques amb punt",
+      "summary": "Exercici de 24 compassos per desenvolupar una sensació fluida del compàs de 3/4 en la posició de cinc dits.",
+      "practiceTips": [
+        "Accentua suaument el primer temps de cada compàs: UN – dos – tres.",
+        "Mantén els 3 temps complets a les blanques amb punt (compassos 8, 16 i 24)."
+      ]
+    },
+    "l1-duet-les-petits-amis": {
+      "title": "Les petits amis (Els petits amics)",
+      "subtitle": "Peça a quatre mans per a 2 pianistes (alumne i professor)",
+      "summary": "Tu toques la part de l’alumne (melodia principal), mentre PianoGame toca automàticament l’acompanyament del professor.",
+      "practiceTips": [
+        "Escolta l’acompanyament del professor per mantenir ferm el primer temps.",
+        "Prova d’escoltar una vegada l’exemple abans de tocar per copsar-ne la melodia."
+      ]
+    },
+    "l1-duet-la-valse-rose": {
+      "title": "La valse rose (El vals rosa)",
+      "subtitle": "Vals suau en 3/4 a quatre mans per a principiants",
+      "summary": "Accentua lleugerament el primer temps de cada compàs perquè el vals soni amb ritme juntament amb l’acompanyament del professor.",
+      "practiceTips": [
+        "El professor toca una nota greu al primer temps i un acord als temps 2–3, tal com correspon al vals.",
+        "Relaxa les espatlles i mantén la blanca amb punt fins al final de la peça."
+      ]
+    },
+    "l1-p16-gpos-theory": {
+      "title": "Posició de Sol (posició de cinc dits Sol–La–Si–Do–Re)",
+      "subtitle": "Desplaçament de la mà a la posició de Sol",
+      "summary": "Familiaritza’t amb la nova posició de cinc dits a les tecles Sol–La–Si–Do–Re per a totes dues mans.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Col·locació de les mans a la posició de Sol"
+        },
+        {
+          "kind": "paragraph",
+          "text": "El polze (1) de la mà dreta i el dit petit (5) de la mà esquerra se situen alhora a la nota Sol (separats per 2 octaves en els exercicis de clau de sol d’aquesta pàgina). Els cinc dits corresponen, en ordre, a cinc tecles blanques consecutives: Sol – La – Si – Do – Re."
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Mà dreta: 1 = Sol4, 2 = La4, 3 = Si4, 4 = Do5, 5 = Re5.",
+            "Mà esquerra: 5 = Sol2, 4 = La2, 3 = Si2, 2 = Do3, 1 = Re3.",
+            "Mantén el canell relaxat i compta cada temps amb regularitat en el compàs C (4/4) i en el compàs 3/4."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Consell per llegir les notes de pressa",
+          "text": "Quan passis de la posició de Do a la posició de Sol, no miris les tecles contínuament: percep la distància des de la nota Sol (segona línia de la clau de sol) i mantén la curvatura natural dels cinc dits."
+        }
+      ]
+    },
+    "l1-p16-ex-01": {
+      "title": "Posició de Sol — Exercici 1",
+      "subtitle": "Moviment conjunt ascendent i descendent en la posició de cinc dits de Sol",
+      "summary": "Practica el recompte regular 1–2–3–4; repeteix els primers 4 compassos abans d’acabar amb una rodona de Sol.",
+      "practiceTips": [
+        "Col·loca per endavant el dit 1 de la mà dreta i el dit 5 de la mà esquerra sobre la tecla Sol.",
+        "Repeteix els primers 4 compassos segons el signe de repetició abans de mantenir la rodona de Sol al compàs 5."
+      ]
+    },
+    "l1-p16-ex-02": {
+      "title": "Posició de Sol — Exercici 2",
+      "subtitle": "Terceres ascendents en la posició de cinc dits de Sol",
+      "summary": "Practica els salts de tercera (Sol–Si, La–Do, Si–Re), alternant-los amb blanques als compassos 4 i 8.",
+      "practiceTips": [
+        "Mantén el canell flexible en passar de la parella de dits 1–3 a 2–4 i 3–5.",
+        "Mantén durant 2 temps la blanca del compàs 4 i la del compàs 8."
+      ]
+    },
+    "l1-p16-ex-03": {
+      "title": "Posició de Sol — Exercici 3",
+      "subtitle": "Combinació de blanques, negres i rodona final",
+      "summary": "Fixa’t en el salt de tercera de Do5 a La4 als compassos 4 i 7.",
+      "practiceTips": [
+        "Compta clarament els temps 1–2 de la blanca Re5 als compassos 2, 3 i 6.",
+        "Fixa’t en els dits 4–2 (mà dreta) / 2–4 (mà esquerra) al compàs 7."
+      ]
+    },
+    "l1-p16-ex-04": {
+      "title": "Posició de Sol — Exercici 4",
+      "subtitle": "Melodia de pregunta i resposta en la posició de cinc dits de Sol",
+      "summary": "Exercici per controlar la durada de la blanca als temps 3–4 i el salt La4–Re5 al compàs 7.",
+      "practiceTips": [
+        "Comença amb seguretat amb el dit 3 de totes dues mans a la nota Si.",
+        "Fixa’t en el salt de quarta ascendent de La4 a Re5 (mà dreta) al compàs 7."
+      ]
+    },
+    "l1-p16-ex-05": {
+      "title": "Posició de Sol — Exercici 5 (compàs 3/4)",
+      "subtitle": "Practica la sensació de vals en 3/4 a la posició de Sol",
+      "summary": "Exercici de 20 compassos que combina blanques, negres i blanques amb punt al final de cada frase.",
+      "practiceTips": [
+        "Compta regularment 1–2–3 i accentua suaument el primer temps de cada compàs.",
+        "Mantén durant els 3 temps complets les blanques amb punt als compassos 16, 18 i 20."
+      ]
+    },
+    "l1-p16-duet-ronde-enfantine": {
+      "title": "Ronde enfantine (Nadó grassonet)",
+      "subtitle": "Peça a quatre mans per a 2 pianistes (alumne i professor)",
+      "summary": "Toca la part de l’alumne a la posició de Sol, mentre PianoGame s’encarrega de l’acompanyament suau del professor en clau de fa.",
+      "practiceTips": [
+        "Al compàs 12, practica el canvi de dit amb suavitat sobre la mateixa nota La4 (2–3–2 mà dreta / 4–3–4 mà esquerra).",
+        "Escolta el baix Fa# de la part del professor als compassos 3, 7, 9, 12 i 15 per mantenir ferma l’harmonia."
+      ]
+    },
+    "l1-p17-bass-clef-theory": {
+      "title": "Lliçó sobre la clau de fa",
+      "subtitle": "Identificació de les notes greus al teclat i al pentagrama en clau de fa",
+      "summary": "Aprèn a llegir la clau de fa de Fa2 a Fa4 i la seva relació amb les 15 tecles blanques de la zona greu del piano.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Mapa de la clau de fa al teclat"
+        },
+        {
+          "kind": "diagram",
+          "diagramId": "bass-keyboard",
+          "caption": "Correspondència de Fa2 (F2) a Fa4 (F4) entre el teclat del piano i el pentagrama en clau de fa"
+        },
+        {
+          "kind": "paragraph",
+          "text": "A la clau de fa, la quarta línia començant per baix és la nota Fa3 (F3). A partir d’aquí, pots deduir les notes veïnes: el segon espai és Do3 (C3), la tercera línia és Re3 (D3), el tercer espai és Mi3 (E3) i el quart espai és Sol3 (G3)."
+        },
+        {
+          "kind": "callout",
+          "tone": "note",
+          "title": "Com practicar els exercicis 1–6 de la pàgina 17",
+          "text": "La mà esquerra toca les notes exactes escrites en clau de fa. La mà dreta toca una octava més amunt que l’esquerra (els números de dits de sobre corresponen a la mà dreta; els de sota, a l’esquerra). Practica cada mà per separat i després ajunta-les."
+        }
+      ]
+    },
+    "l1-p17-ex-01": {
+      "title": "Clau de fa — Exercici 1 (Fa – Sol – Mi)",
+      "subtitle": "Practica cada mà per separat i després ajunta-les (mà dreta una octava més amunt)",
+      "summary": "Identifica les 3 notes consecutives al voltant de la línia del pentagrama en clau de fa: Mi – Fa – Sol.",
+      "practiceTips": [
+        "La mà esquerra toca exactament l’altura escrita en clau de fa; la mà dreta toca una octava més amunt.",
+        "Digues en veu alta els noms de les notes Fa, Sol i Mi mentre practiques."
+      ]
+    },
+    "l1-p17-ex-02": {
+      "title": "Clau de fa — Exercici 2 (extensió descendent fins a Re)",
+      "subtitle": "Practica cada mà per separat i després ajunta-les (mà dreta una octava més amunt)",
+      "summary": "Practica la lectura i la digitació per graus conjunts de Fa – Mi – Re – Mi – Sol en clau de fa.",
+      "practiceTips": [
+        "Fixa’t que la nota Re3 és justament sobre la tercera línia (la línia central) de la clau de fa.",
+        "Mantén el canell relaxat en repetir la blanca."
+      ]
+    },
+    "l1-p17-ex-03": {
+      "title": "Clau de fa — Exercici 3 (quarta Fa – Do)",
+      "subtitle": "Practica cada mà per separat i després ajunta-les (mà dreta una octava més amunt)",
+      "summary": "Completa la posició de cinc dits Do–Sol en clau de fa amb el salt Fa – Do.",
+      "practiceTips": [
+        "Recorda que la nota Do3 és al segon espai comptant des de baix.",
+        "Practica amb precisió el salt descendent de Fa3 a Do3 als compassos 2 i 6."
+      ]
+    },
+    "l1-p17-ex-04": {
+      "title": "Clau de Fa — Exercici 4 (successió de cinc dits per graus conjunts)",
+      "subtitle": "Practica cada mà per separat i després ajunta-les (mà dreta una octava més amunt)",
+      "summary": "Tant en pujar com en baixar, passa per les notes Do – Re – Mi – Fa – Sol.",
+      "practiceTips": [
+        "El dit 5 de la mà esquerra descansa fermament sobre la tecla Do3.",
+        "Aixeca els dits amb precisió en passar d’una frase a l’altra als compassos 3, 5 i 7."
+      ]
+    },
+    "l1-p17-ex-05": {
+      "title": "Clau de Fa — Exercici 5 (arpegi Do – Mi – Sol)",
+      "subtitle": "Practica cada mà per separat i després ajunta-les (mà dreta una octava més amunt)",
+      "summary": "Practica els salts de tercera i de quinta sobre les tres notes fonamentals Do – Mi – Sol.",
+      "practiceTips": [
+        "Llegeix de pressa les notes Do – Sol – Mi – Sol per millorar la lectura de la clau de Fa.",
+        "Al compàs 8, l’última nota és un Sol3 blanca — no corris a tornar a Do."
+      ]
+    },
+    "l1-p17-ex-06": {
+      "title": "Clau de Fa — Exercici 6 (mantenir l’eix de la nota Sol)",
+      "subtitle": "Practica cada mà per separat i després ajunta-les (mà dreta una octava més amunt)",
+      "summary": "La nota Sol torna regularment als temps 2 i 4 i ajuda a desenvolupar la independència dels dits.",
+      "practiceTips": [
+        "La mà esquerra manté suaument el dit 1 sobre la tecla Sol3 com a punt de suport.",
+        "Fixa’t en la diferència entre el compàs 4 (acaba en Mi) i el compàs 8 (acaba en Do)."
+      ]
+    },
+    "l1-p17-ex-07": {
+      "title": "Exercici recreatiu — Número 7",
+      "subtitle": "Alterna les dues mans: 4 compassos amb la mà dreta, 4 compassos amb la mà esquerra",
+      "summary": "La mà dreta toca els 4 primers compassos en clau de Sol; després, la mà esquerra continua amb els 4 compassos següents en clau de Fa.",
+      "practiceTips": [
+        "Mantén el pols constant en el traspàs entre el compàs 4 (mà dreta) i el compàs 5 (mà esquerra).",
+        "Després de tocar tot l’exercici alternant les mans, torna al començament per practicar-lo de nou amb totes dues mans alhora (tal com s’indica al llibre)."
+      ]
+    },
+    "l1-p17-ex-08": {
+      "title": "Exercici recreatiu — Número 8",
+      "subtitle": "Alterna les dues mans: 4 compassos amb la mà dreta, 4 compassos amb la mà esquerra",
+      "summary": "Traspàs fluid entre la mà dreta i l’esquerra en compàs de 4/4, amb pregunta i resposta expressives.",
+      "practiceTips": [
+        "Mantén el pols constant en el traspàs entre el compàs 4 (mà dreta) i el compàs 5 (mà esquerra).",
+        "Després de tocar tot l’exercici alternant les mans, torna al començament per practicar-lo de nou amb totes dues mans alhora (tal com s’indica al llibre)."
+      ]
+    },
+    "l1-p17-ex-09": {
+      "title": "Exercici recreatiu — Número 9",
+      "subtitle": "Alterna les dues mans: 4 compassos amb la mà dreta, 4 compassos amb la mà esquerra",
+      "summary": "La frase musical comença amb la nota Mi, amb el dit 3 a totes dues mans; alterna-les amb regularitat, 4 compassos cadascuna.",
+      "practiceTips": [
+        "Mantén el pols constant en el traspàs entre el compàs 4 (mà dreta) i el compàs 5 (mà esquerra).",
+        "Després de tocar tot l’exercici alternant les mans, torna al començament per practicar-lo de nou amb totes dues mans alhora (tal com s’indica al llibre)."
+      ]
+    },
+    "l2-p18-grandstaff-theory": {
+      "title": "Clau de Fa i pentagrama doble (gran pentagrama)",
+      "subtitle": "Comença el nivell 2 — mà dreta en clau de Sol, mà esquerra en clau de Fa",
+      "summary": "Descobreix l’estructura del mètode de nivell 2 i com llegir la posició de Do als pentagrames de clau de Sol i de clau de Fa.",
+      "theoryBlocks": [
+        {
+          "kind": "paragraph",
+          "text": "A partir del nivell 2, faràs servir la clau de Fa (pentagrama inferior) per a la mà esquerra, alhora que la clau de Sol (pentagrama superior) per a la mà dreta. La pràctica es divideix en dues parts que s’estudien coordinadament:"
+        },
+        {
+          "kind": "list",
+          "ordered": true,
+          "items": [
+            "La pàgina de l’esquerra inclou exercicis tècnics per entrenar els dits i lliçons per desenvolupar la interpretació i familiaritzar-se gradualment amb el ritme.",
+            "La pàgina de la dreta inclou peces recreatives breus, fàcils de tocar i de memoritzar, que fan que la pràctica sigui més amena i agradable."
+          ]
+        },
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "La posició de Do en les dues claus"
+        },
+        {
+          "kind": "callout",
+          "tone": "info",
+          "title": "Regla per col·locar les dues mans en posició de Do",
+          "text": "Mà dreta en clau de Sol (pentagrama superior): el dit 1 (polze) es col·loca a Do5 (tercer espai); els dits 2–5 corresponen, en ordre, a Re5–Mi5–Fa5–Sol5. Mà esquerra en clau de Fa (pentagrama inferior): el dit 5 (dit petit) es col·loca a Do3 (segon espai); els dits 4–1 corresponen, en ordre, a Re3–Mi3–Fa3–Sol3."
+        }
+      ]
+    },
+    "l2-p18-ex-01": {
+      "title": "La posició de Do en les dues claus — Exercici 1",
+      "subtitle": "Llegeix alternadament les claus de Sol i de Fa, combinant rodones i negres.",
+      "summary": "Una mà manté una rodona durant 4 temps mentre l’altra avança regularment amb negres; al final, toquen coordinades totes dues mans.",
+      "practiceTips": [
+        "Compta regularment 1 – 2 – 3 – 4 perquè la rodona de la mà que la manté duri tot el seu valor.",
+        "Mantén el canell flexible i fes clarament l’alternança de mans al compàs 9."
+      ]
+    },
+    "l2-p18-ex-02": {
+      "title": "La posició de Do en les dues claus — Exercici 2",
+      "subtitle": "Diàleg ràpid entre la mà dreta i l’esquerra en les dues claus",
+      "summary": "Practica la lectura ràpida dels dos pentagrames quan la frase musical passa contínuament d’una mà a l’altra, compàs per compàs.",
+      "practiceTips": [
+        "Llegeix amb la vista el compàs següent per avançar el canvi de mà a temps.",
+        "Als compassos amb moviment contrari o paral·lel (5, 10 i 15), procura que els dos dits que premen les tecles ho facin amb la mateixa fermesa."
+      ]
+    },
+    "l2-p19-je-commence": {
+      "title": "Je commence (Començo)",
+      "subtitle": "Tranquil·lament, moderat — Primera peça en les dues claus",
+      "summary": "Peça de 18 compassos que t’ajuda a familiaritzar-te amb la melodia variada de la mà dreta sobre la base harmònica ferma Do3–Sol3 de la mà esquerra.",
+      "practiceTips": [
+        "Practica per separat la mà dreta fins a memoritzar-ne la melodia; després, afegeix-hi la mà esquerra.",
+        "Al fragment final (compassos 15–17), la mà esquerra passa a tocar una blanca cada 2 temps — mantén el pols estable."
+      ]
+    },
+    "l2-p19-les-premiers-pas": {
+      "title": "Les premiers pas (Les primeres passes)",
+      "subtitle": "Molt rítmic — Passos ferms de totes dues mans",
+      "summary": "Peça de 12 compassos que entrena la coordinació entre els petits salts de la mà dreta i l’acompanyament regular de blanques de la mà esquerra.",
+      "practiceTips": [
+        "Prem les tecles amb fermesa i a fons, com recorda la nota al final de la pàgina.",
+        "Mantén la melodia de la mà dreta més lluminosa i lligada que l’acompanyament de la mà esquerra."
+      ]
+    },
+    "l2-p20-legato-theory": {
+      "title": "Lligadura d’expressió i tècnica del legato",
+      "subtitle": "Com unir amb fluïdesa notes de diferents altures",
+      "summary": "Entén el significat del signe de lligadura d’expressió (slur) i la regla per aixecar els dits en el moment adequat perquè el so quedi lligat (legato).",
+      "theoryBlocks": [
+        {
+          "kind": "paragraph",
+          "text": "La lligadura d’expressió és un signe en forma d’arc que uneix notes de diferents altures. Quan toquem, si trobem una lligadura d’expressió, hem de tocar les notes que abasta de manera ben lligada (legato)."
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Regla d’or per tocar lligat",
+          "text": "Perquè el so quedi lligat, aixeca un dit només quan un altre ja hagi premut una tecla."
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "No aixequis la mà massa amunt entre notes incloses dins la mateixa lligadura d’expressió.",
+            "Aixeca lleugerament el canell a l’última nota de la lligadura abans de començar una frase nova.",
+            "Atenció quan les dues mans tenen lligadures d’expressió independents: cada mà «respira» segons el seu propi arc."
+          ]
+        }
+      ]
+    },
+    "l2-p20-ex-01": {
+      "title": "Frases musicals en diàleg",
+      "subtitle": "Posició de Do — Traspàs lligat de frase entre la mà dreta i l’esquerra",
+      "summary": "Practica un diàleg fluid entre les dues mans: una mà toca una frase lligada de 4 negres i 1 rodona mentre l’altra manté la base harmònica.",
+      "practiceTips": [
+        "Fixa’t en les notes de referència Sol (compàs 2) i Mi (compàs 6) de la mà esquerra per començar amb seguretat la frase de resposta.",
+        "Mantén el legato continuo desde la primera nota hasta la redonda que cierra cada ligadura."
+      ]
+    },
+    "l2-p20-ex-02": {
+      "title": "Manos por separado",
+      "subtitle": "Coordinar las ligaduras independientes de la mano derecha y la izquierda",
+      "summary": "Ejercicio de 12 compases para desarrollar la independencia: la mano derecha divide cada frase en ligaduras cortas (1–2 compases), mientras la izquierda mantiene ligaduras más largas.",
+      "practiceTips": [
+        "La nota de referencia Re (compás 3) en la mano izquierda marca el cambio de Do a Re (dedo 4).",
+        "Cuando la mano derecha se levante ligeramente al final de cada compás del 1 al 6, la izquierda debe mantener el sonido ligado hasta el compás siguiente."
+      ]
+    },
+    "l2-p20-ex-03": {
+      "title": "Ejercicio 3 — Coordinación de las dos manos y ligaduras",
+      "subtitle": "Contrastar las negras regulares de la mano izquierda con las blancas ligadas de la mano derecha",
+      "summary": "Los cuatro primeros compases practican el movimiento paralelo de ambas manos con negras; la segunda parte (compases 5–12, con repetición) practica mantener las blancas de la mano derecha en legato sobre las negras de la mano izquierda.",
+      "practiceTips": [
+        "Respeta el signo de repetición desde el compás 5 hasta el 12.",
+        "En la segunda mitad, mantén ligera la mano derecha y liga cada pareja de 2 blancas, mientras la izquierda avanza con regularidad y precisión."
+      ]
+    },
+    "l2-p21-dance-villageoise": {
+      "title": "Dance villageoise (Danza campesina)",
+      "subtitle": "Alegre — Compás de 3/4 con frases musicales de 4 compases",
+      "summary": "Breve danza de 8 compases (con repetición), de aire animado en compás de 3/4; acentúa ligeramente el primer tiempo de cada compás.",
+      "practiceTips": [
+        "Empieza practicando muy despacio y aumenta poco a poco hasta alcanzar una velocidad alegre.",
+        "Mantén continuas las dos ligaduras de 4 compases; acentúa ligeramente el primer tiempo para dar carácter de danza."
+      ]
+    },
+    "l2-p21-berceuse": {
+      "title": "Berceuse (Canción de cuna)",
+      "subtitle": "Suave y melodiosa — Acompañamiento regular bajo la melodía de blancas",
+      "summary": "Tierna canción de cuna de 8 compases, con una fluida melodía de blancas en la mano derecha sobre el balanceante acompañamiento de la izquierda.",
+      "practiceTips": [
+        "Toca la mano izquierda más suave y regular para que la melodía de blancas de la derecha resuene como una canción de cuna.",
+        "Practica el cambio suave entre los dedos 2 y 4 de la mano izquierda en los compases 3 y 7 (Fa3–Sol3–Re3–Sol3)."
+      ]
+    },
+    "l2-p21-contentement": {
+      "title": "Contentement (Satisfacción)",
+      "subtitle": "Reposada y tranquila — Combina ligaduras cortas y largas",
+      "summary": "Pieza luminosa de 12 compases que cierra la página 21; combina con fluidez frases ligadas de 1 y 2 compases con un acompañamiento flexible de arpegios en la mano izquierda.",
+      "practiceTips": [
+        "Empieza a practicar muy despacio y después aumenta poco a poco la velocidad.",
+        "Fíjate en la posición del dedo 5 de la mano derecha al comienzo del compás 7 (Sol5), para no confundirla con la del compás 3 (Fa5, dedo 4)."
+      ]
+    },
+    "l2-p22-ex-01": {
+      "title": "Ejercicio de posición de Sol — N.º 1",
+      "subtitle": "Practicar los cinco dedos en la posición de Sol (G–D)",
+      "summary": "La mano derecha se coloca en G4–D5 (1–5), y la izquierda, paralela dos octavas más abajo, en G2–D3 (5–1).",
+      "practiceTips": [
+        "Mantén la mano redondeada sobre las 5 teclas blancas Sol–La–Si–Do–Re.",
+        "Practica cada mano por separado antes de tocar con las dos manos."
+      ]
+    },
+    "l2-p22-ex-02": {
+      "title": "Ejercicio de posición de Sol — N.º 2",
+      "subtitle": "Terceras ascendentes y grados conjuntos descendentes en la posición de Sol",
+      "summary": "Practica saltos sucesivos de tercera (1–3, 2–4, 3–5) en compás C y en la posición de Sol.",
+      "practiceTips": [
+        "Fíjate en que en el tiempo 4 del compás 7 se desciende a La (A4), a diferencia del compás 3 (Si)."
+      ]
+    },
+    "l2-p22-ex-03": {
+      "title": "Ejercicio de posición de Sol — N.º 3",
+      "subtitle": "Arpegio menor en la posición de Sol",
+      "summary": "Practica el patrón continuo de 4 notas durante 8 compases y termina con una redonda Sol.",
+      "practiceTips": [
+        "Mantén la muñeca flexible al pasar entre los dedos 3–5 y 4–5."
+      ]
+    },
+    "l2-p22-ex-04": {
+      "title": "Lección n.º 4 — Negras y redondas",
+      "subtitle": "Contrastar negras seguidas con una redonda que dura los 4 tiempos completos",
+      "summary": "Las manos se turnan para sostener una redonda (Sol, Re) mientras la otra toca una línea melódica de negras en legato.",
+      "practiceTips": [
+        "En el compás 8 hay un signo de repetición al comienzo de la pieza antes de terminar con una redonda Sol (compás 9).",
+        "Escucha cómo la mano que sostiene la redonda deja resonar el sonido durante los 4 tiempos completos."
+      ]
+    },
+    "l2-p22-ex-05": {
+      "title": "Lección n.º 5 — Negras y blancas",
+      "subtitle": "Negras en legato en la mano derecha; acompañamiento de blancas Sol–Re en la izquierda",
+      "summary": "Practica mantener regular la mano izquierda cada 2 tiempos mientras la derecha avanza con fluidez en frases musicales de 2 compases.",
+      "practiceTips": [
+        "En el compás 4, la mano izquierda toca dos negras Sol–Re y luego vuelve a la blanca Sol."
+      ]
+    },
+    "l2-p22-ex-06": {
+      "title": "Lección n.º 6 — Blancas y blancas",
+      "subtitle": "Independencia de ambas manos con movimiento contrario en blancas",
+      "summary": "Practica la lectura simultánea en clave de sol y clave de fa mientras ambas manos tocan notas distintas en la posición de Sol.",
+      "practiceTips": [
+        "Cuenta claramente 1–2 para cada blanca y fíjate en que la mano izquierda termina con Si–Re–Sol (compás 8)."
+      ]
+    },
+    "l2-p22-ex-07": {
+      "title": "Lección n.º 7 — Sin precipitarse",
+      "subtitle": "Mantener un pulso estable entre las blancas y el pasaje de negras",
+      "summary": "Toca con calma, sin acelerar al pasar de los compases con blancas a las series de negras en los compases 4 y 7.",
+      "practiceTips": [
+        "En la mano izquierda, en posición de Sol, mantén el dedo 3 en Si (B2) y el dedo 5 en Sol (G2) en los compases 1 y 5.",
+        "Mantén regular el conteo 1–2–3–4 durante toda la pieza."
+      ]
+    },
+    "l2-p23-bourree": {
+      "title": "Bourrée (Danza bourrée)",
+      "subtitle": "Danza popular en compás de 3/4 y en la posición de Sol",
+      "summary": "Pieza vivaz en compás de 3/4, con un constante bajo Sol–Re que acompaña la elegante melodía de la mano derecha.",
+      "practiceTips": [
+        "Acentúa ligeramente el primer tiempo de cada compás: UNO – dos – tres.",
+        "Fíjate en hacer una pequeña separación entre las ligaduras de la mano derecha para que la frase melódica quede clara."
+      ]
+    },
+    "l2-p23-petite-abeille": {
+      "title": "Petite abeille bourdonne (La abejita zumba)",
+      "subtitle": "Practicar un sonido muy ligado (legato) con ambas manos",
+      "summary": "Pieza de 12 compases para practicar la conexión suave entre los dedos tanto en la melodía como en el zumbante acompañamiento.",
+      "practiceTips": [
+        "Levanta un dedo de la tecla solo cuando otro dedo ya haya pulsado la tecla siguiente.",
+        "Escucha el diálogo entre ambas manos en los compases 1–4 y 5–8."
+      ]
+    },
+    "l2-p24-mixed-pos-theory": {
+      "title": "Posiciones mixtas (posición de Do y posición de Sol)",
+      "subtitle": "Combinar dos posiciones diferentes de las manos en una misma pieza",
+      "summary": "Familiarízate con la colocación de una mano en posición de Do y la otra en posición de Sol, y con el método para practicar los pasajes de ligaduras discontinuas.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Dos posiciones diferentes de las manos al mismo tiempo"
+        },
+        {
+          "kind": "paragraph",
+          "text": "A les lliçons de les pàgines 24–25, les dues mans ja no toquen en la mateixa posició: quan la mà dreta és a la posició de Do (C–G), l’esquerra és a la posició de Sol (G–D), o a l’inrevés, quan la dreta és a la posició de Sol, l’esquerra és a la posició de Do. Això ajuda el cervell a distingir clarament els números dels dits de cada mà, en lloc de basar-se només en el reflex simètric."
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Exercicis 3, 5, 7: mà dreta a la posició de Do (C5–G5), mà esquerra a la posició de Sol (G2–D3).",
+            "Exercicis 4, 6: mà dreta a la posició de Sol (G4–D5), mà esquerra a la posició de Do (C3–G3).",
+            "Llegiu atentament l’etiqueta «Posició de Do / Posició de Sol» de cada pentagrama abans de posar les mans sobre les tecles."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Consell per mantenir la forma de la mà",
+          "text": "Eviteu arronsar els dits, sobretot el dit petit. Manteniu el braç relaxat i flexible des del canell fins a l’espatlla."
+        },
+        {
+          "kind": "callout",
+          "tone": "note",
+          "title": "Nota sobre els arcs discontinus",
+          "text": "Els fragments indicats amb un arc discontinu (per exemple, «3 vegades», «4 vegades», «5 vegades») són passatges tècnicament difícils que requereixen atenció: practiqueu-los per separat i repetidament abans d’ajuntar-los amb la resta de la peça."
+        }
+      ]
+    },
+    "l2-p24-ex-01": {
+      "title": "Exercici de posicions mixtes — núm. 1 (posició de Do)",
+      "subtitle": "Escalfament ràpid a la posició de Do (C5–G5 / C3–G3)",
+      "summary": "Practiqueu la resposta ràpida mantenint les notes Do i Sol correctes mentre alterneu salts cap al dit 5 (dit 1 de la mà esquerra).",
+      "practiceTips": [
+        "Eviteu arronsar els dits, sobretot el dit petit.",
+        "Hi ha un signe de repetició al final de l’exercici."
+      ]
+    },
+    "l2-p24-ex-02": {
+      "title": "Exercici de posicions mixtes — núm. 2 (posició de Sol)",
+      "subtitle": "Escalfament ràpid a la posició de Sol (G4–D5 / G2–D3)",
+      "summary": "Practiqueu parelles consecutives d’intervals de tercera (1–3, 2–4, 3–5) a la posició de Sol abans de començar els exercicis de posicions mixtes.",
+      "practiceTips": [
+        "Manteniu el braç relaxat i flexible des del canell fins a l’espatlla.",
+        "Fixeu-vos en el compàs 4, que tanca una semifrase amb la nota Do (C5)."
+      ]
+    },
+    "l2-p24-ex-03": {
+      "title": "Lliçó núm. 3 — Mà dreta a Do, mà esquerra a Sol",
+      "subtitle": "Primera posició mixta (MD: C5–G5, ME: G2–D3)",
+      "summary": "Fixeu-vos que el dit 2 de la mà esquerra és sobre la nota Do (C3), mentre que el dit 1 de la mà dreta és sobre la nota Do (C5).",
+      "practiceTips": [
+        "Comproveu la posició de totes dues mans abans de tocar el primer temps.",
+        "Seguiu a poc a poc els dos polzes: MD a Do5, ME a Re3."
+      ]
+    },
+    "l2-p24-ex-04": {
+      "title": "Lliçó núm. 4 — Mà dreta a Sol, mà esquerra a Do",
+      "subtitle": "Posicions mixtes amb les mans invertides (MD: G4–D5, ME: C3–G3)",
+      "summary": "Practiqueu per separat els fragments marcats «4 vegades» (compàs 4 i compassos 7–8) abans d’ajuntar-los amb tota la peça.",
+      "practiceTips": [
+        "Els compassos 4 i 7–8 tenen un arc discontinu: repetiu cada fragment 4 vegades."
+      ]
+    },
+    "l2-p24-ex-05": {
+      "title": "Lliçó núm. 5 — Mà dreta a Do, mà esquerra a Sol",
+      "subtitle": "Melodia de negres a la mà dreta sobre un acompanyament greu de Sol",
+      "summary": "La mà dreta toca frases de negres per graus conjunts i terceres a la posició de Do, mentre que l’esquerra manté l’harmonia Do–Si–Sol.",
+      "practiceTips": [
+        "Al compàs 4, la mà esquerra fa el salt Sol2–Do3–Sol2 amb els dits 5–2–5."
+      ]
+    },
+    "l2-p24-ex-06": {
+      "title": "Lliçó núm. 6 — Mà dreta a Sol, mà esquerra a Do",
+      "subtitle": "Diàleg rítmic entre les dues mans en posicions mixtes",
+      "summary": "Practiqueu per separat els dos compassos finals (7–8), marcats «3 vegades», per dominar la coordinació independent de les dues mans.",
+      "practiceTips": [
+        "Els compassos 7–8 tenen un arc discontinu: repetiu-los 3 vegades seguides fins que el moviment sigui ben regular."
+      ]
+    },
+    "l2-p24-ex-07": {
+      "title": "Lliçó núm. 7 — Mà dreta a Do, mà esquerra a Sol",
+      "subtitle": "Accentueu lleugerament la síncope amb el patró rítmic negra–blanca–negra",
+      "summary": "La mà dreta practica el patró sincopat (q–h–q) a la posició de Do, juntament amb els fragments per practicar separadament «5 vegades».",
+      "practiceTips": [
+        "Els compassos 3–4 i 6–8 tenen un arc discontinu: practiqueu cada fragment per separat 5 vegades.",
+        "Fixeu-vos que la blanca dels temps 2–3 a la mà dreta no desplaci el tercer temps de la mà esquerra."
+      ]
+    },
+    "l2-p25-boute-en-train": {
+      "title": "Boute-en-train (Animador)",
+      "subtitle": "Peça alegre (mà dreta a Sol, mà esquerra a Do)",
+      "summary": "Ritme animat en 8 compassos amb signe de repetició, que combina la mà dreta a la posició de Sol i l’esquerra a la posició de Do.",
+      "practiceTips": [
+        "Col·loqueu correctament la mà dreta a G4–D5 (1–5) i l’esquerra a C3–G3 (5–1).",
+        "Toqueu amb decisió i regularitat les dues negres i la blanca al final de cada frase (compassos 2, 4, 6)."
+      ]
+    },
+    "l2-p25-conte-de-grand-mere": {
+      "title": "Conte de grand-mère (L’àvia explica un conte)",
+      "subtitle": "Peça narrativa de 20 compassos (mà dreta a Do, mà esquerra a Sol agut)",
+      "summary": "Peça elegant de tres seccions, amb la mà dreta a la posició de Do (C5–G5) i l’esquerra a la posició de Sol (G3–D4, dit 2 col·locat sobre el Do central C4).",
+      "practiceTips": [
+        "No deixeu que el polze quedi a l’exterior de les tecles del piano.",
+        "Practiqueu per separat la secció central (compassos 11–12, amb un arc discontinu «4 vegades») abans de tocar tota la peça seguida."
+      ]
+    },
+    "l3-p26-sixths-theory": {
+      "title": "Nivell 3 — Sisenes i D.C. al FIN",
+      "subtitle": "Amplieu la mà fins a una sexta i llegiu el signe que indica tornar al començament de la peça",
+      "summary": "Introducció al capítol Nivell 3: tocar sextes (estirant el polze fins al Si4 / el dit petit fins al Si2), significat dels arcs de punts i com executar D.C. al FIN.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Introducció al Nivell 3"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Les lliçons del Nivell 3 són una mica més difícils. Primer practicareu notes separades per intervals més amplis (sobretot amb la mà esquerra); després aprendreu successivament els sostinguts, els punts d’augment i els silencis. A partir d’aquesta secció, el llibre indicarà menys sovint els noms de les posicions de les notes: fixeu-vos en els números dels dits per reconèixer on heu de posar les mans al teclat."
+        },
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Interval de sexta (sis notes de distància)"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Des de la posició de cinc dits Do–Sol (quinta), obriu lleugerament la mà una tecla més cap a l’esquerra (mà dreta: estireu el dit 1 fins al Si4 mentre el dit 5 es manté a Sol5; mà esquerra: estireu el dit 5 fins al Si2 mentre el dit 1 es manté a Sol3) per formar la sexta Si–Sol. Manteniu el canell flexible i no el tenseu en estirar els dits."
+        },
+        {
+          "kind": "callout",
+          "tone": "note",
+          "title": "Els arcs discontinus",
+          "text": "Els fragments marcats amb un arc discontinu són relativament difícils. Practiqueu-los per separat i repetidament fins que surtin amb fluïdesa abans d’ajuntar-los amb tota la peça."
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Indicacions D.C. (Da Capo) i FIN",
+          "text": "D.C. (Da Capo) vol dir tornar al començament de la peça i tocar fins que aparegui la paraula FIN, que indica que la peça s’acaba."
+        }
+      ]
+    },
+    "l3-p26-ex-01": {
+      "title": "Exercici d’interval de sisena — Núm. 1",
+      "subtitle": "Escalfa amb l’interval de quinta (C–G) abans d’ampliar-lo a una sisena",
+      "summary": "Exercici de 8 compassos en 4/4: toca amb les dues mans en paral·lel, separades per 2 octaves, per familiaritzar-te amb la sensació de mantenir la posició sobre les tecles.",
+      "practiceTips": [
+        "Mantén les mans arrodonides i els canells relaxats.",
+        "Hi ha un signe de repetició al final de l’exercici."
+      ]
+    },
+    "l3-p26-ex-02": {
+      "title": "Exercici d’interval de sisena — Núm. 2",
+      "subtitle": "Estén el dit 1 de la mà dreta fins a B4 (el dit 5 de la mà esquerra fins a B2)",
+      "summary": "Practica el canvi ràpid entre la quinta (C–G) i la sisena (B–G). Practica amb cura la lligadura discontínua dels compassos 6–8.",
+      "practiceTips": [
+        "Practica moltes vegades per separat els compassos 6–8 (lligadura discontínua) per familiaritzar-te amb el moviment de canvi de dit de C a B.",
+        "Assegura’t que el dit 5 (mà dreta) / el dit 1 (mà esquerra) es manté ferm a la nota Sol."
+      ]
+    },
+    "l3-p26-ex-03": {
+      "title": "Exercici d’interval de sisena — Núm. 3",
+      "subtitle": "Arpegis de tres notes combinats amb una sisena en compàs de 3/4",
+      "summary": "Arpegia els acords de C (C–E–G), G7 (B–F–G) i G/B (B–D–G) amb les dues mans en paral·lel. Para atenció a la lligadura discontínua dels compassos 6–8.",
+      "practiceTips": [
+        "Practica per separat els compassos 6–8 per passar amb fluïdesa de C–E–G a B–D–G (dits 1–2–5 / 5–4–1).",
+        "Escolta el lleuger accent al primer temps de cada compàs de 3/4."
+      ]
+    },
+    "l3-p26-ex-04": {
+      "title": "Exercici d’interval de sisena — Núm. 4 (D.C. al FIN)",
+      "subtitle": "Practica les sextes de la mà esquerra en compàs de 3/4 amb estructura Da Capo",
+      "summary": "La mà esquerra alterna C3–G3 (quinta) i B2–G3 (sisena) per acompanyar la melodia lligada de la mà dreta. Al final del compàs 16, torna al començament (D.C.) i atura’t a FIN (compàs 8).",
+      "practiceTips": [
+        "Compta regularment 1–2–3 tant a la secció A (compassos 1–8) com a la secció B (compassos 9–16).",
+        "Al final del compàs 16 (D.C.), torna al compàs 1 i acaba a la paraula FIN al final del compàs 8."
+      ]
+    },
+    "l3-p26-ex-05": {
+      "title": "Exercici d’interval de sisena — Núm. 5",
+      "subtitle": "Acompanyament d’arpegis dels acords de C i G7 amb sextes a la mà esquerra",
+      "summary": "La mà dreta canta una melodia llarga i lligada sobre els arpegis C3–E3–G3 i B2–F3–G3 de la mà esquerra.",
+      "practiceTips": [
+        "Toca amb molta suavitat la mà dreta, seguint les dues grans lligadures (compassos 1–4 i 5–8).",
+        "Toca suaument amb la mà esquerra als temps 2–3 perquè no tapi la melodia."
+      ]
+    },
+    "l3-p27-petite-valse": {
+      "title": "Petite valse (Vals curt)",
+      "subtitle": "Lligat i amb gràcia",
+      "summary": "Vals suau de 24 compassos en Do major, que aplica les sextes de la mà esquerra a la secció central (compassos 9–16). Els compassos 14–16 tenen una lligadura discontínua.",
+      "practiceTips": [
+        "Toca lligat i amb gràcia, accentuant lleugerament el primer temps de cada compàs de 3/4.",
+        "Practica per separat els compassos 14–16 (lligadura discontínua), perquè les dues mans es mouen en direccions oposades."
+      ]
+    },
+    "l3-p27-au-clair-de-la-lune": {
+      "title": "Au clair de la lune (A la claror de la lluna)",
+      "subtitle": "Molt senzill i suau",
+      "summary": "Cançó popular francesa coneguda que combina els canvis de posició de la mà dreta (posició de Do → posició de Sol al compàs 9 → posició de Do al compàs 13) amb una sisena a la mà esquerra al compàs 9.",
+      "practiceTips": [
+        "Als compassos 8 i 12, aprofita el silenci de 2 temps per aixecar suaument la mà dreta i canviar de posició.",
+        "Practica per separat el pas de la mà esquerra dels compassos 8–9 (lligat de punts, canvi de dits 1–2 a G3–E3 cap a C3–B2).",
+        "Mantén les dues mans estables i els dits arrodonits."
+      ]
+    },
+    "l3-p28-dotted-theory": {
+      "title": "Lliçó sobre el puntet",
+      "subtitle": "El puntet després d’una nota n’allarga la durada una vegada i mitja",
+      "summary": "Aprèn a comptar amb precisió una blanca amb puntet (3 temps) en compàs de 4/4.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Regla del puntet"
+        },
+        {
+          "kind": "paragraph",
+          "text": "El puntet col·locat just després d’una nota n’allarga la durada en la meitat del seu valor; per tant, la nota dura una vegada i mitja (1,5 vegades) el valor original."
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Blanca = 2 temps → blanca amb puntet = 2 + 1 = 3 temps.",
+            "En compàs C (4/4): la blanca amb puntet sona durant els temps 1–2–3; la negra següent entra exactament al temps 4 (compta: 1–2–3–4).",
+            "Negra = 1 temps → negra amb puntet = 1 + 0,5 = 1,5 temps."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Consell per mantenir el tempo regular mentre practiques",
+          "text": "Compta en veu alta «1 – 2 – 3 – 4» amb regularitat, mantén la blanca amb puntet durant els 3 temps complets i no avancis la negra del temps 4."
+        }
+      ]
+    },
+    "l3-p28-ex-01": {
+      "title": "Exercici del puntet — Núm. 1",
+      "subtitle": "Compta regularment 1–2–3–4 amb una blanca amb puntet al primer temps",
+      "summary": "Practica mantenir correctament la blanca amb puntet durant 3 temps (compassos 2, 4, 6) i col·locar la negra exactament al temps 4.",
+      "practiceTips": [
+        "Compta en veu alta 1–2–3–4 als compassos 1–2 per fixar bé la sensació de mantenir la nota durant 3 temps."
+      ]
+    },
+    "l3-p28-ex-02": {
+      "title": "Exercici del puntet — Núm. 2",
+      "subtitle": "Successió de compassos amb blanca amb puntet + negra",
+      "summary": "Mantén les blanques amb puntet durant els temps 1–2–3 abans d’enllaçar amb la seqüència de negres als compassos 3–4 i al compàs 7.",
+      "practiceTips": [
+        "Fixa’t en la digitació del compàs 7 (5–4–2–3 / mà esquerra 1–2–4–3)."
+      ]
+    },
+    "l3-p28-ex-03": {
+      "title": "Lliçó del puntet — Núm. 3 (D.C. al FIN)",
+      "subtitle": "Blanca amb puntet sobre un acompanyament Alberti a la mà esquerra",
+      "summary": "La mà dreta manté la blanca amb puntet durant els 3 primers temps i després toca al temps 4, exactament alhora que el temps 4 de la mà esquerra. Hi ha una lligadura discontínua als compassos 11–12 i una estructura D.C. al FIN.",
+      "practiceTips": [
+        "Mantén el dit de la mà dreta premut sobre la tecla durant les 3 primeres notes de la mà esquerra.",
+        "Practica per separat els compassos 11–12 (lligadura discontínua). Després del compàs 16 (D.C.), torna al començament i atura’t a FIN (compàs 8)."
+      ]
+    },
+    "l3-p28-ex-04": {
+      "title": "Lliçó del puntet — Núm. 4 (D.C. al FIN)",
+      "subtitle": "Mà esquerra en posició de Sol (G2–D3) combinada amb mà dreta en posició de Do",
+      "summary": "Practica la coordinació de blanques amb puntet a totes dues mans (blanca amb puntet a la mà esquerra al compàs 3) i l’estructura D.C. al FIN.",
+      "practiceTips": [
+        "Fixa’t que la mà esquerra està en posició de Sol (dit 5 a G2, dit 2 a C3).",
+        "Als compassos 11 i 15, estén el dit 1 de la mà esquerra fins a E3 (sisena des de G2) i després torna amb naturalitat."
+      ]
+    },
+    "l3-p28-ex-05": {
+      "title": "Lliçó del puntet — Núm. 5",
+      "subtitle": "Blanca amb puntet a la mà esquerra que acompanya el moviment de la mà dreta",
+      "summary": "Intercanvia els papers: la mà esquerra manté fermament la blanca amb puntet (temps 1–2–3) i acompanya amb la nota G2 al temps 4. Els compassos 3–4 tenen una lligadura discontínua.",
+      "practiceTips": [
+        "Practica per separat els compassos 3–4 (lligadura discontínua a totes dues mans).",
+        "La mà esquerra manté C3 / D3 durant els 3 temps complets i només l’allibera en arribar a G2 al temps 4."
+      ]
+    },
+    "l3-p29-suzon": {
+      "title": "Suzon (La petita Suzon)",
+      "subtitle": "Molt suau i melodiosa",
+      "summary": "Peça breu d’11 compassos que combina una blanca amb punt a la mà dreta i una sisena suau, Si2–Sol3, a la mà esquerra.",
+      "practiceTips": [
+        "Toqueu suaument amb la mà esquerra perquè la melodia de blanques amb punt de la mà dreta soni llarga i melodiosa.",
+        "Fixeu-vos en la sisena Si2–Sol3 als compassos 5–6 i 10."
+      ]
+    },
+    "l3-p29-petit-papa": {
+      "title": "Petit Papa (Pare estimat)",
+      "subtitle": "Afectuós — Sol major (1 sostingut: Fa♯)",
+      "summary": "Peça expressiva en Sol major (Fa♯, amb totes dues mans en la posició de Sol), que combina el puntet i l’estructura D.C. al FIN.",
+      "practiceTips": [
+        "Recordeu l’armadura d’1 sostingut (Fa♯: tot i que la peça es toca sencera en la posició de cinc dits Sol–Re).",
+        "No deixeu mai que el polze quedi més enllà de les tecles del piano.",
+        "En acabar el compàs 16 (D.C.), torneu al començament de la peça i acabeu a la indicació FIN, al final del compàs 8."
+      ]
+    },
+    "l3-p30-sharp-theory": {
+      "title": "Lliçó sobre els sostinguts (♯)",
+      "subtitle": "Entendre els sostinguts accidentals i l’armadura de Sol major (Fa♯)",
+      "summary": "El sostingut (♯) apuja l’altura de la nota un semitò. A partir de la lliçó 4, el Fa♯ situat al començament del pentagrama s’aplica a totes les notes Fa de la peça.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Què és un sostingut (♯)?"
+        },
+        {
+          "kind": "paragraph",
+          "text": "El sostingut (♯) apuja l’altura de la nota un semitò (fins a la tecla immediatament de la dreta, normalment la tecla negra més propera)."
+        },
+        {
+          "kind": "diagram",
+          "diagramId": "accidentals",
+          "caption": "Il·lustració de l’efecte del sostingut (♯), el bemoll (♭) i el becaire (♮) al teclat del piano.",
+          "rows": [
+            {
+              "name": "Sostingut",
+              "desc": "Apuja l’altura de la nota un semitò."
+            },
+            {
+              "name": "Bemoll",
+              "desc": "Abaixa l’altura de la nota un semitò."
+            },
+            {
+              "name": "Becaire",
+              "desc": "Retorna la nota a la seva altura natural original."
+            }
+          ]
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Sostingut accidental dins d’un compàs: totes les notes del mateix nom, des del signe fins al final del compàs, pugen un semitò.",
+            "En començar un compàs nou, l’efecte del sostingut accidental desapareix automàticament (tret que el signe formi part de l’armadura).",
+            "A partir de la lliçó 4, el Fa♯ apareix al començament del pentagrama (armadura de Sol major): tots els Fa de la peça, a qualsevol octava, s’han de tocar com a Fa♯."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Consell per practicar el Fa♯",
+          "text": "Quan el polze o el dit petit hagi de tocar la tecla negra Fa♯, desplaceu tota la mà una mica més endins sobre el teclat perquè el canell es mantingui recte i còmode."
+        }
+      ]
+    },
+    "l3-p30-ex-01": {
+      "title": "Exercici de sostinguts — Núm. 1",
+      "subtitle": "Familiaritzar-se amb el Fa♯ (tecla negra) a totes dues mans",
+      "summary": "Exercici de 5 compassos en compàs de 4/4 (C), que introdueix sostinguts accidentals al Fa♯4/Fa♯2 dins del compàs 2.",
+      "practiceTips": [
+        "Al compàs 2, el sostingut de la primera nota Fa continua vigent per a l’última nota Fa del compàs.",
+        "Practiqueu primer cada mà per separat i després ajunteu-les (la mà esquerra toca dues octaves més avall)."
+      ]
+    },
+    "l3-p30-ex-02": {
+      "title": "Exercici de sostinguts — Núm. 2",
+      "subtitle": "Resposta ràpida en baixar de Sol a Fa♯",
+      "summary": "Practiqueu mantenint la nota Re (D) mentre alterneu amb la seqüència descendent Do–Si–La–Sol–Fa♯, amb el sostingut repetit als compassos 3 i 4.",
+      "practiceTips": [
+        "Manteniu el canell flexible en passar de la tecla blanca Sol a la tecla negra Fa♯."
+      ]
+    },
+    "l3-p30-ex-03": {
+      "title": "Exercici de sostinguts — Núm. 3",
+      "subtitle": "Distingir el Fa♯ (dins del compàs amb sostingut) del Fa natural",
+      "summary": "Exercici de 8 compassos per practicar l’audició de la diferència clara entre Fa♯5 (compassos 1–2 i 5–6) i Fa5 natural (compassos 3–4 i 7).",
+      "practiceTips": [
+        "Escolteu com l’efecte del sostingut s’anul·la en passar als compassos 3 i 7.",
+        "Fixeu-vos en el dit 4 de la mà dreta (i el dit 2 de la mà esquerra), que s’estiren amb precisió fins a la tecla negra Fa♯."
+      ]
+    },
+    "l3-p30-ex-04": {
+      "title": "Exercici de Sol major — Núm. 4 (D.C. al FIN)",
+      "subtitle": "Practiqueu la mà esquerra moltes vegades i fixeu-vos en el Fa♯ de l’armadura.",
+      "summary": "Primera peça amb Fa♯ a l’armadura (Sol major), en compàs de 3/4, formada per dues seccions amb indicacions d’alentir i de tornar al començament fins a FIN (D.C. al FIN).",
+      "practiceTips": [
+        "Practiqueu primer la mà esquerra per separat per familiaritzar-vos amb el descens del dit 5 de Sol2 a la tecla negra Fa♯2 (compassos 3, 7, 11 i 16).",
+        "Al compàs 16, alentiu el tempo, torneu al començament de la peça i acabeu a la indicació FIN (compàs 8)."
+      ]
+    },
+    "l3-p30-ex-05": {
+      "title": "Lliçó de la posició de Re — Núm. 5 (Fa♯ a totes dues mans)",
+      "subtitle": "Posició de cinc dits Re–Mi–Fa♯–Sol–La",
+      "summary": "Practiqueu la posició de cinc dits en Re/Sol major, amb el dit del mig (dit 3 de totes dues mans) fix sobre la tecla negra Fa♯.",
+      "practiceTips": [
+        "Manteniu el dit 3 relaxat sobre la tecla negra Fa♯; no doblegueu el canell en passar entre Mi–Fa♯–Sol.",
+        "Practiqueu bé els dos últims compassos (15–16) abans de repetir tota la segona secció."
+      ]
+    },
+    "l3-p30-ex-06": {
+      "title": "Cànon - Pregunta i resposta",
+      "subtitle": "Les dues mans es responen en la posició de Re (Fa♯ a totes dues mans)",
+      "summary": "Exercici de 8 compassos en forma de cànon de pregunta i resposta: totes dues mans es col·loquen en la posició Re–La, amb el dit 3 sobre la tecla negra Fa♯.",
+      "practiceTips": [
+        "Recordeu de tocar Fa♯ a totes les notes Fa (dit 3 tant a la mà dreta com a l’esquerra).",
+        "Escolteu l’intercanvi rítmic i fluid entre la veu superior i la inferior."
+      ]
+    },
+    "l3-p31-soldats-de-bois": {
+      "title": "Les petits soldats de bois (Els soldadets de fusta)",
+      "subtitle": "Marcial — Sol major (compàs C)",
+      "summary": "Marxa alegre de 18 compassos en la posició de Sol major. Practiqueu l’escolta, la memorització i la interpretació clara de cada nota, com si els soldadets de fusta desfilessin.",
+      "practiceTips": [
+        "Col·loqueu les mans correctament en la posició de Sol major (Fa♯ a l’armadura) i toqueu cada nota amb claredat i decisió.",
+        "Practiqueu bé els compassos 3–4 (mà dreta) i 9–10 (la mà esquerra s’estira per tocar Fa♯2–Re3–La2–Re3).",
+        "Després de practicar a poc a poc i mantenir el ritme amb fermesa, proveu de memoritzar el fragment."
+      ]
+    },
+    "l3-p31-le-coucou": {
+      "title": "Le coucou (El cucut)",
+      "subtitle": "Graciós — Sol major (compàs de 3/4)",
+      "summary": "Peça de 16 compassos que imita el cant del cucut (Re–Si) en un compàs de 3/4, amb un moviment suau i flexible en Sol major.",
+      "practiceTips": [
+        "Manteniu el compàs de 3/4 amb un balanceig suau: accentueu lleugerament el primer temps (Re) i deixeu anar suaument el tercer (Si).",
+        "Fixeu-vos que la mà esquerra es desplaça fins a la tecla negra Fa♯2 als compassos 9, 10 i 15."
+      ]
+    },
+    "l3-p32-rests-theory": {
+      "title": "Lliçó sobre els silencis",
+      "subtitle": "Silenci de rodona (un compàs sencer), silenci de blanca (2 temps) i silenci de negra (1 temps)",
+      "summary": "Apreneu a reconèixer i respectar el silenci durant la durada exacta del silenci de rodona, de blanca i de negra mentre toqueu amb totes dues mans.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Els silencis bàsics"
+        },
+        {
+          "kind": "paragraph",
+          "text": "El silenci de rodona que veieu en aquesta peça té una durada equivalent a 4 pulsacions (o a un compàs sencer en els compassos de 3/4 i 2/4). El silenci de blanca equival a una blanca (2 pulsacions) i el silenci de negra equival a una negra (1 pulsació)."
+        },
+        {
+          "kind": "diagram",
+          "diagramId": "rests-values",
+          "caption": "Taula comparativa de la forma i el valor de durada dels silencis més habituals.",
+          "rows": [
+            {
+              "name": "Silenci de rodona",
+              "desc": "Penja just per sota de la quarta línia",
+              "beats": "4 pulsacions o un compàs sencer"
+            },
+            {
+              "name": "Silenci de blanca",
+              "desc": "Se situa just per sobre de la tercera línia",
+              "beats": "2 temps"
+            },
+            {
+              "name": "Silenci de negra",
+              "desc": "Aixequeu la mà del teclat durant 1 pulsació",
+              "beats": "1 temps"
+            }
+          ]
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Silenci de rodona: penja per sota de la quarta línia — silenci durant tot el compàs (4 pulsacions en 4/4, 3 pulsacions en 3/4, 2 pulsacions en 2/4).",
+            "Silenci de blanca: se situa sobre la tercera línia — silenci de 2 pulsacions.",
+            "Silenci de negra: petit llamp al mig del pentagrama — silenci d'1 pulsació."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "note",
+          "title": "La regla d'or quan trobeu un silenci",
+          "text": "Durant tota la durada del silenci, aixequeu la mà i no deixeu que els dits toquin les tecles. Quan trobeu diversos silencis seguits, compteu les pulsacions amb regularitat per no accelerar el ritme."
+        }
+      ]
+    },
+    "l3-p32-ex-01": {
+      "title": "Exercici de silencis — núm. 1 (silenci de rodona en 4/4)",
+      "subtitle": "Compàs de 4 pulsacions — silenci de 4 pulsacions",
+      "summary": "Les dues mans s'alternen: toquen durant 1 compàs i descansen durant tot 1 compàs (silenci de rodona de 4 pulsacions).",
+      "practiceTips": [
+        "Quan una mà descansi, aixequeu del tot els dits de les tecles i compteu 1–2–3–4 amb regularitat.",
+        "Fixeu-vos que en l'últim compàs (compàs 8) les dues mans toquen alhora."
+      ]
+    },
+    "l3-p32-ex-02": {
+      "title": "Exercici de silencis — núm. 2 (silenci de compàs sencer en 3/4, D.C. al FIN)",
+      "subtitle": "Compàs de 3 pulsacions — silenci de rodona que ocupa tot el compàs",
+      "summary": "Exercici de 16 compassos en 3/4 amb la indicació D.C. al FIN: el silenci de rodona representa les 3 pulsacions senceres del compàs.",
+      "practiceTips": [
+        "Compteu regularment 1–2–3 a cada compàs amb silenci de rodona.",
+        "Després de tocar el compàs 16 (D.C.), torneu al començament de la peça i acabeu a FIN (compàs 8)."
+      ]
+    },
+    "l3-p32-ex-03": {
+      "title": "Exercici de silencis — núm. 3 (silenci de compàs sencer en 2/4)",
+      "subtitle": "Compàs de 2 pulsacions — silenci de 2 pulsacions",
+      "summary": "Practiqueu l'alternança ràpida i precisa entre la mà dreta i l'esquerra en 2/4, amb un silenci de rodona que ocupa tot el compàs (2 pulsacions).",
+      "practiceTips": [
+        "Compteu regularment 1–2 i manteniu la continuïtat entre compassos quan passeu d'una mà a l'altra."
+      ]
+    },
+    "l3-p32-ex-04": {
+      "title": "Exercici de silencis — núm. 4 (silenci de blanca)",
+      "subtitle": "El silenci de blanca té una durada equivalent a una blanca (2 pulsacions)",
+      "summary": "A cada compàs de 4/4, la mà esquerra toca les 2 primeres pulsacions i després fa un silenci de blanca; tot seguit, la mà dreta entra a les pulsacions 3–4.",
+      "practiceTips": [
+        "Aixequeu la mà esquerra just a la pulsació 3, quan la mà dreta comença a tocar."
+      ]
+    },
+    "l3-p32-ex-05": {
+      "title": "Exercici de silencis — núm. 5 (silenci de negra, Sol major)",
+      "subtitle": "El silenci de negra té una durada equivalent a una negra (1 pulsació)",
+      "summary": "Tonalitat de Sol major (Fa♯ a l'armadura): la mà esquerra toca la primera nota a la pulsació 1 i després descansa 3 pulsacions; la mà dreta fa un silenci de negra a la pulsació 1 i entra a les pulsacions 2–3–4.",
+      "practiceTips": [
+        "Compteu en veu alta 1–2–3–4: la mà esquerra toca exactament al 1 i s'aixeca de seguida al 2, quan entra la mà dreta.",
+        "Fixeu-vos en la nota Fa♯3 (dit 2 de la mà esquerra) als compassos 2 i 6."
+      ]
+    },
+    "l3-p33-demande-reponse": {
+      "title": "Demande & Réponse (Pregunta i resposta)",
+      "subtitle": "Accentueu els dits — diàleg per parelles de 2 compassos",
+      "summary": "Peça de 16 compassos en posició de Do: la mà dreta planteja la pregunta (2 compassos) i la mà esquerra respon amb la mateixa línia melòdica mentre la mà dreta descansa durant 2 compassos sencers.",
+      "practiceTips": [
+        "Compteu regularment 1–2–3–4 de principi a fi i aixequeu del tot del teclat la mà que descansa.",
+        "Toqueu el compàs final (compàs 16) amb les dues mans alhora i amb un so ple."
+      ]
+    },
+    "l3-p33-marionnettes": {
+      "title": "Ainsi font les marionnettes (Així fan les titelles)",
+      "subtitle": "Amb calma i a poc a poc — anacrusi de 2 pulsacions (3–4)",
+      "summary": "Cançó popular francesa coneguda, amb una anacrusi de 2 pulsacions (compteu 3–4), que combina amb flexibilitat silencis de rodona, de blanca i de negra a totes dues mans.",
+      "practiceTips": [
+        "El primer compàs és l'anacrusi: compteu 1–2 mentalment i comenceu a tocar les dues notes Mi5 a les pulsacions 3–4.",
+        "Manteniu els dits corbats i aixequeu la mà just als silencis."
+      ]
+    },
+    "l4-p34-eighths-theory": {
+      "title": "Lliçó sobre les corxeres",
+      "subtitle": "Cada 2 corxeres duren el mateix que 1 negra",
+      "summary": "Familiaritzeu-vos amb les corxeres i amb tres maneres habituals de comptar en els compassos de 2/4 i 3/4 per mantenir un tempo regular quan coordineu les dues mans.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Valor de durada de la corxera"
+        },
+        {
+          "kind": "paragraph",
+          "text": "El nivell 4 està dedicat a l'estudi de les corxeres. Cada 2 corxeres duren el mateix que una negra (1/2 pulsació en els compassos de 2/4, 3/4 i 4/4). Quan dues o més corxeres van seguides, les cues normalment s'uneixen amb una barra horitzontal (barra d'unió)."
+        },
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Tres maneres de comptar"
+        },
+        {
+          "kind": "list",
+          "ordered": true,
+          "items": [
+            "Comptant les corxeres (cada corxera marca 1 pulsació): en 2/4, compteu 1 – 2 – 3 – 4; en 3/4, compteu 1 – 2 – 3 – 4 – 5 – 6.",
+            "Comptant les negres (cada negra marca 1 pulsació): en 2/4, compteu 1 – 2; en 3/4, compteu 1 – 2 – 3 (manteniu cada negra regularment durant 2 corxeres).",
+            "Comptant alternadament amb la paraula «i»: en 2/4, compteu «1 i 2»; en 3/4, compteu «1 i 2 i 3 i»."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Solfegeu primer i toqueu després",
+          "text": "Abans de posar les mans al teclat, piqueu de mans i llegiu els noms de les notes amb el ritme exacte de cada compàs, per sentir la divisió regular en dues parts de cada pulsació de negra."
+        }
+      ]
+    },
+    "l4-p34-ex-01": {
+      "title": "Exercici de corxeres — núm. 1",
+      "subtitle": "Compàs de 2/4 — introducció a les parelles de corxeres",
+      "summary": "Solfegeu primer i toqueu després. Compteu regularment «1 i 2» a cada compàs de 2/4 en posició de Do (C–G).",
+      "practiceTips": [
+        "Fixeu-vos en el salt C5–D5–E5–G5 del compàs 5.",
+        "Manteniu el canell flexible i toqueu totes les corxeres amb la mateixa durada."
+      ]
+    },
+    "l4-p34-ex-02": {
+      "title": "Exercici de corxeres — núm. 2",
+      "subtitle": "Compàs de 2/4 — parelles de corxeres desplaçades a la segona pulsació",
+      "summary": "Practiqueu el pas regular de la negra de la primera pulsació a la parella de corxeres de la segona pulsació amb totes dues mans.",
+      "practiceTips": [
+        "Compteu «1 – 2 i» als compassos 1, 3, 5 i 7.",
+        "Al compàs 8, toqueu seguides les 4 corxeres E–D–E–D abans de la blanca final."
+      ]
+    },
+    "l4-p34-ex-03": {
+      "title": "Exercici de corxeres — núm. 3",
+      "subtitle": "Compàs de 3/4 — corxeres combinades amb una blanca",
+      "summary": "Manteniu durant les 2 pulsacions senceres la blanca que ve després de les dues corxeres en 3/4.",
+      "practiceTips": [
+        "Compta «1 i – 2 – 3» per no aixecar massa aviat la nota blanca."
+      ]
+    },
+    "l4-p34-ex-04": {
+      "title": "Exercici de corxeres — Núm. 4",
+      "subtitle": "Compàs de 3/4 — successió de 6 corxeres consecutives",
+      "summary": "Practica una digitació regular en tocar successions de 4 i 6 corxeres consecutives en compàs de 3/4.",
+      "practiceTips": [
+        "El compàs 5 té una lligadura discontínua — practica’l per separat, lentament i repetint-lo moltes vegades.",
+        "Fixa’t en la diferència entre el compàs 5 (acaba E–D) i el compàs 6 (acaba F–D)."
+      ]
+    },
+    "l4-p34-ex-05": {
+      "title": "Exercici de coordinació de les dues mans — Núm. 5",
+      "subtitle": "Compàs de 3/4 — acompanyament d’arpegis amb la mà esquerra",
+      "summary": "Combina una melodia de corxeres amb la mà dreta i un acompanyament regular de 3 negres amb la mà esquerra.",
+      "practiceTips": [
+        "Fixa’t en el canvi de la mà esquerra de C3–E3–G3 a B2–F3–G3 als compassos 5–8."
+      ]
+    },
+    "l4-p35-menuet-rose": {
+      "title": "Menuet rose (Minuet rosa)",
+      "subtitle": "Tempo moderat — dansa en compàs de 3/4",
+      "summary": "Durant els 2 compassos inicials, la mà esquerra acompanya suaument abans que entri la graciosa melodia de dansa amb la mà dreta.",
+      "practiceTips": [
+        "Compta clarament «1 – 2 – 3» als 2 compassos d’introducció.",
+        "Fixa’t que al compàs 13 la mà esquerra acaba amb la nota Mi (E3, dit 3)."
+      ]
+    },
+    "l4-p35-cest-gentil": {
+      "title": "C'est gentil ! (Que amable!)",
+      "subtitle": "Alegre — compàs de 3/4, D.C. al FIN",
+      "summary": "Peça alegre de 2 parts, amb un Fa sostingut accidental (F#) a la secció central; torna a començar (D.C.) i acaba a FIN.",
+      "practiceTips": [
+        "Mantén els dits corbats i els artells sense doblegar-los.",
+        "A la secció central (compassos 9–16), fixa’t en les notes Fa sostingut (F#5) de la mà dreta."
+      ]
+    },
+    "l4-p36-tie-theory": {
+      "title": "Lligadura i notes sostingudes",
+      "subtitle": "Entendre la lligadura d’unió i la tècnica de mantenir la nota (tenue)",
+      "summary": "Distingeix la lligadura que uneix dues notes de la mateixa altura i la finalitat dels exercicis de notes sostingudes, que fan que cada dit sigui més independent i flexible.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Lligadura d’unió"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Una lligadura d’unió és una línia corba que connecta notes consecutives del mateix nom i la mateixa altura. Quan la trobis, toca només la primera nota i mantén el dit premut sense tornar a tocar les notes unides."
+        },
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Nota sostinguda (Tenue)"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Els exercicis de notes sostingudes (tenue), o de manteniment del dit, tenen com a finalitat entrenar la independència dels dits i fer-los més flexibles, suaus i forts."
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Posició de la mà mentre mantens una nota",
+          "text": "Mentre mantens una nota, conserva els dits corbats i el canell relaxat de manera natural."
+        }
+      ]
+    },
+    "l4-p36-ex-01": {
+      "title": "Exercici rítmic — Núm. 1",
+      "subtitle": "Compàs C — posició de Sol (G–D)",
+      "summary": "Practica ritmes que combinen negres i parelles de corxeres a la posició de Sol.",
+      "practiceTips": [
+        "La mà dreta es col·loca a G4–D5 (1–5), i la mà esquerra a G2–D3 (5–1)."
+      ]
+    },
+    "l4-p36-ex-02": {
+      "title": "Exercici rítmic — Núm. 2",
+      "subtitle": "Compàs C — comença amb el dit petit (G–D)",
+      "summary": "Entrena el canvi de direcció: la melodia baixa des de D5 (dit 5) i torna a pujar a la posició de Sol.",
+      "practiceTips": [
+        "Fixa’t a mantenir una pressió uniforme amb els dits 5 i 4."
+      ]
+    },
+    "l4-p36-ex-03": {
+      "title": "Exercici rítmic — Núm. 3",
+      "subtitle": "Compàs C — grup de 4 corxeres i salt de tercera",
+      "summary": "Combina una successió de 4 corxeres consecutives per graus conjunts amb dues negres separades per un salt de tercera.",
+      "practiceTips": [
+        "Mantén regulars els temps 1 i 2 abans de tocar les negres dels temps 3–4."
+      ]
+    },
+    "l4-p36-ex-04": {
+      "title": "Lliçó de coordinació de les dues mans — Núm. 4",
+      "subtitle": "Compàs C — compta 1 – 2 – 3 – 4",
+      "summary": "Practica la frase musical suau i lligada de la mà dreta sobre l’acompanyament Alberti lent de la mà esquerra.",
+      "practiceTips": [
+        "Fixa’t a mantenir el so lligat dins de cada lligadura de fraseig de la mà dreta."
+      ]
+    },
+    "l4-p36-ex-05": {
+      "title": "Lliçó de lligadura d’unió — Núm. 5 (Sol major)",
+      "subtitle": "Compàs de 3/4 — pràctica de la lligadura d’unió a la mà esquerra",
+      "summary": "Primer exercici que aplica la lligadura d’unió a través de la barra de compàs, en Sol major (1 sostingut: F#).",
+      "practiceTips": [
+        "Als compassos 1→2, 3→4 i 5→6, la mà esquerra toca només la primera nota i la manté durant el temps 1 del compàs següent.",
+        "Fixa’t en la nota Fa sostingut (F#3) en la tonalitat de Sol major."
+      ]
+    },
+    "l4-p36-ex-06": {
+      "title": "Nota sostinguda — Núm. 6",
+      "subtitle": "Mantén la nota Sol (dit 5 de la mà dreta / dit 1 de la mà esquerra) durant tota la peça",
+      "summary": "Exercici polifònic que entrena la independència dels dits: mantén contínuament la rodona Sol amb lligadures mentre els altres dits es mouen.",
+      "practiceTips": [
+        "La mà dreta manté G4 (dit 5) i la mà esquerra manté G3 (dit 1) durant els 11 compassos, sense tornar a tocar les notes.",
+        "Mantén la mà arrodonida, el canell flexible i les espatlles relaxades."
+      ]
+    },
+    "l4-p37-cadets-gascogne": {
+      "title": "Les cadets de Gascogne (Els cadets de Gascunya)",
+      "subtitle": "Alegre i rítmic — marxa en compàs C",
+      "summary": "Peça animada d’estil de marxa, amb animats diàlegs de corxeres a la mà esquerra (compassos 4 i 12).",
+      "practiceTips": [
+        "Als compassos 10–12 hi ha una lligadura discontínua — practica lentament i per separat aquest canvi de dits.",
+        "Fixa’t en la successió de 4 corxeres de la mà esquerra al compàs 4 (C–G–E–D) i al compàs 12 (G–F–E–D)."
+      ]
+    },
+    "l4-p37-hiver-adieu": {
+      "title": "Hiver, adieu! (Adeu, hivern!)",
+      "subtitle": "Graciosa i lligada — compàs de 3/4, rall.",
+      "summary": "Cançó popular clàssica (Winter, ade!) en Do major; practica un legato suau i alentint gradualment (rall.) cap al final. (S’ha restablert l’altura correcta en Do major de l’original d’Ernest Van de Velde, perquè la línia del pentagrama es va traduir malament a la pàgina 37 de l’edició PDF vietnamita.)",
+      "practiceTips": [
+        "rall. (rallentando): tocar més lentament, reduint gradualment el tempo des del compàs 13.",
+        "Procura mirar el mínim possible les mans. Com menys les miris, millor."
+      ]
+    },
+    "l4-p38-ex-01": {
+      "title": "Exercici del puntet — Núm. 1",
+      "subtitle": "Compàs de 3/4 — negra amb punt + corxera",
+      "summary": "Dona èmfasi a la nota amb punt i mantén el ritme amb precisió: una negra amb punt dura un temps i mig (compta 1 – 2 i – 3).",
+      "practiceTips": [
+        "La negra amb punt sona durant el temps 1 i la primera meitat del temps 2; la corxera cau exactament a la «i» del temps 2."
+      ]
+    },
+    "l4-p38-ex-02": {
+      "title": "Exercici del puntet — Núm. 2",
+      "subtitle": "Compàs de 3/4 — negra amb punt seguida de 3 corxeres",
+      "summary": "Practica la continuïtat entre una negra amb punt i tres corxeres consecutives en compàs de 3/4.",
+      "practiceTips": [
+        "Repeteix els 4 primers compassos abans d’acabar amb una blanca amb punt C5 al compàs 5."
+      ]
+    },
+    "l4-p38-ex-03": {
+      "title": "Exercici del punt — Núm. 3",
+      "subtitle": "Compàs C — grup de 4 corxeres + negra amb punt",
+      "summary": "Passa amb fluïdesa de 4 corxeres als temps 1–2 al ritme de negra amb punt – corxera als temps 3–4.",
+      "practiceTips": [
+        "Compta «1 i 2 i 3 – 4 i» als compassos senars."
+      ]
+    },
+    "l4-p38-ex-04": {
+      "title": "Lliçó de melodia — Núm. 4",
+      "subtitle": "Compàs de 3/4 — combina una negra amb punt amb un ritme regular a la mà esquerra",
+      "summary": "La mà esquerra toca exactament 3 negres, cosa que facilita a la mà dreta col·locar les corxeres després del temps 2.",
+      "practiceTips": [
+        "Escolta clarament la corxera de la mà dreta que sona exactament entre el segon i el tercer temps de la mà esquerra."
+      ]
+    },
+    "l4-p38-ex-05": {
+      "title": "Lliçó de melodia — Núm. 5",
+      "subtitle": "Compàs C — Parelles de negres amb punt i sèries de 8 corxeres",
+      "summary": "Practica el ritme alegre i saltironant entre les negres amb punt i les sèries fluides de 8 corxeres.",
+      "practiceTips": [
+        "Fixa’t en els compassos 8–9: hi ha una cinquena C5–G5 ben marcada al primer temps."
+      ]
+    },
+    "l4-p38-ex-06": {
+      "title": "Lliçó de melodia — Núm. 6 (Sol major)",
+      "subtitle": "Compàs 3/4 — Melodia lírica en Sol major",
+      "summary": "Coordina les negres amb punt de la mà dreta amb el silenci de negra i la parella de corxeres de la mà esquerra, en Sol major.",
+      "practiceTips": [
+        "Fixa’t en el Fa sostingut (F#3) del compàs 4 de la mà esquerra i mantén la frase lligada dins de cada lligadura."
+      ]
+    },
+    "l4-p38-ex-07": {
+      "title": "Notes llargues — Núm. 7",
+      "subtitle": "Mantén el Do des del principi fins al final de la peça.",
+      "summary": "La mà dreta manté C4 amb el polze (1), i l’esquerra manté C3 amb el dit petit (5) durant els 9 compassos, mentre els altres dits es mouen.",
+      "practiceTips": [
+        "Mantén el Do sostingut sense tornar-lo a tocar; mou els altres dits amb suavitat i decisió."
+      ]
+    },
+    "l4-p39-la-tour-prends-garde": {
+      "title": "La tour prends garde! (Defensa’t a la torre)",
+      "subtitle": "Molt enèrgic i decidit — Compàs 3/4 (anacrusi d’1 temps)",
+      "summary": "Aquesta vigorosa cançó popular francesa comença amb una anacrusi d’1 temps (E5) i un ritme decidit de negra amb punt i corxera.",
+      "practiceTips": [
+        "El primer compàs és l’anacrusi (tercer temps): comença a tocar al «tres», abans que la mà esquerra toqui el primer temps.",
+        "Fixa’t en la lligadura de prolongació de C5 entre els compassos 8→9 i 16→17."
+      ]
+    },
+    "l4-p39-chant-du-soir": {
+      "title": "Chant du soir (Cançó del capvespre)",
+      "subtitle": "Lent i molt expressiu — Sol major, compàs C",
+      "summary": "Peça final de capítol, suau i expressiva, en Sol major, amb moltes frases llargues lligades i una parella de corxeres a la mà esquerra al compàs 4.",
+      "practiceTips": [
+        "No recullis el polze quan toquis una tecla amb el dit petit.",
+        "Als compassos 4–5 hi ha un arc de punts: practica per separat el canvi de dits amb totes dues mans."
+      ]
+    },
+    "l4-p40-flat-theory": {
+      "title": "Lliçó sobre el bemoll (Si♭)",
+      "subtitle": "Introducció al signe de bemoll i a l’armadura de Fa major",
+      "summary": "El bemoll (♭) abaixa l’altura d’una nota un semitò; quan s’escriu Si♭ al començament del pentagrama, totes les notes Si de la peça es toquen a la tecla negra de Si♭.",
+      "theoryBlocks": [
+        {
+          "kind": "diagram",
+          "diagramId": "accidentals",
+          "caption": "El bemoll (♭) abaixa una nota un semitò.",
+          "rows": [
+            {
+              "name": "Sostingut",
+              "desc": "Apuja l’altura de la nota un semitò."
+            },
+            {
+              "name": "Bemoll",
+              "desc": "Abaixa l’altura de la nota un semitò."
+            },
+            {
+              "name": "Becaire",
+              "desc": "Retorna la nota a la seva altura natural original."
+            }
+          ]
+        },
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Efecte del bemoll (♭)"
+        },
+        {
+          "kind": "paragraph",
+          "text": "El bemoll (♭) abaixa una nota un semitò (toca la tecla immediatament a l’esquerra al piano). En aquesta lliçó, coneixerem la nota Si♭ (B♭), la tecla negra situada a l’esquerra de la tecla blanca Si."
+        },
+        {
+          "kind": "callout",
+          "tone": "note",
+          "title": "Armadura de Fa major (1 bemoll: Si♭)",
+          "text": "Quan el bemoll (Si♭) s’escriu al començament del pentagrama (armadura de Fa major), totes les notes Si de la peça, en totes les octaves, s’han d’abaixar un semitò i esdevenir Si♭."
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Col·loca les mans en la posició de Fa major: Fa – Sol – La – Si♭ – Do.",
+            "Mà dreta: 1=F, 2=G, 3=A, 4=B♭ (tecla negra), 5=C.",
+            "Mà esquerra: 5=F, 4=G, 3=A, 2=B♭ (tecla negra), 1=C.",
+            "Quan vegis el signe (♭) entre parèntesis al mig de la peça, és un recordatori perquè no t’oblidis de tocar Si♭."
+          ]
+        }
+      ]
+    },
+    "l4-p40-ex-01": {
+      "title": "Tècnica de dits i ritme — Exercici 1",
+      "subtitle": "Corxeres regulars en posició de Do (C–G)",
+      "summary": "Practica grups de 8 corxeres alternant terceres i passatges per graus conjunts ascendents i descendents en compàs C.",
+      "practiceTips": [
+        "Mantén el canell relaxat i toca les corxeres de manera regular, sense comprimir el temps.",
+        "Practica primer només amb la mà dreta i després amb l’esquerra dues octaves més avall."
+      ]
+    },
+    "l4-p40-ex-02": {
+      "title": "Tècnica de dits i ritme — Exercici 2",
+      "subtitle": "Comença pel dit 5 (Sol) i baixa",
+      "summary": "Practica l’agilitat dels dits 5–4–3 en sentit descendent i acaba amb la blanca D5.",
+      "practiceTips": [
+        "Procura mantenir arrodonits el dit petit (mà dreta) i el polze (mà esquerra) quan toquin la tecla Sol."
+      ]
+    },
+    "l4-p40-ex-03": {
+      "title": "Tècnica de dits i ritme — Exercici 3",
+      "subtitle": "Cinquena repetida sobre Sol i Do",
+      "summary": "Practica l’extensió de la mà entre els dits 1 i 5, alternant-la amb moviments per graus conjunts.",
+      "practiceTips": [
+        "No tensis el canell quan repeteixis Sol (dit 5 de la mà dreta / dit 1 de la mà esquerra)."
+      ]
+    },
+    "l4-p40-ex-04": {
+      "title": "Dits al lloc correcte",
+      "subtitle": "La mà dreta toca corxeres lligades; la mà esquerra manté notes blanques.",
+      "summary": "Exercici per equilibrar el volum: la mà dreta toca suaument seguint cada lligadura, i l’esquerra manté un acompanyament ferm amb blanques.",
+      "practiceTips": [
+        "Mantén la mà esquerra suau i amb un so rodó, i enllaça cada compàs seguint les lligadures de la mà dreta."
+      ]
+    },
+    "l4-p40-ex-05": {
+      "title": "Exercici en Fa major (Si♭) — Exercici 5",
+      "subtitle": "Introducció al dit 4 de la mà dreta / dit 2 de l’esquerra sobre la tecla negra Si♭",
+      "summary": "Practica passatges per graus conjunts ascendents i descendents i l’arpegi de Fa major amb l’armadura d’1 bemoll (Si♭).",
+      "practiceTips": [
+        "Desplaça la mà una mica més endins perquè el dit 4 (mà dreta) i el dit 2 (mà esquerra) arribin còmodament a la tecla negra Si♭.",
+        "Fixa’t en les notes Mi (E4 / E2) del compàs 4, un semitò per sota de Fa."
+      ]
+    },
+    "l4-p40-ex-06": {
+      "title": "Exercici en Fa major (Si♭) — Exercici 6",
+      "subtitle": "Comença per Do amb Si♭ constant.",
+      "summary": "Consolida la sensació de la tecla negra Si♭ per al dit 4 (mà dreta) i el dit 2 (mà esquerra), combinada amb terceres dins de l’acord de Fa.",
+      "practiceTips": [
+        "Escolta atentament el timbre càlid de Fa major i recorda de tocar totes les notes Si com a Si♭."
+      ]
+    },
+    "l4-p40-ex-07": {
+      "title": "Lliçó en Fa major (Si♭) — Exercici 7",
+      "subtitle": "Independència de les dues mans amb Si♭ en tots dos pentagrames",
+      "summary": "Peça completa per a dues mans en Fa major (Si♭); la mà esquerra toca un acompanyament de negres sobre C4, mantenint la posició.",
+      "practiceTips": [
+        "Mantén el polze de la mà esquerra lleugerament sobre el Do central (C4).",
+        "Fixa’t en els recordatoris (♭) de la mà dreta al compàs 1 i de la mà esquerra al compàs 3."
+      ]
+    },
+    "l4-p40-ex-08": {
+      "title": "Notes llargues (mantén 2 notes: Do i Sol)",
+      "subtitle": "Cada mà manté dues notes llargues (C i G), mentre els tres dits del mig es mouen independentment.",
+      "summary": "Exercici avançat d’independència dels dits: mantén Do i Sol amb els dits 1 i 5 mentre els dits 2–3–4 toquen els compassos repetits.",
+      "practiceTips": [
+        "Toca cada compàs diverses vegades; mantén el canell relaxat i no premis les tecles amb força.",
+        "Assegura’t que Do i Sol continuïn sonant sense interrupció mentre aixeques suaument els dits del mig."
+      ]
+    },
+    "l4-p41-jai-du-bon-tabac": {
+      "title": "J'ai du bon tabac (Tinc bon tabac)",
+      "subtitle": "Decidit i resolut — Dansa popular francesa alegre",
+      "summary": "Peça en compàs C amb 2 temps d'anacrusi, diàleg clar entre la mà dreta i la mà esquerra, i un final enèrgic i més ràpid.",
+      "practiceTips": [
+        "Mantén un pols clar i precís en els grups inicials de corxeres de cada frase.",
+        "Para atenció al fragment final des del compàs 13, indicat «Molt fort i ràpid»."
+      ]
+    },
+    "l4-p41-dodo-lenfant-do": {
+      "title": "Dodo, l'enfant do! (Non, non, petit, dorm bé)",
+      "subtitle": "Amb calma i molt lligat — Tonalitat de Fa major (Si♭)",
+      "summary": "Cançó de bressol delicada en Fa major, amb una melodia aguda (F5–C6) i lligadures llargues i fluides.",
+      "practiceTips": [
+        "Llegeix els noms de les notes i entona-les abans de tocar per familiaritzar-te amb les línies addicionals superiors (A5, B♭5, C6).",
+        "Als compassos 9–10 hi ha la indicació «Disminueix molt»; redueix gradualment el volum com en una cançó de bressol."
+      ]
+    },
+    "l4-p42-compound-theory": {
+      "title": "Compàs 3/8 i compàs 6/8",
+      "subtitle": "Compta els temps en corxeres en els compassos en què la corxera és la unitat de temps.",
+      "summary": "Al compàs 3/8, cada compàs té 3 corxeres; al compàs 6/8, cada compàs té 6 corxeres. Cada corxera equival a 1 temps comptat.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Estructura dels compassos 3/8 i 6/8"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Quan el denominador de la indicació de compàs és 8, la unitat bàsica de durada és la corxera (♪). En les primeres etapes de pràctica, considerem que cada corxera equival a 1 temps comptat."
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Compàs 3/8: cada compàs té 3 corxeres — compta 1 – 2 – 3.",
+            "Compàs 6/8: cada compàs té 6 corxeres — compta 1 – 2 – 3 – 4 – 5 – 6.",
+            "Negra (♩) = 2 temps (2 corxeres).",
+            "Negra amb punt (♩.) = 3 temps (3 corxeres — un compàs 3/8 complet).",
+            "Blanca amb punt (𝅗𝅥.) = 6 temps (6 corxeres — un compàs 6/8 complet)."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Com mantenir un pols regular",
+          "text": "Compta en veu alta i regularment «1 – 2 – 3» o «1 – 2 – 3 – 4 – 5 – 6» abans d’augmentar la velocitat, especialment amb les negres amb punt i les blanques amb punt."
+        }
+      ]
+    },
+    "l4-p42-ex-01": {
+      "title": "Exercici rítmic en compàs 3/8 — Exercici 1",
+      "subtitle": "Compta regularment 1–2–3 a cada compàs 3/8.",
+      "summary": "Practica grups de 3 corxeres, el patró negra + corxera i la negra amb punt en compàs 3/8.",
+      "practiceTips": [
+        "Compta en veu alta «1 – 2 – 3» a cada compàs; mantén la negra amb punt durant els 3 temps complets."
+      ]
+    },
+    "l4-p42-ex-02": {
+      "title": "Exercici rítmic en compàs 6/8 — Exercici 2",
+      "subtitle": "Compta regularment 1–2–3–4–5–6 a la posició de Do.",
+      "summary": "Combina grups de 6 corxeres, el patró negra + corxera i la blanca amb punt en compàs 6/8.",
+      "practiceTips": [
+        "Mantén la blanca amb punt als compassos 4 i 8 durant els 6 temps comptats complets."
+      ]
+    },
+    "l4-p42-ex-03": {
+      "title": "Exercici rítmic en compàs 6/8 — Exercici 3",
+      "subtitle": "Compàs 6/8 a la posició de Sol (G–D).",
+      "summary": "Practica el canvi de posició de la mà a Sol (G–D), sense armadura, en ritme de 6/8.",
+      "practiceTips": [
+        "Para atenció a mantenir la mà relaxada en passar al patró de 3 corxeres + negra amb punt als compassos 5–6."
+      ]
+    },
+    "l4-p42-ex-04": {
+      "title": "Lliçó en compàs 3/8 — Exercici 4",
+      "subtitle": "Dues mans en compàs 3/8 amb acompanyament arpegiat de Do major.",
+      "summary": "La mà dreta toca la melodia amb lligadures; la mà esquerra acompanya amb 3 corxeres arpegiades (Do–Mi–Sol) regulars.",
+      "practiceTips": [
+        "Fes una lleu separació abans del compàs 5 i després toca lligat fins al final de la peça."
+      ]
+    },
+    "l4-p42-ex-05": {
+      "title": "Lliçó en compàs 6/8 — Exercici 5 (Sol major)",
+      "subtitle": "Dues mans en compàs 6/8 en Sol major (Fa♯).",
+      "summary": "La mà esquerra acompanya amb un arpegi de 6 corxeres en Sol major; la mà dreta toca lligat i amb suavitat a cada compàs.",
+      "practiceTips": [
+        "Para atenció a l’armadura amb 1 sostingut (Fa♯), especialment a la mà esquerra als compassos 2 i 6.",
+        "Compta regularment 1–2–3–4–5–6 i fes una lligadura neta seguint cada arc de cada compàs."
+      ]
+    },
+    "l4-p42-ex-06": {
+      "title": "Notes llargues sostingudes (mantén 2 notes: Do i Re)",
+      "subtitle": "Cada mà manté 2 notes adjacents, Do i Re; practica els dits febles 3–4–5.",
+      "summary": "Mantén fermament el parell de tecles adjacents Do i Re mentre els dits 3–4–5 (mà dreta) o 1–2–3 (mà esquerra) es mouen amb independència.",
+      "practiceTips": [
+        "Relaxa el dors de la mà i les espatlles; fes servir només el pes natural per mantenir Do i Re.",
+        "Practica cada compàs lentament i diverses vegades abans de passar al següent."
+      ]
+    },
+    "l4-p43-aubade-printaniere": {
+      "title": "Aubade printanière (Albada primaveral)",
+      "subtitle": "Amb gràcia — Compàs 6/8 en Do major.",
+      "summary": "Peça matinal suau i alegre en compàs 6/8, amb acompanyament d’arpegis ondulants a la mà esquerra.",
+      "practiceTips": [
+        "Compta regularment 1–2–3–4–5–6 al primer compàs per mantenir la sensació flotant pròpia del 6/8.",
+        "Para atenció al passatge de línia discontínua del compàs 7, quan les dues mans es mouen en direccions oposades."
+      ]
+    },
+    "l4-p43-chanson-bretonne": {
+      "title": "Chanson Bretonne (Cançó bretona)",
+      "subtitle": "Amb comoditat — Compàs 3/8 en Sol major (Fa♯).",
+      "summary": "Cançó popular enèrgica de Bretanya, destacada pel passatge central amb negres accentuades (>) a l’uníson per les dues mans.",
+      "practiceTips": [
+        "Prem amb força les tecles marcades amb accent (>) i mantén fermament el compàs 3/8.",
+        "Para atenció a l’armadura de Sol major (Fa♯ al compàs 7, mà esquerra)."
+      ]
+    },
+    "l4-p44-thumb-theory": {
+      "title": "Passar el dit per damunt del polze.",
+      "subtitle": "Tècnica de passar el dit 2 per damunt del polze (1) mantenint el canell estable.",
+      "summary": "En passar els dits per damunt del polze, mantén el braç i el canell quiets per canviar de nota amb fluïdesa, com a preparació per tocar escales.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Tècnica de passar el dit per damunt del polze."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Als exercicis de les pàgines 44–45, el dit 2 passa suaument per damunt del polze (1) fins a la tecla del costat (per exemple, mà dreta: G4(1)–F♯4(2)–G4(1), o C5(1)–B4(2)–C5(1)). Això és una preparació directa per a la tècnica de tocar escales."
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Nota important del llibre.",
+          "text": "En passar els dits per damunt del polze, cal mantenir el braç i el canell quiets. Gira lleugerament l’articulació del dit 2 per passar per damunt del dit 1; no obris el colze cap enfora."
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Exercicis 1 i 2: repeteix cada patró 4 vegades per familiaritzar-te amb la sensació de passar el dit 2 per damunt del dit 1.",
+            "Exercici 3 (Sol major): combina el pas del dit amb un sostingut accidental (A♯4 als compassos 5 i 7).",
+            "Exercici 4 (Do major): practica per separat 4 vegades els passatges amb arcs discontinus (compassos 7–8 i 15–16)."
+          ]
+        }
+      ]
+    },
+    "l4-p44-ex-01": {
+      "title": "Passar el dit per damunt del polze — Exercici 1.",
+      "subtitle": "Repeteix 4 vegades — Passa el dit 2 per damunt del dit 1 a la tecla negra Fa♯",
+      "summary": "Model curt repetit 4 vegades per practicar el moviment de passar el dit 2 per sobre del polze amb les dues mans alhora.",
+      "practiceTips": [
+        "Mantén el braç i el canell quiets; només el dit 2 ha de passar ràpidament per sobre del dit 1 fins a la tecla negra F♯."
+      ]
+    },
+    "l4-p44-ex-02": {
+      "title": "Passar el dit per sobre del polze — Exercici 2",
+      "subtitle": "Repeteix 4 vegades — Passar el dit 2 per sobre del dit 1 en tecles blanques",
+      "summary": "El model repetit en tecles blanques entrena l’elasticitat i la precisió del dit 2 quan passa per sobre del polze.",
+      "practiceTips": [
+        "Marca bé el compàs regular de 4/4 i no t’enduris el canell mentre ho repeteixes 4 vegades."
+      ]
+    },
+    "l4-p44-ex-03": {
+      "title": "Passar el dit per sobre del polze — Exercici 3 (Sol major)",
+      "subtitle": "Aplicació del pas del dit amb Fa♯ i La♯ accidentals",
+      "summary": "Exercici pràctic en la tonalitat de Sol major, per entrenar la resposta de passar el dit 2 per sobre del dit 1 i tocar la nota accidental A♯4.",
+      "practiceTips": [
+        "Compta 1–2–3–4 regularment al primer compàs.",
+        "Para atenció a la nota A♯4 (tecla negra) als compassos 5 i 7."
+      ]
+    },
+    "l4-p44-ex-04": {
+      "title": "Passar el dit per sobre del polze — Exercici 4 (Do major)",
+      "subtitle": "Dues mans en compàs C — Practica els compassos 7–8 i 15–16 4 vegades",
+      "summary": "Exercici de síntesi per practicar les corxeres i el pas del dit 2 per sobre del 1/3 per sobre de l’1, sobre una base de notes negres regulars a la mà esquerra.",
+      "practiceTips": [
+        "Practica per separat primer els dos passatges marcats «4 vegades» (compassos 7–8 i 15–16) abans d’ajuntar tota la peça."
+      ]
+    },
+    "l4-p45-meunier-tu-dors": {
+      "title": "Meunier, tu dors! (Dorms, moliner!)",
+      "subtitle": "Una mica pesant — Compàs de 3/4 amb 1 temps d’anacrusi",
+      "summary": "Cançó popular francesa que imita el gir regular del molí de vent i combina el pas del dit 2 per sobre de l’1 als compassos 3 i 7.",
+      "practiceTips": [
+        "La mà esquerra manté regularment el baix C3 durant tot el compàs, mentre que E3 sona als temps 2 i 3.",
+        "Para atenció a passar suaument el dit 2 (B4) per sobre del dit 1 (C5) als compassos 3 i 7."
+      ]
+    },
+    "l4-p45-petite-berceuse": {
+      "title": "Petite berceuse (Cançó de bressol)",
+      "subtitle": "Molt dolça — Sol major (Fa♯), compàs de 6/8, canvi a clau de sol a la mà esquerra",
+      "summary": "Cançó de bressol poètica en compàs de 6/8 i tonalitat de Sol major, amb una fermata (𝄐), un passatge de contrapunt amb les dues mans en paral·lel i canvi a clau de sol a la mà esquerra al compàs 17.",
+      "practiceTips": [
+        "Mantén la nota amb fermata (𝄐) més temps al compàs 13 (compte com a compàs 12 després de l’anacrusi).",
+        "Para atenció al canvi de la mà esquerra a clau de sol a partir del compàs 17 i al ritardando (rall.) als 4 últims compassos."
+      ]
+    },
+    "l5-p46-level5-theory": {
+      "title": "Nivell 5 — Obertura i contracció de la mà i acords",
+      "subtitle": "Amplia la tècnica de les mans per tocar amb més seguretat i riquesa expressiva",
+      "summary": "Al nivell 5, l’alumne aborda tres tècniques essencials: l’obertura dels dits (allargar-se més enllà de la posició de cinc dits), la contracció dels dits (apropar els dits) i la pulsació simultània d’acords de diverses notes.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Introducció al nivell 5"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Al nivell 5, aprendreu les tècniques d’obertura i contracció dels dits, així com els acords de diverses notes. Els exercicis seran més difícils per entrenar els dits perquè siguin més flexibles i hàbils, i establir una base sòlida per a una interpretació més rica."
+        },
+        {
+          "kind": "callout",
+          "tone": "note",
+          "title": "Com practicar acords de 2 notes (díades)",
+          "text": "Prem 2 tecles alhora amb 2 dits, amb fermesa i profunditat; assegura’t que les dues notes sonin uniformement, sense desfasament ni rigidesa al canell."
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Obertura: mantén la mà relaxada i amplia la distància entre dos dits (per exemple, entre els dits 1–2 o 1–5), en lloc de limitar-te a una posició de cinc tecles consecutives.",
+            "Contracció: apropa els dits entre si (grups de 3 dits: 1–2–3, 2–3–4, 3–4–5) per canviar de posició de la mà amb fluïdesa.",
+            "Dedica més temps a practicar a fons els passatges amb punts de staccato i els compassos repetits «4 vegades».",
+            "Continua vocalitzant les notes per llegir correctament alhora el nom de la nota, l’altura i el ritme."
+          ]
+        }
+      ]
+    },
+    "l5-p46-ex-01": {
+      "title": "Exercici d’obertura dels dits — Exercici 1",
+      "subtitle": "Obertura de setena (G4–F5) — Toca 4 vegades",
+      "summary": "Practica l’obertura de la mà des de Sol (dit 1 de la mà dreta / dit 5 de la mà esquerra) fins a Fa en un registre més agut, i després retorna la mà per graus conjunts.",
+      "practiceTips": [
+        "Relaxa el canell en saltar de G4 a F5; no giris el colze.",
+        "Repeteix-ho 4 vegades amb un pols regular i després ajunta les dues mans separades per 2 octaves."
+      ]
+    },
+    "l5-p46-ex-02": {
+      "title": "Exercici d’obertura dels dits — Exercici 2",
+      "subtitle": "Obertura descendent fins a Sol — Toca 4 vegades",
+      "summary": "Sentit descendent de l’exercici d’obertura: des de F5, baixa per graus conjunts i després obre fins a G4.",
+      "practiceTips": [
+        "Mantén ferms el dit 5 (mà dreta) i el dit 1 (mà esquerra) en començar des de les notes F5/E5.",
+        "Repeteix-ho 4 vegades amb molta regularitat."
+      ]
+    },
+    "l5-p46-ex-03": {
+      "title": "Exercici d’acords de 2 notes — Exercici 3",
+      "subtitle": "3a ascendent i descendent en compàs de 3/4",
+      "summary": "Practica pressionar 2 tecles alhora amb fermesa i profunditat amb les parelles de dits 1–3, 2–4 i 3–5.",
+      "practiceTips": [
+        "Deixa caure el pes del braç uniformement sobre les 2 tecles perquè les 2 notes sonin en el mateix instant.",
+        "Escolta si alguna nota sona més tard que l’altra."
+      ]
+    },
+    "l5-p46-ex-04": {
+      "title": "Exercici d’acords de 2 notes — Exercici 4",
+      "subtitle": "Lligadures de 3a consecutives — 4 vegades",
+      "summary": "Passa amb fluïdesa entre dues parelles de terceres consecutives dins d’una mateixa lligadura d’expressió legato.",
+      "practiceTips": [
+        "Prem les dues tecles a fons i aixeca-les suaument alhora en passar a la parella següent.",
+        "Practica-ho 4 vegades amb cada mà abans d’ajuntar les dues mans."
+      ]
+    },
+    "l5-p46-ex-05": {
+      "title": "Exercici d’acompanyament amb acords — Exercici 5",
+      "subtitle": "Nota greu sola alternada amb acords de 2 notes",
+      "summary": "Reprodueix el ritme bàsic d’acompanyament de vals: al temps 1, una nota greu sola; als temps 2–3, una tercera (E–G) o una segona (F–G).",
+      "practiceTips": [
+        "Distingeix clarament la fermesa de la nota sola al temps 1 i la precisió regular de les 2 notes de l’acord als temps 2–3.",
+        "Para atenció a baixar suaument a B3 als compassos 4 i 6."
+      ]
+    },
+    "l5-p46-ex-06": {
+      "title": "Obertura i acompanyament amb acords — Exercici 6",
+      "subtitle": "Exercici a dues mans en compàs de 3/4 — Acompanyament amb acords sostinguts",
+      "summary": "La mà dreta practica l’obertura de 6a (E5–G4) en una línia melòdica lligada, mentre que la mà esquerra acompanya amb acords de 2 notes sostinguts durant 3 temps i marcats amb accent (>) .",
+      "practiceTips": [
+        "Accentua lleugerament el temps 1 de la mà esquerra durant els 4 primers compassos, seguint els accents (>) .",
+        "Mantén el canell dret molt flexible en saltar entre G4 i E5/D5."
+      ]
+    },
+    "l5-p46-ex-07": {
+      "title": "Obertura i acompanyament amb acords — Exercici 7",
+      "subtitle": "Dues veus a la mà esquerra: baix C3 sostingut + acord de 2 notes",
+      "summary": "La mà esquerra manté el Do3 com a nota pedal durant tot el compàs, mentre els dos dits superiors acompanyen amb acords de 3a/2a als temps 2 i 3.",
+      "practiceTips": [
+        "No aixequis el dit 5 (Do3) de la mà esquerra mentre prems els acords Mi3–Sol3 o Fa3–Sol3 als temps 2–3.",
+        "Atenció: al compàs 4, la mà esquerra té un silenci de negra al temps 3."
+      ]
+    },
+    "l5-p47-cyrano": {
+      "title": "Cyrano de Bergerac",
+      "subtitle": "Alegre — Do major, compàs C amb 1 temps d’anacrusi",
+      "summary": "Peça animada amb acords d’acompanyament de dues notes, de marxa, a la mà esquerra; la secció central passa als acords de Sol major / Re7 (amb Fa♯3) a dues veus.",
+      "practiceTips": [
+        "Toca amb alegria i precisió els parells d’anacrusis de corxeres.",
+        "Secció central (després de la doble barra): la mà esquerra manté la nota pedal Sol3 / Fa♯3 amb una durada llarga mentre els dits 1–2–3 toquen l’acord superior.",
+        "Nota: l’edició vietnamita va col·locar erròniament el Sol3 greu a la cinquena línia (La3) als dos primers/últims compassos de la secció central; la partitura digital conserva l’altura original correcta, Sol3, en harmonia amb Si3–Re4."
+      ]
+    },
+    "l5-p47-valse-alsacienne": {
+      "title": "Valse Alsacienne (Vals alsacià)",
+      "subtitle": "Amb molt de ritme — Sol major (Fa♯), caselles de primera i segona vegada 1./2.",
+      "summary": "Vals elegant en Sol major, amb un accent clar al temps 1, caselles de primera i segona vegada 1./2. i acords de tres notes Sol–Si–Re a la mà esquerra.",
+      "practiceTips": [
+        "Segueix exactament la digitació per executar correctament la tècnica dels acords.",
+        "Accentua clarament el temps 1 de cada compàs de vals; toca els temps 2–3 més suaument."
+      ]
+    },
+    "l5-p48-ex-01": {
+      "title": "Exercici continu d’extensió dels dits",
+      "subtitle": "Obre una 3a entre els dits 1–2 (ascendent) i 5–4 (descendent)",
+      "summary": "Patró d’extensió dels dits a l’estil Hanon: puja de Do4 a Si4 i després baixa de Sol5 a Do4; desenvolupa la flexibilitat entre els dits 1–2 de la mà dreta i 5–4 de la mà esquerra.",
+      "practiceTips": [
+        "Mantén les corxeres completament regulars, sense aturar-te a l’extensió de 3a.",
+        "Practica primer cada mà per separat (la mà esquerra dues octaves més avall) abans de tocar-les juntes."
+      ]
+    },
+    "l5-p48-ex-02": {
+      "title": "Exercici d’extensió dels dits en diàleg entre les dues mans",
+      "subtitle": "Alternança de 6 corxeres i una blanca amb punt — (3 vegades)",
+      "summary": "Les mans s’alternen tocant grups de 6 corxeres lligades, seguits d’una blanca amb punt; obre una 3a entre els dits 1–3 (mà dreta) i 3–5 (mà esquerra).",
+      "practiceTips": [
+        "Mantén la blanca amb punt durant els 3 temps mentre l’altra mà toca el grup de 6 corxeres.",
+        "Repeteix 3 vegades seguides sense interrompre el pols."
+      ]
+    },
+    "l5-p48-ex-03": {
+      "title": "Posició de La menor — Exercici",
+      "subtitle": "Posició de cinc dits de La menor (La–Si–Do–Re–Mi), amb extensions descendents a Fa4 i Sol♯4",
+      "summary": "Familiaritza’t amb el caràcter melangiós propi de La menor en la posició de cinc dits La–Mi; la secció B practica l’extensió del dit 1/5 cap avall fins a la tecla blanca Fa i la tecla negra Sol♯.",
+      "practiceTips": [
+        "La mà esquerra toca dues octaves per sota de la mà dreta.",
+        "Atenció a la nota Sol♯4 (tecla negra) a l’últim compàs de la secció B."
+      ]
+    },
+    "l5-p48-ex-04": {
+      "title": "Posició de La menor — Lliçó amb melodia",
+      "subtitle": "Mantén la nota pedal La2 durant tot el compàs; Sol♯4 al final de la peça",
+      "summary": "Lliçó melòdica suau en La menor que treballa la nota pedal rodona (La2) a la mà esquerra, el fraseig lligat a la mà dreta i la nota Sol♯4 que condueix a la tònica La.",
+      "practiceTips": [
+        "Compta clarament «1 – 2 – 3 – 4» als dos primers compassos i mantén premut La2 (dit 5 de la mà esquerra) durant els 4 temps sencers.",
+        "Atenció a la nota Sol♯4 (tecla negra) a l’últim compàs."
+      ]
+    },
+    "l5-p49-valsons-toujours": {
+      "title": "Valsons toujours (Ballem vals cada dia)",
+      "subtitle": "Animat — Do major que passa a Sol major (compàs 17), D.C. al FIN",
+      "summary": "Vals animat d’estructura ternària (ABA): la primera secció és en Do major, la secció central passa a l’armadura de Sol major (Fa♯) a partir del compàs 17, després torna al començament i acaba a FIN.",
+      "practiceTips": [
+        "Atenció al canvi d’armadura a Sol major (toca totes les notes Fa com a Fa♯) a partir del compàs 17.",
+        "Toca amb legato les frases llargues lligades de la mà dreta i mantén el ritme de vals alegre i lleuger."
+      ]
+    },
+    "l5-p49-chant-arabe": {
+      "title": "Chant Arabe (Cançó àrab)",
+      "subtitle": "La menor — Compàs 3/4, accents marcats (>), D.C. al FIN",
+      "summary": "Melodia amb un marcat aire oriental en La menor i compàs 3/4 (segons la partitura original), sobre una cinquena greu La2–Mi3 que repica regularment com un tambor; toca des del començament fins a FIN després de D.C.",
+      "practiceTips": [
+        "Aixeca el dit de la tecla només quan un altre dit ja hagi premut la tecla següent (legato).",
+        "Toca amb força i claredat les notes accentuades (>) al temps 1."
+      ]
+    },
+    "l5-p50-ex-01": {
+      "title": "Exercici de contracció dels dits — Dits 1–2–3",
+      "subtitle": "Compàs 6/8 — Contrau la posició del grup de 3 dits 1–2–3",
+      "summary": "Practica la contracció ascendent i descendent amb grups de 3 corxeres en compàs 6/8, amb els dits 1–2–3 (mà dreta) i 3–2–1 (mà esquerra).",
+      "practiceTips": [
+        "Desplaça la mà suaument en contreure el dit 1 cap al dit 3.",
+        "Sent els 2 temps principals de cada compàs de 6/8."
+      ]
+    },
+    "l5-p50-ex-02": {
+      "title": "Exercici de contracció dels dits — Dits 2–3–4",
+      "subtitle": "Compàs 6/8 — Contrau la posició del grup de 3 dits 2–3–4",
+      "summary": "La mateixa melodia de l’exercici 1, però tocada amb el grup central de dits 2–3–4 per augmentar-ne la independència i flexibilitat.",
+      "practiceTips": [
+        "Mantén arrodonides les puntes dels dits 3 i 4; evita que es doblegui l’articulació de la falange distal."
+      ]
+    },
+    "l5-p50-ex-03": {
+      "title": "Exercici de contracció dels dits — Dits 3–4–5",
+      "subtitle": "Compàs 6/8 — Contrau la posició del grup de 3 dits més dèbils 3–4–5",
+      "summary": "La mateixa melodia de l’exercici 1, però tocada amb el grup de dits 3–4–5 per desenvolupar la força i el control dels dits anular i petit.",
+      "practiceTips": [
+        "Practica a un tempo moderat i còmode per mantenir el mateix volum als dits 3, 4 i 5."
+      ]
+    },
+    "l5-p50-ex-04": {
+      "title": "Exercici d’extensió dels dits a la mà dreta i de contracció a la mà esquerra",
+      "subtitle": "Totes dues mans en compàs C — Contrast entre extensió (MD) i contracció (ME) dels dits",
+      "summary": "Mentre la mà dreta obre els dits 1–2–5 i manté una rodona, la mà esquerra avança i contreu els dits 1–3 per continuar canviant de posició.",
+      "practiceTips": [
+        "Practica la mà dreta per separat i recorda obrir una 3a entre els dits 1–2 i una 4a entre els dits 2–5.",
+        "A la mà esquerra, para atenció al moviment de contracció del dit 1 cap avall fins al dit 3 als compassos parells."
+      ]
+    },
+    "l5-p50-ex-05": {
+      "title": "Posició de Sol menor — Exercici",
+      "subtitle": "Armadura de 2 bemolls (Si♭, Mi♭) — Només s’utilitza la nota Si♭ a la peça",
+      "summary": "Practica la posició de cinc dits en Sol menor (Sol–La–Si♭–Do–Re). L’armadura estàndard impresa té 2 bemolls (Si♭, Mi♭), però dins del registre de la peça només s’utilitza la tecla negra Si♭.",
+      "practiceTips": [
+        "Mantén ferm el dit 3 sobre la tecla negra Si♭ a totes dues mans.",
+        "Practica primer només amb la mà dreta i després amb l’esquerra dues octaves més avall."
+      ]
+    },
+    "l5-p50-ex-06": {
+      "title": "Posició de Sol menor — Lliçó",
+      "subtitle": "Dues mans, compàs 3/4 en Sol menor (2 bemolls: B♭, E♭)",
+      "summary": "Lliçó de diàleg melòdic entre les dues mans en Sol menor: durant els 4 primers compassos, la mà dreta porta la melodia; als compassos 5–6, la mà esquerra li respon, i després les dues mans s’entrellacen fins al final.",
+      "practiceTips": [
+        "Compteu clarament «1 – 2 – 3» al primer compàs perquè la mà esquerra entri amb precisió al tercer temps.",
+        "Fixeu-vos que els bemolls (♭) de recordatori dels compassos 1 (MD) i 3 (ME) afecten tots dos la nota Si♭."
+      ]
+    },
+    "l5-p51-bon-voyage": {
+      "title": "Bon voyage! (Bon viatge!)",
+      "subtitle": "Moderat, animat — Do major, compàs C",
+      "summary": "Peça alegre i animada, amb ritme de marxa en Do major, per practicar l’alternança de negres i corxeres entre les dues mans.",
+      "practiceTips": [
+        "Manteniu el pols estable en les parelles de corxeres de la mà esquerra (G3–F3).",
+        "Marqueu clarament el legato seguint cada lligadura llarga de la mà dreta."
+      ]
+    },
+    "l5-p51-air-dautrefois": {
+      "title": "Air d'autrefois (Cançó d’antany)",
+      "subtitle": "Lent, lluminós — Sol menor (B♭, E♭), amb F♯",
+      "summary": "Peça clàssica i suau en Sol menor (2 bemolls: B♭, E♭), amb una sensible inusual, F♯, a la mà esquerra; comença amb una frase de pregunta i resposta entre les dues mans.",
+      "practiceTips": [
+        "Fixeu-vos en l’armadura de 2 bemolls (Si♭, Mi♭) i en la tecla negra F♯ als compassos 6, 10 i 12 de la mà esquerra.",
+        "Toqueu a poc a poc i amb claredat, mantenint uniforme la durada de les blanques."
+      ]
+    },
+    "l5-p52-natural-theory": {
+      "title": "El becaire (♮), posició de Re menor i cànon",
+      "subtitle": "Com retornar les notes a l’altura natural i introducció al cànon",
+      "summary": "El becaire (♮) anul·la l’efecte d’un bemoll (♭) o d’un sostingut (♯) i retorna la nota a la tecla blanca natural. Aquesta pàgina també presenta la posició de Re menor (amb C♯) i el cànon.",
+      "theoryBlocks": [
+        {
+          "kind": "diagram",
+          "diagramId": "accidentals",
+          "caption": "El becaire (♮) anul·la l’efecte d’un sostingut o d’un bemoll.",
+          "rows": [
+            {
+              "name": "Sostingut",
+              "desc": "Apuja l’altura de la nota un semitò."
+            },
+            {
+              "name": "Bemoll",
+              "desc": "Abaixa l’altura de la nota un semitò."
+            },
+            {
+              "name": "Becaire",
+              "desc": "Retorna la nota a la seva altura natural original."
+            }
+          ]
+        },
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "El becaire (♮)"
+        },
+        {
+          "kind": "paragraph",
+          "text": "El becaire (♮) retorna la nota a la seva altura natural: anul·la el sostingut (♯) o el bemoll (♭) de l’armadura o d’una alteració anterior dins del mateix compàs."
+        },
+        {
+          "kind": "callout",
+          "tone": "note",
+          "title": "Exemple en Fa major (Lliçó 3)",
+          "text": "L’armadura de Fa major estableix que totes les notes Si són Si♭ (tecla negra). Quan apareix el signe B♮ (Si becaire), toqueu el Si natural a la tecla blanca; l’efecte es manté fins al final del compàs."
+        },
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Posició de Re menor i cànon"
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Posició de Re menor (D minor): armadura d’1 bemoll (Si♭); sovint s’hi afegeix la sensible C♯ (Do sostingut) per crear atracció cap a la tònica Re.",
+            "Cànon: forma musical en què les dues mans interpreten la mateixa melodia successivament, amb un interval de temps entre elles (per exemple, a la Lliçó 7 la mà esquerra entra 3 temps de corxera després de la mà dreta).",
+            "Practiqueu sempre amb cura el legato seguint les lligadures per donar més expressivitat a la peça."
+          ]
+        }
+      ]
+    },
+    "l5-p52-ex-01": {
+      "title": "Exercici de legato en Fa major — Lliçó 1",
+      "subtitle": "Posició de Fa (F–C), pràctica de les lligadures de legato",
+      "summary": "Practiqueu el legato amb una seqüència de negres i corxeres dins l’armadura de Fa major (Si♭).",
+      "practiceTips": [
+        "Manteniu els dits enllaçats amb fluïdesa, sense aixecar-los de les tecles dins l’abast de la lligadura.",
+        "Practica primer només amb la mà dreta i després amb l’esquerra dues octaves més avall."
+      ]
+    },
+    "l5-p52-ex-02": {
+      "title": "Exercici de corxeres regulars en Fa major — Lliçó 2",
+      "subtitle": "Posició de Fa (F–C), ritme continu de corxeres",
+      "summary": "Practiqueu la regularitat entre els dits en tocar corxeres contínues amb la tecla negra Si♭.",
+      "practiceTips": [
+        "Manteniu el canell relaxat i toqueu amb regularitat amb els dits 3 i 4 en passar per Si♭."
+      ]
+    },
+    "l5-p52-ex-03": {
+      "title": "Exercici del becaire (♮) — Lliçó 3",
+      "subtitle": "Practiqueu B♮ per anul·lar el Si♭ de l’armadura dins del compàs",
+      "summary": "Introducció del becaire (♮) directament sobre la nota Si (B♮) dins l’armadura de Fa major; l’efecte dura fins al final del compàs.",
+      "practiceTips": [
+        "Distingiu clarament B♭ (tecla negra) al compàs 1 de B♮ (tecla blanca) als compassos 2 i 3.",
+        "Tingueu en compte que el becaire al començament dels compassos 2 i 3 també s’aplica a la nota Si del quart temps."
+      ]
+    },
+    "l5-p52-ex-04": {
+      "title": "Lliçó — Compàs 3/4 en Fa major (Lliçó 4)",
+      "subtitle": "Regular — Corxeres lligades sobre acords de la mà esquerra",
+      "summary": "Practiqueu grups de 6 corxeres regulars al registre agut de la mà dreta, sobre acords de tercera i la nota C4 a la mà esquerra, en compàs 3/4.",
+      "practiceTips": [
+        "Compteu clarament 1 - 2 - 3 a cada compàs per mantenir la regularitat.",
+        "Feu una transició suau entre els acords F3–A3 i E3–G3 a la mà esquerra."
+      ]
+    },
+    "l5-p52-ex-05": {
+      "title": "Lliçó — Compàs 6/8 en Fa major (Lliçó 5)",
+      "subtitle": "A poc a poc — Melodia arpegiada sobre quintes i sextes sostingudes",
+      "summary": "Practiqueu a la mà dreta un arpegi legato de notes C5–A5 en compàs 6/8, sobre blanques amb puntet a la mà esquerra (amb 2 veus al compàs 5).",
+      "practiceTips": [
+        "Manteniu sonant tota la durada del compàs la nota F3 de la veu inferior de la mà esquerra, mentre la veu superior baixa d’A3 a G3."
+      ]
+    },
+    "l5-p52-ex-06": {
+      "title": "Posició de Re menor — Exercici (Lliçó 6)",
+      "subtitle": "Posició de Re menor (D–A) amb sensible C♯",
+      "summary": "Familiaritzeu-vos amb la posició de cinc dits de Re menor (D–A), amb armadura de Si♭ i la tecla negra C♯ com a alteració accidental.",
+      "practiceTips": [
+        "El polze de la mà dreta i el dit petit de la mà esquerra es corben lleugerament per tocar la tecla negra C♯ als compassos 4 i 6."
+      ]
+    },
+    "l5-p52-ex-07": {
+      "title": "Cànon (Lliçó 7)",
+      "subtitle": "Re menor, compàs 6/8 — Dues veus que es persegueixen",
+      "summary": "Lliçó sobre el cànon: la mà esquerra entra després de la mà dreta, a mig compàs (3 temps de corxera), i imita la seva melodia.",
+      "practiceTips": [
+        "Compteu amb fermesa 1-2-3-4-5-6 perquè la mà esquerra entri en el quart temps del primer compàs.",
+        "Escolteu el diàleg equilibrat entre les dues veus de la mà dreta i la mà esquerra."
+      ]
+    },
+    "l5-p53-souvenir-de-bale": {
+      "title": "Souvenir de Bâle (Record de Basilea)",
+      "subtitle": "Elegant — Fa major, compàs 3/4",
+      "summary": "Vals elegant en Fa major, amb una frase final que fa servir B♮ (Si becaire) i tot seguit B♭ (Si bemoll) al compàs 7.",
+      "practiceTips": [
+        "Compàs 7, mà dreta: toqueu clarament B♮ (tecla blanca) abans de tornar a B♭ (tecla negra).",
+        "Toqueu amb calidesa i suavitat el primer temps de la mà esquerra perquè destaqui el caràcter elegant de la melodia."
+      ]
+    },
+    "l5-p53-madelon": {
+      "title": "Madelon",
+      "subtitle": "Rítmic — Fa major, compàs 6/8, amb anacrusi d’1 corxera",
+      "summary": "Peça popular alegre en compàs de 6/8, amb una anacrusi d'una corxera, accent (>) al primer temps i la nota greu de l'acord a la mà esquerra sostinguda durant tot el compàs.",
+      "practiceTips": [
+        "Compteu lleugerament el sisè temps de l'anacrusi i accentueu clarament el primer temps als compassos amb signe d'accent (>).",
+        "L'últim compàs té 5 corxeres (compensant l'anacrusi d'una corxera al començament de la peça)."
+      ]
+    },
+    "l5-p53-ma-tendre-musette": {
+      "title": "O ma tendre musette! (Oh, la meva estimada musette)",
+      "subtitle": "Amb molta expressivitat — re menor, compàs de 6/8, amb calderó (𝄐)",
+      "summary": "Peça lírica i expressiva en re menor (D minor), amb acords arpegiats a la mà esquerra, la sensible C♯ i un calderó (𝄐) al final del compàs 8.",
+      "practiceTips": [
+        "Alentiu al compàs 7 i allargueu lliurement la durada al calderó (𝄐) del compàs 8.",
+        "Fixeu-vos que el dit 5 de la mà esquerra manté la nota de baix A3 mentre els dits superiors baixen per F4–E4–D4–C♯4 al compàs 7."
+      ]
+    },
+    "l5-p54-ex-01": {
+      "title": "Estirament dels dits — Ampliació de sextes i sèptimes (Exercici 1)",
+      "subtitle": "Obriu la mà cap amunt de G4 fins a E5/F5",
+      "summary": "Exercici d'estirament dels dits per ajudar la mà a abastar amb flexibilitat els intervals de sexta (G–E) i sèptima (G–F) entre els dits 1 i 5.",
+      "practiceTips": [
+        "Comenceu molt a poc a poc i després accelereu quan el moviment sigui fluid.",
+        "No tenseu el canell quan obriu molt la distància entre els dits 1 i 5."
+      ]
+    },
+    "l5-p54-ex-02": {
+      "title": "Estirament dels dits — Descens des d'intervals de sexta i sèptima (Exercici 2)",
+      "subtitle": "Inversió de l'estirament dels dits, baixant cap a G4",
+      "summary": "Exercici complementari de l'Exercici 1: comença a la nota aguda i s'estén cap avall fins a sol (dit 1 de la mà dreta / dit 5 de la mà esquerra).",
+      "practiceTips": [
+        "Repetiu-lo moltes vegades i molt a poc a poc perquè la mà s'acostumi a la distància entre les tecles sense tensar els músculs."
+      ]
+    },
+    "l5-p54-ex-03": {
+      "title": "Notes repetides per parelles — Compàs de 2/4 (Exercici 3)",
+      "subtitle": "Canvi de dit sobre les notes repetides (1–2, 2–3, 3–4)",
+      "summary": "Practiqueu el canvi de dit, ràpid i decidit, a cada parell de notes repetides consecutives, en moviment conjunt ascendent i descendent.",
+      "practiceTips": [
+        "Proveu successivament els 3 grups de dits indicats al llibre: mà dreta (1–2, 2–3, 3–4 en pujar; 2–1, 3–2, 4–3 en baixar)."
+      ]
+    },
+    "l5-p54-ex-04": {
+      "title": "Notes repetides en grups de 3 — Compàs de 6/8 (Exercici 4)",
+      "subtitle": "Canvi de dits 3–2–1 / 4–3–2 sobre una mateixa tecla",
+      "summary": "Practiqueu el rebot, la claredat i la flexibilitat de la punta dels dits tocant 3 notes repetides seguides amb 3 dits diferents.",
+      "practiceTips": [
+        "Practiqueu successivament el grup de dits 3–2–1 i després 4–3–2 amb totes dues mans.",
+        "Retraieu lleugerament la punta del dit cap al palmell després de cada toc de tecla perquè la nota soni clara i brillant."
+      ]
+    },
+    "l5-p54-ex-05": {
+      "title": "Lliçó — Notes repetides en diàleg (Exercici 5)",
+      "subtitle": "Regular — fa major, compàs de 6/8",
+      "summary": "Aplicació de la tècnica de notes repetides 3–2–1 alternant entre la mà dreta (compassos 1–4) i la mà esquerra (compassos 5–7), combinada amb acords arpegiats. (Nota: a la reimpressió, les notes de la mà esquerra als compassos 5–8 estan desplaçades una segona amunt i apareixen com G3/F3; s'han normalitzat a F3/E3, d'acord amb l'harmonia de fa major.)",
+      "practiceTips": [
+        "Manteniu el pols continu entre les dues mans en passar del grup de 3 corxeres arpegiades al grup de 3 notes repetides."
+      ]
+    },
+    "l5-p54-ex-06": {
+      "title": "Lliçó — Tocar fort en do major (Exercici 6)",
+      "subtitle": "Tocar fort — Retorn a do major, compàs de 3/4",
+      "summary": "Canvi de fa major a do major (sense armadura), practicant un volum vigorós amb seqüències arpegiades d'intervals amplis i passatges ascendents de corxeres.",
+      "practiceTips": [
+        "Toqueu amb força i decisió, però manteniu el canell flexible mentre feu els passatges ascendents de corxeres."
+      ]
+    },
+    "l5-p54-ex-07": {
+      "title": "Lliçó — Diàleg descendent amb 1a i 2a caselles (Exercici 7)",
+      "subtitle": "A poc a poc — do major, compàs de 3/4, amb primera i segona casella de repetició",
+      "summary": "Seqüència melòdica descendent i regular en diàleg entre les dues mans, en do major (sense sostinguts a la partitura impresa), amb canvi de dits 5–4 sobre la nota E5 repetida a la 1a casella per tornar al començament de la peça.",
+      "practiceTips": [
+        "La primera vegada, toqueu la 1a casella (canvieu dels dits 5–4 sobre la nota E5 per tornar al dit 3 al compàs 1); la segona vegada, salteu a la 2a casella per acabar."
+      ]
+    },
+    "l5-p55-chant-des-montagnes": {
+      "title": "Chant des montagnes (Cançó de les muntanyes)",
+      "subtitle": "Amb suavitat i gràcia — do major, compàs de 3/8, amb una anacrusi d'una corxera",
+      "summary": "Peça breu i clara, d'aire muntanyenc, en do major i compàs de 3/8, que aplica el canvi de dits 3–2–1 a les notes E5 i F5 repetides.",
+      "practiceTips": [
+        "Manteniu el canvi de dits 3–2–1 molt suau i clar a cada grup de 3 notes E5 i F5 repetides.",
+        "Sentiu el moviment lleuger dels temps 1–2–3 del compàs de 3/8."
+      ]
+    },
+    "l5-p55-marie-trempton-pain": {
+      "title": "Marie tremp'ton pain (Marie, estova el pa)",
+      "subtitle": "Alegre — fa major, compàs de 6/8, D.C. al FIN",
+      "summary": "Peça popular animada en fa major i compàs de 6/8, amb estructura A–B–A (D.C. al FIN), per practicar l'acompanyament arpegiat regular de la mà esquerra i motius alegres de notes repetides.",
+      "practiceTips": [
+        "En acabar el compàs 16, quan trobeu D.C., torneu al començament de la peça i acabeu a FIN (final del compàs 8).",
+        "Seguiu sempre les digitacions indicades a la peça, especialment el moviment de la mà dreta als compassos 13–15."
+      ]
+    },
+    "l6-p56-dynamics-theory": {
+      "title": "Els matisos (Nuance)",
+      "subtitle": "f, mf, p, crescendo i decrescendo / diminuendo",
+      "summary": "Canviar els matisos del so aplicant més o menys força amb els dits en prémer les tecles ajuda a crear un estil expressiu propi quan es toca el piano.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Nivells bàsics de dinàmica"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Al nivell 6, cal saber variar els matisos en lloc de tocar sempre amb la mateixa força. El so del piano canvia segons la força amb què els dits premen les tecles, combinada amb una articulació lligada o picada."
+        },
+        {
+          "kind": "diagram",
+          "diagramId": "dynamics-scale",
+          "caption": "L'escala de dinàmiques va de suau (p - piano), moderadament fort (mf - mezzo-forte) a fort (f - forte), i inclou els dos signes de canvi gradual de dinàmica: crescendo i decrescendo.",
+          "rows": [
+            {
+              "name": "Piano",
+              "desc": "Suau, molt suau"
+            },
+            {
+              "name": "Mezzo-forte",
+              "desc": "Moderadament fort"
+            },
+            {
+              "name": "Forte",
+              "desc": "Fort, amb un so ferm"
+            },
+            {
+              "name": "Crescendo",
+              "desc": "Augmenteu gradualment la intensitat"
+            },
+            {
+              "name": "Decrescendo",
+              "desc": "Reduïu gradualment la intensitat"
+            }
+          ]
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "f (forte — fort): premeu la tecla amb força i decisió, evitant un so feixuc o rígid.",
+            "mf (mezzo-forte — moderadament fort): premeu les tecles amb menys força que en forte.",
+            "p (piano — suau): toqueu tan suaument com pugueu.",
+            "Crescendo (cresc. / <): augmenteu gradualment la intensitat.",
+            "Decrescendo o diminuendo (decresc., dim. / >): disminució gradual de la intensitat."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Regla general",
+          "text": "Quan les notes pugen de to, la intensitat sol augmentar; a la inversa, quan baixen, la intensitat disminueix."
+        }
+      ]
+    },
+    "l6-p56-ex-01": {
+      "title": "Dinàmica — Exercici 1 (f / p)",
+      "subtitle": "Repetiu 10 vegades — Contrast entre fort (f) i piano (p)",
+      "summary": "Exercici per practicar diferents intensitats sobre una mateixa tecla, Sol (G4); repetiu-lo amb cadascun dels dits 2, 3 i 4.",
+      "practiceTips": [
+        "Toqueu-lo 10 vegades, alternant els dits 2, 3 i 4 tal com s’indica al llibre.",
+        "Premeu amb fermesa en f, però amb el canell relaxat; passeu a p amb la màxima suavitat."
+      ]
+    },
+    "l6-p56-ex-02": {
+      "title": "Dinàmica — Exercici 2 (p / mf / f)",
+      "subtitle": "Repetiu 5 vegades — Augment gradual de la intensitat p → mf → f",
+      "summary": "Practiqueu tres nivells d’intensitat ben diferenciats: de suau (p) a moderadament fort (mf) i després fort (f) sobre la tecla Sol.",
+      "practiceTips": [
+        "Manteniu ben clara la diferència de volum entre p, mf i f.",
+        "Repetiu l’exercici amb els dits 2, 3 i 4 de totes dues mans."
+      ]
+    },
+    "l6-p56-ex-03": {
+      "title": "Dinàmica — Exercici 3 (f / mf / p)",
+      "subtitle": "Repetiu 5 vegades — Disminució gradual de la intensitat f → mf → p",
+      "summary": "Practiqueu una disminució progressiva de la pressió en tres nivells: de fort (f) a moderadament fort (mf) i després suau (p).",
+      "practiceTips": [
+        "Controleu el pes del braç perquè l’última nota (p) soni suaument sense quedar apagada."
+      ]
+    },
+    "l6-p56-ex-04": {
+      "title": "Dinàmica — Exercici 4 (crescendo i decrescendo)",
+      "subtitle": "Apliqueu la regla: quan el to puja, la intensitat augmenta; quan baixa, disminueix.",
+      "summary": "Practiqueu l’enllaç fluid d’una frase de 2 compassos amb els reguladors dinàmics p < f > i acabeu amb p → mf → p.",
+      "practiceTips": [
+        "Augmenteu gradualment el volum quan la melodia puja i alleugereu la pressió quan baixa."
+      ]
+    },
+    "l6-p56-ex-05": {
+      "title": "Dinàmica — Exercici 5 (diàleg entre les dues mans p < f)",
+      "subtitle": "Les dues mans s’alternen en un crescendo p → f seguint un patró ascendent per graus.",
+      "summary": "La mà dreta i la mà esquerra s’alternen mantenint una nota blanca lligada i sostinguda mentre l’altra mà toca 3 corxeres en crescendo de p a f.",
+      "practiceTips": [
+        "Manteniu ben sostinguda la nota blanca amb lligadura de cada mà mentre l’altra mà marca clarament el crescendo p < f."
+      ]
+    },
+    "l6-p56-ex-06": {
+      "title": "Dinàmica — Exercici 6 (onades en compàs de 6/8)",
+      "subtitle": "Repetiu 4 vegades — Augment i disminució continus de la intensitat sobre una nota llarga d’acompanyament",
+      "summary": "La mà dreta toca corxeres en compàs de 6/8 amb sostinguts de pas (D#, F#, A#), dibuixant una onada de crescendo/decrescendo; la mà esquerra manté la quinta Do–Sol.",
+      "practiceTips": [
+        "Toqueu-ho 4 vegades; pareu atenció a accentuar clarament el cim F5–E5 als compassos 4–5.",
+        "Compte amb els sostinguts accidentals D♯, F♯, A♯ a la segona meitat de cada compàs."
+      ]
+    },
+    "l6-p57-carnaval-venise": {
+      "title": "Carnaval de Venise (Festa de disfresses a Venècia)",
+      "subtitle": "Al ritme de remar — Barcarola en compàs de 6/8",
+      "summary": "Peça famosa en compàs de 6/8, amb una anacrusi d’1 corxera; practiqueu expressivament els arcs suaus de crescendo/decrescendo seguint el ritme de remar.",
+      "practiceTips": [
+        "Manteniu l’acompanyament d’arpegis de la mà esquerra molt suau i uniforme, com el so de les onades.",
+        "Fixeu-vos en el sostingut F♯5 i el becaire Fn5 als compassos 12 i 16."
+      ]
+    },
+    "l6-p57-petite-brebis": {
+      "title": "Petite brebis (El xaiet)",
+      "subtitle": "Serè i pausat — Sol major (F#), compàs de 2/4",
+      "summary": "Peça breu i encantadora en la tonalitat de Sol major; practica l’observació i el seguiment precís de les indicacions dinàmiques p, f, crescendo i decrescendo.",
+      "practiceTips": [
+        "Fixeu-vos en l’armadura de Sol major, amb 1 sostingut, Fa♯.",
+        "Taral·legeu suaument la frase musical per percebre de manera natural on augmenta la intensitat (cresc.) i on s’apaivaga (dim.)."
+      ]
+    },
+    "l6-p58-substitution-theory": {
+      "title": "Tècnica de substitució de dits",
+      "subtitle": "Canviar de dit sobre una mateixa tecla sense interrompre el so",
+      "summary": "La substitució de dits consisteix a prémer una tecla amb un dit i després substituir-lo per un altre sense deixar que la tecla torni a pujar; així, el so es manté lligat i flexible.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Què és la substitució de dits?"
+        },
+        {
+          "kind": "paragraph",
+          "text": "La substitució de dits (finger substitution) és una tècnica que consisteix a prémer una tecla amb un dit i, tot seguit, substituir-lo ràpidament i suaument per un altre, mantenint la tecla avall perquè la nota continuï sonant."
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Notació habitual: 4-1, 3-1, 3-2, 2-1 (canvi del primer dit al següent sobre la mateixa tecla que es manté premuda).",
+            "Utilitat: ajuda a mantenir el so lligat (legato) i amplia l’abast flexible de la mà.",
+            "Quan practiqueu els exercicis 6 i 7 de la pàgina 58, proveu cada parell de dits indicat a l’exercici."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Consell de Marmontel",
+          "text": "«El vostre èxit depèn molt més de l’atenció minuciosa que dediqueu a les lliçons que no pas del temps que passeu asseguts davant del piano.»"
+        }
+      ]
+    },
+    "l6-p58-ex-01": {
+      "title": "Tècnica dels dits — Exercici 1 (entrenament del canell i regularitat dels dits)",
+      "subtitle": "Corxeres en compàs C sobre les notes Sol–Mi",
+      "summary": "Exercici de passatges àgils de corxeres: el polze manté l’eix a Sol (G4) i els altres dits fan una escala conjunta.",
+      "practiceTips": [
+        "Manteniu un tempo uniforme de corxeres; no tenseu el canell en el salt cap al polze (mà dreta) o cap al dit petit (mà esquerra)."
+      ]
+    },
+    "l6-p58-ex-02": {
+      "title": "Tècnica dels dits — Exercici 2 (mantenir l’interval de sisena)",
+      "subtitle": "Corxeres alternades amb la nota aguda Mi5 fixa",
+      "summary": "Practiqueu una extensió suau entre el polze i el dit petit (sisena Sol–Mi), alternant passatges conjunts ascendents i descendents.",
+      "practiceTips": [
+        "Relaxeu la mà tan bon punt el dit 5 deixi la tecla per evitar que el canell es cansi."
+      ]
+    },
+    "l6-p58-ex-03": {
+      "title": "Tècnica dels dits — Exercici 3 (grups de 3 notes en compàs de 6/8)",
+      "subtitle": "Practiqueu amb 1-2-3, després 2-3-4 i 3-4-5",
+      "summary": "Sèrie de motius de 3 corxeres ascendents i descendents que recorren un interval d’una octava en compàs de 6/8.",
+      "practiceTips": [
+        "Toqueu successivament amb 1-2-3 (MD) / 3-2-1 (ME), després canvieu a 2-3-4 / 4-3-2 i 3-4-5 / 5-4-3."
+      ]
+    },
+    "l6-p58-ex-04": {
+      "title": "Lliçó — Exercici 4 (diàleg amb dinàmiques)",
+      "subtitle": "Les dues mans s’alternen en una melodia que baixa per graus conjunts.",
+      "summary": "Exercici de diàleg entre les dues mans amb petits arcs de crescendo/decrescendo al començament de cada compàs.",
+      "practiceTips": [
+        "Toqueu cada frase de 4 corxeres enllaçada amb una nota blanca, amb el canell flexible."
+      ]
+    },
+    "l6-p58-ex-05": {
+      "title": "Lliçó — Exercici 5 (onades en compàs de 6/8)",
+      "subtitle": "Les dues mans en compàs de 6/8, amb la mà esquerra mantenint una octava llarga",
+      "summary": "La mà dreta toca frases lligades i ondulants de 6 corxeres, amb crescendo/decrescendo; la mà esquerra manté fermes les octaves de Sol/La.",
+      "practiceTips": [
+        "Canvia la posició dels dits 1-3 amb precisió al començament de cada compàs i mantén el so ple."
+      ]
+    },
+    "l6-p58-ex-06": {
+      "title": "Posicions dels dits — Exercici 6 (Compàs 2/4)",
+      "subtitle": "Mantén la tecla premuda, sense que s’aixequi, en canviar entre els dits 4-1, 3-1, 3-2, 2-1",
+      "summary": "Exercici bàsic de posicions dels dits en cada tecla blanca, pujant i baixant per tota l’escala de Do major.",
+      "practiceTips": [
+        "Practica successivament les combinacions de posicions impreses al llibre: en pujar, 4-1, 3-1, 3-2, 2-1; en baixar, 1-4, 1-3, 2-3, 1-2.",
+        "Assegura’t que la tecla no s’alliberi en canviar de dit, perquè el so continuï ressonant sense interrupció."
+      ]
+    },
+    "l6-p58-ex-07": {
+      "title": "Posicions dels dits — Exercici 7 (Compàs C)",
+      "subtitle": "Posicions dels dits en un interval ampli, de Sol3 a La4 i de tornada a Sol3",
+      "summary": "Consolida la tècnica de canvi continu de dits (4-1, 3-1, 2-1 en pujar i 1-4, 1-3, 1-2 en baixar).",
+      "practiceTips": [
+        "Mantén el canell flexible i moderadament baix, perquè el dit que substitueix llisqui suaument fins a la posició del dit anterior."
+      ]
+    },
+    "l6-p59-bergere": {
+      "title": "Il était une bergère (La pastoreta)",
+      "subtitle": "Llisca suaument per les tecles — Fa major (Si♭), canvi de clau a la mà esquerra",
+      "summary": "Cançó popular francesa alegre en Fa major, compàs 6/8 amb una corxera d’anacrusi; la mà esquerra canvia de clau de fa → clau de sol → clau de fa.",
+      "practiceTips": [
+        "Para atenció a l’armadura de Fa major (Si♭) i al canvi de la mà esquerra a clau de sol al compàs 4.",
+        "En els dos últims compassos, totes dues mans tornen suaument a la clau de fa (p)."
+      ]
+    },
+    "l6-p59-melodie-irlandaise": {
+      "title": "Mélodie Irlandaise (Melodia irlandesa)",
+      "subtitle": "A poc a poc, amb molta cura — Aplicació de les posicions dels dits",
+      "summary": "Peça expressiva en Do major que aplica directament els canvis de dits 1-3 i 2-3 a les tecles blanques de la melodia.",
+      "practiceTips": [
+        "Canvia de dit suaument als compassos 2 (1-3), 3 (2-3), 6 (1-3) i 14 (1-3) per mantenir la melodia lligada.",
+        "Fixa’t en el contrast clar entre f i p als compassos 9–12."
+      ]
+    },
+    "l6-p60-ex-01": {
+      "title": "Extensió dels dits — Exercici 1",
+      "subtitle": "Estén la mà des de Sol4 fins a Fa5 prenent el polze com a eix",
+      "summary": "Practica l’obertura natural de la mà mantenint Sol4 com a eix i estenent gradualment els dits 3–4–5 fins a Fa5.",
+      "practiceTips": [
+        "Mantén el canell relaxat i no tensis l’articulació del dit petit en estirar-te fins a Fa5."
+      ]
+    },
+    "l6-p60-ex-02": {
+      "title": "Extensió dels dits — Exercici 2",
+      "subtitle": "Practica l’obertura d’intervals de quinta–sexta–sèptima sobre Sol4",
+      "summary": "Consolida el moviment d’extensió dels dits amb totes dues mans en estirar-se de Sol cap a Re, Mi i Fa.",
+      "practiceTips": [
+        "Para atenció al pas del dit 5 sobre Fa5 als dits 4–3 al final del compàs 4."
+      ]
+    },
+    "l6-p60-ex-03": {
+      "title": "Extensió dels dits — Exercici 3",
+      "subtitle": "Combina l’extensió d’una sexta amb el retorn de la mà a la posició C–G",
+      "summary": "Practica la transició fluida entre la posició estesa (Sol–Mi/Fa) i el grup de notes repetides sobre Sol.",
+      "practiceTips": [
+        "Mantén un pols regular a les notes Sol repetides entre els salts."
+      ]
+    },
+    "l6-p60-ex-04": {
+      "title": "Acords de tres notes",
+      "subtitle": "Toca lentament i prem les tecles amb fermesa (f)",
+      "summary": "Practica els acords bàsics de tres notes en Do major (C, F, G7 invertit), fent sonar els tres dits alhora.",
+      "practiceTips": [
+        "Practica primer cada mà per separat i després combina totes dues mans.",
+        "Toca les tecles simultàniament i amb decisió amb les puntes dels tres dits perquè el so sigui ple i ferm."
+      ]
+    },
+    "l6-p60-ex-05": {
+      "title": "Acords majors i menors",
+      "subtitle": "Compara el caràcter de Do major i Do menor (Mi♭, La♭)",
+      "summary": "La primera meitat (compassos 1–8) és en Do major, lluminós; la segona (compassos 9–16) passa a Do menor amb Mi♭ i La♭, i després torna amb força a Mi♮.",
+      "practiceTips": [
+        "Escolta amb atenció el canvi de color entre l’acord major (brillant) i l’acord menor (càlid i greu).",
+        "Fixa’t en el becaire E♮ al compàs 16, l’últim de la peça."
+      ]
+    },
+    "l6-p60-ex-06": {
+      "title": "Diàleg",
+      "subtitle": "Les dues mans dialoguen amb fluïdesa en Fa major",
+      "summary": "Peça contrapuntística a dues veus en Fa major (Si♭); practica l’escolta i mantén el so uniforme de cada blanca amb punt mentre l’altra mà es mou.",
+      "practiceTips": [
+        "Llegeix clarament totes dues veus perquè les mans s’alternin amb naturalitat, com dues veus cantades."
+      ]
+    },
+    "l6-p60-ex-07": {
+      "title": "Contracció dels dits",
+      "subtitle": "Recull els dits des d’una posició oberta fins a una posició compacta de cinc dits",
+      "summary": "Practica la tècnica de recollir els dits des d’una posició oberta, alternant les mans, sobre les rodones lligades amb una lligadura d’unió.",
+      "practiceTips": [
+        "Mantén fermament la rodona lligada mentre l’altra mà toca vuit corxeres amb regularitat."
+      ]
+    },
+    "l6-p61-tyrolienne": {
+      "title": "Tyrolienne",
+      "subtitle": "Estil de música campestre — Fa major (Si♭), compàs 3/4",
+      "summary": "Dansa campestre alegre en compàs 3/4 amb dues corxeres d’anacrusi, que destaca per un passatge repetit una octava més amunt i dues veus a la mà esquerra.",
+      "practiceTips": [
+        "Marca clarament els accents (>) al primer temps per ressaltar el caràcter de dansa campestre.",
+        "Fixa’t que la mà esquerra canvia a clau de sol a partir del compàs 10 i torna a clau de fa al compàs 20."
+      ]
+    },
+    "l6-p61-air-populaire": {
+      "title": "Air populaire (Melodia popular)",
+      "subtitle": "Toca ben lligat — D.C. al FIN",
+      "summary": "Melodia popular en compàs C, dividida en dues seccions A–B, amb indicació de tornar al començament (D.C.) i acabar a FIN; mantén la mà estable i els dits arrodonits.",
+      "practiceTips": [
+        "Para atenció a les notes F♯5 de la secció B i a la indicació de digitació 3-5 al compàs final abans de D.C.",
+        "Quan acabis la secció B, torna al començament de la peça (compàs 1) i acaba a FIN (compàs 8)."
+      ]
+    },
+    "l6-p62-contrary-theory": {
+      "title": "Escales en moviment contrari i escales repetides",
+      "subtitle": "Comença practicant les escales amb les dues mans simètriques respecte del centre i toca-les seguides durant 3 octaves",
+      "summary": "Descobreix per què cal practicar primer en moviment contrari les 5 escales majors bàsiques (Do, Sol, Re, La, Mi), abans d’ajuntar-les en moviment paral·lel, i practica també el model d’escala repetida durant 3 octaves.",
+      "theoryBlocks": [
+        {
+          "kind": "callout",
+          "tone": "note",
+          "title": "Per què començar amb moviment contrari?",
+          "text": "Quan les dues mans es mouen simètricament (totes dues s’allunyen o s’apropen), s’utilitzen exactament els mateixos dits a totes dues mans. És una preparació molt bona abans de practicar les escales paral·leles habituals."
+        },
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Mètode de pràctica amb la zona grisa (1 octava)"
+        },
+        {
+          "kind": "list",
+          "ordered": true,
+          "items": [
+            "Primer, toca l’escala només dins l’extensió d’1 octava de la zona rectangular grisa (compassos 3 a 6), per evitar confusions i dominar el punt de canvi de sentit.",
+            "Quan el moviment sigui regular i segur, amplia el recorregut des del principi fins al final de cada exercici, és a dir, 2 octaves seguides.",
+            "Mantén el braç i el canell completament relaxats; evita aixecar el colze o encongir els dits en passar el polze per sota."
+          ]
+        },
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Escales repetides en 3 octaves"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Totes les escales majors i menors es poden practicar ampliant el patró repetit: puja 1 octava, enllaça amb 2 octaves i després amb 3; a continuació, baixa en sentit invers (1 octava → 2 octaves → 3 octaves) a un tempo regular."
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Observacions tècniques sobre el pas del polze",
+          "text": "Prepara el polze sota el palmell des de la nota anterior, mantén el colze estable i no facis estrebades amb el canell en cada canvi de digitació 3–1 o 4–1."
+        }
+      ]
+    },
+    "scale-contrary-c": {
+      "title": "Escala en moviment contrari — Do major (C)",
+      "subtitle": "Do major · sense alteracions",
+      "summary": "Toca l’escala de 2 octaves en moviment contrari, amb les dues mans simètriques (es troben a la tònica central al compàs 5). La digitació és exactament igual a totes dues mans.",
+      "practiceTips": [
+        "Practica per separat el fragment dels compassos 3–6 (zona grisa, 1 octava) fins que sigui ben fluid abans de tocar les 2 octaves senceres.",
+        "Mantén el canell relaxat i el braç immòbil en passar el polze per sota del dit 3 o del dit 4.",
+        "Fixa’t que totes dues mans arriben alhora a la tònica amb el dit 1 al compàs 5 i acaben totes dues amb el dit 5."
+      ]
+    },
+    "scale-contrary-g": {
+      "title": "Escala en moviment contrari — Sol major (G)",
+      "subtitle": "Sol major · 1 sostingut (F#)",
+      "summary": "Toca l’escala de 2 octaves en moviment contrari, amb les dues mans simètriques (es troben a la tònica central al compàs 5). La digitació és exactament igual a totes dues mans.",
+      "practiceTips": [
+        "Practica per separat el fragment dels compassos 3–6 (zona grisa, 1 octava) fins que sigui ben fluid abans de tocar les 2 octaves senceres.",
+        "Mantén el canell relaxat i el braç immòbil en passar el polze per sota del dit 3 o del dit 4.",
+        "Fixa’t que totes dues mans arriben alhora a la tònica amb el dit 1 al compàs 5 i acaben totes dues amb el dit 5."
+      ]
+    },
+    "scale-contrary-d": {
+      "title": "Escala en moviment contrari — Re major (D)",
+      "subtitle": "Re major · 2 sostinguts (F#, C#)",
+      "summary": "Toca l’escala de 2 octaves en moviment contrari, amb les dues mans simètriques (es troben a la tònica central al compàs 5). La digitació és exactament igual a totes dues mans.",
+      "practiceTips": [
+        "Practica per separat el fragment dels compassos 3–6 (zona grisa, 1 octava) fins que sigui ben fluid abans de tocar les 2 octaves senceres.",
+        "Mantén el canell relaxat i el braç immòbil en passar el polze per sota del dit 3 o del dit 4.",
+        "Fixa’t que totes dues mans arriben alhora a la tònica amb el dit 1 al compàs 5 i acaben totes dues amb el dit 5."
+      ]
+    },
+    "scale-contrary-a": {
+      "title": "Escala en moviment contrari — La major (A)",
+      "subtitle": "La major · 3 sostinguts (F#, C#, G#)",
+      "summary": "Toca l’escala de 2 octaves en moviment contrari, amb les dues mans simètriques (es troben a la tònica central al compàs 5). La digitació és exactament igual a totes dues mans.",
+      "practiceTips": [
+        "Practica per separat el fragment dels compassos 3–6 (zona grisa, 1 octava) fins que sigui ben fluid abans de tocar les 2 octaves senceres.",
+        "Mantén el canell relaxat i el braç immòbil en passar el polze per sota del dit 3 o del dit 4.",
+        "Fixa’t que totes dues mans arriben alhora a la tònica amb el dit 1 al compàs 5 i acaben totes dues amb el dit 5."
+      ]
+    },
+    "scale-contrary-e": {
+      "title": "Escala en moviment contrari — Mi major (E)",
+      "subtitle": "Mi major · 4 sostinguts (F#, C#, G#, D#)",
+      "summary": "Toca l’escala de 2 octaves en moviment contrari, amb les dues mans simètriques (es troben a la tònica central al compàs 5). La digitació és exactament igual a totes dues mans.",
+      "practiceTips": [
+        "Practica per separat el fragment dels compassos 3–6 (zona grisa, 1 octava) fins que sigui ben fluid abans de tocar les 2 octaves senceres.",
+        "Mantén el canell relaxat i el braç immòbil en passar el polze per sota del dit 3 o del dit 4.",
+        "Fixa’t que totes dues mans arriben alhora a la tònica amb el dit 1 al compàs 5 i acaben totes dues amb el dit 5."
+      ]
+    },
+    "l6-p63-etoile-du-soir": {
+      "title": "Étoile du soir (Estrella del vespre)",
+      "subtitle": "Molt elegant · compàs 3/4 · tonalitat de Sol menor (2 bemolls)",
+      "summary": "Peça lírica que clou la part principal d’exercicis del llibre; combina notes lligades a través del temps, lligadures llargues, matisos p–mf–f i reguladors de crescendo i diminuendo (< >), sobre un acompanyament suau d’acords a la mà esquerra.",
+      "practiceTips": [
+        "Marca clarament el contrast de matisos entre p, f i mf, i les parelles de reguladors cresc./dim. (< >).",
+        "Fixa’t en el sostingut accidental de Fa# a la mà esquerra, dels compassos 6 a 8.",
+        "Mantén la mà dreta suau i elegant en sostenir les notes al llarg de les lligadures."
+      ]
+    },
+    "l6-p63-le-roi-dagobert": {
+      "title": "Le roi Dagobert (El rei Dagobert)",
+      "subtitle": "Ritme de cacera · compàs 6/8 · tonalitat de Sol major (1 sostingut)",
+      "summary": "Peça alegre en compàs 6/8 amb 2 repeticions, una fermata, un passatge final suau en pp i un recordatori de mantenir el tempo.",
+      "practiceTips": [
+        "Compta clarament els 2 temps principals de cada compàs de 6/8 per mantenir el ritme de cacera viu i àgil.",
+        "Fixa’t en la fermata del compàs 13 i en l’última nota de la mà esquerra.",
+        "Crea un contrast clar en passar al matís pp al compàs 14 i mantén el tempo fins al final."
+      ]
+    },
+    "scale-maj-c": {
+      "title": "Escala de Do major (C)",
+      "subtitle": "Sense alteracions",
+      "summary": "Escala major de 2 octaves en moviment paral·lel (sense alteracions), amb la digitació estàndard completa del llibre per a totes dues mans.",
+      "practiceTips": [
+        "Practica lentament cada mà per separat, seguint la digitació impresa a la partitura, sobretot als punts on el polze passa per sota de les tecles negres.",
+        "Mantén el volum i els intervals de temps uniformes entre tots els graus de l’escala, tant en pujar com en baixar."
+      ]
+    },
+    "scale-maj-g": {
+      "title": "Escala de Sol major (G)",
+      "subtitle": "1 sostingut (F#)",
+      "summary": "Escala major de 2 octaves en moviment paral·lel (1 sostingut (F#)), amb la digitació estàndard completa del llibre per a totes dues mans.",
+      "practiceTips": [
+        "Practica lentament cada mà per separat, seguint la digitació impresa a la partitura, sobretot als punts on el polze passa per sota de les tecles negres.",
+        "Mantén el volum i els intervals de temps uniformes entre tots els graus de l’escala, tant en pujar com en baixar."
+      ]
+    },
+    "scale-maj-d": {
+      "title": "Escala de Re major (D)",
+      "subtitle": "2 sostinguts (F#, C#)",
+      "summary": "Escala major de 2 octaves en moviment paral·lel (2 sostinguts (F#, C#)), amb la digitació estàndard completa del llibre per a totes dues mans.",
+      "practiceTips": [
+        "Practica lentament cada mà per separat, seguint la digitació impresa a la partitura, sobretot als punts on el polze passa per sota de les tecles negres.",
+        "Mantén el volum i els intervals de temps uniformes entre tots els graus de l’escala, tant en pujar com en baixar."
+      ]
+    },
+    "scale-maj-a": {
+      "title": "Escala de La major (A)",
+      "subtitle": "3 sostinguts (F#, C#, G#)",
+      "summary": "Escala major de 2 octaves en moviment paral·lel (3 sostinguts (F#, C#, G#)), amb la digitació estàndard completa del llibre per a totes dues mans.",
+      "practiceTips": [
+        "Practica lentament cada mà per separat, seguint la digitació impresa a la partitura, sobretot als punts on el polze passa per sota de les tecles negres.",
+        "Mantén el volum i els intervals de temps uniformes entre tots els graus de l’escala, tant en pujar com en baixar."
+      ]
+    },
+    "scale-maj-e": {
+      "title": "Escala de Mi major (E)",
+      "subtitle": "4 sostinguts (F#, C#, G#, D#)",
+      "summary": "Escala major de 2 octaves en moviment paral·lel (4 sostinguts (F#, C#, G#, D#)), amb la digitació estàndard completa del llibre per a totes dues mans.",
+      "practiceTips": [
+        "Practica lentament cada mà per separat, seguint la digitació impresa a la partitura, sobretot als punts on el polze passa per sota de les tecles negres.",
+        "Mantén el volum i els intervals de temps uniformes entre tots els graus de l’escala, tant en pujar com en baixar."
+      ]
+    },
+    "scale-maj-b": {
+      "title": "Escala de Si major (B)",
+      "subtitle": "5 sostinguts (o Do♭ major, 7♭)",
+      "summary": "Escala major de 2 octaves en moviment paral·lel (5 sostinguts (o Do♭ major, 7♭)), amb la digitació estàndard completa del llibre per a totes dues mans.",
+      "practiceTips": [
+        "Practica lentament cada mà per separat, seguint la digitació impresa a la partitura, sobretot als punts on el polze passa per sota de les tecles negres.",
+        "Mantén el volum i els intervals de temps uniformes entre tots els graus de l’escala, tant en pujar com en baixar."
+      ]
+    },
+    "scale-maj-fsharp": {
+      "title": "Escala de Fa# major (F#)",
+      "subtitle": "6 sostinguts (o Sol♭ major, 6♭)",
+      "summary": "Escala major de 2 octaves en moviment paral·lel (6 sostinguts (o Sol♭ major, 6♭)), amb la digitació estàndard completa del llibre per a totes dues mans.",
+      "practiceTips": [
+        "Practica lentament cada mà per separat, seguint la digitació impresa a la partitura, sobretot als punts on el polze passa per sota de les tecles negres.",
+        "Mantén el volum i els intervals de temps uniformes entre tots els graus de l’escala, tant en pujar com en baixar."
+      ]
+    },
+    "scale-maj-f": {
+      "title": "Escala de Fa major (F)",
+      "subtitle": "1 bemoll (B♭)",
+      "summary": "Escala major de 2 octaves en moviment paral·lel (1 bemoll (B♭)), amb la digitació estàndard completa del llibre per a totes dues mans.",
+      "practiceTips": [
+        "Practica lentament cada mà per separat, seguint la digitació impresa a la partitura, sobretot als punts on el polze passa per sota de les tecles negres.",
+        "Mantén el volum i els intervals de temps uniformes entre tots els graus de l’escala, tant en pujar com en baixar."
+      ]
+    },
+    "scale-maj-bb": {
+      "title": "Escala de Si♭ major (B♭)",
+      "subtitle": "2 bemolls (B♭, E♭)",
+      "summary": "Escala major de 2 octaves en moviment paral·lel (2 bemolls (B♭, E♭)), amb la digitació estàndard completa del llibre per a totes dues mans.",
+      "practiceTips": [
+        "Practica lentament cada mà per separat, seguint la digitació impresa a la partitura, sobretot als punts on el polze passa per sota de les tecles negres.",
+        "Mantén el volum i els intervals de temps uniformes entre tots els graus de l’escala, tant en pujar com en baixar."
+      ]
+    },
+    "scale-maj-eb": {
+      "title": "Escala de Mi♭ major (E♭)",
+      "subtitle": "3 bemolls (B♭, E♭, A♭)",
+      "summary": "Escala major de 2 octaves en moviment paral·lel (3 bemolls (B♭, E♭, A♭)), amb la digitació estàndard completa del llibre per a totes dues mans.",
+      "practiceTips": [
+        "Practica lentament cada mà per separat, seguint la digitació impresa a la partitura, sobretot als punts on el polze passa per sota de les tecles negres.",
+        "Mantén el volum i els intervals de temps uniformes entre tots els graus de l’escala, tant en pujar com en baixar."
+      ]
+    },
+    "scale-maj-ab": {
+      "title": "Escala de La♭ major (A♭)",
+      "subtitle": "4 bemolls (B♭, E♭, A♭, D♭)",
+      "summary": "Escala major de 2 octaves en moviment paral·lel (4 bemolls (B♭, E♭, A♭, D♭)), amb la digitació estàndard completa del llibre per a totes dues mans.",
+      "practiceTips": [
+        "Practica lentament cada mà per separat, seguint la digitació impresa a la partitura, sobretot als punts on el polze passa per sota de les tecles negres.",
+        "Mantén el volum i els intervals de temps uniformes entre tots els graus de l’escala, tant en pujar com en baixar."
+      ]
+    },
+    "scale-maj-db": {
+      "title": "Escala de Re♭ major (D♭)",
+      "subtitle": "5 bemolls (o Do# major, 7#)",
+      "summary": "Escala major de 2 octaves en moviment paral·lel (5 bemolls (o Do# major, 7#)), amb la digitació estàndard completa del llibre per a totes dues mans.",
+      "practiceTips": [
+        "Practica lentament cada mà per separat, seguint la digitació impresa a la partitura, sobretot als punts on el polze passa per sota de les tecles negres.",
+        "Mantén el volum i els intervals de temps uniformes entre tots els graus de l’escala, tant en pujar com en baixar."
+      ]
+    },
+    "scale-min-a": {
+      "title": "Escala de La menor melòdica (A)",
+      "subtitle": "Sense alteracions",
+      "summary": "Escala menor melòdica de 2 octaves (sense alteracions): apuja els graus 6è i 7è en sentit ascendent; torna'ls a l'estat natural en sentit descendent.",
+      "practiceTips": [
+        "Tingues en compte que cal apujar els graus 6è i 7è en sentit ascendent i, després, restituir les alteracions pròpies de l'armadura en sentit descendent.",
+        "Practica lentament cada mà per separat, seguint la digitació impresa al llibre, abans de tocar amb les dues mans juntes."
+      ]
+    },
+    "scale-min-e": {
+      "title": "Escala de mi menor melòdica (E)",
+      "subtitle": "1 sostingut (F#)",
+      "summary": "Escala menor melòdica de 2 octaves (1 sostingut (F#)): apuja els graus 6è i 7è en sentit ascendent; torna'ls a l'estat natural en sentit descendent.",
+      "practiceTips": [
+        "Tingues en compte que cal apujar els graus 6è i 7è en sentit ascendent i, després, restituir les alteracions pròpies de l'armadura en sentit descendent.",
+        "Practica lentament cada mà per separat, seguint la digitació impresa al llibre, abans de tocar amb les dues mans juntes."
+      ]
+    },
+    "scale-min-b": {
+      "title": "Escala de si menor melòdica (B)",
+      "subtitle": "2 sostinguts (F#, C#)",
+      "summary": "Escala menor melòdica de 2 octaves (2 sostinguts (F#, C#)): apuja els graus 6è i 7è en sentit ascendent; torna'ls a l'estat natural en sentit descendent.",
+      "practiceTips": [
+        "Tingues en compte que cal apujar els graus 6è i 7è en sentit ascendent i, després, restituir les alteracions pròpies de l'armadura en sentit descendent.",
+        "Practica lentament cada mà per separat, seguint la digitació impresa al llibre, abans de tocar amb les dues mans juntes."
+      ]
+    },
+    "scale-min-fsharp": {
+      "title": "Escala de fa# menor melòdica (F#)",
+      "subtitle": "3 sostinguts (F#, C#, G#)",
+      "summary": "Escala menor melòdica de 2 octaves (3 sostinguts (F#, C#, G#)): apuja els graus 6è i 7è en sentit ascendent; torna'ls a l'estat natural en sentit descendent.",
+      "practiceTips": [
+        "Tingues en compte que cal apujar els graus 6è i 7è en sentit ascendent i, després, restituir les alteracions pròpies de l'armadura en sentit descendent.",
+        "Practica lentament cada mà per separat, seguint la digitació impresa al llibre, abans de tocar amb les dues mans juntes."
+      ]
+    },
+    "scale-min-csharp": {
+      "title": "Escala de do# menor melòdica (C#)",
+      "subtitle": "4 sostinguts (F#, C#, G#, D#)",
+      "summary": "Escala menor melòdica de 2 octaves (4 sostinguts (F#, C#, G#, D#)): apuja els graus 6è i 7è en sentit ascendent; torna'ls a l'estat natural en sentit descendent.",
+      "practiceTips": [
+        "Tingues en compte que cal apujar els graus 6è i 7è en sentit ascendent i, després, restituir les alteracions pròpies de l'armadura en sentit descendent.",
+        "Practica lentament cada mà per separat, seguint la digitació impresa al llibre, abans de tocar amb les dues mans juntes."
+      ]
+    },
+    "scale-min-gsharp": {
+      "title": "Escala de sol# menor melòdica (G#)",
+      "subtitle": "5 sostinguts (o la♭ menor, 7 bemolls)",
+      "summary": "Escala menor melòdica de 2 octaves (5 sostinguts (o la♭ menor, 7 bemolls)): apuja els graus 6è i 7è en sentit ascendent; torna'ls a l'estat natural en sentit descendent.",
+      "practiceTips": [
+        "Tingues en compte que cal apujar els graus 6è i 7è en sentit ascendent i, després, restituir les alteracions pròpies de l'armadura en sentit descendent.",
+        "Practica lentament cada mà per separat, seguint la digitació impresa al llibre, abans de tocar amb les dues mans juntes."
+      ]
+    },
+    "scale-min-d": {
+      "title": "Escala de re menor melòdica (D)",
+      "subtitle": "1 bemoll (B♭)",
+      "summary": "Escala menor melòdica de 2 octaves (1 bemoll (B♭)): apuja els graus 6è i 7è en sentit ascendent; torna'ls a l'estat natural en sentit descendent.",
+      "practiceTips": [
+        "Tingues en compte que cal apujar els graus 6è i 7è en sentit ascendent i, després, restituir les alteracions pròpies de l'armadura en sentit descendent.",
+        "Practica lentament cada mà per separat, seguint la digitació impresa al llibre, abans de tocar amb les dues mans juntes."
+      ]
+    },
+    "scale-min-g": {
+      "title": "Escala de sol menor melòdica (G)",
+      "subtitle": "2 bemolls (B♭, E♭)",
+      "summary": "Escala menor melòdica de 2 octaves (2 bemolls (B♭, E♭)): apuja els graus 6è i 7è en sentit ascendent; torna'ls a l'estat natural en sentit descendent.",
+      "practiceTips": [
+        "Tingues en compte que cal apujar els graus 6è i 7è en sentit ascendent i, després, restituir les alteracions pròpies de l'armadura en sentit descendent.",
+        "Practica lentament cada mà per separat, seguint la digitació impresa al llibre, abans de tocar amb les dues mans juntes."
+      ]
+    },
+    "scale-min-c": {
+      "title": "Escala de do menor melòdica (C)",
+      "subtitle": "3 bemolls (B♭, E♭, A♭)",
+      "summary": "Escala menor melòdica de 2 octaves (3 bemolls (B♭, E♭, A♭)): apuja els graus 6è i 7è en sentit ascendent; torna'ls a l'estat natural en sentit descendent.",
+      "practiceTips": [
+        "Tingues en compte que cal apujar els graus 6è i 7è en sentit ascendent i, després, restituir les alteracions pròpies de l'armadura en sentit descendent.",
+        "Practica lentament cada mà per separat, seguint la digitació impresa al llibre, abans de tocar amb les dues mans juntes."
+      ]
+    },
+    "scale-min-f": {
+      "title": "Escala de fa menor melòdica (F)",
+      "subtitle": "4 bemolls (B♭, E♭, A♭, D♭)",
+      "summary": "Escala menor melòdica de 2 octaves (4 bemolls (B♭, E♭, A♭, D♭)): apuja els graus 6è i 7è en sentit ascendent; torna'ls a l'estat natural en sentit descendent.",
+      "practiceTips": [
+        "Tingues en compte que cal apujar els graus 6è i 7è en sentit ascendent i, després, restituir les alteracions pròpies de l'armadura en sentit descendent.",
+        "Practica lentament cada mà per separat, seguint la digitació impresa al llibre, abans de tocar amb les dues mans juntes."
+      ]
+    },
+    "scale-min-bb": {
+      "title": "Escala de si♭ menor melòdica (B♭)",
+      "subtitle": "5 bemolls (o la# menor, 7 sostinguts)",
+      "summary": "Escala menor melòdica de 2 octaves (5 bemolls (o la# menor, 7 sostinguts)): apuja els graus 6è i 7è en sentit ascendent; torna'ls a l'estat natural en sentit descendent.",
+      "practiceTips": [
+        "Tingues en compte que cal apujar els graus 6è i 7è en sentit ascendent i, després, restituir les alteracions pròpies de l'armadura en sentit descendent.",
+        "Practica lentament cada mà per separat, seguint la digitació impresa al llibre, abans de tocar amb les dues mans juntes."
+      ]
+    },
+    "scale-min-eb": {
+      "title": "Escala de mi♭ menor melòdica (E♭)",
+      "subtitle": "6 bemolls (o re# menor, 6 sostinguts)",
+      "summary": "Escala menor melòdica de 2 octaves (6 bemolls (o re# menor, 6 sostinguts)): apuja els graus 6è i 7è en sentit ascendent; torna'ls a l'estat natural en sentit descendent.",
+      "practiceTips": [
+        "Tingues en compte que cal apujar els graus 6è i 7è en sentit ascendent i, després, restituir les alteracions pròpies de l'armadura en sentit descendent.",
+        "Practica lentament cada mà per separat, seguint la digitació impresa al llibre, abans de tocar amb les dues mans juntes."
+      ]
+    }
+  },
+  "scoreText": {
+    "(3 lần)": "(3 vegades)",
+    "10 lần": "10 vegades",
+    "3 lần": "3 vegades",
+    "4 lần": "4 vegades",
+    "5 lần": "5 vegades",
+    "Bình tĩnh, chậm rãi": "Amb calma, a poc a poc",
+    "Chậm rãi": "A poc a poc",
+    "Chậm, trong sáng": "Lentament, amb claredat",
+    "Dứt khoát, quả quyết": "Amb decisió i determinació",
+    "Giới hạn 1 quãng 8": "Limita't a 1 octava",
+    "Giữ nốt La trọn 1 ô nhịp": "Mantén la nota la durant un compàs sencer",
+    "Giữ vững nhịp": "Mantén el tempo",
+    "Hơi nặng nề": "Una mica feixuc",
+    "Liên tiếng và duyên dáng": "Lligat i amb gràcia",
+    "Nhấn mạnh các nốt đen": "Accentua les negres",
+    "Nhấn mạnh ngón tay": "Accentua els dits",
+    "Nhấn mạnh phách thứ nhất": "Accentua el primer temps",
+    "Nhẹ nhàng, du dương": "Amb suavitat i dolçor",
+    "Nhẹ nhàng, duyên dáng": "Amb suavitat i gràcia",
+    "Nhịp 2 phách": "Compàs de 2 temps",
+    "Nhịp 3 phách": "Compàs de 3 temps",
+    "Nhịp 4 phách": "Compàs de 4 temps",
+    "Nhịp nhàng": "Rítmicament",
+    "Nhịp điệu đi săn": "Ritme de caça",
+    "Phấn khởi": "Amb entusiasme",
+    "Riêng tay phải": "Només la mà dreta",
+    "Rất duyên dáng": "Amb molta gràcia",
+    "Rất liền tiếng": "Molt lligat",
+    "Rất mạnh và nhanh": "Molt fort i ràpid",
+    "Rất nhẹ nhàng, du dương": "Molt suau i melodiosa",
+    "Rất nhịp nhàng": "Amb molt de ritme",
+    "Rất tình cảm": "Amb molta expressivitat",
+    "Rất đơn sơ, nhẹ nhàng": "Molt senzill i suau",
+    "Tay phải": "Mà dreta",
+    "Tay trái chơi cách tay phải 2 quãng 8": "La mà esquerra toca 2 octaves per sota de la mà dreta",
+    "Thong thả và thật liền tiếng": "Amb calma i molt lligat",
+    "Thong thả, vừa phải": "Amb calma, a tempo moderat",
+    "Thoải mái": "Amb comoditat",
+    "Thầy (Đệm)": "Mestre (acompanyament)",
+    "Thật nhẹ nhàng": "Amb molta suavitat",
+    "Thật êm dịu": "Amb molta dolçor",
+    "Trò (Tay phải)": "Alumne (mà dreta)",
+    "Vui tươi": "Alegre i animat",
+    "Vui vẻ": "Alegrement",
+    "Vị trí Do": "Posició de do",
+    "Vị trí Sol": "Posició de sol",
+    "Vừa phải, hăng say": "A tempo moderat i amb entusiasme",
+    "chậm lại": "alentiu",
+    "dịu dàng": "amb dolçor",
+    "nhấc tay": "aixeca la mà",
+    "rall. (chậm lại)": "rall. (alentiu)",
+    "Âu yếm": "Amb tendresa",
+    "Đàn 4 lần": "Toca-ho 4 vegades",
+    "Đàn mạnh": "Toca fort",
+    "Đàn mạnh các dấu nhấn (>)": "Toca fort els accents (>)",
+    "Đàn mỗi ô nhịp nhiều lần": "Toca cada compàs diverses vegades",
+    "ĐẾM: 1 - 2 - 3 - 4": "COMPTA: 1 - 2 - 3 - 4",
+    "ĐẾM: 1-2-3-4": "COMPTA: 1-2-3-4",
+    "Đếm: 1 2 3 4": "Compta: 1 2 3 4",
+    "Đều đặn": "Regularment",
+    "Đừng dồn dập": "No t’afanyis",
+    "Trò (Tay trái)": "Alumne (mà esquerra)",
+    "Quãng 2": "Interval de 2a",
+    "Quãng 3": "Interval de 3a",
+    "Quãng 4": "Interval de 4a",
+    "Quãng 5": "Interval de 5a",
+    "Riêng tay trái": "Només amb la mà esquerra",
+    "Tay trái": "Mà esquerra",
+    "Ung dung, khoan thai": "Amb aplom i calma",
+    "Duyên dáng": "Amb gràcia",
+    "Hiên ngang": "Amb fermesa",
+    "Thanh nhã": "Amb elegància",
+    "Right Hand": "Mà dreta",
+    "Left Hand": "Mà esquerra"
+  }
+}

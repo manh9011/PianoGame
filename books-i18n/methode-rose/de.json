@@ -1,0 +1,3378 @@
+{
+  "locale": "de",
+  "book": {
+    "title": "Méthode Rose",
+    "subtitle": "Klavierspielen für Anfänger",
+    "author": "Ernest Van de Velde",
+    "levelLabel": "Grundlagen → Anfänger",
+    "description": "Das vollständige klassische Klavierlehrwerk für Anfänger (6 Stufen + 29 Tonleitern) führt Einsteiger Schritt für Schritt sicher ans Klavier – mit anschaulicher Theorie, technischen Übungen, Takt und Rhythmus, vierhändigem Zusammenspiel und unvergänglichen Werken."
+  },
+  "chapters": {
+    "ch-intro": {
+      "title": "Vorwort",
+      "subtitle": "Geschichte des Klaviers und große Meister der Musik"
+    },
+    "ch-l1-basics": {
+      "title": "Stufe 1 — Violinschlüssel & fünf Finger",
+      "subtitle": "Sitzhaltung am Klavier, Tastaturübersicht, Fünf-Finger-Übungen und Intervalle (S. 11–13)"
+    },
+    "ch-l1-rhythm": {
+      "title": "Stufe 1 — Takt und vierhändiges Zusammenspiel",
+      "subtitle": "Taktarten 2/4, 3/4, 4/4, C und das erste vierhändige Zusammenspiel (S. 14–15)"
+    },
+    "ch-l1-g-bass": {
+      "title": "Stufe 1 — G-Lage & Bassschlüssel",
+      "subtitle": "G-Lage, das vierhändige Stück Ronde enfantine und Übersicht zum Bassschlüssel (S. 16–17)"
+    },
+    "ch-l2-c-pos": {
+      "title": "Stufe 2 — C-Lage in beiden Schlüsseln",
+      "subtitle": "Violinschlüssel und Bassschlüssel gleichzeitig lesen, Legatobogen und 5 kleine Stücke (S. 18–21)"
+    },
+    "ch-l2-g-mixed": {
+      "title": "Stufe 2 — G-Lage & gemischte Lagen",
+      "subtitle": "G-Lage in beiden Schlüsseln, Verbindung von C- und G-Lage und 4 kleine Stücke (S. 22–25)"
+    },
+    "ch-l3-sixths-dots": {
+      "title": "Stufe 3 — Sexte & Punktierung",
+      "subtitle": "Sexte, Zeichen D.C. al FIN, Punktierung und 4 kleine Stücke (S. 26–29)"
+    },
+    "ch-l3-sharps-rests": {
+      "title": "Stufe 3 — Kreuz (♯) & Pausen",
+      "subtitle": "Kreuz, G-Dur, ganze, halbe und Viertelpausen sowie 4 kleine Stücke (S. 30–33)"
+    },
+    "ch-l4-eighths-dots": {
+      "title": "Stufe 4 — Achtelnoten & Haltebogen",
+      "subtitle": "Achtelnoten, Haltebogen, lang ausgehaltene Noten, Punktierung und 6 kleine Stücke (S. 34–39)"
+    },
+    "ch-l4-flats-compound-thumb": {
+      "title": "Stufe 4 — Be (♭), Taktarten 3/8–6/8 & Daumenuntersatz",
+      "subtitle": "F-Dur, zusammengesetzte Taktarten 3/8–6/8, Daumenuntersatz und 6 kleine Stücke (S. 40–45)"
+    },
+    "ch-l5-stretch-minor": {
+      "title": "Stufe 5 — Fingerdehnung, Akkorde & Molltonarten",
+      "subtitle": "Finger spreizen und zusammenziehen, Zweiklang, a-Moll, g-Moll und 4 kleine Stücke (S. 46–50)"
+    },
+    "ch-l5-natural-dminor-repeat": {
+      "title": "Stufe 5 — Auflösungszeichen (♮), d-Moll & Tonwiederholungen",
+      "subtitle": "Auflösungszeichen, d-Moll, Kanon, wiederholte Töne und 5 kleine Stücke (S. 51–55)"
+    },
+    "ch-l6-dynamics-sub": {
+      "title": "Stufe 6 — Dynamik, Fingerstellungen & Abschlussstücke",
+      "subtitle": "Dynamik p/mf/f, Fingerstellungen, Dreiklang, gegenläufige Tonleitern und 8 kleine Stücke (S. 56–63)"
+    },
+    "ch-scales-major": {
+      "title": "Anhang — 12 Durtonleitern",
+      "subtitle": "Alle 12 Durtonleitern über 2 Oktaven mit Fingersätzen für beide Hände (S. 64)"
+    },
+    "ch-scales-minor": {
+      "title": "Anhang — 12 melodische Molltonleitern",
+      "subtitle": "Alle 12 melodischen Molltonleitern über 2 Oktaven mit Fingersätzen für beide Hände (S. 65)"
+    }
+  },
+  "lessons": {
+    "intro-history": {
+      "title": "Das Klavier und seine Meister",
+      "subtitle": "Vom Cembalo zum modernen Konzertflügel",
+      "summary": "Ein kurzer Einblick in die großen Komponisten, die von der Barockzeit bis zum 20. Jahrhundert die Grundlagen für die Kunst des Tastenspiels gelegt haben.",
+      "theoryBlocks": [
+        {
+          "kind": "paragraph",
+          "text": "Das moderne Klavier ist das Ergebnis jahrhundertelanger Experimente von Handwerkern und Musikern. Bevor sich das Klavier verbreitete, war das Cembalo eng mit vielen Meisterwerken der Barock- und Klassikzeit verbunden."
+        },
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Epochen und bedeutende Komponisten"
+        },
+        {
+          "kind": "timeline",
+          "items": [
+            {
+              "era": "Barock (1602–1759)",
+              "title": "Couperin, Rameau, Scarlatti, J.S. Bach & Händel",
+              "description": "Die französische Cembaloschule (Couperin, Rameau) und die italienische (Frescobaldi, Scarlatti) blühten auf. J.S. Bach (1685–1750) erreichte mit Le Clavecin bien tempéré (Das Wohltemperierte Klavier), den zwei- und dreistimmigen Inventionen und dem Notenbüchlein für Anna Magdalena Bach einen Höhepunkt."
+            },
+            {
+              "era": "Klassik (1732–1827)",
+              "title": "Haydn, Mozart & Beethoven",
+              "description": "Mozart (1756–1791) schrieb schon in jungen Jahren klare, lichtvolle Sonaten. Haydn (1732–1809) vervollkommnete die Form von Sonate und Konzert. Beethoven (1770–1827) schlug mit seinen 32 unvergänglichen Sonaten eine Brücke zwischen Klassik und Romantik."
+            },
+            {
+              "era": "Romantik (1786–1897)",
+              "title": "Schubert, Schumann, Chopin, Liszt & Brahms",
+              "description": "Schumann hinterließ Albums pour la jeunesse und Scènes d'Enfants. Chopin (1810–1849) wurde als „Dichter des Klaviers“ bezeichnet. Liszt (1811–1886) hob die Klaviertechnik auf eine neue Stufe."
+            },
+            {
+              "era": "Impressionismus & Moderne (1845–XX)",
+              "title": "Fauré, Debussy, Ravel, Rachmaninoff & Prokofiev",
+              "description": "Debussy (1862–1918) und Ravel (1875–1937) revolutionierten die Klangfarben der Harmonik (Clair de Lune, Jeux d'Eau). Zur selben Zeit bereicherten die russische Schule (Rachmaninoff, Prokofiev), die spanische (Albéniz, Granados) und die norwegische (Grieg) das Klavierrepertoire mit vielfältigen Klangwelten."
+            }
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Eine Botschaft von Méthode Rose",
+          "text": "Wenn du beginnst, dich mit dem Klavier vertraut zu machen, denk an die Freude am Entdecken der Musik, die dich erwartet, sobald du die ersten Schritte gemeistert hast. Musik öffnet die Seele und bereichert sie Tag für Tag."
+        }
+      ]
+    },
+    "l1-posture-treble": {
+      "title": "Sitzhaltung am Klavier & erste Lektion zum Violinschlüssel",
+      "subtitle": "Die richtige Handhaltung und der Zusammenhang zwischen Klaviertasten und Notensystem",
+      "summary": "Bevor du die ersten Töne anschlägst, lerne eine bequeme Sitzhaltung und erkenne die Lage der 15 weißen Tasten von G3 bis G5 im Violinschlüssel sicher.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Sitzhaltung am Klavier"
+        },
+        {
+          "kind": "diagram",
+          "diagramId": "posture-tips",
+          "caption": "Drei goldene Regeln, bevor du die Hände auf die Tasten legst",
+          "rows": [
+            {
+              "name": "In der Mitte der Tastatur sitzen",
+              "desc": "Das Gesicht zeigt zur mittleren E-Taste, beide Füße stehen natürlich und sicher auf dem Boden."
+            },
+            {
+              "name": "Kopf aufrecht, Schultern entspannt",
+              "desc": "Beide Arme locker halten; Schultern und Handgelenke nicht versteifen."
+            },
+            {
+              "name": "Hände rund formen",
+              "desc": "Der Daumen liegt auf gleicher Höhe wie der kleine Finger, die übrigen Finger wölben sich natürlich über den Tasten."
+            }
+          ]
+        },
+        {
+          "kind": "paragraph",
+          "text": "Setz dich genau in die Mitte der Tastatur, sodass dein Gesicht zur mittleren E-Taste zeigt. Lass beide Füße natürlich auf dem Boden stehen, halte den Kopf aufrecht und beide Arme locker. Entspann die Hände, ohne sie zu versteifen, und lege sie so auf, dass der Daumen auf gleicher Höhe wie der kleine Finger liegt. Die Finger sind natürlich gekrümmt; der Daumen darf niemals außerhalb der Klaviertasten liegen."
+        },
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Übersicht zum Violinschlüssel auf der Tastatur"
+        },
+        {
+          "kind": "diagram",
+          "diagramId": "treble-keyboard",
+          "caption": "Zuordnung von G3 bis G5 zwischen Klaviertastatur und Notensystem im Violinschlüssel"
+        },
+        {
+          "kind": "callout",
+          "tone": "note",
+          "title": "Fingersatz-Ziffern in Méthode Rose",
+          "text": "Die Ziffern über dem Notensystem gelten für die rechte Hand, die darunter für die linke Hand: Daumen = 1, Zeigefinger = 2, Mittelfinger = 3, Ringfinger = 4, kleiner Finger = 5. Bei den Fünftonübungen spielt die linke Hand 1 oder 2 Oktaven tiefer als die rechte."
+        }
+      ]
+    },
+    "l1-5finger-1": {
+      "title": "Fünftonübung Nr. 1 (C)",
+      "subtitle": "Schrittweise Intervalle aufwärts und abwärts ab dem Ton C",
+      "summary": "Übe zuerst jede Hand einzeln, danach beide Hände gleichzeitig; achte auf einen gleichmäßigen, vollen Klang.",
+      "practiceTips": [
+        "Halte das Handgelenk locker und die Finger natürlich gekrümmt.",
+        "Übe gleichmäßig mit der rechten Hand (1–2–3–4–5–4–3–2), danach mit der linken Hand (5–4–3–2–1–2–3–4).",
+        "Erhöhe das Tempo erst, wenn alle 4 Schläge im Takt gleichmäßig sind."
+      ]
+    },
+    "l1-5finger-2": {
+      "title": "Fünftonübung Nr. 2 (D)",
+      "subtitle": "Beginn mit Finger 2 der rechten Hand und Finger 4 der linken Hand",
+      "summary": "Übe die Beweglichkeit beim Beginn einer schrittweisen Tonfolge auf der zweiten Stufe (D).",
+      "practiceTips": [
+        "Beginne auf D mit Finger 2 (rechte Hand) und Finger 4 (linke Hand).",
+        "Betone weder den Daumen noch den kleinen Finger stärker — halte die Lautstärke gleichmäßig."
+      ]
+    },
+    "l1-5finger-3": {
+      "title": "Fünftonübung Nr. 3 (E)",
+      "subtitle": "Beginn mit Finger 3 in beiden Händen",
+      "summary": "Balanciere den Schwerpunkt der Hand um den Mittelfinger (E).",
+      "practiceTips": [
+        "Halte Finger 3 als stabilen Drehpunkt, wenn du zu G aufwärts und zurück zu C spielst.",
+        "Achte darauf, dass beide Hände die erste und die letzte Note mit Finger 3 spielen."
+      ]
+    },
+    "l1-5finger-4": {
+      "title": "Fünftonübung Nr. 4 (F)",
+      "subtitle": "Übe die Unabhängigkeit von Ringfinger (Finger 4) und kleinem Finger (Finger 5).",
+      "summary": "Stärke die natürliche Kraft von Finger 4 und Finger 5, die bei Anfängern oft schwächer sind.",
+      "practiceTips": [
+        "Lass Finger 4 beim Anheben nicht an Finger 3 oder Finger 5 hängen.",
+        "Spiele langsam und achte auf die nahtlose Verbindung (Legato) zwischen den Noten."
+      ]
+    },
+    "l1-5finger-5": {
+      "title": "Fünftonübung Nr. 5 (G)",
+      "subtitle": "Abwärts von G zu C und wieder zurück nach G",
+      "summary": "Vervollständige die fünf grundlegenden Übungen mit der absteigenden Bewegung ab Finger 5 der rechten Hand / Finger 1 der linken Hand.",
+      "practiceTips": [
+        "Setze Finger 5 der rechten Hand direkt über die Taste G, bevor du sie anschlägst.",
+        "Halte die abschließende ganze Note volle 4 Schläge lang."
+      ]
+    },
+    "l1-p12-ex-01": {
+      "title": "Fünftonübung — Nr. 1 (C)",
+      "subtitle": "Festige die Fingerpaare 1–2, 3–4 und 5–4 in der Fünftonlage C–G.",
+      "summary": "Übe die folgenden Übungen langsam und kräftig. Drücke die Finger tief auf die Tasten.",
+      "practiceTips": [
+        "Spiele langsam und gleichmäßig und drücke die Tasten bis zum Anschlag hinunter.",
+        "Übe rechte und linke Hand einzeln, bevor du beide Hände zusammennimmst (linke Hand 2 Oktaven tiefer)."
+      ]
+    },
+    "l1-p12-ex-02": {
+      "title": "Fünftonübung — Nr. 2 (C)",
+      "subtitle": "Übe abwechselnd von C aufwärts bis G und zurück, mit gleichmäßiger Fingerkraft.",
+      "summary": "Übe die folgenden Übungen langsam und kräftig. Drücke die Finger tief auf die Tasten.",
+      "practiceTips": [
+        "Spiele langsam und gleichmäßig und drücke die Tasten bis zum Anschlag hinunter.",
+        "Übe rechte und linke Hand einzeln, bevor du beide Hände zusammennimmst (linke Hand 2 Oktaven tiefer)."
+      ]
+    },
+    "l1-p12-ex-03": {
+      "title": "Fünftonübung — Nr. 3 (C)",
+      "subtitle": "Eine Folge von 4 aufeinanderfolgenden Tönen aufwärts mit Richtungswechsel bei den Fingern 3–2",
+      "summary": "Übe die folgenden Übungen langsam und kräftig. Drücke die Finger tief auf die Tasten.",
+      "practiceTips": [
+        "Spiele langsam und gleichmäßig und drücke die Tasten bis zum Anschlag hinunter.",
+        "Übe rechte und linke Hand einzeln, bevor du beide Hände zusammennimmst (linke Hand 2 Oktaven tiefer)."
+      ]
+    },
+    "l1-p12-ex-04": {
+      "title": "Fünftonübung — Nr. 4 (C)",
+      "subtitle": "Übe das sichere Zusammenspiel der Finger 4–5 beim Erreichen des höchsten Tons G.",
+      "summary": "Übe die folgenden Übungen langsam und kräftig. Drücke die Finger tief auf die Tasten.",
+      "practiceTips": [
+        "Spiele langsam und gleichmäßig und drücke die Tasten bis zum Anschlag hinunter.",
+        "Übe rechte und linke Hand einzeln, bevor du beide Hände zusammennimmst (linke Hand 2 Oktaven tiefer)."
+      ]
+    },
+    "l1-p12-ex-05": {
+      "title": "Fünftonübung — Nr. 5 (E)",
+      "subtitle": "Beginne auf E mit Finger 3 und drücke jede Taste langsam und tief hinunter.",
+      "summary": "Übe die folgenden Übungen langsam und kräftig. Drücke die Finger tief auf die Tasten.",
+      "practiceTips": [
+        "Spiele langsam und gleichmäßig und drücke die Tasten bis zum Anschlag hinunter.",
+        "Übe rechte und linke Hand einzeln, bevor du beide Hände zusammennimmst (linke Hand 2 Oktaven tiefer)."
+      ]
+    },
+    "l1-p12-ex-06": {
+      "title": "Fünftonübung — Nr. 6 (E)",
+      "subtitle": "Abwärts von E zu C und dann gleichmäßig aufwärts bis G.",
+      "summary": "Übe die folgenden Übungen langsam und kräftig. Drücke die Finger tief auf die Tasten.",
+      "practiceTips": [
+        "Spiele langsam und gleichmäßig und drücke die Tasten bis zum Anschlag hinunter.",
+        "Übe rechte und linke Hand einzeln, bevor du beide Hände zusammennimmst (linke Hand 2 Oktaven tiefer)."
+      ]
+    },
+    "l1-p12-ex-07": {
+      "title": "Fünftonübung — Nr. 7 (E)",
+      "subtitle": "Drehe um Finger 3 als Drehpunkt, sowohl aufwärts als auch abwärts.",
+      "summary": "Übe die folgenden Übungen langsam und kräftig. Drücke die Finger tief auf die Tasten.",
+      "practiceTips": [
+        "Spiele langsam und gleichmäßig und drücke die Tasten bis zum Anschlag hinunter.",
+        "Übe rechte und linke Hand einzeln, bevor du beide Hände zusammennimmst (linke Hand 2 Oktaven tiefer)."
+      ]
+    },
+    "l1-p12-ex-08": {
+      "title": "Fünftonübung — Nr. 8 (E)",
+      "subtitle": "Verbinde die Motive E–F–G–F und C–D–E–D.",
+      "summary": "Übe die folgenden Übungen langsam und kräftig. Drücke die Finger tief auf die Tasten.",
+      "practiceTips": [
+        "Spiele langsam und gleichmäßig und drücke die Tasten bis zum Anschlag hinunter.",
+        "Übe rechte und linke Hand einzeln, bevor du beide Hände zusammennimmst (linke Hand 2 Oktaven tiefer)."
+      ]
+    },
+    "l1-p12-ex-09": {
+      "title": "Fünftonübung — Nr. 9 (G)",
+      "subtitle": "Beginne auf G (Finger 5 der rechten Hand / Finger 1 der linken Hand) und spiele schrittweise abwärts.",
+      "summary": "Übe die folgenden Übungen langsam und kräftig. Drücke die Finger tief auf die Tasten.",
+      "practiceTips": [
+        "Spiele langsam und gleichmäßig und drücke die Tasten bis zum Anschlag hinunter.",
+        "Übe rechte und linke Hand einzeln, bevor du beide Hände zusammennimmst (linke Hand 2 Oktaven tiefer)."
+      ]
+    },
+    "l1-p12-ex-10": {
+      "title": "Fünftonübung — Nr. 10 (G)",
+      "subtitle": "Schrittweise abwärts und dann zurückspringen nach G.",
+      "summary": "Übe die folgenden Übungen langsam und kräftig. Drücke die Finger tief auf die Tasten.",
+      "practiceTips": [
+        "Spiele langsam und gleichmäßig und drücke die Tasten bis zum Anschlag hinunter.",
+        "Übe rechte und linke Hand einzeln, bevor du beide Hände zusammennimmst (linke Hand 2 Oktaven tiefer)."
+      ]
+    },
+    "l1-p12-ex-11": {
+      "title": "Fünftonübung — Nr. 11 (G)",
+      "subtitle": "Übe die Ausdauer der Finger 5–4–3 beim Richtungswechsel um G und E.",
+      "summary": "Übe die folgenden Übungen langsam und kräftig. Drücke die Finger tief auf die Tasten.",
+      "practiceTips": [
+        "Spiele langsam und gleichmäßig und drücke die Tasten bis zum Anschlag hinunter.",
+        "Übe rechte und linke Hand einzeln, bevor du beide Hände zusammennimmst (linke Hand 2 Oktaven tiefer)."
+      ]
+    },
+    "l1-p13-intervals-theory": {
+      "title": "Griffspannen: Terz, Quarte und Quinte",
+      "subtitle": "Lerne Töne kennen, die in der Fünftonlage C–G nicht direkt nebeneinanderliegen.",
+      "summary": "Lerne, Sprungintervalle (Terz, Quarte, Quinte) zu erkennen und genau zu spielen, während die Hand in der Mitte der Klaviatur locker bleibt.",
+      "theoryBlocks": [
+        {
+          "kind": "callout",
+          "tone": "note",
+          "title": "Spielhaltung beim Üben",
+          "text": "Setze dich mittig vor das Klavier und halte eine aufrechte Haltung. Lege die 5 Finger auf die 5 weißen Tasten C–D–E–F–G, um den Abstand zwischen den Fingern zu spüren."
+        },
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Intervalle innerhalb der Fünftonlage unterscheiden"
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Sekunde (schrittweise): 2 benachbarte Töne — zum Beispiel C–D (Finger 1–2).",
+            "Terz (3 Noten auseinander): Überspringe 1 weiße Taste dazwischen — zum Beispiel C–E (1–3), D–F (2–4), E–G (3–5).",
+            "Quarte (4 Noten auseinander): Überspringe 2 weiße Tasten dazwischen — zum Beispiel C–F (1–4), D–G (2–5).",
+            "Quinte (5 Noten auseinander): Spanne vom Daumen bis zum kleinen Finger — C–G (1–5)."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Töne schnell lesen",
+          "text": "Im Notensystem geht eine Terz vom nächsten Zwischenraum zum Zwischenraum darüber (oder von der nächsten Linie zur Linie darüber); Quarte und Quinte sind deutlich größere Sprünge — lies vor dem Anschlagen zuerst den Notennamen."
+        }
+      ]
+    },
+    "l1-p13-ex-01": {
+      "title": "Terzübung — Nr. 1",
+      "subtitle": "Beginne mit C–E und erweitere allmählich auf D–F und E–G.",
+      "summary": "Übe Terzsprünge (überspringe 1 weiße Taste zwischen den Fingern).",
+      "practiceTips": [
+        "Lies den Notennamen und stelle dir den Tastenabstand vor, bevor du den Finger hebst.",
+        "Spanne das Handgelenk bei Quarten und Quinten nicht an — halte die Hand locker."
+      ]
+    },
+    "l1-p13-ex-02": {
+      "title": "Terzübung — Nr. 2",
+      "subtitle": "Absteigende Terzsprünge von E–C, F–D und G–E",
+      "summary": "Halte die Hand stabil, wenn du bei absteigenden Terzen die Richtung wechselst.",
+      "practiceTips": [
+        "Lies den Notennamen und stelle dir den Tastenabstand vor, bevor du den Finger hebst.",
+        "Spanne das Handgelenk bei Quarten und Quinten nicht an — halte die Hand locker."
+      ]
+    },
+    "l1-p13-ex-03": {
+      "title": "Terzübung — Nr. 3",
+      "subtitle": "Aufeinanderfolgende Terzen mit den drei Fingerpaaren 1–3, 2–4 und 3–5",
+      "summary": "Bewege das Handgelenk leicht zwischen den Fingerpaaren, die eine Taste Abstand haben.",
+      "practiceTips": [
+        "Lies den Notennamen und stelle dir den Tastenabstand vor, bevor du den Finger hebst.",
+        "Spanne das Handgelenk bei Quarten und Quinten nicht an — halte die Hand locker."
+      ]
+    },
+    "l1-p13-ex-04": {
+      "title": "Terzübung — Nr. 4",
+      "subtitle": "Verbinde Terzen mit schrittweisen Tönen, um die Spannung zu lösen.",
+      "summary": "Beachte: Diese Übung hat 9 Takte — halte den Rhythmus in den Takten 5–8 gleichmäßig, bevor du zu C zurückkehrst.",
+      "practiceTips": [
+        "Lies den Notennamen und stelle dir den Tastenabstand vor, bevor du den Finger hebst.",
+        "Spanne das Handgelenk bei Quarten und Quinten nicht an — halte die Hand locker."
+      ]
+    },
+    "l1-p13-ex-05": {
+      "title": "Quartübung — Nr. 5",
+      "subtitle": "Quartsprung von C aufwärts nach F (Finger 1–4 der rechten Hand / Finger 5–2 der linken Hand)",
+      "summary": "Der Originaldruck verwendet 6 Schläge pro Takt (ohne Taktangabe); die abschließende Note Fa wird volle 3 Schläge gehalten, um den 6/4-Takt zu vervollständigen.",
+      "practiceTips": [
+        "Lies den Notennamen und stelle dir den Tastenabstand vor, bevor du den Finger hebst.",
+        "Spanne das Handgelenk bei Quarten und Quinten nicht an — halte die Hand locker."
+      ]
+    },
+    "l1-p13-ex-06": {
+      "title": "Quartenübung — Nr. 6",
+      "subtitle": "Quartensprung von Sol abwärts nach Ré (Finger 5–2 der rechten Hand / 1–4 der linken Hand)",
+      "summary": "Den Sprung Sol–Ré mit beiden Händen gleichmäßig und deutlich üben.",
+      "practiceTips": [
+        "Lies den Notennamen und stelle dir den Tastenabstand vor, bevor du den Finger hebst.",
+        "Spanne das Handgelenk bei Quarten und Quinten nicht an — halte die Hand locker."
+      ]
+    },
+    "l1-p13-ex-07": {
+      "title": "Quintenübung — Nr. 7",
+      "subtitle": "Quint-Sprung zwischen Do und Sol (Finger 1–5 beider Hände)",
+      "summary": "Finger 1 und 5 beim Quint-Sprung Do–Sol rund gekrümmt halten.",
+      "practiceTips": [
+        "Lies den Notennamen und stelle dir den Tastenabstand vor, bevor du den Finger hebst.",
+        "Spanne das Handgelenk bei Quarten und Quinten nicht an — halte die Hand locker."
+      ]
+    },
+    "l1-p13-ex-08": {
+      "title": "Quintenübung — Nr. 8",
+      "subtitle": "Den Quint-Sprung Do–Sol mit Bewegungen innerhalb der Handposition verbinden",
+      "summary": "Auf ein ausgewogenes Verhältnis zwischen Daumen und kleinem Finger bei den Sprüngen Do–Sol achten.",
+      "practiceTips": [
+        "Lies den Notennamen und stelle dir den Tastenabstand vor, bevor du den Finger hebst.",
+        "Spanne das Handgelenk bei Quarten und Quinten nicht an — halte die Hand locker."
+      ]
+    },
+    "l1-p13-ex-09": {
+      "title": "Wiederholung der Sekunden, Terzen, Quarten und Quinten",
+      "subtitle": "Sprünge von der Sekunde bis zur Quinte zusammenfassen: aufwärts von Do und abwärts von Sol.",
+      "summary": "Das Dehnungsgefühl der Hand bei Sekunden, Terzen, Quarten und Quinten direkt vergleichen, bevor es mit der Rhythmuslektion weitergeht.",
+      "practiceTips": [
+        "Lies den Notennamen und stelle dir den Tastenabstand vor, bevor du den Finger hebst.",
+        "Spanne das Handgelenk bei Quarten und Quinten nicht an — halte die Hand locker."
+      ]
+    },
+    "l1-p14-meter-theory": {
+      "title": "Rhythmuslektion: 2/4, 3/4 und 4/4",
+      "subtitle": "Die Anzahl der Schläge pro Takt und die Notenwerte von halben, punktierten halben und ganzen Noten kennenlernen.",
+      "summary": "Das gleichmäßige Zählen der Schläge in 2/4-, 3/4- und 4/4-Takt beherrschen, bevor die Übungen auf Seite 14 beginnen.",
+      "theoryBlocks": [
+        {
+          "kind": "diagram",
+          "diagramId": "rhythm-values",
+          "caption": "Notenwerte und Taktzählen",
+          "rows": [
+            {
+              "name": "Ganze Note",
+              "desc": "",
+              "beats": "4 Schläge"
+            },
+            {
+              "name": "Halbe Note",
+              "desc": "",
+              "beats": "2 Schläge"
+            },
+            {
+              "name": "Viertelnote",
+              "desc": "",
+              "beats": "1 Schlag"
+            }
+          ],
+          "meters": [
+            "4 Schläge pro Takt (zählen: 1 – 2 – 3 – 4)",
+            "3 Schläge pro Takt (zählen: 1 – 2 – 3)"
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Tipps vor dem Spielen",
+          "text": "Vor dem Spielen jede Übung mit Notennamen lesen und singen. Laut und gleichmäßig „1 – 2“, „1 – 2 – 3“ oder „1 – 2 – 3 – 4“ zählen."
+        },
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Drei grundlegende Taktarten"
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "2/4-Takt (2 Schläge): besteht aus 2 Viertelnoten oder 1 halben Note. Jede Viertelnote zählt 1 Schlag, die halbe Note 2 Schläge. Zählen: 1 – 2.",
+            "3/4-Takt (3 Schläge): Im 3/4-Takt hat die punktierte halbe Note (𝅗𝅥.) einen Wert von 3 Schlägen. Der Punkt verlängert den Wert der vorhergehenden Note um die Hälfte. Zählen: 1 – 2 – 3.",
+            "4/4-Takt (4 Schläge): Im 4/4-Takt hat die ganze Note (𝅝) einen Wert von 4 Schlägen. Zählen: 1 – 2 – 3 – 4."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "info",
+          "title": "Kurzer Check beim Halten langer Noten",
+          "text": "Bei halben, punktierten halben und ganzen Noten die Taste vollständig gedrückt halten, bis der letzte Schlag des Takts ausgezählt ist; erst dann zur nächsten Note wechseln."
+        }
+      ]
+    },
+    "l1-p14-ex-01": {
+      "title": "2/4-Takt — Nr. 1",
+      "subtitle": "2 Viertelnoten und 1 halbe Note auf benachbarten Tonstufen verbinden",
+      "summary": "Während aller 16 Takte gleichmäßig „1 – 2“ zählen und jede halbe Note volle 2 Schläge halten.",
+      "practiceTips": [
+        "Laut im 2/4-Takt zählen und das Tempo gleichmäßig halten.",
+        "Die Notennamen einmal lesen und solmisieren, bevor die Hände auf die Tasten gelegt werden."
+      ]
+    },
+    "l1-p14-ex-02": {
+      "title": "2/4-Takt — Nr. 2",
+      "subtitle": "Im Zweiertakt die Richtung von Mi zurück nach Do und von Sol abwärts ändern.",
+      "summary": "Den leichten Akzent auf Schlag 1 jedes 2/4-Takts üben.",
+      "practiceTips": [
+        "Laut im 2/4-Takt zählen und das Tempo gleichmäßig halten.",
+        "Die Notennamen einmal lesen und solmisieren, bevor die Hände auf die Tasten gelegt werden."
+      ]
+    },
+    "l1-p14-ex-03": {
+      "title": "3/4-Takt — Nr. 3",
+      "subtitle": "Den Dreiertakt und die punktierte halbe Note im Schlusstakt kennenlernen",
+      "summary": "„1 – 2 – 3“ zählen und die abschließende punktierte halbe Note Fa volle 3 Schläge halten.",
+      "practiceTips": [
+        "Laut im 3/4-Takt zählen und das Tempo gleichmäßig halten.",
+        "Die Notennamen einmal lesen und solmisieren, bevor die Hände auf die Tasten gelegt werden."
+      ]
+    },
+    "l1-p14-ex-04": {
+      "title": "3/4-Takt — Nr. 4",
+      "subtitle": "Das Muster aus halber Note (2 Schläge), gefolgt von einer Viertelnote (1 Schlag), üben.",
+      "summary": "Im 3/4-Takt halbe Note (2 Schläge) und Viertelnote (1 Schlag) deutlich unterscheiden.",
+      "practiceTips": [
+        "Laut im 3/4-Takt zählen und das Tempo gleichmäßig halten.",
+        "Die Notennamen einmal lesen und solmisieren, bevor die Hände auf die Tasten gelegt werden."
+      ]
+    },
+    "l1-p14-ex-05": {
+      "title": "3/4-Takt — Nr. 5",
+      "subtitle": "Mehrere aufeinanderfolgende punktierte halbe Noten in den Takten 2, 4 und 8 üben",
+      "summary": "Die punktierten halben Noten Mi, Ré und Do jeweils volle 3 Schläge halten.",
+      "practiceTips": [
+        "Laut im 3/4-Takt zählen und das Tempo gleichmäßig halten.",
+        "Die Notennamen einmal lesen und solmisieren, bevor die Hände auf die Tasten gelegt werden."
+      ]
+    },
+    "l1-p14-ex-06": {
+      "title": "4/4-Takt — Nr. 6",
+      "subtitle": "Viertelnoten und halbe Noten verbinden, mit einer ganzen Note von 4 Schlägen am Schluss.",
+      "summary": "Deutlich „1 – 2 – 3 – 4“ zählen und die abschließende ganze Note Do volle 4 Schläge halten.",
+      "practiceTips": [
+        "Laut im 4/4-Takt zählen und das Tempo gleichmäßig halten.",
+        "Die Notennamen einmal lesen und solmisieren, bevor die Hände auf die Tasten gelegt werden."
+      ]
+    },
+    "l1-p14-ex-07": {
+      "title": "4/4-Takt — Nr. 7",
+      "subtitle": "Jeden Takt mit einer halben Note (2 Schläge) beginnen und von Sol abwärts gehen",
+      "summary": "Die halbe Note am Taktanfang volle 2 Schläge halten, bevor die nächsten beiden Viertelnoten abwärts gespielt werden.",
+      "practiceTips": [
+        "Laut im 4/4-Takt zählen und das Tempo gleichmäßig halten.",
+        "Die Notennamen einmal lesen und solmisieren, bevor die Hände auf die Tasten gelegt werden."
+      ]
+    },
+    "l1-p14-ex-08": {
+      "title": "4/4-Takt — Nr. 8",
+      "subtitle": "Die Phrase mit einer halben Note auf den Schlägen 3–4 beenden, bevor die ganze Note Do folgt.",
+      "summary": "Alle drei Notenwerte – Viertel, halbe und ganze Note – in der Fünftonlage Do–Sol wiederholen.",
+      "practiceTips": [
+        "Laut im 4/4-Takt zählen und das Tempo gleichmäßig halten.",
+        "Die Notennamen einmal lesen und solmisieren, bevor die Hände auf die Tasten gelegt werden."
+      ]
+    },
+    "l1-rhythm-theory": {
+      "title": "Rhythmuslektion (4/4, C und 3/4)",
+      "subtitle": "Beim lauten Zählen zwischen Vierer- und Dreiertakt unterscheiden.",
+      "summary": "Die Notenwerte von ganzen, halben und Viertelnoten verstehen und lernen, den Takt mit der Angabe 4/4 (oder C) und 3/4 stabil zu halten.",
+      "theoryBlocks": [
+        {
+          "kind": "diagram",
+          "diagramId": "rhythm-values",
+          "caption": "Die Notenwerte der Grundnoten und die Schlagzahl in 4/4 (C) und 3/4 vergleichen",
+          "rows": [
+            {
+              "name": "Ganze Note",
+              "desc": "",
+              "beats": "4 Schläge"
+            },
+            {
+              "name": "Halbe Note",
+              "desc": "",
+              "beats": "2 Schläge"
+            },
+            {
+              "name": "Viertelnote",
+              "desc": "",
+              "beats": "1 Schlag"
+            }
+          ],
+          "meters": [
+            "4 Schläge pro Takt (zählen: 1 – 2 – 3 – 4)",
+            "3 Schläge pro Takt (zählen: 1 – 2 – 3)"
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "info",
+          "title": "Kurz merken",
+          "text": "Der 4/4-Takt wird auch mit dem Buchstaben C (Common Time) bezeichnet. Ob langsam oder schnell gespielt wird: gleichmäßig zählen und Schlag 1 jedes Takts etwas stärker betonen."
+        },
+        {
+          "kind": "list",
+          "ordered": true,
+          "items": [
+            "4/4-Takt (oder C): in jedem Takt 1 – 2 – 3 – 4 zählen.",
+            "3/4-Takt: 1 – 2 – 3 zählen; das ergibt ein fließendes Walzergefühl.",
+            "Die punktierte halbe Note (𝅗𝅥.) im 3/4-Takt volle 3 Schläge halten."
+          ]
+        }
+      ]
+    },
+    "l1-rhythm-1": {
+      "title": "Rhythmusübung im 4/4-Takt — Nr. 1",
+      "subtitle": "Viertelnoten und halbe Noten mit Sprüngen zwischen den Fingern verbinden.",
+      "summary": "Beim Üben laut „1 – 2 – 3 – 4“ zählen, um den Notenwert der halben Note am Ende jeder Phrase genau zu erfassen.",
+      "practiceTips": [
+        "Die halben Noten in den Takten 2, 6 und 8 volle 2 Schläge halten.",
+        "Die Hand in der richtigen Fünftonlage Do–Sol halten."
+      ]
+    },
+    "l1-rhythm-2": {
+      "title": "Rhythmusübung im C-Takt (4/4) — Nr. 2",
+      "subtitle": "Die Taktangabe C und Terzsprünge kennenlernen",
+      "summary": "Terzsprünge (1–3, 2–4, 3–5) im C-Takt (4/4) üben.",
+      "practiceTips": [
+        "Die Taktangabe C hat genau denselben Wert wie 4/4.",
+        "Auf die wiederholten Noten in den Takten 2, 4 und 6 achten – das Handgelenk locker halten."
+      ]
+    },
+    "l1-rhythm-3": {
+      "title": "Taktübung im 3/4-Takt — Nr. 3",
+      "subtitle": "Wechsel zum Dreiertakt mit punktierten halben Noten",
+      "summary": "24-taktige Übung für ein flüssiges Gefühl des 3/4-Takts in der Fünf-Finger-Lage.",
+      "practiceTips": [
+        "Betone den 1. Schlag jedes Takts leicht: EINS – zwei – drei.",
+        "Halte die punktierten halben Noten volle 3 Schläge aus (Takte 8, 16, 24)."
+      ]
+    },
+    "l1-duet-les-petits-amis": {
+      "title": "Les petits amis (Die kleinen Freunde)",
+      "subtitle": "Duett für 2 Spieler (Schüler & Lehrer)",
+      "summary": "Du übernimmst den Schülerpart (Hauptmelodie), während PianoGame den Lehrerpart automatisch begleitet.",
+      "practiceTips": [
+        "Höre auf die Begleitung des Lehrers, um den 1. Schlag sicher zu halten.",
+        "Höre dir vor dem Spielen einmal das Beispiel an, um die Melodie kennenzulernen."
+      ]
+    },
+    "l1-duet-la-valse-rose": {
+      "title": "La valse rose (Der rosafarbene Walzer)",
+      "subtitle": "Sanftes Walzerduett im 3/4-Takt für Anfänger",
+      "summary": "Betone den ersten Schlag jedes Takts leicht, damit der Walzer zusammen mit der Begleitung des Lehrers gleichmäßig klingt.",
+      "practiceTips": [
+        "Der Lehrer spielt im typischen Walzerrhythmus auf Schlag 1 einen Basston und auf den Schlägen 2–3 einen Akkord.",
+        "Lass die Schultern locker und lass die punktierte halbe Note am Schluss voll ausklingen."
+      ]
+    },
+    "l1-p16-gpos-theory": {
+      "title": "G-Lage (Fünf-Finger-Lage G–A–H–C–D)",
+      "subtitle": "Wechsel in die G-Lage",
+      "summary": "Lerne für beide Hände die neue Fünf-Finger-Lage auf den Tasten G–A–H–C–D kennen.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Handposition in der G-Lage"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Der Daumen (1) der rechten Hand und der kleine Finger (5) der linken Hand liegen beide auf G (in den G-Schlüssel-Übungen auf dieser Seite zwei Oktaven voneinander entfernt). Die fünf Finger spielen nacheinander fünf benachbarte weiße Tasten: G – A – H – C – D."
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Rechte Hand: 1 = G4, 2 = A4, 3 = H4, 4 = C5, 5 = D5.",
+            "Linke Hand: 5 = G2, 4 = A2, 3 = H2, 2 = C3, 1 = D3.",
+            "Halte das Handgelenk locker und zähle jeden Schlag gleichmäßig im C-Takt (4/4) und im 3/4-Takt."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Töne schnell lesen",
+          "text": "Wenn du von der C-Lage in die G-Lage wechselst, schau nicht ständig auf die Tasten hinunter – spüre den Abstand zur Note G (zweite Linie im Violinschlüssel) und bewahre die natürliche Rundung der fünf Finger."
+        }
+      ]
+    },
+    "l1-p16-ex-01": {
+      "title": "G-Lage — Übung 1",
+      "subtitle": "Schrittweise auf- und abwärts in der G-Fünf-Finger-Lage",
+      "summary": "Zähle gleichmäßig 1–2–3–4 und wiederhole die ersten 4 Takte, bevor du mit der ganzen Note G schließt.",
+      "practiceTips": [
+        "Setze den Daumen (1) der rechten Hand und den kleinen Finger (5) der linken Hand auf die G-Taste.",
+        "Wiederhole gemäß den Wiederholungszeichen die ersten 4 Takte, bevor du im Takt 5 die ganze Note G hältst."
+      ]
+    },
+    "l1-p16-ex-02": {
+      "title": "G-Lage — Übung 2",
+      "subtitle": "Aufwärts gerichtete Terzen in der G-Fünf-Finger-Lage",
+      "summary": "Übe die Terzsprünge (G–H, A–C, H–D) im Wechsel mit der halben Note in Takt 4 und 8.",
+      "practiceTips": [
+        "Halte das Handgelenk beweglich, wenn du vom Fingerpaar 1–3 zu 2–4 und 3–5 wechselst.",
+        "Halte die halbe Note in Takt 4 und Takt 8 volle 2 Schläge aus."
+      ]
+    },
+    "l1-p16-ex-03": {
+      "title": "G-Lage — Übung 3",
+      "subtitle": "Halbe Noten, Viertelnoten und abschließende ganze Note kombinieren",
+      "summary": "Achte auf den Terzsprung von C5 zurück zu A4 in Takt 4 und Takt 7.",
+      "practiceTips": [
+        "Zähle bei der halben Note D5 in den Takten 2, 3 und 6 deutlich die Schläge 1–2 mit.",
+        "Achte in Takt 7 auf die Fingersätze 4–2 (rechte Hand) / 2–4 (linke Hand)."
+      ]
+    },
+    "l1-p16-ex-04": {
+      "title": "G-Lage — Übung 4",
+      "subtitle": "Frage-und-Antwort-Melodie in der G-Fünf-Finger-Lage",
+      "summary": "Diese Übung hilft dir, die Dauer der halben Note auf den Schlägen 3–4 und den Sprung A4–D5 in Takt 7 zu kontrollieren.",
+      "practiceTips": [
+        "Beginne sicher mit Finger 3 beider Hände auf der Note H.",
+        "Achte in Takt 7 auf den Quartsprung von A4 aufwärts zu D5 (rechte Hand)."
+      ]
+    },
+    "l1-p16-ex-05": {
+      "title": "G-Lage — Übung 5 (3/4-Takt)",
+      "subtitle": "Walzergefühl im 3/4-Takt in der G-Lage üben",
+      "summary": "20-taktige Übung mit halben Noten, Viertelnoten und punktierten halben Noten am Ende jeder Phrase.",
+      "practiceTips": [
+        "Zähle gleichmäßig 1–2–3 und betone den 1. Schlag jedes Takts leicht.",
+        "Halte die punktierten halben Noten in den Takten 16, 18 und 20 volle 3 Schläge aus."
+      ]
+    },
+    "l1-p16-duet-ronde-enfantine": {
+      "title": "Ronde enfantine (Das pausbäckige Kind)",
+      "subtitle": "Duett für 2 Spieler (Schüler & Lehrer)",
+      "summary": "Du spielst den Schülerpart in der G-Lage, während PianoGame die sanfte Begleitung des Lehrers im Bassschlüssel übernimmt.",
+      "practiceTips": [
+        "Übe in Takt 12 den sanften Fingerwechsel auf derselben Note A4 (2–3–2 rechte Hand / 4–3–4 linke Hand).",
+        "Höre auf den Fis-Basston der Lehrerbegleitung in den Takten 3, 7, 9, 12 und 15, um die Harmonie sicher zu halten."
+      ]
+    },
+    "l1-p17-bass-clef-theory": {
+      "title": "Lektion zum Bassschlüssel",
+      "subtitle": "Tiefe Töne auf der Tastatur und im Bassschlüsselsystem erkennen",
+      "summary": "Lerne, den Bassschlüssel von F2 bis F4 zu lesen, und den Bezug zu den 15 weißen Tasten im tiefen Klavierregister kennen.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Bassschlüssel auf der Tastatur"
+        },
+        {
+          "kind": "diagram",
+          "diagramId": "bass-keyboard",
+          "caption": "Zuordnung der Töne von F2 (F2) bis F4 (F4) zwischen Klaviertastatur und Bassschlüsselsystem"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Im Bassschlüssel bezeichnet die 4. Linie von unten die Note F3. Daraus ergeben sich die benachbarten Noten: der 2. Zwischenraum ist C3, die 3. Linie ist D3, der 3. Zwischenraum ist E3, der 4. Zwischenraum ist G3."
+        },
+        {
+          "kind": "callout",
+          "tone": "note",
+          "title": "So übst du die Übungen 1–6 auf Seite 17",
+          "text": "Die linke Hand spielt genau die im Bassschlüssel notierten Töne. Die rechte Hand spielt genau eine Oktave höher (die oberen Fingersätze gelten für die rechte Hand, die unteren für die linke Hand). Übe zuerst jede Hand einzeln und spiele dann mit beiden Händen zusammen."
+        }
+      ]
+    },
+    "l1-p17-ex-01": {
+      "title": "Bassschlüssel — Übung 1 (F – G – E)",
+      "subtitle": "Zuerst jede Hand einzeln üben, dann beide Hände zusammen (rechte Hand 1 Oktave höher)",
+      "summary": "Erkenne die 3 benachbarten Töne um die Bassschlüssel-Linie: E – F – G.",
+      "practiceTips": [
+        "Die linke Hand spielt genau die im Bassschlüssel notierte Tonhöhe; die rechte Hand spielt 1 Oktave höher.",
+        "Sprich beim Üben die Notennamen F, G, E laut aus."
+      ]
+    },
+    "l1-p17-ex-02": {
+      "title": "Bassschlüssel — Übung 2 (Erweiterung abwärts bis D)",
+      "subtitle": "Zuerst jede Hand einzeln üben, dann beide Hände zusammen (rechte Hand 1 Oktave höher)",
+      "summary": "Lies und spiele die aufeinanderfolgenden Töne F – E – D – E – G im Bassschlüssel.",
+      "practiceTips": [
+        "Achte darauf, dass D3 direkt auf der 3. Linie (Mittellinie) des Bassschlüssels liegt.",
+        "Halte das Handgelenk beim Wiederholen der halben Note locker."
+      ]
+    },
+    "l1-p17-ex-03": {
+      "title": "Bassschlüssel — Übung 3 (Quarte F – C)",
+      "subtitle": "Zuerst jede Hand einzeln üben, dann beide Hände zusammen (rechte Hand 1 Oktave höher)",
+      "summary": "Vervollständige die C–G-Fünf-Finger-Lage im Bassschlüssel mit dem Sprung F – C.",
+      "practiceTips": [
+        "Merke dir die Note C3 im 2. Zwischenraum von unten.",
+        "Übe in Takt 2 und 6 den Sprung von F3 abwärts zu C3 sicher."
+      ]
+    },
+    "l1-p17-ex-04": {
+      "title": "F-Schlüssel — Übung 4 (Fünftonfolge in Sekundschritten)",
+      "subtitle": "Zuerst jede Hand einzeln üben, dann beide Hände zusammen (rechte Hand 1 Oktave höher)",
+      "summary": "Auf- und abwärts geht es durch die Töne C – D – E – F – G.",
+      "practiceTips": [
+        "Der 5. Finger der linken Hand liegt sicher auf der Taste C3.",
+        "Beim Übergang zwischen den Phrasen in den Takten 3, 5 und 7 die Finger sauber anheben."
+      ]
+    },
+    "l1-p17-ex-05": {
+      "title": "F-Schlüssel — Übung 5 (C-Dur-Dreiklang als gebrochener Akkord)",
+      "subtitle": "Zuerst jede Hand einzeln üben, dann beide Hände zusammen (rechte Hand 1 Oktave höher)",
+      "summary": "Übe Terz- und Quintsprünge auf den drei Ankertönen C – E – G.",
+      "practiceTips": [
+        "Lies die Töne C – G – E – G schnell, um das Lesen im F-Schlüssel zu verbessern.",
+        "Im Takt 8 ist der letzte Ton eine halbe Note auf G3 — nicht hastig zu C zurückwechseln."
+      ]
+    },
+    "l1-p17-ex-06": {
+      "title": "F-Schlüssel — Übung 6 (G als Anker)",
+      "subtitle": "Zuerst jede Hand einzeln üben, dann beide Hände zusammen (rechte Hand 1 Oktave höher)",
+      "summary": "Das regelmäßig auf Zählzeit 2 und 4 wiederkehrende G schult die Unabhängigkeit der Finger.",
+      "practiceTips": [
+        "Die linke Hand hält den 1. Finger leicht auf der Taste G3 als Ankerpunkt.",
+        "Achte auf den Unterschied zwischen Takt 4 (Ende auf E) und Takt 8 (Ende auf C)."
+      ]
+    },
+    "l1-p17-ex-07": {
+      "title": "Unterhaltungsübung — Nr. 7",
+      "subtitle": "Abwechselnd mit beiden Händen: 4 Takte rechte Hand, 4 Takte linke Hand",
+      "summary": "Die rechte Hand spielt die ersten 4 Takte im G-Schlüssel, danach setzt die linke Hand die folgenden 4 Takte im F-Schlüssel fort.",
+      "practiceTips": [
+        "Halte den Puls beim Übergang von Takt 4 (rechte Hand) zu Takt 5 (linke Hand) ohne Unterbrechung aufrecht.",
+        "Wenn du die abwechselnde Fassung ganz gespielt hast, beginne wieder von vorn und übe zusätzlich mit beiden Händen gleichzeitig (wie im Buch vermerkt)."
+      ]
+    },
+    "l1-p17-ex-08": {
+      "title": "Unterhaltungsübung — Nr. 8",
+      "subtitle": "Abwechselnd mit beiden Händen: 4 Takte rechte Hand, 4 Takte linke Hand",
+      "summary": "Ein fließender Wechsel zwischen rechter und linker Hand im 4/4-Takt mit lebhaftem Frage-und-Antwort-Spiel.",
+      "practiceTips": [
+        "Halte den Puls beim Übergang von Takt 4 (rechte Hand) zu Takt 5 (linke Hand) ohne Unterbrechung aufrecht.",
+        "Wenn du die abwechselnde Fassung ganz gespielt hast, beginne wieder von vorn und übe zusätzlich mit beiden Händen gleichzeitig (wie im Buch vermerkt)."
+      ]
+    },
+    "l1-p17-ex-09": {
+      "title": "Unterhaltungsübung — Nr. 9",
+      "subtitle": "Abwechselnd mit beiden Händen: 4 Takte rechte Hand, 4 Takte linke Hand",
+      "summary": "Die Phrase beginnt in beiden Händen mit dem Ton E und dem 3. Finger; die Hände wechseln sich regelmäßig alle 4 Takte ab.",
+      "practiceTips": [
+        "Halte den Puls beim Übergang von Takt 4 (rechte Hand) zu Takt 5 (linke Hand) ohne Unterbrechung aufrecht.",
+        "Wenn du die abwechselnde Fassung ganz gespielt hast, beginne wieder von vorn und übe zusätzlich mit beiden Händen gleichzeitig (wie im Buch vermerkt)."
+      ]
+    },
+    "l2-p18-grandstaff-theory": {
+      "title": "F-Schlüssel und Klaviersystem",
+      "subtitle": "Beginn von Stufe 2 — rechte Hand im G-Schlüssel, linke Hand im F-Schlüssel",
+      "summary": "Lerne den Aufbau des Lehrgangs der Stufe 2 und die Lage des Tons C in beiden Systemen, im G- und im F-Schlüssel.",
+      "theoryBlocks": [
+        {
+          "kind": "paragraph",
+          "text": "Ab Stufe 2 verwendest du für die linke Hand den F-Schlüssel (unteres System) und parallel dazu für die rechte Hand den G-Schlüssel (oberes System). Das Üben ist in zwei Teile gegliedert, die gleichzeitig zusammenspielen:"
+        },
+        {
+          "kind": "list",
+          "ordered": true,
+          "items": [
+            "Die linke Seite enthält technische Übungen zum Trainieren der Finger sowie Lektionen zur Entwicklung des musikalischen Ausdrucks und zum schrittweisen Kennenlernen des Takts.",
+            "Die rechte Seite enthält kurze, leicht spielbare und einprägsame Unterhaltungsstücke — sie sorgen für Freude und eine entspannte Übungsatmosphäre."
+          ]
+        },
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Die Lage des Tons C in beiden Schlüsseln"
+        },
+        {
+          "kind": "callout",
+          "tone": "info",
+          "title": "Regeln für die Handposition auf C",
+          "text": "Rechte Hand im G-Schlüssel (oberes System): Der 1. Finger (Daumen) liegt auf C5 (3. Zwischenraum); die Finger 2–5 spielen nacheinander D5–E5–F5–G5. Linke Hand im F-Schlüssel (unteres System): Der 5. Finger (kleiner Finger) liegt auf C3 (2. Zwischenraum); die Finger 4–1 spielen nacheinander D3–E3–F3–G3."
+        }
+      ]
+    },
+    "l2-p18-ex-01": {
+      "title": "Die Lage des Tons C in beiden Schlüsseln — Übung 1",
+      "subtitle": "Lies im Wechsel im G- und F-Schlüssel ganze und Viertelnoten",
+      "summary": "Eine Hand hält eine ganze Note über 4 Schläge, während die andere gleichmäßig Viertelnoten spielt; am Ende wirken beide Hände zusammen.",
+      "practiceTips": [
+        "Zähle gleichmäßig 1 – 2 – 3 – 4, damit die ganze Note in der haltenden Hand ihre volle Dauer erklingt.",
+        "Halte das Handgelenk locker und wechsle in Takt 9 klar zwischen den Händen."
+      ]
+    },
+    "l2-p18-ex-02": {
+      "title": "Die Lage des Tons C in beiden Schlüsseln — Übung 2",
+      "subtitle": "Schneller Wechsel zwischen rechter und linker Hand in beiden Schlüsseln",
+      "summary": "Übe das schnelle Lesen beider Systeme, wenn die musikalische Phrase in jedem Takt zwischen rechter und linker Hand wechselt.",
+      "practiceTips": [
+        "Lies den nächsten Takt mit den Augen voraus, damit der Handwechsel rechtzeitig gelingt.",
+        "Bei gegenläufigen oder parallelen Bewegungen (Takte 5, 10, 15) achte darauf, dass beide Finger die Tasten gleichmäßig drücken."
+      ]
+    },
+    "l2-p19-je-commence": {
+      "title": "Je commence (Ich beginne)",
+      "subtitle": "Ruhig und mäßig — Das erste Stück in beiden Schlüsseln",
+      "summary": "Das 18-taktige Stück lässt dich eine abwechslungsreiche Melodie der rechten Hand über dem festen C3–G3-Harmoniegerüst der linken Hand kennenlernen.",
+      "practiceTips": [
+        "Übe zuerst die Melodie der rechten Hand allein, bis du sie auswendig kannst, und füge dann die linke Hand hinzu.",
+        "Im Schlussabschnitt (Takte 15–17) wechselt die linke Hand alle 2 Schläge zu einer halben Note — halte den Puls stabil."
+      ]
+    },
+    "l2-p19-les-premiers-pas": {
+      "title": "Les premiers pas (Die ersten Schritte)",
+      "subtitle": "Sehr rhythmisch — Die Hände gehen sicher voran",
+      "summary": "Das 12-taktige Stück schult das Zusammenspiel zwischen den leichten Sprüngen der rechten Hand und der gleichmäßigen Begleitung mit halben Noten in der linken Hand.",
+      "practiceTips": [
+        "Schlage die Tasten tief und fest an, wie es am Seitenende des Buches heißt.",
+        "Halte die Melodie der rechten Hand heller und zusammenhängender als die Begleitung der linken Hand."
+      ]
+    },
+    "l2-p20-legato-theory": {
+      "title": "Der Phrasierungsbogen & Legato-Technik",
+      "subtitle": "Töne unterschiedlicher Höhe fließend miteinander verbinden",
+      "summary": "Verstehe die Bedeutung des Phrasierungsbogens (slur) und das Prinzip, die Finger rechtzeitig anzuheben, damit die Töne legato erklingen.",
+      "theoryBlocks": [
+        {
+          "kind": "paragraph",
+          "text": "Ein Phrasierungsbogen ist ein bogenförmiges Zeichen, das Töne unterschiedlicher Höhe verbindet. Wenn du beim Spielen einem Phrasierungsbogen begegnest, spiele die Töne innerhalb des Bogens so verbunden wie möglich (legato)."
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Goldene Regel für das Legato-Spiel",
+          "text": "Damit die Töne legato erklingen, hebe einen Finger erst an, wenn ein anderer Finger bereits die Taste gedrückt hat."
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Hebe die Hand zwischen den Tönen innerhalb desselben Phrasierungsbogens nicht zu hoch an.",
+            "Hebe das Handgelenk am letzten Ton des Phrasierungsbogens leicht an, bevor du die neue Phrase beginnst.",
+            "Achte darauf, wenn beide Hände unabhängige Phrasierungsbögen haben — jede Hand „atmet“ entsprechend ihrem eigenen Bogen."
+          ]
+        }
+      ]
+    },
+    "l2-p20-ex-01": {
+      "title": "Musikalische Gegenphrasen",
+      "subtitle": "C-Position — Legato-Phrasenwechsel zwischen rechter und linker Hand",
+      "summary": "Übe einen fließenden Wechsel zwischen den Händen: Eine Hand spielt eine gebundene Phrase aus 4 Viertelnoten + 1 ganzer Note, während die andere das harmonische Fundament hält.",
+      "practiceTips": [
+        "Achte auf die Orientierungstöne G (Takt 2) und E (Takt 6) in der linken Hand, damit du die Gegenphrase sicher beginnst.",
+        "Die Legato-Verbindung vom ersten Ton bis zum abschließenden ganzen Ton jedes Bogens durchgehend halten."
+      ]
+    },
+    "l2-p20-ex-02": {
+      "title": "Getrennte Hände",
+      "subtitle": "Unabhängige Bindebögen in rechter und linker Hand koordinieren",
+      "summary": "Diese 12-taktige Übung schult die Unabhängigkeit: Die rechte Hand spielt kurze Bindebögen von jeweils 1–2 Takten, während die linke Hand längere Bindebögen hält.",
+      "practiceTips": [
+        "Der Orientierungston D im 3. Takt der linken Hand markiert den Wechsel von C zu D (Finger 4).",
+        "Wenn die rechte Hand am Ende jedes Takts von 1 bis 6 leicht abhebt, muss die linke Hand den Klang dennoch über den Taktstrich hinweg bis in den nächsten Takt halten."
+      ]
+    },
+    "l2-p20-ex-03": {
+      "title": "Übung 3 — Beide Hände und Bindebögen koordinieren",
+      "subtitle": "Gleichmäßige Viertelnoten der linken Hand mit gebundenen halben Noten der rechten Hand gegenüberstellen",
+      "summary": "In den ersten vier Takten üben beide Hände paralleles Spiel mit Viertelnoten; im zweiten Teil (Takte 5–12, mit Wiederholungszeichen) übt die rechte Hand, halbe Noten legato über den Viertelnoten der linken Hand zu halten.",
+      "practiceTips": [
+        "Das Wiederholungszeichen von Takt 5 bis Takt 12 genau beachten.",
+        "In der zweiten Hälfte die rechte Hand sanft spielen und jeweils zwei halbe Noten legato verbinden, während die linke Hand gleichmäßig und präzise spielt."
+      ]
+    },
+    "l2-p21-dance-villageoise": {
+      "title": "Dance villageoise (Tanz auf dem Lande)",
+      "subtitle": "Fröhlich — 3/4-Takt mit einer viertaktigen Phrase",
+      "summary": "Ein kurzer, 8 Takte langer Tanz (mit Wiederholungszeichen) im lebhaften 3/4-Takt; den ersten Schlag jedes Takts leicht betonen.",
+      "practiceTips": [
+        "Zuerst sehr langsam üben und das Tempo erst danach allmählich bis zum fröhlichen Charakter steigern.",
+        "Die beiden viertaktigen Bindebögen durchgehend spielen und den ersten Schlag leicht betonen, damit der tänzerische Charakter entsteht."
+      ]
+    },
+    "l2-p21-berceuse": {
+      "title": "Berceuse (Wiegenlied)",
+      "subtitle": "Sanft und melodisch — Gleichmäßige gebrochene Akkorde unter einer Melodie aus halben Noten",
+      "summary": "Ein sanftes, 8-taktiges Wiegenlied mit einer fließenden Melodie aus halben Noten in der rechten Hand über der wiegenden Begleitung der linken Hand.",
+      "practiceTips": [
+        "Die linke Hand leise und gleichmäßig spielen, damit die Melodie aus halben Noten der rechten Hand wie ein Wiegenlied klingt.",
+        "Den sanften Wechsel zwischen Finger 2 und Finger 4 der linken Hand in den Takten 3 und 7 üben (F3–G3–D3–G3)."
+      ]
+    },
+    "l2-p21-contentement": {
+      "title": "Contentement (Zufriedenheit)",
+      "subtitle": "Gelassen und ruhig — Kurze und lange Bindebögen kombinieren",
+      "summary": "Das heitere, 12-taktige Stück beschließt Seite 21 und verbindet fließend eintaktige und zweitaktige Bindebögen mit einer abwechslungsreichen Begleitung aus gebrochenen Akkorden in der linken Hand.",
+      "practiceTips": [
+        "Zuerst sehr langsam üben und das Tempo erst danach allmählich steigern.",
+        "Auf Finger 5 der rechten Hand am Anfang von Takt 7 (G5) achten, damit er nicht mit Takt 3 (F5, Finger 4) verwechselt wird."
+      ]
+    },
+    "l2-p22-ex-01": {
+      "title": "G-Lage-Übung — Nr. 1",
+      "subtitle": "Die fünf Finger in der G-Lage üben (G–D)",
+      "summary": "Die rechte Hand liegt auf G4–D5 (1–5), die linke Hand parallel dazu zwei Oktaven tiefer auf G2–D3 (5–1).",
+      "practiceTips": [
+        "Die Hand über den fünf weißen Tasten G–A–H–C–D gleichmäßig rund halten.",
+        "Zuerst jede Hand einzeln üben, dann beide Hände zusammenführen."
+      ]
+    },
+    "l2-p22-ex-02": {
+      "title": "G-Lage-Übung — Nr. 2",
+      "subtitle": "Aufsteigende Terzen und schrittweise absteigende Bewegung in der G-Lage",
+      "summary": "In der G-Lage aufeinanderfolgende Terzsprünge (1–3, 2–4, 3–5) im C-Takt üben.",
+      "practiceTips": [
+        "Auf die absteigende Note A4 auf Schlag 4 in Takt 7 achten; sie unterscheidet sich von Takt 3 (H)."
+      ]
+    },
+    "l2-p22-ex-03": {
+      "title": "G-Lage-Übung — Nr. 3",
+      "subtitle": "Kleines Arpeggio in der G-Lage",
+      "summary": "Das fortlaufende Vierton-Arpeggio über 8 Takte üben und mit der ganzen Note G abschließen.",
+      "practiceTips": [
+        "Beim Wechsel zwischen den Fingern 3–5 und 4–5 das Handgelenk locker halten."
+      ]
+    },
+    "l2-p22-ex-04": {
+      "title": "Lektion Nr. 4 — Viertelnoten und ganze Noten",
+      "subtitle": "Fließende Viertelnoten einer ganzen Note gegenüberstellen, die volle 4 Schläge klingt",
+      "summary": "Beide Hände halten abwechselnd eine ganze Note (G, D), während die jeweils andere Hand eine legato gespielte Viertelnotenmelodie spielt.",
+      "practiceTips": [
+        "In Takt 8 führt ein Wiederholungszeichen zum Anfang des Stücks zurück; abgeschlossen wird auf der ganzen Note G (Takt 9).",
+        "Auf den vollen Klang der ganzen Note über 4 Schläge achten."
+      ]
+    },
+    "l2-p22-ex-05": {
+      "title": "Lektion Nr. 5 — Viertelnoten und halbe Noten",
+      "subtitle": "Viertelnoten legato in der rechten Hand, halbe Noten G–D als Begleitung in der linken Hand",
+      "summary": "Den gleichmäßigen Puls der linken Hand alle 2 Schläge halten, während die rechte Hand sich fließend durch zweitaktige Phrasen bewegt.",
+      "practiceTips": [
+        "In Takt 4 spielt die linke Hand zwei Viertelnoten G–D, bevor sie zur halben Note G zurückkehrt."
+      ]
+    },
+    "l2-p22-ex-06": {
+      "title": "Lektion Nr. 6 — Halbe Noten in beiden Händen",
+      "subtitle": "Unabhängige Hände mit gegenläufiger Bewegung in halben Noten",
+      "summary": "Das gleichzeitige Lesen im Violinschlüssel und Bassschlüssel üben, während beide Hände in der G-Lage unterschiedliche Töne spielen.",
+      "practiceTips": [
+        "Für jede halbe Note deutlich 1–2 zählen und auf den Schluss der linken Hand mit H–D–G achten (Takt 8)."
+      ]
+    },
+    "l2-p22-ex-07": {
+      "title": "Lektion Nr. 7 — Nicht hetzen",
+      "subtitle": "Zwischen halben Noten und Viertelnotenläufen ein gleichmäßiges Tempo halten",
+      "summary": "Ruhig spielen und beim Wechsel von Takten mit halben Noten zu den Viertelnotenfolgen in den Takten 4 und 7 nicht schneller werden.",
+      "practiceTips": [
+        "In der linken Hand in der G-Lage in den Takten 1 und 5 Finger 3 auf H (H2) und Finger 5 auf G (G2) halten.",
+        "Während des ganzen Stücks gleichmäßig 1–2–3–4 zählen."
+      ]
+    },
+    "l2-p23-bourree": {
+      "title": "Bourrée (Bourrée-Tanz)",
+      "subtitle": "Volkstanz im 3/4-Takt in der G-Lage",
+      "summary": "Ein lebhaftes Stück im 3/4-Takt mit regelmäßigem G–D-Bass als Grundlage für die anmutige Melodie der rechten Hand.",
+      "practiceTips": [
+        "Den ersten Schlag jedes Takts leicht betonen: EINS – zwei – drei.",
+        "Zwischen den Bindebögen der rechten Hand leicht absetzen, damit die Phrasen deutlich werden."
+      ]
+    },
+    "l2-p23-petite-abeille": {
+      "title": "Petite abeille bourdonne (Kleine Biene summt)",
+      "subtitle": "Mit beiden Händen sehr legato spielen",
+      "summary": "Das 12-taktige Stück schult die sanften Übergänge zwischen den Fingern sowohl in der Melodie als auch in der summenden Begleitung.",
+      "practiceTips": [
+        "Einen Finger erst dann von der Taste heben, wenn der nächste Finger die folgende Taste angeschlagen hat.",
+        "Auf den musikalischen Dialog zwischen den Händen in den Takten 1–4 und 5–8 hören."
+      ]
+    },
+    "l2-p24-mixed-pos-theory": {
+      "title": "Gemischte Lagen (C-Lage und G-Lage)",
+      "subtitle": "Zwei verschiedene Handpositionen in einem Stück kombinieren",
+      "summary": "Eine Hand in der C-Lage und die andere in der G-Lage platzieren; außerdem lernen, wie man Abschnitte mit gestrichelten Bögen übt.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Zwei verschiedene Handpositionen gleichzeitig"
+        },
+        {
+          "kind": "paragraph",
+          "text": "In den Lektionen auf den Seiten 24–25 spielen die beiden Hände nicht mehr in derselben Lage: Wenn die rechte Hand in der C-Lage (C–G) spielt, spielt die linke Hand in der G-Lage (G–D) – oder umgekehrt: Wenn die rechte Hand in der G-Lage spielt, spielt die linke Hand in der C-Lage. So lernt das Gehirn, die Fingernummern der beiden Hände klar voneinander zu unterscheiden, statt sich nur auf symmetrische Reflexe zu verlassen."
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Lektion 3, 5, 7: rechte Hand in C-Lage (C5–G5), linke Hand in G-Lage (G2–D3).",
+            "Lektion 4, 6: rechte Hand in G-Lage (G4–D5), linke Hand in C-Lage (C3–G3).",
+            "Lies die Beschriftung „C-Lage / G-Lage“ auf jedem Notensystem sorgfältig, bevor du die Hände auf die Tasten legst."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Tipp zur Handhaltung",
+          "text": "Vermeide es, die Finger einzukrümmen, besonders den kleinen Finger. Lass den Arm vom Handgelenk bis zur Schulter locker und entspannt."
+        },
+        {
+          "kind": "callout",
+          "tone": "note",
+          "title": "Hinweis zu den gestrichelten Bögen",
+          "text": "Abschnitte mit gestrichelten Bögen (zum Beispiel „3-mal“, „4-mal“, „5-mal“) sind technisch anspruchsvolle Stellen, auf die du achten solltest. Übe sie zuerst einzeln und wiederhole sie mehrmals, bevor du das ganze Stück spielst."
+        }
+      ]
+    },
+    "l2-p24-ex-01": {
+      "title": "Übung mit gemischten Lagen — Nr. 1 (C-Lage)",
+      "subtitle": "Kurzes Aufwärmen in der C-Lage (C5–G5 / C3–G3)",
+      "summary": "Trainiere deine Reflexe, bei den Tönen C und G zu bleiben, während du zwischendurch zum 5. Finger springst (linke Hand: 1. Finger).",
+      "practiceTips": [
+        "Vermeide es, die Finger einzukrümmen, besonders den kleinen Finger.",
+        "Am Ende des Stücks steht ein Wiederholungszeichen."
+      ]
+    },
+    "l2-p24-ex-02": {
+      "title": "Übung mit gemischten Lagen — Nr. 2 (G-Lage)",
+      "subtitle": "Kurzes Aufwärmen in der G-Lage (G4–D5 / G2–D3)",
+      "summary": "Übe in der G-Lage zunächst aufeinanderfolgende Terzpaare (1–3, 2–4, 3–5), bevor du mit den Übungen in gemischten Lagen beginnst.",
+      "practiceTips": [
+        "Lass den Arm vom Handgelenk bis zur Schulter locker und entspannt.",
+        "Achte darauf, dass Takt 4 die halbe Phrase auf dem Ton C (C5) beendet."
+      ]
+    },
+    "l2-p24-ex-03": {
+      "title": "Lektion Nr. 3 — Rechte Hand C, linke Hand G",
+      "subtitle": "Erste Übung mit gemischten Lagen (RH: C5–G5, LH: G2–D3)",
+      "summary": "Achte darauf: Der 2. Finger der linken Hand liegt auf C (C3), während der 1. Finger der rechten Hand auf C (C5) liegt.",
+      "practiceTips": [
+        "Überprüfe die Position beider Hände, bevor du Schlag 1 spielst.",
+        "Folge langsam den beiden Daumen: RH spielt C5, LH D3."
+      ]
+    },
+    "l2-p24-ex-04": {
+      "title": "Lektion Nr. 4 — Rechte Hand G, linke Hand C",
+      "subtitle": "Übung mit vertauschten Handlagen (RH: G4–D5, LH: C3–G3)",
+      "summary": "Übe die mit „4-mal“ markierten Abschnitte (Takt 4 und Takte 7–8) einzeln, bevor du das ganze Stück spielst.",
+      "practiceTips": [
+        "Takt 4 und die Takte 7–8 haben gestrichelte Bögen — wiederhole jeden Abschnitt 4-mal."
+      ]
+    },
+    "l2-p24-ex-05": {
+      "title": "Lektion Nr. 5 — Rechte Hand C, linke Hand G",
+      "subtitle": "Melodie aus Viertelnoten in der rechten Hand über einer G-Bassbegleitung",
+      "summary": "Die rechte Hand spielt in der C-Lage aufeinanderfolgende Viertelnoten in Schrittbewegung und Terzschritten, während die linke Hand die Harmonie C–H–G hält.",
+      "practiceTips": [
+        "In Takt 4 spielt die linke Hand den Sprung G2–C3–G2 mit den Fingern 5–2–5."
+      ]
+    },
+    "l2-p24-ex-06": {
+      "title": "Lektion Nr. 6 — Rechte Hand G, linke Hand C",
+      "subtitle": "Rhythmischer Dialog der beiden Hände in gemischten Lagen",
+      "summary": "Übe die beiden Schlusstakte (Takte 7–8), die mit „3-mal“ markiert sind, einzeln, um das unabhängige Zusammenspiel der Hände zu beherrschen.",
+      "practiceTips": [
+        "Takte 7–8 haben gestrichelte Bögen — wiederhole sie 3-mal hintereinander, bis dein Spiel ganz gleichmäßig ist."
+      ]
+    },
+    "l2-p24-ex-07": {
+      "title": "Lektion Nr. 7 — Rechte Hand C, linke Hand G",
+      "subtitle": "Leichte Betonung der Synkope im Rhythmus Viertel–Halbe–Viertel",
+      "summary": "Die rechte Hand übt in der C-Lage den synkopierten Rhythmus (q–h–q) sowie die separat zu übenden Abschnitte „5-mal“.",
+      "practiceTips": [
+        "Takte 3–4 und Takte 6–8 haben gestrichelte Bögen — übe jeden Abschnitt einzeln 5-mal.",
+        "Achte darauf, dass die halbe Note der rechten Hand auf den Schlägen 2–3 Schlag 3 der linken Hand nicht verschiebt."
+      ]
+    },
+    "l2-p25-boute-en-train": {
+      "title": "Boute-en-train (Stimmungsmacher)",
+      "subtitle": "Fröhliches Stück (rechte Hand G, linke Hand C)",
+      "summary": "Lebhafter Rhythmus in 8 Takten mit Wiederholungszeichen; die rechte Hand spielt in G-Lage und die linke Hand in C-Lage.",
+      "practiceTips": [
+        "Setze die rechte Hand korrekt auf G4–D5 (1–5) und die linke Hand auf C3–G3 (5–1).",
+        "Spiele die beiden Viertelnoten und die abschließende halbe Note jeder Phrase entschlossen und gleichmäßig (Takte 2, 4, 6)."
+      ]
+    },
+    "l2-p25-conte-de-grand-mere": {
+      "title": "Conte de grand-mère (Großmutters Erzählung)",
+      "subtitle": "Erzählendes Stück in 20 Takten (rechte Hand C, linke Hand in hoher G-Lage)",
+      "summary": "Anmutiges dreiteiliges Stück mit der rechten Hand in C-Lage (C5–G5) und der linken Hand in G-Lage (G3–D4; 2. Finger auf dem mittleren C, C4).",
+      "practiceTips": [
+        "Lass den Daumen nicht außerhalb der Klaviertasten liegen.",
+        "Übe den Mittelteil (Takte 11–12 mit dem gestrichelten Bogen „4-mal“) einzeln, bevor du das ganze Stück ohne Unterbrechung spielst."
+      ]
+    },
+    "l3-p26-sixths-theory": {
+      "title": "Stufe 3 — Sexten & D.C. al FIN",
+      "subtitle": "Die Hand bis zur Sexte spreizen und die Rückkehr zum Anfang des Stücks lesen",
+      "summary": "Einführung in Kapitel Stufe 3: Sexten spielen (Daumen bis H4 ausstrecken / kleinen Finger bis H2 ausstrecken), Bedeutung der gestrichelten Bögen und Ausführung von D.C. al FIN.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Einführung in Stufe 3"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Die Lektionen in Stufe 3 sind etwas schwieriger. Zuerst übst du, Töne mit größeren Abständen zu spielen (besonders mit der linken Hand); anschließend lernst du nach und nach Kreuze, punktierte Noten und Pausen kennen. Ab diesem Abschnitt nennt das Buch die Notenlagen nur noch selten — orientiere dich an den Fingernummern, um die Handposition auf den Tasten zu erkennen."
+        },
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Sexte (Abstand von sechs Tönen)"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Ausgehend von der Fünffingerlage C–G (Quinte) spreizt du die Hand um eine Taste nach links (rechte Hand: Finger 1 reicht bis H4, während Finger 5 auf G5 bleibt; linke Hand: Finger 5 reicht bis H2, während Finger 1 auf G3 bleibt), sodass die Sexte H–G entsteht. Halte das Handgelenk locker und verkrampfe dich beim Strecken nicht."
+        },
+        {
+          "kind": "callout",
+          "tone": "note",
+          "title": "Gestrichelte Bögen",
+          "text": "Abschnitte mit gestrichelten Bögen sind vergleichsweise schwierig. Übe diese Stellen mehrmals einzeln, bis sie flüssig laufen, und füge sie erst dann in das ganze Stück ein."
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Hinweis zu D.C. (Da Capo) und FIN",
+          "text": "D.C. (Da Capo) bedeutet, dass man zum Anfang des Stücks zurückgeht und bis zum Wort FIN spielt, an dem das Stück endet."
+        }
+      ]
+    },
+    "l3-p26-ex-01": {
+      "title": "Übung zur Sexte — Nr. 1",
+      "subtitle": "Zunächst die Quinte (C–G) üben, bevor zur Sexte erweitert wird.",
+      "summary": "Eine Übung mit 8 Takten im 4/4-Takt: Beide Hände spielen parallel im Abstand von 2 Oktaven, um sich daran zu gewöhnen, die Handposition auf der Tastatur zu halten.",
+      "practiceTips": [
+        "Die Hände rund halten und die Handgelenke locker lassen.",
+        "Am Ende des Stücks steht ein Wiederholungszeichen."
+      ]
+    },
+    "l3-p26-ex-02": {
+      "title": "Übung zur Sexte — Nr. 2",
+      "subtitle": "Den 1. Finger der rechten Hand nach unten bis B4 ausdehnen (den 5. Finger der linken Hand nach unten bis H2).",
+      "summary": "Den schnellen Wechsel zwischen Quinte (C–G) und Sexte (H–G) üben. Die gestrichelten Bögen in den Takten 6–8 sorgfältig einüben.",
+      "practiceTips": [
+        "Die Takte 6–8 (gestrichelte Bögen) mehrmals separat üben, bis der Fingerwechsel C–B vertraut ist.",
+        "Darauf achten, dass der 5. Finger (rechte Hand) / der 1. Finger (linke Hand) auf dem G sicher liegen bleibt."
+      ]
+    },
+    "l3-p26-ex-03": {
+      "title": "Übung zur Sexte — Nr. 3",
+      "subtitle": "Dreitonige Akkordbrechungen kombiniert mit Sexten im 3/4-Takt",
+      "summary": "Die Akkorde C (C–E–G), G7 (H–F–G) und G/H (H–D–G) in beiden Händen parallel arpeggieren. Auf die gestrichelten Bögen in den Takten 6–8 achten.",
+      "practiceTips": [
+        "Die Takte 6–8 separat üben, um fließend von C–E–G zu H–D–G zu wechseln (Fingersatz 1–2–5 / 5–4–1).",
+        "Den leichten Akzent auf Zählzeit 1 jedes Takts im 3/4-Takt deutlich hören."
+      ]
+    },
+    "l3-p26-ex-04": {
+      "title": "Übung zur Sexte — Nr. 4 (D.C. al FIN)",
+      "subtitle": "Die Sexte in der linken Hand im 3/4-Takt mit Da-capo-Form üben.",
+      "summary": "Die linke Hand wechselt zwischen C3–G3 (Quinte) und H2–G3 (Sexte) und begleitet die gebundene Melodie der rechten Hand. Nach Takt 16 zum Anfang zurückkehren (D.C.) und bei FIN (Takt 8) aufhören.",
+      "practiceTips": [
+        "In Abschnitt A (Takte 1–8) und Abschnitt B (Takte 9–16) gleichmäßig 1–2–3 zählen.",
+        "Am Ende von Takt 16 (D.C.) zu Takt 1 zurückkehren und beim FIN am Ende von Takt 8 aufhören."
+      ]
+    },
+    "l3-p26-ex-05": {
+      "title": "Übung zur Sexte — Nr. 5",
+      "subtitle": "Arpeggierte Begleitung mit C- und G7-Akkorden und Sexten in der linken Hand",
+      "summary": "Die rechte Hand spielt eine lange, gebundene Melodie über den Arpeggien C3–E3–G3 und H2–F3–G3 der linken Hand.",
+      "practiceTips": [
+        "Den Klang der rechten Hand entlang der beiden großen Phrasierungsbögen (Takte 1–4 und 5–8) ganz gleichmäßig und gebunden halten.",
+        "Die linke Hand auf den Zählzeiten 2–3 leicht spielen, damit sie die Melodie nicht überdeckt."
+      ]
+    },
+    "l3-p27-petite-valse": {
+      "title": "Petite valse (Kleiner Walzer)",
+      "subtitle": "Legato und anmutig",
+      "summary": "Ein leichter Walzer mit 24 Takten in C-Dur; im Mittelteil (Takte 9–16) wird die Sexte in der linken Hand angewendet. In den Takten 14–16 steht ein gestrichelter Bogen.",
+      "practiceTips": [
+        "Legato und anmutig spielen, die Zählzeit 1 jedes Takts im 3/4-Takt leicht betonen.",
+        "Die Takte 14–16 (gestrichelter Bogen) separat üben, da sich beide Hände in entgegengesetzte Richtungen bewegen."
+      ]
+    },
+    "l3-p27-au-clair-de-la-lune": {
+      "title": "Au clair de la lune (Im Mondschein)",
+      "subtitle": "Sehr schlicht und sanft",
+      "summary": "Das bekannte französische Volkslied verbindet einen Wechsel der Handposition der rechten Hand (C-Position → G-Position in Takt 9 → C-Position in Takt 13) mit einer Sexte in der linken Hand in Takt 9.",
+      "practiceTips": [
+        "In Takt 8 und Takt 12 die Pause über 2 Zählzeiten nutzen, um die rechte Hand sanft in eine andere Position zu bewegen.",
+        "Den Übergang der linken Hand in den Takten 8–9 separat üben (gestrichelter Bogen, Fingerwechsel 1–2 auf G3–E3 hinunter zu C3–H2).",
+        "Beide Hände stabil halten und die Finger rund krümmen."
+      ]
+    },
+    "l3-p28-dotted-theory": {
+      "title": "Lektion zum Punktieren",
+      "subtitle": "Ein Punkt hinter einer Note verlängert ihre Dauer um die Hälfte.",
+      "summary": "Das genaue Zählen einer punktierten halben Note (3 Zählzeiten) im 4/4-Takt lernen.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Regel für den Punkt"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Ein Punkt direkt hinter einer Note verlängert sie um die Hälfte ihres ursprünglichen Notenwerts; die Note dauert also anderthalbmal (1,5-mal) so lang wie ursprünglich."
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Halbe Note = 2 Zählzeiten → punktierte halbe Note = 2 + 1 = 3 Zählzeiten.",
+            "Im C-Takt (4/4): Die punktierte halbe Note klingt über die Zählzeiten 1–2–3; die folgende Viertelnote fällt genau auf Zählzeit 4 (zählen: 1–2–3–4).",
+            "Viertelnote = 1 Zählzeit → punktierte Viertelnote = 1 + 0,5 = 1,5 Zählzeiten."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Tipp, um beim Üben den Takt gleichmäßig zu halten",
+          "text": "Laut und gleichmäßig „1 – 2 – 3 – 4“ zählen, die punktierte halbe Note volle 3 Zählzeiten halten und die Viertelnote auf Zählzeit 4 nicht vorzeitig anschlagen."
+        }
+      ]
+    },
+    "l3-p28-ex-01": {
+      "title": "Übung zum Punktieren — Nr. 1",
+      "subtitle": "Gleichmäßig 1–2–3–4 zählen, mit punktierter halber Note auf Zählzeit 1",
+      "summary": "Die punktierte halbe Note genau 3 Zählzeiten halten (Takte 2, 4, 6) und die Viertelnote genau auf Zählzeit 4 anschlagen.",
+      "practiceTips": [
+        "In den Takten 1–2 laut 1–2–3–4 zählen, um das Gefühl für die Dauer von 3 Zählzeiten sicher zu erfassen."
+      ]
+    },
+    "l3-p28-ex-02": {
+      "title": "Übung zum Punktieren — Nr. 2",
+      "subtitle": "Aufeinanderfolgende Takte mit punktierter halber Note + Viertelnote",
+      "summary": "Die Zählzeiten 1–2–3 bei den punktierten halben Noten sicher halten, bevor die Viertelnotenfolge in den Takten 3–4 und Takt 7 anschließt.",
+      "practiceTips": [
+        "Auf die Fingersätze in Takt 7 achten (5–4–2–3 / linke Hand 1–2–4–3)."
+      ]
+    },
+    "l3-p28-ex-03": {
+      "title": "Lektion zum Punktieren — Nr. 3 (D.C. al FIN)",
+      "subtitle": "Punktierte halbe Note über Alberti-Bass in der linken Hand",
+      "summary": "Die rechte Hand hält die punktierte halbe Note über die ersten 3 Zählzeiten und spielt dann auf Zählzeit 4 genau gleichzeitig mit der linken Hand. In den Takten 11–12 steht ein gestrichelter Bogen; außerdem gibt es die Form D.C. al FIN.",
+      "practiceTips": [
+        "Die rechte Hand während der ersten 3 Noten der linken Hand auf der Taste liegen lassen.",
+        "Die Takte 11–12 separat üben (gestrichelter Bogen). Nach Takt 16 (D.C.) zum Anfang zurückkehren und bei FIN (Takt 8) aufhören."
+      ]
+    },
+    "l3-p28-ex-04": {
+      "title": "Lektion zum Punktieren — Nr. 4 (D.C. al FIN)",
+      "subtitle": "Linke Hand in G-Position (G2–D3), kombiniert mit C-Position der rechten Hand",
+      "summary": "Das Zusammenspiel punktierter halber Noten in beiden Händen üben (punktierte halbe Note in der linken Hand in Takt 3) sowie die Form D.C. al FIN.",
+      "practiceTips": [
+        "Auf die G-Position der linken Hand achten (5. Finger auf G2, 2. Finger auf C3).",
+        "In Takt 11 und 15 streckt die linke Hand den 1. Finger bis E3 aus (eine Sexte über G2) und kehrt dann natürlich zurück."
+      ]
+    },
+    "l3-p28-ex-05": {
+      "title": "Lektion zum Punktieren — Nr. 5",
+      "subtitle": "Punktierte halbe Note in der linken Hand als Begleitung zur Bewegung der rechten Hand",
+      "summary": "Rollenwechsel: Die linke Hand hält die punktierte halbe Note sicher (Zählzeiten 1–2–3) und begleitet auf Zählzeit 4 mit der Note G2. In den Takten 3–4 steht ein gestrichelter Bogen.",
+      "practiceTips": [
+        "Die Takte 3–4 separat üben (gestrichelter Bogen in beiden Händen).",
+        "Die linke Hand hält C3 / D3 volle 3 Zählzeiten und lässt die Töne erst los, wenn sie auf Zählzeit 4 G2 anschlägt."
+      ]
+    },
+    "l3-p29-suzon": {
+      "title": "Suzon (Kleine Suzon)",
+      "subtitle": "Sehr sanft und melodisch",
+      "summary": "Kurzes Stück mit 11 Takten, das punktierte halbe Noten in der rechten Hand mit sanften Sexten B2–G3 in der linken Hand verbindet.",
+      "practiceTips": [
+        "Spiele die linke Hand leise, damit die punktierten halben Noten der rechten Hand lang und melodisch ausklingen.",
+        "Achte auf die Sexte B2–G3 in den Takten 5–6 und 10."
+      ]
+    },
+    "l3-p29-petit-papa": {
+      "title": "Petit Papa (Lieber Papa)",
+      "subtitle": "Zärtlich — G-Dur (1 Kreuz: F♯)",
+      "summary": "Gefühlvolles Stück in G-Dur (F♯, beide Hände in G-Lage), mit punktierten Noten und der Form D.C. al FIN.",
+      "practiceTips": [
+        "Merke dir die Vorzeichnung mit 1 Kreuz (F♯ — obwohl dieses Stück vollständig in der Fünf-Finger-Lage G–D gespielt wird).",
+        "Lass den Daumen niemals außerhalb der Tasten liegen.",
+        "Spiele bis zum Ende von Takt 16 (D.C.), kehre dann zum Anfang zurück und beende das Stück bei FIN am Ende von Takt 8."
+      ]
+    },
+    "l3-p30-sharp-theory": {
+      "title": "Lektion über das Kreuzzeichen (♯)",
+      "subtitle": "Vorübergehendes Kreuz und G-Dur-Vorzeichnung (F♯) verstehen",
+      "summary": "Ein Kreuzzeichen (♯) erhöht die Tonhöhe einer Note um einen Halbton. Ab Stück 4 steht F♯ direkt am Anfang des Notensystems als Vorzeichen und gilt für alle F-Noten im Stück.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Was ist ein Kreuzzeichen (♯)?"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Ein Kreuzzeichen (♯) erhöht die Tonhöhe einer Note um einen Halbton (zur Taste direkt rechts daneben, meist zur nächstgelegenen schwarzen Taste)."
+        },
+        {
+          "kind": "diagram",
+          "diagramId": "accidentals",
+          "caption": "Darstellung der Wirkung von Kreuz (♯), Be (♭) und Auflösungszeichen (♮) auf der Klaviatur.",
+          "rows": [
+            {
+              "name": "Kreuzzeichen",
+              "desc": "Erhöht die Tonhöhe einer Note um einen Halbton."
+            },
+            {
+              "name": "Be (♭)",
+              "desc": "Senkt die Tonhöhe einer Note um einen Halbton."
+            },
+            {
+              "name": "Auflösungszeichen",
+              "desc": "Versetzt die Note zurück auf ihre ursprüngliche natürliche Tonhöhe."
+            }
+          ]
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Bei einem Versetzungszeichen innerhalb eines Takts werden alle gleichnamigen Noten ab diesem Zeichen bis zum Taktende um einen Halbton erhöht.",
+            "Mit Beginn eines neuen Takts erlischt die Wirkung eines vorübergehenden Kreuzes automatisch (außer das Kreuz steht in der Vorzeichnung).",
+            "Ab Stück 4 steht F♯ direkt am Anfang des Notensystems (G-Dur-Vorzeichnung): Alle F-Noten in sämtlichen Oktaven des Stücks müssen als F♯ gespielt werden."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Tipp zum Üben von F♯",
+          "text": "Wenn Daumen oder kleiner Finger die schwarze F♯-Taste spielen muss, schiebe die ganze Hand etwas weiter auf die Tasten, damit das Handgelenk gerade und entspannt bleibt."
+        }
+      ]
+    },
+    "l3-p30-ex-01": {
+      "title": "Kreuz-Übung — Nr. 1",
+      "subtitle": "F♯ (schwarze Taste) in beiden Händen kennenlernen",
+      "summary": "Übung mit 5 Takten im 4/4-Takt (C), die in Takt 2 ein vorübergehendes Kreuz bei F♯4/F♯2 einführt.",
+      "practiceTips": [
+        "In Takt 2 gilt das Kreuz bei der ersten F-Note auch für die letzte F-Note des Takts.",
+        "Übe zuerst jede Hand einzeln, bevor du beide Hände zusammensetzt (linke Hand zwei Oktaven tiefer)."
+      ]
+    },
+    "l3-p30-ex-02": {
+      "title": "Kreuz-Übung — Nr. 2",
+      "subtitle": "Reaktionsübung: abwärts von G zu F♯",
+      "summary": "Übe, die Note D zu halten und sie mit der absteigenden Tonfolge C–B–A–G–F♯ abzuwechseln; in den Takten 3 und 4 wird das Kreuz wiederholt.",
+      "practiceTips": [
+        "Halte das Handgelenk beweglich, wenn du von der weißen G-Taste zur schwarzen F♯-Taste wechselst."
+      ]
+    },
+    "l3-p30-ex-03": {
+      "title": "Kreuz-Übung — Nr. 3",
+      "subtitle": "F♯ (im Takt mit Kreuz) und natürliches F unterscheiden",
+      "summary": "Übung mit 8 Takten, um den deutlichen Unterschied zwischen F♯5 (Takte 1–2, 5–6) und natürlichem F5 (Takte 3–4, 7) zu hören.",
+      "practiceTips": [
+        "Höre darauf, dass die Wirkung des Kreuzes mit Beginn der Takte 3 und 7 erlischt.",
+        "Achte darauf, wie Finger 4 der rechten Hand (und Finger 2 der linken Hand) sauber zur schwarzen F♯-Taste reicht."
+      ]
+    },
+    "l3-p30-ex-04": {
+      "title": "G-Dur-Übung — Nr. 4 (D.C. al FIN)",
+      "subtitle": "Übe die linke Hand mehrmals und achte auf F♯ in der Vorzeichnung.",
+      "summary": "Das erste Stück mit F♯ als Vorzeichen (G-Dur) im 3/4-Takt. Es besteht aus zwei Teilen und enthält die Anweisung, langsamer zu werden und vom Anfang bis FIN zurückzukehren (D.C. al FIN).",
+      "practiceTips": [
+        "Übe zuerst die linke Hand einzeln, damit du dich an den Abwärtsschritt mit Finger 5 von G2 zur schwarzen F♯2-Taste gewöhnst (Takte 3, 7, 11, 16).",
+        "Spiele in Takt 16 langsamer, kehre dann zum Anfang des Stücks zurück und beende es bei FIN (Takt 8)."
+      ]
+    },
+    "l3-p30-ex-05": {
+      "title": "Lektion: D-Lage — Nr. 5 (F♯ in beiden Händen)",
+      "subtitle": "Fünf-Finger-Lage D–E–F♯–G–A",
+      "summary": "Übe die Fünf-Finger-Lage in D-/G-Dur mit dem Mittelfinger (Finger 3 beider Hände) fest auf der schwarzen F♯-Taste.",
+      "practiceTips": [
+        "Lass Finger 3 natürlich auf der schwarzen F♯-Taste liegen und knicke das Handgelenk beim Wechsel zwischen E–F♯–G nicht ab.",
+        "Übe die letzten 2 Takte (15–16) gründlich, bevor du den ganzen zweiten Abschnitt wiederholst."
+      ]
+    },
+    "l3-p30-ex-06": {
+      "title": "Kanon — Wechselgesang",
+      "subtitle": "Beide Hände antworten einander in D-Lage (F♯ in beiden Händen)",
+      "summary": "Acht-taktige Kanonübung im Wechselgesang: Beide Hände liegen in der Lage D–A, Finger 3 auf der schwarzen F♯-Taste.",
+      "practiceTips": [
+        "Denke daran, alle F-Noten als F♯ zu spielen (Finger 3 in rechter und linker Hand).",
+        "Höre auf den gleichmäßigen musikalischen Wechsel zwischen Ober- und Unterstimme."
+      ]
+    },
+    "l3-p31-soldats-de-bois": {
+      "title": "Les petits soldats de bois (Die kleinen Holzsoldaten)",
+      "subtitle": "Stolz und aufrecht — G-Dur (C-Takt)",
+      "summary": "Fröhlicher Marsch mit 18 Takten in G-Dur-Lage. Übe, jede Note aufmerksam zu hören, im Gedächtnis zu behalten und klar zu spielen, wie kleine Holzsoldaten beim Marschieren.",
+      "practiceTips": [
+        "Nimm die richtige G-Dur-Handposition ein (F♯ in der Vorzeichnung) und spiele jede Note klar und bestimmt.",
+        "Übe Takte 3–4 (rechte Hand) und Takte 9–10 (linke Hand greift zu F♯2–D3–A2–D3) gründlich.",
+        "Versuche, das Stück auswendig zu spielen, nachdem du es langsam und mit sicherem Rhythmus geübt hast."
+      ]
+    },
+    "l3-p31-le-coucou": {
+      "title": "Le coucou (Der Kuckuck)",
+      "subtitle": "Anmutig — G-Dur (3/4-Takt)",
+      "summary": "Stück mit 16 Takten, das den Kuckucksruf (D–B) im sanften, fließenden 3/4-Takt in G-Dur nachahmt.",
+      "practiceTips": [
+        "Halte den 3/4-Takt sanft wiegend: Betone Schlag 1 (D) leicht und lass Schlag 3 (B) weich ausklingen.",
+        "Achte darauf, dass die linke Hand in den Takten 9, 10 und 15 zur schwarzen F♯2-Taste wechselt."
+      ]
+    },
+    "l3-p32-rests-theory": {
+      "title": "Lektion über Pausen",
+      "subtitle": "Ganze Pause (ganzer Takt), halbe Pause (2 Schläge) und Viertelpause (1 Schlag)",
+      "summary": "Lerne, ganze, halbe und Viertelpausen zu erkennen und ihre genaue Dauer einzuhalten, während du mit beiden Händen spielst.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Die grundlegenden Pausenzeichen"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Die ganze Pause, die ihr in diesem Stück seht, hat den Wert von 4 Schlägen (oder eines ganzen Takts in den Taktarten 3/4 und 2/4). Die halbe Pause entspricht einer halben Note (2 Schläge), die Viertelpause einer Viertelnote (1 Schlag)."
+        },
+        {
+          "kind": "diagram",
+          "diagramId": "rests-values",
+          "caption": "Vergleichstabelle der Formen und Werte gebräuchlicher Pausenzeichen.",
+          "rows": [
+            {
+              "name": "Ganze Pause",
+              "desc": "Hängt direkt unter der 4. Notenlinie",
+              "beats": "4 Schläge oder ein ganzer Takt"
+            },
+            {
+              "name": "Halbe Pause",
+              "desc": "Liegt direkt auf der 3. Notenlinie",
+              "beats": "2 Schläge"
+            },
+            {
+              "name": "Viertelpause",
+              "desc": "Die Hand für 1 Schlag von den Tasten heben",
+              "beats": "1 Schlag"
+            }
+          ]
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Ganze Pause: hängt unter der 4. Notenlinie — einen ganzen Takt pausieren (4 Schläge im 4/4-Takt, 3 Schläge im 3/4-Takt, 2 Schläge im 2/4-Takt).",
+            "Halbe Pause: liegt auf der 3. Notenlinie — 2 Schläge pausieren.",
+            "Viertelpause: kleines Blitzzeichen in der Mitte des Notensystems — 1 Schlag pausieren."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "note",
+          "title": "Goldene Regel für Pausen",
+          "text": "Während der gesamten Dauer einer Pause die Hand heben und die Finger nicht auf den Tasten lassen. Bei mehreren aufeinanderfolgenden Pausen gleichmäßig weiterzählen, damit der Rhythmus nicht ins Stocken gerät."
+        }
+      ]
+    },
+    "l3-p32-ex-01": {
+      "title": "Pausenübung — Nr. 1 (Ganze Pause im 4/4-Takt)",
+      "subtitle": "Vier Schläge pro Takt — Pause für 4 Schläge",
+      "summary": "Die Hände wechseln sich ab: Eine Hand spielt 1 Takt, die andere pausiert einen ganzen Takt (ganze Pause für 4 Schläge).",
+      "practiceTips": [
+        "Wenn eine Hand pausiert, die Finger vollständig von den Tasten heben und gleichmäßig 1–2–3–4 zählen.",
+        "Darauf achten, dass im letzten Takt (Takt 8) beide Hände gleichzeitig spielen."
+      ]
+    },
+    "l3-p32-ex-02": {
+      "title": "Pausenübung — Nr. 2 (Ganze Pause für einen ganzen Takt im 3/4-Takt, D.C. al FIN)",
+      "subtitle": "Drei Schläge pro Takt — ganze Pause für den gesamten Takt",
+      "summary": "16-taktige Übung im 3/4-Takt mit der Anweisung D.C. al FIN: Die ganze Pause steht für alle 3 Schläge des Takts.",
+      "practiceTips": [
+        "In jedem Takt mit ganzer Pause gleichmäßig 1–2–3 zählen.",
+        "Nach Takt 16 (D.C.) zum Anfang des Stücks zurückkehren und bei FIN enden (Takt 8)."
+      ]
+    },
+    "l3-p32-ex-03": {
+      "title": "Pausenübung — Nr. 3 (Ganze Pause für einen ganzen Takt im 2/4-Takt)",
+      "subtitle": "Zwei Schläge pro Takt — Pause für 2 Schläge",
+      "summary": "Im 2/4-Takt mit einer ganzen Pause für den gesamten Takt (2 Schläge) den schnellen, flüssigen Wechsel zwischen rechter und linker Hand üben.",
+      "practiceTips": [
+        "Gleichmäßig 1–2 zählen und beim Wechsel von einer Hand zur anderen den Übergang zwischen den Takten fließend gestalten."
+      ]
+    },
+    "l3-p32-ex-04": {
+      "title": "Pausenübung — Nr. 4 (Halbe Pause)",
+      "subtitle": "Die halbe Pause hat denselben Wert wie eine halbe Note (2 Schläge).",
+      "summary": "In jedem 4/4-Takt spielt die linke Hand die ersten 2 Schläge und pausiert dann mit einer halben Pause; anschließend setzt die rechte Hand auf den Schlägen 3–4 ein.",
+      "practiceTips": [
+        "Darauf achten, die linke Hand genau auf Schlag 3 zu heben, wenn die rechte Hand zu spielen beginnt."
+      ]
+    },
+    "l3-p32-ex-05": {
+      "title": "Pausenübung — Nr. 5 (Viertelpause, G-Dur)",
+      "subtitle": "Die Viertelpause hat denselben Wert wie eine Viertelnote (1 Schlag).",
+      "summary": "In G-Dur (Fis in der Tonartvorzeichnung): Die linke Hand spielt die erste Note auf Schlag 1 und pausiert dann 3 Schläge; die rechte Hand pausiert auf Schlag 1 für 1 Schlag und setzt auf den Schlägen 2–3–4 ein.",
+      "practiceTips": [
+        "Laut 1–2–3–4 zählen: Die linke Hand setzt genau auf Schlag 1 ein und hebt sich sofort auf Schlag 2, wenn die rechte Hand einsetzt.",
+        "Auf Fis3 (Finger 2 der linken Hand) in Takt 2 und Takt 6 achten."
+      ]
+    },
+    "l3-p33-demande-reponse": {
+      "title": "Demande & Réponse (Frage und Antwort)",
+      "subtitle": "Finger betonen — Wechselspiel in Paaren von je 2 Takten",
+      "summary": "16-taktiges Stück in C-Lage: Die rechte Hand stellt die Frage (2 Takte), die linke Hand antwortet mit genau derselben Melodie, während die rechte Hand 2 ganze Takte pausiert.",
+      "practiceTips": [
+        "Durchgehend gleichmäßig 1–2–3–4 zählen und die pausierende Hand vollständig von den Tasten heben.",
+        "Den Schlusstakt (Takt 16) mit beiden Händen gleichzeitig und mit vollem Klang spielen."
+      ]
+    },
+    "l3-p33-marionnettes": {
+      "title": "Ainsi font les marionnettes (So tanzen die Marionetten)",
+      "subtitle": "Ruhig und langsam — Auftakt mit 2 Schlägen (3–4)",
+      "summary": "Dieses bekannte französische Volkslied beginnt mit einem Auftakt von 2 Schlägen (3–4 zählen) und verbindet den flexiblen Einsatz von ganzen, halben und Viertelpausen in beiden Händen.",
+      "practiceTips": [
+        "Der erste Takt ist der Auftakt: innerlich 1–2 zählen und dann auf den Schlägen 3–4 die beiden E5 spielen.",
+        "Die Finger rund halten; die Hand an jeder Pause heben."
+      ]
+    },
+    "l4-p34-eighths-theory": {
+      "title": "Lektion über Achtelnoten",
+      "subtitle": "2 Achtelnoten haben zusammen den Wert von 1 Viertelnote.",
+      "summary": "Achtelnoten und drei gebräuchliche Zählweisen im 2/4- und 3/4-Takt kennenlernen, damit das Tempo beim Zusammenspiel beider Hände gleichmäßig bleibt.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Wert der Achtelnote"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Stufe 4 ist ganz dem Erlernen der Achtelnote gewidmet. 2 Achtelnoten haben zusammen den Wert von 1 Viertelnote (1/2 Schlag im 2/4-, 3/4- und 4/4-Takt). Wenn zwei oder mehr Achtelnoten aufeinanderfolgen, werden ihre Fähnchen gewöhnlich durch einen waagerechten Balken (Balken) verbunden."
+        },
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Drei Arten zu zählen"
+        },
+        {
+          "kind": "list",
+          "ordered": true,
+          "items": [
+            "Nach Achtelnoten zählen (jede Achtelnote erhält einen Zählschlag): Im 2/4-Takt 1 – 2 – 3 – 4 zählen; im 3/4-Takt 1 – 2 – 3 – 4 – 5 – 6 zählen.",
+            "Nach Viertelnoten zählen (jede Viertelnote erhält einen Zählschlag): Im 2/4-Takt 1 – 2 zählen; im 3/4-Takt 1 – 2 – 3 zählen (jede Viertelnote gleichmäßig über 2 Achtelnoten halten).",
+            "Abwechselnd mit „und“ zählen: Im 2/4-Takt „1 und 2“ zählen; im 3/4-Takt „1 und 2 und 3 und“ zählen."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Erst solmisieren, dann spielen",
+          "text": "Bevor ihr die Hände auf die Tasten legt, klatscht und sprecht die Notennamen im Rhythmus jedes Takts, um die gleichmäßige Halbierung des Viertelschlags zu spüren."
+        }
+      ]
+    },
+    "l4-p34-ex-01": {
+      "title": "Achtelnotenübung — Nr. 1",
+      "subtitle": "2/4-Takt — Achtelnotenpaare kennenlernen",
+      "summary": "Erst solmisieren, dann spielen. In jedem 2/4-Takt in C-Lage (C–G) gleichmäßig „1 und 2“ zählen.",
+      "practiceTips": [
+        "Auf den Sprung C5–D5–E5–G5 in Takt 5 achten.",
+        "Das Handgelenk locker halten und alle Achtelnoten gleich lang spielen."
+      ]
+    },
+    "l4-p34-ex-02": {
+      "title": "Achtelnotenübung — Nr. 2",
+      "subtitle": "2/4-Takt — Achtelnotenpaar auf den 2. Schlag verlegen",
+      "summary": "Den gleichmäßigen Wechsel von einer Viertelnote auf Schlag 1 zu einem Achtelnotenpaar auf Schlag 2 mit beiden Händen üben.",
+      "practiceTips": [
+        "In den Takten 1, 3, 5 und 7 „1 – 2 und“ zählen.",
+        "In Takt 8 folgen 4 Achtelnoten E–D–E–D unmittelbar vor der abschließenden halben Note."
+      ]
+    },
+    "l4-p34-ex-03": {
+      "title": "Achtelnotenübung — Nr. 3",
+      "subtitle": "3/4-Takt — Achtelnoten und halbe Note kombinieren",
+      "summary": "Nach zwei Achtelnoten im 3/4-Takt die halbe Note über ihre vollen 2 Schläge halten.",
+      "practiceTips": [
+        "Zähle „1 und – 2 – 3“, damit du die halbe Note nicht zu früh loslässt."
+      ]
+    },
+    "l4-p34-ex-04": {
+      "title": "Achtelnotenübung — Nr. 4",
+      "subtitle": "3/4-Takt — Folge aus 6 aufeinanderfolgenden Achtelnoten",
+      "summary": "Übe gleichmäßiges Spielen bei Folgen aus 4 und 6 aufeinanderfolgenden Achtelnoten im 3/4-Takt.",
+      "practiceTips": [
+        "In Takt 5 steht ein gestrichelter Bogen — übe diese Stelle langsam separat und wiederhole sie oft.",
+        "Achte auf den Unterschied zwischen Takt 5 (Ende E–D) und Takt 6 (Ende F–D)."
+      ]
+    },
+    "l4-p34-ex-05": {
+      "title": "Zweihändige Übung — Nr. 5",
+      "subtitle": "3/4-Takt — Gebrochene Akkordbegleitung in der linken Hand",
+      "summary": "Kombiniere eine Melodie mit Achtelnoten in der rechten Hand mit einer gleichmäßigen Begleitung aus 3 Viertelnoten in der linken Hand.",
+      "practiceTips": [
+        "Achte darauf, wie die linke Hand in den Takten 5–8 von C3–E3–G3 zu B2–F3–G3 wechselt."
+      ]
+    },
+    "l4-p35-menuet-rose": {
+      "title": "Menuet rose (Rosa Menuett)",
+      "subtitle": "Mäßiges Tempo — Menuett im 3/4-Takt",
+      "summary": "In den ersten beiden Takten begleitet die linke Hand sanft, bevor die anmutige Tanzmelodie in der rechten Hand einsetzt.",
+      "practiceTips": [
+        "Zähle in den ersten 2 Einleitungstakten deutlich „1 – 2 – 3“.",
+        "Beachte: Der letzte Ton der linken Hand in Takt 13 ist E (E3, Finger 3)."
+      ]
+    },
+    "l4-p35-cest-gentil": {
+      "title": "C'est gentil ! (Wie nett!)",
+      "subtitle": "Fröhlich — 3/4-Takt, D.C. al FIN",
+      "summary": "Fröhliches Stück in 2 Teilen mit einem vorübergehenden F#-Vorzeichen im Mittelteil; kehre zum Anfang zurück (D.C.) und beende bei FIN.",
+      "practiceTips": [
+        "Halte die Finger rund und lasse die Fingergelenke nicht einknicken.",
+        "Achte im Mittelteil (Takte 9–16) auf die Fis-Töne (F#5) in der rechten Hand."
+      ]
+    },
+    "l4-p36-tie-theory": {
+      "title": "Haltebogen & gehaltene Noten",
+      "subtitle": "Haltebogen (Tie) und Übungen mit gehaltenen Noten (tenue) verstehen",
+      "summary": "Unterscheide den Haltebogen, der zwei Töne gleicher Höhe verbindet, vom Zweck der Übungen mit gehaltenen Noten, die jeden Finger unabhängig und geschmeidig machen.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Haltebogen (Tie)"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Ein Haltebogen ist eine geschwungene Linie, die unmittelbar aufeinanderfolgende Noten gleichen Namens und gleicher Tonhöhe verbindet. Bei einem Haltebogen schlägst du nur die erste Note an und hältst die Taste gedrückt, ohne die verbundenen Noten erneut anzuschlagen."
+        },
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Gehaltene Noten (Tenue)"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Übungen mit gehaltenen Noten (tenue) dienen dazu, die Finger voneinander unabhängig zu trainieren und sie geschmeidiger, beweglicher und kräftiger zu machen."
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Handhaltung beim Halten einer Taste",
+          "text": "Halte beim Drücken einer Taste die Finger stets rund und das Handgelenk natürlich locker."
+        }
+      ]
+    },
+    "l4-p36-ex-01": {
+      "title": "Rhythmusübung — Nr. 1",
+      "subtitle": "C-Takt — G-Lage (G–D)",
+      "summary": "Übe Rhythmen aus Viertelnoten und Achtelpaaren in der G-Lage.",
+      "practiceTips": [
+        "Rechte Hand: G4–D5 (1–5), linke Hand: G2–D3 (5–1)."
+      ]
+    },
+    "l4-p36-ex-02": {
+      "title": "Rhythmusübung — Nr. 2",
+      "subtitle": "C-Takt — Beginn mit dem kleinen Finger (G–D)",
+      "summary": "Übe die absteigende Melodiewendung ab D5 (Finger 5) und den anschließenden Aufstieg in der G-Lage.",
+      "practiceTips": [
+        "Achte auf gleichmäßigen Anschlag mit Finger 5 und Finger 4."
+      ]
+    },
+    "l4-p36-ex-03": {
+      "title": "Rhythmusübung — Nr. 3",
+      "subtitle": "C-Takt — Vier Achtelnoten und Terzsprung",
+      "summary": "Kombiniere eine stufenweise Folge aus 4 Achtelnoten mit zwei Viertelnoten im Terzsprung.",
+      "practiceTips": [
+        "Halte den 1. und 2. Schlag gleichmäßig, bevor du die Viertelnoten auf Schlag 3–4 spielst."
+      ]
+    },
+    "l4-p36-ex-04": {
+      "title": "Zweihändige Übung — Nr. 4",
+      "subtitle": "C-Takt — Zähle 1 – 2 – 3 – 4",
+      "summary": "Übe eine geschmeidig gebundene Phrase in der rechten Hand über der langsamen Alberti-Bassbegleitung der linken Hand.",
+      "practiceTips": [
+        "Achte darauf, innerhalb jedes Legatobogens der rechten Hand die Töne ohne Unterbrechung zu verbinden."
+      ]
+    },
+    "l4-p36-ex-05": {
+      "title": "Haltebogenübung — Nr. 5 (G-Dur)",
+      "subtitle": "3/4-Takt — Haltebögen in der linken Hand üben",
+      "summary": "Das erste Stück mit Haltebögen über Taktstriche hinweg in G-Dur (1 Kreuz, F#).",
+      "practiceTips": [
+        "In Takt 1→2, 3→4 und 5→6 schlägt die linke Hand nur die erste Note an und hält sie über den 1. Schlag des folgenden Takts hinweg.",
+        "Achte auf das Fis (F#3) in G-Dur."
+      ]
+    },
+    "l4-p36-ex-06": {
+      "title": "Gehaltene Note — Nr. 6",
+      "subtitle": "Halte das G (Finger 5 der rechten Hand / Finger 1 der linken Hand) während des gesamten Stücks.",
+      "summary": "Diese mehrstimmige Übung trainiert die Unabhängigkeit der Finger: Halte die ganze Note G ununterbrochen, während sich die übrigen Finger bewegen.",
+      "practiceTips": [
+        "Die rechte Hand hält G4 (Finger 5), die linke Hand hält G3 (Finger 1) über alle 11 Takte hinweg, ohne die Töne erneut anzuschlagen.",
+        "Halte die Hand rund, das Handgelenk locker und die Schultern entspannt."
+      ]
+    },
+    "l4-p37-cadets-gascogne": {
+      "title": "Les cadets de Gascogne (Die Kadetten der Gascogne)",
+      "subtitle": "Fröhlich und rhythmisch — Marsch im C-Takt",
+      "summary": "Ein lebhaftes marschartiges Stück mit schwungvollen Achtelnoten-Antworten in der linken Hand (Takte 4 und 12).",
+      "practiceTips": [
+        "Takte 10–12 haben einen gestrichelten Bogen — übe diesen Fingerwechsel langsam und separat.",
+        "Achte auf die Folge aus 4 Achtelnoten in der linken Hand in Takt 4 (C–G–E–D) und Takt 12 (G–F–E–D)."
+      ]
+    },
+    "l4-p37-hiver-adieu": {
+      "title": "Hiver, adieu! (Leb wohl, Winter!)",
+      "subtitle": "Anmutig und gebunden — 3/4-Takt, rall.",
+      "summary": "Ein klassisches Volkslied (Winter, ade!) in C-Dur zum Üben sanften Legatos und einer behutsamen Verlangsamung (rall.) gegen Ende. (Die korrekten Tonhöhen in C-Dur aus dem Original von Ernest Van de Velde wurden wiederhergestellt, da in der vietnamesischen PDF-Ausgabe auf Seite 37 die Notenzeile fehlerhaft übersetzt war.)",
+      "practiceTips": [
+        "rall. (rallentando): ab Takt 13 allmählich langsamer spielen.",
+        "Versuche, möglichst selten auf deine Hände zu schauen. Je weniger du hinsiehst, desto besser."
+      ]
+    },
+    "l4-p38-ex-01": {
+      "title": "Übung zum Punktieren — Nr. 1",
+      "subtitle": "3/4-Takt — punktierte Viertelnote + Achtelnote",
+      "summary": "Betone die punktierte Note und halte den Rhythmus genau ein: Die punktierte Viertelnote dauert 1,5 Schläge (zähle 1 – 2 und – 3).",
+      "practiceTips": [
+        "Die punktierte Viertelnote dauert den 1. Schlag und die erste Hälfte des 2. Schlags; die Achtelnote fällt genau auf das „und“ des 2. Schlags."
+      ]
+    },
+    "l4-p38-ex-02": {
+      "title": "Übung zum Punktieren — Nr. 2",
+      "subtitle": "3/4-Takt — punktierte Viertelnote, gefolgt von 3 Achtelnoten",
+      "summary": "Übe im 3/4-Takt den fließenden Übergang von einer punktierten Viertelnote zu drei aufeinanderfolgenden Achtelnoten.",
+      "practiceTips": [
+        "Wiederhole die ersten 4 Takte, bevor du in Takt 5 mit der punktierten halben Note C5 schließt."
+      ]
+    },
+    "l4-p38-ex-03": {
+      "title": "Übung zu punktierten Noten — Nr. 3",
+      "subtitle": "C-Takt — Vier Achtelnoten + punktierte Viertelnote",
+      "summary": "Wechsle fließend von 4 Achtelnoten auf Schlag 1–2 zum Rhythmus aus punktierter Viertelnote und Achtelnote auf Schlag 3–4.",
+      "practiceTips": [
+        "Zähle in den ungeraden Takten „1 und 2 und 3 – 4 und“."
+      ]
+    },
+    "l4-p38-ex-04": {
+      "title": "Melodieübung — Nr. 4",
+      "subtitle": "3/4-Takt — Punktierte Viertelnote mit gleichmäßiger Begleitung der linken Hand",
+      "summary": "Die linke Hand spielt genau 3 Viertelnoten und erleichtert der rechten Hand, die Achtelnote nach Schlag 2 zu platzieren.",
+      "practiceTips": [
+        "Höre, wie die Achtelnote der rechten Hand genau zwischen Schlag 2 und Schlag 3 der linken Hand erklingt."
+      ]
+    },
+    "l4-p38-ex-05": {
+      "title": "Melodieübung — Nr. 5",
+      "subtitle": "Takt C — Punktierte Viertelnote und Achtelnotenfolge",
+      "summary": "Übe den fröhlich hüpfenden Rhythmus aus punktierten Viertelnoten und flüssigen Achtelläufen.",
+      "practiceTips": [
+        "Achte in den Takten 8–9 auf die deutliche Quinte C5–G5 auf Schlag 1."
+      ]
+    },
+    "l4-p38-ex-06": {
+      "title": "Melodieübung — Nr. 6 (G-Dur)",
+      "subtitle": "Takt 3/4 — Lyrische Melodie in G-Dur",
+      "summary": "Koordiniere den punktierten Viertelrhythmus der rechten Hand mit der Viertelpause und dem Achtelpaar der linken Hand in G-Dur.",
+      "practiceTips": [
+        "Achte in Takt 4 der linken Hand auf Fis (F#3) und spiele innerhalb jedes Haltebogens gebunden."
+      ]
+    },
+    "l4-p38-ex-07": {
+      "title": "Lange Töne — Nr. 7",
+      "subtitle": "Den Ton C von Anfang bis Ende halten",
+      "summary": "Die rechte Hand hält C4 mit dem Daumen (1), die linke Hand C3 mit dem kleinen Finger (5) über alle 9 Takte, während sich die übrigen Finger bewegen.",
+      "practiceTips": [
+        "Halte den Ton C durchgehend, ohne ihn erneut anzuschlagen; bewege die Finger sanft und präzise."
+      ]
+    },
+    "l4-p39-la-tour-prends-garde": {
+      "title": "La tour prends garde! (Verteidigung im Turm)",
+      "subtitle": "Sehr kraftvoll und entschlossen — Takt 3/4 (mit einem Auftaktschlag)",
+      "summary": "Ein heroisches französisches Volkslied mit einem Auftakt von einem Schlag (E5) und einem entschlossenen Rhythmus aus punktierter Viertelnote und Achtelnote.",
+      "practiceTips": [
+        "Der erste Takt ist der Auftakt (Schlag 3): Beginne also beim Wort „drei“, bevor die linke Hand Schlag 1 spielt.",
+        "Achte auf den Haltebogen von C5 über die Taktgrenzen 8→9 und 16→17."
+      ]
+    },
+    "l4-p39-chant-du-soir": {
+      "title": "Chant du soir (Abendlied)",
+      "subtitle": "Langsam und sehr ausdrucksvoll — G-Dur, Takt C",
+      "summary": "Ein sanfter, gefühlvoller Abschluss des Kapitels in G-Dur mit vielen langen Bindebögen und einem Achtelpaar der linken Hand in Takt 4.",
+      "practiceTips": [
+        "Ziehe den Daumen nicht ein, wenn du die Taste mit dem kleinen Finger anschlägst.",
+        "In den Takten 4–5 steht ein gestrichelter Bogen — übe den Fingerwechsel beider Hände einzeln."
+      ]
+    },
+    "l4-p40-flat-theory": {
+      "title": "Lektion über das ♭-Vorzeichen (B)",
+      "subtitle": "Das ♭-Zeichen und die Tonartvorzeichnung von F-Dur kennenlernen",
+      "summary": "Ein ♭-Zeichen senkt einen Ton um einen Halbton. Steht am Anfang des Notensystems ein B♭, werden in diesem Stück alle B-Töne auf der schwarzen Taste B♭ gespielt.",
+      "theoryBlocks": [
+        {
+          "kind": "diagram",
+          "diagramId": "accidentals",
+          "caption": "Das ♭-Zeichen senkt einen Ton um einen Halbton.",
+          "rows": [
+            {
+              "name": "Kreuzzeichen",
+              "desc": "Erhöht die Tonhöhe einer Note um einen Halbton."
+            },
+            {
+              "name": "Be (♭)",
+              "desc": "Senkt die Tonhöhe einer Note um einen Halbton."
+            },
+            {
+              "name": "Auflösungszeichen",
+              "desc": "Versetzt die Note zurück auf ihre ursprüngliche natürliche Tonhöhe."
+            }
+          ]
+        },
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Wirkung des ♭-Zeichens"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Das ♭-Zeichen senkt einen Ton um einen Halbton (spiele die Taste direkt links davon auf dem Klavier). In dieser Lektion lernen wir den Ton B♭ kennen — die schwarze Taste links neben der weißen B-Taste."
+        },
+        {
+          "kind": "callout",
+          "tone": "note",
+          "title": "Tonartvorzeichnung von F-Dur (ein ♭: B♭)",
+          "text": "Steht das ♭-Zeichen (B♭) am Anfang des Notensystems (Tonartvorzeichnung von F-Dur), müssen alle B-Töne in sämtlichen Oktaven des Stücks um einen Halbton zu B♭ erniedrigt werden."
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Nimm die Handstellung für F-Dur ein: F – G – A – B♭ – C.",
+            "Rechte Hand: 1=F, 2=G, 3=A, 4=B♭ (schwarze Taste), 5=C.",
+            "Linke Hand: 5=F, 4=G, 3=A, 2=B♭ (schwarze Taste), 1=C.",
+            "Wenn du mitten im Stück ein eingeklammertes ♭-Zeichen siehst, ist es ein Erinnerungsvorzeichen, das dich daran erinnert, B♭ zu spielen."
+          ]
+        }
+      ]
+    },
+    "l4-p40-ex-01": {
+      "title": "Fingertechnik und Rhythmus — Übung 1",
+      "subtitle": "Gleichmäßige Achtel in C-Lage (C–G)",
+      "summary": "Übe Gruppen aus 8 Achtelnoten mit abwechselnden Terzen und stufenweisen Auf- und Abwärtsläufen im Takt C.",
+      "practiceTips": [
+        "Halte das Handgelenk locker und spiele die Achtel gleichmäßig, ohne den Takt zu drängen.",
+        "Übe zuerst nur mit der rechten Hand, dann mit der linken Hand zwei Oktaven tiefer."
+      ]
+    },
+    "l4-p40-ex-02": {
+      "title": "Fingertechnik und Rhythmus — Übung 2",
+      "subtitle": "Beginne mit Finger 5 (G) und spiele abwärts",
+      "summary": "Übe die Beweglichkeit der Finger 5–4–3 abwärts und beende die Übung auf der halben Note D5.",
+      "practiceTips": [
+        "Achte darauf, den kleinen Finger (rechte Hand) und den Daumen (linke Hand) beim Anschlagen von G rund zu halten."
+      ]
+    },
+    "l4-p40-ex-03": {
+      "title": "Fingertechnik und Rhythmus — Übung 3",
+      "subtitle": "Wiederholte Quinten auf G und C",
+      "summary": "Übe die Handspreizung zwischen den Fingern 1 und 5, abwechselnd mit Schrittbewegungen innerhalb der Hand.",
+      "practiceTips": [
+        "Verspanne das Handgelenk nicht, wenn du G wiederholst (Finger 5 der rechten Hand / Finger 1 der linken Hand)."
+      ]
+    },
+    "l4-p40-ex-04": {
+      "title": "Die richtigen Finger an der richtigen Stelle",
+      "subtitle": "Die rechte Hand spielt gebundene Achtelläufe, die linke Hand hält eine halbe Note",
+      "summary": "Übung zur Lautstärkebalance: Die rechte Hand spielt leicht innerhalb jedes Haltebogens, die linke Hand begleitet mit gleichmäßig gehaltenen halben Noten.",
+      "practiceTips": [
+        "Halte den Klang der linken Hand sanft und rund; verbinde die Takte entsprechend den Bindebögen der rechten Hand."
+      ]
+    },
+    "l4-p40-ex-05": {
+      "title": "Übung in F-Dur (B♭) — Übung 5",
+      "subtitle": "Finger 4 der rechten Hand / Finger 2 der linken Hand auf der schwarzen Taste B♭ kennenlernen",
+      "summary": "Übe stufenweise Auf- und Abwärtsläufe und den gebrochenen F-Dur-Akkord mit der Tonartvorzeichnung aus einem ♭: B♭.",
+      "practiceTips": [
+        "Schiebe die Hand etwas weiter nach hinten, damit Finger 4 (rechte Hand) und Finger 2 (linke Hand) die schwarze Taste B♭ natürlich erreichen.",
+        "Achte in Takt 4 auf E (E4 / E2), das einen Halbton tiefer als F liegt."
+      ]
+    },
+    "l4-p40-ex-06": {
+      "title": "Übung in F-Dur (B♭) — Übung 6",
+      "subtitle": "Beginne auf C mit fortlaufenden B♭-Tönen",
+      "summary": "Festige das Gefühl für die schwarze Taste B♭ mit Finger 4 (rechte Hand) und Finger 2 (linke Hand), kombiniert mit Terzen im F-Akkord.",
+      "practiceTips": [
+        "Höre genau auf den warmen Klang von F-Dur und denke daran, jedes B als B♭ zu spielen."
+      ]
+    },
+    "l4-p40-ex-07": {
+      "title": "Lektion in F-Dur (B♭) — Übung 7",
+      "subtitle": "Unabhängigkeit beider Hände mit B♭ in beiden Notensystemen",
+      "summary": "Vollständiges Zusammenspiel beider Hände in F-Dur (B♭): Die linke Hand spielt die begleitende Viertelnote auf dem gehaltenen C4.",
+      "practiceTips": [
+        "Lege den Daumen der linken Hand locker auf die mittlere C-Taste (C4).",
+        "Achte auf die Erinnerungsvorzeichen (♭) in Takt 1 der rechten Hand und Takt 3 der linken Hand."
+      ]
+    },
+    "l4-p40-ex-08": {
+      "title": "Lange Töne (C und G halten)",
+      "subtitle": "Jede Hand hält zwei lange Töne (C und G), während sich die drei mittleren Finger unabhängig bewegen",
+      "summary": "Anspruchsvolle Übung zur Fingerunabhängigkeit: Halte C und G mit den Fingern 1 und 5, während die Finger 2–3–4 in jedem Takt die wiederholten Noten spielen.",
+      "practiceTips": [
+        "Spiele jeden Takt mehrmals; halte das Handgelenk locker und drücke die Tasten nicht fest herunter.",
+        "Achte darauf, dass die Töne C und G durchgehend gehalten werden, während die mittleren Finger sanft bewegt werden."
+      ]
+    },
+    "l4-p41-jai-du-bon-tabac": {
+      "title": "J'ai du bon tabac (Ich habe guten Tabak)",
+      "subtitle": "Entschlossen, bestimmt — Fröhliche französische Volksweise",
+      "summary": "Ein Stück im C-Takt mit 2 Auftaktschlägen, einem klaren Dialog zwischen rechter und linker Hand und einem kraftvollen, schnelleren Schluss.",
+      "practiceTips": [
+        "Die Achtelgruppen am Anfang jeder Phrase klar und präzise im Takt halten.",
+        "Auf den Schluss ab Takt 13 achten: mit „Sehr kraftvoll und schnell“ bezeichnet."
+      ]
+    },
+    "l4-p41-dodo-lenfant-do": {
+      "title": "Dodo, l'enfant do! (Schlaf, mein Kind, schlaf schön)",
+      "subtitle": "Gemächlich und sehr gebunden — F-Dur (B♭)",
+      "summary": "Ein sanftes Wiegenlied in F-Dur mit hoher Melodie (F5–C6) und langen, fließenden Phrasierungsbögen.",
+      "practiceTips": [
+        "Vor dem Spielen die Notennamen lesen und die Melodie singen, um sich an die oberen Hilfslinien (A5, B♭5, C6) zu gewöhnen.",
+        "In Takt 9–10 steht „Sehr viel leiser werden“; die Lautstärke wie bei einem Wiegenlied allmählich verringern."
+      ]
+    },
+    "l4-p42-compound-theory": {
+      "title": "3/8-Takt und 6/8-Takt",
+      "subtitle": "Die Schläge in Takten zählen, in denen die Achtelnote die Zähleinheit ist.",
+      "summary": "Im 3/8-Takt hat jeder Takt 3 Achtelnoten; im 6/8-Takt hat jeder Takt 6 Achtelnoten. Jede Achtelnote entspricht 1 Zählschlag.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Aufbau des 3/8- und 6/8-Takts"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Wenn die untere Zahl der Taktart 8 ist, bildet die Achtelnote (♪) die grundlegende Notenwerteinheit. Zu Beginn des Übens zählt jede Achtelnote als 1 Schlag."
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "3/8-Takt: 3 Achtelnoten pro Takt — zählen: 1 – 2 – 3.",
+            "6/8-Takt: 6 Achtelnoten pro Takt — zählen: 1 – 2 – 3 – 4 – 5 – 6.",
+            "Viertelnote (♩) = 2 Schläge (2 Achtelnoten).",
+            "Punktierte Viertelnote (♩.) = 3 Schläge (3 Achtelnoten — ein ganzer Takt im 3/8-Takt).",
+            "Punktierte halbe Note (𝅗𝅥.) = 6 Schläge (6 Achtelnoten — ein ganzer Takt im 6/8-Takt)."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "So übt man einen gleichmäßigen Takt",
+          "text": "Vor dem Erhöhen des Tempos laut und gleichmäßig „1 – 2 – 3“ oder „1 – 2 – 3 – 4 – 5 – 6“ zählen, besonders bei punktierten Viertel- und halben Noten."
+        }
+      ]
+    },
+    "l4-p42-ex-01": {
+      "title": "Rhythmusübung im 3/8-Takt — Übung 1",
+      "subtitle": "Für jeden 3/8-Takt gleichmäßig 1–2–3 zählen.",
+      "summary": "Dreiergruppen aus Achtelnoten, die Kombination Viertelnote + Achtelnote und die punktierte Viertelnote im 3/8-Takt üben.",
+      "practiceTips": [
+        "Für jeden Takt laut „1 – 2 – 3“ zählen; die punktierte Viertelnote über alle 3 Schläge halten."
+      ]
+    },
+    "l4-p42-ex-02": {
+      "title": "Rhythmusübung im 6/8-Takt — Übung 2",
+      "subtitle": "In der C-Lage gleichmäßig 1–2–3–4–5–6 zählen.",
+      "summary": "Sechsergruppen aus Achtelnoten, das Muster Viertelnote + Achtelnote und die punktierte halbe Note im 6/8-Takt verbinden.",
+      "practiceTips": [
+        "Die punktierte halbe Note in Takt 4 und 8 über alle 6 Zählschläge halten."
+      ]
+    },
+    "l4-p42-ex-03": {
+      "title": "Rhythmusübung im 6/8-Takt — Übung 3",
+      "subtitle": "6/8-Takt in der G-Lage (G–D)",
+      "summary": "Den Wechsel der Handposition zur G-Lage (G–D) ohne Vorzeichen im 6/8-Rhythmus üben.",
+      "practiceTips": [
+        "Beim Wechsel zum Muster aus 3 Achtelnoten + punktierter Viertelnote in Takt 5–6 auf lockere Hände achten."
+      ]
+    },
+    "l4-p42-ex-04": {
+      "title": "Lektion im 3/8-Takt — Übung 4",
+      "subtitle": "Beide Hände im 3/8-Takt mit gebrochener C-Dur-Dreiklangsbegleitung",
+      "summary": "Die rechte Hand spielt die Melodie mit Phrasierungsbögen, die linke begleitet gleichmäßig mit einem gebrochenen Dreiklang aus 3 Achtelnoten (C–E–G).",
+      "practiceTips": [
+        "Vor Takt 5 leicht absetzen, dann bis zum Ende gebunden weiterspielen."
+      ]
+    },
+    "l4-p42-ex-05": {
+      "title": "Lektion im 6/8-Takt — Übung 5 (G-Dur)",
+      "subtitle": "Beide Hände im 6/8-Takt in G-Dur (F♯)",
+      "summary": "Die linke Hand begleitet mit einem G-Dur-Arpeggio aus 6 Achtelnoten; die rechte Hand spielt in jedem Takt weich gebunden.",
+      "practiceTips": [
+        "Auf die 1 Kreuzvorzeichnung (F♯) achten, besonders in der linken Hand in Takt 2 und 6.",
+        "Gleichmäßig 1–2–3–4–5–6 zählen und in jedem Takt sauber entlang des Phrasierungsbogens gebunden spielen."
+      ]
+    },
+    "l4-p42-ex-06": {
+      "title": "Lange gehaltene Noten (C und D mit 2 Fingern halten)",
+      "subtitle": "Jede Hand hält 2 benachbarte Töne C und D; dabei die schwächeren Finger 3–4–5 üben.",
+      "summary": "Das benachbarte Tastenpaar C und D festhalten, während sich die Finger 3–4–5 (rechte Hand) oder 1–2–3 (linke Hand) unabhängig bewegen.",
+      "practiceTips": [
+        "Handrücken und Schultern entspannen; C und D nur mit dem natürlichen Armgewicht halten.",
+        "Jeden Takt langsam mehrmals üben, bevor zum nächsten gewechselt wird."
+      ]
+    },
+    "l4-p43-aubade-printaniere": {
+      "title": "Aubade printanière (Frühlingsmorgenlied)",
+      "subtitle": "Anmutig — 6/8-Takt in C-Dur",
+      "summary": "Ein leichtes, lebhaftes Morgenstück im 6/8-Takt mit wellenförmiger Arpeggio-Begleitung in der linken Hand.",
+      "practiceTips": [
+        "Im ersten Takt gleichmäßig 1–2–3–4–5–6 zählen, um das schwebende Gefühl des 6/8-Takts zu bewahren.",
+        "Auf die gestrichelte Passage in Takt 7 achten, in der sich beide Hände gegenläufig bewegen."
+      ]
+    },
+    "l4-p43-chanson-bretonne": {
+      "title": "Chanson Bretonne (Lied aus der Bretagne)",
+      "subtitle": "Ungezwungen — 3/8-Takt in G-Dur (F♯)",
+      "summary": "Ein kraftvolles bretonisches Volkslied, geprägt von kräftig betonten Viertelnoten (>) im Unisono beider Hände in der Mitte des Stücks.",
+      "practiceTips": [
+        "Die mit einem Akzentzeichen (>) versehenen Tasten kräftig anschlagen und den 3/8-Takt sicher halten.",
+        "Auf die G-Dur-Vorzeichnung achten (F♯ in Takt 7 der linken Hand)."
+      ]
+    },
+    "l4-p44-thumb-theory": {
+      "title": "Finger über den Daumen führen",
+      "subtitle": "Technik, Finger 2 über den Daumen (1) zu führen und dabei das Handgelenk stabil zu halten.",
+      "summary": "Beim Überführen der Finger über den Daumen Arm und Handgelenk ruhig halten, damit der Übergang zur nächsten Note fließend gelingt; dies bereitet auf das Tonleiterspiel vor.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Technik des Überführens über den Daumen"
+        },
+        {
+          "kind": "paragraph",
+          "text": "In den Übungen auf Seite 44–45 wird Finger 2 leicht über den Daumen (1) zur benachbarten Taste geführt (zum Beispiel rechte Hand: G4(1)–F♯4(2)–G4(1) oder C5(1)–B4(2)–C5(1)). Dies ist eine unmittelbare Vorbereitung auf das Tonleiterspiel."
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Wichtiger Hinweis aus dem Buch",
+          "text": "Beim Überführen der Finger über den Daumen müssen Arm und Handgelenk ruhig bleiben. Nur das Gelenk von Finger 2 leicht über Finger 1 drehen; den Ellbogen nicht nach außen werfen."
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Übung 1 und Übung 2: Jedes Muster 4-mal wiederholen, um sich an das Gefühl zu gewöhnen, Finger 2 über Finger 1 zu führen.",
+            "Übung 3 (G-Dur): Das Überführen des Fingers mit einem zusätzlichen Kreuz (A♯4 in Takt 5 und 7) verbinden.",
+            "Übung 4 (C-Dur): Die gestrichelten Phrasierungsbögen einzeln 4-mal üben (Takt 7–8 und 15–16)."
+          ]
+        }
+      ]
+    },
+    "l4-p44-ex-01": {
+      "title": "Finger über den Daumen führen — Übung 1",
+      "subtitle": "4-mal wiederholen — Finger 2 über Finger 1 auf der schwarzen F♯-Taste führen",
+      "summary": "Kurzes Muster, 4-mal wiederholen, um die Über-Unter-Bewegung des 2. Fingers über den Daumen in beiden Händen gleichzeitig zu üben.",
+      "practiceTips": [
+        "Arm und Handgelenk ruhig halten; nur den 2. Finger knapp über den 1. Finger hinweg auf die schwarze Taste F♯ führen."
+      ]
+    },
+    "l4-p44-ex-02": {
+      "title": "Über-Unter-Bewegung über den Daumen — Übung 2",
+      "subtitle": "4-mal wiederholen — Über-Unter-Bewegung des 2. Fingers über den 1. Finger auf weißen Tasten",
+      "summary": "Das auf weißen Tasten wiederholte Muster trainiert Beweglichkeit und Präzision des 2. Fingers beim Überqueren des Daumens.",
+      "practiceTips": [
+        "Den gleichmäßigen 4/4-Takt deutlich hören und beim 4-maligen Wiederholen das Handgelenk nicht verspannen."
+      ]
+    },
+    "l4-p44-ex-03": {
+      "title": "Über-Unter-Bewegung über den Daumen — Übung 3 (G-Dur)",
+      "subtitle": "Über-Unter-Bewegung mit F♯ und dem ungewöhnlichen A♯",
+      "summary": "Übung in G-Dur: Sie trainiert die Über-Unter-Bewegung des 2. Fingers über den 1. Finger und den Umgang mit dem ungewöhnlichen A♯4.",
+      "practiceTips": [
+        "Im ersten Takt gleichmäßig 1–2–3–4 zählen.",
+        "Auf A♯4 (schwarze Taste) in Takt 5 und 7 achten."
+      ]
+    },
+    "l4-p44-ex-04": {
+      "title": "Über-Unter-Bewegung über den Daumen — Übung 4 (C-Dur)",
+      "subtitle": "Beide Hände im C-Takt — Takte 7–8 und 15–16 jeweils 4-mal üben",
+      "summary": "Kombinationsübung für flüssige Achtelnoten und Über-Unter-Bewegungen 2–1/3–1, während die linke Hand gleichmäßig Viertelnoten spielt.",
+      "practiceTips": [
+        "Die beiden mit „4-mal“ markierten Abschnitte (Takte 7–8 und 15–16) zunächst einzeln üben, bevor das ganze Stück zusammengesetzt wird."
+      ]
+    },
+    "l4-p45-meunier-tu-dors": {
+      "title": "Meunier, tu dors! (Schlaf, Müller!)",
+      "subtitle": "Etwas schwerfällig — 3/4-Takt mit 1 Auftaktschlag",
+      "summary": "Dieses französische Volkslied ahmt den gleichmäßigen Lauf einer Windmühle nach und verbindet ihn in Takt 3 und 7 mit der Über-Unter-Bewegung des 2. Fingers über den 1. Finger.",
+      "practiceTips": [
+        "Die linke Hand hält den langen Basston C3 gleichmäßig über den ganzen Takt, während E3 auf Schlag 2 und 3 gespielt wird.",
+        "In Takt 3 und 7 den 2. Finger (B4) geschmeidig über den 1. Finger (C5) führen."
+      ]
+    },
+    "l4-p45-petite-berceuse": {
+      "title": "Petite berceuse (Kleines Wiegenlied)",
+      "subtitle": "Sehr sanft — G-Dur (F♯), 6/8-Takt, Wechsel zum Violinschlüssel in der linken Hand",
+      "summary": "Poetisches Wiegenlied in G-Dur im 6/8-Takt, mit Fermate (𝄐), paralleler Bewegung beider Hände und einem Wechsel zum Violinschlüssel in der linken Hand ab Takt 17.",
+      "practiceTips": [
+        "Die Note mit Fermate (𝄐) in Takt 13 (dem 12. Takt nach dem Auftakt) länger halten.",
+        "Beachten, dass die linke Hand ab Takt 17 in den Violinschlüssel wechselt und die letzten 4 Takte langsamer werden (rall.)."
+      ]
+    },
+    "l5-p46-level5-theory": {
+      "title": "Stufe 5 — Dehnen, Zusammenziehen und Akkorde",
+      "subtitle": "Handtechnik erweitern, um sicherer und ausdrucksvoller zu spielen",
+      "summary": "Auf Stufe 5 lernen die Schülerinnen und Schüler drei grundlegende Techniken kennen: Fingerspreizung (über die Fünf-Finger-Lage hinausgreifen), Fingerzusammenziehen (die Fingerstellung verengen) und das gleichzeitige Anschlagen mehrerer Töne als Akkord.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Einführung in Stufe 5"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Auf Stufe 5 lernt ihr die Techniken des Spreizens und Zusammenziehens der Finger sowie mehrstimmige Akkorde. Die Übungen werden schwieriger und machen die Finger beweglicher und geschickter. So entsteht eine solide Grundlage für ausdrucksvolles Spiel."
+        },
+        {
+          "kind": "callout",
+          "tone": "note",
+          "title": "Zweiklänge (Dyaden) spielen",
+          "text": "Zwei Finger gleichzeitig kräftig und tief auf zwei Tasten drücken. Darauf achten, dass beide Töne gleich laut erklingen, ohne zeitlichen Versatz und ohne das Handgelenk anzuspannen."
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Fingerspreizung: Die Hand entspannt lassen und den Abstand zwischen zwei Fingern vergrößern (zum Beispiel zwischen Finger 1–2 oder 1–5), statt auf eine feste Lage von fünf benachbarten Tasten beschränkt zu bleiben.",
+            "Fingerzusammenziehen: Die Finger näher zusammenführen (Gruppen 1–2–3, 2–3–4 oder 3–4–5), um geschmeidig die Handstellung zu wechseln.",
+            "Für Abschnitte mit einem Gleitpunkt und für wiederholte Takte mit der Angabe „4-mal“ zusätzliche Zeit zum gründlichen Üben einplanen.",
+            "Weiterhin beim Lesen Notennamen, Tonhöhe und Rhythmus gleichzeitig laut mitsingen."
+          ]
+        }
+      ]
+    },
+    "l5-p46-ex-01": {
+      "title": "Fingerspreizungsübung — Übung 1",
+      "subtitle": "Septime spreizen (G4–F5) — 4-mal spielen",
+      "summary": "Die Hand vom Ton G (Finger 1 der rechten Hand / Finger 5 der linken Hand) bis zum eine Septime höheren F öffnen und anschließend stufenweise zur Ausgangslage zurückführen.",
+      "practiceTips": [
+        "Beim Sprung von G4 zu F5 das Handgelenk locker lassen und den Ellbogen nicht verdrehen.",
+        "4-mal gleichmäßig wiederholen, dann beide Hände im Abstand von 2 Oktaven zusammenspielen."
+      ]
+    },
+    "l5-p46-ex-02": {
+      "title": "Fingerspreizungsübung — Übung 2",
+      "subtitle": "Abwärtsbewegung zurück zu G — 4-mal spielen",
+      "summary": "Abwärtsrichtung der Spreizungsübung: von F5 stufenweise abwärtsgehen und dann bis G4 spreizen.",
+      "practiceTips": [
+        "Beim Beginn auf F5/E5 den 5. Finger (rechte Hand) und den 1. Finger (linke Hand) sicher halten.",
+        "4-mal ganz gleichmäßig wiederholen."
+      ]
+    },
+    "l5-p46-ex-03": {
+      "title": "Zweiklangübung — Übung 3",
+      "subtitle": "Terzen aufwärts und abwärts im 3/4-Takt",
+      "summary": "Gleichzeitiges kräftiges und tiefes Anschlagen zweier Tasten mit den Fingerpaaren 1–3, 2–4 und 3–5 üben.",
+      "practiceTips": [
+        "Das Armgewicht gleichmäßig auf beide Tasten übertragen, damit beide Töne genau gleichzeitig erklingen.",
+        "Hören, ob ein Ton später als der andere erklingt."
+      ]
+    },
+    "l5-p46-ex-04": {
+      "title": "Zweiklangübung — Übung 4",
+      "subtitle": "Aufeinanderfolgende Terzen mit einem Bindebogen verbinden — 4-mal",
+      "summary": "Geschmeidig zwischen zwei benachbarten Terzpaaren innerhalb desselben Legatobogens wechseln.",
+      "practiceTips": [
+        "Beide Tasten tief anschlagen und beim Wechsel zum nächsten Paar gleichzeitig leicht loslassen.",
+        "Jede Hand 4-mal üben, bevor beide Hände zusammenspielen."
+      ]
+    },
+    "l5-p46-ex-05": {
+      "title": "Akkordbegleitungsübung — Übung 5",
+      "subtitle": "Einzelner Basston im Wechsel mit Zweiklang",
+      "summary": "Grundlegendes Walzerbegleitmuster: Schlag 1 ist ein einzelner Basston, Schläge 2–3 sind eine Terz (E–G) oder eine Sekunde (F–G).",
+      "practiceTips": [
+        "Den kräftigen einzelnen Ton auf Schlag 1 klar von den kompakten, gleichmäßigen Zweiklängen auf den Schlägen 2–3 unterscheiden.",
+        "In Takt 4 und 6 auf das sanfte Abwärtsgehen zu B3 achten."
+      ]
+    },
+    "l5-p46-ex-06": {
+      "title": "Fingerspreizung und Akkordbegleitung — Übung 6",
+      "subtitle": "Zweihändige Übung im 3/4-Takt — lang ausgehaltene Akkordbegleitung",
+      "summary": "Die rechte Hand übt eine gespreizte Sexte (E5–G4) in einer gebundenen Melodielinie; die linke Hand begleitet mit Zweiklängen, die 3 Schläge lang gehalten und mit Akzentzeichen (>) versehen werden.",
+      "practiceTips": [
+        "In den ersten 4 Takten den Akzent (>) auf Schlag 1 in der linken Hand leicht betonen.",
+        "Das Handgelenk der rechten Hand beim Sprung zwischen G4 und E5/D5 besonders beweglich halten."
+      ]
+    },
+    "l5-p46-ex-07": {
+      "title": "Fingerspreizung und Akkordbegleitung — Übung 7",
+      "subtitle": "Zwei Stimmen in der linken Hand: langer Basston C3 + Zweiklang",
+      "summary": "Die linke Hand hält C3 als Basston während des ganzen Takts, während die oberen beiden Finger auf Zählzeit 2 und 3 den Akkord mit Terz-/Sekundabstand spielen.",
+      "practiceTips": [
+        "Finger 5 (C3) der linken Hand beim Anschlagen des Akkords E3–G3 oder F3–G3 auf Zählzeit 2–3 nicht anheben.",
+        "Beachten: In Takt 4 steht in der linken Hand auf Zählzeit 3 eine Viertelpause."
+      ]
+    },
+    "l5-p47-cyrano": {
+      "title": "Cyrano de Bergerac",
+      "subtitle": "Fröhlich — C-Dur, C-Takt mit 1 Auftakt-Zählzeit",
+      "summary": "Lebhaftes Stück mit zweitönigen Marschakkorden in der linken Hand; im Mittelteil Wechsel zu zweistimmigen Akkorden in G-Dur und D7 (mit Versetzungszeichen F♯3).",
+      "practiceTips": [
+        "Die fröhlichen Auftakt-Achtelpaare beschwingt und präzise spielen.",
+        "Mittelteil (nach dem Doppelstrich): Die linke Hand hält den Basston G3 / F♯3 lang aus, während die Finger 1–2–3 die oberen Akkorde spielen.",
+        "Hinweis: In der vietnamesischen Ausgabe ist der tiefe Ton G3 in den beiden ersten und letzten Takten des Mittelteils irrtümlich auf der fünften Linie (A3) notiert. Die digitalisierte Partitur gibt den ursprünglichen Ton G3 korrekt wieder, harmonisiert mit B3–D4."
+      ]
+    },
+    "l5-p47-valse-alsacienne": {
+      "title": "Valse Alsacienne (Walzer aus dem Elsass)",
+      "subtitle": "Sehr rhythmisch — G-Dur (F♯), Wiederholungszeichen 1./2.",
+      "summary": "Anmutiger Walzer in G-Dur mit deutlicher Betonung der ersten Zählzeit, mit Wiederholungszeichen 1./2. und dreistimmigem Akkord G–B–D in der linken Hand.",
+      "practiceTips": [
+        "Den Fingersatz genau einhalten, um die Akkorde technisch korrekt zu spielen.",
+        "Die erste Zählzeit jedes Walzertakts deutlich betonen, Zählzeiten 2–3 leichter spielen."
+      ]
+    },
+    "l5-p48-ex-01": {
+      "title": "Fortlaufende Fingerdehnungsübung",
+      "subtitle": "Terzspreizung zwischen den Fingern 1–2 (aufwärts) und 5–4 (abwärts)",
+      "summary": "Hanon-artiges Dehnungsmuster, aufwärts von C4 bis B4 und dann abwärts von G5 bis C4; trainiert die Beweglichkeit zwischen den Fingern 1–2 der rechten Hand und 5–4 der linken Hand.",
+      "practiceTips": [
+        "Die Achtel absolut gleichmäßig spielen, ohne bei der Terzspreizung zu stocken.",
+        "Vor dem Zusammenspiel rechte und linke Hand einzeln üben (linke Hand 2 Oktaven tiefer)."
+      ]
+    },
+    "l5-p48-ex-02": {
+      "title": "Wechselseitige Dehnungsübung für beide Hände",
+      "subtitle": "Abwechselnd 6 Achtel und eine punktierte halbe Note — (3-mal)",
+      "summary": "Beide Hände wechseln sich ab: Sie spielen eine Gruppe aus 6 gebundenen Achteln, gefolgt von einer punktierten halben Note; Terzspreizung zwischen den Fingern 1–3 (rechte Hand) und 3–5 (linke Hand).",
+      "practiceTips": [
+        "Die punktierte halbe Note volle 3 Zählzeiten halten, während die andere Hand die Gruppe aus 6 Achteln spielt.",
+        "3-mal hintereinander ohne Unterbrechung wiederholen."
+      ]
+    },
+    "l5-p48-ex-03": {
+      "title": "A-Moll-Lage — Übung",
+      "subtitle": "A-Moll-Handstellung (A–B–C–D–E) mit Abwärtsdehnung zu F4 und G♯4",
+      "summary": "Die charakteristisch melancholische Klangfarbe von A-Moll in der Fünf-Finger-Lage A–E kennenlernen; in Abschnitt B das Ausgreifen mit Finger 1 bzw. 5 abwärts zur weißen Taste F und zur schwarzen Taste G♯ üben.",
+      "practiceTips": [
+        "Die linke Hand spielt 2 Oktaven tiefer als die rechte.",
+        "Im letzten Takt von Abschnitt B auf G♯4 (schwarze Taste) achten."
+      ]
+    },
+    "l5-p48-ex-04": {
+      "title": "A-Moll-Lage — Melodielektion",
+      "subtitle": "Den Basston A2 den ganzen Takt halten; G♯4 am Schluss",
+      "summary": "Sanfte Melodielektion in A-Moll; sie trainiert, den ganzen Basston A2 in der linken Hand zu halten, während die rechte Hand eine gebundene Melodielinie und den Leitton G♯4 spielt, der zur Tonika A führt.",
+      "practiceTips": [
+        "In den ersten beiden Takten deutlich „1 – 2 – 3 – 4“ zählen und den Ton A2 (Finger 5 der linken Hand) volle 4 Zählzeiten halten.",
+        "Im letzten Takt auf G♯4 (schwarze Taste) achten."
+      ]
+    },
+    "l5-p49-valsons-toujours": {
+      "title": "Valsons toujours (Lasst uns immer Walzer tanzen)",
+      "subtitle": "Beschwingt — C-Dur, Wechsel zu G-Dur (Takt 17), D.C. al FIN",
+      "summary": "Schwungvoller Walzer in dreiteiliger ABA-Form: Der erste Teil steht in C-Dur, ab Takt 17 wechselt der Mittelteil zur G-Dur-Vorzeichnung (F♯); dann zum Anfang zurückkehren und bei FIN enden.",
+      "practiceTips": [
+        "Ab Takt 17 auf den Wechsel zur G-Dur-Vorzeichnung achten (jedes F als F♯ spielen).",
+        "Die langen Phrasierungsbögen in der rechten Hand legato spielen und den Walzerrhythmus leicht und beschwingt halten."
+      ]
+    },
+    "l5-p49-chant-arabe": {
+      "title": "Chant Arabe (Arabisches Lied)",
+      "subtitle": "A-Moll — 3/4-Takt, Akzente (>) betonen, D.C. al FIN",
+      "summary": "Orientalisch geprägte Melodie in A-Moll im 3/4-Takt (wie in der Originalausgabe), über dem tiefen Quintintervall A2–E3, das gleichmäßig wie eine Trommel geschlagen wird; nach D.C. vom Anfang bis FIN spielen.",
+      "practiceTips": [
+        "Finger erst dann von der Taste heben, wenn ein anderer Finger die nächste Taste angeschlagen hat (legato).",
+        "Töne mit Akzentzeichen (>) auf Zählzeit 1 kräftig und deutlich spielen."
+      ]
+    },
+    "l5-p50-ex-01": {
+      "title": "Finger-Einziehübung — Finger 1–2–3",
+      "subtitle": "6/8-Takt — Handstellung der Dreiergruppe 1–2–3 verengen",
+      "summary": "Das Einziehen der Finger aufwärts und abwärts in Dreiergruppen aus Achteln im 6/8-Takt mit den Fingern 1–2–3 (rechte Hand) und 3–2–1 (linke Hand) üben.",
+      "practiceTips": [
+        "Die Hand sanft verschieben, wenn Finger 1 nahe an Finger 3 herangezogen wird.",
+        "Die 2 großen Zählzeiten in jedem 6/8-Takt spüren."
+      ]
+    },
+    "l5-p50-ex-02": {
+      "title": "Finger-Einziehübung — Finger 2–3–4",
+      "subtitle": "6/8-Takt — Handstellung der Dreiergruppe 2–3–4 verengen",
+      "summary": "Dieselbe Melodie wie in Übung 1, aber mit der mittleren Fingergruppe 2–3–4, um Unabhängigkeit und Beweglichkeit zu steigern.",
+      "practiceTips": [
+        "Die Fingerkuppen von 3 und 4 rund halten; die Endgelenke nicht einknicken lassen."
+      ]
+    },
+    "l5-p50-ex-03": {
+      "title": "Finger-Einziehübung — Finger 3–4–5",
+      "subtitle": "6/8-Takt — Handstellung der schwächeren Dreiergruppe 3–4–5 verengen",
+      "summary": "Dieselbe Melodie wie in Übung 1, aber mit der Fingergruppe 3–4–5, um Kraft und Kontrolle in Ring- und kleinem Finger zu trainieren.",
+      "practiceTips": [
+        "In einem gut kontrollierbaren langsamen Tempo üben, damit die Lautstärke der Finger 3, 4 und 5 gleichmäßig bleibt."
+      ]
+    },
+    "l5-p50-ex-04": {
+      "title": "Fingerdehnung der rechten Hand und Fingereinziehen der linken Hand",
+      "subtitle": "Beide Hände im C-Takt — Dehnung (rechte Hand) und Einziehen (linke Hand) im Vergleich",
+      "summary": "Während die rechte Hand die Finger 1–2–5 weit spreizt und dann eine ganze Note hält, schreitet die linke Hand aufwärts und zieht Finger 1–3 ein, um die Handstellung für die Fortsetzung zu wechseln.",
+      "practiceTips": [
+        "Die rechte Hand einzeln üben; dabei die Terz zwischen den Fingern 1–2 und die Quarte zwischen den Fingern 2–5 spreizen.",
+        "In der linken Hand in den geradzahligen Takten auf das Einziehen von Finger 1 zu Finger 3 achten."
+      ]
+    },
+    "l5-p50-ex-05": {
+      "title": "G-Moll-Lage — Übung",
+      "subtitle": "Vorzeichnung mit 2 ♭ (B♭, E♭) — Im Stück wird nur B♭ verwendet",
+      "summary": "Die Fünf-Finger-Lage in G-Moll (G–A–B♭–C–D) üben. Die korrekte Vorzeichnung enthält 2 ♭ (B♭, E♭), im Übungsumfang wird jedoch nur die schwarze Taste B♭ verwendet.",
+      "practiceTips": [
+        "In beiden Händen Finger 3 sicher auf der schwarzen Taste B♭ halten.",
+        "Übe zuerst nur mit der rechten Hand, dann mit der linken Hand zwei Oktaven tiefer."
+      ]
+    },
+    "l5-p50-ex-06": {
+      "title": "G-Moll-Lage — Lektion",
+      "subtitle": "Beide Hände, 3/4-Takt in g-Moll (2 ♭: B♭, E♭)",
+      "summary": "Ein Wechselgesang zwischen den Händen in g-Moll: In den ersten 4 Takten führt die rechte Hand die Melodie, in den Takten 5–6 antwortet die linke Hand, danach verschmelzen beide Hände bis zum Schluss.",
+      "practiceTips": [
+        "Im ersten Takt deutlich „1 – 2 – 3“ zählen, damit die linke Hand genau auf Schlag 3 einsetzt.",
+        "Beachte: Die Vorzeichen (♭) in Takt 1 (rechte Hand) und Takt 3 (linke Hand) gelten beide für den Ton B♭."
+      ]
+    },
+    "l5-p51-bon-voyage": {
+      "title": "Bon voyage! (Gute Reise!)",
+      "subtitle": "Mäßig, lebhaft — C-Dur, Alla breve",
+      "summary": "Ein fröhliches, schwungvolles Stück im Marschrhythmus in C-Dur. Es trainiert das Wechselspiel zwischen Vierteln und Achteln in beiden Händen.",
+      "practiceTips": [
+        "Bei den Achtelpaaren der linken Hand (G3–F3) den Puls gleichmäßig halten.",
+        "Die langen Bögen der rechten Hand deutlich als Legato spielen."
+      ]
+    },
+    "l5-p51-air-dautrefois": {
+      "title": "Air d'autrefois (Lied von einst)",
+      "subtitle": "Langsam, klar — g-Moll (B♭, E♭), mit F♯",
+      "summary": "Ein leichtes klassisches Stück in g-Moll (2 ♭: B♭, E♭) mit dem ungewöhnlichen Leitton F♯ in der linken Hand. Es beginnt mit einem Wechselgesang zwischen den Händen.",
+      "practiceTips": [
+        "Die Tonartvorzeichnung mit 2 ♭ (B♭, E♭) beachten; in den Takten 6, 10 und 12 der linken Hand kommt außerdem das schwarze F♯ vor.",
+        "Langsam und klar spielen; die halben Noten gleichmäßig ausklingen lassen."
+      ]
+    },
+    "l5-p52-natural-theory": {
+      "title": "Das Auflösungszeichen (♮), d-Moll-Lage und Kanon",
+      "subtitle": "Töne mit dem Auflösungszeichen zur natürlichen Tonhöhe zurückführen und die Gattung Kanon kennenlernen",
+      "summary": "Das Auflösungszeichen (♮) hebt die Wirkung eines ♭ oder ♯ auf und führt den Ton zur natürlichen weißen Taste zurück. Diese Seite stellt außerdem die d-Moll-Lage (mit C♯) und die Gattung Kanon vor.",
+      "theoryBlocks": [
+        {
+          "kind": "diagram",
+          "diagramId": "accidentals",
+          "caption": "Das Auflösungszeichen (♮) hebt die Wirkung eines Kreuzes oder Be auf.",
+          "rows": [
+            {
+              "name": "Kreuzzeichen",
+              "desc": "Erhöht die Tonhöhe einer Note um einen Halbton."
+            },
+            {
+              "name": "Be (♭)",
+              "desc": "Senkt die Tonhöhe einer Note um einen Halbton."
+            },
+            {
+              "name": "Auflösungszeichen",
+              "desc": "Versetzt die Note zurück auf ihre ursprüngliche natürliche Tonhöhe."
+            }
+          ]
+        },
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Das Auflösungszeichen (♮)"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Das Auflösungszeichen (♮) versetzt einen Ton zurück auf seine natürliche Tonhöhe. Es hebt ein ♯ oder ♭ aus der Tonartvorzeichnung oder ein zuvor im selben Takt gesetztes Versetzungszeichen auf."
+        },
+        {
+          "kind": "callout",
+          "tone": "note",
+          "title": "Beispiel in F-Dur (Lektion 3)",
+          "text": "Die Tonartvorzeichnung von F-Dur legt fest, dass jedes B als B♭ (schwarze Taste) gespielt wird. Bei B♮ (B-Auflösungszeichen) spielst du das natürliche B auf der weißen Taste; die Wirkung gilt bis zum Ende des Takts."
+        },
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "d-Moll-Lage und Kanon"
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "d-Moll-Lage (D minor): Tonartvorzeichnung mit 1 ♭ (B♭); häufig wird zusätzlich der Leitton C♯ (Cis) verwendet, um die Zugwirkung zum Grundton D zu erzeugen.",
+            "Kanon: eine Musikgattung, in der beide Hände dieselbe Melodie nacheinander mit zeitlichem Abstand spielen (zum Beispiel setzt die linke Hand in Lektion 7 drei Achtelschläge nach der rechten Hand ein).",
+            "Übe die Legato-Technik stets sorgfältig entlang der Bögen, damit das Stück ausdrucksvoller klingt."
+          ]
+        }
+      ]
+    },
+    "l5-p52-ex-01": {
+      "title": "Legato-Übung in F-Dur — Lektion 1",
+      "subtitle": "F-Lage (F–C), Legatobögen üben",
+      "summary": "Legato-Spiel über eine Folge von Vierteln und Achteln in der Tonart F-Dur (B♭) üben.",
+      "practiceTips": [
+        "Die Finger gleichmäßig miteinander verbinden und die Tasten innerhalb des Bogens nicht loslassen.",
+        "Übe zuerst nur mit der rechten Hand, dann mit der linken Hand zwei Oktaven tiefer."
+      ]
+    },
+    "l5-p52-ex-02": {
+      "title": "Übung mit gleichmäßigen Achteln in F-Dur — Lektion 2",
+      "subtitle": "F-Lage (F–C), durchgehender Achtelrhythmus",
+      "summary": "Die Gleichmäßigkeit der Finger beim Spielen durchgehender Achtel mit der schwarzen Taste B♭ üben.",
+      "practiceTips": [
+        "Das Handgelenk locker lassen und mit den Fingern 3 und 4 gleichmäßig über die B♭-Taste spielen."
+      ]
+    },
+    "l5-p52-ex-03": {
+      "title": "Übung zum Auflösungszeichen (♮) — Lektion 3",
+      "subtitle": "Üben, wie B♮ die Vorzeichnung B♭ im Takt aufhebt",
+      "summary": "Das Auflösungszeichen (♮) direkt vor der Note B (B♮) in der Tonart F-Dur kennenlernen; es gilt bis zum Ende des Takts.",
+      "practiceTips": [
+        "B♭ (schwarze Taste) in Takt 1 klar von B♮ (weiße Taste) in den Takten 2 und 3 unterscheiden.",
+        "Beachte: Das Auflösungszeichen am Anfang der Takte 2 und 3 gilt auch für die Note B auf Schlag 4."
+      ]
+    },
+    "l5-p52-ex-04": {
+      "title": "Lektion — 3/4-Takt in F-Dur (Lektion 4)",
+      "subtitle": "Gleichmäßig — gebundene Achtel über einem Akkord der linken Hand",
+      "summary": "Sechsergruppen gleichmäßiger Achtel in hoher Lage der rechten Hand über Terzakkorden und der Note C4 in der linken Hand im 3/4-Takt üben.",
+      "practiceTips": [
+        "In jedem Takt deutlich 1 - 2 - 3 zählen, damit das Spiel gleichmäßig bleibt.",
+        "In der linken Hand sanft zwischen den Akkorden F3–A3 und E3–G3 wechseln."
+      ]
+    },
+    "l5-p52-ex-05": {
+      "title": "Lektion — 6/8-Takt in F-Dur (Lektion 5)",
+      "subtitle": "Langsam — arpeggierte Melodie über gehaltenen Quinten und Sexten",
+      "summary": "Die rechte Hand im 6/8-Takt legato die aufsteigende Tonfolge C5–A5 über punktierten halben Noten der linken Hand spielen (in Takt 5 mit 2 Stimmen).",
+      "practiceTips": [
+        "Die Note F3 in der unteren Stimme der linken Hand während des gesamten Takts 5 klingen lassen, während sich die obere Stimme von A3 nach G3 bewegt."
+      ]
+    },
+    "l5-p52-ex-06": {
+      "title": "d-Moll-Lage — Übung (Lektion 6)",
+      "subtitle": "d-Moll-Lage (D–A) mit Leitton C♯",
+      "summary": "Die Fünf-Finger-Lage in d-Moll (D–A) mit der Tonartvorzeichnung B♭ und dem zusätzlichen schwarzen C♯ kennenlernen.",
+      "practiceTips": [
+        "Den Daumen der rechten Hand und den kleinen Finger der linken Hand in den Takten 4 und 6 leicht zur schwarzen Taste C♯ beugen."
+      ]
+    },
+    "l5-p52-ex-07": {
+      "title": "Kanon — (Lektion 7)",
+      "subtitle": "d-Moll, 6/8-Takt — Zwei Stimmen jagen einander",
+      "summary": "Lektion zur Gattung Kanon: Die linke Hand setzt einen halben Takt (3 Achtelschläge) nach der rechten Hand ein und ahmt deren Melodie nach.",
+      "practiceTips": [
+        "Sicher 1-2-3-4-5-6 zählen, damit die linke Hand im ersten Takt genau auf Schlag 4 einsetzt.",
+        "Auf den ausgewogenen Dialog zwischen den Stimmen der rechten und linken Hand hören."
+      ]
+    },
+    "l5-p53-souvenir-de-bale": {
+      "title": "Souvenir de Bâle (Erinnerung an Basel)",
+      "subtitle": "Anmutig — F-Dur, 3/4-Takt",
+      "summary": "Ein anmutiger Walzer in F-Dur, dessen Schlussphrase in Takt 7 sowohl B♮ (B-Auflösungszeichen) als auch direkt danach B♭ verwendet.",
+      "practiceTips": [
+        "Rechte Hand, Takt 7: B♮ (weiße Taste) deutlich spielen, bevor du zu B♭ (schwarze Taste) zurückkehrst.",
+        "Schlag 1 der linken Hand warm und sanft spielen, damit die anmutige Melodie hervortritt."
+      ]
+    },
+    "l5-p53-madelon": {
+      "title": "Madelon",
+      "subtitle": "Taktvoll — F-Dur, 6/8-Takt, Auftakt mit 1 Achtelnote",
+      "summary": "Fröhliches Volkslied im 6/8-Takt mit einem Achtel-Auftakt, Akzentzeichen (>) auf Zählzeit 1 und einem über den ganzen Takt gehaltenen tiefen Akkordfundament in der linken Hand.",
+      "practiceTips": [
+        "Zähle die Auftakt-Zählzeit 6 leicht und betone Zählzeit 1 in den mit einem Akzentzeichen (>) markierten Takten deutlich.",
+        "Der letzte Takt enthält 5 Achtelnoten (zusammen mit dem 1 Achtel-Auftakt am Anfang des Stücks)."
+      ]
+    },
+    "l5-p53-ma-tendre-musette": {
+      "title": "O ma tendre musette! (O meine geliebte Musette!)",
+      "subtitle": "Sehr ausdrucksvoll — d-Moll, 6/8-Takt, mit Fermate (𝄐)",
+      "summary": "Lyrisches, ausdrucksstarkes Stück in d-Moll (D minor) mit Arpeggien in der linken Hand, dem Leitton C♯ und einer Fermate (𝄐) am Ende von Takt 8.",
+      "practiceTips": [
+        "In Takt 7 langsamer werden und bei der Fermate (𝄐) in Takt 8 das Tempo frei dehnen.",
+        "Darauf achten, dass der 5. Finger der linken Hand den Basston A3 hält, während die oberen Finger in Takt 7 abwärts F4–E4–D4–C♯4 spielen."
+      ]
+    },
+    "l5-p54-ex-01": {
+      "title": "Fingerdehnung — Ausweitung über Sexten und Septimen (Übung 1)",
+      "subtitle": "Die Hand von G4 aufwärts bis E5/F5 ausdehnen",
+      "summary": "Diese Fingerdehnungsübung macht die Hand flexibel beim Spannen zwischen Daumen und 5. Finger über eine Sexte (G–E) und eine Septime (G–F).",
+      "practiceTips": [
+        "Beginne sehr langsam und steigere das Tempo, sobald die Bewegung gleichmäßig ist.",
+        "Beim weiten Spreizen zwischen Daumen und 5. Finger das Handgelenk nicht anspannen."
+      ]
+    },
+    "l5-p54-ex-02": {
+      "title": "Fingerdehnung — Abwärts über Sexten und Septimen (Übung 2)",
+      "subtitle": "Die Fingerdehnung umkehren und abwärts nach G4 führen",
+      "summary": "Gegenstück zu Übung 1: mit dem hohen Ton beginnen und die Hand abwärts bis zum Ton G ausdehnen (Daumen der rechten Hand / 5. Finger der linken Hand).",
+      "practiceTips": [
+        "Mehrmals sehr langsam wiederholen, damit sich die Hand ohne Muskelanspannung an den Tastenabstand gewöhnt."
+      ]
+    },
+    "l5-p54-ex-03": {
+      "title": "Tonwiederholungen paarweise — 2/4-Takt (Übung 3)",
+      "subtitle": "Bei wiederholten Tönen den Finger wechseln (1–2, 2–3, 3–4)",
+      "summary": "Schnelle, klare Fingerwechsel bei jedem paarweise wiederholten Ton üben, schrittweise aufwärts und abwärts.",
+      "practiceTips": [
+        "Nacheinander alle 3 im Buch angegebenen Fingersatzfolgen ausprobieren: rechte Hand (aufwärts 1–2, 2–3, 3–4; abwärts 2–1, 3–2, 4–3)."
+      ]
+    },
+    "l5-p54-ex-04": {
+      "title": "Tonwiederholungen in Dreiergruppen — 6/8-Takt (Übung 4)",
+      "subtitle": "Fingerwechsel 3–2–1 / 4–3–2 auf derselben Taste",
+      "summary": "Federkraft, Klarheit und Beweglichkeit der Fingerspitzen üben, indem 3 aufeinanderfolgende wiederholte Töne mit 3 verschiedenen Fingern gespielt werden.",
+      "practiceTips": [
+        "Nacheinander die Fingersatzfolge 3–2–1 und dann 4–3–2 mit beiden Händen üben.",
+        "Nach jedem Anschlag die Fingerspitze leicht zur Handfläche hin einrollen, damit der Ton klar und hell klingt."
+      ]
+    },
+    "l5-p54-ex-05": {
+      "title": "Lektion — Wechselnde Tonwiederholungen (Übung 5)",
+      "subtitle": "Gleichmäßig — F-Dur, 6/8-Takt",
+      "summary": "Die Technik der Tonwiederholungen 3–2–1 abwechselnd in der rechten Hand (Takte 1–4) und linken Hand (Takte 5–7) anwenden, kombiniert mit gebrochenen Akkorden. (Hinweis: In der Neuauflage sind die Takte 5–8 der linken Hand um eine Stufe zu hoch notiert, als G3/F3; entsprechend der F-Dur-Harmonie wurde dies zu F3/E3 korrigiert.)",
+      "practiceTips": [
+        "Beim Übergang von einer Dreiergruppe gebrochener Achtelnoten zu einer Dreiergruppe wiederholter Töne den Puls zwischen beiden Händen kontinuierlich halten."
+      ]
+    },
+    "l5-p54-ex-06": {
+      "title": "Lektion — Kräftig spielen in C-Dur (Übung 6)",
+      "subtitle": "Kräftig spielen — Zurück zu C-Dur, 3/4-Takt",
+      "summary": "Von F-Dur zurück zu C-Dur wechseln (ohne Vorzeichen) und einen kräftigen Klang mit weit gespannten Arpeggio-Folgen und aufwärts laufenden Achtelnoten üben.",
+      "practiceTips": [
+        "Klar und kräftig, mit sicherer Hand spielen, das Handgelenk beim Aufwärtslaufen der Achtelnotenfolgen jedoch beweglich halten."
+      ]
+    },
+    "l5-p54-ex-07": {
+      "title": "Lektion — Absteigender Wechsel zwischen den Händen mit 1. und 2. Schluss (Übung 7)",
+      "subtitle": "Langsam — C-Dur, 3/4-Takt, mit 1. und 2. Schluss",
+      "summary": "Eine gleichmäßige, absteigende Wechselmelodie zwischen beiden Händen in C-Dur (in der gedruckten Ausgabe ohne Vorzeichen) mit dem Fingerwechsel 5–4 auf dem wiederholten Ton E5 im 1. Schluss, um zum Anfang zurückzukehren.",
+      "practiceTips": [
+        "Beim 1. Durchgang den 1. Schluss spielen (auf dem Ton E5 von Finger 5 zu Finger 4 wechseln, um in Takt 1 zu Finger 3 zurückzukehren); beim 2. Durchgang zum 2. Schluss springen und beenden."
+      ]
+    },
+    "l5-p55-chant-des-montagnes": {
+      "title": "Chant des montagnes (Lied aus den Bergen)",
+      "subtitle": "Sanft und anmutig — C-Dur, 3/8-Takt, mit einem Achtel-Auftakt",
+      "summary": "Klares, zartes kleines Stück mit Bergcharakter im 3/8-Takt in C-Dur; dabei den Fingerwechsel 3–2–1 auf den wiederholten Tönen E5 und F5 anwenden.",
+      "practiceTips": [
+        "Die Fingerfolge 3–2–1 auf jeder Dreiergruppe der wiederholten Töne E5 und F5 sanft und deutlich spielen.",
+        "Das leichte Dahingleiten der Zählzeiten 1–2–3 im 3/8-Takt spüren."
+      ]
+    },
+    "l5-p55-marie-trempton-pain": {
+      "title": "Marie tremp'ton pain (Marie weicht ihr Brot ein)",
+      "subtitle": "Fröhlich — F-Dur, 6/8-Takt, D.C. al FIN",
+      "summary": "Lebhaftes Volkslied in F-Dur im 6/8-Takt in der Form A–B–A (D.C. al FIN); übt ein gleichmäßiges Arpeggio-Fundament in der linken Hand und fröhliche Tonwiederholungsmotive.",
+      "practiceTips": [
+        "Bis Takt 16 spielen; bei D.C. zum Anfang des Stücks zurückkehren und bei FIN (Ende von Takt 8) abschließen.",
+        "Die im Stück angegebenen Fingersätze stets einhalten, besonders die Bewegung der rechten Hand in den Takten 13–15."
+      ]
+    },
+    "l6-p56-dynamics-theory": {
+      "title": "Die dynamischen Zeichen (Nuance)",
+      "subtitle": "f, mf, p, crescendo und decrescendo / diminuendo",
+      "summary": "Durch stärkeres oder leichteres Drücken der Tasten mit den Fingern lässt sich die Klangstärke verändern und beim Klavierspiel ein eigener Ausdruck gestalten.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Grundlegende dynamische Stufen"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Auf Stufe 6 sollte man lernen, die Klangstärke (Nuance) zu verändern, statt immer gleich laut zu spielen. Der Klang des Klaviers verändert sich je nachdem, wie stark oder leicht die Finger die Tasten anschlagen, in Verbindung mit gebundenem oder abgestoßenem Spiel."
+        },
+        {
+          "kind": "diagram",
+          "diagramId": "dynamics-scale",
+          "caption": "Die Dynamik reicht von leise (p - piano) über mittellaut (mf - mezzo-forte) bis laut (f - forte), dazu kommen die Zeichen für crescendo und decrescendo.",
+          "rows": [
+            {
+              "name": "Piano",
+              "desc": "Leise, ganz sanft"
+            },
+            {
+              "name": "Mezzo-forte",
+              "desc": "Mittellaut, mäßig"
+            },
+            {
+              "name": "Forte",
+              "desc": "Laut, kräftig"
+            },
+            {
+              "name": "Crescendo",
+              "desc": "Allmählich lauter werden"
+            },
+            {
+              "name": "Decrescendo",
+              "desc": "Allmählich leiser werden"
+            }
+          ]
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "f (forte — laut): Die Taste kräftig und entschlossen anschlagen; dabei einen schweren oder steifen Klang vermeiden.",
+            "mf (mezzo-forte — mittellaut): Die Taste sanfter anschlagen als bei forte.",
+            "p (piano — leise): So sanft wie möglich spielen.",
+            "Crescendo (cresc. / <): allmählich lauter werden.",
+            "Decrescendo oder diminuendo (decresc., dim. / >): allmählich leiser werden."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Allgemeine Regel",
+          "text": "Wenn die Töne in der Tonhöhe steigen, nimmt gewöhnlich auch die Lautstärke zu; sinkt die Tonhöhe, nimmt die Lautstärke ab."
+        }
+      ]
+    },
+    "l6-p56-ex-01": {
+      "title": "Dynamik — Übung 1 (f / p)",
+      "subtitle": "10-mal wiederholen — Gegensatz zwischen laut (f) und leise (p)",
+      "summary": "Übung mit unterschiedlich starkem Anschlag auf derselben G-Taste (G4); mit jedem Finger 2, 3 und 4 wiederholen.",
+      "practiceTips": [
+        "10-mal wiederholen und dabei wie im Buch angegeben abwechselnd Finger 2, 3 und 4 verwenden.",
+        "Mit f entschieden anschlagen, dabei das Handgelenk locker lassen; dann so sanft wie möglich zu p wechseln."
+      ]
+    },
+    "l6-p56-ex-02": {
+      "title": "Dynamik — Übung 2 (p / mf / f)",
+      "subtitle": "5-mal wiederholen — Lautstärke stufenweise steigern: p → mf → f",
+      "summary": "Drei klar unterscheidbare Lautstärkestufen auf der G-Taste üben: leise (p), dann mäßig laut (mf), dann laut (f).",
+      "practiceTips": [
+        "Die Lautstärkeunterschiede zwischen p, mf und f deutlich einhalten.",
+        "Die Übung mit den Fingern 2, 3 und 4 in beiden Händen wiederholen."
+      ]
+    },
+    "l6-p56-ex-03": {
+      "title": "Dynamik — Übung 3 (f / mf / p)",
+      "subtitle": "5-mal wiederholen — Lautstärke stufenweise verringern: f → mf → p",
+      "summary": "Den Anschlag über drei Stufen allmählich abschwächen: von laut (f) über mäßig laut (mf) zu leise (p).",
+      "practiceTips": [
+        "Das Armgewicht kontrollieren, damit der letzte Ton (p) sanft klingt und nicht verstummt."
+      ]
+    },
+    "l6-p56-ex-04": {
+      "title": "Dynamik — Übung 4 (Crescendo & Decrescendo)",
+      "subtitle": "Die Regel anwenden: aufwärts in der Tonhöhe → allmählich lauter, abwärts → allmählich leiser",
+      "summary": "Eine zweitaktige Phrase zusammenhängend spielen, mit dynamischen Rauten p < f > und dem Schluss p → mf → p.",
+      "practiceTips": [
+        "Die Lautstärke steigern, wenn die Melodie aufwärts geht, und den Anschlag beim Abwärtsgehen leichter werden lassen."
+      ]
+    },
+    "l6-p56-ex-05": {
+      "title": "Dynamik — Übung 5 (Frage und Antwort zwischen den Händen p < f)",
+      "subtitle": "Die Hände spielen nacheinander ein Crescendo von p zu f nach einem stufenweise aufwärtsführenden Muster.",
+      "summary": "Rechte und linke Hand halten abwechselnd eine lang ausgehaltene halbe Note, während die andere Hand drei Sechzehntelnoten im Crescendo von p zu f spielt.",
+      "practiceTips": [
+        "In jeder Hand die gebundene halbe Note sicher halten, während die andere Hand das allmähliche Crescendo p < f deutlich gestaltet."
+      ]
+    },
+    "l6-p56-ex-06": {
+      "title": "Dynamik — Übung 6 (Wellen im 6/8-Takt)",
+      "subtitle": "4-mal wiederholen — Lautstärke auf der lang gehaltenen Begleitung fortlaufend steigern und verringern",
+      "summary": "Die rechte Hand spielt Sechzehntelnoten im 6/8-Takt mit vorübergehenden Kreuzen (D#, F#, A#) in einer Crescendo-Decrescendo-Wellenform; die linke Hand hält die Quinte C–G.",
+      "practiceTips": [
+        "4-mal wiederholen und den Höhepunkt F5–E5 in den Takten 4–5 deutlich betonen.",
+        "Auf die ungewohnten Kreuze D♯, F♯ und A♯ in der zweiten Hälfte jedes Taktes achten."
+      ]
+    },
+    "l6-p57-carnaval-venise": {
+      "title": "Carnaval de Venise (Maskenfest in Venedig)",
+      "subtitle": "Im Ruderrhythmus — Barcarole im 6/8-Takt",
+      "summary": "Ein bekanntes Stück im 6/8-Takt mit einem Auftakt von 1 Sechzehntelnote; den sanften Crescendo- und Decrescendo-Bögen im Ruderrhythmus ausdrucksvoll folgen.",
+      "practiceTips": [
+        "Die gebrochene Akkordbegleitung der linken Hand sehr leise und gleichmäßig wie sanftes Wellenschlagen spielen.",
+        "Auf das F♯5 und das Auflösungszeichen vor F♮5 in den Takten 12 und 16 achten."
+      ]
+    },
+    "l6-p57-petite-brebis": {
+      "title": "Petite brebis (Kleines Schäfchen)",
+      "subtitle": "Ruhig und gemächlich — G-Dur (F#), 2/4-Takt",
+      "summary": "Ein anmutiges kleines Stück in G-Dur, das dazu dient, p, f, Crescendo und Decrescendo genau zu erkennen und zu befolgen.",
+      "practiceTips": [
+        "Auf die G-Dur-Tonartvorzeichnung mit 1 Kreuz (F♯) achten.",
+        "Die Melodie leise singen, um natürlich zu spüren, wo die Lautstärke zunimmt (cresc.) und wieder abnimmt (dim.)."
+      ]
+    },
+    "l6-p58-substitution-theory": {
+      "title": "Fingertechnik",
+      "subtitle": "Fingerwechsel auf derselben Taste, ohne den Ton zu unterbrechen",
+      "summary": "Beim Fingerwechsel drückt ein Finger eine Taste nieder und wird dann durch einen anderen Finger ersetzt, während die Taste weiterhin unten bleibt. So klingt der Ton ohne Unterbrechung und die Hand bleibt beweglich.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Was ist ein Fingerwechsel?"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Ein Fingerwechsel (Fingerwechsel) ist eine Technik, bei der ein Finger eine Taste niederdrückt und dann rasch und sanft durch einen anderen Finger ersetzt wird, ohne die Taste loszulassen, damit der Ton weiterklingt."
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Häufige Bezeichnungen: 4-1, 3-1, 3-2, 2-1 (Wechsel vom zuerst verwendeten zum nachfolgenden Finger auf derselben gehaltenen Taste).",
+            "Nutzen: Der Ton lässt sich legato verbinden und die Hand kann ihren Spielbereich flexibler erweitern.",
+            "Beim Üben von Übung 6 und Übung 7 auf Seite 58 jedes im Stück angegebene Fingerpaar ausprobieren."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Marmontels Rat",
+          "text": "„Euer Erfolg hängt weit mehr davon ab, wie sorgfältig ihr eure Lektionen übt, als davon, wie lange ihr am Klavier sitzt.“"
+        }
+      ]
+    },
+    "l6-p58-ex-01": {
+      "title": "Fingertechnik — Übung 1 (Handgelenk und gleichmäßige Fingerbewegung)",
+      "subtitle": "Sechzehntelnoten im C-Takt in der Lage G–E",
+      "summary": "Eine bewegliche Sechzehntelnoten-Passage üben: Der Daumen hält den Bezugspunkt G (G4), während die übrigen Finger stufenweise legato spielen.",
+      "practiceTips": [
+        "Das Tempo der Sechzehntelnoten gleichmäßig halten und das Handgelenk beim Wechsel zum Daumen (rechte Hand) oder zum kleinen Finger (linke Hand) nicht anspannen."
+      ]
+    },
+    "l6-p58-ex-02": {
+      "title": "Fingertechnik — Übung 2 (die Sexte als Bezugspunkt halten)",
+      "subtitle": "Abwechselnde Sechzehntelnoten mit festem hohen Ton E5",
+      "summary": "Daumen und kleinen Finger leicht spreizen (Sexte G–E) und stufenweise auf- und absteigende Passagen abwechseln.",
+      "practiceTips": [
+        "Die Hand sofort lockern, sobald Finger 5 die Taste loslässt, damit das Handgelenk nicht ermüdet."
+      ]
+    },
+    "l6-p58-ex-03": {
+      "title": "Fingertechnik — Übung 3 (Dreitonfolgen im 6/8-Takt)",
+      "subtitle": "Mit 1-2-3 üben, dann 2-3-4 und 3-4-5",
+      "summary": "Abfolge von Motiven aus jeweils 3 Sechzehntelnoten, die im 6/8-Takt über eine Oktave auf- und absteigen.",
+      "practiceTips": [
+        "Nacheinander mit 1-2-3 (rechte Hand) / 3-2-1 (linke Hand) spielen, dann zu 2-3-4 / 4-3-2 und 3-4-5 / 5-4-3 wechseln."
+      ]
+    },
+    "l6-p58-ex-04": {
+      "title": "Lektion — Übung 4 (Frage und Antwort mit dynamischer Gestaltung)",
+      "subtitle": "Die Hände spielen nacheinander eine stufenweise abwärtsführende Melodie.",
+      "summary": "Eine Frage-und-Antwort-Übung für beide Hände mit kleinen Crescendo- und Decrescendo-Bögen am Anfang jedes Taktes.",
+      "practiceTips": [
+        "Jede Folge aus 4 Sechzehntelnoten mit lockerem Handgelenk legato in die halbe Note übergehen lassen."
+      ]
+    },
+    "l6-p58-ex-05": {
+      "title": "Lektion — Übung 5 (Wellen im 6/8-Takt)",
+      "subtitle": "Beide Hände im 6/8-Takt; die linke Hand hält eine lang ausgehaltene Oktave",
+      "summary": "Die rechte Hand spielt wellenförmige Bögen aus 6 Achtelnoten mit crescendo/decrescendo; die linke Hand hält die Oktave Sol/La stabil.",
+      "practiceTips": [
+        "Die Finger 1–3 zu Beginn jedes Takts sauber umsetzen und den Ton voll ausklingen lassen."
+      ]
+    },
+    "l6-p58-ex-06": {
+      "title": "Fingersatz – Übung 6 (Takt 2/4)",
+      "subtitle": "Beim Wechsel 4–1, 3–1, 3–2, 2–1 die Taste nicht loslassen.",
+      "summary": "Grundlegende Fingersatzübung auf den einzelnen weißen Tasten, aufwärts und abwärts durch die gesamte C-Dur-Tonleiter.",
+      "practiceTips": [
+        "Die im Buch angegebenen Fingersatzkombinationen nacheinander üben: aufwärts 4–1, 3–1, 3–2, 2–1; abwärts 1–4, 1–3, 2–3, 1–2.",
+        "Beim Fingerwechsel die Taste nicht loslassen, damit der Ton ununterbrochen klingt."
+      ]
+    },
+    "l6-p58-ex-07": {
+      "title": "Fingersatz – Übung 7 (Takt C)",
+      "subtitle": "Fingersatz über eine weite Strecke von Sol3 aufwärts bis La4 und zurück nach Sol3.",
+      "summary": "Die Technik des nahtlosen Fingerwechsels festigen (aufwärts 4–1, 3–1, 2–1 und abwärts 1–4, 1–3, 1–2).",
+      "practiceTips": [
+        "Das Handgelenk locker und mäßig tief halten, damit der neue Finger sanft an die Stelle des vorherigen gleitet."
+      ]
+    },
+    "l6-p59-bergere": {
+      "title": "Il était une bergère (Es war einmal eine Schäferin)",
+      "subtitle": "Leicht über die Tasten gleiten – F-Dur (Bb), Wechsel der linken Hand",
+      "summary": "Ein fröhliches französisches Volkslied in F-Dur im 6/8-Takt mit einer Auftakt-Achtelnote; die linke Hand wechselt vom Bassschlüssel zum Violinschlüssel und zurück zum Bassschlüssel.",
+      "practiceTips": [
+        "Auf die Vorzeichnung von F-Dur (B♭) achten und auf den Wechsel der linken Hand zum Violinschlüssel in Takt 4.",
+        "In den letzten beiden Takten wechseln beide Hände sanft zurück in den Bassschlüssel (p)."
+      ]
+    },
+    "l6-p59-melodie-irlandaise": {
+      "title": "Mélodie Irlandaise (Irische Melodie)",
+      "subtitle": "Langsam und sehr sorgfältig – Fingersatz anwenden",
+      "summary": "Ein ausdrucksvolles Stück in C-Dur, in dem die Fingersätze 1–3 und 2–3 direkt auf den weißen Tasten der Melodie angewendet werden.",
+      "practiceTips": [
+        "In Takt 2 (1–3), 3 (2–3), 6 (1–3) und 14 (1–3) sanft die Finger wechseln, damit die Melodie verbunden bleibt.",
+        "Auf den deutlichen Kontrast f > p in den Takten 9–12 achten."
+      ]
+    },
+    "l6-p60-ex-01": {
+      "title": "Finger spreizen – Übung 1",
+      "subtitle": "Die Hand von Sol4 bis Fa5 spreizen, Sol4 als Drehpunkt beibehalten.",
+      "summary": "Die natürliche Dehnweite der Hand üben: Sol4 als Bezugspunkt halten und die Finger 3–4–5 nach und nach bis Fa5 ausstrecken.",
+      "practiceTips": [
+        "Das Handgelenk locker halten und das Gelenk des kleinen Fingers beim Strecken bis Fa5 nicht verspannen."
+      ]
+    },
+    "l6-p60-ex-02": {
+      "title": "Finger spreizen – Übung 2",
+      "subtitle": "Die Ausdehnung über eine Quinte, Sexte und Septime mit Sol4 als Ausgangspunkt üben.",
+      "summary": "Die Spreizbewegung beider Hände festigen, indem man sich von Sol bis Ré, Mi und Fa ausstreckt.",
+      "practiceTips": [
+        "Auf den Wechsel von Finger 5 auf Fa5 zu den Fingern 4–3 am Ende von Takt 4 achten."
+      ]
+    },
+    "l6-p60-ex-03": {
+      "title": "Finger spreizen – Übung 3",
+      "subtitle": "Sextspreizung mit Rückkehr in die C–G-Lage verbinden.",
+      "summary": "Den fließenden Wechsel zwischen der gespreizten Handstellung (Sol–Mi/Fa) und der wiederholten Sol-Notengruppe üben.",
+      "practiceTips": [
+        "Bei den wiederholten Sol-Noten zwischen den Sprüngen einen gleichmäßigen Puls halten."
+      ]
+    },
+    "l6-p60-ex-04": {
+      "title": "Dreiklänge",
+      "subtitle": "Langsam spielen und die Tasten kräftig anschlagen (f).",
+      "summary": "Die grundlegenden Dreiklänge in C-Dur üben (C, F, G7 in Umkehrung), wobei alle drei Finger gleichzeitig anschlagen.",
+      "practiceTips": [
+        "Zuerst jede Hand einzeln üben, dann beide Hände zusammenführen.",
+        "Alle drei Fingerspitzen gleichzeitig und entschlossen auf die Tasten setzen, damit der Klang voll und fest wird."
+      ]
+    },
+    "l6-p60-ex-05": {
+      "title": "Dur- und Mollakkorde",
+      "subtitle": "Die Klangfarben von C-Dur und c-Moll vergleichen (Eb, Ab).",
+      "summary": "Die erste Hälfte (Takte 1–8) steht in hellem C-Dur; in der zweiten Hälfte (Takte 9–16) wechselt das Stück mit Es und As zu c-Moll und kehrt dann kraftvoll zu E♮ zurück.",
+      "practiceTips": [
+        "Auf den deutlichen Klangfarbenwechsel zwischen dem hellen Durakkord und dem warm-dunklen Mollakkord hören.",
+        "Auf das Auflösungszeichen vor E♮ im letzten Takt 16 achten."
+      ]
+    },
+    "l6-p60-ex-06": {
+      "title": "Wechselgesang",
+      "subtitle": "Beide Hände führen in F-Dur einen fließenden Dialog.",
+      "summary": "Ein zweistimmiger kontrapunktischer Satz in F-Dur (B♭), der das Hören und gleichmäßige Aushalten jeder punktierten halben Note übt, während sich die andere Hand bewegt.",
+      "practiceTips": [
+        "Beide Stimmen klar lesen, damit die Hände wie zwei Singstimmen natürlich aufeinander antworten."
+      ]
+    },
+    "l6-p60-ex-07": {
+      "title": "Finger zusammenziehen",
+      "subtitle": "Die Finger aus einer weiten Spreizung sauber in die Fünf-Finger-Lage zurückführen.",
+      "summary": "Das abwechselnde Zusammenziehen der Finger beider Hände auf ganzen Noten mit Haltebogen üben.",
+      "practiceTips": [
+        "Die gebundene ganze Note sicher halten, während die andere Hand gleichmäßig 8 Achtelnoten spielt."
+      ]
+    },
+    "l6-p61-tyrolienne": {
+      "title": "Tyrolienne",
+      "subtitle": "Ländlicher Musikstil – F-Dur (Bb), Takt 3/4",
+      "summary": "Ein fröhlicher ländlicher Tanz im 3/4-Takt mit 2 Auftakt-Achtelnoten, einem um eine Oktave höher wiederholten Abschnitt und zwei Stimmen in der linken Hand.",
+      "practiceTips": [
+        "Die Akzente (>) auf dem ersten Schlag deutlich betonen, um den beschwingten Charakter des Ländertanzes hervorzuheben.",
+        "Beachten, dass die linke Hand ab Takt 10 in den Violinschlüssel und in Takt 20 zurück in den Bassschlüssel wechselt."
+      ]
+    },
+    "l6-p61-air-populaire": {
+      "title": "Air populaire (Volksweise)",
+      "subtitle": "Sehr gebunden spielen – D.C. al FIN",
+      "summary": "Ein Volkslied im Alla-breve-Takt, gegliedert in die Abschnitte A–B, mit der Anweisung, zum Anfang zurückzukehren (D.C.) und bei FIN zu enden; die Hand ruhig halten und die Finger rund formen.",
+      "practiceTips": [
+        "Auf die F♯5-Noten in Abschnitt B und den Fingersatz 3–5 im letzten Takt vor D.C. achten.",
+        "Nach Abschnitt B zum Anfang des Stücks (Takt 1) zurückkehren und bei FIN (Takt 8) enden."
+      ]
+    },
+    "l6-p62-contrary-theory": {
+      "title": "Gegenläufige Tonleitern und wiederholte Tonleitern",
+      "subtitle": "Mit symmetrischen Tonleitern beginnen, bei denen sich beide Hände von einer Mitte aus entgegengesetzt bewegen, und diese über 3 Oktaven fortsetzen.",
+      "summary": "Erfahren, warum die 5 grundlegenden Dur-Tonleitern (C, G, D, A, E) zuerst gegenläufig geübt werden sollten, bevor beide Hände parallel spielen; außerdem die Übung mit wiederholten Tonleitern über 3 Oktaven kennenlernen.",
+      "theoryBlocks": [
+        {
+          "kind": "callout",
+          "tone": "note",
+          "title": "Warum beginnt man mit gegenläufiger Bewegung?",
+          "text": "Wenn sich beide Hände symmetrisch bewegen (beide nach außen oder beide nach innen), spielen sie in beiden Händen genau denselben Fingersatz. Das ist eine sehr gute Vorbereitung auf das anschließende Üben gewöhnlicher paralleler Tonleitern."
+        },
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Übemethode mit dem grauen Bereich (1 Oktave)"
+        },
+        {
+          "kind": "list",
+          "ordered": true,
+          "items": [
+            "Zunächst die Tonleiter nur innerhalb einer Oktave im grauen Rechteck (Takte 3 bis 6) spielen, um Verwirrung zu vermeiden und den Umkehrpunkt sicher zu beherrschen.",
+            "Sobald das Spiel gleichmäßig und sicher ist, den gesamten Umfang jeder Übung spielen – das entspricht 2 aufeinanderfolgenden Oktaven.",
+            "Arm und Handgelenk völlig entspannt halten; beim Über- bzw. Untersetzen des Daumens weder den Ellbogen anheben noch die Finger verkrampfen."
+          ]
+        },
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Tonleitern über 3 Oktaven mit Wiederholung"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Alle Dur- und Molltonleitern lassen sich erweitert nach folgendem Wiederholungsmuster üben: 1 Oktave aufwärts, nahtlos weiter über 2 Oktaven und dann 3 Oktaven; anschließend in umgekehrter Reihenfolge abwärts (1 Oktave → 2 Oktaven → 3 Oktaven), in gleichmäßigem Tempo."
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Technische Hinweise zum Untersetzen des Daumens",
+          "text": "Den Daumen schon ab der vorherigen Note unter der Handfläche bereithalten, den Ellbogen stabil halten und bei jedem Wechsel zwischen Finger 3–1 oder 4–1 das Handgelenk nicht ruckartig bewegen."
+        }
+      ]
+    },
+    "scale-contrary-c": {
+      "title": "Gegenläufige Tonleiter — C-Dur (C)",
+      "subtitle": "C-Dur · keine Vorzeichen",
+      "summary": "Die Tonleiter über 2 Oktaven mit spiegelbildlich gegenläufiger Bewegung beider Hände spielen (sie treffen sich auf dem mittleren Grundton in Takt 5). Die Fingersätze beider Hände sind genau gleich.",
+      "practiceTips": [
+        "Den Abschnitt Takt 3–6 (grauer Bereich, 1 Oktave) einzeln üben, bis er ganz flüssig gelingt, bevor die ganzen 2 Oktaven gespielt werden.",
+        "Beim Untersetzen des Daumens unter Finger 3 oder 4 das Handgelenk ruhig und den Arm unbewegt halten.",
+        "Darauf achten, dass beide Hände den Grundton in Takt 5 gleichzeitig mit Finger 1 erreichen und beide mit Finger 5 enden."
+      ]
+    },
+    "scale-contrary-g": {
+      "title": "Gegenläufige Tonleiter — G-Dur (G)",
+      "subtitle": "G-Dur · 1 Kreuz (F#)",
+      "summary": "Die Tonleiter über 2 Oktaven mit spiegelbildlich gegenläufiger Bewegung beider Hände spielen (sie treffen sich auf dem mittleren Grundton in Takt 5). Die Fingersätze beider Hände sind genau gleich.",
+      "practiceTips": [
+        "Den Abschnitt Takt 3–6 (grauer Bereich, 1 Oktave) einzeln üben, bis er ganz flüssig gelingt, bevor die ganzen 2 Oktaven gespielt werden.",
+        "Beim Untersetzen des Daumens unter Finger 3 oder 4 das Handgelenk ruhig und den Arm unbewegt halten.",
+        "Darauf achten, dass beide Hände den Grundton in Takt 5 gleichzeitig mit Finger 1 erreichen und beide mit Finger 5 enden."
+      ]
+    },
+    "scale-contrary-d": {
+      "title": "Gegenläufige Tonleiter — D-Dur (D)",
+      "subtitle": "D-Dur · 2 Kreuze (F#, C#)",
+      "summary": "Die Tonleiter über 2 Oktaven mit spiegelbildlich gegenläufiger Bewegung beider Hände spielen (sie treffen sich auf dem mittleren Grundton in Takt 5). Die Fingersätze beider Hände sind genau gleich.",
+      "practiceTips": [
+        "Den Abschnitt Takt 3–6 (grauer Bereich, 1 Oktave) einzeln üben, bis er ganz flüssig gelingt, bevor die ganzen 2 Oktaven gespielt werden.",
+        "Beim Untersetzen des Daumens unter Finger 3 oder 4 das Handgelenk ruhig und den Arm unbewegt halten.",
+        "Darauf achten, dass beide Hände den Grundton in Takt 5 gleichzeitig mit Finger 1 erreichen und beide mit Finger 5 enden."
+      ]
+    },
+    "scale-contrary-a": {
+      "title": "Gegenläufige Tonleiter — A-Dur (A)",
+      "subtitle": "A-Dur · 3 Kreuze (F#, C#, G#)",
+      "summary": "Die Tonleiter über 2 Oktaven mit spiegelbildlich gegenläufiger Bewegung beider Hände spielen (sie treffen sich auf dem mittleren Grundton in Takt 5). Die Fingersätze beider Hände sind genau gleich.",
+      "practiceTips": [
+        "Den Abschnitt Takt 3–6 (grauer Bereich, 1 Oktave) einzeln üben, bis er ganz flüssig gelingt, bevor die ganzen 2 Oktaven gespielt werden.",
+        "Beim Untersetzen des Daumens unter Finger 3 oder 4 das Handgelenk ruhig und den Arm unbewegt halten.",
+        "Darauf achten, dass beide Hände den Grundton in Takt 5 gleichzeitig mit Finger 1 erreichen und beide mit Finger 5 enden."
+      ]
+    },
+    "scale-contrary-e": {
+      "title": "Gegenläufige Tonleiter — E-Dur (E)",
+      "subtitle": "E-Dur · 4 Kreuze (F#, C#, G#, D#)",
+      "summary": "Die Tonleiter über 2 Oktaven mit spiegelbildlich gegenläufiger Bewegung beider Hände spielen (sie treffen sich auf dem mittleren Grundton in Takt 5). Die Fingersätze beider Hände sind genau gleich.",
+      "practiceTips": [
+        "Den Abschnitt Takt 3–6 (grauer Bereich, 1 Oktave) einzeln üben, bis er ganz flüssig gelingt, bevor die ganzen 2 Oktaven gespielt werden.",
+        "Beim Untersetzen des Daumens unter Finger 3 oder 4 das Handgelenk ruhig und den Arm unbewegt halten.",
+        "Darauf achten, dass beide Hände den Grundton in Takt 5 gleichzeitig mit Finger 1 erreichen und beide mit Finger 5 enden."
+      ]
+    },
+    "l6-p63-etoile-du-soir": {
+      "title": "Étoile du soir (Abendstern)",
+      "subtitle": "Sehr anmutig · 3/4-Takt · g-Moll (2 ♭)",
+      "summary": "Ein poetisches kleines Stück, das den Hauptübungsabschnitt des Buches abschließt. Es verbindet über den Taktstrich gehaltene Noten, lange Bindebögen, die Dynamik p–mf–f und Crescendo-/Diminuendo-Zeichen (< >) mit einer sanften Begleitung der linken Hand.",
+      "practiceTips": [
+        "Die dynamischen Kontraste zwischen p, f und mf sowie den Crescendo-/Diminuendo-Zeichen (< >) deutlich herausarbeiten.",
+        "Auf das zusätzliche Kreuz beim F# der linken Hand von Takt 6 bis Takt 8 achten.",
+        "Die rechte Hand beim Verbinden der Noten durch die langen Bindebögen weich und anmutig halten."
+      ]
+    },
+    "l6-p63-le-roi-dagobert": {
+      "title": "Le roi Dagobert (König Dagobert)",
+      "subtitle": "Jagdrhythmus · 6/8-Takt · G-Dur (1 Kreuz)",
+      "summary": "Ein fröhliches Stück im 6/8-Takt mit 2 Wiederholungen, Fermate, einem sanften pp-Abschnitt am Ende und dem Hinweis, den Takt sicher beizubehalten.",
+      "practiceTips": [
+        "Die 2 großen Schläge in jedem 6/8-Takt deutlich zählen, damit der bewegliche Jagdrhythmus erhalten bleibt.",
+        "Auf die Fermate in Takt 13 und die letzte Note der linken Hand achten.",
+        "Beim Wechsel zu pp in Takt 14 einen deutlichen Kontrast gestalten und den Takt bis zum Schluss sicher halten."
+      ]
+    },
+    "scale-maj-c": {
+      "title": "C-Dur-Tonleiter (C)",
+      "subtitle": "Keine Vorzeichen",
+      "summary": "Durtonleiter über 2 Oktaven in paralleler Bewegung (keine Vorzeichen) mit den vollständigen, im Buch angegebenen Standardsätzen für beide Hände.",
+      "practiceTips": [
+        "Langsam jede Hand einzeln mit den im Notentext angegebenen Fingersätzen üben, besonders an den Stellen, an denen der Daumen unter eine schwarze Taste gesetzt wird.",
+        "Beim Auf- und Absteigen Lautstärke und zeitlichen Abstand zwischen allen Tonstufen gleichmäßig halten."
+      ]
+    },
+    "scale-maj-g": {
+      "title": "G-Dur-Tonleiter (G)",
+      "subtitle": "1 Kreuz (F#)",
+      "summary": "Durtonleiter über 2 Oktaven in paralleler Bewegung (1 Kreuz (F#)) mit den vollständigen, im Buch angegebenen Standardsätzen für beide Hände.",
+      "practiceTips": [
+        "Langsam jede Hand einzeln mit den im Notentext angegebenen Fingersätzen üben, besonders an den Stellen, an denen der Daumen unter eine schwarze Taste gesetzt wird.",
+        "Beim Auf- und Absteigen Lautstärke und zeitlichen Abstand zwischen allen Tonstufen gleichmäßig halten."
+      ]
+    },
+    "scale-maj-d": {
+      "title": "D-Dur-Tonleiter (D)",
+      "subtitle": "2 Kreuze (F#, C#)",
+      "summary": "Durtonleiter über 2 Oktaven in paralleler Bewegung (2 Kreuze (F#, C#)) mit den vollständigen, im Buch angegebenen Standardsätzen für beide Hände.",
+      "practiceTips": [
+        "Langsam jede Hand einzeln mit den im Notentext angegebenen Fingersätzen üben, besonders an den Stellen, an denen der Daumen unter eine schwarze Taste gesetzt wird.",
+        "Beim Auf- und Absteigen Lautstärke und zeitlichen Abstand zwischen allen Tonstufen gleichmäßig halten."
+      ]
+    },
+    "scale-maj-a": {
+      "title": "A-Dur-Tonleiter (A)",
+      "subtitle": "3 Kreuze (F#, C#, G#)",
+      "summary": "Durtonleiter über 2 Oktaven in paralleler Bewegung (3 Kreuze (F#, C#, G#)) mit den vollständigen, im Buch angegebenen Standardsätzen für beide Hände.",
+      "practiceTips": [
+        "Langsam jede Hand einzeln mit den im Notentext angegebenen Fingersätzen üben, besonders an den Stellen, an denen der Daumen unter eine schwarze Taste gesetzt wird.",
+        "Beim Auf- und Absteigen Lautstärke und zeitlichen Abstand zwischen allen Tonstufen gleichmäßig halten."
+      ]
+    },
+    "scale-maj-e": {
+      "title": "E-Dur-Tonleiter (E)",
+      "subtitle": "4 Kreuze (F#, C#, G#, D#)",
+      "summary": "Durtonleiter über 2 Oktaven in paralleler Bewegung (4 Kreuze (F#, C#, G#, D#)) mit den vollständigen, im Buch angegebenen Standardsätzen für beide Hände.",
+      "practiceTips": [
+        "Langsam jede Hand einzeln mit den im Notentext angegebenen Fingersätzen üben, besonders an den Stellen, an denen der Daumen unter eine schwarze Taste gesetzt wird.",
+        "Beim Auf- und Absteigen Lautstärke und zeitlichen Abstand zwischen allen Tonstufen gleichmäßig halten."
+      ]
+    },
+    "scale-maj-b": {
+      "title": "H-Dur-Tonleiter (B)",
+      "subtitle": "5 Kreuze (oder Ces-Dur, 7♭)",
+      "summary": "Durtonleiter über 2 Oktaven in paralleler Bewegung (5 Kreuze (oder Ces-Dur, 7♭)) mit den vollständigen, im Buch angegebenen Standardsätzen für beide Hände.",
+      "practiceTips": [
+        "Langsam jede Hand einzeln mit den im Notentext angegebenen Fingersätzen üben, besonders an den Stellen, an denen der Daumen unter eine schwarze Taste gesetzt wird.",
+        "Beim Auf- und Absteigen Lautstärke und zeitlichen Abstand zwischen allen Tonstufen gleichmäßig halten."
+      ]
+    },
+    "scale-maj-fsharp": {
+      "title": "Fis-Dur-Tonleiter (F#)",
+      "subtitle": "6 Kreuze (oder Ges-Dur, 6♭)",
+      "summary": "Durtonleiter über 2 Oktaven in paralleler Bewegung (6 Kreuze (oder Ges-Dur, 6♭)) mit den vollständigen, im Buch angegebenen Standardsätzen für beide Hände.",
+      "practiceTips": [
+        "Langsam jede Hand einzeln mit den im Notentext angegebenen Fingersätzen üben, besonders an den Stellen, an denen der Daumen unter eine schwarze Taste gesetzt wird.",
+        "Beim Auf- und Absteigen Lautstärke und zeitlichen Abstand zwischen allen Tonstufen gleichmäßig halten."
+      ]
+    },
+    "scale-maj-f": {
+      "title": "F-Dur-Tonleiter (F)",
+      "subtitle": "1 ♭ (B♭)",
+      "summary": "Durtonleiter über 2 Oktaven in paralleler Bewegung (1 ♭ (B♭)) mit den vollständigen, im Buch angegebenen Standardsätzen für beide Hände.",
+      "practiceTips": [
+        "Langsam jede Hand einzeln mit den im Notentext angegebenen Fingersätzen üben, besonders an den Stellen, an denen der Daumen unter eine schwarze Taste gesetzt wird.",
+        "Beim Auf- und Absteigen Lautstärke und zeitlichen Abstand zwischen allen Tonstufen gleichmäßig halten."
+      ]
+    },
+    "scale-maj-bb": {
+      "title": "B-Dur-Tonleiter (B♭)",
+      "subtitle": "2 ♭ (B♭, E♭)",
+      "summary": "Durtonleiter über 2 Oktaven in paralleler Bewegung (2 ♭ (B♭, E♭)) mit den vollständigen, im Buch angegebenen Standardsätzen für beide Hände.",
+      "practiceTips": [
+        "Langsam jede Hand einzeln mit den im Notentext angegebenen Fingersätzen üben, besonders an den Stellen, an denen der Daumen unter eine schwarze Taste gesetzt wird.",
+        "Beim Auf- und Absteigen Lautstärke und zeitlichen Abstand zwischen allen Tonstufen gleichmäßig halten."
+      ]
+    },
+    "scale-maj-eb": {
+      "title": "Es-Dur-Tonleiter (E♭)",
+      "subtitle": "3 ♭ (B♭, E♭, A♭)",
+      "summary": "Durtonleiter über 2 Oktaven in paralleler Bewegung (3 ♭ (B♭, E♭, A♭)) mit den vollständigen, im Buch angegebenen Standardsätzen für beide Hände.",
+      "practiceTips": [
+        "Langsam jede Hand einzeln mit den im Notentext angegebenen Fingersätzen üben, besonders an den Stellen, an denen der Daumen unter eine schwarze Taste gesetzt wird.",
+        "Beim Auf- und Absteigen Lautstärke und zeitlichen Abstand zwischen allen Tonstufen gleichmäßig halten."
+      ]
+    },
+    "scale-maj-ab": {
+      "title": "As-Dur-Tonleiter (A♭)",
+      "subtitle": "4 ♭ (B♭, E♭, A♭, D♭)",
+      "summary": "Durtonleiter über 2 Oktaven in paralleler Bewegung (4 ♭ (B♭, E♭, A♭, D♭)) mit den vollständigen, im Buch angegebenen Standardsätzen für beide Hände.",
+      "practiceTips": [
+        "Langsam jede Hand einzeln mit den im Notentext angegebenen Fingersätzen üben, besonders an den Stellen, an denen der Daumen unter eine schwarze Taste gesetzt wird.",
+        "Beim Auf- und Absteigen Lautstärke und zeitlichen Abstand zwischen allen Tonstufen gleichmäßig halten."
+      ]
+    },
+    "scale-maj-db": {
+      "title": "Des-Dur-Tonleiter (D♭)",
+      "subtitle": "5 ♭ (oder Cis-Dur, 7#)",
+      "summary": "Durtonleiter über 2 Oktaven in paralleler Bewegung (5 ♭ (oder Cis-Dur, 7#)) mit den vollständigen, im Buch angegebenen Standardsätzen für beide Hände.",
+      "practiceTips": [
+        "Langsam jede Hand einzeln mit den im Notentext angegebenen Fingersätzen üben, besonders an den Stellen, an denen der Daumen unter eine schwarze Taste gesetzt wird.",
+        "Beim Auf- und Absteigen Lautstärke und zeitlichen Abstand zwischen allen Tonstufen gleichmäßig halten."
+      ]
+    },
+    "scale-min-a": {
+      "title": "Melodische A-Moll-Tonleiter (A)",
+      "subtitle": "Keine Vorzeichen",
+      "summary": "Melodische Molltonleiter über 2 Oktaven (ohne Vorzeichen): die 6. und 7. Stufe aufwärts erhöhen, abwärts wieder natürlich spielen.",
+      "practiceTips": [
+        "Achte darauf, die 6. und 7. Stufe aufwärts zu erhöhen und abwärts wieder auf die durch die Vorzeichen vorgegebene Tonhöhe zurückzusetzen.",
+        "Übe jede Hand zunächst langsam einzeln mit dem im Buch vorgegebenen Fingersatz, bevor du beide Hände zusammenspielst."
+      ]
+    },
+    "scale-min-e": {
+      "title": "Melodische e-Moll-Tonleiter (E)",
+      "subtitle": "1 Kreuz (F#)",
+      "summary": "Melodische Molltonleiter über 2 Oktaven (1 Kreuz (F#)): die 6. und 7. Stufe aufwärts erhöhen, abwärts wieder natürlich spielen.",
+      "practiceTips": [
+        "Achte darauf, die 6. und 7. Stufe aufwärts zu erhöhen und abwärts wieder auf die durch die Vorzeichen vorgegebene Tonhöhe zurückzusetzen.",
+        "Übe jede Hand zunächst langsam einzeln mit dem im Buch vorgegebenen Fingersatz, bevor du beide Hände zusammenspielst."
+      ]
+    },
+    "scale-min-b": {
+      "title": "Melodische h-Moll-Tonleiter (B)",
+      "subtitle": "2 Kreuze (F#, C#)",
+      "summary": "Melodische Molltonleiter über 2 Oktaven (2 Kreuze (F#, C#)): die 6. und 7. Stufe aufwärts erhöhen, abwärts wieder natürlich spielen.",
+      "practiceTips": [
+        "Achte darauf, die 6. und 7. Stufe aufwärts zu erhöhen und abwärts wieder auf die durch die Vorzeichen vorgegebene Tonhöhe zurückzusetzen.",
+        "Übe jede Hand zunächst langsam einzeln mit dem im Buch vorgegebenen Fingersatz, bevor du beide Hände zusammenspielst."
+      ]
+    },
+    "scale-min-fsharp": {
+      "title": "Melodische fis-Moll-Tonleiter (F#)",
+      "subtitle": "3 Kreuze (F#, C#, G#)",
+      "summary": "Melodische Molltonleiter über 2 Oktaven (3 Kreuze (F#, C#, G#)): die 6. und 7. Stufe aufwärts erhöhen, abwärts wieder natürlich spielen.",
+      "practiceTips": [
+        "Achte darauf, die 6. und 7. Stufe aufwärts zu erhöhen und abwärts wieder auf die durch die Vorzeichen vorgegebene Tonhöhe zurückzusetzen.",
+        "Übe jede Hand zunächst langsam einzeln mit dem im Buch vorgegebenen Fingersatz, bevor du beide Hände zusammenspielst."
+      ]
+    },
+    "scale-min-csharp": {
+      "title": "Melodische cis-Moll-Tonleiter (C#)",
+      "subtitle": "4 Kreuze (F#, C#, G#, D#)",
+      "summary": "Melodische Molltonleiter über 2 Oktaven (4 Kreuze (F#, C#, G#, D#)): die 6. und 7. Stufe aufwärts erhöhen, abwärts wieder natürlich spielen.",
+      "practiceTips": [
+        "Achte darauf, die 6. und 7. Stufe aufwärts zu erhöhen und abwärts wieder auf die durch die Vorzeichen vorgegebene Tonhöhe zurückzusetzen.",
+        "Übe jede Hand zunächst langsam einzeln mit dem im Buch vorgegebenen Fingersatz, bevor du beide Hände zusammenspielst."
+      ]
+    },
+    "scale-min-gsharp": {
+      "title": "Melodische gis-Moll-Tonleiter (G#)",
+      "subtitle": "5 Kreuze (oder as-Moll, 7♭)",
+      "summary": "Melodische Molltonleiter über 2 Oktaven (5 Kreuze (oder as-Moll, 7♭)): die 6. und 7. Stufe aufwärts erhöhen, abwärts wieder natürlich spielen.",
+      "practiceTips": [
+        "Achte darauf, die 6. und 7. Stufe aufwärts zu erhöhen und abwärts wieder auf die durch die Vorzeichen vorgegebene Tonhöhe zurückzusetzen.",
+        "Übe jede Hand zunächst langsam einzeln mit dem im Buch vorgegebenen Fingersatz, bevor du beide Hände zusammenspielst."
+      ]
+    },
+    "scale-min-d": {
+      "title": "Melodische d-Moll-Tonleiter (D)",
+      "subtitle": "1 ♭ (B♭)",
+      "summary": "Melodische Molltonleiter über 2 Oktaven (1 Be (B♭)): die 6. und 7. Stufe aufwärts erhöhen, abwärts wieder natürlich spielen.",
+      "practiceTips": [
+        "Achte darauf, die 6. und 7. Stufe aufwärts zu erhöhen und abwärts wieder auf die durch die Vorzeichen vorgegebene Tonhöhe zurückzusetzen.",
+        "Übe jede Hand zunächst langsam einzeln mit dem im Buch vorgegebenen Fingersatz, bevor du beide Hände zusammenspielst."
+      ]
+    },
+    "scale-min-g": {
+      "title": "Melodische g-Moll-Tonleiter (G)",
+      "subtitle": "2 ♭ (B♭, E♭)",
+      "summary": "Melodische Molltonleiter über 2 Oktaven (2 Bes (B♭, E♭)): die 6. und 7. Stufe aufwärts erhöhen, abwärts wieder natürlich spielen.",
+      "practiceTips": [
+        "Achte darauf, die 6. und 7. Stufe aufwärts zu erhöhen und abwärts wieder auf die durch die Vorzeichen vorgegebene Tonhöhe zurückzusetzen.",
+        "Übe jede Hand zunächst langsam einzeln mit dem im Buch vorgegebenen Fingersatz, bevor du beide Hände zusammenspielst."
+      ]
+    },
+    "scale-min-c": {
+      "title": "Melodische c-Moll-Tonleiter (C)",
+      "subtitle": "3 ♭ (B♭, E♭, A♭)",
+      "summary": "Melodische Molltonleiter über 2 Oktaven (3 Bes (B♭, E♭, A♭)): die 6. und 7. Stufe aufwärts erhöhen, abwärts wieder natürlich spielen.",
+      "practiceTips": [
+        "Achte darauf, die 6. und 7. Stufe aufwärts zu erhöhen und abwärts wieder auf die durch die Vorzeichen vorgegebene Tonhöhe zurückzusetzen.",
+        "Übe jede Hand zunächst langsam einzeln mit dem im Buch vorgegebenen Fingersatz, bevor du beide Hände zusammenspielst."
+      ]
+    },
+    "scale-min-f": {
+      "title": "Melodische f-Moll-Tonleiter (F)",
+      "subtitle": "4 ♭ (B♭, E♭, A♭, D♭)",
+      "summary": "Melodische Molltonleiter über 2 Oktaven (4 Bes (B♭, E♭, A♭, D♭)): die 6. und 7. Stufe aufwärts erhöhen, abwärts wieder natürlich spielen.",
+      "practiceTips": [
+        "Achte darauf, die 6. und 7. Stufe aufwärts zu erhöhen und abwärts wieder auf die durch die Vorzeichen vorgegebene Tonhöhe zurückzusetzen.",
+        "Übe jede Hand zunächst langsam einzeln mit dem im Buch vorgegebenen Fingersatz, bevor du beide Hände zusammenspielst."
+      ]
+    },
+    "scale-min-bb": {
+      "title": "Melodische b-Moll-Tonleiter (B♭)",
+      "subtitle": "5 Bes (oder ais-Moll, 7#)",
+      "summary": "Melodische Molltonleiter über 2 Oktaven (5 Bes (oder ais-Moll, 7#)): die 6. und 7. Stufe aufwärts erhöhen, abwärts wieder natürlich spielen.",
+      "practiceTips": [
+        "Achte darauf, die 6. und 7. Stufe aufwärts zu erhöhen und abwärts wieder auf die durch die Vorzeichen vorgegebene Tonhöhe zurückzusetzen.",
+        "Übe jede Hand zunächst langsam einzeln mit dem im Buch vorgegebenen Fingersatz, bevor du beide Hände zusammenspielst."
+      ]
+    },
+    "scale-min-eb": {
+      "title": "Melodische es-Moll-Tonleiter (E♭)",
+      "subtitle": "6 Bes (oder dis-Moll, 6#)",
+      "summary": "Melodische Molltonleiter über 2 Oktaven (6 Bes (oder dis-Moll, 6#)): die 6. und 7. Stufe aufwärts erhöhen, abwärts wieder natürlich spielen.",
+      "practiceTips": [
+        "Achte darauf, die 6. und 7. Stufe aufwärts zu erhöhen und abwärts wieder auf die durch die Vorzeichen vorgegebene Tonhöhe zurückzusetzen.",
+        "Übe jede Hand zunächst langsam einzeln mit dem im Buch vorgegebenen Fingersatz, bevor du beide Hände zusammenspielst."
+      ]
+    }
+  },
+  "scoreText": {
+    "(3 lần)": "(3-mal)",
+    "10 lần": "10-mal",
+    "3 lần": "3-mal",
+    "4 lần": "4-mal",
+    "5 lần": "5-mal",
+    "Bình tĩnh, chậm rãi": "Ruhig und langsam",
+    "Chậm rãi": "Langsam",
+    "Chậm, trong sáng": "Langsam und klar",
+    "Dứt khoát, quả quyết": "Bestimmt und entschlossen",
+    "Giới hạn 1 quãng 8": "Auf 1 Oktave begrenzen",
+    "Giữ nốt La trọn 1 ô nhịp": "Das A eine ganze Taktlänge halten",
+    "Giữ vững nhịp": "Den Takt halten",
+    "Hơi nặng nề": "Etwas schwerfällig",
+    "Liên tiếng và duyên dáng": "Legato und anmutig",
+    "Nhấn mạnh các nốt đen": "Die Viertelnoten betonen",
+    "Nhấn mạnh ngón tay": "Die Finger betonen",
+    "Nhấn mạnh phách thứ nhất": "Den ersten Schlag betonen",
+    "Nhẹ nhàng, du dương": "Sanft und melodisch",
+    "Nhẹ nhàng, duyên dáng": "Sanft und anmutig",
+    "Nhịp 2 phách": "Zweiertakt",
+    "Nhịp 3 phách": "Dreiertakt",
+    "Nhịp 4 phách": "Vierertakt",
+    "Nhịp nhàng": "Gleichmäßig",
+    "Nhịp điệu đi săn": "Jagdrhythmus",
+    "Phấn khởi": "Begeistert",
+    "Riêng tay phải": "Nur rechte Hand",
+    "Rất duyên dáng": "Sehr anmutig",
+    "Rất liền tiếng": "Sehr legato",
+    "Rất mạnh và nhanh": "Sehr kräftig und schnell",
+    "Rất nhẹ nhàng, du dương": "Sehr sanft und melodisch",
+    "Rất nhịp nhàng": "Sehr rhythmisch",
+    "Rất tình cảm": "Sehr ausdrucksvoll",
+    "Rất đơn sơ, nhẹ nhàng": "Sehr schlicht und sanft",
+    "Tay phải": "Rechte Hand",
+    "Tay trái chơi cách tay phải 2 quãng 8": "Die linke Hand spielt 2 Oktaven tiefer als die rechte Hand",
+    "Thong thả và thật liền tiếng": "Gemächlich und sehr legato",
+    "Thong thả, vừa phải": "Gemächlich, mäßig",
+    "Thoải mái": "Ungezwungen",
+    "Thầy (Đệm)": "Lehrer (Begleitung)",
+    "Thật nhẹ nhàng": "Sehr sanft",
+    "Thật êm dịu": "Sehr sanft",
+    "Trò (Tay phải)": "Schüler (rechte Hand)",
+    "Vui tươi": "Fröhlich",
+    "Vui vẻ": "Heiter",
+    "Vị trí Do": "C-Position",
+    "Vị trí Sol": "G-Position",
+    "Vừa phải, hăng say": "Mäßig und lebhaft",
+    "chậm lại": "langsamer werden",
+    "dịu dàng": "sanft",
+    "nhấc tay": "die Hand heben",
+    "rall. (chậm lại)": "rall. (langsamer werden)",
+    "Âu yếm": "Zärtlich",
+    "Đàn 4 lần": "4-mal spielen",
+    "Đàn mạnh": "Kräftig spielen",
+    "Đàn mạnh các dấu nhấn (>)": "Die Akzente (>) kräftig spielen",
+    "Đàn mỗi ô nhịp nhiều lần": "Jeden Takt mehrmals spielen",
+    "ĐẾM: 1 - 2 - 3 - 4": "ZÄHLEN: 1 - 2 - 3 - 4",
+    "ĐẾM: 1-2-3-4": "ZÄHLEN: 1-2-3-4",
+    "Đếm: 1 2 3 4": "Zählen: 1 2 3 4",
+    "Đều đặn": "Gleichmäßig",
+    "Đừng dồn dập": "Nicht hastig",
+    "Trò (Tay trái)": "Schüler (linke Hand)",
+    "Quãng 2": "Sekunde",
+    "Quãng 3": "Terz",
+    "Quãng 4": "Quarte",
+    "Quãng 5": "Quinte",
+    "Riêng tay trái": "Nur mit der linken Hand",
+    "Tay trái": "Linke Hand",
+    "Ung dung, khoan thai": "Ruhig und gelassen",
+    "Duyên dáng": "Anmutig",
+    "Hiên ngang": "Stolz und erhaben",
+    "Thanh nhã": "Elegant",
+    "Right Hand": "Rechte Hand",
+    "Left Hand": "Linke Hand"
+  }
+}

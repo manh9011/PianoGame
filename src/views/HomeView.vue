@@ -110,6 +110,10 @@ function toggleProfileManager() {
             <i class="fa-solid fa-layer-group" aria-hidden="true" />
             <span>{{ t('home.scoreLibrary') }}</span>
           </BaseButton>
+          <BaseButton variant="text" class="nav-link" @click="router.push('/books')">
+            <i class="fa-solid fa-book-open" aria-hidden="true" />
+            <span>{{ t('home.books') }}</span>
+          </BaseButton>
           <div ref="toolsMenu" class="menu-anchor tools-anchor">
             <BaseButton variant="text" class="nav-link tools-trigger" :class="{ 'is-open': openMenu === 'tools' }" :aria-expanded="openMenu === 'tools'" @click="openMenu = openMenu === 'tools' ? null : 'tools'">
               <i class="fa-solid fa-wrench" aria-hidden="true" />

@@ -1,6 +1,33 @@
-import { defineConfig } from 'vite'
+import { defineConfig, type Plugin } from 'vite'
 import vue from '@vitejs/plugin-vue'
 import { VitePWA } from 'vite-plugin-pwa'
+import path from 'node:path'
+import { packAllBookI18n } from './scripts/packBookI18n.mjs'
+
+function bookI18nZipPlugin(): Plugin {
+  return {
+    name: 'book-i18n-zip',
+    buildStart() {
+      packAllBookI18n(process.cwd())
+    },
+    configureServer(server) {
+      const watchDir = path.resolve(process.cwd(), 'books-i18n')
+      server.watcher.add(watchDir)
+      const repack = (file: string) => {
+        if (file.endsWith('.json') && path.resolve(file).startsWith(watchDir)) {
+          try {
+            packAllBookI18n(process.cwd())
+          } catch (error) {
+            console.error('[books-i18n] repack failed:', error)
+          }
+        }
+      }
+      server.watcher.on('add', repack)
+      server.watcher.on('change', repack)
+      server.watcher.on('unlink', repack)
+    },
+  }
+}
 
 export default defineConfig(({ mode }) => {
   const isDesktop = mode === 'electron' || mode === 'tauri'
@@ -9,6 +36,7 @@ export default defineConfig(({ mode }) => {
     base: isDesktop ? './' : '/',
 
     plugins: [
+      bookI18nZipPlugin(),
       vue(),
 
       ...(!isDesktop
@@ -68,6 +96,20 @@ export default defineConfig(({ mode }) => {
                 ],
                 maximumFileSizeToCacheInBytes: 5 * 1024 * 1024,
                 runtimeCaching: [
+                  {
+                    urlPattern: /\/books\/.+\.(json|musicxml|zip|jpg|jpeg|png|webp)(\?.*)?$/i,
+                    handler: 'StaleWhileRevalidate',
+                    options: {
+                      cacheName: 'book-curriculum-assets',
+                      expiration: {
+                        maxEntries: 500,
+                        maxAgeSeconds: 60 * 60 * 24 * 30,
+                      },
+                      cacheableResponse: {
+                        statuses: [0, 200],
+                      },
+                    },
+                  },
                   {
                     urlPattern: /\.sf[23](\?.*)?$/i,
                     handler: 'CacheFirst',

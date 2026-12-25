@@ -1,0 +1,3378 @@
+{
+  "locale": "en",
+  "book": {
+    "title": "Méthode Rose",
+    "subtitle": "Piano for Beginners",
+    "author": "Ernest Van de Velde",
+    "levelLabel": "Basics → Beginner",
+    "description": "The complete classic beginner piano course (6 levels + 29 scales) guides new piano learners step by step through clear visual theory, technical exercises, rhythm, four-hand duets, and timeless works."
+  },
+  "chapters": {
+    "ch-intro": {
+      "title": "Foreword",
+      "subtitle": "The History of the Piano and the Masters of Music"
+    },
+    "ch-l1-basics": {
+      "title": "Level 1 — Treble Clef & Five-Finger Position",
+      "subtitle": "Sitting posture, keyboard map, five-finger exercises, and intervals (pp. 11–13)"
+    },
+    "ch-l1-rhythm": {
+      "title": "Level 1 — Rhythm & Duets",
+      "subtitle": "2/4, 3/4, 4/4, C time, and a first four-hand duet (pp. 14–15)"
+    },
+    "ch-l1-g-bass": {
+      "title": "Level 1 — G Position & Bass Clef",
+      "subtitle": "G position, the duet Ronde enfantine, and the bass-clef map (pp. 16–17)"
+    },
+    "ch-l2-c-pos": {
+      "title": "Level 2 — C Position in Both Clefs",
+      "subtitle": "Reading treble and bass clefs together, legato slurs, and 5 short pieces (pp. 18–21)"
+    },
+    "ch-l2-g-mixed": {
+      "title": "Level 2 — G Position & Mixed Positions",
+      "subtitle": "G position in both clefs, combining C and G positions, and 4 short pieces (pp. 22–25)"
+    },
+    "ch-l3-sixths-dots": {
+      "title": "Level 3 — Sixths & Dotted Notes",
+      "subtitle": "Sixths, D.C. al FIN, dotted notes, and 4 short pieces (pp. 26–29)"
+    },
+    "ch-l3-sharps-rests": {
+      "title": "Level 3 — Sharps (♯) & Rests",
+      "subtitle": "Sharps, G major, whole, half, and quarter rests, and 4 short pieces (pp. 30–33)"
+    },
+    "ch-l4-eighths-dots": {
+      "title": "Level 4 — Eighth Notes & Ties",
+      "subtitle": "Eighth notes, ties, long-held notes, dotted notes, and 6 short pieces (pp. 34–39)"
+    },
+    "ch-l4-flats-compound-thumb": {
+      "title": "Level 4 — Flats (♭), 3/8–6/8 Time & Thumb-Under",
+      "subtitle": "F major, compound meters 3/8–6/8, passing the thumb under, and 6 short pieces (pp. 40–45)"
+    },
+    "ch-l5-stretch-minor": {
+      "title": "Level 5 — Stretching, Chords & Minor Keys",
+      "subtitle": "Stretching and contracting the fingers, two-note chords, A minor, G minor, and 4 short pieces (pp. 46–50)"
+    },
+    "ch-l5-natural-dminor-repeat": {
+      "title": "Level 5 — Naturals (♮), D Minor & Repeated Notes",
+      "subtitle": "Naturals, D minor, canon, repeated notes, and 5 short pieces (pp. 51–55)"
+    },
+    "ch-l6-dynamics-sub": {
+      "title": "Level 6 — Dynamics, Hand Positions & Final Pieces",
+      "subtitle": "Dynamics p/mf/f, hand positions, three-note chords, contrary-motion scales, and 8 short pieces (pp. 56–63)"
+    },
+    "ch-scales-major": {
+      "title": "Appendix — 12 Major Scales",
+      "subtitle": "All 12 major scales (2 octaves), with fingering for both hands (p. 64)"
+    },
+    "ch-scales-minor": {
+      "title": "Appendix — 12 Melodic Minor Scales",
+      "subtitle": "All 12 melodic minor scales (2 octaves), with fingering for both hands (p. 65)"
+    }
+  },
+  "lessons": {
+    "intro-history": {
+      "title": "The Piano and Its Masters",
+      "subtitle": "A Journey from the Harpsichord to the Modern Grand Piano",
+      "summary": "A brief introduction to the great composers who laid the foundations of keyboard performance, from the Baroque era to the 20th century.",
+      "theoryBlocks": [
+        {
+          "kind": "paragraph",
+          "text": "The modern piano is the result of centuries of exploration by instrument makers and musicians. Before the piano became widespread, the harpsichord was associated with many Baroque and Classical masterpieces."
+        },
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Periods and Representative Composers"
+        },
+        {
+          "kind": "timeline",
+          "items": [
+            {
+              "era": "Baroque (1602–1759)",
+              "title": "Couperin, Rameau, Scarlatti, J.S. Bach & Händel",
+              "description": "The French harpsichord school (Couperin, Rameau) and the Italian school (Frescobaldi, Scarlatti) flourished. J.S. Bach (1685–1750) stands at their summit with Le Clavecin bien tempéré, the two- and three-part Inventions, and Little Notebook for Anna Magdalena Bach."
+            },
+            {
+              "era": "Classical (1732–1827)",
+              "title": "Haydn, Mozart & Beethoven",
+              "description": "Mozart (1756–1791) wrote lucid sonatas from an early age. Haydn (1732–1809) perfected the structure of the sonata and concerto. Beethoven (1770–1827) forged a bridge between the Classical and Romantic eras with 32 immortal sonatas."
+            },
+            {
+              "era": "Romantic (1786–1897)",
+              "title": "Schubert, Schumann, Chopin, Liszt & Brahms",
+              "description": "Schumann left behind Albums pour la jeunesse and Scènes d'Enfants. Chopin (1810–1849) was called “the poet of the piano.” Liszt (1811–1886) raised performance technique to new heights."
+            },
+            {
+              "era": "Impressionism & Modernism (1845–20th century)",
+              "title": "Fauré, Debussy, Ravel, Rachmaninoff & Prokofiev",
+              "description": "Debussy (1862–1918) and Ravel (1875–1937) revolutionized harmonic color (Clair de Lune, Jeux d'Eau). At the same time, the Russian school (Rachmaninoff, Prokofiev), the Spanish school (Albéniz, Granados), and the Norwegian school (Grieg) brought colorful variety to the piano repertoire."
+            }
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "A Message from Méthode Rose",
+          "text": "As you begin to discover the piano, think of the joy of exploring music that awaits you once you have passed the first steps. Music helps the soul open up and grow richer every day."
+        }
+      ]
+    },
+    "l1-posture-treble": {
+      "title": "Sitting at the Piano & A Lesson in the Treble Clef",
+      "subtitle": "Correct hand placement and the relationship between the keys and the staff",
+      "summary": "Before playing your first notes, learn a comfortable sitting posture and identify the 15 white keys from G3 to G5 on the keyboard, along with their positions on the treble-clef staff.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Sitting Posture"
+        },
+        {
+          "kind": "diagram",
+          "diagramId": "posture-tips",
+          "caption": "Three golden rules before placing your hands on the keys",
+          "rows": [
+            {
+              "name": "Sit at the center of the piano",
+              "desc": "Sit centered opposite middle E, with both feet resting naturally and firmly."
+            },
+            {
+              "name": "Head straight, shoulders relaxed",
+              "desc": "Keep both arms soft; do not tense your shoulders or wrists."
+            },
+            {
+              "name": "Rounded hands",
+              "desc": "Keep your thumb level with your little finger, with your fingers naturally curved over the keys."
+            }
+          ]
+        },
+        {
+          "kind": "paragraph",
+          "text": "Sit at the center of the piano, facing middle E. Let both feet rest naturally, keep your head straight, and your arms relaxed. Keep your hands relaxed, without tension, and place them so that your thumb is level with your little finger. Curve your fingers naturally, and never let your thumb extend beyond the piano keys."
+        },
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Treble-Clef Keyboard Map"
+        },
+        {
+          "kind": "diagram",
+          "diagramId": "treble-keyboard",
+          "caption": "The relationship between G3 and G5 on the piano keyboard and the treble-clef staff"
+        },
+        {
+          "kind": "callout",
+          "tone": "note",
+          "title": "Finger-numbering convention in Méthode Rose",
+          "text": "Numbers above the staff are for the right hand; those below are for the left hand: thumb = 1, index finger = 2, middle finger = 3, ring finger = 4, little finger = 5. In five-finger exercises, the left hand plays 1 or 2 octaves lower than the right hand."
+        }
+      ]
+    },
+    "l1-5finger-1": {
+      "title": "Five-Finger Exercise No. 1 (C)",
+      "subtitle": "Stepwise intervals ascending and descending from C",
+      "summary": "Practice each hand separately first, then play both hands together with an even, rounded tone.",
+      "practiceTips": [
+        "Keep your wrists relaxed and your fingers naturally curved.",
+        "Practise evenly with the right hand (1–2–3–4–5–4–3–2), then the left hand (5–4–3–2–1–2–3–4).",
+        "Increase the tempo only when all 4 beats in the measure are even."
+      ]
+    },
+    "l1-5finger-2": {
+      "title": "Five-Finger Exercise No. 2 (D)",
+      "subtitle": "Starting with finger 2 in the right hand and finger 4 in the left hand",
+      "summary": "Practice the flexibility needed to begin a stepwise note group from the second scale degree (D).",
+      "practiceTips": [
+        "Begin on D with finger 2 (right hand) and finger 4 (left hand).",
+        "Do not accent the thumb or little finger; keep the volume even."
+      ]
+    },
+    "l1-5finger-3": {
+      "title": "Five-Finger Exercise No. 3 (E)",
+      "subtitle": "Starting with finger 3 in both hands",
+      "summary": "Balance the hand’s center of gravity around the middle finger (E).",
+      "practiceTips": [
+        "Keep finger 3 steady as a pivot when moving up to G and back to C.",
+        "Notice that both hands use finger 3 on the first and last notes."
+      ]
+    },
+    "l1-5finger-4": {
+      "title": "Five-Finger Exercise No. 4 (F)",
+      "subtitle": "Practice the independence of the ring finger (finger 4) and little finger (finger 5).",
+      "summary": "Build the natural strength of fingers 4 and 5, which are weaker in beginners.",
+      "practiceTips": [
+        "Do not let finger 4 stick to finger 3 or finger 5 as you lift it.",
+        "Move slowly, listening for a smooth connection (legato) between the notes."
+      ]
+    },
+    "l1-5finger-5": {
+      "title": "Five-Finger Exercise No. 5 (G)",
+      "subtitle": "Descend from G to C, then return to G.",
+      "summary": "Complete the set of 5 foundational exercises with a descending pattern, starting on right-hand finger 5 / left-hand finger 1.",
+      "practiceTips": [
+        "Place the right-hand finger 5 directly above the G key before playing it.",
+        "Hold the final whole note for all 4 beats."
+      ]
+    },
+    "l1-p12-ex-01": {
+      "title": "Five-Finger Exercises — No. 1 (C)",
+      "subtitle": "Strengthen finger pairs 1–2, 3–4, and 5–4 in the C–G five-finger position.",
+      "summary": "Practice the following exercises slowly and firmly. Press your fingers deep into the keys.",
+      "practiceTips": [
+        "Play slowly and evenly, pressing down to the bottom of the keys.",
+        "Practise each hand separately before joining them, with the left hand two octaves lower."
+      ]
+    },
+    "l1-p12-ex-02": {
+      "title": "Five-Finger Exercises — No. 2 (C)",
+      "subtitle": "Practice alternating from C up to G and back with even finger strength.",
+      "summary": "Practice the following exercises slowly and firmly. Press your fingers deep into the keys.",
+      "practiceTips": [
+        "Play slowly and evenly, pressing down to the bottom of the keys.",
+        "Practise each hand separately before joining them, with the left hand two octaves lower."
+      ]
+    },
+    "l1-p12-ex-03": {
+      "title": "Five-Finger Exercises — No. 3 (C)",
+      "subtitle": "A four-note stepwise ascent, changing direction at fingers 3–2.",
+      "summary": "Practice the following exercises slowly and firmly. Press your fingers deep into the keys.",
+      "practiceTips": [
+        "Play slowly and evenly, pressing down to the bottom of the keys.",
+        "Practise each hand separately before joining them, with the left hand two octaves lower."
+      ]
+    },
+    "l1-p12-ex-04": {
+      "title": "Five-Finger Exercises — No. 4 (C)",
+      "subtitle": "Practice the 4–5 finger pair securely as you reach the high point, G.",
+      "summary": "Practice the following exercises slowly and firmly. Press your fingers deep into the keys.",
+      "practiceTips": [
+        "Play slowly and evenly, pressing down to the bottom of the keys.",
+        "Practise each hand separately before joining them, with the left hand two octaves lower."
+      ]
+    },
+    "l1-p12-ex-05": {
+      "title": "Five-Finger Exercises — No. 5 (E)",
+      "subtitle": "Begin on E with finger 3, pressing each key deeply and slowly.",
+      "summary": "Practice the following exercises slowly and firmly. Press your fingers deep into the keys.",
+      "practiceTips": [
+        "Play slowly and evenly, pressing down to the bottom of the keys.",
+        "Practise each hand separately before joining them, with the left hand two octaves lower."
+      ]
+    },
+    "l1-p12-ex-06": {
+      "title": "Five-Finger Exercises — No. 6 (E)",
+      "subtitle": "Descend from E to C, then move evenly up to G.",
+      "summary": "Practice the following exercises slowly and firmly. Press your fingers deep into the keys.",
+      "practiceTips": [
+        "Play slowly and evenly, pressing down to the bottom of the keys.",
+        "Practise each hand separately before joining them, with the left hand two octaves lower."
+      ]
+    },
+    "l1-p12-ex-07": {
+      "title": "Five-Finger Exercises — No. 7 (E)",
+      "subtitle": "Pivot around finger 3 in both ascending and descending directions.",
+      "summary": "Practice the following exercises slowly and firmly. Press your fingers deep into the keys.",
+      "practiceTips": [
+        "Play slowly and evenly, pressing down to the bottom of the keys.",
+        "Practise each hand separately before joining them, with the left hand two octaves lower."
+      ]
+    },
+    "l1-p12-ex-08": {
+      "title": "Five-Finger Exercises — No. 8 (E)",
+      "subtitle": "Coordinate the motifs E–F–G–F and C–D–E–D.",
+      "summary": "Practice the following exercises slowly and firmly. Press your fingers deep into the keys.",
+      "practiceTips": [
+        "Play slowly and evenly, pressing down to the bottom of the keys.",
+        "Practise each hand separately before joining them, with the left hand two octaves lower."
+      ]
+    },
+    "l1-p12-ex-09": {
+      "title": "Five-Finger Exercises — No. 9 (G)",
+      "subtitle": "Begin on G (right-hand finger 5 / left-hand finger 1) and descend stepwise.",
+      "summary": "Practice the following exercises slowly and firmly. Press your fingers deep into the keys.",
+      "practiceTips": [
+        "Play slowly and evenly, pressing down to the bottom of the keys.",
+        "Practise each hand separately before joining them, with the left hand two octaves lower."
+      ]
+    },
+    "l1-p12-ex-10": {
+      "title": "Five-Finger Exercises — No. 10 (G)",
+      "subtitle": "A stepwise descending sequence, then spring back up to G.",
+      "summary": "Practice the following exercises slowly and firmly. Press your fingers deep into the keys.",
+      "practiceTips": [
+        "Play slowly and evenly, pressing down to the bottom of the keys.",
+        "Practise each hand separately before joining them, with the left hand two octaves lower."
+      ]
+    },
+    "l1-p12-ex-11": {
+      "title": "Five-Finger Exercises — No. 11 (G)",
+      "subtitle": "Build endurance in fingers 5–4–3 as you change direction around G and E.",
+      "summary": "Practice the following exercises slowly and firmly. Press your fingers deep into the keys.",
+      "practiceTips": [
+        "Play slowly and evenly, pressing down to the bottom of the keys.",
+        "Practise each hand separately before joining them, with the left hand two octaves lower."
+      ]
+    },
+    "l1-p13-intervals-theory": {
+      "title": "Skipwise Intervals: Thirds, Fourths & Fifths",
+      "subtitle": "Become familiar with non-adjacent notes in the C–G five-finger position.",
+      "summary": "Learn to identify and play skipped intervals (thirds, fourths, and fifths) accurately while keeping your hand relaxed in the middle of the keyboard.",
+      "theoryBlocks": [
+        {
+          "kind": "callout",
+          "tone": "note",
+          "title": "Practice Posture",
+          "text": "Sit at the center of the piano and keep your posture upright. Place all 5 fingers on the 5 white keys C–D–E–F–G to feel the spacing between your fingers."
+        },
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Distinguishing Intervals Within the Five-Finger Position"
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Second (stepwise): 2 adjacent notes — for example, C–D (fingers 1–2).",
+            "Third (spanning 3 note names): skip 1 white key in between — for example, C–E (1–3), D–F (2–4), E–G (3–5).",
+            "Fourth (spanning 4 note names): skip 2 white keys in between — for example, C–F (1–4), D–G (2–5).",
+            "Fifth (spanning 5 note names): stretches from thumb to little finger — C–G (1–5)."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Tips for Reading Notes Quickly",
+          "text": "On the staff, a third goes from one space to the next space (or from one line to the next line); fourths and fifths make larger, more noticeable skips — say the note names before playing the keys."
+        }
+      ]
+    },
+    "l1-p13-ex-01": {
+      "title": "Thirds Exercise — No. 1",
+      "subtitle": "Begin with C–E, gradually expanding to D–F and E–G.",
+      "summary": "Practice the leap of a third (skip 1 white key between the two fingers).",
+      "practiceTips": [
+        "Say the note names and picture the distance between the keys before lifting your finger.",
+        "Do not tense your wrist on fourths and fifths — keep your hand relaxed."
+      ]
+    },
+    "l1-p13-ex-02": {
+      "title": "Thirds Exercise — No. 2",
+      "subtitle": "Descending thirds from E–C, F–D, and G–E.",
+      "summary": "Keep your hand steady as you change direction through descending thirds.",
+      "practiceTips": [
+        "Say the note names and picture the distance between the keys before lifting your finger.",
+        "Do not tense your wrist on fourths and fifths — keep your hand relaxed."
+      ]
+    },
+    "l1-p13-ex-03": {
+      "title": "Thirds Exercise — No. 3",
+      "subtitle": "A sequence of consecutive thirds across the three finger pairs 1–3, 2–4, and 3–5.",
+      "summary": "Gently shift your wrist between finger pairs separated by 1 key.",
+      "practiceTips": [
+        "Say the note names and picture the distance between the keys before lifting your finger.",
+        "Do not tense your wrist on fourths and fifths — keep your hand relaxed."
+      ]
+    },
+    "l1-p13-ex-04": {
+      "title": "Thirds Exercise — No. 4",
+      "subtitle": "Combine thirds with stepwise notes to release tension.",
+      "summary": "Note that this exercise has 9 measures — keep a steady tempo in measures 5–8 before returning to C.",
+      "practiceTips": [
+        "Say the note names and picture the distance between the keys before lifting your finger.",
+        "Do not tense your wrist on fourths and fifths — keep your hand relaxed."
+      ]
+    },
+    "l1-p13-ex-05": {
+      "title": "Fourth Exercise — No. 5",
+      "subtitle": "Leap a fourth from C up to F (right-hand fingers 1–4 / left-hand fingers 5–2).",
+      "summary": "The original edition uses 6 beats per measure (with no time signature shown); the final F is held for a full 3 beats to complete the 6/4 measure.",
+      "practiceTips": [
+        "Say the note names and picture the distance between the keys before lifting your finger.",
+        "Do not tense your wrist on fourths and fifths — keep your hand relaxed."
+      ]
+    },
+    "l1-p13-ex-06": {
+      "title": "Fourth-Interval Exercise — No. 6",
+      "subtitle": "Fourth leap from G down to D (fingers 5–2 right hand / 1–4 left hand)",
+      "summary": "Practice the G–D leap evenly and clearly in both hands.",
+      "practiceTips": [
+        "Say the note names and picture the distance between the keys before lifting your finger.",
+        "Do not tense your wrist on fourths and fifths — keep your hand relaxed."
+      ]
+    },
+    "l1-p13-ex-07": {
+      "title": "Fifth-Interval Exercise — No. 7",
+      "subtitle": "Fifth leap between C and G (fingers 1–5 in both hands)",
+      "summary": "Keep fingers 1 and 5 rounded when playing the C–G fifth leap.",
+      "practiceTips": [
+        "Say the note names and picture the distance between the keys before lifting your finger.",
+        "Do not tense your wrist on fourths and fifths — keep your hand relaxed."
+      ]
+    },
+    "l1-p13-ex-08": {
+      "title": "Fifth-Interval Exercise — No. 8",
+      "subtitle": "Combine the C–G fifth with movements within the hand position",
+      "summary": "Listen for balanced tone between the thumb and little finger in the C–G leaps.",
+      "practiceTips": [
+        "Say the note names and picture the distance between the keys before lifting your finger.",
+        "Do not tense your wrist on fourths and fifths — keep your hand relaxed."
+      ]
+    },
+    "l1-p13-ex-09": {
+      "title": "Review of 2nds, 3rds, 4ths, and 5ths",
+      "subtitle": "Review leaps spanning 2nds through 5ths, ascending from C and descending from G.",
+      "summary": "Compare the hand stretch required for 2nds, 3rds, 4ths, and 5ths before moving on to the lesson on rhythm.",
+      "practiceTips": [
+        "Say the note names and picture the distance between the keys before lifting your finger.",
+        "Do not tense your wrist on fourths and fifths — keep your hand relaxed."
+      ]
+    },
+    "l1-p14-meter-theory": {
+      "title": "Lesson on Rhythm: 2/4, 3/4, and 4/4",
+      "subtitle": "Learn the number of beats in each measure and the durations of half notes, dotted half notes, and whole notes",
+      "summary": "Master steady beat counting in 2/4, 3/4, and 4/4 before starting the exercises on page 14.",
+      "theoryBlocks": [
+        {
+          "kind": "diagram",
+          "diagramId": "rhythm-values",
+          "caption": "Note Durations and Counting the Beat",
+          "rows": [
+            {
+              "name": "Whole note",
+              "desc": "",
+              "beats": "4 beats"
+            },
+            {
+              "name": "Half note",
+              "desc": "",
+              "beats": "2 beats"
+            },
+            {
+              "name": "Quarter note",
+              "desc": "",
+              "beats": "1 beat"
+            }
+          ],
+          "meters": [
+            "4 beats per measure (Count: 1 – 2 – 3 – 4)",
+            "3 beats per measure (Count: 1 – 2 – 3)"
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Advice Before Playing",
+          "text": "Read the note names and sing each exercise before playing. Practice counting aloud evenly: “1 – 2,” “1 – 2 – 3,” or “1 – 2 – 3 – 4.”"
+        },
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Three Basic Time Signatures"
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "2/4 time (2 beats): consists of 2 quarter notes or 1 half note. Each quarter note equals 1 beat; a half note equals 2 beats. Count: 1 – 2.",
+            "3/4 time (3 beats): in 3/4, a dotted half note (𝅗𝅥.) lasts 3 beats. The dot increases the duration of the note before it by half. Count: 1 – 2 – 3.",
+            "4/4 time (4 beats): in 4/4, a whole note (𝅝) lasts 4 beats. Count: 1 – 2 – 3 – 4."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "info",
+          "title": "Quick Check for Holding Long Notes",
+          "text": "For half notes, dotted half notes, and whole notes, keep the key fully depressed until you have counted the measure’s final beat, then move to the next note."
+        }
+      ]
+    },
+    "l1-p14-ex-01": {
+      "title": "2/4 Time — No. 1",
+      "subtitle": "Combine 2 quarter notes and 1 half note over stepwise intervals",
+      "summary": "Count “1 – 2” evenly through all 16 measures, and sustain each half note for the full 2 beats.",
+      "practiceTips": [
+        "Count aloud in 2/4 time and keep a steady tempo.",
+        "Read the note names and sing them once before placing your hands on the piano."
+      ]
+    },
+    "l1-p14-ex-02": {
+      "title": "2/4 Time — No. 2",
+      "subtitle": "Change direction from E to C and descend from G in 2-beat measures",
+      "summary": "Practice feeling a gentle accent on beat 1 of each 2/4 measure.",
+      "practiceTips": [
+        "Count aloud in 2/4 time and keep a steady tempo.",
+        "Read the note names and sing them once before placing your hands on the piano."
+      ]
+    },
+    "l1-p14-ex-03": {
+      "title": "3/4 Time — No. 3",
+      "subtitle": "Learn 3-beat time and the dotted half note in the final measure",
+      "summary": "Count “1 – 2 – 3” and sustain the final dotted half note F for all 3 beats.",
+      "practiceTips": [
+        "Count aloud in 3/4 time and keep a steady tempo.",
+        "Read the note names and sing them once before placing your hands on the piano."
+      ]
+    },
+    "l1-p14-ex-04": {
+      "title": "3/4 Time — No. 4",
+      "subtitle": "Practice a half-note pattern (2 beats) followed by a quarter note (1 beat)",
+      "summary": "Clearly distinguish the half note (2 beats) from the quarter note (1 beat) in 3/4 time.",
+      "practiceTips": [
+        "Count aloud in 3/4 time and keep a steady tempo.",
+        "Read the note names and sing them once before placing your hands on the piano."
+      ]
+    },
+    "l1-p14-ex-05": {
+      "title": "3/4 Time — No. 5",
+      "subtitle": "Practice consecutive dotted half notes in measures 2, 4, and 8",
+      "summary": "Sustain the dotted half notes E, D, and C for all 3 beats.",
+      "practiceTips": [
+        "Count aloud in 3/4 time and keep a steady tempo.",
+        "Read the note names and sing them once before placing your hands on the piano."
+      ]
+    },
+    "l1-p14-ex-06": {
+      "title": "4/4 Time — No. 6",
+      "subtitle": "Combine quarter notes, half notes, and a 4-beat whole note at the end",
+      "summary": "Count clearly “1 – 2 – 3 – 4” and sustain the final whole note C for all 4 beats.",
+      "practiceTips": [
+        "Count aloud in 4/4 time and keep a steady tempo.",
+        "Read the note names and sing them once before placing your hands on the piano."
+      ]
+    },
+    "l1-p14-ex-07": {
+      "title": "4/4 Time — No. 7",
+      "subtitle": "Begin each measure with a half note (2 beats), descending from G",
+      "summary": "Hold the opening half note for all 2 beats before stepping down to the next two quarter notes.",
+      "practiceTips": [
+        "Count aloud in 4/4 time and keep a steady tempo.",
+        "Read the note names and sing them once before placing your hands on the piano."
+      ]
+    },
+    "l1-p14-ex-08": {
+      "title": "4/4 Time — No. 8",
+      "subtitle": "End the phrase with a half note on beats 3–4 before returning to the whole note C",
+      "summary": "Review all three note values—quarter, half, and whole notes—in the C–G five-finger position.",
+      "practiceTips": [
+        "Count aloud in 4/4 time and keep a steady tempo.",
+        "Read the note names and sing them once before placing your hands on the piano."
+      ]
+    },
+    "l1-rhythm-theory": {
+      "title": "Lesson on Rhythm (4/4, C, and 3/4)",
+      "subtitle": "Distinguish 4-beat time from 3-beat time while counting aloud",
+      "summary": "Understand the durations of whole, half, and quarter notes, and how to keep a steady beat in 4/4 (or C) and 3/4.",
+      "theoryBlocks": [
+        {
+          "kind": "diagram",
+          "diagramId": "rhythm-values",
+          "caption": "Compare the durations of the basic note values and the number of beats in 4/4 (C) and 3/4",
+          "rows": [
+            {
+              "name": "Whole note",
+              "desc": "",
+              "beats": "4 beats"
+            },
+            {
+              "name": "Half note",
+              "desc": "",
+              "beats": "2 beats"
+            },
+            {
+              "name": "Quarter note",
+              "desc": "",
+              "beats": "1 beat"
+            }
+          ],
+          "meters": [
+            "4 beats per measure (Count: 1 – 2 – 3 – 4)",
+            "3 beats per measure (Count: 1 – 2 – 3)"
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "info",
+          "title": "Quick Reminder",
+          "text": "4/4 time can also be written with the letter C (common time). Whether playing slowly or quickly, make a habit of counting beats evenly and giving beat 1 of each measure a slightly stronger accent."
+        },
+        {
+          "kind": "list",
+          "ordered": true,
+          "items": [
+            "4/4 (or C): count 1 – 2 – 3 – 4 in each measure.",
+            "3/4: count 1 – 2 – 3, creating a flowing, waltz-like feel.",
+            "A dotted half note (𝅗𝅥.) in 3/4 time is held for all 3 beats."
+          ]
+        }
+      ]
+    },
+    "l1-rhythm-1": {
+      "title": "4/4 Rhythm Exercise — No. 1",
+      "subtitle": "Combine quarter notes and half notes across intervals",
+      "summary": "Count aloud “1 – 2 – 3 – 4” while practicing to feel the exact duration of the half note at the end of each phrase.",
+      "practiceTips": [
+        "Sustain the half notes in measures 2, 6, and 8 for all 2 beats.",
+        "Keep your hands in the C–G five-finger position."
+      ]
+    },
+    "l1-rhythm-2": {
+      "title": "C-Time (4/4) Rhythm Exercise — No. 2",
+      "subtitle": "Learn the C time-signature symbol and leaps of a 3rd",
+      "summary": "Practice 3rd leaps (1–3, 2–4, 3–5) in C time (4/4).",
+      "practiceTips": [
+        "The C symbol has exactly the same value as the 4/4 time signature.",
+        "Watch for repeated notes in measures 2, 4, and 6—keep your wrist relaxed."
+      ]
+    },
+    "l1-rhythm-3": {
+      "title": "3/4 Time Exercise — No. 3",
+      "subtitle": "Switching to triple meter with dotted half notes",
+      "summary": "A 24-measure exercise to develop a smooth feel for 3/4 time in the five-finger position.",
+      "practiceTips": [
+        "Gently emphasize beat 1 of each measure: ONE – two – three.",
+        "Hold dotted half notes for all 3 beats (measures 8, 16, 24)."
+      ]
+    },
+    "l1-duet-les-petits-amis": {
+      "title": "Les petits amis (Little Friends)",
+      "subtitle": "A duet for two players (Student & Teacher)",
+      "summary": "You play the Student part (main melody) while PianoGame automatically plays the Teacher accompaniment.",
+      "practiceTips": [
+        "Listen to the Teacher accompaniment to keep beat 1 steady.",
+        "Try listening to the sample once before playing to get a feel for the melody."
+      ]
+    },
+    "l1-duet-la-valse-rose": {
+      "title": "La valse rose (The Pink Waltz)",
+      "subtitle": "A gentle 3/4 waltz duet for beginners",
+      "summary": "Gently emphasize the first beat of each measure so the waltz flows rhythmically with the Teacher accompaniment.",
+      "practiceTips": [
+        "The Teacher plays a bass note on beat 1 and chords on beats 2–3, true to the waltz style.",
+        "Relax your shoulders and let the dotted half note at the end ring for its full value."
+      ]
+    },
+    "l1-p16-gpos-theory": {
+      "title": "G Position (G–A–B–C–D Five-Finger Position)",
+      "subtitle": "Move your hands to the G position",
+      "summary": "Get familiar with the new five-finger position on the G–A–B–C–D white keys, for both hands.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Hand placement in the G position"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Place the right-hand thumb (1) and left-hand little finger (5) on G (two octaves apart in the treble-clef exercises on this page). The five fingers cover five adjacent white keys: G – A – B – C – D."
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Right hand: 1 = G4, 2 = A4, 3 = B4, 4 = C5, 5 = D5.",
+            "Left hand: 5 = G2, 4 = A2, 3 = B2, 2 = C3, 1 = D3.",
+            "Keep your wrists relaxed and count each beat evenly in common time (4/4) and 3/4 time."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Tips for Reading Notes Quickly",
+          "text": "When moving from C position to G position, don’t keep looking down at the keys—feel the distance to G (the second line of the treble staff) and keep the natural curve of your five fingers."
+        }
+      ]
+    },
+    "l1-p16-ex-01": {
+      "title": "G Position — Exercise 1",
+      "subtitle": "Stepwise ascent and descent in the G five-finger position",
+      "summary": "Practice counting 1–2–3–4 steadily; repeat the first 4 measures before ending on a whole-note G.",
+      "practiceTips": [
+        "Place the right-hand finger 1 and left-hand finger 5 on G in advance.",
+        "Repeat the first 4 measures at the repeat sign before holding the whole-note G in measure 5."
+      ]
+    },
+    "l1-p16-ex-02": {
+      "title": "G Position — Exercise 2",
+      "subtitle": "Ascending thirds in the G five-finger position",
+      "summary": "Practice the third leaps (G–B, A–C, B–D), alternating with half notes in measures 4 and 8.",
+      "practiceTips": [
+        "Keep your wrists flexible as you move from finger pairs 1–3 to 2–4 and 3–5.",
+        "Hold each half note for its full 2 beats in measures 4 and 8."
+      ]
+    },
+    "l1-p16-ex-03": {
+      "title": "G Position — Exercise 3",
+      "subtitle": "Combining half notes, quarter notes, and a whole-note ending",
+      "summary": "Watch the third leap from C5 down to A4 in measures 4 and 7.",
+      "practiceTips": [
+        "Clearly count beats 1–2 for the D5 half notes in measures 2, 3, and 6.",
+        "Watch the 4–2 (right hand) / 2–4 (left hand) fingering in measure 7."
+      ]
+    },
+    "l1-p16-ex-04": {
+      "title": "G Position — Exercise 4",
+      "subtitle": "A call-and-response melody in the G five-finger position",
+      "summary": "This exercise helps you control the duration of half notes on beats 3–4 and the A4–D5 leap in measure 7.",
+      "practiceTips": [
+        "Start firmly with finger 3 in both hands on B.",
+        "Watch the perfect fourth leap from A4 up to D5 (right hand) in measure 7."
+      ]
+    },
+    "l1-p16-ex-05": {
+      "title": "G Position — Exercise 5 (3/4 Time)",
+      "subtitle": "Practice the 3/4 waltz feel in the G position",
+      "summary": "A 20-measure exercise combining half notes, quarter notes, and dotted half notes at the end of each phrase.",
+      "practiceTips": [
+        "Count 1–2–3 evenly, gently emphasizing beat 1 of each measure.",
+        "Hold the dotted half notes for all 3 beats in measures 16, 18, and 20."
+      ]
+    },
+    "l1-p16-duet-ronde-enfantine": {
+      "title": "Ronde enfantine (Chubby Baby)",
+      "subtitle": "A duet for two players (Student & Teacher)",
+      "summary": "Play the Student part in the G position while PianoGame provides the gentle bass-clef Teacher accompaniment.",
+      "practiceTips": [
+        "In measure 12, practice changing fingers smoothly on the same A4 (2–3–2 right hand / 4–3–4 left hand).",
+        "Listen for the Teacher’s F# bass note in measures 3, 7, 9, 12, and 15 to keep the harmony grounded."
+      ]
+    },
+    "l1-p17-bass-clef-theory": {
+      "title": "Lesson on the Bass Clef",
+      "subtitle": "Recognizing low notes on the keyboard and bass-clef staff",
+      "summary": "Learn to read bass clef from F2 to F4 and how it relates to the 15 white keys in the low range of the piano.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Bass-clef keyboard map"
+        },
+        {
+          "kind": "diagram",
+          "diagramId": "bass-keyboard",
+          "caption": "Relating F2 to F4 between the piano keyboard and bass-clef staff"
+        },
+        {
+          "kind": "paragraph",
+          "text": "In bass clef, the fourth line up from the bottom is F3. From there, you can infer the neighboring notes: the second space is C3, the third line is D3, the third space is E3, and the fourth space is G3."
+        },
+        {
+          "kind": "callout",
+          "tone": "note",
+          "title": "How to practice Exercises 1–6 on page 17",
+          "text": "The left hand plays the notes exactly as written on the bass-clef staff. The right hand plays exactly one octave above the left hand (numbers above are for the right hand; numbers below are for the left hand). Practice each hand separately before putting them together."
+        }
+      ]
+    },
+    "l1-p17-ex-01": {
+      "title": "Bass Clef — Exercise 1 (F – G – E)",
+      "subtitle": "Practice each hand separately, then play both hands together (right hand one octave higher)",
+      "summary": "Recognize the 3 neighboring notes around the bass-clef line: E – F – G.",
+      "practiceTips": [
+        "The left hand plays the exact pitches written in bass clef; the right hand plays one octave higher.",
+        "Say the note names F, G, E aloud as you practice."
+      ]
+    },
+    "l1-p17-ex-02": {
+      "title": "Bass Clef — Exercise 2 (Extending down to D)",
+      "subtitle": "Practice each hand separately, then play both hands together (right hand one octave higher)",
+      "summary": "Practice reading and playing the stepwise sequence F – E – D – E – G in bass clef.",
+      "practiceTips": [
+        "Notice that D3 is right on the third line (the middle line) of the bass-clef staff.",
+        "Keep your wrist relaxed when repeating the half note."
+      ]
+    },
+    "l1-p17-ex-03": {
+      "title": "Bass Clef — Exercise 3 (F–C Fourth)",
+      "subtitle": "Practice each hand separately, then play both hands together (right hand one octave higher)",
+      "summary": "Complete the C–G five-finger position in bass clef with the F–C leap.",
+      "practiceTips": [
+        "Remember that C3 is in the second space up from the bottom.",
+        "Practice the leap from F3 down to C3 securely in measures 2 and 6."
+      ]
+    },
+    "l1-p17-ex-04": {
+      "title": "Bass clef — Exercise 4 (Stepwise five-finger pattern)",
+      "subtitle": "Practice each hand separately, then play both hands together (right hand one octave higher)",
+      "summary": "In both the ascending and descending direction, play the notes C – D – E – F – G.",
+      "practiceTips": [
+        "Place the left-hand 5th finger firmly on C3.",
+        "Lift your fingers neatly when moving between phrases in measures 3, 5, and 7."
+      ]
+    },
+    "l1-p17-ex-05": {
+      "title": "Bass clef — Exercise 5 (C – E – G arpeggio)",
+      "subtitle": "Practice each hand separately, then play both hands together (right hand one octave higher)",
+      "summary": "Practice the skips of a third and a fifth using the three anchor notes C – E – G.",
+      "practiceTips": [
+        "Read the notes C – G – E – G quickly to improve your bass-clef reading.",
+        "In measure 8, the final note is a half note, G3—do not hurry back to C."
+      ]
+    },
+    "l1-p17-ex-06": {
+      "title": "Bass Clef — Exercise 6 (Keeping G as an Anchor)",
+      "subtitle": "Practice each hand separately, then play both hands together (right hand one octave higher)",
+      "summary": "The regular return of G on beats 2 and 4 helps develop finger independence.",
+      "practiceTips": [
+        "Rest the left-hand 1st finger lightly on the G3 key as an anchor.",
+        "Notice the difference between measure 4 (ending on E) and measure 8 (ending on C)."
+      ]
+    },
+    "l1-p17-ex-07": {
+      "title": "Recreational Piece — No. 7",
+      "subtitle": "Alternate hands: 4 measures with the right hand, then 4 measures with the left hand",
+      "summary": "The right hand plays the first 4 measures in treble clef, then the left hand continues with the next 4 measures in bass clef.",
+      "practiceTips": [
+        "Keep a steady pulse during the handover between measure 4 (right hand) and measure 5 (left hand).",
+        "After playing the alternating-hands piece through, return to the beginning and practice it again with both hands together (as noted in the book)."
+      ]
+    },
+    "l1-p17-ex-08": {
+      "title": "Recreational Piece — No. 8",
+      "subtitle": "Alternate hands: 4 measures with the right hand, then 4 measures with the left hand",
+      "summary": "Make a smooth handover between the right and left hands in 4/4 time, with lively call and response.",
+      "practiceTips": [
+        "Keep a steady pulse during the handover between measure 4 (right hand) and measure 5 (left hand).",
+        "After playing the alternating-hands piece through, return to the beginning and practice it again with both hands together (as noted in the book)."
+      ]
+    },
+    "l1-p17-ex-09": {
+      "title": "Recreational Piece — No. 9",
+      "subtitle": "Alternate hands: 4 measures with the right hand, then 4 measures with the left hand",
+      "summary": "The phrase begins on E with the 3rd finger in both hands; alternate smoothly, 4 measures per hand.",
+      "practiceTips": [
+        "Keep a steady pulse during the handover between measure 4 (right hand) and measure 5 (left hand).",
+        "After playing the alternating-hands piece through, return to the beginning and practice it again with both hands together (as noted in the book)."
+      ]
+    },
+    "l2-p18-grandstaff-theory": {
+      "title": "Bass Clef & Grand Staff",
+      "subtitle": "Beginning Level 2 — Right hand in treble clef, left hand in bass clef",
+      "summary": "Explore the structure of the Level 2 course and learn to read the position of C on both the treble-clef and bass-clef staves.",
+      "theoryBlocks": [
+        {
+          "kind": "paragraph",
+          "text": "Starting at Level 2, you will use the bass clef (lower staff) for the left hand alongside the treble clef (upper staff) for the right hand. Practice is divided into two parts for learning and playing together:"
+        },
+        {
+          "kind": "list",
+          "ordered": true,
+          "items": [
+            "The left-hand page contains technical exercises for finger practice and lessons to develop performance skills and gradually become familiar with rhythm.",
+            "The right-hand page contains short recreational pieces that are easy to play and memorize, making practice enjoyable and relaxing."
+          ]
+        },
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "The Position of C in Both Clefs"
+        },
+        {
+          "kind": "callout",
+          "tone": "info",
+          "title": "The Rule for Placing Both Hands in C Position",
+          "text": "Right hand in treble clef (upper staff): place the 1st finger (thumb) on C5 (third space); fingers 2–5 play D5–E5–F5–G5 in order. Left hand in bass clef (lower staff): place the 5th finger (little finger) on C3 (second space); fingers 4–1 play D3–E3–F3–G3 in order."
+        }
+      ]
+    },
+    "l2-p18-ex-01": {
+      "title": "The Position of C in Both Clefs — Exercise 1",
+      "subtitle": "Alternate between treble clef and bass clef, playing whole notes and quarter notes.",
+      "summary": "One hand sustains a whole note for 4 beats while the other moves steadily in quarter notes; both hands play together at the end.",
+      "practiceTips": [
+        "Count steadily 1 – 2 – 3 – 4 so the whole note in the sustaining hand lasts its full value.",
+        "Keep your wrists relaxed and make the hand changes clear in measure 9."
+      ]
+    },
+    "l2-p18-ex-02": {
+      "title": "The Position of C in Both Clefs — Exercise 2",
+      "subtitle": "Quick call and response between right and left hands in the two clefs",
+      "summary": "Practice quickly reading both staves as the phrase switches back and forth between the right and left hands from one measure to the next.",
+      "practiceTips": [
+        "Read the next measure ahead with your eyes so you can change hands in time.",
+        "In measures where the hands move in opposite directions or in parallel (measures 5, 10, and 15), make sure both fingers press the keys evenly."
+      ]
+    },
+    "l2-p19-je-commence": {
+      "title": "Je commence (I Begin)",
+      "subtitle": "Relaxed, moderate tempo — First piece in both clefs",
+      "summary": "This 18-measure piece helps you become familiar with a rich right-hand melody over the left hand's steady C3–G3 harmony.",
+      "practiceTips": [
+        "Practice the right-hand melody alone until you know it, then add the left hand.",
+        "In the final passage (measures 15–17), the left hand changes to half notes every 2 beats—keep a steady pulse."
+      ]
+    },
+    "l2-p19-les-premiers-pas": {
+      "title": "Les premiers pas (The First Steps)",
+      "subtitle": "Very rhythmically — Steady steps with both hands",
+      "summary": "This 12-measure piece develops coordination between gentle leaps in the right hand and a steady half-note accompaniment in the left hand.",
+      "practiceTips": [
+        "Press the piano keys firmly and deeply, as the reminder at the bottom of the page says.",
+        "Keep the right-hand melody bright and more connected than the left-hand accompaniment."
+      ]
+    },
+    "l2-p20-legato-theory": {
+      "title": "Slurs & Legato Technique",
+      "subtitle": "How to connect notes of different pitches smoothly",
+      "summary": "Understand the meaning of the slur symbol and the principle of lifting your fingers at the right moment to make the sound flow smoothly (legato).",
+      "theoryBlocks": [
+        {
+          "kind": "paragraph",
+          "text": "A slur is a curved line connecting notes of different pitches. When playing, if you see a slur, play the notes within its span smoothly connected (legato)."
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "The Golden Rule for Playing Legato",
+          "text": "To play legato, lift one finger only after another finger has pressed down on a piano key."
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Do not lift your hand too high between notes under the same slur.",
+            "Lift your wrist slightly on the last note of a slur before beginning a new phrase.",
+            "Take care when the two hands have independent slurs—each hand should “breathe” according to its own slur."
+          ]
+        }
+      ]
+    },
+    "l2-p20-ex-01": {
+      "title": "Answering Phrases",
+      "subtitle": "C Position — Smooth Phrase Handover Between Right and Left Hands",
+      "summary": "Practice smooth call and response between the hands: one hand plays a slurred phrase of 4 quarter notes + 1 whole note while the other holds the harmony.",
+      "practiceTips": [
+        "Watch for the anchor notes G (measure 2) and E (measure 6) in the left hand so you can begin the answering phrase with confidence.",
+        "Keep the legato unbroken from the first note through the final whole note of each slur."
+      ]
+    },
+    "l2-p20-ex-02": {
+      "title": "Hands separately",
+      "subtitle": "Coordinate the independent slurs in the right and left hands.",
+      "summary": "This 12-measure exercise develops independence: the right hand plays short slur phrases (1–2 measures), while the left hand plays longer slur phrases.",
+      "practiceTips": [
+        "The landmark D in measure 3 in the left hand marks the change from C to D (finger 4).",
+        "When the right hand lifts lightly at the end of each measure from 1–6, the left hand must maintain legato into the next measure."
+      ]
+    },
+    "l2-p20-ex-03": {
+      "title": "Exercise 3 — Two-hand coordination and slurs",
+      "subtitle": "Contrast steady quarter notes in the left hand with slurred half notes in the right hand.",
+      "summary": "The first four measures develop parallel motion in both hands using quarter notes; the later section (measures 5–12, with repeat signs) practices the right hand sustaining legato half notes over the left hand’s quarter notes.",
+      "practiceTips": [
+        "Follow the repeat signs correctly from measure 5 through measure 12.",
+        "In the second half, keep the right hand gentle, smoothly connecting each pair of half notes while the left hand plays steadily and neatly."
+      ]
+    },
+    "l2-p21-dance-villageoise": {
+      "title": "Dance villageoise (Country Dance)",
+      "subtitle": "Cheerful — 3/4 time with a 4-measure phrase",
+      "summary": "This lively 8-measure dance (with repeat signs) captures the buoyant spirit of 3/4 time, with a gentle emphasis on beat 1 of each measure.",
+      "practiceTips": [
+        "Begin practicing very slowly, then gradually increase to a cheerful tempo.",
+        "Keep both 4-measure slurs unbroken, gently emphasizing the first beat to give the dance its character."
+      ]
+    },
+    "l2-p21-berceuse": {
+      "title": "Berceuse (Lullaby)",
+      "subtitle": "Gentle and lyrical — Steady broken-chord accompaniment beneath a half-note melody",
+      "summary": "This gentle 8-measure lullaby features a smooth half-note melody in the right hand over the left hand’s swaying accompaniment.",
+      "practiceTips": [
+        "Play the left hand more softly and evenly so the right hand’s half-note melody rings out like a lullaby.",
+        "Practice the gentle shifts between fingers 2 and 4 in the left hand in measures 3 and 7 (F3–G3–D3–G3)."
+      ]
+    },
+    "l2-p21-contentement": {
+      "title": "Contentement (Contentment)",
+      "subtitle": "Relaxed and unhurried — Combining short and long slur phrases",
+      "summary": "This bright 12-measure piece closes page 21, smoothly combining 1-measure and 2-measure slurs with a flexible broken-chord accompaniment in the left hand.",
+      "practiceTips": [
+        "Begin practicing very slowly, then gradually increase the tempo.",
+        "Watch the right hand’s finger 5 position at the start of measure 7 (G5) to avoid confusing it with measure 3 (F5, finger 4)."
+      ]
+    },
+    "l2-p22-ex-01": {
+      "title": "G Position Exercise — No. 1",
+      "subtitle": "Five-finger practice in G position (G–D)",
+      "summary": "Place the right hand on G4–D5 (1–5), and the left hand two octaves lower in parallel on G2–D3 (5–1).",
+      "practiceTips": [
+        "Keep the hand evenly rounded over the five white keys G–A–B–C–D.",
+        "Practice each hand separately before putting both hands together."
+      ]
+    },
+    "l2-p22-ex-02": {
+      "title": "G Position Exercise — No. 2",
+      "subtitle": "Ascending thirds and descending stepwise motion in G position",
+      "summary": "Practice consecutive thirds (1–3, 2–4, 3–5) in common time in G position.",
+      "practiceTips": [
+        "Note that beat 4 of measure 7 descends to A4, unlike measure 3 (B)."
+      ]
+    },
+    "l2-p22-ex-03": {
+      "title": "G Position Exercise — No. 3",
+      "subtitle": "A short arpeggio pattern in G position",
+      "summary": "Practice the continuous four-note broken-chord pattern for 8 measures, ending on a whole-note G.",
+      "practiceTips": [
+        "Keep the wrist relaxed when moving between fingers 3–5 and 4–5."
+      ]
+    },
+    "l2-p22-ex-04": {
+      "title": "Lesson No. 4 — Quarter Notes and Whole Notes",
+      "subtitle": "Contrast flowing quarter notes with a whole note held for all 4 beats.",
+      "summary": "The hands take turns holding whole notes (G, D) while the other hand plays a legato quarter-note melody.",
+      "practiceTips": [
+        "Measure 8 has a repeat sign back to the beginning of the piece before it ends on a whole-note G (measure 9).",
+        "Listen for the full 4-beat sustain in the hand holding the whole note."
+      ]
+    },
+    "l2-p22-ex-05": {
+      "title": "Lesson No. 5 — Quarter Notes and Half Notes",
+      "subtitle": "Right hand plays legato quarter notes; left hand accompanies with G–D half notes.",
+      "summary": "Practice keeping the left hand steady every 2 beats while the right hand moves smoothly through each 2-measure phrase.",
+      "practiceTips": [
+        "In measure 4, the left hand plays two G–D quarter notes before returning to a G half note."
+      ]
+    },
+    "l2-p22-ex-06": {
+      "title": "Lesson No. 6 — Half Notes and Half Notes",
+      "subtitle": "Independent hands moving in contrary directions with half notes",
+      "summary": "Develop the ability to read treble and bass clefs simultaneously as both hands play different notes in G position.",
+      "practiceTips": [
+        "Count 1–2 clearly for each half note, and note the left-hand closing B–D–G in measure 8."
+      ]
+    },
+    "l2-p22-ex-07": {
+      "title": "Lesson No. 7 — Don’t Rush",
+      "subtitle": "Keep a steady pulse between half notes and a run of quarter notes.",
+      "summary": "Play calmly; don’t speed up when moving from the half-note measures to the quarter-note sequences in measures 4 and 7.",
+      "practiceTips": [
+        "In the left hand’s G position, keep finger 3 on B (B2) and finger 5 on G (G2) in measures 1 and 5.",
+        "Maintain an even 1–2–3–4 count throughout the piece."
+      ]
+    },
+    "l2-p23-bourree": {
+      "title": "Bourrée (Bourrée Dance)",
+      "subtitle": "A folk dance in 3/4 time in G position",
+      "summary": "A lively piece in 3/4 time, with a steady low G–D accompaniment supporting the graceful right-hand melody.",
+      "practiceTips": [
+        "Gently emphasize the first beat of each measure: ONE – two – three.",
+        "Notice the slight breaks between the right-hand slurs so the melodic phrases remain clear."
+      ]
+    },
+    "l2-p23-petite-abeille": {
+      "title": "Petite abeille bourdonne (Little Bee Hums)",
+      "subtitle": "Practice very smooth legato playing with both hands.",
+      "summary": "This 12-measure piece develops smooth transitions between fingers in both the melody and the humming accompaniment.",
+      "practiceTips": [
+        "Lift a finger from its key only after another finger has pressed the next key.",
+        "Listen for the call and response between the hands in measures 1–4 and 5–8."
+      ]
+    },
+    "l2-p24-mixed-pos-theory": {
+      "title": "Mixed Positions (C Position & G Position)",
+      "subtitle": "Combining two different hand positions in one piece",
+      "summary": "Learn to place one hand in C position and the other in G position, along with a practice tip for passages marked with dashed slur arcs.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Two different hand positions at once"
+        },
+        {
+          "kind": "paragraph",
+          "text": "In the lessons on pages 24–25, the two hands no longer play in the same named position: when the right hand is in C position (C–G), the left hand is in G position (G–D), and vice versa, when the right hand is in G position, the left hand is in C position. This helps the brain clearly distinguish the finger numbers of each hand rather than relying only on symmetrical reflexes."
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Lessons 3, 5, and 7: Right hand in C position (C5–G5), left hand in G position (G2–D3).",
+            "Lessons 4 and 6: Right hand in G position (G4–D5), left hand in C position (C3–G3).",
+            "Read the “C position / G position” label on each staff carefully before placing your hands on the keys."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Tip for maintaining hand shape",
+          "text": "Avoid curling your fingers, especially your little finger. Keep your arms relaxed and supple from wrist to shoulder."
+        },
+        {
+          "kind": "callout",
+          "tone": "note",
+          "title": "Note about dashed slurs",
+          "text": "Passages marked with a dashed slur (for example, “3 times,” “4 times,” “5 times”) are technically challenging and need attention: practice them separately and repeat each passage several times before putting the whole piece together."
+        }
+      ]
+    },
+    "l2-p24-ex-01": {
+      "title": "Mixed Positions Exercise — No. 1 (C Position)",
+      "subtitle": "Quick warm-up in C position (C5–G5 / C3–G3)",
+      "summary": "Practice keeping the notes C and G correct while alternating with upward leaps to finger 5 (left-hand finger 1).",
+      "practiceTips": [
+        "Avoid curling your fingers, especially your little finger.",
+        "There is a repeat sign at the end of the piece."
+      ]
+    },
+    "l2-p24-ex-02": {
+      "title": "Mixed Positions Exercise — No. 2 (G Position)",
+      "subtitle": "Quick warm-up in G position (G4–D5 / G2–D3)",
+      "summary": "Practice consecutive pairs of thirds (1–3, 2–4, 3–5) in G position before moving on to the mixed-position lessons.",
+      "practiceTips": [
+        "Keep your arms relaxed and supple from wrist to shoulder.",
+        "Note that measure 4 ends the half-phrase on C (C5)."
+      ]
+    },
+    "l2-p24-ex-03": {
+      "title": "Lesson No. 3 — Right Hand C, Left Hand G",
+      "subtitle": "First mixed position (RH: C5–G5, LH: G2–D3)",
+      "summary": "Note that left-hand finger 2 is on C (C3) while right-hand finger 1 is on C (C5).",
+      "practiceTips": [
+        "Check both hand positions before playing beat 1.",
+        "Slowly follow both thumbs: RH is C5, LH is D3."
+      ]
+    },
+    "l2-p24-ex-04": {
+      "title": "Lesson No. 4 — Right Hand G, Left Hand C",
+      "subtitle": "Reversed mixed position (RH: G4–D5, LH: C3–G3)",
+      "summary": "Practice the passages marked “4 times” separately (measures 4 and 7–8) before putting the whole piece together.",
+      "practiceTips": [
+        "Measures 4 and 7–8 have dashed slurs—repeat each passage 4 times."
+      ]
+    },
+    "l2-p24-ex-05": {
+      "title": "Lesson No. 5 — Right Hand C, Left Hand G",
+      "subtitle": "Right-hand quarter-note melody over a low G accompaniment",
+      "summary": "The right hand plays stepwise quarter-note phrases and thirds in C position while the left hand sustains the C–B–G harmony.",
+      "practiceTips": [
+        "In measure 4, the left hand plays a G2–C3–G2 leap pattern with fingers 5–2–5."
+      ]
+    },
+    "l2-p24-ex-06": {
+      "title": "Lesson No. 6 — Right Hand G, Left Hand C",
+      "subtitle": "The two hands engage in a rhythmic dialogue in mixed positions",
+      "summary": "Practice the two ending measures (measures 7–8), marked “3 times,” separately to master independent coordination between the hands.",
+      "practiceTips": [
+        "Measures 7–8 have a dashed slur—repeat 3 times in a row until the rhythm is even."
+      ]
+    },
+    "l2-p24-ex-07": {
+      "title": "Lesson No. 7 — Right Hand C, Left Hand G",
+      "subtitle": "Light emphasis on the offbeat with the quarter–half–quarter rhythm",
+      "summary": "The right hand practices the syncopated rhythm (q–h–q) in C position, along with passages marked for separate practice “5 times.”",
+      "practiceTips": [
+        "Measures 3–4 and 6–8 have dashed slurs—practice each passage separately 5 times.",
+        "Make sure the right-hand half note on beats 2–3 does not disrupt the left hand’s beat 3."
+      ]
+    },
+    "l2-p25-boute-en-train": {
+      "title": "Boute-en-train (The Life of the Party)",
+      "subtitle": "A lively piece (Right Hand G, Left Hand C)",
+      "summary": "A lively rhythm in 8 measures with a repeat sign, combining right hand in G position and left hand in C position.",
+      "practiceTips": [
+        "Place the right hand correctly at G4–D5 (1–5) and the left hand at C3–G3 (5–1).",
+        "Play the two quarter notes and the final half note of each phrase decisively and evenly (measures 2, 4, 6)."
+      ]
+    },
+    "l2-p25-conte-de-grand-mere": {
+      "title": "Conte de grand-mère (Grandmother’s Tale)",
+      "subtitle": "A 20-measure storytelling piece (Right Hand C, Left Hand higher G)",
+      "summary": "A charming three-part piece with the right hand in C position (C5–G5) and the left hand in G position (G3–D4, finger 2 on middle C4).",
+      "practiceTips": [
+        "Do not let your thumb rest outside the piano keys.",
+        "Practice the middle section separately (measures 11–12, marked with a dashed slur “4 times”) before playing the whole piece continuously."
+      ]
+    },
+    "l3-p26-sixths-theory": {
+      "title": "Level 3 — Sixths & D.C. al FIN",
+      "subtitle": "Extend the hand to a sixth and read the instruction to return to the beginning",
+      "summary": "Introduction to Level 3: playing sixths (extending the thumb down to B4 / little finger down to B2), the meaning of dashed slurs, and how to follow D.C. al FIN.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Introduction to Level 3"
+        },
+        {
+          "kind": "paragraph",
+          "text": "The lessons in Level 3 are a little more challenging. First, practice playing notes at wider intervals (especially with the left hand); then learn sharps, dotted notes, and rests in turn. From this section onward, the book uses fewer note-position labels—use the finger numbers to identify where to place your hands on the keys."
+        },
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Sixths (intervals spanning six note names)"
+        },
+        {
+          "kind": "paragraph",
+          "text": "From the five-finger C–G position (a fifth), extend the hand slightly one key to the left (right hand: finger 1 reaches down to B4 while finger 5 stays on G5; left hand: finger 5 reaches down to B2 while finger 1 stays on G3) to form the B–G sixth. Keep your wrist supple; do not tense up as you extend your finger."
+        },
+        {
+          "kind": "callout",
+          "tone": "note",
+          "title": "Dashed slurs",
+          "text": "Passages marked with dotted strokes (a slur-shaped line with dashes) are relatively difficult. Practice these passages separately several times until they feel smooth, then put the whole piece together."
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "D.C. (Da Capo) and FIN notation",
+          "text": "D.C. (Da Capo) means return to the beginning of the piece and play until you reach the word FIN, where the piece ends."
+        }
+      ]
+    },
+    "l3-p26-ex-01": {
+      "title": "Sixth Interval Exercise — No. 1",
+      "subtitle": "Warm up with the fifth (C–G) before expanding to the sixth",
+      "summary": "An 8-measure exercise in 4/4, played by both hands in parallel, two octaves apart, to get used to keeping your position on the keys.",
+      "practiceTips": [
+        "Keep your hands rounded and your wrists relaxed.",
+        "There is a repeat sign at the end of the piece."
+      ]
+    },
+    "l3-p26-ex-02": {
+      "title": "Sixth Interval Exercise — No. 2",
+      "subtitle": "Extend the right-hand 1st finger down to B4 (the left-hand 5th finger down to B2).",
+      "summary": "Practice switching quickly between the fifth (C–G) and the sixth (B–G). The dashed slur in measures 6–8 needs careful practice.",
+      "practiceTips": [
+        "Practice measures 6–8 (dashed slur) separately several times to get used to the C–B finger change.",
+        "Keep the 5th finger (right hand) / 1st finger (left hand) steady on G."
+      ]
+    },
+    "l3-p26-ex-03": {
+      "title": "Sixth Interval Exercise — No. 3",
+      "subtitle": "Three-note broken chords combined with sixths in 3/4",
+      "summary": "Play the C (C–E–G), G7 (B–F–G), and G/B (B–D–G) broken chords in both hands in parallel. Pay attention to the dashed slur in measures 6–8.",
+      "practiceTips": [
+        "Practice measures 6–8 separately to make the move from C–E–G to B–D–G smooth (fingers 1–2–5 / 5–4–1).",
+        "Hear the gentle accent on beat 1 of each 3/4 measure."
+      ]
+    },
+    "l3-p26-ex-04": {
+      "title": "Sixth Interval Exercise — No. 4 (D.C. al FIN)",
+      "subtitle": "Practice left-hand sixths in 3/4 using a Da Capo structure.",
+      "summary": "The left hand alternates between C3–G3 (a fifth) and B2–G3 (a sixth), accompanying the connected melody in the right hand. After measure 16, return to the beginning (D.C.) and stop at FIN (measure 8).",
+      "practiceTips": [
+        "Count steadily 1–2–3 in both section A (measures 1–8) and section B (measures 9–16).",
+        "At the end of measure 16 (D.C.), return to measure 1 and finish at the word FIN at the end of measure 8."
+      ]
+    },
+    "l3-p26-ex-05": {
+      "title": "Sixth Interval Exercise — No. 5",
+      "subtitle": "Broken C and G7 chord accompaniment with left-hand sixths",
+      "summary": "The right hand sings a long, connected melody over the left-hand broken chords C3–E3–G3 and B2–F3–G3.",
+      "practiceTips": [
+        "Keep the right-hand sound very smooth through the two long slurs (measures 1–4 and 5–8).",
+        "Play the left hand lightly on beats 2–3 so it does not overpower the melody."
+      ]
+    },
+    "l3-p27-petite-valse": {
+      "title": "Petite valse (A Little Waltz)",
+      "subtitle": "Legato and graceful",
+      "summary": "A gentle 24-measure waltz in C major, applying left-hand sixths in the middle section (measures 9–16). Measures 14–16 have a dashed slur.",
+      "practiceTips": [
+        "Play legato and gracefully, gently accenting beat 1 of each 3/4 measure.",
+        "Practice measures 14–16 (dashed slur) separately because the hands move in opposite directions."
+      ]
+    },
+    "l3-p27-au-clair-de-la-lune": {
+      "title": "Au clair de la lune (By the Light of the Moon)",
+      "subtitle": "Very simple and gentle",
+      "summary": "A familiar French folk melody combines right-hand position changes (C position → G position in measure 9 → C position in measure 13) with a left-hand sixth in measure 9.",
+      "practiceTips": [
+        "In measures 8 and 12, use the two-beat rest to lift the right hand and change position gently.",
+        "Practice the left-hand connection from measures 8–9 separately (dashed slur, changing fingers 1–2 on G3–E3 down to C3–B2).",
+        "Keep both hands steady, with fingers curved."
+      ]
+    },
+    "l3-p28-dotted-theory": {
+      "title": "Lesson on the Augmentation Dot",
+      "subtitle": "A dot after a note increases its duration by half",
+      "summary": "Learn to count a dotted half note accurately (3 beats) in 4/4.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "The Rule for Dotted Notes"
+        },
+        {
+          "kind": "paragraph",
+          "text": "A dot placed immediately after a note adds half of that note’s duration, making it one and a half times (1.5 times) its original value."
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Half note = 2 beats → dotted half note = 2 + 1 = 3 beats.",
+            "In C time (4/4): hold the dotted half note through beats 1–2–3; the following quarter note falls exactly on beat 4 (Count: 1–2–3–4).",
+            "Quarter note = 1 beat → dotted quarter note = 1 + 0.5 = 1.5 beats."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Tip for Keeping a Steady Beat While Practicing",
+          "text": "Count aloud “1 – 2 – 3 – 4” steadily, hold the dotted half note for all 3 beats, and do not play the quarter note on beat 4 ahead of the beat."
+        }
+      ]
+    },
+    "l3-p28-ex-01": {
+      "title": "Dotted Note Exercise — No. 1",
+      "subtitle": "Count steadily 1–2–3–4 with a dotted half note on beat 1",
+      "summary": "Practice holding the dotted half note for exactly 3 beats (measures 2, 4, 6) and placing the quarter note precisely on beat 4.",
+      "practiceTips": [
+        "Count aloud 1–2–3–4 in measures 1–2 to firmly establish the feel of holding for 3 beats."
+      ]
+    },
+    "l3-p28-ex-02": {
+      "title": "Dotted Note Exercise — No. 2",
+      "subtitle": "Successive measures of dotted half note + quarter note",
+      "summary": "Keep beats 1–2–3 steady on the dotted half notes before joining the sequence of quarter notes in measures 3–4 and 7.",
+      "practiceTips": [
+        "Pay attention to the finger numbers in measure 7 (5–4–2–3 / left hand 1–2–4–3)."
+      ]
+    },
+    "l3-p28-ex-03": {
+      "title": "Dotted Note Lesson — No. 3 (D.C. al FIN)",
+      "subtitle": "Dotted half note over left-hand Alberti bass",
+      "summary": "The right hand holds the dotted half note through the first 3 beats, then plays on beat 4 exactly with the left hand’s beat 4. There is a dashed slur in measures 11–12, and the piece uses a D.C. al FIN structure.",
+      "practiceTips": [
+        "Keep the right-hand finger down on the key throughout the left hand’s first 3 notes.",
+        "Practice measures 11–12 (dashed slur) separately. After measure 16 (D.C.), return to the beginning and stop at FIN (measure 8)."
+      ]
+    },
+    "l3-p28-ex-04": {
+      "title": "Dotted Note Lesson — No. 4 (D.C. al FIN)",
+      "subtitle": "Left hand in G position (G2–D3) combined with right hand in C position",
+      "summary": "Practice coordinating dotted half notes in both hands (left-hand dotted half note in measure 3) and the D.C. al FIN structure.",
+      "practiceTips": [
+        "Note that the left hand is in G position (5th finger on G2, 2nd finger on C3).",
+        "In measures 11 and 15, reach the left-hand 1st finger up to E3 (a sixth above G2), then return naturally."
+      ]
+    },
+    "l3-p28-ex-05": {
+      "title": "Dotted Note Lesson — No. 5",
+      "subtitle": "Left-hand dotted half note accompanying right-hand movement",
+      "summary": "Reverse the roles: the left hand holds the dotted half note steadily (beats 1–2–3) and accompanies with a G2 note on beat 4. Measures 3–4 have a dashed slur.",
+      "practiceTips": [
+        "Practice measures 3–4 separately (dashed slur in both hands).",
+        "The left hand holds C3 / D3 for the full 3 beats, then releases when it reaches G2 on beat 4."
+      ]
+    },
+    "l3-p29-suzon": {
+      "title": "Suzon (Little Suzon)",
+      "subtitle": "Very gentle and melodious",
+      "summary": "A short 11-measure piece combining dotted half notes in the right hand with a gentle B2–G3 sixth in the left hand.",
+      "practiceTips": [
+        "Play the left hand softly so the right-hand dotted half-note melody can ring out, lyrical and sustained.",
+        "Watch for the B2–G3 sixth in measures 5–6 and measure 10."
+      ]
+    },
+    "l3-p29-petit-papa": {
+      "title": "Petit Papa (Dear Daddy)",
+      "subtitle": "Tenderly — G major (1 sharp: F♯)",
+      "summary": "A tender piece in G major (F♯, both hands in G position), combining dotted notes with a D.C. al FIN structure.",
+      "practiceTips": [
+        "Remember the 1-sharp key signature (F♯—although this piece stays entirely in the five-finger G–D position).",
+        "Never let your thumb extend beyond the outside edge of the keys.",
+        "After playing through measure 16 (D.C.), return to the beginning and finish at FIN at the end of measure 8."
+      ]
+    },
+    "l3-p30-sharp-theory": {
+      "title": "Lesson on sharps (♯)",
+      "subtitle": "Understanding accidentals and the G-major key signature (F♯)",
+      "summary": "A sharp (♯) raises a note by a semitone. From Lesson 4 onward, the F♯ placed at the beginning of the staff applies to every F in the piece.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "What is a sharp (♯)?"
+        },
+        {
+          "kind": "paragraph",
+          "text": "A sharp (♯) raises a note by a semitone (to the key immediately to its right, usually the nearest black key)."
+        },
+        {
+          "kind": "diagram",
+          "diagramId": "accidentals",
+          "caption": "Illustration of how sharps (♯), flats (♭), and naturals (♮) work on the piano keyboard.",
+          "rows": [
+            {
+              "name": "Sharp",
+              "desc": "Raises a note by a semitone."
+            },
+            {
+              "name": "Flat",
+              "desc": "Lowers a note by a semitone."
+            },
+            {
+              "name": "Natural",
+              "desc": "Restores a note to its original natural pitch."
+            }
+          ]
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "An accidental sharp within a measure: every note of the same name from that sharp through the end of the measure is raised by a semitone.",
+            "When a new measure begins, an accidental sharp automatically expires (unless it is part of the key signature).",
+            "From Lesson 4 onward, F♯ appears at the beginning of the staff (the G-major key signature): every F in every octave throughout the piece must be played as F♯."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Tip for practicing F♯",
+          "text": "When your thumb or little finger needs to reach the black F♯ key, move your whole hand slightly farther onto the keyboard so your wrist stays straight and relaxed."
+        }
+      ]
+    },
+    "l3-p30-ex-01": {
+      "title": "Sharp exercise — No. 1",
+      "subtitle": "Getting familiar with F♯ (black key) in both hands",
+      "summary": "A 5-measure exercise in 4/4 (C), introducing an accidental F♯4/F♯2 in measure 2.",
+      "practiceTips": [
+        "In measure 2, the sharp on the first F remains in effect for the last F in the measure.",
+        "Practice each hand separately before putting both hands together (left hand 2 octaves lower)."
+      ]
+    },
+    "l3-p30-ex-02": {
+      "title": "Sharp exercise — No. 2",
+      "subtitle": "Quick response stepping down from G to F♯",
+      "summary": "Practice holding D while alternating with the descending notes C–B–A–G–F♯, with the sharp repeated in measures 3 and 4.",
+      "practiceTips": [
+        "Keep your wrist flexible as you move from the white G key down to the black F♯ key."
+      ]
+    },
+    "l3-p30-ex-03": {
+      "title": "Sharp exercise — No. 3",
+      "subtitle": "Distinguishing F♯ (in a measure with a sharp) from natural F",
+      "summary": "An 8-measure exercise for practicing the clear difference between F♯5 (measures 1–2, 5–6) and natural F5 (measures 3–4, 7).",
+      "practiceTips": [
+        "Listen for the sharp to expire when you move into measures 3 and 7.",
+        "Watch the right-hand 4th finger (and left-hand 2nd finger) reach neatly to the black F♯ key."
+      ]
+    },
+    "l3-p30-ex-04": {
+      "title": "G-major exercise — No. 4 (D.C. al FIN)",
+      "subtitle": "Practice the left hand several times, watching for F♯ in the key signature.",
+      "summary": "The first piece with F♯ in the key signature (G major), in 3/4, with two sections and instructions to slow down and return to the beginning through FIN (D.C. al FIN).",
+      "practiceTips": [
+        "Practice the left hand alone first to get used to stepping down with finger 5 from G2 to the black F♯2 key (measures 3, 7, 11, 16).",
+        "In measure 16, slow down, then return to the beginning and finish at FIN (measure 8)."
+      ]
+    },
+    "l3-p30-ex-05": {
+      "title": "D-position lesson — No. 5 (F♯ in both hands)",
+      "subtitle": "Five-finger D–E–F♯–G–A position",
+      "summary": "Practice the five-finger position in D/G major, with the middle finger (finger 3 in both hands) staying on the black F♯ key.",
+      "practiceTips": [
+        "Keep finger 3 naturally positioned on the black F♯ key; do not bend your wrist as you move between E–F♯–G.",
+        "Practice the final 2 measures (15–16) thoroughly before repeating the entire second section with both hands."
+      ]
+    },
+    "l3-p30-ex-06": {
+      "title": "Round — Response",
+      "subtitle": "Hands answering one another in D position (F♯ in both hands)",
+      "summary": "An 8-measure call-and-response exercise: both hands are in D–A position, with finger 3 on the black F♯ key.",
+      "practiceTips": [
+        "Remember to play every F as F♯ (finger 3 in both the right and left hands).",
+        "Listen to the upper and lower parts exchange phrases smoothly."
+      ]
+    },
+    "l3-p31-soldats-de-bois": {
+      "title": "Les petits soldats de bois (The Little Wooden Soldiers)",
+      "subtitle": "Boldly — G major (common time)",
+      "summary": "A lively 18-measure march in G position. Practice listening, memorizing, and playing each note clearly, like little wooden soldiers marching.",
+      "practiceTips": [
+        "Place your hands correctly in G-major position (F♯ in the key signature), and play each note clearly and firmly.",
+        "Practice measures 3–4 (right hand) and measures 9–10 (left hand reaching F♯2–D3–A2–D3) carefully.",
+        "Try memorizing the passage after practicing it slowly with a steady beat."
+      ]
+    },
+    "l3-p31-le-coucou": {
+      "title": "Le coucou (The Cuckoo)",
+      "subtitle": "Gracefully — G major (3/4 time)",
+      "summary": "A 16-measure piece imitating the cuckoo’s call (D–B) in a gentle, flowing 3/4 time in G major.",
+      "practiceTips": [
+        "Keep the 3/4 beat gently rocking: lightly emphasize beat 1 (D) and release softly on beat 3 (B).",
+        "Watch the left hand move to the black F♯2 key in measures 9, 10, and 15."
+      ]
+    },
+    "l3-p32-rests-theory": {
+      "title": "Lesson on rests",
+      "subtitle": "Whole-measure rest, half rest (2 beats), and quarter rest (1 beat)",
+      "summary": "Learn to recognize and observe the correct duration of whole-measure, half, and quarter rests while playing with both hands.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Basic rests"
+        },
+        {
+          "kind": "paragraph",
+          "text": "The whole rest you see in this piece has a duration of 4 beats (or the entire measure in 3/4 and 2/4 time). A half rest is equivalent to a half note (2 beats), and a quarter rest is equivalent to a quarter note (1 beat)."
+        },
+        {
+          "kind": "diagram",
+          "diagramId": "rests-values",
+          "caption": "Comparison chart of the shapes and durations of common rests.",
+          "rows": [
+            {
+              "name": "Whole rest",
+              "desc": "Hangs just below the fourth line",
+              "beats": "4 beats or the entire measure"
+            },
+            {
+              "name": "Half rest",
+              "desc": "Sits just above the third line",
+              "beats": "2 beats"
+            },
+            {
+              "name": "Quarter rest",
+              "desc": "Lift your hand from the keys for 1 beat",
+              "beats": "1 beat"
+            }
+          ]
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Whole rest: hangs below the fourth line — rest for the entire measure (4 beats in 4/4, 3 beats in 3/4, 2 beats in 2/4).",
+            "Half rest: sits on the third line — rest for 2 beats.",
+            "Quarter rest: a small lightning-bolt shape in the middle of the staff — rest for 1 beat."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "note",
+          "title": "The golden rule when you see a rest",
+          "text": "For the full duration of a rest, lift your hand and keep your fingers off the keys. When several rests occur in a row, count steadily so you do not rush the beat."
+        }
+      ]
+    },
+    "l3-p32-ex-01": {
+      "title": "Rest Exercise — No. 1 (Whole Rest in 4/4)",
+      "subtitle": "4-beat time — 4-beat rest",
+      "summary": "Alternate hands: play for 1 measure, then rest for 1 full measure (a whole rest, 4 beats).",
+      "practiceTips": [
+        "When one hand rests, lift your fingers completely off the keys and count steadily: 1–2–3–4.",
+        "Note that in the final measure (measure 8), both hands play together."
+      ]
+    },
+    "l3-p32-ex-02": {
+      "title": "Rest Exercise — No. 2 (Whole-Measure Rest in 3/4, D.C. al FIN)",
+      "subtitle": "3-beat time — whole-measure rest",
+      "summary": "A 16-measure exercise in 3/4 with the direction D.C. al FIN: the whole rest stands for all 3 beats of the measure.",
+      "practiceTips": [
+        "Count steadily: 1–2–3 in every measure with a whole rest.",
+        "After playing measure 16 (D.C.), return to the beginning and end at FIN (measure 8)."
+      ]
+    },
+    "l3-p32-ex-03": {
+      "title": "Rest Exercise — No. 3 (Whole-Measure Rest in 2/4)",
+      "subtitle": "2-beat time — 2-beat rest",
+      "summary": "Practice switching quickly and smoothly between right and left hands in 2/4, with a whole rest for the entire measure (2 beats).",
+      "practiceTips": [
+        "Count steadily: 1–2, and keep the measures connected as you switch from one hand to the other."
+      ]
+    },
+    "l3-p32-ex-04": {
+      "title": "Rest Exercise — No. 4 (Half Rest)",
+      "subtitle": "A half rest has the same duration as a half note (2 beats).",
+      "summary": "In each 4/4 measure, the left hand plays for the first 2 beats, then rests for 2 beats; the right hand immediately follows on beats 3–4.",
+      "practiceTips": [
+        "Be sure to lift your left hand on beat 3, just as the right hand begins to play."
+      ]
+    },
+    "l3-p32-ex-05": {
+      "title": "Rest Exercise — No. 5 (Quarter Rest, G Major)",
+      "subtitle": "A quarter rest has the same duration as a quarter note (1 beat).",
+      "summary": "In G major (F♯ in the key signature): the left hand plays the first note on beat 1, then rests for 3 beats; the right hand rests for 1 beat, then enters on beats 2–3–4.",
+      "practiceTips": [
+        "Count aloud: 1–2–3–4. The left hand comes in exactly on 1, then lifts on 2 as the right hand enters.",
+        "Note the F♯3 (left-hand finger 2) in measures 2 and 6."
+      ]
+    },
+    "l3-p33-demande-reponse": {
+      "title": "Question and Answer (Call and Response)",
+      "subtitle": "Strong finger accents — Call and response in pairs of 2 measures",
+      "summary": "A 16-measure piece in C position: the right hand asks the question (2 measures), and the left hand answers with the same melodic phrase while the right hand rests for 2 full measures.",
+      "practiceTips": [
+        "Count steadily: 1–2–3–4 throughout, and lift the resting hand completely off the keys.",
+        "Play the final measure (measure 16) with both hands together, with a full, clear sound."
+      ]
+    },
+    "l3-p33-marionnettes": {
+      "title": "Ainsi font les marionnettes (The Puppets Go Like This)",
+      "subtitle": "Calmly and slowly — 2-beat pickup (3–4)",
+      "summary": "A familiar French folk song with a 2-beat pickup (count 3–4), combining whole, half, and quarter rests in both hands.",
+      "practiceTips": [
+        "The first measure is the pickup: silently count 1–2, then begin playing the two E5 notes on beats 3–4.",
+        "Keep your fingers gently curved; lift your hand wherever there is a rest."
+      ]
+    },
+    "l4-p34-eighths-theory": {
+      "title": "Lesson on Eighth Notes",
+      "subtitle": "Every 2 eighth notes have the same duration as 1 quarter note",
+      "summary": "Learn about eighth notes and three common ways of counting in 2/4 and 3/4 time to keep a steady tempo when playing hands together.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Duration of the eighth note"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Level 4 is devoted to learning about eighth notes. Every 2 eighth notes have the same duration as 1 quarter note (1/2 beat in 2/4, 3/4, and 4/4 time). When two or more eighth notes occur in a row, their flags are usually joined by a horizontal beam."
+        },
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Three ways to count"
+        },
+        {
+          "kind": "list",
+          "ordered": true,
+          "items": [
+            "Counting eighth notes (tap each eighth note as 1 beat): in 2/4, count 1 – 2 – 3 – 4; in 3/4, count 1 – 2 – 3 – 4 – 5 – 6.",
+            "Counting quarter notes (tap each quarter note as 1 beat): in 2/4, count 1 – 2; in 3/4, count 1 – 2 – 3 (sustain each quarter-note beat evenly across 2 eighth notes).",
+            "Counting with “and” between the beats: in 2/4, count “1 and 2”; in 3/4, count “1 and 2 and 3 and.”"
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Sing the notes first, then play",
+          "text": "Before placing your hands on the keys, clap and say the note names in the exact rhythm of each measure to feel the even subdivision of each quarter-note beat."
+        }
+      ]
+    },
+    "l4-p34-ex-01": {
+      "title": "Eighth-Note Exercise — No. 1",
+      "subtitle": "2/4 time — Introducing pairs of eighth notes",
+      "summary": "Sing the notes first, then play. Count steadily “1 and 2” for each measure in 2/4 in C position (C–G).",
+      "practiceTips": [
+        "Note the leap in measure 5: C5–D5–E5–G5.",
+        "Keep your wrists relaxed and make all the eighth notes even."
+      ]
+    },
+    "l4-p34-ex-02": {
+      "title": "Eighth-Note Exercise — No. 2",
+      "subtitle": "2/4 time — Moving the pair of eighth notes to beat 2",
+      "summary": "Practice moving steadily from the quarter note on beat 1 to the pair of eighth notes on beat 2 in both hands.",
+      "practiceTips": [
+        "Count “1 – 2 and” in measures 1, 3, 5, and 7.",
+        "Measure 8 has 4 consecutive eighth notes, E–D–E–D, before the final half note."
+      ]
+    },
+    "l4-p34-ex-03": {
+      "title": "Eighth-Note Exercise — No. 3",
+      "subtitle": "3/4 time — Eighth notes combined with a half note",
+      "summary": "Hold the half note for its full 2 beats after the two eighth notes in 3/4 time.",
+      "practiceTips": [
+        "Count “1 and – 2 – 3” so you don’t lift the half note too soon."
+      ]
+    },
+    "l4-p34-ex-04": {
+      "title": "Eighth-Note Exercise — No. 4",
+      "subtitle": "3/4 time — A run of 6 consecutive eighth notes",
+      "summary": "Practice even fingering while playing runs of 4 and 6 consecutive eighth notes in 3/4 time.",
+      "practiceTips": [
+        "Measure 5 has a dashed slur — practice it slowly on its own and repeat it many times.",
+        "Notice the difference between measure 5 (ending E–D) and measure 6 (ending F–D)."
+      ]
+    },
+    "l4-p34-ex-05": {
+      "title": "Two-Hand Coordination Exercise — No. 5",
+      "subtitle": "3/4 time — Left-hand broken-chord accompaniment",
+      "summary": "Pair the right-hand melody of eighth notes with a steady accompaniment of 3 quarter notes in the left hand.",
+      "practiceTips": [
+        "Notice the left hand’s change from C3–E3–G3 to B2–F3–G3 in measures 5–8."
+      ]
+    },
+    "l4-p35-menuet-rose": {
+      "title": "Menuet rose (Rose Minuet)",
+      "subtitle": "Moderate tempo — A dance in 3/4 time",
+      "summary": "The left hand plays a light accompaniment for the first 2 measures before the graceful dance melody enters in the right hand.",
+      "practiceTips": [
+        "Count “1 – 2 – 3” clearly through the 2 introductory measures.",
+        "Note that the left hand ends measure 13 on E (E3, finger 3)."
+      ]
+    },
+    "l4-p35-cest-gentil": {
+      "title": "C'est gentil ! (How kind!)",
+      "subtitle": "Cheerful — 3/4 time, D.C. al FIN",
+      "summary": "A cheerful two-part piece with a temporary F# in the middle section; return to the beginning (D.C.) and finish at FIN.",
+      "practiceTips": [
+        "Keep your fingers rounded, with the knuckles not collapsing.",
+        "In the middle section (measures 9–16), watch for the F-sharp notes (F#5) in the right hand."
+      ]
+    },
+    "l4-p36-tie-theory": {
+      "title": "Ties & Sustained Notes",
+      "subtitle": "Understanding ties and the tenue technique",
+      "summary": "Distinguish a tie joining two notes of the same pitch from the purpose of sustained-note exercises, which help each finger become independent and flexible.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Tie"
+        },
+        {
+          "kind": "paragraph",
+          "text": "A tie is a curved line joining adjacent notes with the same name and pitch. When you see one, play only the first note and hold it with your finger without playing the tied notes again."
+        },
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Sustained Notes (Tenue)"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Sustained-note (tenue), or finger-holding, exercises train the fingers to work independently and help them become more flexible, relaxed, and strong."
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Hand position while holding a note",
+          "text": "While holding a note, keep your fingers rounded and your wrist naturally relaxed."
+        }
+      ]
+    },
+    "l4-p36-ex-01": {
+      "title": "Rhythm Exercise — No. 1",
+      "subtitle": "C time — G–D position",
+      "summary": "Practice rhythms combining quarter notes and pairs of eighth notes in the G position.",
+      "practiceTips": [
+        "Place the right hand on G4–D5 (1–5), and the left hand on G2–D3 (5–1)."
+      ]
+    },
+    "l4-p36-ex-02": {
+      "title": "Rhythm Exercise — No. 2",
+      "subtitle": "C time — Starting with the little finger (G–D)",
+      "summary": "Practice reversing the descending melody from D5 (finger 5) and ascending again in the G position.",
+      "practiceTips": [
+        "Pay attention to using even pressure with fingers 5 and 4."
+      ]
+    },
+    "l4-p36-ex-03": {
+      "title": "Rhythm Exercise — No. 3",
+      "subtitle": "C time — A group of 4 eighth notes and a third leap",
+      "summary": "Combine a stepwise run of 4 eighth notes with two quarter notes that leap a third.",
+      "practiceTips": [
+        "Keep beats 1 and 2 steady before playing the quarter notes on beats 3–4."
+      ]
+    },
+    "l4-p36-ex-04": {
+      "title": "Two-Hand Lesson — No. 4",
+      "subtitle": "C time — Count 1 – 2 – 3 – 4",
+      "summary": "Practice a smooth, flowing phrase in the right hand over a slow Alberti-bass accompaniment in the left hand.",
+      "practiceTips": [
+        "Be sure to play legato within each right-hand slur."
+      ]
+    },
+    "l4-p36-ex-05": {
+      "title": "Tie Lesson — No. 5 (G major)",
+      "subtitle": "3/4 time — Practicing ties in the left hand",
+      "summary": "The first exercise to use ties across bar lines, in G major (1 sharp, F#).",
+      "practiceTips": [
+        "In measures 1→2, 3→4, and 5→6, the left hand plays only the first note, then holds it through beat 1 of the next measure.",
+        "Watch for F-sharp (F#3) in the key of G major."
+      ]
+    },
+    "l4-p36-ex-06": {
+      "title": "Sustained Notes — No. 6",
+      "subtitle": "Hold G (right-hand finger 5 / left-hand finger 1) throughout the piece",
+      "summary": "This multi-voice exercise develops finger independence: hold the whole-note G continuously with a tie while the other fingers move.",
+      "practiceTips": [
+        "The right hand holds G4 (finger 5), and the left hand holds G3 (finger 1) throughout all 11 measures without replaying the notes.",
+        "Keep your hands rounded, your wrists relaxed, and your shoulders free of tension."
+      ]
+    },
+    "l4-p37-cadets-gascogne": {
+      "title": "Les cadets de Gascogne (The Cadets of Gascony)",
+      "subtitle": "Cheerful and rhythmic — A march in C time",
+      "summary": "A lively march-style piece with spirited eighth-note exchanges in the left hand (measures 4 and 12).",
+      "practiceTips": [
+        "Measures 10–12 have a dashed slur — practice this finger transition slowly on its own.",
+        "Note the left-hand run of 4 eighth notes in measure 4 (C–G–E–D) and measure 12 (G–F–E–D)."
+      ]
+    },
+    "l4-p37-hiver-adieu": {
+      "title": "Hiver, adieu! (Farewell, Winter)",
+      "subtitle": "Graceful and legato — 3/4 time, rall.",
+      "summary": "A classical folk song (Winter, ade!) in C major for practicing gentle legato and a gradual slowing (rall.) near the end. (The original C-major pitches by Ernest Van de Velde have been restored because the Vietnamese PDF print on page 37 has a staff-line translation error.)",
+      "practiceTips": [
+        "rall. (rallentando): gradually slow down, starting at measure 13.",
+        "Try to avoid looking down at your hands. Look down as little as possible."
+      ]
+    },
+    "l4-p38-ex-01": {
+      "title": "Dotted Note Exercise — No. 1",
+      "subtitle": "3/4 time — Dotted quarter note + eighth note",
+      "summary": "Give the dotted note emphasis and keep strict time: a dotted quarter note lasts 1½ beats (count 1 – 2 and – 3).",
+      "practiceTips": [
+        "The dotted quarter note sustains through beat 1 and the first half of beat 2; the eighth note falls exactly on “and” of beat 2."
+      ]
+    },
+    "l4-p38-ex-02": {
+      "title": "Dotted Note Exercise — No. 2",
+      "subtitle": "3/4 time — Dotted quarter note followed by 3 eighth notes",
+      "summary": "Practice moving smoothly from a dotted quarter note into 3 consecutive eighth notes in a 3/4 measure.",
+      "practiceTips": [
+        "Repeat the first 4 measures before ending with a dotted half note C5 in measure 5."
+      ]
+    },
+    "l4-p38-ex-03": {
+      "title": "Dotted-Note Exercise — No. 3",
+      "subtitle": "C time — A group of 4 eighth notes + dotted quarter note",
+      "summary": "Move smoothly from 4 eighth notes on beats 1–2 to the dotted-quarter–eighth-note rhythm on beats 3–4.",
+      "practiceTips": [
+        "Count “1 and 2 and 3 – 4 and” in the odd-numbered measures."
+      ]
+    },
+    "l4-p38-ex-04": {
+      "title": "Melody Lesson — No. 4",
+      "subtitle": "3/4 time — Pairing a dotted quarter note with a steady left hand",
+      "summary": "The left hand’s 3 steady quarter notes help the right hand place the eighth note that falls after beat 2.",
+      "practiceTips": [
+        "Hear the right-hand eighth note clearly sounding exactly halfway between beats 2 and 3 of the left hand."
+      ]
+    },
+    "l4-p38-ex-05": {
+      "title": "Melody Lesson — No. 5",
+      "subtitle": "Common time — Dotted quarter notes and a run of 8 eighth notes",
+      "summary": "Practice the cheerful, skipping rhythm between dotted quarter notes and smooth runs of 8 eighth notes.",
+      "practiceTips": [
+        "Notice the clear C5–G5 fifth on beat 1 in measures 8–9."
+      ]
+    },
+    "l4-p38-ex-06": {
+      "title": "Melody Lesson — No. 6 (G major)",
+      "subtitle": "3/4 time — A lyrical melody in G major",
+      "summary": "Coordinate the right hand’s dotted quarter-note rhythm with the left hand’s quarter rest and pair of eighth notes in G major.",
+      "practiceTips": [
+        "Notice the F-sharp (F#3) in the left hand in measure 4, and keep each phrase smooth within every slur."
+      ]
+    },
+    "l4-p38-ex-07": {
+      "title": "Long-held Notes — No. 7",
+      "subtitle": "Hold the C note from beginning to end",
+      "summary": "The right hand holds C4 with the thumb (1), and the left hand holds C3 with the little finger (5) throughout all 9 measures while the other fingers move.",
+      "practiceTips": [
+        "Hold the C note throughout without striking it again; let the fingers move gently and decisively."
+      ]
+    },
+    "l4-p39-la-tour-prends-garde": {
+      "title": "La tour prends garde! (Tower, beware!)",
+      "subtitle": "Very bold and resolute — 3/4 time (one-beat pickup)",
+      "summary": "A stirring French folk song with a one-beat pickup (E5) and a decisive dotted-quarter–eighth-note rhythm.",
+      "practiceTips": [
+        "The first measure is the pickup (beat 3), so enter on the count of “three” before the left hand plays beat 1.",
+        "Notice the tie on C5 across measures 8→9 and 16→17."
+      ]
+    },
+    "l4-p39-chant-du-soir": {
+      "title": "Chant du soir (Evening Song)",
+      "subtitle": "Slow and very expressive — G major, common time",
+      "summary": "A gentle, emotional closing piece for the chapter in G major, with many long slurs and a pair of left-hand eighth notes in measure 4.",
+      "practiceTips": [
+        "Do not curl the thumb under when pressing a piano key with the little finger.",
+        "Measures 4–5 have a dashed slur — practice the fingering change separately in both hands."
+      ]
+    },
+    "l4-p40-flat-theory": {
+      "title": "Lesson on the Flat (B♭)",
+      "subtitle": "Introducing the flat sign and the key signature of F major",
+      "summary": "A flat (♭) lowers a note by a semitone; when B♭ is written at the beginning of the staff, play every B in the piece on the black B♭ key.",
+      "theoryBlocks": [
+        {
+          "kind": "diagram",
+          "diagramId": "accidentals",
+          "caption": "A flat (♭) lowers a note by a semitone.",
+          "rows": [
+            {
+              "name": "Sharp",
+              "desc": "Raises a note by a semitone."
+            },
+            {
+              "name": "Flat",
+              "desc": "Lowers a note by a semitone."
+            },
+            {
+              "name": "Natural",
+              "desc": "Restores a note to its original natural pitch."
+            }
+          ]
+        },
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "What the flat sign (♭) does"
+        },
+        {
+          "kind": "paragraph",
+          "text": "A flat (♭) lowers a note by a semitone (play the adjacent key to the left on the piano). In this lesson, we introduce B♭ — the black key just to the left of the white B key."
+        },
+        {
+          "kind": "callout",
+          "tone": "note",
+          "title": "F major key signature (one flat: B♭)",
+          "text": "When the flat (B♭) is written at the beginning of the staff (the key signature for F major), every B in every octave in the piece must be lowered by a semitone to B♭."
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Place your hands in F major position: F – G – A – B♭ – C.",
+            "Right hand: 1=F, 2=G, 3=A, 4=B♭ (black key), 5=C.",
+            "Left hand: 5=F, 4=G, 3=A, 2=B♭ (black key), 1=C.",
+            "When you see a (♭) sign in parentheses in the middle of the piece, it is a reminder to help you remember to play B♭."
+          ]
+        }
+      ]
+    },
+    "l4-p40-ex-01": {
+      "title": "Finger Technique and Rhythm — Exercise 1",
+      "subtitle": "Even eighth notes in C position (C–G)",
+      "summary": "Practice groups of 8 eighth notes alternating skips of a third with stepwise ascending and descending runs in common time.",
+      "practiceTips": [
+        "Keep your wrist relaxed and the eighth notes even; do not rush the beat.",
+        "Practice the right hand alone, then the left hand 2 octaves lower."
+      ]
+    },
+    "l4-p40-ex-02": {
+      "title": "Finger Technique and Rhythm — Exercise 2",
+      "subtitle": "Start on finger 5 (G) and descend",
+      "summary": "Practice the agility of fingers 5–4–3 descending, and finish on the D5 half note.",
+      "practiceTips": [
+        "Notice that the little finger (right hand) and thumb (left hand) stay rounded when they touch G."
+      ]
+    },
+    "l4-p40-ex-03": {
+      "title": "Finger Technique and Rhythm — Exercise 3",
+      "subtitle": "Repeated fifths on G and C",
+      "summary": "Practice stretching the hand between fingers 1 and 5, alternating with steps in between.",
+      "practiceTips": [
+        "Do not tense your wrist when repeating G (right-hand finger 5 / left-hand finger 1)."
+      ]
+    },
+    "l4-p40-ex-04": {
+      "title": "Fingers in Position",
+      "subtitle": "Right hand plays legato eighth-note runs while the left hand holds half notes",
+      "summary": "An exercise in balancing volume: the right hand plays gently through each slur, while the left hand provides a steady foundation with half notes.",
+      "practiceTips": [
+        "Keep the left hand soft and rounded in tone, joining each measure smoothly according to the right-hand slurs."
+      ]
+    },
+    "l4-p40-ex-05": {
+      "title": "F major (B♭) Exercise — No. 5",
+      "subtitle": "Introducing right-hand finger 4 / left-hand finger 2 on the black B♭ key",
+      "summary": "Practice ascending and descending stepwise runs and a broken F-major chord with the one-flat key signature (B♭).",
+      "practiceTips": [
+        "Move your hand a little farther in so right-hand finger 4 and left-hand finger 2 can reach the black B♭ key naturally.",
+        "Notice the E (E4 / E2) in measure 4, a semitone below F."
+      ]
+    },
+    "l4-p40-ex-06": {
+      "title": "F major (B♭) Exercise — No. 6",
+      "subtitle": "Start on C with repeated B♭s",
+      "summary": "Reinforce the feel of the black B♭ key under right-hand finger 4 and left-hand finger 2, combined with thirds in the F chord.",
+      "practiceTips": [
+        "Listen closely to the warm sound of F major, and remember to play every B as B♭."
+      ]
+    },
+    "l4-p40-ex-07": {
+      "title": "F major (B♭) Lesson — No. 7",
+      "subtitle": "Independent hands with B♭ in both staves",
+      "summary": "A complete two-hand piece in F major (B♭), with the left hand playing a quarter-note accompaniment while holding its position on C4.",
+      "practiceTips": [
+        "Keep the left-hand thumb light on middle C (C4).",
+        "Notice the courtesy flats (♭) in the right hand in measure 1 and the left hand in measure 3."
+      ]
+    },
+    "l4-p40-ex-08": {
+      "title": "Long-held Notes (Hold C and G)",
+      "subtitle": "Each hand holds 2 long notes (C & G) while the 3 middle fingers move independently.",
+      "summary": "An advanced finger-independence exercise: hold C and G with fingers 1 and 5 while fingers 2–3–4 play each repeated measure.",
+      "practiceTips": [
+        "Play each measure several times, keeping your wrist relaxed and not pressing down stiffly on the keys.",
+        "Make sure the C and G notes keep sounding continuously while the middle fingers lift gently."
+      ]
+    },
+    "l4-p41-jai-du-bon-tabac": {
+      "title": "J'ai du bon tabac (I Have Good Tobacco)",
+      "subtitle": "Firm and decisive — A lively French folk tune",
+      "summary": "A piece in C time with a 2-beat pickup, clear dialogue between the right and left hands, and a strong, faster ending.",
+      "practiceTips": [
+        "Keep a clear, crisp pulse in the opening groups of eighth notes of each phrase.",
+        "Note the final section from measure 13, marked “Very strong and fast.”"
+      ]
+    },
+    "l4-p41-dodo-lenfant-do": {
+      "title": "Dodo, l'enfant do! (Sleep well, baby)",
+      "subtitle": "Leisurely and very legato — Key of F major (B♭)",
+      "summary": "A gentle lullaby in F major, with a high melody (F5–C6) and long, smooth slurs.",
+      "practiceTips": [
+        "Read the note names and sing them before playing to get used to the high ledger lines (A5, B♭5, C6).",
+        "At measures 9–10, marked “Reduce the volume considerably,” gradually soften the sound like a lullaby."
+      ]
+    },
+    "l4-p42-compound-theory": {
+      "title": "3/8 and 6/8 time",
+      "subtitle": "Count beats using eighth notes in meters where the eighth note is the beat unit",
+      "summary": "In 3/8, each measure has 3 eighth notes; in 6/8, each measure has 6 eighth notes. Each eighth note counts as 1 beat.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Structure of 3/8 and 6/8 time"
+        },
+        {
+          "kind": "paragraph",
+          "text": "When the bottom number of the time signature is 8, the basic note value is the eighth note (♪). At first, treat each eighth note as 1 counted beat."
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "3/8 time: each measure has 3 eighth notes — count 1 – 2 – 3.",
+            "6/8 time: each measure has 6 eighth notes — count 1 – 2 – 3 – 4 – 5 – 6.",
+            "Quarter note (♩) = 2 beats (2 eighth notes).",
+            "Dotted quarter note (♩.) = 3 beats (3 eighth notes — a full measure of 3/8).",
+            "Dotted half note (𝅗𝅥.) = 6 beats (6 eighth notes — a full measure of 6/8)."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "How to practice keeping a steady beat",
+          "text": "Count aloud steadily, “1 – 2 – 3” or “1 – 2 – 3 – 4 – 5 – 6,” before increasing the tempo, especially with dotted quarter and dotted half notes."
+        }
+      ]
+    },
+    "l4-p42-ex-01": {
+      "title": "3/8 Rhythm Exercise — Exercise 1",
+      "subtitle": "Count evenly 1–2–3 for each 3/8 measure",
+      "summary": "Practice groups of 3 eighth notes, a quarter note plus an eighth note, and a dotted quarter note in 3/8.",
+      "practiceTips": [
+        "Count aloud “1 – 2 – 3” for each measure; hold the dotted quarter note for all 3 beats."
+      ]
+    },
+    "l4-p42-ex-02": {
+      "title": "6/8 Rhythm Exercise — Exercise 2",
+      "subtitle": "Count evenly 1–2–3–4–5–6 in the C position",
+      "summary": "Combine groups of 6 eighth notes, the quarter-note-plus-eighth-note pattern, and the dotted half note in 6/8.",
+      "practiceTips": [
+        "Hold the dotted half note in measures 4 and 8 for all 6 counted beats."
+      ]
+    },
+    "l4-p42-ex-03": {
+      "title": "6/8 Rhythm Exercise — Exercise 3",
+      "subtitle": "6/8 time in the G position (G–D)",
+      "summary": "Practice shifting the hand to the G position (G–D), with no key signature, in 6/8 rhythm.",
+      "practiceTips": [
+        "Keep the hand relaxed when changing to the pattern of 3 eighth notes plus a dotted quarter note in measures 5–6."
+      ]
+    },
+    "l4-p42-ex-04": {
+      "title": "3/8 Lesson — Exercise 4",
+      "subtitle": "Both hands in 3/8 with a C-major broken-chord accompaniment",
+      "summary": "The right hand plays a slurred melody while the left hand plays an even 3-eighth-note arpeggio (C–E–G).",
+      "practiceTips": [
+        "Make a slight break before measure 5, then play legato to the end."
+      ]
+    },
+    "l4-p42-ex-05": {
+      "title": "6/8 Lesson — Exercise 5 (G major)",
+      "subtitle": "Both hands in 6/8 in G major (F♯)",
+      "summary": "The left hand accompanies with a 6-eighth-note arpeggio in G major; the right hand plays smoothly with a slur in each measure.",
+      "practiceTips": [
+        "Note the key signature with 1 sharp (F♯), especially in the left hand in measures 2 and 6.",
+        "Count evenly 1–2–3–4–5–6 and shape each slur neatly within each measure."
+      ]
+    },
+    "l4-p42-ex-06": {
+      "title": "Long-held notes (Hold 2 notes, C & D)",
+      "subtitle": "Each hand holds 2 adjacent notes, C & D, while training the weaker fingers 3–4–5",
+      "summary": "Hold the adjacent C and D keys firmly while fingers 3–4–5 (right hand) or 1–2–3 (left hand) move independently.",
+      "practiceTips": [
+        "Relax the back of the hand and shoulders; use only natural arm weight to hold C and D.",
+        "Practice each measure slowly several times before moving on to the next."
+      ]
+    },
+    "l4-p43-aubade-printaniere": {
+      "title": "Aubade printanière (Spring Dawn Song)",
+      "subtitle": "Gracefully — 6/8 time in C major",
+      "summary": "A gentle, lively morning piece in 6/8, with a flowing, wave-like arpeggio accompaniment in the left hand.",
+      "practiceTips": [
+        "Count evenly 1–2–3–4–5–6 in the first measure to maintain the correct lilting feel of 6/8.",
+        "Note the dashed passage in measure 7, where the hands move in opposite directions together."
+      ]
+    },
+    "l4-p43-chanson-bretonne": {
+      "title": "Chanson Bretonne (Song of Brittany)",
+      "subtitle": "At ease — 3/8 time in G major (F♯)",
+      "summary": "A spirited folk tune from Brittany, featuring a section midway through with strongly accented unison quarter notes (>) in both hands.",
+      "practiceTips": [
+        "Press the accented keys (>) firmly and keep a steady 3/8 pulse.",
+        "Note the G-major key signature (F♯ in the left hand in measure 7)."
+      ]
+    },
+    "l4-p44-thumb-theory": {
+      "title": "Passing the fingers over the thumb",
+      "subtitle": "Technique for passing finger 2 over the thumb (1) while keeping the wrist steady",
+      "summary": "When passing fingers over the thumb, keep the arm and wrist still so the notes move smoothly, preparing for scale playing.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Technique for passing a finger over the thumb"
+        },
+        {
+          "kind": "paragraph",
+          "text": "In the exercises on pages 44–45, finger 2 passes gently over the thumb (1) to the adjacent key (for example, right hand: G4(1)–F♯4(2)–G4(1), or C5(1)–B4(2)–C5(1)). This directly prepares you for scale technique."
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Important note from the book",
+          "text": "When passing fingers over the thumb, keep the arm and wrist still. Only make a slight rotation at the joint of finger 2 as it passes over finger 1; do not move the elbow outward."
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Exercises 1 and 2: repeat each pattern 4 times to get used to the feeling of passing finger 2 over finger 1.",
+            "Exercise 3 (G major): combine the finger crossing with an accidental sharp (A♯4 in measures 5 and 7).",
+            "Exercise 4 (C major): practice the dashed slur passages separately 4 times (measures 7–8 and 15–16)."
+          ]
+        }
+      ]
+    },
+    "l4-p44-ex-01": {
+      "title": "Passing a Finger Over the Thumb — Exercise 1",
+      "subtitle": "Repeat 4 times — Pass finger 2 over finger 1 on the black F♯ key",
+      "summary": "Short pattern repeated 4 times to practise the thumb-under motion of finger 2 in both hands simultaneously.",
+      "practiceTips": [
+        "Keep the arm and wrist still; only finger 2 should tuck neatly under finger 1 to reach the black F♯ key."
+      ]
+    },
+    "l4-p44-ex-02": {
+      "title": "Thumb-under — Exercise 2",
+      "subtitle": "Repeat 4 times — Finger 2 passing under finger 1 on white keys",
+      "summary": "This pattern, repeated on white keys, develops finger 2’s flexibility and accuracy as it passes under the thumb.",
+      "practiceTips": [
+        "Keep a steady 4/4 pulse and avoid tensing the wrist as you repeat 4 times."
+      ]
+    },
+    "l4-p44-ex-03": {
+      "title": "Thumb-under — Exercise 3 (G major)",
+      "subtitle": "Applying the thumb-under motion with F♯ and the unusual A♯",
+      "summary": "Practice in G major, developing the reflex to pass finger 2 under finger 1 and handle the unusual accidental A♯4.",
+      "practiceTips": [
+        "Count 1–2–3–4 evenly in the first measure.",
+        "Watch for A♯4 (black key) in measures 5 and 7."
+      ]
+    },
+    "l4-p44-ex-04": {
+      "title": "Thumb-under — Exercise 4 (C major)",
+      "subtitle": "Both hands in common time — Practise measures 7–8 and 15–16 4 times",
+      "summary": "A combined exercise in running eighth notes and thumb-under motions 2–1/3–1, over steady quarter notes in the left hand.",
+      "practiceTips": [
+        "Practise the two marked passages (‘4 times’) separately (measures 7–8 and 15–16) before playing the whole piece."
+      ]
+    },
+    "l4-p45-meunier-tu-dors": {
+      "title": "Meunier, tu dors! (Sleep, miller, sleep!)",
+      "subtitle": "Somewhat ponderous — 3/4 time with a 1-beat upbeat",
+      "summary": "This French folk song imitates the mill’s steady turning rhythm, combining the thumb-under motion 2–1 in measures 3 and 7.",
+      "practiceTips": [
+        "The left hand holds the low C3 evenly for the full measure while E3 is played on beats 2 and 3.",
+        "Pass finger 2 (B4) smoothly under finger 1 (C5) in measures 3 and 7."
+      ]
+    },
+    "l4-p45-petite-berceuse": {
+      "title": "Petite berceuse (Little Lullaby)",
+      "subtitle": "Very gently — G major (F♯), 6/8 time, left hand changes to treble clef",
+      "summary": "A poetic lullaby in 6/8 in G major, with a fermata (𝄐), a section where both hands move in parallel counterpoint, and a left-hand change to treble clef in measure 17.",
+      "practiceTips": [
+        "Hold the note with the fermata (𝄐) in measure 13 (the 12th measure after the upbeat) for longer.",
+        "Note that the left hand changes to treble clef from measure 17, and gradually slows down (rall.) over the final 4 measures."
+      ]
+    },
+    "l5-p46-level5-theory": {
+      "title": "Level 5 — Hand extensions, contractions, and chords",
+      "subtitle": "Expand hand technique for steadier, richer playing",
+      "summary": "At Level 5, students encounter three core techniques: hand extensions (reaching beyond a five-finger position), hand contractions (bringing the fingers closer together), and playing several notes in a chord at once.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Introducing Level 5"
+        },
+        {
+          "kind": "paragraph",
+          "text": "At Level 5, you will learn hand extensions, contractions, and chords with several notes. The exercises become more challenging to make your fingers more supple and skilful, building a solid foundation for richer playing."
+        },
+        {
+          "kind": "callout",
+          "tone": "note",
+          "title": "How to practise two-note chords (dyads)",
+          "text": "Press 2 keys firmly and deeply at the same time with 2 fingers—make sure both notes sound evenly, without being out of time or tensing the wrist."
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Extension: keep the hand relaxed and widen the distance between two fingers (for example, fingers 1–2 or 1–5) instead of staying in a fixed position over 5 adjacent keys.",
+            "Contraction: bring the fingers closer together (groups of 3 fingers: 1–2–3, 2–3–4, 3–4–5) to shift hand position smoothly.",
+            "Spend extra time carefully practising passages marked with a staccato dot and repeated measures marked ‘4 times’.",
+            "Continue practising solfège to read note names, pitches, and rhythms correctly at the same time."
+          ]
+        }
+      ]
+    },
+    "l5-p46-ex-01": {
+      "title": "Hand-Extension Exercise — Exercise 1",
+      "subtitle": "Seventh extension (G4–F5) — Play 4 times",
+      "summary": "Practise opening the hand from G (right-hand finger 1 / left-hand finger 5) up to the F an octave above, then bringing the hand back by step.",
+      "practiceTips": [
+        "Relax the wrist when jumping from G4 to F5; do not twist the elbow.",
+        "Repeat 4 times at an even tempo, then play hands together 2 octaves apart."
+      ]
+    },
+    "l5-p46-ex-02": {
+      "title": "Hand-Extension Exercise — Exercise 2",
+      "subtitle": "Descending extension back to G — Play 4 times",
+      "summary": "The descending direction of the hand-extension exercise: move down by step from F5, then extend back to G4.",
+      "practiceTips": [
+        "Keep right-hand finger 5 and left-hand finger 1 firm when starting from F5/E5.",
+        "Repeat 4 times with an even touch."
+      ]
+    },
+    "l5-p46-ex-03": {
+      "title": "Two-Note Chord Exercise — Exercise 3",
+      "subtitle": "Ascending and descending thirds in 3/4 time",
+      "summary": "Practise pressing 2 keys firmly and deeply at the same time with finger pairs 1–3, 2–4, and 3–5.",
+      "practiceTips": [
+        "Lower the weight of the arm evenly onto both keys so that both notes sound at the same moment.",
+        "Listen for whether one note sounds later than the other."
+      ]
+    },
+    "l5-p46-ex-04": {
+      "title": "Two-Note Chord Exercise — Exercise 4",
+      "subtitle": "Slurred consecutive thirds — 4 times",
+      "summary": "Move smoothly between two adjacent pairs of thirds within the same legato slur.",
+      "practiceTips": [
+        "Press both keys firmly, then lift gently and together as you move to the next pair.",
+        "Repeat 4 times with each hand before playing hands together."
+      ]
+    },
+    "l5-p46-ex-05": {
+      "title": "Accompaniment Chord Exercise — Exercise 5",
+      "subtitle": "Single bass note alternating with two-note chords",
+      "summary": "Imitate a basic waltz accompaniment rhythm: beat 1 is a single bass note; beats 2–3 are a third (E–G) or a second (F–G).",
+      "practiceTips": [
+        "Clearly distinguish the firm single note on beat 1 from the crisp, even two-note chords on beats 2–3.",
+        "Take care to move gently down to B3 in measures 4 and 6."
+      ]
+    },
+    "l5-p46-ex-06": {
+      "title": "Hand Extension and Chordal Accompaniment — Exercise 6",
+      "subtitle": "Two-hand exercise in 3/4 time — Sustained chordal accompaniment",
+      "summary": "The right hand practises a sixth extension (E5–G4) in a legato melody; the left hand plays two-note chords sustained for 3 beats, marked with accents ( > ).",
+      "practiceTips": [
+        "Slightly accent beat 1 in the left hand for the first 4 measures, following the accent marks (>).",
+        "Keep the right wrist very flexible when jumping between G4 and E5/D5."
+      ]
+    },
+    "l5-p46-ex-07": {
+      "title": "Hand Extension and Chordal Accompaniment — Exercise 7",
+      "subtitle": "Two left-hand voices: sustained C3 bass + two-note chords",
+      "summary": "The left hand holds the C3 bass note throughout the measure while the two upper fingers play chords in thirds and seconds on beats 2 and 3.",
+      "practiceTips": [
+        "Do not lift finger 5 (C3) in the left hand while playing the E3–G3 or F3–G3 chord on beats 2–3.",
+        "Note the quarter rest on beat 3 in measure 4, left hand."
+      ]
+    },
+    "l5-p47-cyrano": {
+      "title": "Cyrano de Bergerac",
+      "subtitle": "Lively — C major, C time with a 1-beat pickup",
+      "summary": "A lively piece with the left hand accompanying in two-note march-style chords; the middle section shifts to two-voice G major / D7 chords (with F♯3).",
+      "practiceTips": [
+        "Play cheerfully and crisply through the pickup pairs of eighth notes.",
+        "Middle section (after the double barline): the left hand sustains the G3 / F♯3 bass note while fingers 1–2–3 play the chords above.",
+        "Note: The Vietnamese edition misplaces the low G3 on the fifth staff line (A3) in the first and last measures of the middle section; the digitized score correctly retains the original G3, harmonized with B3–D4."
+      ]
+    },
+    "l5-p47-valse-alsacienne": {
+      "title": "Valse Alsacienne (Alsatian Waltz)",
+      "subtitle": "Very rhythmic — G major (F♯), 1st/2nd endings",
+      "summary": "A graceful waltz in G major with a clear accent on beat 1, 1st/2nd endings, and three-note G–B–D chords in the left hand.",
+      "practiceTips": [
+        "Follow the finger numbers exactly to play the chords accurately.",
+        "Clearly accent beat 1 of each waltz measure; play beats 2–3 more lightly."
+      ]
+    },
+    "l5-p48-ex-01": {
+      "title": "Continuous finger-stretching exercise",
+      "subtitle": "Stretch a third between fingers 1–2 (ascending) and 5–4 (descending)",
+      "summary": "A Hanon-style stretching pattern ascends from C4 to B4, then descends from G5 to C4, developing flexibility between fingers 1–2 in the right hand and 5–4 in the left hand.",
+      "practiceTips": [
+        "Keep the eighth notes perfectly even; do not pause at the third intervals.",
+        "Practice hands separately (left hand two octaves lower) before putting them together."
+      ]
+    },
+    "l5-p48-ex-02": {
+      "title": "Two-hand call-and-response finger-stretching exercise",
+      "subtitle": "Alternate 6 eighth notes and a dotted half note — (3 times)",
+      "summary": "The hands take turns playing groups of 6 legato eighth notes followed by a dotted half note, stretching a third between fingers 1–3 (right hand) and 3–5 (left hand).",
+      "practiceTips": [
+        "Hold the dotted half note for all 3 beats while the other hand plays its group of 6 eighth notes.",
+        "Repeat 3 times continuously without breaking the pulse."
+      ]
+    },
+    "l5-p48-ex-03": {
+      "title": "A minor position — Exercise",
+      "subtitle": "A minor hand position (A–B–C–D–E), stretching down to F4 and up to G♯4",
+      "summary": "Become familiar with the characteristic wistful color of A minor in the 5-finger A–E position; section B practices reaching finger 1/5 down to the white F key and up to the black G♯ key.",
+      "practiceTips": [
+        "Play the left hand two octaves below the right hand.",
+        "Note the G♯4 (black key) in the final measure of section B."
+      ]
+    },
+    "l5-p48-ex-04": {
+      "title": "A minor position — Melodic lesson",
+      "subtitle": "Hold the A2 bass for the whole measure; G♯4 at the end",
+      "summary": "A gentle melodic lesson in A minor, practicing a whole-note bass (A2) in the left hand alongside right-hand slurs and the leading tone G♯4 resolving to the tonic A.",
+      "practiceTips": [
+        "Clearly count “1 – 2 – 3 – 4” in the first two measures and hold A2 (left-hand finger 5) for all 4 beats.",
+        "Note G♯4 (black key) in the final measure."
+      ]
+    },
+    "l5-p49-valsons-toujours": {
+      "title": "Valsons toujours (Let’s Waltz Every Day)",
+      "subtitle": "Upbeat — C major changing to G major (measure 17), D.C. al FIN",
+      "summary": "A spirited waltz in three-part (ABA) form: the opening section is in C major, the middle section changes to a G major key signature (F♯) from measure 17, then it returns to the beginning and ends at FIN.",
+      "practiceTips": [
+        "Note the change to the G major key signature (play every F as F♯) from measure 17.",
+        "Play the long right-hand slurs smoothly, keeping the waltz pulse light and upbeat."
+      ]
+    },
+    "l5-p49-chant-arabe": {
+      "title": "Chant Arabe (Arabic Song)",
+      "subtitle": "A minor — 3/4 time, accent marks (>), D.C. al FIN",
+      "summary": "An exotic-sounding melody in A minor in 3/4 time (as in the original edition), over a steady low A2–E3 fifth ostinato like a drumbeat; play from the beginning to FIN after reaching D.C.",
+      "practiceTips": [
+        "Lift each finger from its key only when another finger has pressed the next key (legato).",
+        "Play the accented notes (>) on beat 1 strongly and clearly."
+      ]
+    },
+    "l5-p50-ex-01": {
+      "title": "Finger-tucking exercise — Fingers 1–2–3",
+      "subtitle": "6/8 time — Contract the hand position using the 3-finger group 1–2–3",
+      "summary": "Practice tucking fingers while ascending and descending through groups of 3 eighth notes in 6/8, using fingers 1–2–3 (right hand) and 3–2–1 (left hand).",
+      "practiceTips": [
+        "Move the hand smoothly as finger 1 tucks in close to finger 3.",
+        "Feel the 2 main beats in each 6/8 measure."
+      ]
+    },
+    "l5-p50-ex-02": {
+      "title": "Finger-tucking exercise — Fingers 2–3–4",
+      "subtitle": "6/8 time — Contract the hand position using the 3-finger group 2–3–4",
+      "summary": "Same melody as exercise 1, but played with the middle finger group 2–3–4 to develop greater independence and flexibility.",
+      "practiceTips": [
+        "Keep the tips of fingers 3 and 4 rounded; avoid collapsing the first knuckles."
+      ]
+    },
+    "l5-p50-ex-03": {
+      "title": "Finger-tucking exercise — Fingers 3–4–5",
+      "subtitle": "6/8 time — Contract the hand position using the weaker 3-finger group 3–4–5",
+      "summary": "Same melody as exercise 1, but played with fingers 3–4–5 to develop strength and control in the ring and little fingers.",
+      "practiceTips": [
+        "Practice at a comfortable slow tempo to keep the volume even among fingers 3, 4, and 5."
+      ]
+    },
+    "l5-p50-ex-04": {
+      "title": "Right-hand stretching and left-hand finger-tucking exercise",
+      "subtitle": "Both hands in C time — Contrast stretching (RH) and finger-tucking (LH)",
+      "summary": "While the right hand stretches fingers 1–2–5 wide and holds a whole note, the left hand steps upward and tucks from finger 1 to finger 3 to shift position and continue.",
+      "practiceTips": [
+        "Practice the right hand separately, remembering to stretch a third between fingers 1–2 and a fourth between fingers 2–5.",
+        "In the left hand, note the tuck from finger 1 to finger 3 in the even-numbered measures."
+      ]
+    },
+    "l5-p50-ex-05": {
+      "title": "G minor position — Exercise",
+      "subtitle": "Key signature with 2 flats (B♭, E♭) — Only B♭ is used in the piece",
+      "summary": "Practice the 5-finger G minor position (G–A–B♭–C–D). The standard key signature has 2 flats (B♭, E♭), but the piece uses only the black B♭ key.",
+      "practiceTips": [
+        "Keep finger 3 firmly on the black B♭ key in both hands.",
+        "Practice the right hand alone, then the left hand 2 octaves lower."
+      ]
+    },
+    "l5-p50-ex-06": {
+      "title": "G minor position — Lesson",
+      "subtitle": "Both hands, 3/4 time in G minor (2 flats: B♭, E♭)",
+      "summary": "A call-and-response melody lesson between the hands in G minor: the right hand leads the melody for the first 4 measures, the left hand answers in measures 5–6, then both hands blend together to the end.",
+      "practiceTips": [
+        "Count “1 – 2 – 3” clearly in the first measure so the left hand enters precisely on beat 3.",
+        "Note that the reminder flats (♭) in measure 1 (RH) and measure 3 (LH) are both B♭."
+      ]
+    },
+    "l5-p51-bon-voyage": {
+      "title": "Bon voyage! (Have a safe journey)",
+      "subtitle": "Moderately, spirited — C major, common time (C)",
+      "summary": "A cheerful, lively march-like piece in C major, developing coordination through call-and-response quarter notes and eighth notes between the hands.",
+      "practiceTips": [
+        "Keep a steady rhythm in the left-hand eighth-note pairs (G3–F3).",
+        "Clearly shape the legato phrasing under each long slur in the right hand."
+      ]
+    },
+    "l5-p51-air-dautrefois": {
+      "title": "Air d'autrefois (Song of Long Ago)",
+      "subtitle": "Slow, clear — G minor (B♭, E♭), with F♯",
+      "summary": "A gentle classical piece in G minor (2 flats: B♭, E♭), with an unusual F♯ leading tone in the left hand, beginning with a call-and-response phrase between the hands.",
+      "practiceTips": [
+        "Note the 2-flat key signature (B♭, E♭) and the black F♯ keys in measures 6, 10, and 12 of the left hand.",
+        "Play slowly and clearly, and keep the half notes ringing evenly."
+      ]
+    },
+    "l5-p52-natural-theory": {
+      "title": "The natural sign (♮), D minor position, and Canon",
+      "subtitle": "How to return notes to their natural pitch and an introduction to the canon form",
+      "summary": "The natural sign (♮) cancels a flat (♭) or sharp (♯), returning the note to its natural white key. This page also introduces the D minor position (with C♯) and the canon form.",
+      "theoryBlocks": [
+        {
+          "kind": "diagram",
+          "diagramId": "accidentals",
+          "caption": "The natural sign (♮) cancels the effect of a sharp or flat.",
+          "rows": [
+            {
+              "name": "Sharp",
+              "desc": "Raises a note by a semitone."
+            },
+            {
+              "name": "Flat",
+              "desc": "Lowers a note by a semitone."
+            },
+            {
+              "name": "Natural",
+              "desc": "Restores a note to its original natural pitch."
+            }
+          ]
+        },
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "The natural sign (♮)"
+        },
+        {
+          "kind": "paragraph",
+          "text": "The natural sign (♮) returns a note to its natural pitch, canceling a sharp (♯) or flat (♭) from the key signature or an earlier accidental in the same measure."
+        },
+        {
+          "kind": "callout",
+          "tone": "note",
+          "title": "Example in F major (Lesson 3)",
+          "text": "The F major key signature makes every B a B♭ (black key). When you see B♮ (B natural), play the natural B on the white key; its effect lasts until the end of that measure."
+        },
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "D minor position & Canon"
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "D minor position: key signature of 1 flat (B♭), often using the leading tone C♯ to create a pull toward the tonic D.",
+            "Canon: a musical form in which both hands play the same melody in turn, with a time delay (for example, the left hand enters 3 eighth-note beats after the right hand in Lesson 7).",
+            "Always practice legato carefully, following the slurs to make the music more expressive."
+          ]
+        }
+      ]
+    },
+    "l5-p52-ex-01": {
+      "title": "Legato exercise in F major — Lesson 1",
+      "subtitle": "F position (F–C), practicing legato slurs",
+      "summary": "Practice playing legato through a sequence of quarter notes and eighth notes in the F major key signature (B♭).",
+      "practiceTips": [
+        "Keep the fingers connected smoothly; do not lift from the keys within the slur.",
+        "Practice the right hand alone, then the left hand 2 octaves lower."
+      ]
+    },
+    "l5-p52-ex-02": {
+      "title": "Steady eighth-note exercise in F major — Lesson 2",
+      "subtitle": "F position (F–C), continuous eighth-note rhythm",
+      "summary": "Practice evenness between the fingers while playing continuous eighth notes with the black B♭ key.",
+      "practiceTips": [
+        "Keep the wrist relaxed and play evenly with fingers 3 and 4 across the B♭ key."
+      ]
+    },
+    "l5-p52-ex-03": {
+      "title": "Natural sign (♮) exercise — Lesson 3",
+      "subtitle": "Practice B♮ canceling the B♭ in the key signature within a measure",
+      "summary": "Introduces the natural sign (♮) directly on the note B (B♮) in the F major key signature; it remains in effect until the end of the measure.",
+      "practiceTips": [
+        "Clearly distinguish B♭ (black key) in measure 1 from B♮ (white key) in measures 2 and 3.",
+        "Note that the natural signs at the start of measures 2 and 3 remain in effect for the B on beat 4 as well."
+      ]
+    },
+    "l5-p52-ex-04": {
+      "title": "Lesson — 3/4 time in F major (Lesson 4)",
+      "subtitle": "Steady — Slurred eighth notes over left-hand chords",
+      "summary": "Practice an even group of 6 eighth notes in the right hand’s upper register over left-hand third-based chords and the note C4 in 3/4 time.",
+      "practiceTips": [
+        "Clearly count 1 - 2 - 3 in each measure to keep an even tempo.",
+        "Move gently between the F3–A3 and E3–G3 chords in the left hand."
+      ]
+    },
+    "l5-p52-ex-05": {
+      "title": "Lesson — 6/8 time in F major (Lesson 5)",
+      "subtitle": "Slowly — Arpeggiated melody over sustained fifths and sixths",
+      "summary": "Practice the right hand playing a legato arpeggio from C5 to A5 in 6/8 time over dotted half notes in the left hand (with 2 voices in measure 5).",
+      "practiceTips": [
+        "Hold the F3 for the full measure 5 in the lower left-hand voice while the upper voice moves down from A3 to G3."
+      ]
+    },
+    "l5-p52-ex-06": {
+      "title": "D minor position — Exercise (Lesson 6)",
+      "subtitle": "D minor position (D–A) with leading tone C♯",
+      "summary": "Become familiar with the 5-finger D minor position (D–A), with a B♭ key signature and the unusual black C♯ key.",
+      "practiceTips": [
+        "Curl the right-hand thumb and left-hand little finger slightly down onto the black C♯ key in measures 4 and 6."
+      ]
+    },
+    "l5-p52-ex-07": {
+      "title": "Canon — Round (Lesson 7)",
+      "subtitle": "D minor, 6/8 time — Two voices in pursuit",
+      "summary": "A lesson on the canon form: the left hand enters half a measure after the right hand (3 eighth-note beats), imitating the right-hand melody.",
+      "practiceTips": [
+        "Count 1-2-3-4-5-6 firmly so the left hand enters on beat 4 of the first measure.",
+        "Listen for balanced dialogue between the right- and left-hand voices."
+      ]
+    },
+    "l5-p53-souvenir-de-bale": {
+      "title": "Souvenir de Bâle (Memory of Basel)",
+      "subtitle": "Elegant — F major, 3/4 time",
+      "summary": "An elegant waltz in F major, with a closing phrase using both B♮ (B natural) and B♭ (B flat) in succession in measure 7.",
+      "practiceTips": [
+        "Measure 7, right hand: clearly play B♮ (white key) before returning to B♭ (black key).",
+        "Play beat 1 in the left hand gently and warmly to bring out the elegant melody."
+      ]
+    },
+    "l5-p53-madelon": {
+      "title": "Madelon",
+      "subtitle": "Rhythmically — F major, 6/8 time, with an upbeat of 1 eighth note",
+      "summary": "A lively folk tune in 6/8 time with a one-eighth-note anacrusis, an accent mark (>) on beat 1, and a sustained left-hand bass chord throughout each measure.",
+      "practiceTips": [
+        "Count the upbeat on beat 6 lightly, then clearly accent beat 1 in measures marked with an accent (>).",
+        "The final measure contains 5 eighth notes (balanced by the 1-eighth-note anacrusis at the beginning of the piece)."
+      ]
+    },
+    "l5-p53-ma-tendre-musette": {
+      "title": "O ma tendre musette! (Oh, my beloved musette pipe)",
+      "subtitle": "Very expressively — D minor, 6/8 time, with a fermata (𝄐)",
+      "summary": "An expressive, lyrical piece in D minor, with left-hand broken chords, the leading tone C♯, and a fermata (𝄐) at the end of measure 8.",
+      "practiceTips": [
+        "Slow down in measure 7 and freely broaden the tempo at the fermata (𝄐) in measure 8.",
+        "Note that the left-hand 5th finger holds the bass note A3 while the upper fingers descend through F4–E4–D4–C♯4 in measure 7."
+      ]
+    },
+    "l5-p54-ex-01": {
+      "title": "Finger Stretch — Extending a 6th and 7th (Exercise 1)",
+      "subtitle": "Stretch the hand upward from G4 to E5/F5",
+      "summary": "A finger-stretch exercise that helps the hand reach flexibly between fingers 1 and 5 across a 6th (G–E) and a 7th (G–F).",
+      "practiceTips": [
+        "Begin very slowly, then gradually increase the speed once the movement feels smooth and even.",
+        "Do not tense your wrist as you stretch between fingers 1 and 5."
+      ]
+    },
+    "l5-p54-ex-02": {
+      "title": "Finger Stretch — Descending from a 6th and 7th (Exercise 2)",
+      "subtitle": "Reverse the stretch, descending toward G4",
+      "summary": "A counterpart to Exercise 1: start on the higher note and stretch downward to G (right-hand finger 1 / left-hand finger 5).",
+      "practiceTips": [
+        "Repeat many times, very slowly, so your hands become accustomed to the distance between the keys without straining."
+      ]
+    },
+    "l5-p54-ex-03": {
+      "title": "Repeated Notes in Pairs — 2/4 Time (Exercise 3)",
+      "subtitle": "Change fingers on repeated notes (1–2, 2–3, 3–4)",
+      "summary": "Practice changing fingers quickly and decisively on each pair of repeated notes, moving stepwise up and down.",
+      "practiceTips": [
+        "Try each of the 3 fingerings given in the book in turn: right hand (1–2, 2–3, 3–4 ascending; 2–1, 3–2, 4–3 descending)."
+      ]
+    },
+    "l5-p54-ex-04": {
+      "title": "Repeated Notes in Groups of 3 — 6/8 Time (Exercise 4)",
+      "subtitle": "Change fingers 3–2–1 / 4–3–2 on the same key",
+      "summary": "Practice finger-tip bounce, clarity, and flexibility when playing 3 consecutive repeated notes with 3 different fingers.",
+      "practiceTips": [
+        "Practice the 3–2–1 fingering, then 4–3–2, in turn with both hands.",
+        "Gently draw each fingertip inward toward the palm after each key strike so the note rings out brightly."
+      ]
+    },
+    "l5-p54-ex-05": {
+      "title": "Lesson — Alternating Repeated Notes (Exercise 5)",
+      "subtitle": "Evenly — F major, 6/8 time",
+      "summary": "Apply the 3–2–1 repeated-note technique, alternating between the right hand (measures 1–4) and left hand (measures 5–7), combined with broken-chord accompaniment. (Note: In the reprint, the left hand in mm. 5–8 was printed one step too high as G3/F3; it has been corrected to F3/E3 to match the F-major harmony.)",
+      "practiceTips": [
+        "Keep a steady pulse between the hands as you move from a group of 3 arpeggiated eighth notes to a group of 3 repeated notes."
+      ]
+    },
+    "l5-p54-ex-06": {
+      "title": "Lesson — Playing Strongly in C Major (Exercise 6)",
+      "subtitle": "Play strongly — Back to C major, 3/4 time",
+      "summary": "Move from F major back to C major (no key signature), practicing a robust sound with wide-spanning broken-chord patterns and ascending eighth-note runs.",
+      "practiceTips": [
+        "Play with clear strength and a firm touch, but keep your wrist flexible during ascending eighth-note runs."
+      ]
+    },
+    "l5-p54-ex-07": {
+      "title": "Lesson — Descending Call and Response with 1st and 2nd Endings (Exercise 7)",
+      "subtitle": "Slowly — C major, 3/4 time, with 1st and 2nd endings",
+      "summary": "A steady descending call-and-response melody between the hands in C major (no sharps in the printed score), using a 5–4 finger change on the repeated E5 in the 1st ending to return to the beginning.",
+      "practiceTips": [
+        "Play the 1st ending the first time (change from finger 5 to 4 on E5 to return to finger 3 in measure 1); the second time, skip to the 2nd ending and finish."
+      ]
+    },
+    "l5-p55-chant-des-montagnes": {
+      "title": "Chant des montagnes (Song of the Mountains)",
+      "subtitle": "Light and graceful — C major, 3/8 time, with a one-eighth-note anacrusis",
+      "summary": "A clear, mountain-inspired miniature in C major and 3/8 time, applying the 3–2–1 finger change on the repeated notes E5 and F5.",
+      "practiceTips": [
+        "Keep the 3–2–1 finger change light and clear on each group of 3 repeated E5 and F5 notes.",
+        "Feel the light, flowing pulse of beats 1–2–3 in 3/8 time."
+      ]
+    },
+    "l5-p55-marie-trempton-pain": {
+      "title": "Marie tremp'ton pain (Marie Soaks Her Bread)",
+      "subtitle": "Cheerfully — F major, 6/8 time, D.C. al FIN",
+      "summary": "A lively folk tune in F major and 6/8 time, in an A–B–A form (D.C. al FIN), developing an even left-hand broken-chord accompaniment and cheerful repeated-note motifs.",
+      "practiceTips": [
+        "Play through measure 16; at D.C., return to the beginning and finish at FIN (the end of measure 8).",
+        "Always follow the fingerings given in the piece, especially the right-hand passage in measures 13–15."
+      ]
+    },
+    "l6-p56-dynamics-theory": {
+      "title": "Dynamic nuances",
+      "subtitle": "f, mf, p, crescendo, and decrescendo / diminuendo",
+      "summary": "Changing the sound's character by pressing the keys with more or less finger force helps create a distinctive expressive style when playing piano.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Basic Dynamic Levels"
+        },
+        {
+          "kind": "paragraph",
+          "text": "At Level 6, players need to know how to vary the sound's character (nuance) rather than playing with the same force throughout. A piano's sound changes depending on how forcefully or gently the fingers press the keys, combined with legato or staccato articulation."
+        },
+        {
+          "kind": "diagram",
+          "diagramId": "dynamics-scale",
+          "caption": "The dynamic scale ranges from soft (p — piano), moderately loud (mf — mezzo-forte), to loud (f — forte), along with the two markings crescendo and decrescendo.",
+          "rows": [
+            {
+              "name": "Piano",
+              "desc": "Soft, very gentle"
+            },
+            {
+              "name": "Mezzo-forte",
+              "desc": "Moderately loud"
+            },
+            {
+              "name": "Forte",
+              "desc": "Loud, with a firm sound"
+            },
+            {
+              "name": "Crescendo",
+              "desc": "Gradually louder"
+            },
+            {
+              "name": "Decrescendo",
+              "desc": "Gradually softer"
+            }
+          ]
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "f (forte — loud): press the keys down firmly and decisively, avoiding a heavy or stiff touch.",
+            "mf (mezzo-forte — moderately loud): press the keys more gently than for forte.",
+            "p (piano — soft): play as gently as possible.",
+            "Crescendo (cresc. / <): gradually increase the volume.",
+            "Decrescendo or diminuendo (decresc., dim. / >): gradually decrease the loudness."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "General rule",
+          "text": "As the notes rise in pitch, the volume usually increases; conversely, as the notes descend, the volume decreases."
+        }
+      ]
+    },
+    "l6-p56-ex-01": {
+      "title": "Dynamics — Exercise 1 (f / p)",
+      "subtitle": "Repeat 10 times — Contrast loud (f) and soft (p)",
+      "summary": "Practice playing with different strengths of touch on the same G key (G4), repeating with fingers 2, 3, and 4.",
+      "practiceTips": [
+        "Play the exercise 10 times, alternating fingers 2, 3, and 4 as indicated in the book.",
+        "Play f firmly while keeping the wrist relaxed, then change to p as softly as possible."
+      ]
+    },
+    "l6-p56-ex-02": {
+      "title": "Dynamics — Exercise 2 (p / mf / f)",
+      "subtitle": "Repeat 5 times — Increase through the levels p → mf → f",
+      "summary": "Practice feeling three distinct levels of volume, from soft (p) to moderately loud (mf) to loud (f) on the G key.",
+      "practiceTips": [
+        "Keep a clear difference in volume between p, mf, and f.",
+        "Repeat the exercise with fingers 2, 3, and 4 in both hands."
+      ]
+    },
+    "l6-p56-ex-03": {
+      "title": "Dynamics — Exercise 3 (f / mf / p)",
+      "subtitle": "Repeat 5 times — Decrease through the levels f → mf → p",
+      "summary": "Practice gradually decreasing the strength of the touch through three levels, from loud (f) to moderately loud (mf) to soft (p).",
+      "practiceTips": [
+        "Control the weight of your arm so the final note (p) sounds gentle without being cut off."
+      ]
+    },
+    "l6-p56-ex-04": {
+      "title": "Dynamics — Exercise 4 (Crescendo & Decrescendo)",
+      "subtitle": "Apply the rule: rising pitch → gradually louder; falling pitch → gradually softer",
+      "summary": "Practice playing a two-measure phrase legato, with the dynamic diamond shapes p < f >, and ending p → mf → p.",
+      "practiceTips": [
+        "Gradually increase the volume as the melody rises and ease the pressure as it falls."
+      ]
+    },
+    "l6-p56-ex-05": {
+      "title": "Dynamics — Exercise 5 (Hands in Dialogue, p < f)",
+      "subtitle": "Hands take turns with a crescendo from p → f, following the ascending-step pattern",
+      "summary": "The right and left hands take turns holding a sustained half note while the other hand plays three ascending eighth notes in a crescendo from p to f.",
+      "practiceTips": [
+        "Hold the tied half note firmly in each hand while the other hand clearly shapes the crescendo, p < f."
+      ]
+    },
+    "l6-p56-ex-06": {
+      "title": "Dynamics — Exercise 6 (6/8 Wave)",
+      "subtitle": "Repeat 4 times — Continuous dynamic rise and fall over sustained accompaniment notes",
+      "summary": "The right hand plays 6/8 eighth notes with passing sharps (D#, F#, A#) in a crescendo/decrescendo wave; the left hand holds the fifth, C–G.",
+      "practiceTips": [
+        "Play the exercise 4 times, emphasizing the F5–E5 peak in measures 4–5.",
+        "Watch for the accidentals D♯, F♯, and A♯ in the second half of each measure."
+      ]
+    },
+    "l6-p57-carnaval-venise": {
+      "title": "Carnaval de Venise (Carnival in Venice)",
+      "subtitle": "To the rhythm of rowing — 6/8 barcarolle",
+      "summary": "A famous piece in 6/8 with a one-eighth-note upbeat; practice shaping gentle crescendo/decrescendo swells in a rocking, rowing rhythm.",
+      "practiceTips": [
+        "Keep the left-hand broken-chord accompaniment very soft and even, like the sound of waves lapping.",
+        "Watch for F♯5 and the natural sign on Fn5 in measures 12 and 16."
+      ]
+    },
+    "l6-p57-petite-brebis": {
+      "title": "Petite brebis (Little Lamb)",
+      "subtitle": "Peaceful and unhurried — G major (F#), 2/4 time",
+      "summary": "A charming little piece in G major, for practicing careful attention to and accurate observance of the dynamic markings p, f, crescendo, and decrescendo.",
+      "practiceTips": [
+        "Note the G major key signature with one sharp, F♯.",
+        "Sing the phrase softly to feel naturally where the volume increases (cresc.) and where it softens (dim.)."
+      ]
+    },
+    "l6-p58-substitution-theory": {
+      "title": "Finger substitution",
+      "subtitle": "Changing fingers on the same key without interrupting the sound",
+      "summary": "Finger substitution means pressing a piano key with one finger, then replacing it with another while keeping the key depressed, so the sound continues smoothly and the hand remains flexible.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "What is finger substitution?"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Finger substitution is a technique in which one finger presses a piano key, then is quickly and smoothly replaced by another finger while keeping the key depressed so the note continues to sound."
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Common markings: 4-1, 3-1, 3-2, 2-1 (change from the first finger to the next on the same key being held).",
+            "Purpose: helps create a connected sound (legato) and gives the hand greater flexibility of reach.",
+            "When practicing Exercises 6 and 7 on page 58, try each pair of fingers marked in the exercise."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Marmontel’s advice",
+          "text": "“Your success depends largely on the careful attention you give your lessons, not on the amount of time you spend sitting at the piano.”"
+        }
+      ]
+    },
+    "l6-p58-ex-01": {
+      "title": "Finger technique — Exercise 1 (Wrist flexibility & even fingers)",
+      "subtitle": "Eighth notes in common time on G–E",
+      "summary": "A nimble eighth-note exercise combining the thumb holding the G axis (G4) with the other fingers moving stepwise.",
+      "practiceTips": [
+        "Keep the eighth notes even; do not tense the wrist when moving back to the thumb (right hand) or little finger (left hand)."
+      ]
+    },
+    "l6-p58-ex-02": {
+      "title": "Finger technique — Exercise 2 (Holding a sixth span)",
+      "subtitle": "Alternating eighth notes with a fixed high E5",
+      "summary": "Practice gently stretching the thumb and little finger (a sixth, G–E), alternating with ascending and descending stepwise passages.",
+      "practiceTips": [
+        "Relax the hand as soon as finger 5 releases the key to prevent wrist fatigue."
+      ]
+    },
+    "l6-p58-ex-03": {
+      "title": "Finger technique — Exercise 3 (Three-note sequences in 6/8)",
+      "subtitle": "Practice with 1-2-3, then 2-3-4 and 3-4-5",
+      "summary": "A sequence of three-eighth-note motifs ascending and descending across an octave in 6/8 time.",
+      "practiceTips": [
+        "Play in turn with 1-2-3 (RH) / 3-2-1 (LH), then switch to 2-3-4 / 4-3-2 and 3-4-5 / 5-4-3."
+      ]
+    },
+    "l6-p58-ex-04": {
+      "title": "Lesson — Exercise 4 (Dialogue with dynamics)",
+      "subtitle": "Hands take turns playing a stepwise descending melody",
+      "summary": "A two-hand call-and-response exercise with small crescendo/decrescendo swells at the start of each measure.",
+      "practiceTips": [
+        "Play each four-eighth-note phrase smoothly into the half note with a relaxed wrist."
+      ]
+    },
+    "l6-p58-ex-05": {
+      "title": "Lesson — Exercise 5 (6/8 wave)",
+      "subtitle": "Both hands in 6/8, with the left hand holding a sustained octave",
+      "summary": "Right hand plays flowing, wave-shaped groups of 6 eighth notes with crescendo/decrescendo; left hand holds a steady octave of G/A.",
+      "practiceTips": [
+        "Make a neat 1-3 finger substitution at the start of each measure and keep the tone full."
+      ]
+    },
+    "l6-p58-ex-06": {
+      "title": "Finger Substitution — Exercise 6 (2/4)",
+      "subtitle": "Keep the key depressed during the 4-1, 3-1, 3-2, and 2-1 finger changes.",
+      "summary": "A foundational exercise in finger substitution on every white key, ascending and descending through the entire C major scale.",
+      "practiceTips": [
+        "Practice the finger-substitution patterns printed in the book in turn: ascending 4-1, 3-1, 3-2, 2-1; descending 1-4, 1-3, 2-3, 1-2.",
+        "Make sure the key stays depressed during finger changes so the sound rings continuously."
+      ]
+    },
+    "l6-p58-ex-07": {
+      "title": "Finger Substitution — Exercise 7 (common time)",
+      "subtitle": "Finger substitution across a wide span, from G3 up to A4 and back to G3",
+      "summary": "Reinforce continuous finger-substitution technique (4-1, 3-1, 2-1 ascending and 1-4, 1-3, 1-2 descending).",
+      "practiceTips": [
+        "Keep the wrist relaxed and moderately low so the substituting finger can slide gently into the previous finger’s position."
+      ]
+    },
+    "l6-p59-bergere": {
+      "title": "Il était une bergère (The Shepherdess)",
+      "subtitle": "Glide lightly over the keys — F major (B♭), left-hand clef change",
+      "summary": "A lively French folk song in F major, in 6/8 with 1 eighth-note pickup; the left hand changes from bass to treble clef and back to bass clef.",
+      "practiceTips": [
+        "Watch for the F-major key signature (B♭) and the left hand’s change to treble clef in measure 4.",
+        "In the last two measures, both hands return gently (p) to bass clef."
+      ]
+    },
+    "l6-p59-melodie-irlandaise": {
+      "title": "Mélodie Irlandaise (Irish Melody)",
+      "subtitle": "Slowly, with great care — Applying finger substitution",
+      "summary": "An expressive piece in C major, directly applying 1-3 and 2-3 finger-substitution technique on the melody’s white keys.",
+      "practiceTips": [
+        "Use smooth finger substitutions in measure 2 (1-3), measure 3 (2-3), measure 6 (1-3), and measure 14 (1-3) to keep the melody connected.",
+        "Note the clear contrast from f to p in measures 9–12."
+      ]
+    },
+    "l6-p60-ex-01": {
+      "title": "Finger Stretching — Exercise 1",
+      "subtitle": "Stretch the hand from G4 up to F5, pivoting on the thumb",
+      "summary": "Practice the hand’s natural span while holding G4 as an anchor and gradually reaching with fingers 3–4–5 up to F5.",
+      "practiceTips": [
+        "Keep the wrist relaxed; do not strain the little-finger joint when reaching up to F5."
+      ]
+    },
+    "l6-p60-ex-02": {
+      "title": "Finger Stretching — Exercise 2",
+      "subtitle": "Practice stretching to a 5th, 6th, and 7th above G4",
+      "summary": "Reinforce the stretching motion in both hands as you reach from G up to D, E, and F.",
+      "practiceTips": [
+        "Notice the shift from finger 5 on F5 to fingers 4–3 at the end of measure 4."
+      ]
+    },
+    "l6-p60-ex-03": {
+      "title": "Finger Stretching — Exercise 3",
+      "subtitle": "Combine a 6th stretch with a return to the C–G hand position",
+      "summary": "Practice moving smoothly between the stretched position (G–E/F) and the repeated-note group on G.",
+      "practiceTips": [
+        "Keep an even pulse on the repeated G notes between the leaps."
+      ]
+    },
+    "l6-p60-ex-04": {
+      "title": "Three-Note Chords",
+      "subtitle": "Play slowly, pressing the keys firmly (f)",
+      "summary": "Practice basic three-note chords in C major (C, F, G7 inversions), playing all three notes evenly together.",
+      "practiceTips": [
+        "Practice each hand separately first, then play with both hands together.",
+        "Touch the keys simultaneously with all 3 fingertips and play decisively for a full, solid sound."
+      ]
+    },
+    "l6-p60-ex-05": {
+      "title": "Major and Minor Chords",
+      "subtitle": "Compare the colors of C major and C minor (E♭, A♭)",
+      "summary": "The first half (measures 1–8) is in bright C major; the second half (measures 9–16) shifts to C minor with E♭ and A♭, then returns forcefully to E♮.",
+      "practiceTips": [
+        "Listen closely to the change in tone color between the major chord (bright) and the minor chord (warm and subdued).",
+        "Watch for the natural sign on E♮ in the final measure, measure 16."
+      ]
+    },
+    "l6-p60-ex-06": {
+      "title": "Dialogue",
+      "subtitle": "Both hands converse smoothly in F major",
+      "summary": "A two-part contrapuntal exercise in F major (B♭), practicing attentive listening and sustaining each dotted half note evenly while the other hand moves.",
+      "practiceTips": [
+        "Read both parts clearly so the hands follow one another naturally, like two singing voices."
+      ]
+    },
+    "l6-p60-ex-07": {
+      "title": "Finger Contraction",
+      "subtitle": "Bring the fingers from a wide span back into a compact five-finger position",
+      "summary": "Practice narrowing the finger span, alternating between the hands on tied whole notes.",
+      "practiceTips": [
+        "Hold the tied whole note firmly while the other hand plays 8 steady eighth notes."
+      ]
+    },
+    "l6-p61-tyrolienne": {
+      "title": "Tyrolienne",
+      "subtitle": "Country-dance style — F major (B♭), 3/4",
+      "summary": "A lively country dance in 3/4 with 2 eighth notes as a pickup, featuring a repeated passage an octave higher and two-part left hand.",
+      "practiceTips": [
+        "Emphasize the accents (>) clearly on beat 1 to bring out the country-dance feel.",
+        "Note that the left hand changes to treble clef from measure 10 and returns to bass clef in measure 20."
+      ]
+    },
+    "l6-p61-air-populaire": {
+      "title": "Air populaire (Folk Tune)",
+      "subtitle": "Play very legato — D.C. al FIN",
+      "summary": "A folk tune in common time, divided into sections A–B, with instructions to return to the beginning (D.C.) and finish at FIN; keep the hand steady and fingers rounded.",
+      "practiceTips": [
+        "Watch for the F♯5 notes in section B and the 3-5 fingering marking in the last measure before D.C.",
+        "After playing section B, return to the beginning (measure 1) and finish at FIN (measure 8)."
+      ]
+    },
+    "l6-p62-contrary-theory": {
+      "title": "Contrary-Motion and Repeated Scales",
+      "subtitle": "Begin practicing scales with both hands moving symmetrically around a center, then play continuously across 3 octaves",
+      "summary": "Learn why the 5 basic major scales (C, G, D, A, E) should first be practiced in contrary motion before parallel motion, along with a repeated-scale pattern across 3 octaves.",
+      "theoryBlocks": [
+        {
+          "kind": "callout",
+          "tone": "note",
+          "title": "Why begin with contrary motion?",
+          "text": "When both hands move symmetrically (both moving outward or both moving inward), the fingers press the same keys in both hands. This is excellent preparation before practicing ordinary parallel scales."
+        },
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Practice method using the gray area (1 octave)"
+        },
+        {
+          "kind": "list",
+          "ordered": true,
+          "items": [
+            "First, play the scale only within a 1-octave range in the gray rectangle (measures 3 to 6) to avoid confusion and master the turning point.",
+            "Once the playing is even and steady, extend across the full length of each exercise — corresponding to 2 consecutive octaves.",
+            "Keep the arm and wrist completely relaxed; avoid raising the elbow or curling the fingers when passing the thumb under the fingers."
+          ]
+        },
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Scales repeated over 3 octaves"
+        },
+        {
+          "kind": "paragraph",
+          "text": "All major and minor scales can be practised in an extended repeating pattern: ascend 1 octave, continue directly into 2 octaves, then 3 octaves; then descend in reverse order (1 octave → 2 octaves → 3 octaves) at a steady tempo."
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Technique tips for passing the thumb under",
+          "text": "Prepare the thumb beneath the palm from the preceding note, keep the elbow steady, and avoid jerking the wrist at each 3–1 or 4–1 fingering change."
+        }
+      ]
+    },
+    "scale-contrary-c": {
+      "title": "Contrary-motion scale — C major",
+      "subtitle": "C major · no accidentals",
+      "summary": "Play a 2-octave scale in contrary motion, with both hands moving symmetrically in opposite directions (meeting on the middle tonic in measure 5). Both hands use exactly the same fingering.",
+      "practiceTips": [
+        "Practise measures 3–6 separately (shaded area, 1 octave) until smooth before playing the full 2 octaves.",
+        "Keep the wrist supple and the arm still when passing the thumb under finger 3 or finger 4.",
+        "Note that both hands reach the tonic with finger 1 in measure 5 and finish with finger 5."
+      ]
+    },
+    "scale-contrary-g": {
+      "title": "Contrary-motion scale — G major",
+      "subtitle": "G major · 1 sharp (F#)",
+      "summary": "Play a 2-octave scale in contrary motion, with both hands moving symmetrically in opposite directions (meeting on the middle tonic in measure 5). Both hands use exactly the same fingering.",
+      "practiceTips": [
+        "Practise measures 3–6 separately (shaded area, 1 octave) until smooth before playing the full 2 octaves.",
+        "Keep the wrist supple and the arm still when passing the thumb under finger 3 or finger 4.",
+        "Note that both hands reach the tonic with finger 1 in measure 5 and finish with finger 5."
+      ]
+    },
+    "scale-contrary-d": {
+      "title": "Contrary-motion scale — D major",
+      "subtitle": "D major · 2 sharps (F#, C#)",
+      "summary": "Play a 2-octave scale in contrary motion, with both hands moving symmetrically in opposite directions (meeting on the middle tonic in measure 5). Both hands use exactly the same fingering.",
+      "practiceTips": [
+        "Practise measures 3–6 separately (shaded area, 1 octave) until smooth before playing the full 2 octaves.",
+        "Keep the wrist supple and the arm still when passing the thumb under finger 3 or finger 4.",
+        "Note that both hands reach the tonic with finger 1 in measure 5 and finish with finger 5."
+      ]
+    },
+    "scale-contrary-a": {
+      "title": "Contrary-motion scale — A major",
+      "subtitle": "A major · 3 sharps (F#, C#, G#)",
+      "summary": "Play a 2-octave scale in contrary motion, with both hands moving symmetrically in opposite directions (meeting on the middle tonic in measure 5). Both hands use exactly the same fingering.",
+      "practiceTips": [
+        "Practise measures 3–6 separately (shaded area, 1 octave) until smooth before playing the full 2 octaves.",
+        "Keep the wrist supple and the arm still when passing the thumb under finger 3 or finger 4.",
+        "Note that both hands reach the tonic with finger 1 in measure 5 and finish with finger 5."
+      ]
+    },
+    "scale-contrary-e": {
+      "title": "Contrary-motion scale — E major",
+      "subtitle": "E major · 4 sharps (F#, C#, G#, D#)",
+      "summary": "Play a 2-octave scale in contrary motion, with both hands moving symmetrically in opposite directions (meeting on the middle tonic in measure 5). Both hands use exactly the same fingering.",
+      "practiceTips": [
+        "Practise measures 3–6 separately (shaded area, 1 octave) until smooth before playing the full 2 octaves.",
+        "Keep the wrist supple and the arm still when passing the thumb under finger 3 or finger 4.",
+        "Note that both hands reach the tonic with finger 1 in measure 5 and finish with finger 5."
+      ]
+    },
+    "l6-p63-etoile-du-soir": {
+      "title": "Étoile du soir (Evening Star)",
+      "subtitle": "Very graceful · 3/4 time · G minor (2 flats)",
+      "summary": "A poetic miniature that concludes the book’s main course of study, combining notes tied across beats, long slurs, the dynamics p–mf–f, and crescendo/diminuendo signs (< >) over gentle left-hand chords.",
+      "practiceTips": [
+        "Bring out the contrast among p, f, and mf, and between the pairs of crescendo and diminuendo signs (< >).",
+        "Watch for the unusual F# in the left hand from measure 6 through measure 8.",
+        "Keep the right hand soft and graceful as you sustain notes through the slurs."
+      ]
+    },
+    "l6-p63-le-roi-dagobert": {
+      "title": "Le roi Dagobert (King Dagobert)",
+      "subtitle": "Hunting rhythm · 6/8 time · G major (1 sharp)",
+      "summary": "A lively 6/8 piece with 2 repeats, a fermata, a gentle pp passage at the end, and a reminder to keep a steady beat.",
+      "practiceTips": [
+        "Clearly count the 2 main beats in each 6/8 measure to maintain the lively hunting rhythm.",
+        "Watch for the fermata in measure 13 and the left hand’s final note.",
+        "Make a clear contrast when changing to pp in measure 14, and keep a steady beat through the ending."
+      ]
+    },
+    "scale-maj-c": {
+      "title": "C major scale",
+      "subtitle": "No accidentals",
+      "summary": "A 2-octave major scale in parallel motion (no accidentals), with the book’s complete standard fingering for both hands.",
+      "practiceTips": [
+        "Practise each hand slowly with the fingering printed in the score, especially where the thumb passes under on black keys.",
+        "Keep the volume and spacing between every scale degree even, both ascending and descending."
+      ]
+    },
+    "scale-maj-g": {
+      "title": "G major scale",
+      "subtitle": "1 sharp (F#)",
+      "summary": "A 2-octave major scale in parallel motion (1 sharp (F#)), with the book’s complete standard fingering for both hands.",
+      "practiceTips": [
+        "Practise each hand slowly with the fingering printed in the score, especially where the thumb passes under on black keys.",
+        "Keep the volume and spacing between every scale degree even, both ascending and descending."
+      ]
+    },
+    "scale-maj-d": {
+      "title": "D major scale",
+      "subtitle": "2 sharps (F#, C#)",
+      "summary": "A 2-octave major scale in parallel motion (2 sharps (F#, C#)), with the book’s complete standard fingering for both hands.",
+      "practiceTips": [
+        "Practise each hand slowly with the fingering printed in the score, especially where the thumb passes under on black keys.",
+        "Keep the volume and spacing between every scale degree even, both ascending and descending."
+      ]
+    },
+    "scale-maj-a": {
+      "title": "A major scale",
+      "subtitle": "3 sharps (F#, C#, G#)",
+      "summary": "A 2-octave major scale in parallel motion (3 sharps (F#, C#, G#)), with the book’s complete standard fingering for both hands.",
+      "practiceTips": [
+        "Practise each hand slowly with the fingering printed in the score, especially where the thumb passes under on black keys.",
+        "Keep the volume and spacing between every scale degree even, both ascending and descending."
+      ]
+    },
+    "scale-maj-e": {
+      "title": "E major scale",
+      "subtitle": "4 sharps (F#, C#, G#, D#)",
+      "summary": "A 2-octave major scale in parallel motion (4 sharps (F#, C#, G#, D#)), with the book’s complete standard fingering for both hands.",
+      "practiceTips": [
+        "Practise each hand slowly with the fingering printed in the score, especially where the thumb passes under on black keys.",
+        "Keep the volume and spacing between every scale degree even, both ascending and descending."
+      ]
+    },
+    "scale-maj-b": {
+      "title": "B major scale",
+      "subtitle": "5 sharps (or C♭ major, 7 flats)",
+      "summary": "A 2-octave major scale in parallel motion (5 sharps (or C♭ major, 7 flats)), with the book’s complete standard fingering for both hands.",
+      "practiceTips": [
+        "Practise each hand slowly with the fingering printed in the score, especially where the thumb passes under on black keys.",
+        "Keep the volume and spacing between every scale degree even, both ascending and descending."
+      ]
+    },
+    "scale-maj-fsharp": {
+      "title": "F# major scale",
+      "subtitle": "6 sharps (or G♭ major, 6 flats)",
+      "summary": "A 2-octave major scale in parallel motion (6 sharps (or G♭ major, 6 flats)), with the book’s complete standard fingering for both hands.",
+      "practiceTips": [
+        "Practise each hand slowly with the fingering printed in the score, especially where the thumb passes under on black keys.",
+        "Keep the volume and spacing between every scale degree even, both ascending and descending."
+      ]
+    },
+    "scale-maj-f": {
+      "title": "F major scale",
+      "subtitle": "1 flat (B♭)",
+      "summary": "A 2-octave major scale in parallel motion (1 flat (B♭)), with the book’s complete standard fingering for both hands.",
+      "practiceTips": [
+        "Practise each hand slowly with the fingering printed in the score, especially where the thumb passes under on black keys.",
+        "Keep the volume and spacing between every scale degree even, both ascending and descending."
+      ]
+    },
+    "scale-maj-bb": {
+      "title": "B♭ major scale",
+      "subtitle": "2 flats (B♭, E♭)",
+      "summary": "A 2-octave major scale in parallel motion (2 flats (B♭, E♭)), with the book’s complete standard fingering for both hands.",
+      "practiceTips": [
+        "Practise each hand slowly with the fingering printed in the score, especially where the thumb passes under on black keys.",
+        "Keep the volume and spacing between every scale degree even, both ascending and descending."
+      ]
+    },
+    "scale-maj-eb": {
+      "title": "E♭ major scale",
+      "subtitle": "3 flats (B♭, E♭, A♭)",
+      "summary": "A 2-octave major scale in parallel motion (3 flats (B♭, E♭, A♭)), with the book’s complete standard fingering for both hands.",
+      "practiceTips": [
+        "Practise each hand slowly with the fingering printed in the score, especially where the thumb passes under on black keys.",
+        "Keep the volume and spacing between every scale degree even, both ascending and descending."
+      ]
+    },
+    "scale-maj-ab": {
+      "title": "A♭ major scale",
+      "subtitle": "4 flats (B♭, E♭, A♭, D♭)",
+      "summary": "A 2-octave major scale in parallel motion (4 flats (B♭, E♭, A♭, D♭)), with the book’s complete standard fingering for both hands.",
+      "practiceTips": [
+        "Practise each hand slowly with the fingering printed in the score, especially where the thumb passes under on black keys.",
+        "Keep the volume and spacing between every scale degree even, both ascending and descending."
+      ]
+    },
+    "scale-maj-db": {
+      "title": "D♭ major scale",
+      "subtitle": "5 flats (or C# major, 7 sharps)",
+      "summary": "A 2-octave major scale in parallel motion (5 flats (or C# major, 7 sharps)), with the book’s complete standard fingering for both hands.",
+      "practiceTips": [
+        "Practise each hand slowly with the fingering printed in the score, especially where the thumb passes under on black keys.",
+        "Keep the volume and spacing between every scale degree even, both ascending and descending."
+      ]
+    },
+    "scale-min-a": {
+      "title": "A melodic minor scale (A)",
+      "subtitle": "No accidentals",
+      "summary": "Melodic minor scale, 2 octaves (no key signature): raise scale degrees 6 and 7 ascending; restore them to their natural forms descending.",
+      "practiceTips": [
+        "Remember to raise scale degrees 6 and 7 ascending, then restore them to the key signature descending.",
+        "Practice each hand slowly, following the printed fingerings, before putting both hands together."
+      ]
+    },
+    "scale-min-e": {
+      "title": "E melodic minor scale",
+      "subtitle": "1 sharp (F#)",
+      "summary": "Melodic minor scale, 2 octaves (1 sharp (F#)): raise scale degrees 6 and 7 ascending; restore them to their natural forms descending.",
+      "practiceTips": [
+        "Remember to raise scale degrees 6 and 7 ascending, then restore them to the key signature descending.",
+        "Practice each hand slowly, following the printed fingerings, before putting both hands together."
+      ]
+    },
+    "scale-min-b": {
+      "title": "B melodic minor scale",
+      "subtitle": "2 sharps (F#, C#)",
+      "summary": "Melodic minor scale, 2 octaves (2 sharps (F#, C#)): raise scale degrees 6 and 7 ascending; restore them to their natural forms descending.",
+      "practiceTips": [
+        "Remember to raise scale degrees 6 and 7 ascending, then restore them to the key signature descending.",
+        "Practice each hand slowly, following the printed fingerings, before putting both hands together."
+      ]
+    },
+    "scale-min-fsharp": {
+      "title": "F# melodic minor scale",
+      "subtitle": "3 sharps (F#, C#, G#)",
+      "summary": "Melodic minor scale, 2 octaves (3 sharps (F#, C#, G#)): raise scale degrees 6 and 7 ascending; restore them to their natural forms descending.",
+      "practiceTips": [
+        "Remember to raise scale degrees 6 and 7 ascending, then restore them to the key signature descending.",
+        "Practice each hand slowly, following the printed fingerings, before putting both hands together."
+      ]
+    },
+    "scale-min-csharp": {
+      "title": "C# melodic minor scale",
+      "subtitle": "4 sharps (F#, C#, G#, D#)",
+      "summary": "Melodic minor scale, 2 octaves (4 sharps (F#, C#, G#, D#)): raise scale degrees 6 and 7 ascending; restore them to their natural forms descending.",
+      "practiceTips": [
+        "Remember to raise scale degrees 6 and 7 ascending, then restore them to the key signature descending.",
+        "Practice each hand slowly, following the printed fingerings, before putting both hands together."
+      ]
+    },
+    "scale-min-gsharp": {
+      "title": "G# melodic minor scale",
+      "subtitle": "5 sharps (or A♭ minor, 7♭)",
+      "summary": "Melodic minor scale, 2 octaves (5 sharps (or A♭ minor, 7♭)): raise scale degrees 6 and 7 ascending; restore them to their natural forms descending.",
+      "practiceTips": [
+        "Remember to raise scale degrees 6 and 7 ascending, then restore them to the key signature descending.",
+        "Practice each hand slowly, following the printed fingerings, before putting both hands together."
+      ]
+    },
+    "scale-min-d": {
+      "title": "D melodic minor scale",
+      "subtitle": "1 flat (B♭)",
+      "summary": "Melodic minor scale, 2 octaves (1 flat (B♭)): raise scale degrees 6 and 7 ascending; restore them to their natural forms descending.",
+      "practiceTips": [
+        "Remember to raise scale degrees 6 and 7 ascending, then restore them to the key signature descending.",
+        "Practice each hand slowly, following the printed fingerings, before putting both hands together."
+      ]
+    },
+    "scale-min-g": {
+      "title": "G melodic minor scale",
+      "subtitle": "2 flats (B♭, E♭)",
+      "summary": "Melodic minor scale, 2 octaves (2 flats (B♭, E♭)): raise scale degrees 6 and 7 ascending; restore them to their natural forms descending.",
+      "practiceTips": [
+        "Remember to raise scale degrees 6 and 7 ascending, then restore them to the key signature descending.",
+        "Practice each hand slowly, following the printed fingerings, before putting both hands together."
+      ]
+    },
+    "scale-min-c": {
+      "title": "C melodic minor scale",
+      "subtitle": "3 flats (B♭, E♭, A♭)",
+      "summary": "Melodic minor scale, 2 octaves (3 flats (B♭, E♭, A♭)): raise scale degrees 6 and 7 ascending; restore them to their natural forms descending.",
+      "practiceTips": [
+        "Remember to raise scale degrees 6 and 7 ascending, then restore them to the key signature descending.",
+        "Practice each hand slowly, following the printed fingerings, before putting both hands together."
+      ]
+    },
+    "scale-min-f": {
+      "title": "F melodic minor scale",
+      "subtitle": "4 flats (B♭, E♭, A♭, D♭)",
+      "summary": "Melodic minor scale, 2 octaves (4 flats (B♭, E♭, A♭, D♭)): raise scale degrees 6 and 7 ascending; restore them to their natural forms descending.",
+      "practiceTips": [
+        "Remember to raise scale degrees 6 and 7 ascending, then restore them to the key signature descending.",
+        "Practice each hand slowly, following the printed fingerings, before putting both hands together."
+      ]
+    },
+    "scale-min-bb": {
+      "title": "B♭ melodic minor scale",
+      "subtitle": "5 flats (or A# minor, 7#)",
+      "summary": "Melodic minor scale, 2 octaves (5 flats (or A# minor, 7#)): raise scale degrees 6 and 7 ascending; restore them to their natural forms descending.",
+      "practiceTips": [
+        "Remember to raise scale degrees 6 and 7 ascending, then restore them to the key signature descending.",
+        "Practice each hand slowly, following the printed fingerings, before putting both hands together."
+      ]
+    },
+    "scale-min-eb": {
+      "title": "E♭ melodic minor scale",
+      "subtitle": "6 flats (or D# minor, 6#)",
+      "summary": "Melodic minor scale, 2 octaves (6 flats (or D# minor, 6#)): raise scale degrees 6 and 7 ascending; restore them to their natural forms descending.",
+      "practiceTips": [
+        "Remember to raise scale degrees 6 and 7 ascending, then restore them to the key signature descending.",
+        "Practice each hand slowly, following the printed fingerings, before putting both hands together."
+      ]
+    }
+  },
+  "scoreText": {
+    "(3 lần)": "(3 times)",
+    "10 lần": "10 times",
+    "3 lần": "3 times",
+    "4 lần": "4 times",
+    "5 lần": "5 times",
+    "Bình tĩnh, chậm rãi": "Calmly and slowly",
+    "Chậm rãi": "Slowly",
+    "Chậm, trong sáng": "Slowly and clearly",
+    "Dứt khoát, quả quyết": "Firmly and decisively",
+    "Giới hạn 1 quãng 8": "One octave only",
+    "Giữ nốt La trọn 1 ô nhịp": "Hold A for a full measure",
+    "Giữ vững nhịp": "Keep a steady pulse",
+    "Hơi nặng nề": "Somewhat heavily",
+    "Liên tiếng và duyên dáng": "Legato and gracefully",
+    "Nhấn mạnh các nốt đen": "Accent the quarter notes",
+    "Nhấn mạnh ngón tay": "Play with a firm touch",
+    "Nhấn mạnh phách thứ nhất": "Accent the first beat",
+    "Nhẹ nhàng, du dương": "Softly and melodiously",
+    "Nhẹ nhàng, duyên dáng": "Lightly and gracefully",
+    "Nhịp 2 phách": "Two beats per measure",
+    "Nhịp 3 phách": "Three beats per measure",
+    "Nhịp 4 phách": "Four beats per measure",
+    "Nhịp nhàng": "Rhythmically",
+    "Nhịp điệu đi săn": "Hunting rhythm",
+    "Phấn khởi": "Spiritedly",
+    "Riêng tay phải": "Right hand alone",
+    "Rất duyên dáng": "Very gracefully",
+    "Rất liền tiếng": "Very legato",
+    "Rất mạnh và nhanh": "Very loud and fast",
+    "Rất nhẹ nhàng, du dương": "Very softly and melodiously",
+    "Rất nhịp nhàng": "Very rhythmically",
+    "Rất tình cảm": "Very expressively",
+    "Rất đơn sơ, nhẹ nhàng": "Very simply and gently",
+    "Tay phải": "Right Hand",
+    "Tay trái chơi cách tay phải 2 quãng 8": "Left hand two octaves below the right",
+    "Thong thả và thật liền tiếng": "Unhurried and very legato",
+    "Thong thả, vừa phải": "At a relaxed, moderate pace",
+    "Thoải mái": "At ease",
+    "Thầy (Đệm)": "Teacher (Accompaniment)",
+    "Thật nhẹ nhàng": "Very lightly",
+    "Thật êm dịu": "Very gently",
+    "Trò (Tay phải)": "Student (Right Hand)",
+    "Vui tươi": "Brightly",
+    "Vui vẻ": "Cheerfully",
+    "Vị trí Do": "C position",
+    "Vị trí Sol": "G position",
+    "Vừa phải, hăng say": "Moderately, with enthusiasm",
+    "chậm lại": "slow down",
+    "dịu dàng": "gently",
+    "nhấc tay": "lift the hand",
+    "rall. (chậm lại)": "rall. (slow down)",
+    "Âu yếm": "Tenderly",
+    "Đàn 4 lần": "Play 4 times",
+    "Đàn mạnh": "Play loudly",
+    "Đàn mạnh các dấu nhấn (>)": "Bring out the accents (>)",
+    "Đàn mỗi ô nhịp nhiều lần": "Repeat each measure several times",
+    "ĐẾM: 1 - 2 - 3 - 4": "COUNT: 1 - 2 - 3 - 4",
+    "ĐẾM: 1-2-3-4": "COUNT: 1-2-3-4",
+    "Đếm: 1 2 3 4": "Count: 1 2 3 4",
+    "Đều đặn": "Evenly",
+    "Đừng dồn dập": "Do not rush",
+    "Trò (Tay trái)": "Student (Left Hand)",
+    "Quãng 2": "Second",
+    "Quãng 3": "Third",
+    "Quãng 4": "Fourth",
+    "Quãng 5": "Fifth",
+    "Riêng tay trái": "Left hand alone",
+    "Tay trái": "Left Hand",
+    "Ung dung, khoan thai": "At a leisurely pace",
+    "Duyên dáng": "Gracefully",
+    "Hiên ngang": "Boldly",
+    "Thanh nhã": "Elegantly",
+    "Right Hand": "Right Hand",
+    "Left Hand": "Left Hand"
+  }
+}

@@ -6,6 +6,7 @@ interface VerovioToolkit {
   loadZipDataBase64(data: string): void
   renderToMIDI(): string
   renderToSVG(page: number, options?: Record<string, unknown>): string
+  getPageCount?(): number
   getElementsAtTime(milliseconds: number): { page?: number; notes?: string[] }
   getTimeForElement(id: string): number
   renderToTimemap?(options?: Record<string, unknown>): string | Array<{ tstamp?: number; qstamp?: number; on?: string[]; off?: string[] }>

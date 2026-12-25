@@ -1,0 +1,3378 @@
+{
+  "locale": "sl",
+  "book": {
+    "title": "Méthode Rose",
+    "subtitle": "Piano za začetnike",
+    "author": "Ernest Van de Velde",
+    "levelLabel": "Osnove → začetna stopnja",
+    "description": "Celoten komplet klasične metode za začetnike klavirja (6 stopenj + 29 lestvic) začetniku korak za korakom pomaga zanesljivo osvojiti klavir s pomočjo nazorne teorije, tehničnih vaj, ritma, štiriročnega dueta in brezčasnih skladb."
+  },
+  "chapters": {
+    "ch-intro": {
+      "title": "Predgovor",
+      "subtitle": "Zgodovina klavirja in velikani glasbe"
+    },
+    "ch-l1-basics": {
+      "title": "Stopnja 1 — Violinski ključ in petprstni položaj",
+      "subtitle": "Sedeči položaj za klavirjem, zemljevid klaviature, petprstne vaje in intervali (str. 11–13)"
+    },
+    "ch-l1-rhythm": {
+      "title": "Stopnja 1 — Ritem in duet",
+      "subtitle": "Mere 2/4, 3/4, 4/4, C in prvi štiriročni duet (str. 14–15)"
+    },
+    "ch-l1-g-bass": {
+      "title": "Stopnja 1 — Položaj G in basovski ključ",
+      "subtitle": "Položaj G, štiriročni duet Ronde enfantine in zemljevid basovskega ključa (str. 16–17)"
+    },
+    "ch-l2-c-pos": {
+      "title": "Stopnja 2 — Položaj C v obeh ključih",
+      "subtitle": "Sočasno branje v violinskem in basovskem ključu, legatni lok in 5 kratkih skladb (str. 18–21)"
+    },
+    "ch-l2-g-mixed": {
+      "title": "Stopnja 2 — Položaj G in mešani položaj",
+      "subtitle": "Položaj G v obeh ključih, kombinacija C–G in 4 kratke skladbe (str. 22–25)"
+    },
+    "ch-l3-sixths-dots": {
+      "title": "Seksta in pika za podaljšanje note",
+      "subtitle": "Seksta, oznaka D.C. al FIN, pika za podaljšanje note in 4 kratke skladbe (str. 26–29)"
+    },
+    "ch-l3-sharps-rests": {
+      "title": "Stopnja 3 — Višaj (♯) in pavze",
+      "subtitle": "Višaj, tonaliteta G-dur, pavze za celo, polovinko in četrtinko ter 4 kratke skladbe (str. 30–33)"
+    },
+    "ch-l4-eighths-dots": {
+      "title": "Stopnja 4 — Osminke in vezaj",
+      "subtitle": "Osminke, vezaj, dolge note, pika za podaljšanje note in 6 kratkih skladb (str. 34–39)"
+    },
+    "ch-l4-flats-compound-thumb": {
+      "title": "Stopnja 4 — Nižaj (♭), mere 3/8–6/8 in prehod s palcem",
+      "subtitle": "Tonaliteta F-dur, sestavljeni meri 3/8–6/8, prehod s palcem in 6 kratkih skladb (str. 40–45)"
+    },
+    "ch-l5-stretch-minor": {
+      "title": "Stopnja 5 — Razširjanje prstov, akordi in molovske tonalitete",
+      "subtitle": "Razširjanje in krčenje prstov, dvotonski akordi, a-mol, g-mol in 4 kratke skladbe (str. 46–50)"
+    },
+    "ch-l5-natural-dminor-repeat": {
+      "title": "Stopnja 5 — Razvezaj (♮), d-mol in ponavljajoče se note",
+      "subtitle": "Razvezaj, tonaliteta d-mol, kanon, ponavljajoče se note in 5 kratkih skladb (str. 51–55)"
+    },
+    "ch-l6-dynamics-sub": {
+      "title": "Stopnja 6 — Dinamika, položaji prstov in zaključne skladbe",
+      "subtitle": "Dinamika p/mf/f, položaji prstov, trozvoki, lestvice v nasprotnem gibanju in 8 kratkih skladb (str. 56–63)"
+    },
+    "ch-scales-major": {
+      "title": "Dodatek — 12 durovskih lestvic",
+      "subtitle": "Vseh 12 durovskih lestvic (2 oktavi) s prstnimi številkami za obe roki (str. 64)"
+    },
+    "ch-scales-minor": {
+      "title": "Dodatek — 12 melodičnih molovskih lestvic",
+      "subtitle": "Vseh 12 melodičnih molovskih lestvic (2 oktavi) s prstnimi številkami za obe roki (str. 65)"
+    }
+  },
+  "lessons": {
+    "intro-history": {
+      "title": "Klavir in veliki mojstri",
+      "subtitle": "Pot od čembala do sodobnega koncertnega klavirja",
+      "summary": "Kratek pregled velikih skladateljev, ki so od baroka do 20. stoletja postavili temelje umetnosti igranja na klaviature.",
+      "theoryBlocks": [
+        {
+          "kind": "paragraph",
+          "text": "Sodobni klavir je rezultat večstoletnega raziskovanja rokodelcev in glasbenikov. Preden je klavir postal splošno razširjen, je bilo čembalo povezano s številnimi mojstrovinami baročnega in klasičnega obdobja."
+        },
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Obdobja in pomembni skladatelji"
+        },
+        {
+          "kind": "timeline",
+          "items": [
+            {
+              "era": "Barok (1602–1759)",
+              "title": "Couperin, Rameau, Scarlatti, J.S. Bach in Händel",
+              "description": "Francoska šola čembala (Couperin, Rameau) in italijanska šola (Frescobaldi, Scarlatti) sta se močno razvili. J.S. Bach (1685–1750) je dosegel vrhunec z deli Le Clavecin bien tempéré, Inventions 2 & 3 bè in Little Notebook for Anna Magdalena Bach."
+            },
+            {
+              "era": "Klasicizem (1732–1827)",
+              "title": "Haydn, Mozart in Beethoven",
+              "description": "Mozart (1756–1791) je že v mladosti pisal jasne sonate. Haydn (1732–1809) je izpopolnil zgradbo sonate in koncerta. Beethoven (1770–1827) je s 32 brezčasnimi sonatami ustvaril most med klasicizmom in romantiko."
+            },
+            {
+              "era": "Romantika (1786–1897)",
+              "title": "Schubert, Schumann, Chopin, Liszt in Brahms",
+              "description": "Schumann je zapustil Albums pour la jeunesse in Scènes d'Enfants. Chopin (1810–1849) je znan kot »pesnik klavirja«. Liszt (1811–1886) je klavirsko tehniko povzdignil na novo raven."
+            },
+            {
+              "era": "Impresionizem in moderna (1845–XX)",
+              "title": "Fauré, Debussy, Ravel, Rachmaninoff in Prokofjev",
+              "description": "Debussy (1862–1918) in Ravel (1875–1937) sta revolucionirala harmonsko barvitost (Clair de Lune, Jeux d'Eau). V istem obdobju so ruska šola (Rachmaninoff, Prokofjev), španska šola (Albéniz, Granados) in norveška šola (Grieg) klavirski zakladnici dodale raznolikost."
+            }
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Sporočilo Méthode Rose",
+          "text": "Ko se začnete spoznavati s klavirjem, pomislite na veselje ob odkrivanju glasbe, ki vas čaka, ko boste naredili prve korake. Glasba vsak dan odpira in bogati dušo."
+        }
+      ]
+    },
+    "l1-posture-treble": {
+      "title": "Sedeči položaj pri klavirju in lekcija o violinskem ključu",
+      "subtitle": "Pravilna postavitev rok in povezava med tipkami ter notnim črtovjem",
+      "summary": "Preden zaigrate prve tone, osvojite udoben sedeči položaj in prepoznajte 15 belih tipk od G3 do G5 v violinskem ključu.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Sedeči položaj pri klavirju"
+        },
+        {
+          "kind": "diagram",
+          "diagramId": "posture-tips",
+          "caption": "Tri zlata pravila, preden položite roke na tipke",
+          "rows": [
+            {
+              "name": "Sedite na sredino klavirja",
+              "desc": "Obraz naj bo nasproti srednjemu E, obe stopali pa naj bosta naravno in trdno na tleh."
+            },
+            {
+              "name": "Glava pokonci, ramena sproščena",
+              "desc": "Roki naj bosta sproščeni; ramen ali zapestij ne napenjajte."
+            },
+            {
+              "name": "Roki naj bosta zaobljeni",
+              "desc": "Palec naj bo v isti višini kot mezinec, prsti pa naj bodo naravno ukrivljeni nad tipkami."
+            }
+          ]
+        },
+        {
+          "kind": "paragraph",
+          "text": "Sedite na sredino klavirja, tako da je obraz nasproti srednjemu E. Stopali naj naravno počivata na tleh, glava naj bo pokonci, roki pa sproščeni. Sprostite roke; ne napenjajte jih. Položite jih tako, da je palec v isti višini kot mezinec. Prsti naj bodo naravno ukrivljeni, palec pa nikoli ne sme segati zunaj tipk."
+        },
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Zemljevid violinskega ključa na klaviaturi"
+        },
+        {
+          "kind": "diagram",
+          "diagramId": "treble-keyboard",
+          "caption": "Povezava od G3 do G5 med klaviaturo in notnim črtovjem v violinskem ključu"
+        },
+        {
+          "kind": "callout",
+          "tone": "note",
+          "title": "Dogovor o številčenju prstov v Méthode Rose",
+          "text": "Številke nad notnim črtovjem označujejo prste desne roke, pod njim pa leve: palec = 1, kazalec = 2, sredinec = 3, prstanec = 4, mezinec = 5. Pri 5-prstnih vajah leva roka igra 1 ali 2 oktavi nižje od desne."
+        }
+      ]
+    },
+    "l1-5finger-1": {
+      "title": "5-prstna vaja št. 1 (C)",
+      "subtitle": "Postopno gibanje sosednjih prstov navzgor in navzdol od tona C",
+      "summary": "Najprej vadite vsako roko posebej, nato obe roki hkrati, z enakomernim in polnim zvokom.",
+      "practiceTips": [
+        "Zapestje naj bo sproščeno, prsti pa naravno zaobljeni.",
+        "Vadite enakomerno z desno roko (1–2–3–4–5–4–3–2), nato z levo (5–4–3–2–1–2–3–4).",
+        "Tempo povečajte šele, ko so vsi 4 udarci v taktu enakomerni."
+      ]
+    },
+    "l1-5finger-2": {
+      "title": "5-prstna vaja št. 2 (D)",
+      "subtitle": "Začnite s prstom 2 desne roke in prstom 4 leve roke",
+      "summary": "Vadite gibljivost pri začetku zaporedja sosednjih tonov na drugi stopnji (D).",
+      "practiceTips": [
+        "Začnite na D s prstom 2 (desna roka) in prstom 4 (leva roka).",
+        "Ne poudarjajte palca ali mezinca — glasnost naj bo enakomerna."
+      ]
+    },
+    "l1-5finger-3": {
+      "title": "5-prstna vaja št. 3 (E)",
+      "subtitle": "Začnite s prstom 3 v obeh rokah",
+      "summary": "Uravnotežite težišče dlani okoli sredinca (E).",
+      "practiceTips": [
+        "Prst 3 naj ostane stabilna os pri premiku navzgor do G in nazaj do C.",
+        "Bodite pozorni, da obe roki na začetnem in končnem tonu uporabita prst 3."
+      ]
+    },
+    "l1-5finger-4": {
+      "title": "5-prstna vaja št. 4 (F)",
+      "subtitle": "Vadite neodvisnost prstanca (prst 4) in mezinca (prst 5)",
+      "summary": "Okrepite naravno moč prstov 4 in 5, ki sta pri začetnikih šibkejša.",
+      "practiceTips": [
+        "Pri dvigu se prst 4 ne sme prilepiti k prstu 3 ali prstu 5.",
+        "Igrajte počasi in poslušajte gladko povezanost (legato) med toni."
+      ]
+    },
+    "l1-5finger-5": {
+      "title": "5-prstna vaja št. 5 (G)",
+      "subtitle": "Spustite se od tona G do C, nato se vrnite do G",
+      "summary": "Zaključite sklop petih osnovnih vaj s spuščanjem od prsta 5 desne roke / prsta 1 leve roke.",
+      "practiceTips": [
+        "Prst 5 desne roke pred pritiskom položite neposredno na tipko G.",
+        "Zadnjo celinko držite vse 4 udarce."
+      ]
+    },
+    "l1-p12-ex-01": {
+      "title": "5-prstna vaja — št. 1 (C)",
+      "subtitle": "Utrdite pare prstov 1–2, 3–4 in 5–4 v položaju petih prstov C–G",
+      "summary": "Naslednje vaje vadite počasi in z močnim pritiskom. Prste globoko pritiskajte na tipke.",
+      "practiceTips": [
+        "Igrajte počasi in enakomerno ter pritiskajte tipke do dna.",
+        "Desno in levo roko vadite ločeno, preden ju združite (leva roka 2 oktavi nižje)."
+      ]
+    },
+    "l1-p12-ex-02": {
+      "title": "5-prstna vaja — št. 2 (C)",
+      "subtitle": "Izmenično vadite od C navzgor do G in nazaj z enako močjo prstov",
+      "summary": "Naslednje vaje vadite počasi in z močnim pritiskom. Prste globoko pritiskajte na tipke.",
+      "practiceTips": [
+        "Igrajte počasi in enakomerno ter pritiskajte tipke do dna.",
+        "Desno in levo roko vadite ločeno, preden ju združite (leva roka 2 oktavi nižje)."
+      ]
+    },
+    "l1-p12-ex-03": {
+      "title": "5-prstna vaja — št. 3 (C)",
+      "subtitle": "Postopno gibanje štirih tonov navzgor in sprememba smeri pri prstih 3–2",
+      "summary": "Naslednje vaje vadite počasi in z močnim pritiskom. Prste globoko pritiskajte na tipke.",
+      "practiceTips": [
+        "Igrajte počasi in enakomerno ter pritiskajte tipke do dna.",
+        "Desno in levo roko vadite ločeno, preden ju združite (leva roka 2 oktavi nižje)."
+      ]
+    },
+    "l1-p12-ex-04": {
+      "title": "5-prstna vaja — št. 4 (C)",
+      "subtitle": "Vadite zanesljivo uporabo para prstov 4–5, ko dosežete vrh G.",
+      "summary": "Naslednje vaje vadite počasi in z močnim pritiskom. Prste globoko pritiskajte na tipke.",
+      "practiceTips": [
+        "Igrajte počasi in enakomerno ter pritiskajte tipke do dna.",
+        "Desno in levo roko vadite ločeno, preden ju združite (leva roka 2 oktavi nižje)."
+      ]
+    },
+    "l1-p12-ex-05": {
+      "title": "5-prstna vaja — št. 5 (E)",
+      "subtitle": "Začnite s prstom 3 na E in počasi pritiskajte vsako tipko do dna.",
+      "summary": "Naslednje vaje vadite počasi in z močnim pritiskom. Prste globoko pritiskajte na tipke.",
+      "practiceTips": [
+        "Igrajte počasi in enakomerno ter pritiskajte tipke do dna.",
+        "Desno in levo roko vadite ločeno, preden ju združite (leva roka 2 oktavi nižje)."
+      ]
+    },
+    "l1-p12-ex-06": {
+      "title": "5-prstna vaja — št. 6 (E)",
+      "subtitle": "Spustite se od E do C, nato se enakomerno povzpnite do G",
+      "summary": "Naslednje vaje vadite počasi in z močnim pritiskom. Prste globoko pritiskajte na tipke.",
+      "practiceTips": [
+        "Igrajte počasi in enakomerno ter pritiskajte tipke do dna.",
+        "Desno in levo roko vadite ločeno, preden ju združite (leva roka 2 oktavi nižje)."
+      ]
+    },
+    "l1-p12-ex-07": {
+      "title": "5-prstna vaja — št. 7 (E)",
+      "subtitle": "Obrnite smer gibanja pri prstu 3, tako pri vzpenjanju kot spuščanju.",
+      "summary": "Naslednje vaje vadite počasi in z močnim pritiskom. Prste globoko pritiskajte na tipke.",
+      "practiceTips": [
+        "Igrajte počasi in enakomerno ter pritiskajte tipke do dna.",
+        "Desno in levo roko vadite ločeno, preden ju združite (leva roka 2 oktavi nižje)."
+      ]
+    },
+    "l1-p12-ex-08": {
+      "title": "5-prstna vaja — št. 8 (E)",
+      "subtitle": "Povežite vzorca E–F–G–F in C–D–E–D.",
+      "summary": "Naslednje vaje vadite počasi in z močnim pritiskom. Prste globoko pritiskajte na tipke.",
+      "practiceTips": [
+        "Igrajte počasi in enakomerno ter pritiskajte tipke do dna.",
+        "Desno in levo roko vadite ločeno, preden ju združite (leva roka 2 oktavi nižje)."
+      ]
+    },
+    "l1-p12-ex-09": {
+      "title": "5-prstna vaja — št. 9 (G)",
+      "subtitle": "Začnite na G (prst 5 desne roke / prst 1 leve roke) in se postopno spustite",
+      "summary": "Naslednje vaje vadite počasi in z močnim pritiskom. Prste globoko pritiskajte na tipke.",
+      "practiceTips": [
+        "Igrajte počasi in enakomerno ter pritiskajte tipke do dna.",
+        "Desno in levo roko vadite ločeno, preden ju združite (leva roka 2 oktavi nižje)."
+      ]
+    },
+    "l1-p12-ex-10": {
+      "title": "5-prstna vaja — št. 10 (G)",
+      "subtitle": "Zaporedje sosednjih tonov navzdol, nato povratek do G",
+      "summary": "Naslednje vaje vadite počasi in z močnim pritiskom. Prste globoko pritiskajte na tipke.",
+      "practiceTips": [
+        "Igrajte počasi in enakomerno ter pritiskajte tipke do dna.",
+        "Desno in levo roko vadite ločeno, preden ju združite (leva roka 2 oktavi nižje)."
+      ]
+    },
+    "l1-p12-ex-11": {
+      "title": "5-prstna vaja — št. 11 (G)",
+      "subtitle": "Vadite vzdržljivost prstov 5–4–3 pri spremembi smeri okoli G in E.",
+      "summary": "Naslednje vaje vadite počasi in z močnim pritiskom. Prste globoko pritiskajte na tipke.",
+      "practiceTips": [
+        "Igrajte počasi in enakomerno ter pritiskajte tipke do dna.",
+        "Desno in levo roko vadite ločeno, preden ju združite (leva roka 2 oktavi nižje)."
+      ]
+    },
+    "l1-p13-intervals-theory": {
+      "title": "Intervalni skoki: terca, kvarta in kvinta",
+      "subtitle": "Spoznajte nesosednje tone v položaju petih prstov C–G",
+      "summary": "Naučite se prepoznati in pravilno zaigrati intervalne preskoke (terco, kvarto, kvinto), pri tem pa naj roka ostane sproščena na sredini klaviature.",
+      "theoryBlocks": [
+        {
+          "kind": "callout",
+          "tone": "note",
+          "title": "Položaj pri vadbi",
+          "text": "Sedite na sredini klaviature in ohranjajte vzravnano držo. Pet prstov položite na pet belih tipk C–D–E–F–G, da začutite razdaljo med prsti."
+        },
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Razločevanje intervalov v razponu petih prstov"
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Sekunda (postopno gibanje): 2 sosednja tona — na primer C–D (prsta 1–2).",
+            "Terca (razdalja treh stopenj): preskočite 1 belo tipko vmes — na primer C–E (1–3), D–F (2–4), E–G (3–5).",
+            "Kvarta (razdalja štirih stopenj): preskočite 2 beli tipki vmes — na primer C–F (1–4), D–G (2–5).",
+            "Kvinta (razdalja petih stopenj): razpon od palca do mezinca — C–G (1–5)."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Nasvet za hitro branje not",
+          "text": "Na notnem črtovju se terca pomakne od ene praznine do naslednje praznine (ali od ene črte do naslednje); kvarta in kvinta pomenita večji preskok — pred pritiskom tipke najprej poimenujte noto."
+        }
+      ]
+    },
+    "l1-p13-ex-01": {
+      "title": "Vaja za terce — št. 1",
+      "subtitle": "Začnite s C–E, nato postopoma razširite na D–F in E–G",
+      "summary": "Vadite preskok terce (med prstoma preskočite 1 belo tipko).",
+      "practiceTips": [
+        "Preden dvignete prst, poimenujte noto in si v mislih predstavljajte razdaljo med tipkama.",
+        "Pri kvartah in kvintah ne napenjajte zapestja — roka naj ostane mehka."
+      ]
+    },
+    "l1-p13-ex-02": {
+      "title": "Vaja za terce — št. 2",
+      "subtitle": "Spuščajoči se preskoki terce od E–C, F–D in G–E",
+      "summary": "Pri obračanju smeri navzdol v terci naj roka ostane stabilna.",
+      "practiceTips": [
+        "Preden dvignete prst, poimenujte noto in si v mislih predstavljajte razdaljo med tipkama.",
+        "Pri kvartah in kvintah ne napenjajte zapestja — roka naj ostane mehka."
+      ]
+    },
+    "l1-p13-ex-03": {
+      "title": "Vaja za terce — št. 3",
+      "subtitle": "Zaporedne terce v treh parih prstov: 1–3, 2–4 in 3–5",
+      "summary": "Med pari prstov, ločenimi z eno tipko, rahlo premaknite zapestje.",
+      "practiceTips": [
+        "Preden dvignete prst, poimenujte noto in si v mislih predstavljajte razdaljo med tipkama.",
+        "Pri kvartah in kvintah ne napenjajte zapestja — roka naj ostane mehka."
+      ]
+    },
+    "l1-p13-ex-04": {
+      "title": "Vaja za terce — št. 4",
+      "subtitle": "Združite terce s sosednjimi toni, da sprostite napetost",
+      "summary": "Upoštevajte, da ima ta vaja 9 taktov — v taktih 5–8 ohranjajte enakomeren ritem, preden se vrnete na C.",
+      "practiceTips": [
+        "Preden dvignete prst, poimenujte noto in si v mislih predstavljajte razdaljo med tipkama.",
+        "Pri kvartah in kvintah ne napenjajte zapestja — roka naj ostane mehka."
+      ]
+    },
+    "l1-p13-ex-05": {
+      "title": "Vaja za kvarte — št. 5",
+      "subtitle": "Preskok kvarte od C do F (prsta 1–4 desne roke / 5–2 leve roke)",
+      "summary": "Izvirni zapis uporablja 6 dob v vsakem taktu (brez zapisanega taktovskega načina); zadnji ton F traja cele 3 dobe, da zapolni takt 6/4.",
+      "practiceTips": [
+        "Preden dvignete prst, poimenujte noto in si v mislih predstavljajte razdaljo med tipkama.",
+        "Pri kvartah in kvintah ne napenjajte zapestja — roka naj ostane mehka."
+      ]
+    },
+    "l1-p13-ex-06": {
+      "title": "Vaja za čisto kvarto — št. 6",
+      "subtitle": "Skok za čisto kvarto iz G navzdol na D (prsta 5–2 desne roke / 1–4 leve roke)",
+      "summary": "Vadite enakomeren in jasen skok G–D z obema rokama.",
+      "practiceTips": [
+        "Preden dvignete prst, poimenujte noto in si v mislih predstavljajte razdaljo med tipkama.",
+        "Pri kvartah in kvintah ne napenjajte zapestja — roka naj ostane mehka."
+      ]
+    },
+    "l1-p13-ex-07": {
+      "title": "Vaja za čisto kvinto — št. 7",
+      "subtitle": "Skok za čisto kvinto med C in G (prsta 1–5 v obeh rokah)",
+      "summary": "Pri skoku za čisto kvinto C–G naj bosta palec in mezinec lepo zaobljena.",
+      "practiceTips": [
+        "Preden dvignete prst, poimenujte noto in si v mislih predstavljajte razdaljo med tipkama.",
+        "Pri kvartah in kvintah ne napenjajte zapestja — roka naj ostane mehka."
+      ]
+    },
+    "l1-p13-ex-08": {
+      "title": "Vaja za čisto kvinto — št. 8",
+      "subtitle": "Povezovanje kvinte C–G s koraki znotraj položaja roke",
+      "summary": "Pri skokih C–G poslušajte ravnovesje med palcem in mezincem.",
+      "practiceTips": [
+        "Preden dvignete prst, poimenujte noto in si v mislih predstavljajte razdaljo med tipkama.",
+        "Pri kvartah in kvintah ne napenjajte zapestja — roka naj ostane mehka."
+      ]
+    },
+    "l1-p13-ex-09": {
+      "title": "Ponovitev intervalov sekunde, terce, kvarte in kvinte",
+      "subtitle": "Povzetek skokov od sekunde do kvinte navzgor iz tona C in navzdol iz tona G",
+      "summary": "Preden preidete na učno uro o ritmu, neposredno primerjajte občutek raztega roke pri sekundah, tercah, kvartah in kvintah.",
+      "practiceTips": [
+        "Preden dvignete prst, poimenujte noto in si v mislih predstavljajte razdaljo med tipkama.",
+        "Pri kvartah in kvintah ne napenjajte zapestja — roka naj ostane mehka."
+      ]
+    },
+    "l1-p14-meter-theory": {
+      "title": "Učna ura o ritmu: 2/4, 3/4 in 4/4",
+      "subtitle": "Spoznavanje števila dob v vsakem taktu ter trajanja polovinke, pikčaste polovinke in celinke",
+      "summary": "Pred vajami na strani 14 osvojite enakomerno štetje dob v taktih 2/4, 3/4 in 4/4.",
+      "theoryBlocks": [
+        {
+          "kind": "diagram",
+          "diagramId": "rhythm-values",
+          "caption": "Trajanje not in štetje dob",
+          "rows": [
+            {
+              "name": "Celinka",
+              "desc": "",
+              "beats": "4 dobe"
+            },
+            {
+              "name": "Polovinka",
+              "desc": "",
+              "beats": "2 dobi"
+            },
+            {
+              "name": "Četrtinka",
+              "desc": "",
+              "beats": "1 doba"
+            }
+          ],
+          "meters": [
+            "4 dobe v taktu (štejte: 1 – 2 – 3 – 4)",
+            "3 dobe v taktu (štejte: 1 – 2 – 3)"
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Nasvet pred igranjem klavirja",
+          "text": "Pred igranjem preberite imena not in vsako vajo zapojte. Na glas enakomerno štejte »1 – 2«, »1 – 2 – 3« ali »1 – 2 – 3 – 4«."
+        },
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Tri osnovne vrste taktov"
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Takt 2/4 (2 dobi): vsebuje 2 četrtinki ali 1 polovinko. Vsaka četrtinka traja 1 dobo, polovinka pa 2 dobi. Štejte: 1 – 2.",
+            "Takt 3/4 (3 dobe): v taktu 3/4 pikčasta polovinka (𝅗𝅥.) traja 3 dobe. Pika podaljša trajanje predhodne note za polovico. Štejte: 1 – 2 – 3.",
+            "Takt 4/4 (4 dobe): v taktu 4/4 celinka (𝅝) traja 4 dobe. Štejte: 1 – 2 – 3 – 4."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "info",
+          "title": "Hiter preizkus pri dolgih notah",
+          "text": "Pri polovinkah, pikčastih polovinkah in celinkah držite tipko pritisnjeno do konca zadnje dobe v taktu, šele nato zaigrajte naslednjo noto."
+        }
+      ]
+    },
+    "l1-p14-ex-01": {
+      "title": "Takt 2/4 — št. 1",
+      "subtitle": "Povezovanje dveh četrtink in ene polovinke pri zaporednih tonih",
+      "summary": "Enakomerno štejte »1 – 2« skozi vseh 16 taktov in pri vsaki polovinki zadržite ton polni 2 dobi.",
+      "practiceTips": [
+        "Na glas štejte v taktu 2/4 in ohranjajte enakomeren tempo.",
+        "Preden položite roke na klavir, enkrat preberite imena not in jih zapojte po solmizaciji."
+      ]
+    },
+    "l1-p14-ex-02": {
+      "title": "Takt 2/4 — št. 2",
+      "subtitle": "Spreminjanje smeri iz E nazaj na C in navzdol od G v dvodobnem taktu",
+      "summary": "Vadite občutek rahlega poudarka na prvi dobi vsakega takta 2/4.",
+      "practiceTips": [
+        "Na glas štejte v taktu 2/4 in ohranjajte enakomeren tempo.",
+        "Preden položite roke na klavir, enkrat preberite imena not in jih zapojte po solmizaciji."
+      ]
+    },
+    "l1-p14-ex-03": {
+      "title": "Takt 3/4 — št. 3",
+      "subtitle": "Spoznavanje triodobnega takta in pikčaste polovinke v zadnjem taktu",
+      "summary": "Štejte »1 – 2 – 3« in zadnji ton F, zapisan kot pikčasta polovinka, zadržite polne 3 dobe.",
+      "practiceTips": [
+        "Na glas štejte v taktu 3/4 in ohranjajte enakomeren tempo.",
+        "Preden položite roke na klavir, enkrat preberite imena not in jih zapojte po solmizaciji."
+      ]
+    },
+    "l1-p14-ex-04": {
+      "title": "Takt 3/4 — št. 4",
+      "subtitle": "Vadba vzorca polovinke (2 dobi), ki ji sledi četrtinka (1 doba)",
+      "summary": "V taktu 3/4 jasno razlikujte med polovinko (2 dobi) in četrtinko (1 doba).",
+      "practiceTips": [
+        "Na glas štejte v taktu 3/4 in ohranjajte enakomeren tempo.",
+        "Preden položite roke na klavir, enkrat preberite imena not in jih zapojte po solmizaciji."
+      ]
+    },
+    "l1-p14-ex-05": {
+      "title": "Takt 3/4 — št. 5",
+      "subtitle": "Vaja z več zaporednimi pikčastimi polovinkami v 2., 4. in 8. taktu",
+      "summary": "Tone E, D in C, zapisane kot pikčaste polovinke, zadržite cele 3 dobe.",
+      "practiceTips": [
+        "Na glas štejte v taktu 3/4 in ohranjajte enakomeren tempo.",
+        "Preden položite roke na klavir, enkrat preberite imena not in jih zapojte po solmizaciji."
+      ]
+    },
+    "l1-p14-ex-06": {
+      "title": "Takt 4/4 — št. 6",
+      "subtitle": "Povezovanje četrtink, polovink in celinke s trajanjem 4 dob na koncu vaje",
+      "summary": "Jasno štejte »1 – 2 – 3 – 4« in zadnjo celinko C zadržite cele 4 dobe.",
+      "practiceTips": [
+        "Na glas štejte v taktu 4/4 in ohranjajte enakomeren tempo.",
+        "Preden položite roke na klavir, enkrat preberite imena not in jih zapojte po solmizaciji."
+      ]
+    },
+    "l1-p14-ex-07": {
+      "title": "Takt 4/4 — št. 7",
+      "subtitle": "Vsak takt začnite s polovinko (2 dobi), ki se spušča od G",
+      "summary": "Prvo polovinko v taktu zadržite polni 2 dobi, preden se spustite na naslednji dve četrtinki.",
+      "practiceTips": [
+        "Na glas štejte v taktu 4/4 in ohranjajte enakomeren tempo.",
+        "Preden položite roke na klavir, enkrat preberite imena not in jih zapojte po solmizaciji."
+      ]
+    },
+    "l1-p14-ex-08": {
+      "title": "Takt 4/4 — št. 8",
+      "subtitle": "Zaključite frazo s polovinko na 3. in 4. dobi, nato preidite na celinko C",
+      "summary": "Ponovite vse tri notne vrednosti — četrtinko, polovinko in celinko — v petprstnem položaju C–G.",
+      "practiceTips": [
+        "Na glas štejte v taktu 4/4 in ohranjajte enakomeren tempo.",
+        "Preden položite roke na klavir, enkrat preberite imena not in jih zapojte po solmizaciji."
+      ]
+    },
+    "l1-rhythm-theory": {
+      "title": "Učna ura o ritmu (4/4, C in 3/4)",
+      "subtitle": "Pri štetju na glas razlikujte med štiridobnim in tridobnim taktom",
+      "summary": "Razumite trajanje celinke, polovinke in četrtinke ter način ohranjanja stalnega utripa v oznakah 4/4 (ali C) in 3/4.",
+      "theoryBlocks": [
+        {
+          "kind": "diagram",
+          "diagramId": "rhythm-values",
+          "caption": "Primerjava trajanja osnovnih notnih vrednosti in števila dob v taktih 4/4 (C) in 3/4",
+          "rows": [
+            {
+              "name": "Celinka",
+              "desc": "",
+              "beats": "4 dobe"
+            },
+            {
+              "name": "Polovinka",
+              "desc": "",
+              "beats": "2 dobi"
+            },
+            {
+              "name": "Četrtinka",
+              "desc": "",
+              "beats": "1 doba"
+            }
+          ],
+          "meters": [
+            "4 dobe v taktu (štejte: 1 – 2 – 3 – 4)",
+            "3 dobe v taktu (štejte: 1 – 2 – 3)"
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "info",
+          "title": "Hiter opomnik",
+          "text": "Takt 4/4 lahko zapišemo tudi s črko C (common time). Ne glede na to, ali igrate počasi ali hitro, se navadite enakomerno šteti dobe in nekoliko poudariti prvo dobo vsakega takta."
+        },
+        {
+          "kind": "list",
+          "ordered": true,
+          "items": [
+            "Takt 4/4 (ali C): v vsakem taktu štejte 1 – 2 – 3 – 4.",
+            "Takt 3/4: štejte 1 – 2 – 3, da ustvarite tekoč občutek valčka.",
+            "Pikčasta polovinka (𝅗𝅥.) v taktu 3/4 traja polne 3 dobe."
+          ]
+        }
+      ]
+    },
+    "l1-rhythm-1": {
+      "title": "Vaja za takt 4/4 — št. 1",
+      "subtitle": "Povezovanje četrtink in polovink s preskoki prstov",
+      "summary": "Med vadbo na glas štejte »1 – 2 – 3 – 4«, da natančno občutite trajanje polovinke na koncu vsake fraze.",
+      "practiceTips": [
+        "Polovinke v 2., 6. in 8. taktu zadržite polni 2 dobi.",
+        "Roki imejte v pravilnem petprstnem položaju C–G."
+      ]
+    },
+    "l1-rhythm-2": {
+      "title": "Vaja za takt C (4/4) — št. 2",
+      "subtitle": "Spoznavanje oznake takta C in skokov za terco",
+      "summary": "V taktu C (4/4) vadite skoke za terco (1–3, 2–4, 3–5).",
+      "practiceTips": [
+        "Oznaka C ima povsem enako vrednost kot takt 4/4.",
+        "Bodite pozorni na ponovljene tone v 2., 4. in 6. taktu — zapestje naj bo sproščeno."
+      ]
+    },
+    "l1-rhythm-3": {
+      "title": "Vaja v ritmu 3/4 — št. 3",
+      "subtitle": "Prehod v 3/4 takt s punktirano polovinko.",
+      "summary": "Vaja z 24 takti za razvijanje tekočega občutka za ritem 3/4 v petprstnem položaju.",
+      "practiceTips": [
+        "Rahlo poudari 1. dobo vsakega takta: EN – dva – tri.",
+        "Punktirane polovinke drži vse 3 dobe (takti 8, 16, 24)."
+      ]
+    },
+    "l1-duet-les-petits-amis": {
+      "title": "Les petits amis (Mali prijatelji)",
+      "subtitle": "Skladba za štiriročno igranje (učenec in učitelj)",
+      "summary": "Igraš učenčev del (glavno melodijo), medtem ko PianoGame samodejno igra učiteljevo spremljavo.",
+      "practiceTips": [
+        "Poslušaj učiteljevo spremljavo, da boš ohranil/-a enakomerno prvo dobo.",
+        "Pred igranjem enkrat poslušaj vzorec, da začutiš melodijo."
+      ]
+    },
+    "l1-duet-la-valse-rose": {
+      "title": "La valse rose (Rožnati valček)",
+      "subtitle": "Nežen valček v 3/4 za začetnike, za štiriročno igranje",
+      "summary": "Rahlo poudari prvo dobo vsakega takta, da bo valček z učiteljevo spremljavo zvenel ritmično.",
+      "practiceTips": [
+        "Učitelj igra basovski ton na 1. dobo in akord na 2.–3. dobo, značilno za valček.",
+        "Sprosti ramena in na koncu skladbe zadrži punktirano polovinko do konca."
+      ]
+    },
+    "l1-p16-gpos-theory": {
+      "title": "Položaj G (petprstni položaj G–A–H–C–D)",
+      "subtitle": "Premik roke v položaj G",
+      "summary": "Spoznaj novi petprstni položaj na tipkah G–A–H–C–D za obe roki.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Postavitev rok v položaju G"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Palec (1) desne roke in mezinec (5) leve roke položita na noto G (v vajah v violinskem ključu na tej strani sta oddaljena 2 oktavi). Pet prstov zaporedoma igra pet sosednjih belih tipk: G – A – H – C – D."
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Desna roka: 1 = G4, 2 = A4, 3 = H4, 4 = C5, 5 = D5.",
+            "Leva roka: 5 = G2, 4 = A2, 3 = H2, 2 = C3, 1 = D3.",
+            "Zapestji naj bosta sproščeni; enakomerno štej vsako dobo v taktu C (4/4) in 3/4."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Nasvet za hitro branje not",
+          "text": "Pri prehodu iz položaja C v položaj G ne glej ves čas navzdol proti tipkam — začuti razdaljo do note G (druga črta v violinskem ključu) in ohrani naravno zaobljenost vseh 5 prstov."
+        }
+      ]
+    },
+    "l1-p16-ex-01": {
+      "title": "Položaj G — vaja 1",
+      "subtitle": "Postopno navzgor in navzdol v petprstnem položaju G",
+      "summary": "Enakomerno štej 1–2–3–4; pred zaključkom s celinko G ponovi prve 4 takte.",
+      "practiceTips": [
+        "Palec desne roke in mezinec leve roke že postavi na tipko G.",
+        "Preden v 5. taktu zadržiš celinko G, ponovi prve 4 takte po znaku za ponovitev."
+      ]
+    },
+    "l1-p16-ex-02": {
+      "title": "Položaj G — vaja 2",
+      "subtitle": "Naraščajoče terce v petprstnem položaju G",
+      "summary": "Vadi skoke za terco (G–H, A–C, H–D), izmenično s polovinko v 4. in 8. taktu.",
+      "practiceTips": [
+        "Zapestji naj bosta gibljivi pri prehodu s parov prstov 1–3 na 2–4 in 3–5.",
+        "V 4. in 8. taktu zadrži polovinko polni 2 dobi."
+      ]
+    },
+    "l1-p16-ex-03": {
+      "title": "Položaj G — vaja 3",
+      "subtitle": "Kombinacija polovink, četrtink in zaključne celinke",
+      "summary": "V 4. in 7. taktu bodi pozoren na skok za terco od C5 navzdol do A4.",
+      "practiceTips": [
+        "Jasno štej 1. in 2. dobo pri polovinki D5 v 2., 3. in 6. taktu.",
+        "V 7. taktu bodi pozoren na prste 4–2 (desna roka) / 2–4 (leva roka)."
+      ]
+    },
+    "l1-p16-ex-04": {
+      "title": "Položaj G — vaja 4",
+      "subtitle": "Melodija v obliki vprašanja in odgovora v petprstnem položaju G",
+      "summary": "Vaja za nadzor trajanja polovinke na 3. in 4. dobi ter skoka A4–D5 v 7. taktu.",
+      "practiceTips": [
+        "Začni odločno s prstom 3 obeh rok na noti H.",
+        "V 7. taktu bodi pozoren na skok za kvarto od A4 navzgor do D5 (desna roka)."
+      ]
+    },
+    "l1-p16-ex-05": {
+      "title": "Položaj G — vaja 5 (ritem 3/4)",
+      "subtitle": "Vadi občutek za valček v 3/4 v položaju G",
+      "summary": "Vaja z 20 takti združuje polovinke, četrtinke in punktirane polovinke na koncu vsake fraze.",
+      "practiceTips": [
+        "Enakomerno štej 1–2–3 in rahlo poudari 1. dobo vsakega takta.",
+        "V taktih 16, 18 in 20 zadrži punktirane polovinke vse 3 dobe."
+      ]
+    },
+    "l1-p16-duet-ronde-enfantine": {
+      "title": "Ronde enfantine (Debelušni dojenček)",
+      "subtitle": "Skladba za štiriročno igranje (učenec in učitelj)",
+      "summary": "Igraš učenčev del v položaju G, medtem ko PianoGame prevzame nežno učiteljevo spremljavo v basovskem ključu.",
+      "practiceTips": [
+        "V 12. taktu vadi gladko menjavo prstov na isti noti A4 (2–3–2 desna roka / 4–3–4 leva roka).",
+        "Poslušaj učiteljev basovski F# v 3., 7., 9., 12. in 15. taktu, da ohraniš trdno harmonijo."
+      ]
+    },
+    "l1-p17-bass-clef-theory": {
+      "title": "Lekcija o basovskem ključu",
+      "subtitle": "Prepoznavanje položaja nizkih not na klaviaturi in v basovskem ključu",
+      "summary": "Nauči se brati basovski ključ od F2 do F4 in razumeti povezavo s 15 belimi tipkami v nizkem registru klavirja.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Zemljevid basovskega ključa na klaviaturi"
+        },
+        {
+          "kind": "diagram",
+          "diagramId": "bass-keyboard",
+          "caption": "Povezava med F2 in F4 na klaviaturi klavirja ter v notnem črtovju basovskega ključa"
+        },
+        {
+          "kind": "paragraph",
+          "text": "V basovskem ključu je nota F3 na 4. črti od spodaj. Od tam določi sosednje note: C3 v 2. praznini, D3 na 3. črti, E3 v 3. praznini in G3 v 4. praznini."
+        },
+        {
+          "kind": "callout",
+          "tone": "note",
+          "title": "Kako vaditi vaje 1–6 na strani 17",
+          "text": "Leva roka igra note, zapisane v basovskem ključu. Desna roka igra natanko 1 oktavo višje (zgornje številke prstov so za desno roko, spodnje za levo). Najprej vadi vsako roko posebej, nato vadi z obema rokama skupaj."
+        }
+      ]
+    },
+    "l1-p17-ex-01": {
+      "title": "Basovski ključ — vaja 1 (F – G – E)",
+      "subtitle": "Najprej vadi vsako roko posebej, nato igraj z obema skupaj (desna roka je 1 oktavo višje)",
+      "summary": "Prepoznaj 3 zaporedne note ob črti basovskega ključa: E – F – G.",
+      "practiceTips": [
+        "Leva roka igra zapisane višine v basovskem ključu; desna roka igra 1 oktavo višje.",
+        "Med vadbo na glas izgovarjaj imena not F, G, E."
+      ]
+    },
+    "l1-p17-ex-02": {
+      "title": "Basovski ključ — vaja 2 (razširitev navzdol do D)",
+      "subtitle": "Najprej vadi vsako roko posebej, nato igraj z obema skupaj (desna roka je 1 oktavo višje)",
+      "summary": "Vadi branje in zaporedno igranje not F – E – D – E – G v basovskem ključu.",
+      "practiceTips": [
+        "Upoštevaj, da je D3 na 3. črti (srednji črti) basovskega ključa.",
+        "Pri ponavljanju polovinke naj bo zapestje sproščeno."
+      ]
+    },
+    "l1-p17-ex-03": {
+      "title": "Basovski ključ — vaja 3 (kvarta F – C)",
+      "subtitle": "Najprej vadi vsako roko posebej, nato igraj z obema skupaj (desna roka je 1 oktavo višje)",
+      "summary": "Na basovskem ključu utrdi petprstni položaj C–G s skokom F – C.",
+      "practiceTips": [
+        "Zapomni si, da je C3 v 2. praznini od spodaj.",
+        "V 2. in 6. taktu utrdi skok navzdol od F3 do C3."
+      ]
+    },
+    "l1-p17-ex-04": {
+      "title": "Basovski ključ — Vaja 4 (Petprstni vzorec po zaporednih stopnjah)",
+      "subtitle": "Najprej vadi vsako roko posebej, nato igraj z obema skupaj (desna roka je 1 oktavo višje)",
+      "summary": "Gor in dol poteka po zaporednih tonih Do – Ré – Mi – Fa – Sol.",
+      "practiceTips": [
+        "Peti prst leve roke čvrsto položite na tipko Do3.",
+        "Med frazami v taktih 3, 5 in 7 prst lepo dvignite."
+      ]
+    },
+    "l1-p17-ex-05": {
+      "title": "Basovski ključ — Vaja 5 (Razloženi akord Do – Mi – Sol)",
+      "subtitle": "Najprej vadi vsako roko posebej, nato igraj z obema skupaj (desna roka je 1 oktavo višje)",
+      "summary": "Vadite skoke za terco in kvinto na treh opornih tonih Do – Mi – Sol.",
+      "practiceTips": [
+        "Hitro berite tone Do – Sol – Mi – Sol, da izboljšate odzivnost pri branju basovskega ključa.",
+        "V taktu 8 je zadnji ton Sol3 celinka — ne hitite s prehodom nazaj na Do."
+      ]
+    },
+    "l1-p17-ex-06": {
+      "title": "Basovski ključ — Vaja 6 (Ohranjanje opornega tona Sol)",
+      "subtitle": "Najprej vadi vsako roko posebej, nato igraj z obema skupaj (desna roka je 1 oktavo višje)",
+      "summary": "Ton Sol se redno vrača na drugi in četrti dobi ter pomaga razvijati neodvisnost prstov.",
+      "practiceTips": [
+        "Z levim palcem nežno držite tipko Sol3 kot oporo.",
+        "Pozorni bodite na razliko med taktom 4 (konča se z Mi) in taktom 8 (konča se z Do)."
+      ]
+    },
+    "l1-p17-ex-07": {
+      "title": "Razvedrilna vaja — št. 7",
+      "subtitle": "Izmenično igranje z rokama: 4 takte z desno roko, 4 takte z levo roko",
+      "summary": "Desna roka zaigra prve 4 takte v violinskem ključu, nato leva roka nadaljuje naslednje 4 takte v basovskem ključu.",
+      "practiceTips": [
+        "Ob prehodu med 4. taktom (desna roka) in 5. taktom (leva roka) ohranite neprekinjen ritem.",
+        "Ko končate izmenično igranje, se vrnite na začetek in dodatno vadite z obema rokama hkrati (kot je zapisano v učbeniku)."
+      ]
+    },
+    "l1-p17-ex-08": {
+      "title": "Razvedrilna vaja — št. 8",
+      "subtitle": "Izmenično igranje z rokama: 4 takte z desno roko, 4 takte z levo roko",
+      "summary": "Gladek prehod med desno in levo roko v taktu 4/4 s živahnim vprašanjem in odgovorom.",
+      "practiceTips": [
+        "Ob prehodu med 4. taktom (desna roka) in 5. taktom (leva roka) ohranite neprekinjen ritem.",
+        "Ko končate izmenično igranje, se vrnite na začetek in dodatno vadite z obema rokama hkrati (kot je zapisano v učbeniku)."
+      ]
+    },
+    "l1-p17-ex-09": {
+      "title": "Razvedrilna vaja — št. 9",
+      "subtitle": "Izmenično igranje z rokama: 4 takte z desno roko, 4 takte z levo roko",
+      "summary": "Melodična fraza se v obeh rokah začne s tonom Mi, igranim s tretjim prstom; roki se ritmično izmenjujeta po 4 takte.",
+      "practiceTips": [
+        "Ob prehodu med 4. taktom (desna roka) in 5. taktom (leva roka) ohranite neprekinjen ritem.",
+        "Ko končate izmenično igranje, se vrnite na začetek in dodatno vadite z obema rokama hkrati (kot je zapisano v učbeniku)."
+      ]
+    },
+    "l2-p18-grandstaff-theory": {
+      "title": "Basovski ključ in veliko notno črtovje (grand staff)",
+      "subtitle": "Začetek 2. stopnje — desna roka v violinskem ključu, leva roka v basovskem ključu",
+      "summary": "Spoznajte zgradbo učbenika za 2. stopnjo in naučite se poiskati položaj tona Do v obeh sistemih, v violinskem in basovskem ključu.",
+      "theoryBlocks": [
+        {
+          "kind": "paragraph",
+          "text": "Od 2. stopnje naprej boste za levo roko uporabljali basovski ključ (spodnje črtovje), vzporedno z violinskim ključem (zgornje črtovje) za desno roko. Vadba je razdeljena na dva učna dela, ki ju izvajate hkrati:"
+        },
+        {
+          "kind": "list",
+          "ordered": true,
+          "items": [
+            "Na levi strani so tehnične vaje za urjenje prstov in lekcije za razvijanje izvajalskih spretnosti ter postopno spoznavanje ritma.",
+            "Na desni strani so kratke, preproste in hitro zapomljive skladbice za razvedrilo, ki vadbo naredijo prijetnejšo in sproščujočo."
+          ]
+        },
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Položaj tona Do v obeh ključih"
+        },
+        {
+          "kind": "callout",
+          "tone": "info",
+          "title": "Pravilo za postavitev obeh rok v položaj Do",
+          "text": "Desna roka igra v violinskem ključu (zgornje črtovje): 1. prst (palec) položite na Do5 (3. praznina), prsti 2–5 pa so po vrsti na Ré5–Mi5–Fa5–Sol5. Leva roka igra v basovskem ključu (spodnje črtovje): 5. prst (mezinec) položite na Do3 (2. praznina), prsti 4–1 pa so po vrsti na Ré3–Mi3–Fa3–Sol3."
+        }
+      ]
+    },
+    "l2-p18-ex-01": {
+      "title": "Položaj tona Do v obeh ključih — vaja 1",
+      "subtitle": "Izmenično branje violinskega in basovskega ključa, s celinkami in četrtinkami",
+      "summary": "Ena roka drži celinko 4 dobe, druga pa enakomerno igra četrtinke; na koncu se uskladita obe roki.",
+      "practiceTips": [
+        "Enakomerno štejte 1 – 2 – 3 – 4, da celinka v vzdržani roki zveni celotno trajanje.",
+        "Zapestje naj bo sproščeno; v 9. taktu jasno izmenjajte roki."
+      ]
+    },
+    "l2-p18-ex-02": {
+      "title": "Položaj tona Do v obeh ključih — vaja 2",
+      "subtitle": "Hiter glasbeni dialog med desno in levo roko v obeh ključih",
+      "summary": "Vadite hitro branje obeh notnih črtovij, saj se melodična fraza iz takta v takt neprestano izmenjuje med desno in levo roko.",
+      "practiceTips": [
+        "Naslednji takt preberite z očmi vnaprej, da pravočasno zamenjate roko.",
+        "V taktih, kjer se roki gibljeta v nasprotni smeri ali vzporedno (5, 10, 15), pazite, da oba prsta pritiskata tipki enakomerno."
+      ]
+    },
+    "l2-p19-je-commence": {
+      "title": "Je commence (Začenjam)",
+      "subtitle": "Sproščeno, zmerno — Prva skladba v obeh ključih",
+      "summary": "Skladba z 18 takti vam pomaga spoznati bogato melodijo desne roke ob trdni harmonski podlagi Do3–Sol3 leve roke.",
+      "practiceTips": [
+        "Najprej vadite desno roko, da si melodijo zapomnite, šele nato dodajte levo roko.",
+        "V sklepnem delu (takti 15–17) leva roka preide na polovinke, po eno na vsaki 2 dobi — ohranite enakomeren ritem."
+      ]
+    },
+    "l2-p19-les-premiers-pas": {
+      "title": "Les premiers pas (Prvi koraki)",
+      "subtitle": "Zelo ritmično — Trdni koraki obeh rok",
+      "summary": "Skladba z 12 takti uri ritmično usklajenost med blagimi skoki desne roke in enakomerno spremljavo polovink leve roke.",
+      "practiceTips": [
+        "Tipke pritisnite globoko in odločno, kot opozarja opomba na koncu strani.",
+        "Melodija desne roke naj bo svetla in bolj povezana kot spremljava leve roke."
+      ]
+    },
+    "l2-p20-legato-theory": {
+      "title": "Lok in tehnika vezane igre (legato)",
+      "subtitle": "Kako gladko povezati tone različnih višin",
+      "summary": "Spoznajte pomen oznake loka in pravilo pravočasnega dvigovanja prstov za povezano zvenenje (legato).",
+      "theoryBlocks": [
+        {
+          "kind": "paragraph",
+          "text": "Lok je oznaka v obliki loka, ki povezuje tone različnih višin. Če pri igranju naletimo na lok, moramo tone pod lokom zaigrati čim bolj povezano (legato)."
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Zlato pravilo vezane igre",
+          "text": "Da toni zvenijo povezano, dvignite en prst šele, ko je drugi prst že pritisnil tipko."
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Med toni pod istim lokom ne dvigujte roke previsoko.",
+            "Pred začetkom nove fraze na zadnjem tonu pod lokom rahlo dvignite zapestje.",
+            "Bodite pozorni, kadar ima vsaka roka svoj lok — vsaka roka naj »zadiha« v skladu z lastnim lokom."
+          ]
+        }
+      ]
+    },
+    "l2-p20-ex-01": {
+      "title": "Izmenjujoče se melodične fraze",
+      "subtitle": "Položaj tona Do — vezan prehod med desno in levo roko",
+      "summary": "Vadite gladek dialog med rokama: ena roka igra frazo z lokom iz 4 četrtink in 1 celinke, druga pa drži harmonsko podlago.",
+      "practiceTips": [
+        "V levi roki bodite pozorni na oporna tona Sol (takt 2) in Mi (takt 6), da boste odgovor začeli odločno.",
+        "Legato naj bo neprekinjen od prve note do cele note na koncu vsakega loka."
+      ]
+    },
+    "l2-p20-ex-02": {
+      "title": "Vsaka roka posebej",
+      "subtitle": "Usklajevanje neodvisnih lokov v desni in levi roki",
+      "summary": "Vaja z 12 takti razvija neodvisnost: desna roka igra kratke fraze pod lokom (1–2 takta), leva roka pa daljše fraze pod lokom.",
+      "practiceTips": [
+        "Orientacijska nota D (takt 3) v levi roki označuje prehod s C na D (4. prst).",
+        "Ko desna roka ob koncu vsakega od taktov 1–6 rahlo dvigne prste, mora leva roka še naprej igrati povezano čez prehod v naslednji takt."
+      ]
+    },
+    "l2-p20-ex-03": {
+      "title": "Vaja 3 — Usklajevanje obeh rok in lokov",
+      "subtitle": "Primerjava enakomernih četrtink v levi roki s povezanimi polovinkami v desni roki",
+      "summary": "Prvi štirje takti urijo vzporedno gibanje obeh rok s četrtinkami; nadaljevanje (takti 5–12, z znakom za ponovitev) vadi, kako desna roka drži polovinke legato ob četrtinkah leve roke.",
+      "practiceTips": [
+        "Natančno upoštevaj znak za ponovitev od takta 5 do takta 12.",
+        "V drugi polovici naj bo desna roka sproščena; vsak par dveh polovink poveži, leva roka pa naj igra enakomerno in jasno."
+      ]
+    },
+    "l2-p21-dance-villageoise": {
+      "title": "Dance villageoise (Podeželski ples)",
+      "subtitle": "Živahno — taktovski način 3/4 s štiritaktno frazo",
+      "summary": "Kratek osemtaktni ples (z znakom za ponovitev) izraža razigran značaj takta 3/4; rahlo poudari prvo dobo vsakega takta.",
+      "practiceTips": [
+        "Najprej vadi zelo počasi, nato postopoma zvišuj tempo do živahne hitrosti.",
+        "Oba štiritaktna loka odigraj povezano; prvo dobo rahlo poudari, da ustvariš plesni značaj."
+      ]
+    },
+    "l2-p21-berceuse": {
+      "title": "Berceuse (Uspavanka)",
+      "subtitle": "Nežno, spevno — Enakomerna razložena spremljava pod melodijo polovink",
+      "summary": "Nežna osemtaktna uspavanka z gladko melodijo polovink v desni roki nad zibajočo se spremljavo leve roke.",
+      "practiceTips": [
+        "Levo roko igraj tišje in enakomerneje, da melodija polovink v desni roki zazveni kot uspavanka.",
+        "Nežno vadí menjavo 2. in 4. prsta leve roke v 3. in 7. taktu (F3–G3–D3–G3)."
+      ]
+    },
+    "l2-p21-contentement": {
+      "title": "Contentement (Zadovoljstvo)",
+      "subtitle": "Udobno in umirjeno — Kombinacija kratkih in dolgih fraz pod lokom",
+      "summary": "Svetla skladba z 12 takti zaključi stran 21; gladko združuje enotaktne in dvotaktne fraze pod lokom ter prilagodljivo razloženo spremljavo v levi roki.",
+      "practiceTips": [
+        "Najprej vadi zelo počasi, šele nato postopoma zvišuj tempo.",
+        "Pazi na položaj 5. prsta desne roke na začetku takta 7 (G5), da ga ne zamenjaš s taktom 3 (F5, 4. prst)."
+      ]
+    },
+    "l2-p22-ex-01": {
+      "title": "Vaja v položaju G — št. 1",
+      "subtitle": "Vadba petih prstov v položaju G (G–D)",
+      "summary": "Desno roko postavi na G4–D5 (1–5), levo pa vzporedno dve oktavi nižje na G2–D3 (5–1).",
+      "practiceTips": [
+        "Roko enakomerno zaokroži nad petimi belimi tipkami G–A–B–C–D.",
+        "Najprej vadi vsako roko posebej, nato združi obe roki."
+      ]
+    },
+    "l2-p22-ex-02": {
+      "title": "Vaja v položaju G — št. 2",
+      "subtitle": "Terca navzgor in zaporedni koraki navzdol v položaju G",
+      "summary": "Vadi zaporedne terce (1–3, 2–4, 3–5) v položaju G in v taktovskem načinu C.",
+      "practiceTips": [
+        "Pazi: v 7. taktu se na 4. dobo spuščaš na A4, drugače kot v 3. taktu (B)."
+      ]
+    },
+    "l2-p22-ex-03": {
+      "title": "Vaja v položaju G — št. 3",
+      "subtitle": "Mali razloženi akord v položaju G",
+      "summary": "Osem taktov vadi neprekinjen vzorec razloženega akorda s štirimi notami in zaključi s celo noto G.",
+      "practiceTips": [
+        "Pri prehodih med 3.–5. in 4.–5. prstom naj bo zapestje sproščeno."
+      ]
+    },
+    "l2-p22-ex-04": {
+      "title": "Lekcija št. 4 — Četrtinke in cele note",
+      "subtitle": "Primerjava tekočih četrtink s celo noto, ki traja vse 4 dobe",
+      "summary": "Roki izmenično držita celo noto (G, D), medtem ko druga roka igra melodijsko linijo četrtink legato.",
+      "practiceTips": [
+        "V 8. taktu je znak za ponovitev na začetek skladbe; nato se skladba konča s celo noto G (takt 9).",
+        "Poslušaj, kako cela nota v roki, ki jo drži, zveni vse 4 dobe."
+      ]
+    },
+    "l2-p22-ex-05": {
+      "title": "Lekcija št. 5 — Četrtinke in polovinke",
+      "subtitle": "Četrtinke legato v desni roki, spremljava s polovinkama G–D v levi roki",
+      "summary": "Vadi enakomerno igranje leve roke na vsaki 2 dobi, medtem ko se desna roka gladko premika po dvotaktnih frazah.",
+      "practiceTips": [
+        "V 4. taktu leva roka zaigra dve četrtinki G–D, nato pa polovinko G."
+      ]
+    },
+    "l2-p22-ex-06": {
+      "title": "Lekcija št. 6 — Polovinke v obeh rokah",
+      "subtitle": "Neodvisnost rok pri nasprotnem gibanju polovink",
+      "summary": "Vadi vzporedno branje violinskega in basovskega ključa, medtem ko roki igrata različne note v položaju G.",
+      "practiceTips": [
+        "Za vsako polovinko jasno štej 1–2; pri zaključku pazi, da leva roka zaigra B–D–G (takt 8)."
+      ]
+    },
+    "l2-p22-ex-07": {
+      "title": "Lekcija št. 7 — Ne hiti",
+      "subtitle": "Ohranjaj enakomeren tempo med polovinkami in odlomkom tekočih četrtink",
+      "summary": "Igraj mirno in ne pospešuj pri prehodu iz taktov s polovinkami na zaporedje četrtink v 4. in 7. taktu.",
+      "practiceTips": [
+        "V levi roki v položaju G zadrži 3. prst na noti B (B2) in 5. prst na noti G (G2) v 1. in 5. taktu.",
+        "Skozi celotno skladbo ohranjaj enakomerno štetje 1–2–3–4."
+      ]
+    },
+    "l2-p23-bourree": {
+      "title": "Bourrée (Ples bourrée)",
+      "subtitle": "Ljudski ples v taktu 3/4 v položaju G",
+      "summary": "Živahna skladba v taktu 3/4 z enakomerno basovsko spremljavo G–D, ki podpira očarljivo melodijo desne roke.",
+      "practiceTips": [
+        "Rahlo poudari prvo dobo vsakega takta: ENA – dva – tri.",
+        "Med loki v desni roki naredi kratek premor, da jasno oblikuješ frazo melodije."
+      ]
+    },
+    "l2-p23-petite-abeille": {
+      "title": "Petite abeille bourdonne (Mala čebelica brenči)",
+      "subtitle": "Vadba zelo povezanega igranja (legato) v obeh rokah",
+      "summary": "Skladba z 12 takti vadi gladke prehode med prsti tako v melodiji kot v brenčeči spremljavi.",
+      "practiceTips": [
+        "Prst dvigni s tipke šele, ko drug prst pritisne naslednjo tipko.",
+        "Poslušaj, kako si roki izmenjujeta fraze v taktih 1–4 in 5–8."
+      ]
+    },
+    "l2-p24-mixed-pos-theory": {
+      "title": "Mešani položaji (položaj C in položaj G)",
+      "subtitle": "Združevanje dveh različnih položajev rok v isti skladbi",
+      "summary": "Spoznaj postavitev ene roke v položaj C, druge pa v položaj G, ter namig za vadbo odlomkov s črtkanimi loki.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Dva različna položaja rok hkrati"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Pri lekcijah na straneh 24–25 roki ne igrata več v istoimenskem položaju: ko je desna roka v položaju C (C–G), je leva roka v položaju G (G–D), ali obratno, ko je desna roka v položaju G, je leva roka v položaju C. Tako se možgani naučijo jasno razlikovati številke prstov posamezne roke, namesto da bi se zanašali le na simetrični refleks."
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Vaje 3, 5, 7: desna roka v položaju C (C5–G5), leva roka v položaju G (G2–D3).",
+            "Vaji 4, 6: desna roka v položaju G (G4–D5), leva roka v položaju C (C3–G3).",
+            "Preden položite roke na tipke, pozorno preberite oznako »Položaj C / Položaj G« pri vsakem notnem črtovju."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Nasvet za pravilno držo dlani.",
+          "text": "Izogibajte se pokrčenim prstom, zlasti mezincu. Roki naj bosta sproščeni od zapestij do ramen."
+        },
+        {
+          "kind": "callout",
+          "tone": "note",
+          "title": "Opomba o črtkanih lokih.",
+          "text": "Odseki, označeni s črtkanim lokom (na primer »3-krat«, »4-krat«, »5-krat«), so tehnično zahtevnejši in jim je treba posvetiti posebno pozornost: vadite jih posebej in večkrat zapored, preden jih povežete v celotno skladbo."
+        }
+      ]
+    },
+    "l2-p24-ex-01": {
+      "title": "Vaja za mešane položaje — št. 1 (položaj C).",
+      "subtitle": "Hitro ogrevanje v položaju C (C5–G5 / C3–G3).",
+      "summary": "Vadite odzivnost pri ohranjanju pravilnih tonov C in G med izmeničnimi skoki navzgor do 5. prsta (1. prsta leve roke).",
+      "practiceTips": [
+        "Izogibajte se pokrčenim prstom, zlasti mezincu.",
+        "Na koncu skladbe je znak za ponovitev."
+      ]
+    },
+    "l2-p24-ex-02": {
+      "title": "Vaja za mešane položaje — št. 2 (položaj G).",
+      "subtitle": "Hitro ogrevanje v položaju G (G4–D5 / G2–D3).",
+      "summary": "Pred mešanimi vajami vadite zaporedne pare terc (1–3, 2–4, 3–5) v položaju G.",
+      "practiceTips": [
+        "Roki naj bosta sproščeni od zapestij do ramen.",
+        "Upoštevajte, da se fraza v 4. taktu konča na tonu C (C5)."
+      ]
+    },
+    "l2-p24-ex-03": {
+      "title": "Lekcija št. 3 — desna roka C, leva roka G.",
+      "subtitle": "Prvi mešani položaj (DR: C5–G5, LR: G2–D3).",
+      "summary": "Upoštevajte, da je 2. prst leve roke na tonu C (C3), medtem ko je 1. prst desne roke na tonu C (C5).",
+      "practiceTips": [
+        "Pred igranjem 1. dobe še enkrat preverite položaj obeh rok.",
+        "Počasi sledite obema palcema: DR igra C5, LR pa D3."
+      ]
+    },
+    "l2-p24-ex-04": {
+      "title": "Lekcija št. 4 — desna roka G, leva roka C.",
+      "subtitle": "Zamenjani mešani položaj rok (DR: G4–D5, LR: C3–G3).",
+      "summary": "Preden povežete celotno skladbo, vadite posebej odseka z oznako »4-krat« (4. takt in takta 7–8).",
+      "practiceTips": [
+        "V 4. taktu in taktih 7–8 je črtkani lok — vsak odsek ponovite 4-krat."
+      ]
+    },
+    "l2-p24-ex-05": {
+      "title": "Lekcija št. 5 — desna roka C, leva roka G.",
+      "subtitle": "Melodija iz četrtink v desni roki nad basovskim glasom G.",
+      "summary": "Desna roka igra zaporedja četrtink po sosednjih tonih in v tercah v položaju C, leva roka pa drži harmonijo C–B–G.",
+      "practiceTips": [
+        "V 4. taktu leva roka izvede skok G2–C3–G2 s prsti 5–2–5."
+      ]
+    },
+    "l2-p24-ex-06": {
+      "title": "Lekcija št. 6 — desna roka G, leva roka C.",
+      "subtitle": "Roki se ritmično pogovarjata v mešanih položajih.",
+      "summary": "Posebej vadite zadnja takta (7–8), označena z »3-krat«, da usvojite neodvisno usklajevanje obeh rok.",
+      "practiceTips": [
+        "V taktih 7–8 je črtkani lok — ponovite 3-krat zapored, dokler igranje ne postane povsem enakomerno."
+      ]
+    },
+    "l2-p24-ex-07": {
+      "title": "Lekcija št. 7 — desna roka C, leva roka G.",
+      "subtitle": "Rahel poudarek sinkop s ritmičnim vzorcem četrtinka–polovinka–četrtinka.",
+      "summary": "Desna roka vadi sinkopirani ritmični vzorec (q–h–q) v položaju C, skupaj z odseki za samostojno vajo »5-krat«.",
+      "practiceTips": [
+        "Takta 3–4 in takti 6–8 imajo črtkani lok — vsak odsek vadite posebej 5-krat.",
+        "Pazite, da polovinka na 2.–3. dobo v desni roki ne poruši 3. dobe leve roke."
+      ]
+    },
+    "l2-p25-boute-en-train": {
+      "title": "Boute-en-train (Razvedrilo).",
+      "subtitle": "Razigrana skladba (desna roka G, leva roka C).",
+      "summary": "Živahen ritem v 8 taktih z znakom za ponovitev; desna roka igra v položaju G, leva roka pa v položaju C.",
+      "practiceTips": [
+        "Desno roko pravilno postavite na G4–D5 (1–5), levo pa na C3–G3 (5–1).",
+        "Dve četrtinki in zadnjo polovinko vsake fraze (v taktih 2, 4, 6) igrajte odločno in enakomerno."
+      ]
+    },
+    "l2-p25-conte-de-grand-mere": {
+      "title": "Conte de grand-mère (Babica pripoveduje).",
+      "subtitle": "Pripovedna skladba v 20 taktih (desna roka C, leva roka v višjem položaju G).",
+      "summary": "Očarljiva tridelna skladba z desno roko v položaju C (C5–G5) in levo roko v položaju G (G3–D4, 2. prst na srednjem C4).",
+      "practiceTips": [
+        "Palec naj ne sega čez zunanji rob tipk.",
+        "Preden skladbo zaigrate od začetka do konca, posebej vadite srednji odsek (takta 11–12 s črtkanim lokom »4-krat«)."
+      ]
+    },
+    "l3-p26-sixths-theory": {
+      "title": "Stopnja 3 — sekste in D.C. al FIN.",
+      "subtitle": "Razširitev položaja roke do sekste in branje oznake za vrnitev na začetek skladbe.",
+      "summary": "Uvod v poglavje Stopnja 3: igranje sekste (razširitev s palcem navzdol do B4 / z mezincem navzdol do B2), pomen črtkanih lokov in izvedba oznake D.C. al FIN.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Uvod v stopnjo 3."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Lekcije na stopnji 3 bodo nekoliko zahtevnejše. Najprej vadite igranje tonov v večjih razmikih (zlasti z levo roko); nato se boste postopoma učili višaje, pik za podaljšanje vrednosti in pavz. Od tega dela dalje so oznake imen tonskih položajev v knjigi redkejše — položaj rok na tipkah prepoznajte po številkah prstov."
+        },
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Seksta (razmik šestih tonov)."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Iz položaja petih prstov C–G (kvinta) roko rahlo razširite za eno tipko v levo (desna roka: 1. prst seže navzdol do B4, medtem ko 5. prst ostane na G5; leva roka: 5. prst seže navzdol do B2, medtem ko 1. prst ostane na G3) in tako ustvarite seksto B–G. Zapestje naj ostane sproščeno; pri iztegu prsta ga ne napenjajte."
+        },
+        {
+          "kind": "callout",
+          "tone": "note",
+          "title": "Črtkani loki.",
+          "text": "Odseki, označeni s pikčastim lokom (črtkanim lokom), so nekoliko zahtevnejši. Vadite jih večkrat posebej, dokler jih ne zaigrate tekoče, šele nato jih povežite v celotno skladbo."
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Oznaki D.C. (Da Capo) in FIN.",
+          "text": "D. C. (Da Capo) pomeni, da se vrnemo na začetek skladbe in igramo, dokler ne naletimo na napis FIN; tam skladbo končamo."
+        }
+      ]
+    },
+    "l3-p26-ex-01": {
+      "title": "Vaja za seksto — št. 1",
+      "subtitle": "Pred razširitvijo na seksto ogrejte roko s kvinto (C–G).",
+      "summary": "Osem taktov v 4/4, igranih z obema rokama vzporedno v razmiku dveh oktav, za navajanje na občutek ohranjanja položaja na tipkah.",
+      "practiceTips": [
+        "Roko držite lepo zaobljeno, zapestje pa sproščeno.",
+        "Na koncu skladbe je znak za ponovitev."
+      ]
+    },
+    "l3-p26-ex-02": {
+      "title": "Vaja za seksto — št. 2",
+      "subtitle": "Razširite desni palec navzdol do B4 (levi mezinec navzdol do B2).",
+      "summary": "Vadite hiter prehod med kvinto (C–G) in seksto (B–G). Posebej skrbno vadite takte 6–8, označene s črtkanim lokom.",
+      "practiceTips": [
+        "Večkrat vadite samo takte 6–8 (črtkani lok), da se navadite na prehod s prstom s C na B.",
+        "Pazite, da mezinec desne roke / palec leve roke ostane trdno na tonu G."
+      ]
+    },
+    "l3-p26-ex-03": {
+      "title": "Vaja za seksto — št. 3",
+      "subtitle": "Arpeggirani trizvoki v kombinaciji s seksto v taktu 3/4",
+      "summary": "Arpeggirajte akorde C (C–E–G), G7 (B–F–G) in G/B (B–D–G) z obema rokama vzporedno. Bodite pozorni na črtkani lok v taktih 6–8.",
+      "practiceTips": [
+        "Posebej vadite takte 6–8, da bo prehod iz C–E–G v B–D–G (prsti 1–2–5 / 5–4–1) tekoč.",
+        "Jasno začutite rahel poudarek na prvi dobi vsakega takta 3/4."
+      ]
+    },
+    "l3-p26-ex-04": {
+      "title": "Vaja za seksto — št. 4 (D.C. al FIN)",
+      "subtitle": "Vadite seksto v levi roki v taktu 3/4 s strukturo Da Capo.",
+      "summary": "Leva roka izmenično igra C3–G3 (kvinto) in B2–G3 (seksto) ter spremlja legato melodijo desne roke. Po taktu 16 se vrnite na začetek (D.C.) in končajte pri FIN (takt 8).",
+      "practiceTips": [
+        "Enakomerno štejte 1–2–3 v odseku A (takti 1–8) in odseku B (takti 9–16).",
+        "Na koncu takta 16 (D. C.) se vrnite na takt 1 in končajte pri napisu FIN na koncu takta 8."
+      ]
+    },
+    "l3-p26-ex-05": {
+      "title": "Vaja za seksto — št. 5",
+      "subtitle": "Arpeggirana spremljava akordov C in G7 s seksto v levi roki",
+      "summary": "Desna roka igra dolgo, povezano melodijo ob arpeggiranih tonih C3–E3–G3 in B2–F3–G3 leve roke.",
+      "practiceTips": [
+        "Toni desne roke naj zvenijo zelo gladko skozi dva velika frazna loka (takti 1–4 in 5–8).",
+        "V drugi in tretji dobi igrajte z levo roko nežno, da ne prekrije melodije."
+      ]
+    },
+    "l3-p27-petite-valse": {
+      "title": "Petite valse (Kratek valček)",
+      "subtitle": "Povezano in graciozno",
+      "summary": "Nežen valček v 24 taktih v C-duru, v katerem je v srednjem delu (takti 9–16) uporabljena seksta v levi roki. V taktih 14–16 je črtkani lok.",
+      "practiceTips": [
+        "Igrajte povezano in graciozno, rahlo poudarite prvo dobo vsakega takta 3/4.",
+        "Posebej vadite takte 14–16 (črtkani lok), saj se roki gibljeta v nasprotnih smereh."
+      ]
+    },
+    "l3-p27-au-clair-de-la-lune": {
+      "title": "Au clair de la lune (V soju mesečine)",
+      "subtitle": "Zelo preprosto in nežno",
+      "summary": "Znana francoska ljudska melodija združuje premike položaja desne roke (položaj C → položaj G v taktu 9 → položaj C v taktu 13) s seksto v levi roki v taktu 9.",
+      "practiceTips": [
+        "V taktih 8 in 12 izkoristite dvodobni premor, da nežno dvignete desno roko in zamenjate položaj.",
+        "Posebej vadite prehod leve roke v taktih 8–9 (črtkani lok, menjava prstov 1–2 na G3–E3 navzdol do C3–B2).",
+        "Obe roki držite stabilno, prste pa lepo zaobljene."
+      ]
+    },
+    "l3-p28-dotted-theory": {
+      "title": "Lekcija o pikah za podaljšanje",
+      "subtitle": "Pika za podaljšanje za noto poveča njeno trajanje za polovico.",
+      "summary": "Naučite se natančno šteti punktirano polovinko (3 dobe) v taktu 4/4.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Pravilo za piko za podaljšanje"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Pika neposredno za noto podaljša njeno trajanje za polovico njene vrednosti, kar pomeni, da nota traja enkrat in pol (1,5-krat) toliko kot prvotno."
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Polovinka = 2 dobi → punktirana polovinka = 2 + 1 = 3 dobe.",
+            "V taktu C (4/4): punktirana polovinka traja čez dobe 1–2–3, naslednja četrtinka pa nastopi natančno na 4. dobi (štetje: 1–2–3–4).",
+            "Četrtinka = 1 doba → punktirana četrtinka = 1 + 0,5 = 1,5 dobe."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Namig za ohranjanje enakomernega ritma pri vadbi",
+          "text": "Na glas enakomerno štejte »1–2–3–4«, punktirano polovinko držite vse 3 dobe in ne zaigrajte četrtinke na 4. dobo prezgodaj."
+        }
+      ]
+    },
+    "l3-p28-ex-01": {
+      "title": "Vaja s piko za podaljšanje — št. 1",
+      "subtitle": "Enakomerno štejte 1–2–3–4 ob punktirani polovinki na prvi dobi",
+      "summary": "Punktirano polovinko držite natančno 3 dobe (takti 2, 4, 6), četrtinko pa zaigrajte natančno na 4. dobo.",
+      "practiceTips": [
+        "V taktih 1–2 na glas štejte 1–2–3–4, da utrdite občutek trajanja 3 dob."
+      ]
+    },
+    "l3-p28-ex-02": {
+      "title": "Vaja s piko za podaljšanje — št. 2",
+      "subtitle": "Zaporedni takti s punktirano polovinko in četrtinko",
+      "summary": "Na punktiranih polovinkah natančno držite dobe 1–2–3, preden se vključite v zaporedje četrtink v taktih 3–4 in 7.",
+      "practiceTips": [
+        "Pazite na številke prstov v taktu 7 (5–4–2–3 / leva roka 1–2–4–3)."
+      ]
+    },
+    "l3-p28-ex-03": {
+      "title": "Lekcija o piki za podaljšanje — št. 3 (D.C. al FIN)",
+      "subtitle": "Punktirana polovinka ob Alberti spremljavi leve roke",
+      "summary": "Desna roka drži punktirano polovinko prve 3 dobe, nato zaigra na 4. dobo natančno hkrati s 4. dobo leve roke. V taktih 11–12 je črtkani lok; skladba ima obliko D.C. al FIN.",
+      "practiceTips": [
+        "Desna roka naj drži tipko skozi prve 3 note leve roke.",
+        "Posebej vadite takta 11–12 (črtkani lok). Po taktu 16 (D.C.) se vrnite na začetek in končajte pri FIN (takt 8)."
+      ]
+    },
+    "l3-p28-ex-04": {
+      "title": "Lekcija o piki za podaljšanje — št. 4 (D.C. al FIN)",
+      "subtitle": "Položaj G leve roke (G2–D3) v kombinaciji s položajem C desne roke",
+      "summary": "Vadite usklajevanje punktiranih polovink v obeh rokah (punktirana polovinka v levi roki v taktu 3) in obliko D.C. al FIN.",
+      "practiceTips": [
+        "Bodite pozorni na položaj G leve roke (mezinec na G2, prst 2 na C3).",
+        "V taktih 11 in 15 leva roka iztegne palec navzgor do E3 (seksta od G2), nato se naravno vrne."
+      ]
+    },
+    "l3-p28-ex-05": {
+      "title": "Lekcija o piki za podaljšanje — št. 5",
+      "subtitle": "Punktirana polovinka v levi roki spremlja gibanje desne roke",
+      "summary": "Zamenjava vlog: leva roka trdno drži punktirano polovinko (dobe 1–2–3) in zaigra spremljevalni ton G2 na 4. dobo. V taktih 3–4 je črtkani lok.",
+      "practiceTips": [
+        "Posebej vadite takta 3–4 (črtkani lok v obeh rokah).",
+        "Leva roka naj drži C3 / D3 cele 3 dobe, nato ton spusti šele, ko na 4. dobo zaigra G2."
+      ]
+    },
+    "l3-p29-suzon": {
+      "title": "Suzon (Mala Suzon)",
+      "subtitle": "Zelo nežno in spevno",
+      "summary": "Kratka skladba z 11 takti, ki združuje punktirane polovinke v desni roki in mehke sekste B2–G3 v levi roki.",
+      "practiceTips": [
+        "Levo roko igrajte nežno, da lahko melodija punktiranih polovink v desni roki dolgo in spevno zveni.",
+        "Bodite pozorni na seksto B2–G3 v taktih 5–6 in 10."
+      ]
+    },
+    "l3-p29-petit-papa": {
+      "title": "Petit Papa (Ljubi očka)",
+      "subtitle": "Nežno — G-dur (1 višaj F#)",
+      "summary": "Čustvena skladba v G-duru (F#, obe roki v položaju G), ki združuje punktirane note in strukturo D.C. al FIN.",
+      "practiceTips": [
+        "Zapomnite si predznak z 1 višajem (F# — čeprav se skladba v celoti igra v petprstnem položaju G–D).",
+        "Palca nikoli ne postavite zunaj klaviature.",
+        "Ko odigrate do takta 16 (D.C.), se vrnite na začetek skladbe in končajte pri oznaki FIN na koncu takta 8."
+      ]
+    },
+    "l3-p30-sharp-theory": {
+      "title": "Lekcija o višajih (♯)",
+      "subtitle": "Spoznajte začasni višaj in predznak G-dura (F♯)",
+      "summary": "Višaj (♯) zviša ton za pol tona. Od skladbe 4 naprej velja F♯, zapisan na začetku notnega sistema, za vse note F v skladbi.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Kaj je višaj (♯)?"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Višaj (♯) zviša ton za pol tona (na tipko takoj desno, navadno najbližjo črno tipko)."
+        },
+        {
+          "kind": "diagram",
+          "diagramId": "accidentals",
+          "caption": "Prikaz učinka višaja (♯), nižaja (♭) in razvezaja (♮) na klavirski klaviaturi.",
+          "rows": [
+            {
+              "name": "Višaj",
+              "desc": "Zviša ton za pol tona."
+            },
+            {
+              "name": "Nižaj",
+              "desc": "Zniža ton za pol tona."
+            },
+            {
+              "name": "Razvezaj",
+              "desc": "Vrne noto na njeno prvotno naravno višino."
+            }
+          ]
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Začasni višaj v taktu: vse note z istim imenom od tega znaka do konca takta se zvišajo za pol tona.",
+            "Ob prehodu v nov takt začasni višaj samodejno preneha veljati (razen če je zapisan v predznaku).",
+            "Od skladbe št. 4 naprej je F♯ zapisan na začetku notnega sistema (predznak G-dura): vse note F v vseh oktavah je treba zaigrati kot F♯."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Namig za vajo F♯",
+          "text": "Kadar se mora palec ali mezinec dotakniti črne tipke F♯, pomaknite celotno roko nekoliko globlje na klaviaturo, da bo zapestje ostalo ravno in sproščeno."
+        }
+      ]
+    },
+    "l3-p30-ex-01": {
+      "title": "Vaja z višajem — št. 1",
+      "subtitle": "Spoznajte noto F♯ (črna tipka) v obeh rokah",
+      "summary": "Vaja s 5 takti v 4/4 (C), ki v 2. taktu predstavi začasni višaj pri notah F♯4/F♯2.",
+      "practiceTips": [
+        "V 2. taktu višaj pri prvi noti F velja tudi za zadnjo noto F v taktu.",
+        "Najprej vadite vsako roko posebej, nato ju združite (leva roka je 2 oktavi nižje)."
+      ]
+    },
+    "l3-p30-ex-02": {
+      "title": "Vaja z višajem — št. 2",
+      "subtitle": "Odzivni korak navzdol od G do F♯",
+      "summary": "Vadite držanje note D, ki se izmenjuje z padajočim zaporedjem C–B–A–G–F♯; v 3. in 4. taktu višaj ponovite.",
+      "practiceTips": [
+        "Pri prehodu z bele tipke G na črno tipko F♯ naj zapestje ostane prožno."
+      ]
+    },
+    "l3-p30-ex-03": {
+      "title": "Vaja z višajem — št. 3",
+      "subtitle": "Razlikovanje med F♯ (v taktu z višajem) in naravnim F",
+      "summary": "Vaja z 8 takti za urjenje jasnega slušnega razlikovanja med F♯5 (takti 1–2, 5–6) in naravnim F5 (takti 3–4, 7).",
+      "practiceTips": [
+        "Poslušajte, kako višaj preneha veljati ob prehodu v 3. in 7. takt.",
+        "Bodite pozorni, da 4. prst desne roke (in 2. prst leve roke) sproščeno seže do črne tipke F♯."
+      ]
+    },
+    "l3-p30-ex-04": {
+      "title": "Vaja v G-duru — št. 4 (D.C. al FIN)",
+      "subtitle": "Večkrat vadite levo roko in bodite pozorni na F♯ v predznaku",
+      "summary": "Prva skladba s F♯ v predznaku (G-dur) v 3/4, sestavljena iz dveh delov z navodilom za upočasnitev in ponovitev od začetka do FIN (D.C. al FIN).",
+      "practiceTips": [
+        "Najprej vadite samo levo roko, da se navadite na prehod navzdol s 5. prstom z G2 na črno tipko F♯2 (takti 3, 7, 11, 16).",
+        "V 16. taktu upočasnite, nato se vrnite na začetek skladbe in končajte pri oznaki FIN (8. takt)."
+      ]
+    },
+    "l3-p30-ex-05": {
+      "title": "Lekcija: položaj D — št. 5 (F♯ v obeh rokah)",
+      "subtitle": "Petprstni položaj D–E–F♯–G–A",
+      "summary": "Vadite petprstni položaj v tonaliteti D/G-dur, s sredincem (3. prst v obeh rokah) na črni tipki F♯.",
+      "practiceTips": [
+        "3. prst naj naravno počiva na črni tipki F♯; pri prehodu med E–F♯–G ne upogibajte zapestja.",
+        "Pred ponovitvijo celotnega 2. dela temeljito vadite zadnja 2 takta (15–16)."
+      ]
+    },
+    "l3-p30-ex-06": {
+      "title": "Kanonsko petje – odpevanje",
+      "subtitle": "Izmenični dialog rok v položaju D (F♯ v obeh rokah)",
+      "summary": "Vaja z 8 takti v obliki izmeničnega kanona: obe roki sta v položaju D–A, s 3. prstom na črni tipki F♯.",
+      "practiceTips": [
+        "Ne pozabite zaigrati F♯ pri vseh notah F (s 3. prstom v desni in levi roki).",
+        "Poslušajte ritmično izmenjavanje glasbene fraze med zgornjim in spodnjim glasom."
+      ]
+    },
+    "l3-p31-soldats-de-bois": {
+      "title": "Les petits soldats de bois (Mali leseni vojaki)",
+      "subtitle": "Pokončno — G-dur (C)",
+      "summary": "Vesela koračnica z 18 takti v položaju G-dura. Vadite poslušanje, pomnjenje in jasno igranje vsake note, kot bi leseni vojaki korakali na paradi.",
+      "practiceTips": [
+        "Roki postavite v pravilen položaj G-dura (F♯ v predznaku) ter igrajte vsako noto jasno in odločno.",
+        "Temeljito vadite takta 3–4 (desna roka) in takta 9–10 (leva roka seže do F♯2–D3–A2–D3).",
+        "Ko skladbo počasi odigrate zanesljivo v ritmu, se jo poskusite naučiti na pamet."
+      ]
+    },
+    "l3-p31-le-coucou": {
+      "title": "Le coucou (Kukavica)",
+      "subtitle": "Ljubko — G-dur (3/4)",
+      "summary": "Skladba s 16 takti v 3/4, ki posnema kukavičje oglašanje (D–B) ter se nežno in tekoče odvija v G-duru.",
+      "practiceTips": [
+        "Ohranite rahlo zibajoč ritem 3/4: nežno poudarite 1. dobo (D), 3. dobo (B) pa odigrajte sproščeno.",
+        "Bodite pozorni, da se leva roka v 9., 10. in 15. taktu premakne na črno tipko F♯2."
+      ]
+    },
+    "l3-p32-rests-theory": {
+      "title": "Lekcija o pavzah",
+      "subtitle": "Celinska pavza (cel takt), polovinska pavza (2 dobi) in četrtinska pavza (1 doba)",
+      "summary": "Naučite se prepoznati in držati tišino natančno toliko časa, kot določajo celinska, polovinska in četrtinska pavza, med igranjem z obema rokama.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Osnovne pavze"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Celinski premor, ki ga vidite v tej vaji, traja enako dolgo kot 4 dobe (ali cel takt v taktih 3/4 in 2/4). Polovinski premor traja enako dolgo kot polovinka (2 dobi), četrtinski premor pa enako dolgo kot četrtinka (1 dobo)."
+        },
+        {
+          "kind": "diagram",
+          "diagramId": "rests-values",
+          "caption": "Primerjalna tabela oblik in trajanja najpogostejših premorov.",
+          "rows": [
+            {
+              "name": "Celinski premor",
+              "desc": "Leži neposredno pod četrto črto",
+              "beats": "4 dobe ali cel takt"
+            },
+            {
+              "name": "Polovinski premor",
+              "desc": "Leži neposredno nad tretjo črto",
+              "beats": "2 dobi"
+            },
+            {
+              "name": "Četrtinski premor",
+              "desc": "Za 1 dobo dvignite roko s tipk",
+              "beats": "1 doba"
+            }
+          ]
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Celinski premor: visi pod četrto črto — počivajte ves takt (4 dobe v 4/4, 3 dobe v 3/4, 2 dobi v 2/4).",
+            "Polovinski premor: leži nad tretjo črto — počivajte 2 dobi.",
+            "Četrtinski premor: majhna strela na sredini črtovja — počivajte 1 dobo."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "note",
+          "title": "Zlato pravilo pri premoru",
+          "text": "Med celotnim trajanjem premora dvignite roko in se s prsti ne dotikajte tipk. Kadar si sledi več premorov, štejte dobe enakomerno, da ne pospešite."
+        }
+      ]
+    },
+    "l3-p32-ex-01": {
+      "title": "Vaja s premori — št. 1 (celinski premor v 4/4)",
+      "subtitle": "Štiričetrtinski takt — premor za 4 dobe",
+      "summary": "Roki izmenično igrata 1 takt, nato počivata ves takt (celinski premor za 4 dobe).",
+      "practiceTips": [
+        "Ko ena roka počiva, prste povsem dvignite s tipk in enakomerno štejte 1–2–3–4.",
+        "Bodite pozorni na zadnji takt (takt 8), v katerem igrata obe roki hkrati."
+      ]
+    },
+    "l3-p32-ex-02": {
+      "title": "Vaja s premori — št. 2 (celinski premor za cel takt 3/4, D.C. al FIN)",
+      "subtitle": "Takt s 3 dobami — celinski premor za cel takt",
+      "summary": "Vaja v 16 taktih v 3/4 z oznako D.C. al FIN: celinski premor pomeni vse 3 dobe takta.",
+      "practiceTips": [
+        "V vseh taktih s celinskim premorom enakomerno štejte 1–2–3.",
+        "Po odigranem 16. taktu (D.C.) se vrnite na začetek skladbe in končajte pri oznaki FIN (takt 8)."
+      ]
+    },
+    "l3-p32-ex-03": {
+      "title": "Vaja s premori — št. 3 (celinski premor za cel takt 2/4)",
+      "subtitle": "Takt z 2 dobama — premor za 2 dobi",
+      "summary": "V taktu 2/4 vadite tekoče in hitre prehode med desno in levo roko ob celinskem premoru za cel takt (2 dobi).",
+      "practiceTips": [
+        "Enakomerno štejte 1–2 in ohranite neprekinjen potek med takti, ko prehajate z ene roke na drugo."
+      ]
+    },
+    "l3-p32-ex-04": {
+      "title": "Vaja s premori — št. 4 (polovinski premor)",
+      "subtitle": "Polovinski premor traja enako dolgo kot polovinka (2 dobi).",
+      "summary": "V vsakem taktu 4/4 leva roka igra prvi 2 dobi, nato počiva ob polovinskem premoru; desna roka takoj nadaljuje v 3. in 4. dobi.",
+      "practiceTips": [
+        "Pazite, da levo roko dvignete natanko na 3. dobo, ko desna roka začne igrati."
+      ]
+    },
+    "l3-p32-ex-05": {
+      "title": "Vaja s premori — št. 5 (četrtinski premor, G-dur)",
+      "subtitle": "Četrtinski premor traja enako dolgo kot četrtinka (1 dobo).",
+      "summary": "Tonaliteta G-dur (Fis v predznaku): leva roka zaigra prvo noto na 1. dobo, nato počiva 3 dobe; desna roka ima četrtinski premor na 1. dobo in vstopi na 2.–3.–4. dobo.",
+      "practiceTips": [
+        "Na glas štejte 1–2–3–4: leva roka naj udari na 1 in se takoj dvigne na 2, ko vstopi desna roka.",
+        "Bodite pozorni na noto Fis3 (prst 2 leve roke) v taktih 2 in 6."
+      ]
+    },
+    "l3-p33-demande-reponse": {
+      "title": "Vprašanje in odgovor",
+      "subtitle": "Poudarek na prstih — izmenični dialog v parih po 2 takta",
+      "summary": "Skladba v legi C, dolga 16 taktov: desna roka zastavi vprašanje (2 takta), leva roka odgovori z isto melodijo, medtem ko desna roka počiva 2 cela takta.",
+      "practiceTips": [
+        "Ves čas enakomerno štejte 1–2–3–4; roko, ki počiva, povsem dvignite s tipk.",
+        "Zaključni takt (takt 16) zaigrajte z obema rokama hkrati, polno in zaokroženo."
+      ]
+    },
+    "l3-p33-marionnettes": {
+      "title": "Ainsi font les marionnettes (Tako plešejo lutke)",
+      "subtitle": "Umirjeno in počasi — uvodni takt z 2 dobama (3–4)",
+      "summary": "Znana francoska ljudska pesem z uvodnim taktom za 2 dobi (štejte 3–4), ki v obeh rokah prožno združuje celinske, polovinske in četrtinske premore.",
+      "practiceTips": [
+        "Prvi takt je uvodni takt: v mislih štejte 1–2, nato začnite igrati dve noti E5 na 3. in 4. dobo.",
+        "Prste držite zaokrožene; roko dvignite natanko tam, kjer je premor."
+      ]
+    },
+    "l4-p34-eighths-theory": {
+      "title": "Učna ura o osminkah",
+      "subtitle": "Dve osminki trajata enako dolgo kot ena četrtinka",
+      "summary": "Spoznajte osminke in tri običajne načine štetja v taktih 2/4 in 3/4, da boste ob igranju z obema rokama ohranili enakomeren tempo.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Trajanje osminke"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Četrta stopnja je namenjena učenju osmink. Dve osminki trajata enako dolgo kot ena četrtinka (1/2 dobe v taktih 2/4, 3/4 in 4/4). Kadar sta dve ali več osmink zapored, so njihove zastavice običajno povezane z vodoravno črto (prečko)."
+        },
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Trije načini štetja"
+        },
+        {
+          "kind": "list",
+          "ordered": true,
+          "items": [
+            "S štetjem osmink (vsako osminko odtapkate kot eno dobo): v taktu 2/4 štejte 1 – 2 – 3 – 4; v taktu 3/4 štejte 1 – 2 – 3 – 4 – 5 – 6.",
+            "S štetjem četrtink (vsako četrtinko odtapkate kot eno dobo): v taktu 2/4 štejte 1 – 2; v taktu 3/4 štejte 1 – 2 – 3 (vsako četrtinko enakomerno razporedite čez 2 osminki).",
+            "Izmenično štetje z besedo »in«: v taktu 2/4 štejte »1 in 2«; v taktu 3/4 štejte »1 in 2 in 3 in«."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Najprej solfegirajte, nato igrajte",
+          "text": "Preden položite roke na tipke, ploskajte in izgovarjajte imena not v pravilnem ritmu vsakega takta, da začutite enakomerno delitev četrtinke na dva dela."
+        }
+      ]
+    },
+    "l4-p34-ex-01": {
+      "title": "Vaja z osminkami — št. 1",
+      "subtitle": "Takt 2/4 — spoznavanje parov osmink",
+      "summary": "Najprej solfegirajte, nato igrajte. Enakomerno štejte »1 in 2« za vsak takt 2/4 v legi C (C–G).",
+      "practiceTips": [
+        "Bodite pozorni na skok C5–D5–E5–G5 v 5. taktu.",
+        "Zapestje naj bo sproščeno, osminke pa enakomerno dolge."
+      ]
+    },
+    "l4-p34-ex-02": {
+      "title": "Vaja z osminkami — št. 2",
+      "subtitle": "Takt 2/4 — premik para osmink na 2. dobo",
+      "summary": "Vadite enakomeren prehod obeh rok s četrtinke na 1. dobo na par osmink na 2. dobo.",
+      "practiceTips": [
+        "V taktih 1, 3, 5 in 7 štejte »1 – 2 in«.",
+        "V 8. taktu sledijo štiri osminke E–D–E–D, nato zaključna polovinka."
+      ]
+    },
+    "l4-p34-ex-03": {
+      "title": "Vaja z osminkami — št. 3",
+      "subtitle": "Takt 3/4 — osminki v kombinaciji s polovinko",
+      "summary": "V taktu 3/4 zadržite polovinko vse 2 dobi, ki sledita paru osmink.",
+      "practiceTips": [
+        "Štej »1 in – 2 – 3«, da bele note ne dvigneš prehitro."
+      ]
+    },
+    "l4-p34-ex-04": {
+      "title": "Vaja z osminkami — št. 4",
+      "subtitle": "Takt 3/4 — zaporedje 6 osmink",
+      "summary": "Uri enakomernost prstov pri igranju zaporedij 4 in 6 osmink v taktu 3/4.",
+      "practiceTips": [
+        "V 5. taktu je črtkani lok — vadi ga posebej počasi in ga večkrat ponovi.",
+        "Opazi razliko med 5. taktom (zaključek E–D) in 6. taktom (zaključek F–D)."
+      ]
+    },
+    "l4-p34-ex-05": {
+      "title": "Vaja za obe roki — št. 5",
+      "subtitle": "Takt 3/4 — leva roka igra razložene akorde",
+      "summary": "Združi melodijo z osminkami v desni roki z enakomerno spremljavo treh četrtink v levi roki.",
+      "practiceTips": [
+        "Opazi, da leva roka v taktih 5–8 preide s C3–E3–G3 na B2–F3–G3."
+      ]
+    },
+    "l4-p35-menuet-rose": {
+      "title": "Menuet rose (Rožnati menuet)",
+      "subtitle": "Zmerni tempo — menuet v taktu 3/4",
+      "summary": "Leva roka prva dva takta nežno spremlja, nato vstopi očarljiva plesna melodija desne roke.",
+      "practiceTips": [
+        "V obeh uvodnih taktih jasno šteješ »1 – 2 – 3«.",
+        "Pazi: leva roka se v 13. taktu konča na noti E (E3, prst 3)."
+      ]
+    },
+    "l4-p35-cest-gentil": {
+      "title": "C'est gentil ! (Kako prijazno!)",
+      "subtitle": "Živahno — takt 3/4, D.C. al FIN",
+      "summary": "Živahna skladbica v dveh delih z začasnim višajem F# v srednjem delu; vrni se na začetek (D.C.) in končaj pri FIN.",
+      "practiceTips": [
+        "Prste drži zaobljene, členki naj se ne sesedajo.",
+        "V srednjem delu (takti 9–16) pazi na višaje F#5 v desni roki."
+      ]
+    },
+    "l4-p36-tie-theory": {
+      "title": "Vezaji in dolge zadržane note",
+      "subtitle": "Razumevanje vezaja (tie) in tehnike zadržanja note (tenue)",
+      "summary": "Loči vezaj, ki povezuje dve noti iste višine, od namena vaj z dolgimi zadržanimi notami, s katerimi vsak prst postane samostojnejši in prožnejši.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Vezaj (tie)"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Vezaj je lok, ki povezuje sosednji noti istega imena in višine. Ko ga vidiš, zaigraj samo prvo noto in zadrži tipko; povezanih not ne zaigraj znova."
+        },
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Dolgo zadržanje note (tenue)"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Vaje z dolgim zadržanjem note (tenue), imenovane tudi vaje z držanjem note, razvijajo neodvisnost prstov ter jim pomagajo postati prožnejši, mehkejši in močnejši."
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Položaj roke pri zadržani noti",
+          "text": "Med zadržanjem note imej prste zaobljene, zapestje pa sproščeno in naravno."
+        }
+      ]
+    },
+    "l4-p36-ex-01": {
+      "title": "Ritmična vaja — št. 1",
+      "subtitle": "Takt C — položaj G (G–D)",
+      "summary": "V položaju G vadi ritem s četrtinkami in pari osmink.",
+      "practiceTips": [
+        "Desna roka: G4–D5 (1–5); leva roka: G2–D3 (5–1)."
+      ]
+    },
+    "l4-p36-ex-02": {
+      "title": "Ritmična vaja — št. 2",
+      "subtitle": "Takt C — začetek z mezincem (G–D)",
+      "summary": "Vadi spremembo smeri: melodija se spušča od D5 (prst 5), nato se v položaju G obrne navzgor.",
+      "practiceTips": [
+        "Pazi, da bosta pritisk prstov 5 in 4 enakomerna."
+      ]
+    },
+    "l4-p36-ex-03": {
+      "title": "Ritmična vaja — št. 3",
+      "subtitle": "Takt C — skupina 4 osmink in tercni skok",
+      "summary": "Združi zaporedje 4 zaporednih osmink s korakom z dvema četrtinkama, ki skočita za terco.",
+      "practiceTips": [
+        "Prvo in drugo dobo ohrani enakomerni, preden zaigraš četrtinko na tretjo in četrto dobo."
+      ]
+    },
+    "l4-p36-ex-04": {
+      "title": "Vaja za obe roki — št. 4",
+      "subtitle": "Takt C — štej 1 – 2 – 3 – 4",
+      "summary": "Vadi mehko povezano frazo v desni roki ob počasni Alberti spremljavi leve roke.",
+      "practiceTips": [
+        "Pazi, da note znotraj vsakega loka v desni roki zvenijo povezano."
+      ]
+    },
+    "l4-p36-ex-05": {
+      "title": "Vaja z vezajem — št. 5 (G-dur)",
+      "subtitle": "Takt 3/4 — vaja z vezaji v levi roki",
+      "summary": "Prva vaja, ki uporablja vezaj (tie) čez taktnico v G-duru (1 višaj F#).",
+      "practiceTips": [
+        "V taktih 1→2, 3→4 in 5→6 leva roka zaigra samo prvo noto, nato jo drži čez prvo dobo naslednjega takta.",
+        "Pazi na F#3 v G-duru."
+      ]
+    },
+    "l4-p36-ex-06": {
+      "title": "Dolgo zadržanje note — št. 6",
+      "subtitle": "Zadrži G (5. prst desne roke / 1. prst leve roke) skozi vso skladbo",
+      "summary": "Večglasna vaja razvija neodvisnost prstov: z vezaji neprekinjeno zadržuj celo noto G, medtem ko se drugi prsti premikajo.",
+      "practiceTips": [
+        "Desna roka zadržuje G4 (5. prst), leva roka pa G3 (1. prst) skozi vseh 11 taktov, ne da bi noto znova zaigrala.",
+        "Roko drži zaobljeno, zapestje sproščeno in ramen ne napenjaj."
+      ]
+    },
+    "l4-p37-cadets-gascogne": {
+      "title": "Les cadets de Gascogne (Mladi častniki iz Gaskonje)",
+      "subtitle": "Veselo, ritmično — koračnica v taktu C",
+      "summary": "Živahna koračnica z razgibanim dialogom osmink v levi roki (4. in 12. takt).",
+      "practiceTips": [
+        "V taktih 10–12 je črtkani lok — ta prehod prstov vadi posebej in počasi.",
+        "Pazi na zaporedje 4 osmink v levi roki: v 4. taktu C–G–E–D, v 12. taktu G–F–E–D."
+      ]
+    },
+    "l4-p37-hiver-adieu": {
+      "title": "Hiver, adieu! (Zbogom, zima!)",
+      "subtitle": "Ljubko in povezano — takt 3/4, rall.",
+      "summary": "Klasična ljudska pesem (Winter, ade!) v C-duru za vajo nežnega legata in rahlega postopnega upočasnjevanja (rall.) proti koncu skladbe. (Obnovljene so izvirne pravilne višine tonov v C-duru po Ernestu Van de Veldeju, ker je bila v vietnamski izdaji PDF na strani 37 napaka pri prevodu notnega črtovja.)",
+      "practiceTips": [
+        "rall. (rallentando): od 13. takta naprej igraj postopoma počasneje.",
+        "Skušaj čim manj gledati v roke. Čim manj, tem bolje."
+      ]
+    },
+    "l4-p38-ex-01": {
+      "title": "Vaja s piko za podaljšanje — št. 1",
+      "subtitle": "Takt 3/4 — pika za četrtinko + osminka",
+      "summary": "Poudari noto s piko in natančno ohrani ritem: četrtinka s piko traja poldrugo dobo (štej 1 – 2 in – 3).",
+      "practiceTips": [
+        "Četrtinka s piko traja prvo dobo in prvo polovico druge dobe; osminka pade natanko na »in« druge dobe."
+      ]
+    },
+    "l4-p38-ex-02": {
+      "title": "Vaja s piko za podaljšanje — št. 2",
+      "subtitle": "Takt 3/4 — četrtinka s piko, ki ji sledijo 3 osminke",
+      "summary": "Vadi gladek prehod s četrtinke s piko na tri zaporedne osminke v taktu 3/4.",
+      "practiceTips": [
+        "Ponovi prve 4 takte, nato zaključi s pikčasto polovinko C5 v 5. taktu."
+      ]
+    },
+    "l4-p38-ex-03": {
+      "title": "Vaja s pikami — št. 3",
+      "subtitle": "Takt C — skupina 4 osmink + četrtinka s piko",
+      "summary": "Gladko preidi s štirih osmink na prvi in drugi dobi na ritem četrtinka s piko – osminka na tretji in četrti dobi.",
+      "practiceTips": [
+        "V lihih taktih štej »1 in 2 in 3 – 4 in«."
+      ]
+    },
+    "l4-p38-ex-04": {
+      "title": "Melodična vaja — št. 4",
+      "subtitle": "Takt 3/4 — združi četrtinko s piko z enakomerno levo roko",
+      "summary": "Leva roka zaigra natanko 3 četrtinke, kar desni roki olajša, da osminko postavi za drugo dobo.",
+      "practiceTips": [
+        "Jasno poslušajte osmino desne roke, ki zazveni natanko med drugo in tretjo dobo leve roke."
+      ]
+    },
+    "l4-p38-ex-05": {
+      "title": "Melodijska lekcija — št. 5",
+      "subtitle": "Takt C — par pikčastih četrtink in niz 8 osmin",
+      "summary": "Vadite živahen poskočen ritem, ki izmenjuje pikčane četrtinke in tekoče nize 8 osmin.",
+      "practiceTips": [
+        "Bodite pozorni na jasen kvintni razmik C5–G5 na prvi dobi v taktih 8–9."
+      ]
+    },
+    "l4-p38-ex-06": {
+      "title": "Melodijska lekcija — št. 6 (G-dur)",
+      "subtitle": "Mera 3/4 — lirična melodija v G-duru",
+      "summary": "Uskladite pikčani ritem četrtink v desni roki s četrtinsko pavzo in parom osmin v levi roki v G-duru.",
+      "practiceTips": [
+        "Bodite pozorni na fis (F#3) v 4. taktu leve roke in ohranite vezano frazo pod vsakim lokom."
+      ]
+    },
+    "l4-p38-ex-07": {
+      "title": "Dolge zadržane note — št. 7",
+      "subtitle": "Držite noto C od začetka do konca",
+      "summary": "Desna roka drži C4 s palcem (1), leva roka pa C3 z mezincem (5) vseh 9 taktov, medtem ko se drugi prsti premikajo.",
+      "practiceTips": [
+        "Ves čas držite C brez ponovnega udarca; prsti naj se premikajo lahkotno in odločno."
+      ]
+    },
+    "l4-p39-la-tour-prends-garde": {
+      "title": "La tour prends garde! (Branite se v stolpu)",
+      "subtitle": "Zelo močno in odločno — mera 3/4 (enodobni predtakt)",
+      "summary": "Veličastna francoska ljudska pesem z enodobnim predtaktom (E5) in odločnim ritmom pikčana četrtinka–osmina.",
+      "practiceTips": [
+        "Prvi takt je predtakt (tretja doba), zato začnite igrati na besedo »tri«, preden leva roka zaigra prvo dobo.",
+        "Bodite pozorni na ligaturo C5 čez mejo taktov 8→9 in 16→17."
+      ]
+    },
+    "l4-p39-chant-du-soir": {
+      "title": "Chant du soir (Večerna pesem)",
+      "subtitle": "Počasi in z veliko občutka — G-dur, takt C",
+      "summary": "Nežna, čustvena skladba za konec poglavja v G-duru, s številnimi dolgimi loki in parom osmin v levi roki v 4. taktu.",
+      "practiceTips": [
+        "Pri pritisku tipke z mezincem ne zvijajte palca navznoter.",
+        "V taktih 4–5 je črtkan lok — posebej vadite prehod prstov v obeh rokah."
+      ]
+    },
+    "l4-p40-flat-theory": {
+      "title": "Lekcija o bemolu (Si♭)",
+      "subtitle": "Spoznajte znak za bemol in predznak F-dura",
+      "summary": "Bemol (♭) zniža višino tona za pol tona; če je Si♭ zapisan na začetku notnega črtovja, vse note Si v skladbi zaigrajte na črni tipki Si♭.",
+      "theoryBlocks": [
+        {
+          "kind": "diagram",
+          "diagramId": "accidentals",
+          "caption": "Bemol (♭) zniža noto za pol tona.",
+          "rows": [
+            {
+              "name": "Višaj",
+              "desc": "Zviša ton za pol tona."
+            },
+            {
+              "name": "Nižaj",
+              "desc": "Zniža ton za pol tona."
+            },
+            {
+              "name": "Razvezaj",
+              "desc": "Vrne noto na njeno prvotno naravno višino."
+            }
+          ]
+        },
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Učinek bemola (♭)"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Bemol (♭) zniža noto za pol tona (zaigrajte tipko neposredno levo na klavirju). V tej lekciji spoznavamo Si♭ (B♭) — črno tipko levo od bele tipke Si."
+        },
+        {
+          "kind": "callout",
+          "tone": "note",
+          "title": "Predznak F-dura (1 bemol Si♭)",
+          "text": "Ko je bemol (Si♭) zapisan na začetku notnega črtovja (predznak F-dura), je treba vse note Si v vseh oktavah skladbe znižati za pol tona v Si♭."
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Postavite roke v položaj za F-dur: F – G – A – B♭ – C.",
+            "Desna roka: 1=F, 2=G, 3=A, 4=B♭ (črna tipka), 5=C.",
+            "Leva roka: 5=F, 4=G, 3=A, 2=B♭ (črna tipka), 1=C.",
+            "Ko med skladbo zagledate znak (♭) v oklepaju, vas opomni, da ne pozabite zaigrati Si♭."
+          ]
+        }
+      ]
+    },
+    "l4-p40-ex-01": {
+      "title": "Vaja za prste in ritem — št. 1",
+      "subtitle": "Enakomerne osminke v položaju C (C–G)",
+      "summary": "Vadite skupine 8 osmin, ki izmenjujejo tercne razmike in tekoče stopničaste vzorce navzgor–navzdol v meri C.",
+      "practiceTips": [
+        "Zapestje naj bo sproščeno; osminke igrajte enakomerno, brez pospeševanja.",
+        "Vadite najprej posebej z desno roko, nato z levo roko dve oktavi nižje."
+      ]
+    },
+    "l4-p40-ex-02": {
+      "title": "Vaja za prste in ritem — št. 2",
+      "subtitle": "Začnite s prstom 5 (G) in igrajte navzdol",
+      "summary": "Vadite gibljivost prstov 5–4–3 pri igranju navzdol in končajte s polovinko D5.",
+      "practiceTips": [
+        "Pazite, da mezinec (desna roka) in palec (leva roka) ostaneta zaobljena, ko se dotakneta tipke G."
+      ]
+    },
+    "l4-p40-ex-03": {
+      "title": "Vaja za prste in ritem — št. 3",
+      "subtitle": "Ponavljajoče se kvinte na notah G in C",
+      "summary": "Vadite razteg roke med prstoma 1 in 5, izmenično s prehodi med rokama.",
+      "practiceTips": [
+        "Pri ponavljanju note G ne zategujte zapestja (prst 5 desne roke / prst 1 leve roke)."
+      ]
+    },
+    "l4-p40-ex-04": {
+      "title": "Prsti na pravih mestih",
+      "subtitle": "Desna roka igra legato osminke, leva roka drži polovinke",
+      "summary": "Vaja za uravnoteženje glasnosti: desna roka igra nežno pod posameznimi loki, leva roka pa zagotavlja trdno podlago s polovinkami.",
+      "practiceTips": [
+        "Leva roka naj igra tiho in polno; takte povežite v skladu z loki desne roke."
+      ]
+    },
+    "l4-p40-ex-05": {
+      "title": "Vaja v F-duru (Si♭) — št. 5",
+      "subtitle": "Spoznajte prst 4 desne roke / prst 2 leve roke na črni tipki Si♭",
+      "summary": "Vadite stopničaste vzorce navzgor–navzdol in razložene akorde F-dura s predznakom 1 bemola Si♭.",
+      "practiceTips": [
+        "Roko pomaknite nekoliko globlje, da se prst 4 (desna roka) in prst 2 (leva roka) naravno dotakneta črne tipke Si♭.",
+        "Bodite pozorni, da je nota E (E4 / E2) v 4. taktu za pol tona nižja od F."
+      ]
+    },
+    "l4-p40-ex-06": {
+      "title": "Vaja v F-duru (Si♭) — št. 6",
+      "subtitle": "Začnite z noto C, Si♭ se ponavlja",
+      "summary": "Utrdite občutek za črno tipko Si♭ s prstom 4 (desna roka) in prstom 2 (leva roka) ter dodajte terce v akordu F.",
+      "practiceTips": [
+        "Pozorno poslušajte topel zven F-dura in ne pozabite zaigrati vsako noto Si kot Si♭."
+      ]
+    },
+    "l4-p40-ex-07": {
+      "title": "Lekcija v F-duru (Si♭) — št. 7",
+      "subtitle": "Neodvisno igranje rok s Si♭ v obeh črtovjih",
+      "summary": "Celovita vaja za obe roki v F-duru (Si♭); leva roka igra spremljavo s četrtinkami, ob kateri ohranja položaj na C4.",
+      "practiceTips": [
+        "Palec leve roke naj rahlo počiva na srednjem C (C4).",
+        "Bodite pozorni na opomnike (♭) v taktu 1 desne roke in taktu 3 leve roke."
+      ]
+    },
+    "l4-p40-ex-08": {
+      "title": "Dolge zadržane note (držite 2 noti: C in G)",
+      "subtitle": "Vsaka roka drži 2 dolgi noti (C in G), 3 srednji prsti se premikajo neodvisno",
+      "summary": "Napredna vaja za neodvisnost prstov: držite tipki C in G s prstoma 1 in 5, medtem ko prsti 2–3–4 igrajo ponavljajoče se vzorce v vsakem taktu.",
+      "practiceTips": [
+        "Vsak takt zaigrajte večkrat; zapestje naj bo sproščeno, ne pritiskajte močno na tipke.",
+        "Poskrbite, da C in G ves čas neprekinjeno zvenita, medtem ko se srednji prsti nežno dvigujejo."
+      ]
+    },
+    "l4-p41-jai-du-bon-tabac": {
+      "title": "J'ai du bon tabac (Imam dober tobak)",
+      "subtitle": "Odločno, samozavestno — Vesela francoska ljudska melodija",
+      "summary": "Skladba v taktu C z 2 dobama predtaktja, z izrazitim dialogom med desno in levo roko ter močnim, hitrejšim zaključkom.",
+      "practiceTips": [
+        "V prvih skupinah osmink vsake fraze ohranjajte jasen, odločen ritem.",
+        "Bodite pozorni na zaključni odsek od 13. takta z oznako »Zelo močno in hitro«."
+      ]
+    },
+    "l4-p41-dodo-lenfant-do": {
+      "title": "Dodo, l'enfant do! (Spi, dete, sladko spi)",
+      "subtitle": "Lahkotno in zelo povezano — F-dur (B♭)",
+      "summary": "Nežna uspavanka v F-duru z visoko melodijo (F5–C6) in dolgimi, tekočimi vezaji.",
+      "practiceTips": [
+        "Pred igranjem poimenujte note in jih zapojte, da se navadite na pomožne črte nad črtovjem (A5, B♭5, C6).",
+        "V taktih 9–10 piše »Zmanjšujte zelo postopoma«; glasnost postopoma zmanjšujte kot pri uspavanki."
+      ]
+    },
+    "l4-p42-compound-theory": {
+      "title": "Takt 3/8 in takt 6/8",
+      "subtitle": "Štetje dob po osminkah v taktu, kjer je osminka osnovna enota",
+      "summary": "V taktu 3/8 so v vsakem taktu 3 osminke; v taktu 6/8 pa 6 osmink. Vsaka osminka ustreza 1 šteti dobi.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Zgradba takta 3/8 in 6/8"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Kadar je spodnja številka taktovskega načina 8, je osnovna ritmična enota osminka (♪). Na začetni stopnji vadbe vsako osminko štejemo kot 1 dobo."
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Takt 3/8: vsak takt ima 3 osminke — štejte 1 – 2 – 3.",
+            "Takt 6/8: vsak takt ima 6 osmink — štejte 1 – 2 – 3 – 4 – 5 – 6.",
+            "Četrtinka (♩) = 2 dobi (2 osminki).",
+            "Četrtinka s piko (♩.) = 3 dobe (3 osminke — cel takt 3/8).",
+            "Polovinka s piko (𝅗𝅥.) = 6 dob (6 osmink — cel takt 6/8)."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Kako vaditi enakomerno ohranjanje ritma",
+          "text": "Preden pospešite, glasno in enakomerno štejte »1 – 2 – 3« ali »1 – 2 – 3 – 4 – 5 – 6«, zlasti pri četrtinkah s piko in polovinkah s piko."
+        }
+      ]
+    },
+    "l4-p42-ex-01": {
+      "title": "Ritmična vaja v taktu 3/8 — Vaja 1",
+      "subtitle": "Enakomerno štejte 1–2–3 za vsak takt 3/8",
+      "summary": "Vadite skupine 3 osmink, vzorec četrtinka + osminka in četrtinko s piko v taktu 3/8.",
+      "practiceTips": [
+        "Za vsak takt glasno štejte »1 – 2 – 3«; četrtinko s piko držite vse 3 dobe."
+      ]
+    },
+    "l4-p42-ex-02": {
+      "title": "Ritmična vaja v taktu 6/8 — Vaja 2",
+      "subtitle": "Enakomerno štejte 1–2–3–4–5–6 v položaju C",
+      "summary": "V taktu 6/8 združite skupino 6 osmink, vzorec četrtinka + osminka in polovinko s piko.",
+      "practiceTips": [
+        "Polovinko s piko v taktih 4 in 8 držite vseh 6 štetih dob."
+      ]
+    },
+    "l4-p42-ex-03": {
+      "title": "Ritmična vaja v taktu 6/8 — Vaja 3",
+      "subtitle": "Takt 6/8 v položaju G (G–D)",
+      "summary": "Vadite premik roke v položaj G (G–D) v taktu 6/8 brez predznakov pri ključu.",
+      "practiceTips": [
+        "Pazite, da roka ostane sproščena pri prehodu na vzorec 3 osminke + četrtinka s piko v taktih 5–6."
+      ]
+    },
+    "l4-p42-ex-04": {
+      "title": "Lekcija v taktu 3/8 — Vaja 4",
+      "subtitle": "Obe roki v taktu 3/8 z razloženim akordom C-dura v spremljavi",
+      "summary": "Desna roka igra melodijo z vezaji, leva pa enakomerno spremlja s 3 osminkami (C–E–G).",
+      "practiceTips": [
+        "Pred 5. taktom rahlo ločite note, nato pa jih do konca skladbe igrajte povezano z vezajem."
+      ]
+    },
+    "l4-p42-ex-05": {
+      "title": "Lekcija v taktu 6/8 — Vaja 5 (G-dur)",
+      "subtitle": "Obe roki v taktu 6/8 v G-duru (F♯)",
+      "summary": "Leva roka igra spremljavo z arpeggiem iz 6 osmink v G-duru; desna roka mehko igra vsako frazo na takt.",
+      "practiceTips": [
+        "Bodite pozorni na predznak pri ključu: 1 višaj (F♯), zlasti v levi roki v 2. in 6. taktu.",
+        "Enakomerno štejte 1–2–3–4–5–6 in vsako frazo igrajte povezano z vezajem znotraj posameznega takta."
+      ]
+    },
+    "l4-p42-ex-06": {
+      "title": "Dolg držani ton (držite 2 tona C in D)",
+      "subtitle": "Vsaka roka drži 2 sosednja tona C in D; vadite šibke prste 3–4–5.",
+      "summary": "Trdno držite sosednji tipki C in D, medtem ko se prsti 3–4–5 (desna roka) oziroma 1–2–3 (leva roka) premikajo neodvisno.",
+      "practiceTips": [
+        "Sprostite hrbtno stran dlani in ramena; za držanje C in D uporabite le naravno težo roke.",
+        "Vsak takt večkrat vadite počasi, preden nadaljujete na naslednjega."
+      ]
+    },
+    "l4-p43-aubade-printaniere": {
+      "title": "Aubade printanière (Pomladna jutranjica)",
+      "subtitle": "Graciozno — Takt 6/8 v C-duru",
+      "summary": "Lahkotna, živahna jutranja skladba v taktu 6/8, z valovito arpeggijsko spremljavo v levi roki.",
+      "practiceTips": [
+        "V prvem taktu enakomerno štejte 1–2–3–4–5–6, da ohranite pravo zibajoče se občutje takta 6/8.",
+        "Bodite pozorni na črtkani odsek v 7. taktu, kjer se roki gibljeta v nasprotnih smereh."
+      ]
+    },
+    "l4-p43-chanson-bretonne": {
+      "title": "Chanson Bretonne (Pesem iz Bretanje)",
+      "subtitle": "Sproščeno — Takt 3/8 v G-duru (F♯)",
+      "summary": "Živahna bretonska ljudska pesem, v sredini katere izstopa odsek z močno poudarjenimi sočasnimi četrtinkami v obeh rokah (>) .",
+      "practiceTips": [
+        "Tipke z oznako poudarka (>) pritisnite z izrazitim poudarkom in ohranite čvrst takt 3/8.",
+        "Bodite pozorni na predznak pri ključu G-dura (F♯ v 7. taktu, leva roka)."
+      ]
+    },
+    "l4-p44-thumb-theory": {
+      "title": "Prehod prsta čez palec",
+      "subtitle": "Tehnika prehoda 2. prsta čez palec (1) ob stabilnem zapestju",
+      "summary": "Pri prehodu prsta čez palec držite roko in zapestje pri miru, da bo prehod med notami gladek; to je priprava na igranje lestvic.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Tehnika prehoda prsta čez palec"
+        },
+        {
+          "kind": "paragraph",
+          "text": "V vajah na straneh 44–45 drugi prst rahlo preide čez palec (1) na sosednjo tipko (na primer desna roka: G4(1)–F♯4(2)–G4(1) ali C5(1)–B4(2)–C5(1)). To je neposredna priprava na tehniko igranja lestvic."
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Pomembno opozorilo iz knjige",
+          "text": "Pri prehodu prstov čez palec morata roka in zapestje ostati pri miru. Rahlo zasukajte samo sklep drugega prsta, da preide čez prvi prst; komolca ne odmikajte navzven."
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Vajo 1 in vajo 2 ponovite po 4-krat, da se navadite na občutek prehoda drugega prsta čez prvi.",
+            "Vaja 3 (G-dur): združite prehod prsta z izrednim višajem (A♯4 v 5. in 7. taktu).",
+            "Vaja 4 (C-dur): posebej vadite črtkane loke 4-krat (v taktih 7–8 in 15–16)."
+          ]
+        }
+      ]
+    },
+    "l4-p44-ex-01": {
+      "title": "Prehod prsta čez palec — Vaja 1",
+      "subtitle": "Ponovite 4-krat — drugi prst preide čez prvega na črni tipki F♯",
+      "summary": "Kratek vzorec ponovite 4-krat za vajo prehoda prsta 2 čez palec v obeh rokah hkrati.",
+      "practiceTips": [
+        "Roko in zapestje držite mirno; samo s prstom 2 hitro preskočite čez prst 1 na črno tipko F♯."
+      ]
+    },
+    "l4-p44-ex-02": {
+      "title": "Prehod prsta čez palec — Vaja 2",
+      "subtitle": "Ponovite 4-krat — prehod prsta 2 čez prst 1 na beli tipki",
+      "summary": "Vzorec na belih tipkah ponavljajte za urjenje gibljivosti in natančnosti prsta 2 pri prehodu čez palec.",
+      "practiceTips": [
+        "Ohranjajte enakomeren ritem 4/4 in med 4 ponovitvami ne napenjajte zapestja."
+      ]
+    },
+    "l4-p44-ex-03": {
+      "title": "Prehod prsta čez palec — Vaja 3 (G-dur)",
+      "subtitle": "Uporaba prehoda prsta s F♯ in nenavadnim A♯",
+      "summary": "Vaja v G-duru za urjenje prehoda prsta 2 čez prst 1 in izvajanja nenavadnega zvišanega tona A♯4.",
+      "practiceTips": [
+        "V prvem taktu enakomerno štejte 1–2–3–4.",
+        "Bodite pozorni na A♯4 (črna tipka) v 5. in 7. taktu."
+      ]
+    },
+    "l4-p44-ex-04": {
+      "title": "Prehod prsta čez palec — Vaja 4 (C-dur)",
+      "subtitle": "Obe roki, takt C — takta 7–8 in 15–16 vadite 4-krat",
+      "summary": "Zbirna vaja za urjenje tekočih osmink in prehoda prstov 2–1/3–1 ob enakomernih četrtinkah v levi roki.",
+      "practiceTips": [
+        "Preden zaigrate celotno skladbo, ločeno vadite oba odlomka, označena z »4-krat« (takta 7–8 in 15–16)."
+      ]
+    },
+    "l4-p45-meunier-tu-dors": {
+      "title": "Meunier, tu dors! (Spiš, mlinar?)",
+      "subtitle": "Nekoliko težko — takt 3/4 z 1 dobo predtaktom",
+      "summary": "Francoska ljudska pesem posnema enakomerno vrtenje mlinskega kolesa ter združuje prehod prsta 2 čez prst 1 v 3. in 7. taktu.",
+      "practiceTips": [
+        "Leva roka enakomerno drži dolgo zveneči osnovni ton C3 ves takt, medtem ko E3 zaigra na 2. in 3. dobo.",
+        "V 3. in 7. taktu gladko prepeljite prst 2 (B4) čez prst 1 (C5)."
+      ]
+    },
+    "l4-p45-petite-berceuse": {
+      "title": "Petite berceuse (Uspavanka)",
+      "subtitle": "Zelo nežno — G-dur (F♯), takt 6/8, leva roka preide v violinski ključ",
+      "summary": "Poetična uspavanka v G-duru in taktu 6/8, z fermato (𝄐), vzporednim dvoglasjem obeh rok in prehodom leve roke v violinski ključ v 17. taktu.",
+      "practiceTips": [
+        "V 13. taktu (12. takt po predtakti) zadržite ton s fermato (𝄐) dlje.",
+        "Upoštevajte, da leva roka od 17. takta preide v violinski ključ, zadnje 4 takte pa postopoma upočasnite (rall.)."
+      ]
+    },
+    "l5-p46-level5-theory": {
+      "title": "Stopnja 5 — Raztezanje prstov, krčenje položaja in akordi",
+      "subtitle": "Razširitev tehnike rok za zanesljivejše in razgibanejše izvajanje",
+      "summary": "Na stopnji 5 se učenec seznani s tremi temeljnimi tehnikami: raztezanjem prstov (seganje prek položaja petih prstov), krčenjem prstov (zbiranje prstov v ožji položaj) in hkratnim pritiskom na večtonski akord.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Predstavitev stopnje 5"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Na stopnji 5 se boste naučili tudi tehnik raztezanja prstov, krčenja položaja in igranja večtonskih akordov. Vaje bodo zahtevnejše, da bi prsti postali gibčnejši in spretnejši ter ustvarili trdne temelje za razgibano izvajanje."
+        },
+        {
+          "kind": "callout",
+          "tone": "note",
+          "title": "Kako vaditi dvotonske akorde",
+          "text": "Hkrati močno in globoko pritisnite na 2 tipki z 2 prstoma — poskrbite, da oba tona zazvenita enakomerno, brez časovnega zamika in napenjanja zapestja."
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Raztezanje prstov: roko sprostite in povečajte razdaljo med prstoma (na primer med prstoma 1–2 ali 1–5), namesto da bi ohranjali položaj na 5 zaporednih tipkah.",
+            "Krčenje prstov: prste približajte drug drugemu (skupine 1–2–3, 2–3–4, 3–4–5), da gladko menjate položaj roke.",
+            "Več časa namenite natančni vaji odlomkov z znakom za podaljšanje (fermata) in taktov, označenih z »4-krat«.",
+            "Še naprej vadite solmizacijo, da hkrati pravilno berete imena tonov, višino in ritem."
+          ]
+        }
+      ]
+    },
+    "l5-p46-ex-01": {
+      "title": "Vaja za raztezanje prstov — Vaja 1",
+      "subtitle": "Razteg za septimo (G4–F5) — Zaigrajte 4-krat",
+      "summary": "Vadite razširjanje roke od tona G (prst 1 desne roke / prst 5 leve roke) do tona F za septimo više, nato pa roko skrčite nazaj po zaporednih tonih.",
+      "practiceTips": [
+        "Pri skoku iz G4 v F5 sprostite zapestje in ne obračajte komolca.",
+        "Enakomerno ponovite 4-krat, nato zaigrajte z obema rokama, razmaknjenima za 2 oktavi."
+      ]
+    },
+    "l5-p46-ex-02": {
+      "title": "Vaja za raztezanje prstov — Vaja 2",
+      "subtitle": "Raztezanje navzdol do G — Zaigrajte 4-krat",
+      "summary": "Spustni potek vaje za raztezanje: od F5 se pomaknite navzdol po zaporednih tonih, nato razširite roko do G4.",
+      "practiceTips": [
+        "Pri začetku na tonu F5/E5 pravilno uporabite prst 5 (desna roka) in prst 1 (leva roka).",
+        "Enakomerno ponovite 4-krat."
+      ]
+    },
+    "l5-p46-ex-03": {
+      "title": "Vaja za dvotonske akorde — Vaja 3",
+      "subtitle": "Terce navzgor in navzdol v taktu 3/4",
+      "summary": "Vadite hkratni močan in globok pritisk na 2 tipki s pari prstov 1–3, 2–4, 3–5.",
+      "practiceTips": [
+        "Enakomerno prenesite težo roke na obe tipki, da oba tona zazvenita v istem trenutku.",
+        "Poslušajte, ali kateri ton zazveni pozneje od drugega."
+      ]
+    },
+    "l5-p46-ex-04": {
+      "title": "Vaja za dvotonske akorde — Vaja 4",
+      "subtitle": "Legato tercni pari — 4-krat",
+      "summary": "Gladko prehajajte med dvema zaporednima paroma terc v okviru istega legato loka.",
+      "practiceTips": [
+        "Globoko pritisnite obe tipki, nato ju ob prehodu na naslednji par rahlo in hkrati spustite.",
+        "Pred igranjem z obema rokama vsako roko vadite 4-krat."
+      ]
+    },
+    "l5-p46-ex-05": {
+      "title": "Vaja za akordsko spremljavo — Vaja 5",
+      "subtitle": "Izmenjevanje posameznega basovskega tona in dvotonskega akorda",
+      "summary": "Posnemajte osnovni valček spremljave: na 1. dobo zaigrajte posamezen basovski ton, na 2. in 3. dobo pa terco (E–G) ali sekundo (F–G).",
+      "practiceTips": [
+        "Jasno ločite poudarjen posamezni ton na 1. dobo od kratkih, enakomernih dveh tonov akorda na 2. in 3. dobo.",
+        "V 4. in 6. taktu bodite pozorni na rahel spust do B3."
+      ]
+    },
+    "l5-p46-ex-06": {
+      "title": "Raztezanje prstov in akordska spremljava — Vaja 6",
+      "subtitle": "Dvoročna vaja v taktu 3/4 — spremljava z dolgo zvenečimi akordi",
+      "summary": "Desna roka vadi razteg sekste (E5–G4) v tekoči melodiji, leva roka pa spremlja z dvotonskimi akordi, ki zvenijo 3 dobe in so označeni s poudarkom (>).",
+      "practiceTips": [
+        "V prvih 4 taktih rahlo poudarite 1. dobo v levi roki, kot kaže naglas (>).",
+        "Zapestje desne roke naj bo zelo gibljivo pri skokih med G4 in E5/D5."
+      ]
+    },
+    "l5-p46-ex-07": {
+      "title": "Raztezanje prstov in akordska spremljava — Vaja 7",
+      "subtitle": "Dva glasova v levi roki: dolgo zveneči osnovni ton C3 + dvotonski akord",
+      "summary": "Leva roka drži basni ton C3 skozi celoten takt, medtem ko zgornja prsta na 2. in 3. dobi spremljata s tercami/sekundami.",
+      "practiceTips": [
+        "Med igranjem akordov E3–G3 ali F3–G3 na 2. in 3. dobo ne dvigni 5. prsta leve roke (C3).",
+        "Pazi: v 4. taktu ima leva roka na 3. dobi četrtinsko pavzo."
+      ]
+    },
+    "l5-p47-cyrano": {
+      "title": "Cyrano de Bergerac",
+      "subtitle": "Veselo — C-dur, taktovski način C z eno predtaktno dobo",
+      "summary": "Živahna skladba z levoročno spremljavo v obliki koračniških dvotonskih akordov; srednji del preide v dvoglasne akorde G-dura / D7 (s predznakom F♯3).",
+      "practiceTips": [
+        "Igraj veselo in jasno v parih predtaktnih osmink.",
+        "Srednji del (za dvojno črtico): leva roka dolgo drži basni ton G3 / F♯3, medtem ko prsti 1–2–3 igrajo zgornje akorde.",
+        "Opomba: vietnamska izdaja je v prvih in zadnjih taktih srednjega dela napačno postavila basni ton G3 na 5. črto (A3); digitalizirani zapis ohranja pravilen izvirni ton G3, ki tvori harmonijo s toni B3–D4."
+      ]
+    },
+    "l5-p47-valse-alsacienne": {
+      "title": "Valse Alsacienne (Valček iz Alzacije)",
+      "subtitle": "Zelo ritmično — G-dur (F♯), ponovitveni okvir 1./2.",
+      "summary": "Eleganten valček v G-duru z jasnim poudarkom na 1. dobi, zaključnima okvirjema 1./2. in levoročnim tritonskim akordom G–B–D.",
+      "practiceTips": [
+        "Natančno upoštevaj številke prstov za pravilno izvedbo akordne tehnike.",
+        "Jasno poudari 1. dobo vsakega takta valčka; 2. in 3. dobo igraj lahkotneje."
+      ]
+    },
+    "l5-p48-ex-01": {
+      "title": "Neprekinjena vaja za raztezanje prstov",
+      "subtitle": "Razširi terco med prstoma 1–2 (navzgor) in 5–4 (navzdol).",
+      "summary": "Hanonova vaja za raztezanje prstov poteka navzgor od C4 do B4, nato navzdol od G5 do C4; razvija gibljivost med prstoma 1–2 desne roke in 5–4 leve roke.",
+      "practiceTips": [
+        "Osminke igraj popolnoma enakomerno, brez zastoja pri razširitvi terce.",
+        "Najprej vadi desno in levo roko posebej (leva roka 2 oktavi nižje), nato ju združi."
+      ]
+    },
+    "l5-p48-ex-02": {
+      "title": "Izmenična vaja za raztezanje prstov obeh rok",
+      "subtitle": "Izmenjava 6 osmink in pikčane polovinke — (3-krat)",
+      "summary": "Roki izmenično igrata skupine 6 legato osmink, ki preidejo v pikčano polovinko; raztezanje terce je med prstoma 1–3 (desna roka) in 3–5 (leva roka).",
+      "practiceTips": [
+        "Pikčano polovinko drži vse 3 dobe, medtem ko druga roka igra skupino 6 osmink.",
+        "Ponovi 3-krat zapored brez prekinitve ritma."
+      ]
+    },
+    "l5-p48-ex-03": {
+      "title": "Položaj A-mola — vaja",
+      "subtitle": "Položaj A-mola (A–B–C–D–E) z razširitvijo navzdol do F4 in G♯4.",
+      "summary": "Spoznaj značilno otožno barvo a-mola v petprstnem položaju A–E; del B vadi izteg 1. in 5. prsta navzdol do bele tipke F in črne tipke G♯.",
+      "practiceTips": [
+        "Leva roka igra 2 oktavi pod desno.",
+        "V zadnjem taktu dela B pazi na ton G♯4 (črna tipka)."
+      ]
+    },
+    "l5-p48-ex-04": {
+      "title": "Položaj A-mola — melodijska lekcija",
+      "subtitle": "Drži basni ton A2 v trajanju cele note skozi takt; G♯4 na koncu skladbe.",
+      "summary": "Nežna melodijska lekcija v a-molu razvija tehniko držanja basnega tona A2 v trajanju cele note v levi roki, legato frazo desne roke in vodilni ton G♯4, ki vodi v toniko A.",
+      "practiceTips": [
+        "V prvih dveh taktih jasno štej »1 – 2 – 3 – 4« in drži A2 (5. prst leve roke) vse 4 dobe.",
+        "Pazi na ton G♯4 (črna tipka) v zadnjem taktu."
+      ]
+    },
+    "l5-p49-valsons-toujours": {
+      "title": "Valsons toujours (Valček plešimo vsak dan)",
+      "subtitle": "Navdušeno — C-dur preide v G-dur (17. takt), D.C. al FIN",
+      "summary": "Živahen valček v tridelni obliki (ABA): začetek v C-duru, srednji del od 17. takta preide k predznaku G-dura (F♯), nato se vrne na začetek in zaključi pri FIN.",
+      "practiceTips": [
+        "Od 17. takta pazi na spremembo predznaka v G-dur (vsak ton F igraj kot F♯).",
+        "Desno roko igraj legato v dolgih frazah, valček pa ohrani lahkoten in živahen."
+      ]
+    },
+    "l5-p49-chant-arabe": {
+      "title": "Chant Arabe (Arabska pesem)",
+      "subtitle": "A-mol — takt 3/4, poudari oznako ( > ), D.C. al FIN",
+      "summary": "Izrazito orientalska melodija v a-molu, v taktu 3/4 (kot v izvirni izdaji), ob enakomernem udarjanju globoke kvinte A2–E3 kot bobna; po oznaki D.C. igraj od začetka do FIN.",
+      "practiceTips": [
+        "Prst dvigni s tipke šele, ko drug prst pritisne naslednjo tipko (legato).",
+        "Močno in jasno igraj tone z oznako poudarka (>) na 1. dobi."
+      ]
+    },
+    "l5-p50-ex-01": {
+      "title": "Vaja za krčenje prstov — prsti 1–2–3",
+      "subtitle": "Takt 6/8 — Skrči položaj trojice prstov 1–2–3.",
+      "summary": "Vadi krčenje prstov navzgor in navzdol v skupinah po 3 osminke v taktu 6/8 s prsti 1–2–3 (desna roka) in 3–2–1 (leva roka).",
+      "practiceTips": [
+        "Pri krčenju 1. prsta proti 3. prstu premikaj roko mehko in gladko.",
+        "V vsakem taktu 6/8 začuti 2 glavni dobi."
+      ]
+    },
+    "l5-p50-ex-02": {
+      "title": "Vaja za krčenje prstov — prsti 2–3–4",
+      "subtitle": "Takt 6/8 — Skrči položaj trojice prstov 2–3–4.",
+      "summary": "Ista melodija kot v vaji 1, vendar jo igraj s srednjo skupino prstov 2–3–4 za večjo samostojnost in gibljivost.",
+      "practiceTips": [
+        "Konice 3. in 4. prsta naj ostanejo zaobljene; ne sesedaj prvega členka."
+      ]
+    },
+    "l5-p50-ex-03": {
+      "title": "Vaja za krčenje prstov — prsti 3–4–5",
+      "subtitle": "Takt 6/8 — Skrči položaj šibkejše trojice prstov 3–4–5.",
+      "summary": "Ista melodija kot v vaji 1, vendar jo igraj s prsti 3–4–5, da okrepiš in izboljšaš nadzor prstanca in mezinca.",
+      "practiceTips": [
+        "Vadi v zmernem tempu, da ohraniš enako glasnost prstov 3, 4 in 5."
+      ]
+    },
+    "l5-p50-ex-04": {
+      "title": "Vaja za raztezanje prstov desne roke in krčenje prstov leve roke",
+      "subtitle": "Obe roki v taktu C — primerjava raztezanja (desna roka) in krčenja (leva roka)",
+      "summary": "Medtem ko desna roka široko raztegne prste 1–2–5 in zadrži celo noto, leva roka napreduje in krči prsta 1–3, da nadaljuje v naslednji položaj.",
+      "practiceTips": [
+        "Pri samostojni vaji desne roke ne pozabi razširiti terce med prstoma 1–2 in kvarte med prstoma 2–5.",
+        "Pri levi roki pazi na premik s krčenjem s 1. na 3. prst v sodih taktih."
+      ]
+    },
+    "l5-p50-ex-05": {
+      "title": "Položaj g-mola — vaja",
+      "subtitle": "Harmonizacija z 2 znižajema (B♭, E♭) — v skladbi je uporabljen samo ton B♭",
+      "summary": "Vadi petprstni položaj g-mola (G–A–B♭–C–D). V notnem zapisu sta standardno navedena 2 znižaja (B♭, E♭), vendar vaja uporablja samo črno tipko B♭.",
+      "practiceTips": [
+        "V obeh rokah trdno drži 3. prst na črni tipki B♭.",
+        "Vadite najprej posebej z desno roko, nato z levo roko dve oktavi nižje."
+      ]
+    },
+    "l5-p50-ex-06": {
+      "title": "Položaj g-mola — Lekcija",
+      "subtitle": "Obe roki, 3/4, g-mol (2 predznaka: B♭, E♭)",
+      "summary": "Lekcija v g-molu z melodičnim dialogom med rokama: prve 4 takte vodi desna roka, v taktih 5–6 odgovori leva, nato pa se melodiji združita do konca skladbe.",
+      "practiceTips": [
+        "V prvem taktu jasno štejte »1 – 2 – 3«, da leva roka natančno vstopi na 3. dobo.",
+        "Upoštevajte opozorilna predznaka (♭) v 1. taktu (desna roka) in 3. taktu (leva roka): oba označujeta noto B♭."
+      ]
+    },
+    "l5-p51-bon-voyage": {
+      "title": "Bon voyage! (Srečno pot!)",
+      "subtitle": "Zmerno, zagnano — C-dur, takt C",
+      "summary": "Živahna, razigrana skladbica v koračniškem ritmu v C-duru, ki uri usklajevanje četrtink in osmink v izmenjavi med rokama.",
+      "practiceTips": [
+        "Pri parih osmink v levi roki (G3–F3) ohranjajte enakomeren ritem.",
+        "Jasno izvajajte legato po vsakem dolgem legatnem loku v desni roki."
+      ]
+    },
+    "l5-p51-air-dautrefois": {
+      "title": "Air d'autrefois (Pesem iz davnih časov)",
+      "subtitle": "Počasi, jasno — g-mol (B♭, E♭), predznak F♯",
+      "summary": "Nežna klasična skladba v g-molu (2 predznaka: B♭, E♭) z nenavadnim vodilnim tonom F♯ v levi roki; začne se z izmenjavo med rokama.",
+      "practiceTips": [
+        "Upoštevajte oba predznaka v tonaliteti (B♭, E♭) in črno tipko F♯ v 6., 10. in 12. taktu leve roke.",
+        "Igrajte počasi in jasno, enakomerno zadržujte trajanje polovičnih not."
+      ]
+    },
+    "l5-p52-natural-theory": {
+      "title": "Razvezaj (♮), položaj d-mola in kanon",
+      "subtitle": "Kako noto vrnemo na naravno višino in uvod v glasbeno obliko kanona",
+      "summary": "Razvezaj (♮) odpravi učinek nižaja (♭) ali višaja (♯) in noto vrne na naravno belo tipko. Ta stran predstavlja tudi položaj d-mola (s C♯) in glasbeno obliko kanona.",
+      "theoryBlocks": [
+        {
+          "kind": "diagram",
+          "diagramId": "accidentals",
+          "caption": "Razvezaj (♮) odpravi učinek višaja ali nižaja.",
+          "rows": [
+            {
+              "name": "Višaj",
+              "desc": "Zviša ton za pol tona."
+            },
+            {
+              "name": "Nižaj",
+              "desc": "Zniža ton za pol tona."
+            },
+            {
+              "name": "Razvezaj",
+              "desc": "Vrne noto na njeno prvotno naravno višino."
+            }
+          ]
+        },
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Razvezaj (♮)"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Razvezaj (♮) vrne noto na njeno naravno višino — odpravi višaj (♯) ali nižaj (♭) iz predznaka ali predhodnega slučajnega predznaka v istem taktu."
+        },
+        {
+          "kind": "callout",
+          "tone": "note",
+          "title": "Primer v F-duru (Lekcija 3)",
+          "text": "Predznak F-dura določa, da so vse note B znižane (B♭; črna tipka). Ob znaku B♮ (B razvezano) zaigrajte naravno noto B na beli tipki; učinek velja do konca takta."
+        },
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Položaj d-mola in kanon"
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Položaj d-mola (D-mol): predznak z 1 nižajem (B♭); pogosto se doda vodilni ton C♯ (C-višaj), da nastane občutek težnje proti toniki D.",
+            "Kanon: glasbena oblika, v kateri obe roki zaporedoma igrata isto melodijo z določenim časovnim zamikom (na primer leva roka v Lekciji 7 vstopi 3 osminke za desno).",
+            "Vedno skrbno vadite legato po legatnih lokih, da bo skladba izrazitejša."
+          ]
+        }
+      ]
+    },
+    "l5-p52-ex-01": {
+      "title": "Vaja legata v F-duru — 1. vaja",
+      "subtitle": "Položaj F (F–C), vaja legata",
+      "summary": "Vadite legato v nizu četrtink in osmink s predznakom F-dura (B♭).",
+      "practiceTips": [
+        "Prste povezujte enakomerno; med trajanjem legatnega loka ne dvigujte prstov s tipk.",
+        "Vadite najprej posebej z desno roko, nato z levo roko dve oktavi nižje."
+      ]
+    },
+    "l5-p52-ex-02": {
+      "title": "Vaja enakomernih osmink v F-duru — 2. vaja",
+      "subtitle": "Položaj F (F–C), neprekinjen ritem osmink",
+      "summary": "Vadite enakomernost prstov pri neprekinjenem igranju osmink s črno tipko B♭.",
+      "practiceTips": [
+        "Zapestje naj bo sproščeno; enakomerno igrajte s 3. in 4. prstom prek tipke B♭."
+      ]
+    },
+    "l5-p52-ex-03": {
+      "title": "Vaja razvezaja (♮) — 3. vaja",
+      "subtitle": "Vadite B♮, ki v taktu odpravi predznak B♭",
+      "summary": "Predstavitev razvezaja (♮) neposredno na noti B (B♮) v F-duru; učinek velja do konca takta.",
+      "practiceTips": [
+        "Jasno razlikujte B♭ (črna tipka) v 1. taktu od B♮ (bela tipka) v 2. in 3. taktu.",
+        "Upoštevajte, da razvezaj na začetku 2. in 3. takta velja za noto B tudi na 4. dobi."
+      ]
+    },
+    "l5-p52-ex-04": {
+      "title": "Lekcija — 3/4 v F-duru (Lekcija 4)",
+      "subtitle": "Enakomerno — osminke pod legatnim lokom nad akordi leve roke",
+      "summary": "Vadite enakomerno skupino 6 osmink v visokem registru desne roke nad tercičnimi akordi in noto C4 v levi roki, v taktu 3/4.",
+      "practiceTips": [
+        "V vsakem taktu jasno štejte 1 - 2 - 3, da ohranite enakomeren ritem.",
+        "V levi roki mehko prehajajte med akordoma F3–A3 in E3–G3."
+      ]
+    },
+    "l5-p52-ex-05": {
+      "title": "Lekcija — 6/8 v F-duru (Lekcija 5)",
+      "subtitle": "Počasi — razložena melodija nad zadržano kvinto/seksto",
+      "summary": "Vadite tekoče igranje razloženih tonov C5–A5 v desni roki v taktu 6/8 nad dvojno pikčano polovično noto v levi roki (v 5. taktu sta 2 glasova).",
+      "practiceTips": [
+        "V spodnjem glasu leve roke zadržite F3 skozi celoten 5. takt, medtem ko se zgornji glas spušča od A3 do G3."
+      ]
+    },
+    "l5-p52-ex-06": {
+      "title": "Položaj d-mola — vaja (Lekcija 6)",
+      "subtitle": "Položaj d-mola (D–A) z vodilnim tonom C♯",
+      "summary": "Spoznajte petprstni položaj d-mola (D–A) s predznakom B♭ in slučajnim višajem C♯ na črni tipki.",
+      "practiceTips": [
+        "Palec (desne roke) in mezinec (leve roke) rahlo upognite navzdol do črne tipke C♯ v 4. in 6. taktu."
+      ]
+    },
+    "l5-p52-ex-07": {
+      "title": "Kanon (Lekcija 7)",
+      "subtitle": "D-mol, 6/8 — dva glasova v imitaciji",
+      "summary": "Lekcija o glasbeni obliki kanona: leva roka vstopi za desno po polovici takta (3 osminke) in posnema melodijo desne roke.",
+      "practiceTips": [
+        "Zanesljivo štejte 1-2-3-4-5-6, da leva roka v prvem taktu pravilno vstopi na 4. dobo.",
+        "Poslušajte uravnotežen dialog med glasovoma desne in leve roke."
+      ]
+    },
+    "l5-p53-souvenir-de-bale": {
+      "title": "Souvenir de Bâle (Spomin na Basel)",
+      "subtitle": "Elegantno — F-dur, 3/4",
+      "summary": "Eleganten valček v F-duru; zaključna fraza v 7. taktu zaporedoma uporabi B♮ (B razvezano) in B♭ (B znižano).",
+      "practiceTips": [
+        "Desna roka, 7. takt: jasno zaigrajte B♮ (bela tipka), nato se vrnite na B♭ (črna tipka).",
+        "Prvo dobo leve roke igrajte nežno in toplo, da poudarite elegantno melodijo."
+      ]
+    },
+    "l5-p53-madelon": {
+      "title": "Madelon",
+      "subtitle": "Ritmično — F-dur, 6/8, uvodna 1 osminka",
+      "summary": "Vesela ljudska melodija v 6/8 z eno osminko predtakta, z oznako poudarka (>) na 1. dobi in basovsko harmonsko spremljavo leve roke, ki zveni skozi ves takt.",
+      "practiceTips": [
+        "Šesto dobo predtakta odštejte lahkotno, nato pa v taktih z oznako poudarka (>) jasno poudarite 1. dobo.",
+        "Zadnji takt ima 5 osmink (dopolnijo jih z 1 osminko v predtaktu na začetku skladbe)."
+      ]
+    },
+    "l5-p53-ma-tendre-musette": {
+      "title": "O ma tendre musette! (O, moja ljuba museta!)",
+      "subtitle": "Zelo izrazno — d-mol, taktovski način 6/8, z oznako fermate (𝄐)",
+      "summary": "Izrazita lirična skladba v d-molu (D minor) z razloženimi akordi v levi roki, vodilnim tonom C♯ in fermato (𝄐) na koncu 8. takta.",
+      "practiceTips": [
+        "V 7. taktu upočasnite, pri fermati (𝄐) v 8. taktu pa prosto podaljšajte trajanje tona.",
+        "Pazite, da 5. prst leve roke drži basovski ton A3, medtem ko zgornji prsti v 7. taktu igrajo navzdol F4–E4–D4–C♯4."
+      ]
+    },
+    "l5-p54-ex-01": {
+      "title": "Raztezanje prstov — razširitev sekste in septime (Vaja 1)",
+      "subtitle": "Razširite roko navzgor od G4 do E5/F5",
+      "summary": "Vaja za raztezanje prstov pomaga roki prožno doseči razdaljo med 1. in 5. prstom v seksti (G–E) in septimi (G–F).",
+      "practiceTips": [
+        "Začnite zelo počasi, nato pospešite, ko postane gibanje enakomerno.",
+        "Pri širokem razmiku med 1. in 5. prstom ne napenjajte zapestja."
+      ]
+    },
+    "l5-p54-ex-02": {
+      "title": "Raztezanje prstov — navzdol po seksti in septimi (Vaja 2)",
+      "subtitle": "Obratna smer raztezanja prstov navzdol proti G4",
+      "summary": "Nasprotna vaja k Vaji 1: začnite pri visokem tonu in razširite roko navzdol do tona G (1. prst desne roke / 5. prst leve roke).",
+      "practiceTips": [
+        "Večkrat vadite zelo počasi, da se roka navadi na razdaljo med tipkami brez mišične napetosti."
+      ]
+    },
+    "l5-p54-ex-03": {
+      "title": "Ponavljajoči se toni v parih — taktovski način 2/4 (Vaja 3)",
+      "subtitle": "Menjavanje prstov na ponavljajočem se tonu (1–2, 2–3, 3–4)",
+      "summary": "Vadite hitro in odločno menjavanje prstov na vsakem paru ponavljajočih se tonov, ki se postopno dvigajo in spuščajo.",
+      "practiceTips": [
+        "Preizkusite vse 3 kombinacije prstov, zapisane v knjigi: desna roka (1–2, 2–3, 3–4 pri vzpenjanju; 2–1, 3–2, 4–3 pri spuščanju)."
+      ]
+    },
+    "l5-p54-ex-04": {
+      "title": "Ponavljajoči se toni v skupinah po 3 — taktovski način 6/8 (Vaja 4)",
+      "subtitle": "Menjavanje prstov 3–2–1 / 4–3–2 na isti tipki",
+      "summary": "Vadite prožnost, jasnost in gibljivost konic prstov pri igranju 3 zaporednih ponovljenih tonov s 3 različnimi prsti.",
+      "practiceTips": [
+        "Za obe roki vadite najprej prste 3–2–1, nato 4–3–2.",
+        "Po vsakem pritisku na tipko konico prsta rahlo povlecite proti dlani, da ton zazveni jasno."
+      ]
+    },
+    "l5-p54-ex-05": {
+      "title": "Lekcija — ponavljajoči se toni v dialogu (Vaja 5)",
+      "subtitle": "Enakomerno — F-dur, taktovski način 6/8",
+      "summary": "Uporaba tehnike ponavljajočih se tonov 3–2–1 izmenično v desni roki (takti 1–4) in levi roki (takti 5–7) v kombinaciji z razloženimi akordi. (Opomba: v ponatisu je zapis leve roke v taktih m5–m8 za eno stopnjo previsok, G3/F3; usklajen je na pravilna F3/E3 v skladu s harmonijo F-dura.)",
+      "practiceTips": [
+        "Pri prehodu med skupino 3 razloženih osmink in skupino 3 ponavljajočih se tonov ohranite neprekinjen ritem med rokama."
+      ]
+    },
+    "l5-p54-ex-06": {
+      "title": "Lekcija — močno igranje v C-duru (Vaja 6)",
+      "subtitle": "Močno igranje — vrnitev v C-dur, taktovski način 3/4",
+      "summary": "Prehod iz F-dura nazaj v C-dur (brez predznakov), vadite odločen zven s širokimi razloženimi akordi in vzpenjajočimi se nizi osmink.",
+      "practiceTips": [
+        "Igrajte odločno in čvrsto, vendar pri vzpenjajočem se nizu osmink ohranite prožno zapestje."
+      ]
+    },
+    "l5-p54-ex-07": {
+      "title": "Lekcija — padajoči dialog z 1. in 2. zaključkom (Vaja 7)",
+      "subtitle": "Počasi — C-dur, taktovski način 3/4, ponovitev s 1. in 2. zaključkom",
+      "summary": "Enakomerno padajoče melodične fraze si izmenjujeta roki v C-duru (v tiskanem izvirniku ni višajev); v 1. zaključku je na ponovljenem tonu E5 uporabljena menjava prstov 5–4, da se vrnete na začetek skladbe.",
+      "practiceTips": [
+        "Prvič zaigrajte 1. zaključek (na tonu E5 zamenjajte prst 5 s prstom 4, da se v 1. taktu vrnete na prst 3); drugič preskočite na 2. zaključek in končajte."
+      ]
+    },
+    "l5-p55-chant-des-montagnes": {
+      "title": "Chant des montagnes (Pesem gora)",
+      "subtitle": "Nežno in ljubko — C-dur, taktovski način 3/8, ena osminka v predtaktu",
+      "summary": "Jasna, nežna skladbica z gorskim pridihom v C-duru in taktu 3/8, ki uporablja menjavanje prstov 3–2–1 na ponavljajočih se tonih E5 in F5.",
+      "practiceTips": [
+        "Na vsaki skupini 3 ponovljenih tonov E5 in F5 igrajte s prsti 3–2–1 zelo nežno in razločno.",
+        "Začutite lahkoten tok dob 1–2–3 v taktovskem načinu 3/8."
+      ]
+    },
+    "l5-p55-marie-trempton-pain": {
+      "title": "Marie tremp'ton pain (Marie, namoči kruh)",
+      "subtitle": "Veselo — F-dur, taktovski način 6/8, D.C. al FIN",
+      "summary": "Živahna ljudska skladba v F-duru in taktovskem načinu 6/8 v obliki A–B–A (D.C. al FIN), ki razvija enakomerno razloženo spremljavo leve roke in vedre ponavljajoče se tonske motive.",
+      "practiceTips": [
+        "Ko pridete do oznake D.C. po 16. taktu, se vrnite na začetek skladbe in končajte pri oznaki FIN (na koncu 8. takta).",
+        "Vedno upoštevajte zapisane številke prstov, zlasti pri gibanju desne roke v taktih 13–15."
+      ]
+    },
+    "l6-p56-dynamics-theory": {
+      "title": "Dinamične oznake (Nuance)",
+      "subtitle": "f, mf, p, crescendo in decrescendo / diminuendo",
+      "summary": "Spreminjanje dinamike z močnejšim ali nežnejšim pritiskom prstov na tipke pomaga ustvariti izrazit slog igranja klavirja.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Osnovne dinamične stopnje"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Na 6. stopnji naj se igralec nauči spreminjati dinamiko (nuance), namesto da bi igral z enako močjo. Glasnost klavirskega tona se spreminja glede na moč pritiska prsta na tipko, skupaj z vezano ali odsekano artikulacijo."
+        },
+        {
+          "kind": "diagram",
+          "diagramId": "dynamics-scale",
+          "caption": "Dinamična lestvica od tiho (p - piano) prek srednje močno (mf - mezzo-forte) do močno (f - forte), skupaj z dvema oznakama za postopno spreminjanje dinamike: crescendo in decrescendo.",
+          "rows": [
+            {
+              "name": "Piano",
+              "desc": "Nežno, zelo tiho"
+            },
+            {
+              "name": "Mezzo-forte",
+              "desc": "Srednje močno"
+            },
+            {
+              "name": "Forte",
+              "desc": "Močno, odločno zveneče"
+            },
+            {
+              "name": "Crescendo",
+              "desc": "Postopno vse glasneje"
+            },
+            {
+              "name": "Decrescendo",
+              "desc": "Postopno vse tišje"
+            }
+          ]
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "f (forte — močno): močno in odločno pritisnite tipko navzdol, ne da bi igrali težko ali togo.",
+            "mf (mezzo-forte — srednje močno): tipko pritisnite nežneje kot pri forte.",
+            "p (piano — tiho): igrajte čim bolj nežno.",
+            "Crescendo (cresc. / <): postopno povečujte glasnost.",
+            "Decrescendo ali diminuendo (decresc., dim. / >): postopno zmanjševanje jakosti."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Splošno pravilo",
+          "text": "Ko se višina tonov dviga, se običajno povečuje tudi glasnost; nasprotno se ob spuščanju višine tonov glasnost zmanjšuje."
+        }
+      ]
+    },
+    "l6-p56-ex-01": {
+      "title": "Dinamični odtenki — vaja 1 (f / p)",
+      "subtitle": "Ponovite 10-krat — kontrast med glasno (f) in tiho (p) izvedbo",
+      "summary": "Vaja za različne stopnje pritiska na isto tipko Sol (G4); ponovite z vsakim prstom: 2, 3 in 4.",
+      "practiceTips": [
+        "Vajo odigrajte 10-krat, pri tem pa izmenjujte prste 2, 3 in 4, kot je zapisano v knjigi.",
+        "Tipko pritisnite odločno (f), vendar naj zapestje ostane sproščeno; nato čim bolj nežno preidite na tiho (p) izvedbo."
+      ]
+    },
+    "l6-p56-ex-02": {
+      "title": "Dinamični odtenki — vaja 2 (p / mf / f)",
+      "subtitle": "Ponovite 5-krat — postopno stopnjevanje glasnosti p → mf → f",
+      "summary": "Vadite jasno razlikovanje med tremi stopnjami glasnosti na tipki Sol: tiho (p), srednje glasno (mf) in glasno (f).",
+      "practiceTips": [
+        "Jasno ohranjajte razliko v glasnosti med p, mf in f.",
+        "Vajo ponovite s prsti 2, 3 in 4 v obeh rokah."
+      ]
+    },
+    "l6-p56-ex-03": {
+      "title": "Dinamični odtenki — vaja 3 (f / mf / p)",
+      "subtitle": "Ponovite 5-krat — postopno zmanjševanje glasnosti f → mf → p",
+      "summary": "Vadite postopno zmanjševanje pritiska v treh stopnjah: od glasno (f) prek srednje glasno (mf) do tiho (p).",
+      "practiceTips": [
+        "Nadzorujte težo roke, da bo zadnji ton (p) zvenel nežno, ne da bi zamrl."
+      ]
+    },
+    "l6-p56-ex-04": {
+      "title": "Dinamični odtenki — vaja 4 (crescendo in decrescendo)",
+      "subtitle": "Uporabite pravilo: višji toni → postopno glasneje, nižji toni → postopno tiše",
+      "summary": "Vadite povezano frazo v 2 taktih z dinamičnima lokoma p < f >, ki se konča z zaporedjem p → mf → p.",
+      "practiceTips": [
+        "Ko se melodija vzpenja, postopno povečujte glasnost, ko se spušča, pa jo postopno zmanjšujte."
+      ]
+    },
+    "l6-p56-ex-05": {
+      "title": "Dinamični odtenki — vaja 5 (dialog med rokama p < f)",
+      "subtitle": "Roki si izmenično podajata crescendo od p do f po vzpenjajočem se vzorcu.",
+      "summary": "Desna in leva roka se izmenjujeta pri držanju podaljšane polovinke, medtem ko druga roka zaigra 3 osminke s crescendom od p do f.",
+      "practiceTips": [
+        "V vsaki roki trdno držite polovinko z vezajem, medtem ko druga roka jasno izvaja postopno naraščanje glasnosti p < f."
+      ]
+    },
+    "l6-p56-ex-06": {
+      "title": "Dinamični odtenki — vaja 6 (valovi v taktu 6/8)",
+      "subtitle": "Ponovite 4-krat — neprekinjeni valovi naraščanja in zmanjševanja glasnosti nad dolgo zvenečim spremljevalnim tonom.",
+      "summary": "Desna roka igra osminke v taktu 6/8 z bežnimi višaji (D#, F#, A#) v obliki crescendo/decrescendo vala; leva roka drži kvinto Do–Sol.",
+      "practiceTips": [
+        "Vajo odigrajte 4-krat; v taktih 4–5 jasno poudarite vrh F5–E5.",
+        "V drugi polovici vsakega takta bodite pozorni na kromatične višaje D♯, F♯ in A♯."
+      ]
+    },
+    "l6-p57-carnaval-venise": {
+      "title": "Carnaval de Venise (Pustovanje v Benetkah)",
+      "subtitle": "V ritmu veslanja — barcarola v taktu 6/8",
+      "summary": "Znana skladba v taktu 6/8 z začetnim zagonom ene osminke; vadite mehke, izrazne loke crescendo/decrescendo, ki se pozibavajo kot čoln.",
+      "practiceTips": [
+        "Levo roko pri razloženem akordnem spremljevalnem vzorcu igrajte zelo tiho in enakomerno, kot valovanje.",
+        "V taktih 12 in 16 bodite pozorni na višaj F♯5 in razvezaj F♮5."
+      ]
+    },
+    "l6-p57-petite-brebis": {
+      "title": "Petite brebis (Mala ovčka)",
+      "subtitle": "Mirno in počasi — G-dur (F#), takt 2/4",
+      "summary": "Očarljiva kratka skladba v G-duru uri pozorno opazovanje in natančno upoštevanje dinamičnih oznak p, f, crescendo in decrescendo.",
+      "practiceTips": [
+        "Bodite pozorni na predznak G-dura z enim višajem, F♯.",
+        "Melodijo si zapojte nežno, da boste naravno začutili mesta, kjer se glasnost poveča (cresc.) in umiri (dim.)."
+      ]
+    },
+    "l6-p58-substitution-theory": {
+      "title": "Tehnika menjave prstov",
+      "subtitle": "Menjava prsta na isti tipki, ne da bi se zvok prekinil",
+      "summary": "Menjava prstov pomeni, da s prstom pritisnete tipko, nato pa ga zamenjate z drugim prstom, pri tem pa tipka ostane pritisnjena; tako zvok ostane povezan in gibljiv.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Kaj je menjava prstov?"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Menjava prstov (finger substitution) je tehnika, pri kateri s prstom pritisnete tipko, nato pa ga hitro in nežno zamenjate z drugim prstom, ne da bi tipko spustili, tako da ton še naprej zveni."
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Pogosti zapisi: 4-1, 3-1, 3-2, 2-1 (zamenjajte začetni prst z naslednjim na isti tipki, ki jo držite).",
+            "Namen: omogoča povezano igranje (legato) in gibljivejši doseg roke.",
+            "Pri vadbi vaj 6 in 7 na strani 58 preizkusite vsak par prstov, naveden v vaji."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Marmontelov nasvet",
+          "text": "»Vaš uspeh je v veliki meri odvisen od skrbne pozornosti, ki jo namenjate lekcijam, ne pa od časa, ki ga presedite za klavirjem.«"
+        }
+      ]
+    },
+    "l6-p58-ex-01": {
+      "title": "Tehnika prstov — vaja 1 (urjenje prožnosti zapestja in enakomernosti prstov)",
+      "subtitle": "Osminke v običajnem taktu na območju Sol–Mi",
+      "summary": "Vaja za gibljivo igranje osmink: palec ohranja oporo na tonu Sol (G4), drugi prsti pa tekoče igrajo zaporedne tone.",
+      "practiceTips": [
+        "Ohranjajte enakomeren tempo osmink; pri preskoku na palec (desna roka) oziroma mezinec (leva roka) ne otrdite zapestja."
+      ]
+    },
+    "l6-p58-ex-02": {
+      "title": "Tehnika prstov — vaja 2 (držanje razmika sekste)",
+      "subtitle": "Izmenične osminke s stalnim višjim tonom Mi5",
+      "summary": "Vadite rahlo raztezanje palca in mezinca (seksta Sol–Mi) ter izmenjujte tekoče pasaže navzgor in navzdol.",
+      "practiceTips": [
+        "Ko mezinec spusti tipko, takoj sprostite roko, da se zapestje ne utrudi."
+      ]
+    },
+    "l6-p58-ex-03": {
+      "title": "Tehnika prstov — vaja 3 (skupine treh tonov v taktu 6/8)",
+      "subtitle": "Vadite z 1-2-3, nato 2-3-4 in 3-4-5",
+      "summary": "Zaporedje motivov iz 3 osmink, ki se vzpenjajo in spuščajo čez eno oktavo v taktu 6/8.",
+      "practiceTips": [
+        "Igrajte zaporedoma z 1-2-3 (desna roka) / 3-2-1 (leva roka), nato preidite na 2-3-4 / 4-3-2 in 3-4-5 / 5-4-3."
+      ]
+    },
+    "l6-p58-ex-04": {
+      "title": "Lekcija — vaja 4 (dialog z dinamičnimi odtenki)",
+      "subtitle": "Roki si izmenjujeta padajočo melodijo po stopnjah",
+      "summary": "Dialogna vaja za obe roki z majhnimi loki crescendo/decrescendo na začetku vsakega takta.",
+      "practiceTips": [
+        "Vsako frazo štirih osmink povežite s polovinko, pri tem pa naj bo zapestje sproščeno."
+      ]
+    },
+    "l6-p58-ex-05": {
+      "title": "Lekcija — vaja 5 (valovanje v taktu 6/8)",
+      "subtitle": "Obe roki igrata v taktu 6/8, leva roka pa drži dolgo zvenečo oktavo",
+      "summary": "Desna roka igra valovite loke po 6 osmink s crescendom/decrescendom; leva roka enakomerno drži oktavo Sol/La.",
+      "practiceTips": [
+        "Na začetku vsakega takta čisto zamenjajte prst 1-3 in ohranite poln ton."
+      ]
+    },
+    "l6-p58-ex-06": {
+      "title": "Prstni položaj — vaja 6 (takt 2/4)",
+      "subtitle": "Pri menjavi prstov 4-1, 3-1, 3-2, 2-1 naj se tipka ne dvigne.",
+      "summary": "Temeljna vaja prstnega položaja na vsaki beli tipki navzgor in nato navzdol po celotni lestvici C-dura.",
+      "practiceTips": [
+        "Zaporedoma vadite prstne kombinacije, natisnjene v knjigi: navzgor 4-1, 3-1, 3-2, 2-1; navzdol 1-4, 1-3, 2-3, 1-2.",
+        "Poskrbite, da se tipka pri menjavi prstov ne dvigne, da zvok neprekinjeno zveni."
+      ]
+    },
+    "l6-p58-ex-07": {
+      "title": "Prstni položaj — vaja 7 (takt C)",
+      "subtitle": "Menjava prstnega položaja čez širok razpon od Sol3 do La4 in nazaj do Sol3",
+      "summary": "Utrjevanje neprekinjene tehnike menjave prstnega položaja (4-1, 3-1, 2-1 navzgor in 1-4, 1-3, 1-2 navzdol).",
+      "practiceTips": [
+        "Zapestje naj bo sproščeno in zmerno nizko, da se nadomestni prst lahkotno pomakne na mesto prejšnjega."
+      ]
+    },
+    "l6-p59-bergere": {
+      "title": "Il était une bergère (Zgodba o pastirici)",
+      "subtitle": "Lahkotno drsenje po tipkah — F-dur (Bb), menjava ključa v levi roki",
+      "summary": "Živahna francoska ljudska pesem v F-duru, v taktu 6/8 z eno osminko kot predtaktom; leva roka prehaja iz basovskega v violinski in nazaj v basovski ključ.",
+      "practiceTips": [
+        "Pazite na predznak F-dura (Si♭) in na prehod leve roke v violinski ključ v 4. taktu.",
+        "V zadnjih dveh taktih se obe roki nežno vrneta v basovski ključ (p)."
+      ]
+    },
+    "l6-p59-melodie-irlandaise": {
+      "title": "Mélodie Irlandaise (Irska melodija)",
+      "subtitle": "Počasi in z veliko natančnostjo — uporaba prstnega položaja",
+      "summary": "Izrazita skladba v C-duru, ki neposredno uporablja tehniko menjave prstov 1-3 in 2-3 na belih tipkah melodije.",
+      "practiceTips": [
+        "Nežno menjajte prste v 2. taktu (1-3), 3. taktu (2-3), 6. taktu (1-3) in 14. taktu (1-3), da melodija ostane povezana.",
+        "Bodite pozorni na izrazit kontrast f > p v taktih 9–12."
+      ]
+    },
+    "l6-p60-ex-01": {
+      "title": "Razširjanje prstov — vaja 1",
+      "subtitle": "Razširitev roke od Sol4 do Fa5 prek osi palca",
+      "summary": "Vadite naravno razširitev roke: ohranite oporo na Sol4 in postopoma iztegnite prste 3–4–5 do Fa5.",
+      "practiceTips": [
+        "Zapestje naj bo sproščeno; pri iztegu do Fa5 ne napenjajte sklepa mezinca."
+      ]
+    },
+    "l6-p60-ex-02": {
+      "title": "Razširjanje prstov — vaja 2",
+      "subtitle": "Vadite razširitev za kvinto, seksto in septimo na Sol4",
+      "summary": "Utrjujte razširjanje prstov v obeh rokah pri premiku od Sol do Ré, Mi, Fa.",
+      "practiceTips": [
+        "Bodite pozorni na prehod s prsta 5 na Fa5 na prsta 4–3 na koncu 4. takta."
+      ]
+    },
+    "l6-p60-ex-03": {
+      "title": "Razširjanje prstov — vaja 3",
+      "subtitle": "Povezava razširitve za seksto s skrčenjem roke v položaj C–G",
+      "summary": "Vadite tekoč prehod med razširjenim položajem (Sol–Mi/Fa) in skupino ponovljenih tonov Sol.",
+      "practiceTips": [
+        "Ohranite enakomeren ritem ponavljajočih se tonov Sol med skoki."
+      ]
+    },
+    "l6-p60-ex-04": {
+      "title": "Trizvoki",
+      "subtitle": "Igrajte počasi in močno pritisnite tipke (f)",
+      "summary": "Vadite osnovne trizvoke v C-duru (C, F, obrnjeni G7) in vse tri prste premaknite hkrati.",
+      "practiceTips": [
+        "Najprej vadite vsako roko posebej, nato združite obe roki.",
+        "Vse tri konice prstov hkrati in odločno pritisnejo tipke, da je zvok poln in čvrst."
+      ]
+    },
+    "l6-p60-ex-05": {
+      "title": "Durovi in molovi akordi",
+      "subtitle": "Primerjava zvena C-dura in c-mola (Eb, Ab)",
+      "summary": "Prva polovica (takt 1–8) je v svetlem C-duru; druga polovica (takt 9–16) preide v c-mol z Es in As, nato pa se odločno vrne v E♮.",
+      "practiceTips": [
+        "Pozorno poslušajte jasno spremembo zvočne barve med durovim akordom (svetel) in molovim akordom (topel, temnejši).",
+        "Bodite pozorni na razvezaj E♮ v zadnjem 16. taktu."
+      ]
+    },
+    "l6-p60-ex-06": {
+      "title": "Glasbeni dialog",
+      "subtitle": "Dve roki se tekoče pogovarjata v F-duru",
+      "summary": "Dvoglasna kontrapunktična vaja v F-duru (Si♭), ki uri poslušanje in enakomerno držanje vsake pikčaste polovinke, medtem ko druga roka igra.",
+      "practiceTips": [
+        "Jasno berite oba glasova, da si roki naravno sledita kot dva pevska glasova."
+      ]
+    },
+    "l6-p60-ex-07": {
+      "title": "Skrčevanje prstov",
+      "subtitle": "Skrčite prste iz širokega razpona v urejen položaj petih prstov",
+      "summary": "Vadite tehniko izmeničnega zmanjševanja razmika med prsti v obeh rokah pri celinkah s podaljšanjem.",
+      "practiceTips": [
+        "Trdno držite vezano celinko, medtem ko druga roka enakomerno igra 8 osmink."
+      ]
+    },
+    "l6-p61-tyrolienne": {
+      "title": "Tyrolienne",
+      "subtitle": "Podeželski glasbeni slog — F-dur (Bb), takt 3/4",
+      "summary": "Živahen podeželski ples v taktu 3/4 z dvema osminkama kot predtaktom; izstopa ponovitev za oktavo višje in dva glasova v levi roki.",
+      "practiceTips": [
+        "Jasno poudarite oznake accent (>) na prvi dobi, da poudarite poskočen podeželski značaj.",
+        "Upoštevajte, da leva roka od 10. takta preide v violinski ključ in se v 20. taktu vrne v basovski ključ."
+      ]
+    },
+    "l6-p61-air-populaire": {
+      "title": "Air populaire (Ljudska melodija)",
+      "subtitle": "Igrajte povsem povezano — D.C. al FIN",
+      "summary": "Ljudska melodija v taktu C je razdeljena na dela A–B z navodilom za vrnitev na začetek (D.C.) in zaključek pri FIN; roko ohranite stabilno, prsti naj bodo zaobljeni.",
+      "practiceTips": [
+        "Bodite pozorni na tone F♯5 v delu B in oznako menjave prstov 3-5 v zadnjem taktu pred D.C.",
+        "Po odigranem delu B se vrnite na začetek skladbe (takt 1) in končajte pri oznaki FIN (takt 8)."
+      ]
+    },
+    "l6-p62-contrary-theory": {
+      "title": "Lestvica v nasprotnem gibanju in ponavljajoča se lestvica",
+      "subtitle": "Začetek vadbe lestvic z obema rokama, simetrično okoli središča, in neprekinjeno igranje treh oktav",
+      "summary": "Spoznajte, zakaj je pet osnovnih durovih lestvic (C, G, D, A, E) dobro vaditi najprej v nasprotnem gibanju in šele nato vzporedno, ter vzorec ponavljajoče se lestvice čez tri oktave.",
+      "theoryBlocks": [
+        {
+          "kind": "callout",
+          "tone": "note",
+          "title": "Zakaj začeti z nasprotnim gibanjem?",
+          "text": "Ko se obe roki gibljeta simetrično (obe navzven ali obe navznoter), uporabljata enake prstne vzorce. To je odlična priprava pred vadbo običajnih vzporednih lestvic."
+        },
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Metoda vadbe s sivim območjem (1 oktava)"
+        },
+        {
+          "kind": "list",
+          "ordered": true,
+          "items": [
+            "Najprej igrajte lestvico samo v razponu ene oktave v sivem pravokotnem območju (takt 3 do 6), da se izognete zmedi in utrdite mesto obrata.",
+            "Ko postane igranje enakomerno in zanesljivo, razširite obseg po celotni skladbi — na dve zaporedni oktavi.",
+            "Roka in zapestje naj bosta povsem sproščena; pri podlaganju palca čez prste ne dvigujte komolca in ne krčite prstov."
+          ]
+        },
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Lestvice v ponovitvah čez 3 oktave"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Vse durove in molove lestvice lahko vadite razširjeno po ponavljajočem se vzorcu: zaigrajte navzgor 1 oktavo, nato tekoče nadaljujte čez 2 oktavi in 3 oktave; potem enako navzdol v obratnem vrstnem redu (1 oktava → 2 oktavi → 3 oktave) v enakomernem tempu."
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Tehnični napotki za podlaganje palca",
+          "text": "Palec pripravite pod dlanjo že pri predhodnem tonu, komolec naj bo miren, zapestja pa ne sunite ob vsakem prehodu med prstoma 3–1 ali 4–1."
+        }
+      ]
+    },
+    "scale-contrary-c": {
+      "title": "Nasprotno gibanje lestvice — C-dur",
+      "subtitle": "C-dur · brez predznakov",
+      "summary": "Zaigrajte lestvico čez 2 oktavi v nasprotnem gibanju, z zrcalno simetrijo obeh rok (roki se srečata na srednjem toniku v 5. taktu). Prstni red je pri obeh rokah povsem enak.",
+      "practiceTips": [
+        "Najprej vadite odsek v taktih 3–6 (sivo območje, 1 oktava), dokler ga ne zaigrate povsem tekoče; šele nato zaigrajte celotni 2 oktavi.",
+        "Pri podlaganju palca pod 3. ali 4. prst naj bo zapestje sproščeno, roka pa mirna.",
+        "Pazite, da obe roki v 5. taktu hkrati dosežeta toniko s 1. prstom in obe končata s 5. prstom."
+      ]
+    },
+    "scale-contrary-g": {
+      "title": "Nasprotno gibanje lestvice — G-dur",
+      "subtitle": "G-dur · 1 višaj (F#)",
+      "summary": "Zaigrajte lestvico čez 2 oktavi v nasprotnem gibanju, z zrcalno simetrijo obeh rok (roki se srečata na srednjem toniku v 5. taktu). Prstni red je pri obeh rokah povsem enak.",
+      "practiceTips": [
+        "Najprej vadite odsek v taktih 3–6 (sivo območje, 1 oktava), dokler ga ne zaigrate povsem tekoče; šele nato zaigrajte celotni 2 oktavi.",
+        "Pri podlaganju palca pod 3. ali 4. prst naj bo zapestje sproščeno, roka pa mirna.",
+        "Pazite, da obe roki v 5. taktu hkrati dosežeta toniko s 1. prstom in obe končata s 5. prstom."
+      ]
+    },
+    "scale-contrary-d": {
+      "title": "Nasprotno gibanje lestvice — D-dur",
+      "subtitle": "D-dur · 2 višaja (F#, C#)",
+      "summary": "Zaigrajte lestvico čez 2 oktavi v nasprotnem gibanju, z zrcalno simetrijo obeh rok (roki se srečata na srednjem toniku v 5. taktu). Prstni red je pri obeh rokah povsem enak.",
+      "practiceTips": [
+        "Najprej vadite odsek v taktih 3–6 (sivo območje, 1 oktava), dokler ga ne zaigrate povsem tekoče; šele nato zaigrajte celotni 2 oktavi.",
+        "Pri podlaganju palca pod 3. ali 4. prst naj bo zapestje sproščeno, roka pa mirna.",
+        "Pazite, da obe roki v 5. taktu hkrati dosežeta toniko s 1. prstom in obe končata s 5. prstom."
+      ]
+    },
+    "scale-contrary-a": {
+      "title": "Nasprotno gibanje lestvice — A-dur",
+      "subtitle": "A-dur · 3 višaji (F#, C#, G#)",
+      "summary": "Zaigrajte lestvico čez 2 oktavi v nasprotnem gibanju, z zrcalno simetrijo obeh rok (roki se srečata na srednjem toniku v 5. taktu). Prstni red je pri obeh rokah povsem enak.",
+      "practiceTips": [
+        "Najprej vadite odsek v taktih 3–6 (sivo območje, 1 oktava), dokler ga ne zaigrate povsem tekoče; šele nato zaigrajte celotni 2 oktavi.",
+        "Pri podlaganju palca pod 3. ali 4. prst naj bo zapestje sproščeno, roka pa mirna.",
+        "Pazite, da obe roki v 5. taktu hkrati dosežeta toniko s 1. prstom in obe končata s 5. prstom."
+      ]
+    },
+    "scale-contrary-e": {
+      "title": "Nasprotno gibanje lestvice — E-dur",
+      "subtitle": "E-dur · 4 višaji (F#, C#, G#, D#)",
+      "summary": "Zaigrajte lestvico čez 2 oktavi v nasprotnem gibanju, z zrcalno simetrijo obeh rok (roki se srečata na srednjem toniku v 5. taktu). Prstni red je pri obeh rokah povsem enak.",
+      "practiceTips": [
+        "Najprej vadite odsek v taktih 3–6 (sivo območje, 1 oktava), dokler ga ne zaigrate povsem tekoče; šele nato zaigrajte celotni 2 oktavi.",
+        "Pri podlaganju palca pod 3. ali 4. prst naj bo zapestje sproščeno, roka pa mirna.",
+        "Pazite, da obe roki v 5. taktu hkrati dosežeta toniko s 1. prstom in obe končata s 5. prstom."
+      ]
+    },
+    "l6-p63-etoile-du-soir": {
+      "title": "Étoile du soir (Večerna zvezda)",
+      "subtitle": "Zelo graciozno · takt 3/4 · tonaliteta g-mol (2 nižaja)",
+      "summary": "Lirična skladbica zaključuje glavni del vadbe v knjigi; združuje note, vezane čez dobo, dolge loke, dinamiko p–mf–f in postopno naraščanje oziroma pojemanje glasnosti (< >) ob nežni akordni spremljavi leve roke.",
+      "practiceTips": [
+        "Jasno izrazite kontrast med dinamikami p, f in mf ter pari oznak cresc./dim. (< >).",
+        "Bodite pozorni na neznačilni višaj pri tonu F# v levi roki od 6. do 8. takta.",
+        "Desno roko ohranite mehko in graciozno, ko note povezujete čez frazne loke."
+      ]
+    },
+    "l6-p63-le-roi-dagobert": {
+      "title": "Le roi Dagobert (Kralj Dagobert)",
+      "subtitle": "Lovski ritem · takt 6/8 · tonaliteta G-dur (1 višaj)",
+      "summary": "Živahna skladba v taktu 6/8 z 2 ponovitvama, fermato, prehodom v nežni pp ob koncu in opomnikom, naj tempo ostane čvrst.",
+      "practiceTips": [
+        "V vsakem taktu 6/8 jasno štejte 2 glavni dobi, da ohranite prožen lovski značaj ritma.",
+        "Bodite pozorni na fermato v 13. taktu in na zadnji ton leve roke.",
+        "Ob prehodu v dinamiko pp v 14. taktu ustvarite jasen kontrast, v zaključku pa ohranite čvrst tempo."
+      ]
+    },
+    "scale-maj-c": {
+      "title": "Lestvica C-dur",
+      "subtitle": "Brez predznakov",
+      "summary": "Durova lestvica čez 2 oktavi v vzporednem gibanju (brez predznakov), s celotnim standardnim prstnim redom iz knjige za obe roki.",
+      "practiceTips": [
+        "Vsako roko vadite počasi posebej in upoštevajte natisnjeni prstni red, zlasti pri podlaganju palca pod črno tipko.",
+        "Pri igranju navzgor in navzdol ohranite enakomerno glasnost in časovni razmik med vsemi stopnjami lestvice."
+      ]
+    },
+    "scale-maj-g": {
+      "title": "Lestvica G-dur",
+      "subtitle": "1 višaj (F#)",
+      "summary": "Durova lestvica čez 2 oktavi v vzporednem gibanju (1 višaj (F#)), s celotnim standardnim prstnim redom iz knjige za obe roki.",
+      "practiceTips": [
+        "Vsako roko vadite počasi posebej in upoštevajte natisnjeni prstni red, zlasti pri podlaganju palca pod črno tipko.",
+        "Pri igranju navzgor in navzdol ohranite enakomerno glasnost in časovni razmik med vsemi stopnjami lestvice."
+      ]
+    },
+    "scale-maj-d": {
+      "title": "Lestvica D-dur",
+      "subtitle": "2 višaja (F#, C#)",
+      "summary": "Durova lestvica čez 2 oktavi v vzporednem gibanju (2 višaja (F#, C#)), s celotnim standardnim prstnim redom iz knjige za obe roki.",
+      "practiceTips": [
+        "Vsako roko vadite počasi posebej in upoštevajte natisnjeni prstni red, zlasti pri podlaganju palca pod črno tipko.",
+        "Pri igranju navzgor in navzdol ohranite enakomerno glasnost in časovni razmik med vsemi stopnjami lestvice."
+      ]
+    },
+    "scale-maj-a": {
+      "title": "Lestvica A-dur",
+      "subtitle": "3 višaji (F#, C#, G#)",
+      "summary": "Durova lestvica čez 2 oktavi v vzporednem gibanju (3 višaji (F#, C#, G#)), s celotnim standardnim prstnim redom iz knjige za obe roki.",
+      "practiceTips": [
+        "Vsako roko vadite počasi posebej in upoštevajte natisnjeni prstni red, zlasti pri podlaganju palca pod črno tipko.",
+        "Pri igranju navzgor in navzdol ohranite enakomerno glasnost in časovni razmik med vsemi stopnjami lestvice."
+      ]
+    },
+    "scale-maj-e": {
+      "title": "Lestvica E-dur",
+      "subtitle": "4 višaji (F#, C#, G#, D#)",
+      "summary": "Durova lestvica čez 2 oktavi v vzporednem gibanju (4 višaji (F#, C#, G#, D#)), s celotnim standardnim prstnim redom iz knjige za obe roki.",
+      "practiceTips": [
+        "Vsako roko vadite počasi posebej in upoštevajte natisnjeni prstni red, zlasti pri podlaganju palca pod črno tipko.",
+        "Pri igranju navzgor in navzdol ohranite enakomerno glasnost in časovni razmik med vsemi stopnjami lestvice."
+      ]
+    },
+    "scale-maj-b": {
+      "title": "Lestvica H-dur",
+      "subtitle": "5 višajev (ali C♭-dur, 7♭)",
+      "summary": "Durova lestvica čez 2 oktavi v vzporednem gibanju (5 višajev (ali C♭-dur, 7♭)), s celotnim standardnim prstnim redom iz knjige za obe roki.",
+      "practiceTips": [
+        "Vsako roko vadite počasi posebej in upoštevajte natisnjeni prstni red, zlasti pri podlaganju palca pod črno tipko.",
+        "Pri igranju navzgor in navzdol ohranite enakomerno glasnost in časovni razmik med vsemi stopnjami lestvice."
+      ]
+    },
+    "scale-maj-fsharp": {
+      "title": "Lestvica F#-dur",
+      "subtitle": "6 višajev (ali G♭-dur, 6♭)",
+      "summary": "Durova lestvica čez 2 oktavi v vzporednem gibanju (6 višajev (ali G♭-dur, 6♭)), s celotnim standardnim prstnim redom iz knjige za obe roki.",
+      "practiceTips": [
+        "Vsako roko vadite počasi posebej in upoštevajte natisnjeni prstni red, zlasti pri podlaganju palca pod črno tipko.",
+        "Pri igranju navzgor in navzdol ohranite enakomerno glasnost in časovni razmik med vsemi stopnjami lestvice."
+      ]
+    },
+    "scale-maj-f": {
+      "title": "Lestvica F-dur",
+      "subtitle": "1 nižaj (B♭)",
+      "summary": "Durova lestvica čez 2 oktavi v vzporednem gibanju (1 nižaj (B♭)), s celotnim standardnim prstnim redom iz knjige za obe roki.",
+      "practiceTips": [
+        "Vsako roko vadite počasi posebej in upoštevajte natisnjeni prstni red, zlasti pri podlaganju palca pod črno tipko.",
+        "Pri igranju navzgor in navzdol ohranite enakomerno glasnost in časovni razmik med vsemi stopnjami lestvice."
+      ]
+    },
+    "scale-maj-bb": {
+      "title": "Lestvica B♭-dur",
+      "subtitle": "2 nižaja (B♭, E♭)",
+      "summary": "Durova lestvica čez 2 oktavi v vzporednem gibanju (2 nižaja (B♭, E♭)), s celotnim standardnim prstnim redom iz knjige za obe roki.",
+      "practiceTips": [
+        "Vsako roko vadite počasi posebej in upoštevajte natisnjeni prstni red, zlasti pri podlaganju palca pod črno tipko.",
+        "Pri igranju navzgor in navzdol ohranite enakomerno glasnost in časovni razmik med vsemi stopnjami lestvice."
+      ]
+    },
+    "scale-maj-eb": {
+      "title": "Lestvica E♭-dur",
+      "subtitle": "3 nižaji (B♭, E♭, A♭)",
+      "summary": "Durova lestvica čez 2 oktavi v vzporednem gibanju (3 nižaji (B♭, E♭, A♭)), s celotnim standardnim prstnim redom iz knjige za obe roki.",
+      "practiceTips": [
+        "Vsako roko vadite počasi posebej in upoštevajte natisnjeni prstni red, zlasti pri podlaganju palca pod črno tipko.",
+        "Pri igranju navzgor in navzdol ohranite enakomerno glasnost in časovni razmik med vsemi stopnjami lestvice."
+      ]
+    },
+    "scale-maj-ab": {
+      "title": "Lestvica A♭-dur",
+      "subtitle": "4 nižaji (B♭, E♭, A♭, D♭)",
+      "summary": "Durova lestvica čez 2 oktavi v vzporednem gibanju (4 nižaji (B♭, E♭, A♭, D♭)), s celotnim standardnim prstnim redom iz knjige za obe roki.",
+      "practiceTips": [
+        "Vsako roko vadite počasi posebej in upoštevajte natisnjeni prstni red, zlasti pri podlaganju palca pod črno tipko.",
+        "Pri igranju navzgor in navzdol ohranite enakomerno glasnost in časovni razmik med vsemi stopnjami lestvice."
+      ]
+    },
+    "scale-maj-db": {
+      "title": "Lestvica D♭-dur",
+      "subtitle": "5 nižajev (ali C#-dur, 7#)",
+      "summary": "Durova lestvica čez 2 oktavi v vzporednem gibanju (5 nižajev (ali C#-dur, 7#)), s celotnim standardnim prstnim redom iz knjige za obe roki.",
+      "practiceTips": [
+        "Vsako roko vadite počasi posebej in upoštevajte natisnjeni prstni red, zlasti pri podlaganju palca pod črno tipko.",
+        "Pri igranju navzgor in navzdol ohranite enakomerno glasnost in časovni razmik med vsemi stopnjami lestvice."
+      ]
+    },
+    "scale-min-a": {
+      "title": "Melodična lestvica a-mola",
+      "subtitle": "Brez predznakov",
+      "summary": "Melodična molova lestvica v 2 oktavah (brez predznakov): zvišaj 6. in 7. stopnjo pri vzpenjanju, pri spuščanju ju vrni v naravno obliko.",
+      "practiceTips": [
+        "Pri vzpenjanju zvišaj 6. in 7. stopnjo, nato ju pri spuščanju vrni v skladu s predznaki.",
+        "Vsako roko vadite počasi posebej, z natisnjenim prstnim redom, preden zaigrate z obema rokama skupaj."
+      ]
+    },
+    "scale-min-e": {
+      "title": "Melodična lestvica e-mola (E)",
+      "subtitle": "1 višaj (F#)",
+      "summary": "Melodična molova lestvica v 2 oktavah (1 višaj (F#)): zvišaj 6. in 7. stopnjo pri vzpenjanju, pri spuščanju ju vrni v naravno obliko.",
+      "practiceTips": [
+        "Pri vzpenjanju zvišaj 6. in 7. stopnjo, nato ju pri spuščanju vrni v skladu s predznaki.",
+        "Vsako roko vadite počasi posebej, z natisnjenim prstnim redom, preden zaigrate z obema rokama skupaj."
+      ]
+    },
+    "scale-min-b": {
+      "title": "Melodična lestvica h-mola (B)",
+      "subtitle": "2 višaja (F#, C#)",
+      "summary": "Melodična molova lestvica v 2 oktavah (2 višaja (F#, C#)): zvišaj 6. in 7. stopnjo pri vzpenjanju, pri spuščanju ju vrni v naravno obliko.",
+      "practiceTips": [
+        "Pri vzpenjanju zvišaj 6. in 7. stopnjo, nato ju pri spuščanju vrni v skladu s predznaki.",
+        "Vsako roko vadite počasi posebej, z natisnjenim prstnim redom, preden zaigrate z obema rokama skupaj."
+      ]
+    },
+    "scale-min-fsharp": {
+      "title": "Melodična lestvica fis-mola (F#)",
+      "subtitle": "3 višaji (F#, C#, G#)",
+      "summary": "Melodična molova lestvica v 2 oktavah (3 višaji (F#, C#, G#)): zvišaj 6. in 7. stopnjo pri vzpenjanju, pri spuščanju ju vrni v naravno obliko.",
+      "practiceTips": [
+        "Pri vzpenjanju zvišaj 6. in 7. stopnjo, nato ju pri spuščanju vrni v skladu s predznaki.",
+        "Vsako roko vadite počasi posebej, z natisnjenim prstnim redom, preden zaigrate z obema rokama skupaj."
+      ]
+    },
+    "scale-min-csharp": {
+      "title": "Melodična lestvica cis-mola (C#)",
+      "subtitle": "4 višaji (F#, C#, G#, D#)",
+      "summary": "Melodična molova lestvica v 2 oktavah (4 višaji (F#, C#, G#, D#)): zvišaj 6. in 7. stopnjo pri vzpenjanju, pri spuščanju ju vrni v naravno obliko.",
+      "practiceTips": [
+        "Pri vzpenjanju zvišaj 6. in 7. stopnjo, nato ju pri spuščanju vrni v skladu s predznaki.",
+        "Vsako roko vadite počasi posebej, z natisnjenim prstnim redom, preden zaigrate z obema rokama skupaj."
+      ]
+    },
+    "scale-min-gsharp": {
+      "title": "Melodična lestvica gis-mola (G#)",
+      "subtitle": "5 višajev (ali as-mol, 7♭)",
+      "summary": "Melodična molova lestvica v 2 oktavah (5 višajev (ali as-mol, 7♭)): zvišaj 6. in 7. stopnjo pri vzpenjanju, pri spuščanju ju vrni v naravno obliko.",
+      "practiceTips": [
+        "Pri vzpenjanju zvišaj 6. in 7. stopnjo, nato ju pri spuščanju vrni v skladu s predznaki.",
+        "Vsako roko vadite počasi posebej, z natisnjenim prstnim redom, preden zaigrate z obema rokama skupaj."
+      ]
+    },
+    "scale-min-d": {
+      "title": "Melodična lestvica d-mola (D)",
+      "subtitle": "1 nižaj (B♭)",
+      "summary": "Melodična molova lestvica v 2 oktavah (1 nižaj (B♭)): zvišaj 6. in 7. stopnjo pri vzpenjanju, pri spuščanju ju vrni v naravno obliko.",
+      "practiceTips": [
+        "Pri vzpenjanju zvišaj 6. in 7. stopnjo, nato ju pri spuščanju vrni v skladu s predznaki.",
+        "Vsako roko vadite počasi posebej, z natisnjenim prstnim redom, preden zaigrate z obema rokama skupaj."
+      ]
+    },
+    "scale-min-g": {
+      "title": "Melodična lestvica g-mola (G)",
+      "subtitle": "2 nižaja (B♭, E♭)",
+      "summary": "Melodična molova lestvica v 2 oktavah (2 nižaja (B♭, E♭)): zvišaj 6. in 7. stopnjo pri vzpenjanju, pri spuščanju ju vrni v naravno obliko.",
+      "practiceTips": [
+        "Pri vzpenjanju zvišaj 6. in 7. stopnjo, nato ju pri spuščanju vrni v skladu s predznaki.",
+        "Vsako roko vadite počasi posebej, z natisnjenim prstnim redom, preden zaigrate z obema rokama skupaj."
+      ]
+    },
+    "scale-min-c": {
+      "title": "Melodična lestvica c-mola (C)",
+      "subtitle": "3 nižaji (B♭, E♭, A♭)",
+      "summary": "Melodična molova lestvica v 2 oktavah (3 nižaji (B♭, E♭, A♭)): zvišaj 6. in 7. stopnjo pri vzpenjanju, pri spuščanju ju vrni v naravno obliko.",
+      "practiceTips": [
+        "Pri vzpenjanju zvišaj 6. in 7. stopnjo, nato ju pri spuščanju vrni v skladu s predznaki.",
+        "Vsako roko vadite počasi posebej, z natisnjenim prstnim redom, preden zaigrate z obema rokama skupaj."
+      ]
+    },
+    "scale-min-f": {
+      "title": "Melodična lestvica f-mola (F)",
+      "subtitle": "4 nižaji (B♭, E♭, A♭, D♭)",
+      "summary": "Melodična molova lestvica v 2 oktavah (4 nižaji (B♭, E♭, A♭, D♭)): zvišaj 6. in 7. stopnjo pri vzpenjanju, pri spuščanju ju vrni v naravno obliko.",
+      "practiceTips": [
+        "Pri vzpenjanju zvišaj 6. in 7. stopnjo, nato ju pri spuščanju vrni v skladu s predznaki.",
+        "Vsako roko vadite počasi posebej, z natisnjenim prstnim redom, preden zaigrate z obema rokama skupaj."
+      ]
+    },
+    "scale-min-bb": {
+      "title": "Melodična lestvica b-mola (B♭)",
+      "subtitle": "5 nižajev (ali ais-mol, 7#)",
+      "summary": "Melodična molova lestvica v 2 oktavah (5 nižajev (ali ais-mol, 7#)): zvišaj 6. in 7. stopnjo pri vzpenjanju, pri spuščanju ju vrni v naravno obliko.",
+      "practiceTips": [
+        "Pri vzpenjanju zvišaj 6. in 7. stopnjo, nato ju pri spuščanju vrni v skladu s predznaki.",
+        "Vsako roko vadite počasi posebej, z natisnjenim prstnim redom, preden zaigrate z obema rokama skupaj."
+      ]
+    },
+    "scale-min-eb": {
+      "title": "Melodična lestvica es-mola (E♭)",
+      "subtitle": "6 nižajev (ali dis-mol, 6#)",
+      "summary": "Melodična molova lestvica v 2 oktavah (6 nižajev (ali dis-mol, 6#)): zvišaj 6. in 7. stopnjo pri vzpenjanju, pri spuščanju ju vrni v naravno obliko.",
+      "practiceTips": [
+        "Pri vzpenjanju zvišaj 6. in 7. stopnjo, nato ju pri spuščanju vrni v skladu s predznaki.",
+        "Vsako roko vadite počasi posebej, z natisnjenim prstnim redom, preden zaigrate z obema rokama skupaj."
+      ]
+    }
+  },
+  "scoreText": {
+    "(3 lần)": "(3-krat)",
+    "10 lần": "10-krat",
+    "3 lần": "3-krat",
+    "4 lần": "4-krat",
+    "5 lần": "5-krat",
+    "Bình tĩnh, chậm rãi": "Mirno in počasi",
+    "Chậm rãi": "Počasi",
+    "Chậm, trong sáng": "Počasi in jasno",
+    "Dứt khoát, quả quyết": "Odločno in odrezavo",
+    "Giới hạn 1 quãng 8": "Omeji na 1 oktavo",
+    "Giữ nốt La trọn 1 ô nhịp": "A drži celo taktno dobo",
+    "Giữ vững nhịp": "Ohranjaj enakomeren ritem",
+    "Hơi nặng nề": "Nekoliko težko",
+    "Liên tiếng và duyên dáng": "Povezano in graciozno",
+    "Nhấn mạnh các nốt đen": "Poudari četrtinke",
+    "Nhấn mạnh ngón tay": "Poudari prste",
+    "Nhấn mạnh phách thứ nhất": "Poudari prvo dobo",
+    "Nhẹ nhàng, du dương": "Nežno in spevno",
+    "Nhẹ nhàng, duyên dáng": "Nežno in graciozno",
+    "Nhịp 2 phách": "Dvodobni takt",
+    "Nhịp 3 phách": "Tridobni takt",
+    "Nhịp 4 phách": "Štiridobni takt",
+    "Nhịp nhàng": "Enakomerno",
+    "Nhịp điệu đi săn": "Lovski ritem",
+    "Phấn khởi": "Navdušeno",
+    "Riêng tay phải": "Samo desna roka",
+    "Rất duyên dáng": "Zelo graciozno",
+    "Rất liền tiếng": "Zelo povezano",
+    "Rất mạnh và nhanh": "Zelo močno in hitro",
+    "Rất nhẹ nhàng, du dương": "Zelo nežno in spevno",
+    "Rất nhịp nhàng": "Zelo ritmično",
+    "Rất tình cảm": "Zelo čustveno",
+    "Rất đơn sơ, nhẹ nhàng": "Zelo preprosto in nežno",
+    "Tay phải": "Desna roka",
+    "Tay trái chơi cách tay phải 2 quãng 8": "Leva roka igra 2 oktavi nižje od desne",
+    "Thong thả và thật liền tiếng": "Sproščeno in zelo povezano",
+    "Thong thả, vừa phải": "Sproščeno, zmerno",
+    "Thoải mái": "Sproščeno",
+    "Thầy (Đệm)": "Učitelj (spremljava)",
+    "Thật nhẹ nhàng": "Zelo nežno",
+    "Thật êm dịu": "Zelo blago",
+    "Trò (Tay phải)": "Učenec (desna roka)",
+    "Vui tươi": "Živahno",
+    "Vui vẻ": "Veselo",
+    "Vị trí Do": "Položaj C",
+    "Vị trí Sol": "Položaj G",
+    "Vừa phải, hăng say": "Zmerno, zagnano",
+    "chậm lại": "upočasni",
+    "dịu dàng": "nežno",
+    "nhấc tay": "dvigni roko",
+    "rall. (chậm lại)": "rall. (upočasni)",
+    "Âu yếm": "Nežno in ljubeče",
+    "Đàn 4 lần": "Zaigraj 4-krat",
+    "Đàn mạnh": "Igraj močno",
+    "Đàn mạnh các dấu nhấn (>)": "Močno zaigraj poudarke (>)",
+    "Đàn mỗi ô nhịp nhiều lần": "Igrajte vsak takt večkrat",
+    "ĐẾM: 1 - 2 - 3 - 4": "ŠTEJTE: 1 - 2 - 3 - 4",
+    "ĐẾM: 1-2-3-4": "ŠTEJTE: 1-2-3-4",
+    "Đếm: 1 2 3 4": "Štejte: 1 2 3 4",
+    "Đều đặn": "Enakomerno",
+    "Đừng dồn dập": "Ne hitite",
+    "Trò (Tay trái)": "Učenec (leva roka)",
+    "Quãng 2": "Sekunda",
+    "Quãng 3": "Terca",
+    "Quãng 4": "Kvarta",
+    "Quãng 5": "Kvinta",
+    "Riêng tay trái": "Samo leva roka",
+    "Tay trái": "Leva roka",
+    "Ung dung, khoan thai": "Lahkotno, umirjeno",
+    "Duyên dáng": "Graciozno",
+    "Hiên ngang": "Dostojanstveno",
+    "Thanh nhã": "Elegantno",
+    "Right Hand": "Desna roka",
+    "Left Hand": "Leva roka"
+  }
+}
