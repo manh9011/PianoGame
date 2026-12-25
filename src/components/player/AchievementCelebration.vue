@@ -58,7 +58,7 @@ async function playAchievementSound() {
   try {
     const playback = await midiPlayer.play({
       url: achievementUrl,
-      midiOutputId: settings.builtInSynthOutput.enabled ? '' : settings.midiOutputId,
+      routing: settings.musicOutputRuntimeConfig,
     })
     const visibleMs = Math.max(MIN_VISIBLE_MS, playback.durationMs + 250)
     if (timeoutId !== null) window.clearTimeout(timeoutId)

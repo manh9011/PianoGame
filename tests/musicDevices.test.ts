@@ -1,5 +1,7 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
+import { readFileSync } from 'node:fs'
+import { resolve } from 'node:path'
 import { createPinia, setActivePinia } from 'pinia'
 import {
   BUILTIN_SYNTH_DEVICE_ID,
@@ -16,6 +18,8 @@ import {
 } from '../src/modules/settings/musicDevices'
 import { listOutputs } from '../src/modules/midi/webMidi'
 import { AutoNotePlayer } from '../src/modules/audio/autoNotePlayer'
+import { MidiAssetPlayer } from '../src/modules/audio/midiAssetPlayer'
+import type { SimpleSynth } from '../src/modules/audio/simpleSynth'
 import { createPlaySession, type SessionNote } from '../src/modules/game/playSession'
 import { createDefaultTrackProperties } from '../src/modules/game/trackProperties'
 import { usePlayerStore } from '../src/stores/playerStore'
@@ -309,4 +313,156 @@ test('playerStore routes noteInput concurrently and skips loopback on same-named
   player.noteInput(62, true, { source: 'midi', velocity: 90, inputDeviceName: 'Digital Piano' })
   assert.equal(inputSynthOns.length, 2)
   assert.equal(sentMidi.length, afterComputerCount)
+})
+
+function stubAchievementFetch() {
+  const originalFetch = globalThis.fetch
+  const raw = readFileSync(resolve('public/sounds/achievement.mid'))
+  globalThis.fetch = (async () => ({
+    ok: true,
+    status: 200,
+    arrayBuffer: async () => raw.buffer.slice(raw.byteOffset, raw.byteOffset + raw.byteLength),
+  })) as unknown as typeof fetch
+  return () => {
+    globalThis.fetch = originalFetch
+  }
+}
+
+test('MidiAssetPlayer plays achievement.mid concurrently on built-in synth and all enabled non-hidden MIDI outputs', async () => {
+  const restoreFetch = stubAchievementFetch()
+  const sentA: number[][] = []
+  const sentB: number[][] = []
+  const synthStarts: number[] = []
+  const synthOns: Array<{ key: string; noteId: number; velocity: number; program: number; volumeScale: number; bank: number }> = []
+  const synthOffs: string[] = []
+
+  const mockSynth = {
+    start: async () => { synthStarts.push(1) },
+    noteOn: async (key: string, noteId: number, velocity: number, program: number, volumeScale: number, bank: number) => {
+      synthOns.push({ key, noteId, velocity, program, volumeScale, bank })
+    },
+    noteOff: (key: string) => { synthOffs.push(key) },
+    allNotesOff: () => {},
+  } as unknown as SimpleSynth
+
+  const mockAccess = {
+    outputs: new Map([
+      ['out-a', { id: 'out-a', name: 'Digital Piano', send: (d: number[]) => sentA.push([...d]) }],
+      ['out-b', { id: 'out-b', name: 'USB Synth', send: (d: number[]) => sentB.push([...d]) }],
+      ['ms-gs', { id: 'ms-gs', name: 'Microsoft GS Wavetable Synth', send: () => assert.fail('hidden device must never receive MIDI') }],
+    ]),
+  } as unknown as MIDIAccess
+
+  const player = new MidiAssetPlayer()
+  try {
+    const playback = await player.play({
+      url: '/sounds/achievement.mid',
+      synth: mockSynth,
+      midiAccess: mockAccess,
+      routing: {
+        builtInSynth: {
+          ...createDefaultBuiltInSynthOutputConfig(),
+          enabled: true,
+          volumeScale: 75,
+        },
+        midiOutputs: [
+          {
+            id: 'out-a',
+            config: { ...createDefaultMidiOutputDeviceConfig(true), volumeScale: 50, midiChannel: 'all' },
+          },
+          {
+            id: 'out-b',
+            config: { ...createDefaultMidiOutputDeviceConfig(true), volumeScale: 100, midiChannel: 2 },
+          },
+          {
+            id: 'ms-gs',
+            config: { ...createDefaultMidiOutputDeviceConfig(true), volumeScale: 100, midiChannel: 'all' },
+          },
+        ],
+      },
+    })
+
+    assert.ok(playback.durationMs > 0)
+    assert.equal(synthStarts.length, 1)
+    assert.deepEqual(sentA.slice(0, 1), [[0xc0, 0]])
+    assert.deepEqual(sentB.slice(0, 1), [[0xc2, 0]])
+
+    await new Promise(resolveWait => setTimeout(resolveWait, 120))
+
+    assert.ok(synthOns.some(n => n.noteId === 48 && n.volumeScale === 0.75))
+    assert.ok(sentA.some(m => m[0] === 0x90 && m[1] === 48 && m[2] === 20))
+    assert.ok(sentB.some(m => m[0] === 0x92 && m[1] === 48 && m[2] === 40))
+
+    const noteOnsA = sentA.filter(m => m[0] === 0x90)
+    const noteOnsB = sentB.filter(m => m[0] === 0x92)
+    player.stop()
+
+    assert.equal(synthOffs.length, synthOns.length)
+    for (const on of noteOnsA) {
+      assert.ok(sentA.some(m => m[0] === 0x80 && m[1] === on[1] && m[2] === 0))
+    }
+    for (const on of noteOnsB) {
+      assert.ok(sentB.some(m => m[0] === 0x82 && m[1] === on[1] && m[2] === 0))
+    }
+  } finally {
+    player.stop()
+    restoreFetch()
+  }
+})
+
+test('MidiAssetPlayer skips built-in synth when disabled while still playing achievement.mid on external MIDI', async () => {
+  const restoreFetch = stubAchievementFetch()
+  const sentMidi: number[][] = []
+  let synthStartCalled = false
+  let synthNoteOnCalled = false
+
+  const mockSynth = {
+    start: async () => { synthStartCalled = true },
+    noteOn: async () => { synthNoteOnCalled = true },
+    noteOff: () => {},
+    allNotesOff: () => { assert.fail('allNotesOff should not be called when synth was not started') },
+  } as unknown as SimpleSynth
+
+  const mockAccess = {
+    outputs: new Map([
+      ['piano', { id: 'piano', name: 'Digital Piano', send: (d: number[]) => sentMidi.push([...d]) }],
+    ]),
+  } as unknown as MIDIAccess
+
+  const player = new MidiAssetPlayer()
+  try {
+    await player.play({
+      url: '/sounds/achievement.mid',
+      synth: mockSynth,
+      midiAccess: mockAccess,
+      routing: {
+        builtInSynth: { ...createDefaultBuiltInSynthOutputConfig(), enabled: false },
+        midiOutputs: [
+          {
+            id: 'piano',
+            config: { ...createDefaultMidiOutputDeviceConfig(true), volumeScale: 100, midiChannel: 'all' },
+          },
+        ],
+      },
+    })
+
+    await new Promise(resolveWait => setTimeout(resolveWait, 120))
+
+    assert.equal(synthStartCalled, false)
+    assert.equal(synthNoteOnCalled, false)
+    assert.deepEqual(sentMidi[0], [0xc0, 0])
+    assert.ok(sentMidi.some(m => m[0] === 0x90 && m[1] === 48 && m[2] === 40))
+
+    player.stop()
+    assert.ok(sentMidi.some(m => m[0] === 0x80 && m[1] === 48 && m[2] === 0))
+  } finally {
+    player.stop()
+    restoreFetch()
+  }
+})
+
+test('AchievementCelebration routes achievement.mid through settings.musicOutputRuntimeConfig', () => {
+  const source = readFileSync(resolve('src/components/player/AchievementCelebration.vue'), 'utf8')
+  assert.match(source, /routing:\s*settings\.musicOutputRuntimeConfig/)
+  assert.doesNotMatch(source, /settings\.builtInSynthOutput\.enabled\s*\?\s*''/)
 })
