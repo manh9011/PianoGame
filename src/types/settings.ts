@@ -77,6 +77,8 @@ export interface MusicOutputDeviceConfig {
 export interface UserSettings {
   locale: SupportedLocale
   theme: 'dark' | 'light'
+  activeThemeId: string
+  themeCustomCssEnabled: boolean
   midiInputId: string
   midiOutputId: string
   musicDevicesAutoConnectInput: boolean
@@ -129,6 +131,7 @@ export interface UserSettings {
   hand3dRestCurl: number
   hand3dDynamics: number
   hand3dCameraTilt: number
+  hand3dApronScale: number
   hand3dQuality: Hand3dQuality
   showSheetMusic: boolean
   sheetMusicCentered: boolean

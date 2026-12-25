@@ -1,8 +1,9 @@
-﻿<script setup lang="ts">
+<script setup lang="ts">
 import { computed, nextTick, ref, onBeforeUnmount, onMounted, watch } from 'vue'
 import { useI18n } from 'vue-i18n'
 import { usePlayerStore } from '../../stores/playerStore'
 import { useSettingsStore } from '../../stores/settingsStore'
+import { useThemeStore } from '../../stores/themeStore'
 import type { MidiBookmarkSource } from '../../modules/midi/midiTypes'
 import { formatKeySignature } from '../../modules/render/pianoLabels'
 import { createLoopRange, moveLoopRange, resizeLoopRange, type LoopRange } from '../../modules/game/loopGrid'
@@ -26,6 +27,7 @@ const emit = defineEmits<{
 
 const player = usePlayerStore()
 const settings = useSettingsStore()
+const themeStore = useThemeStore()
 const seekBarRef = ref<HTMLElement | null>(null)
 const progressCanvasRef = ref<HTMLCanvasElement | null>(null)
 const popoverRef = ref<HTMLElement | null>(null)
@@ -227,10 +229,14 @@ function drawProgressCanvas() {
   }
   if (progressWidth <= 0) return
 
+  const styles = typeof document !== 'undefined' ? getComputedStyle(document.documentElement) : null
+  const fillStart = styles?.getPropertyValue('--color-progress-fill-start').trim() || '#20c92c'
+  const fillMid = styles?.getPropertyValue('--color-progress-fill-mid').trim() || '#14a823'
+  const fillEnd = styles?.getPropertyValue('--color-progress-fill-end').trim() || '#079018'
   const progressGradient = ctx.createLinearGradient(0, 0, 0, height)
-  progressGradient.addColorStop(0, '#20c92c')
-  progressGradient.addColorStop(0.4, '#14a823')
-  progressGradient.addColorStop(1, '#079018')
+  progressGradient.addColorStop(0, fillStart)
+  progressGradient.addColorStop(0.4, fillMid)
+  progressGradient.addColorStop(1, fillEnd)
   ctx.fillStyle = progressGradient
   ctx.fillRect(0, 0, progressWidth, height)
 }
@@ -336,6 +342,7 @@ watch(
   () => nextTick(drawCanvases),
   { flush: 'post' },
 )
+watch(() => themeStore.effectiveTheme, () => requestAnimationFrame(drawCanvases), { flush: 'post' })
 
 onBeforeUnmount(() => { releaseBlockedPlayback(true); activePointerId=null; pointerTarget=null; cropDragging.value=false; canvasResizeObserver?.disconnect() })
 
@@ -548,7 +555,7 @@ function seekFromPointer(event: MouseEvent) {
   width: 100%;
   margin: 0;
   padding: 0;
-  background: #10151b;
+  background: var(--color-bg-page);
 }
 .seek-bar {
   touch-action: none;
@@ -557,10 +564,10 @@ function seekFromPointer(event: MouseEvent) {
   overflow: visible;
   border: none;
   border-radius: 0;
-  background: linear-gradient(180deg, #3a3a3a 0%, #2b2b2b 38%, #242424 100%);
+  background: linear-gradient(180deg, var(--color-progress-bg-top) 0%, var(--color-progress-bg-mid) 38%, var(--color-progress-bg-bottom) 100%);
   box-shadow:
-    inset 0 1px 0 rgba(255, 255, 255, 0.22),
-    inset 0 -1px 0 rgba(0, 0, 0, 0.68);
+    inset 0 1px 0 var(--color-border-default),
+    inset 0 -1px 0 rgba(0, 0, 0, 0.35);
   cursor: pointer;
 }
 .seek-bar::before {
@@ -592,8 +599,8 @@ function seekFromPointer(event: MouseEvent) {
   z-index: 4;
   bottom: 0;
   height: 7px;
-  background: #fbbf24;
-  box-shadow: 0 0 8px rgba(251, 191, 36, 0.42);
+  background: var(--color-accent-amber);
+  box-shadow: 0 0 8px color-mix(in srgb, var(--color-accent-amber) 42%, transparent);
   pointer-events: none;
 }
 .unassigned-finger-region {
@@ -613,8 +620,8 @@ function seekFromPointer(event: MouseEvent) {
   width: 2px;
   transform: translateX(-1px);
   background:
-    linear-gradient(0deg, rgba(255, 255, 255, 0.34) 0%, rgba(255, 255, 255, 0.16) 42%, rgba(255, 255, 255, 0) 88%) left top / 1px 100% no-repeat,
-    linear-gradient(180deg, rgba(0, 0, 0, 0.38) 0%, rgba(0, 0, 0, 0.18) 46%, rgba(0, 0, 0, 0) 90%) right top / 1px 100% no-repeat;
+    linear-gradient(0deg, var(--color-progress-tick-light) 0%, color-mix(in srgb, var(--color-progress-tick-light) 48%, transparent) 42%, transparent 88%) left top / 1px 100% no-repeat,
+    linear-gradient(180deg, var(--color-progress-tick-dark) 0%, color-mix(in srgb, var(--color-progress-tick-dark) 48%, transparent) 46%, transparent 90%) right top / 1px 100% no-repeat;
   pointer-events: none;
 }
 .bookmark-marker {
@@ -646,28 +653,28 @@ function seekFromPointer(event: MouseEvent) {
   z-index: 1;
   top: 0;
   bottom: 0;
-  background: rgba(251, 191, 36, 0.12);
-  border-left: 2px solid #fbbf24;
-  border-right: 2px solid #fbbf24;
+  background: color-mix(in srgb, var(--color-accent-amber) 12%, transparent);
+  border-left: 2px solid var(--color-accent-amber);
+  border-right: 2px solid var(--color-accent-amber);
   pointer-events: none;
 }
 .loop-region--active {
   z-index: 5;
   top: 2px;
   bottom: 2px;
-  border: 2px solid #fbbf24;
+  border: 2px solid var(--color-accent-amber);
   border-radius: 5px;
-  background: rgba(251, 191, 36, 0.16);
-  box-shadow: 0 0 8px rgba(251, 191, 36, 0.28);
+  background: color-mix(in srgb, var(--color-accent-amber) 16%, transparent);
+  box-shadow: 0 0 8px color-mix(in srgb, var(--color-accent-amber) 28%, transparent);
 }
 .loop-preview {
   position: absolute;
   z-index: 6;
   top: 2px;
   bottom: 2px;
-  border: 2px dashed #fbbf24;
+  border: 2px dashed var(--color-accent-amber);
   border-radius: 5px;
-  background: rgba(251, 191, 36, 0.24);
+  background: color-mix(in srgb, var(--color-accent-amber) 24%, transparent);
   pointer-events: none;
 }
 .seek-bar.loop-mode {
@@ -695,8 +702,8 @@ function seekFromPointer(event: MouseEvent) {
   z-index: 3;
   top: 0;
   bottom: 0;
-  border-left: 2px solid #fbbf24;
-  border-right: 2px solid #fbbf24;
+  border-left: 2px solid var(--color-accent-amber);
+  border-right: 2px solid var(--color-accent-amber);
   pointer-events: none;
 }
 .crop-handle {
@@ -758,18 +765,18 @@ function seekFromPointer(event: MouseEvent) {
   justify-content: space-between;
   gap: 22px;
   padding: 0 12px;
-  border: 1px solid rgba(255, 255, 255, 0.08);
+  border: 1px solid var(--color-border-default);
   border-radius: 4px;
-  background: rgba(18, 21, 24, 0.8);
-  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.38);
-  color: rgba(255, 255, 255, 0.94);
+  background: var(--color-bg-tooltip);
+  box-shadow: var(--shadow-md);
+  color: var(--color-text-primary);
   font-size: 11px;
   line-height: 1;
   white-space: nowrap;
   pointer-events: none;
 }
 .hover-popover strong {
-  color: #8df172;
+  color: var(--color-accent-amber);
   font-weight: 700;
 }
 .hover-bookmark {
@@ -777,7 +784,7 @@ function seekFromPointer(event: MouseEvent) {
   align-items: center;
   gap: 6px;
   padding-left: 10px;
-  border-left: 1px solid rgba(255, 255, 255, 0.16);
+  border-left: 1px solid var(--color-border-default);
   max-width: 180px;
   overflow: hidden;
   text-overflow: ellipsis;
@@ -800,8 +807,8 @@ function seekFromPointer(event: MouseEvent) {
   pointer-events: none;
   font-size: 11px;
   font-weight: 700;
-  color: rgba(245, 250, 255, 0.94);
-  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.9), 0 0 8px rgba(3, 15, 28, 0.85);
+  color: var(--color-progress-text);
+  text-shadow: var(--color-progress-text-shadow);
 }
 .time-left {
   text-align: left;
@@ -827,19 +834,19 @@ function seekFromPointer(event: MouseEvent) {
   height: 0;
   border-top: 6px solid transparent;
   border-bottom: 6px solid transparent;
-  border-right: 8px solid #fbbf24;
+  border-right: 8px solid var(--color-accent-amber);
   transform: translateX(9px);
   filter: drop-shadow(0 1px 2px rgba(0, 0, 0, 0.85));
   transition: transform 0.12s ease, filter 0.12s ease;
 }
 .loop-handle--end::after {
   border-right: 0;
-  border-left: 8px solid #fbbf24;
+  border-left: 8px solid var(--color-accent-amber);
   transform: translateX(-9px);
 }
 .loop-handle:hover::after,
 .loop-handle:active::after {
-  filter: drop-shadow(0 0 5px rgba(251, 191, 36, 0.9));
+  filter: drop-shadow(0 0 5px color-mix(in srgb, var(--color-accent-amber) 90%, transparent));
 }
 .loop-move-hit { top: 0; height: 100%; transform: none; cursor: grab; z-index: 6; }
 </style>

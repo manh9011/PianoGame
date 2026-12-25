@@ -52,3 +52,19 @@ test('sheet zoom reuses the rendered SVG and its original geometry', () => {
   const observer = source.slice(source.indexOf('new ResizeObserver'), source.indexOf('resizeObserver.observe('))
   assert.doesNotMatch(observer, /indexStaffHeaders|renderToSVG/)
 })
+
+test('sheet resize handle is subtle on mouse devices and always visible on touch-primary devices', () => {
+  assert.doesNotMatch(source, /any-pointer:\s*coarse/)
+  const touchIdx = source.indexOf('@media (pointer: coarse), (hover: none)')
+  const mouseIdx = source.indexOf('@media (hover: hover) and (pointer: fine)')
+  assert.notEqual(touchIdx, -1, 'expected touch-primary media query for resize handle')
+  assert.notEqual(mouseIdx, -1, 'expected mouse media query for resize handle')
+  assert.ok(mouseIdx > touchIdx, 'mouse media query must follow touch media query so hybrid PCs get mouse UX')
+
+  const touchBlock = source.slice(touchIdx, mouseIdx)
+  assert.match(touchBlock, /opacity:\s*1;/)
+
+  const mouseBlock = source.slice(mouseIdx, source.indexOf('.sheet-panel.expanded', mouseIdx))
+  assert.match(mouseBlock, /opacity:\s*0\.28;/)
+  assert.match(mouseBlock, /\.sheet-resize-handle:hover[\s\S]*?opacity:\s*1;/)
+})

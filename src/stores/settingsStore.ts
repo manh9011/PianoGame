@@ -31,6 +31,7 @@ import { cloneSampleAudioConfig, createDefaultSampleAudioConfig, type SampleAudi
 import type { SoundFontPresetMode } from '../modules/audio/sf2Synth'
 import { BUILTIN_SOUNDFONT_ID } from '../modules/audio/soundfontSource'
 import {
+  clampHand3dApronScale,
   clampHand3dCameraTilt,
   clampHand3dDynamics,
   clampHand3dOpacity,
@@ -187,7 +188,26 @@ export const useSettingsStore = defineStore('settings', {
     setMetronomeVolume(v: number) { this.metronomeVolume = Math.max(0, Math.min(100, Math.round(v / 5) * 5)); this.persist() },
     setMetronomeDoubleSpeed(v: boolean) { this.metronomeDoubleSpeed = v; this.persist() },
     setMetronomeEmphasizeFirstBeat(v: boolean) { this.metronomeEmphasizeFirstBeat = v; this.persist() },
-    setTheme(v: 'dark' | 'light') { this.theme = v; document.documentElement.dataset.theme = v; updateThemeMetaColor(v); this.persist() },
+    setTheme(v: 'dark' | 'light') {
+      this.theme = v
+      this.activeThemeId = v === 'light' ? 'builtin:crystal-light' : 'builtin:classic-dark'
+      document.documentElement.dataset.theme = v
+      updateThemeMetaColor(v)
+      this.persist()
+    },
+    setActiveThemeId(id: string, baseMode?: 'dark' | 'light') {
+      this.activeThemeId = id
+      if (baseMode) {
+        this.theme = baseMode
+        document.documentElement.dataset.theme = baseMode
+        updateThemeMetaColor(baseMode)
+      }
+      this.persist()
+    },
+    setThemeCustomCssEnabled(enabled: boolean) {
+      this.themeCustomCssEnabled = enabled
+      this.persist()
+    },
     setLocale(locale: SupportedLocale) { this.locale = locale; setI18nLocale(locale); this.persist() },
     setShowKeyLabels(show: boolean) { this.showKeyLabels = show; this.persist() },
     setShowNoteLabels(show: boolean) { this.showNoteLabels = show; this.persist() },
@@ -386,6 +406,10 @@ export const useSettingsStore = defineStore('settings', {
     },
     setHand3dCameraTilt(deg: number) {
       this.hand3dCameraTilt = clampHand3dCameraTilt(deg)
+      this.persist()
+    },
+    setHand3dApronScale(scale: number) {
+      this.hand3dApronScale = clampHand3dApronScale(scale)
       this.persist()
     },
     setHand3dQuality(quality: Hand3dQuality) {

@@ -4,6 +4,7 @@ import { useI18n } from 'vue-i18n'
 import { FREE_PLAY_KEY_SIGNATURES, getFreePlayTrackLoopDurationUs, parseFreePlayTimeSignature, useFreePlayStore, type FreePlayRecordedNote } from '../../stores/freePlayStore'
 import { usePlayerStore } from '../../stores/playerStore'
 import { useSettingsStore } from '../../stores/settingsStore'
+import { useThemeStore } from '../../stores/themeStore'
 import { detectBestChord } from '../../modules/game/chordDetection'
 import { TRACK_INVISIBLE_COLOR } from '../../modules/game/trackProperties'
 import { createPianoKeys } from '../../modules/render/pianoGeometry'
@@ -22,6 +23,7 @@ const { t } = useI18n()
 const freePlay = useFreePlayStore()
 const player = usePlayerStore()
 const settings = useSettingsStore()
+const themeStore = useThemeStore()
 const canvasRef = ref<HTMLCanvasElement | null>(null)
 let resizeObserver: ResizeObserver | null = null
 let rafId: number | null = null
@@ -124,6 +126,7 @@ function yForTime(timeUs: number, viewStartUs: number, windowUs: number) {
 }
 
 function drawGrid(ctx: CanvasRenderingContext2D) {
+  const stage = themeStore.effectiveTheme.stage
   const vp = keyboardViewport.value
   const unitWidth = logicalWidth / vp.whiteKeyCount
   ctx.save()
@@ -136,7 +139,7 @@ function drawGrid(ctx: CanvasRenderingContext2D) {
 
     const x = Math.round((key.x - vp.startWhiteX) * unitWidth) + 0.5
     if (x < -1 || x > logicalWidth + 1) continue
-    ctx.strokeStyle = isOctaveSeparator ? 'rgba(255,255,255,0.22)' : 'rgba(255,255,255,0.08)'
+    ctx.strokeStyle = isOctaveSeparator ? (stage.gridOctaveColor || 'rgba(255,255,255,0.22)') : (stage.gridNoteColor || 'rgba(255,255,255,0.08)')
     ctx.lineWidth = isOctaveSeparator ? 1.4 : 1
     ctx.beginPath()
     ctx.moveTo(x, 0)
@@ -155,7 +158,7 @@ function drawGrid(ctx: CanvasRenderingContext2D) {
     const beatIndex = Math.round(t / beatUs)
     const measureLine = ((beatIndex % signature.numerator) + signature.numerator) % signature.numerator === 0
     const y = Math.round(yForTime(t, viewStart, windowUs)) + 0.5
-    ctx.strokeStyle = measureLine ? 'rgba(255,255,255,0.28)' : 'rgba(255,255,255,0.13)'
+    ctx.strokeStyle = measureLine ? (stage.gridMeasureColor || 'rgba(255,255,255,0.28)') : (stage.gridNoteColor || 'rgba(255,255,255,0.13)')
     ctx.lineWidth = measureLine ? 1.4 : 1
     ctx.beginPath()
     ctx.moveTo(0, y)
@@ -171,8 +174,8 @@ function drawGrid(ctx: CanvasRenderingContext2D) {
       ctx.lineWidth = 3
       ctx.lineJoin = 'round'
       ctx.miterLimit = 2
-      ctx.strokeStyle = 'rgba(0,0,0,0.62)'
-      ctx.fillStyle = 'rgba(255,255,255,0.82)'
+      ctx.strokeStyle = stage.noteLabelStroke || 'rgba(0,0,0,0.62)'
+      ctx.fillStyle = stage.noteLabelColor || 'rgba(255,255,255,0.82)'
       ctx.strokeText(String(measureIndex + 1), 4, y - 4)
       ctx.fillText(String(measureIndex + 1), 4, y - 4)
       ctx.restore()
@@ -187,8 +190,17 @@ function noteColor(note: DrawableNote) {
 }
 
 function drawNoteBody(ctx: CanvasRenderingContext2D, note: DrawableNote, x: number, y: number, width: number, height: number) {
+  const effectiveTheme = themeStore.effectiveTheme
   // Stable full-size sprite: note size fixed while animating — 1 blit/note; resize frames use direct paint.
-  const spriteOptions = { color: noteColor(note), blackKey: isBlackNote(note.noteId), outline: true, softBevel: true, scale: pixelRatio }
+  const spriteOptions = {
+    color: noteColor(note),
+    blackKey: isBlackNote(note.noteId),
+    outline: true,
+    softBevel: true,
+    scale: pixelRatio,
+    theme: effectiveTheme.notes,
+    glowColor: effectiveTheme.stage.noteGlowColor,
+  }
   drawStableFallingNoteSprite(ctx, spriteOptions, note.id, x, y, width, height, () => paintFallingNoteDirect(ctx, spriteOptions, x, y, width, height))
 }
 
@@ -196,15 +208,16 @@ function drawNoteLabel(ctx: CanvasRenderingContext2D, note: DrawableNote, x: num
   if (!settings.showNoteLabels) return
   const label = getNoteLabel(settings.noteLabelMode, note.noteId, 0, undefined, undefined, settings.customNoteNames)
   if (!label) return
+  const stage = themeStore.effectiveTheme.stage
   const fontSize = 16 + settings.noteLabelSize * 2
   ctx.save()
-  ctx.font = `700 ${fontSize}px sans-serif`
+  ctx.font = `700 ${fontSize}px ${stage.noteLabelFontFamily || 'sans-serif'}`
   ctx.textAlign = 'center'
   ctx.textBaseline = 'middle'
   ctx.lineJoin = 'round'
   ctx.lineWidth = 3
-  ctx.strokeStyle = 'rgba(0,0,0,0.72)'
-  ctx.fillStyle = 'rgba(255,255,255,0.94)'
+  ctx.strokeStyle = stage.noteLabelStroke || 'rgba(0,0,0,0.72)'
+  ctx.fillStyle = stage.noteLabelColor || 'rgba(255,255,255,0.94)'
   const labelY = y + Math.min(height / 2, Math.max(12, fontSize * 0.75))
   ctx.strokeText(label, x + width / 2, labelY, Math.max(1, width - 2))
   ctx.fillText(label, x + width / 2, labelY, Math.max(1, width - 2))
@@ -249,6 +262,7 @@ function drawEmptyHint(ctx: CanvasRenderingContext2D) {
 function drawCurrentKey(ctx: CanvasRenderingContext2D) {
   const label = currentKeyLabel.value
   if (!label) return
+  const stage = themeStore.effectiveTheme.stage
   const x = 8
   const y = logicalHeight - ROLL_HIT_LINE_HEIGHT - 30
 
@@ -259,8 +273,8 @@ function drawCurrentKey(ctx: CanvasRenderingContext2D) {
   ctx.lineWidth = 4
   ctx.lineJoin = 'round'
   ctx.miterLimit = 2
-  ctx.strokeStyle = 'rgba(0,0,0,0.72)'
-  ctx.fillStyle = 'rgba(205,208,214,0.92)'
+  ctx.strokeStyle = stage.noteLabelStroke || 'rgba(0,0,0,0.72)'
+  ctx.fillStyle = stage.noteLabelColor || 'rgba(205,208,214,0.92)'
   ctx.strokeText(label, x, y)
   ctx.fillText(label, x, y)
   ctx.restore()
@@ -269,6 +283,7 @@ function drawCurrentKey(ctx: CanvasRenderingContext2D) {
 function drawCurrentChord(ctx: CanvasRenderingContext2D) {
   const label = currentChordName.value
   if (!label) return
+  const stage = themeStore.effectiveTheme.stage
   const x = logicalWidth / 2
   const y = 16
 
@@ -279,8 +294,8 @@ function drawCurrentChord(ctx: CanvasRenderingContext2D) {
   ctx.lineWidth = 4
   ctx.lineJoin = 'round'
   ctx.miterLimit = 2
-  ctx.strokeStyle = 'rgba(0,0,0,0.72)'
-  ctx.fillStyle = 'rgba(255,255,255,0.94)'
+  ctx.strokeStyle = stage.noteLabelStroke || 'rgba(0,0,0,0.72)'
+  ctx.fillStyle = stage.noteLabelColor || 'rgba(255,255,255,0.94)'
   ctx.strokeText(label, x, y)
   ctx.fillText(label, x, y)
   ctx.restore()
@@ -290,15 +305,19 @@ function draw() {
   const canvas = canvasRef.value
   const ctx = canvas?.getContext('2d')
   if (!canvas || !ctx) return
+  const stage = themeStore.effectiveTheme.stage
   ctx.setTransform(pixelRatio, 0, 0, pixelRatio, 0, 0)
   ctx.clearRect(0, 0, logicalWidth, logicalHeight)
-  ctx.fillStyle = PIANO_ROLL_BACKGROUND
+  ctx.fillStyle = stage.rollBackground.includes('gradient') ? PIANO_ROLL_BACKGROUND : (stage.rollBackground || PIANO_ROLL_BACKGROUND)
   ctx.fillRect(0, 0, logicalWidth, logicalHeight)
   if (settings.showGrid) drawGrid(ctx)
   drawNotes(ctx)
   drawCurrentChord(ctx)
   drawCurrentKey(ctx)
-  drawRollHitLine(ctx, logicalWidth, logicalHeight, freePlay.status !== 'recording')
+  drawRollHitLine(ctx, logicalWidth, logicalHeight, freePlay.status !== 'recording', {
+    active: stage.hitLineActiveColor,
+    stopped: stage.hitLineStoppedColor,
+  })
   const now = currentUs()
   const windowUs = Math.max(250_000, (3.25 / (settings.zoomPercent / 100)) * 1_000_000)
   const viewStart = now - windowUs
@@ -317,7 +336,7 @@ function draw() {
         startUs: note.startUs,
         endUs: note.endUs,
       }
-    }), now, logicalHeight, 0, settings.advancedReduceAnimations)
+    }), now, logicalHeight, 0, settings.advancedReduceAnimations, stage.impactColors)
   drawEmptyHint(ctx)
 }
 
@@ -413,6 +432,7 @@ function handlePointerUp(event: PointerEvent) {
 
 watch(() => [freePlay.status, freePlay.viewUs, freePlay.notes.length, freePlay.clockTick, freePlay.trackVersion, freePlay.selectedTrackId, freePlay.bpm, freePlay.timeSignature, freePlay.keySignature, freePlay.keySignatureMode, freePlay.showKeySignature, freePlay.showChordName, settings.showGrid, settings.showNoteLabels, settings.noteLabelMode, settings.customNoteNames?.join(','), settings.noteLabelSize, settings.zoomPercent, settings.zoomKeyboardToRange], requestDraw)
 watch(() => player.session?.keyboardRange ? `${player.session.keyboardRange.lowNote}:${player.session.keyboardRange.highNote}` : '', requestDraw)
+watch(() => themeStore.effectiveTheme, () => requestDraw(), { deep: true })
 
 onMounted(() => {
   resizeCanvas()
@@ -449,7 +469,7 @@ onBeforeUnmount(() => {
   width: 100%;
   height: 100%;
   overflow: hidden;
-  background: #303030;
+  background: var(--color-bg-page, #303030);
 }
 
 .free-play-roll-canvas {

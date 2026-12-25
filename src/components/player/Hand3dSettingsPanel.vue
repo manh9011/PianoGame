@@ -156,6 +156,21 @@ const qualityOptions: Array<{ value: Hand3dQuality; labelKey: string }> = [
 
       <div class="hand3d-row hand3d-row--stack">
         <div class="hand3d-row-top">
+          <span class="hand3d-label">{{ t('hand3d.wristAreaHeight') }}</span>
+          <span class="hand3d-val">{{ settings.hand3dApronScale }}%</span>
+        </div>
+        <BaseSlider
+          class="compact"
+          :min="0"
+          :max="120"
+          :step="5"
+          :model-value="settings.hand3dApronScale"
+          @update:model-value="settings.setHand3dApronScale($event)"
+        />
+      </div>
+
+      <div class="hand3d-row hand3d-row--stack">
+        <div class="hand3d-row-top">
           <span class="hand3d-label">{{ t('hand3d.handScale') }}</span>
           <span class="hand3d-val">{{ settings.hand3dScale.toFixed(2) }}×</span>
         </div>

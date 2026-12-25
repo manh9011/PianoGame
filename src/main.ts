@@ -9,6 +9,7 @@ import { useSettingsStore } from './stores/settingsStore'
 import { useProfileStore } from './stores/profileStore'
 import { useFreePlayStore } from './stores/freePlayStore'
 import { useSoundfontStore } from './stores/soundfontStore'
+import { useThemeStore } from './stores/themeStore'
 import { i18n } from './i18n'
 import { useToastStore } from './stores/toastStore'
 
@@ -36,6 +37,7 @@ async function initApp() {
   const settingsStore = useSettingsStore()
   const profileStore = useProfileStore()
   const freePlayStore = useFreePlayStore()
+  const themeStore = useThemeStore()
 
   toastStore.showLoading(t('common.loadingData'))
 
@@ -61,6 +63,8 @@ async function initApp() {
       toastStore.updateProgress((completed / total) * 100)
     })
   ])
+
+  await themeStore.hydrate()
 
   toastStore.showSuccess(t('common.loaded'))
   app.use(router).mount('#app')

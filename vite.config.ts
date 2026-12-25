@@ -25,6 +25,7 @@ export default defineConfig(({ mode }) => {
                 'instruments/*.png',
                 'keys/*.svg',
                 'keys/*.png',
+                'themes/*.jpg',
                 'models/hands/*.glb',
                 'sounds/*.mid',
                 'favicon.ico',

@@ -1,6 +1,8 @@
 import type { HandSelection, PlayMode } from '../game/playSession'
 import type { AutoPedalMode } from '../game/autoPedal'
 import type { ModeScoreEntry, StoredModeSelection, StoredSongAutoPedal, UserProfile } from '../../types/profile'
+import type { StoredSongThemeAssignment } from '../theme/themeTypes'
+import { normalizeWallpaperConfig } from '../theme/themeEngine'
 import { achievementFromHistory } from '../game/achievementScoring'
 import { isBetterModeScore, LEGACY_TRACK_SELECTION_KEY, normalizeTrackSelectionKey, scoreBucketKey, trackSelectionKeyForTracks } from '../game/scoreKeys'
 import { get, getAll, put } from '../storage/indexedDb'
@@ -22,6 +24,7 @@ export function createDefaultProfile(name = 'Người chơi'): UserProfile {
     userBookmarksBySongId: {},
     modeSelectionsBySongId: {},
     autoPedalsBySongId: {},
+    songThemesBySongId: {},
   }
 }
 
@@ -38,6 +41,30 @@ function normalizeAutoPedalsBySongId(
     if (!entry || !VALID_SAVED_AUTO_PEDAL_MODES.has(entry.mode)) continue
     normalized[songId] = {
       mode: entry.mode,
+      updatedAt: typeof entry.updatedAt === 'number' && Number.isFinite(entry.updatedAt) ? entry.updatedAt : Date.now(),
+    }
+  }
+  return normalized
+}
+
+function normalizeSongThemesBySongId(
+  map: UserProfile['songThemesBySongId'] | undefined,
+): Record<string, StoredSongThemeAssignment> {
+  if (!map || typeof map !== 'object') return {}
+  const normalized: Record<string, StoredSongThemeAssignment> = {}
+  for (const [songId, entry] of Object.entries(map)) {
+    if (!entry || typeof entry !== 'object') continue
+    const themeId = typeof entry.themeId === 'string' && entry.themeId.trim() ? entry.themeId.trim() : null
+    const wallpaperOverride = entry.wallpaperOverride ? normalizeWallpaperConfig(entry.wallpaperOverride) : null
+    const cleanWallpaper = wallpaperOverride && wallpaperOverride.kind !== 'none' ? wallpaperOverride : null
+    const useSongTheme = typeof entry.useSongTheme === 'boolean'
+      ? entry.useSongTheme
+      : Boolean(themeId || cleanWallpaper)
+    if (!useSongTheme && !themeId && !cleanWallpaper) continue
+    normalized[songId] = {
+      useSongTheme,
+      themeId,
+      wallpaperOverride: cleanWallpaper,
       updatedAt: typeof entry.updatedAt === 'number' && Number.isFinite(entry.updatedAt) ? entry.updatedAt : Date.now(),
     }
   }
@@ -148,6 +175,7 @@ function normalizeProfile(profile: Partial<UserProfile>): UserProfile {
     lastModeSelection: normalizeModeSelection(profile.lastModeSelection),
     modeSelectionsBySongId: normalizeModeSelectionsBySongId(profile.modeSelectionsBySongId),
     autoPedalsBySongId: normalizeAutoPedalsBySongId(profile.autoPedalsBySongId),
+    songThemesBySongId: normalizeSongThemesBySongId(profile.songThemesBySongId),
   }
 }
 

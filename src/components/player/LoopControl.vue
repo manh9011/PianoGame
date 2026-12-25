@@ -244,13 +244,13 @@ function shiftEntireLoopForward() {
   flex-direction: column;
   width: var(--loop-card-w);
   padding: 0.45rem 0.65rem;
-  border: 1px solid rgba(251, 191, 36, 0.38);
+  border: 1px solid color-mix(in srgb, var(--color-accent-amber) 38%, transparent);
   border-radius: 8px;
-  background: rgba(36, 32, 24, 0.94);
+  background: var(--color-bg-tooltip);
   -webkit-backdrop-filter: blur(8px);
   backdrop-filter: blur(8px);
-  color: #f8fafc;
-  box-shadow: 0 10px 26px rgba(0, 0, 0, 0.52);
+  color: var(--color-text-primary);
+  box-shadow: var(--shadow-lg);
   font-size: 0.78rem;
   pointer-events: auto;
 }
@@ -280,7 +280,7 @@ function shiftEntireLoopForward() {
 .loop-active-icon,
 .loop-active-label,
 .loop-range-value {
-  color: #fbbf24;
+  color: var(--color-accent-amber);
 }
 
 .loop-active-label {
@@ -290,7 +290,7 @@ function shiftEntireLoopForward() {
 }
 
 .loop-time-label {
-  color: rgba(251, 191, 36, 0.88);
+  color: color-mix(in srgb, var(--color-accent-amber) 88%, transparent);
   font-size: 0.75rem;
 }
 
@@ -307,10 +307,10 @@ function shiftEntireLoopForward() {
   justify-content: center;
   gap: 0.32rem;
   height: 24px;
-  border: 1px solid rgba(255, 255, 255, 0.16);
+  border: 1px solid var(--color-border-default);
   border-radius: 5px;
-  background: rgba(255, 255, 255, 0.08);
-  color: #f1f5f9;
+  background: var(--color-btn-secondary-bg);
+  color: var(--color-btn-secondary-text);
   font-size: 0.74rem;
   font-weight: 600;
   line-height: 1;
@@ -320,13 +320,13 @@ function shiftEntireLoopForward() {
 }
 
 .loop-header-btn:hover:not(:disabled) {
-  background: rgba(255, 255, 255, 0.18);
-  border-color: rgba(251, 191, 36, 0.55);
-  color: #ffffff;
+  background: var(--color-btn-secondary-hover);
+  border-color: color-mix(in srgb, var(--color-accent-amber) 55%, transparent);
+  color: var(--color-text-primary);
 }
 
 .loop-header-btn:focus-visible {
-  outline: 2px solid #fbbf24;
+  outline: 2px solid var(--color-accent-amber);
   outline-offset: 2px;
 }
 
@@ -350,7 +350,7 @@ function shiftEntireLoopForward() {
   gap: 0.5rem;
   margin-top: 0.5rem;
   padding-top: 0.5rem;
-  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  border-top: 1px solid var(--color-border-subtle);
 }
 
 .quick-slider-row {
@@ -361,7 +361,7 @@ function shiftEntireLoopForward() {
 }
 
 .quick-slider-label {
-  color: rgba(241, 245, 249, 0.88);
+  color: var(--color-text-primary);
   font-size: 0.76rem;
   font-weight: 500;
   white-space: nowrap;
@@ -377,10 +377,10 @@ function shiftEntireLoopForward() {
   height: 5px;
   background: linear-gradient(
     to right,
-    #fbbf24 0%,
-    #fbbf24 var(--slider-progress),
-    rgba(255, 255, 255, 0.34) var(--slider-progress),
-    rgba(255, 255, 255, 0.34) 100%
+    var(--color-accent-amber) 0%,
+    var(--color-accent-amber) var(--slider-progress),
+    var(--color-slider-empty) var(--slider-progress),
+    var(--color-slider-empty) 100%
   );
 }
 
@@ -395,10 +395,10 @@ function shiftEntireLoopForward() {
   height: 5px;
   background: linear-gradient(
     to right,
-    #fbbf24 0%,
-    #fbbf24 var(--slider-progress),
-    rgba(255, 255, 255, 0.34) var(--slider-progress),
-    rgba(255, 255, 255, 0.34) 100%
+    var(--color-accent-amber) 0%,
+    var(--color-accent-amber) var(--slider-progress),
+    var(--color-slider-empty) var(--slider-progress),
+    var(--color-slider-empty) 100%
   );
 }
 
@@ -409,7 +409,7 @@ function shiftEntireLoopForward() {
 }
 
 .quick-slider-value {
-  color: #fbbf24;
+  color: var(--color-accent-amber);
   font-size: 0.76rem;
   font-weight: 700;
   text-align: right;
@@ -418,7 +418,7 @@ function shiftEntireLoopForward() {
 
 .loop-control-hint {
   margin: 0.15rem 0 0;
-  color: rgba(226, 232, 240, 0.74);
+  color: var(--color-text-secondary);
   font-size: 0.72rem;
   line-height: 1.35;
   white-space: normal;
@@ -429,8 +429,8 @@ function shiftEntireLoopForward() {
   margin: 0 0.1rem;
   padding: 0 0.25rem;
   border-radius: 3px;
-  background: rgba(251, 191, 36, 0.16);
-  color: #fbbf24;
+  background: color-mix(in srgb, var(--color-accent-amber) 16%, transparent);
+  color: var(--color-accent-amber);
   font-size: 0.68rem;
   font-weight: 700;
   letter-spacing: 0.02em;
@@ -478,34 +478,30 @@ function shiftEntireLoopForward() {
 
 .instruction-text {
   margin: 0;
-  color: #ffffff;
+  color: var(--color-text-primary);
   font-size: 0.9rem;
   font-weight: 600;
   line-height: 1.3;
   white-space: normal;
-  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.9);
 }
 
 .loop-action {
   padding: 0.4rem 0.9rem;
-  border: 1px solid rgba(255, 255, 255, 0.25);
+  border: 1px solid var(--color-border-strong);
   border-radius: 4px;
-  background: var(--color-bg-elevated);
-  color: #ffffff;
+  background: var(--color-btn-secondary-bg);
+  color: var(--color-btn-secondary-text);
   font-size: 0.85rem;
   font-weight: 500;
   cursor: pointer;
   transition: all 0.2s ease;
   white-space: nowrap;
-  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.9);
-  box-shadow:
-    inset 0 1px 0 rgba(255, 255, 255, 0.18),
-    0 3px 8px rgba(0, 0, 0, 0.42);
+  box-shadow: var(--shadow-sm);
 }
 
 .loop-action:hover {
-  background: rgba(128, 132, 140, 0.96);
-  border-color: rgba(255, 255, 255, 0.45);
+  background: var(--color-btn-secondary-hover);
+  border-color: var(--color-border-strong);
 }
 
 .sliders-box {
@@ -638,25 +634,22 @@ function shiftEntireLoopForward() {
   width: 32px;
   height: 32px;
   padding: 0;
-  border: 1px solid rgba(255, 255, 255, 0.2);
+  border: 1px solid var(--color-border-default);
   border-radius: 4px;
-  background: var(--color-bg-elevated);
-  color: #ffffff;
+  background: var(--color-btn-secondary-bg);
+  color: var(--color-btn-secondary-text);
   font-size: 0.9rem;
   display: flex;
   align-items: center;
   justify-content: center;
   cursor: pointer;
   transition: all 0.2s ease;
-  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.9);
-  box-shadow:
-    inset 0 1px 0 rgba(255, 255, 255, 0.18),
-    0 3px 8px rgba(0, 0, 0, 0.42);
+  box-shadow: var(--shadow-sm);
 }
 
 .nav-btn:hover:not(:disabled) {
-  background: rgba(128, 132, 140, 0.96);
-  border-color: rgba(255, 255, 255, 0.45);
+  background: var(--color-btn-secondary-hover);
+  border-color: var(--color-border-strong);
 }
 
 .nav-btn:active:not(:disabled) {
@@ -669,7 +662,7 @@ function shiftEntireLoopForward() {
 }
 
 .nav-label {
-  color: #e3e4e8;
+  color: var(--color-text-primary);
   font-size: 0.85rem;
   font-weight: 500;
   padding: 0 0.5rem;
@@ -721,7 +714,7 @@ function shiftEntireLoopForward() {
   display: flex;
   align-items: center;
   gap: 0.35rem;
-  color: #ffffff;
+  color: var(--color-text-primary);
   font-size: 0.85rem;
   font-weight: 500;
   white-space: nowrap;
@@ -730,7 +723,7 @@ function shiftEntireLoopForward() {
 .snap-options {
   display: inline-flex;
   overflow: hidden;
-  border: 1px solid rgba(255, 255, 255, 0.25);
+  border: 1px solid var(--color-border-strong);
   border-radius: 4px;
 }
 
@@ -739,20 +732,20 @@ function shiftEntireLoopForward() {
   min-height: 32px;
   padding: 0.3rem 0.55rem;
   border: 0;
-  background: var(--color-bg-elevated);
-  color: #ffffff;
+  background: var(--color-btn-secondary-bg);
+  color: var(--color-btn-secondary-text);
   font: inherit;
   cursor: pointer;
   white-space: nowrap;
 }
 
 .snap-options button + button {
-  border-inline-start: 1px solid rgba(255, 255, 255, 0.25);
+  border-inline-start: 1px solid var(--color-border-default);
 }
 
 .snap-options button[aria-pressed="true"] {
-  background: #fbbf24;
-  color: #171717;
+  background: var(--color-accent-amber);
+  color: var(--color-text-inverse);
   font-weight: 600;
 }
 
@@ -765,7 +758,7 @@ function shiftEntireLoopForward() {
 
 .slider:focus-visible,
 .loop-action:focus-visible {
-  outline: 2px solid #fbbf24;
+  outline: 2px solid var(--color-accent-amber);
   outline-offset: 2px;
 }
 

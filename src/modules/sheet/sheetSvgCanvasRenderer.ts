@@ -53,6 +53,12 @@ export interface IndexedSheetMeasure {
   markup: string
 }
 
+export interface IndexedSheetOverlay {
+  paintLeftVb: number
+  paintRightVb: number
+  markup: string
+}
+
 export interface IndexedSheetNote {
   id: string
   measureIndex: number
@@ -76,6 +82,7 @@ export interface ParsedSheetSvg {
   defsMarkup: string
   stylesMarkup: string
   systemPrefixMarkup: string
+  systemOverlays?: IndexedSheetOverlay[]
   glyphDefs: Map<string, SheetGlyphDef>
   staffLinesCss: number[]
   firstHeaderEndCss: number
@@ -91,6 +98,27 @@ export interface SheetHeaderState {
   symbols: Array<{ symbol: SheetHeaderSymbol; leftCss: number }>
 }
 
+export interface SheetRenderTheme {
+  backgroundColor: string
+  inkColor: string
+  activeNoteColor: string
+  measureHighlightColor: string
+}
+
+export const DEFAULT_SHEET_RENDER_THEME: Readonly<SheetRenderTheme> = {
+  backgroundColor: '#f8fafc',
+  inkColor: '#111827',
+  activeNoteColor: '#0b84d8',
+  measureHighlightColor: 'rgba(78, 183, 235, 0.22)',
+}
+
+export const REPEAT_PREVIEW_GAP_CSS = 22
+
+export interface SheetRepeatPreview {
+  loopEndCss: number
+  loopStartCss: number
+}
+
 export interface SheetDrawFrameState {
   viewportW: number
   viewportH: number
@@ -103,6 +131,8 @@ export interface SheetDrawFrameState {
   highlightMeasureIndex: number | null
   bpmLabel: string
   allowNewRasters?: boolean
+  theme?: SheetRenderTheme
+  repeatPreview?: SheetRepeatPreview | null
 }
 
 export const TILE_SCORE_WIDTH_CSS = 1024
@@ -111,6 +141,8 @@ const MAX_CONCURRENT_RASTERS = 4
 const TILE_PAD_CSS = 120
 const DEFAULT_MEASURE_VB_PAD = 200
 const SPANNER_SELECTOR = '.pedal, .slur, .tie, .hairpin, .octave, .dir, .harm, .tempo, .dynam, .fing'
+const SYSTEM_PREFIX_CLASSES = ['grpSym', 'barLine', 'systemDivider', 'label', 'labelAbbr'] as const
+const DRAWABLE_SELECTOR = 'use, path, line, rect, polygon, polyline, circle, ellipse, text'
 
 const PATH_TOKEN_RE = /[a-zA-Z]|[-+]?(?:\d+\.?\d*|\.\d+)(?:[eE][-+]?\d+)?/g
 const TRANSLATE_RE = /translate\(\s*([-+]?(?:\d+\.?\d*|\.\d+)(?:[eE][-+]?\d+)?)(?:[\s,]+([-+]?(?:\d+\.?\d*|\.\d+)(?:[eE][-+]?\d+)?))?\s*\)/
@@ -424,6 +456,123 @@ function hasAnyClass(el: Element, classes: readonly string[]): boolean {
   return false
 }
 
+function hasDrawableDescendant(el: Element): boolean {
+  if (typeof el.matches === 'function' && el.matches(DRAWABLE_SELECTOR)) return true
+  return el.querySelector(DRAWABLE_SELECTOR) !== null
+}
+
+function parsePointsBounds(pointsAttr: string): SvgBounds | null {
+  if (!pointsAttr) return null
+  const nums = pointsAttr.match(/[-+]?(?:\d+\.?\d*|\.\d+)(?:[eE][-+]?\d+)?/g)
+  if (!nums || nums.length < 2) return null
+  const bounds: SvgBounds = { minX: Infinity, maxX: -Infinity, minY: Infinity, maxY: -Infinity }
+  for (let i = 0; i + 1 < nums.length; i += 2) {
+    const x = Number(nums[i])
+    const y = Number(nums[i + 1])
+    includePoint(bounds, x, y)
+  }
+  return Number.isFinite(bounds.minX) ? bounds : null
+}
+
+function transformBounds(bounds: SvgBounds, tx: number, ty: number, sx: number, sy: number): SvgBounds {
+  const x1 = bounds.minX * sx + tx
+  const x2 = bounds.maxX * sx + tx
+  const y1 = bounds.minY * sy + ty
+  const y2 = bounds.maxY * sy + ty
+  return {
+    minX: Math.min(x1, x2),
+    maxX: Math.max(x1, x2),
+    minY: Math.min(y1, y2),
+    maxY: Math.max(y1, y2),
+  }
+}
+
+export function computeElementBoundsVb(
+  root: Element,
+  glyphDefs: Map<string, SheetGlyphDef>,
+): SvgBounds | null {
+  const acc: SvgBounds = { minX: Infinity, maxX: -Infinity, minY: Infinity, maxY: -Infinity }
+
+  const visit = (el: Element, tx: number, ty: number, sx: number, sy: number): void => {
+    const tag = (el.localName || el.tagName || '').toLowerCase()
+    const localTs = parseSvgTranslateScale(el.getAttribute('transform'))
+
+    if (tag === 'use') {
+      const href = getUseHref(el)
+      const b = href.startsWith('#')
+        ? computeUseBoundsVb(
+          { kind: 'use', glyphId: href.slice(1), x: localTs.x, y: localTs.y, scaleX: localTs.scaleX, scaleY: localTs.scaleY },
+          glyphDefs,
+        )
+        : null
+      if (b) {
+        mergeBounds(acc, transformBounds(b, tx, ty, sx, sy))
+      } else {
+        includePoint(acc, localTs.x * sx + tx, localTs.y * sy + ty)
+      }
+      return
+    }
+
+    const ntx = tx + localTs.x * sx
+    const nty = ty + localTs.y * sy
+    const nsx = sx * localTs.scaleX
+    const nsy = sy * localTs.scaleY
+
+    if (tag === 'path') {
+      const b = parseSvgPathBounds(el.getAttribute('d') ?? '')
+      if (b) mergeBounds(acc, transformBounds(b, ntx, nty, nsx, nsy))
+    } else if (tag === 'line') {
+      const x1 = parseFloat(el.getAttribute('x1') ?? '')
+      const y1 = parseFloat(el.getAttribute('y1') ?? '')
+      const x2 = parseFloat(el.getAttribute('x2') ?? '')
+      const y2 = parseFloat(el.getAttribute('y2') ?? '')
+      if (Number.isFinite(x1) && Number.isFinite(y1)) includePoint(acc, x1 * nsx + ntx, y1 * nsy + nty)
+      if (Number.isFinite(x2) && Number.isFinite(y2)) includePoint(acc, x2 * nsx + ntx, y2 * nsy + nty)
+    } else if (tag === 'rect') {
+      const x = parseFloat(el.getAttribute('x') ?? '0')
+      const y = parseFloat(el.getAttribute('y') ?? '0')
+      const w = parseFloat(el.getAttribute('width') ?? '')
+      const h = parseFloat(el.getAttribute('height') ?? '')
+      if (Number.isFinite(x) && Number.isFinite(y) && Number.isFinite(w) && Number.isFinite(h)) {
+        mergeBounds(acc, transformBounds({ minX: x, maxX: x + w, minY: y, maxY: y + h }, ntx, nty, nsx, nsy))
+      }
+    } else if (tag === 'polygon' || tag === 'polyline') {
+      const b = parsePointsBounds(el.getAttribute('points') ?? '')
+      if (b) mergeBounds(acc, transformBounds(b, ntx, nty, nsx, nsy))
+    } else if (tag === 'circle') {
+      const cx = parseFloat(el.getAttribute('cx') ?? '')
+      const cy = parseFloat(el.getAttribute('cy') ?? '')
+      const r = Math.abs(parseFloat(el.getAttribute('r') ?? ''))
+      if (Number.isFinite(cx) && Number.isFinite(cy) && Number.isFinite(r)) {
+        mergeBounds(acc, transformBounds({ minX: cx - r, maxX: cx + r, minY: cy - r, maxY: cy + r }, ntx, nty, nsx, nsy))
+      }
+    } else if (tag === 'ellipse') {
+      const cx = parseFloat(el.getAttribute('cx') ?? '')
+      const cy = parseFloat(el.getAttribute('cy') ?? '')
+      const rx = Math.abs(parseFloat(el.getAttribute('rx') ?? ''))
+      const ry = Math.abs(parseFloat(el.getAttribute('ry') ?? ''))
+      if (Number.isFinite(cx) && Number.isFinite(cy) && Number.isFinite(rx) && Number.isFinite(ry)) {
+        mergeBounds(acc, transformBounds({ minX: cx - rx, maxX: cx + rx, minY: cy - ry, maxY: cy + ry }, ntx, nty, nsx, nsy))
+      }
+    } else if (tag === 'text' || tag === 'tspan') {
+      const x = parseFloat(el.getAttribute('x') ?? '')
+      const y = parseFloat(el.getAttribute('y') ?? '')
+      if (Number.isFinite(x)) {
+        includePoint(acc, x * nsx + ntx, (Number.isFinite(y) ? y : 0) * nsy + nty)
+      }
+    }
+
+    if (el.children) {
+      for (const child of el.children) {
+        visit(child, ntx, nty, nsx, nsy)
+      }
+    }
+  }
+
+  visit(root, 0, 0, 1, 1)
+  return Number.isFinite(acc.minX) ? acc : null
+}
+
 export function parseVerovioSvg(
   svgMarkup: string,
   options: { withNoteLabels?: boolean } = {},
@@ -483,16 +632,33 @@ export function parseVerovioSvg(
   }
   const stylesMarkup = styleParts.join('')
 
-  // Extract system prefix (brace + left barline) from first <g class="system">
-  const systemEl = defSvg.querySelector('g.system')
+  // Extract system prefix (brace + left barline) and spatially indexed system-level overlays
+  // (e.g. volta brackets <g class="ending systemMilestone">, cross-measure spanners)
   const prefixParts: string[] = []
-  if (systemEl) {
-    for (const child of systemEl.children) {
-      if (hasAnyClass(child, ['measure', 'section', 'pageMilestone', 'systemMilestone', 'systemMilestoneEnd', 'pageMilestoneEnd'])) {
+  const systemOverlays: IndexedSheetOverlay[] = []
+  const collectSystemChildren = (container: Element, isFirstSystem: boolean) => {
+    for (const child of container.children) {
+      if (child.classList.contains('measure')) continue
+      if (child.querySelector('.measure')) {
+        collectSystemChildren(child, isFirstSystem)
         continue
       }
-      prefixParts.push(serializer.serializeToString(child))
+      if (!hasDrawableDescendant(child)) continue
+      if (isFirstSystem && hasAnyClass(child, SYSTEM_PREFIX_CLASSES)) {
+        prefixParts.push(serializer.serializeToString(child))
+        continue
+      }
+      const bounds = computeElementBoundsVb(child, glyphDefs)
+      systemOverlays.push({
+        paintLeftVb: bounds ? marginX + bounds.minX - 120 : -Infinity,
+        paintRightVb: bounds ? marginX + bounds.maxX + 240 : Infinity,
+        markup: serializer.serializeToString(child),
+      })
     }
+  }
+  const systemEls = Array.from(defSvg.querySelectorAll('g.system'))
+  for (let i = 0; i < systemEls.length; i += 1) {
+    collectSystemChildren(systemEls[i], i === 0)
   }
   const systemPrefixMarkup = prefixParts.join('')
 
@@ -572,6 +738,7 @@ export function parseVerovioSvg(
     const measureEl = measureEls[mIdx]
     let staffMinX = Infinity
     let staffMaxX = -Infinity
+    const staffLineEls: Element[] = []
     for (const staffEl of directChildrenByClass(measureEl, 'staff')) {
       for (const child of staffEl.children) {
         if ((child.localName || child.tagName).toLowerCase() !== 'path') continue
@@ -579,6 +746,9 @@ export function parseVerovioSvg(
         if (!b) continue
         if (b.minX < staffMinX) staffMinX = b.minX
         if (b.maxX > staffMaxX) staffMaxX = b.maxX
+        if (Math.abs(b.maxY - b.minY) <= 2 && b.maxX > b.minX) {
+          staffLineEls.push(child)
+        }
       }
     }
     if (!Number.isFinite(staffMinX) || !Number.isFinite(staffMaxX)) {
@@ -623,6 +793,9 @@ export function parseVerovioSvg(
 
     const leftCss = (marginX + staffMinX) * unitToCss
     const widthCss = Math.max(0, staffMaxX - staffMinX) * unitToCss
+    if (staffLinesCss.length > 0) {
+      for (const el of staffLineEls) el.remove()
+    }
     const markup = serializer.serializeToString(measureEl)
     measures.push({
       index: mIdx,
@@ -649,6 +822,7 @@ export function parseVerovioSvg(
     defsMarkup,
     stylesMarkup,
     systemPrefixMarkup,
+    systemOverlays,
     glyphDefs,
     staffLinesCss,
     firstHeaderEndCss,
@@ -676,31 +850,71 @@ export function selectMeasuresForTile(
   return selected
 }
 
+export function selectOverlaysForTile(
+  parsed: Pick<ParsedSheetSvg, 'systemOverlays' | 'unitToCss'>,
+  startCss: number,
+  endCss: number,
+  padCss = TILE_PAD_CSS,
+): IndexedSheetOverlay[] {
+  const overlays = parsed.systemOverlays
+  if (!overlays?.length) return []
+  const unitToCss = parsed.unitToCss > 0 ? parsed.unitToCss : 1
+  const minVb = (startCss - padCss) / unitToCss
+  const maxVb = (endCss + padCss) / unitToCss
+  const selected: IndexedSheetOverlay[] = []
+  for (const overlay of overlays) {
+    if (overlay.paintRightVb >= minVb && overlay.paintLeftVb <= maxVb) {
+      selected.push(overlay)
+    }
+  }
+  return selected
+}
+
+function isDefaultDarkInk(color: string): boolean {
+  const c = color.trim().toLowerCase()
+  return c === '#111827' || c === '#000' || c === '#000000' || c === 'black'
+}
+
 export function buildTileSvgMarkup(
   parsed: ParsedSheetSvg,
   startCss: number,
   widthCss: number,
   pixelW: number,
   pixelH: number,
+  inkColor = DEFAULT_SHEET_RENDER_THEME.inkColor,
 ): string {
   const safeW = Math.max(1, widthCss)
   const unitToCss = parsed.unitToCss > 0 ? parsed.unitToCss : 1
   const tileVbX = startCss / unitToCss
   const tileVbW = safeW / unitToCss
   const selected = selectMeasuresForTile(parsed, startCss, startCss + safeW)
+  const selectedOverlays = selectOverlaysForTile(parsed, startCss, startCss + safeW)
   const includePrefix = startCss <= 1 && parsed.systemPrefixMarkup.length > 0
   const body = selected.map(m => m.markup).join('')
+  const overlaysMarkup = selectedOverlays.map(o => o.markup).join('')
   const idAttr = parsed.svgId ? ` id="${parsed.svgId}"` : ''
+  const customInk = !isDefaultDarkInk(inkColor)
+  const safeInk = inkColor.replace(/["<>]/g, '')
+  const inkStyleOverride = customInk
+    ? `<style type="text/css">`
+      + `.definition-scale, .definition-scale text, .definition-scale tspan { color: ${safeInk} !important; fill: ${safeInk}; }`
+      + `.definition-scale [fill="black"], .definition-scale [fill="#000"], .definition-scale [fill="#000000"], .definition-scale [fill="rgb(0,0,0)"], .definition-scale [fill="currentColor"] { fill: ${safeInk} !important; }`
+      + `.definition-scale [stroke="black"], .definition-scale [stroke="#000"], .definition-scale [stroke="#000000"], .definition-scale [stroke="rgb(0,0,0)"], .definition-scale [stroke="currentColor"] { stroke: ${safeInk} !important; }`
+      + `.definition-scale use { fill: ${safeInk} !important; }`
+      + `</style>`
+    : ''
   return (
     `<svg${idAttr} width="${Math.max(1, Math.round(pixelW))}" height="${Math.max(1, Math.round(pixelH))}" `
     + `version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">`
     + parsed.defsMarkup
     + parsed.stylesMarkup
-    + `<svg class="definition-scale" color="black" font-family="${parsed.fontFamily}" `
+    + inkStyleOverride
+    + `<svg class="definition-scale" color="${safeInk}" fill="${safeInk}" font-family="${parsed.fontFamily}" `
     + `viewBox="${tileVbX.toFixed(2)} ${parsed.vbY.toFixed(2)} ${tileVbW.toFixed(2)} ${parsed.vbH.toFixed(2)}">`
     + `<g class="page-margin" transform="translate(${parsed.marginX}, ${parsed.marginY})">`
     + (includePrefix ? parsed.systemPrefixMarkup : '')
     + body
+    + overlaysMarkup
     + `</g></svg></svg>`
   )
 }
@@ -822,8 +1036,8 @@ export class SheetCanvasRenderer {
     return Math.round(scale * 100) / 100
   }
 
-  private tileKey(tileIndex: number, qScale: number, dpr: number): string {
-    return `${tileIndex}@${qScale}@${dpr.toFixed(2)}`
+  private tileKey(tileIndex: number, qScale: number, dpr: number, inkColor: string): string {
+    return `${tileIndex}@${qScale}@${dpr.toFixed(2)}@${inkColor}`
   }
 
   private getPath2D(d: string): Path2D | null {
@@ -884,18 +1098,18 @@ export class SheetCanvasRenderer {
     }
   }
 
-  private requestTile(tileIndex: number, qScale: number, dpr: number): void {
+  private requestTile(tileIndex: number, qScale: number, dpr: number, inkColor: string): void {
     if (this.destroyed || typeof document === 'undefined' || typeof Image === 'undefined') return
-    const key = this.tileKey(tileIndex, qScale, dpr)
+    const key = this.tileKey(tileIndex, qScale, dpr, inkColor)
     if (this.tileCache.has(key) || this.inFlight.has(key)) return
     if (this.inFlight.size >= MAX_CONCURRENT_RASTERS) return
 
     const startCss = tileIndex * TILE_SCORE_WIDTH_CSS
     if (startCss >= this.parsed.widthCss) return
     const widthCss = Math.min(TILE_SCORE_WIDTH_CSS, this.parsed.widthCss - startCss)
-    const pixelW = Math.max(1, Math.ceil(widthCss * qScale * dpr))
-    const pixelH = Math.max(1, Math.ceil(this.parsed.heightCss * qScale * dpr))
-    const svgText = buildTileSvgMarkup(this.parsed, startCss, widthCss, pixelW, pixelH)
+    const pixelW = Math.max(1, Math.round(widthCss * qScale * dpr))
+    const pixelH = Math.max(1, Math.round(this.parsed.heightCss * qScale * dpr))
+    const svgText = buildTileSvgMarkup(this.parsed, startCss, widthCss, pixelW, pixelH, inkColor)
     const blob = new Blob([svgText], { type: 'image/svg+xml;charset=utf-8' })
     const url = URL.createObjectURL(blob)
     const gen = this.generation
@@ -940,11 +1154,11 @@ export class SheetCanvasRenderer {
     img.src = url
   }
 
-  prewarmTiles(tileIndices: number[], scale: number, dpr: number): void {
+  prewarmTiles(tileIndices: number[], scale: number, dpr: number, inkColor = DEFAULT_SHEET_RENDER_THEME.inkColor): void {
     const qScale = this.quantizeScale(scale)
     const maxIndex = Math.max(0, Math.ceil(this.parsed.widthCss / TILE_SCORE_WIDTH_CSS) - 1)
     for (const idx of tileIndices) {
-      if (idx >= 0 && idx <= maxIndex) this.requestTile(idx, qScale, dpr)
+      if (idx >= 0 && idx <= maxIndex) this.requestTile(idx, qScale, dpr, inkColor)
     }
   }
 
@@ -954,19 +1168,22 @@ export class SheetCanvasRenderer {
     x2: number,
     scale: number,
     scoreTopPx: number,
+    dpr: number,
     color: string,
   ): void {
     if (x2 <= x1 || !this.parsed.staffLinesCss.length) return
+    const safeDpr = dpr > 0 ? dpr : 1
+    const rawPx = 0.75 * scale * safeDpr
+    const thicknessPx = Math.max(1, Math.round(rawPx))
+    const thicknessCss = thicknessPx / safeDpr
+    const alpha = Math.min(1, Math.max(0.72, rawPx / thicknessPx))
     ctx.save()
-    ctx.strokeStyle = color
-    ctx.lineWidth = Math.max(0.6, 0.65 * scale)
-    ctx.beginPath()
+    ctx.fillStyle = color
+    ctx.globalAlpha = ctx.globalAlpha * alpha
     for (const lineY of this.parsed.staffLinesCss) {
-      const py = scoreTopPx + lineY * scale
-      ctx.moveTo(x1, py)
-      ctx.lineTo(x2, py)
+      const py = Math.round((scoreTopPx + lineY * scale) * safeDpr) / safeDpr
+      ctx.fillRect(x1, py, x2 - x1, thicknessCss)
     }
-    ctx.stroke()
     ctx.restore()
   }
 
@@ -983,30 +1200,56 @@ export class SheetCanvasRenderer {
       highlightMeasureIndex,
       bpmLabel,
       allowNewRasters = true,
+      theme = DEFAULT_SHEET_RENDER_THEME,
+      repeatPreview = null,
     } = state
     if (viewportW <= 0 || viewportH <= 0 || scale <= 0) return
 
+    const bgColor = theme.backgroundColor || DEFAULT_SHEET_RENDER_THEME.backgroundColor
+    const inkColor = theme.inkColor || DEFAULT_SHEET_RENDER_THEME.inkColor
+    const activeColor = theme.activeNoteColor || DEFAULT_SHEET_RENDER_THEME.activeNoteColor
+    const measureFill = theme.measureHighlightColor || DEFAULT_SHEET_RENDER_THEME.measureHighlightColor
+
     ctx.save()
     ctx.setTransform(dpr, 0, 0, dpr, 0, 0)
-    ctx.fillStyle = '#f8fafc'
+    ctx.fillStyle = bgColor
     ctx.fillRect(0, 0, viewportW, viewportH)
 
     const header = this.getHeaderState(playheadCssX)
     const headerWidthPx = header.headerWidthCss * scale
     const firstHeaderEndPx = this.parsed.firstHeaderEndCss * scale - scrollX
     const clipLeftPx = Math.max(headerWidthPx, firstHeaderEndPx)
+    const snappedScoreTop = Math.round(scoreTopPx * dpr) / dpr
 
     // Bridge staff lines between sticky header and Measure 1 content
     if (clipLeftPx > headerWidthPx) {
-      this.drawStaffLinesSpan(ctx, headerWidthPx, Math.min(viewportW, clipLeftPx + 2), scale, scoreTopPx, '#111827')
+      this.drawStaffLinesSpan(ctx, headerWidthPx, Math.min(viewportW, clipLeftPx + 1), scale, snappedScoreTop, dpr, inkColor)
     }
 
     const scaledScoreH = this.parsed.heightCss * scale
     const qScale = this.quantizeScale(scale)
+    const maxTileIdx = Math.max(0, Math.ceil(this.parsed.widthCss / TILE_SCORE_WIDTH_CSS) - 1)
+    const loopEndPx = repeatPreview ? repeatPreview.loopEndCss * scale - scrollX : Infinity
+
+    // Prewarm the first repeat-target tile shortly before it scrolls into view
+    if (allowNewRasters && repeatPreview && loopEndPx < viewportW + 300) {
+      const previewTileIdx = Math.max(0, Math.min(maxTileIdx, Math.floor(repeatPreview.loopStartCss / TILE_SCORE_WIDTH_CSS)))
+      if (!this.tileCache.has(this.tileKey(previewTileIdx, qScale, dpr, inkColor))) {
+        this.requestTile(previewTileIdx, qScale, dpr, inkColor)
+      }
+    }
+
+    const showRepeatPreview = Boolean(
+      repeatPreview
+      && repeatPreview.loopEndCss > repeatPreview.loopStartCss + 20
+      && loopEndPx > clipLeftPx
+      && loopEndPx < viewportW,
+    )
+    const mainClipRightPx = showRepeatPreview ? loopEndPx : viewportW
 
     ctx.save()
     ctx.beginPath()
-    ctx.rect(clipLeftPx, 0, Math.max(0, viewportW - clipLeftPx), viewportH)
+    ctx.rect(clipLeftPx, 0, Math.max(0, mainClipRightPx - clipLeftPx), viewportH)
     ctx.clip()
 
     // Measure highlight underneath transparent rasterized score tiles
@@ -1015,62 +1258,149 @@ export class SheetCanvasRenderer {
       if (m) {
         const mx = m.leftCss * scale - scrollX
         const mw = m.widthCss * scale
-        ctx.fillStyle = 'rgba(78, 183, 235, 0.22)'
-        ctx.fillRect(mx, scoreTopPx, mw, scaledScoreH)
-        ctx.fillStyle = 'rgba(20, 139, 199, 0.25)'
-        ctx.fillRect(mx, scoreTopPx, 1, scaledScoreH)
-        ctx.fillStyle = 'rgba(20, 139, 199, 0.2)'
-        ctx.fillRect(mx + mw - 1, scoreTopPx, 1, scaledScoreH)
+        ctx.fillStyle = measureFill
+        ctx.fillRect(mx, snappedScoreTop, mw, scaledScoreH)
+        ctx.save()
+        ctx.globalAlpha = 0.28
+        ctx.fillStyle = activeColor
+        ctx.fillRect(mx, snappedScoreTop, 1, scaledScoreH)
+        ctx.fillRect(mx + mw - 1, snappedScoreTop, 1, scaledScoreH)
+        ctx.restore()
       }
     }
 
+    // Crisp device-pixel-snapped staff lines across the entire score body
+    const lastMeasure = this.parsed.measures[this.parsed.measures.length - 1]
+    const scoreStaffRightCss = lastMeasure ? lastMeasure.leftCss + lastMeasure.widthCss : this.parsed.widthCss
+    const scoreBodyRightPx = Math.min(mainClipRightPx, scoreStaffRightCss * scale - scrollX)
+    if (scoreBodyRightPx > clipLeftPx) {
+      this.drawStaffLinesSpan(ctx, clipLeftPx, scoreBodyRightPx, scale, snappedScoreTop, dpr, inkColor)
+    }
+
     // Blit visible tiles + prefetch 1 tile ahead
-    const maxTileIdx = Math.max(0, Math.ceil(this.parsed.widthCss / TILE_SCORE_WIDTH_CSS) - 1)
     const visibleLeftCss = Math.max(0, (clipLeftPx + scrollX) / scale)
-    const visibleRightCss = Math.min(this.parsed.widthCss, (viewportW + scrollX) / scale)
+    const visibleRightCss = Math.min(this.parsed.widthCss, (mainClipRightPx + scrollX) / scale)
     const tileStart = Math.max(0, Math.floor(visibleLeftCss / TILE_SCORE_WIDTH_CSS))
     const tileEnd = Math.min(maxTileIdx, Math.floor(visibleRightCss / TILE_SCORE_WIDTH_CSS))
 
     for (let idx = tileStart; idx <= tileEnd; idx += 1) {
-      const key = this.tileKey(idx, qScale, dpr)
+      const key = this.tileKey(idx, qScale, dpr, inkColor)
       let tile = this.tileCache.get(key)
       if (tile) {
         tile.lastUsed = ++this.useCounter
       } else {
-        if (allowNewRasters) this.requestTile(idx, qScale, dpr)
-        tile = this.fallbackByIndex.get(idx)
+        if (allowNewRasters) this.requestTile(idx, qScale, dpr, inkColor)
+        const fb = this.fallbackByIndex.get(idx)
+        tile = fb && fb.key.endsWith(`@${inkColor}`) ? fb : undefined
       }
       const startCss = idx * TILE_SCORE_WIDTH_CSS
       const widthCss = Math.min(TILE_SCORE_WIDTH_CSS, this.parsed.widthCss - startCss)
       const dx = startCss * scale - scrollX
       const dw = widthCss * scale
       if (tile) {
-        ctx.drawImage(tile.canvas, dx, scoreTopPx, dw, scaledScoreH)
-      } else {
-        this.drawStaffLinesSpan(ctx, dx, dx + dw, scale, scoreTopPx, '#cbd5e1')
+        const blitH = Math.abs(scale - qScale) < 0.001 ? tile.canvas.height / dpr : scaledScoreH
+        ctx.drawImage(tile.canvas, dx, snappedScoreTop, dw, blitH)
       }
     }
     if (allowNewRasters && tileEnd + 1 <= maxTileIdx) {
-      this.requestTile(tileEnd + 1, qScale, dpr)
+      this.requestTile(tileEnd + 1, qScale, dpr, inkColor)
     }
 
     // Highlight active playing notes directly via Path2D overlay
     ctx.save()
-    ctx.translate(-scrollX, scoreTopPx)
+    ctx.translate(-scrollX, snappedScoreTop)
     ctx.scale(scale, scale)
     for (const noteId of activeNoteIds) {
       const note = this.parsed.notes.get(noteId)
       if (!note) continue
-      this.drawOps(ctx, note.drawOps, '#0b84d8')
+      this.drawOps(ctx, note.drawOps, activeColor)
     }
     ctx.restore()
     ctx.restore()
+
+    // Spliced MusicXML repeat bridge & lookahead measures after repeat barline
+    if (showRepeatPreview && repeatPreview) {
+      const seamGapPx = REPEAT_PREVIEW_GAP_CSS * scale
+      const previewStartPx = loopEndPx + seamGapPx
+      const bridgeEndPx = Math.min(viewportW, previewStartPx)
+
+      // Bridge staff lines (same crisp style as lead-in bridge before Measure 1)
+      this.drawStaffLinesSpan(ctx, loopEndPx, bridgeEndPx, scale, snappedScoreTop, dpr, inkColor)
+
+      // Subtle vertical dashed divider and repeat badge centered in the bridge gap
+      const seamMidX = Math.round((loopEndPx + seamGapPx * 0.5) * dpr) / dpr
+      if (seamMidX > loopEndPx && seamMidX < viewportW && this.parsed.staffLinesCss.length) {
+        const topLineY = snappedScoreTop + this.parsed.staffLinesCss[0] * scale
+        const bottomLineY = snappedScoreTop + this.parsed.staffLinesCss[this.parsed.staffLinesCss.length - 1] * scale
+        ctx.save()
+        ctx.globalAlpha = 0.42
+        ctx.strokeStyle = activeColor
+        ctx.lineWidth = 1
+        ctx.setLineDash?.([3, 3])
+        ctx.beginPath?.()
+        ctx.moveTo?.(seamMidX, topLineY - 6 * scale)
+        ctx.lineTo?.(seamMidX, bottomLineY + 6 * scale)
+        ctx.stroke?.()
+        ctx.setLineDash?.([])
+        ctx.globalAlpha = 0.85
+        ctx.fillStyle = activeColor
+        ctx.font = `700 ${Math.max(10, Math.round(12 * scale))}px system-ui, sans-serif`
+        ctx.textAlign = 'center'
+        ctx.textBaseline = 'bottom'
+        ctx.fillText?.('↻', seamMidX, Math.max(12, topLineY - 8 * scale))
+        ctx.restore()
+      }
+
+      if (previewStartPx < viewportW) {
+        const previewScrollX = repeatPreview.loopStartCss * scale - previewStartPx
+        const previewContentEndPx = Math.min(viewportW, scoreStaffRightCss * scale - previewScrollX)
+        ctx.save()
+        ctx.beginPath()
+        ctx.rect(previewStartPx, 0, Math.max(0, viewportW - previewStartPx), viewportH)
+        ctx.clip()
+
+        if (previewContentEndPx > previewStartPx) {
+          ctx.save()
+          ctx.globalAlpha = 0.045
+          ctx.fillStyle = activeColor
+          ctx.fillRect(previewStartPx, snappedScoreTop, previewContentEndPx - previewStartPx, scaledScoreH)
+          ctx.restore()
+          this.drawStaffLinesSpan(ctx, previewStartPx, previewContentEndPx, scale, snappedScoreTop, dpr, inkColor)
+        }
+
+        const pVisibleLeftCss = Math.max(0, repeatPreview.loopStartCss)
+        const pVisibleRightCss = Math.min(this.parsed.widthCss, (viewportW + previewScrollX) / scale)
+        const pTileStart = Math.max(0, Math.floor(pVisibleLeftCss / TILE_SCORE_WIDTH_CSS))
+        const pTileEnd = Math.min(maxTileIdx, Math.floor(pVisibleRightCss / TILE_SCORE_WIDTH_CSS))
+
+        for (let idx = pTileStart; idx <= pTileEnd; idx += 1) {
+          const key = this.tileKey(idx, qScale, dpr, inkColor)
+          let tile = this.tileCache.get(key)
+          if (tile) {
+            tile.lastUsed = ++this.useCounter
+          } else {
+            if (allowNewRasters) this.requestTile(idx, qScale, dpr, inkColor)
+            const fb = this.fallbackByIndex.get(idx)
+            tile = fb && fb.key.endsWith(`@${inkColor}`) ? fb : undefined
+          }
+          const startCss = idx * TILE_SCORE_WIDTH_CSS
+          const widthCss = Math.min(TILE_SCORE_WIDTH_CSS, this.parsed.widthCss - startCss)
+          const dx = startCss * scale - previewScrollX
+          const dw = widthCss * scale
+          if (tile) {
+            const blitH = Math.abs(scale - qScale) < 0.001 ? tile.canvas.height / dpr : scaledScoreH
+            ctx.drawImage(tile.canvas, dx, snappedScoreTop, dw, blitH)
+          }
+        }
+        ctx.restore()
+      }
+    }
 
     // Sticky left Staff Header (cached onto offscreen canvas)
     if (headerWidthPx > 0) {
       const shadowPad = 6
       const totalHeaderCssW = Math.ceil(headerWidthPx + shadowPad)
-      const hKey = `${header.headerWidthCss}@${scale.toFixed(3)}@${dpr.toFixed(2)}@${viewportH}@${scoreTopPx.toFixed(1)}@${bpmLabel}@${header.fromXCss}`
+      const hKey = `${header.headerWidthCss}@${scale.toFixed(3)}@${dpr.toFixed(2)}@${viewportH}@${snappedScoreTop.toFixed(2)}@${bpmLabel}@${header.fromXCss}@${bgColor}@${inkColor}`
       const hPxW = Math.max(1, Math.ceil(totalHeaderCssW * dpr))
       const hPxH = Math.max(1, Math.ceil(viewportH * dpr))
       if (!this.headerCanvas || this.headerCacheKey !== hKey) {
@@ -1084,7 +1414,7 @@ export class SheetCanvasRenderer {
           hCtx.save()
           hCtx.setTransform(dpr, 0, 0, dpr, 0, 0)
           hCtx.clearRect(0, 0, totalHeaderCssW, viewportH)
-          hCtx.fillStyle = '#f8fafc'
+          hCtx.fillStyle = bgColor
           hCtx.fillRect(0, 0, headerWidthPx, viewportH)
           const grad = hCtx.createLinearGradient(headerWidthPx, 0, headerWidthPx + shadowPad, 0)
           grad.addColorStop(0, 'rgba(15, 23, 42, 0.14)')
@@ -1092,13 +1422,13 @@ export class SheetCanvasRenderer {
           hCtx.fillStyle = grad
           hCtx.fillRect(headerWidthPx, 0, shadowPad, viewportH)
 
-          this.drawStaffLinesSpan(hCtx, 0, headerWidthPx, scale, scoreTopPx, '#111827')
+          this.drawStaffLinesSpan(hCtx, 0, headerWidthPx, scale, snappedScoreTop, dpr, inkColor)
 
           for (const { symbol, leftCss } of header.symbols) {
             hCtx.save()
-            hCtx.translate((leftCss - symbol.minXCss) * scale, scoreTopPx)
+            hCtx.translate((leftCss - symbol.minXCss) * scale, snappedScoreTop)
             hCtx.scale(scale, scale)
-            this.drawOps(hCtx, symbol.ops, '#111827')
+            this.drawOps(hCtx, symbol.ops, inkColor)
             hCtx.restore()
           }
 
@@ -1106,9 +1436,9 @@ export class SheetCanvasRenderer {
             const topLine = this.parsed.staffLinesCss[0] ?? 0
             const bpmTopCss = Math.max(0, topLine - 36)
             hCtx.save()
-            hCtx.translate(0, scoreTopPx)
+            hCtx.translate(0, snappedScoreTop)
             hCtx.scale(scale, scale)
-            hCtx.fillStyle = '#111827'
+            hCtx.fillStyle = inkColor
             hCtx.font = '600 12px system-ui, sans-serif'
             hCtx.textAlign = 'center'
             hCtx.textBaseline = 'top'
@@ -1125,7 +1455,13 @@ export class SheetCanvasRenderer {
     ctx.restore()
   }
 
-  hasPendingTiles(viewportW: number, scale: number, scrollX: number, dpr: number): boolean {
+  hasPendingTiles(
+    viewportW: number,
+    scale: number,
+    scrollX: number,
+    dpr: number,
+    inkColor = DEFAULT_SHEET_RENDER_THEME.inkColor,
+  ): boolean {
     if (this.inFlight.size > 0) return true
     const maxTileIdx = Math.max(0, Math.ceil(this.parsed.widthCss / TILE_SCORE_WIDTH_CSS) - 1)
     const qScale = this.quantizeScale(scale)
@@ -1134,7 +1470,7 @@ export class SheetCanvasRenderer {
     const tileStart = Math.max(0, Math.floor(visibleLeftCss / TILE_SCORE_WIDTH_CSS))
     const tileEnd = Math.min(maxTileIdx, Math.floor(visibleRightCss / TILE_SCORE_WIDTH_CSS))
     for (let idx = tileStart; idx <= tileEnd; idx += 1) {
-      if (!this.tileCache.has(this.tileKey(idx, qScale, dpr))) return true
+      if (!this.tileCache.has(this.tileKey(idx, qScale, dpr, inkColor))) return true
     }
     return false
   }

@@ -97,10 +97,10 @@ const percentage = computed(() => {
   border-radius: 999px;
   background: linear-gradient(
     to right,
-    #8e8e8e 0%,
-    #8e8e8e var(--slider-pct, 50%),
-    #5a5a5a var(--slider-pct, 50%),
-    #5a5a5a 100%
+    var(--color-slider-fill) 0%,
+    var(--color-slider-fill) var(--slider-pct, 50%),
+    var(--color-slider-empty) var(--slider-pct, 50%),
+    var(--color-slider-empty) 100%
   );
 }
 
@@ -110,8 +110,8 @@ const percentage = computed(() => {
   width: 20px;
   height: 20px;
   border-radius: 50%;
-  background: #ffffff;
-  border: 1.5px solid #222222;
+  background: var(--color-slider-thumb-bg);
+  border: 1.5px solid var(--color-slider-thumb-border);
   cursor: pointer;
   margin-top: -5px;
   box-shadow: 0 2px 4px rgba(0, 0, 0, 0.4);
@@ -128,19 +128,19 @@ const percentage = computed(() => {
   border-radius: 999px;
   background: linear-gradient(
     to right,
-    #8e8e8e 0%,
-    #8e8e8e var(--slider-pct, 50%),
-    #5a5a5a var(--slider-pct, 50%),
-    #5a5a5a 100%
+    var(--color-slider-fill) 0%,
+    var(--color-slider-fill) var(--slider-pct, 50%),
+    var(--color-slider-empty) var(--slider-pct, 50%),
+    var(--color-slider-empty) 100%
   );
 }
 
 .base-slider-input::-moz-range-thumb {
   width: 20px;
   height: 20px;
-  border: 1.5px solid #222222;
+  border: 1.5px solid var(--color-slider-thumb-border);
   border-radius: 50%;
-  background: #ffffff;
+  background: var(--color-slider-thumb-bg);
   cursor: pointer;
   box-shadow: 0 2px 4px rgba(0, 0, 0, 0.4);
 }

@@ -90,6 +90,7 @@ export const HAND3D_DEFAULTS = {
   hand3dRestCurl: 0.35,
   hand3dDynamics: 1.15,
   hand3dCameraTilt: 0,
+  hand3dApronScale: 100,
   hand3dQuality: 'balanced' as Hand3dQuality,
 }
 
@@ -116,6 +117,11 @@ export function clampHand3dDynamics(value: unknown): number {
 export function clampHand3dCameraTilt(value: unknown): number {
   const n = typeof value === 'number' && Number.isFinite(value) ? value : HAND3D_DEFAULTS.hand3dCameraTilt
   return Math.max(0, Math.min(30, Math.round(n)))
+}
+
+export function clampHand3dApronScale(value: unknown): number {
+  const n = typeof value === 'number' && Number.isFinite(value) ? value : HAND3D_DEFAULTS.hand3dApronScale
+  return Math.max(0, Math.min(120, Math.round(n / 5) * 5))
 }
 
 export function normalizeHand3dSkinTone(value: unknown): Hand3dSkinTone {

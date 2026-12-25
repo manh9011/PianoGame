@@ -3,7 +3,9 @@ import { computed, nextTick, onBeforeUnmount, onMounted, ref, watch } from 'vue'
 import { useI18n } from 'vue-i18n'
 import { usePlayerStore } from '../../stores/playerStore'
 import { useSettingsStore } from '../../stores/settingsStore'
+import { useThemeStore } from '../../stores/themeStore'
 import { useToastStore } from '../../stores/toastStore'
+import { resolveSheetColors } from '../../modules/theme/themeEngine'
 import { getTempoPointAtMicroseconds, microsecondsPerQuarterToBpm } from '../../modules/midi/midiTempo'
 import { normalizeWheelDeltaY } from '../../modules/render/pianoRollLayout'
 import { base64ToBuffer, loadSongCompressedMusicXmlData, loadSongMidiData, loadSongMusicXmlData } from '../../modules/library/songLibrary'
@@ -18,14 +20,18 @@ import { loadVerovio } from '../../modules/sheet/verovioLoader'
 import {
   SheetTimemapCursor,
   buildSheetTimeAligner,
+  extractRepeatJumps,
   extractVerovioMidiOnsets,
+  findUpcomingRepeatJump,
   groupOnsetFrames,
   normalizeVerovioTimemap,
+  resolveSheetPlayheadStep,
   stripRepeatSuffix,
 } from '../../modules/sheet/sheetPlaybackIndex'
-import type { SheetOnsetFrame, SheetTimeAligner } from '../../modules/sheet/sheetPlaybackIndex'
+import type { SheetOnsetFrame, SheetRepeatJump, SheetTimeAligner, TimedSheetNoteSample } from '../../modules/sheet/sheetPlaybackIndex'
 import { getSheetTrackIds, getSheetTrackSelectionKey } from '../../modules/game/trackProperties'
 import {
+  REPEAT_PREVIEW_GAP_CSS,
   SheetCanvasRenderer,
   computeScrollBounds,
   computeScrollTarget,
@@ -45,7 +51,9 @@ const emit = defineEmits<{
 const { t } = useI18n()
 const player = usePlayerStore()
 const settings = useSettingsStore()
+const themeStore = useThemeStore()
 const toast = useToastStore()
+const resolvedSheetTheme = computed(() => resolveSheetColors(themeStore.effectiveTheme.sheet))
 const panelRef = ref<HTMLElement | null>(null)
 const viewportRef = ref<HTMLElement | null>(null)
 const canvasRef = ref<HTMLCanvasElement | null>(null)
@@ -120,6 +128,8 @@ let currentPlayheadX = 0
 let lastAnchorOnsetMs = -Infinity
 let lastPlaybackUs = 0
 let currentScrollX = 0
+let repeatJumps: SheetRepeatJump[] = []
+let activeRepeatJump: SheetRepeatJump | null = null
 let viewportClientWidth = 0
 let viewportClientHeight = 0
 let canvasDirty = true
@@ -139,6 +149,10 @@ let pinchStartZoom = 100
 function markCanvasDirty() {
   canvasDirty = true
 }
+
+watch(resolvedSheetTheme, () => {
+  markCanvasDirty()
+})
 
 function disposeCanvasRenderer() {
   if (canvasRenderer) {
@@ -184,6 +198,7 @@ function resetFollowState() {
   lastAnchorOnsetMs = -Infinity
   lastQueriedMs = Number.NaN
   currentMeasureIndex = null
+  activeRepeatJump = findUpcomingRepeatJump(repeatJumps, 0)
   timemapCursor?.reset()
   clearHighlights()
   markCanvasDirty()
@@ -258,12 +273,18 @@ function updatePlaybackWindow() {
 
   const sheetMs = timeAligner ? Math.round(timeAligner.toSheetMs(currentMs)) : currentMs
   const onsetToleranceMs = 3
+  const prevJump = activeRepeatJump
+  const nextJump = findUpcomingRepeatJump(repeatJumps, sheetMs, onsetToleranceMs)
   const parsedNotes = canvasRenderer.score.notes
-  const timedNotes: Array<{ left: number; right: number; measureIndex: number; onset: number }> = []
+  const timedNotes: TimedSheetNoteSample[] = []
   const nextActiveIds = new Set<string>()
 
   if (timemapCursor) {
     const { changed, active } = timemapCursor.advanceTo(sheetMs, onsetToleranceMs)
+    if (activeRepeatJump !== nextJump) {
+      activeRepeatJump = nextJump
+      markCanvasDirty()
+    }
     if (!changed && !soughtBackward) return
     if (active.size === 0) {
       clearHighlights()
@@ -277,10 +298,20 @@ function updatePlaybackWindow() {
     for (const item of active.values()) {
       const note = parsedNotes.get(item.baseId)
       if (!note) continue
-      timedNotes.push({ left: note.leftCss, right: note.rightCss, measureIndex: note.measureIndex, onset: item.onset })
+      timedNotes.push({
+        left: note.leftCss,
+        right: note.rightCss,
+        measureIndex: note.measureIndex,
+        onset: item.onset,
+        isRepeatInstance: item.id !== item.baseId,
+      })
       nextActiveIds.add(item.baseId)
     }
   } else {
+    if (activeRepeatJump !== nextJump) {
+      activeRepeatJump = nextJump
+      markCanvasDirty()
+    }
     const currentElements = toolkit.getElementsAtTime(sheetMs)
     if (!currentElements || currentElements.page === 0 || !currentElements.notes?.length) {
       clearHighlights()
@@ -297,7 +328,13 @@ function updatePlaybackWindow() {
       if (!note) continue
       const onset = getCachedElementTime(id, baseId)
       if (!Number.isFinite(onset) || onset < 0 || onset > sheetMs + onsetToleranceMs) continue
-      timedNotes.push({ left: note.leftCss, right: note.rightCss, measureIndex: note.measureIndex, onset })
+      timedNotes.push({
+        left: note.leftCss,
+        right: note.rightCss,
+        measureIndex: note.measureIndex,
+        onset,
+        isRepeatInstance: id !== baseId,
+      })
       nextActiveIds.add(baseId)
     }
   }
@@ -313,36 +350,28 @@ function updatePlaybackWindow() {
     return
   }
 
-  let latestOnset = -Infinity
-  for (const item of timedNotes) {
-    if (item.onset > latestOnset) latestOnset = item.onset
-  }
-
-  let left = Infinity
-  let right = -Infinity
-  let anchorMeasureIndex: number | null = null
-  for (const item of timedNotes) {
-    if (item.onset >= 0 && Math.abs(item.onset - latestOnset) <= onsetToleranceMs) {
-      if (item.left < left) left = item.left
-      if (item.right > right) right = item.right
-      if (anchorMeasureIndex === null) anchorMeasureIndex = item.measureIndex
+  const step = resolveSheetPlayheadStep({
+    timedNotes,
+    currentPlayheadX,
+    lastAnchorOnsetMs,
+    currentMeasureIndex,
+    onsetToleranceMs,
+    scoreHasRepeats: timemapCursor ? timemapCursor.hasRepeats : true,
+  })
+  currentPlayheadX = step.playheadX
+  lastAnchorOnsetMs = step.lastAnchorOnsetMs
+  if (step.measureIndex !== null) updateMeasureHighlight(step.measureIndex)
+  if (step.jumpedBackward) {
+    if (prevJump && Math.abs(step.playheadX - prevJump.loopStartCss) < 400) {
+      const scale = sheetScale.value
+      const seamGapPx = REPEAT_PREVIEW_GAP_CSS * scale
+      const handedOffScrollX = currentScrollX - (prevJump.loopEndCss - prevJump.loopStartCss) * scale - seamGapPx
+      currentScrollX = clampScrollX(handedOffScrollX)
+      markCanvasDirty()
+    } else {
+      updateSheetFollow(true)
     }
   }
-  if (!Number.isFinite(left) || !Number.isFinite(right)) return
-
-  const candidateX = (left + right) / 2
-
-  if (candidateX < currentPlayheadX - 50) {
-    currentPlayheadX = candidateX
-    lastAnchorOnsetMs = latestOnset
-  } else if (latestOnset > lastAnchorOnsetMs + onsetToleranceMs) {
-    lastAnchorOnsetMs = latestOnset
-    currentPlayheadX = Math.max(currentPlayheadX, candidateX)
-  } else {
-    currentPlayheadX = Math.max(currentPlayheadX, candidateX)
-  }
-
-  if (anchorMeasureIndex !== null) updateMeasureHighlight(anchorMeasureIndex)
 }
 
 function startPanelResize(event: PointerEvent) {
@@ -464,13 +493,18 @@ function drawCanvasIfNeeded() {
     canvasDirty = true
   }
 
-  const key = `${w}x${h}@${dpr.toFixed(2)}:${scale.toFixed(3)}:${currentScrollX.toFixed(2)}:${scoreTop.value.toFixed(1)}:${currentMeasureIndex ?? -1}:${bpmLabel}:${activeNoteIds.size}`
+  const repeatKey = activeRepeatJump ? `${activeRepeatJump.triggerMs}:${activeRepeatJump.loopEndCss}` : 'none'
+  const key = `${w}x${h}@${dpr.toFixed(2)}:${scale.toFixed(3)}:${currentScrollX.toFixed(2)}:${scoreTop.value.toFixed(1)}:${currentMeasureIndex ?? -1}:${bpmLabel}:${activeNoteIds.size}:${repeatKey}:${resolvedSheetTheme.value.backgroundColor}:${resolvedSheetTheme.value.inkColor}:${resolvedSheetTheme.value.activeNoteColor}:${resolvedSheetTheme.value.measureHighlightColor}`
   if (!canvasDirty && key === lastDrawnKey) return
 
   const ctx = canvas.getContext('2d')
   if (!ctx) return
   canvasDirty = false
   lastDrawnKey = key
+
+  const repeatPreview = activeRepeatJump
+    ? { loopEndCss: activeRepeatJump.loopEndCss, loopStartCss: activeRepeatJump.loopStartCss }
+    : null
 
   renderer.drawFrame(ctx, {
     viewportW: w,
@@ -484,6 +518,8 @@ function drawCanvasIfNeeded() {
     highlightMeasureIndex: currentMeasureIndex,
     bpmLabel,
     allowNewRasters: allowZoomRasters,
+    theme: resolvedSheetTheme.value,
+    repeatPreview,
   })
 }
 
@@ -763,6 +799,10 @@ async function applyCanvasRender(svgText: string, token: number) {
     if (token !== requestToken) return
     markCanvasDirty()
   })
+  repeatJumps = timemapCursor
+    ? extractRepeatJumps(timemapCursor.entries, parsed.notes, parsed.measures, parsed.firstHeaderEndCss)
+    : []
+  activeRepeatJump = findUpcomingRepeatJump(repeatJumps, 0)
   scoreContentWidth.value = parsed.widthCss
   scoreContentHeight.value = parsed.heightCss
   hasRenderedScore.value = true
@@ -795,6 +835,8 @@ async function renderArtifact(nextArtifact: SheetMusicArtifact, token: number) {
   disposeCanvasRenderer()
   hasRenderedScore.value = false
   timemapCursor = null
+  repeatJumps = []
+  activeRepeatJump = null
   verovioOnsetFrames = []
   timeAligner = null
   elementTimeCache.clear()
@@ -885,6 +927,8 @@ async function loadSheet(options: { forceRegenerate?: boolean } = {}) {
   hasRenderedScore.value = false
   disposeCanvasRenderer()
   timemapCursor = null
+  repeatJumps = []
+  activeRepeatJump = null
   verovioOnsetFrames = []
   timeAligner = null
   elementTimeCache.clear()
@@ -966,7 +1010,7 @@ async function loadSheet(options: { forceRegenerate?: boolean } = {}) {
           .filter(cc => cc.controllerNumber === 64)
           .map(cc => ({ timeUs: cc.timeUs, value: cc.value }))
     const pedalSig = pedalMode === 'original' ? 'orig' : hashPedalOverride(pedalOverride)
-    const cacheKey = `${song.playbackHash ?? song.hash}:sheet-v32:tracks=${sheetTrackSignature.value || 'none'}:pedal=${pedalMode}:ps=${pedalSig}`
+    const cacheKey = `${song.playbackHash ?? song.hash}:sheet-v35:tracks=${sheetTrackSignature.value || 'none'}:pedal=${pedalMode}:ps=${pedalSig}`
     currentCacheKey = cacheKey
     const generated = await generateSheetMusic(cacheKey, base64ToBuffer(data), progress => {
       if (token === requestToken) status.value = progress
@@ -1079,7 +1123,7 @@ onBeforeUnmount(() => {
     ref="panelRef"
     class="sheet-panel"
     :class="{ expanded: props.expanded }"
-    :style="props.expanded ? undefined : { height: `${displayedPanelHeight}px` }"
+    :style="props.expanded ? { background: resolvedSheetTheme.backgroundColor } : { height: `${displayedPanelHeight}px`, background: resolvedSheetTheme.backgroundColor }"
     :aria-label="t('sheetMusic.aria')"
   >
     <div v-if="!loading && !errorMessage" class="sheet-controls" @pointerdown.stop>
@@ -1249,8 +1293,8 @@ onBeforeUnmount(() => {
   min-height: 128px;
   max-height: 56dvh;
   background: #f8fafc;
-  border-bottom: 1px solid rgba(15, 23, 42, 0.28);
-  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+  border-bottom: 1px solid var(--color-border-default);
+  box-shadow: var(--shadow-sm);
   overflow: visible;
 }
 
@@ -1260,14 +1304,14 @@ onBeforeUnmount(() => {
   bottom: 0;
   left: 50%;
   display: grid;
-  width: 80px;
-  height: 28px;
+  width: 64px;
+  height: 22px;
   place-items: center;
   transform: translate(-50%, 50%);
   cursor: ns-resize;
   touch-action: none;
   user-select: none;
-  transition: opacity 120ms ease;
+  transition: opacity 150ms ease;
 }
 
 .sheet-resize-handle::before,
@@ -1278,32 +1322,32 @@ onBeforeUnmount(() => {
 
 .sheet-resize-handle::before {
   box-sizing: border-box;
-  width: 64px;
-  height: 16px;
-  border: 1px solid #64748b;
+  width: 48px;
+  height: 12px;
+  border: 1px solid var(--color-border-strong);
   border-radius: 999px;
-  background: #f8fafc;
-  box-shadow: 0 2px 6px rgba(15, 23, 42, 0.35), 0 1px 2px rgba(15, 23, 42, 0.2);
+  background: var(--color-bg-elevated);
+  box-shadow: var(--shadow-sm);
   transition: border-color 120ms ease, box-shadow 120ms ease;
 }
 
 .sheet-resize-handle::after {
-  width: 32px;
-  height: 4px;
+  width: 24px;
+  height: 3px;
   border-radius: 999px;
-  background: #475569;
+  background: var(--color-text-secondary);
   transition: background-color 120ms ease;
 }
 
 .sheet-resize-handle:hover::before,
 .sheet-resize-handle:active::before {
-  border-color: #2563eb;
-  box-shadow: 0 3px 8px rgba(15, 23, 42, 0.42), 0 0 0 1px rgba(37, 99, 235, 0.2);
+  border-color: var(--color-accent-blue);
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.35), 0 0 0 2px color-mix(in srgb, var(--color-accent-blue) 28%, transparent);
 }
 
 .sheet-resize-handle:hover::after,
 .sheet-resize-handle:active::after {
-  background: #2563eb;
+  background: var(--color-accent-blue);
 }
 
 .sheet-resize-handle:focus-visible {
@@ -1311,23 +1355,11 @@ onBeforeUnmount(() => {
 }
 
 .sheet-resize-handle:focus-visible::before {
-  outline: 2px solid #2563eb;
+  outline: 2px solid var(--color-accent-blue);
   outline-offset: 2px;
 }
 
-@media (hover: hover) and (pointer: fine) {
-  .sheet-resize-handle {
-    opacity: 0;
-  }
-
-  .sheet-panel:hover .sheet-resize-handle,
-  .sheet-resize-handle:active,
-  .sheet-resize-handle:focus-visible {
-    opacity: 1;
-  }
-}
-
-@media (any-pointer: coarse), (hover: none) {
+@media (pointer: coarse), (hover: none) {
   .sheet-resize-handle {
     width: 104px;
     height: 48px;
@@ -1342,6 +1374,30 @@ onBeforeUnmount(() => {
   .sheet-resize-handle::after {
     width: 44px;
     height: 5px;
+  }
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .sheet-resize-handle {
+    width: 64px;
+    height: 22px;
+    opacity: 0.28;
+  }
+
+  .sheet-resize-handle::before {
+    width: 48px;
+    height: 12px;
+  }
+
+  .sheet-resize-handle::after {
+    width: 24px;
+    height: 3px;
+  }
+
+  .sheet-resize-handle:hover,
+  .sheet-resize-handle:active,
+  .sheet-resize-handle:focus-visible {
+    opacity: 1;
   }
 }
 
@@ -1362,9 +1418,10 @@ onBeforeUnmount(() => {
   gap: 2px;
   padding: 2px 4px;
   border-radius: 6px;
-  background: rgba(15, 23, 42, 0.88);
-  color: #f8fafc;
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
+  background: var(--color-bg-tooltip);
+  color: var(--color-text-primary);
+  border: 1px solid var(--color-border-default);
+  box-shadow: var(--shadow-md);
 }
 
 .sheet-ctrl-btn {
@@ -1383,12 +1440,12 @@ onBeforeUnmount(() => {
 }
 
 .sheet-ctrl-btn:hover:not(:disabled) {
-  background: rgba(255, 255, 255, 0.16);
+  background: var(--color-row-hover);
 }
 
 .sheet-ctrl-btn.active {
-  background: rgba(56, 189, 248, 0.35);
-  color: #bae6fd;
+  background: color-mix(in srgb, var(--color-accent-blue) 26%, transparent);
+  color: var(--color-accent-amber);
 }
 
 .sheet-ctrl-btn:disabled {
@@ -1486,8 +1543,8 @@ onBeforeUnmount(() => {
 .spinner {
   width: 18px;
   height: 18px;
-  border: 3px solid rgba(59, 130, 246, 0.18);
-  border-top-color: #2563eb;
+  border: 3px solid color-mix(in srgb, var(--color-accent-blue) 20%, transparent);
+  border-top-color: var(--color-accent-blue);
   border-radius: 999px;
   animation: spin 0.9s linear infinite;
 }
@@ -1544,12 +1601,12 @@ onBeforeUnmount(() => {
 }
 
 .sheet-ctx-item:hover:not(:disabled) {
-  background: rgba(56, 189, 248, 0.18);
+  background: color-mix(in srgb, var(--color-accent-blue) 18%, transparent);
 }
 
 .sheet-ctx-item.active {
-  background: rgba(56, 189, 248, 0.24);
-  color: var(--color-text-primary, #f8fafc);
+  background: color-mix(in srgb, var(--color-accent-blue) 26%, transparent);
+  color: var(--color-text-primary);
 }
 
 .sheet-ctx-item:disabled {
@@ -1566,7 +1623,7 @@ onBeforeUnmount(() => {
 
 .sheet-ctx-item.active .sheet-ctx-icon,
 .sheet-ctx-check {
-  color: #38bdf8;
+  color: var(--color-accent-blue);
 }
 
 .sheet-ctx-label {

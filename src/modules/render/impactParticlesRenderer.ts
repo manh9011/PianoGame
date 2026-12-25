@@ -60,7 +60,7 @@ export const IMPACT_RAY_VARIANTS = [
   { color: '#ff991f', outerRx: 15, outerRy: 48, coreRx: 4, coreRy: 41, glowRx: 23, glowRy: 58, alpha: 0.82 },
 ] as const
 
-type ImpactRayVariant = typeof IMPACT_RAY_VARIANTS[number]
+type ImpactRayVariant = Omit<typeof IMPACT_RAY_VARIANTS[number], 'color'> & { readonly color: string }
 type SpriteCanvas = HTMLCanvasElement | OffscreenCanvas
 type CanvasFactory = (width: number, height: number) => SpriteCanvas
 type ImpactSpriteBundle = {
@@ -133,7 +133,7 @@ function get2dContext(canvas: SpriteCanvas) {
   return canvas.getContext('2d') as Canvas2DContext | null
 }
 
-function createRaySprite(variant: ImpactRayVariant, createCanvas: CanvasFactory) {
+function createRaySprite(variant: ImpactRayVariant, createCanvas: CanvasFactory, midColor = IMPACT_LIGHT_COLOR, coreColor = IMPACT_LIGHT_CORE_COLOR) {
   const canvas = createCanvas(IMPACT_RAY_SPRITE_SIZE, IMPACT_RAY_SPRITE_SIZE)
   const ctx = get2dContext(canvas)
   if (!ctx) return canvas
@@ -143,7 +143,7 @@ function createRaySprite(variant: ImpactRayVariant, createCanvas: CanvasFactory)
 
   const outer = ctx.createRadialGradient(center, center, 0, center, center, center * 0.85)
   outer.addColorStop(0, withAlpha(variant.color, 0.86 * variant.alpha))
-  outer.addColorStop(0.36, withAlpha(IMPACT_LIGHT_COLOR, 0.5 * variant.alpha))
+  outer.addColorStop(0.36, withAlpha(midColor, 0.5 * variant.alpha))
   outer.addColorStop(1, 'rgba(255,255,255,0)')
   ctx.fillStyle = outer
   ctx.beginPath()
@@ -152,7 +152,7 @@ function createRaySprite(variant: ImpactRayVariant, createCanvas: CanvasFactory)
 
   const core = ctx.createRadialGradient(center, center, 0, center, center, center * 0.55)
   core.addColorStop(0, `rgba(255,255,255,${0.96 * variant.alpha})`)
-  core.addColorStop(0.38, withAlpha(IMPACT_LIGHT_CORE_COLOR, 0.88 * variant.alpha))
+  core.addColorStop(0.38, withAlpha(coreColor, 0.88 * variant.alpha))
   core.addColorStop(1, 'rgba(255,255,255,0)')
   ctx.fillStyle = core
   ctx.beginPath()
@@ -162,7 +162,7 @@ function createRaySprite(variant: ImpactRayVariant, createCanvas: CanvasFactory)
   return canvas
 }
 
-function createRayGlowSprite(variant: ImpactRayVariant, createCanvas: CanvasFactory) {
+function createRayGlowSprite(variant: ImpactRayVariant, createCanvas: CanvasFactory, midColor = IMPACT_LIGHT_COLOR, edgeColor = IMPACT_LIGHT_EDGE_COLOR) {
   const canvas = createCanvas(IMPACT_RAY_GLOW_SPRITE_SIZE, IMPACT_RAY_GLOW_SPRITE_SIZE)
   const ctx = get2dContext(canvas)
   if (!ctx) return canvas
@@ -171,14 +171,14 @@ function createRayGlowSprite(variant: ImpactRayVariant, createCanvas: CanvasFact
   ctx.globalCompositeOperation = 'lighter'
   ctx.shadowColor = withAlpha(variant.color, 0.85 * variant.alpha)
   ctx.shadowBlur = 22
-  ctx.fillStyle = withAlpha(IMPACT_LIGHT_EDGE_COLOR, 0.3 * variant.alpha)
+  ctx.fillStyle = withAlpha(edgeColor, 0.3 * variant.alpha)
   ctx.beginPath()
   ctx.ellipse(center, center, variant.glowRx, variant.glowRy, 0, 0, Math.PI * 2)
   ctx.fill()
 
   ctx.shadowColor = withAlpha(variant.color, 0.7 * variant.alpha)
   ctx.shadowBlur = 14
-  ctx.fillStyle = withAlpha(IMPACT_LIGHT_COLOR, 0.18 * variant.alpha)
+  ctx.fillStyle = withAlpha(midColor, 0.18 * variant.alpha)
   ctx.beginPath()
   ctx.ellipse(center, center, variant.glowRx * 0.72, variant.glowRy * 0.8, 0, 0, Math.PI * 2)
   ctx.fill()
@@ -201,7 +201,7 @@ function createCombinedRayAtlas(rays: SpriteCanvas[], glows: SpriteCanvas[], cre
   return canvas
 }
 
-function createFloatSprite(variant: ImpactRayVariant, createCanvas: CanvasFactory) {
+function createFloatSprite(variant: ImpactRayVariant, createCanvas: CanvasFactory, edgeColor = IMPACT_LIGHT_EDGE_COLOR) {
   const canvas = createCanvas(IMPACT_FLOAT_SPRITE_SIZE, IMPACT_FLOAT_SPRITE_SIZE)
   const ctx = get2dContext(canvas)
   if (!ctx) return canvas
@@ -210,7 +210,7 @@ function createFloatSprite(variant: ImpactRayVariant, createCanvas: CanvasFactor
   const glow = ctx.createRadialGradient(center, center, 0, center, center, center)
   glow.addColorStop(0, `rgba(255,255,255,${0.92 * variant.alpha})`)
   glow.addColorStop(0.32, withAlpha(variant.color, 0.72 * variant.alpha))
-  glow.addColorStop(0.72, withAlpha(IMPACT_LIGHT_EDGE_COLOR, 0.22 * variant.alpha))
+  glow.addColorStop(0.72, withAlpha(edgeColor, 0.22 * variant.alpha))
   glow.addColorStop(1, 'rgba(255,255,255,0)')
   ctx.globalCompositeOperation = 'lighter'
   ctx.fillStyle = glow
@@ -439,34 +439,75 @@ export function drawImpactParticlesStateless(
   ctx.restore()
 }
 
-function createImpactSprites(createCanvas: CanvasFactory): ImpactSpriteBundle {
-  const raySprites = IMPACT_RAY_VARIANTS.map(variant => createRaySprite(variant, createCanvas))
-  const rayGlowSprites = IMPACT_RAY_VARIANTS.map(variant => createRayGlowSprite(variant, createCanvas))
+function buildPaletteVariants(palette: readonly [string, string, string]): ImpactRayVariant[] {
+  const [core, mid, edge] = palette
+  return IMPACT_RAY_VARIANTS.map((v, idx) => ({
+    ...v,
+    color: idx % 3 === 0 ? core : idx % 3 === 1 ? mid : edge,
+  }))
+}
+
+function createImpactSprites(createCanvas: CanvasFactory, palette?: readonly [string, string, string]): ImpactSpriteBundle {
+  const isCustom = Boolean(palette)
+  const variants = isCustom ? buildPaletteVariants(palette!) : IMPACT_RAY_VARIANTS
+  const coreColor = isCustom ? palette![0] : IMPACT_LIGHT_CORE_COLOR
+  const midColor = isCustom ? palette![1] : IMPACT_LIGHT_COLOR
+  const edgeColor = isCustom ? palette![2] : IMPACT_LIGHT_EDGE_COLOR
+  const raySprites = variants.map(variant => createRaySprite(variant, createCanvas, midColor, coreColor))
+  const rayGlowSprites = variants.map(variant => createRayGlowSprite(variant, createCanvas, midColor, edgeColor))
   return {
     raySprites,
     rayGlowSprites,
     // ponytail: three glow intensities packed into one atlas keep every ray/burst,
     // halve per-frame blits without creating 90 extra canvas contexts.
     rayCombinedAtlas: createCombinedRayAtlas(raySprites, rayGlowSprites, createCanvas),
-    floatSprites: IMPACT_RAY_VARIANTS.map(variant => createFloatSprite(variant, createCanvas)),
+    floatSprites: variants.map(variant => createFloatSprite(variant, createCanvas, edgeColor)),
   }
 }
 
 let offscreenImpactSprites: ImpactSpriteBundle | null | undefined
+const customPaletteSpriteCache = new Map<string, ImpactSpriteBundle>()
+const MAX_CACHED_PALETTES = 6
 
-function getOffscreenImpactSprites() {
-  if (offscreenImpactSprites !== undefined) return offscreenImpactSprites
-  if (typeof OffscreenCanvas === 'undefined') {
-    offscreenImpactSprites = null
+function isDefaultPalette(palette?: readonly [string, string, string]): boolean {
+  if (!palette) return true
+  return (
+    palette[0].toLowerCase() === IMPACT_LIGHT_CORE_COLOR.toLowerCase()
+    && palette[1].toLowerCase() === IMPACT_LIGHT_COLOR.toLowerCase()
+    && palette[2].toLowerCase() === IMPACT_LIGHT_EDGE_COLOR.toLowerCase()
+  )
+}
+
+export function getSharedImpactSprites(palette?: readonly [string, string, string]): ImpactSpriteBundle | null {
+  if (typeof OffscreenCanvas === 'undefined') return null
+  if (isDefaultPalette(palette)) {
+    if (offscreenImpactSprites !== undefined) return offscreenImpactSprites
+    try {
+      offscreenImpactSprites = createImpactSprites(offscreenCanvasFactory)
+    } catch {
+      offscreenImpactSprites = null
+    }
     return offscreenImpactSprites
   }
 
-  try {
-    offscreenImpactSprites = createImpactSprites(offscreenCanvasFactory)
-  } catch {
-    offscreenImpactSprites = null
+  const key = palette!.map(c => c.trim().toLowerCase()).join('|')
+  const cached = customPaletteSpriteCache.get(key)
+  if (cached) {
+    customPaletteSpriteCache.delete(key)
+    customPaletteSpriteCache.set(key, cached)
+    return cached
   }
-  return offscreenImpactSprites
+  try {
+    const bundle = createImpactSprites(offscreenCanvasFactory, palette!)
+    customPaletteSpriteCache.set(key, bundle)
+    if (customPaletteSpriteCache.size > MAX_CACHED_PALETTES) {
+      const oldest = customPaletteSpriteCache.keys().next().value
+      if (oldest !== undefined) customPaletteSpriteCache.delete(oldest)
+    }
+    return bundle
+  } catch {
+    return getSharedImpactSprites()
+  }
 }
 
 export function drawImpactParticlesStatelessWithSprites(
@@ -476,8 +517,9 @@ export function drawImpactParticlesStatelessWithSprites(
   height: number,
   yOffset = 0,
   reduceMotion = false,
+  palette?: readonly [string, string, string],
 ) {
-  drawImpactParticlesStateless(ctx, notes, currentUs, height, yOffset, getOffscreenImpactSprites() ?? undefined, reduceMotion)
+  drawImpactParticlesStateless(ctx, notes, currentUs, height, yOffset, getSharedImpactSprites(palette) ?? undefined, reduceMotion)
 }
 
 export function createImpactParticleRenderer(createCanvas: CanvasFactory | null = null, random: () => number = Math.random) {

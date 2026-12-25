@@ -202,8 +202,8 @@ function clearAllUserBookmarks() {
   gap: 0.75rem;
   padding: 0.75rem 1rem;
   border-radius: 8px;
-  background: rgba(0, 0, 0, 0.2);
-  border: 1px solid rgba(255, 255, 255, 0.1);
+  background: var(--color-bg-subtle);
+  border: 1px solid var(--color-border-default);
 }
 
 .bookmark-item i {
@@ -239,7 +239,7 @@ function clearAllUserBookmarks() {
   font-weight: 600;
   padding: 0.1rem 0.5rem;
   border-radius: 999px;
-  background: rgba(255, 255, 255, 0.08);
+  background: var(--color-row-hover);
   color: var(--color-text-secondary);
 }
 

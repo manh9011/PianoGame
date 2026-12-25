@@ -2,7 +2,12 @@
 import { computed, onBeforeUnmount, onMounted, ref, watch } from 'vue'
 import { usePlayerStore } from '../../stores/playerStore'
 import { useSettingsStore } from '../../stores/settingsStore'
+import { useThemeStore } from '../../stores/themeStore'
 import { useFreePlayStore, getFreePlayTrackLoopDurationUs } from '../../stores/freePlayStore'
+import { drawPatternOverlay } from '../../modules/render/surfacePatterns'
+import { getCachedThemeImage, unsubscribeThemeImage } from '../../modules/theme/themeImageCache'
+import { DEFAULT_DARK_STAGE_STYLE } from '../../modules/theme/themeTypes'
+import { DEFAULT_DARK_THEME_ID } from '../../modules/theme/builtinThemes'
 import { createPianoKeys, type PianoKey } from '../../modules/render/pianoGeometry'
 import { getKeyboardLabel, getNoteLabel, getVirtualPianoNoteIdFromKey } from '../../modules/render/pianoLabels'
 import { scaleVelocity } from '../../modules/settings/musicDevices'
@@ -46,7 +51,45 @@ const whiteKeys = keys.filter(k => !k.black)
 const blackKeys = keys.filter(k => k.black)
 const player = usePlayerStore()
 const settings = useSettingsStore()
+const themeStore = useThemeStore()
 const freePlay = useFreePlayStore()
+const kbTheme = computed(() => themeStore.effectiveTheme.keyboard)
+const keyboardHitLineColor = computed(() => {
+  const theme = themeStore.effectiveTheme
+  if (theme.id === DEFAULT_DARK_THEME_ID && theme.stage.hitLineActiveColor === DEFAULT_DARK_STAGE_STYLE.hitLineActiveColor) {
+    return '#e01b24'
+  }
+  return theme.stage.hitLineActiveColor || '#e01b24'
+})
+let activeKbOverlayKey = ''
+function onKbOverlayReady() {
+  invalidateKeyboardBaseLayer()
+  requestDraw()
+}
+function getKbOverlayImage(): { img: HTMLImageElement | null; key: string } {
+  const src = kbTheme.value.overlayImage
+  if (src && src.kind !== 'none' && src.opacity > 0) {
+    const resolved = getCachedThemeImage(src, onKbOverlayReady)
+    if (activeKbOverlayKey && activeKbOverlayKey !== resolved.key) {
+      unsubscribeThemeImage(activeKbOverlayKey, onKbOverlayReady)
+    }
+    activeKbOverlayKey = resolved.key
+    return { img: resolved.img, key: resolved.img ? resolved.key : '' }
+  }
+  if (activeKbOverlayKey) {
+    unsubscribeThemeImage(activeKbOverlayKey, onKbOverlayReady)
+    activeKbOverlayKey = ''
+  }
+  return { img: null, key: '' }
+}
+watch(kbTheme, () => {
+  invalidateKeyboardBaseLayer()
+  requestDraw()
+}, { deep: true })
+watch(keyboardHitLineColor, () => {
+  invalidateKeyboardBaseLayer()
+  requestDraw()
+})
 const canvasRef = ref<HTMLCanvasElement | null>(null)
 const pointerNotes = new Map<number, number>()
 const pressedComputerKeys = new Set<string>()
@@ -443,8 +486,16 @@ function roundedRect(ctx: CanvasRenderingContext2D, x: number, y: number, w: num
   ctx.closePath()
 }
 
-function drawWhiteKey(ctx: CanvasRenderingContext2D, rect: KeyRect, isActive = active(rect.key.noteId), isDisabled = isKeyDisabled(rect.key.noteId), pressFlash = 0) {
+function drawWhiteKey(
+  ctx: CanvasRenderingContext2D,
+  rect: KeyRect,
+  isActive = active(rect.key.noteId),
+  isDisabled = isKeyDisabled(rect.key.noteId),
+  pressFlash = 0,
+  skipLabel = false,
+) {
   const { key, x, y, width, height } = rect
+  const kb = kbTheme.value
   const drawX = x + 0.25
   const drawY = y - keyboardWhiteKeyTopOffset()
   const drawWidth = Math.max(0, width - 0.5)
@@ -456,22 +507,38 @@ function drawWhiteKey(ctx: CanvasRenderingContext2D, rect: KeyRect, isActive = a
     fill.addColorStop(0, color)
     fill.addColorStop(1, color)
   } else if (isDisabled) {
-    fill.addColorStop(0, '#42433f')
-    fill.addColorStop(0.08, '#555650')
-    fill.addColorStop(0.88, '#4b4c47')
-    fill.addColorStop(1, '#343530')
+    const baseHex = typeof kb.whiteKeyBottomColor === 'string' && /^#[\da-f]{3,6}$/i.test(kb.whiteKeyBottomColor.trim())
+      ? kb.whiteKeyBottomColor.trim()
+      : ''
+    if (baseHex && themeStore.effectiveTheme.id !== DEFAULT_DARK_THEME_ID) {
+      fill.addColorStop(0, shadeColor(baseHex, -56))
+      fill.addColorStop(0.08, shadeColor(baseHex, -48))
+      fill.addColorStop(0.88, shadeColor(baseHex, -52))
+      fill.addColorStop(1, shadeColor(baseHex, -60))
+    } else {
+      fill.addColorStop(0, '#42433f')
+      fill.addColorStop(0.08, '#555650')
+      fill.addColorStop(0.88, '#4b4c47')
+      fill.addColorStop(1, '#343530')
+    }
   } else {
-    fill.addColorStop(0, '#e3e4df')
-    fill.addColorStop(0.08, '#f7f7f3')
-    fill.addColorStop(0.88, '#f1f1ed')
-    fill.addColorStop(1, '#d7d8d2')
+    fill.addColorStop(0, kb.whiteKeyBottomColor || '#e3e4df')
+    fill.addColorStop(0.08, kb.whiteKeyTopColor || '#f7f7f3')
+    fill.addColorStop(0.88, kb.whiteKeyTopColor || '#f1f1ed')
+    fill.addColorStop(1, kb.whiteKeyBottomColor || '#d7d8d2')
   }
 
   roundedRect(ctx, drawX, drawY, drawWidth, drawHeight, 4)
+  ctx.save()
+  if (drawActive && kb.activeKeyGlow) {
+    ctx.shadowColor = activeColor(key.noteId)
+    ctx.shadowBlur = 10
+  }
   ctx.fillStyle = fill
   ctx.fill()
+  ctx.restore()
   ctx.lineWidth = 1
-  ctx.strokeStyle = isDisabled ? '#111111' : '#000000'
+  ctx.strokeStyle = isDisabled ? '#111111' : (kb.whiteKeyBorderColor || '#000000')
   ctx.stroke()
 
   if (drawActive) {
@@ -502,7 +569,7 @@ function drawWhiteKey(ctx: CanvasRenderingContext2D, rect: KeyRect, isActive = a
     ctx.fill()
   }
 
-  if (settings.showKeyLabels && (settings.keyLabelMode !== 'finger-hint' || drawActive)) drawWhiteLabel(ctx, rect, drawActive)
+  if (!skipLabel && settings.showKeyLabels && (settings.keyLabelMode !== 'finger-hint' || drawActive)) drawWhiteLabel(ctx, rect, drawActive)
 }
 
 function drawWhiteLabel(ctx: CanvasRenderingContext2D, rect: KeyRect, isActive = active(rect.key.noteId)) {
@@ -517,8 +584,8 @@ function drawWhiteLabel(ctx: CanvasRenderingContext2D, rect: KeyRect, isActive =
   ctx.textAlign = 'center'
   ctx.textBaseline = 'middle'
   const labelY = height * (isActive ? 0.93 : 0.9)
-  const strokeStyle = isActive ? 'rgba(255,255,255,0.8)' : 'rgba(255,255,255,1)'
-  const fillStyle = isActive ? 'rgba(0,0,0,0.92)' : 'rgba(0,0,0,0.9)'
+  const strokeStyle = isActive ? 'rgba(255,255,255,0.8)' : 'rgba(255,255,255,0.92)'
+  const fillStyle = isActive ? 'rgba(0,0,0,0.92)' : (kbTheme.value.whiteLabelColor || 'rgba(0,0,0,0.9)')
   drawTextSprite(ctx, {
     text: label,
     maxWidth: Math.max(1, width - 2),
@@ -572,23 +639,31 @@ function drawBlackKey(ctx: CanvasRenderingContext2D, rect: KeyRect, isDown = act
   ctx.shadowOffsetX = 0
   ctx.shadowOffsetY = drawDown ? 1 : isDisabled ? 0.5 : 1.5
 
+  const kb = kbTheme.value
   const img = drawDown ? blackKeyPressedImage : blackKeyRaisedImage
-  if (img && img.complete && img.naturalWidth > 0) {
+  if (!kb.useCustomBlackKeyColors && img && img.complete && img.naturalWidth > 0) {
     ctx.drawImage(img, bx, by, bw, bh)
   } else {
+    const topCol = kb.useCustomBlackKeyColors ? (kb.blackKeyTopColor || '#303030') : '#303030'
+    const botCol = kb.useCustomBlackKeyColors ? (kb.blackKeyBottomColor || '#050505') : '#000000'
     const body = ctx.createLinearGradient(bx, by, bx + bw, by + bh)
     if (drawDown) {
-      body.addColorStop(0, shadeColor('#303030', -35))
-      body.addColorStop(0.55, '#0a0a0a')
-      body.addColorStop(1, '#020202')
+      body.addColorStop(0, shadeColor(topCol, -28))
+      body.addColorStop(0.55, shadeColor(botCol, 8))
+      body.addColorStop(1, botCol)
     } else {
-      body.addColorStop(0, '#303030')
-      body.addColorStop(0.5, '#070707')
-      body.addColorStop(1, '#000000')
+      body.addColorStop(0, topCol)
+      body.addColorStop(0.52, shadeColor(botCol, 12))
+      body.addColorStop(1, botCol)
     }
     pathBlackKeyLip(ctx, bx, by, bw, bh)
     ctx.fillStyle = body
     ctx.fill()
+    if (kb.useCustomBlackKeyColors && !drawDown) {
+      ctx.strokeStyle = 'rgba(255,255,255,0.22)'
+      ctx.lineWidth = 1
+      ctx.stroke()
+    }
   }
 
   ctx.shadowColor = 'transparent'
@@ -642,7 +717,7 @@ function drawBlackLabel(ctx: CanvasRenderingContext2D, rect: KeyRect, isActive =
   ctx.textBaseline = 'middle'
   const labelY = height * (isActive ? 0.83 : 0.8)
   const strokeStyle = isActive ? 'rgba(0,0,0,0.45)' : 'rgba(0,0,0,0.75)'
-  const fillStyle = isActive ? 'rgba(255,255,255,0.92)' : 'rgba(245,245,245,0.9)'
+  const fillStyle = isActive ? 'rgba(255,255,255,0.92)' : (kbTheme.value.blackLabelColor || 'rgba(245,245,245,0.9)')
   drawTextSprite(ctx, {
     text: label,
     maxWidth: Math.max(1, width - 2),
@@ -774,6 +849,8 @@ function drawBlackKeyLayer(ctx: CanvasRenderingContext2D) {
 function getKeyboardBaseCacheKey() {
   const range = keyboardRange.value
   const vp = keyboardViewport.value
+  const kb = kbTheme.value
+  const ov = getKbOverlayImage()
   return [
     Math.round(logicalWidth),
     Math.round(logicalHeight),
@@ -788,6 +865,18 @@ function getKeyboardBaseCacheKey() {
     settings.customNoteNamesText,
     settings.keyLabelSize,
     currentKeySignatureAccidentals(),
+    kb.whiteKeyTopColor,
+    kb.whiteKeyBottomColor,
+    kb.whiteKeyBorderColor,
+    kb.useCustomBlackKeyColors ? `${kb.blackKeyTopColor}|${kb.blackKeyBottomColor}` : 'png',
+    kb.whiteLabelColor,
+    kb.blackLabelColor,
+    kb.pattern,
+    kb.patternOpacity,
+    kb.patternColor,
+    ov.key,
+    kb.overlayImage.opacity,
+    keyboardHitLineColor.value,
   ].join(':')
 }
 
@@ -803,11 +892,74 @@ function buildKeyboardBaseLayer(cacheKey: string) {
   const ctx = canvas.getContext('2d')
   if (!ctx) return null
 
+  const kb = kbTheme.value
+  const ov = getKbOverlayImage()
+  const hasWhiteSurfaceOverlay =
+    (kb.pattern !== 'none' && kb.patternOpacity > 0) ||
+    Boolean(ov.img && kb.overlayImage.opacity > 0)
+
   if (!props.transparentBackground) {
     ctx.fillStyle = '#000000'
     ctx.fillRect(0, 0, logicalWidth, logicalHeight)
   }
-  for (const key of visibleWhiteKeys.value) drawWhiteKey(ctx, keyRect(key), false, isKeyDisabled(key.noteId))
+  for (const key of visibleWhiteKeys.value) {
+    drawWhiteKey(ctx, keyRect(key), false, isKeyDisabled(key.noteId), 0, hasWhiteSurfaceOverlay)
+  }
+
+  if (hasWhiteSurfaceOverlay) {
+    const enabledRects = visibleWhiteKeys.value
+      .filter(k => !isKeyDisabled(k.noteId))
+      .map(k => keyRect(k))
+    if (enabledRects.length) {
+      ctx.save()
+      ctx.beginPath()
+      const topOffset = keyboardWhiteKeyTopOffset()
+      for (const r of enabledRects) {
+        const dy = r.y - topOffset
+        ctx.rect(r.x + 0.25, dy, Math.max(0, r.width - 0.5), Math.max(0, r.height - 0.5 - dy))
+      }
+      ctx.clip()
+      if (kb.pattern !== 'none' && kb.patternOpacity > 0) {
+        drawPatternOverlay(ctx, kb.pattern, kb.patternColor || '#64748b', kb.patternOpacity, 0, 0, logicalWidth, logicalHeight)
+      }
+      if (ov.img && kb.overlayImage.opacity > 0) {
+        const ir = ov.img.naturalWidth / Math.max(1, ov.img.naturalHeight)
+        const br = logicalWidth / Math.max(1, logicalHeight)
+        let dw = logicalWidth
+        let dh = logicalHeight
+        let dx = 0
+        let dy = 0
+        if (ir > br) {
+          dw = logicalHeight * ir
+          dx = (logicalWidth - dw) / 2
+        } else {
+          dh = logicalWidth / ir
+          dy = (logicalHeight - dh) / 2
+        }
+        ctx.globalAlpha = Math.max(0, Math.min(1, kb.overlayImage.opacity))
+        ctx.drawImage(ov.img, dx, dy, dw, dh)
+        ctx.globalAlpha = 1
+      }
+      ctx.restore()
+
+      // Re-stroke key dividers and redraw labels cleanly above overlay
+      ctx.save()
+      ctx.lineWidth = 1
+      ctx.strokeStyle = kb.whiteKeyBorderColor || '#000000'
+      for (const r of enabledRects) {
+        const dy = r.y - topOffset
+        roundedRect(ctx, r.x + 0.25, dy, Math.max(0, r.width - 0.5), Math.max(0, r.height - 0.5 - dy), 4)
+        ctx.stroke()
+      }
+      ctx.restore()
+    }
+    if (settings.showKeyLabels && settings.keyLabelMode !== 'finger-hint') {
+      for (const key of visibleWhiteKeys.value) {
+        drawWhiteLabel(ctx, keyRect(key), false)
+      }
+    }
+  }
+
   drawBlackKeyLayer(ctx)
   keyboardBaseCanvas = canvas
   keyboardBaseKey = cacheKey
@@ -833,7 +985,7 @@ function ensureKeyboardBlackLayer() {
   return canvas
 }
 function drawHitLine(ctx: CanvasRenderingContext2D) {
-  drawKeyboardHitLine(ctx, logicalWidth)
+  drawKeyboardHitLine(ctx, logicalWidth, keyboardHitLineColor.value)
 }
 
 function drawMelodyWaitHighlight(ctx: CanvasRenderingContext2D, key: PianoKey, note: SessionNote) {
@@ -1358,6 +1510,10 @@ onMounted(() => {
 
 onBeforeUnmount(() => {
   releaseAllInput()
+  if (activeKbOverlayKey) {
+    unsubscribeThemeImage(activeKbOverlayKey, onKbOverlayReady)
+    activeKbOverlayKey = ''
+  }
   window.removeEventListener('blur', releaseAllInput)
   window.removeEventListener('keydown', onComputerKeyDown)
   window.removeEventListener('keyup', onComputerKeyUp)
@@ -1389,7 +1545,7 @@ onBeforeUnmount(() => {
 </template>
 
 <style scoped>
-.keyboard { position: relative; height: var(--keyboard-height, 150px); user-select: none; touch-action: none; background: #000000; }
+.keyboard { position: relative; height: var(--keyboard-height, 150px); user-select: none; touch-action: none; background: var(--color-bg-page, #000000); }
 .keyboard--transparent { background: transparent; }
 .keyboard-canvas { display: block; width: 100%; height: 100%; touch-action: none; }
 </style>

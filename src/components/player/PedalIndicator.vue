@@ -132,7 +132,7 @@ const softOn = computed(() => {
   left: 14px;
   right: 14px;
   height: 2px;
-  background: rgba(255, 255, 255, 0.3);
+  background: var(--color-border-strong);
   z-index: 0;
 }
 
@@ -145,7 +145,7 @@ const softOn = computed(() => {
 }
 
 .pedal-label {
-  color: rgba(255, 255, 255, 0.7);
+  color: var(--color-text-secondary);
   font-size: 13px;
   font-weight: 800;
   letter-spacing: 1.5px;
@@ -157,13 +157,13 @@ const softOn = computed(() => {
   width: 28px;
   height: 28px;
   border-radius: 50%;
-  background: #2a2a2a;
-  border: 2.5px solid rgba(255, 255, 255, 0.3);
+  background: var(--color-bg-elevated-2);
+  border: 2.5px solid var(--color-border-strong);
 }
 
 .pedal-circle.active {
-  background: #FFD700;
-  border-color: #FFF;
-  box-shadow: 0 0 15px rgba(255, 215, 0, 0.8), 0 0 5px rgba(255, 215, 0, 0.4);
+  background: var(--color-accent-amber);
+  border-color: var(--color-text-primary);
+  box-shadow: 0 0 15px color-mix(in srgb, var(--color-accent-amber) 80%, transparent), 0 0 5px color-mix(in srgb, var(--color-accent-amber) 40%, transparent);
 }
 </style>

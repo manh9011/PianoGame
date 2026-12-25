@@ -4,7 +4,7 @@ import { Midi } from '@tonejs/midi'
 import { writeMidi } from 'midi-file'
 import { createSheetSource, filterSheetSourceTracks } from '../src/modules/sheet/sheetSource'
 import { createVoicePlans } from '../src/modules/sheet/voiceStaffPartition'
-import { buildMusicXmlFromVoicePlans } from '../src/modules/sheet/voicePlansToMusicXml'
+import { buildMusicXmlFromVoicePlans, spellPitch, spelledPitchToMidi } from '../src/modules/sheet/voicePlansToMusicXml'
 import { rewriteMusicXmlWithNoteLabels } from '../src/modules/sheet/sheetNoteLabels'
 import { applyMusicXmlExportMetadata } from '../src/modules/musicxml/musicXmlExportMetadata'
 import type { SheetSourceModel, SheetVoicePlan } from '../src/modules/sheet/sheetTypes'
@@ -1667,4 +1667,399 @@ test('emits double barline (light-light) before key signature changes with diffe
     assert.doesNotMatch(measures[2][2], /light-light/)
     assert.match(measures[3][2], /<barline location="right"><bar-style>light-heavy<\/bar-style><\/barline>$/)
   }
+})
+
+test('spellPitch preserves exact MIDI pitch across all 128 MIDI notes and 15 key signatures including Cb/B# boundaries', () => {
+  for (let fifths = -7; fifths <= 7; fifths += 1) {
+    for (let midi = 0; midi <= 127; midi += 1) {
+      const spelled = spellPitch(midi, fifths)
+      assert.equal(
+        spelledPitchToMidi(spelled),
+        midi,
+        `pitch round-trip failed for midi=${midi}, fifths=${fifths}: got ${spelled.step}${spelled.alter}@${spelled.octave}`,
+      )
+    }
+  }
+
+  assert.deepEqual(spellPitch(59, -5), { step: 'C', alter: -1, octave: 4 }) // Cb4 = MIDI 59 (not Cb3)
+  assert.deepEqual(spellPitch(60, 6), { step: 'B', alter: 1, octave: 3 }) // B#3 = MIDI 60 (not B#4)
+  assert.deepEqual(spellPitch(60, -7), { step: 'D', alter: -2, octave: 4 }) // Dbb4 = MIDI 60
+  assert.deepEqual(spellPitch(64, -5), { step: 'F', alter: -1, octave: 4 }) // Fb4 = MIDI 64
+  assert.deepEqual(spellPitch(65, 5), { step: 'E', alter: 1, octave: 4 }) // E#4 = MIDI 65
+})
+
+test('emitted MusicXML preserves exact octave for Cb in Db major and B# in F# major', () => {
+  const STEPS: Record<string, number> = { C: 0, D: 2, E: 4, F: 5, G: 7, A: 9, B: 11 }
+  const parseXmlMidis = (xml: string): number[] =>
+    [...xml.matchAll(/<pitch><step>([A-G])<\/step>(?:<alter>(-?\d+)<\/alter>)?<octave>(-?\d+)<\/octave><\/pitch>/gi)]
+      .map(m => (Number(m[3]) + 1) * 12 + STEPS[m[1]] + (m[2] ? Number(m[2]) : 0))
+
+  const dbModel = makeModel({
+    keySignatures: [{ tick: 0, key: 'Db', scale: 'major' }],
+  })
+  const dbPlans: SheetVoicePlan[] = [
+    {
+      id: 1,
+      staff: 1,
+      clef: 'treble',
+      name: 'RH Voice 1',
+      channel: 0,
+      program: 0,
+      events: [
+        { startTick: 0, endTick: 1920, channel: 0, velocity: 85, pitches: [59, 63, 66, 70], sourceTrackIndexes: [0] },
+      ],
+      controls: [],
+      programs: [],
+      pitchBends: [],
+    },
+  ]
+  const dbXml = buildMusicXmlFromVoicePlans(dbModel, dbPlans)
+  assert.match(dbXml, /<pitch><step>C<\/step><alter>-1<\/alter><octave>4<\/octave><\/pitch>/)
+  assert.deepEqual(parseXmlMidis(dbXml), [59, 63, 66, 70])
+
+  const fsModel = makeModel({
+    keySignatures: [{ tick: 0, key: 'F#', scale: 'major' }],
+  })
+  const fsPlans: SheetVoicePlan[] = [
+    {
+      id: 1,
+      staff: 1,
+      clef: 'treble',
+      name: 'RH Voice 1',
+      channel: 0,
+      program: 0,
+      events: [
+        { startTick: 0, endTick: 1920, channel: 0, velocity: 85, pitches: [60, 64, 67], sourceTrackIndexes: [0] },
+      ],
+      controls: [],
+      programs: [],
+      pitchBends: [],
+    },
+  ]
+  const fsXml = buildMusicXmlFromVoicePlans(fsModel, fsPlans)
+  assert.match(fsXml, /<pitch><step>B<\/step><alter>1<\/alter><octave>3<\/octave><\/pitch>/)
+  assert.deepEqual(parseXmlMidis(fsXml), [60, 64, 67])
+})
+
+test('quantizes 8-note 32nd-note runs into a single voice with 4+4 secondary beaming', () => {
+  const buf = buildMidiBuffer((midi, ppq) => {
+    const track = midi.addTrack()
+    // Slightly humanized 32nd-note scale across beat 1 (ppq=480, ideal slot = 60 ticks)
+    const offsets = [0, 58, 118, 177, 238, 297, 357, 416]
+    const pitches = [60, 62, 64, 65, 67, 69, 71, 72]
+    for (let i = 0; i < offsets.length; i += 1) {
+      track.addNote({ midi: pitches[i], ticks: offsets[i], durationTicks: 54, velocity: 0.78 })
+    }
+    track.addNote({ midi: 74, ticks: ppq, durationTicks: ppq * 3, velocity: 0.8 })
+  })
+
+  const source = createSheetSource(buf)
+  const plans = createVoicePlans(source)
+  const rhPlans = plans.filter(p => p.staff === 1)
+  assert.equal(rhPlans.length, 1, '32nd-note run must stay in 1 single voice without jumping voices')
+
+  const xml = buildMusicXmlFromVoicePlans(source, plans)
+  assertMeasureDurationInvariant(xml, [96])
+  const pitched = [...xml.matchAll(/<note\b[^>]*>([\s\S]*?)<\/note>/gi)]
+    .map(m => m[1])
+    .filter(n => !/<rest\b/.test(n))
+  assert.equal(pitched.length, 9)
+
+  for (let i = 0; i < 8; i += 1) {
+    assert.match(pitched[i], /<duration>3<\/duration>/)
+    assert.match(pitched[i], /<type>32nd<\/type>/)
+  }
+
+  // Primary beam 1 stays connected across all 8 thirty-second notes
+  assert.match(pitched[0], /<beam number="1">begin<\/beam><beam number="2">begin<\/beam><beam number="3">begin<\/beam>/)
+  assert.match(pitched[3], /<beam number="1">continue<\/beam><beam number="2">end<\/beam><beam number="3">end<\/beam>/)
+  assert.match(pitched[4], /<beam number="1">continue<\/beam><beam number="2">begin<\/beam><beam number="3">begin<\/beam>/)
+  assert.match(pitched[7], /<beam number="1">end<\/beam><beam number="2">end<\/beam><beam number="3">end<\/beam>/)
+})
+
+test('preserves mixed 16th/32nd and dotted-16th/32nd rhythms in one voice without grace-note swallowing', () => {
+  const buf = buildMidiBuffer((midi, ppq) => {
+    const track = midi.addTrack()
+    // Beat 1: [0, 0.25, 0.5, 0.75, 0.875] -> 16th, 16th, 16th, 32nd, 32nd
+    track.addNote({ midi: 60, ticks: 0, durationTicks: 115, velocity: 0.75 })
+    track.addNote({ midi: 62, ticks: 120, durationTicks: 115, velocity: 0.75 })
+    track.addNote({ midi: 64, ticks: 240, durationTicks: 115, velocity: 0.75 })
+    track.addNote({ midi: 65, ticks: 360, durationTicks: 55, velocity: 0.75 })
+    track.addNote({ midi: 67, ticks: 420, durationTicks: 55, velocity: 0.75 })
+    // Beat 2: dotted-16th + 32nd + eighth ([0, 0.375, 0.5])
+    track.addNote({ midi: 69, ticks: ppq, durationTicks: 175, velocity: 0.78 })
+    track.addNote({ midi: 71, ticks: ppq + 180, durationTicks: 55, velocity: 0.78 })
+    track.addNote({ midi: 72, ticks: ppq + 240, durationTicks: 230, velocity: 0.8 })
+    // Beats 3-4: half note
+    track.addNote({ midi: 74, ticks: ppq * 2, durationTicks: ppq * 2, velocity: 0.8 })
+  })
+
+  const source = createSheetSource(buf)
+  const plans = createVoicePlans(source)
+  const rhPlans = plans.filter(p => p.staff === 1)
+  assert.equal(rhPlans.length, 1, 'mixed 16th/32nd rhythm must stay in 1 voice')
+
+  const xml = buildMusicXmlFromVoicePlans(source, plans)
+  assertMeasureDurationInvariant(xml, [96])
+  assert.doesNotMatch(xml, /<grace\b/)
+  const pitched = [...xml.matchAll(/<note\b[^>]*>([\s\S]*?)<\/note>/gi)]
+    .map(m => m[1])
+    .filter(n => !/<rest\b/.test(n))
+  assert.equal(pitched.length, 9)
+  assert.match(pitched[3], /<type>32nd<\/type>/)
+  assert.match(pitched[4], /<type>32nd<\/type>/)
+  assert.match(pitched[5], /<type>16th<\/type><dot\/>/)
+  assert.match(pitched[6], /<type>32nd<\/type>/)
+})
+
+test('does not over-quantize humanized straight 16ths into 32nd notes', () => {
+  const buf = buildMidiBuffer((midi, ppq) => {
+    const track = midi.addTrack()
+    // Slightly swung/humanized straight 16ths (0, 0.27, 0.49, 0.77)
+    const ticks = [0, 130, 235, 370]
+    const pitches = [60, 62, 64, 65]
+    for (let i = 0; i < ticks.length; i += 1) {
+      track.addNote({ midi: pitches[i], ticks: ticks[i], durationTicks: 100, velocity: 0.75 })
+    }
+    track.addNote({ midi: 67, ticks: ppq, durationTicks: ppq * 3, velocity: 0.8 })
+  })
+
+  const source = createSheetSource(buf)
+  const xml = buildMusicXmlFromVoicePlans(source, createVoicePlans(source))
+  assertMeasureDurationInvariant(xml, [96])
+  assert.doesNotMatch(xml, /<type>32nd<\/type>/)
+  assert.equal((xml.match(/<type>16th<\/type>/g) ?? []).length, 4)
+})
+
+function extractPartXml(xml: string, partId: string): string {
+  const match = xml.match(new RegExp(`<part id="${partId}">([\\s\\S]*?)<\\/part>`))
+  assert.ok(match, `expected part ${partId}`)
+  return match[1]
+}
+
+function extractPitchMidis(xml: string): number[] {
+  const stepToSemitone: Record<string, number> = { C: 0, D: 2, E: 4, F: 5, G: 7, A: 9, B: 11 }
+  return [...xml.matchAll(/<pitch><step>([A-G])<\/step>(?:<alter>(-?\d+)<\/alter>)?<octave>(-?\d+)<\/octave><\/pitch>/g)]
+    .map(m => (Number(m[3]) + 1) * 12 + stepToSemitone[m[1]] + (m[2] ? Number(m[2]) : 0))
+}
+
+function assertBalancedOctaveShifts(partXml: string, label: string): void {
+  const tokens = [...partXml.matchAll(/<clef><sign>([GF])<\/sign><line>(\d)<\/line><\/clef>|<direction(?:\s+placement="(above|below)")?><direction-type><octave-shift type="(down|up|stop)" size="8" number="1"\/><\/direction-type><staff>1<\/staff><\/direction>/g)]
+  let openCount = 0
+  let starts = 0
+  let stops = 0
+  for (const tok of tokens) {
+    if (tok[1]) {
+      assert.equal(openCount, 0, `${label}: octave-shift must be closed before clef change`)
+    } else if (tok[4] === 'down' || tok[4] === 'up') {
+      assert.equal(openCount, 0, `${label}: nested octave-shift start without stop`)
+      openCount += 1
+      starts += 1
+    } else if (tok[4] === 'stop') {
+      assert.equal(openCount, 1, `${label}: octave-shift stop without active start`)
+      openCount -= 1
+      stops += 1
+    }
+  }
+  assert.equal(openCount, 0, `${label}: octave-shift left open at end of part`)
+  assert.equal(starts, stops, `${label}: mismatched octave-shift start/stop counts`)
+}
+
+test('switches LH clef from bass to treble for sustained high passage and back', () => {
+  const ppq = 480
+  const events: SheetVoicePlan['events'] = []
+  const expectedPitches: number[] = []
+  // 2 bars low bass (C3=48), 4 bars high LH (G4=67..E5=76), 2 bars low bass (C3=48)
+  const barPitches = [
+    [48, 48, 48, 48],
+    [48, 48, 48, 48],
+    [67, 69, 71, 72],
+    [74, 72, 71, 69],
+    [67, 72, 74, 76],
+    [74, 72, 69, 67],
+    [48, 48, 48, 48],
+    [48, 48, 48, 48],
+  ]
+  for (let b = 0; b < barPitches.length; b += 1) {
+    for (let i = 0; i < 4; i += 1) {
+      const pitch = barPitches[b][i]
+      events.push({ startTick: (b * 4 + i) * ppq, endTick: (b * 4 + i + 1) * ppq, channel: 0, velocity: 75, pitches: [pitch], sourceTrackIndexes: [1] })
+      expectedPitches.push(pitch)
+    }
+  }
+  const xml = buildMusicXmlFromVoicePlans(makeModel(), [
+    {
+      id: 1,
+      staff: 1,
+      clef: 'treble',
+      name: 'RH',
+      channel: 0,
+      program: 0,
+      events: barPitches.map((_, b) => ({ startTick: b * 4 * ppq, endTick: (b + 1) * 4 * ppq, channel: 0, velocity: 80, pitches: [72], sourceTrackIndexes: [0] })),
+      controls: [],
+      programs: [],
+      pitchBends: [],
+    },
+    { id: 1, staff: 2, clef: 'bass', name: 'LH', channel: 0, program: 0, events, controls: [], programs: [], pitchBends: [] },
+  ])
+
+  const p2 = extractPartXml(xml, 'P2')
+  const clefs = [...p2.matchAll(/<clef><sign>([GF])<\/sign><line>(\d)<\/line><\/clef>/g)].map(m => `${m[1]}${m[2]}`)
+  assert.deepEqual(clefs, ['F4', 'G2', 'F4'])
+  assert.equal((p2.match(/<octave-shift\b/g) ?? []).length, 0)
+  assert.deepEqual(extractPitchMidis(p2), expectedPitches)
+  assertMeasureDurationInvariant(xml, Array(8).fill(96))
+})
+
+test('switches RH clef from treble to bass for sustained low passage and back', () => {
+  const ppq = 480
+  const events: SheetVoicePlan['events'] = []
+  const expectedPitches: number[] = []
+  // 2 bars C5 (72), 4 bars low RH (G2=43..E3=52), 2 bars C5 (72)
+  const barPitches = [
+    [72, 72, 72, 72],
+    [72, 72, 72, 72],
+    [43, 45, 47, 48],
+    [50, 48, 47, 45],
+    [43, 48, 50, 52],
+    [50, 48, 45, 43],
+    [72, 72, 72, 72],
+    [72, 72, 72, 72],
+  ]
+  for (let b = 0; b < barPitches.length; b += 1) {
+    for (let i = 0; i < 4; i += 1) {
+      const pitch = barPitches[b][i]
+      events.push({ startTick: (b * 4 + i) * ppq, endTick: (b * 4 + i + 1) * ppq, channel: 0, velocity: 80, pitches: [pitch], sourceTrackIndexes: [0] })
+      expectedPitches.push(pitch)
+    }
+  }
+  const xml = buildMusicXmlFromVoicePlans(makeModel(), [
+    { id: 1, staff: 1, clef: 'treble', name: 'RH', channel: 0, program: 0, events, controls: [], programs: [], pitchBends: [] },
+    {
+      id: 1,
+      staff: 2,
+      clef: 'bass',
+      name: 'LH',
+      channel: 0,
+      program: 0,
+      events: barPitches.map((_, b) => ({ startTick: b * 4 * ppq, endTick: (b + 1) * 4 * ppq, channel: 0, velocity: 75, pitches: [48], sourceTrackIndexes: [1] })),
+      controls: [],
+      programs: [],
+      pitchBends: [],
+    },
+  ])
+
+  const p1 = extractPartXml(xml, 'P1')
+  const clefs = [...p1.matchAll(/<clef><sign>([GF])<\/sign><line>(\d)<\/line><\/clef>/g)].map(m => `${m[1]}${m[2]}`)
+  assert.deepEqual(clefs, ['G2', 'F4', 'G2'])
+  assert.equal((p1.match(/<octave-shift\b/g) ?? []).length, 0)
+  assert.deepEqual(extractPitchMidis(p1), expectedPitches)
+  assertMeasureDurationInvariant(xml, Array(8).fill(96))
+})
+
+test('uses 8va instead of clef switch for short localized high excursion in LH', () => {
+  const ppq = 480
+  const events: SheetVoicePlan['events'] = []
+  const expectedPitches: number[] = []
+  // 2 bars C3, 1 bar with 3 high notes (B4=71, C5=72, D5=74) + rest/low, 2 bars C3
+  const seq = [
+    48, 48, 48, 48,
+    48, 48, 48, 48,
+    71, 72, 74, 48,
+    48, 48, 48, 48,
+    48, 48, 48, 48,
+  ]
+  seq.forEach((pitch, idx) => {
+    events.push({ startTick: idx * ppq, endTick: (idx + 1) * ppq, channel: 0, velocity: 75, pitches: [pitch], sourceTrackIndexes: [1] })
+    expectedPitches.push(pitch)
+  })
+  const xml = buildMusicXmlFromVoicePlans(makeModel(), [
+    { id: 1, staff: 2, clef: 'bass', name: 'LH', channel: 0, program: 0, events, controls: [], programs: [], pitchBends: [] },
+  ])
+
+  const p2 = extractPartXml(xml, 'P2')
+  assert.equal((p2.match(/<clef>/g) ?? []).length, 1, 'should not switch clef for 3 localized notes')
+  assert.match(p2, /<direction placement="above"><direction-type><octave-shift type="down" size="8" number="1"\/><\/direction-type><staff>1<\/staff><\/direction>/)
+  assert.match(p2, /<direction><direction-type><octave-shift type="stop" size="8" number="1"\/><\/direction-type><staff>1<\/staff><\/direction>/)
+  assertBalancedOctaveShifts(p2, 'P2 localized 8va')
+  assert.deepEqual(extractPitchMidis(p2), expectedPitches)
+  assertMeasureDurationInvariant(xml, Array(5).fill(96))
+})
+
+test('emits 8va for high treble passage while preserving true sounding MIDI pitch', () => {
+  const ppq = 480
+  const pitches = [60, 64, 67, 72, 88, 91, 93, 96, 95, 91, 88, 84, 72, 67, 64, 60]
+  const events: SheetVoicePlan['events'] = pitches.map((pitch, idx) => ({
+    startTick: idx * ppq,
+    endTick: (idx + 1) * ppq,
+    channel: 0,
+    velocity: 85,
+    pitches: [pitch],
+    sourceTrackIndexes: [0],
+  }))
+  const xml = buildMusicXmlFromVoicePlans(makeModel(), [
+    { id: 1, staff: 1, clef: 'treble', name: 'RH', channel: 0, program: 0, events, controls: [], programs: [], pitchBends: [] },
+  ])
+
+  const p1 = extractPartXml(xml, 'P1')
+  assert.equal((p1.match(/<clef>/g) ?? []).length, 1)
+  assert.match(p1, /<direction placement="above"><direction-type><octave-shift type="down" size="8" number="1"\/><\/direction-type><staff>1<\/staff><\/direction>/)
+  assertBalancedOctaveShifts(p1, 'P1 8va')
+  assert.deepEqual(extractPitchMidis(p1), pitches)
+  assertMeasureDurationInvariant(xml, Array(4).fill(96))
+})
+
+test('emits 8ba for deep bass passage while preserving true sounding MIDI pitch', () => {
+  const ppq = 480
+  const pitches = [48, 45, 43, 40, 36, 33, 31, 29, 31, 33, 36, 40, 43, 45, 48, 48]
+  const events: SheetVoicePlan['events'] = pitches.map((pitch, idx) => ({
+    startTick: idx * ppq,
+    endTick: (idx + 1) * ppq,
+    channel: 0,
+    velocity: 80,
+    pitches: [pitch],
+    sourceTrackIndexes: [0],
+  }))
+  const xml = buildMusicXmlFromVoicePlans(makeModel(), [
+    { id: 1, staff: 2, clef: 'bass', name: 'LH', channel: 0, program: 0, events, controls: [], programs: [], pitchBends: [] },
+  ])
+
+  const p2 = extractPartXml(xml, 'P2')
+  assert.equal((p2.match(/<clef>/g) ?? []).length, 1)
+  assert.match(p2, /<direction placement="below"><direction-type><octave-shift type="up" size="8" number="1"\/><\/direction-type><staff>1<\/staff><\/direction>/)
+  assertBalancedOctaveShifts(p2, 'P2 8ba')
+  assert.deepEqual(extractPitchMidis(p2), pitches)
+  assertMeasureDurationInvariant(xml, Array(4).fill(96))
+})
+
+test('closes open octave-shift before a clef change and at end of piece', () => {
+  const ppq = 480
+  // RH plays 2 bars high (E6..C7 -> 8va), then 3 bars low (G2..C3 -> bass clef)
+  const barPitches = [
+    [88, 91, 93, 96],
+    [95, 93, 91, 88],
+    [43, 45, 47, 48],
+    [45, 43, 40, 43],
+    [48, 47, 45, 43],
+  ]
+  const events: SheetVoicePlan['events'] = []
+  const expectedPitches: number[] = []
+  for (let b = 0; b < barPitches.length; b += 1) {
+    for (let i = 0; i < 4; i += 1) {
+      const pitch = barPitches[b][i]
+      events.push({ startTick: (b * 4 + i) * ppq, endTick: (b * 4 + i + 1) * ppq, channel: 0, velocity: 82, pitches: [pitch], sourceTrackIndexes: [0] })
+      expectedPitches.push(pitch)
+    }
+  }
+  const xml = buildMusicXmlFromVoicePlans(makeModel(), [
+    { id: 1, staff: 1, clef: 'treble', name: 'RH', channel: 0, program: 0, events, controls: [], programs: [], pitchBends: [] },
+  ])
+
+  const p1 = extractPartXml(xml, 'P1')
+  const clefs = [...p1.matchAll(/<clef><sign>([GF])<\/sign><line>(\d)<\/line><\/clef>/g)].map(m => `${m[1]}${m[2]}`)
+  assert.deepEqual(clefs, ['G2', 'F4'])
+  assert.match(p1, /<octave-shift type="down" size="8" number="1"\/>/)
+  assertBalancedOctaveShifts(p1, 'P1 8va then bass clef')
+  assert.deepEqual(extractPitchMidis(p1), expectedPitches)
+  assertMeasureDurationInvariant(xml, Array(5).fill(96))
 })

@@ -72,12 +72,17 @@ const emit = defineEmits<{
 }
 
 .variant-secondary {
-  background: var(--color-bg-secondary);
-  color: var(--color-text-primary);
+  background: var(--color-btn-secondary-bg);
+  color: var(--color-btn-secondary-text);
   border-color: var(--color-border-strong);
 }
 .variant-secondary:hover:not(:disabled) {
-  background: rgba(255, 255, 255, 0.1);
+  background: var(--color-btn-secondary-hover);
+}
+.variant-secondary.active {
+  color: var(--color-accent-amber);
+  background: color-mix(in srgb, var(--color-accent-amber) 16%, var(--color-btn-secondary-bg));
+  border-color: color-mix(in srgb, var(--color-accent-amber) 50%, transparent);
 }
 
 .variant-danger {
@@ -93,19 +98,19 @@ const emit = defineEmits<{
   width: 36px;
   height: 36px;
   padding: 0;
-  background: var(--color-bg-secondary);
-  color: var(--color-text-primary);
+  background: var(--color-btn-secondary-bg);
+  color: var(--color-btn-secondary-text);
   border-color: var(--color-border-default);
   font-size: 1.1rem;
 }
 .variant-icon:hover:not(:disabled) {
-  background: rgba(255, 255, 255, 0.12);
-  border-color: rgba(255, 255, 255, 0.25);
+  background: var(--color-btn-secondary-hover);
+  border-color: var(--color-border-strong);
 }
 .variant-icon.active {
   color: var(--color-accent-amber);
-  background: rgba(251, 191, 36, 0.15);
-  border-color: rgba(251, 191, 36, 0.4);
+  background: color-mix(in srgb, var(--color-accent-amber) 18%, var(--color-btn-secondary-bg));
+  border-color: color-mix(in srgb, var(--color-accent-amber) 50%, transparent);
 }
 
 .variant-text {
@@ -115,7 +120,7 @@ const emit = defineEmits<{
   padding: 0.3rem 0.5rem;
 }
 .variant-text:hover:not(:disabled) {
-  background: rgba(255, 255, 255, 0.08);
+  background: var(--color-row-hover);
 }
 
 /* Active state for toggle-style buttons */

@@ -155,7 +155,7 @@ function handleSort(col: TableColumn) {
 }
 
 .base-table th.sortable:hover {
-  background: rgba(255, 255, 255, 0.05);
+  background: var(--color-row-hover);
 }
 
 .th-content {

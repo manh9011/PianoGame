@@ -631,9 +631,10 @@ useShortcuts({
 .top-score {
   min-width: 3.75rem;
   padding: 0.1rem 0.65rem;
+  border: 1px solid var(--achievement-border, var(--color-border-default));
   border-radius: 4px;
   background: var(--achievement-bg, rgba(0, 0, 0, 0.16));
-  color: var(--achievement-color, #8f8f8f);
+  color: var(--achievement-color, var(--color-text-primary));
   font-size: 2rem;
   line-height: 1;
   text-align: center;
@@ -698,8 +699,8 @@ useShortcuts({
 
 .utility-card.active,
 .score-card.active {
-  border-color: var(--achievement-border, #c8c8c8);
-  box-shadow: 0 0 0 2px rgba(255, 255, 255, 0.18), inset 0 0 12px rgba(255, 255, 255, 0.22);
+  border-color: var(--color-accent-blue);
+  box-shadow: 0 0 0 2px color-mix(in srgb, var(--color-accent-blue) 42%, transparent), inset 0 0 12px rgba(255, 255, 255, 0.16);
 }
 
 .utility-card.needs-attention {
@@ -781,15 +782,15 @@ useShortcuts({
 }
 
 .card-score {
-  color: color-mix(in srgb, var(--achievement-color, #e8e8e8) 84%, transparent);
+  color: color-mix(in srgb, var(--achievement-color, var(--color-text-primary)) 84%, transparent);
   font-size: 2.25rem;
   line-height: 1;
   transition: color 0.25s ease, text-shadow 0.25s ease, transform 0.25s ease;
 }
 
 .score-card.active .card-score {
-  color: #fff4a3;
-  text-shadow: 0 0 16px rgba(250, 204, 21, 0.82), 0 0 28px rgba(250, 204, 21, 0.45);
+  color: var(--achievement-color, var(--color-text-primary));
+  text-shadow: 0 0 12px color-mix(in srgb, var(--color-accent-amber) 45%, transparent);
   transform: scale(1.06);
 }
 
@@ -833,18 +834,18 @@ useShortcuts({
   display: flex;
   flex-direction: column;
   align-content: start;
-  background: #343436;
-  border-inline-end: 1px solid rgba(255, 255, 255, 0.12);
+  background: var(--color-bg-tertiary);
+  border-inline-end: 1px solid var(--color-border-default);
 }
 
 .detail-tab {
   min-height: 44px;
   padding: 0.75rem 1rem;
   border: none;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  border-bottom: 1px solid var(--color-border-subtle);
   border-radius: 0;
   background: transparent;
-  color: rgba(255, 255, 255, 0.75);
+  color: var(--color-text-secondary);
   font-size: 0.92rem;
   font-weight: 400;
   text-align: left;
@@ -853,14 +854,14 @@ useShortcuts({
 }
 
 .detail-tab:hover:not(.active) {
-  background: rgba(255, 255, 255, 0.08);
-  color: #ffffff;
+  background: var(--color-row-hover);
+  color: var(--color-text-primary);
 }
 
 .detail-tab.active {
-  background: #8e8e93;
-  color: #ffffff;
-  font-weight: 500;
+  background: var(--color-row-selected);
+  color: var(--color-row-selected-text);
+  font-weight: 600;
 }
 
 .detail-panel {
@@ -897,7 +898,7 @@ useShortcuts({
 }
 
 .points-table-override :deep(.base-table-row.is-selected) {
-  background: rgba(255, 255, 255, 0.06) !important;
+  background: var(--color-row-hover) !important;
   color: var(--color-text-primary) !important;
 }
 
@@ -942,21 +943,21 @@ useShortcuts({
 }
 
 .breakdown-table-override {
-  border: 1px solid var(--color-border-strong, rgba(255, 255, 255, 0.15));
+  border: 1px solid var(--color-border-strong);
   border-radius: 8px;
   overflow: hidden;
-  background: rgba(0, 0, 0, 0.08);
+  background: var(--color-bg-card);
 }
 
 .breakdown-table-override :deep(th) {
-  background: rgba(0, 0, 0, 0.22);
+  background: var(--color-bg-secondary);
   font-size: 1.1rem;
   font-weight: 500;
   padding: 0.45rem 0.75rem;
 }
 
 .breakdown-table-override :deep(th:not(:first-child)) {
-  color: #eeff44;
+  color: var(--color-accent-amber);
 }
 
 .breakdown-table-override :deep(td) {
@@ -964,11 +965,11 @@ useShortcuts({
 }
 
 .breakdown-table-override :deep(.base-table-row:not(:last-child) td:not(:first-child)) {
-  color: #eeff44;
+  color: var(--color-accent-amber);
 }
 
 .breakdown-table-override :deep(.base-table-row:last-child) {
-  border-top: 1px solid var(--color-border-default, rgba(255, 255, 255, 0.15));
+  border-top: 1px solid var(--color-border-default);
 }
 
 .breakdown-table-override :deep(.base-table-row:last-child td) {
@@ -976,7 +977,7 @@ useShortcuts({
 }
 
 .breakdown-table-override :deep(.muted) {
-  color: #8f8f8f !important;
+  color: var(--color-text-muted) !important;
 }
 
 .breakdown-empty-state {

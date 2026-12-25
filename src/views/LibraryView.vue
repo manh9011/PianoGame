@@ -160,7 +160,7 @@ async function getSongMusicXml(song: SongMetadata) {
   const data = song.data ?? song.midiData ?? await loadSongMidiData(song.id)
   if (!data) throw new SheetMusicError('sheetMusic.errors.missingMidiData', 'missingMidiData')
 
-  const cacheKey = `${song.playbackHash ?? song.hash ?? song.id}:sheet-v32:tracks=all`
+  const cacheKey = `${song.playbackHash ?? song.hash ?? song.id}:sheet-v35:tracks=all`
   const generated = await generateSheetMusic(cacheKey, base64ToBuffer(data), progress => {
     if (progress.code) toastStore.showLoading(t(`sheetMusic.progress.${progress.code}`, progress.values ?? {}))
   })
@@ -513,7 +513,7 @@ onBeforeUnmount(() => {
   position: relative;
   height: 0.45rem;
   border-radius: 999px;
-  background: rgba(255, 255, 255, 0.3);
+  background: var(--color-border-default);
   overflow: visible;
   cursor: pointer;
 }
@@ -523,7 +523,7 @@ onBeforeUnmount(() => {
   height: 100%;
   min-width: 0.8rem;
   border-radius: 999px;
-  background: rgba(255, 255, 255, 0.9);
+  background: var(--color-accent-blue);
 }
 
 .preview-fill::after {
@@ -534,7 +534,7 @@ onBeforeUnmount(() => {
   width: 0.78rem;
   height: 0.78rem;
   border-radius: 50%;
-  background: #ffffff;
+  background: var(--color-text-primary);
   box-shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
   transform: translate(50%, -50%);
 }
@@ -606,7 +606,7 @@ onBeforeUnmount(() => {
 
 .source-toggle:hover:not(.active) {
   color: var(--color-text-primary);
-  background: rgba(255, 255, 255, 0.05);
+  background: var(--color-row-hover);
 }
 
 .source-toggle.active.musicxml {

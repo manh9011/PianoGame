@@ -134,6 +134,11 @@ function closeProfileManager() {
         <BaseButton v-if="app.isTauriApp" variant="secondary" class="menu-button" @click="app.exitApp">
           {{ t('home.exit') }}
         </BaseButton>
+        <div class="home-brand-badge" aria-hidden="true">
+          <span class="home-brand-title">Piano Game × vPiano 3D</span>
+          <span class="home-brand-divider" />
+          <span class="home-brand-author">by manh9011</span>
+        </div>
       </div>
 
       <!-- Right Panel - Recently Played -->
@@ -285,6 +290,51 @@ function closeProfileManager() {
   padding: 2px 4px;
   border-radius: 4px;
   font-weight: bold;
+}
+
+.home-brand-badge {
+  margin-top: auto;
+  padding: 14px 12px 6px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  text-align: center;
+  user-select: none;
+  pointer-events: none;
+  opacity: 0.88;
+}
+
+.home-brand-title,
+.home-brand-author {
+  font-family: Georgia, 'Times New Roman', serif;
+  line-height: 1.2;
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+  -webkit-background-clip: text;
+  background-clip: text;
+  background-size: 260% 100%;
+  background-position: 50% 50%;
+}
+
+.home-brand-title {
+  font-size: 0.95rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  background-image: linear-gradient(112deg, #b79558 0%, #dfc082 32%, #f6e5b8 50%, #d6b26f 68%, #9f7d43 100%);
+}
+
+.home-brand-divider {
+  width: 84px;
+  height: 1px;
+  background: linear-gradient(90deg, transparent 0%, rgba(232, 204, 144, 0.55) 50%, transparent 100%);
+}
+
+.home-brand-author {
+  font-size: 0.78rem;
+  font-style: italic;
+  letter-spacing: 0.14em;
+  background-image: linear-gradient(112deg, #9c804d 0%, #ccb077 35%, #efe0b5 50%, #be9e62 65%, #8c7040 100%);
 }
 
 /* Right Panel */

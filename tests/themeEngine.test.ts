@@ -1,0 +1,210 @@
+import test from 'node:test'
+import assert from 'node:assert/strict'
+import {
+  buildYouTubeEmbedUrl,
+  detectWallpaperMediaType,
+  extractYouTubeVideoId,
+  parseImportedThemeFile,
+  resolveEffectiveTheme,
+  resolveSheetColors,
+  sanitizeThemeCss,
+  serializeThemeModForExport,
+} from '../src/modules/theme/themeEngine'
+import { BUILTIN_THEMES, cloneThemeMod } from '../src/modules/theme/builtinThemes'
+import { clampHand3dApronScale } from '../src/modules/hand3d/types'
+import { DEFAULT_WALLPAPER_CONFIG } from '../src/modules/theme/themeTypes'
+
+test('sanitizeThemeCss strips unsafe tags, @import, expression(), and javascript:', () => {
+  const raw = [
+    '@import url("https://evil.example/a.css");',
+    '.play-top-bar { color: red; }',
+    '</style><script>alert(1)</script><style>',
+    '.x { width: expression(alert(1)); background: url(javascript:alert(2)); }',
+  ].join('\n')
+
+  const cleaned = sanitizeThemeCss(raw)
+  assert.doesNotMatch(cleaned, /@import/i)
+  assert.doesNotMatch(cleaned, /<\/style/i)
+  assert.doesNotMatch(cleaned, /<script/i)
+  assert.doesNotMatch(cleaned, /expression\s*\(/i)
+  assert.doesNotMatch(cleaned, /javascript\s*:/i)
+  assert.match(cleaned, /\.play-top-bar\s*\{\s*color:\s*red;\s*\}/)
+})
+
+test('extractYouTubeVideoId parses standard URLs, shorts, embeds, music, and bare IDs', () => {
+  assert.equal(extractYouTubeVideoId('https://www.youtube.com/watch?v=dQw4w9WgXcQ'), 'dQw4w9WgXcQ')
+  assert.equal(extractYouTubeVideoId('https://youtu.be/dQw4w9WgXcQ?t=42'), 'dQw4w9WgXcQ')
+  assert.equal(extractYouTubeVideoId('https://www.youtube.com/shorts/dQw4w9WgXcQ'), 'dQw4w9WgXcQ')
+  assert.equal(extractYouTubeVideoId('https://www.youtube.com/embed/dQw4w9WgXcQ'), 'dQw4w9WgXcQ')
+  assert.equal(extractYouTubeVideoId('https://music.youtube.com/watch?v=dQw4w9WgXcQ'), 'dQw4w9WgXcQ')
+  assert.equal(extractYouTubeVideoId('dQw4w9WgXcQ'), 'dQw4w9WgXcQ')
+  assert.equal(extractYouTubeVideoId('https://example.com/video.mp4'), null)
+  assert.equal(extractYouTubeVideoId('too-short'), null)
+
+  const embedUrl = buildYouTubeEmbedUrl('dQw4w9WgXcQ')
+  assert.match(embedUrl, /^https:\/\/www\.youtube-nocookie\.com\/embed\/dQw4w9WgXcQ\?/)
+  assert.match(embedUrl, /loop=1/)
+  assert.match(embedUrl, /playlist=dQw4w9WgXcQ/)
+  assert.match(embedUrl, /mute=1/)
+})
+
+test('detectWallpaperMediaType classifies image, video, and youtube sources', () => {
+  assert.equal(detectWallpaperMediaType('https://youtu.be/dQw4w9WgXcQ'), 'youtube')
+  assert.equal(detectWallpaperMediaType('https://cdn.example.com/bg.mp4?v=1'), 'video')
+  assert.equal(detectWallpaperMediaType('https://cdn.example.com/bg.webm'), 'video')
+  assert.equal(detectWallpaperMediaType('', 'video/webm'), 'video')
+  assert.equal(detectWallpaperMediaType('https://cdn.example.com/bg.gif'), 'image')
+  assert.equal(detectWallpaperMediaType('https://cdn.example.com/bg.png'), 'image')
+  assert.equal(detectWallpaperMediaType('', 'image/webp'), 'image')
+})
+
+test('serializeThemeModForExport and parseImportedThemeFile round-trip JSON and avoid builtin collisions', () => {
+  const builtin = BUILTIN_THEMES.find(t => t.id === 'builtin:winter-frost')!
+  const json = serializeThemeModForExport(builtin)
+  const imported = parseImportedThemeFile(json, 'winter.pgtheme.json')
+
+  assert.ok(imported)
+  assert.equal(imported.builtin, false)
+  assert.ok(imported.id.startsWith('mod:'))
+  assert.notEqual(imported.id, builtin.id)
+  assert.equal(imported.name, builtin.name)
+  assert.equal(imported.stage.ambientParticles, 'snow')
+})
+
+test('parseImportedThemeFile imports raw CSS as a custom theme mod', () => {
+  const css = '/* Neon mod */\n.play-top-bar { border-bottom-color: #38bdf8; }'
+  const imported = parseImportedThemeFile(css, 'NeonGlow.css')
+  assert.ok(imported)
+  assert.equal(imported.builtin, false)
+  assert.equal(imported.name, 'NeonGlow')
+  assert.match(imported.customCss, /#38bdf8/)
+})
+
+test('resolveEffectiveTheme applies global, song theme, and song wallpaper override precedence', () => {
+  const classic = BUILTIN_THEMES[0]
+  const autumn = BUILTIN_THEMES.find(t => t.id === 'builtin:autumn-maple')!
+  const custom = cloneThemeMod(autumn, { id: 'mod:custom-1', name: 'Custom Autumn', builtin: false })
+  const allThemes = [...BUILTIN_THEMES, custom]
+
+  assert.equal(resolveEffectiveTheme(classic, allThemes, null).id, classic.id)
+
+  const withSongTheme = resolveEffectiveTheme(classic, allThemes, {
+    themeId: custom.id,
+    updatedAt: 1,
+  })
+  assert.equal(withSongTheme.id, custom.id)
+
+  const overrideWallpaper = {
+    ...DEFAULT_WALLPAPER_CONFIG,
+    kind: 'url' as const,
+    mediaType: 'image' as const,
+    url: 'https://example.com/forest.jpg',
+    opacity: 0.65,
+  }
+  const withWallpaperOnly = resolveEffectiveTheme(classic, allThemes, {
+    themeId: null,
+    wallpaperOverride: overrideWallpaper,
+    updatedAt: 2,
+  })
+  assert.equal(withWallpaperOnly.id, classic.id)
+  assert.equal(withWallpaperOnly.wallpaper.url, 'https://example.com/forest.jpg')
+  assert.equal(withWallpaperOnly.wallpaper.opacity, 0.65)
+
+  const disabledSongTheme = resolveEffectiveTheme(classic, allThemes, {
+    useSongTheme: false,
+    themeId: custom.id,
+    wallpaperOverride: overrideWallpaper,
+    updatedAt: 3,
+  })
+  assert.equal(disabledSongTheme.id, classic.id)
+  assert.notEqual(disabledSongTheme.wallpaper.url, 'https://example.com/forest.jpg')
+
+  const enabledSongTheme = resolveEffectiveTheme(classic, allThemes, {
+    useSongTheme: true,
+    themeId: custom.id,
+    wallpaperOverride: overrideWallpaper,
+    updatedAt: 4,
+  })
+  assert.equal(enabledSongTheme.id, custom.id)
+  assert.equal(enabledSongTheme.wallpaper.url, 'https://example.com/forest.jpg')
+})
+
+test('clampHand3dApronScale clamps to 0..120 in steps of 5 and defaults invalid values to 100', () => {
+  assert.equal(clampHand3dApronScale(-10), 0)
+  assert.equal(clampHand3dApronScale(150), 120)
+  assert.equal(clampHand3dApronScale(73), 75)
+  assert.equal(clampHand3dApronScale(0), 0)
+  assert.equal(clampHand3dApronScale(120), 120)
+  assert.equal(clampHand3dApronScale(Number.NaN), 100)
+})
+
+test('resolveSheetColors supports light, dark, and custom modes', () => {
+  const light = resolveSheetColors({
+    mode: 'light',
+    backgroundColor: '#123456',
+    inkColor: '#abcdef',
+    activeNoteColor: '#ff0000',
+    measureHighlightColor: 'rgba(0,0,0,0.1)',
+  })
+  assert.equal(light.backgroundColor, '#f8fafc')
+  assert.equal(light.inkColor, '#111827')
+
+  const dark = resolveSheetColors({
+    mode: 'dark',
+    backgroundColor: '#ffffff',
+    inkColor: '#000000',
+    activeNoteColor: '#ff0000',
+    measureHighlightColor: 'rgba(0,0,0,0.1)',
+  })
+  assert.equal(dark.backgroundColor, '#141821')
+  assert.equal(dark.inkColor, '#e5e7eb')
+
+  const custom = resolveSheetColors({
+    mode: 'custom',
+    backgroundColor: '#fdf7fa',
+    inkColor: '#3b1d33',
+    activeNoteColor: '#db2777',
+    measureHighlightColor: 'rgba(244, 114, 182, 0.2)',
+  })
+  assert.equal(custom.backgroundColor, '#fdf7fa')
+  assert.equal(custom.inkColor, '#3b1d33')
+  assert.equal(custom.activeNoteColor, '#db2777')
+})
+
+test('theme export/import preserves sheet, notes, keyboard, thumbnail and embedded images', () => {
+  const sakura = BUILTIN_THEMES.find(t => t.id === 'builtin:spring-sakura')!
+  const fakeImg = 'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII='
+  const json = serializeThemeModForExport(sakura, {
+    thumbnail: fakeImg,
+    keyboardOverlay: fakeImg,
+    noteOverlay: fakeImg,
+  })
+  const imported = parseImportedThemeFile(json, 'sakura.pgtheme.json')
+  assert.equal(imported.sheet.mode, 'custom')
+  assert.equal(imported.sheet.backgroundColor, '#fdf7fa')
+  assert.equal(imported.notes.style, 'glass')
+  assert.equal(imported.notes.pattern, 'sakura')
+  assert.equal(imported.keyboard.pattern, 'sakura')
+  assert.equal(imported.keyboard.useCustomBlackKeyColors, true)
+  assert.equal(imported.thumbnail.embeddedDataUrl, fakeImg)
+  assert.equal(imported.keyboard.overlayImage.embeddedDataUrl, fakeImg)
+  assert.equal(imported.notes.overlayImage.embeddedDataUrl, fakeImg)
+})
+
+test('parseImportedThemeFile stays backward-compatible with legacy JSON missing sheet/notes/keyboard/thumbnail', () => {
+  const legacyJson = JSON.stringify({
+    schemaVersion: 1,
+    id: 'mod:legacy',
+    name: 'Legacy Theme',
+    baseMode: 'dark',
+    cssVariables: { '--color-bg-header': '#111111' },
+    stage: { noteCornerRadius: 9, ambientParticles: 'snow' },
+  })
+  const imported = parseImportedThemeFile(legacyJson, 'legacy.pgtheme.json')
+  assert.equal(imported.name, 'Legacy Theme')
+  assert.equal(imported.sheet.mode, 'light')
+  assert.equal(imported.notes.style, 'classic')
+  assert.equal(imported.notes.cornerRadius, 9)
+  assert.equal(imported.keyboard.useCustomBlackKeyColors, false)
+  assert.equal(imported.thumbnail.kind, 'none')
+})

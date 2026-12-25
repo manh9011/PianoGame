@@ -4,9 +4,12 @@ import { Midi } from '@tonejs/midi'
 import {
   SheetTimemapCursor,
   buildSheetTimeAligner,
+  extractRepeatJumps,
   extractVerovioMidiOnsets,
+  findUpcomingRepeatJump,
   groupOnsetFrames,
   normalizeVerovioTimemap,
+  resolveSheetPlayheadStep,
   stripRepeatSuffix,
 } from '../src/modules/sheet/sheetPlaybackIndex.ts'
 
@@ -158,4 +161,189 @@ test('extractVerovioMidiOnsets parses base64 MIDI produced by Verovio', () => {
   assert.deepEqual(frames[0].pitches, [60, 64])
   assert.deepEqual(frames[1].pitches, [67])
   assert.ok(Math.abs(frames[1].ms - 1000) < 5)
+})
+
+test('SheetTimemapCursor.hasRepeats detects -rend repeat suffixes', () => {
+  const linear = new SheetTimemapCursor(normalizeVerovioTimemap([
+    { tstamp: 0, on: ['n1'] },
+    { tstamp: 500, off: ['n1'], on: ['n2'] },
+  ]))
+  assert.equal(linear.hasRepeats, false)
+
+  const repeated = new SheetTimemapCursor(normalizeVerovioTimemap([
+    { tstamp: 0, on: ['n1'] },
+    { tstamp: 500, off: ['n1'], on: ['n1-rend2'] },
+  ]))
+  assert.equal(repeated.hasRepeats, true)
+})
+
+test('resolveSheetPlayheadStep never pulls backward when older sustained or tied note outlives shorter note', () => {
+  for (const scoreHasRepeats of [false, true]) {
+    const res = resolveSheetPlayheadStep({
+      timedNotes: [
+        { left: 100, right: 112, measureIndex: 2, onset: 1000, isRepeatInstance: false },
+      ],
+      currentPlayheadX: 420,
+      lastAnchorOnsetMs: 2500,
+      currentMeasureIndex: 3,
+      onsetToleranceMs: 3,
+      scoreHasRepeats,
+    })
+    assert.deepEqual(res, {
+      playheadX: 420,
+      lastAnchorOnsetMs: 2500,
+      measureIndex: 3,
+      jumpedBackward: false,
+    })
+  }
+})
+
+test('resolveSheetPlayheadStep stays monotonic forward on non-repeat scores even on large backward X offset', () => {
+  const res = resolveSheetPlayheadStep({
+    timedNotes: [
+      { left: 200, right: 212, measureIndex: 3, onset: 3000, isRepeatInstance: false },
+    ],
+    currentPlayheadX: 350,
+    lastAnchorOnsetMs: 2500,
+    currentMeasureIndex: 4,
+    onsetToleranceMs: 3,
+    scoreHasRepeats: false,
+  })
+  assert.deepEqual(res, {
+    playheadX: 350,
+    lastAnchorOnsetMs: 3000,
+    measureIndex: 4,
+    jumpedBackward: false,
+  })
+})
+
+test('resolveSheetPlayheadStep allows backward jump on MusicXML repeat scores', () => {
+  // Repeat via -rend2 instance
+  const rendJump = resolveSheetPlayheadStep({
+    timedNotes: [
+      { left: 120, right: 132, measureIndex: 0, onset: 8000, isRepeatInstance: true },
+    ],
+    currentPlayheadX: 900,
+    lastAnchorOnsetMs: 7500,
+    currentMeasureIndex: 7,
+    onsetToleranceMs: 3,
+    scoreHasRepeats: true,
+  })
+  assert.deepEqual(rendJump, {
+    playheadX: 126,
+    lastAnchorOnsetMs: 8000,
+    measureIndex: 0,
+    jumpedBackward: true,
+  })
+
+  // Repeat jumping to earlier measure
+  const measureJump = resolveSheetPlayheadStep({
+    timedNotes: [
+      { left: 140, right: 152, measureIndex: 1, onset: 9000, isRepeatInstance: false },
+    ],
+    currentPlayheadX: 900,
+    lastAnchorOnsetMs: 8500,
+    currentMeasureIndex: 7,
+    onsetToleranceMs: 3,
+    scoreHasRepeats: true,
+  })
+  assert.deepEqual(measureJump, {
+    playheadX: 146,
+    lastAnchorOnsetMs: 9000,
+    measureIndex: 1,
+    jumpedBackward: true,
+  })
+})
+
+test('resolveSheetPlayheadStep snaps cleanly on first real note after load or loop-region restart', () => {
+  const res = resolveSheetPlayheadStep({
+    timedNotes: [
+      { left: 180, right: 192, measureIndex: 2, onset: 2000, isRepeatInstance: false },
+      { left: 180, right: 192, measureIndex: 1, onset: 2000, isRepeatInstance: false },
+    ],
+    currentPlayheadX: 500, // provisional proportionalPlayheadX estimate
+    lastAnchorOnsetMs: -Infinity,
+    currentMeasureIndex: null,
+    onsetToleranceMs: 3,
+    scoreHasRepeats: false,
+  })
+  assert.deepEqual(res, {
+    playheadX: 186,
+    lastAnchorOnsetMs: 2000,
+    measureIndex: 2,
+    jumpedBackward: false,
+  })
+})
+
+test('extractRepeatJumps detects linear, single, 3x, multi-repeat, and Volta repeat structures', () => {
+  const measures = [
+    { leftCss: 50, widthCss: 200 },   // m0: 50..250
+    { leftCss: 250, widthCss: 200 },  // m1: 250..450
+    { leftCss: 450, widthCss: 200 },  // m2: 450..650
+    { leftCss: 650, widthCss: 200 },  // m3: 650..850
+    { leftCss: 850, widthCss: 200 },  // m4: 850..1050
+  ]
+  const noteLocations = new Map([
+    ['n0', { leftCss: 100, measureIndex: 0 }],
+    ['n1', { leftCss: 300, measureIndex: 1 }],
+    ['n2', { leftCss: 500, measureIndex: 2 }],
+    ['n3', { leftCss: 700, measureIndex: 3 }],
+    ['n4', { leftCss: 900, measureIndex: 4 }],
+  ])
+  const firstHeaderEndCss = 80
+
+  // Linear score: no jumps
+  const linearJumps = extractRepeatJumps([
+    { tstamp: 0, on: ['n0'] },
+    { tstamp: 1000, on: ['n1'] },
+    { tstamp: 2000, on: ['n2'] },
+  ], noteLocations, measures, firstHeaderEndCss)
+  assert.deepEqual(linearJumps, [])
+
+  // Single repeat (M0..M2 :| -> M0) clamps loopStartCss to firstHeaderEndCss
+  const singleJumps = extractRepeatJumps([
+    { tstamp: 0, on: ['n0'] },
+    { tstamp: 1000, on: ['n1'] },
+    { tstamp: 2000, on: ['n2'] },
+    { tstamp: 3000, on: ['n0-rend2'] },
+    { tstamp: 4000, on: ['n1-rend2'] },
+    { tstamp: 5000, on: ['n3'] }, // Volta 2nd ending forward
+  ], noteLocations, measures, firstHeaderEndCss)
+  assert.deepEqual(singleJumps, [
+    {
+      triggerMs: 3000,
+      fromMeasureIndex: 2,
+      toMeasureIndex: 0,
+      loopEndCss: 650,
+      loopStartCss: 80,
+    },
+  ])
+
+  // 3x repeat + second separate repeat (M3..M4 :| -> M3)
+  const multiJumps = extractRepeatJumps([
+    { tstamp: 0, on: ['n0'] },
+    { tstamp: 1000, on: ['n1'] },
+    { tstamp: 2000, on: ['n0-rend2'] },
+    { tstamp: 3000, on: ['n1-rend2'] },
+    { tstamp: 4000, on: ['n0-rend3'] },
+    { tstamp: 5000, on: ['n1-rend3'] },
+    { tstamp: 6000, on: ['n3'] },
+    { tstamp: 7000, on: ['n4'] },
+    { tstamp: 8000, on: ['n3-rend2'] },
+    { tstamp: 9000, on: ['n4-rend2'] },
+  ], noteLocations, measures, firstHeaderEndCss)
+  assert.equal(multiJumps.length, 3)
+  assert.equal(multiJumps[0].triggerMs, 2000)
+  assert.equal(multiJumps[1].triggerMs, 4000)
+  assert.equal(multiJumps[2].triggerMs, 8000)
+  assert.equal(multiJumps[2].fromMeasureIndex, 4)
+  assert.equal(multiJumps[2].toMeasureIndex, 3)
+  assert.equal(multiJumps[2].loopStartCss, 650)
+  assert.equal(multiJumps[2].loopEndCss, 1050)
+
+  // findUpcomingRepeatJump progression
+  assert.equal(findUpcomingRepeatJump(multiJumps, 0)?.triggerMs, 2000)
+  assert.equal(findUpcomingRepeatJump(multiJumps, 2000)?.triggerMs, 4000)
+  assert.equal(findUpcomingRepeatJump(multiJumps, 4500)?.triggerMs, 8000)
+  assert.equal(findUpcomingRepeatJump(multiJumps, 8000), null)
 })

@@ -7,6 +7,7 @@ import { usePlayerStore } from '../stores/playerStore'
 import { useLibraryStore } from '../stores/libraryStore'
 import { useProfileStore } from '../stores/profileStore'
 import { useSettingsStore } from '../stores/settingsStore'
+import { useThemeStore } from '../stores/themeStore'
 import { useToastStore } from '../stores/toastStore'
 import { bindMultipleInputs, requestMidiAccess } from '../modules/midi/webMidi'
 import { scaleVelocity } from '../modules/settings/musicDevices'
@@ -22,6 +23,8 @@ import FloatingPlaybackController from '../components/player/FloatingPlaybackCon
 import TrackProgressBar from '../components/player/TrackProgressBar.vue'
 import SheetMusicPanel from '../components/player/SheetMusicPanel.vue'
 import PianoRoll from '../components/player/PianoRoll.vue'
+import PlayStageBackground from '../components/player/PlayStageBackground.vue'
+import ThemeStudioPanel from '../components/theme/ThemeStudioPanel.vue'
 import PedalIndicator from '../components/player/PedalIndicator.vue'
 import PianoKeyboard from '../components/player/PianoKeyboard.vue'
 import ScorePanel from '../components/player/ScorePanel.vue'
@@ -68,6 +71,7 @@ const player = usePlayerStore()
 const library = useLibraryStore()
 const profiles = useProfileStore()
 const settings = useSettingsStore()
+const themeStore = useThemeStore()
 const toast = useToastStore()
 const { confirm } = useConfirmDialog()
 let saved = false
@@ -95,6 +99,8 @@ const showSettingsDialog = ref(false)
 const showSheetMusicDialog = ref(false)
 const showSoundFontDialog = ref(false)
 const showHand3dDialog = ref(false)
+const showThemeDrawer = ref(false)
+const themeDrawerDimmed = ref(false)
 const showFingerPicker = ref(false)
 const selectedFingerNote = ref<SessionNote | null>(null)
 const fingerPickerStyle = ref({ top: '0px', left: '0px' })
@@ -154,9 +160,11 @@ const effectiveSheetOnly = computed(() => isSheetOnly.value && !showFingerDialog
 const showSheetPanel = computed(() => settings.showSheetMusic && !showFingerDialog.value)
 const showKeyboard = computed(() => !(effectiveSheetOnly.value && settings.hideKeyboardInSheetOnly))
 const showHand3dOverlay = computed(() => settings.show3dHands && showKeyboard.value)
+const baseHandApronHeight = computed(() => Math.round(Math.min(156, Math.max(88, keyboardHeight.value * 0.74))))
 const handApronHeight = computed(() =>
-  showHand3dOverlay.value ? Math.round(Math.min(156, Math.max(88, keyboardHeight.value * 0.74))) : 0,
+  showHand3dOverlay.value ? Math.round(baseHandApronHeight.value * (settings.hand3dApronScale / 100)) : 0,
 )
+const showHandApron = computed(() => showHand3dOverlay.value && handApronHeight.value > 0)
 const showFloatingController = computed(() => settings.floatingPlaybackController && !showHelpOverlay.value)
 const playbackBlocked = computed(() => (settings.showSheetMusic && !sheetReady.value) || player.interactionLocked)
 const performanceMode = computed(() => settings.advancedEnableDebugOverlay)
@@ -968,6 +976,8 @@ onMounted(async () => {
 onBeforeUnmount(() => {
   disposed = true
   unbindMidi?.()
+  themeStore.setActiveSongId(null)
+  themeStore.setDraftOverride(null)
   player.clock?.stop()
   player.playbackRunning = false
   if (player.session) {
@@ -985,6 +995,10 @@ onBeforeUnmount(() => {
     resizeObserver = null
   }
 })
+
+watch(() => player.song?.id, songId => {
+  themeStore.setActiveSongId(songId ?? null)
+}, { immediate: true })
 
 watch(() => settings.keyboardRangeMode, () => {
   player.refreshKeyboardRange()
@@ -1092,7 +1106,7 @@ watch(() => player.stats, stats => {
     v-if="player.session && player.song"
     ref="playLayoutRef"
     class="play-layout"
-    :class="{ 'with-sheet': showSheetPanel && !effectiveSheetOnly, 'sheet-only': effectiveSheetOnly, 'no-keyboard': !showKeyboard, 'with-hand-apron': showHand3dOverlay }"
+    :class="{ 'with-sheet': showSheetPanel && !effectiveSheetOnly, 'sheet-only': effectiveSheetOnly, 'no-keyboard': !showKeyboard, 'with-hand-apron': showHandApron }"
     :style="{ '--keyboard-height': `${keyboardHeight}px`, '--black-key-height': `${blackKeyHeight}px`, '--hand-apron-height': `${handApronHeight}px` }"
   >
     <PlayTopBar
@@ -1108,6 +1122,7 @@ watch(() => player.stats, stats => {
       :hand3d-dialog-open="showHand3dDialog"
       :sheet-music-dialog-open="showSheetMusicDialog"
       :sound-font-dialog-open="showSoundFontDialog"
+      :theme-drawer-open="showThemeDrawer"
       :help-overlay-open="showHelpOverlay"
       :benchmark-mode="performanceMode"
       :performance-auto-play="player.performanceAutoPlay"
@@ -1123,6 +1138,7 @@ watch(() => player.stats, stats => {
       @open-settings="openSettings"
       @open-sheet-music="openSheetMusic"
       @open-sound-font="openSoundFont"
+      @open-theme="showThemeDrawer = !showThemeDrawer"
       @toggle-benchmark="toggleBenchmark"
       @toggle-performance-auto-play="togglePerformanceAutoPlay"
       @toggle-help="toggleHelpOverlay"
@@ -1138,12 +1154,18 @@ watch(() => player.stats, stats => {
     <section class="play-stage" @wheel="handleWheel" @touchstart="handleTouchStart" @touchmove="handleTouchMove" @touchend="handleTouchEnd" @touchcancel="handleTouchEnd">
       <SheetMusicPanel v-if="isSheetOnly" v-show="!showFingerDialog" :expanded="true" @ready="handleSheetReady" />
       <section v-if="!effectiveSheetOnly" class="kbd-area">
+        <PlayStageBackground
+          :wallpaper="themeStore.effectiveTheme.wallpaper"
+          :roll-background="themeStore.effectiveTheme.stage.rollBackground"
+          :reduce-motion="settings.advancedReduceAnimations"
+        />
         <PianoRoll
           :bookmark-mode="showBookmarksDialog"
           :benchmark-mode="performanceMode"
           :loop-setup-active="showLoopControl"
           :finger-mode="showFingerDialog"
           :force-show-finger-hints="showFingerPicker"
+          :transparent-background="true"
           @select-finger-note="openFingerForNote"
         />
         <PedalIndicator />
@@ -1169,8 +1191,8 @@ watch(() => player.stats, stats => {
     <section v-if="showKeyboard" ref="keyboardShellRef" class="keyboard-shell">
       <PianoKeyboard />
     </section>
-    <div v-if="showHand3dOverlay" class="hand-apron" :class="{ 'reduce-motion': settings.advancedReduceAnimations }" aria-hidden="true">
-      <div class="hand-apron-brand">
+    <div v-if="showHandApron" class="hand-apron" :class="{ 'reduce-motion': settings.advancedReduceAnimations }" aria-hidden="true">
+      <div v-if="handApronHeight >= 48" class="hand-apron-brand" :class="{ compact: handApronHeight < 72 }">
         <span class="hand-apron-brand-title">Piano Game × vPiano 3D</span>
         <span class="hand-apron-brand-divider" />
         <span class="hand-apron-brand-author">by manh9011</span>
@@ -1284,6 +1306,44 @@ watch(() => player.stats, stats => {
     <BookmarksDialog
       :show="showBookmarksDialog"
     />
+    <aside
+      v-if="showThemeDrawer"
+      class="theme-live-drawer"
+      :class="{ dimmed: themeDrawerDimmed }"
+      role="dialog"
+      :aria-label="t('themeStudio.studioTitle')"
+    >
+      <div class="theme-live-drawer-header">
+        <div class="theme-live-drawer-title">
+          <i class="fas fa-palette" />
+          <span>{{ t('themeStudio.studioTitle') }}</span>
+        </div>
+        <div class="theme-live-drawer-actions">
+          <button
+            type="button"
+            class="theme-drawer-icon-btn"
+            :class="{ active: themeDrawerDimmed }"
+            :title="t('themeStudio.peekButton')"
+            :aria-label="t('themeStudio.peekButton')"
+            @click="themeDrawerDimmed = !themeDrawerDimmed"
+          >
+            <i :class="themeDrawerDimmed ? 'fas fa-eye' : 'fas fa-eye-slash'" />
+          </button>
+          <button
+            type="button"
+            class="theme-drawer-icon-btn"
+            :title="t('common.close')"
+            :aria-label="t('common.close')"
+            @click="showThemeDrawer = false; themeDrawerDimmed = false"
+          >
+            <i class="fas fa-times" />
+          </button>
+        </div>
+      </div>
+      <div class="theme-live-drawer-body">
+        <ThemeStudioPanel :song-id="player.song?.id ?? null" :compact="true" />
+      </div>
+    </aside>
   </main>
 </template>
 
@@ -1323,19 +1383,21 @@ watch(() => player.stats, stats => {
 }
 
 .play-layout.sheet-only :deep(.score-live) {
-  background: rgba(15, 23, 42, 0.78);
-  color: #f8fafc;
+  background: var(--color-bg-tooltip);
+  color: var(--color-text-primary);
+  border: 1px solid var(--color-border-default);
   border-radius: 8px;
   backdrop-filter: blur(4px);
 }
 
 .play-layout.sheet-only :deep(.score-live .muted) {
-  color: rgba(226, 232, 240, 0.8);
+  color: var(--color-text-secondary);
 }
 
 .play-layout.sheet-only :deep(.loop-performance-overlay) {
-  background: rgba(15, 23, 42, 0.78);
-  color: #f8fafc;
+  background: var(--color-bg-tooltip);
+  color: var(--color-text-primary);
+  border: 1px solid var(--color-border-default);
   border-radius: 8px;
   padding: 6px 10px;
   backdrop-filter: blur(4px);
@@ -1368,8 +1430,8 @@ watch(() => player.stats, stats => {
   display: flex;
   align-items: center;
   justify-content: center;
-  background: linear-gradient(180deg, #171920 0%, #101217 100%);
-  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  background: linear-gradient(180deg, var(--color-bg-tertiary) 0%, var(--color-bg-page) 100%);
+  border-top: 1px solid var(--color-border-subtle);
   box-shadow: inset 0 6px 14px rgba(0, 0, 0, 0.45);
   overflow: hidden;
   user-select: none;
@@ -1464,6 +1526,23 @@ watch(() => player.stats, stats => {
   }
 }
 
+.hand-apron-brand.compact {
+  gap: 2px;
+}
+
+.hand-apron-brand.compact .hand-apron-brand-title {
+  font-size: clamp(14px, 1.5vw, 18px);
+  letter-spacing: 0.1em;
+}
+
+.hand-apron-brand.compact .hand-apron-brand-author {
+  font-size: clamp(10px, 0.95vw, 12px);
+}
+
+.hand-apron-brand.compact .hand-apron-brand-divider {
+  width: clamp(64px, 8vw, 110px);
+}
+
 .hand-apron.reduce-motion .hand-apron-brand-title,
 .hand-apron.reduce-motion .hand-apron-brand-divider,
 .hand-apron.reduce-motion .hand-apron-brand-author {
@@ -1498,6 +1577,89 @@ watch(() => player.stats, stats => {
 
 .finger-control-layer :deep(.finger-dialog) {
   pointer-events: auto;
+}
+
+.theme-live-drawer {
+  position: absolute;
+  top: 56px;
+  right: 10px;
+  bottom: 10px;
+  z-index: 45;
+  width: min(410px, calc(100vw - 20px));
+  display: flex;
+  flex-direction: column;
+  border-radius: 12px;
+  border: 1px solid var(--color-border-strong);
+  background: var(--color-bg-elevated);
+  color: var(--color-text-primary);
+  backdrop-filter: blur(16px);
+  box-shadow: var(--shadow-xl);
+  overflow: hidden;
+  transition: opacity 0.18s ease;
+}
+
+.theme-live-drawer.dimmed {
+  opacity: 0.24;
+}
+
+.theme-live-drawer.dimmed:hover {
+  opacity: 0.94;
+}
+
+.theme-live-drawer-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 10px 12px;
+  border-bottom: 1px solid var(--color-border-default);
+  background: var(--color-bg-secondary);
+}
+
+.theme-live-drawer-title {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.92rem;
+  font-weight: 700;
+  color: var(--color-text-primary);
+}
+
+.theme-live-drawer-actions {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.theme-drawer-icon-btn {
+  width: 28px;
+  height: 28px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--color-border-default);
+  border-radius: 6px;
+  background: var(--color-bg-card);
+  color: var(--color-text-primary);
+  cursor: pointer;
+}
+
+.theme-drawer-icon-btn:hover {
+  background: var(--color-bg-card-hover);
+  border-color: var(--color-border-strong);
+}
+
+.theme-drawer-icon-btn.active {
+  background: var(--color-accent-blue);
+  border-color: var(--color-accent-blue);
+  color: #ffffff;
+}
+
+.theme-live-drawer-body {
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow-y: auto;
+  padding: 10px;
 }
 
 @media (max-width: 900px) {

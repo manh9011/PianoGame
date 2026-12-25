@@ -398,14 +398,232 @@ export function buildSheetTimeAligner(
   return new SheetTimeAligner(anchors, maxAbsDriftMs)
 }
 
+export interface TimedSheetNoteSample {
+  left: number
+  right: number
+  measureIndex: number
+  onset: number
+  isRepeatInstance: boolean
+}
+
+export interface SheetPlayheadStepInput {
+  timedNotes: readonly TimedSheetNoteSample[]
+  currentPlayheadX: number
+  lastAnchorOnsetMs: number
+  currentMeasureIndex: number | null
+  onsetToleranceMs: number
+  scoreHasRepeats: boolean
+}
+
+export interface SheetPlayheadStepResult {
+  playheadX: number
+  lastAnchorOnsetMs: number
+  measureIndex: number | null
+  jumpedBackward: boolean
+}
+
+export function resolveSheetPlayheadStep(input: SheetPlayheadStepInput): SheetPlayheadStepResult {
+  const {
+    timedNotes,
+    currentPlayheadX,
+    lastAnchorOnsetMs,
+    currentMeasureIndex,
+    onsetToleranceMs,
+    scoreHasRepeats,
+  } = input
+
+  if (!timedNotes.length) {
+    return {
+      playheadX: currentPlayheadX,
+      lastAnchorOnsetMs,
+      measureIndex: currentMeasureIndex,
+      jumpedBackward: false,
+    }
+  }
+
+  let latestOnset = -Infinity
+  for (const item of timedNotes) {
+    if (item.onset > latestOnset) latestOnset = item.onset
+  }
+
+  let left = Infinity
+  let right = -Infinity
+  let anchorMeasureIndex: number | null = null
+  let hasRepeatInstance = false
+  for (const item of timedNotes) {
+    if (item.onset >= 0 && Math.abs(item.onset - latestOnset) <= onsetToleranceMs) {
+      if (item.left < left) left = item.left
+      if (item.right > right) right = item.right
+      if (anchorMeasureIndex === null || item.measureIndex > anchorMeasureIndex) {
+        anchorMeasureIndex = item.measureIndex
+      }
+      if (item.isRepeatInstance) hasRepeatInstance = true
+    }
+  }
+  if (!Number.isFinite(left) || !Number.isFinite(right)) {
+    return {
+      playheadX: currentPlayheadX,
+      lastAnchorOnsetMs,
+      measureIndex: currentMeasureIndex,
+      jumpedBackward: false,
+    }
+  }
+
+  const candidateX = (left + right) / 2
+
+  // First real note anchor after load / seek / loop-restart corrects provisional proportional position
+  if (!Number.isFinite(lastAnchorOnsetMs)) {
+    return {
+      playheadX: candidateX,
+      lastAnchorOnsetMs: latestOnset,
+      measureIndex: anchorMeasureIndex,
+      jumpedBackward: false,
+    }
+  }
+
+  // Older sustained/tied note remaining active after a shorter newer note ends must never pull backward
+  if (latestOnset < lastAnchorOnsetMs - onsetToleranceMs) {
+    return {
+      playheadX: currentPlayheadX,
+      lastAnchorOnsetMs,
+      measureIndex: currentMeasureIndex,
+      jumpedBackward: false,
+    }
+  }
+
+  const isNewOnset = latestOnset > lastAnchorOnsetMs + onsetToleranceMs
+  const isRepeatJump = scoreHasRepeats
+    && isNewOnset
+    && candidateX < currentPlayheadX - 50
+    && (
+      hasRepeatInstance
+      || (anchorMeasureIndex !== null && currentMeasureIndex !== null && anchorMeasureIndex < currentMeasureIndex)
+    )
+
+  if (isRepeatJump) {
+    return {
+      playheadX: candidateX,
+      lastAnchorOnsetMs: latestOnset,
+      measureIndex: anchorMeasureIndex,
+      jumpedBackward: true,
+    }
+  }
+
+  const nextMeasureIndex = anchorMeasureIndex !== null
+    && (currentMeasureIndex === null || anchorMeasureIndex >= currentMeasureIndex)
+    ? anchorMeasureIndex
+    : currentMeasureIndex
+
+  return {
+    playheadX: Math.max(currentPlayheadX, candidateX),
+    lastAnchorOnsetMs: isNewOnset ? latestOnset : lastAnchorOnsetMs,
+    measureIndex: nextMeasureIndex,
+    jumpedBackward: false,
+  }
+}
+
+export interface SheetRepeatJump {
+  /** Verovio timemap timestamp (ms) when playback jumps back */
+  triggerMs: number
+  /** Last measure index played before jumping back */
+  fromMeasureIndex: number
+  /** First measure index jumped back to */
+  toMeasureIndex: number
+  /** Score CSS X of the right barline of fromMeasure */
+  loopEndCss: number
+  /** Score CSS X where the repeated passage begins (left edge of toMeasure, >= firstHeaderEndCss for m0) */
+  loopStartCss: number
+}
+
+export function extractRepeatJumps(
+  entries: readonly VerovioTimemapEntry[],
+  noteLocations: ReadonlyMap<string, { leftCss: number; measureIndex: number }>,
+  measures: readonly { leftCss: number; widthCss: number }[],
+  firstHeaderEndCss: number,
+  onsetToleranceMs = 3,
+): SheetRepeatJump[] {
+  if (!entries.length || !measures.length || !noteLocations.size) return []
+  const jumps: SheetRepeatJump[] = []
+  let lastMeasureIndex = -1
+  let lastLeftCss = -Infinity
+  let lastOnsetMs = -Infinity
+
+  for (const entry of entries) {
+    if (!entry.on?.length) continue
+    let minMeasure = Infinity
+    let maxMeasure = -1
+    let minLeftCss = Infinity
+    let hasRepeatId = false
+    let resolvedAny = false
+
+    for (const id of entry.on) {
+      const baseId = stripRepeatSuffix(id)
+      const loc = noteLocations.get(baseId)
+      if (!loc) continue
+      resolvedAny = true
+      if (loc.measureIndex < minMeasure) minMeasure = loc.measureIndex
+      if (loc.measureIndex > maxMeasure) maxMeasure = loc.measureIndex
+      if (loc.leftCss < minLeftCss) minLeftCss = loc.leftCss
+      if (id !== baseId) hasRepeatId = true
+    }
+
+    if (!resolvedAny) continue
+
+    const isBackwardJump = lastMeasureIndex >= 0
+      && entry.tstamp > lastOnsetMs + onsetToleranceMs
+      && minLeftCss < lastLeftCss - 50
+      && (minMeasure < lastMeasureIndex || (hasRepeatId && minMeasure <= lastMeasureIndex))
+
+    if (isBackwardJump) {
+      const fromM = measures[lastMeasureIndex]
+      const toM = measures[minMeasure]
+      if (fromM && toM) {
+        const loopEndCss = fromM.leftCss + fromM.widthCss
+        const loopStartCss = minMeasure === 0 ? Math.max(toM.leftCss, firstHeaderEndCss) : toM.leftCss
+        if (loopEndCss > loopStartCss + 20) {
+          jumps.push({
+            triggerMs: entry.tstamp,
+            fromMeasureIndex: lastMeasureIndex,
+            toMeasureIndex: minMeasure,
+            loopEndCss,
+            loopStartCss,
+          })
+        }
+      }
+      lastMeasureIndex = maxMeasure
+      lastLeftCss = minLeftCss
+      lastOnsetMs = entry.tstamp
+    } else {
+      if (maxMeasure > lastMeasureIndex) lastMeasureIndex = maxMeasure
+      if (minLeftCss > lastLeftCss) lastLeftCss = minLeftCss
+      if (entry.tstamp > lastOnsetMs) lastOnsetMs = entry.tstamp
+    }
+  }
+
+  return jumps
+}
+
+export function findUpcomingRepeatJump(
+  jumps: readonly SheetRepeatJump[],
+  sheetMs: number,
+  onsetToleranceMs = 3,
+): SheetRepeatJump | null {
+  for (const jump of jumps) {
+    if (jump.triggerMs > sheetMs + onsetToleranceMs) return jump
+  }
+  return null
+}
+
 export class SheetTimemapCursor {
-  private readonly entries: VerovioTimemapEntry[]
+  readonly entries: readonly VerovioTimemapEntry[]
+  readonly hasRepeats: boolean
   private cursor = 0
   private lastMs = Number.NEGATIVE_INFINITY
   private readonly active = new Map<string, ActiveTimemapNote>()
 
   constructor(entries: VerovioTimemapEntry[]) {
     this.entries = entries
+    this.hasRepeats = entries.some(entry => entry.on?.some(id => id !== stripRepeatSuffix(id)) ?? false)
   }
 
   get size(): number {

@@ -42,9 +42,9 @@ function select(tabId: string) {
   display: flex;
   gap: 4px;
   padding: 3px;
-  background: rgba(0, 0, 0, 0.3);
+  background: var(--color-bg-input);
   border-radius: 8px;
-  border: 1px solid rgba(255, 255, 255, 0.12);
+  border: 1px solid var(--color-border-default);
 }
 
 .base-tab {
@@ -62,15 +62,15 @@ function select(tabId: string) {
 }
 
 .base-tab:hover:not(:disabled):not(.active) {
-  background: rgba(255, 255, 255, 0.06);
+  background: var(--color-row-hover);
   color: var(--color-text-primary);
 }
 
 .base-tab.active {
-  background: rgba(255, 255, 255, 0.18);
-  color: #ffffff;
+  background: var(--color-row-selected);
+  color: var(--color-row-selected-text);
   font-weight: 600;
-  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.35);
+  box-shadow: var(--shadow-sm);
 }
 
 .base-tab:disabled {

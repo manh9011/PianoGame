@@ -3,6 +3,7 @@ import { onBeforeUnmount, onMounted, ref } from 'vue'
 import { useI18n } from 'vue-i18n'
 import { usePlayerStore } from '../../stores/playerStore'
 import { useSettingsStore } from '../../stores/settingsStore'
+import { useThemeStore } from '../../stores/themeStore'
 import {
   DEFAULT_TAP_MAX_DISTANCE_PX,
   DEFAULT_TOUCH_TAP_MAX_DISTANCE_PX,
@@ -19,11 +20,13 @@ import type { LaidOutNote } from '../../modules/render/pianoRollLayout'
 import { createPianoKeys, WHITE_KEY_COUNT } from '../../modules/render/pianoGeometry'
 import { getKeyboardViewport } from '../../modules/render/keyboardRange'
 import { drawStableFallingNoteSprite, paintFallingNoteDirect } from '../../modules/render/fallingNoteSprites'
+import { getCachedThemeImage, unsubscribeThemeImage } from '../../modules/theme/themeImageCache'
 import { fingerBadgeColor, formatKeySignature, getNoteLabel, isBlackNote, notePitchClass } from '../../modules/render/pianoLabels'
 import { FLAT_GRAY, MISSED_NOTE_COLOR, TRACK_INVISIBLE_COLOR } from '../../modules/game/trackProperties'
 import { HAND_COLORS, HAND_HIT_COLORS } from '../../modules/game/handAssignment'
 import { drawRollHitLine, ROLL_HIT_LINE_HEIGHT as HIT_LINE_HEIGHT } from '../../modules/render/hitLineRenderer'
 import { drawImpactParticlesStatelessWithSprites } from '../../modules/render/impactParticlesRenderer'
+import { AmbientParticlesRenderer } from '../../modules/render/ambientParticlesRenderer'
 import { addActivePlaybackCounter, addPlaybackCounter, beginRenderFrame, endRenderFrame, measurePlaybackSpan, setPlaybackGauge, type PlaybackProfilerContext } from '../../modules/perf/playbackProfiler'
 import type { SessionBookmark, SessionNote, UserBookmark } from '../../modules/game/playSession'
 import type { MidiBookmarkSource } from '../../modules/midi/midiTypes'
@@ -47,6 +50,12 @@ const PIANO_ROLL_BACKGROUND = '#303030'
 
 const player = usePlayerStore()
 const settings = useSettingsStore()
+const themeStore = useThemeStore()
+const ambientRenderer = new AmbientParticlesRenderer()
+let activeNoteOverlayKey = ''
+function onNoteOverlayReady() {
+  // Next RAF frame automatically picks up the decoded HTMLImageElement
+}
 const { t } = useI18n()
 const canvasRef = ref<HTMLCanvasElement | null>(null)
 let resizeObserver: ResizeObserver | null = null
@@ -195,7 +204,11 @@ function labelColors(background: string) {
     : { fill: '#ffffff', stroke: 'rgba(0,0,0,0.72)' }
 }
 function drawHitLine(ctx: CanvasRenderingContext2D, isStopped: boolean) {
-  drawRollHitLine(ctx, logicalWidth, logicalHeight, isStopped)
+  const stage = themeStore.effectiveTheme.stage
+  drawRollHitLine(ctx, logicalWidth, logicalHeight, isStopped, {
+    active: stage.hitLineActiveColor,
+    stopped: stage.hitLineStoppedColor,
+  })
 }
 function bookmarkVisible(source: MidiBookmarkSource | 'user') {
   if (source === 'user') return settings.showMyBookmarks
@@ -278,11 +291,12 @@ function drawBookmarkLabel(ctx: CanvasRenderingContext2D, bookmark: SessionBookm
   ctx.font = '700 18px sans-serif'
   ctx.textAlign = 'left'
   ctx.textBaseline = 'top'
+  const stage = themeStore.effectiveTheme.stage
   ctx.lineWidth = 4
   ctx.lineJoin = 'round'
   ctx.miterLimit = 2
-  ctx.strokeStyle = 'rgba(0,0,0,0.72)'
-  ctx.fillStyle = 'rgba(205,208,214,0.92)'
+  ctx.strokeStyle = stage.noteLabelStroke || 'rgba(0,0,0,0.72)'
+  ctx.fillStyle = stage.noteLabelColor || 'rgba(205,208,214,0.92)'
   ctx.strokeText(text, 8, y + 6)
   ctx.fillText(text, 8, y + 6)
   ctx.restore()
@@ -379,6 +393,7 @@ function drawCurrentKey(ctx: CanvasRenderingContext2D, session: NonNullable<type
   const x = 8
   const y = logicalHeight - HIT_LINE_HEIGHT - 30
 
+  const stage = themeStore.effectiveTheme.stage
   ctx.save()
   ctx.font = '700 22px sans-serif'
   ctx.textAlign = 'left'
@@ -386,8 +401,8 @@ function drawCurrentKey(ctx: CanvasRenderingContext2D, session: NonNullable<type
   ctx.lineWidth = 4
   ctx.lineJoin = 'round'
   ctx.miterLimit = 2
-  ctx.strokeStyle = 'rgba(0,0,0,0.72)'
-  ctx.fillStyle = 'rgba(205,208,214,0.92)'
+  ctx.strokeStyle = stage.noteLabelStroke || 'rgba(0,0,0,0.72)'
+  ctx.fillStyle = stage.noteLabelColor || 'rgba(205,208,214,0.92)'
   ctx.strokeText(text, x, y)
   ctx.fillText(text, x, y)
   ctx.restore()
@@ -397,6 +412,7 @@ function sessionKeyboardViewport(session: NonNullable<typeof player.session>) {
 }
 
 function drawGrid(ctx: CanvasRenderingContext2D, session: NonNullable<typeof player.session>) {
+  const stage = themeStore.effectiveTheme.stage
   const vp = sessionKeyboardViewport(session)
   for (const line of verticalGridLines) {
     const x = (line.x - vp.startWhiteX) * logicalWidth / vp.whiteKeyCount
@@ -404,7 +420,7 @@ function drawGrid(ctx: CanvasRenderingContext2D, session: NonNullable<typeof pla
     ctx.beginPath()
     ctx.moveTo(x, 0)
     ctx.lineTo(x, logicalHeight)
-    ctx.strokeStyle = line.octave ? 'rgba(255,255,255,0.34)' : 'rgba(255,255,255,0.18)'
+    ctx.strokeStyle = line.octave ? (stage.gridOctaveColor || 'rgba(255,255,255,0.34)') : (stage.gridNoteColor || 'rgba(255,255,255,0.18)')
     ctx.lineWidth = line.octave ? 1.4 : 1
     ctx.stroke()
   }
@@ -421,7 +437,7 @@ function drawGrid(ctx: CanvasRenderingContext2D, session: NonNullable<typeof pla
     ctx.beginPath()
     ctx.moveTo(0, y)
     ctx.lineTo(logicalWidth, y)
-    ctx.strokeStyle = 'rgba(255,255,255,0.28)'
+    ctx.strokeStyle = stage.gridMeasureColor || 'rgba(255,255,255,0.28)'
     ctx.lineWidth = 1
     ctx.stroke()
 
@@ -433,8 +449,8 @@ function drawGrid(ctx: CanvasRenderingContext2D, session: NonNullable<typeof pla
       ctx.lineWidth = 3
       ctx.lineJoin = 'round'
       ctx.miterLimit = 2
-      ctx.strokeStyle = 'rgba(0,0,0,0.62)'
-      ctx.fillStyle = 'rgba(255,255,255,0.82)'
+      ctx.strokeStyle = stage.noteLabelStroke || 'rgba(0,0,0,0.62)'
+      ctx.fillStyle = stage.noteLabelColor || 'rgba(255,255,255,0.82)'
       ctx.strokeText(String(index + 1), 4, y - 4)
       ctx.fillText(String(index + 1), 4, y - 4)
       ctx.restore()
@@ -456,13 +472,14 @@ function drawLoopRegion(ctx: CanvasRenderingContext2D, session: NonNullable<type
   const loopStartY = logicalHeight - ((loopState.startUs - session.currentUs) / windowUs) * logicalHeight
   const loopEndY = logicalHeight - ((loopState.endUs - session.currentUs) / windowUs) * logicalHeight
 
+  const accent = themeStore.effectiveTheme.previewAccent || '#fbbf24'
   ctx.save()
-  ctx.fillStyle = 'rgba(251, 191, 36, 0.08)'
+  ctx.fillStyle = withAlpha(accent, 0.09)
   const topY = Math.max(0, Math.min(loopStartY, loopEndY))
   const bottomY = Math.min(logicalHeight, Math.max(loopStartY, loopEndY))
   ctx.fillRect(0, topY, logicalWidth, bottomY - topY)
 
-  ctx.strokeStyle = '#fbbf24'
+  ctx.strokeStyle = accent
   ctx.lineWidth = 2
   ctx.setLineDash([8, 4])
 
@@ -485,8 +502,32 @@ function drawLoopRegion(ctx: CanvasRenderingContext2D, session: NonNullable<type
 }
 
 function drawNoteBody(ctx: CanvasRenderingContext2D, note: LaidOutNote<SessionNote>, x: number, y: number, w: number, h: number, fillColor: string) {
-  // Stable full-size sprite: note size fixed while falling — 1 blit/note; resize frames use direct paint.
-  const spriteOptions = { color: fillColor, blackKey: isBlackNote(note.noteId), scale: pixelRatio }
+  const effectiveTheme = themeStore.effectiveTheme
+  const noteTheme = effectiveTheme.notes
+  const overlaySrc = noteTheme?.overlayImage
+  let overlayImg: HTMLImageElement | null = null
+  let overlayKey = ''
+  if (overlaySrc && overlaySrc.kind !== 'none' && overlaySrc.opacity > 0) {
+    const resolved = getCachedThemeImage(overlaySrc, onNoteOverlayReady)
+    if (activeNoteOverlayKey && activeNoteOverlayKey !== resolved.key) {
+      unsubscribeThemeImage(activeNoteOverlayKey, onNoteOverlayReady)
+    }
+    activeNoteOverlayKey = resolved.key
+    overlayImg = resolved.img
+    overlayKey = resolved.img ? resolved.key : ''
+  } else if (activeNoteOverlayKey) {
+    unsubscribeThemeImage(activeNoteOverlayKey, onNoteOverlayReady)
+    activeNoteOverlayKey = ''
+  }
+  const spriteOptions = {
+    color: fillColor,
+    blackKey: isBlackNote(note.noteId),
+    scale: pixelRatio,
+    theme: noteTheme,
+    glowColor: effectiveTheme.stage.noteGlowColor,
+    overlayImage: overlayImg,
+    overlayImageKey: overlayKey,
+  }
   drawStableFallingNoteSprite(ctx, spriteOptions, note.id, x, y, w, h, () => paintFallingNoteDirect(ctx, spriteOptions, x, y, w, h))
 }
 
@@ -515,15 +556,16 @@ function drawFingerBadge(ctx: CanvasRenderingContext2D, note: LaidOutNote<Sessio
 }
 
 function drawNoteLabel(ctx: CanvasRenderingContext2D, note: LaidOutNote<SessionNote>, text: string, y: number, fontSize: number) {
+  const stage = themeStore.effectiveTheme.stage
   ctx.save()
-  ctx.font = `600 ${fontSize}px sans-serif`
+  ctx.font = `600 ${fontSize}px ${stage.noteLabelFontFamily || 'sans-serif'}`
   ctx.textAlign = 'center'
   ctx.textBaseline = 'bottom'
   ctx.lineJoin = 'round'
   ctx.miterLimit = 2
   ctx.lineWidth = 3
-  ctx.strokeStyle = 'rgba(0,0,0,0.82)'
-  ctx.fillStyle = '#ffffff'
+  ctx.strokeStyle = stage.noteLabelStroke || 'rgba(0,0,0,0.82)'
+  ctx.fillStyle = stage.noteLabelColor || '#ffffff'
   const x = note.x + note.width / 2
   ctx.strokeText(text, x, y)
   ctx.fillText(text, x, y)
@@ -534,7 +576,8 @@ function publishSpriteCacheStats(profile: PlaybackProfilerContext | null) {
   void profile
 }
 
-function draw(frameProfile: PlaybackProfilerContext | null) {
+function draw(frameProfile: PlaybackProfilerContext | null, dtMs = 16.6) {
+  const stage = themeStore.effectiveTheme.stage
   const canvas = canvasRef.value
   const ctx = canvas?.getContext('2d')
   if (!canvas || !ctx) {
@@ -559,10 +602,12 @@ function draw(frameProfile: PlaybackProfilerContext | null) {
     ctx.setTransform(pixelRatio, 0, 0, pixelRatio, 0, 0)
     ctx.clearRect(0, 0, logicalWidth, logicalHeight)
     if (!props.transparentBackground) {
-      ctx.fillStyle = PIANO_ROLL_BACKGROUND
+      ctx.fillStyle = stage.rollBackground.includes('gradient') ? PIANO_ROLL_BACKGROUND : (stage.rollBackground || PIANO_ROLL_BACKGROUND)
       ctx.fillRect(0, 0, logicalWidth, logicalHeight)
     }
   })
+
+  ambientRenderer.stepAndDraw(ctx, stage.ambientParticles, logicalWidth, logicalHeight, dtMs, settings.advancedReduceAnimations)
 
   const session = player.session
   if (!session) {
@@ -612,7 +657,7 @@ function draw(frameProfile: PlaybackProfilerContext | null) {
         width: note.width,
         start: note.start,
         end: note.end,
-      })), session.currentUs, logicalHeight, 0, settings.advancedReduceAnimations)
+      })), session.currentUs, logicalHeight, 0, settings.advancedReduceAnimations, stage.impactColors)
     })
     if (settings.showNoteLabels || settings.showFingerHints || forceFingerHints) {
       let labelsDrawn = 0
@@ -663,7 +708,7 @@ function drawFrame() {
     addPlaybackCounter(frameProfile, rawDt > 16.7 ? 'slowFrames16' : 'framesWithin16', 1)
     if (rawDt > 33.3) addPlaybackCounter(frameProfile, 'slowFrames33')
     if (rawDt > 50) addPlaybackCounter(frameProfile, 'slowFrames50')
-    draw(frameProfile)
+    draw(frameProfile, rawDt)
   } catch (error) {
     console.error('[PianoRoll] render frame failed:', error)
   } finally {
@@ -997,6 +1042,10 @@ onMounted(() => {
 })
 
 onBeforeUnmount(() => {
+  if (activeNoteOverlayKey) {
+    unsubscribeThemeImage(activeNoteOverlayKey, onNoteOverlayReady)
+    activeNoteOverlayKey = ''
+  }
   if (isTouchDragging || isMouseSeeking || draggingLoopEdge) player.unblockPlaybackOutput(true)
   if (rafId !== null) cancelAnimationFrame(rafId)
   resizeObserver?.disconnect()
@@ -1024,7 +1073,7 @@ onBeforeUnmount(() => {
 </template>
 
 <style scoped>
-.roll { width: 100%; height: 100%; display: block; background: #303030; touch-action: none; }
+.roll { position: relative; z-index: 1; width: 100%; height: 100%; display: block; background: var(--color-bg-page, #303030); touch-action: none; }
 .roll--transparent { background: transparent; }
 .roll--seekable { cursor: grab; }
 .roll--seekable:active { cursor: grabbing; }

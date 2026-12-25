@@ -632,9 +632,9 @@ onBeforeUnmount(() => {
   left: 0;
   z-index: 45;
   border-radius: calc(12px * var(--fc-scale));
-  background: rgba(34, 36, 40, 0.92);
-  border: 1px solid rgba(255, 255, 255, 0.14);
-  box-shadow: 0 10px 26px rgba(0, 0, 0, 0.48);
+  background: var(--color-bg-tooltip);
+  border: 1px solid var(--color-border-default);
+  box-shadow: var(--shadow-lg);
   backdrop-filter: blur(8px);
   user-select: none;
   touch-action: none;
@@ -650,8 +650,8 @@ onBeforeUnmount(() => {
 
 .floating-controller.dock-hover {
   opacity: 0.72;
-  border-color: rgba(56, 189, 248, 0.85);
-  box-shadow: 0 0 0 2px rgba(56, 189, 248, 0.35), 0 10px 26px rgba(0, 0, 0, 0.45);
+  border-color: var(--color-accent-blue);
+  box-shadow: 0 0 0 2px color-mix(in srgb, var(--color-accent-blue) 35%, transparent), var(--shadow-lg);
 }
 
 .resize-handle {
@@ -674,7 +674,7 @@ onBeforeUnmount(() => {
   height: calc(10px * var(--fc-scale));
   min-width: 8px;
   min-height: 8px;
-  border-color: rgba(255, 255, 255, 0.35);
+  border-color: var(--color-border-strong);
   border-style: solid;
   border-width: 0;
   transition: border-color 0.15s ease;
@@ -682,7 +682,7 @@ onBeforeUnmount(() => {
 
 .resize-handle:hover .resize-corner-bracket,
 .floating-controller.resizing .resize-corner-bracket {
-  border-color: rgba(255, 255, 255, 0.95);
+  border-color: var(--color-text-primary);
 }
 
 .resize-handle--nw .resize-corner-bracket { border-top-width: 2.5px; border-left-width: 2.5px; border-top-left-radius: calc(10px * var(--fc-scale)); }
@@ -727,7 +727,7 @@ onBeforeUnmount(() => {
 
 .drag-handle:active {
   cursor: grabbing;
-  background: rgba(255, 255, 255, 0.08);
+  background: var(--color-row-hover);
 }
 
 .drag-handle--compact {
@@ -759,7 +759,7 @@ onBeforeUnmount(() => {
   width: calc(3px * var(--fc-scale));
   height: calc(3px * var(--fc-scale));
   border-radius: 50%;
-  background: rgba(255, 255, 255, 0.55);
+  background: var(--color-text-secondary);
 }
 
 .collapse-btn {
@@ -767,8 +767,8 @@ onBeforeUnmount(() => {
   height: calc(22px * var(--fc-scale));
   border: 0;
   border-radius: calc(6px * var(--fc-scale));
-  background: rgba(255, 255, 255, 0.06);
-  color: rgba(255, 255, 255, 0.78);
+  background: var(--color-bg-subtle);
+  color: var(--color-text-secondary);
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -782,8 +782,8 @@ onBeforeUnmount(() => {
 }
 
 .collapse-btn:hover {
-  background: rgba(255, 255, 255, 0.14);
-  color: #ffffff;
+  background: var(--color-row-hover);
+  color: var(--color-text-primary);
 }
 
 .layout-grid .controller-controls {
@@ -825,7 +825,7 @@ onBeforeUnmount(() => {
   height: 100%;
   padding: calc(2px * var(--fc-scale));
   border-radius: calc(6px * var(--fc-scale));
-  background: rgba(255, 255, 255, 0.06);
+  background: var(--color-bg-subtle);
   line-height: 1.1;
   text-align: center;
 }
@@ -853,12 +853,12 @@ onBeforeUnmount(() => {
 .metric-primary {
   font-size: calc(0.88rem * var(--fc-scale));
   font-weight: 700;
-  color: #f8fafc;
+  color: var(--color-text-primary);
 }
 
 .metric-secondary {
   font-size: calc(0.62rem * var(--fc-scale));
-  color: rgba(226, 232, 240, 0.75);
+  color: var(--color-text-secondary);
   margin-top: calc(2px * var(--fc-scale));
   white-space: nowrap;
 }

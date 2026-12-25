@@ -1,5 +1,7 @@
 import { getEnglishNoteName } from '../render/pianoLabels'
 import { harmonyToMusicXml } from './sheetHarmony'
+import { planStaffClefsAndOctaveShifts } from './sheetClefOctavePlanner'
+import type { MeasureOctaveShiftPlan, OctaveShift, StaffClef } from './sheetClefOctavePlanner'
 import { quantizeTempoTimeline } from './sheetTempoQuantizer'
 import type { TempoVisualMark } from './sheetTempoQuantizer'
 import { stripIllegalXmlChars } from './xmlSanitize'
@@ -106,7 +108,7 @@ interface NormalizedVoice {
   events: NormalizedVoiceEvent[]
 }
 
-interface SpelledPitch {
+export interface SpelledPitch {
   step: string
   alter: number
   octave: number
@@ -166,18 +168,36 @@ function keyAlterMap(fifths: number): Record<string, number> {
 function alterForNoteName(name: string): number {
   if (name.endsWith('bb')) return -2
   if (name.endsWith('b')) return -1
-  if (name.endsWith('x')) return 2
+  if (name.endsWith('##') || name.endsWith('x')) return 2
   if (name.endsWith('#')) return 1
   return 0
 }
 
-function spellPitch(midi: number, fifths: number): SpelledPitch {
+export function spelledPitchToMidi(spelled: SpelledPitch): number {
+  return (spelled.octave + 1) * 12 + (PITCH_CLASS_BY_STEP[spelled.step] ?? 0) + spelled.alter
+}
+
+export function spellPitch(midi: number, fifths: number): SpelledPitch {
   const name = getEnglishNoteName(midi, fifths)
   const step = name[0] ?? 'C'
   const alter = alterForNoteName(name)
-  const spelledPc = ((PITCH_CLASS_BY_STEP[step] ?? 0) + alter + 120) % 12
-  const octave = Math.floor((midi - spelledPc) / 12) - 1
-  return { step, alter, octave }
+  // Do NOT wrap rawSemitone mod 12 before computing octave:
+  // Cb (0 - 1 = -1) belongs to the octave ABOVE (e.g. MIDI 59 = Cb4, not Cb3),
+  // and B# (11 + 1 = 12) belongs to the octave BELOW (e.g. MIDI 60 = B#3, not B#4).
+  const rawSemitone = (PITCH_CLASS_BY_STEP[step] ?? 0) + alter
+  const octave = Math.round((midi - rawSemitone) / 12) - 1
+  const spelled: SpelledPitch = { step, alter, octave }
+  if (spelledPitchToMidi(spelled) !== midi) {
+    const pc = ((midi % 12) + 12) % 12
+    const fallbackSteps = ['C', 'C', 'D', 'D', 'E', 'F', 'F', 'G', 'G', 'A', 'A', 'B']
+    const fallbackAlters = [0, 1, 0, 1, 0, 0, 1, 0, 1, 0, 1, 0]
+    return {
+      step: fallbackSteps[pc] ?? 'C',
+      alter: fallbackAlters[pc] ?? 0,
+      octave: Math.floor(midi / 12) - 1,
+    }
+  }
+  return spelled
 }
 
 function accidentalName(alter: number): string | null {
@@ -225,7 +245,7 @@ function normalizeVoiceEvents(events: readonly SheetVoiceEvent[], ppq: number): 
     if (!event.pitches.length) continue
     const startUnit = tickToUnit(event.startTick, ppq)
     let endUnit = tickToUnit(event.endTick, ppq)
-    if (endUnit <= startUnit) endUnit = startUnit + 6 // min 16th fallback
+    if (endUnit <= startUnit) endUnit = startUnit + 3 // min 32nd fallback
     const pitches = [...new Set(event.pitches)].sort((a, b) => a - b)
 
     const prev = out[out.length - 1]
@@ -921,6 +941,8 @@ interface MeasureChordItem {
   accent?: boolean
   slurStart?: boolean
   slurStop?: boolean
+  octaveOpenShift?: OctaveShift
+  octaveCloseShift?: boolean
 }
 
 interface MeasureHarmonyItem {
@@ -1006,17 +1028,22 @@ function groupIndexForOffset(offsetUnit: number, boundaries: readonly number[]):
 
 function assignRunBeams(run: MeasureChordItem[]): void {
   if (run.length < 2) return
+  const has32nd = run.some(item => beamLevelForType(item.spec.type) >= 3)
   for (let i = 0; i < run.length; i += 1) {
     const item = run[i]
     const level = beamLevelForType(item.spec.type)
     const beams: BeamTag[] = []
     for (let l = 1; l <= level; l += 1) {
-      const hasPrev = i > 0 && beamLevelForType(run[i - 1].spec.type) >= l
-      const hasNext = i < run.length - 1 && beamLevelForType(run[i + 1].spec.type) >= l
+      const breakBeforeHere = has32nd && l >= 2 && item.offsetUnit % 12 === 0
+      const breakAfterHere = has32nd && l >= 2 && i < run.length - 1 && run[i + 1].offsetUnit % 12 === 0
+      const hasPrev = !breakBeforeHere && i > 0 && beamLevelForType(run[i - 1].spec.type) >= l
+      const hasNext = !breakAfterHere && i < run.length - 1 && beamLevelForType(run[i + 1].spec.type) >= l
       let value: BeamValue
       if (hasPrev && hasNext) value = 'continue'
       else if (!hasPrev && hasNext) value = 'begin'
       else if (hasPrev && !hasNext) value = 'end'
+      else if (breakBeforeHere) value = 'forward hook'
+      else if (breakAfterHere) value = 'backward hook'
       else if (i === 0) value = 'forward hook'
       else if (i === run.length - 1) value = 'backward hook'
       else value = (i % 2 === 0) ? 'forward hook' : 'backward hook'
@@ -1266,7 +1293,20 @@ function emitChordSliceXml(
   return xml
 }
 
-function measureAttributesXml(measure: MeasureSpan, clef: 'treble' | 'bass'): string {
+function octaveShiftXml(action: 'start' | 'stop', shift?: OctaveShift): string {
+  if (action === 'stop') {
+    return '<direction><direction-type><octave-shift type="stop" size="8" number="1"/></direction-type><staff>1</staff></direction>'
+  }
+  if (shift === 1) {
+    return '<direction placement="above"><direction-type><octave-shift type="down" size="8" number="1"/></direction-type><staff>1</staff></direction>'
+  }
+  if (shift === -1) {
+    return '<direction placement="below"><direction-type><octave-shift type="up" size="8" number="1"/></direction-type><staff>1</staff></direction>'
+  }
+  return ''
+}
+
+function measureAttributesXml(measure: MeasureSpan, clef: StaffClef, emitClef: boolean): string {
   const parts: string[] = []
   if (measure.index === 0) {
     parts.push(`<divisions>${DIVISIONS}</divisions>`)
@@ -1277,7 +1317,7 @@ function measureAttributesXml(measure: MeasureSpan, clef: 'treble' | 'bass'): st
   if (measure.timeSigChanged) {
     parts.push(`<time><beats>${measure.beats}</beats><beat-type>${measure.beatType}</beat-type></time>`)
   }
-  if (measure.index === 0) {
+  if (emitClef) {
     const sign = clef === 'bass' ? 'F' : 'G'
     const line = clef === 'bass' ? 4 : 2
     parts.push(`<clef><sign>${sign}</sign><line>${line}</line></clef>`)
@@ -1300,6 +1340,8 @@ function renderVoiceMeasure(
   dynamicMarking: MeasureDynamicMarking | null,
   lyricsByEvent: ReadonlyMap<NormalizedVoiceEvent, LyricToken[]>,
   crossStaff?: CrossStaffAlignmentContext,
+  octaveShiftPlan?: MeasureOctaveShiftPlan,
+  isMultiVoice = false,
 ): string {
   let cursor = measure.startUnit
   let tempoIdx = 0
@@ -1371,6 +1413,8 @@ function renderVoiceMeasure(
       )
       const tiedFromPrevious = event.startUnit < measure.startUnit
       const tiedToNext = event.endUnit > measure.endUnit
+      const eventOpenShift = !isMultiVoice ? (octaveShiftPlan?.eventOpenShift.get(event.startUnit) ?? 0) : 0
+      const eventCloseShift = !isMultiVoice ? Boolean(octaveShiftPlan?.eventCloseShift.has(event.startUnit)) : false
 
       for (let s = 0; s < noteSpecs.length; s += 1) {
         const spec = noteSpecs[s]
@@ -1396,6 +1440,8 @@ function renderVoiceMeasure(
           staccato: !tiedFromPrevious && !tiedToNext && noteSpecs.length === 1 ? event.staccato : undefined,
           slurStart: !tiedFromPrevious && s === 0 ? event.slurStart : undefined,
           slurStop: !tiedToNext && s === noteSpecs.length - 1 ? event.slurStop : undefined,
+          octaveOpenShift: s === 0 && eventOpenShift !== 0 ? eventOpenShift : undefined,
+          octaveCloseShift: s === noteSpecs.length - 1 && eventCloseShift ? true : undefined,
         })
         cursor += spec.duration
       }
@@ -1441,6 +1487,9 @@ function renderVoiceMeasure(
   computeMeasureTuplets(items)
 
   let xml = ''
+  if (isMultiVoice && voiceNumber === 1 && octaveShiftPlan?.measureOpenShift) {
+    xml += octaveShiftXml('start', octaveShiftPlan.measureOpenShift)
+  }
   for (const item of items) {
     if (item.kind === 'tempo') {
       xml += tempoDirectionXml(item)
@@ -1453,6 +1502,9 @@ function renderVoiceMeasure(
     } else if (item.kind === 'rest') {
       xml += emitRestXml(item.spec, voiceNumber, hideRests, item.fullMeasure, item.tupletStart, item.tupletStop)
     } else {
+      if (item.octaveOpenShift) {
+        xml += octaveShiftXml('start', item.octaveOpenShift)
+      }
       xml += emitChordSliceXml(
         item.pitches,
         item.velocity,
@@ -1475,6 +1527,9 @@ function renderVoiceMeasure(
         item.slurStart,
         item.slurStop,
       )
+      if (item.octaveCloseShift) {
+        xml += octaveShiftXml('stop')
+      }
     }
   }
   return xml
@@ -1575,7 +1630,13 @@ export function buildMusicXmlFromVoicePlans(
 
   const partsXml = staffs.map((staff, staffIdx) => {
     const voices = (staffGroups.get(staff) ?? []).sort((a, b) => a.plan.id - b.plan.id)
-    const clef = voices[0]?.plan.clef ?? (staff === 2 ? 'bass' : 'treble')
+    const homeClef: StaffClef = voices[0]?.plan.clef ?? (staff === 2 ? 'bass' : 'treble')
+    const clefOctavePlan = planStaffClefsAndOctaveShifts(
+      measures,
+      voices.map(v => v.events),
+      homeClef,
+      spellPitch,
+    )
     const cursors = voices.map(() => ({ idx: 0 }))
     const measureChunks: string[] = []
 
@@ -1595,7 +1656,10 @@ export function buildMusicXmlFromVoicePlans(
         }
       }
 
-      const attrsXml = measureAttributesXml(measure, clef)
+      const currentClef = clefOctavePlan.measureClefs[m]
+      const emitClef = m === 0 || currentClef !== clefOctavePlan.measureClefs[m - 1]
+      const octaveShiftPlan = clefOctavePlan.measureShifts[m]
+      const attrsXml = measureAttributesXml(measure, currentClef, emitClef)
       let body = attrsXml
 
       if (!activeIndices.length) {
@@ -1645,7 +1709,12 @@ export function buildMusicXmlFromVoicePlans(
             staffIdx === 0 && r === 0 ? (measureDynamics.get(m) ?? null) : null,
             lyricsByEvent,
             getCrossStaffContext(staff, m),
+            r === 0 ? octaveShiftPlan : undefined,
+            multiVoice,
           )
+        }
+        if (multiVoice && octaveShiftPlan.measureCloseShift) {
+          body += octaveShiftXml('stop')
         }
       }
 

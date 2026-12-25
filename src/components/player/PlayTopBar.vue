@@ -27,6 +27,7 @@ const props = defineProps<{
   hand3dDialogOpen?: boolean
   sheetMusicDialogOpen?: boolean
   soundFontDialogOpen?: boolean
+  themeDrawerOpen?: boolean
   helpOverlayOpen?: boolean
   benchmarkMode?: boolean
   performanceAutoPlay?: boolean
@@ -45,6 +46,7 @@ const emit = defineEmits<{
   openSettings: [event: MouseEvent]
   openSheetMusic: [event: MouseEvent]
   openSoundFont: [event: MouseEvent]
+  openTheme: []
   toggleBenchmark: []
   togglePerformanceAutoPlay: []
   toggleHelp: []
@@ -342,6 +344,7 @@ defineExpose({
         <BaseButton variant="icon" data-help-anchor="keyboard-range" :title="t('play.keyboardRange')" :aria-label="t('play.keyboardRange')" @click="(e) => emit('openKeyboardRange', e)"><i class="fas fa-keyboard"></i></BaseButton>
         <BaseButton variant="icon" data-help-anchor="finger-hints" :active="fingerDialogOpen" :title="t('play.fingerHints')" :aria-label="t('play.fingerHints')" @click="(e) => emit('openFinger', e)"><i class="fas fa-hand"></i></BaseButton>
         <BaseButton variant="icon" data-help-anchor="hand-3d" :active="settings.show3dHands || hand3dDialogOpen" :title="t('hand3d.title')" :aria-label="t('hand3d.title')" @click="(e) => emit('openHand3d', e)"><i class="fas fa-hands"></i></BaseButton>
+        <BaseButton variant="icon" data-help-anchor="theme-studio" :active="themeDrawerOpen" :title="t('themeStudio.studioTitle')" :aria-label="t('themeStudio.studioTitle')" @click="emit('openTheme')"><i class="fas fa-palette"></i></BaseButton>
         <BaseButton variant="icon" data-help-anchor="bookmarks" :active="bookmarksDialogOpen" :title="t('play.bookmarks')" :aria-label="t('play.bookmarks')" @click="emit('openBookmarks')"><i class="fas fa-bookmark"></i></BaseButton>
         <BaseButton variant="icon" data-help-anchor="note-labels" :title="t('play.noteLabels')" :aria-label="t('play.noteLabels')" @click="(e) => emit('openLabels', e)"><i class="fas fa-tags"></i></BaseButton>
         <BaseButton variant="icon" data-help-anchor="looping" :active="loopActive || loopDialogOpen" :title="t('play.loop')" :aria-label="t('play.loop')" @click="(e) => emit('openLoop', e)"><i class="fas fa-repeat"></i></BaseButton>
@@ -471,10 +474,10 @@ defineExpose({
 
 .dock-drop-zone.active {
   border-style: solid;
-  border-color: #38bdf8;
-  background: rgba(56, 189, 248, 0.2);
+  border-color: var(--color-accent-blue);
+  background: color-mix(in srgb, var(--color-accent-blue) 20%, transparent);
   color: var(--color-text-primary);
-  box-shadow: 0 0 0 3px rgba(56, 189, 248, 0.22), inset 0 0 12px rgba(56, 189, 248, 0.12);
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--color-accent-blue) 22%, transparent), inset 0 0 12px color-mix(in srgb, var(--color-accent-blue) 12%, transparent);
   transform: scale(1.02);
 }
 
@@ -496,18 +499,18 @@ defineExpose({
 }
 
 .octave-display.is-shifted {
-  border-color: rgba(245, 158, 11, 0.65);
-  background: rgba(245, 158, 11, 0.16);
+  border-color: color-mix(in srgb, var(--color-accent-amber) 65%, transparent);
+  background: color-mix(in srgb, var(--color-accent-amber) 16%, transparent);
   cursor: pointer;
 }
 
 .octave-display.is-shifted:hover {
-  border-color: rgba(245, 158, 11, 0.9);
-  background: rgba(245, 158, 11, 0.24);
+  border-color: var(--color-accent-amber);
+  background: color-mix(in srgb, var(--color-accent-amber) 24%, transparent);
 }
 
 .octave-display.is-shifted .tempo-percent {
-  color: #fbbf24;
+  color: var(--color-accent-amber);
 }
 
 .tempo-display {

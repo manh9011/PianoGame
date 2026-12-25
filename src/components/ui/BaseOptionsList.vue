@@ -86,11 +86,11 @@ function selectOption(option: BaseOptionItem<T>) {
 }
 
 .base-option-item:not(.disabled):hover:not(.selected) {
-  background: rgba(255, 255, 255, 0.05);
+  background: var(--color-row-hover);
 }
 
 .base-option-item.selected {
-  background: rgba(74, 222, 128, 0.15);
+  background: color-mix(in srgb, var(--color-theme-toggle) 18%, transparent);
 }
 
 .base-option-item.disabled {

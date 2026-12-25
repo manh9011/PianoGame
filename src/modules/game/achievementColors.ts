@@ -11,9 +11,9 @@ export function achievementColorStyle(score: number, maxScore: number): Achievem
   const ratio = achievementRatio(score, maxScore)
   if (score <= 0) {
     return {
-      '--achievement-bg': '#666666',
-      '--achievement-color': '#e8e8e8',
-      '--achievement-border': 'rgba(255, 255, 255, 0.22)',
+      '--achievement-bg': 'var(--color-btn-secondary-bg)',
+      '--achievement-color': 'var(--color-text-primary)',
+      '--achievement-border': 'var(--color-border-strong)',
     }
   }
   if (ratio <= 0.5) {

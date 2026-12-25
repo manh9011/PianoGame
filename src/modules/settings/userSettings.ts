@@ -29,6 +29,7 @@ import {
   migrateMusicDeviceSettings,
 } from './musicDevices'
 import {
+  clampHand3dApronScale,
   clampHand3dCameraTilt,
   clampHand3dDynamics,
   clampHand3dOpacity,
@@ -45,6 +46,8 @@ import {
 export const defaultSettings: UserSettings = {
   locale: 'en',
   theme: 'dark',
+  activeThemeId: 'builtin:classic-dark',
+  themeCustomCssEnabled: true,
   midiInputId: '',
   midiOutputId: '',
   musicDevicesAutoConnectInput: true,
@@ -208,10 +211,17 @@ function normalizeSettings(value?: Partial<UserSettings> | null): UserSettings {
   const { advancedConverterMidiToMusicXml: _legacyMidiConverter, ...cleanValue } = (value ?? {}) as Partial<UserSettings> & {
     advancedConverterMidiToMusicXml?: unknown
   }
+  const baseTheme = value?.theme === 'light' ? 'light' : 'dark'
+  const activeThemeId = typeof value?.activeThemeId === 'string' && value.activeThemeId.trim()
+    ? value.activeThemeId.trim()
+    : (baseTheme === 'light' ? 'builtin:crystal-light' : 'builtin:classic-dark')
   return {
     ...defaultSettings,
     ...cleanValue,
     locale,
+    theme: baseTheme,
+    activeThemeId,
+    themeCustomCssEnabled: value?.themeCustomCssEnabled !== false,
     midiInputId: firstEnabledInputId,
     midiOutputId: firstEnabledOutputId,
     midiPianoShortcutsEnabled: value?.midiPianoShortcutsEnabled !== false,
@@ -263,6 +273,7 @@ function normalizeSettings(value?: Partial<UserSettings> | null): UserSettings {
     hand3dRestCurl: clampHand3dRestCurl(value?.hand3dRestCurl),
     hand3dDynamics: clampHand3dDynamics(value?.hand3dDynamics),
     hand3dCameraTilt: clampHand3dCameraTilt(value?.hand3dCameraTilt),
+    hand3dApronScale: clampHand3dApronScale(value?.hand3dApronScale),
     hand3dQuality: normalizeHand3dQuality(value?.hand3dQuality),
   }
 }

@@ -172,8 +172,222 @@ function extractParts(musicXml: string): { partListEnd: number; parts: PartMatch
   return { partListEnd: searchFrom, parts }
 }
 
+const NAVIGATION_WORDS_RE = /(?:^|[\s,(])(d\.?\s*c\.?|d\.?\s*s\.?|da\s+capo|dal\s+segno|al\s+fine|al\s+coda|to\s+coda|fine|coda|segno)(?=$|[\s.,)!;:])/i
+const END_OF_MEASURE_NAV_WORDS_RE = /(?:^|[\s,(])(d\.?\s*c\.?|d\.?\s*s\.?|da\s+capo|dal\s+segno|al\s+fine|al\s+coda|to\s+coda|fine)(?=$|[\s.,)!;:])/i
+const NAVIGATION_SOUND_ATTRS = ['dacapo', 'dalsegno', 'segno', 'coda', 'tocoda', 'fine', 'forward-repeat'] as const
+const BARLINE_CHILD_ORDER = ['bar-style', 'segno', 'coda', 'fermata', 'ending', 'repeat'] as const
+
+interface RescuedMeasureMarkings {
+  headDirections: string[]
+  tailDirections: string[]
+  leftBarlines: string[]
+  rightBarlines: string[]
+  headSounds: string[]
+  tailSounds: string[]
+}
+
 function hasTempoDirection(directionXml: string): boolean {
   return /<sound\b[^>]*\btempo\s*=/i.test(directionXml) || /<metronome\b/i.test(directionXml)
+}
+
+function isNavigationSound(xml: string): boolean {
+  return /<sound\b[^>]*\b(dacapo|dalsegno|segno|coda|tocoda|fine|forward-repeat)\s*=/i.test(xml)
+}
+
+function isNavigationDirection(directionXml: string): boolean {
+  if (/<(segno|coda|rehearsal)\b/i.test(directionXml)) return true
+  if (isNavigationSound(directionXml)) return true
+  for (const m of directionXml.matchAll(/<words\b[^>]*>([\s\S]*?)<\/words\s*>/gi)) {
+    const text = m[1].replace(/<[^>]+>/g, '').trim()
+    if (NAVIGATION_WORDS_RE.test(text)) return true
+  }
+  return false
+}
+
+function isEndOfMeasureNavigationDirection(dirXml: string): boolean {
+  if (/<(segno|coda)\b/i.test(dirXml)) return false
+  if (/<sound\b[^>]*\b(dacapo|dalsegno|tocoda|fine)\s*=/i.test(dirXml)) return true
+  for (const m of dirXml.matchAll(/<words\b[^>]*>([\s\S]*?)<\/words\s*>/gi)) {
+    const text = m[1].replace(/<[^>]+>/g, '').trim()
+    if (END_OF_MEASURE_NAV_WORDS_RE.test(text)) return true
+  }
+  return false
+}
+
+function isStructuralBarline(barlineXml: string): boolean {
+  return /<(repeat|ending|segno|coda)\b/i.test(barlineXml)
+}
+
+function isLeftBarline(barlineXml: string): boolean {
+  const openTag = barlineXml.match(/^<barline\b[^>]*>/i)?.[0] ?? ''
+  return /\blocation\s*=\s*['"]left['"]/i.test(openTag)
+}
+
+function normalizeWordsText(text: string): string {
+  return text.replace(/<[^>]+>/g, '').trim().toLowerCase().replace(/\s+/g, ' ')
+}
+
+function extractMatchingNavigationWords(xml: string): string[] {
+  const out: string[] = []
+  for (const m of xml.matchAll(/<words\b[^>]*>([\s\S]*?)<\/words\s*>/gi)) {
+    const norm = normalizeWordsText(m[1])
+    if (norm && NAVIGATION_WORDS_RE.test(norm)) out.push(norm)
+  }
+  return out
+}
+
+function extractSoundAttrs(xml: string): string[] {
+  const attrs: string[] = []
+  for (const sm of xml.matchAll(/<sound\b([^>]*)\/?>/gi)) {
+    const body = sm[1]
+    for (const key of NAVIGATION_SOUND_ATTRS) {
+      if (new RegExp(`\\b${key}\\s*=`, 'i').test(body)) attrs.push(key)
+    }
+    if (/\btempo\s*=/i.test(body)) attrs.push('tempo')
+  }
+  return attrs
+}
+
+function shouldInjectRescuedDirection(existingMeasureXml: string, dirXml: string): boolean {
+  const hasSegno = /<segno\b/i.test(dirXml)
+  const hasCoda = /<coda\b/i.test(dirXml)
+  const soundAttrs = extractSoundAttrs(dirXml).filter(a => a !== 'tempo')
+  const navWords = extractMatchingNavigationWords(dirXml)
+  const isNav = hasSegno || hasCoda || soundAttrs.length > 0 || navWords.length > 0 || /<rehearsal\b/i.test(dirXml)
+
+  if (hasSegno && /<segno\b/i.test(existingMeasureXml)) return false
+  if (hasCoda && /<coda\b/i.test(existingMeasureXml)) return false
+  for (const attr of soundAttrs) {
+    if (new RegExp(`<sound\\b[^>]*\\b${attr}\\s*=`, 'i').test(existingMeasureXml)) return false
+  }
+  if (navWords.length > 0) {
+    const existingWords = new Set(extractMatchingNavigationWords(existingMeasureXml))
+    if (navWords.every(w => existingWords.has(w))) return false
+  }
+  if (hasTempoDirection(dirXml) && !isNav) {
+    if (/<metronome\b/i.test(existingMeasureXml) || /<sound\b[^>]*\btempo\s*=/i.test(existingMeasureXml)) {
+      return false
+    }
+  }
+  return true
+}
+
+function shouldInjectRescuedSound(existingMeasureXml: string, soundXml: string): boolean {
+  const attrs = extractSoundAttrs(soundXml)
+  if (!attrs.length) return true
+  for (const attr of attrs) {
+    if (new RegExp(`<sound\\b[^>]*\\b${attr}\\s*=`, 'i').test(existingMeasureXml)) return false
+  }
+  return true
+}
+
+function insertBarlineChild(barlineXml: string, childTag: string, childXml: string): string {
+  const targetIdx = BARLINE_CHILD_ORDER.indexOf(childTag as (typeof BARLINE_CHILD_ORDER)[number])
+  const closeIdx = barlineXml.lastIndexOf('</barline')
+  if (closeIdx === -1) return barlineXml
+
+  if (targetIdx !== -1) {
+    for (let i = targetIdx + 1; i < BARLINE_CHILD_ORDER.length; i += 1) {
+      const laterTag = BARLINE_CHILD_ORDER[i]
+      const laterMatch = barlineXml.match(new RegExp(`<${laterTag}\\b`, 'i'))
+      if (laterMatch && laterMatch.index != null && laterMatch.index < closeIdx) {
+        return barlineXml.slice(0, laterMatch.index) + childXml + barlineXml.slice(laterMatch.index)
+      }
+    }
+  }
+  return barlineXml.slice(0, closeIdx) + childXml + barlineXml.slice(closeIdx)
+}
+
+function mergeStructuralBarlines(
+  existingBarlines: string[],
+  rescuedBarlines: readonly string[],
+  _side: 'left' | 'right',
+): string[] {
+  if (!rescuedBarlines.length) return existingBarlines
+  const result = [...existingBarlines]
+
+  for (const rescued of rescuedBarlines) {
+    if (!result.length) {
+      result.push(rescued)
+      continue
+    }
+
+    let target = result[0]
+    const barStyleMatch = rescued.match(/<bar-style\b[^>]*>([\s\S]*?)<\/bar-style\s*>/i)
+    if (barStyleMatch) {
+      const rescuedStyle = barStyleMatch[1].trim().toLowerCase()
+      const existingStyleMatch = target.match(/<bar-style\b[^>]*>([\s\S]*?)<\/bar-style\s*>/i)
+      if (!existingStyleMatch) {
+        target = insertBarlineChild(target, 'bar-style', barStyleMatch[0])
+      } else {
+        const existingStyle = existingStyleMatch[1].trim().toLowerCase()
+        const isStrongRescued = rescuedStyle === 'light-heavy' || rescuedStyle === 'heavy-light'
+        const isStrongExisting = existingStyle === 'light-heavy' || existingStyle === 'heavy-light'
+        if (isStrongRescued && !isStrongExisting) {
+          target = target.replace(existingStyleMatch[0], barStyleMatch[0])
+        }
+      }
+    }
+
+    for (const tag of ['segno', 'coda', 'ending', 'repeat'] as const) {
+      const re = new RegExp(`<${tag}\\b[^>]*?(?:\\/>|>[\\s\\S]*?<\\/${tag}\\s*>)`, 'gi')
+      const matches = rescued.match(re) ?? []
+      if (!matches.length) continue
+      if (new RegExp(`<${tag}\\b`, 'i').test(target)) continue
+      for (const frag of matches) {
+        target = insertBarlineChild(target, tag, frag)
+      }
+    }
+
+    result[0] = target
+  }
+
+  return result
+}
+
+function normalizeRescuedDirection(directionXml: string, targetStaffCount: number): string {
+  let out: string
+  if (targetStaffCount <= 1) {
+    out = directionXml.replace(/<staff>\s*\d+\s*<\/staff>/gi, '')
+  } else if (/<staff>\s*\d+\s*<\/staff>/i.test(directionXml)) {
+    out = directionXml.replace(/<staff>\s*\d+\s*<\/staff>/gi, '<staff>1</staff>')
+  } else {
+    // Insert <staff>1</staff> in MusicXML 4.0 DTD order:
+    // direction-type+ -> offset? -> footnote? -> level? -> voice? -> staff? -> sound?
+    const soundMatch = directionXml.match(/<sound\b/i)
+    if (soundMatch && soundMatch.index != null) {
+      out = directionXml.slice(0, soundMatch.index) + '<staff>1</staff>' + directionXml.slice(soundMatch.index)
+    } else {
+      const closeIdx = directionXml.lastIndexOf('</direction')
+      out = closeIdx !== -1
+        ? directionXml.slice(0, closeIdx) + '<staff>1</staff>' + directionXml.slice(closeIdx)
+        : directionXml
+    }
+  }
+
+  if (isNavigationDirection(out)) {
+    out = out.replace(/^<direction(\b[^>]*)>/i, (full, attrs: string) => {
+      if (/\bplacement\s*=/i.test(attrs)) return full
+      return `<direction${attrs} placement="above">`
+    })
+  }
+  return out
+}
+
+function getOrCreateRescuedBucket(map: Map<number, RescuedMeasureMarkings>, idx: number): RescuedMeasureMarkings {
+  let bucket = map.get(idx)
+  if (!bucket) {
+    bucket = {
+      headDirections: [],
+      tailDirections: [],
+      leftBarlines: [],
+      rightBarlines: [],
+      headSounds: [],
+      tailSounds: [],
+    }
+    map.set(idx, bucket)
+  }
+  return bucket
 }
 
 function remapStaffTag(xml: string, newStaffCount: number, staffMap: ReadonlyMap<number, number>): string {
@@ -216,20 +430,10 @@ function rewriteAttributesForStaves(
   return out
 }
 
-function stripTempoStaffTag(directionXml: string, targetStaffCount: number): string {
-  if (targetStaffCount <= 1) {
-    return directionXml.replace(/<staff>\s*\d+\s*<\/staff>/gi, '')
-  }
-  if (/<staff>\s*\d+\s*<\/staff>/i.test(directionXml)) {
-    return directionXml.replace(/<staff>\s*\d+\s*<\/staff>/gi, '<staff>1</staff>')
-  }
-  return directionXml
-}
-
 function filterPartStaves(
   partBody: string,
   keptStaves: readonly number[],
-  rescuedTemposByMeasure?: ReadonlyMap<number, string[]>,
+  rescuedByMeasure?: ReadonlyMap<number, RescuedMeasureMarkings>,
 ): string {
   const newStaffCount = keptStaves.length
   const staffMap = new Map<number, number>()
@@ -280,13 +484,11 @@ function filterPartStaves(
     }
 
     const headItems: string[] = []
-    const tailBarlines: string[] = []
+    let leftBarlines: string[] = []
+    let tailBarlines: string[] = []
     const bodyEvents: TimedElement[] = []
-
-    const rescued = rescuedTemposByMeasure?.get(idx) ?? []
-    for (const dir of rescued) {
-      headItems.push(stripTempoStaffTag(dir, newStaffCount))
-    }
+    const droppedStaffHeadDirs: string[] = []
+    const droppedStaffTailDirs: string[] = []
 
     // Track chord primary keep/drop state so surviving chord notes promote cleanly
     let primaryWasDropped = false
@@ -302,7 +504,8 @@ function filterPartStaves(
         continue
       }
       if (el.tag === 'barline') {
-        tailBarlines.push(el.raw)
+        if (isLeftBarline(el.raw)) leftBarlines.push(el.raw)
+        else tailBarlines.push(el.raw)
         continue
       }
       if (el.tag === 'note') {
@@ -328,13 +531,14 @@ function filterPartStaves(
       }
       if (el.tag === 'direction') {
         const staff = extractTagNumber(el.raw, 'staff')
-        const isTempo = hasTempoDirection(el.raw)
+        const mustRescue = hasTempoDirection(el.raw) || isNavigationDirection(el.raw)
         if (staff != null && !staffMap.has(staff)) {
-          if (!isTempo) continue
-          const raw = newStaffCount === 1
-            ? el.raw.replace(/<staff>\s*\d+\s*<\/staff>/gi, '')
-            : el.raw.replace(/<staff>\s*\d+\s*<\/staff>/gi, '<staff>1</staff>')
-          bodyEvents.push({ ...el, raw })
+          if (!mustRescue) continue
+          if (el.startCursor === 0 && !isEndOfMeasureNavigationDirection(el.raw)) {
+            droppedStaffHeadDirs.push(el.raw)
+          } else {
+            droppedStaffTailDirs.push(el.raw)
+          }
           continue
         }
         const raw = staff != null ? remapStaffTag(el.raw, newStaffCount, staffMap) : el.raw
@@ -350,8 +554,47 @@ function filterPartStaves(
       bodyEvents.push(el)
     }
 
+    const rescued = rescuedByMeasure?.get(idx)
+    const rescuedHead: string[] = []
+    const rescuedTail: string[] = []
+    const existingSnapshot = [...headItems, ...bodyEvents.map(el => el.raw)].join('')
+    for (const dir of droppedStaffHeadDirs) {
+      if (shouldInjectRescuedDirection(existingSnapshot + rescuedHead.join(''), dir)) {
+        rescuedHead.push(normalizeRescuedDirection(dir, newStaffCount))
+      }
+    }
+    for (const dir of droppedStaffTailDirs) {
+      if (shouldInjectRescuedDirection(existingSnapshot + rescuedHead.join('') + rescuedTail.join(''), dir)) {
+        rescuedTail.push(normalizeRescuedDirection(dir, newStaffCount))
+      }
+    }
+    if (rescued) {
+      leftBarlines = mergeStructuralBarlines(leftBarlines, rescued.leftBarlines, 'left')
+      tailBarlines = mergeStructuralBarlines(tailBarlines, rescued.rightBarlines, 'right')
+      for (const dir of rescued.headDirections) {
+        if (shouldInjectRescuedDirection(existingSnapshot + rescuedHead.join(''), dir)) {
+          rescuedHead.push(normalizeRescuedDirection(dir, newStaffCount))
+        }
+      }
+      for (const snd of rescued.headSounds) {
+        if (shouldInjectRescuedSound(existingSnapshot + rescuedHead.join(''), snd)) {
+          rescuedHead.push(snd)
+        }
+      }
+      for (const dir of rescued.tailDirections) {
+        if (shouldInjectRescuedDirection(existingSnapshot + rescuedHead.join('') + rescuedTail.join(''), dir)) {
+          rescuedTail.push(normalizeRescuedDirection(dir, newStaffCount))
+        }
+      }
+      for (const snd of rescued.tailSounds) {
+        if (shouldInjectRescuedSound(existingSnapshot + rescuedHead.join('') + rescuedTail.join(''), snd)) {
+          rescuedTail.push(snd)
+        }
+      }
+    }
+
     const hasKeptNote = bodyEvents.some(el => el.tag === 'note')
-    const out: string[] = [...headItems]
+    const out: string[] = [...headItems, ...leftBarlines, ...rescuedHead]
 
     if (!hasKeptNote) {
       for (const el of bodyEvents) {
@@ -379,46 +622,101 @@ function filterPartStaves(
       }
     }
 
-    out.push(...tailBarlines)
+    out.push(...rescuedTail, ...tailBarlines)
     return `${openTag}${out.join('')}${closeTag}`
   })
 }
 
-function injectRescuedTempos(
+function injectRescuedMarkings(
   partBody: string,
   targetStaffCount: number,
-  rescuedTemposByMeasure: ReadonlyMap<number, string[]>,
+  rescuedByMeasure: ReadonlyMap<number, RescuedMeasureMarkings>,
 ): string {
-  if (!rescuedTemposByMeasure.size) return partBody
+  if (!rescuedByMeasure.size) return partBody
   let measureIdx = 0
   return partBody.replace(/(<measure\b[^>]*>)([\s\S]*?)(<\/measure\s*>)/gi, (_full, openTag: string, body: string, closeTag: string) => {
     const idx = measureIdx++
-    const rescued = rescuedTemposByMeasure.get(idx)
-    if (!rescued?.length) return `${openTag}${body}${closeTag}`
-    const prefix = rescued.map(dir => stripTempoStaffTag(dir, targetStaffCount)).join('')
-    const attrEndMatch = body.match(/<\/attributes\s*>/i)
-    if (attrEndMatch && attrEndMatch.index != null) {
-      const insertAt = attrEndMatch.index + attrEndMatch[0].length
-      return `${openTag}${body.slice(0, insertAt)}${prefix}${body.slice(insertAt)}${closeTag}`
+    const rescued = rescuedByMeasure.get(idx)
+    if (!rescued) return `${openTag}${body}${closeTag}`
+
+    const topElements = scanTopLevelElements(body)
+    const leadingHead: string[] = []
+    let leftBarlines: string[] = []
+    const middle: string[] = []
+    let rightBarlines: string[] = []
+    let seenBody = false
+
+    for (const el of topElements) {
+      if (el.tag === 'attributes' || el.tag === 'print') {
+        if (!seenBody) leadingHead.push(el.raw)
+        else middle.push(el.raw)
+      } else if (el.tag === 'barline') {
+        if (isLeftBarline(el.raw)) leftBarlines.push(el.raw)
+        else rightBarlines.push(el.raw)
+      } else {
+        seenBody = true
+        middle.push(el.raw)
+      }
     }
-    return `${openTag}${prefix}${body}${closeTag}`
+
+    leftBarlines = mergeStructuralBarlines(leftBarlines, rescued.leftBarlines, 'left')
+    rightBarlines = mergeStructuralBarlines(rightBarlines, rescued.rightBarlines, 'right')
+
+    const existingSnapshot = body
+    const rescuedHead: string[] = []
+    for (const dir of rescued.headDirections) {
+      if (shouldInjectRescuedDirection(existingSnapshot + rescuedHead.join(''), dir)) {
+        rescuedHead.push(normalizeRescuedDirection(dir, targetStaffCount))
+      }
+    }
+    for (const snd of rescued.headSounds) {
+      if (shouldInjectRescuedSound(existingSnapshot + rescuedHead.join(''), snd)) {
+        rescuedHead.push(snd)
+      }
+    }
+
+    const rescuedTail: string[] = []
+    for (const dir of rescued.tailDirections) {
+      if (shouldInjectRescuedDirection(existingSnapshot + rescuedHead.join('') + rescuedTail.join(''), dir)) {
+        rescuedTail.push(normalizeRescuedDirection(dir, targetStaffCount))
+      }
+    }
+    for (const snd of rescued.tailSounds) {
+      if (shouldInjectRescuedSound(existingSnapshot + rescuedHead.join('') + rescuedTail.join(''), snd)) {
+        rescuedTail.push(snd)
+      }
+    }
+
+    return `${openTag}${leadingHead.join('')}${leftBarlines.join('')}${rescuedHead.join('')}${middle.join('')}${rescuedTail.join('')}${rightBarlines.join('')}${closeTag}`
   })
 }
 
-function collectTemposByMeasure(partBody: string): Map<number, string[]> {
-  const result = new Map<number, string[]>()
+function collectRescuedMarkingsByMeasure(
+  partBody: string,
+  target: Map<number, RescuedMeasureMarkings>,
+): void {
   let measureIdx = 0
   for (const m of partBody.matchAll(/<measure\b[^>]*>([\s\S]*?)<\/measure\s*>/gi)) {
     const idx = measureIdx++
-    const tempos: string[] = []
+    let sawNote = false
     for (const el of scanTopLevelElements(m[1])) {
-      if (el.tag === 'direction' && hasTempoDirection(el.raw)) {
-        tempos.push(el.raw)
+      if (el.tag === 'note') {
+        sawNote = true
+      } else if (el.tag === 'direction' && (hasTempoDirection(el.raw) || isNavigationDirection(el.raw))) {
+        const bucket = getOrCreateRescuedBucket(target, idx)
+        if (sawNote) bucket.tailDirections.push(el.raw)
+        else bucket.headDirections.push(el.raw)
+      } else if (el.tag === 'sound' && (/\btempo\s*=/i.test(el.raw) || isNavigationSound(el.raw))) {
+        const bucket = getOrCreateRescuedBucket(target, idx)
+        if (sawNote) bucket.tailSounds.push(el.raw)
+        else bucket.headSounds.push(el.raw)
+      } else if (el.tag === 'barline' && isStructuralBarline(el.raw)) {
+        const bucket = getOrCreateRescuedBucket(target, idx)
+        if (isLeftBarline(el.raw)) bucket.leftBarlines.push(el.raw)
+        else bucket.rightBarlines.push(el.raw)
       }
     }
-    if (tempos.length) result.set(idx, tempos)
   }
-  return result
 }
 
 export function filterMusicXmlByIncludedTracks(
@@ -465,8 +763,13 @@ export function filterMusicXmlByIncludedTracks(
     else keptStavesByPart.set(slot.partIndex, [slot.staff])
   }
 
-  // Rescue tempo directions if Part 0 is dropped completely
-  const rescuedTempos = !keptStavesByPart.has(0) ? collectTemposByMeasure(parts[0].body) : new Map<number, string[]>()
+  // Rescue tempo, repeat, volta, and navigation directions from ALL dropped parts
+  const rescuedMarkings = new Map<number, RescuedMeasureMarkings>()
+  for (let pIdx = 0; pIdx < parts.length; pIdx += 1) {
+    if (!keptStavesByPart.has(pIdx)) {
+      collectRescuedMarkingsByMeasure(parts[pIdx].body, rescuedMarkings)
+    }
+  }
   const removedPartIds = parts.filter((_, idx) => !keptStavesByPart.has(idx)).map(p => p.id)
 
   // Rebuild parts section from end to start so indices remain valid
@@ -482,11 +785,11 @@ export function filterMusicXmlByIncludedTracks(
     }
 
     let nextBody = part.body
-    const isFirstKeptWithRescued = pIdx === firstKeptPartIdx && rescuedTempos.size > 0
+    const isFirstKeptWithRescued = pIdx === firstKeptPartIdx && rescuedMarkings.size > 0
     if (keptStaves.length < part.staffCount) {
-      nextBody = filterPartStaves(nextBody, keptStaves, isFirstKeptWithRescued ? rescuedTempos : undefined)
+      nextBody = filterPartStaves(nextBody, keptStaves, isFirstKeptWithRescued ? rescuedMarkings : undefined)
     } else if (isFirstKeptWithRescued) {
-      nextBody = injectRescuedTempos(nextBody, part.staffCount, rescuedTempos)
+      nextBody = injectRescuedMarkings(nextBody, part.staffCount, rescuedMarkings)
     }
 
     nextXml = nextXml.slice(0, part.start) + part.openTag + nextBody + part.closeTag + nextXml.slice(part.end)

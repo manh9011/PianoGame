@@ -2,6 +2,7 @@
 import { computed, nextTick, onBeforeUnmount, onMounted, ref, watch } from 'vue'
 import uPlot from 'uplot'
 import 'uplot/dist/uPlot.min.css'
+import { useThemeStore } from '../../stores/themeStore'
 import { HAND_SELECTION_COLORS } from '../../modules/game/handAssignment'
 import type { HandSelection } from '../../modules/game/playSession'
 import type { ModeScoreEntry } from '../../types/profile'
@@ -13,6 +14,7 @@ const props = defineProps<{
   locale: string
 }>()
 
+const themeStore = useThemeStore()
 const chartRef = ref<HTMLDivElement | null>(null)
 let chart: uPlot | null = null
 let resizeObserver: ResizeObserver | null = null
@@ -53,8 +55,19 @@ function makeDateFormatter() {
   })
 }
 
+function readThemeColors() {
+  const styles = typeof document !== 'undefined' ? getComputedStyle(document.documentElement) : null
+  return {
+    axis: styles?.getPropertyValue('--color-text-secondary').trim() || '#6b7280',
+    grid: styles?.getPropertyValue('--color-border-subtle').trim() || 'rgba(128,128,128,0.16)',
+    ticks: styles?.getPropertyValue('--color-border-default').trim() || 'rgba(128,128,128,0.28)',
+    pointFill: styles?.getPropertyValue('--color-bg-elevated').trim() || '#ffffff',
+  }
+}
+
 function makeOptions(): uPlot.Options {
   const dateFormatter = makeDateFormatter()
+  const colors = readThemeColors()
   return {
     width: chartWidth(),
     height: chartHeight(),
@@ -67,16 +80,16 @@ function makeOptions(): uPlot.Options {
     },
     axes: [
       {
-        stroke: 'rgba(238,238,238,0.62)',
-        grid: { stroke: 'rgba(255,255,255,0.08)', width: 1 },
-        ticks: { stroke: 'rgba(255,255,255,0.14)', width: 1 },
+        stroke: colors.axis,
+        grid: { stroke: colors.grid, width: 1 },
+        ticks: { stroke: colors.ticks, width: 1 },
         size: 24,
         values: (_u, vals) => vals.map(value => dateFormatter.format(value * 1000)),
       },
       {
-        stroke: 'rgba(238,238,238,0.62)',
-        grid: { stroke: 'rgba(255,255,255,0.08)', width: 1 },
-        ticks: { stroke: 'rgba(255,255,255,0.14)', width: 1 },
+        stroke: colors.axis,
+        grid: { stroke: colors.grid, width: 1 },
+        ticks: { stroke: colors.ticks, width: 1 },
         size: 54,
         values: (_u, vals) => vals.map(value => `${Math.round(value)}`),
       },
@@ -91,7 +104,7 @@ function makeOptions(): uPlot.Options {
           size: 7,
           width: 2,
           stroke: lineColor.value,
-          fill: '#3c3c3c',
+          fill: colors.pointFill,
         },
       },
     ],
@@ -140,6 +153,10 @@ function resizeChart() {
 
 watch(() => props.entries, updateChart, { deep: false })
 watch(() => [props.handSelection, props.locale], recreateChart)
+watch(
+  () => [themeStore.effectiveTheme.id, themeStore.effectiveTheme.baseMode, themeStore.effectiveTheme.updatedAt],
+  recreateChart,
+)
 
 onMounted(() => {
   createChart()
@@ -172,7 +189,7 @@ onBeforeUnmount(() => {
   min-width: 0;
   min-height: 0;
   overflow: hidden;
-  background: rgba(0, 0, 0, 0.12);
+  background: var(--color-bg-elevated);
   padding: 0.5rem;
   box-sizing: border-box;
 }
@@ -186,11 +203,11 @@ onBeforeUnmount(() => {
 }
 
 .timeline-chart.empty {
-  border: 1px dashed color-mix(in srgb, var(--hand-color) 46%, rgba(255, 255, 255, 0.16));
+  border: 1px dashed color-mix(in srgb, var(--hand-color) 46%, var(--color-border-strong));
   border-radius: 8px;
   background:
-    linear-gradient(rgba(255, 255, 255, 0.035) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(255, 255, 255, 0.035) 1px, transparent 1px);
+    linear-gradient(var(--color-border-subtle) 1px, transparent 1px),
+    linear-gradient(90deg, var(--color-border-subtle) 1px, transparent 1px);
   background-size: 48px 48px;
 }
 
@@ -200,7 +217,7 @@ onBeforeUnmount(() => {
   display: grid;
   place-items: center;
   padding: 1rem;
-  color: #cfcfcf;
+  color: var(--color-text-secondary);
   font-size: clamp(1rem, 1.45vw, 1.3rem);
   text-align: center;
   pointer-events: none;
@@ -208,7 +225,7 @@ onBeforeUnmount(() => {
 
 :deep(.uplot) {
   background: transparent;
-  color: #eeeeee;
+  color: var(--color-text-primary);
   font-family: inherit;
 }
 
@@ -220,6 +237,6 @@ onBeforeUnmount(() => {
 :deep(.u-axis),
 :deep(.u-label),
 :deep(.u-value) {
-  color: #d8d8d8;
+  color: var(--color-text-secondary);
 }
 </style>

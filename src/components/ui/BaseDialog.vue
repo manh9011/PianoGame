@@ -148,7 +148,7 @@ function handleOverlayClick(event: MouseEvent) {
 }
 
 .close-button:hover {
-  background: rgba(255, 255, 255, 0.1);
+  background: var(--color-row-hover);
   color: var(--color-text-primary);
 }
 

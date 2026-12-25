@@ -1,10 +1,12 @@
 import type { SheetGraceNote, SheetNoteEvent, SheetSourceModel, SheetVoiceEvent, SheetVoicePlan } from './sheetTypes'
 
-type BeatGridMode = 'duplet' | 'triplet' | 'sextuplet'
+type BeatGridMode = 'duplet' | 'triplet' | 'sextuplet' | 'thirtySecond'
 
 const DUPLET_GRID = [0, 0.25, 0.5, 0.75, 1] as const
 const TRIPLET_GRID = [0, 1 / 3, 2 / 3, 1] as const
 const SEXTUPLET_GRID = [0, 1 / 6, 2 / 6, 3 / 6, 4 / 6, 5 / 6, 1] as const
+const THIRTY_SECOND_GRID = [0, 0.125, 0.25, 0.375, 0.5, 0.625, 0.75, 0.875, 1] as const
+const ODD_THIRTY_SECOND_SLOTS = [0.125, 0.375, 0.625, 0.875] as const
 
 function nearestGridDistance(frac: number, grid: readonly number[]): number {
   let min = Infinity
@@ -16,6 +18,7 @@ function nearestGridDistance(frac: number, grid: readonly number[]): number {
 }
 
 function subdivisionsForMode(mode: BeatGridMode): number {
+  if (mode === 'thirtySecond') return 8
   if (mode === 'sextuplet') return 6
   if (mode === 'triplet') return 3
   return 4
@@ -24,11 +27,16 @@ function subdivisionsForMode(mode: BeatGridMode): number {
 function classifyBeatGrids(clusters: readonly RawCluster[], ppq: number): Map<number, BeatGridMode> {
   const safePpq = Math.max(1, ppq)
   const interiorByBeat = new Map<number, number[]>()
+  const allByBeat = new Map<number, number[]>()
 
   for (const cluster of clusters) {
     const rawStart = Math.max(0, cluster.startTick)
     const beatIdx = Math.floor(rawStart / safePpq)
     const frac = (rawStart - beatIdx * safePpq) / safePpq
+    const allList = allByBeat.get(beatIdx)
+    if (allList) allList.push(frac)
+    else allByBeat.set(beatIdx, [frac])
+
     if (frac >= 0.08 && frac <= 0.92) {
       const list = interiorByBeat.get(beatIdx)
       if (list) list.push(frac)
@@ -37,10 +45,13 @@ function classifyBeatGrids(clusters: readonly RawCluster[], ppq: number): Map<nu
   }
 
   const modes = new Map<number, BeatGridMode>()
-  for (const [beatIdx, interior] of interiorByBeat) {
+  for (const [beatIdx, beatFracsRaw] of allByBeat) {
+    const beatFracs = [...beatFracsRaw].sort((a, b) => a - b)
+    const interior = interiorByBeat.get(beatIdx) ?? []
     let dupletErr = 0
     let tripletErr = 0
     let sextupletErr = 0
+    let thirtySecondErr = 0
     let hasTripletInterior = false
     let hasSextupletInterior = false
 
@@ -48,6 +59,7 @@ function classifyBeatGrids(clusters: readonly RawCluster[], ppq: number): Map<nu
       dupletErr += nearestGridDistance(f, DUPLET_GRID)
       tripletErr += nearestGridDistance(f, TRIPLET_GRID)
       sextupletErr += nearestGridDistance(f, SEXTUPLET_GRID)
+      thirtySecondErr += nearestGridDistance(f, THIRTY_SECOND_GRID)
       if (Math.min(Math.abs(f - 1 / 3), Math.abs(f - 2 / 3)) <= 0.06) {
         hasTripletInterior = true
       }
@@ -56,19 +68,52 @@ function classifyBeatGrids(clusters: readonly RawCluster[], ppq: number): Map<nu
       }
     }
 
+    let dupletCollisions = 0
+    for (let i = 1; i < beatFracs.length; i += 1) {
+      const prev = beatFracs[i - 1]
+      const cur = beatFracs[i]
+      if (cur - prev <= 0.01) continue
+      if (Math.round(prev * 4) === Math.round(cur * 4) && Math.round(prev * 8) !== Math.round(cur * 8)) {
+        dupletCollisions += 1
+      }
+    }
+
+    let odd32Count = 0
+    let tightOdd32Count = 0
+    for (const f of beatFracs) {
+      const d = nearestGridDistance(f, ODD_THIRTY_SECOND_SLOTS)
+      if (d <= 0.04) odd32Count += 1
+      if (d <= 0.025) tightOdd32Count += 1
+    }
+
     if (
       interior.length >= 3 &&
       hasSextupletInterior &&
       sextupletErr < dupletErr * 0.45 &&
-      sextupletErr < tripletErr * 0.45
+      sextupletErr < tripletErr * 0.45 &&
+      sextupletErr < thirtySecondErr * 0.65
     ) {
       modes.set(beatIdx, 'sextuplet')
     } else if (
+      interior.length > 0 &&
       hasTripletInterior &&
+      dupletCollisions === 0 &&
       tripletErr < dupletErr * 0.65 &&
-      (tripletErr / interior.length) <= 0.06
+      (tripletErr / interior.length) <= 0.06 &&
+      tripletErr <= thirtySecondErr * 0.75
     ) {
       modes.set(beatIdx, 'triplet')
+    } else if (
+      (dupletCollisions >= 1 && (interior.length === 0 || thirtySecondErr <= sextupletErr * 1.1)) ||
+      (
+        interior.length > 0 &&
+        odd32Count >= 1 &&
+        thirtySecondErr < dupletErr * 0.5 &&
+        (thirtySecondErr / interior.length) <= 0.035 &&
+        (beatFracs.length >= 3 || tightOdd32Count >= 1)
+      )
+    ) {
+      modes.set(beatIdx, 'thirtySecond')
     } else {
       modes.set(beatIdx, 'duplet')
     }
@@ -429,7 +474,7 @@ function collapseArpeggioClusters(
 
 function extractGraceNotes(clusters: RawCluster[], ppq: number): RawCluster[] {
   const safePpq = Math.max(1, ppq)
-  const maxGraceDuration = Math.max(1, Math.round(safePpq / 7))
+  const maxGraceDuration = Math.max(1, Math.round(safePpq * 0.105))
   const maxGapToNext = Math.max(1, Math.round(safePpq / 24))
   const maxOverlapIntoNext = Math.max(1, Math.round(safePpq / 16))
   const maxConsecutiveGrace = 2
@@ -467,8 +512,13 @@ function extractGraceNotes(clusters: RawCluster[], ppq: number): RawCluster[] {
     const totalGraceSpan = target ? Math.max(0, target.startTick - clusters[i].startTick) : 0
     const targetDuration = target ? (target.endTick - target.startTick) : 0
 
-    if (count > maxConsecutiveGrace) {
-      // Preserve 3+ note rapid melodic runs / scales intact
+    const firstGraceFrac = ((clusters[i].startTick % safePpq) + safePpq) % safePpq / safePpq
+    const looksLikeWritten32nd =
+      (count === 2 && totalGraceSpan >= safePpq * 0.22) ||
+      (count === 1 && totalGraceSpan >= safePpq * 0.11 && nearestGridDistance(firstGraceFrac, ODD_THIRTY_SECOND_SLOTS) <= 0.02)
+
+    if (count > maxConsecutiveGrace || looksLikeWritten32nd) {
+      // Preserve 3+ note rapid melodic runs / scales and rhythmic 32nd-note subdivisions intact
       for (let k = i; k < j; k += 1) result.push(clusters[k])
       i = j
       continue

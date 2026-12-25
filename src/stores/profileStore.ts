@@ -2,6 +2,8 @@ import { defineStore } from 'pinia'
 import type { HandSelection, PlayMode } from '../modules/game/playSession'
 import type { AutoPedalMode } from '../modules/game/autoPedal'
 import type { ModeScoreEntry, StoredFingeringAssignment, StoredTrackProperties, StoredUserBookmark, UserProfile } from '../types/profile'
+import type { StoredSongThemeAssignment } from '../modules/theme/themeTypes'
+import { normalizeWallpaperConfig } from '../modules/theme/themeEngine'
 import { achievementFromHistory } from '../modules/game/achievementScoring'
 import { isBetterModeScore, isSameScoreBucket, LEGACY_TRACK_SELECTION_KEY, normalizeTrackSelectionKey, scoreBucketKey, trackSelectionKeyForTracks } from '../modules/game/scoreKeys'
 import type { SongPlayStats } from '../modules/game/songStatistics'
@@ -249,6 +251,41 @@ export const useProfileStore = defineStore('profiles', {
         this.persist()
       }
     },
+    getSongThemeAssignment(songId: string): StoredSongThemeAssignment | null {
+      return this.activeProfile.songThemesBySongId?.[songId] ?? null
+    },
+    setSongThemeAssignment(songId: string, assignment: StoredSongThemeAssignment | null) {
+      if (!songId) return
+      const p = this.activeProfile
+      p.songThemesBySongId ??= {}
+      if (!assignment) {
+        if (!p.songThemesBySongId[songId]) return
+        delete p.songThemesBySongId[songId]
+        this.persist()
+        return
+      }
+      const themeId = typeof assignment.themeId === 'string' && assignment.themeId.trim()
+        ? assignment.themeId.trim()
+        : null
+      const wallpaperOverride = assignment.wallpaperOverride
+        ? normalizeWallpaperConfig(assignment.wallpaperOverride)
+        : null
+      const cleanWallpaper = wallpaperOverride && wallpaperOverride.kind !== 'none' ? wallpaperOverride : null
+      const useSongTheme = typeof assignment.useSongTheme === 'boolean'
+        ? assignment.useSongTheme
+        : Boolean(themeId || cleanWallpaper)
+      if (!useSongTheme && !themeId && !cleanWallpaper) {
+        delete p.songThemesBySongId[songId]
+      } else {
+        p.songThemesBySongId[songId] = {
+          useSongTheme,
+          themeId,
+          wallpaperOverride: cleanWallpaper,
+          updatedAt: Date.now(),
+        }
+      }
+      this.persist()
+    },
     currentTrackSelectionKey(songId: string) {
       return trackSelectionKeyForTracks(this.trackSettingsFor(songId)?.tracks)
     },
@@ -339,6 +376,8 @@ export const useProfileStore = defineStore('profiles', {
         migrateMap(p.trackSettingsBySongId)
         migrateMap(p.userBookmarksBySongId)
         migrateMap(p.modeSelectionsBySongId)
+        migrateMap(p.autoPedalsBySongId)
+        migrateMap(p.songThemesBySongId)
 
         if (p.scoresByMode) {
           let scoresChanged = false
