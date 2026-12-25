@@ -6,7 +6,7 @@ import { parseMidi } from '../modules/midi/midiParser'
 import { translateControlChanges, translateNotes } from '../modules/midi/midiNoteTranslator'
 import type { MidiBookmarkSource, TranslatedControlChange } from '../modules/midi/midiTypes'
 import { buildTempoMap, pulseToMicroseconds } from '../modules/midi/midiTempo'
-import { clampTrackVolume, createDefaultTrackProperties, DEFAULT_TRACK_VOLUME, getEffectiveTrackVolume, isTrackMuted, isTrackRoleComplete, isTrackVisible, resolveTrackModeForSession, roleToHandAssignment, roleToTrackMode, TRACK_ROLE_COLORS, type TrackMode, type TrackProperties, type TrackRole } from '../modules/game/trackProperties'
+import { clampTrackVolume, createDefaultTrackProperties, DEFAULT_TRACK_VOLUME, getBackgroundTrackIds, getEffectiveTrackVolume, isTrackExcludedFromFingering, isTrackMuted, isTrackRoleComplete, isTrackVisible, resolveTrackModeForSession, roleToHandAssignment, roleToTrackMode, TRACK_ROLE_COLORS, type TrackMode, type TrackProperties, type TrackRole } from '../modules/game/trackProperties'
 import { PLAY_MODE_CONFIGS, clampLeadInDuration, clampOctaveShift, clampZoomPercent, clampSpeed, createBackgroundScores, createPlaySession, type BackgroundScoreHand, type ConfigureSessionOptions, type FailureReason, type LoopState, type PlaySession, type SessionNote } from '../modules/game/playSession'
 import { getKeyboardRange } from '../modules/render/keyboardRange'
 import { getKeySignatureAccidentals } from '../modules/render/pianoLabels'
@@ -96,16 +96,48 @@ function handForRole(role: TrackRole | undefined) {
   return undefined
 }
 
-function applyTrackRoleToNotes(session: PlaySession, trackId: number, role: TrackRole | undefined) {
+function applyTrackRoleToNotes(session: PlaySession, trackId: number, role: TrackRole | undefined): boolean {
   const hand = handForRole(role)
-  if (!hand) return
-  session.notes = session.notes.map(note => note.trackId === trackId ? { ...note, hand } : note)
-  markKeyboardVisualChanged(session)
+  if (!hand) return false
+  let fingerCleared = false
+  if (role === 'background') {
+    session.notes = session.notes.map(note => {
+      if (note.trackId !== trackId) return note
+      const hadFinger = note.finger != null || note.fingerSource !== undefined || note.fingerCost !== undefined
+      if (hadFinger) fingerCleared = true
+      if (note.hand === 'unknown' && !hadFinger) return note
+      return {
+        ...note,
+        hand: 'unknown',
+        finger: null,
+        fingerSource: undefined,
+        fingerCost: undefined,
+      }
+    })
+  } else {
+    session.notes = session.notes.map(note => note.trackId === trackId ? { ...note, hand } : note)
+  }
+  if (fingerCleared) markFingeringChanged(session)
+  else markKeyboardVisualChanged(session)
+  return fingerCleared
 }
 
 function applyFingeringAssignments(session: PlaySession, assignments: FingeringAssignment[], clearUnassignedAuto = false) {
   const byNoteId = new Map(assignments.map(assignment => [assignment.noteId, assignment]))
+  const backgroundTrackIds = getBackgroundTrackIds(session.tracks)
   session.notes = session.notes.map(note => {
+    if (backgroundTrackIds.has(note.trackId)) {
+      if (note.hand !== 'unknown' || note.finger != null || note.fingerSource !== undefined || note.fingerCost !== undefined) {
+        return {
+          ...note,
+          hand: 'unknown',
+          finger: null,
+          fingerSource: undefined,
+          fingerCost: undefined,
+        }
+      }
+      return note
+    }
     const assignment = byNoteId.get(note.id)
     if (!assignment) {
       if (clearUnassignedAuto && (note.hand === 'left' || note.hand === 'right') && note.fingerSource !== 'manual') {
@@ -135,8 +167,9 @@ function toFingerNumber(value: number | null | undefined): FingerNumber | null {
 
 function persistSessionFingering(songId: string | undefined, session: PlaySession, handSize?: HandSizePreset) {
   if (!songId) return
+  const backgroundTrackIds = getBackgroundTrackIds(session.tracks)
   const assignments = session.notes
-    .filter(note => note.finger && (note.hand === 'left' || note.hand === 'right'))
+    .filter(note => !backgroundTrackIds.has(note.trackId) && note.finger && (note.hand === 'left' || note.hand === 'right'))
     .map(note => ({
       noteId: note.id,
       hand: note.hand as 'left' | 'right',
@@ -150,8 +183,10 @@ function persistSessionFingering(songId: string | undefined, session: PlaySessio
 function restoreSavedFingering(songId: string, session: PlaySession) {
   const saved = useProfileStore().fingeringFor(songId)
   if (!saved?.assignments.length) return
+  const backgroundTrackIds = getBackgroundTrackIds(session.tracks)
   const byNoteId = new Map(saved.assignments.map(assignment => [assignment.noteId, assignment]))
   session.notes = session.notes.map(note => {
+    if (backgroundTrackIds.has(note.trackId)) return note
     const assignment = byNoteId.get(note.id)
     const finger = toFingerNumber(assignment?.finger)
     if (!assignment || !finger) return note
@@ -202,8 +237,8 @@ function restoreSavedTrackSettings(songId: string, session: PlaySession) {
       color: savedTrack.color,
       hitColor: savedTrack.hitColor ?? track.hitColor,
       blackColor: savedTrack.blackColor ?? track.blackColor,
-      handAssignment: savedTrack.handAssignment,
-      role: savedTrack.role,
+      handAssignment: savedTrack.handAssignment ?? roleToHandAssignment(role),
+      role,
       instrumentProgram: savedTrack.instrumentProgram,
     }
   })
@@ -762,6 +797,7 @@ export const usePlayerStore = defineStore('player', {
         void this.loadKaraokeLinesFromMusicXml(song)
       }
       restoreSavedTrackSettings(song.id, this.session)
+      for (const track of this.session.tracks) applyTrackRoleToNotes(this.session, track.trackId, track.role)
       resetBackgroundScores(this.session)
       this.refreshKeyboardRange()
       this.stats = null
@@ -1518,6 +1554,10 @@ export const usePlayerStore = defineStore('player', {
     setNoteFinger(noteId: string, finger: number | null, hand?: 'left' | 'right', source: 'manual' | 'auto' = 'manual') {
       const session = this.session
       if (!session) return
+      const targetNote = session.notes.find(note => note.id === noteId)
+      if (!targetNote) return
+      const targetTrack = session.tracks.find(track => track.trackId === targetNote.trackId)
+      if (isTrackExcludedFromFingering(targetTrack)) return
       session.notes = session.notes.map(note => {
         if (note.id !== noteId) return note
         const validFinger = finger && finger >= 1 && finger <= 5 ? finger : null
@@ -1547,8 +1587,18 @@ export const usePlayerStore = defineStore('player', {
     applyImportedFingering(assignments: StoredFingeringAssignment[], handSize?: HandSizePreset) {
       const session = this.session
       if (!session) return
+      const backgroundTrackIds = getBackgroundTrackIds(session.tracks)
       const byNoteId = new Map(assignments.map(assignment => [assignment.noteId, assignment]))
       session.notes = session.notes.map(note => {
+        if (backgroundTrackIds.has(note.trackId)) {
+          return {
+            ...note,
+            hand: 'unknown',
+            finger: null,
+            fingerSource: undefined,
+            fingerCost: undefined,
+          }
+        }
         const imported = byNoteId.get(note.id)
         const finger = toFingerNumber(imported?.finger)
         if (!imported || !finger) {
@@ -1579,9 +1629,9 @@ export const usePlayerStore = defineStore('player', {
       try {
         // Background tracks (e.g. a chord/accompaniment track) are not played by the user's hands;
         // feeding them to the solver merges them into the RH/LH chords and yields impossible shapes.
-        const backgroundTrackIds = new Set(session.tracks.filter(track => track.role === 'background').map(track => track.trackId))
+        const backgroundTrackIds = getBackgroundTrackIds(session.tracks)
         const result = await requestPianoFingering(session.notes
-          .filter(note => !backgroundTrackIds.has(note.trackId) || note.fingerSource === 'manual')
+          .filter(note => !backgroundTrackIds.has(note.trackId) && (note.hand === 'left' || note.hand === 'right'))
           .map(note => ({
             id: note.id,
             start: note.start,
@@ -1673,7 +1723,10 @@ export const usePlayerStore = defineStore('player', {
       track.handAssignment = roleToHandAssignment(role)
       if (role === 'left' || role === 'right') track.color = TRACK_ROLE_COLORS[role]
       track.mode = resolveTrackModeForSession(track, session.mode)
-      applyTrackRoleToNotes(session, trackId, role)
+      const fingerCleared = applyTrackRoleToNotes(session, trackId, role)
+      if (role === 'background' && (fingerCleared || (this.song?.id && useProfileStore().fingeringFor(this.song.id)))) {
+        persistSessionFingering(this.song?.id, session)
+      }
       this.autoPlayer.refreshAutoActiveVisuals(session)
       markKeyboardVisualChanged(session)
       this.refreshKeyboardRange()

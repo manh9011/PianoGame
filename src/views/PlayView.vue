@@ -14,6 +14,7 @@ import { scaleVelocity } from '../modules/settings/musicDevices'
 import { formatMidiPianoShortcutLabel, createMidiPianoGestureTracker } from '../modules/midi/midiPianoShortcuts'
 import { isShortcutsPaused } from '../composables/useShortcuts'
 import { isPlayableNote } from '../modules/game/hitDetection'
+import { getBackgroundTrackIds } from '../modules/game/trackProperties'
 import { getKeyboardRange, getKeyboardViewport } from '../modules/render/keyboardRange'
 import { WHITE_KEY_COUNT } from '../modules/render/pianoGeometry'
 import { isOverDockTarget, type RectLike } from '../modules/render/floatingControllerPosition'
@@ -134,7 +135,9 @@ function triggerOctaveShiftShortcut(delta: number) {
 const hasAnyAssignedFinger = computed(() => {
   const session = player.session
   void session?.fingeringVersion
-  return Boolean(session?.notes.some(note => note.finger && (note.hand === 'left' || note.hand === 'right')))
+  if (!session) return false
+  const backgroundTrackIds = getBackgroundTrackIds(session.tracks)
+  return session.notes.some(note => !backgroundTrackIds.has(note.trackId) && note.finger && (note.hand === 'left' || note.hand === 'right'))
 })
 const leadInUs = computed(() => (player.session?.leadInDuration ?? settings.leadInDuration) * 1_000_000)
 if (window.location.search.includes('perf=1') || window.location.hash.includes('perf=1')) {
@@ -537,7 +540,8 @@ function exportFingers() {
   const session = player.session
   const song = player.song
   if (!session || !song) return
-  const backup = createFingeringBackup(song, session.notes, fingerHandSize.value)
+  const backgroundTrackIds = getBackgroundTrackIds(session.tracks)
+  const backup = createFingeringBackup(song, session.notes.filter(note => !backgroundTrackIds.has(note.trackId)), fingerHandSize.value)
   if (!backup.assignments.length) {
     toast.showError(t('fingerDialog.exportEmpty'))
     return

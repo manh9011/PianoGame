@@ -1,5 +1,5 @@
 import { HAND_COLORS, HAND_HIT_COLORS } from '../../game/handAssignment'
-import { FLAT_GRAY, MISSED_NOTE_COLOR } from '../../game/trackProperties'
+import { FLAT_GRAY, MISSED_NOTE_COLOR, sortNotesByRenderLayer } from '../../game/trackProperties'
 import { createPianoKeys, WHITE_KEY_COUNT } from '../pianoGeometry'
 import { fingerBadgeColor, formatKeySignature, getNoteLabel, isBlackNote, notePitchClass } from '../pianoLabels'
 import { drawFallingNoteSprite } from '../fallingNoteSprites'
@@ -220,13 +220,15 @@ function drawImpactParticles(
 }
 
 function layoutVisibleNotes(width: number, height: number, currentUs: number, scene: RecordRenderScene) {
-  return layoutNotes(
+  const visible = layoutNotes(
     getRecordLayoutNotes(scene),
     currentUs,
     3.25 / (scene.zoomPercent / 100),
     width,
     height,
   ).filter(note => isRecordTrackVisible(note.trackId, scene))
+  const tracksById = new Map(scene.tracks.map(track => [track.trackId, track]))
+  return sortNotesByRenderLayer(visible, tracksById)
 }
 
 function renderBackground(ctx: CanvasRenderingContext2D | OffscreenCanvasRenderingContext2D, width: number, height: number) {

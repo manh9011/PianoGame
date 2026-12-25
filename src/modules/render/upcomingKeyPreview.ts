@@ -2,7 +2,7 @@ import type { KeyOpacityPreviewMode } from '../../types/settings'
 import type { Hand, HandSelection, PlayMode, SessionNote } from '../game/playSession'
 import { handMatches } from '../game/hitDetection'
 import { HAND_COLORS } from '../game/handAssignment'
-import { TRACK_INVISIBLE_COLOR, type TrackProperties } from '../game/trackProperties'
+import { getNoteRenderLayerPriority, isTrackExcludedFromFingering, TRACK_INVISIBLE_COLOR, type TrackProperties } from '../game/trackProperties'
 import { getTempoPointAtMicroseconds, type TempoPoint } from '../midi/midiTempo'
 import type { KeyboardRange } from './keyboardRange'
 import { notesStartingBetween } from './pianoRollLayout'
@@ -93,6 +93,7 @@ export function computeUpcomingKeyPreviews(input: ComputeUpcomingKeyPreviewInput
     const maxAlpha = 0.35 + 0.6 * levelRatio
     const minAlpha = 0.12
     const seen = new Map<number, UpcomingKeyPreviewItem>()
+    const seenPriority = new Map<number, number>()
 
     for (const note of candidates) {
       if (note.start <= currentUs) continue
@@ -100,16 +101,18 @@ export function computeUpcomingKeyPreviews(input: ComputeUpcomingKeyPreviewInput
       const track = isPreviewCandidate(note, trackMap, handSelection, mode, keyboardRange)
       if (!track) continue
 
-      const existing = seen.get(note.noteId)
-      if (existing) continue
+      const priority = getNoteRenderLayerPriority(track, note.hand)
+      const prevPriority = seenPriority.get(note.noteId) ?? -1
+      if (seen.has(note.noteId) && priority <= prevPriority) continue
 
       const proximity = Math.max(0, Math.min(1, 1 - (note.start - currentUs) / lookaheadUs))
       const alpha = minAlpha + (maxAlpha - minAlpha) * Math.pow(proximity, 1.15)
+      seenPriority.set(note.noteId, priority)
       seen.set(note.noteId, {
         noteId: note.noteId,
         alpha,
         color: noteDisplayColor(note, track),
-        finger: note.finger,
+        finger: isTrackExcludedFromFingering(track) ? null : note.finger,
         hand: note.hand,
         stepIndex: 0,
       })
@@ -127,7 +130,7 @@ export function computeUpcomingKeyPreviews(input: ComputeUpcomingKeyPreviewInput
 
   interface OnsetStep {
     start: number
-    notes: { note: SessionNote; color: string }[]
+    notes: { note: SessionNote; color: string; track: TrackProperties }[]
   }
 
   const stepsByHand = new Map<Hand, OnsetStep[]>()
@@ -141,13 +144,14 @@ export function computeUpcomingKeyPreviews(input: ComputeUpcomingKeyPreviewInput
 
     const lastStep = steps[steps.length - 1]
     if (lastStep && note.start - lastStep.start <= CHORD_ONSET_TOLERANCE_US) {
-      lastStep.notes.push({ note, color: noteDisplayColor(note, track) })
+      lastStep.notes.push({ note, color: noteDisplayColor(note, track), track })
     } else {
-      steps.push({ start: note.start, notes: [{ note, color: noteDisplayColor(note, track) }] })
+      steps.push({ start: note.start, notes: [{ note, color: noteDisplayColor(note, track), track }] })
     }
   }
 
   const resultByNoteId = new Map<number, UpcomingKeyPreviewItem>()
+  const resultPriorityByNoteId = new Map<number, number>()
   const scale = 0.45 + 0.55 * levelRatio
   const firstStepCutoffUs = Math.max(windowUs, 2_000_000)
 
@@ -165,12 +169,15 @@ export function computeUpcomingKeyPreviews(input: ComputeUpcomingKeyPreviewInput
         const noteId = entry.note.noteId
         if (excludeNoteIds?.has(noteId)) continue
         const prev = resultByNoteId.get(noteId)
-        if (!prev || alpha > prev.alpha) {
+        const priority = getNoteRenderLayerPriority(entry.track, entry.note.hand)
+        const prevPriority = resultPriorityByNoteId.get(noteId) ?? -1
+        if (!prev || priority > prevPriority || (priority === prevPriority && alpha > prev.alpha)) {
+          resultPriorityByNoteId.set(noteId, priority)
           resultByNoteId.set(noteId, {
             noteId,
             alpha,
             color: entry.color,
-            finger: entry.note.finger,
+            finger: isTrackExcludedFromFingering(entry.track) ? null : entry.note.finger,
             hand,
             stepIndex,
           })

@@ -57,7 +57,7 @@ const hand3dConfig = computed<Hand3dConfig>(() => ({
 }))
 
 const trackVisibilityKey = computed(() =>
-  player.session?.tracks.map(t => `${t.trackId}:${t.mode}:${t.color}`).join('|') ?? '',
+  player.session?.tracks.map(t => `${t.trackId}:${t.mode}:${t.color}:${t.role ?? ''}`).join('|') ?? '',
 )
 
 let engine: Hand3dEngine | null = null

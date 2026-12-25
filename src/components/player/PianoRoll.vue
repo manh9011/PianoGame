@@ -22,7 +22,7 @@ import { getKeyboardViewport } from '../../modules/render/keyboardRange'
 import { drawStableFallingNoteSprite, paintFallingNoteDirect } from '../../modules/render/fallingNoteSprites'
 import { getCachedThemeImage, unsubscribeThemeImage } from '../../modules/theme/themeImageCache'
 import { fingerBadgeColor, formatKeySignature, getNoteLabel, isBlackNote, notePitchClass } from '../../modules/render/pianoLabels'
-import { FLAT_GRAY, MISSED_NOTE_COLOR, TRACK_INVISIBLE_COLOR } from '../../modules/game/trackProperties'
+import { FLAT_GRAY, getBackgroundTrackIds, MISSED_NOTE_COLOR, sortNotesByRenderLayer, TRACK_INVISIBLE_COLOR, type TrackRole } from '../../modules/game/trackProperties'
 import { HAND_COLORS, HAND_HIT_COLORS } from '../../modules/game/handAssignment'
 import { drawRollHitLine, ROLL_HIT_LINE_HEIGHT as HIT_LINE_HEIGHT } from '../../modules/render/hitLineRenderer'
 import { drawImpactParticlesStatelessWithSprites } from '../../modules/render/impactParticlesRenderer'
@@ -100,7 +100,7 @@ const verticalGridLines = [
     .map(key => ({ x: key.x, octave: notePitchClass(key.noteId) === 0 })),
 ].filter((line, index, lines) => line.x >= 0 && line.x <= WHITE_KEY_COUNT && lines.findIndex(item => item.x === line.x) === index)
 
-const trackRenderMeta = new Map<number, { mode: string; color: string; hitColor: string }>()
+const trackRenderMeta = new Map<number, { mode: string; color: string; hitColor: string; role?: TrackRole }>()
 
 function syncTrackRenderMeta(session: NonNullable<typeof player.session>) {
   trackRenderMeta.clear()
@@ -109,6 +109,7 @@ function syncTrackRenderMeta(session: NonNullable<typeof player.session>) {
       mode: track.mode,
       color: track.color,
       hitColor: track.hitColor,
+      role: track.role,
     })
   }
 }
@@ -630,14 +631,18 @@ function draw(frameProfile: PlaybackProfilerContext | null, dtMs = 16.6) {
   const notes = measurePlaybackSpan(frameProfile, 'frame.layoutNotes', () => layoutNotes(session.notes, session.currentUs, 3.25 / (session.zoomPercent / 100), logicalWidth, logicalHeight, sessionKeyboardViewport(session)))
   setPlaybackGauge(frameProfile, 'laidOutNotes', notes.length)
 
-  const visibleNotes: LaidOutNote<SessionNote>[] = []
+  let visibleNotes: LaidOutNote<SessionNote>[] = []
   const forceFingerHints = Boolean(props.fingerMode || props.forceShowFingerHints)
   const showNotes = settings.showFallingNotes || forceFingerHints
   if (showNotes) {
     measurePlaybackSpan(frameProfile, 'frame.drawNotes', () => {
+      const unorderedVisible: LaidOutNote<SessionNote>[] = []
       for (const note of notes) {
         if (!visible(note)) continue
-        visibleNotes.push(note)
+        unorderedVisible.push(note)
+      }
+      visibleNotes = sortNotesByRenderLayer(unorderedVisible, trackRenderMeta)
+      for (const note of visibleNotes) {
         drawNote(ctx, note)
       }
     })
@@ -665,6 +670,7 @@ function draw(frameProfile: PlaybackProfilerContext | null, dtMs = 16.6) {
         const keyAccidentals = currentKeySignatureAccidentals(session)
         const fontSize = getRollNoteLabelFontSize(settings.noteLabelSize)
         const fingerLabels = settings.noteLabelMode === 'finger-hint'
+        const backgroundTrackIds = getBackgroundTrackIds(session.tracks)
         for (const note of visibleNotes) {
           const bottom = getRollAnnotationBottom(note.y, logicalHeight)
           const text = settings.showNoteLabels && !fingerLabels ? getNoteLabel(settings.noteLabelMode, note.noteId, keyAccidentals, undefined, undefined, settings.customNoteNames) : null
@@ -673,7 +679,7 @@ function draw(frameProfile: PlaybackProfilerContext | null, dtMs = 16.6) {
             drawNoteLabel(ctx, note, text, bottom, fontSize)
           }
           const fingerVisible = forceFingerHints || (settings.visibleFingers.includes(note.finger ?? 0) && (fingerLabels ? settings.showNoteLabels : settings.showFingerHints))
-          if (note.finger && fingerVisible) {
+          if (!backgroundTrackIds.has(note.trackId) && note.finger && fingerVisible) {
             if (fingerLabels) labelsDrawn += 1
             drawFingerBadge(ctx, note, text ? bottom - fontSize - 4 : bottom)
           }
@@ -729,7 +735,8 @@ function canClickNotesForFingerEdit() {
 }
 
 function visibleLaidOutNotes(session: NonNullable<typeof player.session>) {
-  return layoutNotes(
+  syncTrackRenderMeta(session)
+  const laidOutVisible = layoutNotes(
     session.notes,
     session.currentUs,
     3.25 / (session.zoomPercent / 100),
@@ -737,6 +744,7 @@ function visibleLaidOutNotes(session: NonNullable<typeof player.session>) {
     logicalHeight,
     sessionKeyboardViewport(session),
   ).filter(note => visible(note))
+  return sortNotesByRenderLayer(laidOutVisible, trackRenderMeta)
 }
 
 function findFingerNoteAtClientPoint(clientX: number, clientY: number) {
@@ -746,7 +754,8 @@ function findFingerNoteAtClientPoint(clientX: number, clientY: number) {
   const rect = canvas.getBoundingClientRect()
   const x = clientX - rect.left
   const y = clientY - rect.top
-  const note = findNoteAtPoint(visibleLaidOutNotes(session), x, y)
+  const backgroundTrackIds = getBackgroundTrackIds(session.tracks)
+  const note = findNoteAtPoint(visibleLaidOutNotes(session).filter(n => !backgroundTrackIds.has(n.trackId)), x, y)
   if (!note) return null
   const top = note.y - note.height
   return {

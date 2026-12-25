@@ -163,3 +163,50 @@ test('hand3d clamp helpers and visible hand resolution stay within bounds', () =
   assert.equal(normalizeHand3dQuality('eco'), 'balanced')
   assert.equal(normalizeHand3dQuality('high'), 'high')
 })
+
+test('3D choreography, wait guide, and auto-fingering ignore visible background tracks even with hand/finger data', () => {
+  const tracks: TrackProperties[] = [
+    { trackId: 0, mode: 'youPlay', color: '#4ade80', hitColor: '#fff', blackColor: '#000', role: 'right', handAssignment: 'right', instrumentProgram: 0, muted: false, volume: 100 },
+    { trackId: 1, mode: 'playedAutomatically', color: '#f57900', hitColor: '#fff', blackColor: '#000', role: 'background', instrumentProgram: 0, muted: false, volume: 100 },
+  ]
+  const notes = [
+    makeNote({ id: 'bg1', noteId: 60, start: 1_000_000, trackId: 1, hand: 'right', finger: 3, fingerSource: 'auto' }),
+    makeNote({ id: 'bg2', noteId: 64, start: 1_000_000, trackId: 1, hand: 'left', finger: 1, fingerSource: 'manual' }),
+    makeNote({ id: 'rh1', noteId: 72, start: 1_000_000, trackId: 0, hand: 'right', finger: null }),
+  ]
+  const session = createPlaySession(notes, [], tracks, {
+    mode: 'noteMemory',
+    handSelection: 'both',
+    speed: 100,
+    leadInDuration: 0,
+    zoomPercent: 100,
+    octaveShift: 0,
+  })
+  session.melodyWaitNoteId = 'rh1'
+
+  assert.equal(sessionNeedsAutoFingering(session), true)
+  const compiled = compileSessionChoreography(session)
+  assert.equal(compiled.hasLeftNotes, false)
+  assert.equal(compiled.hasRightNotes, true)
+  assert.equal(compiled.events.length, 1)
+  assert.deepEqual(compiled.events[0].notes.map(n => n.midi), [72])
+
+  const guide = resolveWaitGuideNotes(session)
+  assert.equal(guide.left, null)
+  assert.equal(guide.right?.length, 1)
+  assert.equal(guide.right?.[0].midi, 72)
+
+  // Only background notes present -> never trigger auto-fingering or render 3D hands
+  const bgOnly = createPlaySession(notes.slice(0, 2), [], tracks, {
+    mode: 'practice',
+    handSelection: 'both',
+    speed: 100,
+    leadInDuration: 0,
+    zoomPercent: 100,
+    octaveShift: 0,
+  })
+  assert.equal(sessionNeedsAutoFingering(bgOnly), false)
+  const bgCompiled = compileSessionChoreography(bgOnly)
+  assert.equal(bgCompiled.totalHandNotes, 0)
+  assert.equal(bgCompiled.events.length, 0)
+})

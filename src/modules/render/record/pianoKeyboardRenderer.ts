@@ -4,6 +4,7 @@ import { isNoteInRange } from '../keyboardRange'
 import { drawKeyboardHitLine, keyboardWhiteKeyTopOffset } from '../hitLineRenderer'
 import { drawReachedNoteLabel, notesStartingBetween } from '../pianoRollLayout'
 import type { LabelMode } from '../../../types/settings'
+import { getNoteRenderLayerPriority, isTrackExcludedFromFingering } from '../../game/trackProperties'
 import { getRecordLayoutNotes, isRecordTrackVisible } from './recordRenderModel'
 import type { RecordRenderImages, RecordRenderScene, RecordRenderVisualOptions } from './recordRenderModel'
 
@@ -91,9 +92,18 @@ function isKeyDisabled(noteId: number, scene: RecordRenderScene) {
 }
 
 function activeColor(noteId: number, activeNotes: { noteId: number, trackId: number }[], scene: RecordRenderScene) {
-  const activeNote = activeNotes.find(n => n.noteId === noteId)
-  if (!activeNote) return '#888a85'
-  return scene.tracks.find(track => track.trackId === activeNote.trackId)?.color ?? '#888a85'
+  let bestTrack: RecordRenderScene['tracks'][number] | undefined
+  let bestPriority = -1
+  for (const activeNote of activeNotes) {
+    if (activeNote.noteId !== noteId) continue
+    const track = scene.tracks.find(item => item.trackId === activeNote.trackId)
+    const priority = getNoteRenderLayerPriority(track)
+    if (priority > bestPriority) {
+      bestPriority = priority
+      bestTrack = track
+    }
+  }
+  return bestTrack?.color ?? '#888a85'
 }
 
 function keyboardLabel(mode: LabelMode | 'none', noteId: number, keySignatureAccidentals: number, customNoteNames?: string[]) {
@@ -272,12 +282,17 @@ function drawReachedLabels({ ctx, width, height, currentUs, scene, visuals, keyS
   const windowUs = 3_250_000 / (scene.zoomPercent / 100)
   const recent = notesStartingBetween(getRecordLayoutNotes(scene), currentUs - windowUs * 0.1, currentUs)
   const labels = new Map<number, { text: string; color: string }>()
+  const labelPriorities = new Map<number, number>()
   for (const note of recent) {
     if (note.start === currentUs || !isRecordTrackVisible(note.trackId, scene)) continue
-    const label = getNoteLabel(labelMode, note.noteId, keySignatureAccidentals, note.finger, visuals.visibleFingers, visuals.customNoteNames)
-    if (label) {
-      const color = scene.tracks.find(track => track.trackId === note.trackId)?.color ?? '#888a85'
-      labels.set(note.noteId, { text: label, color })
+    const track = scene.tracks.find(item => item.trackId === note.trackId)
+    const label = getNoteLabel(labelMode, note.noteId, keySignatureAccidentals, isTrackExcludedFromFingering(track) ? undefined : note.finger, visuals.visibleFingers, visuals.customNoteNames)
+    if (!label) continue
+    const priority = getNoteRenderLayerPriority(track, note.hand)
+    const prevPriority = labelPriorities.get(note.noteId) ?? -1
+    if (priority >= prevPriority) {
+      labelPriorities.set(note.noteId, priority)
+      labels.set(note.noteId, { text: label, color: track?.color ?? '#888a85' })
     }
   }
 

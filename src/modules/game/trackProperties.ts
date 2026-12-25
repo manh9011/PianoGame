@@ -85,6 +85,62 @@ export function isTrackRoleComplete(track: TrackProperties): boolean {
   return track.role === 'left' || track.role === 'right' || track.role === 'background'
 }
 
+export function isTrackExcludedFromFingering(track: Pick<TrackProperties, 'role'> | null | undefined): boolean {
+  return track?.role === 'background'
+}
+
+export function getBackgroundTrackIds(tracks: ReadonlyArray<Pick<TrackProperties, 'trackId' | 'role'>>): Set<number> {
+  const ids = new Set<number>()
+  for (const track of tracks) {
+    if (isTrackExcludedFromFingering(track)) ids.add(track.trackId)
+  }
+  return ids
+}
+
+export function getNoteRenderLayerPriority(
+  track: Pick<TrackProperties, 'role'> | null | undefined,
+  hand?: 'left' | 'right' | 'unknown',
+): number {
+  if (track?.role === 'background') return 0
+  if (track?.role === 'right') return 2
+  if (track?.role === 'left') return 1
+  if (hand === 'right') return 2
+  if (hand === 'left') return 1
+  return 0
+}
+
+export function sortNotesByRenderLayer<T extends { trackId: number; hand?: 'left' | 'right' | 'unknown' }>(
+  notes: readonly T[],
+  tracksById: ReadonlyMap<number, Pick<TrackProperties, 'role'>>,
+): T[] {
+  const background: T[] = []
+  const left: T[] = []
+  const right: T[] = []
+  for (const note of notes) {
+    const priority = getNoteRenderLayerPriority(tracksById.get(note.trackId), note.hand)
+    if (priority === 2) right.push(note)
+    else if (priority === 1) left.push(note)
+    else background.push(note)
+  }
+  return [...background, ...left, ...right]
+}
+
+export function pickHighestPriorityCandidate<T>(
+  candidates: readonly T[],
+  getPriority: (candidate: T) => number,
+): T | null {
+  let best: T | null = null
+  let bestPriority = -1
+  for (const candidate of candidates) {
+    const priority = getPriority(candidate)
+    if (priority > bestPriority) {
+      bestPriority = priority
+      best = candidate
+    }
+  }
+  return best
+}
+
 export function isRoleIncludedInSheet(role: TrackRole | undefined): role is HandAssignment {
   return role === 'left' || role === 'right'
 }

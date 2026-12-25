@@ -11,6 +11,7 @@ import { normalizeWheelDeltaY } from '../../modules/render/pianoRollLayout'
 import { base64ToBuffer, loadSongCompressedMusicXmlData, loadSongMidiData, loadSongMusicXmlData } from '../../modules/library/songLibrary'
 import { deleteSheetMusicCacheEntry, generateSheetMusic } from '../../modules/sheet/sheetMusicClient'
 import type { AutoPedalMode } from '../../modules/game/autoPedal'
+import { getBackgroundTrackIds } from '../../modules/game/trackProperties'
 import { decompressMxlBase64 } from '../../modules/musicxml/musicXmlLyrics'
 import { applyMusicXmlExportMetadata } from '../../modules/musicxml/musicXmlExportMetadata'
 import { applyPedalOverrideToMusicXml, dedupeMusicXmlMetronomeDirections, filterMusicXmlByIncludedTracks } from '../../modules/musicxml/musicXmlSheetTransforms'
@@ -865,7 +866,12 @@ async function renderArtifact(nextArtifact: SheetMusicArtifact, token: number) {
         noteLabelMode: settings.noteLabelMode,
         customNamesEnabled: settings.customNoteNamesEnabled,
         customNamesText: settings.customNoteNamesText,
-        sessionNotes: player.session?.notes,
+        sessionNotes: player.session
+          ? (() => {
+              const bgIds = getBackgroundTrackIds(player.session.tracks)
+              return player.session.notes.filter(note => !bgIds.has(note.trackId))
+            })()
+          : undefined,
       })
       toolkit.loadData(labeledXml)
     } else if (nextArtifact.compressedMusicXmlData) {

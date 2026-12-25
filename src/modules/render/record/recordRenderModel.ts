@@ -1,7 +1,7 @@
 import type { FingerBadgeShape, KeyIndicatorShape, LabelMode, RecordVideoOrientation, RecordVideoSize } from '../../../types/settings'
 import type { Hand, PlaySession, SessionKeySignature } from '../../game/playSession'
-import type { TrackMode } from '../../game/trackProperties'
-import { TRACK_INVISIBLE_COLOR } from '../../game/trackProperties'
+import type { TrackMode, TrackRole } from '../../game/trackProperties'
+import { getBackgroundTrackIds, TRACK_INVISIBLE_COLOR } from '../../game/trackProperties'
 import type { TranslatedNote } from '../../midi/midiTypes'
 import type { KeyboardRange } from '../keyboardRange'
 
@@ -25,6 +25,7 @@ export interface RecordRenderableTrack {
   color: string
   hitColor: string
   blackColor: string
+  role?: TrackRole
   instrumentProgram: number
 }
 
@@ -121,18 +122,22 @@ export function resolveRecordVideoDimensions(videoSize: RecordVideoSize, orienta
 }
 
 export function createRecordRenderScene(session: PlaySession, title: string): RecordRenderScene {
+  const backgroundTrackIds = getBackgroundTrackIds(session.tracks)
   return {
-    notes: session.notes.map(note => ({
-      id: note.id,
-      startUs: note.start,
-      endUs: note.end,
-      noteId: note.noteId,
-      trackId: note.trackId,
-      velocity: note.velocity,
-      hand: note.hand,
-      finger: note.finger,
-      fingerSource: note.fingerSource,
-    })),
+    notes: session.notes.map(note => {
+      const excluded = backgroundTrackIds.has(note.trackId)
+      return {
+        id: note.id,
+        startUs: note.start,
+        endUs: note.end,
+        noteId: note.noteId,
+        trackId: note.trackId,
+        velocity: note.velocity,
+        hand: note.hand,
+        finger: excluded ? null : note.finger,
+        fingerSource: excluded ? undefined : note.fingerSource,
+      }
+    }),
     tracks: session.tracks.map(track => ({
       trackId: track.trackId,
       mode: track.mode,
@@ -141,6 +146,7 @@ export function createRecordRenderScene(session: PlaySession, title: string): Re
       color: track.color,
       hitColor: track.hitColor,
       blackColor: track.blackColor,
+      role: track.role,
       instrumentProgram: track.instrumentProgram,
     })),
     measureGridUs: [...session.measureGridUs],

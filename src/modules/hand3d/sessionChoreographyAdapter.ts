@@ -1,6 +1,6 @@
 import type { PlaySession, SessionNote } from '../game/playSession'
 import { collectChordAtStart } from '../game/hitDetection'
-import { isTrackVisible, type TrackProperties } from '../game/trackProperties'
+import { isTrackExcludedFromFingering, isTrackVisible, type TrackProperties } from '../game/trackProperties'
 import type {
   Hand3dSide,
   Hand3dVisibleHands,
@@ -66,10 +66,10 @@ function estimateFallbackFingers(notes: SessionNote[], side: Hand3dSide): number
   return out
 }
 
-function buildTrackVisibilityMap(tracks: readonly TrackProperties[]): Map<number, boolean> {
+function buildPlayableHandTrackMap(tracks: readonly TrackProperties[]): Map<number, boolean> {
   const map = new Map<number, boolean>()
   for (const track of tracks) {
-    map.set(track.trackId, isTrackVisible(track))
+    map.set(track.trackId, isTrackVisible(track) && !isTrackExcludedFromFingering(track))
   }
   return map
 }
@@ -79,7 +79,7 @@ function isHandNotePlayableOnKey(midi: number): boolean {
 }
 
 export function compileSessionChoreography(session: PlaySession): CompiledSessionChoreography {
-  const visibleTracks = buildTrackVisibilityMap(session.tracks)
+  const playableTracks = buildPlayableHandTrackMap(session.tracks)
 
   const byHand: Record<Hand3dSide, SessionNote[]> = { left: [], right: [] }
   let unassignedCount = 0
@@ -87,7 +87,7 @@ export function compileSessionChoreography(session: PlaySession): CompiledSessio
 
   for (const note of session.notes) {
     if (note.hand !== 'left' && note.hand !== 'right') continue
-    if (visibleTracks.get(note.trackId) === false) continue
+    if (playableTracks.get(note.trackId) === false) continue
     // Visual piano keys & falling notes always render at note.noteId (octaveShift only remaps MIDI input)
     if (!isHandNotePlayableOnKey(note.noteId)) continue
     totalHandNotes += 1
@@ -306,10 +306,10 @@ export function resolveWaitGuideNotes(session: PlaySession): {
   const effectiveChord = pending.length ? pending : chord
   if (!effectiveChord.length) return { left: null, right: null }
 
-  const visibleTracks = buildTrackVisibilityMap(session.tracks)
+  const playableTracks = buildPlayableHandTrackMap(session.tracks)
   const byHand: Record<Hand3dSide, SessionNote[]> = { left: [], right: [] }
   for (const note of effectiveChord) {
-    if (visibleTracks.get(note.trackId) === false) continue
+    if (playableTracks.get(note.trackId) === false) continue
     if (note.hand === 'left' || note.hand === 'right') {
       if (isHandNotePlayableOnKey(note.noteId)) byHand[note.hand].push(note)
     }
@@ -345,12 +345,12 @@ export function resolveWaitGuideNotes(session: PlaySession): {
 }
 
 export function sessionNeedsAutoFingering(session: PlaySession): boolean {
-  const visibleTracks = buildTrackVisibilityMap(session.tracks)
+  const playableTracks = buildPlayableHandTrackMap(session.tracks)
   let hasHandNotes = false
   let hasAnyAssigned = false
   for (const note of session.notes) {
     if (note.hand !== 'left' && note.hand !== 'right') continue
-    if (visibleTracks.get(note.trackId) === false) continue
+    if (playableTracks.get(note.trackId) === false) continue
     hasHandNotes = true
     if (note.finger && note.finger >= 1 && note.finger <= 5) {
       hasAnyAssigned = true

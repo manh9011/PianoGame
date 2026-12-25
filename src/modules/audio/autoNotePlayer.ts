@@ -1,7 +1,7 @@
 import type { MidiDeviceInfo } from '../midi/webMidi'
 import { isWebMidiSupported, requestMidiAccess, sendControlChange, sendNote, sendProgramChange } from '../midi/webMidi'
 import type { Hand, PlaySession, SessionNote } from '../game/playSession'
-import { getEffectiveTrackVolume, isTrackVisible, type TrackProperties } from '../game/trackProperties'
+import { getEffectiveTrackVolume, getNoteRenderLayerPriority, isTrackVisible, type TrackProperties } from '../game/trackProperties'
 import type { MusicOutputDeviceConfig } from '../../types/settings'
 import { isHiddenMidiOutputDevice } from '../settings/musicDevices'
 import { SimpleSynth } from './simpleSynth'
@@ -705,10 +705,19 @@ export class AutoNotePlayer {
   }
 
   private findLatestVisibleEntry(session: PlaySession, entries: ActivePitchEntry[]): ActivePitchEntry | undefined {
-    for (let index = entries.length - 1; index >= 0; index -= 1) {
-      if (this.isTrackVisibleInSession(session, entries[index].trackId)) return entries[index]
+    let best: ActivePitchEntry | undefined
+    let bestPriority = -1
+    for (let index = 0; index < entries.length; index += 1) {
+      const entry = entries[index]
+      const track = session.tracks.find(item => item.trackId === entry.trackId)
+      if (!isTrackVisible(track)) continue
+      const priority = getNoteRenderLayerPriority(track, entry.hand)
+      if (priority >= bestPriority) {
+        bestPriority = priority
+        best = entry
+      }
     }
-    return undefined
+    return best
   }
 
   refreshAutoActiveVisuals(session: PlaySession) {
@@ -751,9 +760,11 @@ export class AutoNotePlayer {
     this.activeByPitch.set(noteId, entries)
     if (!this.isTrackVisibleInSession(session, trackId)) return
     session.autoActiveNotePressCounts.set(noteId, (session.autoActiveNotePressCounts.get(noteId) ?? 0) + 1)
+    const current = this.findLatestVisibleEntry(session, entries)
+    if (!current) return
     session.autoActiveNotes.add(noteId)
-    session.autoActiveNoteHands.set(noteId, hand)
-    session.autoActiveNoteTrackIds.set(noteId, trackId)
+    session.autoActiveNoteHands.set(noteId, current.hand)
+    session.autoActiveNoteTrackIds.set(noteId, current.trackId)
     session.keyboardVisualVersion += 1
   }
 

@@ -14,7 +14,7 @@ import { scaleVelocity } from '../../modules/settings/musicDevices'
 import { drawReachedNoteLabel, notesStartingBetween } from '../../modules/render/pianoRollLayout'
 import { collectChordAtStart } from '../../modules/game/hitDetection'
 import { HAND_COLORS } from '../../modules/game/handAssignment'
-import { isTrackVisible, TRACK_INVISIBLE_COLOR } from '../../modules/game/trackProperties'
+import { getNoteRenderLayerPriority, isTrackExcludedFromFingering, isTrackVisible, pickHighestPriorityCandidate, TRACK_INVISIBLE_COLOR } from '../../modules/game/trackProperties'
 import { getKeyboardRange, getKeyboardViewport, isNoteInRange, type KeyboardRange } from '../../modules/render/keyboardRange'
 import { drawKeyboardHitLine, keyboardWhiteKeyTopOffset } from '../../modules/render/hitLineRenderer'
 import {
@@ -201,7 +201,7 @@ function ensureTimelineNotesMap(session: NonNullable<typeof player.session>) {
     return cachedTimelineNotes
   }
 
-  const trackKey = session.tracks.map(t => `${t.trackId}:${t.mode}:${t.color}`).join(',')
+  const trackKey = session.tracks.map(t => `${t.trackId}:${t.mode}:${t.color}:${t.role ?? ''}`).join(',')
   const key = `${session.notes.length}:${Math.round(session.currentUs)}:${trackKey}`
   if (cachedTimelineSession === session && key === cachedTimelineKey) return cachedTimelineNotes
 
@@ -263,7 +263,19 @@ function visibleTimelineNotesAt(noteId: number) {
 }
 
 function timelineNoteFor(noteId: number) {
-  return visibleTimelineNotesAt(noteId)[0] ?? null
+  const candidates = visibleTimelineNotesAt(noteId)
+  if (!candidates.length) return null
+  let best = candidates[0]
+  let bestPriority = getNoteRenderLayerPriority(trackForId(best.trackId), best.hand)
+  for (let i = 1; i < candidates.length; i += 1) {
+    const candidate = candidates[i]
+    const priority = getNoteRenderLayerPriority(trackForId(candidate.trackId), candidate.hand)
+    if (priority > bestPriority) {
+      bestPriority = priority
+      best = candidate
+    }
+  }
+  return best
 }
 
 function active(noteId: number) {
@@ -336,21 +348,43 @@ function pressFlashStrength(noteId: number, nowMs: number) {
   return Math.max(0, 1 - elapsedAfterRelease / REPRESS_FLASH_MS)
 }
 
+function resolveActiveKeySource(session: NonNullable<typeof player.session>, noteId: number) {
+  const candidates: Array<{ trackId: number; hand: Hand; color?: string }> = []
+  const inputTrackId = visibleInputTrackId(session, noteId)
+  if (inputTrackId !== undefined) {
+    candidates.push({
+      trackId: inputTrackId,
+      hand: session.activeNoteHands.get(noteId) ?? 'unknown',
+    })
+  }
+  const autoTrackId = visibleAutoTrackId(session, noteId)
+  if (autoTrackId !== undefined) {
+    candidates.push({
+      trackId: autoTrackId,
+      hand: session.autoActiveNoteHands.get(noteId) ?? 'unknown',
+    })
+  }
+  const timelineNote = timelineNoteFor(noteId) as { trackId: number; hand: Hand; color?: string } | null
+  if (timelineNote) {
+    candidates.push({
+      trackId: timelineNote.trackId,
+      hand: timelineNote.hand,
+      color: timelineNote.color,
+    })
+  }
+  return pickHighestPriorityCandidate(candidates, candidate =>
+    getNoteRenderLayerPriority(trackForId(candidate.trackId), candidate.hand),
+  )
+}
+
 function activeColor(noteId: number) {
   const session = player.session
   if (!session) return HAND_COLORS.unknown
-  const timelineNote = timelineNoteFor(noteId) as { trackId: number; hand: Hand; color?: string } | null
-  if (timelineNote?.color && timelineNote.color !== TRACK_INVISIBLE_COLOR) return timelineNote.color
-  const autoTrackId = visibleAutoTrackId(session, noteId)
-  const inputTrackId = visibleInputTrackId(session, noteId)
-  const trackId = autoTrackId ?? inputTrackId ?? timelineNote?.trackId
-  const track = session.tracks.find(t => t.trackId === trackId)
+  const winner = resolveActiveKeySource(session, noteId)
+  if (winner?.color && winner.color !== TRACK_INVISIBLE_COLOR) return winner.color
+  const track = trackForId(winner?.trackId)
   if (track && isTrackVisible(track)) return track.color
-  const hand = (autoTrackId !== undefined ? session.autoActiveNoteHands.get(noteId) : undefined)
-    ?? (inputTrackId !== undefined ? session.activeNoteHands.get(noteId) : undefined)
-    ?? timelineNote?.hand
-    ?? 'unknown'
-  return HAND_COLORS[hand as Hand]
+  return HAND_COLORS[winner?.hand ?? 'unknown']
 }
 
 function notesByPitch() {
@@ -361,7 +395,7 @@ function notesByPitch() {
 
   const byPitch = new Map<number, SessionNote[]>()
   for (const note of session.notes) {
-    if (!note.finger) continue
+    if (!note.finger || isTrackExcludedFromFingering(trackForId(note.trackId))) continue
     const list = byPitch.get(note.noteId) ?? []
     list.push(note)
     byPitch.set(note.noteId, list)
@@ -373,18 +407,14 @@ function notesByPitch() {
 function activeFingerLabel(noteId: number) {
   const session = player.session
   if (!session || !active(noteId)) return null
-  const timelineNote = timelineNoteFor(noteId)
   const playableNoteId = noteId - session.octaveShift * 12
   const byPitch = notesByPitch()
   const candidates = playableNoteId === noteId
     ? byPitch?.get(noteId) ?? []
     : [...(byPitch?.get(noteId) ?? []), ...(byPitch?.get(playableNoteId) ?? [])]
-  const autoTrackId = visibleAutoTrackId(session, noteId)
-  const inputTrackId = visibleInputTrackId(session, noteId)
-  const activeTrackId = autoTrackId ?? inputTrackId ?? timelineNote?.trackId
-  const activeHand = (autoTrackId !== undefined ? session.autoActiveNoteHands.get(noteId) : undefined)
-    ?? (inputTrackId !== undefined ? session.activeNoteHands.get(noteId) : undefined)
-    ?? timelineNote?.hand
+  const winner = resolveActiveKeySource(session, noteId)
+  const activeTrackId = winner?.trackId
+  const activeHand = winner?.hand
   let best: { finger: number; score: number } | null = null
 
   for (const note of candidates) {
@@ -421,12 +451,19 @@ const reachedLabels = computed(() => {
   const recent = notesStartingBetween(session.notes, fromUs, session.currentUs)
   if (!recent.length) return labels
   const accidentals = currentKeySignatureAccidentals()
+  const labelPriorities = new Map<number, number>()
   for (const note of recent) {
     if (note.start >= session.currentUs) continue
     const track = trackForId(note.trackId)
     if (track?.mode === 'playedButHidden' || track?.color === TRACK_INVISIBLE_COLOR) continue
-    const label = getNoteLabel(settings.noteLabelMode, note.noteId, accidentals, note.finger, settings.visibleFingers, settings.customNoteNames)
-    if (label) labels.set(note.noteId, { text: label, color: track?.color ?? HAND_COLORS.unknown })
+    const label = getNoteLabel(settings.noteLabelMode, note.noteId, accidentals, isTrackExcludedFromFingering(track) ? undefined : note.finger, settings.visibleFingers, settings.customNoteNames)
+    if (!label) continue
+    const priority = getNoteRenderLayerPriority(track, note.hand)
+    const prevPriority = labelPriorities.get(note.noteId) ?? -1
+    if (priority >= prevPriority) {
+      labelPriorities.set(note.noteId, priority)
+      labels.set(note.noteId, { text: label, color: track?.color ?? HAND_COLORS.unknown })
+    }
   }
   return labels
 })
