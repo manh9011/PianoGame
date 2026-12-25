@@ -18,6 +18,7 @@ interface DurationSpec {
 }
 
 const SINGLE_GLYPH_DURATIONS: readonly DurationSpec[] = [
+  { duration: 144, type: 'whole', dots: 1 },
   { duration: 96, type: 'whole', dots: 0 },
   { duration: 72, type: 'half', dots: 1 },
   { duration: 48, type: 'half', dots: 0 },
@@ -228,6 +229,8 @@ function strongSplitBoundaries(beats: number, beatType: number): number[] {
   if (beats === 4 && beatType === 4) return [48]
   if (beats === 2 && beatType === 2) return [48]
   if (isCompoundMeter(beats, beatType)) {
+    if (beats === 12) return [72]
+    if (beats === 9) return [72]
     const out: number[] = []
     for (let u = beatUnit; u < length; u += beatUnit) out.push(u)
     return out
@@ -493,8 +496,24 @@ function decomposeRestSegment(
     }
   }
 
-  // In 4/4, avoid single half rest spanning beats 2..3 (offset 24..72)
   const beatUnit = metricBeatUnit(beats, beatType)
+  if (isCompoundMeter(beats, beatType)) {
+    const isCleanCompoundMultiBeat =
+      offset % beatUnit === 0 &&
+      duration % beatUnit === 0 &&
+      STANDARD_GLYPH_BY_DURATION.has(duration)
+    if (!isCleanCompoundMultiBeat) {
+      const nextCompoundBeat = (Math.floor(offset / beatUnit) + 1) * beatUnit
+      if (nextCompoundBeat > offset && nextCompoundBeat < end) {
+        return [
+          ...decomposeRestSegment(offset, nextCompoundBeat - offset, beats, beatType),
+          ...decomposeRestSegment(nextCompoundBeat, end - nextCompoundBeat, beats, beatType),
+        ]
+      }
+    }
+  }
+
+  // In 4/4, avoid single half rest spanning beats 2..3 (offset 24..72)
   if (duration > beatUnit && offset % beatUnit !== 0) {
     const nextBeat = Math.min(end, Math.ceil(offset / beatUnit) * beatUnit)
     if (nextBeat > offset && nextBeat < end) {
@@ -614,6 +633,22 @@ function decomposeNoteSegment(
         return [
           ...decomposeNoteSegment(offset, b - offset, beats, beatType, crossStaff),
           ...decomposeNoteSegment(b, end - b, beats, beatType, crossStaff),
+        ]
+      }
+    }
+  }
+
+  if (isCompoundMeter(beats, beatType)) {
+    const isCleanCompoundMultiBeat =
+      offset % beatUnit === 0 &&
+      duration % beatUnit === 0 &&
+      STANDARD_GLYPH_BY_DURATION.has(duration)
+    if (!isCleanCompoundMultiBeat) {
+      const nextCompoundBeat = (Math.floor(offset / beatUnit) + 1) * beatUnit
+      if (nextCompoundBeat > offset && nextCompoundBeat < end) {
+        return [
+          ...decomposeNoteSegment(offset, nextCompoundBeat - offset, beats, beatType, crossStaff),
+          ...decomposeNoteSegment(nextCompoundBeat, end - nextCompoundBeat, beats, beatType, crossStaff),
         ]
       }
     }

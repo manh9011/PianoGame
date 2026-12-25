@@ -2063,3 +2063,110 @@ test('closes open octave-shift before a clef change and at end of piece', () => 
   assert.deepEqual(extractPitchMidis(p1), expectedPitches)
   assertMeasureDurationInvariant(xml, Array(5).fill(96))
 })
+
+test('keeps full-bar and half-bar sustained/arpeggiated chords intact in 12/8 while splitting non-compound durations', () => {
+  const ppq = 480
+  const barTicks = ppq * 6 // 12/8 = 6 quarter notes = 144 units
+  const model = makeModel({ timeSignatures: [{ tick: 0, numerator: 12, denominator: 8 }] })
+
+  // Busy RH eighth notes in every bar to ensure compound-meter rules still avoid unnecessary ties
+  const rhEvents: SheetVoicePlan['events'] = []
+  for (let bar = 0; bar < 4; bar += 1) {
+    const base = bar * barTicks
+    for (let i = 0; i < 12; i += 1) {
+      rhEvents.push({
+        startTick: base + i * (ppq / 2),
+        endTick: base + (i + 1) * (ppq / 2),
+        channel: 0,
+        velocity: 80,
+        pitches: [77 + (i % 3)],
+        sourceTrackIndexes: [0],
+      })
+    }
+  }
+
+  const lhEvents: SheetVoicePlan['events'] = [
+    // Bar 1: full-bar arpeggiated chord (0..144 units) -> 1 dotted whole, 0 ties
+    { startTick: 0, endTick: barTicks, channel: 0, velocity: 78, pitches: [42, 44, 49], arpeggiate: 'up', sourceTrackIndexes: [1] },
+    // Bar 2: two half-bar chords (0..72, 72..144) -> 2 dotted halves, 0 ties
+    { startTick: barTicks, endTick: barTicks + ppq * 3, channel: 0, velocity: 78, pitches: [42, 46, 48], arpeggiate: 'up', sourceTrackIndexes: [1] },
+    { startTick: barTicks + ppq * 3, endTick: barTicks * 2, channel: 0, velocity: 78, pitches: [41, 46, 48], arpeggiate: 'up', sourceTrackIndexes: [1] },
+    // Bar 3: 3 compound beats (0..108 units) -> splits at midpoint 72 into dotted half + dotted quarter + dotted quarter rest
+    { startTick: barTicks * 2, endTick: barTicks * 2 + ppq * 4.5, channel: 0, velocity: 78, pitches: [44], sourceTrackIndexes: [1] },
+    // Bar 4: non-compound-aligned 4 eighths (0..48 units) -> splits at compound beat 2 (36) into dotted quarter + eighth
+    { startTick: barTicks * 3, endTick: barTicks * 3 + ppq * 2, channel: 0, velocity: 78, pitches: [44], sourceTrackIndexes: [1] },
+  ]
+
+  const xml = buildMusicXmlFromVoicePlans(model, [
+    { id: 1, staff: 1, clef: 'treble', name: 'RH', channel: 0, program: 0, events: rhEvents, controls: [], programs: [], pitchBends: [] },
+    { id: 1, staff: 2, clef: 'bass', name: 'LH', channel: 0, program: 0, events: lhEvents, controls: [], programs: [], pitchBends: [] },
+  ])
+  assertMeasureDurationInvariant(xml, [144, 144, 144, 144])
+
+  const p2 = extractPartXml(xml, 'P2')
+  const p2Measures = [...p2.matchAll(/<measure\b[^>]*>([\s\S]*?)<\/measure>/gi)].map(m => m[1])
+  const summarizePrimary = (measureXml: string) =>
+    [...measureXml.matchAll(/<note\b[^>]*>([\s\S]*?)<\/note>/gi)]
+      .filter(n => !/<chord\s*\/>/.test(n[1]))
+      .map(n => {
+        const isRest = /<rest\b/.test(n[1])
+        const dur = n[1].match(/<duration>(\d+)<\/duration>/)?.[1]
+        const type = n[1].match(/<type>([^<]+)<\/type>/)?.[1]
+        const dot = /<dot\/>/.test(n[1]) ? '.' : ''
+        const ties = [...n[1].matchAll(/<tie type="([^"]+)"\/>/g)].map(t => t[1]).join('+')
+        const arp = /<arpeggiate\b/.test(n[1]) ? 'ARP' : ''
+        return `${isRest ? 'R' : 'N'}:${type}${dot}(${dur})${ties ? `[${ties}]` : ''}${arp}`
+      })
+
+  assert.deepEqual(summarizePrimary(p2Measures[0]), ['N:whole.(144)ARP'])
+  assert.deepEqual(summarizePrimary(p2Measures[1]), ['N:half.(72)ARP', 'N:half.(72)ARP'])
+  assert.deepEqual(summarizePrimary(p2Measures[2]), ['N:half.(72)[start]', 'N:quarter.(36)[stop]', 'R:quarter.(36)'])
+  assert.deepEqual(summarizePrimary(p2Measures[3]), ['N:quarter.(36)[start]', 'N:eighth(12)[stop]', 'R:quarter(24)', 'R:half.(72)'])
+})
+
+test('preserves clean compound durations in 9/8 and 6/8', () => {
+  const ppq = 480
+  const summarizePrimary = (measureXml: string) =>
+    [...measureXml.matchAll(/<note\b[^>]*>([\s\S]*?)<\/note>/gi)]
+      .filter(n => !/<chord\s*\/>/.test(n[1]))
+      .map(n => {
+        const isRest = /<rest\b/.test(n[1])
+        const dur = n[1].match(/<duration>(\d+)<\/duration>/)?.[1]
+        const type = n[1].match(/<type>([^<]+)<\/type>/)?.[1]
+        const dot = /<dot\/>/.test(n[1]) ? '.' : ''
+        const ties = [...n[1].matchAll(/<tie type="([^"]+)"\/>/g)].map(t => t[1]).join('+')
+        return `${isRest ? 'R' : 'N'}:${type}${dot}(${dur})${ties ? `[${ties}]` : ''}`
+      })
+
+  // 9/8 (108 units/bar): bar 1 full-bar (0..108 -> 72+36), bar 2 beats 1-2 (0..72 -> 72) + rest (36)
+  const bar98 = ppq * 4.5
+  const xml98 = buildMusicXmlFromVoicePlans(
+    makeModel({ timeSignatures: [{ tick: 0, numerator: 9, denominator: 8 }] }),
+    [{
+      id: 1, staff: 1, clef: 'treble', name: 'RH', channel: 0, program: 0,
+      events: [
+        { startTick: 0, endTick: bar98, channel: 0, velocity: 80, pitches: [60], sourceTrackIndexes: [0] },
+        { startTick: bar98, endTick: bar98 + ppq * 3, channel: 0, velocity: 80, pitches: [62], sourceTrackIndexes: [0] },
+      ],
+      controls: [], programs: [], pitchBends: [],
+    }],
+  )
+  assertMeasureDurationInvariant(xml98, [108, 108])
+  const m98 = [...extractPartXml(xml98, 'P1').matchAll(/<measure\b[^>]*>([\s\S]*?)<\/measure>/gi)].map(m => m[1])
+  assert.deepEqual(summarizePrimary(m98[0]), ['N:half.(72)[start]', 'N:quarter.(36)[stop]'])
+  assert.deepEqual(summarizePrimary(m98[1]), ['N:half.(72)', 'R:quarter.(36)'])
+
+  // 6/8 (72 units/bar): full-bar stays single dotted half with 0 ties
+  const bar68 = ppq * 3
+  const xml68 = buildMusicXmlFromVoicePlans(
+    makeModel({ timeSignatures: [{ tick: 0, numerator: 6, denominator: 8 }] }),
+    [{
+      id: 1, staff: 1, clef: 'treble', name: 'RH', channel: 0, program: 0,
+      events: [{ startTick: 0, endTick: bar68, channel: 0, velocity: 80, pitches: [64], sourceTrackIndexes: [0] }],
+      controls: [], programs: [], pitchBends: [],
+    }],
+  )
+  assertMeasureDurationInvariant(xml68, [72])
+  const m68 = [...extractPartXml(xml68, 'P1').matchAll(/<measure\b[^>]*>([\s\S]*?)<\/measure>/gi)].map(m => m[1])
+  assert.deepEqual(summarizePrimary(m68[0]), ['N:half.(72)'])
+})

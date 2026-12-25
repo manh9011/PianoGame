@@ -160,7 +160,7 @@ async function getSongMusicXml(song: SongMetadata) {
   const data = song.data ?? song.midiData ?? await loadSongMidiData(song.id)
   if (!data) throw new SheetMusicError('sheetMusic.errors.missingMidiData', 'missingMidiData')
 
-  const cacheKey = `${song.playbackHash ?? song.hash ?? song.id}:sheet-v35:tracks=all`
+  const cacheKey = `${song.playbackHash ?? song.hash ?? song.id}:sheet-v36:tracks=all`
   const generated = await generateSheetMusic(cacheKey, base64ToBuffer(data), progress => {
     if (progress.code) toastStore.showLoading(t(`sheetMusic.progress.${progress.code}`, progress.values ?? {}))
   })

@@ -1010,7 +1010,7 @@ async function loadSheet(options: { forceRegenerate?: boolean } = {}) {
           .filter(cc => cc.controllerNumber === 64)
           .map(cc => ({ timeUs: cc.timeUs, value: cc.value }))
     const pedalSig = pedalMode === 'original' ? 'orig' : hashPedalOverride(pedalOverride)
-    const cacheKey = `${song.playbackHash ?? song.hash}:sheet-v35:tracks=${sheetTrackSignature.value || 'none'}:pedal=${pedalMode}:ps=${pedalSig}`
+    const cacheKey = `${song.playbackHash ?? song.hash}:sheet-v36:tracks=${sheetTrackSignature.value || 'none'}:pedal=${pedalMode}:ps=${pedalSig}`
     currentCacheKey = cacheKey
     const generated = await generateSheetMusic(cacheKey, base64ToBuffer(data), progress => {
       if (token === requestToken) status.value = progress
