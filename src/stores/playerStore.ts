@@ -1577,15 +1577,20 @@ export const usePlayerStore = defineStore('player', {
       this.fingeringGenerating = true
       this.fingeringError = null
       try {
-        const result = await requestPianoFingering(session.notes.map(note => ({
-          id: note.id,
-          start: note.start,
-          end: note.end,
-          noteId: note.noteId,
-          hand: note.hand,
-          finger: toFingerNumber(note.finger),
-          fingerSource: note.fingerSource,
-        })), { hand: 'both', handSize, overflowVoiceMode: mode })
+        // Background tracks (e.g. a chord/accompaniment track) are not played by the user's hands;
+        // feeding them to the solver merges them into the RH/LH chords and yields impossible shapes.
+        const backgroundTrackIds = new Set(session.tracks.filter(track => track.role === 'background').map(track => track.trackId))
+        const result = await requestPianoFingering(session.notes
+          .filter(note => !backgroundTrackIds.has(note.trackId) || note.fingerSource === 'manual')
+          .map(note => ({
+            id: note.id,
+            start: note.start,
+            end: note.end,
+            noteId: note.noteId,
+            hand: note.hand,
+            finger: toFingerNumber(note.finger),
+            fingerSource: note.fingerSource,
+          })), { hand: 'both', handSize, overflowVoiceMode: mode })
         applyFingeringAssignments(session, result.assignments, true)
         markKeyboardVisualChanged(session)
         persistSessionFingering(this.song?.id, session, result.handSize)

@@ -551,7 +551,7 @@ function seekFromPointer(event: MouseEvent) {
 <style scoped>
 .track-progress {
   position: relative;
-  z-index: 2;
+  z-index: 8;
   width: 100%;
   margin: 0;
   padding: 0;

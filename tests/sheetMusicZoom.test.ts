@@ -65,6 +65,34 @@ test('sheet resize handle is subtle on mouse devices and always visible on touch
   assert.match(touchBlock, /opacity:\s*1;/)
 
   const mouseBlock = source.slice(mouseIdx, source.indexOf('.sheet-panel.expanded', mouseIdx))
-  assert.match(mouseBlock, /opacity:\s*0\.28;/)
+  assert.match(mouseBlock, /opacity:\s*0\.6;/)
   assert.match(mouseBlock, /\.sheet-resize-handle:hover[\s\S]*?opacity:\s*1;/)
+})
+
+test('sheet resize handle stays above play stage and morphs across the full boundary on hover', () => {
+  const playViewSource = readFileSync('src/views/PlayView.vue', 'utf8')
+  const progressBarSource = readFileSync('src/components/player/TrackProgressBar.vue', 'utf8')
+
+  const readZIndex = (css: string, selector: string): number => {
+    const idx = css.indexOf(selector)
+    assert.notEqual(idx, -1, `missing selector ${selector}`)
+    const block = css.slice(idx, css.indexOf('}', idx))
+    const match = block.match(/z-index:\s*(\d+)/)
+    assert.ok(match, `missing z-index in ${selector}`)
+    return Number(match[1])
+  }
+
+  const stageZ = readZIndex(playViewSource, '.play-stage {')
+  const sheetZ = readZIndex(source, '.sheet-panel {')
+  const progressZ = readZIndex(progressBarSource, '.track-progress {')
+
+  assert.ok(sheetZ > stageZ, `expected .sheet-panel z-index (${sheetZ}) > .play-stage z-index (${stageZ})`)
+  assert.ok(progressZ > sheetZ, `expected .track-progress z-index (${progressZ}) > .sheet-panel z-index (${sheetZ})`)
+
+  const mouseIdx = source.indexOf('@media (hover: hover) and (pointer: fine)')
+  const mouseBlock = source.slice(mouseIdx, source.indexOf('.sheet-panel.expanded', mouseIdx))
+  assert.match(mouseBlock, /\.sheet-resize-handle\s*\{[\s\S]*?width:\s*100%;/)
+  assert.match(mouseBlock, /\.sheet-resize-handle::before\s*\{[\s\S]*?width:\s*48px;/)
+  assert.match(mouseBlock, /\.sheet-resize-handle:hover::before[\s\S]*?\.sheet-resize-handle\.resizing::before\s*\{[\s\S]*?width:\s*100%;[\s\S]*?border-radius:\s*0;/)
+  assert.match(source, /:class="\{\s*resizing:\s*panelResizing\s*\}"/)
 })

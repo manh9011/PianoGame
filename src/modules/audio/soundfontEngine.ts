@@ -151,6 +151,7 @@ class SharedSoundFontEngine {
   }
   private readonly sf2 = new SF2MultiSynth()
   private readonly ownerVolumes = new Map<string, number>()
+  private readonly pendingNoteOns = new Set<string>()
   private readonly cancelled = new Set<string>()
   private readonly fallbackActive = new Map<string, FallbackVoice>()
   private previewTimer?: ReturnType<typeof setTimeout>
@@ -425,6 +426,11 @@ class SharedSoundFontEngine {
     filter.connect(gain)
     gain.connect(this.dryBus)
     gain.connect(this.reverbBus)
+    src.onended = () => {
+      try { src.disconnect() } catch { /* ignore */ }
+      try { filter.disconnect() } catch { /* ignore */ }
+      try { gain.disconnect() } catch { /* ignore */ }
+    }
     src.start(now)
     src.stop(now + 0.16)
   }
@@ -477,8 +483,16 @@ class SharedSoundFontEngine {
     if (safeVolumeScale <= 0) return
     const key = this.voiceKey(ownerId, voiceId)
     this.cancelled.delete(key)
+    if (this.ctx && (this.ctx.state === 'suspended' || (this.ctx.state as string) === 'interrupted')) {
+      void this.ctx.resume().catch(() => {})
+    }
     if (!this.ctx || !this.dryBus || !this.reverbBus) {
-      await this.start()
+      this.pendingNoteOns.add(key)
+      try {
+        await this.start()
+      } finally {
+        this.pendingNoteOns.delete(key)
+      }
       if (this.cancelled.has(key)) {
         this.cancelled.delete(key)
         return
@@ -520,7 +534,13 @@ class SharedSoundFontEngine {
     if (played) return
 
     // Hydrate preset on demand, then play if voice was not already released.
-    const hydrated = await this.sf2.ensurePresetHydrated(this.ctx, program, bank, false)
+    this.pendingNoteOns.add(key)
+    let hydrated
+    try {
+      hydrated = await this.sf2.ensurePresetHydrated(this.ctx, program, bank, false)
+    } finally {
+      this.pendingNoteOns.delete(key)
+    }
     if (this.cancelled.has(key)) {
       this.cancelled.delete(key)
       return
@@ -556,7 +576,9 @@ class SharedSoundFontEngine {
 
   noteOff(ownerId: string, voiceId: string): void {
     const key = this.voiceKey(ownerId, voiceId)
-    this.cancelled.add(key)
+    if (this.pendingNoteOns.has(key)) {
+      this.cancelled.add(key)
+    }
     this.sf2.releaseVoice(ownerId, voiceId)
     this.fallbackNoteOff(key)
   }
@@ -567,6 +589,9 @@ class SharedSoundFontEngine {
       for (const key of [...this.cancelled]) {
         if (key.startsWith(prefix)) this.cancelled.delete(key)
       }
+      for (const key of [...this.pendingNoteOns]) {
+        if (key.startsWith(prefix)) this.pendingNoteOns.delete(key)
+      }
       this.sf2.allNotesOff(ownerId)
       for (const [key, voice] of [...this.fallbackActive.entries()]) {
         if (voice.ownerId === ownerId) this.fallbackNoteOff(key)
@@ -574,6 +599,7 @@ class SharedSoundFontEngine {
       return
     }
     this.cancelled.clear()
+    this.pendingNoteOns.clear()
     this.sf2.allNotesOff()
     for (const key of [...this.fallbackActive.keys()]) this.fallbackNoteOff(key)
   }
@@ -632,6 +658,10 @@ class SharedSoundFontEngine {
     voice.gain.gain.cancelScheduledValues(now)
     voice.gain.gain.setValueAtTime(voice.gain.gain.value, now)
     voice.gain.gain.linearRampToValueAtTime(0.0001, now + 0.08)
+    voice.oscillator.onended = () => {
+      try { voice.oscillator.disconnect() } catch { /* ignore */ }
+      try { voice.gain.disconnect() } catch { /* ignore */ }
+    }
     voice.oscillator.stop(now + 0.09)
     this.fallbackActive.delete(key)
   }

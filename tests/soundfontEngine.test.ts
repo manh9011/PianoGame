@@ -9,15 +9,20 @@ import {
   SF2_GEN,
 } from '../src/modules/audio/sf2Parser.ts'
 import {
+  computeEffectiveReleaseSec,
   computePresetAttenMakeupDb,
   computeZoneEnvelope,
   computeZoneFilter,
   computeZoneLfo,
   computeZoneModEnv,
   computeZonePlaybackRate,
+  filterZonesForVoiceLoad,
   MAX_ACTIVE_VOICES,
+  MAX_DECAYING_RELEASE_SEC,
   selectMatchingZones,
   selectVoicesToSteal,
+  shouldUseStaticModEnvFilter,
+  SLOW_RESONANCE_VOICE_THRESHOLD,
   type VoiceStealCandidate,
 } from '../src/modules/audio/sf2Synth.ts'
 import {
@@ -136,8 +141,8 @@ test('sampleAudioSettings validates config, curves, EQ, and reverb IR determinis
   assert.ok(energy > 1)
 })
 
-test('MAX_ACTIVE_VOICES provides headroom for multi-zone SF3 presets', () => {
-  assert.ok(MAX_ACTIVE_VOICES >= 256)
+test('MAX_ACTIVE_VOICES stays within real-time-safe Chromium budget', () => {
+  assert.ok(MAX_ACTIVE_VOICES >= 96 && MAX_ACTIVE_VOICES <= 128)
 })
 
 test('selectVoicesToSteal trims stopping tails first and protects held long notes', () => {
@@ -147,6 +152,7 @@ test('selectVoicesToSteal trims stopping tails first and protects held long note
     sustained: false,
     stopping: false,
     fastStopping: false,
+    isSlowResonance: false,
     startedAt: 0,
     ...partial,
   })
@@ -188,4 +194,137 @@ test('selectVoicesToSteal trims stopping tails first and protects held long note
   ]
   const stolen4 = selectVoicesToSteal(voices4, 1, 3)
   assert.deepEqual(stolen4.map(v => v.id), ['held-a'])
+
+  // Within the same lifecycle tier, slow-resonance layers are stolen before primary layers
+  const voices5 = [
+    make('sus-primary-old', { sustained: true, isSlowResonance: false, startedAt: 1 }),
+    make('sus-res-new', { sustained: true, isSlowResonance: true, startedAt: 5 }),
+    make('stop-primary-old', { stopping: true, isSlowResonance: false, startedAt: 2, stoppingAt: 2 }),
+    make('stop-res-new', { stopping: true, isSlowResonance: true, startedAt: 8, stoppingAt: 8 }),
+    make('held-primary', { held: true, isSlowResonance: false, startedAt: 0 }),
+  ]
+  const stolen5 = selectVoicesToSteal(voices5, 4, 5)
+  assert.deepEqual(
+    stolen5.map(v => v.id),
+    ['stop-res-new', 'stop-primary-old', 'sus-res-new', 'sus-primary-old'],
+  )
+})
+
+test('filterZonesForVoiceLoad prunes slow-attack resonance layers only under load and preserves slow pads', async () => {
+  const bytes = new Uint8Array(readFileSync(resolve('public/soundfonts', BUILTIN_SOUNDFONT_FILE)))
+  const compiled = await parseSF2FromBytes(bytes, 'MS Basic')
+  const piano = resolveGmPreset(compiled.presets, 0, 0)!
+  const matched = selectMatchingZones(piano.zones, 60, 80)
+
+  // Below threshold: keep all zones (including slow resonance layers)
+  assert.equal(filterZonesForVoiceLoad(matched, SLOW_RESONANCE_VOICE_THRESHOLD - 1).length, matched.length)
+
+  // At/above threshold: keep only fast primary zones
+  const loaded = filterZonesForVoiceLoad(matched, SLOW_RESONANCE_VOICE_THRESHOLD)
+  assert.ok(loaded.length > 0 && loaded.length < matched.length)
+  assert.ok(loaded.every(z => z.attackSec < 0.5))
+
+  // Slow-pad preset (all zones have attackSec >= 0.5): never pruned
+  const slowPadOnly = matched.filter(z => z.attackSec >= 0.5)
+  assert.ok(slowPadOnly.length > 0)
+  assert.equal(filterZonesForVoiceLoad(slowPadOnly, 100).length, slowPadOnly.length)
+})
+
+test('shouldUseStaticModEnvFilter matches piano flat-hold modEnvs while keeping sweeps dynamic', () => {
+  // MS_Basic Grand Piano style: 2ms attack, 5.4s hold, positive cutoff envelope
+  assert.equal(
+    shouldUseStaticModEnvFilter({
+      toFilterFcCents: 3949,
+      toPitchCents: 0,
+      delaySec: 0,
+      attackSec: 0.002,
+      holdSec: 5.46,
+      decaySec: 19.05,
+      sustainLevel: 0,
+      releaseSec: 0.8,
+    }),
+    true,
+  )
+
+  // Short-hold pluck / brass sweep must remain dynamic
+  assert.equal(
+    shouldUseStaticModEnvFilter({
+      toFilterFcCents: 3600,
+      toPitchCents: 0,
+      delaySec: 0,
+      attackSec: 0.01,
+      holdSec: 0,
+      decaySec: 0.35,
+      sustainLevel: 0.2,
+      releaseSec: 0.2,
+    }),
+    false,
+  )
+
+  // Slow-attack pad sweep must remain dynamic
+  assert.equal(
+    shouldUseStaticModEnvFilter({
+      toFilterFcCents: 2400,
+      toPitchCents: 0,
+      delaySec: 0,
+      attackSec: 0.4,
+      holdSec: 4.0,
+      decaySec: 2.0,
+      sustainLevel: 0.5,
+      releaseSec: 1.0,
+    }),
+    false,
+  )
+
+  assert.equal(shouldUseStaticModEnvFilter(null), false)
+})
+
+test('computeEffectiveReleaseSec trims silent, un-swelled resonance, and zombie treble tails', () => {
+  // Already below -68 dB -> fast 30ms release
+  assert.equal(
+    computeEffectiveReleaseSec({
+      baseReleaseSec: 12,
+      curVal: 0.0002,
+      peakGain: 0.5,
+      isSlowResonance: false,
+      naturalEndAt: null,
+      now: 1,
+    }),
+    0.03,
+  )
+
+  // Un-swelled slow resonance layer -> capped at 0.25s
+  assert.ok(
+    computeEffectiveReleaseSec({
+      baseReleaseSec: 12,
+      curVal: 0.05,
+      peakGain: 0.5,
+      isSlowResonance: true,
+      naturalEndAt: null,
+      now: 1,
+    }) <= 0.25,
+  )
+
+  // Decaying treble note with 12s releaseSec & 3.5s remaining decay -> capped at MAX_DECAYING_RELEASE_SEC
+  assert.ok(
+    computeEffectiveReleaseSec({
+      baseReleaseSec: 12,
+      curVal: 0.4,
+      peakGain: 0.5,
+      isSlowResonance: false,
+      naturalEndAt: 4.5,
+      now: 1,
+    }) <= MAX_DECAYING_RELEASE_SEC,
+  )
+
+  // Sustaining organ/pad (naturalEndAt = null) keeps full release duration
+  const susRel = computeEffectiveReleaseSec({
+    baseReleaseSec: 6,
+    curVal: 0.5,
+    peakGain: 0.5,
+    isSlowResonance: false,
+    naturalEndAt: null,
+    now: 1,
+  })
+  assert.equal(susRel, 6)
 })

@@ -1405,6 +1405,7 @@ watch(() => player.stats, stats => {
 
 .play-stage {
   position: relative;
+  z-index: 1;
   display: grid;
   grid-template-columns: 1fr;
   overflow: hidden;

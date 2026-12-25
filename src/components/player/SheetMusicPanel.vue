@@ -77,6 +77,7 @@ const viewportHeight = ref(window.innerHeight)
 const maxPanelHeight = computed(() => Math.max(128, Math.floor(viewportHeight.value * 0.56)))
 const displayedPanelHeight = computed(() => Math.min(maxPanelHeight.value, Math.max(128, panelHeight.value)))
 let resizePointerId: number | null = null
+const panelResizing = ref(false)
 let resizePointerStartY = 0
 let resizeStartHeight = 128
 function setResizePreview(targetHeight: number) {
@@ -92,6 +93,7 @@ const resizeMove = (event: PointerEvent) => {
 const resizeEnd = (event: PointerEvent) => {
   if (event.pointerId !== resizePointerId) return
   resizePointerId = null
+  panelResizing.value = false
   const zoom = previewZoom.value
   previewZoom.value = null
   if (zoom !== null && zoom !== settings.sheetMusicZoomPercent) settings.setSheetMusicZoomPercent(zoom)
@@ -377,6 +379,7 @@ function updatePlaybackWindow() {
 function startPanelResize(event: PointerEvent) {
   if (!event.isPrimary || event.button !== 0 || resizePointerId !== null || loading.value || hasError.value || scoreContentHeight.value <= 0) return
   resizePointerId = event.pointerId
+  panelResizing.value = true
   resizePointerStartY = event.clientY
   resizeStartHeight = displayedPanelHeight.value
   previewZoom.value = settings.sheetMusicZoomPercent
@@ -920,6 +923,7 @@ async function loadSheet(options: { forceRegenerate?: boolean } = {}) {
   const token = ++requestToken
   hasEmittedReadyForLoad = false
   resizePointerId = null
+  panelResizing.value = false
   previewZoom.value = null
   errorCode.value = null
   errorValues.value = {}
@@ -1110,6 +1114,7 @@ onBeforeUnmount(() => {
   closeContextMenu()
   requestToken++
   resizePointerId = null
+  panelResizing.value = false
   stopPlaybackLoop()
   endSheetDrag()
   resizeObserver?.disconnect()
@@ -1188,6 +1193,7 @@ onBeforeUnmount(() => {
     <div
       v-if="!props.expanded && !loading && !errorMessage && scoreContentHeight > 0"
       class="sheet-resize-handle"
+      :class="{ resizing: panelResizing }"
       role="separator"
       aria-orientation="horizontal"
       tabindex="0"
@@ -1288,7 +1294,7 @@ onBeforeUnmount(() => {
 <style scoped>
 .sheet-panel {
   position: relative;
-  z-index: 1;
+  z-index: 6;
   min-width: 0;
   min-height: 128px;
   max-height: 56dvh;
@@ -1302,16 +1308,17 @@ onBeforeUnmount(() => {
   position: absolute;
   z-index: 12;
   bottom: 0;
-  left: 50%;
+  left: 0;
+  right: 0;
   display: grid;
-  width: 64px;
+  width: 100%;
   height: 22px;
   place-items: center;
-  transform: translate(-50%, 50%);
+  transform: translateY(50%);
   cursor: ns-resize;
   touch-action: none;
   user-select: none;
-  transition: opacity 150ms ease;
+  transition: opacity 160ms ease;
 }
 
 .sheet-resize-handle::before,
@@ -1324,30 +1331,50 @@ onBeforeUnmount(() => {
   box-sizing: border-box;
   width: 48px;
   height: 12px;
-  border: 1px solid var(--color-border-strong);
+  border: 1px solid #94a3b8;
   border-radius: 999px;
-  background: var(--color-bg-elevated);
-  box-shadow: var(--shadow-sm);
-  transition: border-color 120ms ease, box-shadow 120ms ease;
+  background: linear-gradient(180deg, #ffffff, #e2e8f0);
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.45), 0 0 0 1px rgba(255, 255, 255, 0.25);
+  transition:
+    width 260ms cubic-bezier(0.22, 1, 0.36, 1),
+    height 180ms ease,
+    border-radius 220ms ease,
+    background-color 160ms ease,
+    border-color 160ms ease,
+    box-shadow 180ms ease;
 }
 
 .sheet-resize-handle::after {
   width: 24px;
   height: 3px;
   border-radius: 999px;
-  background: var(--color-text-secondary);
-  transition: background-color 120ms ease;
+  background: #64748b;
+  transition:
+    width 240ms cubic-bezier(0.22, 1, 0.36, 1),
+    background-color 160ms ease,
+    box-shadow 180ms ease;
 }
 
 .sheet-resize-handle:hover::before,
-.sheet-resize-handle:active::before {
+.sheet-resize-handle:active::before,
+.sheet-resize-handle:focus-visible::before,
+.sheet-resize-handle.resizing::before {
+  width: 100%;
+  border-radius: 0;
   border-color: var(--color-accent-blue);
-  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.35), 0 0 0 2px color-mix(in srgb, var(--color-accent-blue) 28%, transparent);
+  border-left-color: transparent;
+  border-right-color: transparent;
+  background: color-mix(in srgb, var(--color-bg-elevated) 84%, var(--color-accent-blue) 16%);
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.32), 0 0 0 1px color-mix(in srgb, var(--color-accent-blue) 28%, transparent);
 }
 
 .sheet-resize-handle:hover::after,
-.sheet-resize-handle:active::after {
+.sheet-resize-handle:active::after,
+.sheet-resize-handle:focus-visible::after,
+.sheet-resize-handle.resizing::after {
+  width: 56px;
   background: var(--color-accent-blue);
+  box-shadow: 0 0 8px color-mix(in srgb, var(--color-accent-blue) 55%, transparent);
 }
 
 .sheet-resize-handle:focus-visible {
@@ -1361,14 +1388,26 @@ onBeforeUnmount(() => {
 
 @media (pointer: coarse), (hover: none) {
   .sheet-resize-handle {
+    left: 50%;
+    right: auto;
     width: 104px;
     height: 48px;
+    transform: translate(-50%, 50%);
     opacity: 1;
   }
 
   .sheet-resize-handle::before {
     width: 88px;
     height: 26px;
+    border-radius: 999px;
+  }
+
+  .sheet-resize-handle:active::before,
+  .sheet-resize-handle.resizing::before {
+    width: 96px;
+    border-radius: 999px;
+    border-left-color: var(--color-accent-blue);
+    border-right-color: var(--color-accent-blue);
   }
 
   .sheet-resize-handle::after {
@@ -1379,14 +1418,24 @@ onBeforeUnmount(() => {
 
 @media (hover: hover) and (pointer: fine) {
   .sheet-resize-handle {
-    width: 64px;
+    left: 0;
+    right: 0;
+    width: 100%;
     height: 22px;
-    opacity: 0.28;
+    transform: translateY(50%);
+    opacity: 0.6;
   }
 
   .sheet-resize-handle::before {
     width: 48px;
     height: 12px;
+    transition:
+      width var(--sheet-handle-morph-duration, 0.9s) cubic-bezier(0.25, 0.8, 0.25, 1),
+      height 380ms ease,
+      border-radius var(--sheet-handle-morph-duration, 0.9s) ease,
+      background-color 200ms ease,
+      border-color 200ms ease,
+      box-shadow 260ms ease;
   }
 
   .sheet-resize-handle::after {
@@ -1396,8 +1445,33 @@ onBeforeUnmount(() => {
 
   .sheet-resize-handle:hover,
   .sheet-resize-handle:active,
-  .sheet-resize-handle:focus-visible {
+  .sheet-resize-handle:focus-visible,
+  .sheet-resize-handle.resizing {
     opacity: 1;
+  }
+
+  .sheet-resize-handle:hover::before,
+  .sheet-resize-handle:active::before,
+  .sheet-resize-handle:focus-visible::before,
+  .sheet-resize-handle.resizing::before {
+    width: 100%;
+    height: 12px;
+    border-radius: 0;
+    border-color: #334155;
+    border-left-color: #334155;
+    border-right-color: #334155;
+    background: linear-gradient(180deg, #ffffff, #e2e8f0);
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.6);
+  }
+
+  .sheet-resize-handle:hover::after,
+  .sheet-resize-handle:active::after,
+  .sheet-resize-handle:focus-visible::after,
+  .sheet-resize-handle.resizing::after {
+    width: 72px;
+    height: 3px;
+    background: #475569;
+    box-shadow: none;
   }
 }
 

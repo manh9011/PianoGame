@@ -78,6 +78,8 @@ type SynthBaseAudioContext = BaseAudioContext & {
 interface ActiveSF2Voice {
   ownerId: string
   voiceId: string
+  program: number
+  bank: number
   source: AudioBufferSourceNode
   gainNode: GainNode
   toneFilter?: BiquadFilterNode
@@ -93,6 +95,9 @@ interface ActiveSF2Voice {
   midi: number
   peakGain: number
   releaseSec: number
+  isSlowResonance: boolean
+  naturalEndAt: number | null
+  cleanupNodes: AudioNode[]
   held: boolean
   sustained: boolean
   exclusiveClass: number
@@ -107,6 +112,7 @@ export interface VoiceStealCandidate {
   sustained: boolean
   stopping: boolean
   fastStopping?: boolean
+  isSlowResonance?: boolean
   startedAt: number
   stoppingAt?: number
 }
@@ -122,19 +128,21 @@ interface HydratedPresetCache {
   lastUsedAt: number
 }
 
-export const MAX_ACTIVE_VOICES = 256
+export const MAX_ACTIVE_VOICES = 128
+export const SLOW_RESONANCE_VOICE_THRESHOLD = 40
+export const MAX_DECAYING_RELEASE_SEC = 2.5
 const MAX_CACHED_PRESETS = 16
 
 function voiceStealTier(v: VoiceStealCandidate): number {
-  if (v.stopping) return 0
-  if (!v.held) return 1
-  return 2
+  if (v.stopping) return v.isSlowResonance ? 0 : 1
+  if (!v.held) return v.isSlowResonance ? 2 : 3
+  return v.isSlowResonance ? 4 : 5
 }
 
 /**
  * Selects voices to fast-stop when active non-draining voices exceed `maxVoices`.
- * Priority: already-released `stopping` tails first, pedal-`sustained` notes second,
- * actively `held` notes only as a last resort.
+ * Priority: already-released `stopping` tails first (slow-resonance auxiliary layers
+ * before primary), pedal-`sustained` notes second, actively `held` notes only as a last resort.
  */
 export function selectVoicesToSteal<T extends VoiceStealCandidate>(
   voices: Iterable<T>,
@@ -150,12 +158,69 @@ export function selectVoicesToSteal<T extends VoiceStealCandidate>(
   eligible.sort((a, b) => {
     const tierDiff = voiceStealTier(a) - voiceStealTier(b)
     if (tierDiff !== 0) return tierDiff
-    if (voiceStealTier(a) === 0) {
+    if (a.stopping && b.stopping) {
       return (a.stoppingAt ?? a.startedAt) - (b.stoppingAt ?? b.startedAt)
     }
     return a.startedAt - b.startedAt
   })
   return eligible.slice(0, excess)
+}
+
+/**
+ * Returns true when a zone's modulation envelope opens immediately and holds flat
+ * long enough (e.g. MS_Basic Grand Piano: 2ms attack, 2.2-11.5s hold) that a static
+ * k-rate lowpass filter at peak cutoff preserves tone while avoiding per-sample
+ * a-rate BiquadFilter coefficient recomputation in Chromium.
+ */
+export function shouldUseStaticModEnvFilter(modEnv: ComputedZoneModEnv | null): boolean {
+  return Boolean(
+    modEnv &&
+    modEnv.delaySec <= 0.005 &&
+    modEnv.attackSec <= 0.025 &&
+    modEnv.holdSec >= 1.5 &&
+    modEnv.toFilterFcCents > 0,
+  )
+}
+
+/**
+ * Drops redundant slow-attack sympathetic resonance layers (`attackSec >= 0.5`)
+ * when active voice count reaches `threshold`, preserving slow pads/strings
+ * whose zones are all slow-attack.
+ */
+export function filterZonesForVoiceLoad(
+  zones: readonly SF2CompiledZone[],
+  activeNonDrainingCount: number,
+  threshold = SLOW_RESONANCE_VOICE_THRESHOLD,
+): SF2CompiledZone[] {
+  if (activeNonDrainingCount < threshold) return [...zones]
+  const primary = zones.filter((z) => z.attackSec < 0.5)
+  if (primary.length > 0 && primary.length < zones.length) return primary
+  return [...zones]
+}
+
+/**
+ * Computes effective non-fast release duration, shortening already-inaudible tails,
+ * un-swelled sympathetic resonance layers, and excessively long decaying treble releases.
+ */
+export function computeEffectiveReleaseSec(params: {
+  baseReleaseSec: number
+  curVal: number
+  peakGain: number
+  isSlowResonance: boolean
+  naturalEndAt: number | null
+  now: number
+}): number {
+  if (params.curVal <= 0.0004) return 0.03
+  const decayedDb = clamp(-20 * Math.log10(params.curVal / Math.max(0.0001, params.peakGain)), 0, 96)
+  const remainingFrac = Math.max(0.08, (100 - decayedDb) / 100)
+  let rel = Math.max(0.03, params.baseReleaseSec * remainingFrac)
+  if (params.isSlowResonance && params.curVal < params.peakGain * 0.25) {
+    rel = Math.min(rel, 0.25)
+  }
+  if (params.naturalEndAt !== null) {
+    rel = Math.min(rel, Math.max(0.12, Math.min(MAX_DECAYING_RELEASE_SEC, params.naturalEndAt - params.now)))
+  }
+  return rel
 }
 const nativeDecoderCtxCache = new Map<number, OfflineAudioContext>()
 
@@ -830,6 +895,13 @@ export class SF2MultiSynth {
     }
   }
 
+  private disconnectVoiceNodes(voice: ActiveSF2Voice): void {
+    for (const node of voice.cleanupNodes) {
+      try { node.disconnect() } catch { /* ignore */ }
+    }
+    voice.cleanupNodes.length = 0
+  }
+
   private stopVoiceWithRelease(voice: ActiveSF2Voice, fastSec?: number): void {
     const isFast = fastSec !== undefined
     if (isFast ? voice.fastStopping : voice.stopping) return
@@ -851,9 +923,16 @@ export class SF2MultiSynth {
     }
     const gain = voice.gainNode.gain
     const curVal = Math.max(0.00005, gain.value)
-    const decayedDb = clamp(-20 * Math.log10(curVal / Math.max(0.0001, voice.peakGain)), 0, 96)
-    const remainingFrac = Math.max(0.08, (100 - decayedDb) / 100)
-    const rel = isFast ? fastSec : Math.max(0.03, voice.releaseSec * remainingFrac)
+    const rel = isFast
+      ? fastSec
+      : computeEffectiveReleaseSec({
+          baseReleaseSec: voice.releaseSec,
+          curVal,
+          peakGain: voice.peakGain,
+          isSlowResonance: voice.isSlowResonance,
+          naturalEndAt: voice.naturalEndAt,
+          now,
+        })
     const stopAt = isFast ? now + fastSec + 0.01 : now + Math.max(0.035, rel + 0.08)
     try {
       gain.cancelScheduledValues(now)
@@ -889,6 +968,7 @@ export class SF2MultiSynth {
       }
     } catch {
       this.liveVoices.delete(voice)
+      this.disconnectVoiceNodes(voice)
     }
   }
 
@@ -931,7 +1011,7 @@ export class SF2MultiSynth {
           }
         }
       } catch {
-        // Ignore already-stopped nodes
+        this.disconnectVoiceNodes(voice)
       }
       this.liveVoices.delete(voice)
     }
@@ -967,13 +1047,33 @@ export class SF2MultiSynth {
     const effSoft = Math.max(softAmt, this.softPedal)
     const vel = clamp((params.velocity || 0.75) * dyn * (1.0 - Math.min(1, effSoft) * 0.22), 0.08, 1.0)
     const midiVel = clamp(Math.round(vel * 127), 1, 127)
-    const zones = selectMatchingZones(
+    const matchedZones = selectMatchingZones(
       entry.preset.zones,
       midi,
       midiVel,
       (z) => entry.buffers.has(sampleKeyForZone(z)),
     )
-    if (zones.length === 0) return false
+    if (matchedZones.length === 0) return false
+
+    let activeNonDraining = 0
+    for (const v of this.liveVoices) {
+      if (!v.fastStopping) activeNonDraining += 1
+    }
+    const zones = filterZonesForVoiceLoad(matchedZones, activeNonDraining)
+
+    // Same-pitch retrigger damping: fade older sustained/stopping copies of the same string
+    for (const v of this.liveVoices) {
+      if (
+        v.ownerId === ownerId &&
+        v.program === program &&
+        v.bank === bank &&
+        v.midi === midi &&
+        !v.fastStopping &&
+        (v.sustained || v.stopping)
+      ) {
+        this.stopVoiceWithRelease(v, 0.025)
+      }
+    }
 
     this.enforceVoiceBudget(zones.length)
 
@@ -1057,10 +1157,7 @@ export class SF2MultiSynth {
         : Math.max(0.05, scaledRelease + releasePedalPad)
 
       const outNode = ctx.createGain()
-      const toneFilter = ctx.createBiquadFilter()
-      toneFilter.type = 'lowpass'
-      toneFilter.frequency.setValueAtTime(filterParams.cutoffHz, startTime)
-      toneFilter.Q.setValueAtTime(filterParams.qDb, startTime)
+      const cleanupNodes: AudioNode[] = [src, outNode]
 
       const t0 = startTime + env.delaySec
       const tAtk = t0 + env.attackSec
@@ -1072,8 +1169,35 @@ export class SF2MultiSynth {
       const sustainGain = decaysToSilence ? silenceFloor : Math.max(silenceFloor, peakGain * env.sustainLevel)
       const releaseAt = held ? Infinity : Math.max(tAtk + 0.005, startTime + holdUntilRelease)
 
-      const hasModEnvFilter = Boolean(modEnv && filterParams.modEnvPeakHz !== undefined && filterParams.modEnvSustainHz !== undefined)
+      const useStaticModFilter = Boolean(
+        modEnv &&
+        filterParams.modEnvPeakHz !== undefined &&
+        shouldUseStaticModEnvFilter(modEnv),
+      )
+      const hasModEnvFilter = Boolean(
+        !useStaticModFilter &&
+        modEnv &&
+        filterParams.modEnvPeakHz !== undefined &&
+        filterParams.modEnvSustainHz !== undefined,
+      )
       const hasModEnvPitch = Boolean(modEnv && Math.abs(modEnv.toPitchCents) >= 0.5 && src.detune)
+      const hasModLfoFilter = Boolean(lfo && Math.abs(lfo.modLfoToFilterFcCents) >= 1)
+      const staticCutoffHz = useStaticModFilter && filterParams.modEnvPeakHz !== undefined
+        ? filterParams.modEnvPeakHz
+        : filterParams.cutoffHz
+      const needsFilter = !(staticCutoffHz >= 19500 && !hasModEnvFilter && !hasModLfoFilter)
+
+      let toneFilter: BiquadFilterNode | undefined
+      if (needsFilter) {
+        toneFilter = ctx.createBiquadFilter()
+        toneFilter.type = 'lowpass'
+        toneFilter.Q.value = filterParams.qDb
+        if (!hasModEnvFilter) {
+          toneFilter.frequency.value = staticCutoffHz
+        }
+        cleanupNodes.push(toneFilter)
+      }
+
       if (modEnv && (hasModEnvFilter || hasModEnvPitch)) {
         const mt0 = startTime + modEnv.delaySec
         const mtAtk = mt0 + modEnv.attackSec
@@ -1088,7 +1212,7 @@ export class SF2MultiSynth {
           return modEnv.sustainLevel
         }
 
-        if (hasModEnvFilter && filterParams.modEnvPeakHz !== undefined && filterParams.modEnvSustainHz !== undefined) {
+        if (hasModEnvFilter && toneFilter && filterParams.modEnvPeakHz !== undefined && filterParams.modEnvSustainHz !== undefined) {
           const baseHz = filterParams.cutoffHz
           const peakHz = filterParams.modEnvPeakHz
           const susHz = filterParams.modEnvSustainHz
@@ -1195,7 +1319,8 @@ export class SF2MultiSynth {
       }
 
       const lfos: OscillatorNode[] = []
-      let postFilterNode: AudioNode = toneFilter
+      const preOutNode: AudioNode = toneFilter ?? src
+      let postFilterNode: AudioNode = preOutNode
       if (lfo && typeof ctx.createOscillator === 'function') {
         const hasVib = Math.abs(lfo.vibLfoToPitchCents) >= 0.5 && Boolean(src.detune)
         if (hasVib && src.detune) {
@@ -1211,11 +1336,12 @@ export class SF2MultiSynth {
             vibOsc.start(vibStart)
             if (scheduledStopAt !== null) vibOsc.stop(scheduledStopAt)
             lfos.push(vibOsc)
+            cleanupNodes.push(vibOsc, vibDepth)
           }
         }
 
         const hasModPitch = Math.abs(lfo.modLfoToPitchCents) >= 0.5 && Boolean(src.detune)
-        const hasModFilter = Math.abs(lfo.modLfoToFilterFcCents) >= 1 && Boolean(toneFilter.detune)
+        const hasModFilter = Boolean(toneFilter && Math.abs(lfo.modLfoToFilterFcCents) >= 1 && toneFilter.detune)
         const hasModVol = Math.abs(lfo.modLfoToVolumeCb) >= 0.5
         if (hasModPitch || hasModFilter || hasModVol) {
           const modOsc = ctx.createOscillator()
@@ -1226,17 +1352,19 @@ export class SF2MultiSynth {
             g.gain.value = lfo.modLfoToPitchCents
             modOsc.connect(g)
             g.connect(src.detune)
+            cleanupNodes.push(g)
           }
-          if (hasModFilter && toneFilter.detune) {
+          if (hasModFilter && toneFilter?.detune) {
             const g = ctx.createGain()
             g.gain.value = lfo.modLfoToFilterFcCents
             modOsc.connect(g)
             g.connect(toneFilter.detune)
+            cleanupNodes.push(g)
           }
           if (hasModVol) {
             const tremNode = ctx.createGain()
             tremNode.gain.value = 1
-            toneFilter.connect(tremNode)
+            preOutNode.connect(tremNode)
             postFilterNode = tremNode
             const volDb = clamp(lfo.modLfoToVolumeCb / 10, -24, 24)
             const depth = clamp(Math.sign(volDb) * (1 - Math.pow(10, -Math.abs(volDb) / 20)), -0.95, 0.95)
@@ -1244,25 +1372,30 @@ export class SF2MultiSynth {
             g.gain.value = depth
             modOsc.connect(g)
             g.connect(tremNode.gain)
+            cleanupNodes.push(tremNode, g)
           }
           const modStart = startTime + lfo.delayModLfoSec
           if (scheduledStopAt === null || modStart < scheduledStopAt) {
             modOsc.start(modStart)
             if (scheduledStopAt !== null) modOsc.stop(scheduledStopAt)
             lfos.push(modOsc)
+            cleanupNodes.push(modOsc)
           }
         }
       }
 
-      src.connect(toneFilter)
+      if (toneFilter) {
+        src.connect(toneFilter)
+      }
       postFilterNode.connect(outNode)
 
       const basePan = zone.pan !== null ? zone.pan : clamp((zoneMidi - 62) / 48, -0.42, 0.42)
       const panVal = clamp(basePan + md(SF2_GEN.PAN) / 500, -1, 1)
-      const sendTarget: AudioNode = ctx.createStereoPanner ? (() => {
+      const sendTarget: AudioNode = typeof ctx.createStereoPanner === 'function' && Math.abs(panVal) >= 0.01 ? (() => {
         const panner = ctx.createStereoPanner()
         panner.pan.value = panVal
         outNode.connect(panner)
+        cleanupNodes.push(panner)
         return panner
       })() : outNode
 
@@ -1279,6 +1412,7 @@ export class SF2MultiSynth {
         revGain.gain.value = clamp(effReverbSend * 1.4, 0, 1.25)
         sendTarget.connect(revGain)
         revGain.connect(reverbBus)
+        cleanupNodes.push(revGain)
       }
 
       const effChorusSend = clamp((zone.chorusSend ?? 0) + md(SF2_GEN.CHORUS_EFFECTS_SEND) / 1000, 0, 1)
@@ -1287,11 +1421,14 @@ export class SF2MultiSynth {
         chorusGain.gain.value = effChorusSend
         sendTarget.connect(chorusGain)
         chorusGain.connect(chorusBus)
+        cleanupNodes.push(chorusGain)
       }
 
       const voice: ActiveSF2Voice = {
         ownerId,
         voiceId,
+        program,
+        bank,
         source: src,
         gainNode: outNode,
         toneFilter,
@@ -1308,6 +1445,9 @@ export class SF2MultiSynth {
         midi,
         peakGain,
         releaseSec: Math.max(0.05, scaledRelease),
+        isSlowResonance: zone.attackSec >= 0.5,
+        naturalEndAt: decaysToSilence ? scheduledStopAt : null,
+        cleanupNodes,
         held,
         sustained: false,
         exclusiveClass: zone.exclusiveClass,
@@ -1330,6 +1470,7 @@ export class SF2MultiSynth {
           voice.loopReleaseTimer = undefined
         }
         this.liveVoices.delete(voice)
+        this.disconnectVoiceNodes(voice)
       }
 
       src.start(t0)
