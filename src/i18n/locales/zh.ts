@@ -30,6 +30,7 @@ export const zh = {
     nativeName: "中文",
   },
   home: {
+    tools: "工具",
     playSong: "播放歌曲",
     freePlay: "自由演奏",
     exit: "退出",
@@ -63,7 +64,7 @@ export const zh = {
     footerText: '原模型: Yujia Yan, Frank Cwitkowitz, Zhiyao Duan — Transkun (Neural Semi-CRF, MIT). ONNX 导出及解码文档: TuesdayCrowd/transkun-onnx。所有推理均通过您的浏览器中的 WebAssembly 本地运行。',
 
     helpTitle: '如何使用转录功能',
-    helpMessage: '此功能目前处于 Beta 测试阶段。您可以上传 WAV 或 MP3 音频文件，免费将其转换为 MIDI。该功能完全在您的个人计算机上运行，不会将音乐发送到服务器；如果您有显卡并使用支持 WebGPU 的浏览器，转换速度可能会更快。',
+    helpMessage: '您可以上传 WAV 或 MP3 音频文件，免费将其转换为 MIDI。该功能完全在您的个人计算机上运行，不会将音乐发送到服务器；如果您有显卡并使用支持 WebGPU 的浏览器，转换速度可能会更快。',
     downloadTauriToast: '已下载到您系统的 Downloads 文件夹。',
   },
   freePlay: {

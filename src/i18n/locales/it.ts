@@ -30,6 +30,7 @@ export const it = {
     nativeName: "Italiano",
   },
   home: {
+    tools: "Strumenti",
     playSong: "Suona un brano",
     freePlay: "Esecuzione libera",
     exit: "Esci",
@@ -63,7 +64,7 @@ export const it = {
     footerText: 'Modello originale: Yujia Yan, Frank Cwitkowitz, Zhiyao Duan — Transkun (Neural Semi-CRF, MIT). Esportazione ONNX + documenti di decodifica: TuesdayCrowd/transkun-onnx. Tutte le inferenze vengono eseguite localmente tramite WebAssembly nel tuo browser.',
 
     helpTitle: 'Come utilizzare la trascrizione',
-    helpMessage: 'Questa funzione è attualmente in fase di beta test. Puoi caricare un file audio WAV o MP3 per convertirlo in MIDI gratuitamente. La funzione viene eseguita interamente sul tuo personal computer senza inviare la musica a un server; la conversione potrebbe essere più veloce se hai una scheda grafica e usi un browser che supporta WebGPU.',
+    helpMessage: 'Puoi caricare un file audio WAV o MP3 per convertirlo in MIDI gratuitamente. La funzione viene eseguita interamente sul tuo personal computer senza inviare la musica a un server; la conversione potrebbe essere più veloce se hai una scheda grafica e usi un browser che supporta WebGPU.',
     downloadTauriToast: 'Scaricato nella cartella Downloads del tuo sistema.',
   },
   freePlay: {

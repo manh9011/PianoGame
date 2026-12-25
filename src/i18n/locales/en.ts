@@ -29,6 +29,7 @@ export const en = {
     nativeName: 'English',
   },
   home: {
+    tools: "Tools",
     playSong: 'Play a Song',
     freePlay: 'Free Play',
     exit: 'Exit',
@@ -62,7 +63,7 @@ export const en = {
     footerText: 'Original model: Yujia Yan, Frank Cwitkowitz, Zhiyao Duan — Transkun (Neural Semi-CRF, MIT). ONNX export + decoding docs: TuesdayCrowd/transkun-onnx. All inference runs locally via WebAssembly in your browser.',
 
     helpTitle: 'How to use Transcription',
-    helpMessage: 'This feature is currently in beta testing. You can upload a WAV or MP3 audio file to convert it to MIDI for free. The function runs entirely on your personal computer without sending the music to a server; conversion may be faster if you have a graphics card and use a browser that supports WebGPU.',
+    helpMessage: 'You can upload a WAV or MP3 audio file to convert it to MIDI for free. The function runs entirely on your personal computer without sending the music to a server; conversion may be faster if you have a graphics card and use a browser that supports WebGPU.',
     downloadTauriToast: "Downloaded to your system's Downloads folder.",
   },
   freePlay: {

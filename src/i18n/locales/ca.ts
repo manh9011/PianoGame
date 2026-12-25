@@ -30,6 +30,7 @@ export const ca = {
     nativeName: "Català",
   },
   home: {
+    tools: "Eines",
     playSong: "Toca una cançó",
     freePlay: "Toc lliure",
     exit: "Surt",
@@ -63,7 +64,7 @@ export const ca = {
     footerText: 'Model original: Yujia Yan, Frank Cwitkowitz, Zhiyao Duan — Transkun (Neural Semi-CRF, MIT). Exportació ONNX + documents de descodificació: TuesdayCrowd/transkun-onnx. Totes les inferències s\'executen localment a través de WebAssembly al vostre navegador.',
 
     helpTitle: 'Com utilitzar la transcripció',
-    helpMessage: 'Aquesta funció es troba actualment en fase de prova beta. Pots penjar un fitxer d\'àudio WAV o MP3 per convertir-lo a MIDI de manera gratuïta. La funció s\'executa completament a l\'ordinador personal sense enviar la música a cap servidor; la conversió pot ser més ràpida si teniu una targeta gràfica i utilitzeu un navegador compatible amb WebGPU.',
+    helpMessage: 'Pots penjar un fitxer d\'àudio WAV o MP3 per convertir-lo a MIDI de manera gratuïta. La funció s\'executa completament a l\'ordinador personal sense enviar la música a cap servidor; la conversió pot ser més ràpida si teniu una targeta gràfica i utilitzeu un navegador compatible amb WebGPU.',
     downloadTauriToast: 'Baixat a la carpeta Downloads del vostre sistema.',
   },
   freePlay: {

@@ -13,7 +13,7 @@ const { t } = useI18n()
       <BaseButton variant="secondary" @click="router.push('/')">
         {{ t('common.back') }}
       </BaseButton>
-      <h1 class="title">{{ t('home.chordVisualizer') }} (BETA)</h1>
+      <h1 class="title">{{ t('home.chordVisualizer') }}</h1>
       <!-- Placeholder div to balance the flex space -->
       <div style="width: 80px"></div>
     </header>

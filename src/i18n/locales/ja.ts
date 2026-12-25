@@ -30,6 +30,7 @@ export const ja = {
     nativeName: "日本語",
   },
   home: {
+    tools: "ツール",
     playSong: "曲を再生",
     freePlay: "フリープレイ",
     exit: "終了",
@@ -63,7 +64,7 @@ export const ja = {
     footerText: 'オリジナルモデル: Yujia Yan, Frank Cwitkowitz, Zhiyao Duan — Transkun (Neural Semi-CRF, MIT)。ONNXエクスポート + デコードドキュメント: TuesdayCrowd/transkun-onnx。すべての推論はブラウザのWebAssemblyを介してローカルで実行されます。',
 
     helpTitle: 'トランスクリプションの使い方',
-    helpMessage: 'この機能は現在ベータテスト中です。WAVまたはMP3のオーディオファイルをアップロードして、無料でMIDIに変換できます。この機能は音楽をサーバーに送信することなく、完全にパーソナルコンピュータ上で実行されます。グラフィックカードがあり、WebGPUをサポートするブラウザを使用している場合、変換が速くなる可能性があります。',
+    helpMessage: 'WAVまたはMP3のオーディオファイルをアップロードして、無料でMIDIに変換できます。この機能は音楽をサーバーに送信することなく、完全にパーソナルコンピュータ上で実行されます。グラフィックカードがあり、WebGPUをサポートするブラウザを使用している場合、変換が速くなる可能性があります。',
     downloadTauriToast: 'システムの Downloads フォルダにダウンロードされました。',
   },
   freePlay: {

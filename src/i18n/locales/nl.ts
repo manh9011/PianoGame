@@ -30,6 +30,7 @@ export const nl = {
     nativeName: "Nederlands",
   },
   home: {
+    tools: "Hulpmiddelen",
     playSong: "Een nummer spelen",
     freePlay: "Vrij spelen",
     exit: "Afsluiten",
@@ -63,7 +64,7 @@ export const nl = {
     footerText: 'Origineel model: Yujia Yan, Frank Cwitkowitz, Zhiyao Duan — Transkun (Neural Semi-CRF, MIT). ONNX export + decodering documentatie: TuesdayCrowd/transkun-onnx. Alle gevolgtrekkingen worden lokaal uitgevoerd via WebAssembly in uw browser.',
 
     helpTitle: 'Hoe transcriptie te gebruiken',
-    helpMessage: 'Deze functie bevindt zich momenteel in de bètatestfase. Je kunt gratis een WAV- of MP3-audiobestand uploaden om dit naar MIDI te converteren. De functie draait volledig op je eigen computer zonder de muziek naar een server te sturen; de conversie kan sneller verlopen als je een grafische kaart hebt en een browser gebruikt die WebGPU ondersteunt.',
+    helpMessage: 'Je kunt gratis een WAV- of MP3-audiobestand uploaden om dit naar MIDI te converteren. De functie draait volledig op je eigen computer zonder de muziek naar een server te sturen; de conversie kan sneller verlopen als je een grafische kaart hebt en een browser gebruikt die WebGPU ondersteunt.',
     downloadTauriToast: 'Gedownload naar de map Downloads van uw systeem.',
   },
   freePlay: {

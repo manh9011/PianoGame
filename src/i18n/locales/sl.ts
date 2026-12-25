@@ -30,6 +30,7 @@ export const sl = {
     nativeName: "Slovenščina",
   },
   home: {
+    tools: "Orodja",
     playSong: "Zaigraj skladbo",
     freePlay: "Prosto igranje",
     exit: "Izhod",
@@ -63,7 +64,7 @@ export const sl = {
     footerText: 'Izvirni model: Yujia Yan, Frank Cwitkowitz, Zhiyao Duan — Transkun (Neural Semi-CRF, MIT). Izvoz ONNX + dokumentacija za dekodiranje: TuesdayCrowd/transkun-onnx. Vsi sklepi se izvajajo lokalno prek WebAssembly v vašem brskalniku.',
 
     helpTitle: 'Kako uporabljati transkripcijo',
-    helpMessage: 'Ta funkcija je trenutno v fazi beta testiranja. Brezplačno lahko naložite zvočno datoteko WAV ali MP3 za pretvorbo v MIDI. Funkcija se v celoti izvaja na vašem osebnem računalniku, ne da bi glasbo poslali na strežnik; pretvorba je lahko hitrejša, če imate grafično kartico in uporabljate brskalnik, ki podpira WebGPU.',
+    helpMessage: 'Brezplačno lahko naložite zvočno datoteko WAV ali MP3 za pretvorbo v MIDI. Funkcija se v celoti izvaja na vašem osebnem računalniku, ne da bi glasbo poslali na strežnik; pretvorba je lahko hitrejša, če imate grafično kartico in uporabljate brskalnik, ki podpira WebGPU.',
     downloadTauriToast: 'Preneseno v mapo Downloads vašega sistema.',
   },
   freePlay: {

@@ -30,6 +30,7 @@ export const tr = {
     nativeName: "Türkçe",
   },
   home: {
+    tools: "Araçlar",
     playSong: "Bir şarkı çal",
     freePlay: "Serbest çal",
     exit: "Çıkış",
@@ -63,7 +64,7 @@ export const tr = {
     footerText: 'Orijinal model: Yujia Yan, Frank Cwitkowitz, Zhiyao Duan — Transkun (Neural Semi-CRF, MIT). ONNX dışa aktarma + kod çözme belgeleri: TuesdayCrowd/transkun-onnx. Tüm çıkarımlar tarayıcınızda WebAssembly aracılığıyla yerel olarak çalışır.',
 
     helpTitle: 'Transkripsiyon nasıl kullanılır',
-    helpMessage: 'Bu özellik şu anda beta testi aşamasındadır. Ücretsiz olarak MIDI\'ye dönüştürmek için bir WAV veya MP3 ses dosyası yükleyebilirsiniz. Bu işlev, müziği bir sunucuya göndermeden tamamen kişisel bilgisayarınızda çalışır; bir grafik kartınız varsa ve WebGPU\'yu destekleyen bir tarayıcı kullanıyorsanız dönüştürme işlemi daha hızlı olabilir.',
+    helpMessage: 'Ücretsiz olarak MIDI\'ye dönüştürmek için bir WAV veya MP3 ses dosyası yükleyebilirsiniz. Bu işlev, müziği bir sunucuya göndermeden tamamen kişisel bilgisayarınızda çalışır; bir grafik kartınız varsa ve WebGPU\'yu destekleyen bir tarayıcı kullanıyorsanız dönüştürme işlemi daha hızlı olabilir.',
     downloadTauriToast: 'Sisteminizin Downloads klasörüne indirildi.',
   },
   freePlay: {

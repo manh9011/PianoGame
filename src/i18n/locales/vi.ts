@@ -30,6 +30,7 @@ export const vi = {
     nativeName: "Tiếng Việt",
   },
   home: {
+    tools: "Công cụ",
     playSong: "Chơi một bài hát",
     freePlay: "Chơi tự do",
     exit: "Thoát",
@@ -63,7 +64,7 @@ export const vi = {
     footerText: 'Mô hình gốc: Yujia Yan, Frank Cwitkowitz, Zhiyao Duan — Transkun (Neural Semi-CRF, MIT). Xuất ONNX + tài liệu giải mã: TuesdayCrowd/transkun-onnx. Mọi xử lý đều chạy cục bộ qua WebAssembly trong trình duyệt của bạn.',
 
     helpTitle: "Cách sử dụng Tách âm thanh",
-    helpMessage: 'Tính năng này hiện đang trong giai đoạn thử nghiệm beta. Bạn có thể tải lên tệp âm thanh WAV hoặc MP3 để chuyển đổi sang MIDI hoàn toàn miễn phí. Chức năng này chạy hoàn toàn trên máy tính cá nhân của bạn mà không gửi âm nhạc đến máy chủ; quá trình chuyển đổi có thể diễn ra nhanh hơn nếu bạn có card đồ họa và sử dụng trình duyệt hỗ trợ WebGPU.',
+    helpMessage: 'Bạn có thể tải lên tệp âm thanh WAV hoặc MP3 để chuyển đổi sang MIDI hoàn toàn miễn phí. Chức năng này chạy hoàn toàn trên máy tính cá nhân của bạn mà không gửi âm nhạc đến máy chủ; quá trình chuyển đổi có thể diễn ra nhanh hơn nếu bạn có card đồ họa và sử dụng trình duyệt hỗ trợ WebGPU.',
     downloadTauriToast: "Đã tải xuống vào thư mục Downloads của hệ thống.",
   },
   freePlay: {

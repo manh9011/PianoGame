@@ -30,6 +30,7 @@ export const ar = {
     nativeName: "العربية",
   },
   home: {
+    tools: "الأدوات",
     playSong: "تشغيل أغنية",
     freePlay: "عزف حر",
     exit: "خروج",
@@ -63,7 +64,7 @@ export const ar = {
     footerText: 'النموذج الأصلي: Yujia Yan, Frank Cwitkowitz, Zhiyao Duan — Transkun (Neural Semi-CRF, MIT). تصدير ONNX + مستندات فك التشفير: TuesdayCrowd/transkun-onnx. جميع المعالجات تتم محليًا عبر WebAssembly في متصفحك.',
 
     helpTitle: 'كيفية استخدام النسخ',
-    helpMessage: 'هذه الميزة حاليًا في مرحلة الاختبار التجريبي. يمكنك تحميل ملف صوتي WAV أو MP3 لتحويله إلى MIDI مجانًا. تعمل هذه الوظيفة بالكامل على جهاز الكمبيوتر الشخصي الخاص بك دون إرسال الموسيقى إلى خادم؛ قد يكون التحويل أسرع إذا كان لديك بطاقة رسومات وتستخدم متصفحًا يدعم WebGPU.',
+    helpMessage: 'يمكنك تحميل ملف صوتي WAV أو MP3 لتحويله إلى MIDI مجانًا. تعمل هذه الوظيفة بالكامل على جهاز الكمبيوتر الشخصي الخاص بك دون إرسال الموسيقى إلى خادم؛ قد يكون التحويل أسرع إذا كان لديك بطاقة رسومات وتستخدم متصفحًا يدعم WebGPU.',
     downloadTauriToast: 'تم التنزيل إلى مجلد Downloads في نظامك.',
   },
   freePlay: {

@@ -191,7 +191,7 @@ function onDownloadClick() {
       <BaseButton variant="secondary" @click="router.push('/')">
         {{ t('common.back') }}
       </BaseButton>
-      <h1 class="title">{{ t('home.transcription') }} (BETA)</h1>
+      <h1 class="title">{{ t('home.transcription') }}</h1>
       <BaseButton variant="secondary" @click="showHelp">
         {{ t('play.help') }}
       </BaseButton>

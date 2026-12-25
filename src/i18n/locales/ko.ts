@@ -30,6 +30,7 @@ export const ko = {
     nativeName: "한국어",
   },
   home: {
+    tools: "도구",
     playSong: "곡 재생",
     freePlay: "자유 연주",
     exit: "종료",
@@ -63,7 +64,7 @@ export const ko = {
     footerText: '원본 모델: Yujia Yan, Frank Cwitkowitz, Zhiyao Duan — Transkun (Neural Semi-CRF, MIT). ONNX 내보내기 + 디코딩 문서: TuesdayCrowd/transkun-onnx. 모든 추론은 브라우저의 WebAssembly를 통해 로컬로 실행됩니다.',
 
     helpTitle: '트랜스크립션 사용 방법',
-    helpMessage: '이 기능은 현재 베타 테스트 중입니다. WAV 또는 MP3 오디오 파일을 업로드하여 무료로 MIDI로 변환할 수 있습니다. 이 기능은 서버로 음악을 보내지 않고 개인 컴퓨터에서 완전히 실행됩니다. 그래픽 카드가 있고 WebGPU를 지원하는 브라우저를 사용하면 변환 속도가 더 빠를 수 있습니다.',
+    helpMessage: 'WAV 또는 MP3 오디오 파일을 업로드하여 무료로 MIDI로 변환할 수 있습니다. 이 기능은 서버로 음악을 보내지 않고 개인 컴퓨터에서 완전히 실행됩니다. 그래픽 카드가 있고 WebGPU를 지원하는 브라우저를 사용하면 변환 속도가 더 빠를 수 있습니다.',
     downloadTauriToast: '시스템의 Downloads 폴더에 다운로드되었습니다.',
   },
   freePlay: {
