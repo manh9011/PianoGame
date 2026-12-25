@@ -28,17 +28,23 @@ const emit = defineEmits<{
   dismissResult: []
 }>()
 
-const { t } = useI18n()
+const { t, n } = useI18n()
 
 const selectedHand = ref<HandSelection>(props.lesson.defaultHand ?? 'right')
 const freePlayMode = ref<PlayMode>('practice')
 
 watch(
-  () => props.lesson.id,
-  () => {
-    selectedHand.value = props.lesson.defaultHand ?? 'right'
+  () => [props.lesson.id, props.studyMode, props.attemptResult] as const,
+  ([lessonId, mode, attempt], previous) => {
+    if (attempt?.lessonId === lessonId && attempt.studyMode === mode) selectedHand.value = attempt.handSelection
+    else if (previous?.[0] !== lessonId) selectedHand.value = props.lesson.defaultHand ?? 'right'
   },
+  { immediate: true },
 )
+
+function averageScore(value: number): string {
+  return n(value, { minimumFractionDigits: 2, maximumFractionDigits: 2 })
+}
 
 const allowedHands = computed<HandSelection[]>(() =>
   props.lesson.allowedHands?.length ? props.lesson.allowedHands : ['right', 'left', 'both'],
@@ -50,7 +56,9 @@ const showResultForLesson = computed(
   () =>
     props.attemptResult &&
     props.attemptResult.bookId === props.bookId &&
-    props.attemptResult.lessonId === props.lesson.id,
+    props.attemptResult.lessonId === props.lesson.id &&
+    props.attemptResult.studyMode === props.studyMode &&
+    props.studyMode !== 'free',
 )
 
 function lessonTypeLabel(type: BookLesson['type']): string {
@@ -112,14 +120,18 @@ function goPrev() {
           <template v-else-if="attemptResult.passed">
             {{ t('books.resultPassed') }}
           </template>
+          <template v-else-if="attemptResult.handSelection !== 'both'">
+            {{ t('books.passRequirement', { score: lessonStatus.passScore }) }}
+          </template>
           <template v-else>
             {{ t('books.resultRetry') }}
           </template>
         </h3>
         <p class="result-detail">
           {{ t('books.resultSummary', {
-            score: attemptResult.score10.toFixed(1),
-            pass: attemptResult.passScore.toFixed(1),
+            score: n(attemptResult.score10, { minimumFractionDigits: 1, maximumFractionDigits: 1 }),
+            hand: handLabel(attemptResult.handSelection),
+            average: averageScore(lessonStatus.bestScore),
             accuracy: Math.round(attemptResult.accuracy),
           }) }}
         </p>
@@ -166,12 +178,17 @@ function goPrev() {
         </span>
         <span v-if="studyMode !== 'free' && isPlayable" class="meta-pill">
           <i class="fa-solid fa-flag-checkered" aria-hidden="true" />
-          {{ t('books.passRequirement', { score: lessonStatus.passScore.toFixed(1) }) }}
+          {{ t('books.passRequirement', { score: lessonStatus.passScore }) }}
         </span>
-        <span v-if="studyMode !== 'free' && lessonStatus.attempts > 0 && isPlayable" class="meta-pill best-pill">
+        <span v-if="studyMode !== 'free' && isPlayable" class="meta-pill best-pill">
           <i class="fa-solid fa-star" aria-hidden="true" />
-          {{ t('books.bestScore', { score: lessonStatus.bestScore.toFixed(1) }) }}
+          {{ t('books.bestScore', { score: averageScore(lessonStatus.bestScore) }) }}
         </span>
+        <template v-if="studyMode !== 'free' && isPlayable">
+          <span v-for="hand in (['left', 'right', 'both'] as HandSelection[])" :key="hand" class="meta-pill">
+            {{ handLabel(hand) }}: {{ n(lessonStatus.bestByHand?.[hand] ?? 0, { minimumFractionDigits: 1, maximumFractionDigits: 1 }) }}
+          </span>
+        </template>
         <span v-if="studyMode === 'free'" class="meta-pill free-pill">
           <i class="fa-solid fa-infinity" aria-hidden="true" />
           {{ t('books.freeModeNote') }}

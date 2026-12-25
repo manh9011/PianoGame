@@ -6,7 +6,7 @@
   "year": "1862–1951",
   "description": "Trọn bộ giáo trình piano vỡ lòng kinh điển (6 trình độ + 29 âm giai) giúp người mới làm quen với đàn piano từng bước vững chắc qua lý thuyết trực quan, bài tập kỹ thuật, nhịp phách, song tấu 4 tay và các tác phẩm bất hủ.",
   "language": "vi",
-  "defaultPassScore": 8.0,
+  "defaultPassScore": 10.0,
   "chapters": [
     {
       "id": "ch-intro",
@@ -536,7 +536,7 @@
         "both"
       ],
       "targetTempoBpm": 72,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -572,7 +572,7 @@
         "both"
       ],
       "targetTempoBpm": 72,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -607,7 +607,7 @@
         "both"
       ],
       "targetTempoBpm": 72,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -642,7 +642,7 @@
         "both"
       ],
       "targetTempoBpm": 72,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -677,7 +677,7 @@
         "both"
       ],
       "targetTempoBpm": 72,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -710,7 +710,7 @@
         "both"
       ],
       "targetTempoBpm": 72,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -745,7 +745,7 @@
         "both"
       ],
       "targetTempoBpm": 72,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -780,7 +780,7 @@
         "both"
       ],
       "targetTempoBpm": 72,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -815,7 +815,7 @@
         "both"
       ],
       "targetTempoBpm": 72,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -850,7 +850,7 @@
         "both"
       ],
       "targetTempoBpm": 72,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -885,7 +885,7 @@
         "both"
       ],
       "targetTempoBpm": 72,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -920,7 +920,7 @@
         "both"
       ],
       "targetTempoBpm": 72,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -955,7 +955,7 @@
         "both"
       ],
       "targetTempoBpm": 72,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -990,7 +990,7 @@
         "both"
       ],
       "targetTempoBpm": 72,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -1025,7 +1025,7 @@
         "both"
       ],
       "targetTempoBpm": 72,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -1060,7 +1060,7 @@
         "both"
       ],
       "targetTempoBpm": 72,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -1134,7 +1134,7 @@
         "both"
       ],
       "targetTempoBpm": 74,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -1169,7 +1169,7 @@
         "both"
       ],
       "targetTempoBpm": 74,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -1204,7 +1204,7 @@
         "both"
       ],
       "targetTempoBpm": 74,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -1239,7 +1239,7 @@
         "both"
       ],
       "targetTempoBpm": 74,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -1274,7 +1274,7 @@
         "both"
       ],
       "targetTempoBpm": 74,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -1309,7 +1309,7 @@
         "both"
       ],
       "targetTempoBpm": 74,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -1344,7 +1344,7 @@
         "both"
       ],
       "targetTempoBpm": 74,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -1379,7 +1379,7 @@
         "both"
       ],
       "targetTempoBpm": 74,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -1414,7 +1414,7 @@
         "both"
       ],
       "targetTempoBpm": 74,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -1487,7 +1487,7 @@
         "both"
       ],
       "targetTempoBpm": 76,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -1522,7 +1522,7 @@
         "both"
       ],
       "targetTempoBpm": 76,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -1557,7 +1557,7 @@
         "both"
       ],
       "targetTempoBpm": 78,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -1592,7 +1592,7 @@
         "both"
       ],
       "targetTempoBpm": 78,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -1627,7 +1627,7 @@
         "both"
       ],
       "targetTempoBpm": 78,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -1662,7 +1662,7 @@
         "both"
       ],
       "targetTempoBpm": 80,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -1697,7 +1697,7 @@
         "both"
       ],
       "targetTempoBpm": 80,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -1732,7 +1732,7 @@
         "both"
       ],
       "targetTempoBpm": 80,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -1822,7 +1822,7 @@
         "both"
       ],
       "targetTempoBpm": 80,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -1857,7 +1857,7 @@
         "both"
       ],
       "targetTempoBpm": 80,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -1892,7 +1892,7 @@
         "both"
       ],
       "targetTempoBpm": 84,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -1927,7 +1927,7 @@
         "both"
       ],
       "targetTempoBpm": 84,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -1972,7 +1972,7 @@
         "both"
       ],
       "targetTempoBpm": 92,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -2051,7 +2051,7 @@
         "both"
       ],
       "targetTempoBpm": 76,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -2086,7 +2086,7 @@
         "both"
       ],
       "targetTempoBpm": 80,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -2121,7 +2121,7 @@
         "both"
       ],
       "targetTempoBpm": 80,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -2156,7 +2156,7 @@
         "both"
       ],
       "targetTempoBpm": 80,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -2191,7 +2191,7 @@
         "both"
       ],
       "targetTempoBpm": 88,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -2226,7 +2226,7 @@
         "both"
       ],
       "targetTempoBpm": 88,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -2303,7 +2303,7 @@
         "both"
       ],
       "targetTempoBpm": 76,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -2338,7 +2338,7 @@
         "both"
       ],
       "targetTempoBpm": 76,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -2373,7 +2373,7 @@
         "both"
       ],
       "targetTempoBpm": 76,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -2408,7 +2408,7 @@
         "both"
       ],
       "targetTempoBpm": 80,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -2443,7 +2443,7 @@
         "both"
       ],
       "targetTempoBpm": 80,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -2478,7 +2478,7 @@
         "both"
       ],
       "targetTempoBpm": 80,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -2513,7 +2513,7 @@
         "both"
       ],
       "targetTempoBpm": 80,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -2548,7 +2548,7 @@
         "both"
       ],
       "targetTempoBpm": 80,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -2583,7 +2583,7 @@
         "both"
       ],
       "targetTempoBpm": 80,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -2653,7 +2653,7 @@
         "both"
       ],
       "targetTempoBpm": 72,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -2688,7 +2688,7 @@
         "both"
       ],
       "targetTempoBpm": 72,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -2723,7 +2723,7 @@
         "both"
       ],
       "targetTempoBpm": 78,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -2758,7 +2758,7 @@
         "both"
       ],
       "targetTempoBpm": 84,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -2824,7 +2824,7 @@
         "both"
       ],
       "targetTempoBpm": 76,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -2859,7 +2859,7 @@
         "both"
       ],
       "targetTempoBpm": 76,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -2894,7 +2894,7 @@
         "both"
       ],
       "targetTempoBpm": 80,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -2929,7 +2929,7 @@
         "both"
       ],
       "targetTempoBpm": 104,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -2964,7 +2964,7 @@
         "both"
       ],
       "targetTempoBpm": 76,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -2999,7 +2999,7 @@
         "both"
       ],
       "targetTempoBpm": 84,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -3034,7 +3034,7 @@
         "both"
       ],
       "targetTempoBpm": 76,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -3069,7 +3069,7 @@
         "both"
       ],
       "targetTempoBpm": 76,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -3103,7 +3103,7 @@
         "both"
       ],
       "targetTempoBpm": 76,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -3137,7 +3137,7 @@
         "both"
       ],
       "targetTempoBpm": 78,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -3172,7 +3172,7 @@
         "both"
       ],
       "targetTempoBpm": 78,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -3206,7 +3206,7 @@
         "both"
       ],
       "targetTempoBpm": 76,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -3240,7 +3240,7 @@
         "both"
       ],
       "targetTempoBpm": 72,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -3275,7 +3275,7 @@
         "both"
       ],
       "targetTempoBpm": 96,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -3310,7 +3310,7 @@
         "both"
       ],
       "targetTempoBpm": 88,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -3387,7 +3387,7 @@
         "both"
       ],
       "targetTempoBpm": 80,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -3422,7 +3422,7 @@
         "both"
       ],
       "targetTempoBpm": 80,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -3457,7 +3457,7 @@
         "both"
       ],
       "targetTempoBpm": 74,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -3492,7 +3492,7 @@
         "both"
       ],
       "targetTempoBpm": 76,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -3526,7 +3526,7 @@
         "both"
       ],
       "targetTempoBpm": 78,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -3560,7 +3560,7 @@
         "both"
       ],
       "targetTempoBpm": 78,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -3594,7 +3594,7 @@
         "both"
       ],
       "targetTempoBpm": 78,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -3629,7 +3629,7 @@
         "both"
       ],
       "targetTempoBpm": 96,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -3664,7 +3664,7 @@
         "both"
       ],
       "targetTempoBpm": 88,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -3741,7 +3741,7 @@
         "both"
       ],
       "targetTempoBpm": 80,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -3776,7 +3776,7 @@
         "both"
       ],
       "targetTempoBpm": 76,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -3811,7 +3811,7 @@
         "both"
       ],
       "targetTempoBpm": 76,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -3846,7 +3846,7 @@
         "both"
       ],
       "targetTempoBpm": 84,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -3881,7 +3881,7 @@
         "both"
       ],
       "targetTempoBpm": 84,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -3916,7 +3916,7 @@
         "both"
       ],
       "targetTempoBpm": 104,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -3951,7 +3951,7 @@
         "both"
       ],
       "targetTempoBpm": 88,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -4023,7 +4023,7 @@
         "both"
       ],
       "targetTempoBpm": 80,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -4057,7 +4057,7 @@
         "both"
       ],
       "targetTempoBpm": 80,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -4091,7 +4091,7 @@
         "both"
       ],
       "targetTempoBpm": 84,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -4126,7 +4126,7 @@
         "both"
       ],
       "targetTempoBpm": 84,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -4161,7 +4161,7 @@
         "both"
       ],
       "targetTempoBpm": 84,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -4196,7 +4196,7 @@
         "both"
       ],
       "targetTempoBpm": 88,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -4231,7 +4231,7 @@
         "both"
       ],
       "targetTempoBpm": 88,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -4322,7 +4322,7 @@
         "both"
       ],
       "targetTempoBpm": 72,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -4357,7 +4357,7 @@
         "both"
       ],
       "targetTempoBpm": 72,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -4391,7 +4391,7 @@
         "both"
       ],
       "targetTempoBpm": 72,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -4426,7 +4426,7 @@
         "both"
       ],
       "targetTempoBpm": 76,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -4461,7 +4461,7 @@
         "both"
       ],
       "targetTempoBpm": 78,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -4496,7 +4496,7 @@
         "both"
       ],
       "targetTempoBpm": 80,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -4531,7 +4531,7 @@
         "both"
       ],
       "targetTempoBpm": 92,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -4567,7 +4567,7 @@
         "both"
       ],
       "targetTempoBpm": 88,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -4660,7 +4660,7 @@
         "both"
       ],
       "targetTempoBpm": 76,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -4695,7 +4695,7 @@
         "both"
       ],
       "targetTempoBpm": 76,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -4730,7 +4730,7 @@
         "both"
       ],
       "targetTempoBpm": 76,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -4764,7 +4764,7 @@
         "both"
       ],
       "targetTempoBpm": 76,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -4798,7 +4798,7 @@
         "both"
       ],
       "targetTempoBpm": 78,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -4833,7 +4833,7 @@
         "both"
       ],
       "targetTempoBpm": 88,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -4868,7 +4868,7 @@
         "both"
       ],
       "targetTempoBpm": 88,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -4944,7 +4944,7 @@
         "both"
       ],
       "targetTempoBpm": 80,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -4979,7 +4979,7 @@
         "both"
       ],
       "targetTempoBpm": 80,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -5014,7 +5014,7 @@
         "both"
       ],
       "targetTempoBpm": 84,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -5048,7 +5048,7 @@
         "both"
       ],
       "targetTempoBpm": 84,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -5083,7 +5083,7 @@
         "both"
       ],
       "targetTempoBpm": 88,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -5117,7 +5117,7 @@
         "both"
       ],
       "targetTempoBpm": 96,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -5152,7 +5152,7 @@
         "both"
       ],
       "targetTempoBpm": 100,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -5223,7 +5223,7 @@
         "both"
       ],
       "targetTempoBpm": 84,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -5257,7 +5257,7 @@
         "both"
       ],
       "targetTempoBpm": 84,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -5291,7 +5291,7 @@
         "both"
       ],
       "targetTempoBpm": 84,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -5325,7 +5325,7 @@
         "both"
       ],
       "targetTempoBpm": 88,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -5359,7 +5359,7 @@
         "both"
       ],
       "targetTempoBpm": 88,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -5394,7 +5394,7 @@
         "both"
       ],
       "targetTempoBpm": 72,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -5429,7 +5429,7 @@
         "both"
       ],
       "targetTempoBpm": 108,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -5464,7 +5464,7 @@
         "both"
       ],
       "targetTempoBpm": 88,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -5499,7 +5499,7 @@
         "both"
       ],
       "targetTempoBpm": 80,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -5533,7 +5533,7 @@
         "both"
       ],
       "targetTempoBpm": 80,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -5567,7 +5567,7 @@
         "both"
       ],
       "targetTempoBpm": 84,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -5601,7 +5601,7 @@
         "both"
       ],
       "targetTempoBpm": 88,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -5635,7 +5635,7 @@
         "both"
       ],
       "targetTempoBpm": 92,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -5669,7 +5669,7 @@
         "both"
       ],
       "targetTempoBpm": 88,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -5703,7 +5703,7 @@
         "both"
       ],
       "targetTempoBpm": 72,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -5737,7 +5737,7 @@
         "both"
       ],
       "targetTempoBpm": 108,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -5772,7 +5772,7 @@
         "both"
       ],
       "targetTempoBpm": 72,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -5844,7 +5844,7 @@
         "both"
       ],
       "targetTempoBpm": 76,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -5879,7 +5879,7 @@
         "both"
       ],
       "targetTempoBpm": 76,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -5913,7 +5913,7 @@
         "both"
       ],
       "targetTempoBpm": 76,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -5947,7 +5947,7 @@
         "both"
       ],
       "targetTempoBpm": 74,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -5981,7 +5981,7 @@
         "both"
       ],
       "targetTempoBpm": 74,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -6016,7 +6016,7 @@
         "both"
       ],
       "targetTempoBpm": 74,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -6050,7 +6050,7 @@
         "both"
       ],
       "targetTempoBpm": 72,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -6085,7 +6085,7 @@
         "both"
       ],
       "targetTempoBpm": 66,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -6120,7 +6120,7 @@
         "both"
       ],
       "targetTempoBpm": 88,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -6155,7 +6155,7 @@
         "both"
       ],
       "targetTempoBpm": 68,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -6228,7 +6228,7 @@
         "both"
       ],
       "targetTempoBpm": 104,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -6262,7 +6262,7 @@
         "both"
       ],
       "targetTempoBpm": 112,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -6296,7 +6296,7 @@
         "both"
       ],
       "targetTempoBpm": 112,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -6330,7 +6330,7 @@
         "both"
       ],
       "targetTempoBpm": 104,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -6364,7 +6364,7 @@
         "both"
       ],
       "targetTempoBpm": 108,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -6399,7 +6399,7 @@
         "both"
       ],
       "targetTempoBpm": 66,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -6434,7 +6434,7 @@
         "both"
       ],
       "targetTempoBpm": 116,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -6469,7 +6469,7 @@
         "both"
       ],
       "targetTempoBpm": 120,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -6540,7 +6540,7 @@
         "both"
       ],
       "targetTempoBpm": 74,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -6574,7 +6574,7 @@
         "both"
       ],
       "targetTempoBpm": 74,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -6608,7 +6608,7 @@
         "both"
       ],
       "targetTempoBpm": 74,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -6643,7 +6643,7 @@
         "both"
       ],
       "targetTempoBpm": 78,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -6677,7 +6677,7 @@
         "both"
       ],
       "targetTempoBpm": 88,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -6712,7 +6712,7 @@
         "both"
       ],
       "targetTempoBpm": 104,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -6784,7 +6784,7 @@
         "both"
       ],
       "targetTempoBpm": 80,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -6819,7 +6819,7 @@
         "both"
       ],
       "targetTempoBpm": 80,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -6854,7 +6854,7 @@
         "both"
       ],
       "targetTempoBpm": 76,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -6889,7 +6889,7 @@
         "both"
       ],
       "targetTempoBpm": 76,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -6924,7 +6924,7 @@
         "both"
       ],
       "targetTempoBpm": 78,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -6959,7 +6959,7 @@
         "both"
       ],
       "targetTempoBpm": 84,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -6994,7 +6994,7 @@
         "both"
       ],
       "targetTempoBpm": 84,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -7029,7 +7029,7 @@
         "both"
       ],
       "targetTempoBpm": 104,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -7065,7 +7065,7 @@
         "both"
       ],
       "targetTempoBpm": 112,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -7100,7 +7100,7 @@
         "both"
       ],
       "targetTempoBpm": 84,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -7135,7 +7135,7 @@
         "both"
       ],
       "targetTempoBpm": 88,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -7170,7 +7170,7 @@
         "both"
       ],
       "targetTempoBpm": 84,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -7205,7 +7205,7 @@
         "both"
       ],
       "targetTempoBpm": 82,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -7240,7 +7240,7 @@
         "both"
       ],
       "targetTempoBpm": 120,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -7275,7 +7275,7 @@
         "both"
       ],
       "targetTempoBpm": 104,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -7310,7 +7310,7 @@
         "both"
       ],
       "targetTempoBpm": 92,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -7345,7 +7345,7 @@
         "both"
       ],
       "targetTempoBpm": 92,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -7379,7 +7379,7 @@
         "both"
       ],
       "targetTempoBpm": 92,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -7413,7 +7413,7 @@
         "both"
       ],
       "targetTempoBpm": 80,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -7448,7 +7448,7 @@
         "both"
       ],
       "targetTempoBpm": 82,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -7483,7 +7483,7 @@
         "both"
       ],
       "targetTempoBpm": 84,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -7518,7 +7518,7 @@
         "both"
       ],
       "targetTempoBpm": 104,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -7553,7 +7553,7 @@
         "both"
       ],
       "targetTempoBpm": 72,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -7629,7 +7629,7 @@
         "both"
       ],
       "targetTempoBpm": 76,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -7664,7 +7664,7 @@
         "both"
       ],
       "targetTempoBpm": 78,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -7698,7 +7698,7 @@
         "both"
       ],
       "targetTempoBpm": 76,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -7733,7 +7733,7 @@
         "both"
       ],
       "targetTempoBpm": 84,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -7768,7 +7768,7 @@
         "both"
       ],
       "targetTempoBpm": 88,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -7802,7 +7802,7 @@
         "both"
       ],
       "targetTempoBpm": 76,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -7836,7 +7836,7 @@
         "both"
       ],
       "targetTempoBpm": 92,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -7871,7 +7871,7 @@
         "both"
       ],
       "targetTempoBpm": 92,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -7906,7 +7906,7 @@
         "both"
       ],
       "targetTempoBpm": 112,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -7941,7 +7941,7 @@
         "both"
       ],
       "targetTempoBpm": 72,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -7976,7 +7976,7 @@
         "both"
       ],
       "targetTempoBpm": 74,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -8011,7 +8011,7 @@
         "both"
       ],
       "targetTempoBpm": 74,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -8045,7 +8045,7 @@
         "both"
       ],
       "targetTempoBpm": 76,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -8079,7 +8079,7 @@
         "both"
       ],
       "targetTempoBpm": 84,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -8114,7 +8114,7 @@
         "both"
       ],
       "targetTempoBpm": 92,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -8148,7 +8148,7 @@
         "both"
       ],
       "targetTempoBpm": 92,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -8182,7 +8182,7 @@
         "both"
       ],
       "targetTempoBpm": 80,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -8216,7 +8216,7 @@
         "both"
       ],
       "targetTempoBpm": 104,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -8251,7 +8251,7 @@
         "both"
       ],
       "targetTempoBpm": 112,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -8351,7 +8351,7 @@
         "both"
       ],
       "targetTempoBpm": 68,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -8386,7 +8386,7 @@
         "both"
       ],
       "targetTempoBpm": 68,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -8421,7 +8421,7 @@
         "both"
       ],
       "targetTempoBpm": 68,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -8455,7 +8455,7 @@
         "both"
       ],
       "targetTempoBpm": 72,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -8489,7 +8489,7 @@
         "both"
       ],
       "targetTempoBpm": 72,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -8523,7 +8523,7 @@
         "both"
       ],
       "targetTempoBpm": 108,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -8558,7 +8558,7 @@
         "both"
       ],
       "targetTempoBpm": 120,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -8593,7 +8593,7 @@
         "both"
       ],
       "targetTempoBpm": 72,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -8664,7 +8664,7 @@
         "both"
       ],
       "targetTempoBpm": 80,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -8698,7 +8698,7 @@
         "both"
       ],
       "targetTempoBpm": 80,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -8732,7 +8732,7 @@
         "both"
       ],
       "targetTempoBpm": 108,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -8766,7 +8766,7 @@
         "both"
       ],
       "targetTempoBpm": 72,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -8800,7 +8800,7 @@
         "both"
       ],
       "targetTempoBpm": 108,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -8834,7 +8834,7 @@
         "both"
       ],
       "targetTempoBpm": 60,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -8869,7 +8869,7 @@
         "both"
       ],
       "targetTempoBpm": 60,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -8903,7 +8903,7 @@
         "both"
       ],
       "targetTempoBpm": 120,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -8938,7 +8938,7 @@
         "both"
       ],
       "targetTempoBpm": 72,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -8973,7 +8973,7 @@
         "both"
       ],
       "targetTempoBpm": 80,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -9007,7 +9007,7 @@
         "both"
       ],
       "targetTempoBpm": 80,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -9041,7 +9041,7 @@
         "both"
       ],
       "targetTempoBpm": 80,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -9075,7 +9075,7 @@
         "both"
       ],
       "targetTempoBpm": 60,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -9110,7 +9110,7 @@
         "both"
       ],
       "targetTempoBpm": 72,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -9145,7 +9145,7 @@
         "both"
       ],
       "targetTempoBpm": 72,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -9179,7 +9179,7 @@
         "both"
       ],
       "targetTempoBpm": 72,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -9213,7 +9213,7 @@
         "both"
       ],
       "targetTempoBpm": 112,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -9248,7 +9248,7 @@
         "both"
       ],
       "targetTempoBpm": 84,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -9330,7 +9330,7 @@
         "both"
       ],
       "targetTempoBpm": 72,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -9366,7 +9366,7 @@
         "both"
       ],
       "targetTempoBpm": 72,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -9402,7 +9402,7 @@
         "both"
       ],
       "targetTempoBpm": 72,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -9438,7 +9438,7 @@
         "both"
       ],
       "targetTempoBpm": 72,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -9474,7 +9474,7 @@
         "both"
       ],
       "targetTempoBpm": 72,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -9510,7 +9510,7 @@
         "both"
       ],
       "targetTempoBpm": 84,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -9546,7 +9546,7 @@
         "both"
       ],
       "targetTempoBpm": 96,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -9582,7 +9582,7 @@
         "both"
       ],
       "targetTempoBpm": 84,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -9617,7 +9617,7 @@
         "both"
       ],
       "targetTempoBpm": 84,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -9652,7 +9652,7 @@
         "both"
       ],
       "targetTempoBpm": 84,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -9687,7 +9687,7 @@
         "both"
       ],
       "targetTempoBpm": 84,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -9722,7 +9722,7 @@
         "both"
       ],
       "targetTempoBpm": 84,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -9757,7 +9757,7 @@
         "both"
       ],
       "targetTempoBpm": 84,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -9792,7 +9792,7 @@
         "both"
       ],
       "targetTempoBpm": 84,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -9827,7 +9827,7 @@
         "both"
       ],
       "targetTempoBpm": 84,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -9862,7 +9862,7 @@
         "both"
       ],
       "targetTempoBpm": 84,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -9897,7 +9897,7 @@
         "both"
       ],
       "targetTempoBpm": 84,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -9932,7 +9932,7 @@
         "both"
       ],
       "targetTempoBpm": 84,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -9967,7 +9967,7 @@
         "both"
       ],
       "targetTempoBpm": 84,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -10002,7 +10002,7 @@
         "both"
       ],
       "targetTempoBpm": 84,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -10037,7 +10037,7 @@
         "both"
       ],
       "targetTempoBpm": 84,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -10072,7 +10072,7 @@
         "both"
       ],
       "targetTempoBpm": 84,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -10107,7 +10107,7 @@
         "both"
       ],
       "targetTempoBpm": 84,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -10142,7 +10142,7 @@
         "both"
       ],
       "targetTempoBpm": 84,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -10177,7 +10177,7 @@
         "both"
       ],
       "targetTempoBpm": 84,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -10212,7 +10212,7 @@
         "both"
       ],
       "targetTempoBpm": 84,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -10247,7 +10247,7 @@
         "both"
       ],
       "targetTempoBpm": 84,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -10282,7 +10282,7 @@
         "both"
       ],
       "targetTempoBpm": 84,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -10317,7 +10317,7 @@
         "both"
       ],
       "targetTempoBpm": 84,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -10352,7 +10352,7 @@
         "both"
       ],
       "targetTempoBpm": 84,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,
@@ -10387,7 +10387,7 @@
         "both"
       ],
       "targetTempoBpm": 84,
-      "passScore": 8.0,
+      "passScore": 10.0,
       "trackRoles": [
         {
           "partIndex": 0,

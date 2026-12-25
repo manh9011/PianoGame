@@ -1,7 +1,10 @@
+import type { HandSelection } from '../modules/game/playSession'
+
 export type BookDifficulty = 'easy' | 'medium' | 'hard'
 export type BookStudyMode = BookDifficulty | 'free'
 export type BookLessonType = 'theory' | 'exercise' | 'duet' | 'piece' | 'scale'
 export type BookLessonStatus = 'locked' | 'unlocked' | 'passed'
+export type BookHandScores = Record<HandSelection, number>
 
 export type BookTheoryBlock =
   | { kind: 'heading'; text: string; level?: 2 | 3 }
@@ -111,6 +114,7 @@ export interface BookLocaleBundle {
 
 export interface BookLessonProgressEntry {
   bestScore: number
+  bestByHand?: BookHandScores
   passed: boolean
   attempts: number
   lastScore?: number
@@ -133,6 +137,7 @@ export interface BookProgressState {
 export interface EvaluatedBookLessonStatus {
   status: BookLessonStatus
   bestScore: number
+  bestByHand?: BookHandScores
   attempts: number
   passScore: number
 }

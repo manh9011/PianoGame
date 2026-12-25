@@ -15,7 +15,7 @@ const emit = defineEmits<{
   selectLesson: [lessonId: string]
 }>()
 
-const { t } = useI18n()
+const { t, n } = useI18n()
 const collapsedChapters = ref<Record<string, boolean>>({})
 
 function toggleChapter(chapterId: string) {
@@ -87,7 +87,7 @@ function onSelect(lessonId: string) {
                 passed: studyMode !== 'free' && statuses[lessonId]?.status === 'passed',
               }"
               :disabled="isLocked(lessonId)"
-              :title="isLocked(lessonId) ? t('books.lockedTooltip', { score: statuses[lessonId]?.passScore ?? 8 }) : lessonsById[lessonId].title"
+              :title="isLocked(lessonId) ? t('books.lockedTooltip', { score: statuses[lessonId]?.passScore ?? 10 }) : lessonsById[lessonId].title"
               @click="onSelect(lessonId)"
             >
               <span class="lesson-type-icon" aria-hidden="true">
@@ -101,7 +101,7 @@ function onSelect(lessonId: string) {
                 <span v-if="statuses[lessonId]?.status === 'passed'" class="score-pill passed-pill">
                   <i class="fa-solid fa-circle-check" aria-hidden="true" />
                   <template v-if="lessonsById[lessonId].type !== 'theory'">
-                    {{ statuses[lessonId].bestScore.toFixed(1) }}
+                    {{ n(statuses[lessonId].bestScore, { minimumFractionDigits: 2, maximumFractionDigits: 2 }) }}
                   </template>
                 </span>
                 <i
@@ -113,7 +113,7 @@ function onSelect(lessonId: string) {
                   v-else-if="statuses[lessonId]?.attempts > 0"
                   class="score-pill retry-pill"
                 >
-                  {{ statuses[lessonId].bestScore.toFixed(1) }}
+                  {{ n(statuses[lessonId].bestScore, { minimumFractionDigits: 2, maximumFractionDigits: 2 }) }}
                 </span>
                 <i
                   v-else

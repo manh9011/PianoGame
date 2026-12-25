@@ -8,7 +8,6 @@ import { loadBookLessonMusicXml, loadBookManifest } from '../modules/books/bookL
 import { applyBookLessonSessionConfig, buildBookLessonSong } from '../modules/books/bookLessonPlayer'
 import { applyBookLocalization, applyCatalogLocalization, loadBookLocaleBundle, localizeBookScore } from '../modules/books/bookI18n'
 import {
-  DEFAULT_BOOK_PASS_SCORE,
   difficultyToPlayMode,
   findNextUnlockedLessonId,
   normalizeBookLessonScore,
@@ -32,8 +31,8 @@ export interface BookAttemptResult {
   bookId: string
   lessonId: string
   studyMode: BookStudyMode
+  handSelection: HandSelection
   score10: number
-  passScore: number
   passed: boolean
   newlyPassed: boolean
   unlockedNextLessonId: string | null
@@ -146,13 +145,12 @@ export const useBookStore = defineStore('books', {
       const returnPath = `/books/${ctx.bookId}/${ctx.lessonId}`
 
       // Free mode and Listen mode never record scores or affect unlocks.
-      if (ctx.isListenOnly || ctx.studyMode === 'free') {
+      if (ctx.isListenOnly || ctx.studyMode === 'free' || stats.mode === 'listen') {
         this.lastAttemptResult = null
         return returnPath
       }
 
       const manifest = this.manifests[ctx.bookId]
-      const passScore = ctx.lesson.passScore ?? manifest?.defaultPassScore ?? DEFAULT_BOOK_PASS_SCORE
       const score10 = normalizeBookLessonScore(stats, ctx.studyMode)
       const profiles = useProfileStore()
       const outcome = profiles.recordBookLessonAttempt(
@@ -160,7 +158,7 @@ export const useBookStore = defineStore('books', {
         ctx.studyMode,
         ctx.lessonId,
         score10,
-        passScore,
+        stats.handSelection,
       )
       const nextProgress = profiles.bookProgressFor(ctx.bookId)
       const unlockedNextLessonId = manifest
@@ -171,8 +169,8 @@ export const useBookStore = defineStore('books', {
         bookId: ctx.bookId,
         lessonId: ctx.lessonId,
         studyMode: ctx.studyMode,
+        handSelection: stats.handSelection,
         score10,
-        passScore,
         passed: outcome.passed,
         newlyPassed: outcome.newlyPassed,
         unlockedNextLessonId,

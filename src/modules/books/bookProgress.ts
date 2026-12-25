@@ -3,12 +3,13 @@ import type {
   BookDifficultyProgress,
   BookLesson,
   BookLessonProgressEntry,
+  BookHandScores,
   BookManifest,
   BookProgressState,
   BookStudyMode,
   EvaluatedBookLessonStatus,
 } from '../../types/book'
-import type { PlayMode } from '../game/playSession'
+import type { HandSelection, PlayMode } from '../game/playSession'
 import { DEFAULT_SCORING_CONFIG } from '../game/scoring'
 import type { SongPlayStats } from '../game/songStatistics'
 
@@ -19,7 +20,7 @@ export const VALID_BOOK_STUDY_MODES: ReadonlySet<BookStudyMode> = new Set<BookSt
   'hard',
   'free',
 ])
-export const DEFAULT_BOOK_PASS_SCORE = 8.0
+export const DEFAULT_BOOK_PASS_SCORE = 10.0
 
 function clamp(value: number, min: number, max: number): number {
   return Math.max(min, Math.min(max, value))
@@ -54,6 +55,21 @@ export function createEmptyBookProgressState(): BookProgressState {
   }
 }
 
+function handScore(value: unknown): number {
+  return typeof value === 'number' && Number.isFinite(value) && value >= 0 && value <= 10 ? round1(value) : 0
+}
+
+function handResults(scores: Partial<BookHandScores>) {
+  const both = handScore(scores.both)
+  const left = Math.max(both, handScore(scores.left))
+  const right = Math.max(both, handScore(scores.right))
+  return {
+    bestByHand: { left, right, both },
+    bestScore: (left + right + both) / 3,
+    passed: both >= DEFAULT_BOOK_PASS_SCORE,
+  }
+}
+
 export function normalizeBookLessonProgressEntry(
   raw: Partial<BookLessonProgressEntry> | undefined,
 ): BookLessonProgressEntry | undefined {
@@ -71,6 +87,7 @@ export function normalizeBookLessonProgressEntry(
     passed: Boolean(raw.passed),
     attempts,
   }
+  if (raw.bestByHand && typeof raw.bestByHand === 'object') Object.assign(entry, handResults(raw.bestByHand))
   if (typeof raw.lastScore === 'number' && Number.isFinite(raw.lastScore)) {
     entry.lastScore = clamp(round1(raw.lastScore), 0, 10)
   }
@@ -130,6 +147,28 @@ export function normalizeBookProgressByBookId(
   return normalized
 }
 
+export function recordLessonScore(
+  previous: BookLessonProgressEntry | undefined,
+  hand: HandSelection,
+  score10: number,
+  now: number,
+): { entry: BookLessonProgressEntry; passed: boolean; newlyPassed: boolean } {
+  const old = normalizeBookLessonProgressEntry(previous)
+  const score = handScore(score10)
+  const scores: BookHandScores = { left: 0, right: 0, both: 0, ...old?.bestByHand }
+  scores[hand] = Math.max(scores[hand], score)
+  const result = handResults(scores)
+  const wasPassed = Boolean(old?.bestByHand && old.passed)
+  const entry: BookLessonProgressEntry = {
+    ...result,
+    attempts: (old?.attempts ?? 0) + 1,
+    lastScore: score,
+    lastPlayedAt: now,
+    passedAt: wasPassed ? old?.passedAt : result.passed ? now : undefined,
+  }
+  return { entry, passed: result.passed, newlyPassed: result.passed && !wasPassed }
+}
+
 export function normalizeBookLessonScore(stats: SongPlayStats, difficulty: BookDifficulty): number {
   if (stats.failed || stats.progressRatio < 0.995) return 0
 
@@ -172,7 +211,6 @@ export function evaluateLessonStatuses(
   studyMode: BookStudyMode,
 ): Record<string, EvaluatedBookLessonStatus> {
   const ordered = getOrderedLessons(manifest)
-  const defaultPass = manifest.defaultPassScore || DEFAULT_BOOK_PASS_SCORE
   const result: Record<string, EvaluatedBookLessonStatus> = {}
 
   if (studyMode === 'free') {
@@ -181,7 +219,7 @@ export function evaluateLessonStatuses(
         status: 'unlocked',
         bestScore: 0,
         attempts: 0,
-        passScore: lesson.passScore ?? defaultPass,
+        passScore: DEFAULT_BOOK_PASS_SCORE,
       }
     }
     return result
@@ -192,15 +230,18 @@ export function evaluateLessonStatuses(
 
   for (const lesson of ordered) {
     const entry = diffLessons[lesson.id]
-    const passed = Boolean(entry?.passed)
-    const status = passed ? 'passed' : previousPassed ? 'unlocked' : 'locked'
+    const passed = lesson.musicXmlPath
+      ? Boolean(entry?.bestByHand && entry.bestByHand.both >= DEFAULT_BOOK_PASS_SCORE)
+      : Boolean(entry?.passed)
+    const status = !previousPassed ? 'locked' : passed ? 'passed' : 'unlocked'
     result[lesson.id] = {
       status,
-      bestScore: entry?.bestScore ?? 0,
+      bestScore: lesson.musicXmlPath && !entry?.bestByHand ? 0 : entry?.bestScore ?? 0,
+      bestByHand: lesson.musicXmlPath ? entry?.bestByHand : undefined,
       attempts: entry?.attempts ?? 0,
-      passScore: lesson.passScore ?? defaultPass,
+      passScore: DEFAULT_BOOK_PASS_SCORE,
     }
-    previousPassed = passed
+    previousPassed = previousPassed && passed
   }
 
   return result

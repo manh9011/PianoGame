@@ -8,6 +8,8 @@ import {
   difficultyToPlayMode,
   evaluateLessonStatuses,
   normalizeBookLessonScore,
+  recordLessonScore,
+  normalizeBookLessonProgressEntry,
   normalizeBookProgressState,
 } from '../src/modules/books/bookProgress'
 import {
@@ -130,7 +132,7 @@ test('normalizeBookLessonScore normalizes single-hand (10) and both-hands (15) t
 })
 
 test('normalizeBookLessonScore for easy mode ignores slow wait pauses but penalizes mistakes', () => {
-  // Clean playthrough with very slow averageSpeed (25%) due to pauses still passes (>= 8.0)
+  // Clean playthrough with very slow averageSpeed (25%) due to pauses retains a high individual score
   const slowClean = makeStats({
     mode: 'noteMemory',
     averageSpeed: 25,
@@ -157,48 +159,100 @@ test('normalizeBookLessonScore for easy mode ignores slow wait pauses but penali
   assert.ok(sloppyScore < 8.0, `Expected sloppy easy score < 8.0, got ${sloppyScore}`)
 })
 
-test('evaluateLessonStatuses keeps easy/medium/hard independent and free always unlocked', () => {
-  const manifest = loadManifest()
-  const progress = createEmptyBookProgressState()
+test('lesson records keep left, right and both-hand bests separate and average all three', () => {
+  let entry = recordLessonScore(undefined, 'left', 9, 1).entry
+  assert.deepEqual(entry.bestByHand, { left: 9, right: 0, both: 0 })
+  assert.equal(entry.bestScore, 3)
+  assert.equal(entry.passed, false)
+  entry = recordLessonScore(entry, 'right', 6, 2).entry
+  assert.deepEqual(entry.bestByHand, { left: 9, right: 6, both: 0 })
+  assert.equal(entry.bestScore, 5)
+  let result = recordLessonScore(entry, 'both', 8, 3)
+  entry = result.entry
+  assert.deepEqual(entry.bestByHand, { left: 9, right: 8, both: 8 })
+  assert.equal(entry.bestScore, 25 / 3)
+  assert.equal(result.passed, false)
+  result = recordLessonScore(entry, 'both', 7, 4)
+  assert.equal(result.entry.bestScore, 25 / 3)
+  result = recordLessonScore(entry, 'left', 10, 5)
+  assert.deepEqual(result.entry.bestByHand, { left: 10, right: 8, both: 8 })
+  assert.equal(result.entry.bestScore, 26 / 3)
+})
 
-  // Initial state: only lesson 0 is unlocked on each difficulty
-  const initialEasy = evaluateLessonStatuses(manifest, progress, 'easy')
-  assert.equal(initialEasy['intro-history'].status, 'unlocked')
-  assert.equal(initialEasy['l1-posture-treble'].status, 'locked')
+test('only a 10/10 both-hands record passes; best hand records stay monotonic', () => {
+  let entry = recordLessonScore(undefined, 'left', 10, 1).entry
+  entry = recordLessonScore(entry, 'right', 10, 2).entry
+  assert.equal(entry.passed, false)
+  let result = recordLessonScore(entry, 'both', 9.9, 3)
+  assert.equal(result.passed, false)
+  assert.equal(result.entry.bestScore, 29.9 / 3)
+  result = recordLessonScore(result.entry, 'both', 10, 4)
+  assert.equal(result.passed, true)
+  assert.equal(result.newlyPassed, true)
+  assert.deepEqual(result.entry.bestByHand, { left: 10, right: 10, both: 10 })
+  assert.equal(result.entry.bestScore, 10)
+  assert.deepEqual(recordLessonScore(undefined, 'both', 10, 1).entry.bestByHand, { left: 10, right: 10, both: 10 })
+  const retry = recordLessonScore(result.entry, 'both', 5, 5)
+  assert.equal(retry.passed, true)
+  assert.equal(retry.entry.lastScore, 5)
+  assert.equal(retry.newlyPassed, false)
+  assert.equal(retry.entry.passed, true)
+  assert.equal(retry.entry.passedAt, 4)
+  assert.equal(retry.entry.bestScore, 10)
+})
 
-  // Free mode: everything unlocked
-  const freeStatuses = evaluateLessonStatuses(manifest, progress, 'free')
-  for (const lesson of manifest.lessons) {
-    assert.equal(freeStatuses[lesson.id].status, 'unlocked')
-    assert.equal(freeStatuses[lesson.id].bestScore, 0)
-  }
+test('legacy scores never guess hand records and normalized hand scores survive serialization', () => {
+  const legacy = normalizeBookLessonProgressEntry({ bestScore: 10, passed: true, attempts: 8, lastScore: 9 })!
+  assert.equal(legacy.bestByHand, undefined)
+  assert.equal(legacy.passed, true)
+  const unscored = recordLessonScore(legacy, 'left', 7, 10).entry
+  assert.deepEqual(unscored.bestByHand, { left: 7, right: 0, both: 0 })
+  assert.equal(unscored.passed, false)
+  assert.equal(unscored.attempts, 9)
+  const restored = normalizeBookLessonProgressEntry(JSON.parse(JSON.stringify(recordLessonScore(unscored, 'both', 8, 11).entry)))!
+  assert.deepEqual(restored.bestByHand, { left: 8, right: 8, both: 8 })
+  assert.equal(restored.bestScore, 8)
+  const fractional = normalizeBookLessonProgressEntry({ ...recordLessonScore(undefined, 'left', 9, 1).entry, bestByHand: { left: 9, right: 8, both: 8 } })!
+  assert.equal(fractional.bestScore, 25 / 3)
+  assert.equal(normalizeBookLessonProgressEntry({ bestByHand: { left: Infinity, right: NaN, both: Infinity }, bestScore: 10, passed: true, attempts: 1 })?.passed, false)
+})
 
-  // Pass lesson 0 & fail lesson 1 (7.9) on easy -> lesson 2 stays locked on easy
+test('lesson unlocks require passing every prior lesson at full both-hands score per difficulty', () => {
+  const manifest = loadManifest(), progress = createEmptyBookProgressState()
+  const initial = evaluateLessonStatuses(manifest, progress, 'easy')
+  assert.equal(initial['intro-history'].status, 'unlocked')
+  assert.equal(initial['l1-posture-treble'].status, 'locked')
+  const unlockedTheory = manifest.lessons.find(x => x.id === 'l1-posture-treble')!
   progress.byDifficulty.easy.lessons['intro-history'] = { bestScore: 10, passed: true, attempts: 1 }
-  progress.byDifficulty.easy.lessons['l1-posture-treble'] = { bestScore: 10, passed: true, attempts: 1 }
-  progress.byDifficulty.easy.lessons['l1-5finger-1'] = { bestScore: 7.9, passed: false, attempts: 1 }
-
-  const afterFail = evaluateLessonStatuses(manifest, progress, 'easy')
-  assert.equal(afterFail['l1-5finger-1'].status, 'unlocked')
-  assert.equal(afterFail['l1-5finger-2'].status, 'locked')
-
-  // Pass lesson 1 (8.0) on easy -> lesson 2 unlocks on easy, but medium/hard remain locked
-  progress.byDifficulty.easy.lessons['l1-5finger-1'] = { bestScore: 8.0, passed: true, attempts: 2 }
-  const afterPassEasy = evaluateLessonStatuses(manifest, progress, 'easy')
-  const mediumStatuses = evaluateLessonStatuses(manifest, progress, 'medium')
-  const hardStatuses = evaluateLessonStatuses(manifest, progress, 'hard')
-
-  assert.equal(afterPassEasy['l1-5finger-2'].status, 'unlocked')
-  assert.equal(mediumStatuses['l1-posture-treble'].status, 'locked')
-  assert.equal(hardStatuses['l1-posture-treble'].status, 'locked')
-
-  const easySummary = computeDifficultySummary(manifest, progress, 'easy')
-  assert.equal(easySummary.passedCount, 3)
-  assert.equal(easySummary.nextLessonId, 'l1-5finger-2')
-
-  // normalizeBookProgressState handles malformed data gracefully
-  const normalized = normalizeBookProgressState({ activeMode: 'invalid' as never })
-  assert.equal(normalized.activeMode, 'easy')
+  const theoryStatus = evaluateLessonStatuses(manifest, progress, 'easy')
+  assert.equal(theoryStatus[unlockedTheory.id].status, 'unlocked')
+  progress.byDifficulty.easy.lessons[unlockedTheory.id] = { bestScore: 10, passed: true, attempts: 1 }
+  const practice = 'l1-5finger-1'
+  progress.byDifficulty.easy.lessons[practice] = { bestScore: 10, passed: true, attempts: 2 }
+  assert.equal(evaluateLessonStatuses(manifest, progress, 'easy')[practice].status, 'unlocked')
+  const legacyNext = 'l1-5finger-2'
+  progress.byDifficulty.easy.lessons[legacyNext] = { bestScore: 10, passed: true, attempts: 1 }
+  assert.equal(evaluateLessonStatuses(manifest, progress, 'easy')[legacyNext].status, 'locked')
+  const failed = recordLessonScore(undefined, 'both', 9.9, 1).entry
+  progress.byDifficulty.easy.lessons[practice] = failed
+  assert.equal(evaluateLessonStatuses(manifest, progress, 'easy')['l1-5finger-2'].status, 'locked')
+  progress.byDifficulty.medium.lessons[practice] = recordLessonScore(undefined, 'both', 10, 2).entry
+  assert.equal(evaluateLessonStatuses(manifest, progress, 'medium')[practice].status, 'locked')
+  assert.equal(evaluateLessonStatuses(manifest, progress, 'medium')[legacyNext].status, 'locked')
+  progress.byDifficulty.easy.lessons[practice] = recordLessonScore(failed, 'both', 10, 3).entry
+  const afterPass = evaluateLessonStatuses(manifest, progress, 'easy')
+  assert.equal(afterPass[practice].status, 'passed')
+  assert.equal(afterPass[legacyNext].status, 'unlocked')
+  const summary = computeDifficultySummary(manifest, progress, 'easy')
+  assert.equal(summary.passedCount, 3)
+  assert.equal(summary.nextLessonId, legacyNext)
+  assert.equal(evaluateLessonStatuses(manifest, progress, 'hard')[practice].status, 'locked')
+  assert.equal(normalizeBookProgressState({ activeMode: 'invalid' as never }).activeMode, 'easy')
+  const free = evaluateLessonStatuses(manifest, progress, 'free')
+  for (const lesson of manifest.lessons) {
+    assert.equal(free[lesson.id].status, 'unlocked')
+    assert.equal(free[lesson.id].bestScore, 0)
+  }
 })
 
 test('extractMusicXmlFingerings and applyBookLessonSessionConfig configure duets and textbook fingerings', () => {
