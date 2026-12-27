@@ -20,7 +20,7 @@ export const VALID_BOOK_STUDY_MODES: ReadonlySet<BookStudyMode> = new Set<BookSt
   'hard',
   'free',
 ])
-export const DEFAULT_BOOK_PASS_SCORE = 10.0
+export const DEFAULT_BOOK_PASS_SCORE = 8
 
 function clamp(value: number, min: number, max: number): number {
   return Math.max(min, Math.min(max, value))
@@ -63,10 +63,11 @@ function handResults(scores: Partial<BookHandScores>) {
   const both = handScore(scores.both)
   const left = Math.max(both, handScore(scores.left))
   const right = Math.max(both, handScore(scores.right))
+  const bestScore = (Math.round(left * 10) + Math.round(right * 10) + Math.round(both * 10)) / 30
   return {
     bestByHand: { left, right, both },
-    bestScore: (left + right + both) / 3,
-    passed: both >= DEFAULT_BOOK_PASS_SCORE,
+    bestScore,
+    passed: bestScore >= DEFAULT_BOOK_PASS_SCORE,
   }
 }
 
@@ -230,14 +231,13 @@ export function evaluateLessonStatuses(
 
   for (const lesson of ordered) {
     const entry = diffLessons[lesson.id]
-    const passed = lesson.musicXmlPath
-      ? Boolean(entry?.bestByHand && entry.bestByHand.both >= DEFAULT_BOOK_PASS_SCORE)
-      : Boolean(entry?.passed)
+    const scores = lesson.musicXmlPath && entry?.bestByHand ? handResults(entry.bestByHand) : undefined
+    const passed = lesson.musicXmlPath ? Boolean(scores?.passed) : Boolean(entry?.passed)
     const status = !previousPassed ? 'locked' : passed ? 'passed' : 'unlocked'
     result[lesson.id] = {
       status,
-      bestScore: lesson.musicXmlPath && !entry?.bestByHand ? 0 : entry?.bestScore ?? 0,
-      bestByHand: lesson.musicXmlPath ? entry?.bestByHand : undefined,
+      bestScore: lesson.musicXmlPath ? scores?.bestScore ?? 0 : entry?.bestScore ?? 0,
+      bestByHand: scores?.bestByHand,
       attempts: entry?.attempts ?? 0,
       passScore: DEFAULT_BOOK_PASS_SCORE,
     }

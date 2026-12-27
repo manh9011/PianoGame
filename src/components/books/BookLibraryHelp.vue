@@ -1,5 +1,6 @@
 <script setup lang="ts">
 import { useI18n } from 'vue-i18n'
+import { DEFAULT_BOOK_PASS_SCORE } from '../../modules/books/bookProgress'
 import BaseDialog from '../ui/BaseDialog.vue'
 
 defineProps<{
@@ -31,7 +32,7 @@ const { t } = useI18n()
       </section>
       <section>
         <h4>{{ t('books.helpUnlock') }}</h4>
-        <p>{{ t('books.helpUnlockText') }}</p>
+        <p>{{ t('books.helpUnlockText', { score: DEFAULT_BOOK_PASS_SCORE }) }}</p>
       </section>
       <section>
         <h4>{{ t('books.helpFreeMode') }}</h4>

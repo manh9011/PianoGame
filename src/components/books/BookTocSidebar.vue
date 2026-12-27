@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import { ref } from 'vue'
 import { useI18n } from 'vue-i18n'
+import { DEFAULT_BOOK_PASS_SCORE } from '../../modules/books/bookProgress'
 import type { BookChapter, BookLesson, BookStudyMode, EvaluatedBookLessonStatus } from '../../types/book'
 
 const props = defineProps<{
@@ -87,7 +88,7 @@ function onSelect(lessonId: string) {
                 passed: studyMode !== 'free' && statuses[lessonId]?.status === 'passed',
               }"
               :disabled="isLocked(lessonId)"
-              :title="isLocked(lessonId) ? t('books.lockedTooltip', { score: statuses[lessonId]?.passScore ?? 10 }) : lessonsById[lessonId].title"
+              :title="isLocked(lessonId) ? t('books.lockedTooltip', { score: statuses[lessonId]?.passScore ?? DEFAULT_BOOK_PASS_SCORE }) : lessonsById[lessonId].title"
               @click="onSelect(lessonId)"
             >
               <span class="lesson-type-icon" aria-hidden="true">

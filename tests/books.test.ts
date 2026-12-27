@@ -171,7 +171,8 @@ test('lesson records keep left, right and both-hand bests separate and average a
   entry = result.entry
   assert.deepEqual(entry.bestByHand, { left: 9, right: 8, both: 8 })
   assert.equal(entry.bestScore, 25 / 3)
-  assert.equal(result.passed, false)
+  assert.equal(result.passed, true)
+  assert.equal(result.entry.passed, true)
   result = recordLessonScore(entry, 'both', 7, 4)
   assert.equal(result.entry.bestScore, 25 / 3)
   result = recordLessonScore(entry, 'left', 10, 5)
@@ -179,26 +180,35 @@ test('lesson records keep left, right and both-hand bests separate and average a
   assert.equal(result.entry.bestScore, 26 / 3)
 })
 
-test('only a 10/10 both-hands record passes; best hand records stay monotonic', () => {
-  let entry = recordLessonScore(undefined, 'left', 10, 1).entry
-  entry = recordLessonScore(entry, 'right', 10, 2).entry
-  assert.equal(entry.passed, false)
-  let result = recordLessonScore(entry, 'both', 9.9, 3)
+test('lesson passes at average 8/10 across hands; best hand records stay monotonic', () => {
+  let result = recordLessonScore(undefined, 'both', 7, 1)
   assert.equal(result.passed, false)
-  assert.equal(result.entry.bestScore, 29.9 / 3)
-  result = recordLessonScore(result.entry, 'both', 10, 4)
+  result = recordLessonScore(result.entry, 'left', 9, 2)
+  assert.equal(result.passed, false)
+  result = recordLessonScore(result.entry, 'right', 8, 3)
   assert.equal(result.passed, true)
   assert.equal(result.newlyPassed, true)
-  assert.deepEqual(result.entry.bestByHand, { left: 10, right: 10, both: 10 })
-  assert.equal(result.entry.bestScore, 10)
-  assert.deepEqual(recordLessonScore(undefined, 'both', 10, 1).entry.bestByHand, { left: 10, right: 10, both: 10 })
+  assert.equal(result.entry.bestScore, 8)
+  assert.deepEqual(result.entry.bestByHand, { left: 9, right: 8, both: 7 })
+  assert.equal(result.entry.passedAt, 3)
+
+  const exact = recordLessonScore(undefined, 'both', 8, 4)
+  assert.equal(exact.passed, true)
+  assert.deepEqual(exact.entry.bestByHand, { left: 8, right: 8, both: 8 })
+  const threshold = normalizeBookLessonProgressEntry({ bestScore: 0, passed: false, attempts: 1, bestByHand: { left: 10, right: 10, both: 4 } })!
+  assert.equal(threshold.bestScore, 8)
+  assert.equal(threshold.passed, true)
+  const roundedBelow = normalizeBookLessonProgressEntry({ bestScore: 0, passed: true, attempts: 1, bestByHand: { left: 10, right: 10, both: 3.9 } })!
+  assert.equal(roundedBelow.bestScore, 239 / 30)
+  assert.equal(roundedBelow.passed, false)
+
   const retry = recordLessonScore(result.entry, 'both', 5, 5)
   assert.equal(retry.passed, true)
   assert.equal(retry.entry.lastScore, 5)
   assert.equal(retry.newlyPassed, false)
   assert.equal(retry.entry.passed, true)
-  assert.equal(retry.entry.passedAt, 4)
-  assert.equal(retry.entry.bestScore, 10)
+  assert.equal(retry.entry.passedAt, 3)
+  assert.equal(retry.entry.bestScore, 8)
 })
 
 test('legacy scores never guess hand records and normalized hand scores survive serialization', () => {
@@ -217,10 +227,11 @@ test('legacy scores never guess hand records and normalized hand scores survive 
   assert.equal(normalizeBookLessonProgressEntry({ bestByHand: { left: Infinity, right: NaN, both: Infinity }, bestScore: 10, passed: true, attempts: 1 })?.passed, false)
 })
 
-test('lesson unlocks require passing every prior lesson at full both-hands score per difficulty', () => {
+test('lesson unlocks require average 8/10 across all prior lessons per difficulty', () => {
   const manifest = loadManifest(), progress = createEmptyBookProgressState()
   const initial = evaluateLessonStatuses(manifest, progress, 'easy')
   assert.equal(initial['intro-history'].status, 'unlocked')
+  assert.equal(initial['intro-history'].passScore, 8)
   assert.equal(initial['l1-posture-treble'].status, 'locked')
   const unlockedTheory = manifest.lessons.find(x => x.id === 'l1-posture-treble')!
   progress.byDifficulty.easy.lessons['intro-history'] = { bestScore: 10, passed: true, attempts: 1 }
@@ -233,9 +244,16 @@ test('lesson unlocks require passing every prior lesson at full both-hands score
   const legacyNext = 'l1-5finger-2'
   progress.byDifficulty.easy.lessons[legacyNext] = { bestScore: 10, passed: true, attempts: 1 }
   assert.equal(evaluateLessonStatuses(manifest, progress, 'easy')[legacyNext].status, 'locked')
-  const failed = recordLessonScore(undefined, 'both', 9.9, 1).entry
+  const failed = recordLessonScore(undefined, 'both', 7.9, 1).entry
   progress.byDifficulty.easy.lessons[practice] = failed
   assert.equal(evaluateLessonStatuses(manifest, progress, 'easy')['l1-5finger-2'].status, 'locked')
+  const leftImprovement = recordLessonScore(failed, 'left', 8.2, 2)
+  assert.equal(leftImprovement.passed, true)
+  progress.byDifficulty.easy.lessons[practice] = { ...leftImprovement.entry, passed: false, bestScore: 0 }
+  const averagePass = evaluateLessonStatuses(manifest, progress, 'easy')
+  assert.equal(averagePass[practice].bestScore, (82 + 79 + 79) / 30)
+  assert.equal(averagePass[practice].status, 'passed')
+  assert.equal(averagePass['l1-5finger-2'].status, 'unlocked')
   progress.byDifficulty.medium.lessons[practice] = recordLessonScore(undefined, 'both', 10, 2).entry
   assert.equal(evaluateLessonStatuses(manifest, progress, 'medium')[practice].status, 'locked')
   assert.equal(evaluateLessonStatuses(manifest, progress, 'medium')[legacyNext].status, 'locked')
