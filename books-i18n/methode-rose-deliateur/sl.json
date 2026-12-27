@@ -1,0 +1,1713 @@
+{
+  "locale": "sl",
+  "book": {
+    "title": "Le Déliateur",
+    "author": "Ernest Van de Velde",
+    "subtitle": "Postopni tečaj klavirske tehnike",
+    "description": "Postopni tečaj klavirske tehnike — popravljena izdaja iz leta 1963",
+    "levelLabel": "Klavirska tehnika"
+  },
+  "chapters": {
+    "ch-tenues": {
+      "title": "Držani toni in pripravljalne vaje"
+    },
+    "ch-methode": {
+      "title": "Način vadbe in artikulacije"
+    },
+    "ch-gammes": {
+      "title": "Lestvice — Višajevne in enharmonične tonalitete",
+      "subtitle": "PDF str. 23–34"
+    },
+    "ch-poignet-pouce": {
+      "title": "Sproščanje zapestja, prehod palca in vrtenje",
+      "subtitle": "PDF str. 16–22"
+    },
+    "ch-gammes-suite": {
+      "title": "Lestvice — Nižajevne, kromatične in formule",
+      "subtitle": "PDF str. 35–46"
+    },
+    "ch-arpeges": {
+      "title": "Arpeggii",
+      "subtitle": "PDF str. 47–56"
+    },
+    "ch-rythme-articulations": {
+      "title": "Ritem, sinkope in artikulacija",
+      "subtitle": "PDF str. 6–15"
+    },
+    "ch-doubles-notes": {
+      "title": "Dvojni toni — Terce, sekste in vezane oktave",
+      "subtitle": "PDF str. 57–68"
+    },
+    "ch-deplacements-accords": {
+      "title": "Premiki in akordi",
+      "subtitle": "PDF 69–75"
+    },
+    "ch-extensions": {
+      "title": "Raztezanje prstov",
+      "subtitle": "PDF 76–87"
+    },
+    "ch-rapprochements": {
+      "title": "Približevanje prstov",
+      "subtitle": "PDF 88–95"
+    },
+    "ch-extensions-avancees": {
+      "title": "Napredni raztegi",
+      "subtitle": "PDF 96–105"
+    }
+  },
+  "lessons": {
+    "tenues-introduction": {
+      "title": "Držani toni",
+      "summary": "Držite celinke, da razvijete neodvisnost prstov.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Držani toni in neodvisnost prstov"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Vaje na začetku knjige lahko vadite za klavirjem dve ali tri minute. Držani toni so namenjeni razvijanju neodvisnosti prstov. Prsti, ki držijo celinke, morajo ves čas trajanja note ostati pritisnjeni na dno tipke."
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Poslušanje in gibkost",
+          "text": "Igrajte počasi in sproščeno, prste globoko potisnite v tipke ter prisluhnite zaokroženemu, polnemu zvoku."
+        }
+      ]
+    },
+    "methode-de-travail": {
+      "title": "Način vadbe",
+      "summary": "Izmenjujte navedene artikulacije; ostanite sproščeni in nikoli ne silite.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Tri artikulacije"
+        },
+        {
+          "kind": "list",
+          "ordered": true,
+          "items": [
+            "Legato–louré: note povežite, vsak začetek tona pa rahlo poudarite.",
+            "Prstni staccato — ločene note.",
+            "Legatissimo — zelo povezane note."
+          ]
+        },
+        {
+          "kind": "paragraph",
+          "text": "Počasno vadbo izvajajte sproščeno, prisluhnite zvoku in nikoli ne silite. Prste držite zaobljene in rahlo dvignjene nad klaviaturo, vsako tipko pritisnite globoko, vendar brez trdote, zapestje in roka pa naj ostaneta popolnoma sproščena."
+        }
+      ]
+    },
+    "tenues-deux-mains": {
+      "title": "Zadržani toni — Obe roki",
+      "summary": "V taktu 4/4 vsaka roka zadrži celinko štiri dobe in hkrati z drugimi prsti igra ponavljajoči se ton. Prst, ki drži ton, naj ostane pritisnjen.",
+      "practiceTips": [
+        "V vsaki roki zadržite eno celinko vse štiri dobe.",
+        "Po osminki pavze enakomerno igrajte ponavljajoči se ton z drugimi prsti in ne spustite prsta, ki drži celinko."
+      ]
+    },
+    "tenues-grandes-mains": {
+      "title": "Zadržani toni — Samo za velike roke",
+      "summary": "Samo za velike roke. Znotraj vsake roke palec drži celo noto, drugi prsti pa ponavljajo noto, oddaljeno za seksto. Vadi šest natisnjenih taktov; »etc.« označuje mesta, kjer je vzorec skrajšan. Roke nikoli ne raztegni na silo.",
+      "practiceTips": [
+        "Upoštevaj zapisane tone in ključe; ključ se med vajo spremeni.",
+        "Celo noto drži pritisnjeno, ponovitve pa igraj nežno in brez napenjanja roke."
+      ]
+    },
+    "conseils-gammes": {
+      "title": "Kako vaditi lestvice",
+      "summary": "Zapomni si oba položaja palca pri vsaki lestvici. Določata začetni prst ter vrstni red skupin treh in štirih prstov.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Pravila prstnega reda v tej metodi"
+        },
+        {
+          "kind": "list",
+          "ordered": true,
+          "items": [
+            "Palec naj ostane na belih tipkah.",
+            "Če se lestvica začne na beli tipki, desna roka začne s palcem, leva pa z mezincem. Pri H-duru in h-molu leva roka začne s četrtim prstom, da palec ne zadene fis.",
+            "Če se lestvica začne na črni tipki, postavi roko tako, da palec zaigra prvo naslednjo belo tipko.",
+            "Izmenjuj skupine treh in štirih prstov. Zaporedje se lahko obrne, da se palec izogne črnim tipkam: desna 123 1234 123 ali 1234 123 1234; leva 321 4321 321."
+          ]
+        },
+        {
+          "kind": "paragraph",
+          "text": "Začni počasi, z ločenima rokama. Igraj legato pri mp, tipke pritisni do konca in palec gladko podrsaj. Ko združiš roki, hkrati zaigraj ustrezne tone."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Za enakomeren zvok in brez opiranja na palca vadi po tri ali štiri tone, kot kaže primer na natisnjeni strani 50."
+        }
+      ]
+    },
+    "rhythm-syncopation": {
+      "title": "Ritem in sinkope",
+      "summary": "Začni počasi, nato pa postopoma povečuj hitrost. Natančno upoštevaj zapisane ritme.",
+      "theoryBlocks": [
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Sinkope",
+          "text": "Vsako sinkopo močno poudari in predvsem ne hiti."
+        }
+      ]
+    },
+    "p24-gamme-do-majeur": {
+      "title": "Lestvica C-dur",
+      "summary": "Pripravljalne vaje (vsaka 4×), lestvica v 2 oktavah, terce, decime, sekste in kadence."
+    },
+    "p24-gamme-la-mineur": {
+      "title": "Lestvica a-mol",
+      "summary": "Harmonični mol (zvišana 7. stopnja): pripravljalne vaje, lestvica v 2 oktavah, terce, decime, sekste in kadence. Pazi na gis."
+    },
+    "p25-gamme-sol-majeur": {
+      "title": "Lestvica G-dur",
+      "summary": "Pripravljalne vaje (vsaka 4×), lestvica v 2 oktavah, terce, decime, sekste in kadence."
+    },
+    "p25-gamme-mi-mineur": {
+      "title": "Lestvica e-mol",
+      "summary": "Harmonični mol (zvišana 7. stopnja): pripravljalne vaje, lestvica v 2 oktavah, terce, decime, sekste in kadence. Pazi na dis."
+    },
+    "p26-gamme-re-majeur": {
+      "title": "Lestvica D-dur",
+      "summary": "Pripravljalne vaje (vsaka 4×), lestvica v 2 oktavah, terce, decime, sekste in kadence."
+    },
+    "p26-gamme-si-mineur": {
+      "title": "Lestvica h-mol",
+      "summary": "Harmonični mol (zvišana 7. stopnja): pripravljalne vaje, lestvica v 2 oktavah, terce, decime, sekste in kadence. Pazi na ais; leva roka začne s 4. prstom."
+    },
+    "p27-gamme-la-majeur": {
+      "title": "Lestvica A-dur",
+      "summary": "Pripravljalne vaje (vsaka 4×), lestvica v 2 oktavah, terce, decime, sekste in kadence."
+    },
+    "p27-gamme-fa-diese-mineur": {
+      "title": "Lestvica fis-mol",
+      "summary": "Harmonični mol (zvišana 7. stopnja): pripravljalne vaje, lestvica v 2 oktavah, terce, decime, sekste in kadence. Pazi na eis; začetek na črnih tipkah."
+    },
+    "p28-gamme-mi-majeur": {
+      "title": "Lestvica E-dur",
+      "summary": "Pripravljalne vaje (vsaka 4×), lestvica v 2 oktavah, terce, decime, sekste in kadence."
+    },
+    "p28-gamme-ut-diese-mineur": {
+      "title": "Lestvica cis-mol",
+      "summary": "Harmonični mol (zvišana 7. stopnja): pripravljalne vaje, lestvica v 2 oktavah, terce, decime, sekste in kadence. Pazi na his; začetek na črnih tipkah."
+    },
+    "p29-gamme-si-majeur": {
+      "title": "Lestvica H-dur (ali Ces-dur)",
+      "summary": "Pripravljalne vaje (vsaka 4×), lestvica v 2 oktavah, terce, decime, sekste in kadence. Leva roka začne s 4. prstom. Enharmonična s Ces-durom; kadenca na PDF str. 30."
+    },
+    "p30-gamme-sol-diese-mineur": {
+      "title": "Lestvica gis-mol (ali as-mol)",
+      "summary": "Harmonični mol (zvišana 7. stopnja): pripravljalne vaje, lestvica v 2 oktavah, terce, decime, sekste in kadence. Pazi na fisis (Fx). Enharmonična z as-molom."
+    },
+    "p31-gamme-sol-bemol-majeur": {
+      "title": "Lestvica Ges-dur (ali Fis-dur)",
+      "summary": "Pripravljalne vaje (vsaka 4×), lestvica v 2 oktavah, terce, decime, sekste in kadence. Enharmonična s Fis-durom (6 nižajev / 6 višajev); kadenca na PDF str. 32."
+    },
+    "p32-gamme-mi-bemol-mineur": {
+      "title": "Lestvica es-mol (ali dis-mol)",
+      "summary": "Harmonični mol (zvišana 7. stopnja): pripravljalne vaje, lestvica v 2 oktavah, terce, decime, sekste in kadence. Pazi na d (D♮). Enharmonična z dis-molom."
+    },
+    "p33-gamme-re-bemol-majeur": {
+      "title": "Lestvica Des-dur (ali Cis-dur)",
+      "summary": "Pripravljalne vaje (vsaka 4×), lestvica v 2 oktavah, terce, decime, sekste in kadence. Enharmonična s Cis-durom (5 nižajev / 5 višajev); kadenca na PDF str. 34."
+    },
+    "p34-gamme-si-bemol-mineur": {
+      "title": "Lestvica b-mol (ali ais-mol)",
+      "summary": "Harmonični mol (zvišana 7. stopnja): pripravljalne vaje, lestvica v 2 oktavah, terce, decime, sekste in kadence. Pazi na a (A♮). Enharmonična z ais-molom."
+    },
+    "p16-poignet-decontraction-guide": {
+      "title": "Teorija — Sproščanje zapestja",
+      "summary": "3 koraki za težo roke in uporabo pedala.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Sproščanje zapestja z navpičnim gibom"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Uporabi naravno težo roke in dlani za poln ton brez otrdelosti zapestja."
+        },
+        {
+          "kind": "list",
+          "ordered": true,
+          "items": [
+            "Dvigni roko s popolnoma sproščenim zapestjem.",
+            "Pusti, da roka in dlan padeta na tipke s svojo lastno težo.",
+            "Ko prsti pritisnejo tipke, se zapestje mehko spusti pod raven tipkovnice."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Namig za pedal",
+          "text": "Pedal pritisni ob dvigu roke in ga spusti natančno ob udarcu naslednjega akorda."
+        }
+      ]
+    },
+    "p16-decontraction-1": {
+      "title": "Sproščanje — Vaja 1",
+      "summary": "Počasne celinke v 2/2 (C–G–C) na 4 dobe."
+    },
+    "p16-decontraction-2-3": {
+      "title": "Sproščanje — Vaja 2–3",
+      "summary": "Terce (2/2) in oktave (4/4) z oznakami pedala."
+    },
+    "p16-decontraction-4": {
+      "title": "Sproščanje — Vaja 4 (A)",
+      "summary": "2/4: poudari 1. noto in dvigni 2. z zapestjem. Prstni redi B, C, D."
+    },
+    "p16-decontraction-5": {
+      "title": "Sproščanje — Vaja 5",
+      "summary": "2/4: trinotne skupine legato–staccato (A/B)."
+    },
+    "p16-decontraction-6": {
+      "title": "Sproščanje — Vaja 6 (A)",
+      "summary": "2/4: vezane in dvignjene terce (različica B)."
+    },
+    "p17-poignet-rebondissement-guide": {
+      "title": "Teorija — Odboj zapestja (Staccato)",
+      "summary": "2 koraka za prožen staccato iz zapestja.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Sproščanje zapestja z odbojem (Staccato)"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Razvij natančen, prožen odbojni udarec iz zapestja ob mirni roki."
+        },
+        {
+          "kind": "list",
+          "ordered": true,
+          "items": [
+            "Dlan drži skoraj navpično nad tipko, podlaht nekoliko višje kot običajno.",
+            "Dlan hitro in natančno spusti ter jo takoj odbij nazaj v začetni položaj."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Hitrost in lahkotnost",
+          "text": "Začni zelo počasi; odseke Vite/Plus vite pospeši šele ob prostem odboju (pp leggiero)."
+        }
+      ]
+    },
+    "p17-rebondissement-1": {
+      "title": "Odboj — Vaja 1",
+      "summary": "Zelo počasi v 4/4: staccatissimo-32-inke s pavzami."
+    },
+    "p17-rebondissement-2": {
+      "title": "Odboj — Vaja 2",
+      "summary": "Skupine 2/3/4 poudarjenih 32-ink ter Vite pp leggiero."
+    },
+    "p17-rebondissement-3": {
+      "title": "Odboj — Vaja 3",
+      "summary": "Staccatissimo terce (1/2/3/5) s Plus vite pp."
+    },
+    "p17-rebondissement-4": {
+      "title": "Odboj — Vaja 4",
+      "summary": "Staccatissimo oktave (1/2/3/5) s Plus vite pp."
+    },
+    "p18-passage-pouce-guide": {
+      "title": "Teorija — Prehod palca",
+      "summary": "Sheme C–D–E–F drsenja in vrtenja zapestja.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Prehod palca in gibljivost zapestja"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Osnova za lestvice in arpeggie v dveh fazah (C–D–E–F)."
+        },
+        {
+          "kind": "list",
+          "ordered": true,
+          "items": [
+            "Drsenje palca pod dlanjo s prsti in komolcem kot opornima točkama.",
+            "Vrtenje zapestja okoli palca: ob udarcu na F se zapestje poravna za 2. prst na G."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Pod 3. in 4. prstom",
+          "text": "Gibanje pod 3. prstom je povsem enako kot pod 4. prstom."
+        }
+      ]
+    },
+    "p19-glissement-3doigts-1": {
+      "title": "Drsenje (3 prsti) — Vaja 1",
+      "summary": "Drži Cis–Dis, palec igra staccatissimo v 4 ponovljenih taktih."
+    },
+    "p19-glissement-3doigts-2-7": {
+      "title": "Drsenje (3 prsti) — Vaja 2–7",
+      "summary": "Držani dvozvočji v 3/4; ponovi 2–3×."
+    },
+    "p19-glissement-3doigts-8": {
+      "title": "Drsenje (3 prsti) — Vaja 8",
+      "summary": "Osminske triole v 3/4 od Cis–Dis na bele tipke."
+    },
+    "p19-glissement-3doigts-9": {
+      "title": "Drsenje (3 prsti) — Vaja 9",
+      "summary": "Osminske triole v 3/4 proti Des–Es."
+    },
+    "p19-glissement-variantes-8-9": {
+      "title": "Različice za št. 8 in 9",
+      "summary": "Ponovljene 16-inke v 2/4 za gladko drsenje."
+    },
+    "p20-glissement-4doigts-1-4": {
+      "title": "Drsenje (4 prsti) — Vaja 1–4",
+      "summary": "Držani trozvoki v 3/4 (3# do 3b); ponovi 2–3×."
+    },
+    "p20-glissement-4doigts-5": {
+      "title": "Drsenje (4 prsti) — Vaja 5",
+      "summary": "16-inke v 3/4 od 3 višajev do 1 višaja."
+    },
+    "p20-glissement-4doigts-6": {
+      "title": "Drsenje (4 prsti) — Vaja 6",
+      "summary": "16-inke v 3/4 od belih tipk do 1 in 3 nižajev."
+    },
+    "p21-glissement-4doigts-7-8": {
+      "title": "Drsenje (4 prsti) — Vaja 7–8",
+      "summary": "16-inke v 2/4 s ponovitvami 3×, 3× in 2×."
+    },
+    "p21-rotation-poignet-1-3": {
+      "title": "Vrtenje zapestja — Vaja 1–3",
+      "summary": "Držani palec v 3/4 s staccatissimo skoki."
+    },
+    "p21-rotation-poignet-4": {
+      "title": "Vrtenje zapestja — Vaja 4",
+      "summary": "Osminke okoli palca v 3/4 z 2× ponovitvami."
+    },
+    "p21-rotation-poignet-5": {
+      "title": "Vrtenje zapestja — Vaja 5",
+      "summary": "16-inke v 4/4 s prvim taktom 2×."
+    },
+    "p22-recap-1": {
+      "title": "Povzetek — Vaja 1 (A, Legato)",
+      "summary": "Legato etuda v 4/4. Različici B/C “etc.” nista razširjeni."
+    },
+    "p22-recap-2": {
+      "title": "Povzetek — Vaja 2 (A)",
+      "summary": "4 dolgi tiskani takti (10/4, 12/4, 10/4, 12/4). B–E “etc.”."
+    },
+    "p22-recap-3": {
+      "title": "Povzetek — Vaja 3 (A)",
+      "summary": "12/8 v basovskem ključu (LR tisk, DR +8va); takt 1 4×. B “etc.”."
+    },
+    "p22-recap-4": {
+      "title": "Povzetek — Vaja 4",
+      "summary": "16 taktov 16-ink v 2/4."
+    },
+    "p22-recap-5": {
+      "title": "Povzetek — Vaja 5",
+      "summary": "8 taktov v 2/4 v basovskem ključu (LR tisk, DR +8va)."
+    },
+    "p35-gamme-la-bemol-majeur": {
+      "title": "Lestvica As-dur",
+      "summary": "Pripravljalne vaje (4×), lestvica v 2 oktavah, terce, decime, sekste in kadence. 4 nižaji; kadenca na PDF str. 36."
+    },
+    "p36-gamme-fa-mineur": {
+      "title": "Lestvica f-mol",
+      "summary": "Harmonični mol (zvišana 7. stopnja): vaje, 2 oktavi, terce, decime, sekste in kadence. Pazi na e♮."
+    },
+    "p37-gamme-mi-bemol-majeur": {
+      "title": "Lestvica Es-dur",
+      "summary": "Pripravljalne vaje (4×), lestvica v 2 oktavah, terce, decime, sekste in kadence. 3 nižaji; kadenca na PDF str. 38."
+    },
+    "p38-gamme-ut-mineur": {
+      "title": "Lestvica c-mol",
+      "summary": "Harmonični mol (zvišana 7. stopnja): vaje, 2 oktavi, terce, decime, sekste in kadence. Pazi na h♮."
+    },
+    "p39-gamme-si-bemol-majeur": {
+      "title": "Lestvica B-dur",
+      "summary": "Pripravljalne vaje (4×), lestvica v 2 oktavah, terce, decime, sekste in kadence. 2 nižaja; kadenca na PDF str. 40."
+    },
+    "p40-gamme-sol-mineur": {
+      "title": "Lestvica g-mol",
+      "summary": "Harmonični mol (zvišana 7. stopnja): vaje, 2 oktavi, terce, decime, sekste in kadence. Pazi na fis."
+    },
+    "p41-gamme-fa-majeur": {
+      "title": "Lestvica F-dur",
+      "summary": "Pripravljalne vaje (4×), lestvica v 2 oktavah, terce, decime, sekste in kadence. 1 nižaj; D.R. 1-2-3-4-1; kadenca na PDF str. 42."
+    },
+    "p42-gamme-re-mineur": {
+      "title": "Lestvica d-mol",
+      "summary": "Harmonični mol (zvišana 7. stopnja): vaje, 2 oktavi, terce, decime, sekste in kadence. Pazi na cis."
+    },
+    "p43-formules-contraire": {
+      "title": "Obrazec lestvice št. 1 — Protigibanje",
+      "summary": "Protigibanje v oktavi in kratki vzorci etc. v tercah in sekstah (8va)."
+    },
+    "p43-formules-2-octaves": {
+      "title": "Obrazec lestvice št. 2 — Dve oktavi (2/4)",
+      "summary": "C-dur v dveh oktavah vzporedno (L.R. oktavo nižje), 2/4 osminke."
+    },
+    "p43-formules-3-octaves": {
+      "title": "Obrazec lestvice št. 3 — Tri oktave (6/8)",
+      "summary": "C-dur v treh oktavah vzporedno, 6/8 osminke."
+    },
+    "p43-formules-4-octaves": {
+      "title": "Obrazec lestvice št. 4 — Štiri oktave (2/4)",
+      "summary": "C-dur v štirih oktavah vzporedno, 2/4 šestnajstinke (z 8va)."
+    },
+    "p44-gammes-fusees": {
+      "title": "Hitre lestvice (Gammes fusées, št. 5–7)",
+      "summary": "Hitre lestvice v 1 in 2 oktavah z dvaintridesetinkami; št. 7 vadi 3 končne prstne rede (1, 2, 3)."
+    },
+    "p44-preparation-chromatique": {
+      "title": "Priprava na kromatične lestvice (A–F)",
+      "summary": "Šest kratkih ponavljajočih se vaj (A–F) za dva glavna kromatična prstna reda (a zapisan)."
+    },
+    "p45-chromatique-unisson": {
+      "title": "Kromatična lestvica št. 1 — V oktavah",
+      "summary": "Kromatična lestvica v 2 oktavah v 6/8 v oktavah (prstni red a)."
+    },
+    "p45-chromatique-10me-maj": {
+      "title": "Kromatična lestvica št. 2 — Velika decima",
+      "summary": "Kromatična lestvica v 2 oktavah v velikih decimah (D.R. E4, L.R. C3)."
+    },
+    "p45-chromatique-10me-min": {
+      "title": "Kromatična lestvica št. 3 — Mala decima",
+      "summary": "Kromatična lestvica v 2 oktavah v malih decimah (D.R. Eb4, L.R. C3)."
+    },
+    "p46-chromatique-6te-maj": {
+      "title": "Kromatična lestvica št. 4 — Velika seksta (C4 / E3)",
+      "summary": "Kromatična lestvica »6te majeure« (natisnjen obrat velike terce: D.R. C4, L.R. E3)."
+    },
+    "p46-chromatique-6te-min": {
+      "title": "Kromatična lestvica št. 5 — Mala seksta (C4 / Eb3)",
+      "summary": "Kromatična lestvica »6te mineure« (natisnjen obrat male terce: D.R. C4, L.R. Eb3)."
+    },
+    "p46-chromatique-contraire": {
+      "title": "Kromatična lestvica št. 6 — Protigibanje",
+      "summary": "Kromatična lestvica v 2 oktavah v protigibanju iz C4."
+    },
+    "p47-arpeges-prep-1": {
+      "title": "Pripravljalna vaja za arpeggie št. 1",
+      "summary": "Prehod palca kot pri lestvicah, le širše (E-dur / C-dur, 3/4)."
+    },
+    "p47-arpeges-prep-2": {
+      "title": "Pripravljalna vaja za arpeggie št. 2",
+      "summary": "Samo za velike roke — vaditi vsako roko posebej (3/4)."
+    },
+    "p47-arpeges-prep-3": {
+      "title": "Pripravljalna vaja za arpeggie št. 3",
+      "summary": "Od Počasi (3/4, f/mp) do Hitreje (4/4, 2×)."
+    },
+    "p48-arpeges-prep-4": {
+      "title": "Pripravljalna vaja za arpeggie št. 4",
+      "summary": "Prehod palca med G-durom in Es-durom (3/4 do 4/4)."
+    },
+    "p48-arpeges-prep-5": {
+      "title": "Pripravljalna vaja za arpeggie št. 5",
+      "summary": "Niz osmink v C-duru (4/4)."
+    },
+    "p48-arpeges-prep-6": {
+      "title": "Pripravljalna vaja za arpeggie št. 6",
+      "summary": "Razloženi trozvoki navzgor in navzdol v C-duru (2 sistema)."
+    },
+    "p49-arpeges-speciaux-1": {
+      "title": "Posebna vaja št. 1 (Osnovni položaj)",
+      "summary": "Uporabi za vsak arpeggio: Počasi (3/4), Zelo zmerno (3/4), Precej živahno (4/4). Leva roka igra oktavo nižje."
+    },
+    "p49-arpeges-speciaux-2": {
+      "title": "Posebna vaja št. 2 (Osnovni položaj)",
+      "summary": "Uporabi za vsak arpeggio: Počasi (3/4), Zelo zmerno (3/4), Precej živahno (4/4). Leva roka igra oktavo nižje."
+    },
+    "p49-arpeges-speciaux-3": {
+      "title": "Posebna vaja št. 3 (1. obrat)",
+      "summary": "Uporabi za vsak arpeggio: Počasi (3/4), Zelo zmerno (3/4), Precej živahno (4/4). Leva roka igra oktavo nižje."
+    },
+    "p50-arpeges-speciaux-4": {
+      "title": "Posebna vaja št. 4 (1. obrat)",
+      "summary": "Uporabi za vsak arpeggio: Počasi (3/4), Zelo zmerno (3/4), Precej živahno (4/4). Leva roka igra oktavo nižje."
+    },
+    "p50-arpeges-speciaux-5": {
+      "title": "Posebna vaja št. 5 (2. obrat)",
+      "summary": "Uporabi za vsak arpeggio: Počasi (3/4), Zelo zmerno (3/4), Precej živahno (4/4). Leva roka igra oktavo nižje."
+    },
+    "p50-arpeges-speciaux-6": {
+      "title": "Posebna vaja št. 6 (2. obrat)",
+      "summary": "Uporabi za vsak arpeggio: Počasi (3/4), Zelo zmerno (3/4), Precej živahno (4/4). Leva roka igra oktavo nižje."
+    },
+    "p51-arpeges-regles-doigtes": {
+      "title": "Teorija — Splošna pravila prstnega reda za arpeggie",
+      "summary": "Pravila postavitve palca za obe roki iz tabele arpeggiev.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Splošna pravila prstnega reda"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Za vse durove in molove arpeggie čez dve oktavi veljata dve pravili:"
+        },
+        {
+          "kind": "list",
+          "ordered": true,
+          "items": [
+            "Desna roka: palec (1) postavi na prvo belo tipko.",
+            "Leva roka: palec (1) postavi na zadnjo belo tipko (na prvo, če je samo ena)."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Nasvet",
+          "text": "V tabelah igra leva roka oktavo nižje od zapisa."
+        }
+      ]
+    },
+    "p51-tableau-majeurs-fond": {
+      "title": "Tabela durovih arpeggiev — Osnovni položaj",
+      "summary": "Vseh 12 durovih tonalitet čez 2 oktavi (leva roka oktavo nižje)."
+    },
+    "p51-tableau-majeurs-1er": {
+      "title": "Tabela durovih arpeggiev — 1. obrat",
+      "summary": "Vseh 12 durovih tonalitet čez 2 oktavi (leva roka oktavo nižje)."
+    },
+    "p51-tableau-majeurs-2e": {
+      "title": "Tabela durovih arpeggiev — 2. obrat",
+      "summary": "Vseh 12 durovih tonalitet čez 2 oktavi (leva roka oktavo nižje)."
+    },
+    "p52-tableau-mineurs-fond": {
+      "title": "Tabela molovih arpeggiev — Osnovni položaj",
+      "summary": "Vseh 12 molovih tonalitet čez 2 oktavi (leva roka oktavo nižje)."
+    },
+    "p52-tableau-mineurs-1er": {
+      "title": "Tabela molovih arpeggiev — 1. obrat",
+      "summary": "Vseh 12 molovih tonalitet čez 2 oktavi (leva roka oktavo nižje)."
+    },
+    "p52-tableau-mineurs-2e": {
+      "title": "Tabela molovih arpeggiev — 2. obrat",
+      "summary": "Vseh 12 molovih tonalitet čez 2 oktavi (leva roka oktavo nižje)."
+    },
+    "p53-arp7-prep-1-fond": {
+      "title": "Dominantni septakord arpeggii — I (Osnovni položaj)",
+      "summary": "Zelo počasi, roki posebej na G7 (6/8)."
+    },
+    "p53-arp7-prep-1-1er": {
+      "title": "Dominantni septakord arpeggii — I (1. obrat)",
+      "summary": "Zelo počasi, roki posebej na G7 (6/8)."
+    },
+    "p54-arp7-prep-1-2e": {
+      "title": "Dominantni septakord arpeggii — I (2. obrat)",
+      "summary": "Zelo počasi, roki posebej na G7 (6/8)."
+    },
+    "p54-arp7-prep-1-3e": {
+      "title": "Dominantni septakord arpeggii — I (3. obrat)",
+      "summary": "Zelo počasi, roki posebej na G7 (6/8)."
+    },
+    "p54-arp7-prep-2-vite": {
+      "title": "Dominantni septakord arpeggii — II (Hitro, skupaj)",
+      "summary": "Hitro (2/4, skupaj): vsak takt 2× v vseh 4 položajih G7."
+    },
+    "p55-tableau-arp7-dieses": {
+      "title": "Tabela dominantnih septakordov — Višaji",
+      "summary": "C (G7), G (D7), D (A7), A (E7), E (B7), H/Ces (F#7): 3 oktave in začetki obratov (etc.)."
+    },
+    "p56-tableau-arp7-bemols": {
+      "title": "Tabela dominantnih septakordov — Nižaji",
+      "summary": "Ges/Fis (Db7), Des/Cis (Ab7), As (Eb7), Es (Bb7), B (F7), F (C7): enako v molu."
+    },
+    "p06-rythme-01-06": {
+      "title": "Ritmične vaje (1–6)",
+      "summary": "Šest vzorcev v 4/4 s punktiranimi osminkami in šestnajstinkami; oznake »etc.« ohranjene."
+    },
+    "p06-rythme-07-12": {
+      "title": "Ritmične vaje (7–12)",
+      "summary": "Šest vzorcev v 2/4 in 4/4 z delitvami in arpeggi."
+    },
+    "p07-mesures-composees-13-19": {
+      "title": "Sestavljeni takti (13–19)",
+      "summary": "Sedem vaj v 6/8, 9/8 in 12/8 (podvojena stran PDF 9)."
+    },
+    "p07-syncopes-20-23": {
+      "title": "Sinkope (20–23)",
+      "summary": "Štiri vaje za sinkope v 3/4, 4/4 in 6/8. Vsako sinkopo močno poudari brez hitenja."
+    },
+    "p08-articulations-01-07": {
+      "title": "Artikulacijske vaje (1–7)",
+      "summary": "Sistem Chopin–Van de Velde (E–F#–G#–A#–H) z Legatissimo in Staccato (podvojena PDF 10)."
+    },
+    "p08-legato-staccato-08-11": {
+      "title": "Legato–Staccato (8–11)",
+      "summary": "Štiri vaje v E-duru (4/4 in 12/8); ponovitve »%« so izpisane."
+    },
+    "p11-articulations-12-15": {
+      "title": "Artikulacijske vaje nadalj. (12–15)",
+      "summary": "Nadaljevanje v C-duru s 12/8 vzorci in šestnajstinkami legato/staccato."
+    },
+    "p12-trille-01-06": {
+      "title": "Priprava na trilček (1–6)",
+      "summary": "Šest dvoglasnih vaj z ležečim tonom in gibljivimi prsti."
+    },
+    "p12-trille-07": {
+      "title": "Priprava na trilček (7)",
+      "summary": "Celotna šestnajstinska študija s kromatičnimi izmeničnimi toni v C-duru."
+    },
+    "p13-exercice-type-trille": {
+      "title": "Vzorčna vaja za trilček",
+      "summary": "Izmenjuj: mf zelo zmerno, staccato nekoliko hitreje, p legato hitro."
+    },
+    "p13-variantes-trille-a-f": {
+      "title": "Različice A–F in trilčki z menjavo prstov",
+      "summary": "Šest ritmičnih različic in štiri vaje z menjavo prstov."
+    },
+    "p14-echange-doigts-01-02": {
+      "title": "Menjava prstov (1–2)",
+      "summary": "Dve vaji v 12/8 in 6/8 z različicami A–F."
+    },
+    "p14-echange-doigts-03-06": {
+      "title": "Menjava prstov (3–6)",
+      "summary": "Štirje simetrični 4/4 vzorci z različicami v 6/8 in 4/4."
+    },
+    "p15-notes-repetees-01-04": {
+      "title": "Ponovljeni toni (1–4)",
+      "summary": "Štiri vaje z različnimi prstnimi redi (A–C pri 1–3; celotni A in vodniki B–F pri 4)."
+    },
+    "p15-notes-repetees-05-09": {
+      "title": "Ponovljeni toni (5–9)",
+      "summary": "Pet vaj v 6/8, 4/4, 9/8 in 3/4 ter kromatični vezani pari (št. 9)."
+    },
+    "p57-prep-tierces-1": {
+      "title": "Priprava na terce — Vaja 1 (Neme note)",
+      "summary": "Vadite zelo počasi z nemimi držanimi toni in staccato tercami; prstni red a) nato b)."
+    },
+    "p57-prep-tierces-2": {
+      "title": "Priprava na terce — Vaja 2 (Modéré)",
+      "summary": "Stopnjevite dvojne terce v 4/4 s prstnim redom a) in b)."
+    },
+    "p58-prep-tierces-3ab": {
+      "title": "Priprava na terce — Vaja 3a–3b (Triole)",
+      "summary": "Vaji 3a (četrtinske triole) in 3b (osminske triole) za hkratni udarec."
+    },
+    "p58-prep-tierces-4-5": {
+      "title": "Priprava na terce — Vaja 4–5 (Osminke in šestnajstinke)",
+      "summary": "Terce v osminkah (Vaja 4) in šestnajstinkah (Vaja 5); l.r. oktavo nižje."
+    },
+    "p58-prep-tierces-6": {
+      "title": "Priprava na terce — Vaja 6a–6c (Ritmični vzorci)",
+      "summary": "Trije ritmični vzorci 6a, 6b, 6c (z etc.) za vse lestvice v tercah."
+    },
+    "p59-tierces-majeures-dieses": {
+      "title": "Durove lestvice v tercah (C, G, D, A, E, H)",
+      "summary": "Šest durovih lestvic v tercah (C, G, D, A, E, H) z izvirnimi prstnimi redi."
+    },
+    "p60-tierces-majeures-bemols": {
+      "title": "Durove lestvice v tercah (Ges, Des, As, Es, B, F)",
+      "summary": "Šest nižajevnih lestvic in F-dur v tercah."
+    },
+    "p61-tierces-mineures-dieses": {
+      "title": "Molove lestvice v tercah (a, e, h, fis, cis, gis)",
+      "summary": "Šest harmoničnih molovih lestvic v tercah (a, e, h, fis, cis, gis); pazi na fisis."
+    },
+    "p62-tierces-mineures-bemols": {
+      "title": "Molove lestvice v tercah (es, b, f, c, g, d)",
+      "summary": "Šest harmoničnih molovih lestvic v tercah (es, b, f, c, g, d)."
+    },
+    "p63-chromatiques-tierces": {
+      "title": "Kromatične lestvice v tercah (Vaji 1–2)",
+      "summary": "Kromatične velike (Vaja 1) in male terce (Vaja 2) z drsenjem palca in kazalca."
+    },
+    "p63-gammes-quartes": {
+      "title": "Lestvice v kvartah (Vaje 3–5)",
+      "summary": "Diatonični (Vaji 3–4) in kromatična kvarta (Vaja 5)."
+    },
+    "p64-sixtes-6-7": {
+      "title": "Sekste — Vaji 6–7 (Prosti pad, 2/4)",
+      "summary": "Sekste s sproščenim padcem zapestja v 2/4."
+    },
+    "p64-sixtes-8-9": {
+      "title": "Sekste — Vaji 8–9 (Zadržani in ponovljeni toni)",
+      "summary": "Vaje zadržanih in ponovljenih sekst (z etc.)."
+    },
+    "p64-sixtes-10": {
+      "title": "Sekste — Vaja 10 (Lestvica C-dur)",
+      "summary": "Lestvica C-dur v sekstah z obema rokama."
+    },
+    "p65-staccato-tierces": {
+      "title": "Dvojni toni staccato — Terce (Vaje 1–3)",
+      "summary": "Staccato terce: odboj zapestja, triole in hitre pp osminke."
+    },
+    "p65-staccato-sixtes": {
+      "title": "Dvojni toni staccato — Sekste (Vaje 4–6)",
+      "summary": "Staccato sekste: odboj zapestja, triole in hitre pp osminke."
+    },
+    "p66-staccato-octaves": {
+      "title": "Dvojni toni staccato — Oktave (Vaje 7–9)",
+      "summary": "Staccato oktave: v Vaji 7 l.r. dve oktavi nižje; triole v Vajah 8–9."
+    },
+    "p66-gammes-octaves": {
+      "title": "Lestvice v oktavah (Vaji 10–11)",
+      "summary": "Lestvice v oktavah: C-dur v 2 oktavah (Vaja 10) in kromatična (Vaja 11) s 4. prstom na črnih."
+    },
+    "p67-octaves-liees-1": {
+      "title": "Vezane oktave — Palec in Vaja 1",
+      "summary": "Pripravljalna vaja palca in Vaja 1 z držanim 5./4. prstom."
+    },
+    "p67-octaves-liees-2": {
+      "title": "Vezane oktave — Vaja 2 (Modéré)",
+      "summary": "Vezane oktave po stopnjah in lestvica C-dur."
+    },
+    "p68-octaves-liees-3": {
+      "title": "Vezane oktave — Vaja 3 (Kromatično, Modéré)",
+      "summary": "Kromatične vezane oktave z mehko menjavo 4–5."
+    },
+    "p68-octaves-liees-4": {
+      "title": "Vezane oktave — Vaja 4 (Kromatična lestvica)",
+      "summary": "Kromatična lestvica v 2 oktavah v vezanih oktavah (ključa F–G–F)."
+    },
+    "p72-extension-1": {
+      "title": "Razteg 1–2 / 5–4 · 4/4 (PDF 72)",
+      "summary": "Natisnjeni razteg vadite z obema rokama ter ohranite note in ritem.",
+      "practiceTips": [
+        "Vsako vajo ponovite osemkrat, kot je prikazano v primeru na strani 3."
+      ]
+    },
+    "p76-extension-6-8": {
+      "title": "Razteg 1–2 / 5–4 · 6/8 (PDF 76)",
+      "summary": "Natisnjeni razteg vadite z obema rokama ter ohranite note in ritem."
+    },
+    "p77-extension": {
+      "title": "Razteg 1–2 / 5–4 · 4/4 (PDF 77)",
+      "summary": "Natisnjeni razteg vadite z obema rokama ter ohranite note in ritem."
+    },
+    "p79-extension": {
+      "title": "Razteg 1–2 / 5–4 · 4/4 (PDF 79)",
+      "summary": "Natisnjeni razteg vadite z obema rokama ter ohranite note in ritem."
+    },
+    "p80-extension": {
+      "title": "Razteg 1–3 / 5–3 · 6/8 (PDF 80)",
+      "summary": "Natisnjeni razteg vadite z obema rokama ter ohranite note in ritem."
+    },
+    "p82-extension": {
+      "title": "Razteg 1–4 / 5–2 · 4/4 (PDF 82)",
+      "summary": "Natisnjeni razteg vadite z obema rokama ter ohranite note in ritem."
+    },
+    "p84-extension": {
+      "title": "Razteg 1–5 / 5–1 · 4/4 (PDF 84)",
+      "summary": "Natisnjeni razteg vadite z obema rokama ter ohranite note in ritem."
+    },
+    "p78-extension": {
+      "title": "Razteg 1–2 / 5–4 · 4/4 (PDF 78)",
+      "summary": "Igrajte z obema rokama v razmiku oktave in zadnji ton zadržite dve dobi."
+    },
+    "p90-rapprochement-24": {
+      "title": "Približevanje prstov · 24",
+      "summary": "Igrajte z obema rokama v razmiku oktave in zadnji ton zadržite dve dobi."
+    },
+    "p96-extension-32": {
+      "title": "Napredni raztegi · 32",
+      "summary": "Igrajte z obema rokama v razmiku oktave in zadnji ton zadržite dve dobi."
+    },
+    "p96-extension-33": {
+      "title": "Napredni raztegi · 33",
+      "summary": "Igrajte z obema rokama v razmiku oktave in zadnji ton zadržite dve dobi."
+    },
+    "p83-extension-12": {
+      "title": "Raztezanje prstov · 12",
+      "summary": "Igrajte v razmiku oktave in zadnji ton zadržite štiri dobe."
+    },
+    "p86-extension-17": {
+      "title": "Raztezanje prstov · 17",
+      "summary": "Igrajte v razmiku oktave in zadnji ton zadržite štiri dobe."
+    },
+    "p88-rapprochement-21": {
+      "title": "Približevanje prstov · 21",
+      "summary": "Igrajte v razmiku oktave in zadnji ton zadržite štiri dobe."
+    },
+    "p74-extension-2": {
+      "title": "Raztezanje prstov · 2",
+      "summary": "Igrajte v razmiku oktave in zadnji ton zadržite štiri dobe."
+    },
+    "p73-variations-sight-reading": {
+      "title": "Različice in branje z lista",
+      "theoryBlocks": [
+        {
+          "kind": "paragraph",
+          "text": "Ko osvojiš ritme in artikulacijo, ponovi vaje s tiskanimi različicami. Pri prvem branju na glas izgovarjaj imena not ter izmenjuj violinski in basovski ključ."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Na strani 25 preučite različice in nato hitreje zaigrajte izvirno vajo."
+        }
+      ]
+    },
+    "p77-advice-plante": {
+      "title": "Nasvet Francisa Plantéja",
+      "theoryBlocks": [
+        {
+          "kind": "paragraph",
+          "text": "Za muzikalno igranje je potrebna dobra tehnika. Zven klavirja oblikuje pianistov dotik, tudi če se instrument sprva zdi suh in enoličen."
+        }
+      ]
+    },
+    "p87-advice-legato": {
+      "title": "Zaobljena roka in legato",
+      "theoryBlocks": [
+        {
+          "kind": "paragraph",
+          "text": "Dlan drži zaobljeno in tipko napadi od blizu. Pritisni jo do konca in prst dvigni ob začetku naslednjega tona, da zvoke povežeš v legatu."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Tipk ne držite pritisnjenih po nepotrebnem, da se zvoki ne pomešajo. — H. Parent"
+        }
+      ]
+    },
+    "p89-advice-finger-pads": {
+      "title": "Igranje z blazinicami prstov",
+      "theoryBlocks": [
+        {
+          "kind": "paragraph",
+          "text": "Dlan naj bo sproščena in mehka nad tipkami, prsti pa zaobljeni. S prstno blazinico, ne z nohtom, pritisni na sredino tipke. — Philipp"
+        }
+      ]
+    },
+    "p91-advice-attentive-study": {
+      "title": "Zbrana vadba",
+      "theoryBlocks": [
+        {
+          "kind": "paragraph",
+          "text": "Tudi osnovne tehnične vaje zahtevajo pozornost. Mehansko premikanje prstov brez zbranosti je izguba časa. — Marmontel"
+        }
+      ]
+    },
+    "p93-advice-hand-isolation": {
+      "title": "Vadba z vsako roko posebej",
+      "theoryBlocks": [
+        {
+          "kind": "paragraph",
+          "text": "Težavno razpiranje ali približevanje vadi ločeno z vsako roko. Z enakomernim napadom dosežeš enakomeren zvok."
+        }
+      ]
+    },
+    "p95-advice-weak-fingers": {
+      "title": "Krepitev šibkejših prstov",
+      "theoryBlocks": [
+        {
+          "kind": "paragraph",
+          "text": "Pri vadbi tehnike nenehno krepite šibkejša prsta, četrtega in petega, ter ju visoko dvigujte. Vendar po tipkah nikoli ne udarjajte: moč ne pomeni grobosti. Klaviaturo je treba tako rekoč »gnesti«. — Paul Loyonnet"
+        }
+      ]
+    },
+    "p98-advice-difficult-extensions": {
+      "title": "Zahtevni razponi",
+      "theoryBlocks": [
+        {
+          "kind": "paragraph",
+          "text": "Težavne razmike vadi počasi in brez krča. Ob prvem znaku utrujenosti prenehaj."
+        }
+      ]
+    },
+    "p101-advice-light-touch": {
+      "title": "Rahel dotik",
+      "theoryBlocks": [
+        {
+          "kind": "paragraph",
+          "text": "Močni prsti ne smejo udarjati po tipkah kot s kijem. Dlan naj bo prosta, dotik pa lahek kot pero."
+        }
+      ]
+    },
+    "p97-extension-34": {
+      "title": "Napredni raztegi · 34",
+      "summary": "Igrajte v razmiku oktave in zadnji ton zadržite štiri dobe."
+    },
+    "p89-rapprochement-22": {
+      "title": "Približevanje prstov · 22",
+      "summary": "Igrajte z obema rokama v razmiku oktave in zadnji ton zadržite dve dobi."
+    },
+    "p93-rapprochement-28": {
+      "title": "Približevanje prstov · 28",
+      "summary": "Igrajte v razmiku oktave in zadnji ton zadržite štiri dobe."
+    },
+    "p98-extension-36": {
+      "title": "Napredni raztegi · 36",
+      "summary": "Igrajte z obema rokama v razmiku oktave in zadnji ton zadržite dve dobi."
+    },
+    "p99-extension-37": {
+      "title": "Napredni raztegi · 37",
+      "summary": "Igrajte z obema rokama v razmiku oktave in zadnji ton zadržite dve dobi."
+    },
+    "p71-staccato-legatissimo": {
+      "title": "Staccato · Legatissimo",
+      "summary": "Z levo roko igrajte staccato, nato z desno legatissimo, s prsti blizu tipk.",
+      "practiceTips": [
+        "Tipko spustite s hitrim, natančnim gibom prsta in zelo rahlim gibom zapestja. Roka naj miruje, a ostane sproščena.",
+        "Igrajte nekoliko hitreje. Prsti naj bodo blizu tipk; med notami prehajajte gladko in enakomerno, brez sunkov."
+      ]
+    },
+    "p75-extension-3": {
+      "title": "Raztezanje prstov · 3",
+      "summary": "Igrajte z obema rokama v razmiku oktave in zadnji ton zadržite dve dobi."
+    },
+    "p81-extension-9": {
+      "title": "Raztezanje prstov · 9",
+      "summary": "Igrajte v razmiku oktave in zadnji ton zadržite štiri dobe."
+    },
+    "p85-extension-15": {
+      "title": "Raztezanje prstov · 15",
+      "summary": "Igrajte v razmiku oktave in zadnji ton zadržite štiri dobe."
+    },
+    "p86-extension-18": {
+      "title": "Raztezanje prstov · 18",
+      "summary": "Igrajte v razmiku oktave in zadnji ton zadržite štiri dobe."
+    },
+    "p94-rapprochement-30": {
+      "title": "Približevanje prstov · 30",
+      "summary": "Igrajte v razmiku oktave in zadnji ton zadržite štiri dobe."
+    },
+    "p98-extension-35": {
+      "title": "Napredni raztegi · 35",
+      "summary": "Igrajte v razmiku oktave in zadnji ton zadržite štiri dobe."
+    },
+    "p100-doigts-faibles-38": {
+      "title": "Vaje za šibkejše prste · 38",
+      "summary": "Igrajte z obema rokama v razmiku oktave in zadnji ton zadržite dve dobi."
+    },
+    "p81-extension-10": {
+      "title": "Raztezanje prstov · 10 (9/8)",
+      "summary": "Roki naj bosta oktavo narazen. Osminke združujte po tri."
+    },
+    "p85-extension-16": {
+      "title": "Raztezanje prstov · 16 (6/8)",
+      "summary": "Roki naj bosta oktavo narazen. Osminke združujte po tri."
+    },
+    "p88-rapprochement-20": {
+      "title": "Približevanje prstov · 20 (6/8)",
+      "summary": "Roki naj bosta oktavo narazen. Osminke združujte po tri."
+    },
+    "p90-rapprochement-23": {
+      "title": "Približevanje prstov · 23 (6/8)",
+      "summary": "Roki naj bosta oktavo narazen. Osminke združujte po tri."
+    },
+    "p87-extension-19": {
+      "title": "Raztezanje prstov · 19 (9/8)",
+      "summary": "Roki naj bosta oktavo narazen. Osminke združujte po tri."
+    },
+    "p91-rapprochement-25": {
+      "title": "Približevanje prstov · 25 (12/8)",
+      "summary": "Roki naj bosta oktavo narazen. Osminke združujte po tri."
+    },
+    "p94-rapprochement-29": {
+      "title": "Približevanje prstov · 29 (9/8)",
+      "summary": "Roki naj bosta oktavo narazen. Osminke združujte po tri."
+    },
+    "p95-rapprochement-31": {
+      "title": "Približevanje prstov · 31 (4/4)",
+      "summary": "Igrajte z obema rokama v razmiku oktave in zadnji ton zadržite dve dobi."
+    },
+    "p103-alterations-45": {
+      "title": "Predznaki · 45 (2/4)",
+      "summary": "V vsakem taktu bodite pozorni na višaje in razvezaje."
+    },
+    "p103-alterations-44": {
+      "title": "Predznaki · 44 (2/4)",
+      "summary": "Pri igranju navzgor in navzdol pazite na višaje."
+    },
+    "p92-rapprochement-26": {
+      "title": "Približevanje prstov · 26 (6/8)",
+      "summary": "Roki naj bosta oktavo narazen. Osminke združujte po tri."
+    },
+    "p92-rapprochement-27": {
+      "title": "Približevanje prstov · 27 (4/4)",
+      "summary": "Igrajte v razmiku oktave in zadnji ton zadržite štiri dobe."
+    },
+    "p100-doigts-faibles-39": {
+      "title": "Vaje za šibkejše prste · 39",
+      "summary": "Igrajte z obema rokama v razmiku oktave in zadnji ton zadržite dve dobi."
+    },
+    "p83-extension-13": {
+      "title": "Raztezanje prstov · 13 (6/8)",
+      "summary": "Roki naj bosta oktavo narazen. Osminke združujte po tri."
+    },
+    "p102-alterations-42": {
+      "title": "Predznaki · 42 (3/8)",
+      "summary": "Pri igranju navzgor in navzdol pazite na višaje."
+    },
+    "p102-alterations-43": {
+      "title": "Predznaki · 43 (9/8)",
+      "summary": "V vsakem taktu bodite pozorni na višaje in razvezaje."
+    },
+    "p101-doigts-faibles-40": {
+      "title": "Vaje za šibkejše prste · 40",
+      "summary": "Natisnjen odlomek vaje 40; »etc.« označuje izpuščeno glasbo. Ne dodajajte not."
+    },
+    "p101-doigts-faibles-41": {
+      "title": "Vaje za šibkejše prste · 41",
+      "summary": "Natisnjen odlomek vaje 41; »etc.« označuje izpuščeno glasbo. Ne dodajajte not."
+    },
+    "p104-exercice-type": {
+      "title": "Vzorčna vaja",
+      "summary": "Šestnajstinke igrajte po štiri skupaj."
+    },
+    "p104-memoire-r01": {
+      "title": "Vaje na pamet · PDF 104/1",
+      "summary": "Natisnjene odlomke zaigrajte na pamet."
+    },
+    "p104-memoire-r02": {
+      "title": "Vaje na pamet · PDF 104/2",
+      "summary": "Natisnjene odlomke zaigrajte na pamet."
+    },
+    "p104-memoire-r03": {
+      "title": "Vaje na pamet · PDF 104/3",
+      "summary": "Natisnjene odlomke zaigrajte na pamet."
+    },
+    "p104-memoire-r04": {
+      "title": "Vaje na pamet · PDF 104/4",
+      "summary": "Natisnjene odlomke zaigrajte na pamet."
+    },
+    "p104-memoire-r05": {
+      "title": "Vaje na pamet · PDF 104/5",
+      "summary": "Natisnjene odlomke zaigrajte na pamet."
+    },
+    "p104-memoire-r06": {
+      "title": "Vaje na pamet · PDF 104/6",
+      "summary": "Natisnjene odlomke zaigrajte na pamet."
+    },
+    "p104-memoire-r07": {
+      "title": "Vaje na pamet · PDF 104/7",
+      "summary": "Natisnjene odlomke zaigrajte na pamet."
+    },
+    "p104-memoire-r08": {
+      "title": "Vaje na pamet · PDF 104/8",
+      "summary": "Natisnjene odlomke zaigrajte na pamet."
+    },
+    "p105-memoire-r04": {
+      "title": "Vaje na pamet 13",
+      "summary": "Natisnjene odlomke zaigrajte na pamet."
+    },
+    "p105-memoire-r01": {
+      "title": "Vaje na pamet 10",
+      "summary": "Natisnjene odlomke zaigrajte na pamet."
+    },
+    "p105-memoire-r02": {
+      "title": "Vaje na pamet 11",
+      "summary": "Natisnjene odlomke zaigrajte na pamet."
+    },
+    "p105-memoire-r03": {
+      "title": "Vaje na pamet 12",
+      "summary": "Natisnjene odlomke zaigrajte na pamet."
+    },
+    "p105-memoire-r05": {
+      "title": "Vaje na pamet 14",
+      "summary": "Natisnjene odlomke zaigrajte na pamet."
+    },
+    "p105-memoire-r06": {
+      "title": "Vaje na pamet 15",
+      "summary": "Natisnjene odlomke zaigrajte na pamet."
+    },
+    "p105-memoire-r07": {
+      "title": "Vaje na pamet 16",
+      "summary": "Natisnjene odlomke zaigrajte na pamet."
+    },
+    "p105-memoire-r08": {
+      "title": "Vaje na pamet 17",
+      "summary": "Natisnjene odlomke zaigrajte na pamet."
+    },
+    "p105-memoire-r09": {
+      "title": "Vaje na pamet 18",
+      "summary": "Natisnjene odlomke zaigrajte na pamet."
+    },
+    "p105-memoire-r10": {
+      "title": "Vaje na pamet 19",
+      "summary": "Natisnjene odlomke zaigrajte na pamet."
+    },
+    "p105-memoire-r11": {
+      "title": "Vaje na pamet 20",
+      "summary": "Natisnjene odlomke zaigrajte na pamet."
+    },
+    "p69-deplacements-octaves": {
+      "title": "Premiki v oktavah",
+      "summary": "Linijo igrajte v skupinah po tri, nato zaključni akord v zapisanem registru."
+    },
+    "p69-deplacements-accords": {
+      "title": "Premiki akordov",
+      "summary": "Note združujte v pare in sprostite zapestje, ko premaknete roko."
+    },
+    "p70-accords-grandes-mains": {
+      "title": "Akordi za velike roke",
+      "summary": "Igrajte zelo počasi. Leva roka naj bo dve oktavi pod desno. Sprostite roko in med pavzo pripravite naslednji akord."
+    },
+    "p70-accords-petites-mains": {
+      "title": "Akordi za majhne roke",
+      "summary": "Pri vsakem akordu izpustite najnižji ton. Z levo roko igrajte oktavo nižje kot z desno."
+    },
+    "p70-arpege-septieme-diminuee": {
+      "title": "Arpeggio zmanjšanega septakorda",
+      "summary": "Igrajte osminke v skupinah po tri. Ponovite odlomek in zadržite zadnjo polovinko."
+    },
+    "p70-arpege-septieme-diminuee-02": {
+      "title": "Arpeggio zmanjšanega septakorda · 2",
+      "summary": "Igrajte osminke v skupinah po tri. Enkrat ponovite samo zapisani odlomek."
+    },
+    "p70-arpege-septieme-diminuee-03": {
+      "title": "Arpeggio zmanjšanega septakorda · 3",
+      "summary": "Igrajte osminke v skupinah po tri. Enkrat ponovite samo zapisani odlomek."
+    },
+    "p70-arpege-septieme-diminuee-04": {
+      "title": "Arpeggio zmanjšanega septakorda · 4",
+      "summary": "Igrajte osminke v skupinah po tri. Enkrat ponovite samo zapisani odlomek."
+    },
+    "p70-arpeges-mains-separees-01": {
+      "title": "Arpeggii z ločenima rokama · 1",
+      "summary": "Vadite vsako roko posebej. Ponovite šest skupin po tri note, nato držite zadnjo polovinko."
+    },
+    "p70-arpeges-mains-separees-02": {
+      "title": "Arpeggii z ločenima rokama · 2",
+      "summary": "Vadite vsako roko posebej. Igrajte osminke v skupinah po tri. Enkrat ponovite samo zapisani odlomek."
+    },
+    "p70-arpeges-mains-separees-03": {
+      "title": "Arpeggii z ločenima rokama · 3",
+      "summary": "Vadite vsako roko posebej. Igrajte osminke v skupinah po tri. Enkrat ponovite samo zapisani odlomek."
+    },
+    "p70-arpeges-mains-separees-04": {
+      "title": "Arpeggii z ločenima rokama · 4",
+      "summary": "Vadite vsako roko posebej. Igrajte osminke v skupinah po tri. Enkrat ponovite samo zapisani odlomek."
+    },
+    "p70-arpeges-mains-separees-05": {
+      "title": "Arpeggii z ločenima rokama · 5",
+      "summary": "Vsako roko vadite posebej. Nadaljujte kromatično, kot je označeno.",
+      "practiceTips": [
+        "V načinu za obe roki prvi prehod odigra desna, ponovitev in zaključno noto pa leva roka."
+      ]
+    },
+    "p70-arpeges-mains-separees-06": {
+      "title": "Arpeggii z ločenima rokama · 6",
+      "summary": "Vsako roko vadite posebej. Nadaljujte kromatično, kot je označeno.",
+      "practiceTips": [
+        "V načinu za obe roki prvi prehod odigra desna, ponovitev in zaključno noto pa leva roka."
+      ]
+    },
+    "p73-variation-a": {
+      "title": "Različica A",
+      "summary": "Natančno zaigraj natisnjene note in ritem. Ustavi se pri natisnjenem »etc.«.",
+      "practiceTips": [
+        "V načinu za obe roki prvi prehod odigra desna, drugega pa leva."
+      ]
+    },
+    "p73-variation-b": {
+      "title": "Različica B",
+      "summary": "Natančno zaigraj natisnjene note in ritem. Ustavi se pri natisnjenem »etc.«.",
+      "practiceTips": [
+        "V načinu za obe roki prvi prehod odigra desna, drugega pa leva."
+      ]
+    },
+    "p73-variation-c": {
+      "title": "Različica C",
+      "summary": "Natančno zaigraj natisnjene note in ritem. Ustavi se pri natisnjenem »etc.«.",
+      "practiceTips": [
+        "V načinu za obe roki prvi prehod odigra desna, drugega pa leva."
+      ]
+    },
+    "p74-variation-a": {
+      "title": "Raztezanje prstov · 2 · Različica A",
+      "summary": "Natančno zaigraj natisnjene note in ritem. Ustavi se pri natisnjenem »etc.«.",
+      "practiceTips": [
+        "V načinu za obe roki prvi prehod odigra desna, drugega pa leva."
+      ]
+    },
+    "p74-variation-b": {
+      "title": "Raztezanje prstov · 2 · Različica B",
+      "summary": "Natančno zaigraj natisnjene note in ritem. Ustavi se pri natisnjenem »etc.«.",
+      "practiceTips": [
+        "V načinu za obe roki prvi prehod odigra desna, drugega pa leva."
+      ]
+    },
+    "p75-variation-a": {
+      "title": "Raztezanje prstov · 3 · Različica A",
+      "summary": "Natančno zaigraj natisnjene note in ritem. Ustavi se pri natisnjenem »etc.«.",
+      "practiceTips": [
+        "V načinu za obe roki prvi prehod odigra desna, drugega pa leva."
+      ]
+    },
+    "p75-variation-b": {
+      "title": "Raztezanje prstov · 3 · Različica B",
+      "summary": "Natančno zaigraj natisnjene note in ritem. Ustavi se pri natisnjenem »etc.«.",
+      "practiceTips": [
+        "V načinu za obe roki prvi prehod odigra desna, drugega pa leva."
+      ]
+    },
+    "p76-variation-a": {
+      "title": "Razteg 1–2 / 5–4 · 4/4 (PDF 76) · Različica A",
+      "summary": "Natančno zaigraj natisnjene note in ritem. Ustavi se pri natisnjenem »etc.«.",
+      "practiceTips": [
+        "V načinu za obe roki prvi prehod odigra desna, drugega pa leva."
+      ]
+    },
+    "p76-variation-b": {
+      "title": "Razteg 1–2 / 5–4 · 6/8 (PDF 76) · Različica B",
+      "summary": "Natančno zaigraj natisnjene note in ritem. Ustavi se pri natisnjenem »etc.«.",
+      "practiceTips": [
+        "V načinu za obe roki prvi prehod odigra desna, drugega pa leva."
+      ]
+    },
+    "p76-variation-c": {
+      "title": "Razteg 1–2 / 5–4 · 2/4 (PDF 76) · Različica C",
+      "summary": "Natančno zaigraj natisnjene note in ritem. Ustavi se pri natisnjenem »etc.«.",
+      "practiceTips": [
+        "V načinu za obe roki prvi prehod odigra desna, drugega pa leva."
+      ]
+    },
+    "p77-variation-a": {
+      "title": "Razteg 1–2 / 5–4 · 3/4 (PDF 77) · Različica A",
+      "summary": "Natančno zaigraj natisnjene note in ritem. Ustavi se pri natisnjenem »etc.«.",
+      "practiceTips": [
+        "V načinu za obe roki prvi prehod odigra desna, drugega pa leva."
+      ]
+    },
+    "p77-variation-b": {
+      "title": "Razteg 1–2 / 5–4 · 4/4 (PDF 77) · Različica B",
+      "summary": "Natančno zaigraj natisnjene note in ritem. Ustavi se pri natisnjenem »etc.«.",
+      "practiceTips": [
+        "V načinu za obe roki prvi prehod odigra desna, drugega pa leva."
+      ]
+    },
+    "p77-variation-c": {
+      "title": "Razteg 1–2 / 5–4 · 4/4 (PDF 77) · Različica C",
+      "summary": "Natančno zaigraj natisnjene note in ritem. Ustavi se pri natisnjenem »etc.«.",
+      "practiceTips": [
+        "V načinu za obe roki prvi prehod odigra desna, drugega pa leva."
+      ]
+    },
+    "p78-variation-a": {
+      "title": "Razteg 1–2 / 5–4 · 3/4 (PDF 78) · Različica A",
+      "summary": "Natančno zaigraj natisnjene note in ritem. Ustavi se pri natisnjenem »etc.«.",
+      "practiceTips": [
+        "V načinu za obe roki prvi prehod odigra desna, drugega pa leva."
+      ]
+    },
+    "p78-variation-b": {
+      "title": "Razteg 1–2 / 5–4 · 4/4 (PDF 78) · Različica B",
+      "summary": "Natančno zaigraj natisnjene note in ritem. Ustavi se pri natisnjenem »etc.«.",
+      "practiceTips": [
+        "V načinu za obe roki prvi prehod odigra desna, drugega pa leva."
+      ]
+    },
+    "p78-variation-c": {
+      "title": "Razteg 1–2 / 5–4 · 4/4 (PDF 78) · Različica C",
+      "summary": "Natančno zaigraj natisnjene note in ritem. Ustavi se pri natisnjenem »etc.«.",
+      "practiceTips": [
+        "V načinu za obe roki prvi prehod odigra desna, drugega pa leva."
+      ]
+    },
+    "p79-variation-a": {
+      "title": "Razteg 1–2 / 5–4 · 3/4 (PDF 79) · Različica A",
+      "summary": "Natančno zaigraj natisnjene note in ritem. Ustavi se pri natisnjenem »etc.«.",
+      "practiceTips": [
+        "V načinu za obe roki prvi prehod odigra desna, drugega pa leva."
+      ]
+    },
+    "p79-variation-b": {
+      "title": "Razteg 1–2 / 5–4 · 4/4 (PDF 79) · Različica B",
+      "summary": "Natančno zaigraj natisnjene note in ritem. Ustavi se pri natisnjenem »etc.«.",
+      "practiceTips": [
+        "V načinu za obe roki prvi prehod odigra desna, drugega pa leva."
+      ]
+    },
+    "p79-variation-c": {
+      "title": "Razteg 1–2 / 5–4 · 4/4 (PDF 79) · Različica C",
+      "summary": "Natančno zaigraj natisnjene note in ritem. Ustavi se pri natisnjenem »etc.«.",
+      "practiceTips": [
+        "V načinu za obe roki prvi prehod odigra desna, drugega pa leva."
+      ]
+    },
+    "p80-variation-a": {
+      "title": "Razteg 1–3 / 5–3 · 4/4 (PDF 80) · Različica A",
+      "summary": "Natančno zaigraj natisnjene note in ritem. Ustavi se pri natisnjenem »etc.«.",
+      "practiceTips": [
+        "V načinu za obe roki prvi prehod odigra desna, drugega pa leva."
+      ]
+    },
+    "p80-variation-b": {
+      "title": "Razteg 1–3 / 5–3 · 3/4 (PDF 80) · Različica B",
+      "summary": "Natančno zaigraj natisnjene note in ritem. Ustavi se pri natisnjenem »etc.«.",
+      "practiceTips": [
+        "V načinu za obe roki prvi prehod odigra desna, drugega pa leva."
+      ]
+    },
+    "p80-variation-c": {
+      "title": "Razteg 1–3 / 5–3 · 6/8 (PDF 80) · Različica C",
+      "summary": "Natančno zaigraj natisnjene note in ritem. Ustavi se pri natisnjenem »etc.«.",
+      "practiceTips": [
+        "V načinu za obe roki prvi prehod odigra desna, drugega pa leva."
+      ]
+    },
+    "p81-extension-9-variation-a": {
+      "title": "Raztezanje prstov · 9 · 3/4 · Različica A",
+      "summary": "Igraj z obema rokama hkrati, v razmiku oktave. Ustavi se pri »etc.«."
+    },
+    "p81-extension-9-variation-b": {
+      "title": "Raztezanje prstov · 9 · 4/4 · Različica B",
+      "summary": "Igraj z obema rokama hkrati, v razmiku oktave. Ustavi se pri »etc.«."
+    },
+    "p81-extension-9-variation-c": {
+      "title": "Raztezanje prstov · 9 · 2/2 · Različica C",
+      "summary": "Igraj z obema rokama hkrati, v razmiku oktave. Ustavi se pri »etc.«."
+    },
+    "p81-extension-10-variation-a": {
+      "title": "Raztezanje prstov · 10 · 3/4 · Različica A",
+      "summary": "Igraj z obema rokama hkrati, v razmiku oktave. Ustavi se pri »etc.«."
+    },
+    "p81-extension-10-variation-b": {
+      "title": "Raztezanje prstov · 10 · 9/8 · Različica B",
+      "summary": "Igraj z obema rokama hkrati, v razmiku oktave. Ustavi se pri »etc.«."
+    },
+    "p81-extension-10-variation-c": {
+      "title": "Raztezanje prstov · 10 · 9/8 · Različica C",
+      "summary": "Igraj z obema rokama hkrati, v razmiku oktave. Ustavi se pri »etc.«."
+    },
+    "p82-extension-variation-a": {
+      "title": "Razteg 1–4 / 5–2 · 3/4 · Različica A",
+      "summary": "Igraj z obema rokama hkrati, v razmiku oktave. Ustavi se pri »etc.«."
+    },
+    "p82-extension-variation-b": {
+      "title": "Razteg 1–4 / 5–2 · 4/4 · Različica B",
+      "summary": "Igraj z obema rokama hkrati, v razmiku oktave. Ustavi se pri »etc.«."
+    },
+    "p82-extension-variation-c": {
+      "title": "Razteg 1–4 / 5–2 · 4/4 · Različica C",
+      "summary": "Igraj z obema rokama hkrati, v razmiku oktave. Ustavi se pri »etc.«."
+    },
+    "p83-extension-12-variation-a": {
+      "title": "Raztezanje prstov · 12 · 3/4 · Različica A",
+      "summary": "Igraj z obema rokama hkrati, v razmiku oktave. Ustavi se pri »etc.«."
+    },
+    "p83-extension-12-variation-b": {
+      "title": "Raztezanje prstov · 12 · 4/4 · Različica B",
+      "summary": "Igraj z obema rokama hkrati, v razmiku oktave. Ustavi se pri »etc.«."
+    },
+    "p83-extension-12-variation-c": {
+      "title": "Raztezanje prstov · 12 · 4/4 · Različica C",
+      "summary": "Igraj z obema rokama hkrati, v razmiku oktave. Ustavi se pri »etc.«."
+    },
+    "p83-extension-13-variation-a": {
+      "title": "Raztezanje prstov · 13 · 4/4 · Različica A",
+      "summary": "Igraj z obema rokama hkrati, v razmiku oktave. Ustavi se pri »etc.«."
+    },
+    "p83-extension-13-variation-b": {
+      "title": "Raztezanje prstov · 13 · 3/4 · Različica B",
+      "summary": "Igraj z obema rokama hkrati, v razmiku oktave. Ustavi se pri »etc.«."
+    },
+    "p83-extension-13-variation-c": {
+      "title": "Raztezanje prstov · 13 · 6/8 · Različica C",
+      "summary": "Igraj z obema rokama hkrati, v razmiku oktave. Ustavi se pri »etc.«."
+    },
+    "p84-extension-variation-a": {
+      "title": "Razteg 1–5 / 5–1 · 3/4 · Različica A",
+      "summary": "Igraj z obema rokama hkrati, v razmiku oktave. Ustavi se pri »etc.«."
+    },
+    "p84-extension-variation-b": {
+      "title": "Razteg 1–5 / 5–1 · 4/4 · Različica B",
+      "summary": "Igraj z obema rokama hkrati, v razmiku oktave. Ustavi se pri »etc.«."
+    },
+    "p84-extension-variation-c": {
+      "title": "Razteg 1–5 / 5–1 · 4/4 · Različica C",
+      "summary": "Igraj z obema rokama hkrati, v razmiku oktave. Ustavi se pri »etc.«."
+    },
+    "p85-extension-15-variation-a": {
+      "title": "Raztezanje prstov · 15 · 3/4 · Različica A",
+      "summary": "Igraj z obema rokama hkrati, v razmiku oktave. Ustavi se pri »etc.«."
+    },
+    "p85-extension-15-variation-b": {
+      "title": "Raztezanje prstov · 15 · 4/4 · Različica B",
+      "summary": "Igraj z obema rokama hkrati, v razmiku oktave. Ustavi se pri »etc.«."
+    },
+    "p85-extension-15-variation-c": {
+      "title": "Raztezanje prstov · 15 · 4/4 · Različica C",
+      "summary": "Igraj z obema rokama hkrati, v razmiku oktave. Ustavi se pri »etc.«."
+    },
+    "p85-extension-16-variation-a": {
+      "title": "Raztezanje prstov · 16 · 4/4 · Različica A",
+      "summary": "Igraj z obema rokama hkrati, v razmiku oktave. Ustavi se pri »etc.«."
+    },
+    "p85-extension-16-variation-b": {
+      "title": "Raztezanje prstov · 16 · 6/8 · Različica B",
+      "summary": "Igraj z obema rokama hkrati, v razmiku oktave. Ustavi se pri »etc.«."
+    },
+    "p85-extension-16-variation-c": {
+      "title": "Raztezanje prstov · 16 · 4/4 · Različica C",
+      "summary": "Igraj z obema rokama hkrati, v razmiku oktave. Ustavi se pri »etc.«."
+    },
+    "p86-extension-17-variation-a": {
+      "title": "Raztezanje prstov · 17 · 3/4 · Različica A",
+      "summary": "Igraj z obema rokama hkrati, v razmiku oktave. Ustavi se pri »etc.«."
+    },
+    "p86-extension-17-variation-b": {
+      "title": "Raztezanje prstov · 17 · 4/4 · Različica B",
+      "summary": "Igraj z obema rokama hkrati, v razmiku oktave. Ustavi se pri »etc.«."
+    },
+    "p86-extension-17-variation-c": {
+      "title": "Raztezanje prstov · 17 · 4/4 · Različica C",
+      "summary": "Igraj z obema rokama hkrati, v razmiku oktave. Ustavi se pri »etc.«."
+    },
+    "p86-extension-18-variation-a": {
+      "title": "Raztezanje prstov · 18 · 3/4 · Različica A",
+      "summary": "Igraj z obema rokama hkrati, v razmiku oktave. Ustavi se pri »etc.«."
+    },
+    "p86-extension-18-variation-b": {
+      "title": "Raztezanje prstov · 18 · 4/4 · Različica B",
+      "summary": "Igraj z obema rokama hkrati, v razmiku oktave. Ustavi se pri »etc.«."
+    },
+    "p86-extension-18-variation-c": {
+      "title": "Raztezanje prstov · 18 · 4/4 · Različica C",
+      "summary": "Igraj z obema rokama hkrati, v razmiku oktave. Ustavi se pri »etc.«."
+    },
+    "p87-extension-19-variation-a": {
+      "title": "Raztezanje prstov · 19 · 9/8 · Različica A",
+      "summary": "Igraj z obema rokama hkrati, v razmiku oktave. Ustavi se pri »etc.«."
+    },
+    "p87-extension-19-variation-b": {
+      "title": "Raztezanje prstov · 19 · 9/8 · Različica B",
+      "summary": "Igraj z obema rokama hkrati, v razmiku oktave. Ustavi se pri »etc.«."
+    },
+    "p87-extension-19-variation-c": {
+      "title": "Raztezanje prstov · 19 · 3/8 · Različica C",
+      "summary": "Igraj z obema rokama hkrati, v razmiku oktave. Ustavi se pri »etc.«."
+    },
+    "p88-rapprochement-20-variation-a": {
+      "title": "Približevanje prstov · 20 · 2/4 · Različica A",
+      "summary": "Igraj z obema rokama hkrati, v razmiku oktave. Ustavi se pri »etc.«."
+    },
+    "p88-rapprochement-20-variation-b": {
+      "title": "Približevanje prstov · 20 · 6/8 · Različica B",
+      "summary": "Igraj z obema rokama hkrati, v razmiku oktave. Ustavi se pri »etc.«."
+    },
+    "p88-rapprochement-20-variation-c": {
+      "title": "Približevanje prstov · 20 · 6/8 · Različica C",
+      "summary": "Igraj z obema rokama hkrati, v razmiku oktave. Ustavi se pri »etc.«."
+    },
+    "p88-rapprochement-21-variation-a": {
+      "title": "Približevanje prstov · 21 · 3/4 · Različica A",
+      "summary": "Igraj z obema rokama hkrati, v razmiku oktave. Ustavi se pri »etc.«."
+    },
+    "p88-rapprochement-21-variation-b": {
+      "title": "Približevanje prstov · 21 · 4/4 · Različica B",
+      "summary": "Igraj z obema rokama hkrati, v razmiku oktave. Ustavi se pri »etc.«."
+    },
+    "p88-rapprochement-21-variation-c": {
+      "title": "Približevanje prstov · 21 · 3/8 · Različica C",
+      "summary": "Igraj z obema rokama hkrati, v razmiku oktave. Ustavi se pri »etc.«."
+    },
+    "p89-rapprochement-22-variation-a": {
+      "title": "Približevanje prstov · 22 · 4/4 · Različica A",
+      "summary": "Igraj z obema rokama hkrati, v razmiku oktave. Ustavi se pri »etc.«."
+    },
+    "p89-rapprochement-22-variation-b": {
+      "title": "Približevanje prstov · 22 · 4/4 · Različica B",
+      "summary": "Igraj z obema rokama hkrati, v razmiku oktave. Ustavi se pri »etc.«."
+    },
+    "p89-rapprochement-22-variation-c": {
+      "title": "Približevanje prstov · 22 · 2/4 · Različica C",
+      "summary": "Igraj z obema rokama hkrati, v razmiku oktave. Ustavi se pri »etc.«."
+    },
+    "p90-rapprochement-23-variation-a": {
+      "title": "Približevanje prstov · 23 · 6/8 · Različica A",
+      "summary": "Igraj z obema rokama hkrati, v razmiku oktave. Ustavi se pri »etc.«."
+    },
+    "p90-rapprochement-23-variation-b": {
+      "title": "Približevanje prstov · 23 · 3/4 · Različica B",
+      "summary": "Igraj z obema rokama hkrati, v razmiku oktave. Ustavi se pri »etc.«."
+    },
+    "p90-rapprochement-23-variation-c": {
+      "title": "Približevanje prstov · 23 · 3/4 · Različica C",
+      "summary": "Igraj z obema rokama hkrati, v razmiku oktave. Ustavi se pri »etc.«."
+    },
+    "p90-rapprochement-24-variation-a": {
+      "title": "Približevanje prstov · 24 · 3/4 · Različica A",
+      "summary": "Igraj z obema rokama hkrati, v razmiku oktave. Ustavi se pri »etc.«."
+    },
+    "p90-rapprochement-24-variation-b": {
+      "title": "Približevanje prstov · 24 · 4/4 · Različica B",
+      "summary": "Igraj z obema rokama hkrati, v razmiku oktave. Ustavi se pri »etc.«."
+    },
+    "p90-rapprochement-24-variation-c": {
+      "title": "Približevanje prstov · 24 · 4/4 · Različica C",
+      "summary": "Igraj z obema rokama hkrati, v razmiku oktave. Ustavi se pri »etc.«."
+    },
+    "p91-rapprochement-25-variation-a": {
+      "title": "Približevanje prstov · 25 · 12/8 · Različica A",
+      "summary": "Igraj z obema rokama hkrati, v razmiku oktave. Ustavi se pri »etc.«."
+    },
+    "p91-rapprochement-25-variation-b": {
+      "title": "Približevanje prstov · 25 · 12/8 · Različica B",
+      "summary": "Igraj z obema rokama hkrati, v razmiku oktave. Ustavi se pri »etc.«."
+    },
+    "p93-rapprochement-28-variation-a": {
+      "title": "Približevanje prstov · 28 · 6/8 · Različica A",
+      "summary": "Igraj z obema rokama hkrati, v razmiku oktave. Ustavi se pri »etc.«."
+    },
+    "p93-rapprochement-28-variation-b": {
+      "title": "Približevanje prstov · 28 · 4/4 · Različica B",
+      "summary": "Igraj z obema rokama hkrati, v razmiku oktave. Ustavi se pri »etc.«."
+    },
+    "p93-rapprochement-28-variation-c": {
+      "title": "Približevanje prstov · 28 · 4/4 · Različica C",
+      "summary": "Igraj z obema rokama hkrati, v razmiku oktave. Ustavi se pri »etc.«."
+    },
+    "p92-rapprochement-26-variation-a": {
+      "title": "Približevanje prstov · 26 · 2/4 · Različica A",
+      "summary": "Igraj z obema rokama hkrati, v razmiku oktave. Ustavi se pri »etc.«."
+    },
+    "p92-rapprochement-26-variation-b": {
+      "title": "Približevanje prstov · 26 · 6/8 · Različica B",
+      "summary": "Igraj z obema rokama hkrati, v razmiku oktave. Ustavi se pri »etc.«."
+    },
+    "p92-rapprochement-26-variation-c": {
+      "title": "Približevanje prstov · 26 · 6/8 · Različica C",
+      "summary": "Igraj z obema rokama hkrati, v razmiku oktave. Ustavi se pri »etc.«."
+    },
+    "p92-rapprochement-27-variation-a": {
+      "title": "Približevanje prstov · 27 · 6/8 · Različica A",
+      "summary": "Igraj z obema rokama hkrati, v razmiku oktave. Ustavi se pri »etc.«."
+    },
+    "p92-rapprochement-27-variation-b": {
+      "title": "Približevanje prstov · 27 · 4/4 · Različica B",
+      "summary": "Igraj z obema rokama hkrati, v razmiku oktave. Ustavi se pri »etc.«."
+    },
+    "p92-rapprochement-27-variation-c": {
+      "title": "Približevanje prstov · 27 · 3/4 · Različica C",
+      "summary": "Igraj z obema rokama hkrati, v razmiku oktave. Ustavi se pri »etc.«."
+    },
+    "p92-rapprochement-27-variation-d": {
+      "title": "Približevanje prstov · 27 · 3/4 · Različica D",
+      "summary": "Igraj z obema rokama hkrati, v razmiku oktave. Ustavi se pri »etc.«."
+    },
+    "p94-rapprochement-29-variation-a": {
+      "title": "Približevanje prstov · 29 · 3/4 · Različica A",
+      "summary": "Igraj z obema rokama hkrati, v razmiku oktave. Ustavi se pri »etc.«."
+    },
+    "p94-rapprochement-29-variation-b": {
+      "title": "Približevanje prstov · 29 · 9/8 · Različica B",
+      "summary": "Igraj z obema rokama hkrati, v razmiku oktave. Ustavi se pri »etc.«."
+    },
+    "p94-rapprochement-29-variation-c": {
+      "title": "Približevanje prstov · 29 · 9/8 · Različica C",
+      "summary": "Igraj z obema rokama hkrati, v razmiku oktave. Ustavi se pri »etc.«."
+    },
+    "p94-rapprochement-30-variation-a": {
+      "title": "Približevanje prstov · 30 · 6/8 · Različica A",
+      "summary": "Igraj z obema rokama hkrati, v razmiku oktave. Ustavi se pri »etc.«."
+    },
+    "p94-rapprochement-30-variation-b": {
+      "title": "Približevanje prstov · 30 · 4/4 · Različica B",
+      "summary": "Igraj z obema rokama hkrati, v razmiku oktave. Ustavi se pri »etc.«."
+    },
+    "p94-rapprochement-30-variation-c": {
+      "title": "Približevanje prstov · 30 · 4/4 · Različica C",
+      "summary": "Igraj z obema rokama hkrati, v razmiku oktave. Ustavi se pri »etc.«."
+    },
+    "p95-rapprochement-31-variation-a": {
+      "title": "Približevanje prstov · 31 · 6/8 · Različica A",
+      "summary": "Igraj z obema rokama hkrati, v razmiku oktave. Ustavi se pri »etc.«."
+    },
+    "p95-rapprochement-31-variation-b": {
+      "title": "Približevanje prstov · 31 · 4/4 · Različica B",
+      "summary": "Igraj z obema rokama hkrati, v razmiku oktave. Ustavi se pri »etc.«."
+    },
+    "p95-rapprochement-31-variation-c": {
+      "title": "Približevanje prstov · 31 · 2/4 · Različica C",
+      "summary": "Igraj z obema rokama hkrati, v razmiku oktave. Ustavi se pri »etc.«."
+    },
+    "p96-extension-32-variation-b": {
+      "title": "Napredni raztegi · 32 · 4/4 · Različica B",
+      "summary": "Igraj z obema rokama hkrati, v razmiku oktave. Ustavi se pri »etc.«."
+    },
+    "p96-extension-33-variation-b": {
+      "title": "Napredni raztegi · 33 · 4/4 · Različica B",
+      "summary": "Igraj z obema rokama hkrati, v razmiku oktave. Ustavi se pri »etc.«."
+    },
+    "p96-extension-32-variation-c": {
+      "title": "Napredni raztegi · 32 · 4/4 · Različica C",
+      "summary": "Igraj z obema rokama hkrati, v razmiku oktave. Ustavi se pri »etc.«."
+    },
+    "p96-extension-33-variation-c": {
+      "title": "Napredni raztegi · 33 · 2/4 · Različica C",
+      "summary": "Igraj z obema rokama hkrati, v razmiku oktave. Ustavi se pri »etc.«."
+    },
+    "p96-extension-32-variation-a": {
+      "title": "Napredni raztegi · 32 · 6/8 · Različica A",
+      "summary": "Igraj z obema rokama hkrati, v razmiku oktave. Ustavi se pri »etc.«."
+    },
+    "p96-extension-33-variation-a": {
+      "title": "Napredni raztegi · 33 · 6/8 · Različica A",
+      "summary": "Igraj z obema rokama hkrati, v razmiku oktave. Ustavi se pri »etc.«."
+    },
+    "p97-extension-34-variation-a": {
+      "title": "Napredni raztegi · 34 · 4/4 · Različica A",
+      "summary": "Igraj z obema rokama hkrati, v razmiku oktave. Ustavi se pri »etc.«."
+    },
+    "p97-extension-34-variation-b": {
+      "title": "Napredni raztegi · 34 · 3/4 · Različica B",
+      "summary": "Igraj z obema rokama hkrati, v razmiku oktave. Ustavi se pri »etc.«."
+    },
+    "p97-extension-34-variation-c": {
+      "title": "Napredni raztegi · 34 · 3/4 · Različica C",
+      "summary": "Igraj z obema rokama hkrati, v razmiku oktave. Ustavi se pri »etc.«."
+    },
+    "p99-extension-35-variation": {
+      "title": "Napredni raztegi · 35 · 6/8 · Različica",
+      "summary": "Igraj z obema rokama hkrati, v razmiku oktave. Ustavi se pri »etc.«."
+    },
+    "p99-extension-36-variation": {
+      "title": "Napredni raztegi · 36 · 6/8 · Različica",
+      "summary": "Igraj z obema rokama hkrati, v razmiku oktave. Ustavi se pri »etc.«."
+    },
+    "p99-extension-37-variation": {
+      "title": "Napredni raztegi · 37 · 6/8 · Različica",
+      "summary": "Igraj z obema rokama hkrati, v razmiku oktave. Ustavi se pri »etc.«."
+    },
+    "p100-doigts-faibles-38-variation-a": {
+      "title": "Vaje za šibkejše prste · 38 · 4/4 · Različica A",
+      "summary": "Igraj z obema rokama hkrati, v razmiku oktave."
+    },
+    "p100-doigts-faibles-38-variation-b": {
+      "title": "Vaje za šibkejše prste · 38 · 4/4 · Različica B",
+      "summary": "Igraj z obema rokama hkrati, v razmiku oktave."
+    },
+    "p100-doigts-faibles-38-variation-c": {
+      "title": "Vaje za šibkejše prste · 38 · 4/4 · Različica C",
+      "summary": "Igraj z obema rokama hkrati, v razmiku oktave."
+    },
+    "p100-doigts-faibles-39-variation-a": {
+      "title": "Vaje za šibkejše prste · 39 · 4/4 · Različica A",
+      "summary": "Igraj z obema rokama hkrati, v razmiku oktave. Ustavi se pri »etc.«."
+    },
+    "p100-doigts-faibles-39-variation-b": {
+      "title": "Vaje za šibkejše prste · 39 · 4/4 · Različica B",
+      "summary": "Igraj z obema rokama hkrati, v razmiku oktave. Ustavi se pri »etc.«."
+    },
+    "p05-legato-loure": {
+      "title": "Legato–louré · Način vadbe",
+      "summary": "Legato–louré: note povežite, vsak začetek tona pa rahlo poudarite.",
+      "practiceTips": [
+        "V načinu za obe roki prvi prehod odigra desna, drugega pa leva."
+      ]
+    },
+    "p03-tenues-main-droite": {
+      "title": "Zadržane note — Desna roka",
+      "summary": "S palcem držite srednji C in vsako ponovljeno figuro zaigrajte dvakrat.",
+      "practiceTips": [
+        "Igrajte počasi in enakomerno; za gibljivo figuro uporabite prsta 2–3 ali 3–4."
+      ]
+    }
+  },
+  "scoreText": {
+    "Main droite": "Desna roka",
+    "Main gauche": "Leva roka"
+  }
+}

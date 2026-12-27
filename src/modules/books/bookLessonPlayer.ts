@@ -9,6 +9,7 @@ export interface ExtractedMusicXmlFingering {
   staff: number
   pitch: number
   finger: number
+  occurrence: number
 }
 
 const STEP_TO_SEMITONE: Record<string, number> = {
@@ -72,16 +73,19 @@ export function extractMusicXmlFingerings(musicXml: string): ExtractedMusicXmlFi
     const partBody = partMatch[2]
     const noteRegex = /<note\b[^>]*>([\s\S]*?)<\/note>/gi
     let noteMatch: RegExpExecArray | null
+    const pitchOccurrences = new Map<number, number>()
 
     while ((noteMatch = noteRegex.exec(partBody)) !== null) {
       const noteXml = noteMatch[1]
       if (/<rest\b/i.test(noteXml)) continue
       // Skip tied continuations (keep fingering on the first note only)
-      if (/<tie\b[^>]*type="stop"/i.test(noteXml) && !/<tie\b[^>]*type="start"/i.test(noteXml)) continue
-      const fingerMatch = /<fingering\b[^>]*>\s*([1-5])(?:[^<]*)<\/fingering>/i.exec(noteXml)
-      if (!fingerMatch) continue
+      if (/<tie\b[^>]*type="stop"/i.test(noteXml)) continue
       const pitch = pitchBlockToMidi(noteXml)
       if (pitch === null) continue
+      const occurrence = pitchOccurrences.get(pitch) ?? 0
+      pitchOccurrences.set(pitch, occurrence + 1)
+      const fingerMatch = /<fingering\b[^>]*>\s*([1-5])(?:[^<]*)<\/fingering>/i.exec(noteXml)
+      if (!fingerMatch) continue
       const staffMatch = /<staff>\s*(\d+)\s*<\/staff>/i.exec(noteXml)
       const staff = staffMatch ? Number.parseInt(staffMatch[1], 10) : 1
       results.push({
@@ -90,6 +94,7 @@ export function extractMusicXmlFingerings(musicXml: string): ExtractedMusicXmlFi
         staff,
         pitch,
         finger: Number.parseInt(fingerMatch[1], 10),
+        occurrence,
       })
     }
 
@@ -163,22 +168,44 @@ export function applyBookLessonSessionConfig(
     for (const mapping of lesson.trackRoles) {
       const targetTrack = sortedTracks[mapping.partIndex]
       if (!targetTrack) continue
-      targetTrack.role = mapping.role
-      targetTrack.defaultRole = mapping.role
-      targetTrack.handAssignment = roleToHandAssignment(mapping.role)
-      targetTrack.mode = roleToTrackMode(mapping.role, session.mode)
-      targetTrack.defaultMode = roleToTrackMode(mapping.role, 'listen')
-      if (mapping.role === 'background') {
+      const role = lesson.alternateHandsOnRepeat && session.handSelection === 'left' ? 'left' : mapping.role
+      targetTrack.role = role
+      targetTrack.defaultRole = role
+      targetTrack.handAssignment = roleToHandAssignment(role)
+      targetTrack.mode = roleToTrackMode(role, session.mode)
+      targetTrack.defaultMode = roleToTrackMode(role, 'listen')
+      if (role === 'background') {
         targetTrack.color = '#f59e0b'
         targetTrack.defaultColor = '#f59e0b'
-      } else if (mapping.role === 'right') {
+      } else if (role === 'right') {
         targetTrack.color = '#4e9a06'
         targetTrack.defaultColor = '#4e9a06'
-      } else if (mapping.role === 'left') {
+      } else if (role === 'left') {
         targetTrack.color = '#729fcf'
         targetTrack.defaultColor = '#729fcf'
       }
     }
+  }
+
+  if (lesson.alternateHandsOnRepeat && sortedTracks.length === 1) {
+    const [body, ending] = musicXml.split(/<repeat\b[^>]*direction="backward"[^>]*>/i)
+    const pitched = (xml: string) => [...xml.matchAll(/<note\b[^>]*>([\s\S]*?)<\/note>/gi)]
+      .map(match => match[1]).filter(note => pitchBlockToMidi(note) !== null)
+    const first = pitched(body)
+    const played = [...first, ...first, ...pitched(ending ?? '')]
+    const notes = [...session.notes].sort((a, b) => a.start - b.start)
+    const valid = (ending !== undefined || !!lesson.playbackMusicXmlPath) && first.length > 0 && notes.length === played.length &&
+      notes.every((note, index) => note.noteId === pitchBlockToMidi(played[index]))
+    session.notes = notes.map((note, index) => {
+      const left = session.mode !== 'listen' && (session.handSelection === 'left' ||
+        (valid && session.handSelection === 'both' && index >= first.length))
+      const pattern = left ? /<fingering\b[^>]*placement="below"[^>]*>\s*([1-5])/i : /<fingering\b[^>]*placement="above"[^>]*>\s*([1-5])/i
+      const digit = valid ? pattern.exec(played[index])?.[1] : undefined
+      return { ...note, hand: left ? 'left' : 'right', finger: digit ? Number(digit) : null,
+        fingerSource: digit ? 'manual' : undefined, fingerCost: undefined }
+    })
+    session.fingeringVersion += 1
+    return
   }
 
   const tracksById = new Map(session.tracks.map(t => [t.trackId, t]))
@@ -231,13 +258,14 @@ export function applyBookLessonSessionConfig(
 
     // Prefer exact track + pitch match when the track is non-background
     if (preferredTrackId !== undefined && tracksById.get(preferredTrackId)?.role !== 'background') {
+      let occurrence = 0
       const found = candidateNotes.find(
         c =>
-          !usedIndices.has(c.index) &&
           c.note.trackId === preferredTrackId &&
-          c.note.noteId === hint.pitch,
+          c.note.noteId === hint.pitch &&
+          occurrence++ === hint.occurrence,
       )
-      if (found) matchedIndex = found.index
+      if (found && !usedIndices.has(found.index)) matchedIndex = found.index
     }
 
     // Fallback: match by staff->hand + pitch across non-background tracks

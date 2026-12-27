@@ -1,0 +1,845 @@
+{
+  "locale": "vi",
+  "book": {
+    "title": "ESSOR — Từ cổ điển đến hiện đại",
+    "author": "Ernest Van de Velde",
+    "subtitle": "Tiếp nối Méthode Rose",
+    "description": "Tiếp nối Méthode Rose — 1960, Éditions Van de Velde",
+    "levelLabel": "Piano năm thứ hai"
+  },
+  "chapters": {
+    "ch-intro": {
+      "title": "Giới thiệu"
+    },
+    "ch-premiers-exercices": {
+      "title": "Đô trưởng và La thứ",
+      "subtitle": "PDF tr. 3"
+    },
+    "ch-rythme": {
+      "title": "Nhịp điệu cơ bản"
+    },
+    "ch-notes-tenues": {
+      "title": "Nốt ngân dài"
+    },
+    "ch-premieres-pieces": {
+      "title": "Những bản nhạc đầu tiên"
+    },
+    "ch-notes-elevees": {
+      "title": "Nốt cao"
+    },
+    "ch-tonalites-do-la": {
+      "title": "Giọng Đô trưởng và La thứ",
+      "subtitle": "PDF tr. 8–11"
+    },
+    "ch-tonalites-fa-re": {
+      "title": "Giọng Fa trưởng và Rê thứ",
+      "subtitle": "PDF tr. 12–18"
+    },
+    "ch-tonalites-sib-sol": {
+      "title": "Giọng Si giáng trưởng và Sol thứ",
+      "subtitle": "PDF tr. 28–35"
+    },
+    "ch-tonalites-sol-mi": {
+      "title": "Giọng Sol trưởng và Mi thứ",
+      "subtitle": "PDF tr. 19–27"
+    },
+    "ch-tonalites-re-si": {
+      "title": "Giọng Rê trưởng và Si thứ",
+      "subtitle": "PDF tr. 36–43"
+    },
+    "ch-tonalites-la-fad": {
+      "title": "Giọng La trưởng, Fa thăng thứ và kỹ thuật hiện đại",
+      "subtitle": "PDF tr. 52–56"
+    },
+    "ch-tonalites-mib-do": {
+      "title": "Giọng Mi giáng trưởng và Đô thứ",
+      "subtitle": "PDF tr. 44–51"
+    }
+  },
+  "lessons": {
+    "foreword-essor": {
+      "title": "ESSOR — Giới thiệu",
+      "summary": "Tuyển tập Méthode Rose, từ dân ca đến cổ điển và hiện đại.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Từ cổ điển đến hiện đại"
+        },
+        {
+          "kind": "paragraph",
+          "text": "ESSOR mời các nghệ sĩ piano trẻ khám phá dân ca, âm nhạc cổ điển và âm nhạc hiện đại."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Pierre Maillard-Verger, đoạt Grand Prix de Rome, và Pierick Houdy, đoạt Prix de Rome, đã sáng tác riêng các tác phẩm cho ESSOR. Hình minh họa nguyên bản do Paul Guimezanes thực hiện. © Éditions Van de Velde, 1960."
+        }
+      ]
+    },
+    "ex01-ut-majeur": {
+      "title": "Bài tập 1 — Đô trưởng",
+      "summary": "Đọc các nốt in lớn ở cả hai khuông và chơi đồng thời. Các nốt nhỏ vẫn phải phát ra: chúng cho thấy đường giai điệu của tay còn lại. Chơi lại từ dấu nhắc lại.",
+      "practiceTips": [
+        "Theo nốt in lớn bằng một tay, rồi đến tay kia.",
+        "Chơi tất cả các nốt được ghi, kể cả những nốt in nhỏ."
+      ]
+    },
+    "ex02-la-mineur": {
+      "title": "Bài tập 2 — La thứ",
+      "summary": "Đọc các nốt in lớn ở cả hai khuông, đồng thời chơi cả các nốt nhỏ. Nốt Sol thăng ở ô nhịp 5.",
+      "practiceTips": [
+        "Giữ cả hai tay hoạt động: nốt in nhỏ không phải là nốt tùy chọn.",
+        "Ở ô nhịp 5, cả hai nốt Sol đều là Sol thăng (G♯)."
+      ]
+    },
+    "rhythm-reading-intro": {
+      "title": "Nhịp điệu cơ bản",
+      "summary": "Đọc đúng trường độ đã ghi: một nốt đen bằng hai nốt móc đơn.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Nắm vững trường độ"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Một nốt đen bằng hai nốt móc đơn. Chơi lại các bài tập trước theo nhịp điệu đã ghi."
+        },
+        {
+          "kind": "diagram",
+          "diagramId": "rhythm-patterns",
+          "caption": "Một nốt đen = hai nốt móc đơn"
+        }
+      ]
+    },
+    "ex04-notes-tenues": {
+      "title": "4 — Nốt ngân dài",
+      "summary": "Mỗi tay giữ Sol đến dấu lặng trắng ở dòng đầu, rồi giữ Đô suốt dòng thứ hai theo dấu nối. Dùng các ngón còn lại để chơi các nốt đen.",
+      "practiceTips": [
+        "Giữ phím suốt các nốt cùng cao độ được nối với nhau, không đánh lại."
+      ]
+    },
+    "ex03-rythme": {
+      "title": "Bài tập 3 — Đô trưởng",
+      "summary": "Hai tay chơi cùng giai điệu cách nhau một quãng tám. Đọc các nốt in lớn, luân phiên giữa hai khuông, và chơi cả những nốt in nhỏ.",
+      "practiceTips": [
+        "Một nốt đen bằng hai nốt móc đơn; giữ đều phách khi đổi nhóm tiết tấu.",
+        "Đọc nốt in lớn của từng đoạn và chơi đồng thời cả hai tay, kể cả nốt in nhỏ."
+      ]
+    },
+    "ex07-coucou": {
+      "title": "7 — Chim cu cu",
+      "summary": "Bài ngắn nhịp 2/4, hai tay đều dùng khóa Sol và đối đáp như tiếng vọng. Tay phải nhẹ, tay trái rõ. D.C.: trở về đầu bài.",
+      "practiceTips": [
+        "Tay phải chơi nhẹ (p), tay trái chơi rõ (f), tạo tiếng vọng.",
+        "Giữ đúng Mi giáng và trở về đầu bài khi gặp D.C."
+      ]
+    },
+    "ex06-petit-prelude": {
+      "title": "6 — Petit prélude",
+      "summary": "Bài Đô trưởng nhịp 4/4. Tay trái chơi nốt ngắn, tay phải đáp lại bằng nét nhạc luyến; ở ô cuối, tay trái bắt chéo lên nốt Đô cao.",
+      "practiceTips": [
+        "Tay trái mở mỗi nhóm bằng một nốt ngắt; tay phải đáp lại bằng ba nốt luyến.",
+        "Ở ô cuối, tay trái bắt chéo để chơi Đô cao. Giữ hợp âm của tay phải qua dấu nối."
+      ]
+    },
+    "ex05-entre-amis": {
+      "title": "Giữa bạn bè",
+      "summary": "Khúc nhạc ngắn, trữ tình ở Đô trưởng của P. Maillard-Verger. Đọc cả hai bè, giữ phím suốt các nốt được nối và không đánh lại.",
+      "practiceTips": [
+        "Giữ các nốt Sol và Rê ngân dài trong khi chơi giai điệu ở cùng tay.",
+        "Theo đúng dấu nối bản in; không đánh lại nốt đã nối."
+      ]
+    },
+    "berceuse": {
+      "title": "Khúc hát ru",
+      "summary": "Theo F. Schubert. Chơi giai điệu thật nhẹ và êm trên phần đệm tay trái.",
+      "practiceTips": [
+        "Đến D.C., quay lại đầu bài và dừng ở “Fin” trong ô nhịp 8."
+      ]
+    },
+    "notes-elevees-2-4": {
+      "title": "Nốt cao — Bài tập 2 và 4",
+      "summary": "Đọc nốt trước, sau đó đặt tay đúng vị trí. Chơi Bài tập 2 bằng tay phải, rồi Bài tập 4 bằng tay trái.",
+      "practiceTips": [
+        "Chơi Bài tập 2 tổng cộng bốn lần và Bài tập 4 hai lần."
+      ]
+    },
+    "ex04bis-variantes": {
+      "title": "4bis — Biến thể",
+      "summary": "Biến thể tiết tấu của bài tập 4 ở nhịp 3/4. Giữ nốt trắng chấm dôi được nối xuyên suốt từng phần.",
+      "practiceTips": [
+        "Chơi cặp móc đơn đều đặn, không nhấc ngón đang giữ phím."
+      ]
+    },
+    "il-etait-une-fois": {
+      "title": "Ngày xửa ngày xưa!...",
+      "summary": "Bản nhạc của E. Van de Velde ở Đô trưởng (2/4). Hai tay luân phiên đối đáp bằng các nét nhạc bốn nốt móc đơn luyến.",
+      "practiceTips": [
+        "Theo đúng các sắc thái to nhỏ và chậm dần nhẹ nhàng tại “rall.” và “poco rall.”."
+      ]
+    },
+    "carillon": {
+      "title": "Chuông Carillon",
+      "summary": "Bản nhạc mang âm hưởng tiếng chuông ở nhịp 3/4, xen kẽ ô nhịp mạnh (f) và tiếng vang nhẹ (p), kết thúc bằng 8va.",
+      "practiceTips": [
+        "Chú ý đổi khóa Sol/Fa ở tay trái và dấu 8va ở ô nhịp cuối cùng."
+      ]
+    },
+    "notes-elevees-1-3": {
+      "title": "Nốt cao — Bài tập 1 và 3",
+      "summary": "Đọc nốt trước, sau đó đặt tay đúng vị trí. Ở nhịp 3/4, chơi Bài tập 1 bằng tay phải rồi Bài tập 3 bằng tay trái.",
+      "practiceTips": [
+        "Chơi Bài tập 1 tổng cộng bốn lần và Bài tập 3 hai lần."
+      ]
+    },
+    "serenite": {
+      "title": "Thanh bình (Sérénité)",
+      "summary": "Khúc nhạc êm dịu của P. Maillard-Verger ở nhịp 4/4. Giữ nét luyến mềm mại và âm lượng cân bằng giữa hai tay.",
+      "practiceTips": [
+        "Giữ nốt nối Rê (D4) trong ô nhịp 4, không đánh lại."
+      ]
+    },
+    "accords-2-3-sons": {
+      "title": "Hợp âm 2 và 3 nốt",
+      "summary": "Bài luyện hợp âm Đô trưởng và Đô thứ, chơi chậm và nhấn rõ (Lento e marcato).",
+      "practiceTips": [
+        "Nhấn đều tất cả nốt trong hợp âm cùng lúc và lặp lại mỗi phần hai lần."
+      ]
+    },
+    "p08-ex07-la-mineur": {
+      "title": "Bài 7 — La thứ",
+      "summary": "Bài đọc và phối hợp hai tay ở giọng La thứ trên nhịp 3/4."
+    },
+    "p08-ex08-passage-pouce-ut": {
+      "title": "Bài 8 — Chuyển ngón cái (Đô trưởng)",
+      "summary": "Chuẩn bị chơi âm giai Đô trưởng: luồn ngón cái mềm mại và kết thúc bằng hợp âm cadential."
+    },
+    "p08-ex09-passage-pouce-la": {
+      "title": "Bài 9 — Chuyển ngón cái (La thứ)",
+      "summary": "Chuẩn bị chơi âm giai La thứ hòa âm có nốt Sol thăng; chú ý lặp đoạn và thế bấm hợp âm cuối."
+    },
+    "p08-ex10-dissonances": {
+      "title": "Bài 10 — Nghịch âm",
+      "summary": "Luyện lắng nghe các quãng nghịch (Sostenuto) cùng sắc thái mf, f và dấu miễn nhịp. Chơi lại 3 lần."
+    },
+    "p09-bourree-dauvergne": {
+      "title": "Bourrée d'Auvergne",
+      "summary": "Vũ khúc dân gian Auvergne (E. Van de Velde) ở giọng thứ nhưng vui tươi, mộc mạc. Nhấn mạnh phách đầu mỗi ô nhịp."
+    },
+    "p10-andantino-clementi": {
+      "title": "Andantino (Clementi)",
+      "summary": "Tiểu phẩm trữ tình theo Clementi ở nhịp 3/4 với hai dấu nhắc lại, nốt ngân nhẹ và đoạn chậm dần cuối bài."
+    },
+    "p10-savez-vous-planter-les-choux": {
+      "title": "Savez-vous planter les choux?",
+      "summary": "Dân ca Pháp vui nhộn ở nhịp 6/8 có lời hát và ký hiệu D.C. quay lại đầu bài."
+    },
+    "p11-legato-staccato-1-2": {
+      "title": "Legato–Staccato (Bài 1–2)",
+      "summary": "Hai tay cùng khóa Sol, luyện đối chiếu liền tiếng (legato), ngắt tiếng (staccato) và nhóm hai nốt luyến – hai nốt ngắt."
+    },
+    "p11-legato-staccato-3-4": {
+      "title": "Legato–Staccato (Bài 3–4)",
+      "summary": "Hai tay cùng khóa Fa, luyện chuyển đổi linh hoạt giữa legato và staccato trên cùng một thế tay."
+    },
+    "p11-bavardage": {
+      "title": "Bavardage",
+      "summary": "Trò chuyện luân phiên giữa hai tay trên nhịp 2/4; giữ nhịp đều đặn khi chuyển giai điệu."
+    },
+    "p11-etude-de-phrase": {
+      "title": "Étude de phrasé",
+      "summary": "Nghiên cứu diễn cảm phân câu (legato, staccato, louré) với sắc thái duyên dáng và đoạn chậm dần (cédez)."
+    },
+    "p12-ex07-fa-majeur": {
+      "title": "Bài 7 — Fa trưởng",
+      "summary": "Hệ 1 dấu giáng (Si giáng): luyện ngón song song hai tay. Khi đã thuộc, luyện thêm 7 kiểu nhấn tiếng in kèm: staccato, legato, xen kẽ, 4–4, 2–2, 2–1–1 và 1–1–2."
+    },
+    "p12-ex08-re-mineur": {
+      "title": "Bài 8 — Rê thứ",
+      "summary": "Bài luyện năm ngón song song ở giọng Rê thứ hòa âm có nốt Đô thăng."
+    },
+    "p12-ex09-passage-pouce-fa": {
+      "title": "Bài 9 — Chuyển ngón cái (Fa trưởng)",
+      "summary": "Chuẩn bị chơi âm giai Fa trưởng: luồn ngón cái và vắt ngón 4 mềm mại, kết bằng nốt tròn lặp lại."
+    },
+    "p12-ex10-passage-pouce-re": {
+      "title": "Bài 10 — Chuyển ngón cái (Rê thứ)",
+      "summary": "Chuẩn bị chơi âm giai Rê thứ hòa âm (Si giáng, Đô thăng); chú ý hai dấu nhắc lại."
+    },
+    "p12-ex11-la-caille": {
+      "title": "Bài 11 — La Caille (Chim cút)",
+      "summary": "Nhịp điệu mô phỏng 3/8 với nốt chấm đôi/giật sắc nét, dấu nhấn và lặp đoạn. Bản gốc một khuông chơi đồng âm hai tay."
+    },
+    "p13-rondo-diabelli": {
+      "title": "1 — Rondo (Diabelli)",
+      "summary": "Tiểu phẩm Grazioso nhịp 6/8 của Diabelli ở Đô trưởng; hai tay cùng khóa Sol đầu bài rồi tay trái chuyển khóa Fa ở ô 8."
+    },
+    "p13-au-moulin": {
+      "title": "2 — Au Moulin (Bên cối xay gió)",
+      "summary": "Chuyển soạn E. Van de Velde, Moderato ben marcato với sắc thái mf–p–mf–f, dấu nhấn rõ và đoạn chậm dần cuối bài."
+    },
+    "p13-la-tortue-en-marche": {
+      "title": "3 — La Tortue en Marche — Nghịch âm",
+      "summary": "Chậm rãi (Lent), tay trái (quãng hai) và tay phải (nốt đơn) xen kẽ trên một khuông khóa Sol. Có lặp đoạn và rit. cuối bài."
+    },
+    "p14-la-tour-prends-garde": {
+      "title": "4 — La Tour, Prends Garde!",
+      "summary": "Dân ca Pháp nhịp 6/8 có lời hát, sắc thái cresc./f và ký hiệu D.C. chơi 3 lần."
+    },
+    "p14-gentil-coquelicot": {
+      "title": "5 — Gentil Coquelicot",
+      "summary": "Dân ca Pháp duyên dáng đổi nhịp liên tục 3/4–2/4, có lời hát, poco rit., đoạn Gaiement và D.C."
+    },
+    "p14-a-paris": {
+      "title": "6 — A Paris, à Paris...",
+      "summary": "Dân ca Pháp nhịp 2/4 sôi nổi (Décidé), đoạn đầu lặp 3 lần rồi tăng tốc dần (en accélérant) tới ff."
+    },
+    "p15-ex01-notes-elevees": {
+      "title": "1 — Nốt cao trên khuông",
+      "summary": "Đọc và chơi các nốt trên dòng kẻ phụ phía trên khóa Sol (Sol–La–Si–Đô–Rê–Mi). Bản gốc một khuông tay phải, sao chép đồng âm sang tay trái."
+    },
+    "p15-ex02-notes-graves": {
+      "title": "2 — Nốt thấp dưới khuông",
+      "summary": "Đọc và chơi các nốt trên dòng kẻ phụ phía dưới khóa Sol (Đô–Si–La–Sol). Bản gốc một khuông tay phải, sao chép đồng âm sang tay trái."
+    },
+    "p15-ex03-notes-pointees-sol": {
+      "title": "3 — Nốt chấm dôi — Nhịp điệu (Khóa Sol)",
+      "summary": "Luyện tiết tấu nốt đen chấm dôi – móc đơn hai tay cùng khóa Sol trên nhịp 4/4."
+    },
+    "p15-ex04-notes-pointees-fa": {
+      "title": "4 — Nốt chấm dôi — Nhịp điệu (Khóa Fa)",
+      "summary": "Luyện tiết tấu nốt đen chấm dôi – móc đơn hai tay cùng khóa Fa trên nhịp 3/4."
+    },
+    "p15-jeux-de-lumiere": {
+      "title": "5 — Jeux de Lumière (P. Maillard-Verger)",
+      "summary": "Tiểu phẩm Andantino nhịp 3/4 giọng Rê thứ; chú ý các nốt Đô thăng và nét ngắt – luyến tinh tế."
+    },
+    "p16-brise-de-printemps": {
+      "title": "6 — Brise de Printemps (Canon Fa trưởng)",
+      "summary": "Hợp xướng đối đáp (canon) ở Fa trưởng nhịp 4/4, giữ đều tay và nghe rõ hai bè đuổi nhau."
+    },
+    "p16-maree-montante": {
+      "title": "7 — Marée Montante (Canon Rê thứ)",
+      "summary": "Canon ở Rê thứ nhịp 3/4 đối chiếu giữa nốt ngắt staccato và câu luyến dài."
+    },
+    "p16-etude-en-forme-de-gamme": {
+      "title": "8 — Étude en forme de gamme",
+      "summary": "Luyện âm giai Fa trưởng có lặp đoạn; phần hai chuyển tay mượt mà giữa hai khuông."
+    },
+    "p16-le-coq": {
+      "title": "9 — Le Coq (Con gà trống)",
+      "summary": "Nhịp điệu mô phỏng 4/4 (Énergique) có lời \"Co co ri co\" và tiết tấu chấm đôi đặc trưng. Tập riêng từng tay rồi ghép hai tay."
+    },
+    "p17-allegro-moderato-clementi": {
+      "title": "1 — Allegro-Moderato (theo Clementi)",
+      "summary": "Tác phẩm nhịp 3/4 Đô trưởng nhiều tương phản f/p, cresc./dim., dấu nhắc lại và đoạn Lento kết bài."
+    },
+    "p17-promenons-nous": {
+      "title": "2 — Promenons-nous",
+      "summary": "Bài hát Pháp nhịp 4/4 (Très scandé) ở Fa trưởng có lời hát, dấu nhấn mạnh và dấu miễn nhịp cuối bài."
+    },
+    "p18-la-marjolaine": {
+      "title": "3 — La Marjolaine",
+      "summary": "Dân ca Pháp Allegretto nhịp 6/8 giọng Rê thứ; tay trái đổi từ khóa Fa sang Sol (ô 1) rồi về Fa (ô 8)."
+    },
+    "p18-ah-vous-dirai-je-maman": {
+      "title": "4 — Ah! vous dirai-je, Maman... (Mozart)",
+      "summary": "Giai điệu nổi tiếng của Mozart dạng đối đáp Thème / Réponse giữa hai tay; tay trái đổi sang khóa Sol ở ô 2, có lời hát và rall. cuối bài."
+    },
+    "p28-ex04-sib-majeur": {
+      "title": "Bài 4 — Si giáng trưởng",
+      "summary": "Bài luyện năm ngón và quãng tám song song ở giọng Si giáng trưởng (bản in kèm 2 biến tấu nhịp ngắn ở khóa Fa)."
+    },
+    "p28-ex05-sol-mineur": {
+      "title": "Bài 5 — Sol thứ",
+      "summary": "Bài luyện quãng tám song song ở giọng Sol thứ có nốt Fa thăng và Mi bình giai điệu đi lên."
+    },
+    "p28-ex06-passage-pouce-sib": {
+      "title": "Bài 6 — Chuyển ngón cái (Si giáng trưởng)",
+      "summary": "Chuẩn bị âm giai Si giáng trưởng với hai đoạn nhắc lại và hợp âm kết thúc forte."
+    },
+    "p28-ex07-passage-pouce-sol": {
+      "title": "Bài 7 — Chuyển ngón cái (Sol thứ)",
+      "summary": "Chuẩn bị âm giai Sol thứ hòa âm theo nốt đen; chú ý các dấu nhắc lại và hợp âm kết Si bình (Picardy)."
+    },
+    "p28-ex08-cadences-accords": {
+      "title": "Bài 8 — Cadences — Accords",
+      "summary": "Chuỗi hợp âm kết ở Si giáng trưởng và Sol thứ; giữ ngân dấu miễn nhịp ở cuối mỗi phần."
+    },
+    "p29-toujours-ensemble": {
+      "title": "Toujours ensemble",
+      "summary": "Étude nhận biết các quãng tám khác nhau (Đô trưởng, nhiều lần đổi khóa). Ô 26 có M.D. 8a sup."
+    },
+    "p30-meunier-tu-dors": {
+      "title": "Meunier, tu dors...",
+      "summary": "Dân ca Pháp nhịp 3/4 ở giọng Si giáng trưởng, có lời hát, sắc thái tăng/giảm và dấu nhắc lại."
+    },
+    "p30-theme-en-sol-mineur": {
+      "title": "Thème en sol mineur (Mozart)",
+      "summary": "Chủ đề của Mozart ở giọng Sol thứ nhịp 4/4 với Fin, poco rit., dấu nhắc lại và D.C."
+    },
+    "p30-le-merle": {
+      "title": "Le Merle",
+      "summary": "Nhịp điệu bắt chước ở nhịp 6/8; tay phải đánh cao hơn tay trái một quãng tám (m.d. 8va), kết thúc D.C."
+    },
+    "p31-au-loin-dans-la-steppe": {
+      "title": "Au loin dans la steppe",
+      "summary": "Tiểu phẩm của Pierick Houdy ở nhịp 3/4 (1 dấu thăng), luyện giọng hát liền tiếng bên trên đường bass bán âm."
+    },
+    "p32-prelude-bref": {
+      "title": "Prélude bref (Canon)",
+      "summary": "Canon ngắn hai bè ở giọng Si giáng trưởng nhịp 3/4 có dấu nhắc lại ở giữa bài."
+    },
+    "p32-la-caravane": {
+      "title": "La Caravane (Canon)",
+      "summary": "Canon hai bè ở giọng Sol thứ nhịp 4/4 với các dấu nhấn, crescendo và đoạn rallentando cuối bài."
+    },
+    "p33-sur-le-pont-du-nord": {
+      "title": "Sur le pont du Nord",
+      "summary": "Dân ca Pháp sôi nổi nhịp 2/4 (1 dấu thăng) có lời hát, dấu Segno, đổi khóa và kết thúc D.C."
+    },
+    "p33-la-bonne-aventure": {
+      "title": "La Bonne Aventure",
+      "summary": "Dân ca Pháp vui nhịp 2/4 (trải dài tr. 33–34) ở Si giáng trưởng có lời hát và dấu nhắc lại."
+    },
+    "p34-la-mere-michel": {
+      "title": "La Mère Michel",
+      "summary": "Dân ca Pháp dứt khoát nhịp 2/4 ở Sol thứ với lời hát, đổi khóa tay trái và nhiều dấu nhấn."
+    },
+    "p34-le-cheval-au-galop": {
+      "title": "Le Cheval au galop",
+      "summary": "Luyện nốt lặp nhịp điệu bắt chước (4/4 sang 2/4) với ngón tay đối xứng hai tay và kết thúc D.C."
+    },
+    "p35-notes-graves-elevees": {
+      "title": "Notes graves — Notes élevées",
+      "summary": "Hai bài đọc dòng kẻ phụ khóa Fa cho tay trái (Bài 1 nốt trầm Mi–Fa–Sol; Bài 2 nốt cao Đô–Rê–Mi–Fa–Sol)."
+    },
+    "p35-etude-chromatique": {
+      "title": "Étude chromatique",
+      "summary": "Bài luyện âm giai bán âm đi lên và đi xuống hai tay song song ở nhịp 4/4."
+    },
+    "p35-patrie-lointaine": {
+      "title": "Patrie lointaine",
+      "summary": "Tiểu phẩm trữ tình của P. Maillard-Verger ở nhịp 6/8 (1 dấu thăng), đường bass bán âm và đoạn chậm dần cuối bài."
+    },
+    "p19-ex01-sol-majeur": {
+      "title": "Bài 1 — Sol trưởng",
+      "summary": "Luyện quãng tám song song ở giọng Sol trưởng (1 dấu thăng). Có thể áp dụng thêm tiết tấu và kỹ thuật diễn đạt."
+    },
+    "p19-ex02-mi-mineur": {
+      "title": "Bài 2 — Mi thứ",
+      "summary": "Luyện giọng Mi thứ song song với các dấu thăng, dấu bình nửa cung; giữ ngón tay tròn đều."
+    },
+    "p19-ex03-passage-pouce-sol": {
+      "title": "Bài 3 — Chuyển ngón cái (Sol trưởng)",
+      "summary": "Chuẩn bị chơi âm giai Sol trưởng với chuyển động ngược chiều và hai đoạn lặp lại."
+    },
+    "p19-ex04-passage-pouce-mi": {
+      "title": "Bài 4 — Chuyển ngón cái (Mi thứ)",
+      "summary": "Chuẩn bị âm giai Mi thứ hòa âm (Rê thăng) trên nền nốt đen chuyển động ngược chiều."
+    },
+    "p19-ex05-cadences-accords": {
+      "title": "Bài 5 — Hợp âm kết (Cadences)",
+      "summary": "Chuỗi hợp âm kết ở giọng Sol trưởng và Mi thứ có dấu miễn nhịp cuối mỗi đoạn."
+    },
+    "p20-le-forgeron": {
+      "title": "Bài 6 — Le Forgeron",
+      "summary": "Nghiên cứu nốt đảo phách (syncope) ở nhịp 4/4; nhấn rõ các dấu accent."
+    },
+    "p20-a-cloche-pied": {
+      "title": "Bài 7 — À cloche-pied",
+      "summary": "Luyện tiết tấu nhảy lò cò giữa hai tay ở giọng Sol trưởng."
+    },
+    "p20-carillon-sylvestre": {
+      "title": "Bài 8 — Carillon sylvestre",
+      "summary": "Nghiên cứu nốt nghịch phách (contretemps) đối đáp giữa hai tay."
+    },
+    "p20-petit-canon": {
+      "title": "Bài 9 — Petit canon",
+      "summary": "Canon nhỏ giọng Mi thứ ở nhịp 3/4, tốc độ Largo có dấu nhắc lại."
+    },
+    "p21-minuetto-rameau": {
+      "title": "Minuetto (Rameau)",
+      "summary": "Tiểu phẩm nhịp 3/4 duyên dáng theo Rameau, chuyển giọng Sol–Đô–Sol với sắc thái từ f đến ppp và poco rit."
+    },
+    "p22-clochettes-alpes-suisses": {
+      "title": "Clochettes sur les Alpes suisses",
+      "summary": "Tiếng chuông núi Alps với đoạn quãng tám trên (8va), chuyển khóa linh hoạt, lặp đoạn và kết thúc chậm dần (rall.)."
+    },
+    "p22-la-marguerite": {
+      "title": "La Marguerite",
+      "summary": "Dân ca Pháp vui nhộn nhịp 2/4 có lời hát, chuyển khóa tay trái và quay lại D.C."
+    },
+    "p23-croisements": {
+      "title": "Bài 1 — Croisements",
+      "summary": "Luyện vắt tay rải hợp âm Đô trưởng ở nhịp 12/8 từ âm trầm lên cao rồi quay xuống."
+    },
+    "p23-farandole": {
+      "title": "Farandole",
+      "summary": "Vũ khúc Provencal sôi nổi (P. Maillard-Verger) ở nhịp 6/8 với các lần chuyển khóa và đoạn chậm dần cuối bài."
+    },
+    "p24-chacun-son-tour": {
+      "title": "Chacun son tour",
+      "summary": "Canon giọng Sol trưởng nhịp 4/4 Ben marcato; lặp đoạn giữa 3 lần (3 fois)."
+    },
+    "p24-conversation": {
+      "title": "Conversation",
+      "summary": "Canon giọng Mi thứ nhịp 6/8 đối đáp nhịp nhàng giữa hai tay."
+    },
+    "p24-reveil-des-oiseaux": {
+      "title": "Réveil des oiseaux",
+      "summary": "Bình minh chim hót ở giọng Sol trưởng và Mi thứ, luân phiên bè chạy móc đơn giữa hai tay."
+    },
+    "p25-la-violette-double": {
+      "title": "La violette double",
+      "summary": "Dân ca Pháp hóm hỉnh nhịp 6/8 ở giọng Fa trưởng (1 dấu giáng), có lời hát và D.C."
+    },
+    "p25-choral-mehul": {
+      "title": "Choral (Méhul)",
+      "summary": "Đoạn hợp xướng trang nghiêm (Largo Maestoso) theo Méhul với tương phản sắc thái ff, mf, f và p."
+    },
+    "p26-invention-a-deux-voix": {
+      "title": "Invention à deux voix",
+      "summary": "Tiểu phẩm phức điệu hai bè ở giọng Đô trưởng nhịp 2/4 có đoạn lặp và poco rall."
+    },
+    "p26-la-poule": {
+      "title": "La poule",
+      "summary": "Bài hát vui nhộn luân phiên nhịp 2/4 và 3/4 có lời hát, nốt hoa mỹ và D.C."
+    },
+    "p26-rythme-imitatif": {
+      "title": "Rythme imitatif",
+      "summary": "Bài tập tiết tấu bắt chước tiếng gà gáy (đọc lời \"Cot cot co dac\"), nhấn phách mạnh và D.C."
+    },
+    "p27-ex01-mains-alternees": {
+      "title": "Bài 1 — Mains alternées",
+      "summary": "Luyện đổi tay liên tiếp qua lại các nhóm 4 nốt móc đơn trên cả hai khóa Fa và Sol."
+    },
+    "p27-ex02-croisements": {
+      "title": "Bài 2 — Croisements",
+      "summary": "Bài tập vắt tay đi lên và đi xuống nối tiếp; tay vắt luôn đi phía trên tay kia."
+    },
+    "p27-ex03-croisements-accords": {
+      "title": "Bài 3 — Croisements (hợp âm)",
+      "summary": "Bài tập vắt tay kết hợp hợp âm và chuyển khóa liên tục với hai đoạn lặp lại."
+    },
+    "p36-ex05-re-majeur": {
+      "title": "Bài 5 — Rê trưởng",
+      "summary": "Luyện luân phiên hai tay ở giọng Rê trưởng (4/4), lặp đoạn ô 1–4 trước khi về nốt trắng kết."
+    },
+    "p36-ex06-si-mineur": {
+      "title": "Bài 6 — Si thứ",
+      "summary": "Luyện luân phiên hai tay ở giọng Si thứ hòa âm (La thăng), dấu miễn nhịp trên nốt kết."
+    },
+    "p36-ex06-var": {
+      "title": "Bài 6 (Var.) — Si thứ",
+      "summary": "Biến tấu 8 ô nhịp viết trên một khuông khóa Sol; hai tay đánh đồng âm cùng thế nốt."
+    },
+    "p36-ex07-passage-pouce-re": {
+      "title": "Bài 7 — Chuyển ngón cái (Rê trưởng)",
+      "summary": "Chuẩn bị âm giai Rê trưởng với đoạn nhắc lại và chuỗi hợp âm kết thúc."
+    },
+    "p36-ex08-si-mineur": {
+      "title": "Bài 8 — Si thứ",
+      "summary": "Chuẩn bị âm giai Si thứ hòa âm theo nốt đen; hai dấu nhắc lại và hợp âm kết forte."
+    },
+    "p37-on-danse-a-la-cour": {
+      "title": "On danse à la cour",
+      "summary": "Tiểu phẩm duyên dáng của Pierick Houdy (tr. 37–38) ở Sol trưởng nhịp 3/4 với đường bè đối vị hai tay."
+    },
+    "p38-mon-pere-ma-donne-un-mari": {
+      "title": "Mon père m'a donné un mari",
+      "summary": "Dân ca Pháp vui nhịp 6/8 (Đô trưởng) có lời hát, dấu miễn nhịp, đổi khóa tay trái và D.C."
+    },
+    "p39-poignet-01": {
+      "title": "Giữ cổ tay (Bài 1)",
+      "summary": "Luyện độ vững cổ tay (Đô trưởng 3/4): giai điệu nốt láng giềng bên trên hợp âm nền giữ dài."
+    },
+    "p39-poignet-02": {
+      "title": "Giữ cổ tay (Bài 2)",
+      "summary": "Tay phải chạy nốt móc đơn bán âm bên trên hợp âm tay trái ở Đô trưởng 4/4."
+    },
+    "p39-poignet-03": {
+      "title": "Giữ cổ tay (Bài 3)",
+      "summary": "Tay trái chạy nốt móc đơn bán âm bên dưới hợp âm tay phải ở Đô trưởng 4/4."
+    },
+    "p40-canon-re-majeur": {
+      "title": "Canon en ré majeur",
+      "summary": "Canon hai bè Legato ở Rê trưởng 6/8 bên trên âm nền La ngân dài suốt bài."
+    },
+    "p40-chant-indien": {
+      "title": "Chant indien (Canon en si mineur)",
+      "summary": "Canon hai bè Andantino ở Si thứ hòa âm nhịp 3/4 kết thúc bằng hợp âm hai bè."
+    },
+    "p40-etude-main-gauche": {
+      "title": "Étude pour la main gauche",
+      "summary": "Bài tập tay trái Moderato ở Rê trưởng 4/4; ô cuối đổi khóa Sol và có 8a sup."
+    },
+    "p40-cascatelle": {
+      "title": "Cascatelle",
+      "summary": "Tiểu phẩm dòng thác nhỏ ở Si thứ 4/4: tay phải rải móc đơn trên giai điệu tay trái."
+    },
+    "p40-dissonances": {
+      "title": "Dissonances",
+      "summary": "Bài tập nghịch âm Vif (Rê trưởng 2/4) trên một khuông khóa Sol, có 8a và nhắc lại."
+    },
+    "p41-andantino-en-fa": {
+      "title": "Andantino en Fa (Steibelt)",
+      "summary": "Tiểu phẩm của Steibelt (tr. 41–42) ở Fa trưởng 3/8 với sắc thái phong phú và đoạn ad libitum."
+    },
+    "p42-le-petit-chasseur": {
+      "title": "Le petit chasseur",
+      "summary": "Dân ca Pháp nhịp 2/4 (Rê trưởng) có lời hát, đổi khóa tay trái, dấu nhắc lại và miễn nhịp."
+    },
+    "p43-ex01": {
+      "title": "Bài 1 (Khóa Fa — thế Đô)",
+      "summary": "Bài rải hợp âm Đô trưởng ở khóa Fa (6/8, Lent), hai tay cùng khuông có đổi khóa Sol giữa bài."
+    },
+    "p43-ex02": {
+      "title": "Bài 2 (Khóa Fa — thế Mi)",
+      "summary": "Bài rải hợp âm Đô trưởng khởi từ nốt Mi trên khóa Fa (6/8), đổi khóa Sol rồi về Fa."
+    },
+    "p43-ex03": {
+      "title": "Bài 3 (Khóa Fa — thế Sol)",
+      "summary": "Bài rải hợp âm Đô trưởng khởi từ nốt Sol trên khóa Fa (6/8), đổi khóa Sol rồi về Fa."
+    },
+    "p43-ex04-vif": {
+      "title": "Bài 4 (Rải hợp âm — Vif)",
+      "summary": "Nối tiếp hợp âm rải nhanh giữa hai tay ở Đô trưởng 6/8."
+    },
+    "p43-les-roseaux": {
+      "title": "Les Roseaux",
+      "summary": "Tiểu phẩm Modéré (Đô trưởng 3/4): phần đầu tay phải rải trên nền trái, phần sau đảo vai."
+    },
+    "p43-technique-moderne": {
+      "title": "Technique moderne",
+      "summary": "Bài tập hợp âm đa điệu tính đi xuống nửa cung (Lent 6/8), kết bằng hợp âm rải hai tay."
+    },
+    "p52-ex07-la-majeur": {
+      "title": "Bài 7 — La trưởng",
+      "summary": "Hệ 3 dấu thăng (Fa#, Đô#, Sol#): luyện quãng tám song song hai tay trên nhịp 4/4 (bản in kèm biến tấu nhịp 6/8 ở khóa Fa)."
+    },
+    "p52-ex08-fa-diese-mineur": {
+      "title": "Bài 8 — Fa thăng thứ",
+      "summary": "Bài luyện quãng tám song song ở giọng Fa thăng thứ có nốt Mi thăng (bản in kèm 3 biến tấu liên kết/ngắt tiếng)."
+    },
+    "p52-ex09-passage-pouce-la": {
+      "title": "Bài 9 — Chuyển ngón cái (La trưởng)",
+      "summary": "Chuẩn bị âm giai La trưởng hai tay với 3 đoạn lặp, các dấu nhấn và sắc thái giảm dần cuối bài."
+    },
+    "p52-ex10-passage-pouce-fad": {
+      "title": "Bài 10 — Chuyển ngón cái (Fa thăng thứ)",
+      "summary": "Chuẩn bị âm giai Fa thăng thứ giai điệu/hòa âm (Mi thăng) theo nốt đen; chú ý lặp đoạn và hợp âm kết f–p."
+    },
+    "p53-canon-orlando-de-lassus": {
+      "title": "1 — Canon (Orlando de Lassus)",
+      "summary": "Canon hai bè trang nghiêm (Largo Maestoso) ở giọng La trưởng nhịp 4/4, luyện giữ tiếng hát liền lạc giữa hai tay."
+    },
+    "p53-colin-maillard": {
+      "title": "2 — Colin-Maillard",
+      "summary": "Tiểu phẩm vui (Moderato, f) ở giọng Fa thăng thứ có nốt Mi thăng; chú ý các nốt ngắt ngắn ở tay trái."
+    },
+    "p53-le-furet-du-bois-joli": {
+      "title": "3 — Le Furet du Bois Joli",
+      "summary": "Dân ca Pháp nhịp 2/4 sôi nổi (Allegro Décidé) ở La trưởng có lời hát, dấu Fin, D.C. và nhiều lần đổi khóa tay trái."
+    },
+    "p54-divertissement-en-la": {
+      "title": "4 — Divertissement en la (Pierick Houdy)",
+      "summary": "Tiểu phẩm hiện đại hai bè phức điệu ở La trưởng; đoạn giữa chuyển sang các hợp âm màu sắc (quãng 5/quãng 4) trước khi quay lại chủ đề và rit. cuối bài."
+    },
+    "p55-la-tartine-de-beurre": {
+      "title": "La tartine de beurre (Mozart)",
+      "summary": "Bản chuyển soạn vui nhộn của E. Van de Velde ở Đô trưởng nhịp 3/4: luyện glissando (úp bàn tay lướt nhẹ theo ngón chỉ định), chùm 6, nốt hoa mỹ tăng dần, lặp 2º pp 8a sup., Tre corde và Calando."
+    },
+    "p56-ex01-la-gamme-par-tons": {
+      "title": "1 — La gamme par tons (Âm giai toàn cung)",
+      "summary": "Âm giai toàn cung bắt đầu từ Fa#2 trên nhịp 6/8 (Modéré), chuyền tay mượt mà qua 3 quãng tám lên và xuống, có dấu lặp."
+    },
+    "p56-ex02-alternances": {
+      "title": "2 — Alternances (Luân phiên hai tay)",
+      "summary": "Mẫu móc kép lướt nhẹ (Caressant, 2/4) luân phiên tay trái – tay phải trên nhóm phím đen và phím trắng; ô 4 nhắc lại ô 3."
+    },
+    "p56-ex03-croisement": {
+      "title": "3 — Croisement (Chéo tay)",
+      "summary": "Bài luyện chậm (Lent, 6/8) kết hợp hợp âm đa điệu (Sol/Rêb, Đô/Fa#) với tay trái vắt lên trên (dessus) và xuống dưới (dessous), kết bằng hợp âm rải 8va."
+    },
+    "p56-ex04-arpeges": {
+      "title": "4 — Arpèges (Hợp âm rải)",
+      "summary": "Luyện Legato 2/4 xen kẽ hợp âm Cmaj7 đi lên và nhóm bốn nốt thăng đi xuống giữa hai tay; có dấu nhắc lại cuối bài."
+    },
+    "p56-ex05-le-rossignol": {
+      "title": "5 — Le Rossignol (Chim họa mi)",
+      "summary": "Nhịp điệu bắt chước (3/4, La trưởng): tay phải đánh cao hơn một quãng tám (8a Sup.), luyện nốt giật chấm đôi và dấu láy (trill) cuối bài."
+    },
+    "p56-ex06-le-zebre": {
+      "title": "6 — Le Zèbre (Ngựa vằn)",
+      "summary": "Tiểu phẩm vui thay đổi tốc độ Modéré – Vite – Rall. (2/4), xen kẽ chùm hợp âm móc kép, dấu miễn nhịp và hợp âm rải kết thúc."
+    },
+    "p44-ex07-mib-majeur": {
+      "title": "Bài 7 — Mi giáng trưởng",
+      "summary": "Bài luyện năm ngón ở giọng Mi giáng trưởng (3 dấu giáng); bản in kèm biến tấu đọc nốt trên khóa Fa."
+    },
+    "p44-ex08-ut-mineur": {
+      "title": "Bài 8 — Đô thứ",
+      "summary": "Bài luyện năm ngón ở giọng Đô thứ hòa âm có nốt Si bình; bản in kèm các biến tấu tiết tấu A–F."
+    },
+    "p44-ex09-passage-pouce-mib": {
+      "title": "Bài 9 — Chuyển ngón cái (Mi giáng trưởng)",
+      "summary": "Chuẩn bị âm giai Mi giáng trưởng ngược chiều với dấu nhắc lại và hợp âm kết."
+    },
+    "p44-ex10-passage-pouce-ut": {
+      "title": "Bài 10 — Chuyển ngón cái (Đô thứ)",
+      "summary": "Chuẩn bị âm giai Đô thứ ngược chiều bằng nốt đen, có hai đoạn nhắc lại và hợp âm cadential."
+    },
+    "p45-rose-de-mai": {
+      "title": "Rose de mai",
+      "summary": "Dân ca Pháp duyên dáng ở giọng Sol trưởng, luân phiên nhịp 3/4 và 2/4, kèm lời hát và D.C."
+    },
+    "p45-la-surprise": {
+      "title": "La Surprise (Haydn)",
+      "summary": "Trích chủ đề giao hưởng Kinh ngạc của Haydn ở giọng Đô trưởng (2/4), gồm hai đoạn nhắc lại."
+    },
+    "p45-pastourelle": {
+      "title": "Pastourelle",
+      "summary": "Tiểu phẩm mục đồng nhịp 6/8 của E. Van de Velde ở giọng Fa trưởng, chuyển khóa tay trái và có quãng 8va cuối bài."
+    },
+    "p46-les-cigognes": {
+      "title": "Les Cigognes (Valse)",
+      "summary": "Vũ khúc valse nhẹ nhàng ở giọng Đô trưởng chuyển sang Trio Fa trưởng, có Fin, dấu miễn nhịp và D.C."
+    },
+    "p47-ex01-accords-do": {
+      "title": "Hợp âm ba nốt (Bài 1 — Đô)",
+      "summary": "Luyện hợp âm ba nốt song song ở Đô trưởng rồi Đô thứ; các phách gạch chéo được viết đầy đủ thành nốt móc đơn."
+    },
+    "p47-ex02-accords-sol": {
+      "title": "Hợp âm ba nốt (Bài 2 — Sol)",
+      "summary": "Luyện hợp âm ba nốt ở Sol trưởng và Sol thứ, mở rộng đầy đủ phần đệm hai tay."
+    },
+    "p47-ex03-accords-fa": {
+      "title": "Hợp âm ba nốt (Bài 3 — Fa)",
+      "summary": "Luyện hợp âm ba nốt ở Fa trưởng và Fa thứ với hai đoạn nhắc lại rõ ràng."
+    },
+    "p47-ex04-molto-sostenuto": {
+      "title": "Hợp âm ba nốt (Bài 4 — Molto sostenuto)",
+      "summary": "Chuỗi hợp âm nốt trắng giữ đều (f) giúp ổn định khung bàn tay và lắng nghe hòa âm Đô trưởng."
+    },
+    "p47-ex05-accords-f": {
+      "title": "Hợp âm ba nốt (Bài 5 — Forte)",
+      "summary": "Phối hợp giai điệu nhấn mạnh (accent) với hợp âm đệm móc đơn đảo phách hai tay."
+    },
+    "p48-les-mesanges": {
+      "title": "Les Mésanges (Étude en Mi♭)",
+      "summary": "Tiểu phẩm liền tiếng (Legatissimo) ở giọng Mi giáng trưởng luyện đối đáp mượt mà giữa hai tay."
+    },
+    "p48-ronde-de-nuit": {
+      "title": "Ronde de nuit (Canon en Ut min.)",
+      "summary": "Canon nhịp 6/8 mạnh mẽ (Marcato) ở giọng Đô thứ hòa âm, nhấn rõ từng phách và kết thúc bằng hợp âm trưởng Picardy."
+    },
+    "p48-etude-en-ut-mineur": {
+      "title": "Étude en Ut mineur",
+      "summary": "Nghiên cứu âm giai ở giọng Đô thứ và Mi giáng trưởng (Andante sostenuto), có Fin ở ô nhịp 4 và D.C."
+    },
+    "p49-capriccio-tarentelle": {
+      "title": "Capriccio-Tarentelle",
+      "summary": "Tarentelle nhịp 6/8 sôi nổi (Allegro) ở giọng Đô trưởng với nhiều đoạn chuyển khóa tay trái và sắc thái tương phản."
+    },
+    "p49-trois-petits-bonshommes": {
+      "title": "Trois petits bonshommes...",
+      "summary": "Khúc hát vui nhộn (Gaiement) nhịp 2/2 ở giọng Sol trưởng kèm lời hát Pháp, quãng 8va và dấu miễn nhịp."
+    },
+    "p50-le-tambourin": {
+      "title": "Le Tambourin (Grétry)",
+      "summary": "Vũ khúc trống tambourin sinh động của Grétry ở giọng Rê trưởng (4/4), phối hợp tay trái chuyển khóa liên tục."
+    },
+    "p51-notes-graves-elevees": {
+      "title": "Notes graves & Notes élevées (Bài 1–2)",
+      "summary": "Ghép bài 1 đọc nốt trầm khóa Fa (6/8, tay trái) và bài 2 đọc nốt cao khóa Sol (3/4, tay phải)."
+    },
+    "p51-substitutions-3-4": {
+      "title": "Substitutions (Bài 3–4)",
+      "summary": "Luyện thay ngón trên cùng phím ở Rê thứ và La thứ (3/4), hai tay chơi đồng âm với ngón bấm riêng."
+    },
+    "p51-substitutions-5": {
+      "title": "Substitutions (Bài 5)",
+      "summary": "Bài thay ngón song song trên khuông đôi ở Đô trưởng (4/4), giữ tiếng liền mạch khi đổi ngón."
+    },
+    "p51-contretemps-dissonances": {
+      "title": "Contretemps / Dissonances (Bài 6)",
+      "summary": "Bài luyện đảo phách vui tươi (Gai, 4/4) với các hợp âm nghịch giải quyết sang Đô trưởng."
+    },
+    "ex01-ut-majeur-rythme-a": {
+      "title": "Bài tập 1 — Đô trưởng · A · 4/4",
+      "summary": "Áp dụng mẫu tiết tấu A cho cả hai tay. Chơi cả các nốt in nhỏ.",
+      "practiceTips": [
+        "Chơi cả nốt nhỏ. Giữ nốt trắng cuối hai phách."
+      ]
+    },
+    "ex02-la-mineur-rythme-a": {
+      "title": "Bài tập 2 — La thứ · A · 4/4",
+      "summary": "Áp dụng mẫu tiết tấu A cho cả hai tay. Chơi cả các nốt in nhỏ.",
+      "practiceTips": [
+        "Chơi cả nốt nhỏ. Giữ nốt trắng cuối hai phách."
+      ]
+    },
+    "ex01-ut-majeur-rythme-b": {
+      "title": "Bài tập 1 — Đô trưởng · B · 3/8",
+      "summary": "Áp dụng mẫu tiết tấu B cho cả hai tay. Chơi cả các nốt in nhỏ.",
+      "practiceTips": [
+        "Trong bản phối này, nốt trắng cuối nằm ở ô nhịp 2/4 riêng."
+      ]
+    },
+    "ex02-la-mineur-rythme-b": {
+      "title": "Bài tập 2 — La thứ · B · 3/8",
+      "summary": "Áp dụng mẫu tiết tấu B cho cả hai tay. Chơi cả các nốt in nhỏ.",
+      "practiceTips": [
+        "Trong bản phối này, nốt trắng cuối nằm ở ô nhịp 2/4 riêng."
+      ]
+    },
+    "ex01-ut-majeur-rythme-c": {
+      "title": "Bài tập 1 — Đô trưởng · C · 3/4",
+      "summary": "Áp dụng mẫu tiết tấu C cho cả hai tay. Chơi cả các nốt in nhỏ.",
+      "practiceTips": [
+        "Chơi cả nốt nhỏ. Giữ nốt trắng cuối hai phách."
+      ]
+    },
+    "ex02-la-mineur-rythme-c": {
+      "title": "Bài tập 2 — La thứ · C · 3/4",
+      "summary": "Áp dụng mẫu tiết tấu C cho cả hai tay. Chơi cả các nốt in nhỏ.",
+      "practiceTips": [
+        "Chơi cả nốt nhỏ. Giữ nốt trắng cuối hai phách."
+      ]
+    },
+    "ex01-ut-majeur-rythme-d": {
+      "title": "Bài tập 1 — Đô trưởng · D · 3/4",
+      "summary": "Áp dụng mẫu tiết tấu D cho cả hai tay. Chơi cả các nốt in nhỏ.",
+      "practiceTips": [
+        "Chơi cả nốt nhỏ. Giữ nốt trắng cuối hai phách."
+      ]
+    },
+    "ex02-la-mineur-rythme-d": {
+      "title": "Bài tập 2 — La thứ · D · 3/4",
+      "summary": "Áp dụng mẫu tiết tấu D cho cả hai tay. Chơi cả các nốt in nhỏ.",
+      "practiceTips": [
+        "Chơi cả nốt nhỏ. Giữ nốt trắng cuối hai phách."
+      ]
+    },
+    "ex01-ut-majeur-rythme-e": {
+      "title": "Bài tập 1 — Đô trưởng · E · 3/4",
+      "summary": "Áp dụng mẫu tiết tấu E cho cả hai tay. Chơi cả các nốt in nhỏ.",
+      "practiceTips": [
+        "Chơi cả nốt nhỏ. Giữ nốt trắng cuối hai phách."
+      ]
+    },
+    "ex02-la-mineur-rythme-e": {
+      "title": "Bài tập 2 — La thứ · E · 3/4",
+      "summary": "Áp dụng mẫu tiết tấu E cho cả hai tay. Chơi cả các nốt in nhỏ.",
+      "practiceTips": [
+        "Chơi cả nốt nhỏ. Giữ nốt trắng cuối hai phách."
+      ]
+    }
+  },
+  "scoreText": {
+    "Main droite": "Tay phải",
+    "Main gauche": "Tay trái"
+  }
+}

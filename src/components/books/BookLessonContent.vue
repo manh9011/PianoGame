@@ -49,6 +49,7 @@ function averageScore(value: number): string {
 const allowedHands = computed<HandSelection[]>(() =>
   props.lesson.allowedHands?.length ? props.lesson.allowedHands : ['right', 'left', 'both'],
 )
+const scoreHands = computed(() => (['left', 'right', 'both'] as HandSelection[]).filter(hand => allowedHands.value.includes(hand)))
 
 const isPlayable = computed(() => Boolean(props.lesson.musicXmlPath))
 const isPureTheory = computed(() => props.lesson.type === 'theory' && !isPlayable.value)
@@ -185,7 +186,7 @@ function goPrev() {
           {{ t('books.bestScore', { score: averageScore(lessonStatus.bestScore) }) }}
         </span>
         <template v-if="studyMode !== 'free' && isPlayable">
-          <span v-for="hand in (['left', 'right', 'both'] as HandSelection[])" :key="hand" class="meta-pill">
+          <span v-for="hand in scoreHands" :key="hand" class="meta-pill">
             {{ handLabel(hand) }}: {{ n(lessonStatus.bestByHand?.[hand] ?? 0, { minimumFractionDigits: 1, maximumFractionDigits: 1 }) }}
           </span>
         </template>

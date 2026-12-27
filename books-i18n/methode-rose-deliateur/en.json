@@ -1,0 +1,1713 @@
+{
+  "locale": "en",
+  "book": {
+    "title": "Le Déliateur",
+    "author": "Ernest Van de Velde",
+    "subtitle": "Progressive Piano Technique Course",
+    "description": "Progressive Piano Technique Course — revised edition, 1963",
+    "levelLabel": "Piano Technique"
+  },
+  "chapters": {
+    "ch-tenues": {
+      "title": "Sustained Notes and Preparatory Exercises"
+    },
+    "ch-methode": {
+      "title": "Practice Method and Articulations"
+    },
+    "ch-gammes": {
+      "title": "Scales — Sharp and Enharmonic Keys",
+      "subtitle": "PDF pp. 23–34"
+    },
+    "ch-poignet-pouce": {
+      "title": "Wrist Relaxation, Thumb Crossing, and Wrist Rotation",
+      "subtitle": "PDF pp. 16–22"
+    },
+    "ch-gammes-suite": {
+      "title": "Scales — Flat Keys, Chromatic Scales, and Patterns",
+      "subtitle": "PDF pp. 35–46"
+    },
+    "ch-arpeges": {
+      "title": "Arpeggios",
+      "subtitle": "PDF pp. 47–56"
+    },
+    "ch-rythme-articulations": {
+      "title": "Rhythm, Syncopation & Articulations",
+      "subtitle": "PDF pp. 6–15"
+    },
+    "ch-doubles-notes": {
+      "title": "Double Notes — Thirds, Sixths & Legato Octaves",
+      "subtitle": "PDF pp. 57–68"
+    },
+    "ch-deplacements-accords": {
+      "title": "Hand shifts and chords",
+      "subtitle": "PDF 69–75"
+    },
+    "ch-extensions": {
+      "title": "Finger stretches",
+      "subtitle": "PDF 76–87"
+    },
+    "ch-rapprochements": {
+      "title": "Finger contractions",
+      "subtitle": "PDF 88–95"
+    },
+    "ch-extensions-avancees": {
+      "title": "Advanced finger stretches",
+      "subtitle": "PDF 96–105"
+    }
+  },
+  "lessons": {
+    "tenues-introduction": {
+      "title": "Sustained Notes",
+      "summary": "Hold the whole notes to develop finger independence.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Sustained Notes and Finger Independence"
+        },
+        {
+          "kind": "paragraph",
+          "text": "The exercises at the beginning of the book can be practiced at the piano for two or three minutes. Sustained notes are intended to develop finger independence. Fingers holding whole notes must remain pressed to the bottom of the keys for their full duration."
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Listening and Flexibility",
+          "text": "Play slowly and flexibly, pressing the keys deeply and listening for a rounded, full tone."
+        }
+      ]
+    },
+    "methode-de-travail": {
+      "title": "Practice Method",
+      "summary": "Alternate the indicated articulations; stay relaxed and never force the movement.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Three Articulations"
+        },
+        {
+          "kind": "list",
+          "ordered": true,
+          "items": [
+            "Legato-portato: connect notes with slight separation and gentle emphasis on each note.",
+            "Finger staccato — detached notes.",
+            "Legatissimo — very smoothly connected notes."
+          ]
+        },
+        {
+          "kind": "paragraph",
+          "text": "Slow practice should be done flexibly, listening to the tone, without ever forcing the movement. Keep the fingers rounded and slightly raised above the keyboard; press each key deeply without stiffness, and keep the wrist and arm completely relaxed."
+        }
+      ]
+    },
+    "tenues-deux-mains": {
+      "title": "Sustained Notes — Both Hands",
+      "summary": "In 4/4, each hand holds one whole note for four beats while its other fingers play the repeated note. Keep the sustained finger down as notated.",
+      "practiceTips": [
+        "Hold one whole note in each hand for all four beats.",
+        "After the eighth rest, play the repeated note evenly with the other fingers; keep the sustained finger down."
+      ]
+    },
+    "tenues-grandes-mains": {
+      "title": "Sustained Notes — For Large Hands Only",
+      "summary": "For large hands only. In each hand the thumb holds a whole note while the other fingers play repeated notes a sixth away. Practise the six printed measures; “etc.” marks places where the pattern is abbreviated. Never force the stretch.",
+      "practiceTips": [
+        "Follow the printed pitches and clefs; the clef changes during the exercise.",
+        "Keep the whole note depressed and play the repeated notes gently without straining."
+      ]
+    },
+    "conseils-gammes": {
+      "title": "How to practise scales",
+      "summary": "Memorise the two thumb positions in each scale. They determine the starting finger and the order of the three- and four-finger groups.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Fingering rules in this method"
+        },
+        {
+          "kind": "list",
+          "ordered": true,
+          "items": [
+            "Keep the thumb on white keys.",
+            "When the scale starts on a white key, begin with the right thumb and left little finger. For B major and B minor, start the left hand with finger 4 instead, so the thumb avoids F♯.",
+            "When the scale starts on a black key, place the hand so the thumb plays the first white key that follows.",
+            "Alternate groups of three and four fingers. Reverse the order as needed to keep the thumb off black keys: right hand 123 1234 123 or 1234 123 1234; left hand 321 4321 321."
+          ]
+        },
+        {
+          "kind": "paragraph",
+          "text": "Start slowly with hands separate. Play legato at mp, pressing each key fully and sliding the thumb smoothly. When joining hands, strike corresponding notes at exactly the same time."
+        },
+        {
+          "kind": "paragraph",
+          "text": "For an even sound and to avoid leaning on the thumbs, practise groups of three or four notes as shown on printed page 50."
+        }
+      ]
+    },
+    "rhythm-syncopation": {
+      "title": "Rhythm and syncopation",
+      "summary": "Start slowly, then gradually increase speed. Observe the indicated rhythms strictly.",
+      "theoryBlocks": [
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Syncopation",
+          "text": "Accent each syncopation strongly and above all do not rush."
+        }
+      ]
+    },
+    "p24-gamme-do-majeur": {
+      "title": "C Major Scale",
+      "summary": "Preparatory exercises (repeat each 4×), two-octave scale in unison, thirds, tenths, sixths, and closing cadences."
+    },
+    "p24-gamme-la-mineur": {
+      "title": "A Minor Scale",
+      "summary": "Harmonic minor (raised 7th): preparatory exercises, two-octave scale in unison, thirds, tenths, sixths, and cadences. Watch the G# leading tone."
+    },
+    "p25-gamme-sol-majeur": {
+      "title": "G Major Scale",
+      "summary": "Preparatory exercises (repeat each 4×), two-octave scale in unison, thirds, tenths, sixths, and closing cadences."
+    },
+    "p25-gamme-mi-mineur": {
+      "title": "E Minor Scale",
+      "summary": "Harmonic minor (raised 7th): preparatory exercises, two-octave scale in unison, thirds, tenths, sixths, and cadences. Watch the D# leading tone."
+    },
+    "p26-gamme-re-majeur": {
+      "title": "D Major Scale",
+      "summary": "Preparatory exercises (repeat each 4×), two-octave scale in unison, thirds, tenths, sixths, and closing cadences."
+    },
+    "p26-gamme-si-mineur": {
+      "title": "B Minor Scale",
+      "summary": "Harmonic minor (raised 7th): preparatory exercises, two-octave scale in unison, thirds, tenths, sixths, and cadences. Watch the A# leading tone; left hand starts on finger 4."
+    },
+    "p27-gamme-la-majeur": {
+      "title": "A Major Scale",
+      "summary": "Preparatory exercises (repeat each 4×), two-octave scale in unison, thirds, tenths, sixths, and closing cadences."
+    },
+    "p27-gamme-fa-diese-mineur": {
+      "title": "F# Minor Scale",
+      "summary": "Harmonic minor (raised 7th): preparatory exercises, two-octave scale in unison, thirds, tenths, sixths, and cadences. Watch the E# leading tone; both hands start on black keys."
+    },
+    "p28-gamme-mi-majeur": {
+      "title": "E Major Scale",
+      "summary": "Preparatory exercises (repeat each 4×), two-octave scale in unison, thirds, tenths, sixths, and closing cadences."
+    },
+    "p28-gamme-ut-diese-mineur": {
+      "title": "C# Minor Scale",
+      "summary": "Harmonic minor (raised 7th): preparatory exercises, two-octave scale in unison, thirds, tenths, sixths, and cadences. Watch the B# leading tone; both hands start on black keys."
+    },
+    "p29-gamme-si-majeur": {
+      "title": "B Major Scale (or Cb Major)",
+      "summary": "Preparatory exercises (repeat each 4×), two-octave scale in unison, thirds, tenths, sixths, and closing cadences. Left hand starts on finger 4. Enharmonic with Cb major; cadence printed on PDF p. 30."
+    },
+    "p30-gamme-sol-diese-mineur": {
+      "title": "G# Minor Scale (or Ab Minor)",
+      "summary": "Harmonic minor (raised 7th): preparatory exercises, two-octave scale in unison, thirds, tenths, sixths, and cadences. Watch the Fx double-sharp leading tone. Enharmonic with Ab minor."
+    },
+    "p31-gamme-sol-bemol-majeur": {
+      "title": "Gb Major Scale (or F# Major)",
+      "summary": "Preparatory exercises (repeat each 4×), two-octave scale in unison, thirds, tenths, sixths, and closing cadences. Enharmonic with F# major (6 flats / 6 sharps); cadence printed on PDF p. 32."
+    },
+    "p32-gamme-mi-bemol-mineur": {
+      "title": "Eb Minor Scale (or D# Minor)",
+      "summary": "Harmonic minor (raised 7th): preparatory exercises, two-octave scale in unison, thirds, tenths, sixths, and cadences. Watch the D♮ leading tone. Enharmonic with D# minor."
+    },
+    "p33-gamme-re-bemol-majeur": {
+      "title": "Db Major Scale (or C# Major)",
+      "summary": "Preparatory exercises (repeat each 4×), two-octave scale in unison, thirds, tenths, sixths, and closing cadences. Enharmonic with C# major (5 flats / 5 sharps); cadence printed on PDF p. 34."
+    },
+    "p34-gamme-si-bemol-mineur": {
+      "title": "Bb Minor Scale (or A# Minor)",
+      "summary": "Harmonic minor (raised 7th): preparatory exercises, two-octave scale in unison, thirds, tenths, sixths, and cadences. Watch the A♮ leading tone. Enharmonic with A# minor."
+    },
+    "p16-poignet-decontraction-guide": {
+      "title": "Theory — Loosening the Wrist (Vertical Motion)",
+      "summary": "3-step arm-weight wrist drop guide plus pedal coordination advice.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Loosening the Wrist by Relaxation (Vertical Motion)"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Let the natural weight of the arm and hand produce a full tone without stiffening the wrist."
+        },
+        {
+          "kind": "list",
+          "ordered": true,
+          "items": [
+            "Lift the arm with the wrist completely relaxed.",
+            "Let the arm and hand drop onto the keys by their own weight.",
+            "Once the fingers depress the keys, let the wrist continue dropping gently below keyboard level."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Pedal practice tip",
+          "text": "Once the wrist motion is understood, depress the pedal as the hand lifts to sustain the sound and release it precisely as the next chord strikes."
+        }
+      ]
+    },
+    "p16-decontraction-1": {
+      "title": "Wrist Relaxation — Ex. 1",
+      "summary": "Slow 2/2 whole notes (C–G–C) breaking the wrist motion into 4 counts."
+    },
+    "p16-decontraction-2-3": {
+      "title": "Wrist Relaxation — Ex. 2–3",
+      "summary": "Thirds (2/2) and octaves (4/4) with pedal release/depress guidance."
+    },
+    "p16-decontraction-4": {
+      "title": "Wrist Relaxation — Ex. 4 (A)",
+      "summary": "2/4 accented slurred pairs lifted quickly by the wrist. Alternate fingerings B (3–4), C (4–5), D (1–2)."
+    },
+    "p16-decontraction-5": {
+      "title": "Wrist Relaxation — Ex. 5",
+      "summary": "2/4 three-note slurred-then-staccato groups using A/B fingerings."
+    },
+    "p16-decontraction-6": {
+      "title": "Wrist Relaxation — Ex. 6 (A)",
+      "summary": "2/4 slurred-and-lifted thirds. Alternate fingering B is noted on the page."
+    },
+    "p17-poignet-rebondissement-guide": {
+      "title": "Theory — Wrist Rebound (Staccato)",
+      "summary": "2-step elastic rebound stroke guide for crisp wrist staccato.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Loosening the Wrist by Rebound (Staccato)"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Train a crisp, elastic rebound stroke from the wrist while keeping the arm calm and supple."
+        },
+        {
+          "kind": "list",
+          "ordered": true,
+          "items": [
+            "Hold the hand nearly upright above the target note, with the forearm slightly higher than usual.",
+            "Keep the arm still and relaxed; drop the hand quickly and precisely, rebounding straight back to starting position the instant the key sounds."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Tempo and lightness",
+          "text": "Practice very slowly at first; accelerate in the Vite/Plus vite bars only once the wrist rebounds freely and softly (pp leggiero)."
+        }
+      ]
+    },
+    "p17-rebondissement-1": {
+      "title": "Wrist Rebound — Ex. 1",
+      "summary": "Very slow 4/4 staccatissimo 32nd notes with long recovery rests."
+    },
+    "p17-rebondissement-2": {
+      "title": "Wrist Rebound — Ex. 2",
+      "summary": "4/4 groups of 2, 3, and 4 accented 32nd notes plus repeated Vite pp leggiero."
+    },
+    "p17-rebondissement-3": {
+      "title": "Wrist Rebound — Ex. 3",
+      "summary": "4/4 staccatissimo and repeated thirds (1, 2, 3, 5 notes) with Plus vite pp."
+    },
+    "p17-rebondissement-4": {
+      "title": "Wrist Rebound — Ex. 4",
+      "summary": "4/4 staccatissimo and repeated octaves (1, 2, 3, 5 notes) with Plus vite pp."
+    },
+    "p18-passage-pouce-guide": {
+      "title": "Theory — Thumb Passage and Wrist Mobility",
+      "summary": "UT–RE–MI–FA diagrams explaining thumb glide under the hand and wrist rotation over the thumb.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "The Thumb Passage and Wrist Mobility"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Smooth thumb crossing underpins every scale and arpeggio. Study the UT–RE–MI–FA hand positions before playing the drills."
+        },
+        {
+          "kind": "list",
+          "ordered": true,
+          "items": [
+            "Slide the thumb quietly under the palm, using the fingers and elbow as pivots (moving toward F as fingers 2 and 3 play D and E).",
+            "Rotate the wrist with the thumb as pivot: as the thumb strikes F, the wrist snaps smoothly back into alignment so finger 2 is ready for G."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Passing under fingers 3 and 4",
+          "text": "The motion illustrated for crossing under the 3rd finger is identical for the 4th finger. Regular drill builds effortless legato."
+        }
+      ]
+    },
+    "p19-glissement-3doigts-1": {
+      "title": "Thumb Glide (3 Fingers) — Ex. 1",
+      "summary": "Hold C#–D# while the thumb plays staccatissimo across 4 repeated patterns."
+    },
+    "p19-glissement-3doigts-2-7": {
+      "title": "Thumb Glide (3 Fingers) — Ex. 2–7",
+      "summary": "3/4 held-dyad drills across black and white keys; repeat each 2–3 times."
+    },
+    "p19-glissement-3doigts-8": {
+      "title": "Thumb Glide (3 Fingers) — Ex. 8",
+      "summary": "3/4 triplet eighths shifting from C#–D# down to white keys."
+    },
+    "p19-glissement-3doigts-9": {
+      "title": "Thumb Glide (3 Fingers) — Ex. 9",
+      "summary": "3/4 triplet eighths shifting from white keys to Db–Eb."
+    },
+    "p19-glissement-variantes-8-9": {
+      "title": "Variants for Nos. 8 and 9",
+      "summary": "2/4 repeated 16th-note patterns reinforcing smooth thumb gliding."
+    },
+    "p20-glissement-4doigts-1-4": {
+      "title": "Thumb Glide (4 Fingers) — Ex. 1–4",
+      "summary": "3/4 held triads moving from 3 sharps to 3 flats; repeat each 2–3 times."
+    },
+    "p20-glissement-4doigts-5": {
+      "title": "Thumb Glide (4 Fingers) — Ex. 5",
+      "summary": "3/4 16th-note passage shifting from 3 sharps down to 1 sharp."
+    },
+    "p20-glissement-4doigts-6": {
+      "title": "Thumb Glide (4 Fingers) — Ex. 6",
+      "summary": "3/4 16th-note passage shifting from white keys to 1 and 3 flats."
+    },
+    "p21-glissement-4doigts-7-8": {
+      "title": "Thumb Glide (4 Fingers) — Ex. 7–8",
+      "summary": "2/4 16th-note drills with 3×, 3×, and 2× repeated measures."
+    },
+    "p21-rotation-poignet-1-3": {
+      "title": "Wrist Rotation — Ex. 1–3",
+      "summary": "3/4 held-thumb pivot exercises with staccatissimo cross-over leaps."
+    },
+    "p21-rotation-poignet-4": {
+      "title": "Wrist Rotation — Ex. 4",
+      "summary": "3/4 eighth-note rotation around the thumb with 2× repeats."
+    },
+    "p21-rotation-poignet-5": {
+      "title": "Wrist Rotation — Ex. 5",
+      "summary": "4/4 16th-note wrist-rotation passage with first bar repeated twice."
+    },
+    "p22-recap-1": {
+      "title": "Recapitulation — Ex. 1 (A, Legato)",
+      "summary": "4/4 octave-mirrored Legato scale study. Alternate fingerings B/C show “etc.” and are not expanded."
+    },
+    "p22-recap-2": {
+      "title": "Recapitulation — Ex. 2 (A)",
+      "summary": "Four long printed bars (10/4, 12/4, 10/4, 12/4) of mirrored eighth-note turns. Variants B–E show “etc.”."
+    },
+    "p22-recap-3": {
+      "title": "Recapitulation — Ex. 3 (A)",
+      "summary": "12/8 bass-clef pattern (LH printed, RH +8va); bar 1 repeats 4 times. Variant B shows “etc.”."
+    },
+    "p22-recap-4": {
+      "title": "Recapitulation — Ex. 4",
+      "summary": "2/4 mirrored 16th-note climbing and descending exercise across 16 bars."
+    },
+    "p22-recap-5": {
+      "title": "Recapitulation — Ex. 5",
+      "summary": "2/4 bass-clef 16th-note pattern (LH printed, RH +8va) across 8 bars."
+    },
+    "p35-gamme-la-bemol-majeur": {
+      "title": "Ab Major Scale",
+      "summary": "Preparatory exercises (repeat each 4×), two-octave scale in unison, thirds, tenths, sixths, and cadences. 4 flats (Bb, Eb, Ab, Db); cadence printed on PDF p. 36."
+    },
+    "p36-gamme-fa-mineur": {
+      "title": "F Minor Scale",
+      "summary": "Harmonic minor (raised 7th): preparatory exercises, two-octave scale, thirds, tenths, sixths, and cadences. Watch the E♮ leading tone."
+    },
+    "p37-gamme-mi-bemol-majeur": {
+      "title": "Eb Major Scale",
+      "summary": "Preparatory exercises (repeat each 4×), two-octave scale in unison, thirds, tenths, sixths, and cadences. 3 flats (Bb, Eb, Ab); cadence printed on PDF p. 38."
+    },
+    "p38-gamme-ut-mineur": {
+      "title": "C Minor Scale",
+      "summary": "Harmonic minor (raised 7th): preparatory exercises, two-octave scale, thirds, tenths, sixths, and cadences. Watch the B♮ leading tone."
+    },
+    "p39-gamme-si-bemol-majeur": {
+      "title": "Bb Major Scale",
+      "summary": "Preparatory exercises (repeat each 4×), two-octave scale in unison, thirds, tenths, sixths, and cadences. 2 flats (Bb, Eb); cadence printed on PDF p. 40."
+    },
+    "p40-gamme-sol-mineur": {
+      "title": "G Minor Scale",
+      "summary": "Harmonic minor (raised 7th): preparatory exercises, two-octave scale, thirds, tenths, sixths, and cadences. Watch the F# leading tone."
+    },
+    "p41-gamme-fa-majeur": {
+      "title": "F Major Scale",
+      "summary": "Preparatory exercises (repeat each 4×), two-octave scale in unison, thirds, tenths, sixths, and cadences. 1 flat (Bb); RH uses 1-2-3-4-1; cadence printed on PDF p. 42."
+    },
+    "p42-gamme-re-mineur": {
+      "title": "D Minor Scale",
+      "summary": "Harmonic minor (raised 7th): preparatory exercises, two-octave scale, thirds, tenths, sixths, and cadences. Watch the C# leading tone."
+    },
+    "p43-formules-contraire": {
+      "title": "Scale Formula No. 1 — Contrary Motion",
+      "summary": "Contrary motion at the octave, plus short etc. incipits at the 3rd and 6th (8va). Practice in all major and minor keys."
+    },
+    "p43-formules-2-octaves": {
+      "title": "Scale Formula No. 2 — Two Octaves (2/4)",
+      "summary": "Two-octave C major scale in parallel motion (LH one octave below), 2/4 eighth notes with tenuto accents."
+    },
+    "p43-formules-3-octaves": {
+      "title": "Scale Formula No. 3 — Three Octaves (6/8)",
+      "summary": "Three-octave C major scale in parallel motion, 6/8 eighth notes."
+    },
+    "p43-formules-4-octaves": {
+      "title": "Scale Formula No. 4 — Four Octaves (2/4)",
+      "summary": "Four-octave C major scale in parallel motion, 2/4 sixteenth notes (with 8va passage)."
+    },
+    "p44-gammes-fusees": {
+      "title": "Rocket Scales (Gammes fusées, Nos. 5–7)",
+      "summary": "One- and two-octave rocket scales (gammes fusées) with 32nd-note grace runs; No. 7 practices three ending fingerings (1, 2, 3)."
+    },
+    "p44-preparation-chromatique": {
+      "title": "Chromatic Scale Preparation (A–F)",
+      "summary": "Six short repeated drills (A–F) preparing the two main chromatic fingerings (fingering a notated; b printed in original)."
+    },
+    "p45-chromatique-unisson": {
+      "title": "Chromatic Scale No. 1 — Parallel Octaves",
+      "summary": "Two-octave chromatic scale up and down in 6/8, hands one octave apart (fingering a)."
+    },
+    "p45-chromatique-10me-maj": {
+      "title": "Chromatic Scale No. 2 — Major Tenth",
+      "summary": "Two-octave chromatic scale in major tenths (RH from E4, LH from C3)."
+    },
+    "p45-chromatique-10me-min": {
+      "title": "Chromatic Scale No. 3 — Minor Tenth",
+      "summary": "Two-octave chromatic scale in minor tenths (RH from Eb4, LH from C3)."
+    },
+    "p46-chromatique-6te-maj": {
+      "title": "Chromatic Scale No. 4 — Major Sixth (RH C4 / LH E3)",
+      "summary": "Two-octave chromatic scale labeled \"6te majeure\" (original prints the inversion of a major 3rd: RH C4, LH E3)."
+    },
+    "p46-chromatique-6te-min": {
+      "title": "Chromatic Scale No. 5 — Minor Sixth (RH C4 / LH Eb3)",
+      "summary": "Two-octave chromatic scale labeled \"6te mineure\" (original prints the inversion of a minor 3rd: RH C4, LH Eb3)."
+    },
+    "p46-chromatique-contraire": {
+      "title": "Chromatic Scale No. 6 — Contrary Motion",
+      "summary": "Two-octave contrary-motion chromatic scale starting from unison C4."
+    },
+    "p47-arpeges-prep-1": {
+      "title": "Preparatory Arpeggio Exercise No. 1",
+      "summary": "Thumb-crossing motion identical to scales, but wider (E major / C major, 3/4)."
+    },
+    "p47-arpeges-prep-2": {
+      "title": "Preparatory Arpeggio Exercise No. 2",
+      "summary": "For large hands only — practice each hand separately with held double notes (3/4)."
+    },
+    "p47-arpeges-prep-3": {
+      "title": "Preparatory Arpeggio Exercise No. 3",
+      "summary": "Slow (3/4, f/mp contrast) moving into faster 4/4 (2× repeats)."
+    },
+    "p48-arpeges-prep-4": {
+      "title": "Preparatory Arpeggio Exercise No. 4",
+      "summary": "Thumb crossing between G major and Eb major (slow 3/4 to moderate 4/4)."
+    },
+    "p48-arpeges-prep-5": {
+      "title": "Preparatory Arpeggio Exercise No. 5",
+      "summary": "Continuous eighth-note broken arpeggio pattern in C major (4/4)."
+    },
+    "p48-arpeges-prep-6": {
+      "title": "Preparatory Arpeggio Exercise No. 6",
+      "summary": "Ascending and descending broken-triad sequence across C major (two systems)."
+    },
+    "p49-arpeges-speciaux-1": {
+      "title": "Special Arpeggio Exercise No. 1 (Root position)",
+      "summary": "Apply to every arpeggio across three tempi: Slow (3/4), Very moderate (3/4), and Quite lively (4/4). Play the left hand one octave lower when hands are together."
+    },
+    "p49-arpeges-speciaux-2": {
+      "title": "Special Arpeggio Exercise No. 2 (Root position)",
+      "summary": "Apply to every arpeggio across three tempi: Slow (3/4), Very moderate (3/4), and Quite lively (4/4). Play the left hand one octave lower when hands are together."
+    },
+    "p49-arpeges-speciaux-3": {
+      "title": "Special Arpeggio Exercise No. 3 (1st inversion)",
+      "summary": "Apply to every arpeggio across three tempi: Slow (3/4), Very moderate (3/4), and Quite lively (4/4). Play the left hand one octave lower when hands are together."
+    },
+    "p50-arpeges-speciaux-4": {
+      "title": "Special Arpeggio Exercise No. 4 (1st inversion)",
+      "summary": "Apply to every arpeggio across three tempi: Slow (3/4), Very moderate (3/4), and Quite lively (4/4). Play the left hand one octave lower when hands are together."
+    },
+    "p50-arpeges-speciaux-5": {
+      "title": "Special Arpeggio Exercise No. 5 (2nd inversion)",
+      "summary": "Apply to every arpeggio across three tempi: Slow (3/4), Very moderate (3/4), and Quite lively (4/4). Play the left hand one octave lower when hands are together."
+    },
+    "p50-arpeges-speciaux-6": {
+      "title": "Special Arpeggio Exercise No. 6 (2nd inversion)",
+      "summary": "Apply to every arpeggio across three tempi: Slow (3/4), Very moderate (3/4), and Quite lively (4/4). Play the left hand one octave lower when hands are together."
+    },
+    "p51-arpeges-regles-doigtes": {
+      "title": "Theory — General Fingering Rules for Arpeggios",
+      "summary": "Thumb placement rules for right and left hands from the Major/Minor Arpeggio Table.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "General Fingering Rules (Tableau des Arpèges)"
+        },
+        {
+          "kind": "paragraph",
+          "text": "To keep thumb crossings consistent across all two-octave triadic arpeggios, Le Déliateur states two simple rules:"
+        },
+        {
+          "kind": "list",
+          "ordered": true,
+          "items": [
+            "Right hand: place the thumb (1) on the first white key that appears.",
+            "Left hand: place the thumb (1) on the last white key (or on the first if there is only one)."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Practice note",
+          "text": "All-white-key chords follow the standard triad fingerings. In the arpeggio tables, the left hand plays one octave below the treble-clef notation."
+        }
+      ]
+    },
+    "p51-tableau-majeurs-fond": {
+      "title": "Major Arpeggio Table — Root position",
+      "summary": "All 12 major keys (C, G, D, A, E, B, F#, Db, Ab, Eb, Bb, F) across two octaves. Left hand plays one octave lower."
+    },
+    "p51-tableau-majeurs-1er": {
+      "title": "Major Arpeggio Table — 1st inversion",
+      "summary": "All 12 major keys (C, G, D, A, E, B, F#, Db, Ab, Eb, Bb, F) across two octaves. Left hand plays one octave lower."
+    },
+    "p51-tableau-majeurs-2e": {
+      "title": "Major Arpeggio Table — 2nd inversion",
+      "summary": "All 12 major keys (C, G, D, A, E, B, F#, Db, Ab, Eb, Bb, F) across two octaves. Left hand plays one octave lower."
+    },
+    "p52-tableau-mineurs-fond": {
+      "title": "Minor Arpeggio Table — Root position",
+      "summary": "All 12 minor keys (A, E, B, F#, C#, G#, Eb, Bb, F, C, G, D) across two octaves. Left hand plays one octave lower."
+    },
+    "p52-tableau-mineurs-1er": {
+      "title": "Minor Arpeggio Table — 1st inversion",
+      "summary": "All 12 minor keys (A, E, B, F#, C#, G#, Eb, Bb, F, C, G, D) across two octaves. Left hand plays one octave lower."
+    },
+    "p52-tableau-mineurs-2e": {
+      "title": "Minor Arpeggio Table — 2nd inversion",
+      "summary": "All 12 minor keys (A, E, B, F#, C#, G#, Eb, Bb, F, C, G, D) across two octaves. Left hand plays one octave lower."
+    },
+    "p53-arp7-prep-1-fond": {
+      "title": "Dominant 7th Arpeggios — Exercise I (Root position)",
+      "summary": "Very slowly, hands separately on G7 (6/8): hold two notes or the thumb to master the crossing."
+    },
+    "p53-arp7-prep-1-1er": {
+      "title": "Dominant 7th Arpeggios — Exercise I (1st inversion)",
+      "summary": "Very slowly, hands separately on G7 (6/8): hold two notes or the thumb to master the crossing."
+    },
+    "p54-arp7-prep-1-2e": {
+      "title": "Dominant 7th Arpeggios — Exercise I (2nd inversion)",
+      "summary": "Very slowly, hands separately on G7 (6/8): hold two notes or the thumb to master the crossing."
+    },
+    "p54-arp7-prep-1-3e": {
+      "title": "Dominant 7th Arpeggios — Exercise I (3rd inversion)",
+      "summary": "Very slowly, hands separately on G7 (6/8): hold two notes or the thumb to master the crossing."
+    },
+    "p54-arp7-prep-2-vite": {
+      "title": "Dominant 7th Arpeggios — Exercise II (Fast, Hands Together)",
+      "summary": "Fast (2/4, hands together): repeat each bar twice across all four positions (root, 1st, 2nd, 3rd inversions) on G7."
+    },
+    "p55-tableau-arp7-dieses": {
+      "title": "Dominant 7th Arpeggio Table — Sharp Keys",
+      "summary": "C (G7), G (D7), D (A7), A (E7), E (B7), B/Cb (F#7): full 3-octave root position plus printed incipits for inversions 1–3 (etc.). Left hand one octave lower."
+    },
+    "p56-tableau-arp7-bemols": {
+      "title": "Dominant 7th Arpeggio Table — Flat Keys",
+      "summary": "Gb/F# (Db7), Db/C# (Ab7), Ab (Eb7), Eb (Bb7), Bb (F7), F (C7): full 3-octave root position plus printed incipits for inversions 1–3 (etc.). Identical execution in minor keys."
+    },
+    "p06-rythme-01-06": {
+      "title": "Rhythm Exercises (1–6)",
+      "summary": "Six 4/4 dotted-eighth and sixteenth rhythm patterns; printed \"etc.\" cues are preserved faithfully, mirrored one octave apart."
+    },
+    "p06-rythme-07-12": {
+      "title": "Rhythm Exercises (7–12)",
+      "summary": "Six 2/4 and 4/4 patterns contrasting 8th/16th subdivisions and arpeggio runs; printed \"etc.\" cues preserved."
+    },
+    "p07-mesures-composees-13-19": {
+      "title": "Compound Meters (13–19)",
+      "summary": "Seven compound-meter rhythm studies in 6/8, 9/8, and 12/8 (duplicate scan on PDF p. 9). Start slowly and build speed gradually."
+    },
+    "p07-syncopes-20-23": {
+      "title": "Syncopations (20–23)",
+      "summary": "Four syncopation studies in 3/4, 4/4, and 6/8. Accent every syncopation firmly and avoid rushing."
+    },
+    "p08-articulations-01-07": {
+      "title": "Articulation Exercises (1–7)",
+      "summary": "Chopin–Van de Velde hand position (E–F#–G#–A#–B) contrasting Legatissimo and Staccato (1–4 treble, 5–7 bass; duplicate PDF p. 10)."
+    },
+    "p08-legato-staccato-08-11": {
+      "title": "Legato–Staccato (8–11)",
+      "summary": "Four articulation studies in E major combining slurs, staccatos, and accents in 4/4 and 12/8; \"%\" repeat bars expanded explicitly."
+    },
+    "p11-articulations-12-15": {
+      "title": "Articulation Exercises cont. (12–15)",
+      "summary": "Continuation in C major with repeated 12/8 patterns and sixteenth-note staccato/legato contrasts."
+    },
+    "p12-trille-01-06": {
+      "title": "Trill Preparation (1–6)",
+      "summary": "Six two-voice drills holding one sustained note while the other fingers trill (\"etc.\" cues kept on Nos. 4–6)."
+    },
+    "p12-trille-07": {
+      "title": "Trill Preparation (7)",
+      "summary": "Full sixteen-bar running sixteenth-note study with chromatic lower neighbors ascending and descending through C major."
+    },
+    "p13-exercice-type-trille": {
+      "title": "Model Exercise for Finger Independence & Trill",
+      "summary": "Practice alternately: mf very moderate, staccato a little faster, and p legato fast (printed \"etc.\" cues kept)."
+    },
+    "p13-variantes-trille-a-f": {
+      "title": "Variants A–F & Finger-Change Trills",
+      "summary": "Six rhythmic variants (double-dotted, 3/4, syncopated, triplets) plus four finger-change trill drills."
+    },
+    "p14-echange-doigts-01-02": {
+      "title": "Finger Substitution (1–2)",
+      "summary": "Two finger-exchange exercises in 12/8 and 6/8 with rhythmic variants A–F."
+    },
+    "p14-echange-doigts-03-06": {
+      "title": "Finger Substitution (3–6)",
+      "summary": "Four symmetric 4/4 finger-exchange patterns with 6/8 and 4/4 variants (\"etc.\" as printed)."
+    },
+    "p15-notes-repetees-01-04": {
+      "title": "Repeated Notes (1–4)",
+      "summary": "Four repeated-note drills with alternate fingerings (A–C on Nos. 1–3; full Doigté A and B–F pattern guides on No. 4)."
+    },
+    "p15-notes-repetees-05-09": {
+      "title": "Repeated Notes (5–9)",
+      "summary": "Five repeated-note drills in 6/8, 4/4, 9/8, and 3/4, concluding with chromatic slurred pairs (No. 9)."
+    },
+    "p57-prep-tierces-1": {
+      "title": "Thirds Preparation — Ex. 1 (Silent Notes)",
+      "summary": "Practice very slowly, holding silent notes (notes muettes) while the free fingers play staccato thirds; use fingering (a) then (b)."
+    },
+    "p57-prep-tierces-2": {
+      "title": "Thirds Preparation — Ex. 2 (Modéré)",
+      "summary": "Stepwise double thirds in 4/4 time; practice evenly with fingering (a) then (b)."
+    },
+    "p58-prep-tierces-3ab": {
+      "title": "Thirds Preparation — Ex. 3a–3b (Triplets)",
+      "summary": "Ex. 3a (2/2 quarter triplets) and 3b (4/4 eighth triplets) for simultaneous double-third attack."
+    },
+    "p58-prep-tierces-4-5": {
+      "title": "Thirds Preparation — Ex. 4–5 (Eighths & Sixteenths)",
+      "summary": "Ascending and descending thirds in eighth notes (Ex. 4) and sixteenth notes (Ex. 5); LH plays one octave lower."
+    },
+    "p58-prep-tierces-6": {
+      "title": "Thirds Preparation — Ex. 6a–6c (Rhythmic Patterns)",
+      "summary": "Three rhythmic patterns 6a, 6b, 6c (printed compactly with etc.) to apply to every scale in thirds."
+    },
+    "p59-tierces-majeures-dieses": {
+      "title": "Major Scales in Thirds (C, G, D, A, E, B)",
+      "summary": "Six major scales in thirds (C, G, D, A, E, B) with printed fingerings and E/B major variants."
+    },
+    "p60-tierces-majeures-bemols": {
+      "title": "Major Scales in Thirds (Gb, Db, Ab, Eb, Bb, F)",
+      "summary": "Six flat major and F major scales in thirds (Gb, Db, Ab, Eb, Bb, F) with full fingerings."
+    },
+    "p61-tierces-mineures-dieses": {
+      "title": "Minor Scales in Thirds (A, E, B, F#, C#, G#)",
+      "summary": "Six harmonic minor scales in thirds (A, E, B, F#, C#, G#); watch the raised 7th and Fx in G# minor."
+    },
+    "p62-tierces-mineures-bemols": {
+      "title": "Minor Scales in Thirds (Eb, Bb, F, C, G, D)",
+      "summary": "Six harmonic minor scales in thirds (Eb, Bb, F, C, G, D); watch the raised 7th accidentals."
+    },
+    "p63-chromatiques-tierces": {
+      "title": "Chromatic Scales in Thirds (Major & Minor — Ex. 1–2)",
+      "summary": "Chromatic major (Ex. 1) and minor (Ex. 2) thirds using thumb and index finger slides."
+    },
+    "p63-gammes-quartes": {
+      "title": "Scales in Fourths (Ex. 3–5)",
+      "summary": "Diatonic (Ex. 3–4) and chromatic (Ex. 5) scales in fourths."
+    },
+    "p64-sixtes-6-7": {
+      "title": "Sixths — Ex. 6–7 (Free Drop, 2/4)",
+      "summary": "Sixths practiced with relaxed free-fall wrist drop in 2/4 (very slow, then slow)."
+    },
+    "p64-sixtes-8-9": {
+      "title": "Sixths — Ex. 8–9 (Held & Repeated Notes)",
+      "summary": "Held-voice and repeated-sixteenth sixths exercises (printed with etc.)."
+    },
+    "p64-sixtes-10": {
+      "title": "Sixths — Ex. 10 (C Major Scale)",
+      "summary": "C major scale in sixths ascending and descending in both hands."
+    },
+    "p65-staccato-tierces": {
+      "title": "Staccato Double Notes — Thirds (Ex. 1–3)",
+      "summary": "Staccato thirds: slow wrist bounce (32nds), moderate triplets, and very fast pp eighths."
+    },
+    "p65-staccato-sixtes": {
+      "title": "Staccato Double Notes — Sixths (Ex. 4–6)",
+      "summary": "Staccato sixths: slow wrist bounce (32nds), moderate triplets, and very fast pp eighths."
+    },
+    "p66-staccato-octaves": {
+      "title": "Staccato Double Notes — Octaves (Ex. 7–9)",
+      "summary": "Staccato octaves: Ex. 7 places LH two octaves lower; Ex. 8–9 practice staccato triplets."
+    },
+    "p66-gammes-octaves": {
+      "title": "Scales in Octaves (Ex. 10–11)",
+      "summary": "Two-octave C major (Ex. 10) and chromatic (Ex. 11) octave scales, using finger 4 on black keys."
+    },
+    "p67-octaves-liees-1": {
+      "title": "Legato Octaves — Thumb Prep & Ex. 1",
+      "summary": "Preparatory thumb-slide exercise followed by Ex. 1 holding fingers 5/4 while the thumb plays staccato."
+    },
+    "p67-octaves-liees-2": {
+      "title": "Legato Octaves — Ex. 2 (Modéré)",
+      "summary": "Legato octaves moving stepwise plus the C major legato octave scale."
+    },
+    "p68-octaves-liees-3": {
+      "title": "Legato Octaves — Ex. 3 (Chromatic, Modéré)",
+      "summary": "Chromatic legato octaves refining smooth 4–5 finger shifts across white and black keys."
+    },
+    "p68-octaves-liees-4": {
+      "title": "Legato Octaves — Ex. 4 (Chromatic Scale)",
+      "summary": "Two-octave chromatic scale in legato octaves with bass–treble–bass clef changes."
+    },
+    "p72-extension-1": {
+      "title": "Extension 1–2 / 5–4 · 4/4 (PDF 72)",
+      "summary": "Practice the printed extension pattern with both hands; keep the source pitches and rhythm.",
+      "practiceTips": [
+        "Study each exercise eight times, as shown in the example on page 3."
+      ]
+    },
+    "p76-extension-6-8": {
+      "title": "Extension 1–2 / 5–4 · 6/8 (PDF 76)",
+      "summary": "Practice the printed extension pattern with both hands; keep the source pitches and rhythm."
+    },
+    "p77-extension": {
+      "title": "Extension 1–2 / 5–4 · 4/4 (PDF 77)",
+      "summary": "Practice the printed extension pattern with both hands; keep the source pitches and rhythm."
+    },
+    "p79-extension": {
+      "title": "Extension 1–2 / 5–4 · 4/4 (PDF 79)",
+      "summary": "Practice the printed extension pattern with both hands; keep the source pitches and rhythm."
+    },
+    "p80-extension": {
+      "title": "Extension 1–3 / 5–3 · 6/8 (PDF 80)",
+      "summary": "Practice the printed extension pattern with both hands; keep the source pitches and rhythm."
+    },
+    "p82-extension": {
+      "title": "Extension 1–4 / 5–2 · 4/4 (PDF 82)",
+      "summary": "Practice the printed extension pattern with both hands; keep the source pitches and rhythm."
+    },
+    "p84-extension": {
+      "title": "Extension 1–5 / 5–1 · 4/4 (PDF 84)",
+      "summary": "Practice the printed extension pattern with both hands; keep the source pitches and rhythm."
+    },
+    "p78-extension": {
+      "title": "Extension 1–2 / 5–4 · 4/4 (PDF 78)",
+      "summary": "Play both hands an octave apart. Hold the final note for two beats."
+    },
+    "p90-rapprochement-24": {
+      "title": "Finger contractions · 24",
+      "summary": "Play both hands an octave apart. Hold the final note for two beats."
+    },
+    "p96-extension-32": {
+      "title": "Advanced finger stretches · 32",
+      "summary": "Play both hands an octave apart. Hold the final note for two beats."
+    },
+    "p96-extension-33": {
+      "title": "Advanced finger stretches · 33",
+      "summary": "Play both hands an octave apart. Hold the final note for two beats."
+    },
+    "p83-extension-12": {
+      "title": "Finger stretches · 12",
+      "summary": "Play an octave apart and hold the last note for four beats."
+    },
+    "p86-extension-17": {
+      "title": "Finger stretches · 17",
+      "summary": "Play an octave apart and hold the last note for four beats."
+    },
+    "p88-rapprochement-21": {
+      "title": "Finger contractions · 21",
+      "summary": "Play an octave apart and hold the last note for four beats."
+    },
+    "p74-extension-2": {
+      "title": "Finger stretches · 2",
+      "summary": "Play an octave apart and hold the last note for four beats."
+    },
+    "p73-variations-sight-reading": {
+      "title": "Variations and sight-reading",
+      "theoryBlocks": [
+        {
+          "kind": "paragraph",
+          "text": "After studying the rhythm and articulation patterns, revisit the exercises with the printed variations. On first sight-reading, say note names aloud, alternating treble and bass clefs."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Once you reach page 25, study the variations, then play the original exercise faster."
+        }
+      ]
+    },
+    "p77-advice-plante": {
+      "title": "Advice from Francis Planté",
+      "theoryBlocks": [
+        {
+          "kind": "paragraph",
+          "text": "For good musical playing, sound technique matters. The pianist’s touch shapes the piano tone, even when the instrument seems dry and uniform."
+        }
+      ]
+    },
+    "p87-advice-legato": {
+      "title": "Rounded hand and legato",
+      "theoryBlocks": [
+        {
+          "kind": "paragraph",
+          "text": "Keep the hand rounded and attack the key from close range. Depress it fully, then lift at the next note to connect the sound in legato."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Do not hold keys down longer than necessary, or the sounds will blur together. — H. Parent"
+        }
+      ]
+    },
+    "p89-advice-finger-pads": {
+      "title": "Playing with the finger pads",
+      "theoryBlocks": [
+        {
+          "kind": "paragraph",
+          "text": "Keep the hand relaxed and supple above the keyboard. Curve the fingers and strike the center of each key with the fleshy fingertip, not the nail. — Philipp"
+        }
+      ]
+    },
+    "p91-advice-attentive-study": {
+      "title": "Mindful practice",
+      "theoryBlocks": [
+        {
+          "kind": "paragraph",
+          "text": "Even elementary technique study needs care and concentration. Mechanical finger motion without attention wastes time. — Marmontel"
+        }
+      ]
+    },
+    "p93-advice-hand-isolation": {
+      "title": "Hands-separate practice",
+      "theoryBlocks": [
+        {
+          "kind": "paragraph",
+          "text": "When a stretch or contraction is difficult, practise each hand separately. Make each finger’s attack even to develop an even sound."
+        }
+      ]
+    },
+    "p95-advice-weak-fingers": {
+      "title": "Strengthening weaker fingers",
+      "theoryBlocks": [
+        {
+          "kind": "paragraph",
+          "text": "While working on technique, keep giving more strength to the weaker fingers, the fourth and fifth, and lift them high. Never strike the keys: strength does not mean forceful blows. In a sense, you must knead the keyboard. — Paul Loyonnet"
+        }
+      ]
+    },
+    "p98-advice-difficult-extensions": {
+      "title": "Difficult stretches",
+      "theoryBlocks": [
+        {
+          "kind": "paragraph",
+          "text": "Practise difficult stretches slowly and without tension. Stop at the first sign of fatigue."
+        }
+      ]
+    },
+    "p101-advice-light-touch": {
+      "title": "A light touch",
+      "theoryBlocks": [
+        {
+          "kind": "paragraph",
+          "text": "Strong fingers must not strike the keys like clubs. Keep the hand free and the touch feather-light."
+        }
+      ]
+    },
+    "p97-extension-34": {
+      "title": "Advanced finger stretches · 34",
+      "summary": "Play an octave apart and hold the last note for four beats."
+    },
+    "p89-rapprochement-22": {
+      "title": "Finger contractions · 22",
+      "summary": "Play both hands an octave apart. Hold the final note for two beats."
+    },
+    "p93-rapprochement-28": {
+      "title": "Finger contractions · 28",
+      "summary": "Play an octave apart and hold the last note for four beats."
+    },
+    "p98-extension-36": {
+      "title": "Advanced finger stretches · 36",
+      "summary": "Play both hands an octave apart. Hold the final note for two beats."
+    },
+    "p99-extension-37": {
+      "title": "Advanced finger stretches · 37",
+      "summary": "Play both hands an octave apart. Hold the final note for two beats."
+    },
+    "p71-staccato-legatissimo": {
+      "title": "Staccato · Legatissimo",
+      "summary": "Play staccato with the left hand, then legatissimo with the right, keeping the fingers close to the keys.",
+      "practiceTips": [
+        "Release each note with a quick, precise finger motion and a very slight movement of the wrist. Keep the arm still and supple.",
+        "Play a little faster. Keep the fingers close to the keys and glide from note to note smoothly and evenly, without jolts."
+      ]
+    },
+    "p75-extension-3": {
+      "title": "Finger stretches · 3",
+      "summary": "Play both hands an octave apart. Hold the final note for two beats."
+    },
+    "p81-extension-9": {
+      "title": "Finger stretches · 9",
+      "summary": "Play an octave apart and hold the last note for four beats."
+    },
+    "p85-extension-15": {
+      "title": "Finger stretches · 15",
+      "summary": "Play an octave apart and hold the last note for four beats."
+    },
+    "p86-extension-18": {
+      "title": "Finger stretches · 18",
+      "summary": "Play an octave apart and hold the last note for four beats."
+    },
+    "p94-rapprochement-30": {
+      "title": "Finger contractions · 30",
+      "summary": "Play an octave apart and hold the last note for four beats."
+    },
+    "p98-extension-35": {
+      "title": "Advanced finger stretches · 35",
+      "summary": "Play an octave apart and hold the last note for four beats."
+    },
+    "p100-doigts-faibles-38": {
+      "title": "Exercises for weaker fingers · 38",
+      "summary": "Play both hands an octave apart. Hold the final note for two beats."
+    },
+    "p81-extension-10": {
+      "title": "Finger stretches · 10 (9/8)",
+      "summary": "Play both hands an octave apart. Group the eighth notes in threes."
+    },
+    "p85-extension-16": {
+      "title": "Finger stretches · 16 (6/8)",
+      "summary": "Play both hands an octave apart. Group the eighth notes in threes."
+    },
+    "p88-rapprochement-20": {
+      "title": "Finger contractions · 20 (6/8)",
+      "summary": "Play both hands an octave apart. Group the eighth notes in threes."
+    },
+    "p90-rapprochement-23": {
+      "title": "Finger contractions · 23 (6/8)",
+      "summary": "Play both hands an octave apart. Group the eighth notes in threes."
+    },
+    "p87-extension-19": {
+      "title": "Finger stretches · 19 (9/8)",
+      "summary": "Play both hands an octave apart. Group the eighth notes in threes."
+    },
+    "p91-rapprochement-25": {
+      "title": "Finger contractions · 25 (12/8)",
+      "summary": "Play both hands an octave apart. Group the eighth notes in threes."
+    },
+    "p94-rapprochement-29": {
+      "title": "Finger contractions · 29 (9/8)",
+      "summary": "Play both hands an octave apart. Group the eighth notes in threes."
+    },
+    "p95-rapprochement-31": {
+      "title": "Finger contractions · 31 (4/4)",
+      "summary": "Play both hands an octave apart. Hold the final note for two beats."
+    },
+    "p103-alterations-45": {
+      "title": "Accidentals · 45 (2/4)",
+      "summary": "Watch for sharps and naturals within each bar."
+    },
+    "p103-alterations-44": {
+      "title": "Accidentals · 44 (2/4)",
+      "summary": "Watch where the sharps fall on the way up and down."
+    },
+    "p92-rapprochement-26": {
+      "title": "Finger contractions · 26 (6/8)",
+      "summary": "Play both hands an octave apart. Group the eighth notes in threes."
+    },
+    "p92-rapprochement-27": {
+      "title": "Finger contractions · 27 (4/4)",
+      "summary": "Play an octave apart and hold the last note for four beats."
+    },
+    "p100-doigts-faibles-39": {
+      "title": "Exercises for weaker fingers · 39",
+      "summary": "Play both hands an octave apart. Hold the final note for two beats."
+    },
+    "p83-extension-13": {
+      "title": "Finger stretches · 13 (6/8)",
+      "summary": "Play both hands an octave apart. Group the eighth notes in threes."
+    },
+    "p102-alterations-42": {
+      "title": "Accidentals · 42 (3/8)",
+      "summary": "Watch where the sharps fall on the way up and down."
+    },
+    "p102-alterations-43": {
+      "title": "Accidentals · 43 (9/8)",
+      "summary": "Watch for sharps and naturals within each bar."
+    },
+    "p101-doigts-faibles-40": {
+      "title": "Exercises for weaker fingers · 40",
+      "summary": "Printed excerpt from exercise 40; “etc.” marks omitted music. Do not add notes."
+    },
+    "p101-doigts-faibles-41": {
+      "title": "Exercises for weaker fingers · 41",
+      "summary": "Printed excerpt from exercise 41; “etc.” marks omitted music. Do not add notes."
+    },
+    "p104-exercice-type": {
+      "title": "Model exercise",
+      "summary": "Group the sixteenth notes in fours."
+    },
+    "p104-memoire-r01": {
+      "title": "Memory exercises · PDF 104/1",
+      "summary": "Play the printed excerpts from memory."
+    },
+    "p104-memoire-r02": {
+      "title": "Memory exercises · PDF 104/2",
+      "summary": "Play the printed excerpts from memory."
+    },
+    "p104-memoire-r03": {
+      "title": "Memory exercises · PDF 104/3",
+      "summary": "Play the printed excerpts from memory."
+    },
+    "p104-memoire-r04": {
+      "title": "Memory exercises · PDF 104/4",
+      "summary": "Play the printed excerpts from memory."
+    },
+    "p104-memoire-r05": {
+      "title": "Memory exercises · PDF 104/5",
+      "summary": "Play the printed excerpts from memory."
+    },
+    "p104-memoire-r06": {
+      "title": "Memory exercises · PDF 104/6",
+      "summary": "Play the printed excerpts from memory."
+    },
+    "p104-memoire-r07": {
+      "title": "Memory exercises · PDF 104/7",
+      "summary": "Play the printed excerpts from memory."
+    },
+    "p104-memoire-r08": {
+      "title": "Memory exercises · PDF 104/8",
+      "summary": "Play the printed excerpts from memory."
+    },
+    "p105-memoire-r04": {
+      "title": "Memory exercises 13",
+      "summary": "Play the printed excerpts from memory."
+    },
+    "p105-memoire-r01": {
+      "title": "Memory exercises 10",
+      "summary": "Play the printed excerpts from memory."
+    },
+    "p105-memoire-r02": {
+      "title": "Memory exercises 11",
+      "summary": "Play the printed excerpts from memory."
+    },
+    "p105-memoire-r03": {
+      "title": "Memory exercises 12",
+      "summary": "Play the printed excerpts from memory."
+    },
+    "p105-memoire-r05": {
+      "title": "Memory exercises 14",
+      "summary": "Play the printed excerpts from memory."
+    },
+    "p105-memoire-r06": {
+      "title": "Memory exercises 15",
+      "summary": "Play the printed excerpts from memory."
+    },
+    "p105-memoire-r07": {
+      "title": "Memory exercises 16",
+      "summary": "Play the printed excerpts from memory."
+    },
+    "p105-memoire-r08": {
+      "title": "Memory exercises 17",
+      "summary": "Play the printed excerpts from memory."
+    },
+    "p105-memoire-r09": {
+      "title": "Memory exercises 18",
+      "summary": "Play the printed excerpts from memory."
+    },
+    "p105-memoire-r10": {
+      "title": "Memory exercises 19",
+      "summary": "Play the printed excerpts from memory."
+    },
+    "p105-memoire-r11": {
+      "title": "Memory exercises 20",
+      "summary": "Play the printed excerpts from memory."
+    },
+    "p69-deplacements-octaves": {
+      "title": "Octave shifts",
+      "summary": "Play the line in groups of three, then play the final chord in its written register."
+    },
+    "p69-deplacements-accords": {
+      "title": "Chord position shifts",
+      "summary": "Group notes in pairs and keep the wrist loose as the hand shifts position."
+    },
+    "p70-accords-grandes-mains": {
+      "title": "Chords for large hands",
+      "summary": "Play very slowly. Keep the left hand two octaves below the right. Relax the arm and prepare the next chord during the rest."
+    },
+    "p70-accords-petites-mains": {
+      "title": "Chords for small hands",
+      "summary": "Omit the lowest note in each chord. Play the left hand one octave below the right."
+    },
+    "p70-arpege-septieme-diminuee": {
+      "title": "Diminished seventh arpeggio",
+      "summary": "Play the eighth notes in groups of three. Repeat the passage, then hold the final half note."
+    },
+    "p70-arpege-septieme-diminuee-02": {
+      "title": "Diminished seventh arpeggio · 2",
+      "summary": "Play the eighth notes in groups of three. Repeat only the written passage once."
+    },
+    "p70-arpege-septieme-diminuee-03": {
+      "title": "Diminished seventh arpeggio · 3",
+      "summary": "Play the eighth notes in groups of three. Repeat only the written passage once."
+    },
+    "p70-arpege-septieme-diminuee-04": {
+      "title": "Diminished seventh arpeggio · 4",
+      "summary": "Play the eighth notes in groups of three. Repeat only the written passage once."
+    },
+    "p70-arpeges-mains-separees-01": {
+      "title": "Separate-hands arpeggios · 1",
+      "summary": "Practice each hand separately. Repeat the six groups of three notes, then hold the final half note."
+    },
+    "p70-arpeges-mains-separees-02": {
+      "title": "Separate-hands arpeggios · 2",
+      "summary": "Practice each hand separately. Play the eighth notes in groups of three. Repeat only the written passage once."
+    },
+    "p70-arpeges-mains-separees-03": {
+      "title": "Separate-hands arpeggios · 3",
+      "summary": "Practice each hand separately. Play the eighth notes in groups of three. Repeat only the written passage once."
+    },
+    "p70-arpeges-mains-separees-04": {
+      "title": "Separate-hands arpeggios · 4",
+      "summary": "Practice each hand separately. Play the eighth notes in groups of three. Repeat only the written passage once."
+    },
+    "p70-arpeges-mains-separees-05": {
+      "title": "Separate-hands arpeggios · 5",
+      "summary": "Practice each hand separately. Continue chromatically as indicated.",
+      "practiceTips": [
+        "In both-hands mode, play the first pass with the right hand; play the repeat and closing note with the left."
+      ]
+    },
+    "p70-arpeges-mains-separees-06": {
+      "title": "Separate-hands arpeggios · 6",
+      "summary": "Practice each hand separately. Continue chromatically as indicated.",
+      "practiceTips": [
+        "In both-hands mode, play the first pass with the right hand; play the repeat and closing note with the left."
+      ]
+    },
+    "p73-variation-a": {
+      "title": "Variation A",
+      "summary": "Play the printed notes and rhythm exactly. Stop at the printed “etc.” mark.",
+      "practiceTips": [
+        "In both-hands mode, play the first pass with the right hand and the second with the left."
+      ]
+    },
+    "p73-variation-b": {
+      "title": "Variation B",
+      "summary": "Play the printed notes and rhythm exactly. Stop at the printed “etc.” mark.",
+      "practiceTips": [
+        "In both-hands mode, play the first pass with the right hand and the second with the left."
+      ]
+    },
+    "p73-variation-c": {
+      "title": "Variation C",
+      "summary": "Play the printed notes and rhythm exactly. Stop at the printed “etc.” mark.",
+      "practiceTips": [
+        "In both-hands mode, play the first pass with the right hand and the second with the left."
+      ]
+    },
+    "p74-variation-a": {
+      "title": "Finger stretches · 2 · Variation A",
+      "summary": "Play the printed notes and rhythm exactly. Stop at the printed “etc.” mark.",
+      "practiceTips": [
+        "In both-hands mode, play the first pass with the right hand and the second with the left."
+      ]
+    },
+    "p74-variation-b": {
+      "title": "Finger stretches · 2 · Variation B",
+      "summary": "Play the printed notes and rhythm exactly. Stop at the printed “etc.” mark.",
+      "practiceTips": [
+        "In both-hands mode, play the first pass with the right hand and the second with the left."
+      ]
+    },
+    "p75-variation-a": {
+      "title": "Finger stretches · 3 · Variation A",
+      "summary": "Play the printed notes and rhythm exactly. Stop at the printed “etc.” mark.",
+      "practiceTips": [
+        "In both-hands mode, play the first pass with the right hand and the second with the left."
+      ]
+    },
+    "p75-variation-b": {
+      "title": "Finger stretches · 3 · Variation B",
+      "summary": "Play the printed notes and rhythm exactly. Stop at the printed “etc.” mark.",
+      "practiceTips": [
+        "In both-hands mode, play the first pass with the right hand and the second with the left."
+      ]
+    },
+    "p76-variation-a": {
+      "title": "Extension 1–2 / 5–4 · 4/4 (PDF 76) · Variation A",
+      "summary": "Play the printed notes and rhythm exactly. Stop at the printed “etc.” mark.",
+      "practiceTips": [
+        "In both-hands mode, play the first pass with the right hand and the second with the left."
+      ]
+    },
+    "p76-variation-b": {
+      "title": "Extension 1–2 / 5–4 · 6/8 (PDF 76) · Variation B",
+      "summary": "Play the printed notes and rhythm exactly. Stop at the printed “etc.” mark.",
+      "practiceTips": [
+        "In both-hands mode, play the first pass with the right hand and the second with the left."
+      ]
+    },
+    "p76-variation-c": {
+      "title": "Extension 1–2 / 5–4 · 2/4 (PDF 76) · Variation C",
+      "summary": "Play the printed notes and rhythm exactly. Stop at the printed “etc.” mark.",
+      "practiceTips": [
+        "In both-hands mode, play the first pass with the right hand and the second with the left."
+      ]
+    },
+    "p77-variation-a": {
+      "title": "Extension 1–2 / 5–4 · 3/4 (PDF 77) · Variation A",
+      "summary": "Practice the printed 3/4 variation exactly; stop at “etc.”.",
+      "practiceTips": [
+        "In both-hands mode, play the first pass with the right hand and the second with the left."
+      ]
+    },
+    "p77-variation-b": {
+      "title": "Extension 1–2 / 5–4 · 4/4 (PDF 77) · Variation B",
+      "summary": "Practice the printed common-time variation exactly; stop at “etc.”.",
+      "practiceTips": [
+        "In both-hands mode, play the first pass with the right hand and the second with the left."
+      ]
+    },
+    "p77-variation-c": {
+      "title": "Extension 1–2 / 5–4 · 4/4 (PDF 77) · Variation C",
+      "summary": "Practice the printed common-time variation exactly; stop at “etc.”.",
+      "practiceTips": [
+        "In both-hands mode, play the first pass with the right hand and the second with the left."
+      ]
+    },
+    "p78-variation-a": {
+      "title": "Extension 1–2 / 5–4 · 3/4 (PDF 78) · Variation A",
+      "summary": "Practice the printed 3/4 variation exactly; stop at “etc.”.",
+      "practiceTips": [
+        "In both-hands mode, play the first pass with the right hand and the second with the left."
+      ]
+    },
+    "p78-variation-b": {
+      "title": "Extension 1–2 / 5–4 · 4/4 (PDF 78) · Variation B",
+      "summary": "Practice the printed common-time variation exactly; stop at “etc.”.",
+      "practiceTips": [
+        "In both-hands mode, play the first pass with the right hand and the second with the left."
+      ]
+    },
+    "p78-variation-c": {
+      "title": "Extension 1–2 / 5–4 · 4/4 (PDF 78) · Variation C",
+      "summary": "Practice the printed common-time variation exactly; stop at “etc.”.",
+      "practiceTips": [
+        "In both-hands mode, play the first pass with the right hand and the second with the left."
+      ]
+    },
+    "p79-variation-a": {
+      "title": "Extension 1–2 / 5–4 · 3/4 (PDF 79) · Variation A",
+      "summary": "Practice the printed 3/4 variation exactly; stop at “etc.”.",
+      "practiceTips": [
+        "In both-hands mode, play the first pass with the right hand and the second with the left."
+      ]
+    },
+    "p79-variation-b": {
+      "title": "Extension 1–2 / 5–4 · 4/4 (PDF 79) · Variation B",
+      "summary": "Practice the printed common-time variation exactly; stop at “etc.”.",
+      "practiceTips": [
+        "In both-hands mode, play the first pass with the right hand and the second with the left."
+      ]
+    },
+    "p79-variation-c": {
+      "title": "Extension 1–2 / 5–4 · 4/4 (PDF 79) · Variation C",
+      "summary": "Practice the printed common-time variation exactly; stop at “etc.”.",
+      "practiceTips": [
+        "In both-hands mode, play the first pass with the right hand and the second with the left."
+      ]
+    },
+    "p80-variation-a": {
+      "title": "Extension 1–3 / 5–3 · 4/4 (PDF 80) · Variation A",
+      "summary": "Practice the printed 4/4 variation exactly; stop at “etc.”.",
+      "practiceTips": [
+        "In both-hands mode, play the first pass with the right hand and the second with the left."
+      ]
+    },
+    "p80-variation-b": {
+      "title": "Extension 1–3 / 5–3 · 3/4 (PDF 80) · Variation B",
+      "summary": "Practice the printed 3/4 variation exactly; stop at “etc.”.",
+      "practiceTips": [
+        "In both-hands mode, play the first pass with the right hand and the second with the left."
+      ]
+    },
+    "p80-variation-c": {
+      "title": "Extension 1–3 / 5–3 · 6/8 (PDF 80) · Variation C",
+      "summary": "Practice the printed 6/8 variation exactly; stop at “etc.”.",
+      "practiceTips": [
+        "In both-hands mode, play the first pass with the right hand and the second with the left."
+      ]
+    },
+    "p81-extension-9-variation-a": {
+      "title": "Finger stretches · 9 · 3/4 · Variation A",
+      "summary": "Play both hands together, one octave apart. Stop at “etc.”."
+    },
+    "p81-extension-9-variation-b": {
+      "title": "Finger stretches · 9 · 4/4 · Variation B",
+      "summary": "Play both hands together, one octave apart. Stop at “etc.”."
+    },
+    "p81-extension-9-variation-c": {
+      "title": "Finger stretches · 9 · 2/2 · Variation C",
+      "summary": "Play both hands together, one octave apart. Stop at “etc.”."
+    },
+    "p81-extension-10-variation-a": {
+      "title": "Finger stretches · 10 · 3/4 · Variation A",
+      "summary": "Play both hands together, one octave apart. Stop at “etc.”."
+    },
+    "p81-extension-10-variation-b": {
+      "title": "Finger stretches · 10 · 9/8 · Variation B",
+      "summary": "Play both hands together, one octave apart. Stop at “etc.”."
+    },
+    "p81-extension-10-variation-c": {
+      "title": "Finger stretches · 10 · 9/8 · Variation C",
+      "summary": "Play both hands together, one octave apart. Stop at “etc.”."
+    },
+    "p82-extension-variation-a": {
+      "title": "Extension 1–4 / 5–2 · 3/4 · Variation A",
+      "summary": "Play both hands together, one octave apart. Stop at “etc.”."
+    },
+    "p82-extension-variation-b": {
+      "title": "Extension 1–4 / 5–2 · 4/4 · Variation B",
+      "summary": "Play both hands together, one octave apart. Stop at “etc.”."
+    },
+    "p82-extension-variation-c": {
+      "title": "Extension 1–4 / 5–2 · 4/4 · Variation C",
+      "summary": "Play both hands together, one octave apart. Stop at “etc.”."
+    },
+    "p83-extension-12-variation-a": {
+      "title": "Finger stretches · 12 · 3/4 · Variation A",
+      "summary": "Play both hands together, one octave apart. Stop at “etc.”."
+    },
+    "p83-extension-12-variation-b": {
+      "title": "Finger stretches · 12 · 4/4 · Variation B",
+      "summary": "Play both hands together, one octave apart. Stop at “etc.”."
+    },
+    "p83-extension-12-variation-c": {
+      "title": "Finger stretches · 12 · 4/4 · Variation C",
+      "summary": "Play both hands together, one octave apart. Stop at “etc.”."
+    },
+    "p83-extension-13-variation-a": {
+      "title": "Finger stretches · 13 · 4/4 · Variation A",
+      "summary": "Play both hands together, one octave apart. Stop at “etc.”."
+    },
+    "p83-extension-13-variation-b": {
+      "title": "Finger stretches · 13 · 3/4 · Variation B",
+      "summary": "Play both hands together, one octave apart. Stop at “etc.”."
+    },
+    "p83-extension-13-variation-c": {
+      "title": "Finger stretches · 13 · 6/8 · Variation C",
+      "summary": "Play both hands together, one octave apart. Stop at “etc.”."
+    },
+    "p84-extension-variation-a": {
+      "title": "Extension 1–5 / 5–1 · 3/4 · Variation A",
+      "summary": "Play both hands together, one octave apart. Stop at “etc.”."
+    },
+    "p84-extension-variation-b": {
+      "title": "Extension 1–5 / 5–1 · 4/4 · Variation B",
+      "summary": "Play both hands together, one octave apart. Stop at “etc.”."
+    },
+    "p84-extension-variation-c": {
+      "title": "Extension 1–5 / 5–1 · 4/4 · Variation C",
+      "summary": "Play both hands together, one octave apart. Stop at “etc.”."
+    },
+    "p85-extension-15-variation-a": {
+      "title": "Finger stretches · 15 · 3/4 · Variation A",
+      "summary": "Play both hands together, one octave apart. Stop at “etc.”."
+    },
+    "p85-extension-15-variation-b": {
+      "title": "Finger stretches · 15 · 4/4 · Variation B",
+      "summary": "Play both hands together, one octave apart. Stop at “etc.”."
+    },
+    "p85-extension-15-variation-c": {
+      "title": "Finger stretches · 15 · 4/4 · Variation C",
+      "summary": "Play both hands together, one octave apart. Stop at “etc.”."
+    },
+    "p85-extension-16-variation-a": {
+      "title": "Finger stretches · 16 · 4/4 · Variation A",
+      "summary": "Play both hands together, one octave apart. Stop at “etc.”."
+    },
+    "p85-extension-16-variation-b": {
+      "title": "Finger stretches · 16 · 6/8 · Variation B",
+      "summary": "Play both hands together, one octave apart. Stop at “etc.”."
+    },
+    "p85-extension-16-variation-c": {
+      "title": "Finger stretches · 16 · 4/4 · Variation C",
+      "summary": "Play both hands together, one octave apart. Stop at “etc.”."
+    },
+    "p86-extension-17-variation-a": {
+      "title": "Finger stretches · 17 · 3/4 · Variation A",
+      "summary": "Play both hands together, one octave apart. Stop at “etc.”."
+    },
+    "p86-extension-17-variation-b": {
+      "title": "Finger stretches · 17 · 4/4 · Variation B",
+      "summary": "Play both hands together, one octave apart. Stop at “etc.”."
+    },
+    "p86-extension-17-variation-c": {
+      "title": "Finger stretches · 17 · 4/4 · Variation C",
+      "summary": "Play both hands together, one octave apart. Stop at “etc.”."
+    },
+    "p86-extension-18-variation-a": {
+      "title": "Finger stretches · 18 · 3/4 · Variation A",
+      "summary": "Play both hands together, one octave apart. Stop at “etc.”."
+    },
+    "p86-extension-18-variation-b": {
+      "title": "Finger stretches · 18 · 4/4 · Variation B",
+      "summary": "Play both hands together, one octave apart. Stop at “etc.”."
+    },
+    "p86-extension-18-variation-c": {
+      "title": "Finger stretches · 18 · 4/4 · Variation C",
+      "summary": "Play both hands together, one octave apart. Stop at “etc.”."
+    },
+    "p87-extension-19-variation-a": {
+      "title": "Finger stretches · 19 · 9/8 · Variation A",
+      "summary": "Play both hands together, one octave apart. Stop at “etc.”."
+    },
+    "p87-extension-19-variation-b": {
+      "title": "Finger stretches · 19 · 9/8 · Variation B",
+      "summary": "Play both hands together, one octave apart. Stop at “etc.”."
+    },
+    "p87-extension-19-variation-c": {
+      "title": "Finger stretches · 19 · 3/8 · Variation C",
+      "summary": "Play both hands together, one octave apart. Stop at “etc.”."
+    },
+    "p88-rapprochement-20-variation-a": {
+      "title": "Finger contractions · 20 · 2/4 · Variation A",
+      "summary": "Play both hands together, one octave apart. Stop at “etc.”."
+    },
+    "p88-rapprochement-20-variation-b": {
+      "title": "Finger contractions · 20 · 6/8 · Variation B",
+      "summary": "Play both hands together, one octave apart. Stop at “etc.”."
+    },
+    "p88-rapprochement-20-variation-c": {
+      "title": "Finger contractions · 20 · 6/8 · Variation C",
+      "summary": "Play both hands together, one octave apart. Stop at “etc.”."
+    },
+    "p88-rapprochement-21-variation-a": {
+      "title": "Finger contractions · 21 · 3/4 · Variation A",
+      "summary": "Play both hands together, one octave apart. Stop at “etc.”."
+    },
+    "p88-rapprochement-21-variation-b": {
+      "title": "Finger contractions · 21 · 4/4 · Variation B",
+      "summary": "Play both hands together, one octave apart. Stop at “etc.”."
+    },
+    "p88-rapprochement-21-variation-c": {
+      "title": "Finger contractions · 21 · 3/8 · Variation C",
+      "summary": "Play both hands together, one octave apart. Stop at “etc.”."
+    },
+    "p89-rapprochement-22-variation-a": {
+      "title": "Finger contractions · 22 · 4/4 · Variation A",
+      "summary": "Play both hands together, one octave apart. Stop at “etc.”."
+    },
+    "p89-rapprochement-22-variation-b": {
+      "title": "Finger contractions · 22 · 4/4 · Variation B",
+      "summary": "Play both hands together, one octave apart. Stop at “etc.”."
+    },
+    "p89-rapprochement-22-variation-c": {
+      "title": "Finger contractions · 22 · 2/4 · Variation C",
+      "summary": "Play both hands together, one octave apart. Stop at “etc.”."
+    },
+    "p90-rapprochement-23-variation-a": {
+      "title": "Finger contractions · 23 · 6/8 · Variation A",
+      "summary": "Play both hands together, one octave apart. Stop at “etc.”."
+    },
+    "p90-rapprochement-23-variation-b": {
+      "title": "Finger contractions · 23 · 3/4 · Variation B",
+      "summary": "Play both hands together, one octave apart. Stop at “etc.”."
+    },
+    "p90-rapprochement-23-variation-c": {
+      "title": "Finger contractions · 23 · 3/4 · Variation C",
+      "summary": "Play both hands together, one octave apart. Stop at “etc.”."
+    },
+    "p90-rapprochement-24-variation-a": {
+      "title": "Finger contractions · 24 · 3/4 · Variation A",
+      "summary": "Play both hands together, one octave apart. Stop at “etc.”."
+    },
+    "p90-rapprochement-24-variation-b": {
+      "title": "Finger contractions · 24 · 4/4 · Variation B",
+      "summary": "Play both hands together, one octave apart. Stop at “etc.”."
+    },
+    "p90-rapprochement-24-variation-c": {
+      "title": "Finger contractions · 24 · 4/4 · Variation C",
+      "summary": "Play both hands together, one octave apart. Stop at “etc.”."
+    },
+    "p91-rapprochement-25-variation-a": {
+      "title": "Finger contractions · 25 · 12/8 · Variation A",
+      "summary": "Play both hands together, one octave apart. Stop at “etc.”."
+    },
+    "p91-rapprochement-25-variation-b": {
+      "title": "Finger contractions · 25 · 12/8 · Variation B",
+      "summary": "Play both hands together, one octave apart. Stop at “etc.”."
+    },
+    "p93-rapprochement-28-variation-a": {
+      "title": "Finger contractions · 28 · 6/8 · Variation A",
+      "summary": "Play both hands together, one octave apart. Stop at “etc.”."
+    },
+    "p93-rapprochement-28-variation-b": {
+      "title": "Finger contractions · 28 · 4/4 · Variation B",
+      "summary": "Play both hands together, one octave apart. Stop at “etc.”."
+    },
+    "p93-rapprochement-28-variation-c": {
+      "title": "Finger contractions · 28 · 4/4 · Variation C",
+      "summary": "Play both hands together, one octave apart. Stop at “etc.”."
+    },
+    "p92-rapprochement-26-variation-a": {
+      "title": "Finger contractions · 26 · 2/4 · Variation A",
+      "summary": "Play both hands together, one octave apart. Stop at “etc.”."
+    },
+    "p92-rapprochement-26-variation-b": {
+      "title": "Finger contractions · 26 · 6/8 · Variation B",
+      "summary": "Play both hands together, one octave apart. Stop at “etc.”."
+    },
+    "p92-rapprochement-26-variation-c": {
+      "title": "Finger contractions · 26 · 6/8 · Variation C",
+      "summary": "Play both hands together, one octave apart. Stop at “etc.”."
+    },
+    "p92-rapprochement-27-variation-a": {
+      "title": "Finger contractions · 27 · 6/8 · Variation A",
+      "summary": "Play both hands together, one octave apart. Stop at “etc.”."
+    },
+    "p92-rapprochement-27-variation-b": {
+      "title": "Finger contractions · 27 · 4/4 · Variation B",
+      "summary": "Play both hands together, one octave apart. Stop at “etc.”."
+    },
+    "p92-rapprochement-27-variation-c": {
+      "title": "Finger contractions · 27 · 3/4 · Variation C",
+      "summary": "Play both hands together, one octave apart. Stop at “etc.”."
+    },
+    "p92-rapprochement-27-variation-d": {
+      "title": "Finger contractions · 27 · 3/4 · Variation D",
+      "summary": "Play both hands together, one octave apart. Stop at “etc.”."
+    },
+    "p94-rapprochement-29-variation-a": {
+      "title": "Finger contractions · 29 · 3/4 · Variation A",
+      "summary": "Play both hands together, one octave apart. Stop at “etc.”."
+    },
+    "p94-rapprochement-29-variation-b": {
+      "title": "Finger contractions · 29 · 9/8 · Variation B",
+      "summary": "Play both hands together, one octave apart. Stop at “etc.”."
+    },
+    "p94-rapprochement-29-variation-c": {
+      "title": "Finger contractions · 29 · 9/8 · Variation C",
+      "summary": "Play both hands together, one octave apart. Stop at “etc.”."
+    },
+    "p94-rapprochement-30-variation-a": {
+      "title": "Finger contractions · 30 · 6/8 · Variation A",
+      "summary": "Play both hands together, one octave apart. Stop at “etc.”."
+    },
+    "p94-rapprochement-30-variation-b": {
+      "title": "Finger contractions · 30 · 4/4 · Variation B",
+      "summary": "Play both hands together, one octave apart. Stop at “etc.”."
+    },
+    "p94-rapprochement-30-variation-c": {
+      "title": "Finger contractions · 30 · 4/4 · Variation C",
+      "summary": "Play both hands together, one octave apart. Stop at “etc.”."
+    },
+    "p95-rapprochement-31-variation-a": {
+      "title": "Finger contractions · 31 · 6/8 · Variation A",
+      "summary": "Play both hands together, one octave apart. Stop at “etc.”."
+    },
+    "p95-rapprochement-31-variation-b": {
+      "title": "Finger contractions · 31 · 4/4 · Variation B",
+      "summary": "Play both hands together, one octave apart. Stop at “etc.”."
+    },
+    "p95-rapprochement-31-variation-c": {
+      "title": "Finger contractions · 31 · 2/4 · Variation C",
+      "summary": "Play both hands together, one octave apart. Stop at “etc.”."
+    },
+    "p96-extension-32-variation-b": {
+      "title": "Advanced finger stretches · 32 · 4/4 · Variation B",
+      "summary": "Play both hands together, one octave apart. Stop at “etc.”."
+    },
+    "p96-extension-33-variation-b": {
+      "title": "Advanced finger stretches · 33 · 4/4 · Variation B",
+      "summary": "Play both hands together, one octave apart. Stop at “etc.”."
+    },
+    "p96-extension-32-variation-c": {
+      "title": "Advanced finger stretches · 32 · 4/4 · Variation C",
+      "summary": "Play both hands together, one octave apart. Stop at “etc.”."
+    },
+    "p96-extension-33-variation-c": {
+      "title": "Advanced finger stretches · 33 · 2/4 · Variation C",
+      "summary": "Play both hands together, one octave apart. Stop at “etc.”."
+    },
+    "p96-extension-32-variation-a": {
+      "title": "Advanced finger stretches · 32 · 6/8 · Variation A",
+      "summary": "Play both hands together, one octave apart. Stop at “etc.”."
+    },
+    "p96-extension-33-variation-a": {
+      "title": "Advanced finger stretches · 33 · 6/8 · Variation A",
+      "summary": "Play both hands together, one octave apart. Stop at “etc.”."
+    },
+    "p97-extension-34-variation-a": {
+      "title": "Advanced finger stretches · 34 · 4/4 · Variation A",
+      "summary": "Play both hands together, one octave apart. Stop at “etc.”."
+    },
+    "p97-extension-34-variation-b": {
+      "title": "Advanced finger stretches · 34 · 3/4 · Variation B",
+      "summary": "Play both hands together, one octave apart. Stop at “etc.”."
+    },
+    "p97-extension-34-variation-c": {
+      "title": "Advanced finger stretches · 34 · 3/4 · Variation C",
+      "summary": "Play both hands together, one octave apart. Stop at “etc.”."
+    },
+    "p99-extension-35-variation": {
+      "title": "Advanced finger stretches · 35 · 6/8 · Variation",
+      "summary": "Play both hands together, one octave apart. Stop at “etc.”."
+    },
+    "p99-extension-36-variation": {
+      "title": "Advanced finger stretches · 36 · 6/8 · Variation",
+      "summary": "Play both hands together, one octave apart. Stop at “etc.”."
+    },
+    "p99-extension-37-variation": {
+      "title": "Advanced finger stretches · 37 · 6/8 · Variation",
+      "summary": "Play both hands together, one octave apart. Stop at “etc.”."
+    },
+    "p100-doigts-faibles-38-variation-a": {
+      "title": "Exercises for weaker fingers · 38 · 4/4 · Variation A",
+      "summary": "Play both hands together, one octave apart."
+    },
+    "p100-doigts-faibles-38-variation-b": {
+      "title": "Exercises for weaker fingers · 38 · 4/4 · Variation B",
+      "summary": "Play both hands together, one octave apart."
+    },
+    "p100-doigts-faibles-38-variation-c": {
+      "title": "Exercises for weaker fingers · 38 · 4/4 · Variation C",
+      "summary": "Play both hands together, one octave apart."
+    },
+    "p100-doigts-faibles-39-variation-a": {
+      "title": "Exercises for weaker fingers · 39 · 4/4 · Variation A",
+      "summary": "Play both hands together, one octave apart. Stop at “etc.”."
+    },
+    "p100-doigts-faibles-39-variation-b": {
+      "title": "Exercises for weaker fingers · 39 · 4/4 · Variation B",
+      "summary": "Play both hands together, one octave apart. Stop at “etc.”."
+    },
+    "p05-legato-loure": {
+      "title": "Legato-portato · Practice method",
+      "summary": "Legato-portato: connect notes with slight separation and gentle emphasis on each note.",
+      "practiceTips": [
+        "In both-hands mode, play the first pass with the right hand and the second with the left."
+      ]
+    },
+    "p03-tenues-main-droite": {
+      "title": "Sustained Notes — Right Hand",
+      "summary": "Hold middle C with your thumb while playing each repeated pattern twice.",
+      "practiceTips": [
+        "Play slowly and evenly, using fingers 2–3 or 3–4 for the moving pattern."
+      ]
+    }
+  },
+  "scoreText": {
+    "Main droite": "Right hand",
+    "Main gauche": "Left hand"
+  }
+}

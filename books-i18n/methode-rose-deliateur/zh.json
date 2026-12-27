@@ -1,0 +1,1713 @@
+{
+  "locale": "zh",
+  "book": {
+    "title": "Le Déliateur",
+    "author": "Ernest Van de Velde",
+    "subtitle": "钢琴技巧循序教程",
+    "description": "钢琴技巧循序教程——1963年修订版",
+    "levelLabel": "钢琴技巧"
+  },
+  "chapters": {
+    "ch-tenues": {
+      "title": "持续音与预备练习"
+    },
+    "ch-methode": {
+      "title": "练习方法与奏法"
+    },
+    "ch-gammes": {
+      "title": "音阶 — 升号调与等音调",
+      "subtitle": "PDF 第23–34页"
+    },
+    "ch-poignet-pouce": {
+      "title": "手腕放松、穿指与手腕旋转",
+      "subtitle": "PDF 第16–22页"
+    },
+    "ch-gammes-suite": {
+      "title": "音阶 — 降号调、半音阶与变奏音型",
+      "subtitle": "PDF 第35–46页"
+    },
+    "ch-arpeges": {
+      "title": "琶音（Arpèges）",
+      "subtitle": "PDF 第47–56页"
+    },
+    "ch-rythme-articulations": {
+      "title": "节奏、切分音与奏法",
+      "subtitle": "PDF 第6–15页"
+    },
+    "ch-doubles-notes": {
+      "title": "双音 — 三度、六度与连奏八度",
+      "subtitle": "PDF 第57–68页"
+    },
+    "ch-deplacements-accords": {
+      "title": "手位移动与和弦",
+      "subtitle": "PDF 69–75"
+    },
+    "ch-extensions": {
+      "title": "手指扩展练习",
+      "subtitle": "PDF 76–87"
+    },
+    "ch-rapprochements": {
+      "title": "手指收拢练习",
+      "subtitle": "PDF 88–95"
+    },
+    "ch-extensions-avancees": {
+      "title": "手指扩展进阶练习",
+      "subtitle": "PDF 96–105"
+    }
+  },
+  "lessons": {
+    "tenues-introduction": {
+      "title": "持续音与手指独立性",
+      "summary": "保持全音符按键，以培养手指的独立性。",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "持续音与手指独立性"
+        },
+        {
+          "kind": "paragraph",
+          "text": "本书开头的练习可在钢琴上练习两到三分钟。延留音旨在增强手指的独立性。按住全音符的手指，在整个音符时值内都要固定在琴键底部。"
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "聆听与放松",
+          "text": "缓慢而放松地演奏，手指深入按下琴键，同时聆听圆润饱满的音色。"
+        }
+      ]
+    },
+    "methode-de-travail": {
+      "title": "练习方法",
+      "summary": "交替使用标明的奏法；保持放松，切勿用力过猛。",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "三种奏法"
+        },
+        {
+          "kind": "list",
+          "ordered": true,
+          "items": [
+            "连奏—轻柔强调每个起音，同时保持音符连贯。",
+            "手指断奏——音符彼此分开。",
+            "极连奏——音符紧密连贯。"
+          ]
+        },
+        {
+          "kind": "paragraph",
+          "text": "慢练时要放松，聆听音色，切勿用力过猛。手指保持弯曲，并略微抬离键盘；每个琴键都要深入按下，但不可僵硬；手腕和手臂始终保持完全放松。"
+        }
+      ]
+    },
+    "tenues-deux-mains": {
+      "title": "延长音符——双手练习",
+      "summary": "在4/4拍中，每只手都用一个手指保持全音符四拍，同时用其他手指弹奏重复音。按谱面要求持续按住长音手指。",
+      "practiceTips": [
+        "每只手各保持一个全音符，持续四拍。",
+        "八分休止后，用其他手指均匀弹奏重复音；不要松开保持长音的手指。"
+      ]
+    },
+    "tenues-grandes-mains": {
+      "title": "持续音符 — 仅供大手演奏",
+      "summary": "仅供大手演奏。每只手的大拇指按住全音符，其他手指反复弹奏与持续音相隔六度的音。练习印刷谱中的六小节；“etc.”标出乐句缩写处。切勿勉强撑开手掌。",
+      "practiceTips": [
+        "按照印刷的音高和谱号演奏；练习过程中谱号会改变。",
+        "持续按住全音符，轻柔弹奏重复音符，不要让手部紧张。"
+      ]
+    },
+    "conseils-gammes": {
+      "title": "音阶的练习方法",
+      "summary": "记住每个音阶中大拇指的两个位置。这决定起始手指以及三指组、四指组的顺序。",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "本教程的指法规则"
+        },
+        {
+          "kind": "list",
+          "ordered": true,
+          "items": [
+            "大拇指应落在白键上。",
+            "音阶从白键开始时，右手用拇指起奏，左手用小指起奏。B大调和B小调例外：左手改用4指起奏，以免拇指落在升F上。",
+            "音阶从黑键开始时，摆好手的位置，让拇指弹奏后面的第一个白键。",
+            "交替使用三指组与四指组。为避免拇指落在黑键，可反转次序：右手123 1234 123或1234 123 1234；左手321 4321 321。"
+          ]
+        },
+        {
+          "kind": "paragraph",
+          "text": "先双手分开慢练。以mp力度连奏，充分按下琴键，并平稳地滑动拇指。合手时，对应音符必须同时起奏。"
+        },
+        {
+          "kind": "paragraph",
+          "text": "为使声音均匀并避免依靠拇指支撑，按三音或四音一组练习，参照印刷谱第50页的例子。"
+        }
+      ]
+    },
+    "rhythm-syncopation": {
+      "title": "节奏与切分音",
+      "summary": "先慢速练习，再逐渐加快。严格按照标出的节奏演奏。",
+      "theoryBlocks": [
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "切分音",
+          "text": "每个切分音都要有力地强调，最重要的是不要抢拍。"
+        }
+      ]
+    },
+    "p24-gamme-do-majeur": {
+      "title": "C大调音阶（Do majeur）",
+      "summary": "预备练习（每段反复4次）、两个八度齐奏音阶、三度、十度、六度及终止式。"
+    },
+    "p24-gamme-la-mineur": {
+      "title": "A小调音阶（La mineur）",
+      "summary": "和声小调（升高第7级）：预备练习、两个八度音阶、三度、十度、六度与终止式。注意G#导音。"
+    },
+    "p25-gamme-sol-majeur": {
+      "title": "G大调音阶（Sol majeur）",
+      "summary": "预备练习（每段反复4次）、两个八度齐奏音阶、三度、十度、六度及终止式。"
+    },
+    "p25-gamme-mi-mineur": {
+      "title": "E小调音阶（Mi mineur）",
+      "summary": "和声小调（升高第7级）：预备练习、两个八度音阶、三度、十度、六度与终止式。注意D#导音。"
+    },
+    "p26-gamme-re-majeur": {
+      "title": "D大调音阶（Ré majeur）",
+      "summary": "预备练习（每段反复4次）、两个八度齐奏音阶、三度、十度、六度及终止式。"
+    },
+    "p26-gamme-si-mineur": {
+      "title": "B小调音阶（Si mineur）",
+      "summary": "和声小调（升高第7级）：预备练习、两个八度音阶、三度、十度、六度与终止式。注意A#导音；左手从4指开始。"
+    },
+    "p27-gamme-la-majeur": {
+      "title": "A大调音阶（La majeur）",
+      "summary": "预备练习（每段反复4次）、两个八度齐奏音阶、三度、十度、六度及终止式。"
+    },
+    "p27-gamme-fa-diese-mineur": {
+      "title": "F#小调音阶（Fa# mineur）",
+      "summary": "和声小调（升高第7级）：预备练习、两个八度音阶、三度、十度、六度与终止式。注意E#导音；双手从黑键开始。"
+    },
+    "p28-gamme-mi-majeur": {
+      "title": "E大调音阶（Mi majeur）",
+      "summary": "预备练习（每段反复4次）、两个八度齐奏音阶、三度、十度、六度及终止式。"
+    },
+    "p28-gamme-ut-diese-mineur": {
+      "title": "C#小调音阶（Ut# mineur）",
+      "summary": "和声小调（升高第7级）：预备练习、两个八度音阶、三度、十度、六度与终止式。注意B#导音；双手从黑键开始。"
+    },
+    "p29-gamme-si-majeur": {
+      "title": "B大调音阶（或Cb大调）",
+      "summary": "预备练习（每段反复4次）、两个八度齐奏音阶、三度、十度、六度及终止式。 左手从4指开始，与Cb大调为等音调（终止式印于PDF第30页）。"
+    },
+    "p30-gamme-sol-diese-mineur": {
+      "title": "G#小调音阶（或Ab小调）",
+      "summary": "和声小调（升高第7级）：预备练习、两个八度音阶、三度、十度、六度与终止式。注意重升F（Fx）导音；与Ab小调为等音调。"
+    },
+    "p31-gamme-sol-bemol-majeur": {
+      "title": "Gb大调音阶（或F#大调）",
+      "summary": "预备练习（每段反复4次）、两个八度齐奏音阶、三度、十度、六度及终止式。 与F#大调为等音调（6个降号 / 6个升号；终止式印于PDF第32页）。"
+    },
+    "p32-gamme-mi-bemol-mineur": {
+      "title": "Eb小调音阶（或D#小调）",
+      "summary": "和声小调（升高第7级）：预备练习、两个八度音阶、三度、十度、六度与终止式。注意D♮还原音；与D#小调为等音调。"
+    },
+    "p33-gamme-re-bemol-majeur": {
+      "title": "Db大调音阶（或C#大调）",
+      "summary": "预备练习（每段反复4次）、两个八度齐奏音阶、三度、十度、六度及终止式。 与C#大调为等音调（5个降号 / 5个升号；终止式印于PDF第34页）。"
+    },
+    "p34-gamme-si-bemol-mineur": {
+      "title": "Bb小调音阶（或A#小调）",
+      "summary": "和声小调（升高第7级）：预备练习、两个八度音阶、三度、十度、六度与终止式。注意A♮还原音；与A#小调为等音调。"
+    },
+    "p16-poignet-decontraction-guide": {
+      "title": "理论 — 放松手腕（垂直动作）",
+      "summary": "利用手臂自然重量的3个步骤及踏板提示。",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "通过放松柔化手腕（垂直动作）"
+        },
+        {
+          "kind": "paragraph",
+          "text": "利用手臂和手掌的自然重量发声，保持手腕完全放松不僵硬。"
+        },
+        {
+          "kind": "list",
+          "ordered": true,
+          "items": [
+            "抬起手臂，手腕保持完全放松。",
+            "让手臂和手依靠自身重量自然落向琴键。",
+            "手指按下琴键后，手腕继续柔和地沉落至键盘平面以下。"
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "踏板练习提示",
+          "text": "抬手时踩下踏板延长声音，并在弹奏下一个和弦的瞬间精准放开踏板。"
+        }
+      ]
+    },
+    "p16-decontraction-1": {
+      "title": "手腕放松 — 练习1",
+      "summary": "慢速2/2拍全音符（C–G–C），分为4拍体会落腕动作。"
+    },
+    "p16-decontraction-2-3": {
+      "title": "手腕放松 — 练习2–3",
+      "summary": "三度（2/2）与八度（4/4），附踏板标记。"
+    },
+    "p16-decontraction-4": {
+      "title": "手腕放松 — 练习4 (A)",
+      "summary": "2/4拍：重击第一音，连至第二音并用腕部迅速提起。备选指法B/C/D。"
+    },
+    "p16-decontraction-5": {
+      "title": "手腕放松 — 练习5",
+      "summary": "2/4拍：三音连断组合（A/B指法）。"
+    },
+    "p16-decontraction-6": {
+      "title": "手腕放松 — 练习6 (A)",
+      "summary": "2/4拍：三度连奏后提起（备选指法B）。"
+    },
+    "p17-poignet-rebondissement-guide": {
+      "title": "理论 — 手腕反弹（断奏）",
+      "summary": "弹性断奏的2个手腕动作要点。",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "通过反弹柔化手腕（断奏）"
+        },
+        {
+          "kind": "paragraph",
+          "text": "保持手臂稳定放松，训练手腕敏捷而富有弹性的断奏反弹。"
+        },
+        {
+          "kind": "list",
+          "ordered": true,
+          "items": [
+            "手部几乎垂直立于目标琴键上方，前臂略高于平时位置。",
+            "快速而准确地下落击键，发音瞬间立即弹性反弹回起始位置。"
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "速度与轻盈",
+          "text": "起初务必放慢练习，待手腕能自由反弹后再加快 Vite/Plus vite 段落（pp leggiero）。"
+        }
+      ]
+    },
+    "p17-rebondissement-1": {
+      "title": "手腕反弹 — 练习1",
+      "summary": "极慢4/4拍：带长休止的32分跳音。"
+    },
+    "p17-rebondissement-2": {
+      "title": "手腕反弹 — 练习2",
+      "summary": "2/3/4个重音32分音符组及 Vite pp leggiero 反复。"
+    },
+    "p17-rebondissement-3": {
+      "title": "手腕反弹 — 练习3",
+      "summary": "三度跳音重复（1/2/3/5音）及 Plus vite pp。"
+    },
+    "p17-rebondissement-4": {
+      "title": "手腕反弹 — 练习4",
+      "summary": "八度跳音重复（1/2/3/5音）及 Plus vite pp。"
+    },
+    "p18-passage-pouce-guide": {
+      "title": "理论 — 大拇指穿指",
+      "summary": "以 Do–Re–Mi–Fa 图解说明拇指滑动与手腕旋转。",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "大拇指穿指与手腕灵活性"
+        },
+        {
+          "kind": "paragraph",
+          "text": "音阶与琶音的技术核心，通过 Do–Re–Mi–Fa 手位分解为两个动作。"
+        },
+        {
+          "kind": "list",
+          "ordered": true,
+          "items": [
+            "以手指和手肘为支点，大拇指贴近键盘从手掌下滑动穿过。",
+            "以大拇指为轴转动手腕：击中 Fa 的瞬间迅速回正手腕，让 2 指做好弹 Sol 的准备。"
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "穿过 3 指与 4 指下方",
+          "text": "穿过第 3 指下方与穿过第 4 指下方的动作原理完全一致。"
+        }
+      ]
+    },
+    "p19-glissement-3doigts-1": {
+      "title": "拇指滑动（3指）— 练习1",
+      "summary": "保持 C#–D#，拇指在4个反复小节中作极短断奏。"
+    },
+    "p19-glissement-3doigts-2-7": {
+      "title": "拇指滑动（3指）— 练习2–7",
+      "summary": "3/4拍保持双音练习；每首反复2–3次。"
+    },
+    "p19-glissement-3doigts-8": {
+      "title": "拇指滑动（3指）— 练习8",
+      "summary": "3/4拍八分三连音：由 C#–D# 过渡到白键。"
+    },
+    "p19-glissement-3doigts-9": {
+      "title": "拇指滑动（3指）— 练习9",
+      "summary": "3/4拍八分三连音：由白键过渡到 Db–Eb。"
+    },
+    "p19-glissement-variantes-8-9": {
+      "title": "练习8与9的变奏",
+      "summary": "2/4拍十六分音符反复，强化穿指滑行。"
+    },
+    "p20-glissement-4doigts-1-4": {
+      "title": "拇指滑动（4指）— 练习1–4",
+      "summary": "3/4拍保持三音（3个升号至3个降号）；每首反复2–3次。"
+    },
+    "p20-glissement-4doigts-5": {
+      "title": "拇指滑动（4指）— 练习5",
+      "summary": "3/4拍十六分音符：3个升号至1个升号。"
+    },
+    "p20-glissement-4doigts-6": {
+      "title": "拇指滑动（4指）— 练习6",
+      "summary": "3/4拍十六分音符：白键至1个及3个降号。"
+    },
+    "p21-glissement-4doigts-7-8": {
+      "title": "拇指滑动（4指）— 练习7–8",
+      "summary": "2/4拍十六分音符（反复3次、3次、2次）。"
+    },
+    "p21-rotation-poignet-1-3": {
+      "title": "手腕旋转 — 练习1–3",
+      "summary": "3/4拍拇指保持支点，上方跳音跨越。"
+    },
+    "p21-rotation-poignet-4": {
+      "title": "手腕旋转 — 练习4",
+      "summary": "3/4拍围绕拇指的八分音符，各反复2次。"
+    },
+    "p21-rotation-poignet-5": {
+      "title": "手腕旋转 — 练习5",
+      "summary": "4/4拍十六分音符旋转乐句，首小节反复2次。"
+    },
+    "p22-recap-1": {
+      "title": "综合复习 — 练习1 (A, Legato)",
+      "summary": "4/4拍双手八度平行连奏。B/C 标记“etc.”未展开。"
+    },
+    "p22-recap-2": {
+      "title": "综合复习 — 练习2 (A)",
+      "summary": "保留原版4个长小节（10/4, 12/4）。B–E 标记“etc.”。"
+    },
+    "p22-recap-3": {
+      "title": "综合复习 — 练习3 (A)",
+      "summary": "12/8低音谱号（左手原音高，右手+8va）；第1小节4次。"
+    },
+    "p22-recap-4": {
+      "title": "综合复习 — 练习4",
+      "summary": "2/4拍16小节十六分音符上下行。"
+    },
+    "p22-recap-5": {
+      "title": "综合复习 — 练习5",
+      "summary": "2/4低音谱号8小节（左手原音高，右手+8va）。"
+    },
+    "p35-gamme-la-bemol-majeur": {
+      "title": "Ab大调音阶（Lab majeur）",
+      "summary": "预备练习（每段4次）、两个八度音阶、三度、十度、六度及终止式。4个降号（终止式见PDF第36页）。"
+    },
+    "p36-gamme-fa-mineur": {
+      "title": "F小调音阶（Fa mineur）",
+      "summary": "和声小调（升高第7级）：预备练习、两个八度音阶、三度、十度、六度与终止式。注意E♮导音。"
+    },
+    "p37-gamme-mi-bemol-majeur": {
+      "title": "Eb大调音阶（Mib majeur）",
+      "summary": "预备练习（每段4次）、两个八度音阶、三度、十度、六度及终止式。3个降号（终止式见PDF第38页）。"
+    },
+    "p38-gamme-ut-mineur": {
+      "title": "C小调音阶（Ut mineur）",
+      "summary": "和声小调（升高第7级）：预备练习、两个八度音阶、三度、十度、六度与终止式。注意B♮导音。"
+    },
+    "p39-gamme-si-bemol-majeur": {
+      "title": "Bb大调音阶（Sib majeur）",
+      "summary": "预备练习（每段4次）、两个八度音阶、三度、十度、六度及终止式。2个降号（终止式见PDF第40页）。"
+    },
+    "p40-gamme-sol-mineur": {
+      "title": "G小调音阶（Sol mineur）",
+      "summary": "和声小调（升高第7级）：预备练习、两个八度音阶、三度、十度、六度与终止式。注意F#导音。"
+    },
+    "p41-gamme-fa-majeur": {
+      "title": "F大调音阶（Fa majeur）",
+      "summary": "预备练习（每段4次）、两个八度音阶、三度、十度、六度及终止式。1个降号，右手1-2-3-4-1（终止式见PDF第42页）。"
+    },
+    "p42-gamme-re-mineur": {
+      "title": "D小调音阶（Ré mineur）",
+      "summary": "和声小调（升高第7级）：预备练习、两个八度音阶、三度、十度、六度与终止式。注意C#导音。"
+    },
+    "p43-formules-contraire": {
+      "title": "音阶公式 第1首 — 反向进行",
+      "summary": "八度反向进行，以及三度与六度（8va）的简短 etc. 示范；可在所有大小调中练习。"
+    },
+    "p43-formules-2-octaves": {
+      "title": "音阶公式 第2首 — 两个八度（2/4）",
+      "summary": "C大调两个八度同向（左手低一个八度），2/4拍八分音符。"
+    },
+    "p43-formules-3-octaves": {
+      "title": "音阶公式 第3首 — 三个八度（6/8）",
+      "summary": "C大调三个八度同向，6/8拍八分音符。"
+    },
+    "p43-formules-4-octaves": {
+      "title": "音阶公式 第4首 — 四个八度（2/4）",
+      "summary": "C大调四个八度同向，2/4拍十六分音符（含8va段落）。"
+    },
+    "p44-gammes-fusees": {
+      "title": "飞跃音阶（Gammes fusées，第5–7首）",
+      "summary": "含三十二分音符飞跃跑句的1与2个八度音阶；第7首练习三种结束指法（1、2、3）。"
+    },
+    "p44-preparation-chromatique": {
+      "title": "半音阶预备练习（A–F）",
+      "summary": "六段简短反复练习（A–F），准备半音阶两种主要指法（谱面标注指法a）。"
+    },
+    "p45-chromatique-unisson": {
+      "title": "半音阶 第1首 — 八度同向",
+      "summary": "6/8拍八度间距的两八度半音阶（指法a）。"
+    },
+    "p45-chromatique-10me-maj": {
+      "title": "半音阶 第2首 — 大十度",
+      "summary": "大十度两八度半音阶（右手E4，左手C3）。"
+    },
+    "p45-chromatique-10me-min": {
+      "title": "半音阶 第3首 — 小十度",
+      "summary": "小十度两八度半音阶（右手Eb4，左手C3）。"
+    },
+    "p46-chromatique-6te-maj": {
+      "title": "半音阶 第4首 — 大六度（右手C4 / 左手E3）",
+      "summary": "原题“6te majeure”半音阶（原书按大三度转位印制：右手C4，左手E3）。"
+    },
+    "p46-chromatique-6te-min": {
+      "title": "半音阶 第5首 — 小六度（右手C4 / 左手Eb3）",
+      "summary": "原题“6te mineure”半音阶（原书按小三度转位印制：右手C4，左手Eb3）。"
+    },
+    "p46-chromatique-contraire": {
+      "title": "半音阶 第6首 — 反向进行",
+      "summary": "从C4出发的反向两八度半音阶。"
+    },
+    "p47-arpeges-prep-1": {
+      "title": "琶音预备练习 第1首",
+      "summary": "穿指动作与音阶相同但幅度更大（E大调 / C大调，3/4拍）。"
+    },
+    "p47-arpeges-prep-2": {
+      "title": "琶音预备练习 第2首",
+      "summary": "仅适合大手 — 请分手练习双音保持（3/4拍）。"
+    },
+    "p47-arpeges-prep-3": {
+      "title": "琶音预备练习 第3首",
+      "summary": "由慢速（3/4拍，f/mp对比）过渡到较快（4/4拍，反复2次）。"
+    },
+    "p48-arpeges-prep-4": {
+      "title": "琶音预备练习 第4首",
+      "summary": "G大调与Eb大调之间的穿指练习（慢速3/4至中速4/4）。"
+    },
+    "p48-arpeges-prep-5": {
+      "title": "琶音预备练习 第5首",
+      "summary": "C大调规整八分音符分解琶音型（4/4拍）。"
+    },
+    "p48-arpeges-prep-6": {
+      "title": "琶音预备练习 第6首",
+      "summary": "C大调上行与下行分解三和弦序列（两行谱表）。"
+    },
+    "p49-arpeges-speciaux-1": {
+      "title": "专项练习 第1首（原位）",
+      "summary": "适用于所有琶音的三种速度：慢速（3/4）、很中速（3/4）、较快（4/4）。合手时左手低八度演奏。"
+    },
+    "p49-arpeges-speciaux-2": {
+      "title": "专项练习 第2首（原位）",
+      "summary": "适用于所有琶音的三种速度：慢速（3/4）、很中速（3/4）、较快（4/4）。合手时左手低八度演奏。"
+    },
+    "p49-arpeges-speciaux-3": {
+      "title": "专项练习 第3首（第一转位）",
+      "summary": "适用于所有琶音的三种速度：慢速（3/4）、很中速（3/4）、较快（4/4）。合手时左手低八度演奏。"
+    },
+    "p50-arpeges-speciaux-4": {
+      "title": "专项练习 第4首（第一转位）",
+      "summary": "适用于所有琶音的三种速度：慢速（3/4）、很中速（3/4）、较快（4/4）。合手时左手低八度演奏。"
+    },
+    "p50-arpeges-speciaux-5": {
+      "title": "专项练习 第5首（第二转位）",
+      "summary": "适用于所有琶音的三种速度：慢速（3/4）、很中速（3/4）、较快（4/4）。合手时左手低八度演奏。"
+    },
+    "p50-arpeges-speciaux-6": {
+      "title": "专项练习 第6首（第二转位）",
+      "summary": "适用于所有琶音的三种速度：慢速（3/4）、很中速（3/4）、较快（4/4）。合手时左手低八度演奏。"
+    },
+    "p51-arpeges-regles-doigtes": {
+      "title": "乐理 — 琶音指法通则",
+      "summary": "大小调琶音表中左右手大拇指的放置规则。",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "一般指法规则（Tableau des Arpèges）"
+        },
+        {
+          "kind": "paragraph",
+          "text": "为保持两个八度三和弦琶音穿指连贯，原书给出两条基本规则："
+        },
+        {
+          "kind": "list",
+          "ordered": true,
+          "items": [
+            "右手：将大拇指（1）放在最先出现的白键上。",
+            "左手：将大拇指（1）放在最后一个白键上（若只有一个白键则放在该白键上）。"
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "练习提示",
+          "text": "在琶音总表中，左手按高音谱表记谱低一个八度演奏。"
+        }
+      ]
+    },
+    "p51-tableau-majeurs-fond": {
+      "title": "大调琶音表 — 原位",
+      "summary": "全部12个大调（两个八度，左手低八度）。"
+    },
+    "p51-tableau-majeurs-1er": {
+      "title": "大调琶音表 — 第一转位",
+      "summary": "全部12个大调（两个八度，左手低八度）。"
+    },
+    "p51-tableau-majeurs-2e": {
+      "title": "大调琶音表 — 第二转位",
+      "summary": "全部12个大调（两个八度，左手低八度）。"
+    },
+    "p52-tableau-mineurs-fond": {
+      "title": "小调琶音表 — 原位",
+      "summary": "全部12个小调（两个八度，左手低八度）。"
+    },
+    "p52-tableau-mineurs-1er": {
+      "title": "小调琶音表 — 第一转位",
+      "summary": "全部12个小调（两个八度，左手低八度）。"
+    },
+    "p52-tableau-mineurs-2e": {
+      "title": "小调琶音表 — 第二转位",
+      "summary": "全部12个小调（两个八度，左手低八度）。"
+    },
+    "p53-arp7-prep-1-fond": {
+      "title": "属七和弦琶音 — 练习I（原位）",
+      "summary": "极慢，在G7上分手练习保持音与穿指（6/8拍）。"
+    },
+    "p53-arp7-prep-1-1er": {
+      "title": "属七和弦琶音 — 练习I（第一转位）",
+      "summary": "极慢，在G7上分手练习保持音与穿指（6/8拍）。"
+    },
+    "p54-arp7-prep-1-2e": {
+      "title": "属七和弦琶音 — 练习I（第二转位）",
+      "summary": "极慢，在G7上分手练习保持音与穿指（6/8拍）。"
+    },
+    "p54-arp7-prep-1-3e": {
+      "title": "属七和弦琶音 — 练习I（第三转位）",
+      "summary": "极慢，在G7上分手练习保持音与穿指（6/8拍）。"
+    },
+    "p54-arp7-prep-2-vite": {
+      "title": "属七和弦琶音 — 练习II（快速，合手）",
+      "summary": "快速（2/4拍，合手）：G7四个位置每小节各反复2次。"
+    },
+    "p55-tableau-arp7-dieses": {
+      "title": "属七和弦琶音表 — 升号调",
+      "summary": "C（G7）、G（D7）、D（A7）、A（E7）、E（B7）、B/Cb（F#7）：完整三个八度原位及各转位起句（etc.）。"
+    },
+    "p56-tableau-arp7-bemols": {
+      "title": "属七和弦琶音表 — 降号调",
+      "summary": "Gb/F#（Db7）、Db/C#（Ab7）、Ab（Eb7）、Eb（Bb7）、Bb（F7）、F（C7）：小调中奏法完全相同。"
+    },
+    "p06-rythme-01-06": {
+      "title": "节奏练习（1–6）",
+      "summary": "6条4/4拍附点八分与十六分节奏型；忠实保留原版“etc.”提示，双手八度平行。"
+    },
+    "p06-rythme-07-12": {
+      "title": "节奏练习（7–12）",
+      "summary": "6条2/4与4/4拍节奏型，包含时值细分与分解和弦跑动。"
+    },
+    "p07-mesures-composees-13-19": {
+      "title": "复拍子（13–19）",
+      "summary": "6/8、9/8和12/8复拍子的7条练习（PDF第9页为重复扫描）。请先慢练。"
+    },
+    "p07-syncopes-20-23": {
+      "title": "切分音（20–23）",
+      "summary": "3/4、4/4和6/8拍的四条切分音练习。请强有力地突出每个切分音，切勿抢拍。"
+    },
+    "p08-articulations-01-07": {
+      "title": "奏法练习（1–7）",
+      "summary": "肖邦–范·德·费尔德手型（E–F#–G#–A#–B），对比Legatissimo与Staccato（PDF第10页重复）。"
+    },
+    "p08-legato-staccato-08-11": {
+      "title": "连奏与断奏（8–11）",
+      "summary": "E大调4/4与12/8拍的四条练习，已完整展开“%”重复小节。"
+    },
+    "p11-articulations-12-15": {
+      "title": "奏法练习续（12–15）",
+      "summary": "C大调12/8反复型及十六分音符断连对比练习。"
+    },
+    "p12-trille-01-06": {
+      "title": "颤音预备练习（1–6）",
+      "summary": "六条双声部练习：保留一音长音，其余手指进行颤音预备。"
+    },
+    "p12-trille-07": {
+      "title": "颤音预备练习（7）",
+      "summary": "包含半音邻音的C大调十六分音符连续颤音预备练习。"
+    },
+    "p13-exercice-type-trille": {
+      "title": "手指独立与颤音范例练习",
+      "summary": "交替练习三种奏法：mf很适中、staccato稍快、p legato快速。"
+    },
+    "p13-variantes-trille-a-f": {
+      "title": "变奏A–F与换指颤音",
+      "summary": "六种节奏变奏（双附点、3/4、切分、三连音）与四条换指颤音练习。"
+    },
+    "p14-echange-doigts-01-02": {
+      "title": "同音换指（1–2）",
+      "summary": "12/8与6/8拍的两条换指练习及A–F节奏变奏。"
+    },
+    "p14-echange-doigts-03-06": {
+      "title": "同音换指（3–6）",
+      "summary": "4/4拍四条对称换指型及6/8、4/4变奏。"
+    },
+    "p15-notes-repetees-01-04": {
+      "title": "同音反复（1–4）",
+      "summary": "四条多指法同音反复练习（1–3含A–C；第4条含完整Doigté A与B–F示范）。"
+    },
+    "p15-notes-repetees-05-09": {
+      "title": "同音反复（5–9）",
+      "summary": "6/8、4/4、9/8和3/4拍五条练习，以半音阶连音双音收尾（第9条）。"
+    },
+    "p57-prep-tierces-1": {
+      "title": "三度准备练习 — 练习1（默按音）",
+      "summary": "极慢练习，按住默按音（notes muettes）并用其余手指弹奏三度断奏；先练指法a)再练b)。"
+    },
+    "p57-prep-tierces-2": {
+      "title": "三度准备练习 — 练习2（Modéré）",
+      "summary": "4/4拍级进双三度，用指法a)与b)均匀练习。"
+    },
+    "p58-prep-tierces-3ab": {
+      "title": "三度准备练习 — 练习3a–3b（三连音）",
+      "summary": "练习3a（2/2四分三连音）与3b（4/4八分三连音）训练双音整齐触键。"
+    },
+    "p58-prep-tierces-4-5": {
+      "title": "三度准备练习 — 练习4–5（八分与十六分音符）",
+      "summary": "八分音符（4）与十六分音符（5）三度；左手低八度。"
+    },
+    "p58-prep-tierces-6": {
+      "title": "三度准备练习 — 练习6a–6c（节奏型）",
+      "summary": "三种节奏型6a、6b、6c（谱面标etc.）用于全部三度音阶。"
+    },
+    "p59-tierces-majeures-dieses": {
+      "title": "大调三度音阶（C、G、D、A、E、B）",
+      "summary": "六个升号及C大调三度音阶，附原版指法与E/B大调变体。"
+    },
+    "p60-tierces-majeures-bemols": {
+      "title": "大调三度音阶（Gb、Db、Ab、Eb、Bb、F）",
+      "summary": "五个降号及F大调三度音阶，附完整指法。"
+    },
+    "p61-tierces-mineures-dieses": {
+      "title": "小调三度音阶（a、e、b、f#、c#、g#）",
+      "summary": "六个升号及a和声小调三度音阶（注意g#小调重升F）。"
+    },
+    "p62-tierces-mineures-bemols": {
+      "title": "小调三度音阶（eb、bb、f、c、g、d）",
+      "summary": "六个降号及d和声小调三度音阶，注意导音临时记号。"
+    },
+    "p63-chromatiques-tierces": {
+      "title": "半音阶三度（练习1–2）",
+      "summary": "借助拇指与食指滑键的大三度（1）与小三度（2）半音阶。"
+    },
+    "p63-gammes-quartes": {
+      "title": "四度音阶（练习3–5）",
+      "summary": "自然音阶四度（3–4）与半音阶四度（5）。"
+    },
+    "p64-sixtes-6-7": {
+      "title": "六度 — 练习6–7（自由落键，2/4）",
+      "summary": "2/4拍手腕自由落键练习六度。"
+    },
+    "p64-sixtes-8-9": {
+      "title": "六度 — 练习8–9（保持音与连打）",
+      "summary": "保持一声部并重复十六分音符的六度练习（标etc.）。"
+    },
+    "p64-sixtes-10": {
+      "title": "六度 — 练习10（C大调音阶）",
+      "summary": "双手C大调六度音阶上下行。"
+    },
+    "p65-staccato-tierces": {
+      "title": "双音断奏 — 三度（练习1–3）",
+      "summary": "三度断奏：慢速手腕弹跳（三十二分）、中速三连音与极快pp八分音符。"
+    },
+    "p65-staccato-sixtes": {
+      "title": "双音断奏 — 六度（练习4–6）",
+      "summary": "六度断奏：慢速手腕弹跳（三十二分）、中速三连音与极快pp八分音符。"
+    },
+    "p66-staccato-octaves": {
+      "title": "双音断奏 — 八度（练习7–9）",
+      "summary": "八度断奏：练习7左手低两个八度；练习8–9为三连音。"
+    },
+    "p66-gammes-octaves": {
+      "title": "八度音阶（练习10–11）",
+      "summary": "C大调两八度（10）与半音阶（11）八度音阶，黑键用4指。"
+    },
+    "p67-octaves-liees-1": {
+      "title": "连奏八度 — 拇指准备与练习1",
+      "summary": "拇指滑键准备与保持5/4指的练习1。"
+    },
+    "p67-octaves-liees-2": {
+      "title": "连奏八度 — 练习2（Modéré）",
+      "summary": "级进连奏八度与C大调连奏八度音阶。"
+    },
+    "p68-octaves-liees-3": {
+      "title": "连奏八度 — 练习3（半音阶）",
+      "summary": "半音阶连奏八度，圆滑过渡4–5指。"
+    },
+    "p68-octaves-liees-4": {
+      "title": "连奏八度 — 练习4（半音阶八度）",
+      "summary": "低音—高音—低音谱号转换的两个八度半音阶连奏八度。"
+    },
+    "p72-extension-1": {
+      "title": "扩展 1–2 / 5–4 · 4/4 (PDF 72)",
+      "summary": "双手练习印刷的扩展音型，保持乐谱中的音符与节奏。",
+      "practiceTips": [
+        "请像第3页的示例那样，将每个练习练习八遍。"
+      ]
+    },
+    "p76-extension-6-8": {
+      "title": "扩展 1–2 / 5–4 · 6/8 (PDF 76)",
+      "summary": "双手练习印刷的扩展音型，保持乐谱中的音符与节奏。"
+    },
+    "p77-extension": {
+      "title": "扩展 1–2 / 5–4 · 4/4 (PDF 77)",
+      "summary": "双手练习印刷的扩展音型，保持乐谱中的音符与节奏。"
+    },
+    "p79-extension": {
+      "title": "扩展 1–2 / 5–4 · 4/4 (PDF 79)",
+      "summary": "双手练习印刷的扩展音型，保持乐谱中的音符与节奏。"
+    },
+    "p80-extension": {
+      "title": "扩展 1–3 / 5–3 · 6/8 (PDF 80)",
+      "summary": "双手练习印刷的扩展音型，保持乐谱中的音符与节奏。"
+    },
+    "p82-extension": {
+      "title": "扩展 1–4 / 5–2 · 4/4 (PDF 82)",
+      "summary": "双手练习印刷的扩展音型，保持乐谱中的音符与节奏。"
+    },
+    "p84-extension": {
+      "title": "扩展 1–5 / 5–1 · 4/4 (PDF 84)",
+      "summary": "双手练习印刷的扩展音型，保持乐谱中的音符与节奏。"
+    },
+    "p78-extension": {
+      "title": "扩展 1–2 / 5–4 · 4/4 (PDF 78)",
+      "summary": "双手相隔一个八度弹奏，末音保持两拍。"
+    },
+    "p90-rapprochement-24": {
+      "title": "手指收拢练习 · 24",
+      "summary": "双手相隔一个八度弹奏，末音保持两拍。"
+    },
+    "p96-extension-32": {
+      "title": "手指扩展进阶练习 · 32",
+      "summary": "双手相隔一个八度弹奏，末音保持两拍。"
+    },
+    "p96-extension-33": {
+      "title": "手指扩展进阶练习 · 33",
+      "summary": "双手相隔一个八度弹奏，末音保持两拍。"
+    },
+    "p83-extension-12": {
+      "title": "手指扩展练习 · 12",
+      "summary": "双手相隔一个八度弹奏，末音保持四拍。"
+    },
+    "p86-extension-17": {
+      "title": "手指扩展练习 · 17",
+      "summary": "双手相隔一个八度弹奏，末音保持四拍。"
+    },
+    "p88-rapprochement-21": {
+      "title": "手指收拢练习 · 21",
+      "summary": "双手相隔一个八度弹奏，末音保持四拍。"
+    },
+    "p74-extension-2": {
+      "title": "手指扩展练习 · 2",
+      "summary": "双手相隔一个八度弹奏，末音保持四拍。"
+    },
+    "p73-variations-sight-reading": {
+      "title": "变奏与视奏",
+      "theoryBlocks": [
+        {
+          "kind": "paragraph",
+          "text": "熟悉节奏与奏法后，按印刷的变奏重新练习。初次视奏时轮换高音谱号和低音谱号，并大声说出音名。"
+        },
+        {
+          "kind": "paragraph",
+          "text": "学到第25页时，先练习变奏，再加快速度弹奏原练习。"
+        }
+      ]
+    },
+    "p77-advice-plante": {
+      "title": "弗朗西斯·普朗泰的建议",
+      "theoryBlocks": [
+        {
+          "kind": "paragraph",
+          "text": "要弹得有音乐表现力，扎实的技巧不可少。即使钢琴的音色显得干涩而均匀，演奏者的触键仍能塑造声音。"
+        }
+      ]
+    },
+    "p87-advice-legato": {
+      "title": "手形与连奏",
+      "theoryBlocks": [
+        {
+          "kind": "paragraph",
+          "text": "保持手形圆润，从靠近琴键处触键。将琴键按到底，并在下一音响起时抬指，使声音连成连奏。"
+        },
+        {
+          "kind": "paragraph",
+          "text": "无需按住琴键时请及时抬起手指，以免音色混在一起。——H. Parent"
+        }
+      ]
+    },
+    "p89-advice-finger-pads": {
+      "title": "用指腹弹奏",
+      "theoryBlocks": [
+        {
+          "kind": "paragraph",
+          "text": "手掌放松柔和地悬在键盘上，手指自然弯曲。用指腹敲击琴键中央，不用指甲。——Philipp"
+        }
+      ]
+    },
+    "p91-advice-attentive-study": {
+      "title": "专注练习",
+      "theoryBlocks": [
+        {
+          "kind": "paragraph",
+          "text": "即使基础技术练习也要专注用心。机械地动手指而不留意，是浪费时间。——Marmontel"
+        }
+      ]
+    },
+    "p93-advice-hand-isolation": {
+      "title": "分手练习",
+      "theoryBlocks": [
+        {
+          "kind": "paragraph",
+          "text": "遇到难以伸展或收拢之处，双手分开练习。均匀触键，才能奏出均匀音色。"
+        }
+      ]
+    },
+    "p95-advice-weak-fingers": {
+      "title": "弱指训练",
+      "theoryBlocks": [
+        {
+          "kind": "paragraph",
+          "text": "练习技巧时，要不断增强较弱的手指，尤其是第四、第五指，并把它们高高抬起。但切勿敲击琴键：有力不等于粗暴。弹奏时要像在键盘上“揉捏”一样。——Paul Loyonnet"
+        }
+      ]
+    },
+    "p98-advice-difficult-extensions": {
+      "title": "较难的扩指练习",
+      "theoryBlocks": [
+        {
+          "kind": "paragraph",
+          "text": "困难的扩指动作要慢练，避免紧张。一旦感到疲劳就停止。"
+        }
+      ]
+    },
+    "p101-advice-light-touch": {
+      "title": "轻柔触键",
+      "theoryBlocks": [
+        {
+          "kind": "paragraph",
+          "text": "有力的手指也不该像棍棒一样击打琴键。保持手部放松，触键轻如羽毛。"
+        }
+      ]
+    },
+    "p97-extension-34": {
+      "title": "手指扩展进阶练习 · 34",
+      "summary": "双手相隔一个八度弹奏，末音保持四拍。"
+    },
+    "p89-rapprochement-22": {
+      "title": "手指收拢练习 · 22",
+      "summary": "双手相隔一个八度弹奏，末音保持两拍。"
+    },
+    "p93-rapprochement-28": {
+      "title": "手指收拢练习 · 28",
+      "summary": "双手相隔一个八度弹奏，末音保持四拍。"
+    },
+    "p98-extension-36": {
+      "title": "手指扩展进阶练习 · 36",
+      "summary": "双手相隔一个八度弹奏，末音保持两拍。"
+    },
+    "p99-extension-37": {
+      "title": "手指扩展进阶练习 · 37",
+      "summary": "双手相隔一个八度弹奏，末音保持两拍。"
+    },
+    "p71-staccato-legatissimo": {
+      "title": "Staccato · Legatissimo",
+      "summary": "左手先弹跳音，再用右手贴近琴键弹奏极连音。",
+      "practiceTips": [
+        "以迅速而准确的手指动作离键，手腕只轻微活动。手臂保持稳定、放松。",
+        "稍快一些。手指贴近琴键，从一个音滑向下一个音，保持平稳均匀，不要颠簸。"
+      ]
+    },
+    "p75-extension-3": {
+      "title": "手指扩展练习 · 3",
+      "summary": "双手相隔一个八度弹奏，末音保持两拍。"
+    },
+    "p81-extension-9": {
+      "title": "手指扩展练习 · 9",
+      "summary": "双手相隔一个八度弹奏，末音保持四拍。"
+    },
+    "p85-extension-15": {
+      "title": "手指扩展练习 · 15",
+      "summary": "双手相隔一个八度弹奏，末音保持四拍。"
+    },
+    "p86-extension-18": {
+      "title": "手指扩展练习 · 18",
+      "summary": "双手相隔一个八度弹奏，末音保持四拍。"
+    },
+    "p94-rapprochement-30": {
+      "title": "手指收拢练习 · 30",
+      "summary": "双手相隔一个八度弹奏，末音保持四拍。"
+    },
+    "p98-extension-35": {
+      "title": "手指扩展进阶练习 · 35",
+      "summary": "双手相隔一个八度弹奏，末音保持四拍。"
+    },
+    "p100-doigts-faibles-38": {
+      "title": "弱指练习 · 38",
+      "summary": "双手相隔一个八度弹奏，末音保持两拍。"
+    },
+    "p81-extension-10": {
+      "title": "手指扩展练习 · 10 (9/8)",
+      "summary": "双手相隔一个八度，每三个八分音符为一组。"
+    },
+    "p85-extension-16": {
+      "title": "手指扩展练习 · 16 (6/8)",
+      "summary": "双手相隔一个八度，每三个八分音符为一组。"
+    },
+    "p88-rapprochement-20": {
+      "title": "手指收拢练习 · 20 (6/8)",
+      "summary": "双手相隔一个八度，每三个八分音符为一组。"
+    },
+    "p90-rapprochement-23": {
+      "title": "手指收拢练习 · 23 (6/8)",
+      "summary": "双手相隔一个八度，每三个八分音符为一组。"
+    },
+    "p87-extension-19": {
+      "title": "手指扩展练习 · 19 (9/8)",
+      "summary": "双手相隔一个八度，每三个八分音符为一组。"
+    },
+    "p91-rapprochement-25": {
+      "title": "手指收拢练习 · 25 (12/8)",
+      "summary": "双手相隔一个八度，每三个八分音符为一组。"
+    },
+    "p94-rapprochement-29": {
+      "title": "手指收拢练习 · 29 (9/8)",
+      "summary": "双手相隔一个八度，每三个八分音符为一组。"
+    },
+    "p95-rapprochement-31": {
+      "title": "手指收拢练习 · 31 (4/4)",
+      "summary": "双手相隔一个八度弹奏，末音保持两拍。"
+    },
+    "p103-alterations-45": {
+      "title": "临时变音记号 · 45 (2/4)",
+      "summary": "留意同一小节中的升号和还原号。"
+    },
+    "p103-alterations-44": {
+      "title": "临时变音记号 · 44 (2/4)",
+      "summary": "注意上行和下行时升号的位置。"
+    },
+    "p92-rapprochement-26": {
+      "title": "手指收拢练习 · 26 (6/8)",
+      "summary": "双手相隔一个八度，每三个八分音符为一组。"
+    },
+    "p92-rapprochement-27": {
+      "title": "手指收拢练习 · 27 (4/4)",
+      "summary": "双手相隔一个八度弹奏，末音保持四拍。"
+    },
+    "p100-doigts-faibles-39": {
+      "title": "弱指练习 · 39",
+      "summary": "双手相隔一个八度弹奏，末音保持两拍。"
+    },
+    "p83-extension-13": {
+      "title": "手指扩展练习 · 13 (6/8)",
+      "summary": "双手相隔一个八度，每三个八分音符为一组。"
+    },
+    "p102-alterations-42": {
+      "title": "临时变音记号 · 42 (3/8)",
+      "summary": "注意上行和下行时升号的位置。"
+    },
+    "p102-alterations-43": {
+      "title": "临时变音记号 · 43 (9/8)",
+      "summary": "留意同一小节中的升号和还原号。"
+    },
+    "p101-doigts-faibles-40": {
+      "title": "弱指练习 · 40",
+      "summary": "练习40的印刷片段；“etc.”表示原谱省略部分，不要自行补音。"
+    },
+    "p101-doigts-faibles-41": {
+      "title": "弱指练习 · 41",
+      "summary": "练习41的印刷片段；“etc.”表示原谱省略部分，不要自行补音。"
+    },
+    "p104-exercice-type": {
+      "title": "示范练习",
+      "summary": "每四个十六分音符为一组弹奏。"
+    },
+    "p104-memoire-r01": {
+      "title": "背谱练习 · PDF 104/1",
+      "summary": "背奏谱中印出的片段。"
+    },
+    "p104-memoire-r02": {
+      "title": "背谱练习 · PDF 104/2",
+      "summary": "背奏谱中印出的片段。"
+    },
+    "p104-memoire-r03": {
+      "title": "背谱练习 · PDF 104/3",
+      "summary": "背奏谱中印出的片段。"
+    },
+    "p104-memoire-r04": {
+      "title": "背谱练习 · PDF 104/4",
+      "summary": "背奏谱中印出的片段。"
+    },
+    "p104-memoire-r05": {
+      "title": "背谱练习 · PDF 104/5",
+      "summary": "背奏谱中印出的片段。"
+    },
+    "p104-memoire-r06": {
+      "title": "背谱练习 · PDF 104/6",
+      "summary": "背奏谱中印出的片段。"
+    },
+    "p104-memoire-r07": {
+      "title": "背谱练习 · PDF 104/7",
+      "summary": "背奏谱中印出的片段。"
+    },
+    "p104-memoire-r08": {
+      "title": "背谱练习 · PDF 104/8",
+      "summary": "背奏谱中印出的片段。"
+    },
+    "p105-memoire-r04": {
+      "title": "背谱练习 13",
+      "summary": "背奏谱中印出的片段。"
+    },
+    "p105-memoire-r01": {
+      "title": "背谱练习 10",
+      "summary": "背奏谱中印出的片段。"
+    },
+    "p105-memoire-r02": {
+      "title": "背谱练习 11",
+      "summary": "背奏谱中印出的片段。"
+    },
+    "p105-memoire-r03": {
+      "title": "背谱练习 12",
+      "summary": "背奏谱中印出的片段。"
+    },
+    "p105-memoire-r05": {
+      "title": "背谱练习 14",
+      "summary": "背奏谱中印出的片段。"
+    },
+    "p105-memoire-r06": {
+      "title": "背谱练习 15",
+      "summary": "背奏谱中印出的片段。"
+    },
+    "p105-memoire-r07": {
+      "title": "背谱练习 16",
+      "summary": "背奏谱中印出的片段。"
+    },
+    "p105-memoire-r08": {
+      "title": "背谱练习 17",
+      "summary": "背奏谱中印出的片段。"
+    },
+    "p105-memoire-r09": {
+      "title": "背谱练习 18",
+      "summary": "背奏谱中印出的片段。"
+    },
+    "p105-memoire-r10": {
+      "title": "背谱练习 19",
+      "summary": "背奏谱中印出的片段。"
+    },
+    "p105-memoire-r11": {
+      "title": "背谱练习 20",
+      "summary": "背奏谱中印出的片段。"
+    },
+    "p69-deplacements-octaves": {
+      "title": "八度移位",
+      "summary": "每组三音演奏旋律，最后按谱面音区演奏终止和弦。"
+    },
+    "p69-deplacements-accords": {
+      "title": "和弦移位",
+      "summary": "将音符两两分组，移动手位时放松手腕。"
+    },
+    "p70-accords-grandes-mains": {
+      "title": "大手型和弦",
+      "summary": "请极慢演奏。左手比右手低两个八度。放松手臂，并在休止时准备下一个和弦。"
+    },
+    "p70-accords-petites-mains": {
+      "title": "小手型和弦",
+      "summary": "每个和弦省略最低音。左手比右手低一个八度演奏。"
+    },
+    "p70-arpege-septieme-diminuee": {
+      "title": "减七和弦琶音",
+      "summary": "八分音符三音一组演奏。重复乐句，然后保持最后的二分音符。"
+    },
+    "p70-arpege-septieme-diminuee-02": {
+      "title": "减七和弦琶音 · 2",
+      "summary": "八分音符三音一组演奏。只重复谱面所写乐段一次。"
+    },
+    "p70-arpege-septieme-diminuee-03": {
+      "title": "减七和弦琶音 · 3",
+      "summary": "八分音符三音一组演奏。只重复谱面所写乐段一次。"
+    },
+    "p70-arpege-septieme-diminuee-04": {
+      "title": "减七和弦琶音 · 4",
+      "summary": "八分音符三音一组演奏。只重复谱面所写乐段一次。"
+    },
+    "p70-arpeges-mains-separees-01": {
+      "title": "分手琶音练习 · 1",
+      "summary": "分手练习。重复六组三音，然后保持最后的二分音符。"
+    },
+    "p70-arpeges-mains-separees-02": {
+      "title": "分手琶音练习 · 2",
+      "summary": "分手练习。八分音符三音一组演奏。只重复谱面所写乐段一次。"
+    },
+    "p70-arpeges-mains-separees-03": {
+      "title": "分手琶音练习 · 3",
+      "summary": "分手练习。八分音符三音一组演奏。只重复谱面所写乐段一次。"
+    },
+    "p70-arpeges-mains-separees-04": {
+      "title": "分手琶音练习 · 4",
+      "summary": "分手练习。八分音符三音一组演奏。只重复谱面所写乐段一次。"
+    },
+    "p70-arpeges-mains-separees-05": {
+      "title": "分手琶音练习 · 5",
+      "summary": "左右手分开练习，并按谱面指示继续半音进行。",
+      "practiceTips": [
+        "双手模式下，第一遍由右手弹奏；重复段和结尾音由左手弹奏。"
+      ]
+    },
+    "p70-arpeges-mains-separees-06": {
+      "title": "分手琶音练习 · 6",
+      "summary": "左右手分开练习，并按谱面指示继续半音进行。",
+      "practiceTips": [
+        "双手模式下，第一遍由右手弹奏；重复段和结尾音由左手弹奏。"
+      ]
+    },
+    "p73-variation-a": {
+      "title": "变奏 A",
+      "summary": "按原谱准确弹奏印出的音符和节奏，并在“etc.”标记处停止。",
+      "practiceTips": [
+        "双手模式下，第一遍由右手弹奏，第二遍由左手弹奏。"
+      ]
+    },
+    "p73-variation-b": {
+      "title": "变奏 B",
+      "summary": "按原谱准确弹奏印出的音符和节奏，并在“etc.”标记处停止。",
+      "practiceTips": [
+        "双手模式下，第一遍由右手弹奏，第二遍由左手弹奏。"
+      ]
+    },
+    "p73-variation-c": {
+      "title": "变奏 C",
+      "summary": "按原谱准确弹奏印出的音符和节奏，并在“etc.”标记处停止。",
+      "practiceTips": [
+        "双手模式下，第一遍由右手弹奏，第二遍由左手弹奏。"
+      ]
+    },
+    "p74-variation-a": {
+      "title": "手指扩展练习 · 2 · 变奏 A",
+      "summary": "按原谱准确弹奏印出的音符和节奏，并在“etc.”标记处停止。",
+      "practiceTips": [
+        "双手模式下，第一遍由右手弹奏，第二遍由左手弹奏。"
+      ]
+    },
+    "p74-variation-b": {
+      "title": "手指扩展练习 · 2 · 变奏 B",
+      "summary": "按原谱准确弹奏印出的音符和节奏，并在“etc.”标记处停止。",
+      "practiceTips": [
+        "双手模式下，第一遍由右手弹奏，第二遍由左手弹奏。"
+      ]
+    },
+    "p75-variation-a": {
+      "title": "手指扩展练习 · 3 · 变奏 A",
+      "summary": "按原谱准确弹奏印出的音符和节奏，并在“etc.”标记处停止。",
+      "practiceTips": [
+        "双手模式下，第一遍由右手弹奏，第二遍由左手弹奏。"
+      ]
+    },
+    "p75-variation-b": {
+      "title": "手指扩展练习 · 3 · 变奏 B",
+      "summary": "按原谱准确弹奏印出的音符和节奏，并在“etc.”标记处停止。",
+      "practiceTips": [
+        "双手模式下，第一遍由右手弹奏，第二遍由左手弹奏。"
+      ]
+    },
+    "p76-variation-a": {
+      "title": "扩展 1–2 / 5–4 · 4/4 (PDF 76) · 变奏 A",
+      "summary": "按原谱准确弹奏印出的音符和节奏，并在“etc.”标记处停止。",
+      "practiceTips": [
+        "双手模式下，第一遍由右手弹奏，第二遍由左手弹奏。"
+      ]
+    },
+    "p76-variation-b": {
+      "title": "扩展 1–2 / 5–4 · 6/8 (PDF 76) · 变奏 B",
+      "summary": "按原谱准确弹奏印出的音符和节奏，并在“etc.”标记处停止。",
+      "practiceTips": [
+        "双手模式下，第一遍由右手弹奏，第二遍由左手弹奏。"
+      ]
+    },
+    "p76-variation-c": {
+      "title": "扩展 1–2 / 5–4 · 2/4 (PDF 76) · 变奏 C",
+      "summary": "按原谱准确弹奏印出的音符和节奏，并在“etc.”标记处停止。",
+      "practiceTips": [
+        "双手模式下，第一遍由右手弹奏，第二遍由左手弹奏。"
+      ]
+    },
+    "p77-variation-a": {
+      "title": "扩展 1–2 / 5–4 · 3/4 (PDF 77) · 变奏 A",
+      "summary": "按原谱准确弹奏印出的音符和节奏，并在“etc.”标记处停止。",
+      "practiceTips": [
+        "双手模式下，第一遍由右手弹奏，第二遍由左手弹奏。"
+      ]
+    },
+    "p77-variation-b": {
+      "title": "扩展 1–2 / 5–4 · 4/4 (PDF 77) · 变奏 B",
+      "summary": "按原谱准确弹奏印出的音符和节奏，并在“etc.”标记处停止。",
+      "practiceTips": [
+        "双手模式下，第一遍由右手弹奏，第二遍由左手弹奏。"
+      ]
+    },
+    "p77-variation-c": {
+      "title": "扩展 1–2 / 5–4 · 4/4 (PDF 77) · 变奏 C",
+      "summary": "按原谱准确弹奏印出的音符和节奏，并在“etc.”标记处停止。",
+      "practiceTips": [
+        "双手模式下，第一遍由右手弹奏，第二遍由左手弹奏。"
+      ]
+    },
+    "p78-variation-a": {
+      "title": "扩展 1–2 / 5–4 · 3/4 (PDF 78) · 变奏 A",
+      "summary": "按原谱准确弹奏印出的音符和节奏，并在“etc.”标记处停止。",
+      "practiceTips": [
+        "双手模式下，第一遍由右手弹奏，第二遍由左手弹奏。"
+      ]
+    },
+    "p78-variation-b": {
+      "title": "扩展 1–2 / 5–4 · 4/4 (PDF 78) · 变奏 B",
+      "summary": "按原谱准确弹奏印出的音符和节奏，并在“etc.”标记处停止。",
+      "practiceTips": [
+        "双手模式下，第一遍由右手弹奏，第二遍由左手弹奏。"
+      ]
+    },
+    "p78-variation-c": {
+      "title": "扩展 1–2 / 5–4 · 4/4 (PDF 78) · 变奏 C",
+      "summary": "按原谱准确弹奏印出的音符和节奏，并在“etc.”标记处停止。",
+      "practiceTips": [
+        "双手模式下，第一遍由右手弹奏，第二遍由左手弹奏。"
+      ]
+    },
+    "p79-variation-a": {
+      "title": "扩展 1–2 / 5–4 · 3/4 (PDF 79) · 变奏 A",
+      "summary": "按原谱准确弹奏印出的音符和节奏，并在“etc.”标记处停止。",
+      "practiceTips": [
+        "双手模式下，第一遍由右手弹奏，第二遍由左手弹奏。"
+      ]
+    },
+    "p79-variation-b": {
+      "title": "扩展 1–2 / 5–4 · 4/4 (PDF 79) · 变奏 B",
+      "summary": "按原谱准确弹奏印出的音符和节奏，并在“etc.”标记处停止。",
+      "practiceTips": [
+        "双手模式下，第一遍由右手弹奏，第二遍由左手弹奏。"
+      ]
+    },
+    "p79-variation-c": {
+      "title": "扩展 1–2 / 5–4 · 4/4 (PDF 79) · 变奏 C",
+      "summary": "按原谱准确弹奏印出的音符和节奏，并在“etc.”标记处停止。",
+      "practiceTips": [
+        "双手模式下，第一遍由右手弹奏，第二遍由左手弹奏。"
+      ]
+    },
+    "p80-variation-a": {
+      "title": "扩展 1–3 / 5–3 · 4/4 (PDF 80) · 变奏 A",
+      "summary": "按原谱准确弹奏印出的音符和节奏，并在“etc.”标记处停止。",
+      "practiceTips": [
+        "双手模式下，第一遍由右手弹奏，第二遍由左手弹奏。"
+      ]
+    },
+    "p80-variation-b": {
+      "title": "扩展 1–3 / 5–3 · 3/4 (PDF 80) · 变奏 B",
+      "summary": "按原谱准确弹奏印出的音符和节奏，并在“etc.”标记处停止。",
+      "practiceTips": [
+        "双手模式下，第一遍由右手弹奏，第二遍由左手弹奏。"
+      ]
+    },
+    "p80-variation-c": {
+      "title": "扩展 1–3 / 5–3 · 6/8 (PDF 80) · 变奏 C",
+      "summary": "按原谱准确弹奏印出的音符和节奏，并在“etc.”标记处停止。",
+      "practiceTips": [
+        "双手模式下，第一遍由右手弹奏，第二遍由左手弹奏。"
+      ]
+    },
+    "p81-extension-9-variation-a": {
+      "title": "手指扩展练习 · 9 · 3/4 · 变奏 A",
+      "summary": "双手同时弹奏，相隔一个八度。在“etc.”处停止。"
+    },
+    "p81-extension-9-variation-b": {
+      "title": "手指扩展练习 · 9 · 4/4 · 变奏 B",
+      "summary": "双手同时弹奏，相隔一个八度。在“etc.”处停止。"
+    },
+    "p81-extension-9-variation-c": {
+      "title": "手指扩展练习 · 9 · 2/2 · 变奏 C",
+      "summary": "双手同时弹奏，相隔一个八度。在“etc.”处停止。"
+    },
+    "p81-extension-10-variation-a": {
+      "title": "手指扩展练习 · 10 · 3/4 · 变奏 A",
+      "summary": "双手同时弹奏，相隔一个八度。在“etc.”处停止。"
+    },
+    "p81-extension-10-variation-b": {
+      "title": "手指扩展练习 · 10 · 9/8 · 变奏 B",
+      "summary": "双手同时弹奏，相隔一个八度。在“etc.”处停止。"
+    },
+    "p81-extension-10-variation-c": {
+      "title": "手指扩展练习 · 10 · 9/8 · 变奏 C",
+      "summary": "双手同时弹奏，相隔一个八度。在“etc.”处停止。"
+    },
+    "p82-extension-variation-a": {
+      "title": "扩展 1–4 / 5–2 · 3/4 · 变奏 A",
+      "summary": "双手同时弹奏，相隔一个八度。在“etc.”处停止。"
+    },
+    "p82-extension-variation-b": {
+      "title": "扩展 1–4 / 5–2 · 4/4 · 变奏 B",
+      "summary": "双手同时弹奏，相隔一个八度。在“etc.”处停止。"
+    },
+    "p82-extension-variation-c": {
+      "title": "扩展 1–4 / 5–2 · 4/4 · 变奏 C",
+      "summary": "双手同时弹奏，相隔一个八度。在“etc.”处停止。"
+    },
+    "p83-extension-12-variation-a": {
+      "title": "手指扩展练习 · 12 · 3/4 · 变奏 A",
+      "summary": "双手同时弹奏，相隔一个八度。在“etc.”处停止。"
+    },
+    "p83-extension-12-variation-b": {
+      "title": "手指扩展练习 · 12 · 4/4 · 变奏 B",
+      "summary": "双手同时弹奏，相隔一个八度。在“etc.”处停止。"
+    },
+    "p83-extension-12-variation-c": {
+      "title": "手指扩展练习 · 12 · 4/4 · 变奏 C",
+      "summary": "双手同时弹奏，相隔一个八度。在“etc.”处停止。"
+    },
+    "p83-extension-13-variation-a": {
+      "title": "手指扩展练习 · 13 · 4/4 · 变奏 A",
+      "summary": "双手同时弹奏，相隔一个八度。在“etc.”处停止。"
+    },
+    "p83-extension-13-variation-b": {
+      "title": "手指扩展练习 · 13 · 3/4 · 变奏 B",
+      "summary": "双手同时弹奏，相隔一个八度。在“etc.”处停止。"
+    },
+    "p83-extension-13-variation-c": {
+      "title": "手指扩展练习 · 13 · 6/8 · 变奏 C",
+      "summary": "双手同时弹奏，相隔一个八度。在“etc.”处停止。"
+    },
+    "p84-extension-variation-a": {
+      "title": "扩展 1–5 / 5–1 · 3/4 · 变奏 A",
+      "summary": "双手同时弹奏，相隔一个八度。在“etc.”处停止。"
+    },
+    "p84-extension-variation-b": {
+      "title": "扩展 1–5 / 5–1 · 4/4 · 变奏 B",
+      "summary": "双手同时弹奏，相隔一个八度。在“etc.”处停止。"
+    },
+    "p84-extension-variation-c": {
+      "title": "扩展 1–5 / 5–1 · 4/4 · 变奏 C",
+      "summary": "双手同时弹奏，相隔一个八度。在“etc.”处停止。"
+    },
+    "p85-extension-15-variation-a": {
+      "title": "手指扩展练习 · 15 · 3/4 · 变奏 A",
+      "summary": "双手同时弹奏，相隔一个八度。在“etc.”处停止。"
+    },
+    "p85-extension-15-variation-b": {
+      "title": "手指扩展练习 · 15 · 4/4 · 变奏 B",
+      "summary": "双手同时弹奏，相隔一个八度。在“etc.”处停止。"
+    },
+    "p85-extension-15-variation-c": {
+      "title": "手指扩展练习 · 15 · 4/4 · 变奏 C",
+      "summary": "双手同时弹奏，相隔一个八度。在“etc.”处停止。"
+    },
+    "p85-extension-16-variation-a": {
+      "title": "手指扩展练习 · 16 · 4/4 · 变奏 A",
+      "summary": "双手同时弹奏，相隔一个八度。在“etc.”处停止。"
+    },
+    "p85-extension-16-variation-b": {
+      "title": "手指扩展练习 · 16 · 6/8 · 变奏 B",
+      "summary": "双手同时弹奏，相隔一个八度。在“etc.”处停止。"
+    },
+    "p85-extension-16-variation-c": {
+      "title": "手指扩展练习 · 16 · 4/4 · 变奏 C",
+      "summary": "双手同时弹奏，相隔一个八度。在“etc.”处停止。"
+    },
+    "p86-extension-17-variation-a": {
+      "title": "手指扩展练习 · 17 · 3/4 · 变奏 A",
+      "summary": "双手同时弹奏，相隔一个八度。在“etc.”处停止。"
+    },
+    "p86-extension-17-variation-b": {
+      "title": "手指扩展练习 · 17 · 4/4 · 变奏 B",
+      "summary": "双手同时弹奏，相隔一个八度。在“etc.”处停止。"
+    },
+    "p86-extension-17-variation-c": {
+      "title": "手指扩展练习 · 17 · 4/4 · 变奏 C",
+      "summary": "双手同时弹奏，相隔一个八度。在“etc.”处停止。"
+    },
+    "p86-extension-18-variation-a": {
+      "title": "手指扩展练习 · 18 · 3/4 · 变奏 A",
+      "summary": "双手同时弹奏，相隔一个八度。在“etc.”处停止。"
+    },
+    "p86-extension-18-variation-b": {
+      "title": "手指扩展练习 · 18 · 4/4 · 变奏 B",
+      "summary": "双手同时弹奏，相隔一个八度。在“etc.”处停止。"
+    },
+    "p86-extension-18-variation-c": {
+      "title": "手指扩展练习 · 18 · 4/4 · 变奏 C",
+      "summary": "双手同时弹奏，相隔一个八度。在“etc.”处停止。"
+    },
+    "p87-extension-19-variation-a": {
+      "title": "手指扩展练习 · 19 · 9/8 · 变奏 A",
+      "summary": "双手同时弹奏，相隔一个八度。在“etc.”处停止。"
+    },
+    "p87-extension-19-variation-b": {
+      "title": "手指扩展练习 · 19 · 9/8 · 变奏 B",
+      "summary": "双手同时弹奏，相隔一个八度。在“etc.”处停止。"
+    },
+    "p87-extension-19-variation-c": {
+      "title": "手指扩展练习 · 19 · 3/8 · 变奏 C",
+      "summary": "双手同时弹奏，相隔一个八度。在“etc.”处停止。"
+    },
+    "p88-rapprochement-20-variation-a": {
+      "title": "手指收拢练习 · 20 · 2/4 · 变奏 A",
+      "summary": "双手同时弹奏，相隔一个八度。在“etc.”处停止。"
+    },
+    "p88-rapprochement-20-variation-b": {
+      "title": "手指收拢练习 · 20 · 6/8 · 变奏 B",
+      "summary": "双手同时弹奏，相隔一个八度。在“etc.”处停止。"
+    },
+    "p88-rapprochement-20-variation-c": {
+      "title": "手指收拢练习 · 20 · 6/8 · 变奏 C",
+      "summary": "双手同时弹奏，相隔一个八度。在“etc.”处停止。"
+    },
+    "p88-rapprochement-21-variation-a": {
+      "title": "手指收拢练习 · 21 · 3/4 · 变奏 A",
+      "summary": "双手同时弹奏，相隔一个八度。在“etc.”处停止。"
+    },
+    "p88-rapprochement-21-variation-b": {
+      "title": "手指收拢练习 · 21 · 4/4 · 变奏 B",
+      "summary": "双手同时弹奏，相隔一个八度。在“etc.”处停止。"
+    },
+    "p88-rapprochement-21-variation-c": {
+      "title": "手指收拢练习 · 21 · 3/8 · 变奏 C",
+      "summary": "双手同时弹奏，相隔一个八度。在“etc.”处停止。"
+    },
+    "p89-rapprochement-22-variation-a": {
+      "title": "手指收拢练习 · 22 · 4/4 · 变奏 A",
+      "summary": "双手同时弹奏，相隔一个八度。在“etc.”处停止。"
+    },
+    "p89-rapprochement-22-variation-b": {
+      "title": "手指收拢练习 · 22 · 4/4 · 变奏 B",
+      "summary": "双手同时弹奏，相隔一个八度。在“etc.”处停止。"
+    },
+    "p89-rapprochement-22-variation-c": {
+      "title": "手指收拢练习 · 22 · 2/4 · 变奏 C",
+      "summary": "双手同时弹奏，相隔一个八度。在“etc.”处停止。"
+    },
+    "p90-rapprochement-23-variation-a": {
+      "title": "手指收拢练习 · 23 · 6/8 · 变奏 A",
+      "summary": "双手同时弹奏，相隔一个八度。在“etc.”处停止。"
+    },
+    "p90-rapprochement-23-variation-b": {
+      "title": "手指收拢练习 · 23 · 3/4 · 变奏 B",
+      "summary": "双手同时弹奏，相隔一个八度。在“etc.”处停止。"
+    },
+    "p90-rapprochement-23-variation-c": {
+      "title": "手指收拢练习 · 23 · 3/4 · 变奏 C",
+      "summary": "双手同时弹奏，相隔一个八度。在“etc.”处停止。"
+    },
+    "p90-rapprochement-24-variation-a": {
+      "title": "手指收拢练习 · 24 · 3/4 · 变奏 A",
+      "summary": "双手同时弹奏，相隔一个八度。在“etc.”处停止。"
+    },
+    "p90-rapprochement-24-variation-b": {
+      "title": "手指收拢练习 · 24 · 4/4 · 变奏 B",
+      "summary": "双手同时弹奏，相隔一个八度。在“etc.”处停止。"
+    },
+    "p90-rapprochement-24-variation-c": {
+      "title": "手指收拢练习 · 24 · 4/4 · 变奏 C",
+      "summary": "双手同时弹奏，相隔一个八度。在“etc.”处停止。"
+    },
+    "p91-rapprochement-25-variation-a": {
+      "title": "手指收拢练习 · 25 · 12/8 · 变奏 A",
+      "summary": "双手同时弹奏，相隔一个八度。在“etc.”处停止。"
+    },
+    "p91-rapprochement-25-variation-b": {
+      "title": "手指收拢练习 · 25 · 12/8 · 变奏 B",
+      "summary": "双手同时弹奏，相隔一个八度。在“etc.”处停止。"
+    },
+    "p93-rapprochement-28-variation-a": {
+      "title": "手指收拢练习 · 28 · 6/8 · 变奏 A",
+      "summary": "双手同时弹奏，相隔一个八度。在“etc.”处停止。"
+    },
+    "p93-rapprochement-28-variation-b": {
+      "title": "手指收拢练习 · 28 · 4/4 · 变奏 B",
+      "summary": "双手同时弹奏，相隔一个八度。在“etc.”处停止。"
+    },
+    "p93-rapprochement-28-variation-c": {
+      "title": "手指收拢练习 · 28 · 4/4 · 变奏 C",
+      "summary": "双手同时弹奏，相隔一个八度。在“etc.”处停止。"
+    },
+    "p92-rapprochement-26-variation-a": {
+      "title": "手指收拢练习 · 26 · 2/4 · 变奏 A",
+      "summary": "双手同时弹奏，相隔一个八度。在“etc.”处停止。"
+    },
+    "p92-rapprochement-26-variation-b": {
+      "title": "手指收拢练习 · 26 · 6/8 · 变奏 B",
+      "summary": "双手同时弹奏，相隔一个八度。在“etc.”处停止。"
+    },
+    "p92-rapprochement-26-variation-c": {
+      "title": "手指收拢练习 · 26 · 6/8 · 变奏 C",
+      "summary": "双手同时弹奏，相隔一个八度。在“etc.”处停止。"
+    },
+    "p92-rapprochement-27-variation-a": {
+      "title": "手指收拢练习 · 27 · 6/8 · 变奏 A",
+      "summary": "双手同时弹奏，相隔一个八度。在“etc.”处停止。"
+    },
+    "p92-rapprochement-27-variation-b": {
+      "title": "手指收拢练习 · 27 · 4/4 · 变奏 B",
+      "summary": "双手同时弹奏，相隔一个八度。在“etc.”处停止。"
+    },
+    "p92-rapprochement-27-variation-c": {
+      "title": "手指收拢练习 · 27 · 3/4 · 变奏 C",
+      "summary": "双手同时弹奏，相隔一个八度。在“etc.”处停止。"
+    },
+    "p92-rapprochement-27-variation-d": {
+      "title": "手指收拢练习 · 27 · 3/4 · 变奏 D",
+      "summary": "双手同时弹奏，相隔一个八度。在“etc.”处停止。"
+    },
+    "p94-rapprochement-29-variation-a": {
+      "title": "手指收拢练习 · 29 · 3/4 · 变奏 A",
+      "summary": "双手同时弹奏，相隔一个八度。在“etc.”处停止。"
+    },
+    "p94-rapprochement-29-variation-b": {
+      "title": "手指收拢练习 · 29 · 9/8 · 变奏 B",
+      "summary": "双手同时弹奏，相隔一个八度。在“etc.”处停止。"
+    },
+    "p94-rapprochement-29-variation-c": {
+      "title": "手指收拢练习 · 29 · 9/8 · 变奏 C",
+      "summary": "双手同时弹奏，相隔一个八度。在“etc.”处停止。"
+    },
+    "p94-rapprochement-30-variation-a": {
+      "title": "手指收拢练习 · 30 · 6/8 · 变奏 A",
+      "summary": "双手同时弹奏，相隔一个八度。在“etc.”处停止。"
+    },
+    "p94-rapprochement-30-variation-b": {
+      "title": "手指收拢练习 · 30 · 4/4 · 变奏 B",
+      "summary": "双手同时弹奏，相隔一个八度。在“etc.”处停止。"
+    },
+    "p94-rapprochement-30-variation-c": {
+      "title": "手指收拢练习 · 30 · 4/4 · 变奏 C",
+      "summary": "双手同时弹奏，相隔一个八度。在“etc.”处停止。"
+    },
+    "p95-rapprochement-31-variation-a": {
+      "title": "手指收拢练习 · 31 · 6/8 · 变奏 A",
+      "summary": "双手同时弹奏，相隔一个八度。在“etc.”处停止。"
+    },
+    "p95-rapprochement-31-variation-b": {
+      "title": "手指收拢练习 · 31 · 4/4 · 变奏 B",
+      "summary": "双手同时弹奏，相隔一个八度。在“etc.”处停止。"
+    },
+    "p95-rapprochement-31-variation-c": {
+      "title": "手指收拢练习 · 31 · 2/4 · 变奏 C",
+      "summary": "双手同时弹奏，相隔一个八度。在“etc.”处停止。"
+    },
+    "p96-extension-32-variation-b": {
+      "title": "手指扩展进阶练习 · 32 · 4/4 · 变奏 B",
+      "summary": "双手同时弹奏，相隔一个八度。在“etc.”处停止。"
+    },
+    "p96-extension-33-variation-b": {
+      "title": "手指扩展进阶练习 · 33 · 4/4 · 变奏 B",
+      "summary": "双手同时弹奏，相隔一个八度。在“etc.”处停止。"
+    },
+    "p96-extension-32-variation-c": {
+      "title": "手指扩展进阶练习 · 32 · 4/4 · 变奏 C",
+      "summary": "双手同时弹奏，相隔一个八度。在“etc.”处停止。"
+    },
+    "p96-extension-33-variation-c": {
+      "title": "手指扩展进阶练习 · 33 · 2/4 · 变奏 C",
+      "summary": "双手同时弹奏，相隔一个八度。在“etc.”处停止。"
+    },
+    "p96-extension-32-variation-a": {
+      "title": "手指扩展进阶练习 · 32 · 6/8 · 变奏 A",
+      "summary": "双手同时弹奏，相隔一个八度。在“etc.”处停止。"
+    },
+    "p96-extension-33-variation-a": {
+      "title": "手指扩展进阶练习 · 33 · 6/8 · 变奏 A",
+      "summary": "双手同时弹奏，相隔一个八度。在“etc.”处停止。"
+    },
+    "p97-extension-34-variation-a": {
+      "title": "手指扩展进阶练习 · 34 · 4/4 · 变奏 A",
+      "summary": "双手同时弹奏，相隔一个八度。在“etc.”处停止。"
+    },
+    "p97-extension-34-variation-b": {
+      "title": "手指扩展进阶练习 · 34 · 3/4 · 变奏 B",
+      "summary": "双手同时弹奏，相隔一个八度。在“etc.”处停止。"
+    },
+    "p97-extension-34-variation-c": {
+      "title": "手指扩展进阶练习 · 34 · 3/4 · 变奏 C",
+      "summary": "双手同时弹奏，相隔一个八度。在“etc.”处停止。"
+    },
+    "p99-extension-35-variation": {
+      "title": "手指扩展进阶练习 · 35 · 6/8 · 变奏",
+      "summary": "双手同时弹奏，相隔一个八度。在“etc.”处停止。"
+    },
+    "p99-extension-36-variation": {
+      "title": "手指扩展进阶练习 · 36 · 6/8 · 变奏",
+      "summary": "双手同时弹奏，相隔一个八度。在“etc.”处停止。"
+    },
+    "p99-extension-37-variation": {
+      "title": "手指扩展进阶练习 · 37 · 6/8 · 变奏",
+      "summary": "双手同时弹奏，相隔一个八度。在“etc.”处停止。"
+    },
+    "p100-doigts-faibles-38-variation-a": {
+      "title": "弱指练习 · 38 · 4/4 · 变奏 A",
+      "summary": "双手同时弹奏，相隔一个八度。"
+    },
+    "p100-doigts-faibles-38-variation-b": {
+      "title": "弱指练习 · 38 · 4/4 · 变奏 B",
+      "summary": "双手同时弹奏，相隔一个八度。"
+    },
+    "p100-doigts-faibles-38-variation-c": {
+      "title": "弱指练习 · 38 · 4/4 · 变奏 C",
+      "summary": "双手同时弹奏，相隔一个八度。"
+    },
+    "p100-doigts-faibles-39-variation-a": {
+      "title": "弱指练习 · 39 · 4/4 · 变奏 A",
+      "summary": "双手同时弹奏，相隔一个八度。在“etc.”处停止。"
+    },
+    "p100-doigts-faibles-39-variation-b": {
+      "title": "弱指练习 · 39 · 4/4 · 变奏 B",
+      "summary": "双手同时弹奏，相隔一个八度。在“etc.”处停止。"
+    },
+    "p05-legato-loure": {
+      "title": "连奏—轻柔强调 · 练习方法",
+      "summary": "连奏—轻柔强调每个起音，同时保持音符连贯。",
+      "practiceTips": [
+        "双手模式下，第一遍由右手弹奏，第二遍由左手弹奏。"
+      ]
+    },
+    "p03-tenues-main-droite": {
+      "title": "保持音 — 右手",
+      "summary": "用拇指按住中央 C，同时将每个重复音型弹奏两遍。",
+      "practiceTips": [
+        "慢速、均匀地弹奏；活动音型使用 2–3 指或 3–4 指。"
+      ]
+    }
+  },
+  "scoreText": {
+    "Main droite": "右手",
+    "Main gauche": "左手"
+  }
+}

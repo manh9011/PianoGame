@@ -1,0 +1,1713 @@
+{
+  "locale": "pl",
+  "book": {
+    "title": "Le Déliateur",
+    "author": "Ernest Van de Velde",
+    "subtitle": "Stopniowy kurs techniki pianistycznej",
+    "description": "Stopniowy kurs techniki pianistycznej — wydanie poprawione z 1963 roku",
+    "levelLabel": "Technika pianistyczna"
+  },
+  "chapters": {
+    "ch-tenues": {
+      "title": "Przytrzymywane nuty i ćwiczenia przygotowawcze"
+    },
+    "ch-methode": {
+      "title": "Metoda ćwiczenia i sposoby artykulacji"
+    },
+    "ch-gammes": {
+      "title": "Gamy — Tonacje krzyżykowe i enharmoniczne",
+      "subtitle": "PDF str. 23–34"
+    },
+    "ch-poignet-pouce": {
+      "title": "Rozluźnienie nadgarstka, podkładanie kciuka i obrót",
+      "subtitle": "PDF str. 16–22"
+    },
+    "ch-gammes-suite": {
+      "title": "Gamy — Tonacje bemolowe, chromatyczne i formuły",
+      "subtitle": "PDF str. 35–46"
+    },
+    "ch-arpeges": {
+      "title": "Arpeggia",
+      "subtitle": "PDF str. 47–56"
+    },
+    "ch-rythme-articulations": {
+      "title": "Rytm, synkopy i artykulacje",
+      "subtitle": "PDF str. 6–15"
+    },
+    "ch-doubles-notes": {
+      "title": "Dwudźwięki — Tercje, seksty i oktawy legato",
+      "subtitle": "PDF str. 57–68"
+    },
+    "ch-deplacements-accords": {
+      "title": "Zmiany pozycji i akordy",
+      "subtitle": "PDF 69–75"
+    },
+    "ch-extensions": {
+      "title": "Rozciąganie palców",
+      "subtitle": "PDF 76–87"
+    },
+    "ch-rapprochements": {
+      "title": "Zbliżanie palców",
+      "subtitle": "PDF 88–95"
+    },
+    "ch-extensions-avancees": {
+      "title": "Zaawansowane rozciąganie palców",
+      "subtitle": "PDF 96–105"
+    }
+  },
+  "lessons": {
+    "tenues-introduction": {
+      "title": "Przytrzymywane nuty",
+      "summary": "Przytrzymuj całe nuty, aby rozwijać niezależność palców.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Przytrzymywane nuty i niezależność palców"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Ćwiczenia przedstawione na początku książki można wykonywać przy fortepianie przez dwie lub trzy minuty. Przytrzymywanie nut ma na celu rozwijanie niezależności palców. Palce przytrzymujące całe nuty powinny przez cały czas ich trwania pozostawać oparte na dnie klawisza."
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Słuch i swoboda",
+          "text": "Graj powoli i swobodnie, głęboko wciskając palce i wsłuchując się w pełne, okrągłe brzmienie."
+        }
+      ]
+    },
+    "methode-de-travail": {
+      "title": "Metoda ćwiczenia",
+      "summary": "Zmieniaj wskazane sposoby artykulacji; zachowaj swobodę i nigdy nie graj na siłę.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Trzy sposoby artykulacji"
+        },
+        {
+          "kind": "list",
+          "ordered": true,
+          "items": [
+            "Legato–louré: łącz nuty, delikatnie zaznaczając każde uderzenie palca.",
+            "Staccato palcowe — nuty oddzielone.",
+            "Legatissimo — nuty bardzo ściśle połączone."
+          ]
+        },
+        {
+          "kind": "paragraph",
+          "text": "Powolne ćwiczenie wykonuj swobodnie, wsłuchując się w brzmienie i nigdy nie grając na siłę. Trzymaj palce zaokrąglone i lekko uniesione nad klawiaturą, wciskaj każdy klawisz głęboko, lecz bez sztywności, a nadgarstek i ramię utrzymuj całkowicie rozluźnione."
+        }
+      ]
+    },
+    "tenues-deux-mains": {
+      "title": "Dźwięki trzymane — Obie ręce",
+      "summary": "W metrum 4/4 każda ręka przytrzymuje całą nutę przez cztery uderzenia i jednocześnie powtarza dźwięk pozostałymi palcami. Nie zwalniaj przytrzymującego palca.",
+      "practiceTips": [
+        "Przytrzymuj jedną całą nutę w każdej ręce przez cztery uderzenia.",
+        "Po pauzie ósemkowej równo powtarzaj dźwięk pozostałymi palcami, nie zwalniając palca trzymającego nutę."
+      ]
+    },
+    "tenues-grandes-mains": {
+      "title": "Dźwięki trzymane — Tylko dla dużych dłoni",
+      "summary": "Tylko dla dużych dłoni. W każdej ręce kciuk przytrzymuje całą nutę, a pozostałe palce powtarzają dźwięk odległy o sekstę. Ćwicz sześć wydrukowanych taktów; „etc.” oznacza miejsca skrócenia wzoru. Nigdy nie rozciągaj dłoni na siłę.",
+      "practiceTips": [
+        "Przestrzegaj wydrukowanych wysokości i kluczy; klucz zmienia się w trakcie ćwiczenia.",
+        "Przytrzymuj całą nutę, a powtarzane dźwięki graj lekko i bez napinania dłoni."
+      ]
+    },
+    "conseils-gammes": {
+      "title": "Jak ćwiczyć gamy",
+      "summary": "Zapamiętaj dwa położenia kciuka w każdej gamie. Określają palec początkowy oraz kolejność grup trzech i czterech palców.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Zasady palcowania w tej metodzie"
+        },
+        {
+          "kind": "list",
+          "ordered": true,
+          "items": [
+            "Kciuk trzymaj na białych klawiszach.",
+            "Gdy gama zaczyna się od białego klawisza, prawa ręka zaczyna kciukiem, a lewa małym palcem. W H-dur i h-moll lewa ręka zaczyna palcem 4, aby kciuk ominął fis.",
+            "Gdy gama zaczyna się od czarnego klawisza, ułóż rękę tak, by kciuk zagrał pierwszy kolejny biały klawisz.",
+            "Na przemian stosuj grupy trzech i czterech palców. W razie potrzeby odwróć kolejność, aby kciuk nie trafiał na czarne klawisze: prawa ręka 123 1234 123 lub 1234 123 1234, lewa 321 4321 321."
+          ]
+        },
+        {
+          "kind": "paragraph",
+          "text": "Zacznij powoli, osobno każdą ręką. Graj legato w dynamice mp, dokładnie wciskając klawisze i płynnie przesuwając kciuk. Po połączeniu rąk uderzaj odpowiadające sobie dźwięki dokładnie jednocześnie."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Aby uzyskać równe brzmienie i nie opierać się na kciukach, ćwicz grupami po trzy lub cztery nuty, jak na wydrukowanej stronie 50."
+        }
+      ]
+    },
+    "rhythm-syncopation": {
+      "title": "Rytm i synkopy",
+      "summary": "Zacznij powoli, a potem stopniowo zwiększaj tempo. Ściśle przestrzegaj wskazanych rytmów.",
+      "theoryBlocks": [
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Synkopy",
+          "text": "Mocno akcentuj każdą synkopę i przede wszystkim nie spiesz się."
+        }
+      ]
+    },
+    "p24-gamme-do-majeur": {
+      "title": "Gama C-dur",
+      "summary": "Ćwiczenia przygotowawcze (po 4 powtórzenia), gama przez 2 oktawy, tercje, decymy, seksty i kadencje."
+    },
+    "p24-gamme-la-mineur": {
+      "title": "Gama a-moll",
+      "summary": "Gama mollowa harmoniczna (podwyższony VII stopień): ćwiczenia, gama przez 2 oktawy, tercje, decymy, seksty i kadencje. Uwaga na gis."
+    },
+    "p25-gamme-sol-majeur": {
+      "title": "Gama G-dur",
+      "summary": "Ćwiczenia przygotowawcze (po 4 powtórzenia), gama przez 2 oktawy, tercje, decymy, seksty i kadencje."
+    },
+    "p25-gamme-mi-mineur": {
+      "title": "Gama e-moll",
+      "summary": "Gama mollowa harmoniczna (podwyższony VII stopień): ćwiczenia, gama przez 2 oktawy, tercje, decymy, seksty i kadencje. Uwaga na dis."
+    },
+    "p26-gamme-re-majeur": {
+      "title": "Gama D-dur",
+      "summary": "Ćwiczenia przygotowawcze (po 4 powtórzenia), gama przez 2 oktawy, tercje, decymy, seksty i kadencje."
+    },
+    "p26-gamme-si-mineur": {
+      "title": "Gama h-moll",
+      "summary": "Gama mollowa harmoniczna (podwyższony VII stopień): ćwiczenia, gama przez 2 oktawy, tercje, decymy, seksty i kadencje. Uwaga na ais; lewa ręka zaczyna od 4. palca."
+    },
+    "p27-gamme-la-majeur": {
+      "title": "Gama A-dur",
+      "summary": "Ćwiczenia przygotowawcze (po 4 powtórzenia), gama przez 2 oktawy, tercje, decymy, seksty i kadencje."
+    },
+    "p27-gamme-fa-diese-mineur": {
+      "title": "Gama fis-moll",
+      "summary": "Gama mollowa harmoniczna (podwyższony VII stopień): ćwiczenia, gama przez 2 oktawy, tercje, decymy, seksty i kadencje. Uwaga na eis; początek na czarnych klawiszach."
+    },
+    "p28-gamme-mi-majeur": {
+      "title": "Gama E-dur",
+      "summary": "Ćwiczenia przygotowawcze (po 4 powtórzenia), gama przez 2 oktawy, tercje, decymy, seksty i kadencje."
+    },
+    "p28-gamme-ut-diese-mineur": {
+      "title": "Gama cis-moll",
+      "summary": "Gama mollowa harmoniczna (podwyższony VII stopień): ćwiczenia, gama przez 2 oktawy, tercje, decymy, seksty i kadencje. Uwaga na his; początek na czarnych klawiszach."
+    },
+    "p29-gamme-si-majeur": {
+      "title": "Gama H-dur (lub Ces-dur)",
+      "summary": "Ćwiczenia przygotowawcze (po 4 powtórzenia), gama przez 2 oktawy, tercje, decymy, seksty i kadencje. Lewa ręka zaczyna od 4. palca. Enharmoniczna z Ces-dur; kadencja na PDF str. 30."
+    },
+    "p30-gamme-sol-diese-mineur": {
+      "title": "Gama gis-moll (lub as-moll)",
+      "summary": "Gama mollowa harmoniczna (podwyższony VII stopień): ćwiczenia, gama przez 2 oktawy, tercje, decymy, seksty i kadencje. Uwaga na fisis (Fx). Enharmoniczna z as-moll."
+    },
+    "p31-gamme-sol-bemol-majeur": {
+      "title": "Gama Ges-dur (lub Fis-dur)",
+      "summary": "Ćwiczenia przygotowawcze (po 4 powtórzenia), gama przez 2 oktawy, tercje, decymy, seksty i kadencje. Enharmoniczna z Fis-dur (6 bemoli / 6 krzyżyków); kadencja na PDF str. 32."
+    },
+    "p32-gamme-mi-bemol-mineur": {
+      "title": "Gama es-moll (lub dis-moll)",
+      "summary": "Gama mollowa harmoniczna (podwyższony VII stopień): ćwiczenia, gama przez 2 oktawy, tercje, decymy, seksty i kadencje. Uwaga na d (D♮). Enharmoniczna z dis-moll."
+    },
+    "p33-gamme-re-bemol-majeur": {
+      "title": "Gama Des-dur (lub Cis-dur)",
+      "summary": "Ćwiczenia przygotowawcze (po 4 powtórzenia), gama przez 2 oktawy, tercje, decymy, seksty i kadencje. Enharmoniczna z Cis-dur (5 bemoli / 5 krzyżyków); kadencja na PDF str. 34."
+    },
+    "p34-gamme-si-bemol-mineur": {
+      "title": "Gama b-moll (lub ais-moll)",
+      "summary": "Gama mollowa harmoniczna (podwyższony VII stopień): ćwiczenia, gama przez 2 oktawy, tercje, decymy, seksty i kadencje. Uwaga na a (A♮). Enharmoniczna z ais-moll."
+    },
+    "p16-poignet-decontraction-guide": {
+      "title": "Teoria — Rozluźnienie nadgarstka",
+      "summary": "3 kroki opuszczania ręki ciężarem ramienia i praca pedałem.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Rozluźnienie nadgarstka ruchem pionowym"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Wykorzystaj naturalny ciężar ramienia i dłoni, by uzyskać pełny dźwięk bez napięcia."
+        },
+        {
+          "kind": "list",
+          "ordered": true,
+          "items": [
+            "Unieś ramię z całkowicie rozluźnionym nadgarstkiem.",
+            "Pozwól ramieniu i dłoni opaść własnym ciężarem na klawisze.",
+            "Po dociśnięciu klawiszy nadgarstek miękko opada poniżej poziomu klawiatury."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Wskazówka do pedału",
+          "text": "Naciskaj pedał w momencie unoszenia dłoni i puszczaj go dokładnie w chwili uderzenia następnego akordu."
+        }
+      ]
+    },
+    "p16-decontraction-1": {
+      "title": "Rozluźnienie — Ćw. 1",
+      "summary": "Powolne całe nuty na 2/2 (C–G–C) liczone na 4."
+    },
+    "p16-decontraction-2-3": {
+      "title": "Rozluźnienie — Ćw. 2–3",
+      "summary": "Tercje (2/2) i oktawy (4/4) z oznaczeniami pedału."
+    },
+    "p16-decontraction-4": {
+      "title": "Rozluźnienie — Ćw. 4 (A)",
+      "summary": "2/4: akcentuj 1. nutę i unoś 2. nadgarstkiem. Palcowania B, C, D."
+    },
+    "p16-decontraction-5": {
+      "title": "Rozluźnienie — Ćw. 5",
+      "summary": "2/4: trójnutowe grupy legato–staccato (A/B)."
+    },
+    "p16-decontraction-6": {
+      "title": "Rozluźnienie — Ćw. 6 (A)",
+      "summary": "2/4: wiązane i unoszone tercje (wariant B)."
+    },
+    "p17-poignet-rebondissement-guide": {
+      "title": "Teoria — Odbicie nadgarstka (Staccato)",
+      "summary": "2 kroki sprężystego staccato z nadgarstka.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Rozluźnienie nadgarstka przez odbicie (Staccato)"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Ćwicz sprężyste, precyzyjne staccato z nadgarstka przy spokojnym ramieniu."
+        },
+        {
+          "kind": "list",
+          "ordered": true,
+          "items": [
+            "Ustaw dłoń niemal pionowo nad klawiszem, przedramię nieco wyżej niż zwykle.",
+            "Opuść dłoń szybko i dokładnie; zaraz po dźwięku odbija się ona do pozycji wyjściowej."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Tempo i lekkość",
+          "text": "Zaczynaj bardzo powoli, a fragmenty Vite/Plus vite przyspieszaj dopiero przy swobodnym odbiciu (pp leggiero)."
+        }
+      ]
+    },
+    "p17-rebondissement-1": {
+      "title": "Odbicie — Ćw. 1",
+      "summary": "Bardzo wolno na 4/4: trzydziestodwójki staccatissimo z pauzami."
+    },
+    "p17-rebondissement-2": {
+      "title": "Odbicie — Ćw. 2",
+      "summary": "Grupy 2/3/4 akcentowanych trzydziestodwójek oraz Vite pp leggiero."
+    },
+    "p17-rebondissement-3": {
+      "title": "Odbicie — Ćw. 3",
+      "summary": "Tercje staccatissimo (1/2/3/5) z Plus vite pp."
+    },
+    "p17-rebondissement-4": {
+      "title": "Odbicie — Ćw. 4",
+      "summary": "Oktawy staccatissimo (1/2/3/5) z Plus vite pp."
+    },
+    "p18-passage-pouce-guide": {
+      "title": "Teoria — Podkładanie kciuka",
+      "summary": "Schematy C–D–E–F wsuwania i obrotu nadgarstka.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Podkładanie kciuka i ruchomość nadgarstka"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Podstawa gam i pasaży, rozłożona na dwa etapy na pozycjach C–D–E–F."
+        },
+        {
+          "kind": "list",
+          "ordered": true,
+          "items": [
+            "Wsuwanie kciuka pod dłoń z palcami i łokciem jako punktami podparcia.",
+            "Obrót nadgarstka wokół kciuka: po uderzeniu F nadgarstek prostuje się, przygotowując 2. palec nad G."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Pod 3. i 4. palcem",
+          "text": "Ruch podkładania pod 3. palcem jest identyczny jak pod 4. palcem."
+        }
+      ]
+    },
+    "p19-glissement-3doigts-1": {
+      "title": "Wsuwanie (3 palce) — Ćw. 1",
+      "summary": "Trzymaj Cis–Dis, kciuk gra staccatissimo w 4 powtarzanych taktach."
+    },
+    "p19-glissement-3doigts-2-7": {
+      "title": "Wsuwanie (3 palce) — Ćw. 2–7",
+      "summary": "Trzymane dwudźwięki na 3/4; powtarzaj 2–3 razy."
+    },
+    "p19-glissement-3doigts-8": {
+      "title": "Wsuwanie (3 palce) — Ćw. 8",
+      "summary": "Triole ósemkowe na 3/4 od Cis–Dis do białych klawiszy."
+    },
+    "p19-glissement-3doigts-9": {
+      "title": "Wsuwanie (3 palce) — Ćw. 9",
+      "summary": "Triole ósemkowe na 3/4 ku Des–Es."
+    },
+    "p19-glissement-variantes-8-9": {
+      "title": "Warianty do nr 8 i 9",
+      "summary": "Powtarzane szesnastki na 2/4 utrwalające płynne wsuwanie."
+    },
+    "p20-glissement-4doigts-1-4": {
+      "title": "Wsuwanie (4 palce) — Ćw. 1–4",
+      "summary": "Trzymane trójdźwięki na 3/4 (od 3# do 3b); powtarzaj 2–3 razy."
+    },
+    "p20-glissement-4doigts-5": {
+      "title": "Wsuwanie (4 palce) — Ćw. 5",
+      "summary": "Szesnastki na 3/4 od 3 krzyżyków do 1 krzyżyka."
+    },
+    "p20-glissement-4doigts-6": {
+      "title": "Wsuwanie (4 palce) — Ćw. 6",
+      "summary": "Szesnastki na 3/4 od białych klawiszy do 1 i 3 bemoli."
+    },
+    "p21-glissement-4doigts-7-8": {
+      "title": "Wsuwanie (4 palce) — Ćw. 7–8",
+      "summary": "Szesnastki na 2/4 z powtórzeniami 3, 3 i 2 razy."
+    },
+    "p21-rotation-poignet-1-3": {
+      "title": "Obrót nadgarstka — Ćw. 1–3",
+      "summary": "Trzymany kciuk na 3/4 i skoki staccatissimo."
+    },
+    "p21-rotation-poignet-4": {
+      "title": "Obrót nadgarstka — Ćw. 4",
+      "summary": "Ósemki wokół kciuka na 3/4 powtarzane 2 razy."
+    },
+    "p21-rotation-poignet-5": {
+      "title": "Obrót nadgarstka — Ćw. 5",
+      "summary": "Szesnastki na 4/4 z pierwszym taktem powtarzanym 2 razy."
+    },
+    "p22-recap-1": {
+      "title": "Podsumowanie — Ćw. 1 (A, Legato)",
+      "summary": "Etiuda legato na 4/4. Warianty B/C „etc.” nierozwinięte."
+    },
+    "p22-recap-2": {
+      "title": "Podsumowanie — Ćw. 2 (A)",
+      "summary": "4 długie drukowane takty (10/4, 12/4, 10/4, 12/4). War. B–E „etc.”."
+    },
+    "p22-recap-3": {
+      "title": "Podsumowanie — Ćw. 3 (A)",
+      "summary": "12/8 w kluczu basowym (LR druk, PR +8va); takt 1 ×4. War. B „etc.”."
+    },
+    "p22-recap-4": {
+      "title": "Podsumowanie — Ćw. 4",
+      "summary": "16 taktów szesnastek na 2/4."
+    },
+    "p22-recap-5": {
+      "title": "Podsumowanie — Ćw. 5",
+      "summary": "8 taktów na 2/4 w kluczu basowym (LR druk, PR +8va)."
+    },
+    "p35-gamme-la-bemol-majeur": {
+      "title": "Gama As-dur",
+      "summary": "Ćwiczenia przygotowawcze (4×), gama przez 2 oktawy, tercje, decymy, seksty i kadencje. 4 bemole; kadencja na PDF str. 36."
+    },
+    "p36-gamme-fa-mineur": {
+      "title": "Gama f-moll",
+      "summary": "Mollowa harmoniczna (podwyższony VII stopień): ćwiczenia, 2 oktawy, tercje, decymy, seksty i kadencje. Uwaga na e♮."
+    },
+    "p37-gamme-mi-bemol-majeur": {
+      "title": "Gama Es-dur",
+      "summary": "Ćwiczenia przygotowawcze (4×), gama przez 2 oktawy, tercje, decymy, seksty i kadencje. 3 bemole; kadencja na PDF str. 38."
+    },
+    "p38-gamme-ut-mineur": {
+      "title": "Gama c-moll",
+      "summary": "Mollowa harmoniczna (podwyższony VII stopień): ćwiczenia, 2 oktawy, tercje, decymy, seksty i kadencje. Uwaga na h♮."
+    },
+    "p39-gamme-si-bemol-majeur": {
+      "title": "Gama B-dur",
+      "summary": "Ćwiczenia przygotowawcze (4×), gama przez 2 oktawy, tercje, decymy, seksty i kadencje. 2 bemole; kadencja na PDF str. 40."
+    },
+    "p40-gamme-sol-mineur": {
+      "title": "Gama g-moll",
+      "summary": "Mollowa harmoniczna (podwyższony VII stopień): ćwiczenia, 2 oktawy, tercje, decymy, seksty i kadencje. Uwaga na fis."
+    },
+    "p41-gamme-fa-majeur": {
+      "title": "Gama F-dur",
+      "summary": "Ćwiczenia przygotowawcze (4×), gama przez 2 oktawy, tercje, decymy, seksty i kadencje. 1 bemol; P.R. 1-2-3-4-1; kadencja na PDF str. 42."
+    },
+    "p42-gamme-re-mineur": {
+      "title": "Gama d-moll",
+      "summary": "Mollowa harmoniczna (podwyższony VII stopień): ćwiczenia, 2 oktawy, tercje, decymy, seksty i kadencje. Uwaga na cis."
+    },
+    "p43-formules-contraire": {
+      "title": "Formuła gamy nr 1 — Ruch przeciwny",
+      "summary": "Ruch przeciwny w oktawie oraz krótkie wzory etc. w tercjach i sekstach (8va)."
+    },
+    "p43-formules-2-octaves": {
+      "title": "Formuła gamy nr 2 — Dwie oktawy (2/4)",
+      "summary": "C-dur przez dwie oktawy równolegle (L.R. oktawę niżej), 2/4 ósemki."
+    },
+    "p43-formules-3-octaves": {
+      "title": "Formuła gamy nr 3 — Trzy oktawy (6/8)",
+      "summary": "C-dur przez trzy oktawy równolegle, 6/8 ósemki."
+    },
+    "p43-formules-4-octaves": {
+      "title": "Formuła gamy nr 4 — Cztery oktawy (2/4)",
+      "summary": "C-dur przez cztery oktawy równolegle, 2/4 szesnastki (z 8va)."
+    },
+    "p44-gammes-fusees": {
+      "title": "Gamy szybkie (Gammes fusées, nr 5–7)",
+      "summary": "Gamy szybkie na 1 i 2 oktawy z przednutkami 32-owymi; nr 7 ćwiczy 3 palcowania końcowe (1, 2, 3)."
+    },
+    "p44-preparation-chromatique": {
+      "title": "Przygotowanie do gam chromatycznych (A–F)",
+      "summary": "Sześć krótkich ćwiczeń (A–F) dla dwóch głównych palcowań chromatycznych (zapisano palcowanie a)."
+    },
+    "p45-chromatique-unisson": {
+      "title": "Gama chromatyczna nr 1 — W oktawach",
+      "summary": "Gama chromatyczna przez 2 oktawy w 6/8 w oktawach (palcowanie a)."
+    },
+    "p45-chromatique-10me-maj": {
+      "title": "Gama chromatyczna nr 2 — Decyma wielka",
+      "summary": "Gama chromatyczna przez 2 oktawy w decymach wielkich (P.R. E4, L.R. C3)."
+    },
+    "p45-chromatique-10me-min": {
+      "title": "Gama chromatyczna nr 3 — Decyma mała",
+      "summary": "Gama chromatyczna przez 2 oktawy w decymach małych (P.R. Eb4, L.R. C3)."
+    },
+    "p46-chromatique-6te-maj": {
+      "title": "Gama chromatyczna nr 4 — Seksta wielka (C4 / E3)",
+      "summary": "Gama chromatyczna „6te majeure” (przewrót tercji wielkiej w druku: P.R. C4, L.R. E3)."
+    },
+    "p46-chromatique-6te-min": {
+      "title": "Gama chromatyczna nr 5 — Seksta mała (C4 / Eb3)",
+      "summary": "Gama chromatyczna „6te mineure” (przewrót tercji małej w druku: P.R. C4, L.R. Eb3)."
+    },
+    "p46-chromatique-contraire": {
+      "title": "Gama chromatyczna nr 6 — Ruch przeciwny",
+      "summary": "Gama chromatyczna przez 2 oktawy w ruchu przeciwnym od C4."
+    },
+    "p47-arpeges-prep-1": {
+      "title": "Ćwiczenie przygotowawcze — arpeggio nr 1",
+      "summary": "Podkładanie kciuka jak w gamach, lecz szersze (E-dur / C-dur, 3/4)."
+    },
+    "p47-arpeges-prep-2": {
+      "title": "Ćwiczenie przygotowawcze — arpeggio nr 2",
+      "summary": "Tylko dla dużych dłoni — ćwiczyć każdą rękę osobno (3/4)."
+    },
+    "p47-arpeges-prep-3": {
+      "title": "Ćwiczenie przygotowawcze — arpeggio nr 3",
+      "summary": "Od Wolno (3/4, f/mp) do Szybciej (4/4, 2×)."
+    },
+    "p48-arpeges-prep-4": {
+      "title": "Ćwiczenie przygotowawcze — arpeggio nr 4",
+      "summary": "Podkładanie kciuka między G-dur i Es-dur (3/4 do 4/4)."
+    },
+    "p48-arpeges-prep-5": {
+      "title": "Ćwiczenie przygotowawcze — arpeggio nr 5",
+      "summary": "Sekwencja ósemkowa w C-dur (4/4)."
+    },
+    "p48-arpeges-prep-6": {
+      "title": "Ćwiczenie przygotowawcze — arpeggio nr 6",
+      "summary": "Rozłożone trójdźwięki w górę i w dół w C-dur (2 systemy)."
+    },
+    "p49-arpeges-speciaux-1": {
+      "title": "Ćwiczenie specjalne nr 1 (Postać zasadnicza)",
+      "summary": "Stosować do każdego arpeggia: Wolno (3/4), Bardzo umiarkowanie (3/4), Dość żywo (4/4). Lewa ręka gra oktawę niżej."
+    },
+    "p49-arpeges-speciaux-2": {
+      "title": "Ćwiczenie specjalne nr 2 (Postać zasadnicza)",
+      "summary": "Stosować do każdego arpeggia: Wolno (3/4), Bardzo umiarkowanie (3/4), Dość żywo (4/4). Lewa ręka gra oktawę niżej."
+    },
+    "p49-arpeges-speciaux-3": {
+      "title": "Ćwiczenie specjalne nr 3 (1. przewrót)",
+      "summary": "Stosować do każdego arpeggia: Wolno (3/4), Bardzo umiarkowanie (3/4), Dość żywo (4/4). Lewa ręka gra oktawę niżej."
+    },
+    "p50-arpeges-speciaux-4": {
+      "title": "Ćwiczenie specjalne nr 4 (1. przewrót)",
+      "summary": "Stosować do każdego arpeggia: Wolno (3/4), Bardzo umiarkowanie (3/4), Dość żywo (4/4). Lewa ręka gra oktawę niżej."
+    },
+    "p50-arpeges-speciaux-5": {
+      "title": "Ćwiczenie specjalne nr 5 (2. przewrót)",
+      "summary": "Stosować do każdego arpeggia: Wolno (3/4), Bardzo umiarkowanie (3/4), Dość żywo (4/4). Lewa ręka gra oktawę niżej."
+    },
+    "p50-arpeges-speciaux-6": {
+      "title": "Ćwiczenie specjalne nr 6 (2. przewrót)",
+      "summary": "Stosować do każdego arpeggia: Wolno (3/4), Bardzo umiarkowanie (3/4), Dość żywo (4/4). Lewa ręka gra oktawę niżej."
+    },
+    "p51-arpeges-regles-doigtes": {
+      "title": "Teoria — Ogólne zasady palcowania arpeggiów",
+      "summary": "Zasady ustawiania kciuka dla obu rąk z tabeli arpeggiów.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Ogólne zasady palcowania"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Dla wszystkich arpeggiów durowych i molowych obowiązują dwie reguły:"
+        },
+        {
+          "kind": "list",
+          "ordered": true,
+          "items": [
+            "Prawa ręka: kładziemy kciuk (1) na pierwszym białym klawiszu.",
+            "Lewa ręka: kładziemy kciuk (1) na ostatnim białym klawiszu (na pierwszym, jeśli jest tylko jeden)."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Wskazówka",
+          "text": "W tabelach lewa ręka gra oktawę niżej od zapisu w kluczu wiolinowym."
+        }
+      ]
+    },
+    "p51-tableau-majeurs-fond": {
+      "title": "Tabela arpeggiów durowych — Postać zasadnicza",
+      "summary": "Wszystkie 12 tonacji durowych przez 2 oktawy (lewa ręka oktawę niżej)."
+    },
+    "p51-tableau-majeurs-1er": {
+      "title": "Tabela arpeggiów durowych — 1. przewrót",
+      "summary": "Wszystkie 12 tonacji durowych przez 2 oktawy (lewa ręka oktawę niżej)."
+    },
+    "p51-tableau-majeurs-2e": {
+      "title": "Tabela arpeggiów durowych — 2. przewrót",
+      "summary": "Wszystkie 12 tonacji durowych przez 2 oktawy (lewa ręka oktawę niżej)."
+    },
+    "p52-tableau-mineurs-fond": {
+      "title": "Tabela arpeggiów molowych — Postać zasadnicza",
+      "summary": "Wszystkie 12 tonacji molowych przez 2 oktawy (lewa ręka oktawę niżej)."
+    },
+    "p52-tableau-mineurs-1er": {
+      "title": "Tabela arpeggiów molowych — 1. przewrót",
+      "summary": "Wszystkie 12 tonacji molowych przez 2 oktawy (lewa ręka oktawę niżej)."
+    },
+    "p52-tableau-mineurs-2e": {
+      "title": "Tabela arpeggiów molowych — 2. przewrót",
+      "summary": "Wszystkie 12 tonacji molowych przez 2 oktawy (lewa ręka oktawę niżej)."
+    },
+    "p53-arp7-prep-1-fond": {
+      "title": "Arpeggia dominantseptymowe — I (Postać zasadnicza)",
+      "summary": "Bardzo wolno, ręce osobno na G7 (6/8)."
+    },
+    "p53-arp7-prep-1-1er": {
+      "title": "Arpeggia dominantseptymowe — I (1. przewrót)",
+      "summary": "Bardzo wolno, ręce osobno na G7 (6/8)."
+    },
+    "p54-arp7-prep-1-2e": {
+      "title": "Arpeggia dominantseptymowe — I (2. przewrót)",
+      "summary": "Bardzo wolno, ręce osobno na G7 (6/8)."
+    },
+    "p54-arp7-prep-1-3e": {
+      "title": "Arpeggia dominantseptymowe — I (3. przewrót)",
+      "summary": "Bardzo wolno, ręce osobno na G7 (6/8)."
+    },
+    "p54-arp7-prep-2-vite": {
+      "title": "Arpeggia dominantseptymowe — II (Szybko, razem)",
+      "summary": "Szybko (2/4, razem): każdy takt 2× w 4 postaciach G7."
+    },
+    "p55-tableau-arp7-dieses": {
+      "title": "Tabela dominantseptymowych — Krzyżykowe",
+      "summary": "C (G7), G (D7), D (A7), A (E7), E (B7), H/Ces (F#7): 3 oktawy oraz początki przewrotów (etc.)."
+    },
+    "p56-tableau-arp7-bemols": {
+      "title": "Tabela dominantseptymowych — Bemolowe",
+      "summary": "Ges/Fis (Db7), Des/Cis (Ab7), As (Eb7), Es (Bb7), B (F7), F (C7): identycznie w trybie molowym."
+    },
+    "p06-rythme-01-06": {
+      "title": "Ćwiczenia rytmiczne (1–6)",
+      "summary": "Sześć schematów 4/4 z ósemkami z kropką i szesnastkami; oznaczenia „etc.” zachowane."
+    },
+    "p06-rythme-07-12": {
+      "title": "Ćwiczenia rytmiczne (7–12)",
+      "summary": "Sześć schematów 2/4 i 4/4 z podziałami i pasażami."
+    },
+    "p07-mesures-composees-13-19": {
+      "title": "Metra złożone (13–19)",
+      "summary": "Siedem ćwiczeń w 6/8, 9/8 i 12/8 (duplikat PDF 9). Ćwicz najpierw wolno."
+    },
+    "p07-syncopes-20-23": {
+      "title": "Synkopy (20–23)",
+      "summary": "Cztery etiudy synkopowe w 3/4, 4/4 i 6/8. Akcentuj każdą synkopę bez przyspieszania."
+    },
+    "p08-articulations-01-07": {
+      "title": "Ćwiczenia artykulacyjne (1–7)",
+      "summary": "Układ Chopina–Van de Velde (E–F#–G#–A#–H) z Legatissimo i Staccato (duplikat PDF 10)."
+    },
+    "p08-legato-staccato-08-11": {
+      "title": "Legato–Staccato (8–11)",
+      "summary": "Cztery ćwiczenia w E-dur (4/4 i 12/8); takty „%” rozpisano w całości."
+    },
+    "p11-articulations-12-15": {
+      "title": "Ćwiczenia artykulacyjne cd. (12–15)",
+      "summary": "Kontynuacja w C-dur z powtarzanymi figurami 12/8 i szesnastkami."
+    },
+    "p12-trille-01-06": {
+      "title": "Przygotowanie do trylu (1–6)",
+      "summary": "Sześć dwugłosowych ćwiczeń z nutą wytrzymywaną i ruchomymi palcami."
+    },
+    "p12-trille-07": {
+      "title": "Przygotowanie do trylu (7)",
+      "summary": "Pełne ćwiczenie szesnastkowe z chromatyką w C-dur."
+    },
+    "p13-exercice-type-trille": {
+      "title": "Ćwiczenie wzorcowe do trylu",
+      "summary": "Ćwicz na przemian: mf umiarkowanie, staccato szybciej, p legato szybko."
+    },
+    "p13-variantes-trille-a-f": {
+      "title": "Warianty A–F i tryle ze zmianą palców",
+      "summary": "Sześć wariantów rytmicznych oraz cztery tryle ze zmianą palcowania."
+    },
+    "p14-echange-doigts-01-02": {
+      "title": "Wymiana palców (1–2)",
+      "summary": "Dwa ćwiczenia w 12/8 i 6/8 z wariantami A–F."
+    },
+    "p14-echange-doigts-03-06": {
+      "title": "Wymiana palców (3–6)",
+      "summary": "Cztery symetryczne schematy 4/4 z wariantami 6/8 i 4/4."
+    },
+    "p15-notes-repetees-01-04": {
+      "title": "Powtarzane dźwięki (1–4)",
+      "summary": "Cztery ćwiczenia z różnymi palcowaniami (A–C w 1–3; pełne A i wzorce B–F w 4)."
+    },
+    "p15-notes-repetees-05-09": {
+      "title": "Powtarzane dźwięki (5–9)",
+      "summary": "Pięć ćwiczeń w 6/8, 4/4, 9/8 i 3/4 zakończonych parami chromatycznymi (nr 9)."
+    },
+    "p57-prep-tierces-1": {
+      "title": "Przygotowanie do tercji — Ćw. 1 (Ciche nuty)",
+      "summary": "Ćwiczyć bardzo wolno, trzymając ciche nuty podczas gry tercji staccato; palcowanie a) potem b)."
+    },
+    "p57-prep-tierces-2": {
+      "title": "Przygotowanie do tercji — Ćw. 2 (Modéré)",
+      "summary": "Tercje sekundowe w metrum 4/4 z palcowaniem a) i b)."
+    },
+    "p58-prep-tierces-3ab": {
+      "title": "Przygotowanie do tercji — Ćw. 3a–3b (Triole)",
+      "summary": "Ćw. 3a (triole ćwierćnutowe) i 3b (triole ósemkowe) dla jednoczesnego ataku."
+    },
+    "p58-prep-tierces-4-5": {
+      "title": "Przygotowanie do tercji — Ćw. 4–5 (Ósemki i szesnastki)",
+      "summary": "Tercje ósemkami (Ćw. 4) i szesnastkami (Ćw. 5); lewa ręka oktawę niżej."
+    },
+    "p58-prep-tierces-6": {
+      "title": "Przygotowanie do tercji — Ćw. 6a–6c (Rytmy)",
+      "summary": "Trzy schematy rytmiczne 6a, 6b, 6c (z etc.) do wszystkich gam w tercjach."
+    },
+    "p59-tierces-majeures-dieses": {
+      "title": "Gamy durowe w tercjach (C, G, D, A, E, H)",
+      "summary": "Sześć gam durowych w tercjach (C, G, D, A, E, H) z oryginalnym palcowaniem."
+    },
+    "p60-tierces-majeures-bemols": {
+      "title": "Gamy durowe w tercjach (Ges, Des, As, Es, B, F)",
+      "summary": "Sześć gam bemolowych i F-dur w tercjach."
+    },
+    "p61-tierces-mineures-dieses": {
+      "title": "Gamy mollowe w tercjach (a, e, h, fis, cis, gis)",
+      "summary": "Sześć gam mollowych harmonicznych w tercjach (a, e, h, fis, cis, gis); uwaga na fisis."
+    },
+    "p62-tierces-mineures-bemols": {
+      "title": "Gamy mollowe w tercjach (es, b, f, c, g, d)",
+      "summary": "Sześć gam mollowych harmonicznych w tercjach (es, b, f, c, g, d)."
+    },
+    "p63-chromatiques-tierces": {
+      "title": "Gamy chromatyczne w tercjach (Ćw. 1–2)",
+      "summary": "Tercje chromatyczne wielkie (Ćw. 1) i małe (Ćw. 2) ze ślizganiem kciuka i palca 2."
+    },
+    "p63-gammes-quartes": {
+      "title": "Gamy w kwartach (Ćw. 3–5)",
+      "summary": "Gamy diatoniczne (Ćw. 3–4) i chromatyczna (Ćw. 5) w kwartach."
+    },
+    "p64-sixtes-6-7": {
+      "title": "Seksty — Ćw. 6–7 (Swobodne opadanie, 2/4)",
+      "summary": "Seksty ze swobodnym opadaniem nadgarstka w 2/4."
+    },
+    "p64-sixtes-8-9": {
+      "title": "Seksty — Ćw. 8–9 (Wytrzymywane i powtarzane)",
+      "summary": "Ćwiczenia sekst z nutą wytrzymywaną i powtarzaną (z etc.)."
+    },
+    "p64-sixtes-10": {
+      "title": "Seksty — Ćw. 10 (Gama C-dur)",
+      "summary": "Gama C-dur w sekstach na obie ręce."
+    },
+    "p65-staccato-tierces": {
+      "title": "Dwudźwięki staccato — Tercje (Ćw. 1–3)",
+      "summary": "Tercje staccato: odbicie nadgarstka (trzydziestodwójki), triole i szybkie ósemki pp."
+    },
+    "p65-staccato-sixtes": {
+      "title": "Dwudźwięki staccato — Seksty (Ćw. 4–6)",
+      "summary": "Seksty staccato: odbicie nadgarstka, triole i szybkie ósemki pp."
+    },
+    "p66-staccato-octaves": {
+      "title": "Dwudźwięki staccato — Oktawy (Ćw. 7–9)",
+      "summary": "Oktawy staccato: w Ćw. 7 lewa ręka 2 oktawy niżej; triole w Ćw. 8–9."
+    },
+    "p66-gammes-octaves": {
+      "title": "Gamy w oktawach (Ćw. 10–11)",
+      "summary": "Gamy w oktawach: C-dur przez 2 oktawy (Ćw. 10) i chromatyczna (Ćw. 11) z 4. palcem na czarnych."
+    },
+    "p67-octaves-liees-1": {
+      "title": "Oktawy legato — Kciuk i Ćw. 1",
+      "summary": "Ćwiczenie ślizgu kciuka oraz Ćw. 1 z wytrzymywanym 5./4. palcem."
+    },
+    "p67-octaves-liees-2": {
+      "title": "Oktawy legato — Ćw. 2 (Modéré)",
+      "summary": "Oktawy legato sekundowe oraz gama C-dur w oktawach legato."
+    },
+    "p68-octaves-liees-3": {
+      "title": "Oktawy legato — Ćw. 3 (Chromatyczne, Modéré)",
+      "summary": "Oktawy legato chromatyczne z płynną zmianą 4–5."
+    },
+    "p68-octaves-liees-4": {
+      "title": "Oktawy legato — Ćw. 4 (Gama chromatyczna)",
+      "summary": "Gama chromatyczna przez 2 oktawy w oktawach legato (klucze F–G–F)."
+    },
+    "p72-extension-1": {
+      "title": "Rozstawienie 1–2 / 5–4 · 4/4 (PDF 72)",
+      "summary": "Ćwicz wydrukowany układ oburącz, zachowując zapisane nuty i rytm.",
+      "practiceTips": [
+        "Każde ćwiczenie wykonaj osiem razy, jak w przykładzie na stronie 3."
+      ]
+    },
+    "p76-extension-6-8": {
+      "title": "Rozstawienie 1–2 / 5–4 · 6/8 (PDF 76)",
+      "summary": "Ćwicz wydrukowany układ oburącz, zachowując zapisane nuty i rytm."
+    },
+    "p77-extension": {
+      "title": "Rozstawienie 1–2 / 5–4 · 4/4 (PDF 77)",
+      "summary": "Ćwicz wydrukowany układ oburącz, zachowując zapisane nuty i rytm."
+    },
+    "p79-extension": {
+      "title": "Rozstawienie 1–2 / 5–4 · 4/4 (PDF 79)",
+      "summary": "Ćwicz wydrukowany układ oburącz, zachowując zapisane nuty i rytm."
+    },
+    "p80-extension": {
+      "title": "Rozstawienie 1–3 / 5–3 · 6/8 (PDF 80)",
+      "summary": "Ćwicz wydrukowany układ oburącz, zachowując zapisane nuty i rytm."
+    },
+    "p82-extension": {
+      "title": "Rozstawienie 1–4 / 5–2 · 4/4 (PDF 82)",
+      "summary": "Ćwicz wydrukowany układ oburącz, zachowując zapisane nuty i rytm."
+    },
+    "p84-extension": {
+      "title": "Rozstawienie 1–5 / 5–1 · 4/4 (PDF 84)",
+      "summary": "Ćwicz wydrukowany układ oburącz, zachowując zapisane nuty i rytm."
+    },
+    "p78-extension": {
+      "title": "Rozstawienie 1–2 / 5–4 · 4/4 (PDF 78)",
+      "summary": "Graj obiema rękami w odstępie oktawy. Przytrzymaj ostatni dźwięk przez dwie miary."
+    },
+    "p90-rapprochement-24": {
+      "title": "Zbliżanie palców · 24",
+      "summary": "Graj obiema rękami w odstępie oktawy. Przytrzymaj ostatni dźwięk przez dwie miary."
+    },
+    "p96-extension-32": {
+      "title": "Zaawansowane rozciąganie palców · 32",
+      "summary": "Graj obiema rękami w odstępie oktawy. Przytrzymaj ostatni dźwięk przez dwie miary."
+    },
+    "p96-extension-33": {
+      "title": "Zaawansowane rozciąganie palców · 33",
+      "summary": "Graj obiema rękami w odstępie oktawy. Przytrzymaj ostatni dźwięk przez dwie miary."
+    },
+    "p83-extension-12": {
+      "title": "Rozciąganie palców · 12",
+      "summary": "Graj w odstępie oktawy i przytrzymaj ostatni dźwięk przez cztery miary."
+    },
+    "p86-extension-17": {
+      "title": "Rozciąganie palców · 17",
+      "summary": "Graj w odstępie oktawy i przytrzymaj ostatni dźwięk przez cztery miary."
+    },
+    "p88-rapprochement-21": {
+      "title": "Zbliżanie palców · 21",
+      "summary": "Graj w odstępie oktawy i przytrzymaj ostatni dźwięk przez cztery miary."
+    },
+    "p74-extension-2": {
+      "title": "Rozciąganie palców · 2",
+      "summary": "Graj w odstępie oktawy i przytrzymaj ostatni dźwięk przez cztery miary."
+    },
+    "p73-variations-sight-reading": {
+      "title": "Warianty i czytanie a vista",
+      "theoryBlocks": [
+        {
+          "kind": "paragraph",
+          "text": "Po opanowaniu rytmów i artykulacji powtórz ćwiczenia z wydrukowanymi wariantami. Przy pierwszym czytaniu na głos podawaj nazwy nut, na przemian w kluczu wiolinowym i basowym."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Od strony 25 ćwicz warianty, a potem zagraj pierwotną wersję szybciej."
+        }
+      ]
+    },
+    "p77-advice-plante": {
+      "title": "Rada Francisa Plantégo",
+      "theoryBlocks": [
+        {
+          "kind": "paragraph",
+          "text": "Dobra technika jest niezbędna do muzycznej gry. To dotyk pianisty kształtuje brzmienie fortepianu, nawet gdy instrument wydaje się suchy i jednolity."
+        }
+      ]
+    },
+    "p87-advice-legato": {
+      "title": "Zaokrąglona dłoń i legato",
+      "theoryBlocks": [
+        {
+          "kind": "paragraph",
+          "text": "Trzymaj dłoń zaokrągloną i uderzaj klawisz z bliska. Wciśnij go do końca i unieś palec przy kolejnej nucie, by połączyć dźwięki legato."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Nie przytrzymuj klawiszy dłużej, niż to konieczne, aby dźwięki się nie zlewały. — H. Parent"
+        }
+      ]
+    },
+    "p89-advice-finger-pads": {
+      "title": "Gra opuszkami palców",
+      "theoryBlocks": [
+        {
+          "kind": "paragraph",
+          "text": "Trzymaj dłoń swobodnie i miękko nad klawiaturą, z zaokrąglonymi palcami. Uderzaj w środek klawisza opuszką, nie paznokciem. — Philipp"
+        }
+      ]
+    },
+    "p91-advice-attentive-study": {
+      "title": "Ćwiczenie w skupieniu",
+      "theoryBlocks": [
+        {
+          "kind": "paragraph",
+          "text": "Nawet proste ćwiczenia techniczne wymagają staranności i skupienia. Bezmyślne, mechaniczne ruchy palców to strata czasu. — Marmontel"
+        }
+      ]
+    },
+    "p93-advice-hand-isolation": {
+      "title": "Ćwiczenie każdą ręką osobno",
+      "theoryBlocks": [
+        {
+          "kind": "paragraph",
+          "text": "Trudne rozstawienie lub zbliżenie ćwicz osobno każdą ręką. Wyrównuj atak palców, aby uzyskać jednolite brzmienie."
+        }
+      ]
+    },
+    "p95-advice-weak-fingers": {
+      "title": "Wzmacnianie słabszych palców",
+      "theoryBlocks": [
+        {
+          "kind": "paragraph",
+          "text": "Ćwicząc technikę, stale wzmacniaj słabsze palce — czwarty i piąty — i wysoko je unoś. Nigdy jednak nie uderzaj w klawisze: siła nie oznacza gwałtowności. Jakbyś delikatnie „ugniatał” klawiaturę. — Paul Loyonnet"
+        }
+      ]
+    },
+    "p98-advice-difficult-extensions": {
+      "title": "Trudne rozciągnięcia palców",
+      "theoryBlocks": [
+        {
+          "kind": "paragraph",
+          "text": "Trudne rozstawienia ćwicz powoli i bez napięcia. Przerwij przy pierwszym oznaku zmęczenia."
+        }
+      ]
+    },
+    "p101-advice-light-touch": {
+      "title": "Lekki dotyk",
+      "theoryBlocks": [
+        {
+          "kind": "paragraph",
+          "text": "Mocne palce nie mogą walić w klawisze jak pałki. Zachowaj swobodę dłoni i lekki dotyk."
+        }
+      ]
+    },
+    "p97-extension-34": {
+      "title": "Zaawansowane rozciąganie palców · 34",
+      "summary": "Graj w odstępie oktawy i przytrzymaj ostatni dźwięk przez cztery miary."
+    },
+    "p89-rapprochement-22": {
+      "title": "Zbliżanie palców · 22",
+      "summary": "Graj obiema rękami w odstępie oktawy. Przytrzymaj ostatni dźwięk przez dwie miary."
+    },
+    "p93-rapprochement-28": {
+      "title": "Zbliżanie palców · 28",
+      "summary": "Graj w odstępie oktawy i przytrzymaj ostatni dźwięk przez cztery miary."
+    },
+    "p98-extension-36": {
+      "title": "Zaawansowane rozciąganie palców · 36",
+      "summary": "Graj obiema rękami w odstępie oktawy. Przytrzymaj ostatni dźwięk przez dwie miary."
+    },
+    "p99-extension-37": {
+      "title": "Zaawansowane rozciąganie palców · 37",
+      "summary": "Graj obiema rękami w odstępie oktawy. Przytrzymaj ostatni dźwięk przez dwie miary."
+    },
+    "p71-staccato-legatissimo": {
+      "title": "Staccato · Legatissimo",
+      "summary": "Zagraj lewą ręką staccato, następnie prawą legatissimo, trzymając palce blisko klawiszy.",
+      "practiceTips": [
+        "Zwolnij klawisz szybkim i precyzyjnym ruchem palca, wspomaganym bardzo lekkim ruchem nadgarstka. Ramię trzymaj nieruchomo, ale swobodnie.",
+        "Nieco szybciej. Trzymaj palce blisko klawiszy i płynnie, równo przechodź od nuty do nuty, bez szarpnięć."
+      ]
+    },
+    "p75-extension-3": {
+      "title": "Rozciąganie palców · 3",
+      "summary": "Graj obiema rękami w odstępie oktawy. Przytrzymaj ostatni dźwięk przez dwie miary."
+    },
+    "p81-extension-9": {
+      "title": "Rozciąganie palców · 9",
+      "summary": "Graj w odstępie oktawy i przytrzymaj ostatni dźwięk przez cztery miary."
+    },
+    "p85-extension-15": {
+      "title": "Rozciąganie palców · 15",
+      "summary": "Graj w odstępie oktawy i przytrzymaj ostatni dźwięk przez cztery miary."
+    },
+    "p86-extension-18": {
+      "title": "Rozciąganie palców · 18",
+      "summary": "Graj w odstępie oktawy i przytrzymaj ostatni dźwięk przez cztery miary."
+    },
+    "p94-rapprochement-30": {
+      "title": "Zbliżanie palców · 30",
+      "summary": "Graj w odstępie oktawy i przytrzymaj ostatni dźwięk przez cztery miary."
+    },
+    "p98-extension-35": {
+      "title": "Zaawansowane rozciąganie palców · 35",
+      "summary": "Graj w odstępie oktawy i przytrzymaj ostatni dźwięk przez cztery miary."
+    },
+    "p100-doigts-faibles-38": {
+      "title": "Ćwiczenia dla słabszych palców · 38",
+      "summary": "Graj obiema rękami w odstępie oktawy. Przytrzymaj ostatni dźwięk przez dwie miary."
+    },
+    "p81-extension-10": {
+      "title": "Rozciąganie palców · 10 (9/8)",
+      "summary": "Graj obiema rękami w odstępie oktawy, grupując ósemki po trzy."
+    },
+    "p85-extension-16": {
+      "title": "Rozciąganie palców · 16 (6/8)",
+      "summary": "Graj obiema rękami w odstępie oktawy, grupując ósemki po trzy."
+    },
+    "p88-rapprochement-20": {
+      "title": "Zbliżanie palców · 20 (6/8)",
+      "summary": "Graj obiema rękami w odstępie oktawy, grupując ósemki po trzy."
+    },
+    "p90-rapprochement-23": {
+      "title": "Zbliżanie palców · 23 (6/8)",
+      "summary": "Graj obiema rękami w odstępie oktawy, grupując ósemki po trzy."
+    },
+    "p87-extension-19": {
+      "title": "Rozciąganie palców · 19 (9/8)",
+      "summary": "Graj obiema rękami w odstępie oktawy, grupując ósemki po trzy."
+    },
+    "p91-rapprochement-25": {
+      "title": "Zbliżanie palców · 25 (12/8)",
+      "summary": "Graj obiema rękami w odstępie oktawy, grupując ósemki po trzy."
+    },
+    "p94-rapprochement-29": {
+      "title": "Zbliżanie palców · 29 (9/8)",
+      "summary": "Graj obiema rękami w odstępie oktawy, grupując ósemki po trzy."
+    },
+    "p95-rapprochement-31": {
+      "title": "Zbliżanie palców · 31 (4/4)",
+      "summary": "Graj obiema rękami w odstępie oktawy. Przytrzymaj ostatni dźwięk przez dwie miary."
+    },
+    "p103-alterations-45": {
+      "title": "Znaki chromatyczne · 45 (2/4)",
+      "summary": "Zwracaj uwagę na krzyżyki i kasowniki w obrębie taktu."
+    },
+    "p103-alterations-44": {
+      "title": "Znaki chromatyczne · 44 (2/4)",
+      "summary": "Zwróć uwagę na położenie krzyżyków w górę i w dół."
+    },
+    "p92-rapprochement-26": {
+      "title": "Zbliżanie palców · 26 (6/8)",
+      "summary": "Graj obiema rękami w odstępie oktawy, grupując ósemki po trzy."
+    },
+    "p92-rapprochement-27": {
+      "title": "Zbliżanie palców · 27 (4/4)",
+      "summary": "Graj w odstępie oktawy i przytrzymaj ostatni dźwięk przez cztery miary."
+    },
+    "p100-doigts-faibles-39": {
+      "title": "Ćwiczenia dla słabszych palców · 39",
+      "summary": "Graj obiema rękami w odstępie oktawy. Przytrzymaj ostatni dźwięk przez dwie miary."
+    },
+    "p83-extension-13": {
+      "title": "Rozciąganie palców · 13 (6/8)",
+      "summary": "Graj obiema rękami w odstępie oktawy, grupując ósemki po trzy."
+    },
+    "p102-alterations-42": {
+      "title": "Znaki chromatyczne · 42 (3/8)",
+      "summary": "Zwróć uwagę na położenie krzyżyków w górę i w dół."
+    },
+    "p102-alterations-43": {
+      "title": "Znaki chromatyczne · 43 (9/8)",
+      "summary": "Zwracaj uwagę na krzyżyki i kasowniki w obrębie taktu."
+    },
+    "p101-doigts-faibles-40": {
+      "title": "Ćwiczenia dla słabszych palców · 40",
+      "summary": "Wydrukowany fragment ćwiczenia 40; „etc.” oznacza pominięty dalszy ciąg. Nie dopisuj nut."
+    },
+    "p101-doigts-faibles-41": {
+      "title": "Ćwiczenia dla słabszych palców · 41",
+      "summary": "Wydrukowany fragment ćwiczenia 41; „etc.” oznacza pominięty dalszy ciąg. Nie dopisuj nut."
+    },
+    "p104-exercice-type": {
+      "title": "Ćwiczenie wzorcowe",
+      "summary": "Graj szesnastki w grupach po cztery."
+    },
+    "p104-memoire-r01": {
+      "title": "Ćwiczenia z pamięci · PDF 104/1",
+      "summary": "Zagraj wydrukowane fragmenty z pamięci."
+    },
+    "p104-memoire-r02": {
+      "title": "Ćwiczenia z pamięci · PDF 104/2",
+      "summary": "Zagraj wydrukowane fragmenty z pamięci."
+    },
+    "p104-memoire-r03": {
+      "title": "Ćwiczenia z pamięci · PDF 104/3",
+      "summary": "Zagraj wydrukowane fragmenty z pamięci."
+    },
+    "p104-memoire-r04": {
+      "title": "Ćwiczenia z pamięci · PDF 104/4",
+      "summary": "Zagraj wydrukowane fragmenty z pamięci."
+    },
+    "p104-memoire-r05": {
+      "title": "Ćwiczenia z pamięci · PDF 104/5",
+      "summary": "Zagraj wydrukowane fragmenty z pamięci."
+    },
+    "p104-memoire-r06": {
+      "title": "Ćwiczenia z pamięci · PDF 104/6",
+      "summary": "Zagraj wydrukowane fragmenty z pamięci."
+    },
+    "p104-memoire-r07": {
+      "title": "Ćwiczenia z pamięci · PDF 104/7",
+      "summary": "Zagraj wydrukowane fragmenty z pamięci."
+    },
+    "p104-memoire-r08": {
+      "title": "Ćwiczenia z pamięci · PDF 104/8",
+      "summary": "Zagraj wydrukowane fragmenty z pamięci."
+    },
+    "p105-memoire-r04": {
+      "title": "Ćwiczenia z pamięci 13",
+      "summary": "Zagraj wydrukowane fragmenty z pamięci."
+    },
+    "p105-memoire-r01": {
+      "title": "Ćwiczenia z pamięci 10",
+      "summary": "Zagraj wydrukowane fragmenty z pamięci."
+    },
+    "p105-memoire-r02": {
+      "title": "Ćwiczenia z pamięci 11",
+      "summary": "Zagraj wydrukowane fragmenty z pamięci."
+    },
+    "p105-memoire-r03": {
+      "title": "Ćwiczenia z pamięci 12",
+      "summary": "Zagraj wydrukowane fragmenty z pamięci."
+    },
+    "p105-memoire-r05": {
+      "title": "Ćwiczenia z pamięci 14",
+      "summary": "Zagraj wydrukowane fragmenty z pamięci."
+    },
+    "p105-memoire-r06": {
+      "title": "Ćwiczenia z pamięci 15",
+      "summary": "Zagraj wydrukowane fragmenty z pamięci."
+    },
+    "p105-memoire-r07": {
+      "title": "Ćwiczenia z pamięci 16",
+      "summary": "Zagraj wydrukowane fragmenty z pamięci."
+    },
+    "p105-memoire-r08": {
+      "title": "Ćwiczenia z pamięci 17",
+      "summary": "Zagraj wydrukowane fragmenty z pamięci."
+    },
+    "p105-memoire-r09": {
+      "title": "Ćwiczenia z pamięci 18",
+      "summary": "Zagraj wydrukowane fragmenty z pamięci."
+    },
+    "p105-memoire-r10": {
+      "title": "Ćwiczenia z pamięci 19",
+      "summary": "Zagraj wydrukowane fragmenty z pamięci."
+    },
+    "p105-memoire-r11": {
+      "title": "Ćwiczenia z pamięci 20",
+      "summary": "Zagraj wydrukowane fragmenty z pamięci."
+    },
+    "p69-deplacements-octaves": {
+      "title": "Przesunięcia oktawowe",
+      "summary": "Graj linię w grupach po trzy, a następnie końcowy akord w zapisanym rejestrze."
+    },
+    "p69-deplacements-accords": {
+      "title": "Zmiany położenia akordów",
+      "summary": "Łącz nuty w pary i rozluźniaj nadgarstek przy zmianie położenia ręki."
+    },
+    "p70-accords-grandes-mains": {
+      "title": "Akordy dla dużych dłoni",
+      "summary": "Graj bardzo wolno. Lewą rękę umieść dwie oktawy poniżej prawej. Rozluźnij ramię i przygotuj następny akord podczas pauzy."
+    },
+    "p70-accords-petites-mains": {
+      "title": "Akordy dla małych dłoni",
+      "summary": "Pomiń najniższy dźwięk każdego akordu. Lewą ręką graj oktawę niżej niż prawą."
+    },
+    "p70-arpege-septieme-diminuee": {
+      "title": "Arpeggio zmniejszonego akordu septymowego",
+      "summary": "Graj ósemki w grupach po trzy. Powtórz fragment, a ostatnią półnutę przytrzymaj."
+    },
+    "p70-arpege-septieme-diminuee-02": {
+      "title": "Arpeggio zmniejszonego akordu septymowego · 2",
+      "summary": "Graj ósemki w grupach po trzy. Powtórz tylko zapisany fragment jeden raz."
+    },
+    "p70-arpege-septieme-diminuee-03": {
+      "title": "Arpeggio zmniejszonego akordu septymowego · 3",
+      "summary": "Graj ósemki w grupach po trzy. Powtórz tylko zapisany fragment jeden raz."
+    },
+    "p70-arpege-septieme-diminuee-04": {
+      "title": "Arpeggio zmniejszonego akordu septymowego · 4",
+      "summary": "Graj ósemki w grupach po trzy. Powtórz tylko zapisany fragment jeden raz."
+    },
+    "p70-arpeges-mains-separees-01": {
+      "title": "Arpeggia grane osobno · 1",
+      "summary": "Ćwicz każdą rękę osobno. Powtórz sześć grup po trzy nuty, a następnie przytrzymaj końcową półnutę."
+    },
+    "p70-arpeges-mains-separees-02": {
+      "title": "Arpeggia grane osobno · 2",
+      "summary": "Ćwicz każdą rękę osobno. Graj ósemki w grupach po trzy. Powtórz tylko zapisany fragment jeden raz."
+    },
+    "p70-arpeges-mains-separees-03": {
+      "title": "Arpeggia grane osobno · 3",
+      "summary": "Ćwicz każdą rękę osobno. Graj ósemki w grupach po trzy. Powtórz tylko zapisany fragment jeden raz."
+    },
+    "p70-arpeges-mains-separees-04": {
+      "title": "Arpeggia grane osobno · 4",
+      "summary": "Ćwicz każdą rękę osobno. Graj ósemki w grupach po trzy. Powtórz tylko zapisany fragment jeden raz."
+    },
+    "p70-arpeges-mains-separees-05": {
+      "title": "Arpeggia grane osobno · 5",
+      "summary": "Ćwicz każdą rękę osobno. Kontynuuj chromatycznie zgodnie z zapisem.",
+      "practiceTips": [
+        "W trybie obu rąk prawą zagraj pierwszy przebieg, a lewą powtórzenie i nutę końcową."
+      ]
+    },
+    "p70-arpeges-mains-separees-06": {
+      "title": "Arpeggia grane osobno · 6",
+      "summary": "Ćwicz każdą rękę osobno. Kontynuuj chromatycznie zgodnie z zapisem.",
+      "practiceTips": [
+        "W trybie obu rąk prawą zagraj pierwszy przebieg, a lewą powtórzenie i nutę końcową."
+      ]
+    },
+    "p73-variation-a": {
+      "title": "Wariant A",
+      "summary": "Zagraj dokładnie wydrukowane nuty i rytm. Zakończ przy wydrukowanym oznaczeniu „etc.”.",
+      "practiceTips": [
+        "W trybie obu rąk prawą zagraj pierwsze przejście, a lewą drugie."
+      ]
+    },
+    "p73-variation-b": {
+      "title": "Wariant B",
+      "summary": "Zagraj dokładnie wydrukowane nuty i rytm. Zakończ przy wydrukowanym oznaczeniu „etc.”.",
+      "practiceTips": [
+        "W trybie obu rąk prawą zagraj pierwsze przejście, a lewą drugie."
+      ]
+    },
+    "p73-variation-c": {
+      "title": "Wariant C",
+      "summary": "Zagraj dokładnie wydrukowane nuty i rytm. Zakończ przy wydrukowanym oznaczeniu „etc.”.",
+      "practiceTips": [
+        "W trybie obu rąk prawą zagraj pierwsze przejście, a lewą drugie."
+      ]
+    },
+    "p74-variation-a": {
+      "title": "Rozciąganie palców · 2 · Wariant A",
+      "summary": "Zagraj dokładnie wydrukowane nuty i rytm. Zakończ przy wydrukowanym oznaczeniu „etc.”.",
+      "practiceTips": [
+        "W trybie obu rąk prawą zagraj pierwsze przejście, a lewą drugie."
+      ]
+    },
+    "p74-variation-b": {
+      "title": "Rozciąganie palców · 2 · Wariant B",
+      "summary": "Zagraj dokładnie wydrukowane nuty i rytm. Zakończ przy wydrukowanym oznaczeniu „etc.”.",
+      "practiceTips": [
+        "W trybie obu rąk prawą zagraj pierwsze przejście, a lewą drugie."
+      ]
+    },
+    "p75-variation-a": {
+      "title": "Rozciąganie palców · 3 · Wariant A",
+      "summary": "Zagraj dokładnie wydrukowane nuty i rytm. Zakończ przy wydrukowanym oznaczeniu „etc.”.",
+      "practiceTips": [
+        "W trybie obu rąk prawą zagraj pierwsze przejście, a lewą drugie."
+      ]
+    },
+    "p75-variation-b": {
+      "title": "Rozciąganie palców · 3 · Wariant B",
+      "summary": "Zagraj dokładnie wydrukowane nuty i rytm. Zakończ przy wydrukowanym oznaczeniu „etc.”.",
+      "practiceTips": [
+        "W trybie obu rąk prawą zagraj pierwsze przejście, a lewą drugie."
+      ]
+    },
+    "p76-variation-a": {
+      "title": "Rozstawienie 1–2 / 5–4 · 4/4 (PDF 76) · Wariant A",
+      "summary": "Zagraj dokładnie wydrukowane nuty i rytm. Zakończ przy wydrukowanym oznaczeniu „etc.”.",
+      "practiceTips": [
+        "W trybie obu rąk prawą zagraj pierwsze przejście, a lewą drugie."
+      ]
+    },
+    "p76-variation-b": {
+      "title": "Rozstawienie 1–2 / 5–4 · 6/8 (PDF 76) · Wariant B",
+      "summary": "Zagraj dokładnie wydrukowane nuty i rytm. Zakończ przy wydrukowanym oznaczeniu „etc.”.",
+      "practiceTips": [
+        "W trybie obu rąk prawą zagraj pierwsze przejście, a lewą drugie."
+      ]
+    },
+    "p76-variation-c": {
+      "title": "Rozstawienie 1–2 / 5–4 · 2/4 (PDF 76) · Wariant C",
+      "summary": "Zagraj dokładnie wydrukowane nuty i rytm. Zakończ przy wydrukowanym oznaczeniu „etc.”.",
+      "practiceTips": [
+        "W trybie obu rąk prawą zagraj pierwsze przejście, a lewą drugie."
+      ]
+    },
+    "p77-variation-a": {
+      "title": "Rozstawienie 1–2 / 5–4 · 3/4 (PDF 77) · Wariant A",
+      "summary": "Zagraj dokładnie wydrukowane nuty i rytm. Zakończ przy wydrukowanym oznaczeniu „etc.”.",
+      "practiceTips": [
+        "W trybie obu rąk prawą zagraj pierwsze przejście, a lewą drugie."
+      ]
+    },
+    "p77-variation-b": {
+      "title": "Rozstawienie 1–2 / 5–4 · 4/4 (PDF 77) · Wariant B",
+      "summary": "Zagraj dokładnie wydrukowane nuty i rytm. Zakończ przy wydrukowanym oznaczeniu „etc.”.",
+      "practiceTips": [
+        "W trybie obu rąk prawą zagraj pierwsze przejście, a lewą drugie."
+      ]
+    },
+    "p77-variation-c": {
+      "title": "Rozstawienie 1–2 / 5–4 · 4/4 (PDF 77) · Wariant C",
+      "summary": "Zagraj dokładnie wydrukowane nuty i rytm. Zakończ przy wydrukowanym oznaczeniu „etc.”.",
+      "practiceTips": [
+        "W trybie obu rąk prawą zagraj pierwsze przejście, a lewą drugie."
+      ]
+    },
+    "p78-variation-a": {
+      "title": "Rozstawienie 1–2 / 5–4 · 3/4 (PDF 78) · Wariant A",
+      "summary": "Zagraj dokładnie wydrukowane nuty i rytm. Zakończ przy wydrukowanym oznaczeniu „etc.”.",
+      "practiceTips": [
+        "W trybie obu rąk prawą zagraj pierwsze przejście, a lewą drugie."
+      ]
+    },
+    "p78-variation-b": {
+      "title": "Rozstawienie 1–2 / 5–4 · 4/4 (PDF 78) · Wariant B",
+      "summary": "Zagraj dokładnie wydrukowane nuty i rytm. Zakończ przy wydrukowanym oznaczeniu „etc.”.",
+      "practiceTips": [
+        "W trybie obu rąk prawą zagraj pierwsze przejście, a lewą drugie."
+      ]
+    },
+    "p78-variation-c": {
+      "title": "Rozstawienie 1–2 / 5–4 · 4/4 (PDF 78) · Wariant C",
+      "summary": "Zagraj dokładnie wydrukowane nuty i rytm. Zakończ przy wydrukowanym oznaczeniu „etc.”.",
+      "practiceTips": [
+        "W trybie obu rąk prawą zagraj pierwsze przejście, a lewą drugie."
+      ]
+    },
+    "p79-variation-a": {
+      "title": "Rozstawienie 1–2 / 5–4 · 3/4 (PDF 79) · Wariant A",
+      "summary": "Zagraj dokładnie wydrukowane nuty i rytm. Zakończ przy wydrukowanym oznaczeniu „etc.”.",
+      "practiceTips": [
+        "W trybie obu rąk prawą zagraj pierwsze przejście, a lewą drugie."
+      ]
+    },
+    "p79-variation-b": {
+      "title": "Rozstawienie 1–2 / 5–4 · 4/4 (PDF 79) · Wariant B",
+      "summary": "Zagraj dokładnie wydrukowane nuty i rytm. Zakończ przy wydrukowanym oznaczeniu „etc.”.",
+      "practiceTips": [
+        "W trybie obu rąk prawą zagraj pierwsze przejście, a lewą drugie."
+      ]
+    },
+    "p79-variation-c": {
+      "title": "Rozstawienie 1–2 / 5–4 · 4/4 (PDF 79) · Wariant C",
+      "summary": "Zagraj dokładnie wydrukowane nuty i rytm. Zakończ przy wydrukowanym oznaczeniu „etc.”.",
+      "practiceTips": [
+        "W trybie obu rąk prawą zagraj pierwsze przejście, a lewą drugie."
+      ]
+    },
+    "p80-variation-a": {
+      "title": "Rozstawienie 1–3 / 5–3 · 4/4 (PDF 80) · Wariant A",
+      "summary": "Zagraj dokładnie wydrukowane nuty i rytm. Zakończ przy wydrukowanym oznaczeniu „etc.”.",
+      "practiceTips": [
+        "W trybie obu rąk prawą zagraj pierwsze przejście, a lewą drugie."
+      ]
+    },
+    "p80-variation-b": {
+      "title": "Rozstawienie 1–3 / 5–3 · 3/4 (PDF 80) · Wariant B",
+      "summary": "Zagraj dokładnie wydrukowane nuty i rytm. Zakończ przy wydrukowanym oznaczeniu „etc.”.",
+      "practiceTips": [
+        "W trybie obu rąk prawą zagraj pierwsze przejście, a lewą drugie."
+      ]
+    },
+    "p80-variation-c": {
+      "title": "Rozstawienie 1–3 / 5–3 · 6/8 (PDF 80) · Wariant C",
+      "summary": "Zagraj dokładnie wydrukowane nuty i rytm. Zakończ przy wydrukowanym oznaczeniu „etc.”.",
+      "practiceTips": [
+        "W trybie obu rąk prawą zagraj pierwsze przejście, a lewą drugie."
+      ]
+    },
+    "p81-extension-9-variation-a": {
+      "title": "Rozciąganie palców · 9 · 3/4 · Wariant A",
+      "summary": "Graj obiema rękami jednocześnie, w odstępie oktawy. Zatrzymaj się przy „etc.”."
+    },
+    "p81-extension-9-variation-b": {
+      "title": "Rozciąganie palców · 9 · 4/4 · Wariant B",
+      "summary": "Graj obiema rękami jednocześnie, w odstępie oktawy. Zatrzymaj się przy „etc.”."
+    },
+    "p81-extension-9-variation-c": {
+      "title": "Rozciąganie palców · 9 · 2/2 · Wariant C",
+      "summary": "Graj obiema rękami jednocześnie, w odstępie oktawy. Zatrzymaj się przy „etc.”."
+    },
+    "p81-extension-10-variation-a": {
+      "title": "Rozciąganie palców · 10 · 3/4 · Wariant A",
+      "summary": "Graj obiema rękami jednocześnie, w odstępie oktawy. Zatrzymaj się przy „etc.”."
+    },
+    "p81-extension-10-variation-b": {
+      "title": "Rozciąganie palców · 10 · 9/8 · Wariant B",
+      "summary": "Graj obiema rękami jednocześnie, w odstępie oktawy. Zatrzymaj się przy „etc.”."
+    },
+    "p81-extension-10-variation-c": {
+      "title": "Rozciąganie palców · 10 · 9/8 · Wariant C",
+      "summary": "Graj obiema rękami jednocześnie, w odstępie oktawy. Zatrzymaj się przy „etc.”."
+    },
+    "p82-extension-variation-a": {
+      "title": "Rozstawienie 1–4 / 5–2 · 3/4 · Wariant A",
+      "summary": "Graj obiema rękami jednocześnie, w odstępie oktawy. Zatrzymaj się przy „etc.”."
+    },
+    "p82-extension-variation-b": {
+      "title": "Rozstawienie 1–4 / 5–2 · 4/4 · Wariant B",
+      "summary": "Graj obiema rękami jednocześnie, w odstępie oktawy. Zatrzymaj się przy „etc.”."
+    },
+    "p82-extension-variation-c": {
+      "title": "Rozstawienie 1–4 / 5–2 · 4/4 · Wariant C",
+      "summary": "Graj obiema rękami jednocześnie, w odstępie oktawy. Zatrzymaj się przy „etc.”."
+    },
+    "p83-extension-12-variation-a": {
+      "title": "Rozciąganie palców · 12 · 3/4 · Wariant A",
+      "summary": "Graj obiema rękami jednocześnie, w odstępie oktawy. Zatrzymaj się przy „etc.”."
+    },
+    "p83-extension-12-variation-b": {
+      "title": "Rozciąganie palców · 12 · 4/4 · Wariant B",
+      "summary": "Graj obiema rękami jednocześnie, w odstępie oktawy. Zatrzymaj się przy „etc.”."
+    },
+    "p83-extension-12-variation-c": {
+      "title": "Rozciąganie palców · 12 · 4/4 · Wariant C",
+      "summary": "Graj obiema rękami jednocześnie, w odstępie oktawy. Zatrzymaj się przy „etc.”."
+    },
+    "p83-extension-13-variation-a": {
+      "title": "Rozciąganie palców · 13 · 4/4 · Wariant A",
+      "summary": "Graj obiema rękami jednocześnie, w odstępie oktawy. Zatrzymaj się przy „etc.”."
+    },
+    "p83-extension-13-variation-b": {
+      "title": "Rozciąganie palców · 13 · 3/4 · Wariant B",
+      "summary": "Graj obiema rękami jednocześnie, w odstępie oktawy. Zatrzymaj się przy „etc.”."
+    },
+    "p83-extension-13-variation-c": {
+      "title": "Rozciąganie palców · 13 · 6/8 · Wariant C",
+      "summary": "Graj obiema rękami jednocześnie, w odstępie oktawy. Zatrzymaj się przy „etc.”."
+    },
+    "p84-extension-variation-a": {
+      "title": "Rozstawienie 1–5 / 5–1 · 3/4 · Wariant A",
+      "summary": "Graj obiema rękami jednocześnie, w odstępie oktawy. Zatrzymaj się przy „etc.”."
+    },
+    "p84-extension-variation-b": {
+      "title": "Rozstawienie 1–5 / 5–1 · 4/4 · Wariant B",
+      "summary": "Graj obiema rękami jednocześnie, w odstępie oktawy. Zatrzymaj się przy „etc.”."
+    },
+    "p84-extension-variation-c": {
+      "title": "Rozstawienie 1–5 / 5–1 · 4/4 · Wariant C",
+      "summary": "Graj obiema rękami jednocześnie, w odstępie oktawy. Zatrzymaj się przy „etc.”."
+    },
+    "p85-extension-15-variation-a": {
+      "title": "Rozciąganie palców · 15 · 3/4 · Wariant A",
+      "summary": "Graj obiema rękami jednocześnie, w odstępie oktawy. Zatrzymaj się przy „etc.”."
+    },
+    "p85-extension-15-variation-b": {
+      "title": "Rozciąganie palców · 15 · 4/4 · Wariant B",
+      "summary": "Graj obiema rękami jednocześnie, w odstępie oktawy. Zatrzymaj się przy „etc.”."
+    },
+    "p85-extension-15-variation-c": {
+      "title": "Rozciąganie palców · 15 · 4/4 · Wariant C",
+      "summary": "Graj obiema rękami jednocześnie, w odstępie oktawy. Zatrzymaj się przy „etc.”."
+    },
+    "p85-extension-16-variation-a": {
+      "title": "Rozciąganie palców · 16 · 4/4 · Wariant A",
+      "summary": "Graj obiema rękami jednocześnie, w odstępie oktawy. Zatrzymaj się przy „etc.”."
+    },
+    "p85-extension-16-variation-b": {
+      "title": "Rozciąganie palców · 16 · 6/8 · Wariant B",
+      "summary": "Graj obiema rękami jednocześnie, w odstępie oktawy. Zatrzymaj się przy „etc.”."
+    },
+    "p85-extension-16-variation-c": {
+      "title": "Rozciąganie palców · 16 · 4/4 · Wariant C",
+      "summary": "Graj obiema rękami jednocześnie, w odstępie oktawy. Zatrzymaj się przy „etc.”."
+    },
+    "p86-extension-17-variation-a": {
+      "title": "Rozciąganie palców · 17 · 3/4 · Wariant A",
+      "summary": "Graj obiema rękami jednocześnie, w odstępie oktawy. Zatrzymaj się przy „etc.”."
+    },
+    "p86-extension-17-variation-b": {
+      "title": "Rozciąganie palców · 17 · 4/4 · Wariant B",
+      "summary": "Graj obiema rękami jednocześnie, w odstępie oktawy. Zatrzymaj się przy „etc.”."
+    },
+    "p86-extension-17-variation-c": {
+      "title": "Rozciąganie palców · 17 · 4/4 · Wariant C",
+      "summary": "Graj obiema rękami jednocześnie, w odstępie oktawy. Zatrzymaj się przy „etc.”."
+    },
+    "p86-extension-18-variation-a": {
+      "title": "Rozciąganie palców · 18 · 3/4 · Wariant A",
+      "summary": "Graj obiema rękami jednocześnie, w odstępie oktawy. Zatrzymaj się przy „etc.”."
+    },
+    "p86-extension-18-variation-b": {
+      "title": "Rozciąganie palców · 18 · 4/4 · Wariant B",
+      "summary": "Graj obiema rękami jednocześnie, w odstępie oktawy. Zatrzymaj się przy „etc.”."
+    },
+    "p86-extension-18-variation-c": {
+      "title": "Rozciąganie palców · 18 · 4/4 · Wariant C",
+      "summary": "Graj obiema rękami jednocześnie, w odstępie oktawy. Zatrzymaj się przy „etc.”."
+    },
+    "p87-extension-19-variation-a": {
+      "title": "Rozciąganie palców · 19 · 9/8 · Wariant A",
+      "summary": "Graj obiema rękami jednocześnie, w odstępie oktawy. Zatrzymaj się przy „etc.”."
+    },
+    "p87-extension-19-variation-b": {
+      "title": "Rozciąganie palców · 19 · 9/8 · Wariant B",
+      "summary": "Graj obiema rękami jednocześnie, w odstępie oktawy. Zatrzymaj się przy „etc.”."
+    },
+    "p87-extension-19-variation-c": {
+      "title": "Rozciąganie palców · 19 · 3/8 · Wariant C",
+      "summary": "Graj obiema rękami jednocześnie, w odstępie oktawy. Zatrzymaj się przy „etc.”."
+    },
+    "p88-rapprochement-20-variation-a": {
+      "title": "Zbliżanie palców · 20 · 2/4 · Wariant A",
+      "summary": "Graj obiema rękami jednocześnie, w odstępie oktawy. Zatrzymaj się przy „etc.”."
+    },
+    "p88-rapprochement-20-variation-b": {
+      "title": "Zbliżanie palców · 20 · 6/8 · Wariant B",
+      "summary": "Graj obiema rękami jednocześnie, w odstępie oktawy. Zatrzymaj się przy „etc.”."
+    },
+    "p88-rapprochement-20-variation-c": {
+      "title": "Zbliżanie palców · 20 · 6/8 · Wariant C",
+      "summary": "Graj obiema rękami jednocześnie, w odstępie oktawy. Zatrzymaj się przy „etc.”."
+    },
+    "p88-rapprochement-21-variation-a": {
+      "title": "Zbliżanie palców · 21 · 3/4 · Wariant A",
+      "summary": "Graj obiema rękami jednocześnie, w odstępie oktawy. Zatrzymaj się przy „etc.”."
+    },
+    "p88-rapprochement-21-variation-b": {
+      "title": "Zbliżanie palców · 21 · 4/4 · Wariant B",
+      "summary": "Graj obiema rękami jednocześnie, w odstępie oktawy. Zatrzymaj się przy „etc.”."
+    },
+    "p88-rapprochement-21-variation-c": {
+      "title": "Zbliżanie palców · 21 · 3/8 · Wariant C",
+      "summary": "Graj obiema rękami jednocześnie, w odstępie oktawy. Zatrzymaj się przy „etc.”."
+    },
+    "p89-rapprochement-22-variation-a": {
+      "title": "Zbliżanie palców · 22 · 4/4 · Wariant A",
+      "summary": "Graj obiema rękami jednocześnie, w odstępie oktawy. Zatrzymaj się przy „etc.”."
+    },
+    "p89-rapprochement-22-variation-b": {
+      "title": "Zbliżanie palców · 22 · 4/4 · Wariant B",
+      "summary": "Graj obiema rękami jednocześnie, w odstępie oktawy. Zatrzymaj się przy „etc.”."
+    },
+    "p89-rapprochement-22-variation-c": {
+      "title": "Zbliżanie palców · 22 · 2/4 · Wariant C",
+      "summary": "Graj obiema rękami jednocześnie, w odstępie oktawy. Zatrzymaj się przy „etc.”."
+    },
+    "p90-rapprochement-23-variation-a": {
+      "title": "Zbliżanie palców · 23 · 6/8 · Wariant A",
+      "summary": "Graj obiema rękami jednocześnie, w odstępie oktawy. Zatrzymaj się przy „etc.”."
+    },
+    "p90-rapprochement-23-variation-b": {
+      "title": "Zbliżanie palców · 23 · 3/4 · Wariant B",
+      "summary": "Graj obiema rękami jednocześnie, w odstępie oktawy. Zatrzymaj się przy „etc.”."
+    },
+    "p90-rapprochement-23-variation-c": {
+      "title": "Zbliżanie palców · 23 · 3/4 · Wariant C",
+      "summary": "Graj obiema rękami jednocześnie, w odstępie oktawy. Zatrzymaj się przy „etc.”."
+    },
+    "p90-rapprochement-24-variation-a": {
+      "title": "Zbliżanie palców · 24 · 3/4 · Wariant A",
+      "summary": "Graj obiema rękami jednocześnie, w odstępie oktawy. Zatrzymaj się przy „etc.”."
+    },
+    "p90-rapprochement-24-variation-b": {
+      "title": "Zbliżanie palców · 24 · 4/4 · Wariant B",
+      "summary": "Graj obiema rękami jednocześnie, w odstępie oktawy. Zatrzymaj się przy „etc.”."
+    },
+    "p90-rapprochement-24-variation-c": {
+      "title": "Zbliżanie palców · 24 · 4/4 · Wariant C",
+      "summary": "Graj obiema rękami jednocześnie, w odstępie oktawy. Zatrzymaj się przy „etc.”."
+    },
+    "p91-rapprochement-25-variation-a": {
+      "title": "Zbliżanie palców · 25 · 12/8 · Wariant A",
+      "summary": "Graj obiema rękami jednocześnie, w odstępie oktawy. Zatrzymaj się przy „etc.”."
+    },
+    "p91-rapprochement-25-variation-b": {
+      "title": "Zbliżanie palców · 25 · 12/8 · Wariant B",
+      "summary": "Graj obiema rękami jednocześnie, w odstępie oktawy. Zatrzymaj się przy „etc.”."
+    },
+    "p93-rapprochement-28-variation-a": {
+      "title": "Zbliżanie palców · 28 · 6/8 · Wariant A",
+      "summary": "Graj obiema rękami jednocześnie, w odstępie oktawy. Zatrzymaj się przy „etc.”."
+    },
+    "p93-rapprochement-28-variation-b": {
+      "title": "Zbliżanie palców · 28 · 4/4 · Wariant B",
+      "summary": "Graj obiema rękami jednocześnie, w odstępie oktawy. Zatrzymaj się przy „etc.”."
+    },
+    "p93-rapprochement-28-variation-c": {
+      "title": "Zbliżanie palców · 28 · 4/4 · Wariant C",
+      "summary": "Graj obiema rękami jednocześnie, w odstępie oktawy. Zatrzymaj się przy „etc.”."
+    },
+    "p92-rapprochement-26-variation-a": {
+      "title": "Zbliżanie palców · 26 · 2/4 · Wariant A",
+      "summary": "Graj obiema rękami jednocześnie, w odstępie oktawy. Zatrzymaj się przy „etc.”."
+    },
+    "p92-rapprochement-26-variation-b": {
+      "title": "Zbliżanie palców · 26 · 6/8 · Wariant B",
+      "summary": "Graj obiema rękami jednocześnie, w odstępie oktawy. Zatrzymaj się przy „etc.”."
+    },
+    "p92-rapprochement-26-variation-c": {
+      "title": "Zbliżanie palców · 26 · 6/8 · Wariant C",
+      "summary": "Graj obiema rękami jednocześnie, w odstępie oktawy. Zatrzymaj się przy „etc.”."
+    },
+    "p92-rapprochement-27-variation-a": {
+      "title": "Zbliżanie palców · 27 · 6/8 · Wariant A",
+      "summary": "Graj obiema rękami jednocześnie, w odstępie oktawy. Zatrzymaj się przy „etc.”."
+    },
+    "p92-rapprochement-27-variation-b": {
+      "title": "Zbliżanie palców · 27 · 4/4 · Wariant B",
+      "summary": "Graj obiema rękami jednocześnie, w odstępie oktawy. Zatrzymaj się przy „etc.”."
+    },
+    "p92-rapprochement-27-variation-c": {
+      "title": "Zbliżanie palców · 27 · 3/4 · Wariant C",
+      "summary": "Graj obiema rękami jednocześnie, w odstępie oktawy. Zatrzymaj się przy „etc.”."
+    },
+    "p92-rapprochement-27-variation-d": {
+      "title": "Zbliżanie palców · 27 · 3/4 · Wariant D",
+      "summary": "Graj obiema rękami jednocześnie, w odstępie oktawy. Zatrzymaj się przy „etc.”."
+    },
+    "p94-rapprochement-29-variation-a": {
+      "title": "Zbliżanie palców · 29 · 3/4 · Wariant A",
+      "summary": "Graj obiema rękami jednocześnie, w odstępie oktawy. Zatrzymaj się przy „etc.”."
+    },
+    "p94-rapprochement-29-variation-b": {
+      "title": "Zbliżanie palców · 29 · 9/8 · Wariant B",
+      "summary": "Graj obiema rękami jednocześnie, w odstępie oktawy. Zatrzymaj się przy „etc.”."
+    },
+    "p94-rapprochement-29-variation-c": {
+      "title": "Zbliżanie palców · 29 · 9/8 · Wariant C",
+      "summary": "Graj obiema rękami jednocześnie, w odstępie oktawy. Zatrzymaj się przy „etc.”."
+    },
+    "p94-rapprochement-30-variation-a": {
+      "title": "Zbliżanie palców · 30 · 6/8 · Wariant A",
+      "summary": "Graj obiema rękami jednocześnie, w odstępie oktawy. Zatrzymaj się przy „etc.”."
+    },
+    "p94-rapprochement-30-variation-b": {
+      "title": "Zbliżanie palców · 30 · 4/4 · Wariant B",
+      "summary": "Graj obiema rękami jednocześnie, w odstępie oktawy. Zatrzymaj się przy „etc.”."
+    },
+    "p94-rapprochement-30-variation-c": {
+      "title": "Zbliżanie palców · 30 · 4/4 · Wariant C",
+      "summary": "Graj obiema rękami jednocześnie, w odstępie oktawy. Zatrzymaj się przy „etc.”."
+    },
+    "p95-rapprochement-31-variation-a": {
+      "title": "Zbliżanie palców · 31 · 6/8 · Wariant A",
+      "summary": "Graj obiema rękami jednocześnie, w odstępie oktawy. Zatrzymaj się przy „etc.”."
+    },
+    "p95-rapprochement-31-variation-b": {
+      "title": "Zbliżanie palców · 31 · 4/4 · Wariant B",
+      "summary": "Graj obiema rękami jednocześnie, w odstępie oktawy. Zatrzymaj się przy „etc.”."
+    },
+    "p95-rapprochement-31-variation-c": {
+      "title": "Zbliżanie palców · 31 · 2/4 · Wariant C",
+      "summary": "Graj obiema rękami jednocześnie, w odstępie oktawy. Zatrzymaj się przy „etc.”."
+    },
+    "p96-extension-32-variation-b": {
+      "title": "Zaawansowane rozciąganie palców · 32 · 4/4 · Wariant B",
+      "summary": "Graj obiema rękami jednocześnie, w odstępie oktawy. Zatrzymaj się przy „etc.”."
+    },
+    "p96-extension-33-variation-b": {
+      "title": "Zaawansowane rozciąganie palców · 33 · 4/4 · Wariant B",
+      "summary": "Graj obiema rękami jednocześnie, w odstępie oktawy. Zatrzymaj się przy „etc.”."
+    },
+    "p96-extension-32-variation-c": {
+      "title": "Zaawansowane rozciąganie palców · 32 · 4/4 · Wariant C",
+      "summary": "Graj obiema rękami jednocześnie, w odstępie oktawy. Zatrzymaj się przy „etc.”."
+    },
+    "p96-extension-33-variation-c": {
+      "title": "Zaawansowane rozciąganie palców · 33 · 2/4 · Wariant C",
+      "summary": "Graj obiema rękami jednocześnie, w odstępie oktawy. Zatrzymaj się przy „etc.”."
+    },
+    "p96-extension-32-variation-a": {
+      "title": "Zaawansowane rozciąganie palców · 32 · 6/8 · Wariant A",
+      "summary": "Graj obiema rękami jednocześnie, w odstępie oktawy. Zatrzymaj się przy „etc.”."
+    },
+    "p96-extension-33-variation-a": {
+      "title": "Zaawansowane rozciąganie palców · 33 · 6/8 · Wariant A",
+      "summary": "Graj obiema rękami jednocześnie, w odstępie oktawy. Zatrzymaj się przy „etc.”."
+    },
+    "p97-extension-34-variation-a": {
+      "title": "Zaawansowane rozciąganie palców · 34 · 4/4 · Wariant A",
+      "summary": "Graj obiema rękami jednocześnie, w odstępie oktawy. Zatrzymaj się przy „etc.”."
+    },
+    "p97-extension-34-variation-b": {
+      "title": "Zaawansowane rozciąganie palców · 34 · 3/4 · Wariant B",
+      "summary": "Graj obiema rękami jednocześnie, w odstępie oktawy. Zatrzymaj się przy „etc.”."
+    },
+    "p97-extension-34-variation-c": {
+      "title": "Zaawansowane rozciąganie palców · 34 · 3/4 · Wariant C",
+      "summary": "Graj obiema rękami jednocześnie, w odstępie oktawy. Zatrzymaj się przy „etc.”."
+    },
+    "p99-extension-35-variation": {
+      "title": "Zaawansowane rozciąganie palców · 35 · 6/8 · Wariant",
+      "summary": "Graj obiema rękami jednocześnie, w odstępie oktawy. Zatrzymaj się przy „etc.”."
+    },
+    "p99-extension-36-variation": {
+      "title": "Zaawansowane rozciąganie palców · 36 · 6/8 · Wariant",
+      "summary": "Graj obiema rękami jednocześnie, w odstępie oktawy. Zatrzymaj się przy „etc.”."
+    },
+    "p99-extension-37-variation": {
+      "title": "Zaawansowane rozciąganie palców · 37 · 6/8 · Wariant",
+      "summary": "Graj obiema rękami jednocześnie, w odstępie oktawy. Zatrzymaj się przy „etc.”."
+    },
+    "p100-doigts-faibles-38-variation-a": {
+      "title": "Ćwiczenia dla słabszych palców · 38 · 4/4 · Wariant A",
+      "summary": "Graj obiema rękami jednocześnie, w odstępie oktawy."
+    },
+    "p100-doigts-faibles-38-variation-b": {
+      "title": "Ćwiczenia dla słabszych palców · 38 · 4/4 · Wariant B",
+      "summary": "Graj obiema rękami jednocześnie, w odstępie oktawy."
+    },
+    "p100-doigts-faibles-38-variation-c": {
+      "title": "Ćwiczenia dla słabszych palców · 38 · 4/4 · Wariant C",
+      "summary": "Graj obiema rękami jednocześnie, w odstępie oktawy."
+    },
+    "p100-doigts-faibles-39-variation-a": {
+      "title": "Ćwiczenia dla słabszych palców · 39 · 4/4 · Wariant A",
+      "summary": "Graj obiema rękami jednocześnie, w odstępie oktawy. Zatrzymaj się przy „etc.”."
+    },
+    "p100-doigts-faibles-39-variation-b": {
+      "title": "Ćwiczenia dla słabszych palców · 39 · 4/4 · Wariant B",
+      "summary": "Graj obiema rękami jednocześnie, w odstępie oktawy. Zatrzymaj się przy „etc.”."
+    },
+    "p05-legato-loure": {
+      "title": "Legato–louré · Metoda ćwiczenia",
+      "summary": "Legato–louré: łącz nuty, delikatnie zaznaczając każde uderzenie palca.",
+      "practiceTips": [
+        "W trybie obu rąk prawą zagraj pierwsze przejście, a lewą drugie."
+      ]
+    },
+    "p03-tenues-main-droite": {
+      "title": "Przytrzymane dźwięki — Prawa ręka",
+      "summary": "Przytrzymuj środkowe C kciukiem i zagraj każdy powtarzany wzór dwa razy.",
+      "practiceTips": [
+        "Graj wolno i równo; używaj palców 2–3 albo 3–4 do ruchomego wzoru."
+      ]
+    }
+  },
+  "scoreText": {
+    "Main droite": "Prawa ręka",
+    "Main gauche": "Lewa ręka"
+  }
+}

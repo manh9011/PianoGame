@@ -1,0 +1,1713 @@
+{
+  "locale": "de",
+  "book": {
+    "title": "Le Déliateur",
+    "author": "Ernest Van de Velde",
+    "subtitle": "Stufenweise Klavierschule für die Spieltechnik",
+    "description": "Stufenweise Klavierschule für die Spieltechnik – überarbeitete Ausgabe von 1963",
+    "levelLabel": "Klavierübung"
+  },
+  "chapters": {
+    "ch-tenues": {
+      "title": "Gehaltene Noten und vorbereitende Übungen"
+    },
+    "ch-methode": {
+      "title": "Übungsmethode und Artikulationen"
+    },
+    "ch-gammes": {
+      "title": "Tonleitern — Kreuz- und enharmonische Tonarten",
+      "subtitle": "PDF S. 23–34"
+    },
+    "ch-poignet-pouce": {
+      "title": "Handgelenkslockerung, Daumenuntersatz und Drehung",
+      "subtitle": "PDF S. 16–22"
+    },
+    "ch-gammes-suite": {
+      "title": "Tonleitern — B-Tonarten, Chromatik und Formeln",
+      "subtitle": "PDF S. 35–46"
+    },
+    "ch-arpeges": {
+      "title": "Arpeggien",
+      "subtitle": "PDF S. 47–56"
+    },
+    "ch-rythme-articulations": {
+      "title": "Rhythmus, Synkopen und Artikulationen",
+      "subtitle": "PDF S. 6–15"
+    },
+    "ch-doubles-notes": {
+      "title": "Doppelgriffe — Terzen, Sexten und gebundene Oktaven",
+      "subtitle": "PDF S. 57–68"
+    },
+    "ch-deplacements-accords": {
+      "title": "Lagenwechsel und Akkorde",
+      "subtitle": "PDF 69–75"
+    },
+    "ch-extensions": {
+      "title": "Fingerspreizungen",
+      "subtitle": "PDF 76–87"
+    },
+    "ch-rapprochements": {
+      "title": "Zusammenziehen der Finger",
+      "subtitle": "PDF 88–95"
+    },
+    "ch-extensions-avancees": {
+      "title": "Fortgeschrittene Spreizübungen",
+      "subtitle": "PDF 96–105"
+    }
+  },
+  "lessons": {
+    "tenues-introduction": {
+      "title": "Gehaltene Noten",
+      "summary": "Ganze Noten halten, um die Unabhängigkeit der Finger zu entwickeln.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Gehaltene Noten und Fingerunabhängigkeit"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Die Übungen zu Beginn des Buches können zwei bis drei Minuten lang am Klavier geübt werden. Die gehaltenen Noten entwickeln die Unabhängigkeit der Finger. Die Finger, die die ganzen Noten halten, bleiben während der gesamten Dauer bis zum Tastenboden gedrückt."
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Klang und Geschmeidigkeit",
+          "text": "Langsam und geschmeidig spielen, die Finger tief in die Tasten senken und auf einen runden, vollen Klang achten."
+        }
+      ]
+    },
+    "methode-de-travail": {
+      "title": "Übungsmethode",
+      "summary": "Die angegebenen Artikulationen abwechseln; geschmeidig bleiben und niemals verkrampfen.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Drei Artikulationsarten"
+        },
+        {
+          "kind": "list",
+          "ordered": true,
+          "items": [
+            "Legato–Louré: die Noten binden und jeden Anschlag sanft hervorheben.",
+            "Fingerstaccato – abgesetzte Noten.",
+            "Legatissimo – sehr gebundene Noten."
+          ]
+        },
+        {
+          "kind": "paragraph",
+          "text": "Langsam und locker üben, dabei den Klang aufmerksam hören. Die Finger gekrümmt und leicht über der Tastatur halten. Jede Taste tief anschlagen, ohne sie hart zu berühren. Handgelenk und Arm vollständig locker lassen."
+        }
+      ]
+    },
+    "tenues-deux-mains": {
+      "title": "Gehaltene Noten — Beide Hände",
+      "summary": "Im 4/4-Takt hält jede Hand eine ganze Note vier Schläge lang und spielt zugleich mit den anderen Fingern den wiederholten Ton. Den gehaltenen Finger wie notiert gedrückt lassen.",
+      "practiceTips": [
+        "In jeder Hand eine ganze Note vier Schläge lang halten.",
+        "Nach der Achtelpause den wiederholten Ton mit den anderen Fingern gleichmäßig spielen; den gehaltenen Finger nicht loslassen."
+      ]
+    },
+    "tenues-grandes-mains": {
+      "title": "Ausgehaltene Töne — Nur für große Hände",
+      "summary": "Nur für große Hände. In jeder Hand hält der Daumen eine ganze Note, während die übrigen Finger wiederholt eine Note im Sextabstand spielen. Die sechs gedruckten Takte üben; „etc.“ kennzeichnet gekürzte Stellen des Musters. Die Hand nie überdehnen.",
+      "practiceTips": [
+        "Gedruckten Tönen und Schlüsseln folgen; der Schlüssel wechselt im Verlauf der Übung.",
+        "Ganze Note gedrückt halten und die Wiederholungen locker spielen."
+      ]
+    },
+    "conseils-gammes": {
+      "title": "Tonleitern üben",
+      "summary": "Die beiden Daumenpositionen jeder Tonleiter auswendig lernen. Sie bestimmen den Anfangsfinger und die Reihenfolge der Dreier- und Vierergruppen.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Fingersatzregeln dieser Methode"
+        },
+        {
+          "kind": "list",
+          "ordered": true,
+          "items": [
+            "Der Daumen bleibt auf weißen Tasten.",
+            "Beginnt die Tonleiter auf einer weißen Taste, startet die rechte Hand mit dem Daumen und die linke mit dem kleinen Finger. In H-Dur und h-Moll beginnt die linke Hand stattdessen mit Finger 4, damit der Daumen das F♯ vermeidet.",
+            "Beginnt die Tonleiter auf einer schwarzen Taste, die Hand so setzen, dass der Daumen die erste folgende weiße Taste spielt.",
+            "Drei- und Vierergruppen abwechseln. Die Reihenfolge kann umgekehrt werden, damit der Daumen keine schwarzen Tasten berührt: rechts 123 1234 123 oder 1234 123 1234; links 321 4321 321."
+          ]
+        },
+        {
+          "kind": "paragraph",
+          "text": "Langsam und mit getrennten Händen beginnen. Bei mp legato spielen, Tasten vollständig niederdrücken und den Daumen geschmeidig verschieben. Beim Zusammenspiel die entsprechenden Töne genau gleichzeitig anschlagen."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Für gleichmäßigen Klang und ohne auf den Daumen zu stützen, in Dreier- oder Vierergruppen üben, wie auf der gedruckten Seite 50."
+        }
+      ]
+    },
+    "rhythm-syncopation": {
+      "title": "Rhythmus und Synkopen",
+      "summary": "Beginne langsam und steigere das Tempo nach und nach. Halte dich genau an die angegebenen Rhythmen.",
+      "theoryBlocks": [
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Synkopen",
+          "text": "Betone jede Synkope kräftig und werde vor allem nicht schneller."
+        }
+      ]
+    },
+    "p24-gamme-do-majeur": {
+      "title": "C-Dur-Tonleiter",
+      "summary": "Vorübungen (je 4× wiederholen), Tonleiter über 2 Oktaven im Einklang, Terzen, Dezimen, Sexten und Kadenzen."
+    },
+    "p24-gamme-la-mineur": {
+      "title": "a-Moll-Tonleiter",
+      "summary": "Harmonisch Moll (erhöhte 7. Stufe): Vorübungen, Tonleiter über 2 Oktaven, Terzen, Dezimen, Sexten und Kadenzen. Leitton gis beachten."
+    },
+    "p25-gamme-sol-majeur": {
+      "title": "G-Dur-Tonleiter",
+      "summary": "Vorübungen (je 4× wiederholen), Tonleiter über 2 Oktaven im Einklang, Terzen, Dezimen, Sexten und Kadenzen."
+    },
+    "p25-gamme-mi-mineur": {
+      "title": "e-Moll-Tonleiter",
+      "summary": "Harmonisch Moll (erhöhte 7. Stufe): Vorübungen, Tonleiter über 2 Oktaven, Terzen, Dezimen, Sexten und Kadenzen. Leitton dis beachten."
+    },
+    "p26-gamme-re-majeur": {
+      "title": "D-Dur-Tonleiter",
+      "summary": "Vorübungen (je 4× wiederholen), Tonleiter über 2 Oktaven im Einklang, Terzen, Dezimen, Sexten und Kadenzen."
+    },
+    "p26-gamme-si-mineur": {
+      "title": "h-Moll-Tonleiter",
+      "summary": "Harmonisch Moll (erhöhte 7. Stufe): Vorübungen, Tonleiter über 2 Oktaven, Terzen, Dezimen, Sexten und Kadenzen. Leitton ais beachten; linke Hand beginnt mit dem 4. Finger."
+    },
+    "p27-gamme-la-majeur": {
+      "title": "A-Dur-Tonleiter",
+      "summary": "Vorübungen (je 4× wiederholen), Tonleiter über 2 Oktaven im Einklang, Terzen, Dezimen, Sexten und Kadenzen."
+    },
+    "p27-gamme-fa-diese-mineur": {
+      "title": "fis-Moll-Tonleiter",
+      "summary": "Harmonisch Moll (erhöhte 7. Stufe): Vorübungen, Tonleiter über 2 Oktaven, Terzen, Dezimen, Sexten und Kadenzen. Leitton eis beachten; Beginn auf schwarzen Tasten."
+    },
+    "p28-gamme-mi-majeur": {
+      "title": "E-Dur-Tonleiter",
+      "summary": "Vorübungen (je 4× wiederholen), Tonleiter über 2 Oktaven im Einklang, Terzen, Dezimen, Sexten und Kadenzen."
+    },
+    "p28-gamme-ut-diese-mineur": {
+      "title": "cis-Moll-Tonleiter",
+      "summary": "Harmonisch Moll (erhöhte 7. Stufe): Vorübungen, Tonleiter über 2 Oktaven, Terzen, Dezimen, Sexten und Kadenzen. Leitton his beachten; Beginn auf schwarzen Tasten."
+    },
+    "p29-gamme-si-majeur": {
+      "title": "H-Dur-Tonleiter (oder Ces-Dur)",
+      "summary": "Vorübungen (je 4× wiederholen), Tonleiter über 2 Oktaven im Einklang, Terzen, Dezimen, Sexten und Kadenzen. Linke Hand beginnt mit dem 4. Finger. Enharmonisch mit Ces-Dur; Kadenz auf PDF S. 30."
+    },
+    "p30-gamme-sol-diese-mineur": {
+      "title": "gis-Moll-Tonleiter (oder as-Moll)",
+      "summary": "Harmonisch Moll (erhöhte 7. Stufe): Vorübungen, Tonleiter über 2 Oktaven, Terzen, Dezimen, Sexten und Kadenzen. Doppelkreuz fisis (Fx) beachten. Enharmonisch mit as-Moll."
+    },
+    "p31-gamme-sol-bemol-majeur": {
+      "title": "Ges-Dur-Tonleiter (oder Fis-Dur)",
+      "summary": "Vorübungen (je 4× wiederholen), Tonleiter über 2 Oktaven im Einklang, Terzen, Dezimen, Sexten und Kadenzen. Enharmonisch mit Fis-Dur (6 b / 6 #); Kadenz auf PDF S. 32."
+    },
+    "p32-gamme-mi-bemol-mineur": {
+      "title": "es-Moll-Tonleiter (oder dis-Moll)",
+      "summary": "Harmonisch Moll (erhöhte 7. Stufe): Vorübungen, Tonleiter über 2 Oktaven, Terzen, Dezimen, Sexten und Kadenzen. Auflösungszeichen d (D♮) beachten. Enharmonisch mit dis-Moll."
+    },
+    "p33-gamme-re-bemol-majeur": {
+      "title": "Des-Dur-Tonleiter (oder Cis-Dur)",
+      "summary": "Vorübungen (je 4× wiederholen), Tonleiter über 2 Oktaven im Einklang, Terzen, Dezimen, Sexten und Kadenzen. Enharmonisch mit Cis-Dur (5 b / 5 #); Kadenz auf PDF S. 34."
+    },
+    "p34-gamme-si-bemol-mineur": {
+      "title": "b-Moll-Tonleiter (oder ais-Moll)",
+      "summary": "Harmonisch Moll (erhöhte 7. Stufe): Vorübungen, Tonleiter über 2 Oktaven, Terzen, Dezimen, Sexten und Kadenzen. Auflösungszeichen a (A♮) beachten. Enharmonisch mit ais-Moll."
+    },
+    "p16-poignet-decontraction-guide": {
+      "title": "Theorie — Handgelenk entspannen",
+      "summary": "3-Schritt-Anleitung für vertikales Fallenlassen und Pedal.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Handgelenkslockerung durch Entspannung"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Das natürliche Gewicht von Arm und Hand erzeugt ohne Verkrampfung einen vollen Klang."
+        },
+        {
+          "kind": "list",
+          "ordered": true,
+          "items": [
+            "Arm anheben, das Handgelenk bleibt völlig entspannt.",
+            "Arm und Hand durch ihr Eigengewicht fallen lassen.",
+            "Nach dem Anschlag sinkt das Handgelenk geschmeidig unter die Klaviatur."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Pedalhinweis",
+          "text": "Beim Anheben der Hand das Pedal treten und exakt beim Anschlag des nächsten Akkords lösen."
+        }
+      ]
+    },
+    "p16-decontraction-1": {
+      "title": "Entspannung — Nr. 1",
+      "summary": "Langsame Ganze im 2/2-Takt (C–G–C) auf 4 Zählzeiten."
+    },
+    "p16-decontraction-2-3": {
+      "title": "Entspannung — Nr. 2–3",
+      "summary": "Terzen (2/2) und Oktaven (4/4) mit Pedalhinweisen."
+    },
+    "p16-decontraction-4": {
+      "title": "Entspannung — Nr. 4 (A)",
+      "summary": "2/4: erste Note betonen, zweite mit dem Handgelenk abheben. Fingersätze B, C, D."
+    },
+    "p16-decontraction-5": {
+      "title": "Entspannung — Nr. 5",
+      "summary": "2/4: Dreiergruppen legato–staccato (Fingersätze A/B)."
+    },
+    "p16-decontraction-6": {
+      "title": "Entspannung — Nr. 6 (A)",
+      "summary": "2/4: gebundene und abgehobene Terzen (alternativ B)."
+    },
+    "p17-poignet-rebondissement-guide": {
+      "title": "Theorie — Rückprall (Staccato)",
+      "summary": "2-Schritt-Anleitung für federndes Staccato aus dem Handgelenk.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Handgelenkslockerung durch Rückprall (Staccato)"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Übt einen präzisen, elastischen Staccato-Anschlag aus dem Handgelenk bei ruhigem Arm."
+        },
+        {
+          "kind": "list",
+          "ordered": true,
+          "items": [
+            "Die Hand fast senkrecht über der Taste halten, den Unterarm etwas höher als gewöhnlich.",
+            "Die Hand schnell und locker fallen lassen; sofort nach dem Anschlag prallt sie in die Ausgangslage zurück."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Tempo und Leichtigkeit",
+          "text": "Sehr langsam beginnen und erst bei lockerem Rückprall in den Vite/Plus-vite-Takten beschleunigen (pp leggiero)."
+        }
+      ]
+    },
+    "p17-rebondissement-1": {
+      "title": "Rückprall — Nr. 1",
+      "summary": "Sehr langsam im 4/4-Takt: Staccatissimo-32stel mit Pausen."
+    },
+    "p17-rebondissement-2": {
+      "title": "Rückprall — Nr. 2",
+      "summary": "2/3/4 betonte 32stel plus Vite pp leggiero."
+    },
+    "p17-rebondissement-3": {
+      "title": "Rückprall — Nr. 3",
+      "summary": "Staccatissimo-Terzen (1/2/3/5) mit Plus vite pp."
+    },
+    "p17-rebondissement-4": {
+      "title": "Rückprall — Nr. 4",
+      "summary": "Staccatissimo-Oktaven (1/2/3/5) mit Plus vite pp."
+    },
+    "p18-passage-pouce-guide": {
+      "title": "Theorie — Daumenuntersatz",
+      "summary": "C–D–E–F-Abbildungen zu Daumengleiten und Handgelenksdrehung.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Der Daumenuntersatz und die Beweglichkeit des Handgelenks"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Grundlage für Tonleitern und Arpeggien in zwei Teilbewegungen (C–D–E–F)."
+        },
+        {
+          "kind": "list",
+          "ordered": true,
+          "items": [
+            "Gleiten des Daumens unter der Hand, wobei Finger und Ellbogen als Drehpunkt dienen.",
+            "Drehung des Handgelenks um den Daumen: beim Anschlag von F richtet es sich rasch auf, sodass der 2. Finger bereit über G liegt."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "3. und 4. Finger",
+          "text": "Die Bewegung unter dem 3. Finger entspricht exakt dem Untersatz unter dem 4. Finger."
+        }
+      ]
+    },
+    "p19-glissement-3doigts-1": {
+      "title": "Daumengleiten (3 Finger) — Nr. 1",
+      "summary": "Cis–Dis halten, Daumen staccatissimo über 4 wiederholte Takte."
+    },
+    "p19-glissement-3doigts-2-7": {
+      "title": "Daumengleiten (3 Finger) — Nr. 2–7",
+      "summary": "Gehaltene Zweiklänge im 3/4-Takt; 2–3× wiederholen."
+    },
+    "p19-glissement-3doigts-8": {
+      "title": "Daumengleiten (3 Finger) — Nr. 8",
+      "summary": "Achteltriolen im 3/4-Takt von Cis–Dis zu weißen Tasten."
+    },
+    "p19-glissement-3doigts-9": {
+      "title": "Daumengleiten (3 Finger) — Nr. 9",
+      "summary": "Achteltriolen im 3/4-Takt zu Des–Es."
+    },
+    "p19-glissement-variantes-8-9": {
+      "title": "Varianten zu Nr. 8 und 9",
+      "summary": "Wiederholte 16tel im 2/4-Takt für flüssiges Gleiten."
+    },
+    "p20-glissement-4doigts-1-4": {
+      "title": "Daumengleiten (4 Finger) — Nr. 1–4",
+      "summary": "Gehaltene Dreiklänge im 3/4-Takt (3# bis 3b); 2–3× wiederholen."
+    },
+    "p20-glissement-4doigts-5": {
+      "title": "Daumengleiten (4 Finger) — Nr. 5",
+      "summary": "16tel im 3/4-Takt von 3 Kreuzen zu 1 Kreuz."
+    },
+    "p20-glissement-4doigts-6": {
+      "title": "Daumengleiten (4 Finger) — Nr. 6",
+      "summary": "16tel im 3/4-Takt von weißen Tasten zu 1 und 3 b."
+    },
+    "p21-glissement-4doigts-7-8": {
+      "title": "Daumengleiten (4 Finger) — Nr. 7–8",
+      "summary": "16tel im 2/4-Takt mit 3×, 3×, 2× Wiederholungen."
+    },
+    "p21-rotation-poignet-1-3": {
+      "title": "Handgelenksdrehung — Nr. 1–3",
+      "summary": "Gehaltener Daumen im 3/4-Takt mit Staccatissimo-Übergriff."
+    },
+    "p21-rotation-poignet-4": {
+      "title": "Handgelenksdrehung — Nr. 4",
+      "summary": "Achtel um den Daumen im 3/4-Takt mit 2× Wiederholungen."
+    },
+    "p21-rotation-poignet-5": {
+      "title": "Handgelenksdrehung — Nr. 5",
+      "summary": "16tel im 4/4-Takt, erster Takt 2× wiederholt."
+    },
+    "p22-recap-1": {
+      "title": "Zusammenfassung — Nr. 1 (A, Legato)",
+      "summary": "Legato-Studie im 4/4-Takt. Varianten B/C mit „etc.“ nicht erweitert."
+    },
+    "p22-recap-2": {
+      "title": "Zusammenfassung — Nr. 2 (A)",
+      "summary": "4 lange Drucktakte (10/4, 12/4, 10/4, 12/4). Varianten B–E „etc.“"
+    },
+    "p22-recap-3": {
+      "title": "Zusammenfassung — Nr. 3 (A)",
+      "summary": "12/8 im Bassschlüssel (LH gedruckt, RH +8va); Takt 1 4×. B „etc.“"
+    },
+    "p22-recap-4": {
+      "title": "Zusammenfassung — Nr. 4",
+      "summary": "16 Takte 16tel im 2/4-Takt für beide Hände."
+    },
+    "p22-recap-5": {
+      "title": "Zusammenfassung — Nr. 5",
+      "summary": "8 Takte im 2/4-Takt im Bassschlüssel (LH gedruckt, RH +8va)."
+    },
+    "p35-gamme-la-bemol-majeur": {
+      "title": "As-Dur-Tonleiter",
+      "summary": "Vorübungen (je 4×), Tonleiter über 2 Oktaven, Terzen, Dezimen, Sexten und Kadenzen. 4 b; Kadenz auf PDF S. 36."
+    },
+    "p36-gamme-fa-mineur": {
+      "title": "f-Moll-Tonleiter",
+      "summary": "Harmonisch Moll (erhöhte 7. Stufe): Vorübungen, 2 Oktaven, Terzen, Dezimen, Sexten und Kadenzen. Leitton e♮ beachten."
+    },
+    "p37-gamme-mi-bemol-majeur": {
+      "title": "Es-Dur-Tonleiter",
+      "summary": "Vorübungen (je 4×), Tonleiter über 2 Oktaven, Terzen, Dezimen, Sexten und Kadenzen. 3 b; Kadenz auf PDF S. 38."
+    },
+    "p38-gamme-ut-mineur": {
+      "title": "c-Moll-Tonleiter",
+      "summary": "Harmonisch Moll (erhöhte 7. Stufe): Vorübungen, 2 Oktaven, Terzen, Dezimen, Sexten und Kadenzen. Leitton h♮ beachten."
+    },
+    "p39-gamme-si-bemol-majeur": {
+      "title": "B-Dur-Tonleiter",
+      "summary": "Vorübungen (je 4×), Tonleiter über 2 Oktaven, Terzen, Dezimen, Sexten und Kadenzen. 2 b; Kadenz auf PDF S. 40."
+    },
+    "p40-gamme-sol-mineur": {
+      "title": "g-Moll-Tonleiter",
+      "summary": "Harmonisch Moll (erhöhte 7. Stufe): Vorübungen, 2 Oktaven, Terzen, Dezimen, Sexten und Kadenzen. Leitton fis beachten."
+    },
+    "p41-gamme-fa-majeur": {
+      "title": "F-Dur-Tonleiter",
+      "summary": "Vorübungen (je 4×), Tonleiter über 2 Oktaven, Terzen, Dezimen, Sexten und Kadenzen. 1 b; r. H. 1-2-3-4-1; Kadenz auf PDF S. 42."
+    },
+    "p42-gamme-re-mineur": {
+      "title": "d-Moll-Tonleiter",
+      "summary": "Harmonisch Moll (erhöhte 7. Stufe): Vorübungen, 2 Oktaven, Terzen, Dezimen, Sexten und Kadenzen. Leitton cis beachten."
+    },
+    "p43-formules-contraire": {
+      "title": "Tonleiterformel Nr. 1 — Gegenbewegung",
+      "summary": "Gegenbewegung in der Oktave sowie kurze Incipits (etc.) in Terzen und Sexten (8va)."
+    },
+    "p43-formules-2-octaves": {
+      "title": "Tonleiterformel Nr. 2 — Zwei Oktaven (2/4)",
+      "summary": "C-Dur über zwei Oktaven in Parallelbewegung (l. H. eine Oktave tiefer), 2/4 Achtel."
+    },
+    "p43-formules-3-octaves": {
+      "title": "Tonleiterformel Nr. 3 — Drei Oktaven (6/8)",
+      "summary": "C-Dur über drei Oktaven in Parallelbewegung, 6/8 Achtel."
+    },
+    "p43-formules-4-octaves": {
+      "title": "Tonleiterformel Nr. 4 — Vier Oktaven (2/4)",
+      "summary": "C-Dur über vier Oktaven in Parallelbewegung, 2/4 Sechzehntel (mit 8va)."
+    },
+    "p44-gammes-fusees": {
+      "title": "Raketentonleitern (Gammes fusées, Nr. 5–7)",
+      "summary": "Ein- und zweioktavige Raketentonleitern mit Zweiunddreißigstel-Läufen; Nr. 7 mit drei Schlussfingersätzen (1, 2, 3)."
+    },
+    "p44-preparation-chromatique": {
+      "title": "Vorbereitung auf chromatische Tonleitern (A–F)",
+      "summary": "Sechs kurze Wiederholungsübungen (A–F) zu den zwei Hauptfingersätzen der Chromatik (Fingersatz a notiert)."
+    },
+    "p45-chromatique-unisson": {
+      "title": "Chromatische Tonleiter Nr. 1 — Oktave",
+      "summary": "Zweioktavige chromatische Tonleiter im 6/8-Takt in Oktaven (Fingersatz a)."
+    },
+    "p45-chromatique-10me-maj": {
+      "title": "Chromatische Tonleiter Nr. 2 — Große Dezime",
+      "summary": "Zweioktavige chromatische Tonleiter in großen Dezimen (r. H. e¹, l. H. c)."
+    },
+    "p45-chromatique-10me-min": {
+      "title": "Chromatische Tonleiter Nr. 3 — Kleine Dezime",
+      "summary": "Zweioktavige chromatische Tonleiter in kleinen Dezimen (r. H. es¹, l. H. c)."
+    },
+    "p46-chromatique-6te-maj": {
+      "title": "Chromatische Tonleiter Nr. 4 — Große Sexte (c¹ / E)",
+      "summary": "Chromatische Tonleiter „6te majeure“ (gedruckte Umkehrung der gr. Terz: r. H. c¹, l. H. e)."
+    },
+    "p46-chromatique-6te-min": {
+      "title": "Chromatische Tonleiter Nr. 5 — Kleine Sexte (c¹ / Es)",
+      "summary": "Chromatische Tonleiter „6te mineure“ (gedruckte Umkehrung der kl. Terz: r. H. c¹, l. H. es)."
+    },
+    "p46-chromatique-contraire": {
+      "title": "Chromatische Tonleiter Nr. 6 — Gegenbewegung",
+      "summary": "Chromatische Tonleiter in Gegenbewegung über zwei Oktaven ab c¹."
+    },
+    "p47-arpeges-prep-1": {
+      "title": "Vorübung für Arpeggien Nr. 1",
+      "summary": "Daumenuntersatz wie bei den Tonleitern, jedoch weiter (E-Dur / C-Dur, 3/4)."
+    },
+    "p47-arpeges-prep-2": {
+      "title": "Vorübung für Arpeggien Nr. 2",
+      "summary": "Nur für große Hände — jede Hand einzeln üben (3/4)."
+    },
+    "p47-arpeges-prep-3": {
+      "title": "Vorübung für Arpeggien Nr. 3",
+      "summary": "Von Langsam (3/4, f/mp) zu Schneller (4/4, 2×)."
+    },
+    "p48-arpeges-prep-4": {
+      "title": "Vorübung für Arpeggien Nr. 4",
+      "summary": "Daumenuntersatz in G-Dur und Es-Dur (3/4 bis 4/4)."
+    },
+    "p48-arpeges-prep-5": {
+      "title": "Vorübung für Arpeggien Nr. 5",
+      "summary": "Achtelsequenz in C-Dur (4/4)."
+    },
+    "p48-arpeges-prep-6": {
+      "title": "Vorübung für Arpeggien Nr. 6",
+      "summary": "Gebrochene Dreiklänge auf- und abwärts in C-Dur (2 Systeme)."
+    },
+    "p49-arpeges-speciaux-1": {
+      "title": "Spezialübung Nr. 1 (Grundstellung)",
+      "summary": "Auf jedes Arpeggio anwenden: Langsam (3/4), Sehr mäßig (3/4), Ziemlich lebhaft (4/4). Zusammen gespielt liegt die l. H. eine Oktave tiefer."
+    },
+    "p49-arpeges-speciaux-2": {
+      "title": "Spezialübung Nr. 2 (Grundstellung)",
+      "summary": "Auf jedes Arpeggio anwenden: Langsam (3/4), Sehr mäßig (3/4), Ziemlich lebhaft (4/4). Zusammen gespielt liegt die l. H. eine Oktave tiefer."
+    },
+    "p49-arpeges-speciaux-3": {
+      "title": "Spezialübung Nr. 3 (1. Umkehrung)",
+      "summary": "Auf jedes Arpeggio anwenden: Langsam (3/4), Sehr mäßig (3/4), Ziemlich lebhaft (4/4). Zusammen gespielt liegt die l. H. eine Oktave tiefer."
+    },
+    "p50-arpeges-speciaux-4": {
+      "title": "Spezialübung Nr. 4 (1. Umkehrung)",
+      "summary": "Auf jedes Arpeggio anwenden: Langsam (3/4), Sehr mäßig (3/4), Ziemlich lebhaft (4/4). Zusammen gespielt liegt die l. H. eine Oktave tiefer."
+    },
+    "p50-arpeges-speciaux-5": {
+      "title": "Spezialübung Nr. 5 (2. Umkehrung)",
+      "summary": "Auf jedes Arpeggio anwenden: Langsam (3/4), Sehr mäßig (3/4), Ziemlich lebhaft (4/4). Zusammen gespielt liegt die l. H. eine Oktave tiefer."
+    },
+    "p50-arpeges-speciaux-6": {
+      "title": "Spezialübung Nr. 6 (2. Umkehrung)",
+      "summary": "Auf jedes Arpeggio anwenden: Langsam (3/4), Sehr mäßig (3/4), Ziemlich lebhaft (4/4). Zusammen gespielt liegt die l. H. eine Oktave tiefer."
+    },
+    "p51-arpeges-regles-doigtes": {
+      "title": "Theorie — Allgemeine Fingersatzregeln für Arpeggien",
+      "summary": "Daumenregeln für rechte und linke Hand aus der Arpeggien-Übersicht.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Allgemeine Fingersatzregeln"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Für alle Dur- und Moll-Arpeggien über zwei Oktaven gelten zwei Grundregeln:"
+        },
+        {
+          "kind": "list",
+          "ordered": true,
+          "items": [
+            "Rechte Hand: Daumen (1) auf die erste weiße Taste setzen.",
+            "Linke Hand: Daumen (1) auf die letzte weiße Taste setzen (auf die erste, wenn es nur eine gibt)."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Übehinweis",
+          "text": "In den Tabellen spielt die linke Hand eine Oktave tiefer als notiert."
+        }
+      ]
+    },
+    "p51-tableau-majeurs-fond": {
+      "title": "Dur-Arpeggien-Tabelle — Grundstellung",
+      "summary": "Alle 12 Dur-Tonarten über 2 Oktaven (l. H. eine Oktave tiefer)."
+    },
+    "p51-tableau-majeurs-1er": {
+      "title": "Dur-Arpeggien-Tabelle — 1. Umkehrung",
+      "summary": "Alle 12 Dur-Tonarten über 2 Oktaven (l. H. eine Oktave tiefer)."
+    },
+    "p51-tableau-majeurs-2e": {
+      "title": "Dur-Arpeggien-Tabelle — 2. Umkehrung",
+      "summary": "Alle 12 Dur-Tonarten über 2 Oktaven (l. H. eine Oktave tiefer)."
+    },
+    "p52-tableau-mineurs-fond": {
+      "title": "Moll-Arpeggien-Tabelle — Grundstellung",
+      "summary": "Alle 12 Moll-Tonarten über 2 Oktaven (l. H. eine Oktave tiefer)."
+    },
+    "p52-tableau-mineurs-1er": {
+      "title": "Moll-Arpeggien-Tabelle — 1. Umkehrung",
+      "summary": "Alle 12 Moll-Tonarten über 2 Oktaven (l. H. eine Oktave tiefer)."
+    },
+    "p52-tableau-mineurs-2e": {
+      "title": "Moll-Arpeggien-Tabelle — 2. Umkehrung",
+      "summary": "Alle 12 Moll-Tonarten über 2 Oktaven (l. H. eine Oktave tiefer)."
+    },
+    "p53-arp7-prep-1-fond": {
+      "title": "Dominantseptakkord-Arpeggien — I (Grundstellung)",
+      "summary": "Sehr langsam, Hände getrennt auf G7 (6/8)."
+    },
+    "p53-arp7-prep-1-1er": {
+      "title": "Dominantseptakkord-Arpeggien — I (1. Umkehrung)",
+      "summary": "Sehr langsam, Hände getrennt auf G7 (6/8)."
+    },
+    "p54-arp7-prep-1-2e": {
+      "title": "Dominantseptakkord-Arpeggien — I (2. Umkehrung)",
+      "summary": "Sehr langsam, Hände getrennt auf G7 (6/8)."
+    },
+    "p54-arp7-prep-1-3e": {
+      "title": "Dominantseptakkord-Arpeggien — I (3. Umkehrung)",
+      "summary": "Sehr langsam, Hände getrennt auf G7 (6/8)."
+    },
+    "p54-arp7-prep-2-vite": {
+      "title": "Dominantseptakkord-Arpeggien — II (Schnell, zusammen)",
+      "summary": "Schnell (2/4, beide Hände): jeden Takt 2× über alle 4 Stellungen von G7."
+    },
+    "p55-tableau-arp7-dieses": {
+      "title": "Dominantsept-Tabelle — Kreuztonarten",
+      "summary": "C (G7), G (D7), D (A7), A (E7), E (B7), H/Ces (F#7): 3 Oktaven Grundstellung plus Anfänge der Umkehrungen (etc.)."
+    },
+    "p56-tableau-arp7-bemols": {
+      "title": "Dominantsept-Tabelle — B-Tonarten",
+      "summary": "Ges/Fis (Db7), Des/Cis (Ab7), As (Eb7), Es (Bb7), B (F7), F (C7): identisch in Moll."
+    },
+    "p06-rythme-01-06": {
+      "title": "Rhythmusübungen (1–6)",
+      "summary": "Sechs 4/4-Muster mit punktierten Achteln und Sechzehnteln; „etc.“-Verweise beibehalten."
+    },
+    "p06-rythme-07-12": {
+      "title": "Rhythmusübungen (7–12)",
+      "summary": "Sechs 2/4- und 4/4-Muster mit Achtel-/Sechzehntelwechseln und Arpeggien."
+    },
+    "p07-mesures-composees-13-19": {
+      "title": "Zusammengesetzte Taktarten (13–19)",
+      "summary": "Sieben Übungen in 6/8, 9/8 und 12/8 (Doppelscan PDF S. 9). Langsam beginnen."
+    },
+    "p07-syncopes-20-23": {
+      "title": "Synkopen (20–23)",
+      "summary": "Vier Synkopenübungen in 3/4, 4/4 und 6/8. Jede Synkope kräftig betonen und nicht eilen."
+    },
+    "p08-articulations-01-07": {
+      "title": "Artikulationsübungen (1–7)",
+      "summary": "Chopin–Van de Velde-Lage (E–F#–G#–A#–B) mit Legatissimo und Staccato (Doppelscan PDF S. 10)."
+    },
+    "p08-legato-staccato-08-11": {
+      "title": "Legato–Staccato (8–11)",
+      "summary": "Vier Studien in E-Dur (4/4 und 12/8) mit Bögen, Staccato und Akzenten; „%“-Takte ausgeschrieben."
+    },
+    "p11-articulations-12-15": {
+      "title": "Artikulationsübungen Forts. (12–15)",
+      "summary": "Fortsetzung in C-Dur mit 12/8-Wiederholungen und Sechzehntel-Kontrasten."
+    },
+    "p12-trille-01-06": {
+      "title": "Trillervorbereitung (1–6)",
+      "summary": "Sechs zweistimmige Übungen mit Haltetönen und beweglichen Trillerfingern."
+    },
+    "p12-trille-07": {
+      "title": "Trillervorbereitung (7)",
+      "summary": "Durchgehende Sechzehntelstudie mit chromatischen Wechselnoten durch C-Dur."
+    },
+    "p13-exercice-type-trille": {
+      "title": "Musterübung für Fingerfreiheit und Triller",
+      "summary": "Abwechselnd üben: mf sehr mäßig, staccato etwas schneller, p legato schnell."
+    },
+    "p13-variantes-trille-a-f": {
+      "title": "Varianten A–F und Fingerwechsel-Triller",
+      "summary": "Sechs Rhythmusvarianten und vier Trillerübungen mit Fingerwechsel."
+    },
+    "p14-echange-doigts-01-02": {
+      "title": "Fingerwechsel (1–2)",
+      "summary": "Zwei Fingerwechselübungen in 12/8 und 6/8 samt Varianten A–F."
+    },
+    "p14-echange-doigts-03-06": {
+      "title": "Fingerwechsel (3–6)",
+      "summary": "Vier symmetrische 4/4-Muster mit Varianten in 6/8 und 4/4."
+    },
+    "p15-notes-repetees-01-04": {
+      "title": "Tonrepetitionen (1–4)",
+      "summary": "Vier Repetitionsübungen mit alternativen Fingersätzen (A–C bei 1–3; A vollständig und B–F bei 4)."
+    },
+    "p15-notes-repetees-05-09": {
+      "title": "Tonrepetitionen (5–9)",
+      "summary": "Fünf Übungen in 6/8, 4/4, 9/8 und 3/4 sowie chromatische Zweierbindungen (Nr. 9)."
+    },
+    "p57-prep-tierces-1": {
+      "title": "Terzen-Vorbereitung — Üb. 1 (Stumme Noten)",
+      "summary": "Sehr langsam üben: stumme Noten halten, während die freien Finger Staccato-Terzen spielen; Fingersatz a) dann b)."
+    },
+    "p57-prep-tierces-2": {
+      "title": "Terzen-Vorbereitung — Üb. 2 (Modéré)",
+      "summary": "Stufenweise Doppelterzen im 4/4-Takt mit Fingersatz a) und b)."
+    },
+    "p58-prep-tierces-3ab": {
+      "title": "Terzen-Vorbereitung — Üb. 3a–3b (Triolen)",
+      "summary": "Üb. 3a (2/2 Vierteltriolen) und 3b (4/4 Achteltriolen) für gleichzeitigen Anschlag."
+    },
+    "p58-prep-tierces-4-5": {
+      "title": "Terzen-Vorbereitung — Üb. 4–5 (Achtel & Sechzehntel)",
+      "summary": "Auf- und absteigende Terzen in Achteln (Üb. 4) und Sechzehnteln (Üb. 5); l.H. eine Oktave tiefer."
+    },
+    "p58-prep-tierces-6": {
+      "title": "Terzen-Vorbereitung — Üb. 6a–6c (Rhythmusmuster)",
+      "summary": "Drei Rhythmusmuster 6a, 6b, 6c (mit etc.) zum Anwenden auf alle Terzen-Tonleitern."
+    },
+    "p59-tierces-majeures-dieses": {
+      "title": "Dur-Tonleitern in Terzen (C, G, D, A, E, H)",
+      "summary": "Sechs Dur-Tonleitern in Terzen (C, G, D, A, E, H) mit Originalfingersätzen."
+    },
+    "p60-tierces-majeures-bemols": {
+      "title": "Dur-Tonleitern in Terzen (Ges, Des, As, Es, B, F)",
+      "summary": "Sechs b-Dur-Tonleitern und F-Dur in Terzen (Ges, Des, As, Es, B, F)."
+    },
+    "p61-tierces-mineures-dieses": {
+      "title": "Moll-Tonleitern in Terzen (a, e, h, fis, cis, gis)",
+      "summary": "Sechs harmonische Moll-Tonleitern in Terzen (a, e, h, fis, cis, gis); Leitton und fisis beachten."
+    },
+    "p62-tierces-mineures-bemols": {
+      "title": "Moll-Tonleitern in Terzen (es, b, f, c, g, d)",
+      "summary": "Sechs harmonische Moll-Tonleitern in Terzen (es, b, f, c, g, d)."
+    },
+    "p63-chromatiques-tierces": {
+      "title": "Chromatische Terzen-Tonleitern (Üb. 1–2)",
+      "summary": "Chromatische große (Üb. 1) und kleine Terzen (Üb. 2) mit Daumen-/Zeigefinger-Gleitbewegung."
+    },
+    "p63-gammes-quartes": {
+      "title": "Quarten-Tonleitern (Üb. 3–5)",
+      "summary": "Diatonische (Üb. 3–4) und chromatische Quarten-Tonleiter (Üb. 5)."
+    },
+    "p64-sixtes-6-7": {
+      "title": "Sexten — Üb. 6–7 (Freier Fall, 2/4)",
+      "summary": "Sexten mit lockerem freiem Fall aus dem Handgelenk im 2/4-Takt."
+    },
+    "p64-sixtes-8-9": {
+      "title": "Sexten — Üb. 8–9 (Halte- & Repetitionsnoten)",
+      "summary": "Gehaltene und repetierte Sextenübungen (mit etc.)."
+    },
+    "p64-sixtes-10": {
+      "title": "Sexten — Üb. 10 (C-Dur-Tonleiter)",
+      "summary": "C-Dur-Tonleiter in Sexten für beide Hände."
+    },
+    "p65-staccato-tierces": {
+      "title": "Doppelgriffe staccato — Terzen (Üb. 1–3)",
+      "summary": "Staccato-Terzen: Handgelenksprall (32stel), Triolen und sehr schnelle pp-Achtel."
+    },
+    "p65-staccato-sixtes": {
+      "title": "Doppelgriffe staccato — Sexten (Üb. 4–6)",
+      "summary": "Staccato-Sexten: Handgelenksprall (32stel), Triolen und sehr schnelle pp-Achtel."
+    },
+    "p66-staccato-octaves": {
+      "title": "Doppelgriffe staccato — Oktaven (Üb. 7–9)",
+      "summary": "Staccato-Oktaven: l.H. in Üb. 7 zwei Oktaven tiefer; Triolen in Üb. 8–9."
+    },
+    "p66-gammes-octaves": {
+      "title": "Oktaven-Tonleitern (Üb. 10–11)",
+      "summary": "Oktaven-Tonleitern: C-Dur über 2 Oktaven (Üb. 10) und chromatisch (Üb. 11) mit 4. Finger auf Obertasten."
+    },
+    "p67-octaves-liees-1": {
+      "title": "Gebundene Oktaven — Daumenvorübung & Üb. 1",
+      "summary": "Daumengleit-Vorübung und Üb. 1 mit gehaltenem 5./4. Finger."
+    },
+    "p67-octaves-liees-2": {
+      "title": "Gebundene Oktaven — Üb. 2 (Modéré)",
+      "summary": "Stufenweise gebundene Oktaven und C-Dur-Oktaventonleiter."
+    },
+    "p68-octaves-liees-3": {
+      "title": "Gebundene Oktaven — Üb. 3 (Chromatisch, Modéré)",
+      "summary": "Chromatische gebundene Oktaven mit weichem 4–5-Wechsel."
+    },
+    "p68-octaves-liees-4": {
+      "title": "Gebundene Oktaven — Üb. 4 (Chromatische Tonleiter)",
+      "summary": "Chromatische Tonleiter über 2 Oktaven in gebundenen Oktaven (Bass–Violin–Bass)."
+    },
+    "p72-extension-1": {
+      "title": "Spreizung 1–2 / 5–4 · 4/4 (PDF 72)",
+      "summary": "Spiele die gedruckte Spreizungsfigur mit beiden Händen und halte Noten und Rhythmus ein.",
+      "practiceTips": [
+        "Übe jede Übung achtmal, wie im Beispiel auf Seite 3 gezeigt."
+      ]
+    },
+    "p76-extension-6-8": {
+      "title": "Spreizung 1–2 / 5–4 · 6/8 (PDF 76)",
+      "summary": "Spiele die gedruckte Spreizungsfigur mit beiden Händen und halte Noten und Rhythmus ein."
+    },
+    "p77-extension": {
+      "title": "Spreizung 1–2 / 5–4 · 4/4 (PDF 77)",
+      "summary": "Spiele die gedruckte Spreizungsfigur mit beiden Händen und halte Noten und Rhythmus ein."
+    },
+    "p79-extension": {
+      "title": "Spreizung 1–2 / 5–4 · 4/4 (PDF 79)",
+      "summary": "Spiele die gedruckte Spreizungsfigur mit beiden Händen und halte Noten und Rhythmus ein."
+    },
+    "p80-extension": {
+      "title": "Spreizung 1–3 / 5–3 · 6/8 (PDF 80)",
+      "summary": "Spiele die gedruckte Spreizungsfigur mit beiden Händen und halte Noten und Rhythmus ein."
+    },
+    "p82-extension": {
+      "title": "Spreizung 1–4 / 5–2 · 4/4 (PDF 82)",
+      "summary": "Spiele die gedruckte Spreizungsfigur mit beiden Händen und halte Noten und Rhythmus ein."
+    },
+    "p84-extension": {
+      "title": "Spreizung 1–5 / 5–1 · 4/4 (PDF 84)",
+      "summary": "Spiele die gedruckte Spreizungsfigur mit beiden Händen und halte Noten und Rhythmus ein."
+    },
+    "p78-extension": {
+      "title": "Spreizung 1–2 / 5–4 · 4/4 (PDF 78)",
+      "summary": "Spiele mit beiden Händen im Oktavabstand und halte den Schlusston zwei Schläge."
+    },
+    "p90-rapprochement-24": {
+      "title": "Zusammenziehen der Finger · 24",
+      "summary": "Spiele mit beiden Händen im Oktavabstand und halte den Schlusston zwei Schläge."
+    },
+    "p96-extension-32": {
+      "title": "Fortgeschrittene Spreizübungen · 32",
+      "summary": "Spiele mit beiden Händen im Oktavabstand und halte den Schlusston zwei Schläge."
+    },
+    "p96-extension-33": {
+      "title": "Fortgeschrittene Spreizübungen · 33",
+      "summary": "Spiele mit beiden Händen im Oktavabstand und halte den Schlusston zwei Schläge."
+    },
+    "p83-extension-12": {
+      "title": "Fingerspreizungen · 12",
+      "summary": "Spiele im Oktavabstand und halte den letzten Ton vier Schläge."
+    },
+    "p86-extension-17": {
+      "title": "Fingerspreizungen · 17",
+      "summary": "Spiele im Oktavabstand und halte den letzten Ton vier Schläge."
+    },
+    "p88-rapprochement-21": {
+      "title": "Zusammenziehen der Finger · 21",
+      "summary": "Spiele im Oktavabstand und halte den letzten Ton vier Schläge."
+    },
+    "p74-extension-2": {
+      "title": "Fingerspreizungen · 2",
+      "summary": "Spiele im Oktavabstand und halte den letzten Ton vier Schläge."
+    },
+    "p73-variations-sight-reading": {
+      "title": "Varianten und Blattspiel",
+      "theoryBlocks": [
+        {
+          "kind": "paragraph",
+          "text": "Sobald Rhythmen und Artikulationen vertraut sind, spiele die Übungen mit den gedruckten Varianten erneut. Lies beim ersten Durchspielen die Notennamen abwechselnd im Violin- und Bassschlüssel laut."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Übe ab Seite 25 die Varianten und spiele danach die ursprüngliche Fassung schneller."
+        }
+      ]
+    },
+    "p77-advice-plante": {
+      "title": "Rat von Francis Planté",
+      "theoryBlocks": [
+        {
+          "kind": "paragraph",
+          "text": "Gutes musikalisches Spiel erfordert sichere Technik. Der Anschlag des Pianisten formt den Klang, auch wenn das Klavier zunächst trocken und gleichförmig wirken mag."
+        }
+      ]
+    },
+    "p87-advice-legato": {
+      "title": "Runde Hand und Legato",
+      "theoryBlocks": [
+        {
+          "kind": "paragraph",
+          "text": "Halte die Hand rund und greife die Taste aus geringer Höhe an. Drücke sie ganz herunter und hebe den Finger erst mit dem nächsten Ton, damit das Legato fließt."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Halten Sie Tasten nur so lange wie nötig gedrückt, damit die Klänge nicht ineinanderfließen. — H. Parent"
+        }
+      ]
+    },
+    "p89-advice-finger-pads": {
+      "title": "Mit den Fingerkuppen spielen",
+      "theoryBlocks": [
+        {
+          "kind": "paragraph",
+          "text": "Halte die Hand locker und geschmeidig über der Klaviatur, die Finger gerundet. Schlage die Taste mittig mit der Fingerkuppe an, nicht mit dem Nagel. — Philipp"
+        }
+      ]
+    },
+    "p91-advice-attentive-study": {
+      "title": "Konzentriert üben",
+      "theoryBlocks": [
+        {
+          "kind": "paragraph",
+          "text": "Auch einfache Technikübungen verlangen Sorgfalt. Mechanische Fingerbewegungen ohne Aufmerksamkeit verschwenden Zeit. — Marmontel"
+        }
+      ]
+    },
+    "p93-advice-hand-isolation": {
+      "title": "Hände einzeln üben",
+      "theoryBlocks": [
+        {
+          "kind": "paragraph",
+          "text": "Bei schwierigen Spreizungen oder Kontraktionen übe jede Hand einzeln. Achte auf gleichmäßigen Anschlag und Klang."
+        }
+      ]
+    },
+    "p95-advice-weak-fingers": {
+      "title": "Schwächere Finger stärken",
+      "theoryBlocks": [
+        {
+          "kind": "paragraph",
+          "text": "Beim Techniküben solltest du stets die schwächeren Finger – den vierten und fünften – kräftigen und hoch anheben. Schlage dennoch niemals auf die Tasten: Kraft bedeutet nicht Härte. Man muss die Tastatur gewissermaßen „kneten“. — Paul Loyonnet"
+        }
+      ]
+    },
+    "p98-advice-difficult-extensions": {
+      "title": "Schwierige Dehnungen",
+      "theoryBlocks": [
+        {
+          "kind": "paragraph",
+          "text": "Übe schwierige Spreizungen langsam und ohne Anspannung. Höre beim ersten Ermüdungszeichen auf."
+        }
+      ]
+    },
+    "p101-advice-light-touch": {
+      "title": "Leichter Anschlag",
+      "theoryBlocks": [
+        {
+          "kind": "paragraph",
+          "text": "Starke Finger sollen die Tasten nicht wie Keulen treffen. Halte die Hand frei und den Anschlag federleicht."
+        }
+      ]
+    },
+    "p97-extension-34": {
+      "title": "Fortgeschrittene Spreizübungen · 34",
+      "summary": "Spiele im Oktavabstand und halte den letzten Ton vier Schläge."
+    },
+    "p89-rapprochement-22": {
+      "title": "Zusammenziehen der Finger · 22",
+      "summary": "Spiele mit beiden Händen im Oktavabstand und halte den Schlusston zwei Schläge."
+    },
+    "p93-rapprochement-28": {
+      "title": "Zusammenziehen der Finger · 28",
+      "summary": "Spiele im Oktavabstand und halte den letzten Ton vier Schläge."
+    },
+    "p98-extension-36": {
+      "title": "Fortgeschrittene Spreizübungen · 36",
+      "summary": "Spiele mit beiden Händen im Oktavabstand und halte den Schlusston zwei Schläge."
+    },
+    "p99-extension-37": {
+      "title": "Fortgeschrittene Spreizübungen · 37",
+      "summary": "Spiele mit beiden Händen im Oktavabstand und halte den Schlusston zwei Schläge."
+    },
+    "p71-staccato-legatissimo": {
+      "title": "Staccato · Legatissimo",
+      "summary": "Spiele links staccato, dann rechts legatissimo mit den Fingern dicht an den Tasten.",
+      "practiceTips": [
+        "Löse die Taste durch eine schnelle, präzise Fingerbewegung, unterstützt von einer sehr leichten Bewegung des Handgelenks. Der Arm bleibt ruhig und locker.",
+        "Etwas schneller spielen. Halte die Finger dicht an den Tasten und gleite gleichmäßig und ohne Ruck von einer Note zur nächsten."
+      ]
+    },
+    "p75-extension-3": {
+      "title": "Fingerspreizungen · 3",
+      "summary": "Spiele mit beiden Händen im Oktavabstand und halte den Schlusston zwei Schläge."
+    },
+    "p81-extension-9": {
+      "title": "Fingerspreizungen · 9",
+      "summary": "Spiele im Oktavabstand und halte den letzten Ton vier Schläge."
+    },
+    "p85-extension-15": {
+      "title": "Fingerspreizungen · 15",
+      "summary": "Spiele im Oktavabstand und halte den letzten Ton vier Schläge."
+    },
+    "p86-extension-18": {
+      "title": "Fingerspreizungen · 18",
+      "summary": "Spiele im Oktavabstand und halte den letzten Ton vier Schläge."
+    },
+    "p94-rapprochement-30": {
+      "title": "Zusammenziehen der Finger · 30",
+      "summary": "Spiele im Oktavabstand und halte den letzten Ton vier Schläge."
+    },
+    "p98-extension-35": {
+      "title": "Fortgeschrittene Spreizübungen · 35",
+      "summary": "Spiele im Oktavabstand und halte den letzten Ton vier Schläge."
+    },
+    "p100-doigts-faibles-38": {
+      "title": "Übungen für schwächere Finger · 38",
+      "summary": "Spiele mit beiden Händen im Oktavabstand und halte den Schlusston zwei Schläge."
+    },
+    "p81-extension-10": {
+      "title": "Fingerspreizungen · 10 (9/8)",
+      "summary": "Spiele im Oktavabstand und fasse die Achtel zu Dreiergruppen zusammen."
+    },
+    "p85-extension-16": {
+      "title": "Fingerspreizungen · 16 (6/8)",
+      "summary": "Spiele im Oktavabstand und fasse die Achtel zu Dreiergruppen zusammen."
+    },
+    "p88-rapprochement-20": {
+      "title": "Zusammenziehen der Finger · 20 (6/8)",
+      "summary": "Spiele im Oktavabstand und fasse die Achtel zu Dreiergruppen zusammen."
+    },
+    "p90-rapprochement-23": {
+      "title": "Zusammenziehen der Finger · 23 (6/8)",
+      "summary": "Spiele im Oktavabstand und fasse die Achtel zu Dreiergruppen zusammen."
+    },
+    "p87-extension-19": {
+      "title": "Fingerspreizungen · 19 (9/8)",
+      "summary": "Spiele im Oktavabstand und fasse die Achtel zu Dreiergruppen zusammen."
+    },
+    "p91-rapprochement-25": {
+      "title": "Zusammenziehen der Finger · 25 (12/8)",
+      "summary": "Spiele im Oktavabstand und fasse die Achtel zu Dreiergruppen zusammen."
+    },
+    "p94-rapprochement-29": {
+      "title": "Zusammenziehen der Finger · 29 (9/8)",
+      "summary": "Spiele im Oktavabstand und fasse die Achtel zu Dreiergruppen zusammen."
+    },
+    "p95-rapprochement-31": {
+      "title": "Zusammenziehen der Finger · 31 (4/4)",
+      "summary": "Spiele mit beiden Händen im Oktavabstand und halte den Schlusston zwei Schläge."
+    },
+    "p103-alterations-45": {
+      "title": "Versetzungszeichen · 45 (2/4)",
+      "summary": "Achte im selben Takt auf Kreuze und Auflösungszeichen."
+    },
+    "p103-alterations-44": {
+      "title": "Versetzungszeichen · 44 (2/4)",
+      "summary": "Achte beim Auf- und Abstieg auf die Position der Kreuze."
+    },
+    "p92-rapprochement-26": {
+      "title": "Zusammenziehen der Finger · 26 (6/8)",
+      "summary": "Spiele im Oktavabstand und fasse die Achtel zu Dreiergruppen zusammen."
+    },
+    "p92-rapprochement-27": {
+      "title": "Zusammenziehen der Finger · 27 (4/4)",
+      "summary": "Spiele im Oktavabstand und halte den letzten Ton vier Schläge."
+    },
+    "p100-doigts-faibles-39": {
+      "title": "Übungen für schwächere Finger · 39",
+      "summary": "Spiele mit beiden Händen im Oktavabstand und halte den Schlusston zwei Schläge."
+    },
+    "p83-extension-13": {
+      "title": "Fingerspreizungen · 13 (6/8)",
+      "summary": "Spiele im Oktavabstand und fasse die Achtel zu Dreiergruppen zusammen."
+    },
+    "p102-alterations-42": {
+      "title": "Versetzungszeichen · 42 (3/8)",
+      "summary": "Achte beim Auf- und Abstieg auf die Position der Kreuze."
+    },
+    "p102-alterations-43": {
+      "title": "Versetzungszeichen · 43 (9/8)",
+      "summary": "Achte im selben Takt auf Kreuze und Auflösungszeichen."
+    },
+    "p101-doigts-faibles-40": {
+      "title": "Übungen für schwächere Finger · 40",
+      "summary": "Gedruckter Ausschnitt aus Übung 40; „etc.“ kennzeichnet ausgelassene Musik. Keine Noten ergänzen."
+    },
+    "p101-doigts-faibles-41": {
+      "title": "Übungen für schwächere Finger · 41",
+      "summary": "Gedruckter Ausschnitt aus Übung 41; „etc.“ kennzeichnet ausgelassene Musik. Keine Noten ergänzen."
+    },
+    "p104-exercice-type": {
+      "title": "Musterübung",
+      "summary": "Gruppiere die Sechzehntel in Vierergruppen."
+    },
+    "p104-memoire-r01": {
+      "title": "Übungen aus dem Gedächtnis · PDF 104/1",
+      "summary": "Spiele die abgedruckten Abschnitte auswendig."
+    },
+    "p104-memoire-r02": {
+      "title": "Übungen aus dem Gedächtnis · PDF 104/2",
+      "summary": "Spiele die abgedruckten Abschnitte auswendig."
+    },
+    "p104-memoire-r03": {
+      "title": "Übungen aus dem Gedächtnis · PDF 104/3",
+      "summary": "Spiele die abgedruckten Abschnitte auswendig."
+    },
+    "p104-memoire-r04": {
+      "title": "Übungen aus dem Gedächtnis · PDF 104/4",
+      "summary": "Spiele die abgedruckten Abschnitte auswendig."
+    },
+    "p104-memoire-r05": {
+      "title": "Übungen aus dem Gedächtnis · PDF 104/5",
+      "summary": "Spiele die abgedruckten Abschnitte auswendig."
+    },
+    "p104-memoire-r06": {
+      "title": "Übungen aus dem Gedächtnis · PDF 104/6",
+      "summary": "Spiele die abgedruckten Abschnitte auswendig."
+    },
+    "p104-memoire-r07": {
+      "title": "Übungen aus dem Gedächtnis · PDF 104/7",
+      "summary": "Spiele die abgedruckten Abschnitte auswendig."
+    },
+    "p104-memoire-r08": {
+      "title": "Übungen aus dem Gedächtnis · PDF 104/8",
+      "summary": "Spiele die abgedruckten Abschnitte auswendig."
+    },
+    "p105-memoire-r04": {
+      "title": "Übungen aus dem Gedächtnis 13",
+      "summary": "Spiele die abgedruckten Abschnitte auswendig."
+    },
+    "p105-memoire-r01": {
+      "title": "Übungen aus dem Gedächtnis 10",
+      "summary": "Spiele die abgedruckten Abschnitte auswendig."
+    },
+    "p105-memoire-r02": {
+      "title": "Übungen aus dem Gedächtnis 11",
+      "summary": "Spiele die abgedruckten Abschnitte auswendig."
+    },
+    "p105-memoire-r03": {
+      "title": "Übungen aus dem Gedächtnis 12",
+      "summary": "Spiele die abgedruckten Abschnitte auswendig."
+    },
+    "p105-memoire-r05": {
+      "title": "Übungen aus dem Gedächtnis 14",
+      "summary": "Spiele die abgedruckten Abschnitte auswendig."
+    },
+    "p105-memoire-r06": {
+      "title": "Übungen aus dem Gedächtnis 15",
+      "summary": "Spiele die abgedruckten Abschnitte auswendig."
+    },
+    "p105-memoire-r07": {
+      "title": "Übungen aus dem Gedächtnis 16",
+      "summary": "Spiele die abgedruckten Abschnitte auswendig."
+    },
+    "p105-memoire-r08": {
+      "title": "Übungen aus dem Gedächtnis 17",
+      "summary": "Spiele die abgedruckten Abschnitte auswendig."
+    },
+    "p105-memoire-r09": {
+      "title": "Übungen aus dem Gedächtnis 18",
+      "summary": "Spiele die abgedruckten Abschnitte auswendig."
+    },
+    "p105-memoire-r10": {
+      "title": "Übungen aus dem Gedächtnis 19",
+      "summary": "Spiele die abgedruckten Abschnitte auswendig."
+    },
+    "p105-memoire-r11": {
+      "title": "Übungen aus dem Gedächtnis 20",
+      "summary": "Spiele die abgedruckten Abschnitte auswendig."
+    },
+    "p69-deplacements-octaves": {
+      "title": "Oktavverschiebungen",
+      "summary": "Spiele die Linie in Dreiergruppen und den Schlussakkord anschließend in der notierten Lage."
+    },
+    "p69-deplacements-accords": {
+      "title": "Akkordverschiebungen",
+      "summary": "Fasse die Töne paarweise zusammen und halte das Handgelenk locker, wenn die Hand die Lage wechselt."
+    },
+    "p70-accords-grandes-mains": {
+      "title": "Akkorde für große Hände",
+      "summary": "Spiele sehr langsam. Die linke Hand liegt zwei Oktaven unter der rechten. Halte den Arm locker und bereite während der Pause den nächsten Akkord vor."
+    },
+    "p70-accords-petites-mains": {
+      "title": "Akkorde für kleine Hände",
+      "summary": "Lasse bei jedem Akkord den tiefsten Ton weg. Die linke Hand spielt eine Oktave unter der rechten."
+    },
+    "p70-arpege-septieme-diminuee": {
+      "title": "Arpeggio des verminderten Septakkords",
+      "summary": "Spiele die Achtel in Dreiergruppen. Wiederhole die Passage und halte den Schlusston als halbe Note."
+    },
+    "p70-arpege-septieme-diminuee-02": {
+      "title": "Arpeggio des verminderten Septakkords · 2",
+      "summary": "Spiele die Achtel in Dreiergruppen und wiederhole nur den notierten Abschnitt einmal."
+    },
+    "p70-arpege-septieme-diminuee-03": {
+      "title": "Arpeggio des verminderten Septakkords · 3",
+      "summary": "Spiele die Achtel in Dreiergruppen und wiederhole nur den notierten Abschnitt einmal."
+    },
+    "p70-arpege-septieme-diminuee-04": {
+      "title": "Arpeggio des verminderten Septakkords · 4",
+      "summary": "Spiele die Achtel in Dreiergruppen und wiederhole nur den notierten Abschnitt einmal."
+    },
+    "p70-arpeges-mains-separees-01": {
+      "title": "Arpeggien mit getrennten Händen · 1",
+      "summary": "Spiele jede Hand einzeln. Wiederhole die sechs Dreiergruppen und halte anschließend die letzte halbe Note."
+    },
+    "p70-arpeges-mains-separees-02": {
+      "title": "Arpeggien mit getrennten Händen · 2",
+      "summary": "Spiele jede Hand einzeln. Spiele die Achtel in Dreiergruppen und wiederhole nur den notierten Abschnitt einmal."
+    },
+    "p70-arpeges-mains-separees-03": {
+      "title": "Arpeggien mit getrennten Händen · 3",
+      "summary": "Spiele jede Hand einzeln. Spiele die Achtel in Dreiergruppen und wiederhole nur den notierten Abschnitt einmal."
+    },
+    "p70-arpeges-mains-separees-04": {
+      "title": "Arpeggien mit getrennten Händen · 4",
+      "summary": "Spiele jede Hand einzeln. Spiele die Achtel in Dreiergruppen und wiederhole nur den notierten Abschnitt einmal."
+    },
+    "p70-arpeges-mains-separees-05": {
+      "title": "Arpeggien mit getrennten Händen · 5",
+      "summary": "Übe jede Hand einzeln. Fahre wie notiert chromatisch fort.",
+      "practiceTips": [
+        "Im Zweihandmodus spielt die rechte Hand den ersten Durchgang, die linke die Wiederholung und Schlussnote."
+      ]
+    },
+    "p70-arpeges-mains-separees-06": {
+      "title": "Arpeggien mit getrennten Händen · 6",
+      "summary": "Übe jede Hand einzeln. Fahre wie notiert chromatisch fort.",
+      "practiceTips": [
+        "Im Zweihandmodus spielt die rechte Hand den ersten Durchgang, die linke die Wiederholung und Schlussnote."
+      ]
+    },
+    "p73-variation-a": {
+      "title": "Variation A",
+      "summary": "Spiele die gedruckten Noten und den Rhythmus genau; höre beim gedruckten „etc.“ auf.",
+      "practiceTips": [
+        "Im Modus für beide Hände spielt rechts den ersten und links den zweiten Durchgang."
+      ]
+    },
+    "p73-variation-b": {
+      "title": "Variation B",
+      "summary": "Spiele die gedruckten Noten und den Rhythmus genau; höre beim gedruckten „etc.“ auf.",
+      "practiceTips": [
+        "Im Modus für beide Hände spielt rechts den ersten und links den zweiten Durchgang."
+      ]
+    },
+    "p73-variation-c": {
+      "title": "Variation C",
+      "summary": "Spiele die gedruckten Noten und den Rhythmus genau; höre beim gedruckten „etc.“ auf.",
+      "practiceTips": [
+        "Im Modus für beide Hände spielt rechts den ersten und links den zweiten Durchgang."
+      ]
+    },
+    "p74-variation-a": {
+      "title": "Fingerspreizungen · 2 · Variation A",
+      "summary": "Spiele die gedruckten Noten und den Rhythmus genau; höre beim gedruckten „etc.“ auf.",
+      "practiceTips": [
+        "Im Modus für beide Hände spielt rechts den ersten und links den zweiten Durchgang."
+      ]
+    },
+    "p74-variation-b": {
+      "title": "Fingerspreizungen · 2 · Variation B",
+      "summary": "Spiele die gedruckten Noten und den Rhythmus genau; höre beim gedruckten „etc.“ auf.",
+      "practiceTips": [
+        "Im Modus für beide Hände spielt rechts den ersten und links den zweiten Durchgang."
+      ]
+    },
+    "p75-variation-a": {
+      "title": "Fingerspreizungen · 3 · Variation A",
+      "summary": "Spiele die gedruckten Noten und den Rhythmus genau; höre beim gedruckten „etc.“ auf.",
+      "practiceTips": [
+        "Im Modus für beide Hände spielt rechts den ersten und links den zweiten Durchgang."
+      ]
+    },
+    "p75-variation-b": {
+      "title": "Fingerspreizungen · 3 · Variation B",
+      "summary": "Spiele die gedruckten Noten und den Rhythmus genau; höre beim gedruckten „etc.“ auf.",
+      "practiceTips": [
+        "Im Modus für beide Hände spielt rechts den ersten und links den zweiten Durchgang."
+      ]
+    },
+    "p76-variation-a": {
+      "title": "Spreizung 1–2 / 5–4 · 4/4 (PDF 76) · Variation A",
+      "summary": "Spiele die gedruckten Noten und den Rhythmus genau; höre beim gedruckten „etc.“ auf.",
+      "practiceTips": [
+        "Im Modus für beide Hände spielt rechts den ersten und links den zweiten Durchgang."
+      ]
+    },
+    "p76-variation-b": {
+      "title": "Spreizung 1–2 / 5–4 · 6/8 (PDF 76) · Variation B",
+      "summary": "Spiele die gedruckten Noten und den Rhythmus genau; höre beim gedruckten „etc.“ auf.",
+      "practiceTips": [
+        "Im Modus für beide Hände spielt rechts den ersten und links den zweiten Durchgang."
+      ]
+    },
+    "p76-variation-c": {
+      "title": "Spreizung 1–2 / 5–4 · 2/4 (PDF 76) · Variation C",
+      "summary": "Spiele die gedruckten Noten und den Rhythmus genau; höre beim gedruckten „etc.“ auf.",
+      "practiceTips": [
+        "Im Modus für beide Hände spielt rechts den ersten und links den zweiten Durchgang."
+      ]
+    },
+    "p77-variation-a": {
+      "title": "Spreizung 1–2 / 5–4 · 3/4 (PDF 77) · Variation A",
+      "summary": "Spiele die gedruckten Noten und den Rhythmus genau; höre beim gedruckten „etc.“ auf.",
+      "practiceTips": [
+        "Im Modus für beide Hände spielt rechts den ersten und links den zweiten Durchgang."
+      ]
+    },
+    "p77-variation-b": {
+      "title": "Spreizung 1–2 / 5–4 · 4/4 (PDF 77) · Variation B",
+      "summary": "Spiele die gedruckten Noten und den Rhythmus genau; höre beim gedruckten „etc.“ auf.",
+      "practiceTips": [
+        "Im Modus für beide Hände spielt rechts den ersten und links den zweiten Durchgang."
+      ]
+    },
+    "p77-variation-c": {
+      "title": "Spreizung 1–2 / 5–4 · 4/4 (PDF 77) · Variation C",
+      "summary": "Spiele die gedruckten Noten und den Rhythmus genau; höre beim gedruckten „etc.“ auf.",
+      "practiceTips": [
+        "Im Modus für beide Hände spielt rechts den ersten und links den zweiten Durchgang."
+      ]
+    },
+    "p78-variation-a": {
+      "title": "Spreizung 1–2 / 5–4 · 3/4 (PDF 78) · Variation A",
+      "summary": "Spiele die gedruckten Noten und den Rhythmus genau; höre beim gedruckten „etc.“ auf.",
+      "practiceTips": [
+        "Im Modus für beide Hände spielt rechts den ersten und links den zweiten Durchgang."
+      ]
+    },
+    "p78-variation-b": {
+      "title": "Spreizung 1–2 / 5–4 · 4/4 (PDF 78) · Variation B",
+      "summary": "Spiele die gedruckten Noten und den Rhythmus genau; höre beim gedruckten „etc.“ auf.",
+      "practiceTips": [
+        "Im Modus für beide Hände spielt rechts den ersten und links den zweiten Durchgang."
+      ]
+    },
+    "p78-variation-c": {
+      "title": "Spreizung 1–2 / 5–4 · 4/4 (PDF 78) · Variation C",
+      "summary": "Spiele die gedruckten Noten und den Rhythmus genau; höre beim gedruckten „etc.“ auf.",
+      "practiceTips": [
+        "Im Modus für beide Hände spielt rechts den ersten und links den zweiten Durchgang."
+      ]
+    },
+    "p79-variation-a": {
+      "title": "Spreizung 1–2 / 5–4 · 3/4 (PDF 79) · Variation A",
+      "summary": "Spiele die gedruckten Noten und den Rhythmus genau; höre beim gedruckten „etc.“ auf.",
+      "practiceTips": [
+        "Im Modus für beide Hände spielt rechts den ersten und links den zweiten Durchgang."
+      ]
+    },
+    "p79-variation-b": {
+      "title": "Spreizung 1–2 / 5–4 · 4/4 (PDF 79) · Variation B",
+      "summary": "Spiele die gedruckten Noten und den Rhythmus genau; höre beim gedruckten „etc.“ auf.",
+      "practiceTips": [
+        "Im Modus für beide Hände spielt rechts den ersten und links den zweiten Durchgang."
+      ]
+    },
+    "p79-variation-c": {
+      "title": "Spreizung 1–2 / 5–4 · 4/4 (PDF 79) · Variation C",
+      "summary": "Spiele die gedruckten Noten und den Rhythmus genau; höre beim gedruckten „etc.“ auf.",
+      "practiceTips": [
+        "Im Modus für beide Hände spielt rechts den ersten und links den zweiten Durchgang."
+      ]
+    },
+    "p80-variation-a": {
+      "title": "Spreizung 1–3 / 5–3 · 4/4 (PDF 80) · Variation A",
+      "summary": "Spiele die gedruckten Noten und den Rhythmus genau; höre beim gedruckten „etc.“ auf.",
+      "practiceTips": [
+        "Im Modus für beide Hände spielt rechts den ersten und links den zweiten Durchgang."
+      ]
+    },
+    "p80-variation-b": {
+      "title": "Spreizung 1–3 / 5–3 · 3/4 (PDF 80) · Variation B",
+      "summary": "Spiele die gedruckten Noten und den Rhythmus genau; höre beim gedruckten „etc.“ auf.",
+      "practiceTips": [
+        "Im Modus für beide Hände spielt rechts den ersten und links den zweiten Durchgang."
+      ]
+    },
+    "p80-variation-c": {
+      "title": "Spreizung 1–3 / 5–3 · 6/8 (PDF 80) · Variation C",
+      "summary": "Spiele die gedruckten Noten und den Rhythmus genau; höre beim gedruckten „etc.“ auf.",
+      "practiceTips": [
+        "Im Modus für beide Hände spielt rechts den ersten und links den zweiten Durchgang."
+      ]
+    },
+    "p81-extension-9-variation-a": {
+      "title": "Fingerspreizungen · 9 · 3/4 · Variation A",
+      "summary": "Spiele beide Hände gleichzeitig im Oktavabstand. Halte beim Zeichen „etc.“ an."
+    },
+    "p81-extension-9-variation-b": {
+      "title": "Fingerspreizungen · 9 · 4/4 · Variation B",
+      "summary": "Spiele beide Hände gleichzeitig im Oktavabstand. Halte beim Zeichen „etc.“ an."
+    },
+    "p81-extension-9-variation-c": {
+      "title": "Fingerspreizungen · 9 · 2/2 · Variation C",
+      "summary": "Spiele beide Hände gleichzeitig im Oktavabstand. Halte beim Zeichen „etc.“ an."
+    },
+    "p81-extension-10-variation-a": {
+      "title": "Fingerspreizungen · 10 · 3/4 · Variation A",
+      "summary": "Spiele beide Hände gleichzeitig im Oktavabstand. Halte bei „etc.“ an."
+    },
+    "p81-extension-10-variation-b": {
+      "title": "Fingerspreizungen · 10 · 9/8 · Variation B",
+      "summary": "Spiele beide Hände gleichzeitig im Oktavabstand. Halte bei „etc.“ an."
+    },
+    "p81-extension-10-variation-c": {
+      "title": "Fingerspreizungen · 10 · 9/8 · Variation C",
+      "summary": "Spiele beide Hände gleichzeitig im Oktavabstand. Halte bei „etc.“ an."
+    },
+    "p82-extension-variation-a": {
+      "title": "Spreizung 1–4 / 5–2 · 3/4 · Variation A",
+      "summary": "Spiele beide Hände gleichzeitig im Oktavabstand. Halte bei „etc.“ an."
+    },
+    "p82-extension-variation-b": {
+      "title": "Spreizung 1–4 / 5–2 · 4/4 · Variation B",
+      "summary": "Spiele beide Hände gleichzeitig im Oktavabstand. Halte bei „etc.“ an."
+    },
+    "p82-extension-variation-c": {
+      "title": "Spreizung 1–4 / 5–2 · 4/4 · Variation C",
+      "summary": "Spiele beide Hände gleichzeitig im Oktavabstand. Halte bei „etc.“ an."
+    },
+    "p83-extension-12-variation-a": {
+      "title": "Fingerspreizungen · 12 · 3/4 · Variation A",
+      "summary": "Spiele beide Hände gleichzeitig im Oktavabstand. Halte bei „etc.“ an."
+    },
+    "p83-extension-12-variation-b": {
+      "title": "Fingerspreizungen · 12 · 4/4 · Variation B",
+      "summary": "Spiele beide Hände gleichzeitig im Oktavabstand. Halte bei „etc.“ an."
+    },
+    "p83-extension-12-variation-c": {
+      "title": "Fingerspreizungen · 12 · 4/4 · Variation C",
+      "summary": "Spiele beide Hände gleichzeitig im Oktavabstand. Halte bei „etc.“ an."
+    },
+    "p83-extension-13-variation-a": {
+      "title": "Fingerspreizungen · 13 · 4/4 · Variation A",
+      "summary": "Spiele beide Hände gleichzeitig im Oktavabstand. Halte bei „etc.“ an."
+    },
+    "p83-extension-13-variation-b": {
+      "title": "Fingerspreizungen · 13 · 3/4 · Variation B",
+      "summary": "Spiele beide Hände gleichzeitig im Oktavabstand. Halte bei „etc.“ an."
+    },
+    "p83-extension-13-variation-c": {
+      "title": "Fingerspreizungen · 13 · 6/8 · Variation C",
+      "summary": "Spiele beide Hände gleichzeitig im Oktavabstand. Halte bei „etc.“ an."
+    },
+    "p84-extension-variation-a": {
+      "title": "Spreizung 1–5 / 5–1 · 3/4 · Variation A",
+      "summary": "Spiele beide Hände gleichzeitig im Oktavabstand. Halte bei „etc.“ an."
+    },
+    "p84-extension-variation-b": {
+      "title": "Spreizung 1–5 / 5–1 · 4/4 · Variation B",
+      "summary": "Spiele beide Hände gleichzeitig im Oktavabstand. Halte bei „etc.“ an."
+    },
+    "p84-extension-variation-c": {
+      "title": "Spreizung 1–5 / 5–1 · 4/4 · Variation C",
+      "summary": "Spiele beide Hände gleichzeitig im Oktavabstand. Halte bei „etc.“ an."
+    },
+    "p85-extension-15-variation-a": {
+      "title": "Fingerspreizungen · 15 · 3/4 · Variation A",
+      "summary": "Spiele beide Hände gleichzeitig im Oktavabstand. Halte bei „etc.“ an."
+    },
+    "p85-extension-15-variation-b": {
+      "title": "Fingerspreizungen · 15 · 4/4 · Variation B",
+      "summary": "Spiele beide Hände gleichzeitig im Oktavabstand. Halte bei „etc.“ an."
+    },
+    "p85-extension-15-variation-c": {
+      "title": "Fingerspreizungen · 15 · 4/4 · Variation C",
+      "summary": "Spiele beide Hände gleichzeitig im Oktavabstand. Halte bei „etc.“ an."
+    },
+    "p85-extension-16-variation-a": {
+      "title": "Fingerspreizungen · 16 · 4/4 · Variation A",
+      "summary": "Spiele beide Hände gleichzeitig im Oktavabstand. Halte bei „etc.“ an."
+    },
+    "p85-extension-16-variation-b": {
+      "title": "Fingerspreizungen · 16 · 6/8 · Variation B",
+      "summary": "Spiele beide Hände gleichzeitig im Oktavabstand. Halte bei „etc.“ an."
+    },
+    "p85-extension-16-variation-c": {
+      "title": "Fingerspreizungen · 16 · 4/4 · Variation C",
+      "summary": "Spiele beide Hände gleichzeitig im Oktavabstand. Halte bei „etc.“ an."
+    },
+    "p86-extension-17-variation-a": {
+      "title": "Fingerspreizungen · 17 · 3/4 · Variation A",
+      "summary": "Spiele beide Hände gleichzeitig im Oktavabstand. Halte bei „etc.“ an."
+    },
+    "p86-extension-17-variation-b": {
+      "title": "Fingerspreizungen · 17 · 4/4 · Variation B",
+      "summary": "Spiele beide Hände gleichzeitig im Oktavabstand. Halte bei „etc.“ an."
+    },
+    "p86-extension-17-variation-c": {
+      "title": "Fingerspreizungen · 17 · 4/4 · Variation C",
+      "summary": "Spiele beide Hände gleichzeitig im Oktavabstand. Halte bei „etc.“ an."
+    },
+    "p86-extension-18-variation-a": {
+      "title": "Fingerspreizungen · 18 · 3/4 · Variation A",
+      "summary": "Spiele beide Hände gleichzeitig im Oktavabstand. Halte bei „etc.“ an."
+    },
+    "p86-extension-18-variation-b": {
+      "title": "Fingerspreizungen · 18 · 4/4 · Variation B",
+      "summary": "Spiele beide Hände gleichzeitig im Oktavabstand. Halte bei „etc.“ an."
+    },
+    "p86-extension-18-variation-c": {
+      "title": "Fingerspreizungen · 18 · 4/4 · Variation C",
+      "summary": "Spiele beide Hände gleichzeitig im Oktavabstand. Halte bei „etc.“ an."
+    },
+    "p87-extension-19-variation-a": {
+      "title": "Fingerspreizungen · 19 · 9/8 · Variation A",
+      "summary": "Spiele beide Hände gleichzeitig im Oktavabstand. Halte bei „etc.“ an."
+    },
+    "p87-extension-19-variation-b": {
+      "title": "Fingerspreizungen · 19 · 9/8 · Variation B",
+      "summary": "Spiele beide Hände gleichzeitig im Oktavabstand. Halte bei „etc.“ an."
+    },
+    "p87-extension-19-variation-c": {
+      "title": "Fingerspreizungen · 19 · 3/8 · Variation C",
+      "summary": "Spiele beide Hände gleichzeitig im Oktavabstand. Halte bei „etc.“ an."
+    },
+    "p88-rapprochement-20-variation-a": {
+      "title": "Zusammenziehen der Finger · 20 · 2/4 · Variation A",
+      "summary": "Spiele beide Hände gleichzeitig im Oktavabstand. Halte bei „etc.“ an."
+    },
+    "p88-rapprochement-20-variation-b": {
+      "title": "Zusammenziehen der Finger · 20 · 6/8 · Variation B",
+      "summary": "Spiele beide Hände gleichzeitig im Oktavabstand. Halte bei „etc.“ an."
+    },
+    "p88-rapprochement-20-variation-c": {
+      "title": "Zusammenziehen der Finger · 20 · 6/8 · Variation C",
+      "summary": "Spiele beide Hände gleichzeitig im Oktavabstand. Halte bei „etc.“ an."
+    },
+    "p88-rapprochement-21-variation-a": {
+      "title": "Zusammenziehen der Finger · 21 · 3/4 · Variation A",
+      "summary": "Spiele beide Hände gleichzeitig im Oktavabstand. Halte bei „etc.“ an."
+    },
+    "p88-rapprochement-21-variation-b": {
+      "title": "Zusammenziehen der Finger · 21 · 4/4 · Variation B",
+      "summary": "Spiele beide Hände gleichzeitig im Oktavabstand. Halte bei „etc.“ an."
+    },
+    "p88-rapprochement-21-variation-c": {
+      "title": "Zusammenziehen der Finger · 21 · 3/8 · Variation C",
+      "summary": "Spiele beide Hände gleichzeitig im Oktavabstand. Halte bei „etc.“ an."
+    },
+    "p89-rapprochement-22-variation-a": {
+      "title": "Zusammenziehen der Finger · 22 · 4/4 · Variation A",
+      "summary": "Spiele beide Hände gleichzeitig im Oktavabstand. Halte bei „etc.“ an."
+    },
+    "p89-rapprochement-22-variation-b": {
+      "title": "Zusammenziehen der Finger · 22 · 4/4 · Variation B",
+      "summary": "Spiele beide Hände gleichzeitig im Oktavabstand. Halte bei „etc.“ an."
+    },
+    "p89-rapprochement-22-variation-c": {
+      "title": "Zusammenziehen der Finger · 22 · 2/4 · Variation C",
+      "summary": "Spiele beide Hände gleichzeitig im Oktavabstand. Halte bei „etc.“ an."
+    },
+    "p90-rapprochement-23-variation-a": {
+      "title": "Zusammenziehen der Finger · 23 · 6/8 · Variation A",
+      "summary": "Spiele beide Hände gleichzeitig im Oktavabstand. Halte bei „etc.“ an."
+    },
+    "p90-rapprochement-23-variation-b": {
+      "title": "Zusammenziehen der Finger · 23 · 3/4 · Variation B",
+      "summary": "Spiele beide Hände gleichzeitig im Oktavabstand. Halte bei „etc.“ an."
+    },
+    "p90-rapprochement-23-variation-c": {
+      "title": "Zusammenziehen der Finger · 23 · 3/4 · Variation C",
+      "summary": "Spiele beide Hände gleichzeitig im Oktavabstand. Halte bei „etc.“ an."
+    },
+    "p90-rapprochement-24-variation-a": {
+      "title": "Zusammenziehen der Finger · 24 · 3/4 · Variation A",
+      "summary": "Spiele beide Hände gleichzeitig im Oktavabstand. Halte bei „etc.“ an."
+    },
+    "p90-rapprochement-24-variation-b": {
+      "title": "Zusammenziehen der Finger · 24 · 4/4 · Variation B",
+      "summary": "Spiele beide Hände gleichzeitig im Oktavabstand. Halte bei „etc.“ an."
+    },
+    "p90-rapprochement-24-variation-c": {
+      "title": "Zusammenziehen der Finger · 24 · 4/4 · Variation C",
+      "summary": "Spiele beide Hände gleichzeitig im Oktavabstand. Halte bei „etc.“ an."
+    },
+    "p91-rapprochement-25-variation-a": {
+      "title": "Zusammenziehen der Finger · 25 · 12/8 · Variation A",
+      "summary": "Spiele beide Hände gleichzeitig im Oktavabstand. Halte bei „etc.“ an."
+    },
+    "p91-rapprochement-25-variation-b": {
+      "title": "Zusammenziehen der Finger · 25 · 12/8 · Variation B",
+      "summary": "Spiele beide Hände gleichzeitig im Oktavabstand. Halte bei „etc.“ an."
+    },
+    "p93-rapprochement-28-variation-a": {
+      "title": "Zusammenziehen der Finger · 28 · 6/8 · Variation A",
+      "summary": "Spiele beide Hände gleichzeitig im Oktavabstand. Halte bei „etc.“ an."
+    },
+    "p93-rapprochement-28-variation-b": {
+      "title": "Zusammenziehen der Finger · 28 · 4/4 · Variation B",
+      "summary": "Spiele beide Hände gleichzeitig im Oktavabstand. Halte bei „etc.“ an."
+    },
+    "p93-rapprochement-28-variation-c": {
+      "title": "Zusammenziehen der Finger · 28 · 4/4 · Variation C",
+      "summary": "Spiele beide Hände gleichzeitig im Oktavabstand. Halte bei „etc.“ an."
+    },
+    "p92-rapprochement-26-variation-a": {
+      "title": "Zusammenziehen der Finger · 26 · 2/4 · Variation A",
+      "summary": "Spiele beide Hände gleichzeitig im Oktavabstand. Halte bei „etc.“ an."
+    },
+    "p92-rapprochement-26-variation-b": {
+      "title": "Zusammenziehen der Finger · 26 · 6/8 · Variation B",
+      "summary": "Spiele beide Hände gleichzeitig im Oktavabstand. Halte bei „etc.“ an."
+    },
+    "p92-rapprochement-26-variation-c": {
+      "title": "Zusammenziehen der Finger · 26 · 6/8 · Variation C",
+      "summary": "Spiele beide Hände gleichzeitig im Oktavabstand. Halte bei „etc.“ an."
+    },
+    "p92-rapprochement-27-variation-a": {
+      "title": "Zusammenziehen der Finger · 27 · 6/8 · Variation A",
+      "summary": "Spiele beide Hände gleichzeitig im Oktavabstand. Halte bei „etc.“ an."
+    },
+    "p92-rapprochement-27-variation-b": {
+      "title": "Zusammenziehen der Finger · 27 · 4/4 · Variation B",
+      "summary": "Spiele beide Hände gleichzeitig im Oktavabstand. Halte bei „etc.“ an."
+    },
+    "p92-rapprochement-27-variation-c": {
+      "title": "Zusammenziehen der Finger · 27 · 3/4 · Variation C",
+      "summary": "Spiele beide Hände gleichzeitig im Oktavabstand. Halte bei „etc.“ an."
+    },
+    "p92-rapprochement-27-variation-d": {
+      "title": "Zusammenziehen der Finger · 27 · 3/4 · Variation D",
+      "summary": "Spiele beide Hände gleichzeitig im Oktavabstand. Halte bei „etc.“ an."
+    },
+    "p94-rapprochement-29-variation-a": {
+      "title": "Zusammenziehen der Finger · 29 · 3/4 · Variation A",
+      "summary": "Spiele beide Hände gleichzeitig im Oktavabstand. Halte bei „etc.“ an."
+    },
+    "p94-rapprochement-29-variation-b": {
+      "title": "Zusammenziehen der Finger · 29 · 9/8 · Variation B",
+      "summary": "Spiele beide Hände gleichzeitig im Oktavabstand. Halte bei „etc.“ an."
+    },
+    "p94-rapprochement-29-variation-c": {
+      "title": "Zusammenziehen der Finger · 29 · 9/8 · Variation C",
+      "summary": "Spiele beide Hände gleichzeitig im Oktavabstand. Halte bei „etc.“ an."
+    },
+    "p94-rapprochement-30-variation-a": {
+      "title": "Zusammenziehen der Finger · 30 · 6/8 · Variation A",
+      "summary": "Spiele beide Hände gleichzeitig im Oktavabstand. Halte bei „etc.“ an."
+    },
+    "p94-rapprochement-30-variation-b": {
+      "title": "Zusammenziehen der Finger · 30 · 4/4 · Variation B",
+      "summary": "Spiele beide Hände gleichzeitig im Oktavabstand. Halte bei „etc.“ an."
+    },
+    "p94-rapprochement-30-variation-c": {
+      "title": "Zusammenziehen der Finger · 30 · 4/4 · Variation C",
+      "summary": "Spiele beide Hände gleichzeitig im Oktavabstand. Halte bei „etc.“ an."
+    },
+    "p95-rapprochement-31-variation-a": {
+      "title": "Zusammenziehen der Finger · 31 · 6/8 · Variation A",
+      "summary": "Spiele beide Hände gleichzeitig im Oktavabstand. Halte bei „etc.“ an."
+    },
+    "p95-rapprochement-31-variation-b": {
+      "title": "Zusammenziehen der Finger · 31 · 4/4 · Variation B",
+      "summary": "Spiele beide Hände gleichzeitig im Oktavabstand. Halte bei „etc.“ an."
+    },
+    "p95-rapprochement-31-variation-c": {
+      "title": "Zusammenziehen der Finger · 31 · 2/4 · Variation C",
+      "summary": "Spiele beide Hände gleichzeitig im Oktavabstand. Halte bei „etc.“ an."
+    },
+    "p96-extension-32-variation-b": {
+      "title": "Fortgeschrittene Spreizübungen · 32 · 4/4 · Variation B",
+      "summary": "Spiele beide Hände gleichzeitig im Oktavabstand. Halte bei „etc.“ an."
+    },
+    "p96-extension-33-variation-b": {
+      "title": "Fortgeschrittene Spreizübungen · 33 · 4/4 · Variation B",
+      "summary": "Spiele beide Hände gleichzeitig im Oktavabstand. Halte bei „etc.“ an."
+    },
+    "p96-extension-32-variation-c": {
+      "title": "Fortgeschrittene Spreizübungen · 32 · 4/4 · Variation C",
+      "summary": "Spiele beide Hände gleichzeitig im Oktavabstand. Halte bei „etc.“ an."
+    },
+    "p96-extension-33-variation-c": {
+      "title": "Fortgeschrittene Spreizübungen · 33 · 2/4 · Variation C",
+      "summary": "Spiele beide Hände gleichzeitig im Oktavabstand. Halte bei „etc.“ an."
+    },
+    "p96-extension-32-variation-a": {
+      "title": "Fortgeschrittene Spreizübungen · 32 · 6/8 · Variation A",
+      "summary": "Spiele beide Hände gleichzeitig im Oktavabstand. Halte bei „etc.“ an."
+    },
+    "p96-extension-33-variation-a": {
+      "title": "Fortgeschrittene Spreizübungen · 33 · 6/8 · Variation A",
+      "summary": "Spiele beide Hände gleichzeitig im Oktavabstand. Halte bei „etc.“ an."
+    },
+    "p97-extension-34-variation-a": {
+      "title": "Fortgeschrittene Spreizübungen · 34 · 4/4 · Variation A",
+      "summary": "Spiele beide Hände gleichzeitig im Oktavabstand. Halte bei „etc.“ an."
+    },
+    "p97-extension-34-variation-b": {
+      "title": "Fortgeschrittene Spreizübungen · 34 · 3/4 · Variation B",
+      "summary": "Spiele beide Hände gleichzeitig im Oktavabstand. Halte bei „etc.“ an."
+    },
+    "p97-extension-34-variation-c": {
+      "title": "Fortgeschrittene Spreizübungen · 34 · 3/4 · Variation C",
+      "summary": "Spiele beide Hände gleichzeitig im Oktavabstand. Halte bei „etc.“ an."
+    },
+    "p99-extension-35-variation": {
+      "title": "Fortgeschrittene Spreizübungen · 35 · 6/8 · Variation",
+      "summary": "Spiele beide Hände gleichzeitig im Oktavabstand. Halte bei „etc.“ an."
+    },
+    "p99-extension-36-variation": {
+      "title": "Fortgeschrittene Spreizübungen · 36 · 6/8 · Variation",
+      "summary": "Spiele beide Hände gleichzeitig im Oktavabstand. Halte bei „etc.“ an."
+    },
+    "p99-extension-37-variation": {
+      "title": "Fortgeschrittene Spreizübungen · 37 · 6/8 · Variation",
+      "summary": "Spiele beide Hände gleichzeitig im Oktavabstand. Halte bei „etc.“ an."
+    },
+    "p100-doigts-faibles-38-variation-a": {
+      "title": "Übungen für schwächere Finger · 38 · 4/4 · Variation A",
+      "summary": "Spiele beide Hände gleichzeitig im Oktavabstand."
+    },
+    "p100-doigts-faibles-38-variation-b": {
+      "title": "Übungen für schwächere Finger · 38 · 4/4 · Variation B",
+      "summary": "Spiele beide Hände gleichzeitig im Oktavabstand."
+    },
+    "p100-doigts-faibles-38-variation-c": {
+      "title": "Übungen für schwächere Finger · 38 · 4/4 · Variation C",
+      "summary": "Spiele beide Hände gleichzeitig im Oktavabstand."
+    },
+    "p100-doigts-faibles-39-variation-a": {
+      "title": "Übungen für schwächere Finger · 39 · 4/4 · Variation A",
+      "summary": "Spiele beide Hände gleichzeitig im Oktavabstand. Halte bei „etc.“ an."
+    },
+    "p100-doigts-faibles-39-variation-b": {
+      "title": "Übungen für schwächere Finger · 39 · 4/4 · Variation B",
+      "summary": "Spiele beide Hände gleichzeitig im Oktavabstand. Halte bei „etc.“ an."
+    },
+    "p05-legato-loure": {
+      "title": "Legato–Louré · Übungsmethode",
+      "summary": "Legato–Louré: die Noten binden und jeden Anschlag sanft hervorheben.",
+      "practiceTips": [
+        "Im Modus für beide Hände spielt rechts den ersten und links den zweiten Durchgang."
+      ]
+    },
+    "p03-tenues-main-droite": {
+      "title": "Gehaltene Noten — Rechte Hand",
+      "summary": "Das mittlere C mit dem Daumen halten und dabei jedes wiederholte Muster zweimal spielen.",
+      "practiceTips": [
+        "Langsam und gleichmäßig spielen; für das bewegte Muster die Finger 2–3 oder 3–4 verwenden."
+      ]
+    }
+  },
+  "scoreText": {
+    "Main droite": "Rechte Hand",
+    "Main gauche": "Linke Hand"
+  }
+}

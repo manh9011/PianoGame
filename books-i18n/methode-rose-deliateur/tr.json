@@ -1,0 +1,1713 @@
+{
+  "locale": "tr",
+  "book": {
+    "title": "Le Déliateur",
+    "author": "Ernest Van de Velde",
+    "subtitle": "Piyano tekniği için aşamalı kurs",
+    "description": "Piyano tekniği için aşamalı kurs — 1963’te gözden geçirilmiş baskı",
+    "levelLabel": "Piyano tekniği"
+  },
+  "chapters": {
+    "ch-tenues": {
+      "title": "Uzatılan notalar ve hazırlık alıştırmaları"
+    },
+    "ch-methode": {
+      "title": "Çalışma yöntemi ve artikülasyonlar"
+    },
+    "ch-gammes": {
+      "title": "Gamlar — Diyezli ve Enharmonik Tonlar",
+      "subtitle": "PDF s. 23–34"
+    },
+    "ch-poignet-pouce": {
+      "title": "Bilek Gevşetme, Başparmak Geçişi ve Bilek Dönüşü",
+      "subtitle": "PDF s. 16–22"
+    },
+    "ch-gammes-suite": {
+      "title": "Gamlar — Bemollü Tonlar, Kromatik Gamlar ve Kalıplar",
+      "subtitle": "PDF s. 35–46"
+    },
+    "ch-arpeges": {
+      "title": "Arpejler",
+      "subtitle": "PDF s. 47–56"
+    },
+    "ch-rythme-articulations": {
+      "title": "Ritim, Senkop ve Artikülasyonlar",
+      "subtitle": "PDF s. 6–15"
+    },
+    "ch-doubles-notes": {
+      "title": "Çift Sesler — Üçlüler, Altılılar ve Bağlı Oktavlar",
+      "subtitle": "PDF s. 57–68"
+    },
+    "ch-deplacements-accords": {
+      "title": "El kaydırmaları ve akorlar",
+      "subtitle": "PDF 69–75"
+    },
+    "ch-extensions": {
+      "title": "Parmak açma çalışmaları",
+      "subtitle": "PDF 76–87"
+    },
+    "ch-rapprochements": {
+      "title": "Parmakları yaklaştırma",
+      "subtitle": "PDF 88–95"
+    },
+    "ch-extensions-avancees": {
+      "title": "İleri düzey parmak açma",
+      "subtitle": "PDF 96–105"
+    }
+  },
+  "lessons": {
+    "tenues-introduction": {
+      "title": "Uzatılan notalar",
+      "summary": "Parmakların bağımsızlığını geliştirmek için birlik notaları basılı tutun.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Uzatılan notalar ve parmak bağımsızlığı"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Kitabın başında sunulan alıştırmalar piyanoda iki ya da üç dakika çalışılabilir. Uzatılan notalar, parmakları birbirinden bağımsız hâle getirmeyi amaçlar. Birlik notalarını basılı tutan parmaklar, süre boyunca tuşun dibinde sabit kalmalıdır."
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Dinleme ve esneklik",
+          "text": "Yuvarlak ve dolgun bir tınıyı dinleyerek, parmakları derine bastırıp esnek biçimde yavaş çalın."
+        }
+      ]
+    },
+    "methode-de-travail": {
+      "title": "Çalışma yöntemi",
+      "summary": "Belirtilen artikülasyonları sırayla uygulayın; esnek kalın ve asla zorlamayın.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Üç artikülasyon"
+        },
+        {
+          "kind": "list",
+          "ordered": true,
+          "items": [
+            "Legato–louré: her tuş vuruşunu hafifçe belirginleştirerek notaları birbirine bağlayın.",
+            "Parmak staccatosu — ayrık notalar.",
+            "Legatissimo — notaları çok bağlı çalma."
+          ]
+        },
+        {
+          "kind": "paragraph",
+          "text": "Yavaş çalışma, tınıyı dinleyerek ve asla zorlamadan, esnek biçimde yapılmalıdır. Parmakları yuvarlak tutup klavyenin biraz üzerinde hafifçe kaldırın; her tuşa sertleşmeden derinlemesine basın ve bilek ile kolu tamamen esnek tutun."
+        }
+      ]
+    },
+    "tenues-deux-mains": {
+      "title": "Uzatılan Notalar — İki El",
+      "summary": "4/4 ölçüde her el bir birlik notayı dört vuruş tutarken diğer parmaklarıyla tekrarlanan notayı çalar. Uzun notayı tutan parmağı bırakmayın.",
+      "practiceTips": [
+        "Her elde bir birlik notayı dört vuruş tutun.",
+        "Sekizlik esten sonra tekrarlanan notayı diğer parmaklarla eşit çalın; uzun notayı tutan parmağı bırakmayın."
+      ]
+    },
+    "tenues-grandes-mains": {
+      "title": "Uzatılan Notalar — Yalnızca Büyük Eller İçin",
+      "summary": "Yalnızca büyük eller için. Her elde başparmak bir tam notayı basılı tutarken diğer parmaklar altılı aralığındaki notayı tekrar çalar. Basılı altı ölçüyü çalışın; “etc.” örüntünün kısaltıldığı yerleri gösterir. Elinizi asla zorlayarak germeyin.",
+      "practiceTips": [
+        "Basılı notaları ve anahtarları izleyin; alıştırma sırasında anahtar değişir.",
+        "Tam notayı basılı tutun, tekrarlanan notaları elinizi germeden hafifçe çalın."
+      ]
+    },
+    "conseils-gammes": {
+      "title": "Diziler nasıl çalışılır",
+      "summary": "Her dizide başparmağın iki konumunu ezberleyin. Bunlar başlangıç parmağını ve üçlü-dörtlü parmak gruplarının sırasını belirler.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Bu yöntemin parmak kullanımı kuralları"
+        },
+        {
+          "kind": "list",
+          "ordered": true,
+          "items": [
+            "Başparmağı beyaz tuşlarda tutun.",
+            "Dizi beyaz tuşta başlıyorsa sağ el başparmakla, sol el serçe parmakla başlar. Si majör ve si minörde sol el 4. parmakla başlar; böylece başparmak Fa diyezden kaçınır.",
+            "Dizi siyah tuşta başlıyorsa eli, başparmak sonraki ilk beyaz tuşa basacak biçimde yerleştirin.",
+            "Üçlü ve dörtlü parmak gruplarını dönüşümlü kullanın. Başparmağı siyah tuşlardan uzak tutmak için sıra tersine çevrilebilir: sağ el 123 1234 123 ya da 1234 123 1234; sol el 321 4321 321."
+          ]
+        },
+        {
+          "kind": "paragraph",
+          "text": "Önce elleri ayrı çalışın ve yavaş başlayın. mp düzeyinde bağlı çalın, tuşlara tam basın ve başparmağı yumuşakça kaydırın. Elleri birleştirince karşılık gelen notalara tam aynı anda basın."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Dengeli ses için ve başparmaklara yüklenmemek amacıyla basılı 50. sayfadaki örneğe göre üçlü veya dörtlü nota gruplarıyla çalışın."
+        }
+      ]
+    },
+    "rhythm-syncopation": {
+      "title": "Ritim ve senkop",
+      "summary": "Yavaş başlayın, ardından hızı kademeli olarak artırın. Belirtilen ritimlere titizlikle uyun.",
+      "theoryBlocks": [
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Senkop",
+          "text": "Her senkobu güçlü biçimde vurgulayın ve her şeyden önce acele etmeyin."
+        }
+      ]
+    },
+    "p24-gamme-do-majeur": {
+      "title": "Do Majör Gamı",
+      "summary": "Hazırlık alıştırmaları (her tekrar 4 kez), 2 oktav gam, üçlüler, onlular, altılılar ve kadanslar."
+    },
+    "p24-gamme-la-mineur": {
+      "title": "La Minör Gamı",
+      "summary": "Armonik minör (yükseltilmiş 7. derece): hazırlık alıştırmaları, 2 oktav gam, üçlüler, onlular, altılılar ve kadanslar. Sol# notasına dikkat."
+    },
+    "p25-gamme-sol-majeur": {
+      "title": "Sol Majör Gamı",
+      "summary": "Hazırlık alıştırmaları (her tekrar 4 kez), 2 oktav gam, üçlüler, onlular, altılılar ve kadanslar."
+    },
+    "p25-gamme-mi-mineur": {
+      "title": "Mi Minör Gamı",
+      "summary": "Armonik minör (yükseltilmiş 7. derece): hazırlık alıştırmaları, 2 oktav gam, üçlüler, onlular, altılılar ve kadanslar. Re# notasına dikkat."
+    },
+    "p26-gamme-re-majeur": {
+      "title": "Re Majör Gamı",
+      "summary": "Hazırlık alıştırmaları (her tekrar 4 kez), 2 oktav gam, üçlüler, onlular, altılılar ve kadanslar."
+    },
+    "p26-gamme-si-mineur": {
+      "title": "Si Minör Gamı",
+      "summary": "Armonik minör (yükseltilmiş 7. derece): hazırlık alıştırmaları, 2 oktav gam, üçlüler, onlular, altılılar ve kadanslar. La# notasına dikkat; sol el 4. parmakla başlar."
+    },
+    "p27-gamme-la-majeur": {
+      "title": "La Majör Gamı",
+      "summary": "Hazırlık alıştırmaları (her tekrar 4 kez), 2 oktav gam, üçlüler, onlular, altılılar ve kadanslar."
+    },
+    "p27-gamme-fa-diese-mineur": {
+      "title": "Fa# Minör Gamı",
+      "summary": "Armonik minör (yükseltilmiş 7. derece): hazırlık alıştırmaları, 2 oktav gam, üçlüler, onlular, altılılar ve kadanslar. Mi# notasına dikkat; siyah tuşlardan başlanır."
+    },
+    "p28-gamme-mi-majeur": {
+      "title": "Mi Majör Gamı",
+      "summary": "Hazırlık alıştırmaları (her tekrar 4 kez), 2 oktav gam, üçlüler, onlular, altılılar ve kadanslar."
+    },
+    "p28-gamme-ut-diese-mineur": {
+      "title": "Do# Minör Gamı",
+      "summary": "Armonik minör (yükseltilmiş 7. derece): hazırlık alıştırmaları, 2 oktav gam, üçlüler, onlular, altılılar ve kadanslar. Si# notasına dikkat; siyah tuşlardan başlanır."
+    },
+    "p29-gamme-si-majeur": {
+      "title": "Si Majör Gamı (veya Dob Majör)",
+      "summary": "Hazırlık alıştırmaları (her tekrar 4 kez), 2 oktav gam, üçlüler, onlular, altılılar ve kadanslar. Sol el 4. parmakla başlar. Dob majör ile enharmonik; kadans PDF s. 30’dadır."
+    },
+    "p30-gamme-sol-diese-mineur": {
+      "title": "Sol# Minör Gamı (veya Lab Minör)",
+      "summary": "Armonik minör (yükseltilmiş 7. derece): hazırlık alıştırmaları, 2 oktav gam, üçlüler, onlular, altılılar ve kadanslar. Fa çift diyez (Fx) notasına dikkat. Lab minör ile enharmonik."
+    },
+    "p31-gamme-sol-bemol-majeur": {
+      "title": "Solb Majör Gamı (veya Fa# Majör)",
+      "summary": "Hazırlık alıştırmaları (her tekrar 4 kez), 2 oktav gam, üçlüler, onlular, altılılar ve kadanslar. Fa# majör ile enharmonik (6 bemol / 6 diyez); kadans PDF s. 32’dedir."
+    },
+    "p32-gamme-mi-bemol-mineur": {
+      "title": "Mib Minör Gamı (veya Re# Minör)",
+      "summary": "Armonik minör (yükseltilmiş 7. derece): hazırlık alıştırmaları, 2 oktav gam, üçlüler, onlular, altılılar ve kadanslar. Re naturel (D♮) notasına dikkat. Re# minör ile enharmonik."
+    },
+    "p33-gamme-re-bemol-majeur": {
+      "title": "Reb Majör Gamı (veya Do# Majör)",
+      "summary": "Hazırlık alıştırmaları (her tekrar 4 kez), 2 oktav gam, üçlüler, onlular, altılılar ve kadanslar. Do# majör ile enharmonik (5 bemol / 5 diyez); kadans PDF s. 34’tedir."
+    },
+    "p34-gamme-si-bemol-mineur": {
+      "title": "Sib Minör Gamı (veya La# Minör)",
+      "summary": "Armonik minör (yükseltilmiş 7. derece): hazırlık alıştırmaları, 2 oktav gam, üçlüler, onlular, altılılar ve kadanslar. La naturel (A♮) notasına dikkat. La# minör ile enharmonik."
+    },
+    "p16-poignet-decontraction-guide": {
+      "title": "Teori — Bilek Gevşetme",
+      "summary": "Kol ağırlığıyla 3 adımlı bilek düşüşü ve pedal önerisi.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Gevşeme ile Bilek Esnetme (Dikey Hareket)"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Bileği sıkmadan dolgun bir ton elde etmek için kol ve elin doğal ağırlığını kullanın."
+        },
+        {
+          "kind": "list",
+          "ordered": true,
+          "items": [
+            "Bilek tamamen gevşek olacak şekilde kolu kaldırın.",
+            "Kolu ve eli kendi ağırlıklarıyla tuşlara bırakın.",
+            "Parmaklar tuşa bastığında bilek yumuşakça klavye seviyesinin altına inmeye devam etsin."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Pedal ipucu",
+          "text": "El kalkarken pedala basın ve bir sonraki akora vurulduğu anda pedalı tam zamanında bırakın."
+        }
+      ]
+    },
+    "p16-decontraction-1": {
+      "title": "Gevşetme — Alıştırma 1",
+      "summary": "2/2 ağır tempoda 4 vuruşluk birlik notalar (Do–Sol–Do)."
+    },
+    "p16-decontraction-2-3": {
+      "title": "Gevşetme — Alıştırma 2–3",
+      "summary": "Üçlüler (2/2) ve oktavlar (4/4), pedal işaretleriyle."
+    },
+    "p16-decontraction-4": {
+      "title": "Gevşetme — Alıştırma 4 (A)",
+      "summary": "2/4: ilk notayı vurgula, ikinciyi bilekle kaldır. Parmak numaraları B, C, D."
+    },
+    "p16-decontraction-5": {
+      "title": "Gevşetme — Alıştırma 5",
+      "summary": "2/4: 3 notalı bağlı–kopuk gruplar (A/B)."
+    },
+    "p16-decontraction-6": {
+      "title": "Gevşetme — Alıştırma 6 (A)",
+      "summary": "2/4: bağlı ve kaldırılan üçlüler (alternatif B)."
+    },
+    "p17-poignet-rebondissement-guide": {
+      "title": "Teori — Bilek Sekmesi (Staccato)",
+      "summary": "Esnek staccato için 2 adımlı bilek sekmesi rehberi.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Sekme ile Bilek Esnetme (Staccato)"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Kolu sakin ve gevşek tutarak bilekten çevik ve esnek bir staccato sekmesi geliştirin."
+        },
+        {
+          "kind": "list",
+          "ordered": true,
+          "items": [
+            "Eli notanın üzerinde neredeyse dikey tutun; ön kol normalden biraz yüksekte olsun.",
+            "Eli hızlı ve net biçimde düşürün; ses duyulur duyulmaz başlangıç konumuna geri seksin."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Hız ve hafiflik",
+          "text": "Çok yavaş başlayın; Vite/Plus vite bölümlerini yalnızca bilek rahatça sekerken hızlandırın (pp leggiero)."
+        }
+      ]
+    },
+    "p17-rebondissement-1": {
+      "title": "Sekme — Alıştırma 1",
+      "summary": "4/4 çok yavaş: uzun suslarla 32’lik staccatissimo."
+    },
+    "p17-rebondissement-2": {
+      "title": "Sekme — Alıştırma 2",
+      "summary": "2/3/4 vurgulu 32’lik grupları ve Vite pp leggiero."
+    },
+    "p17-rebondissement-3": {
+      "title": "Sekme — Alıştırma 3",
+      "summary": "Tekrarlı staccatissimo üçlüler (1/2/3/5) ve Plus vite pp."
+    },
+    "p17-rebondissement-4": {
+      "title": "Sekme — Alıştırma 4",
+      "summary": "Tekrarlı staccatissimo oktavlar (1/2/3/5) ve Plus vite pp."
+    },
+    "p18-passage-pouce-guide": {
+      "title": "Teori — Başparmak Geçişi",
+      "summary": "DO–RE–Mİ–FA şemalarıyla başparmak kayması ve bilek dönüşü.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Başparmak Geçişi ve Bilek Hareketliliği"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Gam ve arpejlerin temelini DO–RE–Mİ–FA konumlarıyla iki aşamada kavrayın."
+        },
+        {
+          "kind": "list",
+          "ordered": true,
+          "items": [
+            "Parmaklar ve dirsek destek olarak kullanılarak başparmağın elin altından kayması.",
+            "Başparmak ekseninde bilek dönüşü: başparmak FA’ya basınca bilek hızla doğrulur ve 2. parmak SOL’e hazırlanır."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "3. ve 4. parmak altında",
+          "text": "3. parmak altından geçiş hareketi 4. parmak altından geçişle tamamen aynıdır."
+        }
+      ]
+    },
+    "p19-glissement-3doigts-1": {
+      "title": "Kayma (3 parmak) — Alıştırma 1",
+      "summary": "Do#–Re# tutulu, başparmak 4 tekrarlı ölçüde staccatissimo."
+    },
+    "p19-glissement-3doigts-2-7": {
+      "title": "Kayma (3 parmak) — Alıştırma 2–7",
+      "summary": "3/4 tutulu çift sesler; her biri 2–3 kez."
+    },
+    "p19-glissement-3doigts-8": {
+      "title": "Kayma (3 parmak) — Alıştırma 8",
+      "summary": "3/4 sekizlik üçlemeler: Do#–Re#’den beyaz tuşlara."
+    },
+    "p19-glissement-3doigts-9": {
+      "title": "Kayma (3 parmak) — Alıştırma 9",
+      "summary": "3/4 sekizlik üçlemeler: beyaz tuşlardan Reb–Mib’e."
+    },
+    "p19-glissement-variantes-8-9": {
+      "title": "8 ve 9. Alıştırma Varyantları",
+      "summary": "2/4 tekrarlı 16’lık kalıplar."
+    },
+    "p20-glissement-4doigts-1-4": {
+      "title": "Kayma (4 parmak) — Alıştırma 1–4",
+      "summary": "3/4 tutulu üçlü akorlar (3 diyezden 3 bemole); 2–3 kez."
+    },
+    "p20-glissement-4doigts-5": {
+      "title": "Kayma (4 parmak) — Alıştırma 5",
+      "summary": "3/4 16’lık: 3 diyezden 1 diyeze."
+    },
+    "p20-glissement-4doigts-6": {
+      "title": "Kayma (4 parmak) — Alıştırma 6",
+      "summary": "3/4 16’lık: beyaz tuşlardan 1 ve 3 bemole."
+    },
+    "p21-glissement-4doigts-7-8": {
+      "title": "Kayma (4 parmak) — Alıştırma 7–8",
+      "summary": "2/4 16’lık: 3×, 3× ve 2× tekrarlı ölçüler."
+    },
+    "p21-rotation-poignet-1-3": {
+      "title": "Bilek Dönüşü — Alıştırma 1–3",
+      "summary": "3/4 tutulu başparmak üzerinde staccatissimo atlamalar."
+    },
+    "p21-rotation-poignet-4": {
+      "title": "Bilek Dönüşü — Alıştırma 4",
+      "summary": "3/4 başparmak çevresinde sekizlikler, 2× tekrarlı."
+    },
+    "p21-rotation-poignet-5": {
+      "title": "Bilek Dönüşü — Alıştırma 5",
+      "summary": "4/4 16’lık dönüş pasajı, ilk ölçü 2×."
+    },
+    "p22-recap-1": {
+      "title": "Özet — Alıştırma 1 (A, Legato)",
+      "summary": "4/4 legato etüt. B/C “etc.” varyantları genişletilmedi."
+    },
+    "p22-recap-2": {
+      "title": "Özet — Alıştırma 2 (A)",
+      "summary": "4 uzun basılı ölçü (10/4, 12/4, 10/4, 12/4). B–E “etc.”."
+    },
+    "p22-recap-3": {
+      "title": "Özet — Alıştırma 3 (A)",
+      "summary": "12/8 fa anahtarı (Sol el basılı, Sağ el +8va); 1. ölçü 4×. B “etc.”."
+    },
+    "p22-recap-4": {
+      "title": "Özet — Alıştırma 4",
+      "summary": "2/4 16 ölçülük 16’lık çalışma."
+    },
+    "p22-recap-5": {
+      "title": "Özet — Alıştırma 5",
+      "summary": "2/4 8 ölçü fa anahtarı (Sol el basılı, Sağ el +8va)."
+    },
+    "p35-gamme-la-bemol-majeur": {
+      "title": "Lab Majör Gamı",
+      "summary": "Hazırlık alıştırmaları (4×), 2 oktav gam, üçlüler, onlular, altılılar ve kadanslar. 4 bemol; kadans PDF s. 36."
+    },
+    "p36-gamme-fa-mineur": {
+      "title": "Fa Minör Gamı",
+      "summary": "Armonik minör (yükseltilmiş 7. derece): alıştırmalar, 2 oktav gam, üçlüler, onlular, altılılar ve kadanslar. Mi♮ notasına dikkat."
+    },
+    "p37-gamme-mi-bemol-majeur": {
+      "title": "Mib Majör Gamı",
+      "summary": "Hazırlık alıştırmaları (4×), 2 oktav gam, üçlüler, onlular, altılılar ve kadanslar. 3 bemol; kadans PDF s. 38."
+    },
+    "p38-gamme-ut-mineur": {
+      "title": "Do Minör Gamı",
+      "summary": "Armonik minör (yükseltilmiş 7. derece): alıştırmalar, 2 oktav gam, üçlüler, onlular, altılılar ve kadanslar. Si♮ notasına dikkat."
+    },
+    "p39-gamme-si-bemol-majeur": {
+      "title": "Sib Majör Gamı",
+      "summary": "Hazırlık alıştırmaları (4×), 2 oktav gam, üçlüler, onlular, altılılar ve kadanslar. 2 bemol; kadans PDF s. 40."
+    },
+    "p40-gamme-sol-mineur": {
+      "title": "Sol Minör Gamı",
+      "summary": "Armonik minör (yükseltilmiş 7. derece): alıştırmalar, 2 oktav gam, üçlüler, onlular, altılılar ve kadanslar. Fa# notasına dikkat."
+    },
+    "p41-gamme-fa-majeur": {
+      "title": "Fa Majör Gamı",
+      "summary": "Hazırlık alıştırmaları (4×), 2 oktav gam, üçlüler, onlular, altılılar ve kadanslar. 1 bemol; sağ el 1-2-3-4-1; kadans PDF s. 42."
+    },
+    "p42-gamme-re-mineur": {
+      "title": "Re Minör Gamı",
+      "summary": "Armonik minör (yükseltilmiş 7. derece): alıştırmalar, 2 oktav gam, üçlüler, onlular, altılılar ve kadanslar. Do# notasına dikkat."
+    },
+    "p43-formules-contraire": {
+      "title": "Gam Kalıbı No. 1 — Ters Hareket",
+      "summary": "Oktavda ters hareket ile üçlü ve altılılarda kısa etc. başlangıçları (8va)."
+    },
+    "p43-formules-2-octaves": {
+      "title": "Gam Kalıbı No. 2 — İki Oktav (2/4)",
+      "summary": "İki oktav Do majör paralel (sol el 1 oktav altta), 2/4 sekizlikler."
+    },
+    "p43-formules-3-octaves": {
+      "title": "Gam Kalıbı No. 3 — Üç Oktav (6/8)",
+      "summary": "Üç oktav Do majör paralel, 6/8 sekizlikler."
+    },
+    "p43-formules-4-octaves": {
+      "title": "Gam Kalıbı No. 4 — Dört Oktav (2/4)",
+      "summary": "Dört oktav Do majör paralel, 2/4 onaltılıklar (8va bölümüyle)."
+    },
+    "p44-gammes-fusees": {
+      "title": "Hızlı Roket Gamlar (Gammes fusées, No. 5–7)",
+      "summary": "1 ve 2 oktavlık roket gamlar (32’lik süslemeli); No. 7 üç bitiş parmak numarasını (1, 2, 3) çalıştırır."
+    },
+    "p44-preparation-chromatique": {
+      "title": "Kromatik Gam Hazırlığı (A–F)",
+      "summary": "İki ana kromatik parmak düzeni için 6 kısa tekrarlı alıştırma (A–F, a yazılı)."
+    },
+    "p45-chromatique-unisson": {
+      "title": "Kromatik Gam No. 1 — Oktav",
+      "summary": "6/8’likte oktav aralıklı 2 oktav kromatik gam (parmak düzeni a)."
+    },
+    "p45-chromatique-10me-maj": {
+      "title": "Kromatik Gam No. 2 — Büyük Onlu",
+      "summary": "Büyük onlu aralıklı 2 oktav kromatik gam (sağ Mi4, sol Do3)."
+    },
+    "p45-chromatique-10me-min": {
+      "title": "Kromatik Gam No. 3 — Küçük Onlu",
+      "summary": "Küçük onlu aralıklı 2 oktav kromatik gam (sağ Mib4, sol Do3)."
+    },
+    "p46-chromatique-6te-maj": {
+      "title": "Kromatik Gam No. 4 — Büyük Altılı (Do4 / Mi3)",
+      "summary": "“6te majeure” başlıklı kromatik gam (baskıda büyük üçlü çevrimi: sağ Do4, sol Mi3)."
+    },
+    "p46-chromatique-6te-min": {
+      "title": "Kromatik Gam No. 5 — Küçük Altılı (Do4 / Mib3)",
+      "summary": "“6te mineure” başlıklı kromatik gam (baskıda küçük üçlü çevrimi: sağ Do4, sol Mib3)."
+    },
+    "p46-chromatique-contraire": {
+      "title": "Kromatik Gam No. 6 — Ters Hareket",
+      "summary": "Do4’ten başlayan ters hareketli 2 oktav kromatik gam."
+    },
+    "p47-arpeges-prep-1": {
+      "title": "Arpej Hazırlık Alıştırması No. 1",
+      "summary": "Başparmak geçişi gamlardaki gibidir ama daha geniştir (Mi majör / Do majör, 3/4)."
+    },
+    "p47-arpeges-prep-2": {
+      "title": "Arpej Hazırlık Alıştırması No. 2",
+      "summary": "Yalnızca büyük eller için — her eli ayrı çalışın (3/4)."
+    },
+    "p47-arpeges-prep-3": {
+      "title": "Arpej Hazırlık Alıştırması No. 3",
+      "summary": "Yavaştan (3/4, f/mp) hızlıya (4/4, 2 kez)."
+    },
+    "p48-arpeges-prep-4": {
+      "title": "Arpej Hazırlık Alıştırması No. 4",
+      "summary": "Sol majör ve Mib majörde başparmak geçişi (3/4’ten 4/4’e)."
+    },
+    "p48-arpeges-prep-5": {
+      "title": "Arpej Hazırlık Alıştırması No. 5",
+      "summary": "Do majörde düzenli sekizlik arpej kalıbı (4/4)."
+    },
+    "p48-arpeges-prep-6": {
+      "title": "Arpej Hazırlık Alıştırması No. 6",
+      "summary": "Do majörde çıkıcı ve inici kırık akorlar (2 sistem)."
+    },
+    "p49-arpeges-speciaux-1": {
+      "title": "Özel Arpej Alıştırması No. 1 (Kök durum)",
+      "summary": "Her arpeje uygulayın: Yavaş (3/4), Çok ölçülü (3/4), Oldukça canlı (4/4). İki elle sol el bir oktav aşağıdan çalar."
+    },
+    "p49-arpeges-speciaux-2": {
+      "title": "Özel Arpej Alıştırması No. 2 (Kök durum)",
+      "summary": "Her arpeje uygulayın: Yavaş (3/4), Çok ölçülü (3/4), Oldukça canlı (4/4). İki elle sol el bir oktav aşağıdan çalar."
+    },
+    "p49-arpeges-speciaux-3": {
+      "title": "Özel Arpej Alıştırması No. 3 (1. çevrim)",
+      "summary": "Her arpeje uygulayın: Yavaş (3/4), Çok ölçülü (3/4), Oldukça canlı (4/4). İki elle sol el bir oktav aşağıdan çalar."
+    },
+    "p50-arpeges-speciaux-4": {
+      "title": "Özel Arpej Alıştırması No. 4 (1. çevrim)",
+      "summary": "Her arpeje uygulayın: Yavaş (3/4), Çok ölçülü (3/4), Oldukça canlı (4/4). İki elle sol el bir oktav aşağıdan çalar."
+    },
+    "p50-arpeges-speciaux-5": {
+      "title": "Özel Arpej Alıştırması No. 5 (2. çevrim)",
+      "summary": "Her arpeje uygulayın: Yavaş (3/4), Çok ölçülü (3/4), Oldukça canlı (4/4). İki elle sol el bir oktav aşağıdan çalar."
+    },
+    "p50-arpeges-speciaux-6": {
+      "title": "Özel Arpej Alıştırması No. 6 (2. çevrim)",
+      "summary": "Her arpeje uygulayın: Yavaş (3/4), Çok ölçülü (3/4), Oldukça canlı (4/4). İki elle sol el bir oktav aşağıdan çalar."
+    },
+    "p51-arpeges-regles-doigtes": {
+      "title": "Teori — Arpejlerde Genel Parmak Numarası Kuralları",
+      "summary": "Majör/Minör arpej tablosundaki başparmak yerleştirme kuralları.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Genel Parmak Numarası Kuralları"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Le Déliateur tüm majör ve minör arpejler için iki temel kural belirtir:"
+        },
+        {
+          "kind": "list",
+          "ordered": true,
+          "items": [
+            "Sağ el: başparmağı (1) karşılaşılan ilk beyaz tuşa yerleştirin.",
+            "Sol el: başparmağı (1) son beyaz tuşa yerleştirin (yalnızca bir tane varsa ilkine)."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Çalışma notu",
+          "text": "Tablolarda sol el sol anahtarındaki yazımın bir oktav altını çalar."
+        }
+      ]
+    },
+    "p51-tableau-majeurs-fond": {
+      "title": "Majör Arpej Tablosu — Kök durum",
+      "summary": "2 oktavda tüm 12 majör ton (sol el bir oktav aşağıda)."
+    },
+    "p51-tableau-majeurs-1er": {
+      "title": "Majör Arpej Tablosu — 1. çevrim",
+      "summary": "2 oktavda tüm 12 majör ton (sol el bir oktav aşağıda)."
+    },
+    "p51-tableau-majeurs-2e": {
+      "title": "Majör Arpej Tablosu — 2. çevrim",
+      "summary": "2 oktavda tüm 12 majör ton (sol el bir oktav aşağıda)."
+    },
+    "p52-tableau-mineurs-fond": {
+      "title": "Minör Arpej Tablosu — Kök durum",
+      "summary": "2 oktavda tüm 12 minör ton (sol el bir oktav aşağıda)."
+    },
+    "p52-tableau-mineurs-1er": {
+      "title": "Minör Arpej Tablosu — 1. çevrim",
+      "summary": "2 oktavda tüm 12 minör ton (sol el bir oktav aşağıda)."
+    },
+    "p52-tableau-mineurs-2e": {
+      "title": "Minör Arpej Tablosu — 2. çevrim",
+      "summary": "2 oktavda tüm 12 minör ton (sol el bir oktav aşağıda)."
+    },
+    "p53-arp7-prep-1-fond": {
+      "title": "Dominant 7’li Arpejler — I (Kök durum)",
+      "summary": "Çok yavaş, eller ayrı Sol7 (6/8) üzerinde."
+    },
+    "p53-arp7-prep-1-1er": {
+      "title": "Dominant 7’li Arpejler — I (1. çevrim)",
+      "summary": "Çok yavaş, eller ayrı Sol7 (6/8) üzerinde."
+    },
+    "p54-arp7-prep-1-2e": {
+      "title": "Dominant 7’li Arpejler — I (2. çevrim)",
+      "summary": "Çok yavaş, eller ayrı Sol7 (6/8) üzerinde."
+    },
+    "p54-arp7-prep-1-3e": {
+      "title": "Dominant 7’li Arpejler — I (3. çevrim)",
+      "summary": "Çok yavaş, eller ayrı Sol7 (6/8) üzerinde."
+    },
+    "p54-arp7-prep-2-vite": {
+      "title": "Dominant 7’li Arpejler — II (Hızlı, birlikte)",
+      "summary": "Hızlı (2/4, iki el): Sol7’nin 4 durumunda her ölçü 2 kez."
+    },
+    "p55-tableau-arp7-dieses": {
+      "title": "Dominant 7’li Tablosu — Diyezli Tonlar",
+      "summary": "Do (G7), Sol (D7), Re (A7), La (E7), Mi (B7), Si/Dob (F#7): 3 oktav ve çevrim başlangıçları (etc.)."
+    },
+    "p56-tableau-arp7-bemols": {
+      "title": "Dominant 7’li Tablosu — Bemollü Tonlar",
+      "summary": "Solb/Fa# (Db7), Reb/Do# (Ab7), Lab (Eb7), Mib (Bb7), Sib (F7), Fa (C7): minörde de aynıdır."
+    },
+    "p06-rythme-01-06": {
+      "title": "Ritim Alıştırmaları (1–6)",
+      "summary": "4/4 ölçüde noktalı sekizlik ve onaltılık kalıplar; \"etc.\" notları korunmuştur."
+    },
+    "p06-rythme-07-12": {
+      "title": "Ritim Alıştırmaları (7–12)",
+      "summary": "2/4 ve 4/4 ölçüde bölümlemeler ve arpej geçişleri."
+    },
+    "p07-mesures-composees-13-19": {
+      "title": "Bileşik Ölçüler (13–19)",
+      "summary": "6/8, 9/8 ve 12/8 bileşik ölçülerde yedi çalışma (PDF 9 kopya tarama)."
+    },
+    "p07-syncopes-20-23": {
+      "title": "Senkoplar (20–23)",
+      "summary": "3/4, 4/4 ve 6/8 ölçüde dört senkop çalışması. Her senkopu vurgulayın, acele etmeyin."
+    },
+    "p08-articulations-01-07": {
+      "title": "Artikülasyon Alıştırmaları (1–7)",
+      "summary": "Chopin–Van de Velde el konumu (Mi–Fa#–Sol#–La#–Si) ile Legatissimo ve Staccato (PDF 10 kopya)."
+    },
+    "p08-legato-staccato-08-11": {
+      "title": "Legato–Staccato (8–11)",
+      "summary": "Mi majörde 4/4 ve 12/8 dört etüt; \"%\" tekrar ölçüleri açık yazıldı."
+    },
+    "p11-articulations-12-15": {
+      "title": "Artikülasyon Alıştırmaları dev. (12–15)",
+      "summary": "Do majörde 12/8 kalıplar ve onaltılık legato/staccato kontrastları."
+    },
+    "p12-trille-01-06": {
+      "title": "Tril Hazırlığı (1–6)",
+      "summary": "Bir sesin tutulduğu, diğer parmakların tril çalıştığı altı iki sesli alıştırma."
+    },
+    "p12-trille-07": {
+      "title": "Tril Hazırlığı (7)",
+      "summary": "Do majörde kromatik komşu sesli onaltılık etüt."
+    },
+    "p13-exercice-type-trille": {
+      "title": "Parmak Bağımsızlığı ve Tril Örnek Alıştırması",
+      "summary": "Sırayla çalışın: mf çok ağırbaşlı, staccato biraz hızlı, p legato hızlı."
+    },
+    "p13-variantes-trille-a-f": {
+      "title": "Varyasyonlar A–F ve Parmak Değişimli Triller",
+      "summary": "Altı ritim varyasyonu ve parmak değiştirmeli dört tril çalışması."
+    },
+    "p14-echange-doigts-01-02": {
+      "title": "Parmak Değiştirme (1–2)",
+      "summary": "12/8 ve 6/8 ölçüde A–F varyasyonlu iki alıştırma."
+    },
+    "p14-echange-doigts-03-06": {
+      "title": "Parmak Değiştirme (3–6)",
+      "summary": "4/4 simetrik dört kalıp ve 6/8–4/4 varyasyonları."
+    },
+    "p15-notes-repetees-01-04": {
+      "title": "Tekrarlanan Notalar (1–4)",
+      "summary": "Alternatif parmak numaralı dört alıştırma (1–3 için A–C; 4 için tam A ve B–F kılavuzları)."
+    },
+    "p15-notes-repetees-05-09": {
+      "title": "Tekrarlanan Notalar (5–9)",
+      "summary": "6/8, 4/4, 9/8 ve 3/4 beş alıştırma ve kromatik bağlı çiftler (No. 9)."
+    },
+    "p57-prep-tierces-1": {
+      "title": "Üçlülere Hazırlık — Al. 1 (Sessiz Notalar)",
+      "summary": "Sessiz notaları tutarken diğer parmaklarla staccato üçlüler çalın; önce a) sonra b) parmak numarası."
+    },
+    "p57-prep-tierces-2": {
+      "title": "Üçlülere Hazırlık — Al. 2 (Modéré)",
+      "summary": "4/4 ölçüde yanaşık çift üçlüler, a) ve b) parmak numaralarıyla."
+    },
+    "p58-prep-tierces-3ab": {
+      "title": "Üçlülere Hazırlık — Al. 3a–3b (Üçlemeler)",
+      "summary": "Eşzamanlı vuruş için Al. 3a (dörtlük üçleme) ve 3b (sekizlik üçleme)."
+    },
+    "p58-prep-tierces-4-5": {
+      "title": "Üçlülere Hazırlık — Al. 4–5 (Sekizlik ve Onaltılık)",
+      "summary": "Sekizlik (Al. 4) ve onaltılık (Al. 5) üçlü dizileri; sol el bir oktav aşağıdan."
+    },
+    "p58-prep-tierces-6": {
+      "title": "Üçlülere Hazırlık — Al. 6a–6c (Ritim Kalıpları)",
+      "summary": "Tüm üçlü gamlara uygulanacak 6a, 6b, 6c ritim kalıpları (etc. ile)."
+    },
+    "p59-tierces-majeures-dieses": {
+      "title": "Üçlülerde Majör Gamlar (Do, Sol, Re, La, Mi, Si)",
+      "summary": "Altı majör gamda üçlüler (Do, Sol, Re, La, Mi, Si) ve basılı parmak numaraları."
+    },
+    "p60-tierces-majeures-bemols": {
+      "title": "Üçlülerde Majör Gamlar (Solb, Reb, Lab, Mib, Sib, Fa)",
+      "summary": "Bemollü altı majör ve Fa majör gamda üçlüler."
+    },
+    "p61-tierces-mineures-dieses": {
+      "title": "Üçlülerde Minör Gamlar (La, Mi, Si, Fa#, Do#, Sol#)",
+      "summary": "Altı armonik minör gamda üçlüler (La, Mi, Si, Fa#, Do#, Sol#); Fx notasına dikkat."
+    },
+    "p62-tierces-mineures-bemols": {
+      "title": "Üçlülerde Minör Gamlar (Mib, Sib, Fa, Do, Sol, Re)",
+      "summary": "Altı armonik minör gamda üçlüler (Mib, Sib, Fa, Do, Sol, Re)."
+    },
+    "p63-chromatiques-tierces": {
+      "title": "Üçlülerde Kromatik Gamlar (Al. 1–2)",
+      "summary": "Başparmak ve işaret parmağı kaydırmalı kromatik majör (Al. 1) ve minör (Al. 2) üçlüler."
+    },
+    "p63-gammes-quartes": {
+      "title": "Dörtlülerde Gamlar (Al. 3–5)",
+      "summary": "Diyatonik (Al. 3–4) ve kromatik (Al. 5) dörtlü gamları."
+    },
+    "p64-sixtes-6-7": {
+      "title": "Altılılar — Al. 6–7 (Serbest Düşüş, 2/4)",
+      "summary": "2/4 ölçüde bileğin serbest düşüşüyle altılı çalışmaları."
+    },
+    "p64-sixtes-8-9": {
+      "title": "Altılılar — Al. 8–9 (Tutulu ve Tekrarlı)",
+      "summary": "Tutulu ve tekrarlı altılı kalıpları (etc. ile)."
+    },
+    "p64-sixtes-10": {
+      "title": "Altılılar — Al. 10 (Do Majör Gamı)",
+      "summary": "İki elle Do majör altılı gamı."
+    },
+    "p65-staccato-tierces": {
+      "title": "Staccato Çift Sesler — Üçlüler (Al. 1–3)",
+      "summary": "Staccato üçlüler: bilek sekmesi, üçlemeler ve hızlı pp sekizlikler."
+    },
+    "p65-staccato-sixtes": {
+      "title": "Staccato Çift Sesler — Altılılar (Al. 4–6)",
+      "summary": "Staccato altılılar: bilek sekmesi, üçlemeler ve hızlı pp sekizlikler."
+    },
+    "p66-staccato-octaves": {
+      "title": "Staccato Çift Sesler — Oktavlar (Al. 7–9)",
+      "summary": "Staccato oktavlar: Al. 7’de sol el iki oktav aşağıda; Al. 8–9 üçlemeler."
+    },
+    "p66-gammes-octaves": {
+      "title": "Oktavlarda Gamlar (Al. 10–11)",
+      "summary": "2 oktav Do majör (Al. 10) ve kromatik (Al. 11) oktav gamları, siyah tuşlarda 4. parmak."
+    },
+    "p67-octaves-liees-1": {
+      "title": "Bağlı Oktavlar — Başparmak ve Al. 1",
+      "summary": "Başparmak kaydırma hazırlığı ve 5./4. parmak tutulu Al. 1."
+    },
+    "p67-octaves-liees-2": {
+      "title": "Bağlı Oktavlar — Al. 2 (Modéré)",
+      "summary": "Yanaşık bağlı oktavlar ve Do majör bağlı oktav gamı."
+    },
+    "p68-octaves-liees-3": {
+      "title": "Bağlı Oktavlar — Al. 3 (Kromatik, Modéré)",
+      "summary": "Yumuşak 4–5 geçişli kromatik bağlı oktavlar."
+    },
+    "p68-octaves-liees-4": {
+      "title": "Bağlı Oktavlar — Al. 4 (Kromatik Gam)",
+      "summary": "Fa–Sol–Fa anahtar değişimli 2 oktav kromatik bağlı oktav gamı."
+    },
+    "p72-extension-1": {
+      "title": "Açılım 1–2 / 5–4 · 4/4 (PDF 72)",
+      "summary": "Basılı açılım kalıbını iki elle çalışın; notaları ve ritmi kaynaktaki gibi koruyun.",
+      "practiceTips": [
+        "Her alıştırmayı 3. sayfadaki örnekte olduğu gibi sekiz kez çalışın."
+      ]
+    },
+    "p76-extension-6-8": {
+      "title": "Açılım 1–2 / 5–4 · 6/8 (PDF 76)",
+      "summary": "Basılı açılım kalıbını iki elle çalışın; notaları ve ritmi kaynaktaki gibi koruyun."
+    },
+    "p77-extension": {
+      "title": "Açılım 1–2 / 5–4 · 4/4 (PDF 77)",
+      "summary": "Basılı açılım kalıbını iki elle çalışın; notaları ve ritmi kaynaktaki gibi koruyun."
+    },
+    "p79-extension": {
+      "title": "Açılım 1–2 / 5–4 · 4/4 (PDF 79)",
+      "summary": "Basılı açılım kalıbını iki elle çalışın; notaları ve ritmi kaynaktaki gibi koruyun."
+    },
+    "p80-extension": {
+      "title": "Açılım 1–3 / 5–3 · 6/8 (PDF 80)",
+      "summary": "Basılı açılım kalıbını iki elle çalışın; notaları ve ritmi kaynaktaki gibi koruyun."
+    },
+    "p82-extension": {
+      "title": "Açılım 1–4 / 5–2 · 4/4 (PDF 82)",
+      "summary": "Basılı açılım kalıbını iki elle çalışın; notaları ve ritmi kaynaktaki gibi koruyun."
+    },
+    "p84-extension": {
+      "title": "Açılım 1–5 / 5–1 · 4/4 (PDF 84)",
+      "summary": "Basılı açılım kalıbını iki elle çalışın; notaları ve ritmi kaynaktaki gibi koruyun."
+    },
+    "p78-extension": {
+      "title": "Açılım 1–2 / 5–4 · 4/4 (PDF 78)",
+      "summary": "İki eli bir oktav arayla çalın. Son notayı iki vuruş tutun."
+    },
+    "p90-rapprochement-24": {
+      "title": "Parmakları yaklaştırma · 24",
+      "summary": "İki eli bir oktav arayla çalın. Son notayı iki vuruş tutun."
+    },
+    "p96-extension-32": {
+      "title": "İleri düzey parmak açma · 32",
+      "summary": "İki eli bir oktav arayla çalın. Son notayı iki vuruş tutun."
+    },
+    "p96-extension-33": {
+      "title": "İleri düzey parmak açma · 33",
+      "summary": "İki eli bir oktav arayla çalın. Son notayı iki vuruş tutun."
+    },
+    "p83-extension-12": {
+      "title": "Parmak açma çalışmaları · 12",
+      "summary": "Bir oktav arayla çalın ve son notayı dört vuruş tutun."
+    },
+    "p86-extension-17": {
+      "title": "Parmak açma çalışmaları · 17",
+      "summary": "Bir oktav arayla çalın ve son notayı dört vuruş tutun."
+    },
+    "p88-rapprochement-21": {
+      "title": "Parmakları yaklaştırma · 21",
+      "summary": "Bir oktav arayla çalın ve son notayı dört vuruş tutun."
+    },
+    "p74-extension-2": {
+      "title": "Parmak açma çalışmaları · 2",
+      "summary": "Bir oktav arayla çalın ve son notayı dört vuruş tutun."
+    },
+    "p73-variations-sight-reading": {
+      "title": "Varyasyonlar ve deşifre",
+      "theoryBlocks": [
+        {
+          "kind": "paragraph",
+          "text": "Ritim ve artikülasyon kalıplarını öğrendikten sonra basılı varyasyonlarla etütleri tekrarlayın. İlk deşifre sırasında tiz ve bas anahtarlarını dönüşümlü kullanarak nota adlarını yüksek sesle söyleyin."
+        },
+        {
+          "kind": "paragraph",
+          "text": "25. sayfaya geldiğinizde varyasyonları çalışıp asıl alıştırmayı daha hızlı çalın."
+        }
+      ]
+    },
+    "p77-advice-plante": {
+      "title": "Francis Planté’nin önerisi",
+      "theoryBlocks": [
+        {
+          "kind": "paragraph",
+          "text": "Müzikal bir yorum için sağlam teknik gerekir. Piyanonun tınısını piyanistin dokunuşu belirler; ses kuru ve tekdüze görünse bile."
+        }
+      ]
+    },
+    "p87-advice-legato": {
+      "title": "Yuvarlak el ve legato",
+      "theoryBlocks": [
+        {
+          "kind": "paragraph",
+          "text": "Eli yuvarlak tut ve tuşa yakından bas. Tuşu dibe kadar indir; legatoda sesleri bağlamak için sıradaki nota duyulurken parmağı kaldır."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Seslerin birbirine karışmaması için tuşları gereğinden uzun basılı tutmayın. — H. Parent"
+        }
+      ]
+    },
+    "p89-advice-finger-pads": {
+      "title": "Parmak uçlarının etli kısmıyla çalma",
+      "theoryBlocks": [
+        {
+          "kind": "paragraph",
+          "text": "Eli klavyenin üzerinde rahat ve esnek tut, parmakları kavisli bırak. Tuşun ortasına tırnakla değil, parmak yastığıyla bas. — Philipp"
+        }
+      ]
+    },
+    "p91-advice-attentive-study": {
+      "title": "Dikkatli çalışma",
+      "theoryBlocks": [
+        {
+          "kind": "paragraph",
+          "text": "En temel teknik etütler bile özen ve dikkat ister. Düşünmeden mekanik parmak çalıştırmak zaman kaybıdır. — Marmontel"
+        }
+      ]
+    },
+    "p93-advice-hand-isolation": {
+      "title": "Elleri ayrı çalıştırma",
+      "theoryBlocks": [
+        {
+          "kind": "paragraph",
+          "text": "Zor açılma ya da kapanma hareketlerinde her eli ayrı çalıştır. Eşit bir ses için parmakların vuruşunu dengeli tut."
+        }
+      ]
+    },
+    "p95-advice-weak-fingers": {
+      "title": "Zayıf parmakları güçlendirme",
+      "theoryBlocks": [
+        {
+          "kind": "paragraph",
+          "text": "Teknik çalışırken zayıf parmaklara, özellikle dördüncü ve beşinci parmaklara, sürekli güç kazandırın ve onları yükseğe kaldırın. Ancak tuşlara asla vurmayın: güç, sert darbe demek değildir. Klavyeyi adeta yoğurmak gerekir. — Paul Loyonnet"
+        }
+      ]
+    },
+    "p98-advice-difficult-extensions": {
+      "title": "Zor parmak açışları",
+      "theoryBlocks": [
+        {
+          "kind": "paragraph",
+          "text": "Zor açılımları yavaş ve kasılmadan çalış. Yorgunluğun ilk belirtisinde dur."
+        }
+      ]
+    },
+    "p101-advice-light-touch": {
+      "title": "Hafif dokunuş",
+      "theoryBlocks": [
+        {
+          "kind": "paragraph",
+          "text": "Güçlü parmaklar tuşlara sopa gibi vurmamalı. Eli serbest, dokunuşu tüy kadar hafif tut."
+        }
+      ]
+    },
+    "p97-extension-34": {
+      "title": "İleri düzey parmak açma · 34",
+      "summary": "Bir oktav arayla çalın ve son notayı dört vuruş tutun."
+    },
+    "p89-rapprochement-22": {
+      "title": "Parmakları yaklaştırma · 22",
+      "summary": "İki eli bir oktav arayla çalın. Son notayı iki vuruş tutun."
+    },
+    "p93-rapprochement-28": {
+      "title": "Parmakları yaklaştırma · 28",
+      "summary": "Bir oktav arayla çalın ve son notayı dört vuruş tutun."
+    },
+    "p98-extension-36": {
+      "title": "İleri düzey parmak açma · 36",
+      "summary": "İki eli bir oktav arayla çalın. Son notayı iki vuruş tutun."
+    },
+    "p99-extension-37": {
+      "title": "İleri düzey parmak açma · 37",
+      "summary": "İki eli bir oktav arayla çalın. Son notayı iki vuruş tutun."
+    },
+    "p71-staccato-legatissimo": {
+      "title": "Staccato · Legatissimo",
+      "summary": "Sol elle staccato çalın, ardından parmakları tuşlara yakın tutarak sağ elle legatissimo çalın.",
+      "practiceTips": [
+        "Tuşu parmağınızı hızlı ve kontrollü kaldırarak bırakın; bileğinizi çok hafif oynatın. Kolunuzu sabit ama gevşek tutun.",
+        "Biraz daha hızlı çalın. Parmakları tuşlara yakın tutup sarsmadan, yumuşak ve eşit biçimde bir notadan diğerine kaydırın."
+      ]
+    },
+    "p75-extension-3": {
+      "title": "Parmak açma çalışmaları · 3",
+      "summary": "İki eli bir oktav arayla çalın. Son notayı iki vuruş tutun."
+    },
+    "p81-extension-9": {
+      "title": "Parmak açma çalışmaları · 9",
+      "summary": "Bir oktav arayla çalın ve son notayı dört vuruş tutun."
+    },
+    "p85-extension-15": {
+      "title": "Parmak açma çalışmaları · 15",
+      "summary": "Bir oktav arayla çalın ve son notayı dört vuruş tutun."
+    },
+    "p86-extension-18": {
+      "title": "Parmak açma çalışmaları · 18",
+      "summary": "Bir oktav arayla çalın ve son notayı dört vuruş tutun."
+    },
+    "p94-rapprochement-30": {
+      "title": "Parmakları yaklaştırma · 30",
+      "summary": "Bir oktav arayla çalın ve son notayı dört vuruş tutun."
+    },
+    "p98-extension-35": {
+      "title": "İleri düzey parmak açma · 35",
+      "summary": "Bir oktav arayla çalın ve son notayı dört vuruş tutun."
+    },
+    "p100-doigts-faibles-38": {
+      "title": "Zayıf parmaklar için alıştırmalar · 38",
+      "summary": "İki eli bir oktav arayla çalın. Son notayı iki vuruş tutun."
+    },
+    "p81-extension-10": {
+      "title": "Parmak açma çalışmaları · 10 (9/8)",
+      "summary": "İki eli bir oktav arayla çalın ve sekizlik notaları üçer üçer gruplayın."
+    },
+    "p85-extension-16": {
+      "title": "Parmak açma çalışmaları · 16 (6/8)",
+      "summary": "İki eli bir oktav arayla çalın ve sekizlik notaları üçer üçer gruplayın."
+    },
+    "p88-rapprochement-20": {
+      "title": "Parmakları yaklaştırma · 20 (6/8)",
+      "summary": "İki eli bir oktav arayla çalın ve sekizlik notaları üçer üçer gruplayın."
+    },
+    "p90-rapprochement-23": {
+      "title": "Parmakları yaklaştırma · 23 (6/8)",
+      "summary": "İki eli bir oktav arayla çalın ve sekizlik notaları üçer üçer gruplayın."
+    },
+    "p87-extension-19": {
+      "title": "Parmak açma çalışmaları · 19 (9/8)",
+      "summary": "İki eli bir oktav arayla çalın ve sekizlik notaları üçer üçer gruplayın."
+    },
+    "p91-rapprochement-25": {
+      "title": "Parmakları yaklaştırma · 25 (12/8)",
+      "summary": "İki eli bir oktav arayla çalın ve sekizlik notaları üçer üçer gruplayın."
+    },
+    "p94-rapprochement-29": {
+      "title": "Parmakları yaklaştırma · 29 (9/8)",
+      "summary": "İki eli bir oktav arayla çalın ve sekizlik notaları üçer üçer gruplayın."
+    },
+    "p95-rapprochement-31": {
+      "title": "Parmakları yaklaştırma · 31 (4/4)",
+      "summary": "İki eli bir oktav arayla çalın. Son notayı iki vuruş tutun."
+    },
+    "p103-alterations-45": {
+      "title": "Değiştirici işaretler · 45 (2/4)",
+      "summary": "Her ölçüdeki diyez ve natürel işaretlerine dikkat edin."
+    },
+    "p103-alterations-44": {
+      "title": "Değiştirici işaretler · 44 (2/4)",
+      "summary": "Çıkarken ve inerken diyezlerin yerine dikkat edin."
+    },
+    "p92-rapprochement-26": {
+      "title": "Parmakları yaklaştırma · 26 (6/8)",
+      "summary": "İki eli bir oktav arayla çalın ve sekizlik notaları üçer üçer gruplayın."
+    },
+    "p92-rapprochement-27": {
+      "title": "Parmakları yaklaştırma · 27 (4/4)",
+      "summary": "Bir oktav arayla çalın ve son notayı dört vuruş tutun."
+    },
+    "p100-doigts-faibles-39": {
+      "title": "Zayıf parmaklar için alıştırmalar · 39",
+      "summary": "İki eli bir oktav arayla çalın. Son notayı iki vuruş tutun."
+    },
+    "p83-extension-13": {
+      "title": "Parmak açma çalışmaları · 13 (6/8)",
+      "summary": "İki eli bir oktav arayla çalın ve sekizlik notaları üçer üçer gruplayın."
+    },
+    "p102-alterations-42": {
+      "title": "Değiştirici işaretler · 42 (3/8)",
+      "summary": "Çıkarken ve inerken diyezlerin yerine dikkat edin."
+    },
+    "p102-alterations-43": {
+      "title": "Değiştirici işaretler · 43 (9/8)",
+      "summary": "Her ölçüdeki diyez ve natürel işaretlerine dikkat edin."
+    },
+    "p101-doigts-faibles-40": {
+      "title": "Zayıf parmaklar için alıştırmalar · 40",
+      "summary": "40. alıştırmanın basılı kesiti; “etc.” kaynakta atlanan bölümü belirtir. Nota eklemeyin."
+    },
+    "p101-doigts-faibles-41": {
+      "title": "Zayıf parmaklar için alıştırmalar · 41",
+      "summary": "41. alıştırmanın basılı kesiti; “etc.” kaynakta atlanan bölümü belirtir. Nota eklemeyin."
+    },
+    "p104-exercice-type": {
+      "title": "Örnek alıştırma",
+      "summary": "On altılık notaları dörderli gruplar hâlinde çalın."
+    },
+    "p104-memoire-r01": {
+      "title": "Ezber çalışmaları · PDF 104/1",
+      "summary": "Basılı bölümleri ezberden çalın."
+    },
+    "p104-memoire-r02": {
+      "title": "Ezber çalışmaları · PDF 104/2",
+      "summary": "Basılı bölümleri ezberden çalın."
+    },
+    "p104-memoire-r03": {
+      "title": "Ezber çalışmaları · PDF 104/3",
+      "summary": "Basılı bölümleri ezberden çalın."
+    },
+    "p104-memoire-r04": {
+      "title": "Ezber çalışmaları · PDF 104/4",
+      "summary": "Basılı bölümleri ezberden çalın."
+    },
+    "p104-memoire-r05": {
+      "title": "Ezber çalışmaları · PDF 104/5",
+      "summary": "Basılı bölümleri ezberden çalın."
+    },
+    "p104-memoire-r06": {
+      "title": "Ezber çalışmaları · PDF 104/6",
+      "summary": "Basılı bölümleri ezberden çalın."
+    },
+    "p104-memoire-r07": {
+      "title": "Ezber çalışmaları · PDF 104/7",
+      "summary": "Basılı bölümleri ezberden çalın."
+    },
+    "p104-memoire-r08": {
+      "title": "Ezber çalışmaları · PDF 104/8",
+      "summary": "Basılı bölümleri ezberden çalın."
+    },
+    "p105-memoire-r04": {
+      "title": "Ezber çalışmaları 13",
+      "summary": "Basılı bölümleri ezberden çalın."
+    },
+    "p105-memoire-r01": {
+      "title": "Ezber çalışmaları 10",
+      "summary": "Basılı bölümleri ezberden çalın."
+    },
+    "p105-memoire-r02": {
+      "title": "Ezber çalışmaları 11",
+      "summary": "Basılı bölümleri ezberden çalın."
+    },
+    "p105-memoire-r03": {
+      "title": "Ezber çalışmaları 12",
+      "summary": "Basılı bölümleri ezberden çalın."
+    },
+    "p105-memoire-r05": {
+      "title": "Ezber çalışmaları 14",
+      "summary": "Basılı bölümleri ezberden çalın."
+    },
+    "p105-memoire-r06": {
+      "title": "Ezber çalışmaları 15",
+      "summary": "Basılı bölümleri ezberden çalın."
+    },
+    "p105-memoire-r07": {
+      "title": "Ezber çalışmaları 16",
+      "summary": "Basılı bölümleri ezberden çalın."
+    },
+    "p105-memoire-r08": {
+      "title": "Ezber çalışmaları 17",
+      "summary": "Basılı bölümleri ezberden çalın."
+    },
+    "p105-memoire-r09": {
+      "title": "Ezber çalışmaları 18",
+      "summary": "Basılı bölümleri ezberden çalın."
+    },
+    "p105-memoire-r10": {
+      "title": "Ezber çalışmaları 19",
+      "summary": "Basılı bölümleri ezberden çalın."
+    },
+    "p105-memoire-r11": {
+      "title": "Ezber çalışmaları 20",
+      "summary": "Basılı bölümleri ezberden çalın."
+    },
+    "p69-deplacements-octaves": {
+      "title": "Oktav kaydırmaları",
+      "summary": "Melodiyi üçlü gruplar hâlinde çalın, ardından son akoru yazılı ses bölgesinde çalın."
+    },
+    "p69-deplacements-accords": {
+      "title": "Akor geçişleri",
+      "summary": "Notaları ikili gruplandırın; elinizi kaydırırken bileğinizi rahat tutun."
+    },
+    "p70-accords-grandes-mains": {
+      "title": "Büyük eller için akorlar",
+      "summary": "Çok yavaş çalın. Sol el, sağ elin iki oktav altında olsun. Kolunuzu gevşetin ve sus sırasında sonraki akoru hazırlayın."
+    },
+    "p70-accords-petites-mains": {
+      "title": "Küçük eller için akorlar",
+      "summary": "Her akorun en pes sesini çalmayın. Sol el, sağ elden bir oktav aşağıda çalsın."
+    },
+    "p70-arpege-septieme-diminuee": {
+      "title": "Eksiltilmiş yedili arpej",
+      "summary": "Sekizlikleri üçlü gruplar hâlinde çalın. Bölümü tekrarlayın, sonra son ikiliği uzatın."
+    },
+    "p70-arpege-septieme-diminuee-02": {
+      "title": "Eksiltilmiş yedili arpej · 2",
+      "summary": "Sekizlikleri üçlü gruplar hâlinde çalın. Yalnızca yazılı bölümü bir kez tekrarlayın."
+    },
+    "p70-arpege-septieme-diminuee-03": {
+      "title": "Eksiltilmiş yedili arpej · 3",
+      "summary": "Sekizlikleri üçlü gruplar hâlinde çalın. Yalnızca yazılı bölümü bir kez tekrarlayın."
+    },
+    "p70-arpege-septieme-diminuee-04": {
+      "title": "Eksiltilmiş yedili arpej · 4",
+      "summary": "Sekizlikleri üçlü gruplar hâlinde çalın. Yalnızca yazılı bölümü bir kez tekrarlayın."
+    },
+    "p70-arpeges-mains-separees-01": {
+      "title": "Ayrı ellerle arpejler · 1",
+      "summary": "Her eli ayrı çalışın. Üç notalı altı grubu tekrarlayın, ardından son ikilik notayı tutun."
+    },
+    "p70-arpeges-mains-separees-02": {
+      "title": "Ayrı ellerle arpejler · 2",
+      "summary": "Her eli ayrı çalışın. Sekizlikleri üçlü gruplar hâlinde çalın. Yalnızca yazılı bölümü bir kez tekrarlayın."
+    },
+    "p70-arpeges-mains-separees-03": {
+      "title": "Ayrı ellerle arpejler · 3",
+      "summary": "Her eli ayrı çalışın. Sekizlikleri üçlü gruplar hâlinde çalın. Yalnızca yazılı bölümü bir kez tekrarlayın."
+    },
+    "p70-arpeges-mains-separees-04": {
+      "title": "Ayrı ellerle arpejler · 4",
+      "summary": "Her eli ayrı çalışın. Sekizlikleri üçlü gruplar hâlinde çalın. Yalnızca yazılı bölümü bir kez tekrarlayın."
+    },
+    "p70-arpeges-mains-separees-05": {
+      "title": "Ayrı ellerle arpejler · 5",
+      "summary": "Her eli ayrı ayrı çalışın. Belirtildiği gibi kromatik olarak devam edin.",
+      "practiceTips": [
+        "İki el modunda ilk geçişi sağ el, tekrarı ve son notayı sol el çalar."
+      ]
+    },
+    "p70-arpeges-mains-separees-06": {
+      "title": "Ayrı ellerle arpejler · 6",
+      "summary": "Her eli ayrı ayrı çalışın. Belirtildiği gibi kromatik olarak devam edin.",
+      "practiceTips": [
+        "İki el modunda ilk geçişi sağ el, tekrarı ve son notayı sol el çalar."
+      ]
+    },
+    "p73-variation-a": {
+      "title": "Varyasyon A",
+      "summary": "Basılı notaları ve ritmi aynen çalın. Basılı “etc.” işaretinde durun.",
+      "practiceTips": [
+        "İki el modunda ilk geçişi sağ, ikinci geçişi sol el çalar."
+      ]
+    },
+    "p73-variation-b": {
+      "title": "Varyasyon B",
+      "summary": "Basılı notaları ve ritmi aynen çalın. Basılı “etc.” işaretinde durun.",
+      "practiceTips": [
+        "İki el modunda ilk geçişi sağ, ikinci geçişi sol el çalar."
+      ]
+    },
+    "p73-variation-c": {
+      "title": "Varyasyon C",
+      "summary": "Basılı notaları ve ritmi aynen çalın. Basılı “etc.” işaretinde durun.",
+      "practiceTips": [
+        "İki el modunda ilk geçişi sağ, ikinci geçişi sol el çalar."
+      ]
+    },
+    "p74-variation-a": {
+      "title": "Parmak açma çalışmaları · 2 · Varyasyon A",
+      "summary": "Basılı notaları ve ritmi aynen çalın. Basılı “etc.” işaretinde durun.",
+      "practiceTips": [
+        "İki el modunda ilk geçişi sağ, ikinci geçişi sol el çalar."
+      ]
+    },
+    "p74-variation-b": {
+      "title": "Parmak açma çalışmaları · 2 · Varyasyon B",
+      "summary": "Basılı notaları ve ritmi aynen çalın. Basılı “etc.” işaretinde durun.",
+      "practiceTips": [
+        "İki el modunda ilk geçişi sağ, ikinci geçişi sol el çalar."
+      ]
+    },
+    "p75-variation-a": {
+      "title": "Parmak açma çalışmaları · 3 · Varyasyon A",
+      "summary": "Basılı notaları ve ritmi aynen çalın. Basılı “etc.” işaretinde durun.",
+      "practiceTips": [
+        "İki el modunda ilk geçişi sağ, ikinci geçişi sol el çalar."
+      ]
+    },
+    "p75-variation-b": {
+      "title": "Parmak açma çalışmaları · 3 · Varyasyon B",
+      "summary": "Basılı notaları ve ritmi aynen çalın. Basılı “etc.” işaretinde durun.",
+      "practiceTips": [
+        "İki el modunda ilk geçişi sağ, ikinci geçişi sol el çalar."
+      ]
+    },
+    "p76-variation-a": {
+      "title": "Açılım 1–2 / 5–4 · 4/4 (PDF 76) · Varyasyon A",
+      "summary": "Basılı notaları ve ritmi aynen çalın. Basılı “etc.” işaretinde durun.",
+      "practiceTips": [
+        "İki el modunda ilk geçişi sağ, ikinci geçişi sol el çalar."
+      ]
+    },
+    "p76-variation-b": {
+      "title": "Açılım 1–2 / 5–4 · 6/8 (PDF 76) · Varyasyon B",
+      "summary": "Basılı notaları ve ritmi aynen çalın. Basılı “etc.” işaretinde durun.",
+      "practiceTips": [
+        "İki el modunda ilk geçişi sağ, ikinci geçişi sol el çalar."
+      ]
+    },
+    "p76-variation-c": {
+      "title": "Açılım 1–2 / 5–4 · 2/4 (PDF 76) · Varyasyon C",
+      "summary": "Basılı notaları ve ritmi aynen çalın. Basılı “etc.” işaretinde durun.",
+      "practiceTips": [
+        "İki el modunda ilk geçişi sağ, ikinci geçişi sol el çalar."
+      ]
+    },
+    "p77-variation-a": {
+      "title": "Açılım 1–2 / 5–4 · 3/4 (PDF 77) · Varyasyon A",
+      "summary": "Basılı notaları ve ritmi aynen çalın. Basılı “etc.” işaretinde durun.",
+      "practiceTips": [
+        "İki el modunda ilk geçişi sağ, ikinci geçişi sol el çalar."
+      ]
+    },
+    "p77-variation-b": {
+      "title": "Açılım 1–2 / 5–4 · 4/4 (PDF 77) · Varyasyon B",
+      "summary": "Basılı notaları ve ritmi aynen çalın. Basılı “etc.” işaretinde durun.",
+      "practiceTips": [
+        "İki el modunda ilk geçişi sağ, ikinci geçişi sol el çalar."
+      ]
+    },
+    "p77-variation-c": {
+      "title": "Açılım 1–2 / 5–4 · 4/4 (PDF 77) · Varyasyon C",
+      "summary": "Basılı notaları ve ritmi aynen çalın. Basılı “etc.” işaretinde durun.",
+      "practiceTips": [
+        "İki el modunda ilk geçişi sağ, ikinci geçişi sol el çalar."
+      ]
+    },
+    "p78-variation-a": {
+      "title": "Açılım 1–2 / 5–4 · 3/4 (PDF 78) · Varyasyon A",
+      "summary": "Basılı notaları ve ritmi aynen çalın. Basılı “etc.” işaretinde durun.",
+      "practiceTips": [
+        "İki el modunda ilk geçişi sağ, ikinci geçişi sol el çalar."
+      ]
+    },
+    "p78-variation-b": {
+      "title": "Açılım 1–2 / 5–4 · 4/4 (PDF 78) · Varyasyon B",
+      "summary": "Basılı notaları ve ritmi aynen çalın. Basılı “etc.” işaretinde durun.",
+      "practiceTips": [
+        "İki el modunda ilk geçişi sağ, ikinci geçişi sol el çalar."
+      ]
+    },
+    "p78-variation-c": {
+      "title": "Açılım 1–2 / 5–4 · 4/4 (PDF 78) · Varyasyon C",
+      "summary": "Basılı notaları ve ritmi aynen çalın. Basılı “etc.” işaretinde durun.",
+      "practiceTips": [
+        "İki el modunda ilk geçişi sağ, ikinci geçişi sol el çalar."
+      ]
+    },
+    "p79-variation-a": {
+      "title": "Açılım 1–2 / 5–4 · 3/4 (PDF 79) · Varyasyon A",
+      "summary": "Basılı notaları ve ritmi aynen çalın. Basılı “etc.” işaretinde durun.",
+      "practiceTips": [
+        "İki el modunda ilk geçişi sağ, ikinci geçişi sol el çalar."
+      ]
+    },
+    "p79-variation-b": {
+      "title": "Açılım 1–2 / 5–4 · 4/4 (PDF 79) · Varyasyon B",
+      "summary": "Basılı notaları ve ritmi aynen çalın. Basılı “etc.” işaretinde durun.",
+      "practiceTips": [
+        "İki el modunda ilk geçişi sağ, ikinci geçişi sol el çalar."
+      ]
+    },
+    "p79-variation-c": {
+      "title": "Açılım 1–2 / 5–4 · 4/4 (PDF 79) · Varyasyon C",
+      "summary": "Basılı notaları ve ritmi aynen çalın. Basılı “etc.” işaretinde durun.",
+      "practiceTips": [
+        "İki el modunda ilk geçişi sağ, ikinci geçişi sol el çalar."
+      ]
+    },
+    "p80-variation-a": {
+      "title": "Açılım 1–3 / 5–3 · 4/4 (PDF 80) · Varyasyon A",
+      "summary": "Basılı notaları ve ritmi aynen çalın. Basılı “etc.” işaretinde durun.",
+      "practiceTips": [
+        "İki el modunda ilk geçişi sağ, ikinci geçişi sol el çalar."
+      ]
+    },
+    "p80-variation-b": {
+      "title": "Açılım 1–3 / 5–3 · 3/4 (PDF 80) · Varyasyon B",
+      "summary": "Basılı notaları ve ritmi aynen çalın. Basılı “etc.” işaretinde durun.",
+      "practiceTips": [
+        "İki el modunda ilk geçişi sağ, ikinci geçişi sol el çalar."
+      ]
+    },
+    "p80-variation-c": {
+      "title": "Açılım 1–3 / 5–3 · 6/8 (PDF 80) · Varyasyon C",
+      "summary": "Basılı notaları ve ritmi aynen çalın. Basılı “etc.” işaretinde durun.",
+      "practiceTips": [
+        "İki el modunda ilk geçişi sağ, ikinci geçişi sol el çalar."
+      ]
+    },
+    "p81-extension-9-variation-a": {
+      "title": "Parmak açma çalışmaları · 9 · 3/4 · Varyasyon A",
+      "summary": "İki eli birlikte, aralarında bir oktav olacak şekilde çalın. “etc.” işaretinde durun."
+    },
+    "p81-extension-9-variation-b": {
+      "title": "Parmak açma çalışmaları · 9 · 4/4 · Varyasyon B",
+      "summary": "İki eli birlikte, aralarında bir oktav olacak şekilde çalın. “etc.” işaretinde durun."
+    },
+    "p81-extension-9-variation-c": {
+      "title": "Parmak açma çalışmaları · 9 · 2/2 · Varyasyon C",
+      "summary": "İki eli birlikte, aralarında bir oktav olacak şekilde çalın. “etc.” işaretinde durun."
+    },
+    "p81-extension-10-variation-a": {
+      "title": "Parmak açma çalışmaları · 10 · 3/4 · Varyasyon A",
+      "summary": "İki eli birlikte, bir oktav arayla çalın. “etc.” işaretinde durun."
+    },
+    "p81-extension-10-variation-b": {
+      "title": "Parmak açma çalışmaları · 10 · 9/8 · Varyasyon B",
+      "summary": "İki eli birlikte, bir oktav arayla çalın. “etc.” işaretinde durun."
+    },
+    "p81-extension-10-variation-c": {
+      "title": "Parmak açma çalışmaları · 10 · 9/8 · Varyasyon C",
+      "summary": "İki eli birlikte, bir oktav arayla çalın. “etc.” işaretinde durun."
+    },
+    "p82-extension-variation-a": {
+      "title": "Açılım 1–4 / 5–2 · 3/4 · Varyasyon A",
+      "summary": "İki eli birlikte, bir oktav arayla çalın. “etc.” işaretinde durun."
+    },
+    "p82-extension-variation-b": {
+      "title": "Açılım 1–4 / 5–2 · 4/4 · Varyasyon B",
+      "summary": "İki eli birlikte, bir oktav arayla çalın. “etc.” işaretinde durun."
+    },
+    "p82-extension-variation-c": {
+      "title": "Açılım 1–4 / 5–2 · 4/4 · Varyasyon C",
+      "summary": "İki eli birlikte, bir oktav arayla çalın. “etc.” işaretinde durun."
+    },
+    "p83-extension-12-variation-a": {
+      "title": "Parmak açma çalışmaları · 12 · 3/4 · Varyasyon A",
+      "summary": "İki eli birlikte, bir oktav arayla çalın. “etc.” işaretinde durun."
+    },
+    "p83-extension-12-variation-b": {
+      "title": "Parmak açma çalışmaları · 12 · 4/4 · Varyasyon B",
+      "summary": "İki eli birlikte, bir oktav arayla çalın. “etc.” işaretinde durun."
+    },
+    "p83-extension-12-variation-c": {
+      "title": "Parmak açma çalışmaları · 12 · 4/4 · Varyasyon C",
+      "summary": "İki eli birlikte, bir oktav arayla çalın. “etc.” işaretinde durun."
+    },
+    "p83-extension-13-variation-a": {
+      "title": "Parmak açma çalışmaları · 13 · 4/4 · Varyasyon A",
+      "summary": "İki eli birlikte, bir oktav arayla çalın. “etc.” işaretinde durun."
+    },
+    "p83-extension-13-variation-b": {
+      "title": "Parmak açma çalışmaları · 13 · 3/4 · Varyasyon B",
+      "summary": "İki eli birlikte, bir oktav arayla çalın. “etc.” işaretinde durun."
+    },
+    "p83-extension-13-variation-c": {
+      "title": "Parmak açma çalışmaları · 13 · 6/8 · Varyasyon C",
+      "summary": "İki eli birlikte, bir oktav arayla çalın. “etc.” işaretinde durun."
+    },
+    "p84-extension-variation-a": {
+      "title": "Açılım 1–5 / 5–1 · 3/4 · Varyasyon A",
+      "summary": "İki eli birlikte, bir oktav arayla çalın. “etc.” işaretinde durun."
+    },
+    "p84-extension-variation-b": {
+      "title": "Açılım 1–5 / 5–1 · 4/4 · Varyasyon B",
+      "summary": "İki eli birlikte, bir oktav arayla çalın. “etc.” işaretinde durun."
+    },
+    "p84-extension-variation-c": {
+      "title": "Açılım 1–5 / 5–1 · 4/4 · Varyasyon C",
+      "summary": "İki eli birlikte, bir oktav arayla çalın. “etc.” işaretinde durun."
+    },
+    "p85-extension-15-variation-a": {
+      "title": "Parmak açma çalışmaları · 15 · 3/4 · Varyasyon A",
+      "summary": "İki eli birlikte, bir oktav arayla çalın. “etc.” işaretinde durun."
+    },
+    "p85-extension-15-variation-b": {
+      "title": "Parmak açma çalışmaları · 15 · 4/4 · Varyasyon B",
+      "summary": "İki eli birlikte, bir oktav arayla çalın. “etc.” işaretinde durun."
+    },
+    "p85-extension-15-variation-c": {
+      "title": "Parmak açma çalışmaları · 15 · 4/4 · Varyasyon C",
+      "summary": "İki eli birlikte, bir oktav arayla çalın. “etc.” işaretinde durun."
+    },
+    "p85-extension-16-variation-a": {
+      "title": "Parmak açma çalışmaları · 16 · 4/4 · Varyasyon A",
+      "summary": "İki eli birlikte, bir oktav arayla çalın. “etc.” işaretinde durun."
+    },
+    "p85-extension-16-variation-b": {
+      "title": "Parmak açma çalışmaları · 16 · 6/8 · Varyasyon B",
+      "summary": "İki eli birlikte, bir oktav arayla çalın. “etc.” işaretinde durun."
+    },
+    "p85-extension-16-variation-c": {
+      "title": "Parmak açma çalışmaları · 16 · 4/4 · Varyasyon C",
+      "summary": "İki eli birlikte, bir oktav arayla çalın. “etc.” işaretinde durun."
+    },
+    "p86-extension-17-variation-a": {
+      "title": "Parmak açma çalışmaları · 17 · 3/4 · Varyasyon A",
+      "summary": "İki eli birlikte, bir oktav arayla çalın. “etc.” işaretinde durun."
+    },
+    "p86-extension-17-variation-b": {
+      "title": "Parmak açma çalışmaları · 17 · 4/4 · Varyasyon B",
+      "summary": "İki eli birlikte, bir oktav arayla çalın. “etc.” işaretinde durun."
+    },
+    "p86-extension-17-variation-c": {
+      "title": "Parmak açma çalışmaları · 17 · 4/4 · Varyasyon C",
+      "summary": "İki eli birlikte, bir oktav arayla çalın. “etc.” işaretinde durun."
+    },
+    "p86-extension-18-variation-a": {
+      "title": "Parmak açma çalışmaları · 18 · 3/4 · Varyasyon A",
+      "summary": "İki eli birlikte, bir oktav arayla çalın. “etc.” işaretinde durun."
+    },
+    "p86-extension-18-variation-b": {
+      "title": "Parmak açma çalışmaları · 18 · 4/4 · Varyasyon B",
+      "summary": "İki eli birlikte, bir oktav arayla çalın. “etc.” işaretinde durun."
+    },
+    "p86-extension-18-variation-c": {
+      "title": "Parmak açma çalışmaları · 18 · 4/4 · Varyasyon C",
+      "summary": "İki eli birlikte, bir oktav arayla çalın. “etc.” işaretinde durun."
+    },
+    "p87-extension-19-variation-a": {
+      "title": "Parmak açma çalışmaları · 19 · 9/8 · Varyasyon A",
+      "summary": "İki eli birlikte, bir oktav arayla çalın. “etc.” işaretinde durun."
+    },
+    "p87-extension-19-variation-b": {
+      "title": "Parmak açma çalışmaları · 19 · 9/8 · Varyasyon B",
+      "summary": "İki eli birlikte, bir oktav arayla çalın. “etc.” işaretinde durun."
+    },
+    "p87-extension-19-variation-c": {
+      "title": "Parmak açma çalışmaları · 19 · 3/8 · Varyasyon C",
+      "summary": "İki eli birlikte, bir oktav arayla çalın. “etc.” işaretinde durun."
+    },
+    "p88-rapprochement-20-variation-a": {
+      "title": "Parmakları yaklaştırma · 20 · 2/4 · Varyasyon A",
+      "summary": "İki eli birlikte, bir oktav arayla çalın. “etc.” işaretinde durun."
+    },
+    "p88-rapprochement-20-variation-b": {
+      "title": "Parmakları yaklaştırma · 20 · 6/8 · Varyasyon B",
+      "summary": "İki eli birlikte, bir oktav arayla çalın. “etc.” işaretinde durun."
+    },
+    "p88-rapprochement-20-variation-c": {
+      "title": "Parmakları yaklaştırma · 20 · 6/8 · Varyasyon C",
+      "summary": "İki eli birlikte, bir oktav arayla çalın. “etc.” işaretinde durun."
+    },
+    "p88-rapprochement-21-variation-a": {
+      "title": "Parmakları yaklaştırma · 21 · 3/4 · Varyasyon A",
+      "summary": "İki eli birlikte, bir oktav arayla çalın. “etc.” işaretinde durun."
+    },
+    "p88-rapprochement-21-variation-b": {
+      "title": "Parmakları yaklaştırma · 21 · 4/4 · Varyasyon B",
+      "summary": "İki eli birlikte, bir oktav arayla çalın. “etc.” işaretinde durun."
+    },
+    "p88-rapprochement-21-variation-c": {
+      "title": "Parmakları yaklaştırma · 21 · 3/8 · Varyasyon C",
+      "summary": "İki eli birlikte, bir oktav arayla çalın. “etc.” işaretinde durun."
+    },
+    "p89-rapprochement-22-variation-a": {
+      "title": "Parmakları yaklaştırma · 22 · 4/4 · Varyasyon A",
+      "summary": "İki eli birlikte, bir oktav arayla çalın. “etc.” işaretinde durun."
+    },
+    "p89-rapprochement-22-variation-b": {
+      "title": "Parmakları yaklaştırma · 22 · 4/4 · Varyasyon B",
+      "summary": "İki eli birlikte, bir oktav arayla çalın. “etc.” işaretinde durun."
+    },
+    "p89-rapprochement-22-variation-c": {
+      "title": "Parmakları yaklaştırma · 22 · 2/4 · Varyasyon C",
+      "summary": "İki eli birlikte, bir oktav arayla çalın. “etc.” işaretinde durun."
+    },
+    "p90-rapprochement-23-variation-a": {
+      "title": "Parmakları yaklaştırma · 23 · 6/8 · Varyasyon A",
+      "summary": "İki eli birlikte, bir oktav arayla çalın. “etc.” işaretinde durun."
+    },
+    "p90-rapprochement-23-variation-b": {
+      "title": "Parmakları yaklaştırma · 23 · 3/4 · Varyasyon B",
+      "summary": "İki eli birlikte, bir oktav arayla çalın. “etc.” işaretinde durun."
+    },
+    "p90-rapprochement-23-variation-c": {
+      "title": "Parmakları yaklaştırma · 23 · 3/4 · Varyasyon C",
+      "summary": "İki eli birlikte, bir oktav arayla çalın. “etc.” işaretinde durun."
+    },
+    "p90-rapprochement-24-variation-a": {
+      "title": "Parmakları yaklaştırma · 24 · 3/4 · Varyasyon A",
+      "summary": "İki eli birlikte, bir oktav arayla çalın. “etc.” işaretinde durun."
+    },
+    "p90-rapprochement-24-variation-b": {
+      "title": "Parmakları yaklaştırma · 24 · 4/4 · Varyasyon B",
+      "summary": "İki eli birlikte, bir oktav arayla çalın. “etc.” işaretinde durun."
+    },
+    "p90-rapprochement-24-variation-c": {
+      "title": "Parmakları yaklaştırma · 24 · 4/4 · Varyasyon C",
+      "summary": "İki eli birlikte, bir oktav arayla çalın. “etc.” işaretinde durun."
+    },
+    "p91-rapprochement-25-variation-a": {
+      "title": "Parmakları yaklaştırma · 25 · 12/8 · Varyasyon A",
+      "summary": "İki eli birlikte, bir oktav arayla çalın. “etc.” işaretinde durun."
+    },
+    "p91-rapprochement-25-variation-b": {
+      "title": "Parmakları yaklaştırma · 25 · 12/8 · Varyasyon B",
+      "summary": "İki eli birlikte, bir oktav arayla çalın. “etc.” işaretinde durun."
+    },
+    "p93-rapprochement-28-variation-a": {
+      "title": "Parmakları yaklaştırma · 28 · 6/8 · Varyasyon A",
+      "summary": "İki eli birlikte, bir oktav arayla çalın. “etc.” işaretinde durun."
+    },
+    "p93-rapprochement-28-variation-b": {
+      "title": "Parmakları yaklaştırma · 28 · 4/4 · Varyasyon B",
+      "summary": "İki eli birlikte, bir oktav arayla çalın. “etc.” işaretinde durun."
+    },
+    "p93-rapprochement-28-variation-c": {
+      "title": "Parmakları yaklaştırma · 28 · 4/4 · Varyasyon C",
+      "summary": "İki eli birlikte, bir oktav arayla çalın. “etc.” işaretinde durun."
+    },
+    "p92-rapprochement-26-variation-a": {
+      "title": "Parmakları yaklaştırma · 26 · 2/4 · Varyasyon A",
+      "summary": "İki eli birlikte, bir oktav arayla çalın. “etc.” işaretinde durun."
+    },
+    "p92-rapprochement-26-variation-b": {
+      "title": "Parmakları yaklaştırma · 26 · 6/8 · Varyasyon B",
+      "summary": "İki eli birlikte, bir oktav arayla çalın. “etc.” işaretinde durun."
+    },
+    "p92-rapprochement-26-variation-c": {
+      "title": "Parmakları yaklaştırma · 26 · 6/8 · Varyasyon C",
+      "summary": "İki eli birlikte, bir oktav arayla çalın. “etc.” işaretinde durun."
+    },
+    "p92-rapprochement-27-variation-a": {
+      "title": "Parmakları yaklaştırma · 27 · 6/8 · Varyasyon A",
+      "summary": "İki eli birlikte, bir oktav arayla çalın. “etc.” işaretinde durun."
+    },
+    "p92-rapprochement-27-variation-b": {
+      "title": "Parmakları yaklaştırma · 27 · 4/4 · Varyasyon B",
+      "summary": "İki eli birlikte, bir oktav arayla çalın. “etc.” işaretinde durun."
+    },
+    "p92-rapprochement-27-variation-c": {
+      "title": "Parmakları yaklaştırma · 27 · 3/4 · Varyasyon C",
+      "summary": "İki eli birlikte, bir oktav arayla çalın. “etc.” işaretinde durun."
+    },
+    "p92-rapprochement-27-variation-d": {
+      "title": "Parmakları yaklaştırma · 27 · 3/4 · Varyasyon D",
+      "summary": "İki eli birlikte, bir oktav arayla çalın. “etc.” işaretinde durun."
+    },
+    "p94-rapprochement-29-variation-a": {
+      "title": "Parmakları yaklaştırma · 29 · 3/4 · Varyasyon A",
+      "summary": "İki eli birlikte, bir oktav arayla çalın. “etc.” işaretinde durun."
+    },
+    "p94-rapprochement-29-variation-b": {
+      "title": "Parmakları yaklaştırma · 29 · 9/8 · Varyasyon B",
+      "summary": "İki eli birlikte, bir oktav arayla çalın. “etc.” işaretinde durun."
+    },
+    "p94-rapprochement-29-variation-c": {
+      "title": "Parmakları yaklaştırma · 29 · 9/8 · Varyasyon C",
+      "summary": "İki eli birlikte, bir oktav arayla çalın. “etc.” işaretinde durun."
+    },
+    "p94-rapprochement-30-variation-a": {
+      "title": "Parmakları yaklaştırma · 30 · 6/8 · Varyasyon A",
+      "summary": "İki eli birlikte, bir oktav arayla çalın. “etc.” işaretinde durun."
+    },
+    "p94-rapprochement-30-variation-b": {
+      "title": "Parmakları yaklaştırma · 30 · 4/4 · Varyasyon B",
+      "summary": "İki eli birlikte, bir oktav arayla çalın. “etc.” işaretinde durun."
+    },
+    "p94-rapprochement-30-variation-c": {
+      "title": "Parmakları yaklaştırma · 30 · 4/4 · Varyasyon C",
+      "summary": "İki eli birlikte, bir oktav arayla çalın. “etc.” işaretinde durun."
+    },
+    "p95-rapprochement-31-variation-a": {
+      "title": "Parmakları yaklaştırma · 31 · 6/8 · Varyasyon A",
+      "summary": "İki eli birlikte, bir oktav arayla çalın. “etc.” işaretinde durun."
+    },
+    "p95-rapprochement-31-variation-b": {
+      "title": "Parmakları yaklaştırma · 31 · 4/4 · Varyasyon B",
+      "summary": "İki eli birlikte, bir oktav arayla çalın. “etc.” işaretinde durun."
+    },
+    "p95-rapprochement-31-variation-c": {
+      "title": "Parmakları yaklaştırma · 31 · 2/4 · Varyasyon C",
+      "summary": "İki eli birlikte, bir oktav arayla çalın. “etc.” işaretinde durun."
+    },
+    "p96-extension-32-variation-b": {
+      "title": "İleri düzey parmak açma · 32 · 4/4 · Varyasyon B",
+      "summary": "İki eli birlikte, bir oktav arayla çalın. “etc.” işaretinde durun."
+    },
+    "p96-extension-33-variation-b": {
+      "title": "İleri düzey parmak açma · 33 · 4/4 · Varyasyon B",
+      "summary": "İki eli birlikte, bir oktav arayla çalın. “etc.” işaretinde durun."
+    },
+    "p96-extension-32-variation-c": {
+      "title": "İleri düzey parmak açma · 32 · 4/4 · Varyasyon C",
+      "summary": "İki eli birlikte, bir oktav arayla çalın. “etc.” işaretinde durun."
+    },
+    "p96-extension-33-variation-c": {
+      "title": "İleri düzey parmak açma · 33 · 2/4 · Varyasyon C",
+      "summary": "İki eli birlikte, bir oktav arayla çalın. “etc.” işaretinde durun."
+    },
+    "p96-extension-32-variation-a": {
+      "title": "İleri düzey parmak açma · 32 · 6/8 · Varyasyon A",
+      "summary": "İki eli birlikte, bir oktav arayla çalın. “etc.” işaretinde durun."
+    },
+    "p96-extension-33-variation-a": {
+      "title": "İleri düzey parmak açma · 33 · 6/8 · Varyasyon A",
+      "summary": "İki eli birlikte, bir oktav arayla çalın. “etc.” işaretinde durun."
+    },
+    "p97-extension-34-variation-a": {
+      "title": "İleri düzey parmak açma · 34 · 4/4 · Varyasyon A",
+      "summary": "İki eli birlikte, bir oktav arayla çalın. “etc.” işaretinde durun."
+    },
+    "p97-extension-34-variation-b": {
+      "title": "İleri düzey parmak açma · 34 · 3/4 · Varyasyon B",
+      "summary": "İki eli birlikte, bir oktav arayla çalın. “etc.” işaretinde durun."
+    },
+    "p97-extension-34-variation-c": {
+      "title": "İleri düzey parmak açma · 34 · 3/4 · Varyasyon C",
+      "summary": "İki eli birlikte, bir oktav arayla çalın. “etc.” işaretinde durun."
+    },
+    "p99-extension-35-variation": {
+      "title": "İleri düzey parmak açma · 35 · 6/8 · Varyasyon",
+      "summary": "İki eli birlikte, bir oktav arayla çalın. “etc.” işaretinde durun."
+    },
+    "p99-extension-36-variation": {
+      "title": "İleri düzey parmak açma · 36 · 6/8 · Varyasyon",
+      "summary": "İki eli birlikte, bir oktav arayla çalın. “etc.” işaretinde durun."
+    },
+    "p99-extension-37-variation": {
+      "title": "İleri düzey parmak açma · 37 · 6/8 · Varyasyon",
+      "summary": "İki eli birlikte, bir oktav arayla çalın. “etc.” işaretinde durun."
+    },
+    "p100-doigts-faibles-38-variation-a": {
+      "title": "Zayıf parmaklar için alıştırmalar · 38 · 4/4 · Varyasyon A",
+      "summary": "İki eli birlikte, bir oktav arayla çalın."
+    },
+    "p100-doigts-faibles-38-variation-b": {
+      "title": "Zayıf parmaklar için alıştırmalar · 38 · 4/4 · Varyasyon B",
+      "summary": "İki eli birlikte, bir oktav arayla çalın."
+    },
+    "p100-doigts-faibles-38-variation-c": {
+      "title": "Zayıf parmaklar için alıştırmalar · 38 · 4/4 · Varyasyon C",
+      "summary": "İki eli birlikte, bir oktav arayla çalın."
+    },
+    "p100-doigts-faibles-39-variation-a": {
+      "title": "Zayıf parmaklar için alıştırmalar · 39 · 4/4 · Varyasyon A",
+      "summary": "İki eli birlikte, bir oktav arayla çalın. “etc.” işaretinde durun."
+    },
+    "p100-doigts-faibles-39-variation-b": {
+      "title": "Zayıf parmaklar için alıştırmalar · 39 · 4/4 · Varyasyon B",
+      "summary": "İki eli birlikte, bir oktav arayla çalın. “etc.” işaretinde durun."
+    },
+    "p05-legato-loure": {
+      "title": "Legato–louré · Çalışma yöntemi",
+      "summary": "Legato–louré: her tuş vuruşunu hafifçe belirginleştirerek notaları birbirine bağlayın.",
+      "practiceTips": [
+        "İki el modunda ilk geçişi sağ, ikinci geçişi sol el çalar."
+      ]
+    },
+    "p03-tenues-main-droite": {
+      "title": "Uzatılan notalar — Sağ el",
+      "summary": "Tekrarlanan her kalıbı iki kez çalarken orta Do notasını başparmağınızla basılı tutun.",
+      "practiceTips": [
+        "Yavaş ve eşit çalın; hareketli kalıp için 2–3 veya 3–4 numaralı parmakları kullanın."
+      ]
+    }
+  },
+  "scoreText": {
+    "Main droite": "Sağ el",
+    "Main gauche": "Sol el"
+  }
+}

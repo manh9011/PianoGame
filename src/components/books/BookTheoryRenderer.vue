@@ -54,6 +54,22 @@ const accidentalSymbols = ['♯', '♭', '♮']
 const dynamicsSymbols = ['p', 'mf', 'f', 'cresc. <', 'dim. >']
 const postureIcons = ['fa-chair', 'fa-person', 'fa-hand']
 const rhythmSymbols = ['𝅝', '𝅗𝅥', '♩']
+const rhythmPatterns = [
+  { id: 'A', meter: 'C', values: [2, 2, 2, 2, 2, 2, 2, 2], accents: [0, 4], beams: [[0, 3], [4, 7]] },
+  { id: 'B', meter: '3/8', values: [3, 1, 1, 1, 3, 1, 1, 1], accents: [0, 4], beams: [[0, 3], [1, 3], [4, 7], [5, 7]] },
+  { id: 'C', meter: '3/4', values: [2, 2, 4, 4], accents: [2, 3], beams: [[0, 1]] },
+  { id: 'D', meter: '3/4', values: [4, 2, 2, 4], accents: [0], beams: [[1, 2]] },
+  { id: 'E', meter: '3/4', values: [4, 4, 2, 2], accents: [0, 1], beams: [[2, 3]] },
+]
+
+function rhythmLabel(pattern: typeof rhythmPatterns[number]) {
+  const values = pattern.values.map((v, i) => (pattern.accents.includes(i) ? '>' : '') + ['', '1/16', '1/8', '3/16', '1/4'][v])
+  return `${pattern.id}, ${pattern.meter === 'C' ? '4/4' : pattern.meter}: ${values.join(' ')}`
+}
+
+function rhythmNoteX(index: number, meter: string) {
+  return 67 + index * 25 + (meter === 'C' || meter === '3/8' ? Math.floor(index / 4) * 12 : 0)
+}
 </script>
 
 <template>
@@ -277,6 +293,38 @@ const rhythmSymbols = ['𝅝', '𝅗𝅥', '♩']
             <strong>{{ item.name }}</strong>
             <span>{{ item.desc }}</span>
           </div>
+        </div>
+
+        <div v-else-if="block.diagramId === 'rhythm-patterns'" class="rhythm-patterns" dir="ltr">
+          <svg
+            v-for="pattern in rhythmPatterns"
+            :key="pattern.id"
+            :viewBox="`0 0 ${pattern.values.length > 4 ? 282 : 170} 70`"
+            class="rhythm-pattern"
+            role="img"
+            :aria-label="rhythmLabel(pattern)"
+            direction="ltr"
+          >
+            <text x="10" y="40">{{ pattern.id }}</text>
+            <text v-if="pattern.meter === 'C'" x="35" y="40">C</text>
+            <template v-else>
+              <text x="35" y="34">{{ pattern.meter[0] }}</text>
+              <text x="35" y="48">{{ pattern.meter[2] }}</text>
+            </template>
+            <g v-for="(value, i) in pattern.values" :key="i" :transform="`translate(${rhythmNoteX(i, pattern.meter)} 0)`" fill="currentColor">
+              <ellipse cy="52" rx="7" ry="4.5" transform="rotate(-20 0 52)" />
+              <path d="M6 52 V25" stroke="currentColor" stroke-width="1.6" />
+              <circle v-if="value === 3" cx="12" cy="49" r="1.8" />
+              <polyline v-if="pattern.accents.includes(i)" points="-5,7 8,11 -5,15" fill="none" stroke="currentColor" stroke-width="1.6" />
+            </g>
+            <line
+              v-for="([start, end], i) in pattern.beams" :key="`beam-${i}`"
+              :x1="rhythmNoteX(start, pattern.meter) + 5" :x2="rhythmNoteX(end, pattern.meter) + 7"
+              :transform="pattern.id === 'B' && (start === 1 || start === 5) ? 'translate(0 7)' : undefined"
+              y1="25" y2="25" stroke="currentColor" stroke-width="4"
+            />
+            <path v-if="pattern.id === 'B'" d="M161 21 V58" stroke="currentColor" stroke-dasharray="3 3" />
+          </svg>
         </div>
 
         <!-- Rhythm Values diagram -->
@@ -574,7 +622,28 @@ const rhythmSymbols = ['𝅝', '𝅗𝅥', '♩']
   stroke-width: 2.4;
 }
 
+.rhythm-patterns {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 0.25rem 0.5rem;
+}
+
+.rhythm-pattern {
+  width: min(100%, 300px);
+  height: 66px;
+  color: var(--color-text-primary);
+  overflow: visible;
+}
+
+.rhythm-pattern text {
+  fill: currentColor;
+  font-size: 11px;
+}
+
 .rhythm-card {
+
   display: flex;
   flex-direction: column;
   gap: 14px;

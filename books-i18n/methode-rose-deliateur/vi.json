@@ -1,0 +1,1713 @@
+{
+  "locale": "vi",
+  "book": {
+    "title": "Le Déliateur",
+    "author": "Ernest Van de Velde",
+    "subtitle": "Giáo trình kỹ thuật piano theo trình độ",
+    "description": "Le Déliateur — Giáo trình piano kỹ thuật, ấn bản được Pierre Maillard-Verger hiệu đính và phát triển, 1963.",
+    "levelLabel": "Kỹ thuật piano"
+  },
+  "chapters": {
+    "ch-tenues": {
+      "title": "Nốt ngân dài và bài tập chuẩn bị"
+    },
+    "ch-methode": {
+      "title": "Phương pháp luyện tập và cách diễn tấu"
+    },
+    "ch-gammes": {
+      "title": "Âm giai — Các giọng thăng và đồng âm",
+      "subtitle": "PDF tr. 23–34"
+    },
+    "ch-poignet-pouce": {
+      "title": "Thả lỏng cổ tay, luồn ngón cái và xoay cổ tay",
+      "subtitle": "PDF tr. 16–22"
+    },
+    "ch-gammes-suite": {
+      "title": "Âm giai — Các giọng giáng, âm giai sắc tố và biến tấu",
+      "subtitle": "PDF tr. 35–46"
+    },
+    "ch-arpeges": {
+      "title": "Hợp âm rải (Arpèges)",
+      "subtitle": "PDF tr. 47–56"
+    },
+    "ch-rythme-articulations": {
+      "title": "Tiết tấu, đảo phách và cách nhấn âm",
+      "subtitle": "PDF tr. 6–15"
+    },
+    "ch-doubles-notes": {
+      "title": "Nốt kép — Quãng ba, quãng sáu và quãng tám liền",
+      "subtitle": "PDF tr. 57–68"
+    },
+    "ch-deplacements-accords": {
+      "title": "Dịch chuyển và hợp âm",
+      "subtitle": "PDF 69–75"
+    },
+    "ch-extensions": {
+      "title": "Mở rộng ngón tay",
+      "subtitle": "PDF 76–87"
+    },
+    "ch-rapprochements": {
+      "title": "Thu hẹp khoảng cách giữa các ngón",
+      "subtitle": "PDF 88–95"
+    },
+    "ch-extensions-avancees": {
+      "title": "Mở rộng ngón nâng cao",
+      "subtitle": "PDF 96–105"
+    }
+  },
+  "lessons": {
+    "tenues-introduction": {
+      "title": "Nốt ngân dài",
+      "summary": "Giữ các nốt tròn để rèn luyện tính độc lập của các ngón tay.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Nốt ngân dài và sự độc lập của các ngón tay"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Các bài tập ở đầu sách có thể luyện trên piano trong hai hoặc ba phút. Nốt giữ lâu nhằm giúp các ngón tay hoạt động độc lập. Những ngón giữ nốt tròn phải được giữ ở đáy phím trong suốt trường độ của nốt."
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Lắng nghe và giữ sự mềm mại",
+          "text": "Chơi chậm rãi, mềm mại, ấn sâu phím đàn và lắng nghe âm thanh tròn đầy."
+        }
+      ]
+    },
+    "methode-de-travail": {
+      "title": "Phương pháp luyện tập",
+      "summary": "Luân phiên các cách diễn tấu được chỉ dẫn; giữ sự mềm mại và tuyệt đối không gồng ép.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Ba cách diễn tấu"
+        },
+        {
+          "kind": "list",
+          "ordered": true,
+          "items": [
+            "Legato–louré: nối liền các nốt, đồng thời nhấn nhẹ từng tiếng.",
+            "Staccato bằng ngón tay — các nốt rời.",
+            "Legatissimo — các nốt nối liền rất mượt."
+          ]
+        },
+        {
+          "kind": "paragraph",
+          "text": "Luyện tập chậm phải được thực hiện mềm mại, chú tâm lắng nghe âm thanh và tuyệt đối không gồng ép. Giữ các ngón tay cong tròn, hơi nâng trên bàn phím; ấn sâu từng phím mà không cứng tay, đồng thời giữ cổ tay và cánh tay hoàn toàn thả lỏng."
+        }
+      ]
+    },
+    "tenues-deux-mains": {
+      "title": "Nốt ngân dài — Hai tay",
+      "summary": "Trong nhịp 4/4, mỗi tay giữ một nốt tròn đủ bốn phách đồng thời dùng các ngón khác chơi nốt lặp. Giữ ngón ngân đúng như ký hiệu.",
+      "practiceTips": [
+        "Mỗi tay giữ một nốt tròn đủ bốn phách.",
+        "Sau dấu nghỉ móc đơn, chơi đều nốt lặp bằng các ngón khác; không nhấc ngón đang giữ nốt tròn."
+      ]
+    },
+    "tenues-grandes-mains": {
+      "title": "Nốt ngân dài — Chỉ dành cho bàn tay lớn",
+      "summary": "Chỉ dành cho bàn tay lớn. Mỗi tay dùng ngón cái giữ một nốt tròn, các ngón còn lại chơi lặp một nốt cách nốt giữ một quãng sáu. Luyện sáu ô nhịp được in; “etc.” đánh dấu chỗ rút gọn mẫu, không cần tự viết thêm. Không cố căng tay.",
+      "practiceTips": [
+        "Đọc đúng các cao độ theo khóa nhạc đang in; khóa đổi giữa bài.",
+        "Giữ phím nốt tròn và chơi các nốt lặp nhẹ nhàng, không gồng tay."
+      ]
+    },
+    "conseils-gammes": {
+      "title": "Cách luyện tập gam",
+      "summary": "Học thuộc hai vị trí đặt ngón cái trong mỗi gam. Hai vị trí này quyết định ngón bắt đầu và thứ tự các nhóm ba, bốn ngón.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Quy tắc đặt ngón trong phương pháp này"
+        },
+        {
+          "kind": "list",
+          "ordered": true,
+          "items": [
+            "Ngón cái chỉ đặt trên phím trắng.",
+            "Nếu gam bắt đầu trên phím trắng, tay phải bắt đầu bằng ngón cái, tay trái bằng ngón út. Riêng Si trưởng và Si thứ, tay trái bắt đầu bằng ngón 4 để tránh để ngón cái rơi vào Fa thăng.",
+            "Nếu gam bắt đầu trên phím đen, đặt tay sao cho ngón cái chơi phím trắng đầu tiên ngay sau đó.",
+            "Luân phiên nhóm ba và bốn ngón. Có thể đảo thứ tự để tránh đặt ngón cái lên phím đen: tay phải 123 1234 123 hoặc 1234 123 1234; tay trái 321 4321 321."
+          ]
+        },
+        {
+          "kind": "paragraph",
+          "text": "Bắt đầu thật chậm, tách riêng hai tay. Chơi liền tiếng ở sắc thái vừa nhẹ (mp), ấn phím đủ sâu và lướt ngón cái đều đặn. Khi ghép hai tay, đánh các nốt tương ứng cùng một thời điểm."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Để tiếng đàn đều và tránh tì lên ngón cái, hãy luyện theo nhóm ba hoặc bốn nốt như ví dụ ở trang in 50."
+        }
+      ]
+    },
+    "rhythm-syncopation": {
+      "title": "Tiết tấu và đảo phách",
+      "summary": "Bắt đầu chậm rồi tăng tốc dần. Tuân thủ nghiêm ngặt các tiết tấu được chỉ dẫn.",
+      "theoryBlocks": [
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Đảo phách",
+          "text": "Nhấn mạnh từng nốt đảo phách, đặc biệt chú ý không chơi nhanh dần."
+        }
+      ]
+    },
+    "p24-gamme-do-majeur": {
+      "title": "Âm giai Đô trưởng (Do majeur)",
+      "summary": "Bài tập chuẩn bị (mỗi lần lặp 4 lần), âm giai 2 quãng tám đồng âm, quãng 3, quãng 10, quãng 6 và các kết âm (cadences)."
+    },
+    "p24-gamme-la-mineur": {
+      "title": "Âm giai La thứ (La mineur)",
+      "summary": "Âm giai thứ hòa âm (bậc 7 nâng cao): bài tập chuẩn bị, âm giai 2 quãng tám đồng âm, quãng 3, quãng 10, quãng 6 và kết âm. Chú ý nốt Sol#."
+    },
+    "p25-gamme-sol-majeur": {
+      "title": "Âm giai Sol trưởng (Sol majeur)",
+      "summary": "Bài tập chuẩn bị (mỗi lần lặp 4 lần), âm giai 2 quãng tám đồng âm, quãng 3, quãng 10, quãng 6 và các kết âm (cadences)."
+    },
+    "p25-gamme-mi-mineur": {
+      "title": "Âm giai Mi thứ (Mi mineur)",
+      "summary": "Âm giai thứ hòa âm (bậc 7 nâng cao): bài tập chuẩn bị, âm giai 2 quãng tám đồng âm, quãng 3, quãng 10, quãng 6 và kết âm. Chú ý nốt Rê#."
+    },
+    "p26-gamme-re-majeur": {
+      "title": "Âm giai Rê trưởng (Ré majeur)",
+      "summary": "Bài tập chuẩn bị (mỗi lần lặp 4 lần), âm giai 2 quãng tám đồng âm, quãng 3, quãng 10, quãng 6 và các kết âm (cadences)."
+    },
+    "p26-gamme-si-mineur": {
+      "title": "Âm giai Si thứ (Si mineur)",
+      "summary": "Âm giai thứ hòa âm (bậc 7 nâng cao): bài tập chuẩn bị, âm giai 2 quãng tám đồng âm, quãng 3, quãng 10, quãng 6 và kết âm. Chú ý nốt La#; tay trái bắt đầu bằng ngón 4."
+    },
+    "p27-gamme-la-majeur": {
+      "title": "Âm giai La trưởng (La majeur)",
+      "summary": "Bài tập chuẩn bị (mỗi lần lặp 4 lần), âm giai 2 quãng tám đồng âm, quãng 3, quãng 10, quãng 6 và các kết âm (cadences)."
+    },
+    "p27-gamme-fa-diese-mineur": {
+      "title": "Âm giai Fa# thứ (Fa# mineur)",
+      "summary": "Âm giai thứ hòa âm (bậc 7 nâng cao): bài tập chuẩn bị, âm giai 2 quãng tám đồng âm, quãng 3, quãng 10, quãng 6 và kết âm. Chú ý nốt Mi#; hai tay bắt đầu trên phím đen."
+    },
+    "p28-gamme-mi-majeur": {
+      "title": "Âm giai Mi trưởng (Mi majeur)",
+      "summary": "Bài tập chuẩn bị (mỗi lần lặp 4 lần), âm giai 2 quãng tám đồng âm, quãng 3, quãng 10, quãng 6 và các kết âm (cadences)."
+    },
+    "p28-gamme-ut-diese-mineur": {
+      "title": "Âm giai Đô# thứ (Ut# mineur)",
+      "summary": "Âm giai thứ hòa âm (bậc 7 nâng cao): bài tập chuẩn bị, âm giai 2 quãng tám đồng âm, quãng 3, quãng 10, quãng 6 và kết âm. Chú ý nốt Si#; hai tay bắt đầu trên phím đen."
+    },
+    "p29-gamme-si-majeur": {
+      "title": "Âm giai Si trưởng (hoặc Đôb trưởng)",
+      "summary": "Bài tập chuẩn bị (mỗi lần lặp 4 lần), âm giai 2 quãng tám đồng âm, quãng 3, quãng 10, quãng 6 và các kết âm (cadences). Tay trái bắt đầu bằng ngón 4. Đồng âm với Đôb trưởng; cadence in ở PDF tr. 30."
+    },
+    "p30-gamme-sol-diese-mineur": {
+      "title": "Âm giai Sol# thứ (hoặc Lab thứ)",
+      "summary": "Âm giai thứ hòa âm (bậc 7 nâng cao): bài tập chuẩn bị, âm giai 2 quãng tám đồng âm, quãng 3, quãng 10, quãng 6 và kết âm. Chú ý nốt Fa thăng kép (Fx). Đồng âm với Lab thứ."
+    },
+    "p31-gamme-sol-bemol-majeur": {
+      "title": "Âm giai Solb trưởng (hoặc Fa# trưởng)",
+      "summary": "Bài tập chuẩn bị (mỗi lần lặp 4 lần), âm giai 2 quãng tám đồng âm, quãng 3, quãng 10, quãng 6 và các kết âm (cadences). Đồng âm với Fa# trưởng (6 giáng / 6 thăng); cadence in ở PDF tr. 32."
+    },
+    "p32-gamme-mi-bemol-mineur": {
+      "title": "Âm giai Mib thứ (hoặc Rê# thứ)",
+      "summary": "Âm giai thứ hòa âm (bậc 7 nâng cao): bài tập chuẩn bị, âm giai 2 quãng tám đồng âm, quãng 3, quãng 10, quãng 6 và kết âm. Chú ý nốt Rê bình (D♮). Đồng âm với Rê# thứ."
+    },
+    "p33-gamme-re-bemol-majeur": {
+      "title": "Âm giai Rêb trưởng (hoặc Đô# trưởng)",
+      "summary": "Bài tập chuẩn bị (mỗi lần lặp 4 lần), âm giai 2 quãng tám đồng âm, quãng 3, quãng 10, quãng 6 và các kết âm (cadences). Đồng âm với Đô# trưởng (5 giáng / 5 thăng); cadence in ở PDF tr. 34."
+    },
+    "p34-gamme-si-bemol-mineur": {
+      "title": "Âm giai Sib thứ (hoặc La# thứ)",
+      "summary": "Âm giai thứ hòa âm (bậc 7 nâng cao): bài tập chuẩn bị, âm giai 2 quãng tám đồng âm, quãng 3, quãng 10, quãng 6 và kết âm. Chú ý nốt La bình (A♮). Đồng âm với La# thứ."
+    },
+    "p16-poignet-decontraction-guide": {
+      "title": "Lý thuyết — Thả lỏng cổ tay (Động tác dọc)",
+      "summary": "3 bước thả lỏng cổ tay bằng trọng lượng cánh tay và hướng dẫn phối hợp pedal.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Làm mềm cổ tay bằng sự thả lỏng (chuyển động dọc)"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Dùng trọng lượng tự nhiên của cánh tay và bàn tay để tạo âm thanh tròn, không gồng cứng cổ tay."
+        },
+        {
+          "kind": "list",
+          "ordered": true,
+          "items": [
+            "Nhấc cánh tay lên, giữ cổ tay hoàn toàn thả lỏng.",
+            "Để cánh tay và bàn tay rơi xuống phím bằng chính trọng lượng của chúng.",
+            "Khi ngón tay đã ấn phím, cổ tay tiếp tục hạ mềm xuống dưới mặt phím."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Mẹo luyện pedal",
+          "text": "Khi hiểu rõ động tác cổ tay, hãy dậm pedal lúc tay nhấc lên để kéo dài âm thanh và thả pedal đúng lúc tay đánh hợp âm tiếp theo."
+        }
+      ]
+    },
+    "p16-decontraction-1": {
+      "title": "Thả lỏng cổ tay — Bài 1",
+      "summary": "Nhịp 2/2 chậm, nốt tròn Đô–Sol–Đô giúp phân tách động tác rơi cổ tay trong 4 phách."
+    },
+    "p16-decontraction-2-3": {
+      "title": "Thả lỏng cổ tay — Bài 2–3",
+      "summary": "Hợp âm quãng ba (nhịp 2/2) và quãng tám (nhịp 4/4) kết hợp hướng dẫn nhấn/thả pedal."
+    },
+    "p16-decontraction-4": {
+      "title": "Thả lỏng cổ tay — Bài 4 (A)",
+      "summary": "Nhịp 2/4: nhấn mạnh nốt đầu, luyến sang nốt sau và nhấc nhanh bằng cổ tay. Các thế ngón phụ B (3–4), C (4–5), D (1–2)."
+    },
+    "p16-decontraction-5": {
+      "title": "Thả lỏng cổ tay — Bài 5",
+      "summary": "Nhịp 2/4: nhóm 3 nốt (đen luyến móc đơn + móc đơn ngắt) theo thế ngón A/B."
+    },
+    "p16-decontraction-6": {
+      "title": "Thả lỏng cổ tay — Bài 6 (A)",
+      "summary": "Nhịp 2/4: luyến rồi nhấc cổ tay trên quãng ba. Thế ngón phụ B ghi ở cuối trang."
+    },
+    "p17-poignet-rebondissement-guide": {
+      "title": "Lý thuyết — Nảy cổ tay (Staccato)",
+      "summary": "2 bước tạo cú chạm nảy gọn và linh hoạt từ cổ tay.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Làm mềm cổ tay bằng động tác nảy (Staccato)"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Luyện cú chạm nảy gọn, linh hoạt để chơi staccato sắc nét từ cổ tay mà không căng cánh tay."
+        },
+        {
+          "kind": "list",
+          "ordered": true,
+          "items": [
+            "Dựng bàn tay gần như thẳng đứng phía trên nốt cần chơi; cẳng tay cao hơn vị trí bình thường một chút.",
+            "Giữ cánh tay thả lỏng và ổn định, thả bàn tay xuống nhanh, chính xác; ngay khi chạm phím, tay lập tức nảy về vị trí ban đầu."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Tốc độ và lực đánh",
+          "text": "Bắt đầu thật chậm ở bài 1–2, chỉ tăng tốc ở đoạn Vite/Plus vite khi cổ tay đã hoàn toàn mềm và nảy tự nhiên."
+        }
+      ]
+    },
+    "p17-rebondissement-1": {
+      "title": "Nảy cổ tay — Bài 1",
+      "summary": "Nhịp 4/4 rất chậm: nốt móc tam staccatissimo kết hợp dấu nghỉ dài."
+    },
+    "p17-rebondissement-2": {
+      "title": "Nảy cổ tay — Bài 2",
+      "summary": "Nhịp 4/4: nhóm 2/3/4 nốt móc tam nhấn và đoạn Vite lặp lại pp leggiero."
+    },
+    "p17-rebondissement-3": {
+      "title": "Nảy cổ tay — Bài 3",
+      "summary": "Nhịp 4/4: quãng ba staccatissimo lặp 1/2/3/5 lần cùng đoạn Plus vite pp."
+    },
+    "p17-rebondissement-4": {
+      "title": "Nảy cổ tay — Bài 4",
+      "summary": "Nhịp 4/4: quãng tám staccatissimo lặp 1/2/3/5 lần cùng đoạn Plus vite pp."
+    },
+    "p18-passage-pouce-guide": {
+      "title": "Lý thuyết — Luồn ngón cái và xoay cổ tay",
+      "summary": "Giải thích cơ chế trượt ngón cái dưới lòng bàn tay và xoay cổ tay qua hình minh họa Đô–Rê–Mi–Pha.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Luồn ngón cái và tính linh hoạt của cổ tay"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Luồn ngón cái là nền tảng của âm giai và hợp âm rải. Cần nắm vững cơ chế hai phần qua hình minh họa các vị trí Đô–Rê–Mi–Pha."
+        },
+        {
+          "kind": "list",
+          "ordered": true,
+          "items": [
+            "Trượt ngón cái dưới lòng bàn tay, dùng các ngón dài và khuỷu tay làm điểm tựa (khi đánh Rê và Mi, ngón cái dần đưa tới trên phím Pha).",
+            "Xoay cổ tay với ngón cái làm trụ: khi ngón cái đánh Pha, cổ tay lập tức xoay thẳng lại để ngón 2 sẵn sàng cho nốt Sol."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Áp dụng cho cả ngón 3 và ngón 4",
+          "text": "Động tác luồn ngón cái dưới ngón 3 cũng giống hệt khi luồn dưới ngón 4; hãy luyện đều đặn để giữ đường tiếng liền mạch."
+        }
+      ]
+    },
+    "p19-glissement-3doigts-1": {
+      "title": "Luồn ngón cái (3 ngón) — Bài 1",
+      "summary": "Giữ hai nốt Đô#–Rê# ngân dài, ngón cái trượt và đánh staccatissimo qua 4 mẫu lặp."
+    },
+    "p19-glissement-3doigts-2-7": {
+      "title": "Luồn ngón cái (3 ngón) — Bài 2–7",
+      "summary": "Các bài giữ cặp nốt nhịp 3/4 (phím đen/trắng, thăng/giáng); mỗi bài lặp 2–3 lần."
+    },
+    "p19-glissement-3doigts-8": {
+      "title": "Luồn ngón cái (3 ngón) — Bài 8",
+      "summary": "Nhịp 3/4 chùm ba móc đơn di chuyển từ Đô#–Rê# về phím trắng."
+    },
+    "p19-glissement-3doigts-9": {
+      "title": "Luồn ngón cái (3 ngón) — Bài 9",
+      "summary": "Nhịp 3/4 chùm ba móc đơn từ phím trắng chuyển dần sang Rêb–Mib."
+    },
+    "p19-glissement-variantes-8-9": {
+      "title": "Biến thể cho Bài 8 và 9",
+      "summary": "Nhịp 2/4 móc kép lặp lại nhằm củng cố phản xạ trượt ngón cái."
+    },
+    "p20-glissement-4doigts-1-4": {
+      "title": "Luồn ngón cái (4 ngón) — Bài 1–4",
+      "summary": "Giữ ba nốt ngân dài nhịp 3/4 (từ 3 dấu thăng đến 3 dấu giáng); mỗi bài lặp 2–3 lần."
+    },
+    "p20-glissement-4doigts-5": {
+      "title": "Luồn ngón cái (4 ngón) — Bài 5",
+      "summary": "Nhịp 3/4 móc kép: chuyển dần từ 3 dấu thăng về 1 dấu thăng."
+    },
+    "p20-glissement-4doigts-6": {
+      "title": "Luồn ngón cái (4 ngón) — Bài 6",
+      "summary": "Nhịp 3/4 móc kép: chuyển từ phím trắng sang 1 rồi 3 dấu giáng."
+    },
+    "p21-glissement-4doigts-7-8": {
+      "title": "Luồn ngón cái (4 ngón) — Bài 7–8",
+      "summary": "Nhịp 2/4 móc kép với các ô nhịp lặp 3 lần, 3 lần và 2 lần."
+    },
+    "p21-rotation-poignet-1-3": {
+      "title": "Xoay cổ tay — Bài 1–3",
+      "summary": "Giữ ngón cái làm trụ nhịp 3/4, các ngón còn lại vươn qua ngón cái đánh staccatissimo."
+    },
+    "p21-rotation-poignet-4": {
+      "title": "Xoay cổ tay — Bài 4",
+      "summary": "Nhịp 3/4 móc đơn quanh ngón cái cố định với các đoạn lặp 2 lần."
+    },
+    "p21-rotation-poignet-5": {
+      "title": "Xoay cổ tay — Bài 5",
+      "summary": "Nhịp 4/4 móc kép kết hợp xoay cổ tay liền mạch và ô nhịp đầu lặp 2 lần."
+    },
+    "p22-recap-1": {
+      "title": "Tổng kết — Bài 1 (A, Legato)",
+      "summary": "Nhịp 4/4 hai tay song song một quãng tám theo mẫu Legato. Các thế ngón B/C có ghi “etc.” nên không tự mở rộng."
+    },
+    "p22-recap-2": {
+      "title": "Tổng kết — Bài 2 (A)",
+      "summary": "Đường chạy móc đơn mở rộng theo 4 ô nhịp in nguyên bản (10/4, 12/4, 10/4, 12/4). Thế ngón phụ B–E ghi “etc.”."
+    },
+    "p22-recap-3": {
+      "title": "Tổng kết — Bài 3 (A)",
+      "summary": "Nhịp 12/8 viết khóa Fa (tay trái đúng cao độ, tay phải cao hơn 1 quãng tám); ô đầu lặp 4 lần. Biến thể B ghi “etc.”."
+    },
+    "p22-recap-4": {
+      "title": "Tổng kết — Bài 4",
+      "summary": "Nhịp 2/4 móc kép đối chiếu hai tay trên 16 ô nhịp đi lên và đi xuống."
+    },
+    "p22-recap-5": {
+      "title": "Tổng kết — Bài 5",
+      "summary": "Nhịp 2/4 móc kép viết khóa Fa (tay trái đúng cao độ, tay phải cao hơn 1 quãng tám)."
+    },
+    "p35-gamme-la-bemol-majeur": {
+      "title": "Âm giai Lab trưởng (Lab majeur)",
+      "summary": "Bài tập chuẩn bị (mỗi lần lặp 4×), âm giai 2 quãng tám đồng âm, quãng 3, quãng 10, quãng 6 và kết âm (cadences). 4 giáng (Sib, Mib, Lab, Rêb); cadence in ở PDF tr. 36."
+    },
+    "p36-gamme-fa-mineur": {
+      "title": "Âm giai Fa thứ (Fa mineur)",
+      "summary": "Âm giai thứ hòa âm (bậc 7 nâng cao): bài tập chuẩn bị, âm giai 2 quãng tám, quãng 3, quãng 10, quãng 6 và kết âm. Chú ý nốt Mi bình (E♮)."
+    },
+    "p37-gamme-mi-bemol-majeur": {
+      "title": "Âm giai Mib trưởng (Mib majeur)",
+      "summary": "Bài tập chuẩn bị (mỗi lần lặp 4×), âm giai 2 quãng tám đồng âm, quãng 3, quãng 10, quãng 6 và kết âm (cadences). 3 giáng (Sib, Mib, Lab); cadence in ở PDF tr. 38."
+    },
+    "p38-gamme-ut-mineur": {
+      "title": "Âm giai Đô thứ (Ut mineur)",
+      "summary": "Âm giai thứ hòa âm (bậc 7 nâng cao): bài tập chuẩn bị, âm giai 2 quãng tám, quãng 3, quãng 10, quãng 6 và kết âm. Chú ý nốt Si bình (B♮)."
+    },
+    "p39-gamme-si-bemol-majeur": {
+      "title": "Âm giai Sib trưởng (Sib majeur)",
+      "summary": "Bài tập chuẩn bị (mỗi lần lặp 4×), âm giai 2 quãng tám đồng âm, quãng 3, quãng 10, quãng 6 và kết âm (cadences). 2 giáng (Sib, Mib); cadence in ở PDF tr. 40."
+    },
+    "p40-gamme-sol-mineur": {
+      "title": "Âm giai Sol thứ (Sol mineur)",
+      "summary": "Âm giai thứ hòa âm (bậc 7 nâng cao): bài tập chuẩn bị, âm giai 2 quãng tám, quãng 3, quãng 10, quãng 6 và kết âm. Chú ý nốt Fa#."
+    },
+    "p41-gamme-fa-majeur": {
+      "title": "Âm giai Fa trưởng (Fa majeur)",
+      "summary": "Bài tập chuẩn bị (mỗi lần lặp 4×), âm giai 2 quãng tám đồng âm, quãng 3, quãng 10, quãng 6 và kết âm (cadences). 1 giáng (Sib); tay phải dùng ngón 1-2-3-4-1; cadence in ở PDF tr. 42."
+    },
+    "p42-gamme-re-mineur": {
+      "title": "Âm giai Rê thứ (Ré mineur)",
+      "summary": "Âm giai thứ hòa âm (bậc 7 nâng cao): bài tập chuẩn bị, âm giai 2 quãng tám, quãng 3, quãng 10, quãng 6 và kết âm. Chú ý nốt Đô#."
+    },
+    "p43-formules-contraire": {
+      "title": "Mẫu âm giai số 1 — Chuyển động ngược chiều",
+      "summary": "Chuyển động ngược chiều ở quãng tám, sau đó mẫu ngắn ở quãng 3 và quãng 6 (8va, etc.). Luyện trong mọi giọng trưởng và thứ."
+    },
+    "p43-formules-2-octaves": {
+      "title": "Mẫu âm giai số 2 — Hai quãng tám (2/4)",
+      "summary": "Âm giai Đô trưởng 2 quãng tám cùng chiều (tay trái thấp hơn 1 quãng tám), nhịp 2/4 móc đơn có dấu nhấn giữ (tenuto)."
+    },
+    "p43-formules-3-octaves": {
+      "title": "Mẫu âm giai số 3 — Ba quãng tám (6/8)",
+      "summary": "Âm giai Đô trưởng 3 quãng tám cùng chiều, nhịp 6/8 móc đơn."
+    },
+    "p43-formules-4-octaves": {
+      "title": "Mẫu âm giai số 4 — Bốn quãng tám (2/4)",
+      "summary": "Âm giai Đô trưởng 4 quãng tám cùng chiều, nhịp 2/4 móc kép (có đoạn 8va)."
+    },
+    "p44-gammes-fusees": {
+      "title": "Âm giai vút nhanh (Gammes fusées, số 5–7)",
+      "summary": "Các mẫu âm giai vút nhanh (gammes fusées) 1 và 2 quãng tám dùng nốt hoa mỹ 32; số 7 luyện 3 cách bấm ngón kết thúc (1, 2, 3)."
+    },
+    "p44-preparation-chromatique": {
+      "title": "Chuẩn bị âm giai sắc tố (A–F)",
+      "summary": "6 mẫu lặp ngắn (A–F) luyện luồn ngón cho hai hệ ngón chính của âm giai sắc tố (doigté a ghi trực tiếp; b in trong bản gốc)."
+    },
+    "p45-chromatique-unisson": {
+      "title": "Âm giai sắc tố số 1 — Đồng âm (2 quãng tám)",
+      "summary": "Âm giai sắc tố 2 quãng tám lên và xuống theo nhịp 6/8, tay phải và tay trái cách nhau 1 quãng tám (ghi ngón a)."
+    },
+    "p45-chromatique-10me-maj": {
+      "title": "Âm giai sắc tố số 2 — Quãng 10 trưởng",
+      "summary": "Âm giai sắc tố 2 quãng tám ở quãng 10 trưởng (tay phải từ Mi4, tay trái từ Đô3)."
+    },
+    "p45-chromatique-10me-min": {
+      "title": "Âm giai sắc tố số 3 — Quãng 10 thứ",
+      "summary": "Âm giai sắc tố 2 quãng tám ở quãng 10 thứ (tay phải từ Mib4, tay trái từ Đô3)."
+    },
+    "p46-chromatique-6te-maj": {
+      "title": "Âm giai sắc tố số 4 — Quãng 6 trưởng (in M.D. Do / M.G. Mi)",
+      "summary": "Âm giai sắc tố 2 quãng tám theo đề mục \"6te majeure\" (bản gốc in đảo của quãng 3 trưởng: tay phải Đô4, tay trái Mi3)."
+    },
+    "p46-chromatique-6te-min": {
+      "title": "Âm giai sắc tố số 5 — Quãng 6 thứ (in M.D. Do / M.G. Mib)",
+      "summary": "Âm giai sắc tố 2 quãng tám theo đề mục \"6te mineure\" (bản gốc in đảo của quãng 3 thứ: tay phải Đô4, tay trái Mib3)."
+    },
+    "p46-chromatique-contraire": {
+      "title": "Âm giai sắc tố số 6 — Chuyển động ngược chiều",
+      "summary": "Âm giai sắc tố chuyển động ngược chiều xuất phát từ cùng một nốt Đô4 đi ra 2 quãng tám và quay về."
+    },
+    "p47-arpeges-prep-1": {
+      "title": "Bài tập chuẩn bị hợp âm rải số 1",
+      "summary": "Động tác luồn ngón cái giống như khi chạy âm giai nhưng mở rộng hơn (Mi trưởng / Đô trưởng, nhịp 3/4)."
+    },
+    "p47-arpeges-prep-2": {
+      "title": "Bài tập chuẩn bị hợp âm rải số 2",
+      "summary": "Chỉ dành cho bàn tay lớn — luyện từng tay riêng với nốt đôi giữ ngân (nhịp 3/4)."
+    },
+    "p47-arpeges-prep-3": {
+      "title": "Bài tập chuẩn bị hợp âm rải số 3",
+      "summary": "Từ chậm (3/4, tương phản f/mp) sang nhanh (4/4, lặp 2 lần)."
+    },
+    "p48-arpeges-prep-4": {
+      "title": "Bài tập chuẩn bị hợp âm rải số 4",
+      "summary": "Luyện luồn ngón cái giữa Sol trưởng và Mib trưởng (chậm 3/4 sang vừa 4/4)."
+    },
+    "p48-arpeges-prep-5": {
+      "title": "Bài tập chuẩn bị hợp âm rải số 5",
+      "summary": "Chuỗi hợp âm rải móc đơn đều ở giọng Đô trưởng (nhịp 4/4)."
+    },
+    "p48-arpeges-prep-6": {
+      "title": "Bài tập chuẩn bị hợp âm rải số 6",
+      "summary": "Hợp âm rải gãy đi lên rồi đi xuống qua các bậc của giọng Đô trưởng (2 hệ khuông nhạc)."
+    },
+    "p49-arpeges-speciaux-1": {
+      "title": "Bài tập đặc biệt số 1 (Thể gốc)",
+      "summary": "Áp dụng cho mọi hợp âm rải theo 3 tốc độ: Chậm (3/4), Rất vừa (3/4), Khá nhanh (4/4). Khi chơi 2 tay, tay trái đánh thấp hơn 1 quãng tám."
+    },
+    "p49-arpeges-speciaux-2": {
+      "title": "Bài tập đặc biệt số 2 (Thể gốc)",
+      "summary": "Áp dụng cho mọi hợp âm rải theo 3 tốc độ: Chậm (3/4), Rất vừa (3/4), Khá nhanh (4/4). Khi chơi 2 tay, tay trái đánh thấp hơn 1 quãng tám."
+    },
+    "p49-arpeges-speciaux-3": {
+      "title": "Bài tập đặc biệt số 3 (Đảo 1)",
+      "summary": "Áp dụng cho mọi hợp âm rải theo 3 tốc độ: Chậm (3/4), Rất vừa (3/4), Khá nhanh (4/4). Khi chơi 2 tay, tay trái đánh thấp hơn 1 quãng tám."
+    },
+    "p50-arpeges-speciaux-4": {
+      "title": "Bài tập đặc biệt số 4 (Đảo 1)",
+      "summary": "Áp dụng cho mọi hợp âm rải theo 3 tốc độ: Chậm (3/4), Rất vừa (3/4), Khá nhanh (4/4). Khi chơi 2 tay, tay trái đánh thấp hơn 1 quãng tám."
+    },
+    "p50-arpeges-speciaux-5": {
+      "title": "Bài tập đặc biệt số 5 (Đảo 2)",
+      "summary": "Áp dụng cho mọi hợp âm rải theo 3 tốc độ: Chậm (3/4), Rất vừa (3/4), Khá nhanh (4/4). Khi chơi 2 tay, tay trái đánh thấp hơn 1 quãng tám."
+    },
+    "p50-arpeges-speciaux-6": {
+      "title": "Bài tập đặc biệt số 6 (Đảo 2)",
+      "summary": "Áp dụng cho mọi hợp âm rải theo 3 tốc độ: Chậm (3/4), Rất vừa (3/4), Khá nhanh (4/4). Khi chơi 2 tay, tay trái đánh thấp hơn 1 quãng tám."
+    },
+    "p51-arpeges-regles-doigtes": {
+      "title": "Lý thuyết — Quy tắc đặt ngón cho hợp âm rải",
+      "summary": "Quy tắc chung đặt ngón cái ở tay phải và tay trái trên bảng hợp âm rải trưởng/thứ.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Quy tắc chung về ngón tay (Tableau des Arpèges)"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Để chuyển ngón cái mượt mà khi rải các hợp âm 3 âm qua 2 quãng tám, sách Le Déliateur nêu rõ 2 quy tắc:"
+        },
+        {
+          "kind": "list",
+          "ordered": true,
+          "items": [
+            "Tay phải: đặt ngón cái (1) lên phím trắng đầu tiên xuất hiện.",
+            "Tay trái: đặt ngón cái (1) lên phím trắng cuối cùng (hoặc phím trắng đầu tiên nếu chỉ có một phím trắng)."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Lưu ý khi luyện tập",
+          "text": "Với hợp âm rải 3 âm trên toàn phím trắng (như Đô, Sol, Fa trưởng hoặc La, Mi, Rê thứ), cả hai tay đều có thể dùng khuôn ngón chuẩn. Khi chơi bảng hợp âm rải hai tay, tay trái đánh thấp hơn tay phải một quãng tám."
+        }
+      ]
+    },
+    "p51-tableau-majeurs-fond": {
+      "title": "Bảng hợp âm rải trưởng — Thể gốc",
+      "summary": "12 giọng trưởng (Ut, Sol, Ré, La, Mi, Si, Fa#, Réb, Lab, Mib, Sib, Fa) rải 2 quãng tám. Tay trái đánh thấp hơn 1 quãng tám."
+    },
+    "p51-tableau-majeurs-1er": {
+      "title": "Bảng hợp âm rải trưởng — Đảo 1",
+      "summary": "12 giọng trưởng (Ut, Sol, Ré, La, Mi, Si, Fa#, Réb, Lab, Mib, Sib, Fa) rải 2 quãng tám. Tay trái đánh thấp hơn 1 quãng tám."
+    },
+    "p51-tableau-majeurs-2e": {
+      "title": "Bảng hợp âm rải trưởng — Đảo 2",
+      "summary": "12 giọng trưởng (Ut, Sol, Ré, La, Mi, Si, Fa#, Réb, Lab, Mib, Sib, Fa) rải 2 quãng tám. Tay trái đánh thấp hơn 1 quãng tám."
+    },
+    "p52-tableau-mineurs-fond": {
+      "title": "Bảng hợp âm rải thứ — Thể gốc",
+      "summary": "12 giọng thứ (La, Mi, Si, Fa#, Ut#, Sol#, Mib, Sib, Fa, Ut, Sol, Ré) rải 2 quãng tám. Tay trái đánh thấp hơn 1 quãng tám."
+    },
+    "p52-tableau-mineurs-1er": {
+      "title": "Bảng hợp âm rải thứ — Đảo 1",
+      "summary": "12 giọng thứ (La, Mi, Si, Fa#, Ut#, Sol#, Mib, Sib, Fa, Ut, Sol, Ré) rải 2 quãng tám. Tay trái đánh thấp hơn 1 quãng tám."
+    },
+    "p52-tableau-mineurs-2e": {
+      "title": "Bảng hợp âm rải thứ — Đảo 2",
+      "summary": "12 giọng thứ (La, Mi, Si, Fa#, Ut#, Sol#, Mib, Sib, Fa, Ut, Sol, Ré) rải 2 quãng tám. Tay trái đánh thấp hơn 1 quãng tám."
+    },
+    "p53-arp7-prep-1-fond": {
+      "title": "Hợp âm rải át 7 — Bài tập I (Thể gốc)",
+      "summary": "Rất chậm, luyện từng tay riêng trên hợp âm Sol7 (6/8): giữ 2 nốt hoặc giữ ngón cái để luyện chuyển ngón."
+    },
+    "p53-arp7-prep-1-1er": {
+      "title": "Hợp âm rải át 7 — Bài tập I (Đảo 1)",
+      "summary": "Rất chậm, luyện từng tay riêng trên hợp âm Sol7 (6/8): giữ 2 nốt hoặc giữ ngón cái để luyện chuyển ngón."
+    },
+    "p54-arp7-prep-1-2e": {
+      "title": "Hợp âm rải át 7 — Bài tập I (Đảo 2)",
+      "summary": "Rất chậm, luyện từng tay riêng trên hợp âm Sol7 (6/8): giữ 2 nốt hoặc giữ ngón cái để luyện chuyển ngón."
+    },
+    "p54-arp7-prep-1-3e": {
+      "title": "Hợp âm rải át 7 — Bài tập I (Đảo 3)",
+      "summary": "Rất chậm, luyện từng tay riêng trên hợp âm Sol7 (6/8): giữ 2 nốt hoặc giữ ngón cái để luyện chuyển ngón."
+    },
+    "p54-arp7-prep-2-vite": {
+      "title": "Hợp âm rải át 7 — Bài tập II (Nhanh, hai tay)",
+      "summary": "Nhanh (2/4, hai tay cùng lúc): lặp từng nhóm 2 lần qua cả 4 thế (gốc, đảo 1, đảo 2, đảo 3) trên hợp âm Sol7."
+    },
+    "p55-tableau-arp7-dieses": {
+      "title": "Bảng hợp âm rải át 7 — Các giọng thăng",
+      "summary": "Ut (G7), Sol (D7), Ré (A7), La (E7), Mi (B7), Si/Dob (F#7): thể gốc 3 quãng tám đầy đủ và phần mở đầu các thế đảo 1–3 (etc.). Tay trái thấp hơn 1 quãng tám."
+    },
+    "p56-tableau-arp7-bemols": {
+      "title": "Bảng hợp âm rải át 7 — Các giọng giáng",
+      "summary": "Solb/Fa# (Db7), Réb/Ut# (Ab7), Lab (Eb7), Mib (Bb7), Sib (F7), Fa (C7): thể gốc 3 quãng tám đầy đủ và phần mở đầu các thế đảo 1–3 (etc.). Giống hệt khi dùng ở giọng thứ."
+    },
+    "p06-rythme-01-06": {
+      "title": "Bài tập tiết tấu (1–6)",
+      "summary": "Sáu mẫu tiết tấu nhịp 4/4 với nốt móc đơn chấm dôi và móc kép; các đoạn \"etc.\" giữ nguyên theo bản in, hai tay song song cách một quãng tám."
+    },
+    "p06-rythme-07-12": {
+      "title": "Bài tập tiết tấu (7–12)",
+      "summary": "Các mẫu tiết tấu nhịp 2/4 và 4/4 gồm đảo tiết tấu móc đơn/móc kép và chạy rải hợp âm; giữ nguyên chỉ dẫn \"etc.\" bản in."
+    },
+    "p07-mesures-composees-13-19": {
+      "title": "Nhịp kép (13–19)",
+      "summary": "Bảy mẫu tiết tấu trên nhịp kép 6/8, 9/8 và 12/8 (trùng bản quét PDF tr. 9). Tập chậm trước rồi tăng dần tốc độ."
+    },
+    "p07-syncopes-20-23": {
+      "title": "Đảo phách (20–23)",
+      "summary": "Bốn bài luyện đảo phách (syncopes) trên nhịp 3/4, 4/4 và 6/8. Nhấn mạnh từng phách đảo và tuyệt đối không vội nhịp."
+    },
+    "p08-articulations-01-07": {
+      "title": "Bài tập nhấn âm (1–7)",
+      "summary": "Hệ thống Chopin–Van de Velde trên thế tay E–F#–G#–A#–B đối chiếu Legatissimo và Staccato (bài 1–4 khóa Sol, 5–7 khóa Fa; trùng PDF tr. 10)."
+    },
+    "p08-legato-staccato-08-11": {
+      "title": "Legato–Staccato (8–11)",
+      "summary": "Bốn bài phối hợp liền tiếng, ngắt tiếng và dấu nhấn ở giọng Mi trưởng trên nhịp 4/4 và 12/8; các dấu lặp \"%\" đã được khai triển đầy đủ."
+    },
+    "p11-articulations-12-15": {
+      "title": "Bài tập nhấn âm tiếp (12–15)",
+      "summary": "Tiếp nối phần Legato–Staccato ở giọng Đô trưởng gồm mẫu 12/8 lặp đoạn và các bài chạy móc kép kết hợp ngắt – liền tiếng."
+    },
+    "p12-trille-01-06": {
+      "title": "Chuẩn bị rung láy (1–6)",
+      "summary": "Sáu bài giữ một nốt ngân trong khi các ngón còn lại đánh nốt láy trên hai bè (giữ nguyên \"etc.\" ở bài 4–6)."
+    },
+    "p12-trille-07": {
+      "title": "Chuẩn bị rung láy (7)",
+      "summary": "Bài chạy móc kép có nốt phụ nửa cung đi lên và đi xuống qua một quãng tám Đô trưởng."
+    },
+    "p13-exercice-type-trille": {
+      "title": "Bài tập mẫu luyện ngón & rung láy",
+      "summary": "Tập luân phiên ba cách: mf rất vừa phải, staccato hơi nhanh hơn, và p legato nhanh (giữ nguyên phần \"etc.\" bản in)."
+    },
+    "p13-variantes-trille-a-f": {
+      "title": "Biến thể A–F và đổi ngón rung láy",
+      "summary": "Sáu biến thể tiết tấu (chấm dôi kép, 3/4, đảo nhịp, chùm ba) cùng bốn bài đổi ngón với ký hiệu trille."
+    },
+    "p14-echange-doigts-01-02": {
+      "title": "Đổi ngón trên cùng phím (1–2)",
+      "summary": "Hai bài đổi ngón ở nhịp 12/8 và 6/8 kèm sáu mẫu biến thể tiết tấu A–F áp dụng cho cả hai bài."
+    },
+    "p14-echange-doigts-03-06": {
+      "title": "Đổi ngón trên cùng phím (3–6)",
+      "summary": "Bốn bài luyện đổi ngón liền kề và đối xứng trên nhịp 4/4 kèm các biến thể 6/8 và 4/4 (\"etc.\" theo bản in)."
+    },
+    "p15-notes-repetees-01-04": {
+      "title": "Nốt lặp lại (1–4)",
+      "summary": "Bốn bài lặp nốt với nhiều cách bấm ngón (A–C ở bài 1–3; mẫu chạy đầy đủ Doigté A và hướng dẫn B–F ở bài 4)."
+    },
+    "p15-notes-repetees-05-09": {
+      "title": "Nốt lặp lại (5–9)",
+      "summary": "Năm bài lặp nốt ở nhịp 6/8, 4/4, 9/8, 3/4 và cặp nửa cung chromatic nối liền đi lên – đi xuống (bài 9)."
+    },
+    "p57-prep-tierces-1": {
+      "title": "Chuẩn bị quãng ba — Bài 1 (Nốt câm)",
+      "summary": "Tập rất chậm, giữ nốt câm (notes muettes) trong khi các ngón còn lại đánh quãng ba staccato; luyện với thế ngón a) rồi b)."
+    },
+    "p57-prep-tierces-2": {
+      "title": "Chuẩn bị quãng ba — Bài 2 (Modéré)",
+      "summary": "Quãng ba liền bậc nhịp 4/4, luyện đều tay với thế ngón a) rồi b)."
+    },
+    "p58-prep-tierces-3ab": {
+      "title": "Chuẩn bị quãng ba — Bài 3a–3b (Liên ba)",
+      "summary": "Bài 3a (2/2, liên ba nốt đen) và 3b (4/4, liên ba móc đơn) luyện độ cân bằng hai nốt của quãng ba."
+    },
+    "p58-prep-tierces-4-5": {
+      "title": "Chuẩn bị quãng ba — Bài 4–5 (Móc đơn & móc kép)",
+      "summary": "Chuỗi quãng ba đi lên và xuống theo móc đơn (bài 4) và móc kép (bài 5); tay trái chơi thấp hơn 1 quãng tám."
+    },
+    "p58-prep-tierces-6": {
+      "title": "Chuẩn bị quãng ba — Bài 6a–6c (Mẫu nhịp)",
+      "summary": "Ba mẫu nhịp 6a, 6b, 6c (in dạng rút gọn kèm etc.) áp dụng lên mọi âm giai quãng ba."
+    },
+    "p59-tierces-majeures-dieses": {
+      "title": "Âm giai trưởng quãng ba (Do, Sol, Ré, La, Mi, Si)",
+      "summary": "6 âm giai trưởng quãng ba (Do, Sol, Ré, La, Mi, Si) với ngón tay chuẩn và biến thể cho Mi, Si trưởng."
+    },
+    "p60-tierces-majeures-bemols": {
+      "title": "Âm giai trưởng quãng ba (Solb, Réb, Lab, Mib, Sib, Fa)",
+      "summary": "6 âm giai trưởng quãng ba giọng giáng và Fa trưởng (Solb, Réb, Lab, Mib, Sib, Fa) kèm ngón tay chi tiết."
+    },
+    "p61-tierces-mineures-dieses": {
+      "title": "Âm giai thứ quãng ba (La, Mi, Si, Fa#, Do#, Sol#)",
+      "summary": "6 âm giai thứ hòa âm quãng ba (La, Mi, Si, Fa#, Do#, Sol#); chú ý bậc 7 nâng cao và Fx trong Sol# thứ."
+    },
+    "p62-tierces-mineures-bemols": {
+      "title": "Âm giai thứ quãng ba (Mib, Sib, Fa, Do, Sol, Ré)",
+      "summary": "6 âm giai thứ hòa âm quãng ba (Mib, Sib, Fa, Do, Sol, Ré); chú ý các dấu bình và thăng của bậc 7."
+    },
+    "p63-chromatiques-tierces": {
+      "title": "Âm giai sắc tố quãng ba (Trưởng & Thứ — Bài 1–2)",
+      "summary": "Âm giai sắc tố quãng ba trưởng (bài 1) và quãng ba thứ (bài 2) có trượt ngón cái và ngón trỏ."
+    },
+    "p63-gammes-quartes": {
+      "title": "Âm giai quãng bốn (Bài 3–5)",
+      "summary": "Âm giai quãng bốn nguyên âm (bài 3–4) và sắc tố (bài 5)."
+    },
+    "p64-sixtes-6-7": {
+      "title": "Quãng sáu — Bài 6–7 (Thả rơi tự do, 2/4)",
+      "summary": "Luyện quãng sáu thả rơi tự do theo nhịp 2/4 (chậm và hơi nhanh hơn)."
+    },
+    "p64-sixtes-8-9": {
+      "title": "Quãng sáu — Bài 8–9 (Nhấn & lặp nốt)",
+      "summary": "Mẫu giữ một bè và lặp móc kép nốt kia ở quãng sáu (in kèm etc.)."
+    },
+    "p64-sixtes-10": {
+      "title": "Quãng sáu — Bài 10 (Âm giai Đô trưởng)",
+      "summary": "Âm giai Đô trưởng quãng sáu đi lên và xuống theo hai tay."
+    },
+    "p65-staccato-tierces": {
+      "title": "Nốt kép Staccato — Quãng ba (Bài 1–3)",
+      "summary": "Quãng ba staccato: nảy cổ tay chậm (móc tam), liên ba vừa và móc đơn rất nhanh (pp)."
+    },
+    "p65-staccato-sixtes": {
+      "title": "Nốt kép Staccato — Quãng sáu (Bài 4–6)",
+      "summary": "Quãng sáu staccato: nảy cổ tay chậm (móc tam), liên ba vừa và móc đơn rất nhanh (pp)."
+    },
+    "p66-staccato-octaves": {
+      "title": "Nốt kép Staccato — Quãng tám (Bài 7–9)",
+      "summary": "Quãng tám staccato: bài 7 tay trái thấp hơn 2 quãng tám; bài 8–9 liên ba staccato."
+    },
+    "p66-gammes-octaves": {
+      "title": "Âm giai quãng tám (Bài 10–11)",
+      "summary": "Âm giai Đô trưởng 2 quãng tám (bài 10) và sắc tố (bài 11) ở quãng tám, dùng ngón 4 trên phím đen."
+    },
+    "p67-octaves-liees-1": {
+      "title": "Quãng tám liền — Tập ngón cái & Bài 1",
+      "summary": "Bài tập trượt ngón cái chuẩn bị và bài 1 giữ ngón 5/4 trong khi ngón cái đánh staccato."
+    },
+    "p67-octaves-liees-2": {
+      "title": "Quãng tám liền — Bài 2 (Modéré)",
+      "summary": "Quãng tám liền đi lên/xuống bậc thang và âm giai Đô trưởng quãng tám liền."
+    },
+    "p68-octaves-liees-3": {
+      "title": "Quãng tám liền — Bài 3 (Sắc tố, Modéré)",
+      "summary": "Quãng tám liền nửa cung (chromatic), luyện chuyển ngón 4–5 mượt trên phím đen/trắng."
+    },
+    "p68-octaves-liees-4": {
+      "title": "Quãng tám liền — Bài 4 (Âm giai sắc tố)",
+      "summary": "Âm giai sắc tố 2 quãng tám bằng quãng tám liền, chuyển khóa Bass–Treble–Bass."
+    },
+    "p72-extension-1": {
+      "title": "Mở rộng 1–2 / 5–4 · 4/4 (PDF 72)",
+      "summary": "Luyện mẫu mở rộng trong sách bằng hai tay, giữ nguyên nốt và nhịp của bản gốc.",
+      "practiceTips": [
+        "Luyện mỗi bài tám lần, như ví dụ ở trang 3."
+      ]
+    },
+    "p76-extension-6-8": {
+      "title": "Mở rộng 1–2 / 5–4 · 6/8 (PDF 76)",
+      "summary": "Luyện mẫu mở rộng trong sách bằng hai tay, giữ nguyên nốt và nhịp của bản gốc."
+    },
+    "p77-extension": {
+      "title": "Mở rộng 1–2 / 5–4 · 4/4 (PDF 77)",
+      "summary": "Luyện mẫu mở rộng trong sách bằng hai tay, giữ nguyên nốt và nhịp của bản gốc."
+    },
+    "p79-extension": {
+      "title": "Mở rộng 1–2 / 5–4 · 4/4 (PDF 79)",
+      "summary": "Luyện mẫu mở rộng trong sách bằng hai tay, giữ nguyên nốt và nhịp của bản gốc."
+    },
+    "p80-extension": {
+      "title": "Mở rộng 1–3 / 5–3 · 6/8 (PDF 80)",
+      "summary": "Luyện mẫu mở rộng trong sách bằng hai tay, giữ nguyên nốt và nhịp của bản gốc."
+    },
+    "p82-extension": {
+      "title": "Mở rộng 1–4 / 5–2 · 4/4 (PDF 82)",
+      "summary": "Luyện mẫu mở rộng trong sách bằng hai tay, giữ nguyên nốt và nhịp của bản gốc."
+    },
+    "p84-extension": {
+      "title": "Mở rộng 1–5 / 5–1 · 4/4 (PDF 84)",
+      "summary": "Luyện mẫu mở rộng trong sách bằng hai tay, giữ nguyên nốt và nhịp của bản gốc."
+    },
+    "p78-extension": {
+      "title": "Mở rộng 1–2 / 5–4 · 4/4 (PDF 78)",
+      "summary": "Chơi hai tay cách nhau một quãng tám. Giữ nốt cuối đủ hai phách."
+    },
+    "p90-rapprochement-24": {
+      "title": "Thu hẹp khoảng cách giữa các ngón · 24",
+      "summary": "Chơi hai tay cách nhau một quãng tám. Giữ nốt cuối đủ hai phách."
+    },
+    "p96-extension-32": {
+      "title": "Mở rộng ngón nâng cao · 32",
+      "summary": "Chơi hai tay cách nhau một quãng tám. Giữ nốt cuối đủ hai phách."
+    },
+    "p96-extension-33": {
+      "title": "Mở rộng ngón nâng cao · 33",
+      "summary": "Chơi hai tay cách nhau một quãng tám. Giữ nốt cuối đủ hai phách."
+    },
+    "p83-extension-12": {
+      "title": "Mở rộng ngón tay · 12",
+      "summary": "Chơi hai tay cách nhau một quãng tám. Giữ nốt tròn cuối bài đủ bốn phách."
+    },
+    "p86-extension-17": {
+      "title": "Mở rộng ngón tay · 17",
+      "summary": "Chơi hai tay cách nhau một quãng tám. Giữ nốt tròn cuối bài đủ bốn phách."
+    },
+    "p88-rapprochement-21": {
+      "title": "Thu hẹp khoảng cách giữa các ngón · 21",
+      "summary": "Chơi hai tay cách nhau một quãng tám. Giữ nốt tròn cuối bài đủ bốn phách."
+    },
+    "p74-extension-2": {
+      "title": "Mở rộng ngón tay · 2",
+      "summary": "Chơi hai tay cách nhau một quãng tám. Giữ nốt tròn cuối bài đủ bốn phách."
+    },
+    "p73-variations-sight-reading": {
+      "title": "Biến thể và luyện đọc nhạc",
+      "theoryBlocks": [
+        {
+          "kind": "paragraph",
+          "text": "Sau khi học các nhịp và cách nhấn, trở lại các bài tập với biến thể in trong sách. Khi đọc lần đầu, đọc to tên nốt và luân phiên khóa Sol với khóa Fa."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Khi học đến trang 25, tập các biến thể rồi trở lại bài gốc với tốc độ nhanh hơn."
+        }
+      ]
+    },
+    "p77-advice-plante": {
+      "title": "Lời khuyên của Francis Planté",
+      "theoryBlocks": [
+        {
+          "kind": "paragraph",
+          "text": "Muốn diễn tấu có nhạc tính cần có kỹ thuật tốt. Chính lực chạm và cách nhấn phím của người chơi tạo nên âm sắc piano."
+        }
+      ]
+    },
+    "p87-advice-legato": {
+      "title": "Giữ tay khum khi chơi liền tiếng",
+      "theoryBlocks": [
+        {
+          "kind": "paragraph",
+          "text": "Giữ bàn tay cong tự nhiên, đánh phím từ gần. Nhấn hết phím rồi nhấc ngón tay đúng lúc nốt kế tiếp vang lên để nối legato."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Chỉ giữ phím khi cần thiết để các âm không lẫn vào nhau. — H. Parent"
+        }
+      ]
+    },
+    "p89-advice-finger-pads": {
+      "title": "Chơi bằng phần thịt đầu ngón tay",
+      "theoryBlocks": [
+        {
+          "kind": "paragraph",
+          "text": "Giữ bàn tay thư giãn, mềm mại phía trên bàn phím, các ngón cong. Đánh vào giữa phím bằng phần thịt đầu ngón, không dùng móng. — Philipp"
+        }
+      ]
+    },
+    "p91-advice-attentive-study": {
+      "title": "Tập đàn có chủ đích",
+      "theoryBlocks": [
+        {
+          "kind": "paragraph",
+          "text": "Ngay cả bài kỹ thuật cơ bản cũng cần sự tỉ mỉ và tập trung. Di chuyển ngón tay một cách máy móc, không chú tâm, chỉ phí thời gian. — Marmontel"
+        }
+      ]
+    },
+    "p93-advice-hand-isolation": {
+      "title": "Tập riêng từng tay",
+      "theoryBlocks": [
+        {
+          "kind": "paragraph",
+          "text": "Khi gặp đoạn khó mở hoặc thu ngón, luyện riêng từng tay. Giữ lực đánh đều để âm thanh đồng nhất."
+        }
+      ]
+    },
+    "p95-advice-weak-fingers": {
+      "title": "Rèn các ngón yếu",
+      "theoryBlocks": [
+        {
+          "kind": "paragraph",
+          "text": "Khi luyện kỹ thuật, hãy chú ý tăng sức cho hai ngón yếu nhất là ngón 4 và 5, đồng thời nhấc chúng lên thật cao. Đừng đập vào phím: có lực không có nghĩa là thô bạo. Hãy hình dung bạn đang “nhào” bàn phím như nhào bột. — Paul Loyonnet"
+        }
+      ]
+    },
+    "p98-advice-difficult-extensions": {
+      "title": "Tập các thế giãn ngón khó",
+      "theoryBlocks": [
+        {
+          "kind": "paragraph",
+          "text": "Luyện các quãng mở ngón khó thật chậm, giữ cơ thể thả lỏng. Dừng lại ngay khi bắt đầu mỏi."
+        }
+      ]
+    },
+    "p101-advice-light-touch": {
+      "title": "Chạm phím nhẹ nhàng",
+      "theoryBlocks": [
+        {
+          "kind": "paragraph",
+          "text": "Không dùng ngón tay khỏe đánh phím như nện búa. Giữ bàn tay linh hoạt, chạm phím nhẹ như lông vũ."
+        }
+      ]
+    },
+    "p97-extension-34": {
+      "title": "Mở rộng ngón nâng cao · 34",
+      "summary": "Chơi hai tay cách nhau một quãng tám. Giữ nốt tròn cuối bài đủ bốn phách."
+    },
+    "p89-rapprochement-22": {
+      "title": "Thu hẹp khoảng cách giữa các ngón · 22",
+      "summary": "Chơi hai tay cách nhau một quãng tám. Giữ nốt cuối đủ hai phách."
+    },
+    "p93-rapprochement-28": {
+      "title": "Thu hẹp khoảng cách giữa các ngón · 28",
+      "summary": "Chơi hai tay cách nhau một quãng tám. Giữ nốt tròn cuối bài đủ bốn phách."
+    },
+    "p98-extension-36": {
+      "title": "Mở rộng ngón nâng cao · 36",
+      "summary": "Chơi hai tay cách nhau một quãng tám. Giữ nốt cuối đủ hai phách."
+    },
+    "p99-extension-37": {
+      "title": "Mở rộng ngón nâng cao · 37",
+      "summary": "Chơi hai tay cách nhau một quãng tám. Giữ nốt cuối đủ hai phách."
+    },
+    "p71-staccato-legatissimo": {
+      "title": "Staccato · Legatissimo",
+      "summary": "Chơi ngắt tiếng bằng tay trái, sau đó chơi thật liền tiếng bằng tay phải, giữ ngón sát phím.",
+      "practiceTips": [
+        "Nhấc ngón tay nhanh, chính xác để dứt tiếng, kết hợp cổ tay chuyển động rất nhẹ. Giữ cánh tay yên nhưng thả lỏng.",
+        "Chơi nhanh hơn một chút. Giữ ngón sát phím và lướt đều, êm từ nốt này sang nốt khác, không giật."
+      ]
+    },
+    "p75-extension-3": {
+      "title": "Mở rộng ngón tay · 3",
+      "summary": "Chơi hai tay cách nhau một quãng tám. Giữ nốt cuối đủ hai phách."
+    },
+    "p81-extension-9": {
+      "title": "Mở rộng ngón tay · 9",
+      "summary": "Chơi hai tay cách nhau một quãng tám. Giữ nốt tròn cuối bài đủ bốn phách."
+    },
+    "p85-extension-15": {
+      "title": "Mở rộng ngón tay · 15",
+      "summary": "Chơi hai tay cách nhau một quãng tám. Giữ nốt tròn cuối bài đủ bốn phách."
+    },
+    "p86-extension-18": {
+      "title": "Mở rộng ngón tay · 18",
+      "summary": "Chơi hai tay cách nhau một quãng tám. Giữ nốt tròn cuối bài đủ bốn phách."
+    },
+    "p94-rapprochement-30": {
+      "title": "Thu hẹp khoảng cách giữa các ngón · 30",
+      "summary": "Chơi hai tay cách nhau một quãng tám. Giữ nốt tròn cuối bài đủ bốn phách."
+    },
+    "p98-extension-35": {
+      "title": "Mở rộng ngón nâng cao · 35",
+      "summary": "Chơi hai tay cách nhau một quãng tám. Giữ nốt tròn cuối bài đủ bốn phách."
+    },
+    "p100-doigts-faibles-38": {
+      "title": "Bài tập cho các ngón yếu · 38",
+      "summary": "Chơi hai tay cách nhau một quãng tám. Giữ nốt cuối đủ hai phách."
+    },
+    "p81-extension-10": {
+      "title": "Mở rộng ngón tay · 10 (9/8)",
+      "summary": "Chơi hai tay cách nhau một quãng tám. Nhóm các nốt móc đơn thành từng nhóm ba."
+    },
+    "p85-extension-16": {
+      "title": "Mở rộng ngón tay · 16 (6/8)",
+      "summary": "Chơi hai tay cách nhau một quãng tám. Nhóm các nốt móc đơn thành từng nhóm ba."
+    },
+    "p88-rapprochement-20": {
+      "title": "Thu hẹp khoảng cách giữa các ngón · 20 (6/8)",
+      "summary": "Chơi hai tay cách nhau một quãng tám. Nhóm các nốt móc đơn thành từng nhóm ba."
+    },
+    "p90-rapprochement-23": {
+      "title": "Thu hẹp khoảng cách giữa các ngón · 23 (6/8)",
+      "summary": "Chơi hai tay cách nhau một quãng tám. Nhóm các nốt móc đơn thành từng nhóm ba."
+    },
+    "p87-extension-19": {
+      "title": "Mở rộng ngón tay · 19 (9/8)",
+      "summary": "Chơi hai tay cách nhau một quãng tám. Nhóm các nốt móc đơn thành từng nhóm ba."
+    },
+    "p91-rapprochement-25": {
+      "title": "Thu hẹp khoảng cách giữa các ngón · 25 (12/8)",
+      "summary": "Chơi hai tay cách nhau một quãng tám. Nhóm các nốt móc đơn thành từng nhóm ba."
+    },
+    "p94-rapprochement-29": {
+      "title": "Thu hẹp khoảng cách giữa các ngón · 29 (9/8)",
+      "summary": "Chơi hai tay cách nhau một quãng tám. Nhóm các nốt móc đơn thành từng nhóm ba."
+    },
+    "p95-rapprochement-31": {
+      "title": "Thu hẹp khoảng cách giữa các ngón · 31 (4/4)",
+      "summary": "Chơi hai tay cách nhau một quãng tám. Giữ nốt cuối đủ hai phách."
+    },
+    "p103-alterations-45": {
+      "title": "Dấu hóa bất thường · 45 (2/4)",
+      "summary": "Chú ý dấu thăng và dấu bình trong cùng một ô nhịp."
+    },
+    "p103-alterations-44": {
+      "title": "Dấu hóa bất thường · 44 (2/4)",
+      "summary": "Chú ý vị trí dấu thăng khi đi lên và đi xuống."
+    },
+    "p92-rapprochement-26": {
+      "title": "Thu hẹp khoảng cách giữa các ngón · 26 (6/8)",
+      "summary": "Chơi hai tay cách nhau một quãng tám. Nhóm các nốt móc đơn thành từng nhóm ba."
+    },
+    "p92-rapprochement-27": {
+      "title": "Thu hẹp khoảng cách giữa các ngón · 27 (4/4)",
+      "summary": "Chơi hai tay cách nhau một quãng tám. Giữ nốt tròn cuối bài đủ bốn phách."
+    },
+    "p100-doigts-faibles-39": {
+      "title": "Bài tập cho các ngón yếu · 39",
+      "summary": "Chơi hai tay cách nhau một quãng tám. Giữ nốt cuối đủ hai phách."
+    },
+    "p83-extension-13": {
+      "title": "Mở rộng ngón tay · 13 (6/8)",
+      "summary": "Chơi hai tay cách nhau một quãng tám. Nhóm các nốt móc đơn thành từng nhóm ba."
+    },
+    "p102-alterations-42": {
+      "title": "Dấu hóa bất thường · 42 (3/8)",
+      "summary": "Chú ý vị trí dấu thăng khi đi lên và đi xuống."
+    },
+    "p102-alterations-43": {
+      "title": "Dấu hóa bất thường · 43 (9/8)",
+      "summary": "Chú ý dấu thăng và dấu bình trong cùng một ô nhịp."
+    },
+    "p101-doigts-faibles-40": {
+      "title": "Bài tập cho các ngón yếu · 40",
+      "summary": "Đoạn trích in của bài 40; “etc.” báo phần nhạc nguồn đã lược, không tự thêm nốt."
+    },
+    "p101-doigts-faibles-41": {
+      "title": "Bài tập cho các ngón yếu · 41",
+      "summary": "Đoạn trích in của bài 41; “etc.” báo phần nhạc nguồn đã lược, không tự thêm nốt."
+    },
+    "p104-exercice-type": {
+      "title": "Bài tập mẫu",
+      "summary": "Chơi các nốt móc kép theo nhóm bốn."
+    },
+    "p104-memoire-r01": {
+      "title": "Bài tập trí nhớ · PDF 104/1",
+      "summary": "Chơi thuộc lòng các đoạn in trong sách."
+    },
+    "p104-memoire-r02": {
+      "title": "Bài tập trí nhớ · PDF 104/2",
+      "summary": "Chơi thuộc lòng các đoạn in trong sách."
+    },
+    "p104-memoire-r03": {
+      "title": "Bài tập trí nhớ · PDF 104/3",
+      "summary": "Chơi thuộc lòng các đoạn in trong sách."
+    },
+    "p104-memoire-r04": {
+      "title": "Bài tập trí nhớ · PDF 104/4",
+      "summary": "Chơi thuộc lòng các đoạn in trong sách."
+    },
+    "p104-memoire-r05": {
+      "title": "Bài tập trí nhớ · PDF 104/5",
+      "summary": "Chơi thuộc lòng các đoạn in trong sách."
+    },
+    "p104-memoire-r06": {
+      "title": "Bài tập trí nhớ · PDF 104/6",
+      "summary": "Chơi thuộc lòng các đoạn in trong sách."
+    },
+    "p104-memoire-r07": {
+      "title": "Bài tập trí nhớ · PDF 104/7",
+      "summary": "Chơi thuộc lòng các đoạn in trong sách."
+    },
+    "p104-memoire-r08": {
+      "title": "Bài tập trí nhớ · PDF 104/8",
+      "summary": "Chơi thuộc lòng các đoạn in trong sách."
+    },
+    "p105-memoire-r04": {
+      "title": "Bài tập trí nhớ 13",
+      "summary": "Chơi thuộc lòng các đoạn in trong sách."
+    },
+    "p105-memoire-r01": {
+      "title": "Bài tập trí nhớ 10",
+      "summary": "Chơi thuộc lòng các đoạn in trong sách."
+    },
+    "p105-memoire-r02": {
+      "title": "Bài tập trí nhớ 11",
+      "summary": "Chơi thuộc lòng các đoạn in trong sách."
+    },
+    "p105-memoire-r03": {
+      "title": "Bài tập trí nhớ 12",
+      "summary": "Chơi thuộc lòng các đoạn in trong sách."
+    },
+    "p105-memoire-r05": {
+      "title": "Bài tập trí nhớ 14",
+      "summary": "Chơi thuộc lòng các đoạn in trong sách."
+    },
+    "p105-memoire-r06": {
+      "title": "Bài tập trí nhớ 15",
+      "summary": "Chơi thuộc lòng các đoạn in trong sách."
+    },
+    "p105-memoire-r07": {
+      "title": "Bài tập trí nhớ 16",
+      "summary": "Chơi thuộc lòng các đoạn in trong sách."
+    },
+    "p105-memoire-r08": {
+      "title": "Bài tập trí nhớ 17",
+      "summary": "Chơi thuộc lòng các đoạn in trong sách."
+    },
+    "p105-memoire-r09": {
+      "title": "Bài tập trí nhớ 18",
+      "summary": "Chơi thuộc lòng các đoạn in trong sách."
+    },
+    "p105-memoire-r10": {
+      "title": "Bài tập trí nhớ 19",
+      "summary": "Chơi thuộc lòng các đoạn in trong sách."
+    },
+    "p105-memoire-r11": {
+      "title": "Bài tập trí nhớ 20",
+      "summary": "Chơi thuộc lòng các đoạn in trong sách."
+    },
+    "p69-deplacements-octaves": {
+      "title": "Dịch chuyển quãng tám",
+      "summary": "Chơi từng nhóm ba nốt, sau đó đánh hợp âm cuối đúng quãng được ghi."
+    },
+    "p69-deplacements-accords": {
+      "title": "Dịch chuyển hợp âm",
+      "summary": "Ghép nốt thành từng cặp, thả lỏng cổ tay khi di chuyển tay sang vị trí khác."
+    },
+    "p70-accords-grandes-mains": {
+      "title": "Hợp âm cho bàn tay lớn",
+      "summary": "Chơi thật chậm, tay trái thấp hơn tay phải hai quãng tám. Thả lỏng cánh tay và chuẩn bị hợp âm tiếp theo trong lúc nghỉ."
+    },
+    "p70-accords-petites-mains": {
+      "title": "Hợp âm cho bàn tay nhỏ",
+      "summary": "Bỏ nốt thấp nhất của mỗi hợp âm. Tay trái chơi thấp hơn tay phải một quãng tám."
+    },
+    "p70-arpege-septieme-diminuee": {
+      "title": "Arpeggio hợp âm bảy giảm",
+      "summary": "Chơi các nốt móc đơn theo nhóm ba. Lặp lại câu nhạc rồi giữ nốt trắng cuối."
+    },
+    "p70-arpege-septieme-diminuee-02": {
+      "title": "Arpeggio hợp âm bảy giảm · 2",
+      "summary": "Chơi nốt móc đơn theo nhóm ba; chỉ lặp lại đoạn được ghi một lần."
+    },
+    "p70-arpege-septieme-diminuee-03": {
+      "title": "Arpeggio hợp âm bảy giảm · 3",
+      "summary": "Chơi nốt móc đơn theo nhóm ba; chỉ lặp lại đoạn được ghi một lần."
+    },
+    "p70-arpege-septieme-diminuee-04": {
+      "title": "Arpeggio hợp âm bảy giảm · 4",
+      "summary": "Chơi nốt móc đơn theo nhóm ba; chỉ lặp lại đoạn được ghi một lần."
+    },
+    "p70-arpeges-mains-separees-01": {
+      "title": "Rải hợp âm bốn nốt · 1",
+      "summary": "Tập riêng từng tay. Lặp lại sáu nhóm ba nốt rồi giữ nốt trắng cuối bài."
+    },
+    "p70-arpeges-mains-separees-02": {
+      "title": "Rải hợp âm bốn nốt · 2",
+      "summary": "Tập riêng từng tay. Chơi nốt móc đơn theo nhóm ba; chỉ lặp lại đoạn được ghi một lần."
+    },
+    "p70-arpeges-mains-separees-03": {
+      "title": "Rải hợp âm bốn nốt · 3",
+      "summary": "Tập riêng từng tay. Chơi nốt móc đơn theo nhóm ba; chỉ lặp lại đoạn được ghi một lần."
+    },
+    "p70-arpeges-mains-separees-04": {
+      "title": "Rải hợp âm bốn nốt · 4",
+      "summary": "Tập riêng từng tay. Chơi nốt móc đơn theo nhóm ba; chỉ lặp lại đoạn được ghi một lần."
+    },
+    "p70-arpeges-mains-separees-05": {
+      "title": "Rải hợp âm bốn nốt · 5",
+      "summary": "Luyện riêng từng tay. Tiếp tục lần lượt theo nửa cung như chỉ dẫn.",
+      "practiceTips": [
+        "Ở chế độ hai tay, tay phải chơi lượt đầu; tay trái chơi lượt lặp và nốt kết."
+      ]
+    },
+    "p70-arpeges-mains-separees-06": {
+      "title": "Rải hợp âm bốn nốt · 6",
+      "summary": "Luyện riêng từng tay. Tiếp tục lần lượt theo nửa cung như chỉ dẫn.",
+      "practiceTips": [
+        "Ở chế độ hai tay, tay phải chơi lượt đầu; tay trái chơi lượt lặp và nốt kết."
+      ]
+    },
+    "p73-variation-a": {
+      "title": "Biến thể A",
+      "summary": "Chơi đúng nốt và nhịp trong sách. Dừng khi gặp ký hiệu “etc.”",
+      "practiceTips": [
+        "Ở chế độ hai tay, tay phải chơi lượt đầu, tay trái chơi lượt hai."
+      ]
+    },
+    "p73-variation-b": {
+      "title": "Biến thể B",
+      "summary": "Chơi đúng nốt và nhịp trong sách. Dừng khi gặp ký hiệu “etc.”",
+      "practiceTips": [
+        "Ở chế độ hai tay, tay phải chơi lượt đầu, tay trái chơi lượt hai."
+      ]
+    },
+    "p73-variation-c": {
+      "title": "Biến thể C",
+      "summary": "Chơi đúng nốt và nhịp trong sách. Dừng khi gặp ký hiệu “etc.”",
+      "practiceTips": [
+        "Ở chế độ hai tay, tay phải chơi lượt đầu, tay trái chơi lượt hai."
+      ]
+    },
+    "p74-variation-a": {
+      "title": "Mở rộng ngón tay · 2 · Biến thể A",
+      "summary": "Chơi đúng nốt và nhịp trong sách. Dừng khi gặp ký hiệu “etc.”",
+      "practiceTips": [
+        "Ở chế độ hai tay, tay phải chơi lượt đầu, tay trái chơi lượt hai."
+      ]
+    },
+    "p74-variation-b": {
+      "title": "Mở rộng ngón tay · 2 · Biến thể B",
+      "summary": "Chơi đúng nốt và nhịp trong sách. Dừng khi gặp ký hiệu “etc.”",
+      "practiceTips": [
+        "Ở chế độ hai tay, tay phải chơi lượt đầu, tay trái chơi lượt hai."
+      ]
+    },
+    "p75-variation-a": {
+      "title": "Mở rộng ngón tay · 3 · Biến thể A",
+      "summary": "Chơi đúng nốt và nhịp trong sách. Dừng khi gặp ký hiệu “etc.”",
+      "practiceTips": [
+        "Ở chế độ hai tay, tay phải chơi lượt đầu, tay trái chơi lượt hai."
+      ]
+    },
+    "p75-variation-b": {
+      "title": "Mở rộng ngón tay · 3 · Biến thể B",
+      "summary": "Chơi đúng nốt và nhịp trong sách. Dừng khi gặp ký hiệu “etc.”",
+      "practiceTips": [
+        "Ở chế độ hai tay, tay phải chơi lượt đầu, tay trái chơi lượt hai."
+      ]
+    },
+    "p76-variation-a": {
+      "title": "Mở rộng 1–2 / 5–4 · 4/4 (PDF 76) · Biến thể A",
+      "summary": "Chơi đúng nốt và nhịp trong sách. Dừng khi gặp ký hiệu “etc.”",
+      "practiceTips": [
+        "Ở chế độ hai tay, tay phải chơi lượt đầu, tay trái chơi lượt hai."
+      ]
+    },
+    "p76-variation-b": {
+      "title": "Mở rộng 1–2 / 5–4 · 6/8 (PDF 76) · Biến thể B",
+      "summary": "Chơi đúng nốt và nhịp trong sách. Dừng khi gặp ký hiệu “etc.”",
+      "practiceTips": [
+        "Ở chế độ hai tay, tay phải chơi lượt đầu, tay trái chơi lượt hai."
+      ]
+    },
+    "p76-variation-c": {
+      "title": "Mở rộng 1–2 / 5–4 · 2/4 (PDF 76) · Biến thể C",
+      "summary": "Chơi đúng nốt và nhịp trong sách. Dừng khi gặp ký hiệu “etc.”",
+      "practiceTips": [
+        "Ở chế độ hai tay, tay phải chơi lượt đầu, tay trái chơi lượt hai."
+      ]
+    },
+    "p77-variation-a": {
+      "title": "Mở rộng 1–2 / 5–4 · 3/4 (PDF 77) · Biến thể A",
+      "summary": "Chơi đúng biến thể 3/4 trong sách. Dừng khi gặp ký hiệu “etc.”",
+      "practiceTips": [
+        "Ở chế độ hai tay, tay phải chơi lượt đầu, tay trái chơi lượt hai."
+      ]
+    },
+    "p77-variation-b": {
+      "title": "Mở rộng 1–2 / 5–4 · 4/4 (PDF 77) · Biến thể B",
+      "summary": "Chơi đúng biến thể 4/4 trong sách. Dừng khi gặp ký hiệu “etc.”",
+      "practiceTips": [
+        "Ở chế độ hai tay, tay phải chơi lượt đầu, tay trái chơi lượt hai."
+      ]
+    },
+    "p77-variation-c": {
+      "title": "Mở rộng 1–2 / 5–4 · 4/4 (PDF 77) · Biến thể C",
+      "summary": "Chơi đúng biến thể 4/4 trong sách. Dừng khi gặp ký hiệu “etc.”",
+      "practiceTips": [
+        "Ở chế độ hai tay, tay phải chơi lượt đầu, tay trái chơi lượt hai."
+      ]
+    },
+    "p78-variation-a": {
+      "title": "Mở rộng 1–2 / 5–4 · 3/4 (PDF 78) · Biến thể A",
+      "summary": "Chơi đúng biến thể 3/4 trong sách. Dừng khi gặp ký hiệu “etc.”",
+      "practiceTips": [
+        "Ở chế độ hai tay, tay phải chơi lượt đầu, tay trái chơi lượt hai."
+      ]
+    },
+    "p78-variation-b": {
+      "title": "Mở rộng 1–2 / 5–4 · 4/4 (PDF 78) · Biến thể B",
+      "summary": "Chơi đúng biến thể 4/4 trong sách. Dừng khi gặp ký hiệu “etc.”",
+      "practiceTips": [
+        "Ở chế độ hai tay, tay phải chơi lượt đầu, tay trái chơi lượt hai."
+      ]
+    },
+    "p78-variation-c": {
+      "title": "Mở rộng 1–2 / 5–4 · 4/4 (PDF 78) · Biến thể C",
+      "summary": "Chơi đúng biến thể 4/4 trong sách. Dừng khi gặp ký hiệu “etc.”",
+      "practiceTips": [
+        "Ở chế độ hai tay, tay phải chơi lượt đầu, tay trái chơi lượt hai."
+      ]
+    },
+    "p79-variation-a": {
+      "title": "Mở rộng 1–2 / 5–4 · 3/4 (PDF 79) · Biến thể A",
+      "summary": "Chơi đúng biến thể 3/4 trong sách. Dừng khi gặp ký hiệu “etc.”",
+      "practiceTips": [
+        "Ở chế độ hai tay, tay phải chơi lượt đầu, tay trái chơi lượt hai."
+      ]
+    },
+    "p79-variation-b": {
+      "title": "Mở rộng 1–2 / 5–4 · 4/4 (PDF 79) · Biến thể B",
+      "summary": "Chơi đúng biến thể 4/4 trong sách. Dừng khi gặp ký hiệu “etc.”",
+      "practiceTips": [
+        "Ở chế độ hai tay, tay phải chơi lượt đầu, tay trái chơi lượt hai."
+      ]
+    },
+    "p79-variation-c": {
+      "title": "Mở rộng 1–2 / 5–4 · 4/4 (PDF 79) · Biến thể C",
+      "summary": "Chơi đúng biến thể 4/4 trong sách. Dừng khi gặp ký hiệu “etc.”",
+      "practiceTips": [
+        "Ở chế độ hai tay, tay phải chơi lượt đầu, tay trái chơi lượt hai."
+      ]
+    },
+    "p80-variation-a": {
+      "title": "Mở rộng 1–3 / 5–3 · 4/4 (PDF 80) · Biến thể A",
+      "summary": "Chơi đúng biến thể 4/4 trong sách. Dừng khi gặp ký hiệu “etc.”",
+      "practiceTips": [
+        "Ở chế độ hai tay, tay phải chơi lượt đầu, tay trái chơi lượt hai."
+      ]
+    },
+    "p80-variation-b": {
+      "title": "Mở rộng 1–3 / 5–3 · 3/4 (PDF 80) · Biến thể B",
+      "summary": "Chơi đúng biến thể 3/4 trong sách. Dừng khi gặp ký hiệu “etc.”",
+      "practiceTips": [
+        "Ở chế độ hai tay, tay phải chơi lượt đầu, tay trái chơi lượt hai."
+      ]
+    },
+    "p80-variation-c": {
+      "title": "Mở rộng 1–3 / 5–3 · 6/8 (PDF 80) · Biến thể C",
+      "summary": "Chơi đúng biến thể 6/8 trong sách. Dừng khi gặp ký hiệu “etc.”",
+      "practiceTips": [
+        "Ở chế độ hai tay, tay phải chơi lượt đầu, tay trái chơi lượt hai."
+      ]
+    },
+    "p81-extension-9-variation-a": {
+      "title": "Mở rộng ngón tay · 9 · 3/4 · Biến thể A",
+      "summary": "Chơi đồng thời hai tay, cách nhau một quãng tám. Dừng ở “etc.”."
+    },
+    "p81-extension-9-variation-b": {
+      "title": "Mở rộng ngón tay · 9 · 4/4 · Biến thể B",
+      "summary": "Chơi đồng thời hai tay, cách nhau một quãng tám. Dừng ở “etc.”."
+    },
+    "p81-extension-9-variation-c": {
+      "title": "Mở rộng ngón tay · 9 · 2/2 · Biến thể C",
+      "summary": "Chơi đồng thời hai tay, cách nhau một quãng tám. Dừng ở “etc.”."
+    },
+    "p81-extension-10-variation-a": {
+      "title": "Mở rộng ngón tay · 10 · 3/4 · Biến thể A",
+      "summary": "Chơi đồng thời hai tay, cách nhau một quãng tám. Dừng ở “etc.”."
+    },
+    "p81-extension-10-variation-b": {
+      "title": "Mở rộng ngón tay · 10 · 9/8 · Biến thể B",
+      "summary": "Chơi đồng thời hai tay, cách nhau một quãng tám. Dừng ở “etc.”."
+    },
+    "p81-extension-10-variation-c": {
+      "title": "Mở rộng ngón tay · 10 · 9/8 · Biến thể C",
+      "summary": "Chơi đồng thời hai tay, cách nhau một quãng tám. Dừng ở “etc.”."
+    },
+    "p82-extension-variation-a": {
+      "title": "Mở rộng 1–4 / 5–2 · 3/4 · Biến thể A",
+      "summary": "Chơi đồng thời hai tay, cách nhau một quãng tám. Dừng ở “etc.”."
+    },
+    "p82-extension-variation-b": {
+      "title": "Mở rộng 1–4 / 5–2 · 4/4 · Biến thể B",
+      "summary": "Chơi đồng thời hai tay, cách nhau một quãng tám. Dừng ở “etc.”."
+    },
+    "p82-extension-variation-c": {
+      "title": "Mở rộng 1–4 / 5–2 · 4/4 · Biến thể C",
+      "summary": "Chơi đồng thời hai tay, cách nhau một quãng tám. Dừng ở “etc.”."
+    },
+    "p83-extension-12-variation-a": {
+      "title": "Mở rộng ngón tay · 12 · 3/4 · Biến thể A",
+      "summary": "Chơi đồng thời hai tay, cách nhau một quãng tám. Dừng ở “etc.”."
+    },
+    "p83-extension-12-variation-b": {
+      "title": "Mở rộng ngón tay · 12 · 4/4 · Biến thể B",
+      "summary": "Chơi đồng thời hai tay, cách nhau một quãng tám. Dừng ở “etc.”."
+    },
+    "p83-extension-12-variation-c": {
+      "title": "Mở rộng ngón tay · 12 · 4/4 · Biến thể C",
+      "summary": "Chơi đồng thời hai tay, cách nhau một quãng tám. Dừng ở “etc.”."
+    },
+    "p83-extension-13-variation-a": {
+      "title": "Mở rộng ngón tay · 13 · 4/4 · Biến thể A",
+      "summary": "Chơi đồng thời hai tay, cách nhau một quãng tám. Dừng ở “etc.”."
+    },
+    "p83-extension-13-variation-b": {
+      "title": "Mở rộng ngón tay · 13 · 3/4 · Biến thể B",
+      "summary": "Chơi đồng thời hai tay, cách nhau một quãng tám. Dừng ở “etc.”."
+    },
+    "p83-extension-13-variation-c": {
+      "title": "Mở rộng ngón tay · 13 · 6/8 · Biến thể C",
+      "summary": "Chơi đồng thời hai tay, cách nhau một quãng tám. Dừng ở “etc.”."
+    },
+    "p84-extension-variation-a": {
+      "title": "Mở rộng 1–5 / 5–1 · 3/4 · Biến thể A",
+      "summary": "Chơi đồng thời hai tay, cách nhau một quãng tám. Dừng ở “etc.”."
+    },
+    "p84-extension-variation-b": {
+      "title": "Mở rộng 1–5 / 5–1 · 4/4 · Biến thể B",
+      "summary": "Chơi đồng thời hai tay, cách nhau một quãng tám. Dừng ở “etc.”."
+    },
+    "p84-extension-variation-c": {
+      "title": "Mở rộng 1–5 / 5–1 · 4/4 · Biến thể C",
+      "summary": "Chơi đồng thời hai tay, cách nhau một quãng tám. Dừng ở “etc.”."
+    },
+    "p85-extension-15-variation-a": {
+      "title": "Mở rộng ngón tay · 15 · 3/4 · Biến thể A",
+      "summary": "Chơi đồng thời hai tay, cách nhau một quãng tám. Dừng ở “etc.”."
+    },
+    "p85-extension-15-variation-b": {
+      "title": "Mở rộng ngón tay · 15 · 4/4 · Biến thể B",
+      "summary": "Chơi đồng thời hai tay, cách nhau một quãng tám. Dừng ở “etc.”."
+    },
+    "p85-extension-15-variation-c": {
+      "title": "Mở rộng ngón tay · 15 · 4/4 · Biến thể C",
+      "summary": "Chơi đồng thời hai tay, cách nhau một quãng tám. Dừng ở “etc.”."
+    },
+    "p85-extension-16-variation-a": {
+      "title": "Mở rộng ngón tay · 16 · 4/4 · Biến thể A",
+      "summary": "Chơi đồng thời hai tay, cách nhau một quãng tám. Dừng ở “etc.”."
+    },
+    "p85-extension-16-variation-b": {
+      "title": "Mở rộng ngón tay · 16 · 6/8 · Biến thể B",
+      "summary": "Chơi đồng thời hai tay, cách nhau một quãng tám. Dừng ở “etc.”."
+    },
+    "p85-extension-16-variation-c": {
+      "title": "Mở rộng ngón tay · 16 · 4/4 · Biến thể C",
+      "summary": "Chơi đồng thời hai tay, cách nhau một quãng tám. Dừng ở “etc.”."
+    },
+    "p86-extension-17-variation-a": {
+      "title": "Mở rộng ngón tay · 17 · 3/4 · Biến thể A",
+      "summary": "Chơi đồng thời hai tay, cách nhau một quãng tám. Dừng ở “etc.”."
+    },
+    "p86-extension-17-variation-b": {
+      "title": "Mở rộng ngón tay · 17 · 4/4 · Biến thể B",
+      "summary": "Chơi đồng thời hai tay, cách nhau một quãng tám. Dừng ở “etc.”."
+    },
+    "p86-extension-17-variation-c": {
+      "title": "Mở rộng ngón tay · 17 · 4/4 · Biến thể C",
+      "summary": "Chơi đồng thời hai tay, cách nhau một quãng tám. Dừng ở “etc.”."
+    },
+    "p86-extension-18-variation-a": {
+      "title": "Mở rộng ngón tay · 18 · 3/4 · Biến thể A",
+      "summary": "Chơi đồng thời hai tay, cách nhau một quãng tám. Dừng ở “etc.”."
+    },
+    "p86-extension-18-variation-b": {
+      "title": "Mở rộng ngón tay · 18 · 4/4 · Biến thể B",
+      "summary": "Chơi đồng thời hai tay, cách nhau một quãng tám. Dừng ở “etc.”."
+    },
+    "p86-extension-18-variation-c": {
+      "title": "Mở rộng ngón tay · 18 · 4/4 · Biến thể C",
+      "summary": "Chơi đồng thời hai tay, cách nhau một quãng tám. Dừng ở “etc.”."
+    },
+    "p87-extension-19-variation-a": {
+      "title": "Mở rộng ngón tay · 19 · 9/8 · Biến thể A",
+      "summary": "Chơi đồng thời hai tay, cách nhau một quãng tám. Dừng ở “etc.”."
+    },
+    "p87-extension-19-variation-b": {
+      "title": "Mở rộng ngón tay · 19 · 9/8 · Biến thể B",
+      "summary": "Chơi đồng thời hai tay, cách nhau một quãng tám. Dừng ở “etc.”."
+    },
+    "p87-extension-19-variation-c": {
+      "title": "Mở rộng ngón tay · 19 · 3/8 · Biến thể C",
+      "summary": "Chơi đồng thời hai tay, cách nhau một quãng tám. Dừng ở “etc.”."
+    },
+    "p88-rapprochement-20-variation-a": {
+      "title": "Thu hẹp khoảng cách giữa các ngón · 20 · 2/4 · Biến thể A",
+      "summary": "Chơi đồng thời hai tay, cách nhau một quãng tám. Dừng ở “etc.”."
+    },
+    "p88-rapprochement-20-variation-b": {
+      "title": "Thu hẹp khoảng cách giữa các ngón · 20 · 6/8 · Biến thể B",
+      "summary": "Chơi đồng thời hai tay, cách nhau một quãng tám. Dừng ở “etc.”."
+    },
+    "p88-rapprochement-20-variation-c": {
+      "title": "Thu hẹp khoảng cách giữa các ngón · 20 · 6/8 · Biến thể C",
+      "summary": "Chơi đồng thời hai tay, cách nhau một quãng tám. Dừng ở “etc.”."
+    },
+    "p88-rapprochement-21-variation-a": {
+      "title": "Thu hẹp khoảng cách giữa các ngón · 21 · 3/4 · Biến thể A",
+      "summary": "Chơi đồng thời hai tay, cách nhau một quãng tám. Dừng ở “etc.”."
+    },
+    "p88-rapprochement-21-variation-b": {
+      "title": "Thu hẹp khoảng cách giữa các ngón · 21 · 4/4 · Biến thể B",
+      "summary": "Chơi đồng thời hai tay, cách nhau một quãng tám. Dừng ở “etc.”."
+    },
+    "p88-rapprochement-21-variation-c": {
+      "title": "Thu hẹp khoảng cách giữa các ngón · 21 · 3/8 · Biến thể C",
+      "summary": "Chơi đồng thời hai tay, cách nhau một quãng tám. Dừng ở “etc.”."
+    },
+    "p89-rapprochement-22-variation-a": {
+      "title": "Thu hẹp khoảng cách giữa các ngón · 22 · 4/4 · Biến thể A",
+      "summary": "Chơi đồng thời hai tay, cách nhau một quãng tám. Dừng ở “etc.”."
+    },
+    "p89-rapprochement-22-variation-b": {
+      "title": "Thu hẹp khoảng cách giữa các ngón · 22 · 4/4 · Biến thể B",
+      "summary": "Chơi đồng thời hai tay, cách nhau một quãng tám. Dừng ở “etc.”."
+    },
+    "p89-rapprochement-22-variation-c": {
+      "title": "Thu hẹp khoảng cách giữa các ngón · 22 · 2/4 · Biến thể C",
+      "summary": "Chơi đồng thời hai tay, cách nhau một quãng tám. Dừng ở “etc.”."
+    },
+    "p90-rapprochement-23-variation-a": {
+      "title": "Thu hẹp khoảng cách giữa các ngón · 23 · 6/8 · Biến thể A",
+      "summary": "Chơi đồng thời hai tay, cách nhau một quãng tám. Dừng ở “etc.”."
+    },
+    "p90-rapprochement-23-variation-b": {
+      "title": "Thu hẹp khoảng cách giữa các ngón · 23 · 3/4 · Biến thể B",
+      "summary": "Chơi đồng thời hai tay, cách nhau một quãng tám. Dừng ở “etc.”."
+    },
+    "p90-rapprochement-23-variation-c": {
+      "title": "Thu hẹp khoảng cách giữa các ngón · 23 · 3/4 · Biến thể C",
+      "summary": "Chơi đồng thời hai tay, cách nhau một quãng tám. Dừng ở “etc.”."
+    },
+    "p90-rapprochement-24-variation-a": {
+      "title": "Thu hẹp khoảng cách giữa các ngón · 24 · 3/4 · Biến thể A",
+      "summary": "Chơi đồng thời hai tay, cách nhau một quãng tám. Dừng ở “etc.”."
+    },
+    "p90-rapprochement-24-variation-b": {
+      "title": "Thu hẹp khoảng cách giữa các ngón · 24 · 4/4 · Biến thể B",
+      "summary": "Chơi đồng thời hai tay, cách nhau một quãng tám. Dừng ở “etc.”."
+    },
+    "p90-rapprochement-24-variation-c": {
+      "title": "Thu hẹp khoảng cách giữa các ngón · 24 · 4/4 · Biến thể C",
+      "summary": "Chơi đồng thời hai tay, cách nhau một quãng tám. Dừng ở “etc.”."
+    },
+    "p91-rapprochement-25-variation-a": {
+      "title": "Thu hẹp khoảng cách giữa các ngón · 25 · 12/8 · Biến thể A",
+      "summary": "Chơi đồng thời hai tay, cách nhau một quãng tám. Dừng ở “etc.”."
+    },
+    "p91-rapprochement-25-variation-b": {
+      "title": "Thu hẹp khoảng cách giữa các ngón · 25 · 12/8 · Biến thể B",
+      "summary": "Chơi đồng thời hai tay, cách nhau một quãng tám. Dừng ở “etc.”."
+    },
+    "p93-rapprochement-28-variation-a": {
+      "title": "Thu hẹp khoảng cách giữa các ngón · 28 · 6/8 · Biến thể A",
+      "summary": "Chơi đồng thời hai tay, cách nhau một quãng tám. Dừng ở “etc.”."
+    },
+    "p93-rapprochement-28-variation-b": {
+      "title": "Thu hẹp khoảng cách giữa các ngón · 28 · 4/4 · Biến thể B",
+      "summary": "Chơi đồng thời hai tay, cách nhau một quãng tám. Dừng ở “etc.”."
+    },
+    "p93-rapprochement-28-variation-c": {
+      "title": "Thu hẹp khoảng cách giữa các ngón · 28 · 4/4 · Biến thể C",
+      "summary": "Chơi đồng thời hai tay, cách nhau một quãng tám. Dừng ở “etc.”."
+    },
+    "p92-rapprochement-26-variation-a": {
+      "title": "Thu hẹp khoảng cách giữa các ngón · 26 · 2/4 · Biến thể A",
+      "summary": "Chơi đồng thời hai tay, cách nhau một quãng tám. Dừng ở “etc.”."
+    },
+    "p92-rapprochement-26-variation-b": {
+      "title": "Thu hẹp khoảng cách giữa các ngón · 26 · 6/8 · Biến thể B",
+      "summary": "Chơi đồng thời hai tay, cách nhau một quãng tám. Dừng ở “etc.”."
+    },
+    "p92-rapprochement-26-variation-c": {
+      "title": "Thu hẹp khoảng cách giữa các ngón · 26 · 6/8 · Biến thể C",
+      "summary": "Chơi đồng thời hai tay, cách nhau một quãng tám. Dừng ở “etc.”."
+    },
+    "p92-rapprochement-27-variation-a": {
+      "title": "Thu hẹp khoảng cách giữa các ngón · 27 · 6/8 · Biến thể A",
+      "summary": "Chơi đồng thời hai tay, cách nhau một quãng tám. Dừng ở “etc.”."
+    },
+    "p92-rapprochement-27-variation-b": {
+      "title": "Thu hẹp khoảng cách giữa các ngón · 27 · 4/4 · Biến thể B",
+      "summary": "Chơi đồng thời hai tay, cách nhau một quãng tám. Dừng ở “etc.”."
+    },
+    "p92-rapprochement-27-variation-c": {
+      "title": "Thu hẹp khoảng cách giữa các ngón · 27 · 3/4 · Biến thể C",
+      "summary": "Chơi đồng thời hai tay, cách nhau một quãng tám. Dừng ở “etc.”."
+    },
+    "p92-rapprochement-27-variation-d": {
+      "title": "Thu hẹp khoảng cách giữa các ngón · 27 · 3/4 · Biến thể D",
+      "summary": "Chơi đồng thời hai tay, cách nhau một quãng tám. Dừng ở “etc.”."
+    },
+    "p94-rapprochement-29-variation-a": {
+      "title": "Thu hẹp khoảng cách giữa các ngón · 29 · 3/4 · Biến thể A",
+      "summary": "Chơi đồng thời hai tay, cách nhau một quãng tám. Dừng ở “etc.”."
+    },
+    "p94-rapprochement-29-variation-b": {
+      "title": "Thu hẹp khoảng cách giữa các ngón · 29 · 9/8 · Biến thể B",
+      "summary": "Chơi đồng thời hai tay, cách nhau một quãng tám. Dừng ở “etc.”."
+    },
+    "p94-rapprochement-29-variation-c": {
+      "title": "Thu hẹp khoảng cách giữa các ngón · 29 · 9/8 · Biến thể C",
+      "summary": "Chơi đồng thời hai tay, cách nhau một quãng tám. Dừng ở “etc.”."
+    },
+    "p94-rapprochement-30-variation-a": {
+      "title": "Thu hẹp khoảng cách giữa các ngón · 30 · 6/8 · Biến thể A",
+      "summary": "Chơi đồng thời hai tay, cách nhau một quãng tám. Dừng ở “etc.”."
+    },
+    "p94-rapprochement-30-variation-b": {
+      "title": "Thu hẹp khoảng cách giữa các ngón · 30 · 4/4 · Biến thể B",
+      "summary": "Chơi đồng thời hai tay, cách nhau một quãng tám. Dừng ở “etc.”."
+    },
+    "p94-rapprochement-30-variation-c": {
+      "title": "Thu hẹp khoảng cách giữa các ngón · 30 · 4/4 · Biến thể C",
+      "summary": "Chơi đồng thời hai tay, cách nhau một quãng tám. Dừng ở “etc.”."
+    },
+    "p95-rapprochement-31-variation-a": {
+      "title": "Thu hẹp khoảng cách giữa các ngón · 31 · 6/8 · Biến thể A",
+      "summary": "Chơi đồng thời hai tay, cách nhau một quãng tám. Dừng ở “etc.”."
+    },
+    "p95-rapprochement-31-variation-b": {
+      "title": "Thu hẹp khoảng cách giữa các ngón · 31 · 4/4 · Biến thể B",
+      "summary": "Chơi đồng thời hai tay, cách nhau một quãng tám. Dừng ở “etc.”."
+    },
+    "p95-rapprochement-31-variation-c": {
+      "title": "Thu hẹp khoảng cách giữa các ngón · 31 · 2/4 · Biến thể C",
+      "summary": "Chơi đồng thời hai tay, cách nhau một quãng tám. Dừng ở “etc.”."
+    },
+    "p96-extension-32-variation-b": {
+      "title": "Mở rộng ngón nâng cao · 32 · 4/4 · Biến thể B",
+      "summary": "Chơi đồng thời hai tay, cách nhau một quãng tám. Dừng ở “etc.”."
+    },
+    "p96-extension-33-variation-b": {
+      "title": "Mở rộng ngón nâng cao · 33 · 4/4 · Biến thể B",
+      "summary": "Chơi đồng thời hai tay, cách nhau một quãng tám. Dừng ở “etc.”."
+    },
+    "p96-extension-32-variation-c": {
+      "title": "Mở rộng ngón nâng cao · 32 · 4/4 · Biến thể C",
+      "summary": "Chơi đồng thời hai tay, cách nhau một quãng tám. Dừng ở “etc.”."
+    },
+    "p96-extension-33-variation-c": {
+      "title": "Mở rộng ngón nâng cao · 33 · 2/4 · Biến thể C",
+      "summary": "Chơi đồng thời hai tay, cách nhau một quãng tám. Dừng ở “etc.”."
+    },
+    "p96-extension-32-variation-a": {
+      "title": "Mở rộng ngón nâng cao · 32 · 6/8 · Biến thể A",
+      "summary": "Chơi đồng thời hai tay, cách nhau một quãng tám. Dừng ở “etc.”."
+    },
+    "p96-extension-33-variation-a": {
+      "title": "Mở rộng ngón nâng cao · 33 · 6/8 · Biến thể A",
+      "summary": "Chơi đồng thời hai tay, cách nhau một quãng tám. Dừng ở “etc.”."
+    },
+    "p97-extension-34-variation-a": {
+      "title": "Mở rộng ngón nâng cao · 34 · 4/4 · Biến thể A",
+      "summary": "Chơi đồng thời hai tay, cách nhau một quãng tám. Dừng ở “etc.”."
+    },
+    "p97-extension-34-variation-b": {
+      "title": "Mở rộng ngón nâng cao · 34 · 3/4 · Biến thể B",
+      "summary": "Chơi đồng thời hai tay, cách nhau một quãng tám. Dừng ở “etc.”."
+    },
+    "p97-extension-34-variation-c": {
+      "title": "Mở rộng ngón nâng cao · 34 · 3/4 · Biến thể C",
+      "summary": "Chơi đồng thời hai tay, cách nhau một quãng tám. Dừng ở “etc.”."
+    },
+    "p99-extension-35-variation": {
+      "title": "Mở rộng ngón nâng cao · 35 · 6/8 · Biến thể",
+      "summary": "Chơi đồng thời hai tay, cách nhau một quãng tám. Dừng ở “etc.”."
+    },
+    "p99-extension-36-variation": {
+      "title": "Mở rộng ngón nâng cao · 36 · 6/8 · Biến thể",
+      "summary": "Chơi đồng thời hai tay, cách nhau một quãng tám. Dừng ở “etc.”."
+    },
+    "p99-extension-37-variation": {
+      "title": "Mở rộng ngón nâng cao · 37 · 6/8 · Biến thể",
+      "summary": "Chơi đồng thời hai tay, cách nhau một quãng tám. Dừng ở “etc.”."
+    },
+    "p100-doigts-faibles-38-variation-a": {
+      "title": "Bài tập cho các ngón yếu · 38 · 4/4 · Biến thể A",
+      "summary": "Chơi đồng thời hai tay, cách nhau một quãng tám."
+    },
+    "p100-doigts-faibles-38-variation-b": {
+      "title": "Bài tập cho các ngón yếu · 38 · 4/4 · Biến thể B",
+      "summary": "Chơi đồng thời hai tay, cách nhau một quãng tám."
+    },
+    "p100-doigts-faibles-38-variation-c": {
+      "title": "Bài tập cho các ngón yếu · 38 · 4/4 · Biến thể C",
+      "summary": "Chơi đồng thời hai tay, cách nhau một quãng tám."
+    },
+    "p100-doigts-faibles-39-variation-a": {
+      "title": "Bài tập cho các ngón yếu · 39 · 4/4 · Biến thể A",
+      "summary": "Chơi đồng thời hai tay, cách nhau một quãng tám. Dừng ở “etc.”."
+    },
+    "p100-doigts-faibles-39-variation-b": {
+      "title": "Bài tập cho các ngón yếu · 39 · 4/4 · Biến thể B",
+      "summary": "Chơi đồng thời hai tay, cách nhau một quãng tám. Dừng ở “etc.”."
+    },
+    "p05-legato-loure": {
+      "title": "Legato–louré · Phương pháp luyện tập",
+      "summary": "Legato–louré: nối liền các nốt, đồng thời nhấn nhẹ từng tiếng.",
+      "practiceTips": [
+        "Ở chế độ hai tay, tay phải chơi lượt đầu, tay trái chơi lượt hai."
+      ]
+    },
+    "p03-tenues-main-droite": {
+      "title": "Nốt ngân dài — Tay phải",
+      "summary": "Giữ nốt Đô giữa bằng ngón cái trong khi chơi mỗi mẫu nốt lặp hai lần.",
+      "practiceTips": [
+        "Chơi chậm và đều, dùng ngón 2–3 hoặc 3–4 cho mẫu nốt lặp."
+      ]
+    }
+  },
+  "scoreText": {
+    "Main droite": "Tay phải",
+    "Main gauche": "Tay trái"
+  }
+}

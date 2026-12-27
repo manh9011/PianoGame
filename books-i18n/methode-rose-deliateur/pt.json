@@ -1,0 +1,1713 @@
+{
+  "locale": "pt",
+  "book": {
+    "title": "Le Déliateur",
+    "author": "Ernest Van de Velde",
+    "subtitle": "Curso progressivo de técnica pianística",
+    "description": "Curso progressivo de técnica pianística — edição revista em 1963",
+    "levelLabel": "Técnica pianística"
+  },
+  "chapters": {
+    "ch-tenues": {
+      "title": "Notas sustentadas e exercícios preparatórios"
+    },
+    "ch-methode": {
+      "title": "Método de estudo e articulações"
+    },
+    "ch-gammes": {
+      "title": "Escalas — Tonalidades com sustenidos e enarmônicas",
+      "subtitle": "PDF pp. 23–34"
+    },
+    "ch-poignet-pouce": {
+      "title": "Relaxamento do pulso, passagem do polegar e rotação",
+      "subtitle": "PDF pp. 16–22"
+    },
+    "ch-gammes-suite": {
+      "title": "Escalas — Tonalidades com bemóis, cromáticas e fórmulas",
+      "subtitle": "PDF pp. 35–46"
+    },
+    "ch-arpeges": {
+      "title": "Arpejos",
+      "subtitle": "PDF pp. 47–56"
+    },
+    "ch-rythme-articulations": {
+      "title": "Ritmo, síncopes e articulações",
+      "subtitle": "PDF pp. 6–15"
+    },
+    "ch-doubles-notes": {
+      "title": "Notas duplas — Terças, sextas e oitavas ligadas",
+      "subtitle": "PDF pp. 57–68"
+    },
+    "ch-deplacements-accords": {
+      "title": "Deslocamentos e acordes",
+      "subtitle": "PDF 69–75"
+    },
+    "ch-extensions": {
+      "title": "Extensões dos dedos",
+      "subtitle": "PDF 76–87"
+    },
+    "ch-rapprochements": {
+      "title": "Aproximação dos dedos",
+      "subtitle": "PDF 88–95"
+    },
+    "ch-extensions-avancees": {
+      "title": "Extensões avançadas",
+      "subtitle": "PDF 96–105"
+    }
+  },
+  "lessons": {
+    "tenues-introduction": {
+      "title": "Notas sustentadas",
+      "summary": "Manter as semibreves premidas para desenvolver a independência dos dedos.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Notas sustentadas e independência dos dedos"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Os exercícios apresentados no início do livro podem ser praticados ao piano durante dois ou três minutos. As notas sustentadas têm como objetivo tornar os dedos independentes. Os dedos que sustentam as semibreves devem permanecer apoiados no fundo da tecla durante toda a sua duração."
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Escuta e flexibilidade",
+          "text": "Tocar lentamente, com flexibilidade, premindo profundamente as teclas e escutando um som redondo e pleno."
+        }
+      ]
+    },
+    "methode-de-travail": {
+      "title": "Método de estudo",
+      "summary": "Alternar as articulações indicadas; manter a flexibilidade e nunca fazer força.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Três articulações"
+        },
+        {
+          "kind": "list",
+          "ordered": true,
+          "items": [
+            "Legato–louré: ligar as notas, marcando suavemente cada ataque.",
+            "Staccato de dedo — notas destacadas.",
+            "Legatissimo — notas muito ligadas."
+          ]
+        },
+        {
+          "kind": "paragraph",
+          "text": "O estudo lento deve ser executado com flexibilidade, escutando a sonoridade, sem nunca fazer força. Manter os dedos arredondados e ligeiramente elevados acima do teclado, premir cada tecla profundamente sem rigidez e manter o pulso e o braço perfeitamente flexíveis."
+        }
+      ]
+    },
+    "tenues-deux-mains": {
+      "title": "Notas sustentadas — Ambas as mãos",
+      "summary": "Em 4/4, cada mão mantém uma semibreve durante quatro tempos enquanto repete a nota com os outros dedos. Mantenha pressionado o dedo da nota sustentada.",
+      "practiceTips": [
+        "Mantenha uma semibreve em cada mão durante os quatro tempos.",
+        "Depois da pausa de colcheia, repita a nota com os outros dedos sem soltar o dedo que sustenta a semibreve."
+      ]
+    },
+    "tenues-grandes-mains": {
+      "title": "Notas sustentadas — Apenas para mãos grandes",
+      "summary": "Somente para mãos grandes. Em cada mão, o polegar mantém uma semibreve enquanto os outros dedos repetem uma nota a uma sexta de distância. Pratique os seis compassos impressos; «etc.» assinala onde o padrão é abreviado. Nunca force a abertura da mão.",
+      "practiceTips": [
+        "Siga as notas e claves impressas; a clave muda durante o exercício.",
+        "Mantenha a semibreve premida e toque as repetições com leveza, sem tensionar a mão."
+      ]
+    },
+    "conseils-gammes": {
+      "title": "Como estudar as escalas",
+      "summary": "Memorize as duas posições do polegar em cada escala. Elas determinam o dedo inicial e a ordem dos grupos de três e quatro dedos.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Regras de dedilhação deste método"
+        },
+        {
+          "kind": "list",
+          "ordered": true,
+          "items": [
+            "Mantenha o polegar nas teclas brancas.",
+            "Se a escala começar numa tecla branca, a mão direita inicia com o polegar e a esquerda com o dedo mínimo. Em si maior e si menor, a esquerda começa com o dedo 4, para o polegar evitar o fá sustenido.",
+            "Se a escala começar numa tecla preta, posicione a mão para o polegar tocar a primeira tecla branca seguinte.",
+            "Alterne grupos de três e quatro dedos. Inverta a ordem quando necessário para manter o polegar afastado das teclas pretas: mão direita 123 1234 123 ou 1234 123 1234; esquerda 321 4321 321."
+          ]
+        },
+        {
+          "kind": "paragraph",
+          "text": "Comece devagar, com as mãos separadas. Toque ligado em mp, pressionando bem as teclas e deslizando o polegar com suavidade. Ao juntar as mãos, ataque as notas correspondentes exatamente ao mesmo tempo."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Para manter o som uniforme e evitar apoiar-se nos polegares, pratique grupos de três ou quatro notas, como nos exemplos da página impressa 50."
+        }
+      ]
+    },
+    "rhythm-syncopation": {
+      "title": "Ritmo e síncopes",
+      "summary": "Comece devagar e aumente a velocidade gradualmente. Respeite rigorosamente os ritmos indicados.",
+      "theoryBlocks": [
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Síncopes",
+          "text": "Acentue cada síncope com firmeza e, acima de tudo, não se apresse."
+        }
+      ]
+    },
+    "p24-gamme-do-majeur": {
+      "title": "Escala de Dó maior",
+      "summary": "Exercícios preparatórios (4 repetições), escala em 2 oitavas, terças, décimas, sextas e cadências."
+    },
+    "p24-gamme-la-mineur": {
+      "title": "Escala de Lá menor",
+      "summary": "Menor harmônica (sensível elevada): exercícios preparatórios, escala em 2 oitavas, terças, décimas, sextas e cadências. Atenção ao sol#."
+    },
+    "p25-gamme-sol-majeur": {
+      "title": "Escala de Sol maior",
+      "summary": "Exercícios preparatórios (4 repetições), escala em 2 oitavas, terças, décimas, sextas e cadências."
+    },
+    "p25-gamme-mi-mineur": {
+      "title": "Escala de Mi menor",
+      "summary": "Menor harmônica (sensível elevada): exercícios preparatórios, escala em 2 oitavas, terças, décimas, sextas e cadências. Atenção ao ré#."
+    },
+    "p26-gamme-re-majeur": {
+      "title": "Escala de Ré maior",
+      "summary": "Exercícios preparatórios (4 repetições), escala em 2 oitavas, terças, décimas, sextas e cadências."
+    },
+    "p26-gamme-si-mineur": {
+      "title": "Escala de Si menor",
+      "summary": "Menor harmônica (sensível elevada): exercícios preparatórios, escala em 2 oitavas, terças, décimas, sextas e cadências. Atenção ao lá#; mão esquerda começa com o dedo 4."
+    },
+    "p27-gamme-la-majeur": {
+      "title": "Escala de Lá maior",
+      "summary": "Exercícios preparatórios (4 repetições), escala em 2 oitavas, terças, décimas, sextas e cadências."
+    },
+    "p27-gamme-fa-diese-mineur": {
+      "title": "Escala de Fá# menor",
+      "summary": "Menor harmônica (sensível elevada): exercícios preparatórios, escala em 2 oitavas, terças, décimas, sextas e cadências. Atenção ao mi#; início nas teclas pretas."
+    },
+    "p28-gamme-mi-majeur": {
+      "title": "Escala de Mi maior",
+      "summary": "Exercícios preparatórios (4 repetições), escala em 2 oitavas, terças, décimas, sextas e cadências."
+    },
+    "p28-gamme-ut-diese-mineur": {
+      "title": "Escala de Dó# menor",
+      "summary": "Menor harmônica (sensível elevada): exercícios preparatórios, escala em 2 oitavas, terças, décimas, sextas e cadências. Atenção ao si#; início nas teclas pretas."
+    },
+    "p29-gamme-si-majeur": {
+      "title": "Escala de Si maior (ou Dób maior)",
+      "summary": "Exercícios preparatórios (4 repetições), escala em 2 oitavas, terças, décimas, sextas e cadências. A mão esquerda começa com o dedo 4. Enarmônica de dób maior; cadência em PDF p. 30."
+    },
+    "p30-gamme-sol-diese-mineur": {
+      "title": "Escala de Sol# menor (ou Láb menor)",
+      "summary": "Menor harmônica (sensível elevada): exercícios preparatórios, escala em 2 oitavas, terças, décimas, sextas e cadências. Atenção ao fá dobrado sustenido (Fx). Enarmônica de láb menor."
+    },
+    "p31-gamme-sol-bemol-majeur": {
+      "title": "Escala de Solb maior (ou Fá# maior)",
+      "summary": "Exercícios preparatórios (4 repetições), escala em 2 oitavas, terças, décimas, sextas e cadências. Enarmônica de fá# maior (6 bemóis / 6 sustenidos); cadência em PDF p. 32."
+    },
+    "p32-gamme-mi-bemol-mineur": {
+      "title": "Escala de Mib menor (ou Ré# menor)",
+      "summary": "Menor harmônica (sensível elevada): exercícios preparatórios, escala em 2 oitavas, terças, décimas, sextas e cadências. Atenção ao ré bequadro (D♮). Enarmônica de ré# menor."
+    },
+    "p33-gamme-re-bemol-majeur": {
+      "title": "Escala de Réb maior (ou Dó# maior)",
+      "summary": "Exercícios preparatórios (4 repetições), escala em 2 oitavas, terças, décimas, sextas e cadências. Enarmônica de dó# maior (5 bemóis / 5 sustenidos); cadência em PDF p. 34."
+    },
+    "p34-gamme-si-bemol-mineur": {
+      "title": "Escala de Sib menor (ou Lá# menor)",
+      "summary": "Menor harmônica (sensível elevada): exercícios preparatórios, escala em 2 oitavas, terças, décimas, sextas e cadências. Atenção ao lá bequadro (A♮). Enarmônica de lá# menor."
+    },
+    "p16-poignet-decontraction-guide": {
+      "title": "Teoria — Soltura do pulso",
+      "summary": "Guia em 3 passos com peso natural do braço e pedal.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Soltura do pulso por relaxamento"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Use o peso natural do braço e da mão para produzir som cheio sem rigidez no pulso."
+        },
+        {
+          "kind": "list",
+          "ordered": true,
+          "items": [
+            "Levante o braço com o pulso totalmente relaxado.",
+            "Deixe o braço e a mão caírem pelo próprio peso.",
+            "Com as teclas pressionadas, o pulso continua descendo suavemente abaixo do teclado."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Dica de pedal",
+          "text": "Pise o pedal quando a mão subir para sustentar o som e solte-o exatamente ao atacar o próximo acorde."
+        }
+      ]
+    },
+    "p16-decontraction-1": {
+      "title": "Relaxamento — Ex. 1",
+      "summary": "Semibreves lentas em 2/2 (Dó–Sol–Dó) em 4 tempos."
+    },
+    "p16-decontraction-2-3": {
+      "title": "Relaxamento — Ex. 2–3",
+      "summary": "Terças (2/2) e oitavas (4/4) com indicações de pedal."
+    },
+    "p16-decontraction-4": {
+      "title": "Relaxamento — Ex. 4 (A)",
+      "summary": "Em 2/4: acentuar a 1.ª nota e levantar a 2.ª com o pulso. Dedilhados B, C, D."
+    },
+    "p16-decontraction-5": {
+      "title": "Relaxamento — Ex. 5",
+      "summary": "Em 2/4: grupos de 3 notas ligadas e destacadas (A/B)."
+    },
+    "p16-decontraction-6": {
+      "title": "Relaxamento — Ex. 6 (A)",
+      "summary": "Em 2/4: terças ligadas e levantadas (alternativa B)."
+    },
+    "p17-poignet-rebondissement-guide": {
+      "title": "Teoria — Rebote do pulso (Staccato)",
+      "summary": "Guia em 2 passos para um staccato elástico.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Soltura do pulso por rebote (Staccato)"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Desenvolva um staccato elástico e preciso a partir do pulso com braço imóvel e leve."
+        },
+        {
+          "kind": "list",
+          "ordered": true,
+          "items": [
+            "Posicione a mão quase verticalmente sobre a tecla, com o antebraço um pouco mais alto.",
+            "Deixe a mão cair com rapidez e precisão, retornando imediatamente à posição inicial."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Velocidade e leveza",
+          "text": "Comece bem devagar e só acelere em Vite/Plus vite quando o pulso rebater livremente (pp leggiero)."
+        }
+      ]
+    },
+    "p17-rebondissement-1": {
+      "title": "Rebote — Ex. 1",
+      "summary": "Muito lento em 4/4: fusas staccatissimo com pausas."
+    },
+    "p17-rebondissement-2": {
+      "title": "Rebote — Ex. 2",
+      "summary": "Grupos de 2/3/4 fusas acentuadas e Vite pp leggiero."
+    },
+    "p17-rebondissement-3": {
+      "title": "Rebote — Ex. 3",
+      "summary": "Terças staccatissimo repetidas (1/2/3/5) com Plus vite pp."
+    },
+    "p17-rebondissement-4": {
+      "title": "Rebote — Ex. 4",
+      "summary": "Oitavas staccatissimo repetidas (1/2/3/5) com Plus vite pp."
+    },
+    "p18-passage-pouce-guide": {
+      "title": "Teoria — Passagem do polegar",
+      "summary": "Diagramas DÓ–RÉ–MI–FÁ do deslizamento e rotação do pulso.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "A passagem do polegar e a mobilidade do pulso"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Base essencial de escalas e arpejos, explicada em duas etapas nas posições DÓ–RÉ–MI–FÁ."
+        },
+        {
+          "kind": "list",
+          "ordered": true,
+          "items": [
+            "Deslizamento do polegar sob a mão usando dedos e cotovelo como pivôs.",
+            "Rotação do pulso tendo o polegar como eixo: ao tocar FÁ, o pulso se alinha preparando o 2.º dedo para SOL."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Sob o 3.º e o 4.º dedo",
+          "text": "O movimento sob o 3.º dedo é exatamente igual ao movimento sob o 4.º dedo."
+        }
+      ]
+    },
+    "p19-glissement-3doigts-1": {
+      "title": "Deslizamento (3 dedos) — Ex. 1",
+      "summary": "Manter Dó#–Ré# com polegar staccatissimo em 4 compassos repetidos."
+    },
+    "p19-glissement-3doigts-2-7": {
+      "title": "Deslizamento (3 dedos) — Ex. 2–7",
+      "summary": "Notas presas em 3/4; repetir 2–3 vezes."
+    },
+    "p19-glissement-3doigts-8": {
+      "title": "Deslizamento (3 dedos) — Ex. 8",
+      "summary": "Tercinas em 3/4 de Dó#–Ré# para teclas brancas."
+    },
+    "p19-glissement-3doigts-9": {
+      "title": "Deslizamento (3 dedos) — Ex. 9",
+      "summary": "Tercinas em 3/4 para Réb–Mib."
+    },
+    "p19-glissement-variantes-8-9": {
+      "title": "Variantes para os n.º 8 e 9",
+      "summary": "Semicolcheias repetidas em 2/4 para fixar o deslizamento."
+    },
+    "p20-glissement-4doigts-1-4": {
+      "title": "Deslizamento (4 dedos) — Ex. 1–4",
+      "summary": "Três notas presas em 3/4 (de 3 sustenidos a 3 bemóis); repetir 2–3 vezes."
+    },
+    "p20-glissement-4doigts-5": {
+      "title": "Deslizamento (4 dedos) — Ex. 5",
+      "summary": "Semicolcheias em 3/4 de 3 sustenidos a 1 sustenido."
+    },
+    "p20-glissement-4doigts-6": {
+      "title": "Deslizamento (4 dedos) — Ex. 6",
+      "summary": "Semicolcheias em 3/4 de teclas brancas a 1 e 3 bemóis."
+    },
+    "p21-glissement-4doigts-7-8": {
+      "title": "Deslizamento (4 dedos) — Ex. 7–8",
+      "summary": "Semicolcheias em 2/4 com repetições de 3, 3 e 2 vezes."
+    },
+    "p21-rotation-poignet-1-3": {
+      "title": "Rotação do pulso — Ex. 1–3",
+      "summary": "Polegar preso em 3/4 com saltos staccatissimo."
+    },
+    "p21-rotation-poignet-4": {
+      "title": "Rotação do pulso — Ex. 4",
+      "summary": "Colcheias em 3/4 em torno do polegar repetidas 2 vezes."
+    },
+    "p21-rotation-poignet-5": {
+      "title": "Rotação do pulso — Ex. 5",
+      "summary": "Semicolcheias em 4/4 com o primeiro compasso repetido 2 vezes."
+    },
+    "p22-recap-1": {
+      "title": "Recapitulação — Ex. 1 (A, Legato)",
+      "summary": "Estudo legato em 4/4. Variantes B/C com “etc.” não expandidas."
+    },
+    "p22-recap-2": {
+      "title": "Recapitulação — Ex. 2 (A)",
+      "summary": "4 compassos longos impressos (10/4, 12/4, 10/4, 12/4). Var. B–E “etc.”."
+    },
+    "p22-recap-3": {
+      "title": "Recapitulação — Ex. 3 (A)",
+      "summary": "12/8 na clave de fá (ME impressa, MD +8va); comp. 1 ×4. Var. B “etc.”."
+    },
+    "p22-recap-4": {
+      "title": "Recapitulação — Ex. 4",
+      "summary": "16 compassos em semicolcheias em 2/4."
+    },
+    "p22-recap-5": {
+      "title": "Recapitulação — Ex. 5",
+      "summary": "8 compassos em 2/4 na clave de fá (ME impressa, MD +8va)."
+    },
+    "p35-gamme-la-bemol-majeur": {
+      "title": "Escala de Láb maior",
+      "summary": "Exercícios preparatórios (4×), escala em 2 oitavas, terças, décimas, sextas e cadências. 4 bemóis; cadência em PDF p. 36."
+    },
+    "p36-gamme-fa-mineur": {
+      "title": "Escala de Fá menor",
+      "summary": "Menor harmônica (sensível elevada): exercícios, 2 oitavas, terças, décimas, sextas e cadências. Atenção ao mi♮."
+    },
+    "p37-gamme-mi-bemol-majeur": {
+      "title": "Escala de Mib maior",
+      "summary": "Exercícios preparatórios (4×), escala em 2 oitavas, terças, décimas, sextas e cadências. 3 bemóis; cadência em PDF p. 38."
+    },
+    "p38-gamme-ut-mineur": {
+      "title": "Escala de Dó menor",
+      "summary": "Menor harmônica (sensível elevada): exercícios, 2 oitavas, terças, décimas, sextas e cadências. Atenção ao si♮."
+    },
+    "p39-gamme-si-bemol-majeur": {
+      "title": "Escala de Sib maior",
+      "summary": "Exercícios preparatórios (4×), escala em 2 oitavas, terças, décimas, sextas e cadências. 2 bemóis; cadência em PDF p. 40."
+    },
+    "p40-gamme-sol-mineur": {
+      "title": "Escala de Sol menor",
+      "summary": "Menor harmônica (sensível elevada): exercícios, 2 oitavas, terças, décimas, sextas e cadências. Atenção ao fá#."
+    },
+    "p41-gamme-fa-majeur": {
+      "title": "Escala de Fá maior",
+      "summary": "Exercícios preparatórios (4×), escala em 2 oitavas, terças, décimas, sextas e cadências. 1 bemol; M.D. 1-2-3-4-1; cadência em PDF p. 42."
+    },
+    "p42-gamme-re-mineur": {
+      "title": "Escala de Ré menor",
+      "summary": "Menor harmônica (sensível elevada): exercícios, 2 oitavas, terças, décimas, sextas e cadências. Atenção ao dó#."
+    },
+    "p43-formules-contraire": {
+      "title": "Fórmula de escala n.º 1 — Movimento contrário",
+      "summary": "Movimento contrário à oitava e breves incipits «etc.» em 3.ª e 6.ª (8va)."
+    },
+    "p43-formules-2-octaves": {
+      "title": "Fórmula de escala n.º 2 — Duas oitavas (2/4)",
+      "summary": "Dó maior em duas oitavas em movimento paralelo (M.E. uma oitava abaixo), 2/4 colcheias."
+    },
+    "p43-formules-3-octaves": {
+      "title": "Fórmula de escala n.º 3 — Três oitavas (6/8)",
+      "summary": "Dó maior em três oitavas em movimento paralelo, 6/8 colcheias."
+    },
+    "p43-formules-4-octaves": {
+      "title": "Fórmula de escala n.º 4 — Quatro oitavas (2/4)",
+      "summary": "Dó maior em quatro oitavas em movimento paralelo, 2/4 semicolcheias (com 8va)."
+    },
+    "p44-gammes-fusees": {
+      "title": "Escalas rápidas (Gammes fusées, n.º 5–7)",
+      "summary": "Escalas rápidas de 1 e 2 oitavas em fusas; n.º 7 treina três dedilhados finais (1, 2, 3)."
+    },
+    "p44-preparation-chromatique": {
+      "title": "Preparação às escalas cromáticas (A–F)",
+      "summary": "Seis exercícios curtos repetidos (A–F) para os dois dedilhados cromáticos principais (a notado)."
+    },
+    "p45-chromatique-unisson": {
+      "title": "Escala cromática n.º 1 — À oitava",
+      "summary": "Escala cromática de 2 oitavas em 6/8 à oitava (dedilhado a)."
+    },
+    "p45-chromatique-10me-maj": {
+      "title": "Escala cromática n.º 2 — Décima maior",
+      "summary": "Escala cromática de 2 oitavas em décimas maiores (M.D. Mi4, M.E. Dó3)."
+    },
+    "p45-chromatique-10me-min": {
+      "title": "Escala cromática n.º 3 — Décima menor",
+      "summary": "Escala cromática de 2 oitavas em décimas menores (M.D. Mib4, M.E. Dó3)."
+    },
+    "p46-chromatique-6te-maj": {
+      "title": "Escala cromática n.º 4 — Sexta maior (Dó4 / Mi3)",
+      "summary": "Escala cromática intitulada «6te majeure» (inversão de 3.ª maior impressa: M.D. Dó4, M.E. Mi3)."
+    },
+    "p46-chromatique-6te-min": {
+      "title": "Escala cromática n.º 5 — Sexta menor (Dó4 / Mib3)",
+      "summary": "Escala cromática intitulada «6te mineure» (inversão de 3.ª menor impressa: M.D. Dó4, M.E. Mib3)."
+    },
+    "p46-chromatique-contraire": {
+      "title": "Escala cromática n.º 6 — Movimento contrário",
+      "summary": "Escala cromática de 2 oitavas em movimento contrário a partir de Dó4."
+    },
+    "p47-arpeges-prep-1": {
+      "title": "Exercício preparatório de arpejos n.º 1",
+      "summary": "Passagem do polegar igual às escalas, porém mais ampla (Mi maior / Dó maior, 3/4)."
+    },
+    "p47-arpeges-prep-2": {
+      "title": "Exercício preparatório de arpejos n.º 2",
+      "summary": "Apenas para mãos grandes — praticar mãos separadas (3/4)."
+    },
+    "p47-arpeges-prep-3": {
+      "title": "Exercício preparatório de arpejos n.º 3",
+      "summary": "De Lento (3/4, f/mp) para Mais rápido (4/4, 2×)."
+    },
+    "p48-arpeges-prep-4": {
+      "title": "Exercício preparatório de arpejos n.º 4",
+      "summary": "Passagem do polegar em Sol maior e Mib maior (3/4 a 4/4)."
+    },
+    "p48-arpeges-prep-5": {
+      "title": "Exercício preparatório de arpejos n.º 5",
+      "summary": "Sequência de colcheias em Dó maior (4/4)."
+    },
+    "p48-arpeges-prep-6": {
+      "title": "Exercício preparatório de arpejos n.º 6",
+      "summary": "Tríades quebradas ascendentes e descendentes em Dó maior (2 sistemas)."
+    },
+    "p49-arpeges-speciaux-1": {
+      "title": "Exercício especial n.º 1 (Estado fundamental)",
+      "summary": "Aplicar a cada arpejo: Lento (3/4), Muito moderado (3/4), Bem vivo (4/4). Com as duas mãos, a esquerda uma oitava abaixo."
+    },
+    "p49-arpeges-speciaux-2": {
+      "title": "Exercício especial n.º 2 (Estado fundamental)",
+      "summary": "Aplicar a cada arpejo: Lento (3/4), Muito moderado (3/4), Bem vivo (4/4). Com as duas mãos, a esquerda uma oitava abaixo."
+    },
+    "p49-arpeges-speciaux-3": {
+      "title": "Exercício especial n.º 3 (1.ª inversão)",
+      "summary": "Aplicar a cada arpejo: Lento (3/4), Muito moderado (3/4), Bem vivo (4/4). Com as duas mãos, a esquerda uma oitava abaixo."
+    },
+    "p50-arpeges-speciaux-4": {
+      "title": "Exercício especial n.º 4 (1.ª inversão)",
+      "summary": "Aplicar a cada arpejo: Lento (3/4), Muito moderado (3/4), Bem vivo (4/4). Com as duas mãos, a esquerda uma oitava abaixo."
+    },
+    "p50-arpeges-speciaux-5": {
+      "title": "Exercício especial n.º 5 (2.ª inversão)",
+      "summary": "Aplicar a cada arpejo: Lento (3/4), Muito moderado (3/4), Bem vivo (4/4). Com as duas mãos, a esquerda uma oitava abaixo."
+    },
+    "p50-arpeges-speciaux-6": {
+      "title": "Exercício especial n.º 6 (2.ª inversão)",
+      "summary": "Aplicar a cada arpejo: Lento (3/4), Muito moderado (3/4), Bem vivo (4/4). Com as duas mãos, a esquerda uma oitava abaixo."
+    },
+    "p51-arpeges-regles-doigtes": {
+      "title": "Teoria — Regras gerais de dedilhado para arpejos",
+      "summary": "Regras do polegar para mão direita e esquerda na Tabela de Arpejos.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Regras gerais de dedilhado"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Para todos os arpejos maiores e menores em duas oitavas, siga duas regras:"
+        },
+        {
+          "kind": "list",
+          "ordered": true,
+          "items": [
+            "Mão direita: colocar o polegar (1) na primeira tecla branca que aparecer.",
+            "Mão esquerda: colocar o polegar (1) na última tecla branca (na primeira se houver apenas uma)."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Dica de estudo",
+          "text": "Nas tabelas, a mão esquerda toca uma oitava abaixo da clave de Sol."
+        }
+      ]
+    },
+    "p51-tableau-majeurs-fond": {
+      "title": "Tabela de arpejos maiores — Estado fundamental",
+      "summary": "Todas as 12 tonalidades maiores em 2 oitavas (m.e. uma oitava abaixo)."
+    },
+    "p51-tableau-majeurs-1er": {
+      "title": "Tabela de arpejos maiores — 1.ª inversão",
+      "summary": "Todas as 12 tonalidades maiores em 2 oitavas (m.e. uma oitava abaixo)."
+    },
+    "p51-tableau-majeurs-2e": {
+      "title": "Tabela de arpejos maiores — 2.ª inversão",
+      "summary": "Todas as 12 tonalidades maiores em 2 oitavas (m.e. uma oitava abaixo)."
+    },
+    "p52-tableau-mineurs-fond": {
+      "title": "Tabela de arpejos menores — Estado fundamental",
+      "summary": "Todas as 12 tonalidades menores em 2 oitavas (m.e. uma oitava abaixo)."
+    },
+    "p52-tableau-mineurs-1er": {
+      "title": "Tabela de arpejos menores — 1.ª inversão",
+      "summary": "Todas as 12 tonalidades menores em 2 oitavas (m.e. uma oitava abaixo)."
+    },
+    "p52-tableau-mineurs-2e": {
+      "title": "Tabela de arpejos menores — 2.ª inversão",
+      "summary": "Todas as 12 tonalidades menores em 2 oitavas (m.e. uma oitava abaixo)."
+    },
+    "p53-arp7-prep-1-fond": {
+      "title": "Arpejos de 7.ª da dominante — I (Estado fundamental)",
+      "summary": "Bem devagar, mãos separadas em Sol7 (6/8)."
+    },
+    "p53-arp7-prep-1-1er": {
+      "title": "Arpejos de 7.ª da dominante — I (1.ª inversão)",
+      "summary": "Bem devagar, mãos separadas em Sol7 (6/8)."
+    },
+    "p54-arp7-prep-1-2e": {
+      "title": "Arpejos de 7.ª da dominante — I (2.ª inversão)",
+      "summary": "Bem devagar, mãos separadas em Sol7 (6/8)."
+    },
+    "p54-arp7-prep-1-3e": {
+      "title": "Arpejos de 7.ª da dominante — I (3.ª inversão)",
+      "summary": "Bem devagar, mãos separadas em Sol7 (6/8)."
+    },
+    "p54-arp7-prep-2-vite": {
+      "title": "Arpejos de 7.ª da dominante — II (Rápido, mãos juntas)",
+      "summary": "Rápido (2/4, mãos juntas): repetir cada compasso 2× nas 4 posições de Sol7."
+    },
+    "p55-tableau-arp7-dieses": {
+      "title": "Tabela de arpejos de 7.ª — Sustenidos",
+      "summary": "Dó (G7), Sol (D7), Ré (A7), Lá (E7), Mi (B7), Si/Dób (F#7): 3 oitavas e início das inversões (etc.)."
+    },
+    "p56-tableau-arp7-bemols": {
+      "title": "Tabela de arpejos de 7.ª — Bemóis",
+      "summary": "Solb/Fá# (Db7), Réb/Dó# (Ab7), Láb (Eb7), Mib (Bb7), Sib (F7), Fá (C7): execução idêntica no modo menor."
+    },
+    "p06-rythme-01-06": {
+      "title": "Exercícios de ritmo (1–6)",
+      "summary": "Seis padrões em 4/4 com colcheias pontuadas e semicolcheias; indicações \"etc.\" preservadas."
+    },
+    "p06-rythme-07-12": {
+      "title": "Exercícios de ritmo (7–12)",
+      "summary": "Seis padrões em 2/4 e 4/4 com subdivisões e arpejos; \"etc.\" preservado."
+    },
+    "p07-mesures-composees-13-19": {
+      "title": "Compassos compostos (13–19)",
+      "summary": "Sete estudos rítmicos em 6/8, 9/8 e 12/8 (duplicado PDF 9). Pratique devagar."
+    },
+    "p07-syncopes-20-23": {
+      "title": "Síncopes (20–23)",
+      "summary": "Quatro estudos de síncope em 3/4, 4/4 e 6/8. Acentue cada síncope sem apressar."
+    },
+    "p08-articulations-01-07": {
+      "title": "Exercícios de articulação (1–7)",
+      "summary": "Sistema Chopin–Van de Velde (Mi–Fá#–Sol#–Lá#–Si) com Legatissimo e Staccato (duplicado PDF 10)."
+    },
+    "p08-legato-staccato-08-11": {
+      "title": "Legato–Staccato (8–11)",
+      "summary": "Quatro estudos em mi maior (4/4 e 12/8); compassos \"%\" expandidos."
+    },
+    "p11-articulations-12-15": {
+      "title": "Exercícios de articulação cont. (12–15)",
+      "summary": "Continuação em dó maior com padrões em 12/8 e semicolcheias legato/staccato."
+    },
+    "p12-trille-01-06": {
+      "title": "Preparação para o trinado (1–6)",
+      "summary": "Seis exercícios a duas vozes com nota sustentada e dedos móveis."
+    },
+    "p12-trille-07": {
+      "title": "Preparação para o trinado (7)",
+      "summary": "Estudo completo em semicolcheias com notas vizinhas cromáticas em dó maior."
+    },
+    "p13-exercice-type-trille": {
+      "title": "Exercício-modelo de independência e trinado",
+      "summary": "Estudar alternadamente: mf muito moderado, staccato mais rápido e p legato rápido."
+    },
+    "p13-variantes-trille-a-f": {
+      "title": "Variantes A–F e trinados com troca de dedos",
+      "summary": "Seis variantes rítmicas e quatro trinados com troca de dedos."
+    },
+    "p14-echange-doigts-01-02": {
+      "title": "Troca de dedos (1–2)",
+      "summary": "Dois exercícios em 12/8 e 6/8 com variantes A–F."
+    },
+    "p14-echange-doigts-03-06": {
+      "title": "Troca de dedos (3–6)",
+      "summary": "Quatro padrões simétricos em 4/4 com variantes em 6/8 e 4/4."
+    },
+    "p15-notes-repetees-01-04": {
+      "title": "Notas repetidas (1–4)",
+      "summary": "Quatro exercícios com dedilhados alternados (A–C em 1–3; A completa e guias B–F em 4)."
+    },
+    "p15-notes-repetees-05-09": {
+      "title": "Notas repetidas (5–9)",
+      "summary": "Cinco exercícios em 6/8, 4/4, 9/8 e 3/4, encerrando com pares cromáticos ligados (n.º 9)."
+    },
+    "p57-prep-tierces-1": {
+      "title": "Preparação de terças — Ex. 1 (Notas mudas)",
+      "summary": "Estude bem devagar segurando notas mudas enquanto os dedos livres tocam terças staccato; dedilhado a) depois b)."
+    },
+    "p57-prep-tierces-2": {
+      "title": "Preparação de terças — Ex. 2 (Modéré)",
+      "summary": "Terças por grau conjunto em 4/4 com dedilhado a) e b)."
+    },
+    "p58-prep-tierces-3ab": {
+      "title": "Preparação de terças — Ex. 3a–3b (Tercinas)",
+      "summary": "Ex. 3a (2/2 tercinas de semínima) e 3b (4/4 tercinas de colcheia)."
+    },
+    "p58-prep-tierces-4-5": {
+      "title": "Preparação de terças — Ex. 4–5 (Colcheias e semicolcheias)",
+      "summary": "Terças em colcheias (Ex. 4) e semicolcheias (Ex. 5); m.e. uma oitava abaixo."
+    },
+    "p58-prep-tierces-6": {
+      "title": "Preparação de terças — Ex. 6a–6c (Padrões rítmicos)",
+      "summary": "Três padrões rítmicos 6a, 6b, 6c (com etc.) para todas as escalas em terças."
+    },
+    "p59-tierces-majeures-dieses": {
+      "title": "Escalas maiores em terças (Dó, Sol, Ré, Lá, Mi, Si)",
+      "summary": "Seis escalas maiores em terças (Dó, Sol, Ré, Lá, Mi, Si) com dedilhados impressos."
+    },
+    "p60-tierces-majeures-bemols": {
+      "title": "Escalas maiores em terças (Solb, Réb, Láb, Mib, Sib, Fá)",
+      "summary": "Seis escalas maiores com bemóis e Fá maior em terças."
+    },
+    "p61-tierces-mineures-dieses": {
+      "title": "Escalas menores em terças (Lá, Mi, Si, Fá#, Dó#, Sol#)",
+      "summary": "Seis escalas menores harmônicas em terças (Lá, Mi, Si, Fá#, Dó#, Sol#); atenção à sensível e Fx."
+    },
+    "p62-tierces-mineures-bemols": {
+      "title": "Escalas menores em terças (Mib, Sib, Fá, Dó, Sol, Ré)",
+      "summary": "Seis escalas menores harmônicas em terças (Mib, Sib, Fá, Dó, Sol, Ré)."
+    },
+    "p63-chromatiques-tierces": {
+      "title": "Escalas cromáticas em terças (Ex. 1–2)",
+      "summary": "Terças cromáticas maiores (Ex. 1) e menores (Ex. 2) com deslizamento do polegar e indicador."
+    },
+    "p63-gammes-quartes": {
+      "title": "Escalas em quartas (Ex. 3–5)",
+      "summary": "Escalas diatônicas (Ex. 3–4) e cromática (Ex. 5) em quartas."
+    },
+    "p64-sixtes-6-7": {
+      "title": "Sextas — Ex. 6–7 (Queda livre, 2/4)",
+      "summary": "Sextas em queda livre do punho em 2/4."
+    },
+    "p64-sixtes-8-9": {
+      "title": "Sextas — Ex. 8–9 (Notas presas e repetidas)",
+      "summary": "Exercícios de sextas presas e repetidas (com etc.)."
+    },
+    "p64-sixtes-10": {
+      "title": "Sextas — Ex. 10 (Escala de Dó maior)",
+      "summary": "Escala de Dó maior em sextas com ambas as mãos."
+    },
+    "p65-staccato-tierces": {
+      "title": "Notas duplas staccato — Terças (Ex. 1–3)",
+      "summary": "Terças staccato: rebote de punho (fusas), tercinas moderadas e colcheias rápidas (pp)."
+    },
+    "p65-staccato-sixtes": {
+      "title": "Notas duplas staccato — Sextas (Ex. 4–6)",
+      "summary": "Sextas staccato: rebote de punho (fusas), tercinas moderadas e colcheias rápidas (pp)."
+    },
+    "p66-staccato-octaves": {
+      "title": "Notas duplas staccato — Oitavas (Ex. 7–9)",
+      "summary": "Oitavas staccato: no Ex. 7 a m.e. desce duas oitavas; tercinas nos Ex. 8–9."
+    },
+    "p66-gammes-octaves": {
+      "title": "Escalas em oitavas (Ex. 10–11)",
+      "summary": "Escalas em oitavas: Dó maior em 2 oitavas (Ex. 10) e cromática (Ex. 11) com dedo 4 nas teclas pretas."
+    },
+    "p67-octaves-liees-1": {
+      "title": "Oitavas ligadas — Polegar e Ex. 1",
+      "summary": "Exercício preparatório do polegar e Ex. 1 segurando 5º/4º dedos."
+    },
+    "p67-octaves-liees-2": {
+      "title": "Oitavas ligadas — Ex. 2 (Modéré)",
+      "summary": "Oitavas ligadas por grau conjunto e escala de Dó maior."
+    },
+    "p68-octaves-liees-3": {
+      "title": "Oitavas ligadas — Ex. 3 (Cromático, Modéré)",
+      "summary": "Oitavas ligadas cromáticas com troca suave 4–5."
+    },
+    "p68-octaves-liees-4": {
+      "title": "Oitavas ligadas — Ex. 4 (Escala cromática)",
+      "summary": "Escala cromática de 2 oitavas em oitavas ligadas (claves Fá–Sol–Fá)."
+    },
+    "p72-extension-1": {
+      "title": "Extensão 1–2 / 5–4 · 4/4 (PDF 72)",
+      "summary": "Pratique com as duas mãos a figura impressa, respeitando notas e ritmo.",
+      "practiceTips": [
+        "Estude cada exercício oito vezes, como no exemplo da página 3."
+      ]
+    },
+    "p76-extension-6-8": {
+      "title": "Extensão 1–2 / 5–4 · 6/8 (PDF 76)",
+      "summary": "Pratique com as duas mãos a figura impressa, respeitando notas e ritmo."
+    },
+    "p77-extension": {
+      "title": "Extensão 1–2 / 5–4 · 4/4 (PDF 77)",
+      "summary": "Pratique com as duas mãos a figura impressa, respeitando notas e ritmo."
+    },
+    "p79-extension": {
+      "title": "Extensão 1–2 / 5–4 · 4/4 (PDF 79)",
+      "summary": "Pratique com as duas mãos a figura impressa, respeitando notas e ritmo."
+    },
+    "p80-extension": {
+      "title": "Extensão 1–3 / 5–3 · 6/8 (PDF 80)",
+      "summary": "Pratique com as duas mãos a figura impressa, respeitando notas e ritmo."
+    },
+    "p82-extension": {
+      "title": "Extensão 1–4 / 5–2 · 4/4 (PDF 82)",
+      "summary": "Pratique com as duas mãos a figura impressa, respeitando notas e ritmo."
+    },
+    "p84-extension": {
+      "title": "Extensão 1–5 / 5–1 · 4/4 (PDF 84)",
+      "summary": "Pratique com as duas mãos a figura impressa, respeitando notas e ritmo."
+    },
+    "p78-extension": {
+      "title": "Extensão 1–2 / 5–4 · 4/4 (PDF 78)",
+      "summary": "Toque com as mãos separadas por uma oitava e sustente a última nota por dois tempos."
+    },
+    "p90-rapprochement-24": {
+      "title": "Aproximação dos dedos · 24",
+      "summary": "Toque com as mãos separadas por uma oitava e sustente a última nota por dois tempos."
+    },
+    "p96-extension-32": {
+      "title": "Extensões avançadas · 32",
+      "summary": "Toque com as mãos separadas por uma oitava e sustente a última nota por dois tempos."
+    },
+    "p96-extension-33": {
+      "title": "Extensões avançadas · 33",
+      "summary": "Toque com as mãos separadas por uma oitava e sustente a última nota por dois tempos."
+    },
+    "p83-extension-12": {
+      "title": "Extensões dos dedos · 12",
+      "summary": "Toque em oitavas e sustente a última nota por quatro tempos."
+    },
+    "p86-extension-17": {
+      "title": "Extensões dos dedos · 17",
+      "summary": "Toque em oitavas e sustente a última nota por quatro tempos."
+    },
+    "p88-rapprochement-21": {
+      "title": "Aproximação dos dedos · 21",
+      "summary": "Toque em oitavas e sustente a última nota por quatro tempos."
+    },
+    "p74-extension-2": {
+      "title": "Extensões dos dedos · 2",
+      "summary": "Toque em oitavas e sustente a última nota por quatro tempos."
+    },
+    "p73-variations-sight-reading": {
+      "title": "Variantes e leitura à primeira vista",
+      "theoryBlocks": [
+        {
+          "kind": "paragraph",
+          "text": "Depois de estudar os ritmos e as articulações, retome os exercícios com as variantes impressas. Na primeira leitura, diga os nomes das notas em voz alta, alternando as claves de sol e de fá."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Ao chegar à página 25, estude as variantes e depois toque o exercício original mais depressa."
+        }
+      ]
+    },
+    "p77-advice-plante": {
+      "title": "Conselho de Francis Planté",
+      "theoryBlocks": [
+        {
+          "kind": "paragraph",
+          "text": "Uma boa técnica é essencial para tocar com musicalidade. O toque do pianista molda o som do piano, mesmo que o timbre pareça seco e uniforme."
+        }
+      ]
+    },
+    "p87-advice-legato": {
+      "title": "Mão arredondada e legato",
+      "theoryBlocks": [
+        {
+          "kind": "paragraph",
+          "text": "Mantenha a mão arredondada e ataque a tecla de perto. Afunde-a por completo e levante o dedo quando soar a nota seguinte para ligar em legato."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Não mantenha as teclas premidas sem necessidade, para evitar que os sons se misturem. — H. Parent"
+        }
+      ]
+    },
+    "p89-advice-finger-pads": {
+      "title": "Tocar com as polpas dos dedos",
+      "theoryBlocks": [
+        {
+          "kind": "paragraph",
+          "text": "Mantenha a mão relaxada e flexível sobre o teclado, com os dedos curvos. Toque o centro de cada tecla com a polpa do dedo, não com a unha. — Philipp"
+        }
+      ]
+    },
+    "p91-advice-attentive-study": {
+      "title": "Estudo atento",
+      "theoryBlocks": [
+        {
+          "kind": "paragraph",
+          "text": "Até os exercícios técnicos elementares exigem cuidado e concentração. Mexer os dedos mecanicamente sem atenção é perder tempo. — Marmontel"
+        }
+      ]
+    },
+    "p93-advice-hand-isolation": {
+      "title": "Estudo de mãos separadas",
+      "theoryBlocks": [
+        {
+          "kind": "paragraph",
+          "text": "Se um alongamento ou aproximação for difícil, exercite cada mão separadamente. Iguale os ataques para obter um som uniforme."
+        }
+      ]
+    },
+    "p95-advice-weak-fingers": {
+      "title": "Fortalecer os dedos mais fracos",
+      "theoryBlocks": [
+        {
+          "kind": "paragraph",
+          "text": "Ao trabalhar a técnica, fortaleça continuamente os dedos mais fracos, o quarto e o quinto, levantando-os bem. Mas nunca bata nas teclas: força não significa violência. É preciso, por assim dizer, «amassar» o teclado. — Paul Loyonnet"
+        }
+      ]
+    },
+    "p98-advice-difficult-extensions": {
+      "title": "Extensões difíceis",
+      "theoryBlocks": [
+        {
+          "kind": "paragraph",
+          "text": "Pratique os alongamentos difíceis lentamente e sem tensão. Pare ao primeiro sinal de cansaço."
+        }
+      ]
+    },
+    "p101-advice-light-touch": {
+      "title": "Toque leve",
+      "theoryBlocks": [
+        {
+          "kind": "paragraph",
+          "text": "Os dedos fortes não devem golpear as teclas como clavas. Mantenha a mão livre e o toque leve como uma pluma."
+        }
+      ]
+    },
+    "p97-extension-34": {
+      "title": "Extensões avançadas · 34",
+      "summary": "Toque em oitavas e sustente a última nota por quatro tempos."
+    },
+    "p89-rapprochement-22": {
+      "title": "Aproximação dos dedos · 22",
+      "summary": "Toque com as mãos separadas por uma oitava e sustente a última nota por dois tempos."
+    },
+    "p93-rapprochement-28": {
+      "title": "Aproximação dos dedos · 28",
+      "summary": "Toque em oitavas e sustente a última nota por quatro tempos."
+    },
+    "p98-extension-36": {
+      "title": "Extensões avançadas · 36",
+      "summary": "Toque com as mãos separadas por uma oitava e sustente a última nota por dois tempos."
+    },
+    "p99-extension-37": {
+      "title": "Extensões avançadas · 37",
+      "summary": "Toque com as mãos separadas por uma oitava e sustente a última nota por dois tempos."
+    },
+    "p71-staccato-legatissimo": {
+      "title": "Staccato · Legatissimo",
+      "summary": "Toque staccato com a esquerda e depois legatissimo com a direita, mantendo os dedos perto das teclas.",
+      "practiceTips": [
+        "Solte cada nota com um movimento rápido e preciso do dedo, auxiliado por um movimento muito leve do pulso. Mantenha o braço imóvel e relaxado.",
+        "Toque um pouco mais rápido. Mantenha os dedos perto das teclas e passe de uma nota a outra com suavidade e regularidade, sem solavancos."
+      ]
+    },
+    "p75-extension-3": {
+      "title": "Extensões dos dedos · 3",
+      "summary": "Toque com as mãos separadas por uma oitava e sustente a última nota por dois tempos."
+    },
+    "p81-extension-9": {
+      "title": "Extensões dos dedos · 9",
+      "summary": "Toque em oitavas e sustente a última nota por quatro tempos."
+    },
+    "p85-extension-15": {
+      "title": "Extensões dos dedos · 15",
+      "summary": "Toque em oitavas e sustente a última nota por quatro tempos."
+    },
+    "p86-extension-18": {
+      "title": "Extensões dos dedos · 18",
+      "summary": "Toque em oitavas e sustente a última nota por quatro tempos."
+    },
+    "p94-rapprochement-30": {
+      "title": "Aproximação dos dedos · 30",
+      "summary": "Toque em oitavas e sustente a última nota por quatro tempos."
+    },
+    "p98-extension-35": {
+      "title": "Extensões avançadas · 35",
+      "summary": "Toque em oitavas e sustente a última nota por quatro tempos."
+    },
+    "p100-doigts-faibles-38": {
+      "title": "Exercícios para os dedos mais fracos · 38",
+      "summary": "Toque com as mãos separadas por uma oitava e sustente a última nota por dois tempos."
+    },
+    "p81-extension-10": {
+      "title": "Extensões dos dedos · 10 (9/8)",
+      "summary": "Toque com as mãos separadas por uma oitava e agrupe as colcheias de três em três."
+    },
+    "p85-extension-16": {
+      "title": "Extensões dos dedos · 16 (6/8)",
+      "summary": "Toque com as mãos separadas por uma oitava e agrupe as colcheias de três em três."
+    },
+    "p88-rapprochement-20": {
+      "title": "Aproximação dos dedos · 20 (6/8)",
+      "summary": "Toque com as mãos separadas por uma oitava e agrupe as colcheias de três em três."
+    },
+    "p90-rapprochement-23": {
+      "title": "Aproximação dos dedos · 23 (6/8)",
+      "summary": "Toque com as mãos separadas por uma oitava e agrupe as colcheias de três em três."
+    },
+    "p87-extension-19": {
+      "title": "Extensões dos dedos · 19 (9/8)",
+      "summary": "Toque com as mãos separadas por uma oitava e agrupe as colcheias de três em três."
+    },
+    "p91-rapprochement-25": {
+      "title": "Aproximação dos dedos · 25 (12/8)",
+      "summary": "Toque com as mãos separadas por uma oitava e agrupe as colcheias de três em três."
+    },
+    "p94-rapprochement-29": {
+      "title": "Aproximação dos dedos · 29 (9/8)",
+      "summary": "Toque com as mãos separadas por uma oitava e agrupe as colcheias de três em três."
+    },
+    "p95-rapprochement-31": {
+      "title": "Aproximação dos dedos · 31 (4/4)",
+      "summary": "Toque com as mãos separadas por uma oitava e sustente a última nota por dois tempos."
+    },
+    "p103-alterations-45": {
+      "title": "Alterações · 45 (2/4)",
+      "summary": "Observe os sustenidos e os bequadros em cada compasso."
+    },
+    "p103-alterations-44": {
+      "title": "Alterações · 44 (2/4)",
+      "summary": "Observe a posição dos sustenidos na subida e na descida."
+    },
+    "p92-rapprochement-26": {
+      "title": "Aproximação dos dedos · 26 (6/8)",
+      "summary": "Toque com as mãos separadas por uma oitava e agrupe as colcheias de três em três."
+    },
+    "p92-rapprochement-27": {
+      "title": "Aproximação dos dedos · 27 (4/4)",
+      "summary": "Toque em oitavas e sustente a última nota por quatro tempos."
+    },
+    "p100-doigts-faibles-39": {
+      "title": "Exercícios para os dedos mais fracos · 39",
+      "summary": "Toque com as mãos separadas por uma oitava e sustente a última nota por dois tempos."
+    },
+    "p83-extension-13": {
+      "title": "Extensões dos dedos · 13 (6/8)",
+      "summary": "Toque com as mãos separadas por uma oitava e agrupe as colcheias de três em três."
+    },
+    "p102-alterations-42": {
+      "title": "Alterações · 42 (3/8)",
+      "summary": "Observe a posição dos sustenidos na subida e na descida."
+    },
+    "p102-alterations-43": {
+      "title": "Alterações · 43 (9/8)",
+      "summary": "Observe os sustenidos e os bequadros em cada compasso."
+    },
+    "p101-doigts-faibles-40": {
+      "title": "Exercícios para os dedos mais fracos · 40",
+      "summary": "Trecho impresso do exercício 40; “etc.” indica música omitida. Não acrescente notas."
+    },
+    "p101-doigts-faibles-41": {
+      "title": "Exercícios para os dedos mais fracos · 41",
+      "summary": "Trecho impresso do exercício 41; “etc.” indica música omitida. Não acrescente notas."
+    },
+    "p104-exercice-type": {
+      "title": "Exercício-modelo",
+      "summary": "Agrupe as semicolcheias de quatro em quatro."
+    },
+    "p104-memoire-r01": {
+      "title": "Exercícios de memória · PDF 104/1",
+      "summary": "Toque de memória os trechos impressos."
+    },
+    "p104-memoire-r02": {
+      "title": "Exercícios de memória · PDF 104/2",
+      "summary": "Toque de memória os trechos impressos."
+    },
+    "p104-memoire-r03": {
+      "title": "Exercícios de memória · PDF 104/3",
+      "summary": "Toque de memória os trechos impressos."
+    },
+    "p104-memoire-r04": {
+      "title": "Exercícios de memória · PDF 104/4",
+      "summary": "Toque de memória os trechos impressos."
+    },
+    "p104-memoire-r05": {
+      "title": "Exercícios de memória · PDF 104/5",
+      "summary": "Toque de memória os trechos impressos."
+    },
+    "p104-memoire-r06": {
+      "title": "Exercícios de memória · PDF 104/6",
+      "summary": "Toque de memória os trechos impressos."
+    },
+    "p104-memoire-r07": {
+      "title": "Exercícios de memória · PDF 104/7",
+      "summary": "Toque de memória os trechos impressos."
+    },
+    "p104-memoire-r08": {
+      "title": "Exercícios de memória · PDF 104/8",
+      "summary": "Toque de memória os trechos impressos."
+    },
+    "p105-memoire-r04": {
+      "title": "Exercícios de memória 13",
+      "summary": "Toque de memória os trechos impressos."
+    },
+    "p105-memoire-r01": {
+      "title": "Exercícios de memória 10",
+      "summary": "Toque de memória os trechos impressos."
+    },
+    "p105-memoire-r02": {
+      "title": "Exercícios de memória 11",
+      "summary": "Toque de memória os trechos impressos."
+    },
+    "p105-memoire-r03": {
+      "title": "Exercícios de memória 12",
+      "summary": "Toque de memória os trechos impressos."
+    },
+    "p105-memoire-r05": {
+      "title": "Exercícios de memória 14",
+      "summary": "Toque de memória os trechos impressos."
+    },
+    "p105-memoire-r06": {
+      "title": "Exercícios de memória 15",
+      "summary": "Toque de memória os trechos impressos."
+    },
+    "p105-memoire-r07": {
+      "title": "Exercícios de memória 16",
+      "summary": "Toque de memória os trechos impressos."
+    },
+    "p105-memoire-r08": {
+      "title": "Exercícios de memória 17",
+      "summary": "Toque de memória os trechos impressos."
+    },
+    "p105-memoire-r09": {
+      "title": "Exercícios de memória 18",
+      "summary": "Toque de memória os trechos impressos."
+    },
+    "p105-memoire-r10": {
+      "title": "Exercícios de memória 19",
+      "summary": "Toque de memória os trechos impressos."
+    },
+    "p105-memoire-r11": {
+      "title": "Exercícios de memória 20",
+      "summary": "Toque de memória os trechos impressos."
+    },
+    "p69-deplacements-octaves": {
+      "title": "Deslocamentos de oitava",
+      "summary": "Toque a linha em grupos de três e depois o acorde final no registro indicado."
+    },
+    "p69-deplacements-accords": {
+      "title": "Deslocamentos de acordes",
+      "summary": "Agrupe as notas de duas em duas e mantenha o pulso solto ao mudar a posição da mão."
+    },
+    "p70-accords-grandes-mains": {
+      "title": "Acordes para mãos grandes",
+      "summary": "Toque bem devagar. Mantenha a mão esquerda duas oitavas abaixo da direita. Relaxe o braço e prepare o próximo acorde durante a pausa."
+    },
+    "p70-accords-petites-mains": {
+      "title": "Acordes para mãos pequenas",
+      "summary": "Omita a nota mais grave de cada acorde. Toque com a mão esquerda uma oitava abaixo da direita."
+    },
+    "p70-arpege-septieme-diminuee": {
+      "title": "Arpejo de sétima diminuta",
+      "summary": "Toque as colcheias em grupos de três. Repita o trecho e sustente a última mínima."
+    },
+    "p70-arpege-septieme-diminuee-02": {
+      "title": "Arpejo de sétima diminuta · 2",
+      "summary": "Toque as colcheias em grupos de três. Repita apenas uma vez o trecho escrito."
+    },
+    "p70-arpege-septieme-diminuee-03": {
+      "title": "Arpejo de sétima diminuta · 3",
+      "summary": "Toque as colcheias em grupos de três. Repita apenas uma vez o trecho escrito."
+    },
+    "p70-arpege-septieme-diminuee-04": {
+      "title": "Arpejo de sétima diminuta · 4",
+      "summary": "Toque as colcheias em grupos de três. Repita apenas uma vez o trecho escrito."
+    },
+    "p70-arpeges-mains-separees-01": {
+      "title": "Arpejos com mãos separadas · 1",
+      "summary": "Pratique cada mão separadamente. Repita os seis grupos de três notas e sustente a última mínima."
+    },
+    "p70-arpeges-mains-separees-02": {
+      "title": "Arpejos com mãos separadas · 2",
+      "summary": "Pratique cada mão separadamente. Toque as colcheias em grupos de três. Repita apenas uma vez o trecho escrito."
+    },
+    "p70-arpeges-mains-separees-03": {
+      "title": "Arpejos com mãos separadas · 3",
+      "summary": "Pratique cada mão separadamente. Toque as colcheias em grupos de três. Repita apenas uma vez o trecho escrito."
+    },
+    "p70-arpeges-mains-separees-04": {
+      "title": "Arpejos com mãos separadas · 4",
+      "summary": "Pratique cada mão separadamente. Toque as colcheias em grupos de três. Repita apenas uma vez o trecho escrito."
+    },
+    "p70-arpeges-mains-separees-05": {
+      "title": "Arpejos com mãos separadas · 5",
+      "summary": "Pratique cada mão separadamente. Continue cromaticamente, conforme indicado.",
+      "practiceTips": [
+        "No modo de duas mãos, toque a primeira passagem com a direita; a repetição e a nota final ficam com a esquerda."
+      ]
+    },
+    "p70-arpeges-mains-separees-06": {
+      "title": "Arpejos com mãos separadas · 6",
+      "summary": "Pratique cada mão separadamente. Continue cromaticamente, conforme indicado.",
+      "practiceTips": [
+        "No modo de duas mãos, toque a primeira passagem com a direita; a repetição e a nota final ficam com a esquerda."
+      ]
+    },
+    "p73-variation-a": {
+      "title": "Variação A",
+      "summary": "Toque exatamente as notas e o ritmo impressos. Pare na indicação «etc.».",
+      "practiceTips": [
+        "No modo de duas mãos, toque a primeira passagem com a direita e a segunda com a esquerda."
+      ]
+    },
+    "p73-variation-b": {
+      "title": "Variação B",
+      "summary": "Toque exatamente as notas e o ritmo impressos. Pare na indicação «etc.».",
+      "practiceTips": [
+        "No modo de duas mãos, toque a primeira passagem com a direita e a segunda com a esquerda."
+      ]
+    },
+    "p73-variation-c": {
+      "title": "Variação C",
+      "summary": "Toque exatamente as notas e o ritmo impressos. Pare na indicação «etc.».",
+      "practiceTips": [
+        "No modo de duas mãos, toque a primeira passagem com a direita e a segunda com a esquerda."
+      ]
+    },
+    "p74-variation-a": {
+      "title": "Extensões dos dedos · 2 · Variação A",
+      "summary": "Toque exatamente as notas e o ritmo impressos. Pare na indicação «etc.».",
+      "practiceTips": [
+        "No modo de duas mãos, toque a primeira passagem com a direita e a segunda com a esquerda."
+      ]
+    },
+    "p74-variation-b": {
+      "title": "Extensões dos dedos · 2 · Variação B",
+      "summary": "Toque exatamente as notas e o ritmo impressos. Pare na indicação «etc.».",
+      "practiceTips": [
+        "No modo de duas mãos, toque a primeira passagem com a direita e a segunda com a esquerda."
+      ]
+    },
+    "p75-variation-a": {
+      "title": "Extensões dos dedos · 3 · Variação A",
+      "summary": "Toque exatamente as notas e o ritmo impressos. Pare na indicação «etc.».",
+      "practiceTips": [
+        "No modo de duas mãos, toque a primeira passagem com a direita e a segunda com a esquerda."
+      ]
+    },
+    "p75-variation-b": {
+      "title": "Extensões dos dedos · 3 · Variação B",
+      "summary": "Toque exatamente as notas e o ritmo impressos. Pare na indicação «etc.».",
+      "practiceTips": [
+        "No modo de duas mãos, toque a primeira passagem com a direita e a segunda com a esquerda."
+      ]
+    },
+    "p76-variation-a": {
+      "title": "Extensão 1–2 / 5–4 · 4/4 (PDF 76) · Variação A",
+      "summary": "Toque exatamente as notas e o ritmo impressos. Pare na indicação «etc.».",
+      "practiceTips": [
+        "No modo de duas mãos, toque a primeira passagem com a direita e a segunda com a esquerda."
+      ]
+    },
+    "p76-variation-b": {
+      "title": "Extensão 1–2 / 5–4 · 6/8 (PDF 76) · Variação B",
+      "summary": "Toque exatamente as notas e o ritmo impressos. Pare na indicação «etc.».",
+      "practiceTips": [
+        "No modo de duas mãos, toque a primeira passagem com a direita e a segunda com a esquerda."
+      ]
+    },
+    "p76-variation-c": {
+      "title": "Extensão 1–2 / 5–4 · 2/4 (PDF 76) · Variação C",
+      "summary": "Toque exatamente as notas e o ritmo impressos. Pare na indicação «etc.».",
+      "practiceTips": [
+        "No modo de duas mãos, toque a primeira passagem com a direita e a segunda com a esquerda."
+      ]
+    },
+    "p77-variation-a": {
+      "title": "Extensão 1–2 / 5–4 · 3/4 (PDF 77) · Variação A",
+      "summary": "Toque exatamente as notas e o ritmo impressos. Pare na indicação «etc.».",
+      "practiceTips": [
+        "No modo de duas mãos, toque a primeira passagem com a direita e a segunda com a esquerda."
+      ]
+    },
+    "p77-variation-b": {
+      "title": "Extensão 1–2 / 5–4 · 4/4 (PDF 77) · Variação B",
+      "summary": "Toque exatamente as notas e o ritmo impressos. Pare na indicação «etc.».",
+      "practiceTips": [
+        "No modo de duas mãos, toque a primeira passagem com a direita e a segunda com a esquerda."
+      ]
+    },
+    "p77-variation-c": {
+      "title": "Extensão 1–2 / 5–4 · 4/4 (PDF 77) · Variação C",
+      "summary": "Toque exatamente as notas e o ritmo impressos. Pare na indicação «etc.».",
+      "practiceTips": [
+        "No modo de duas mãos, toque a primeira passagem com a direita e a segunda com a esquerda."
+      ]
+    },
+    "p78-variation-a": {
+      "title": "Extensão 1–2 / 5–4 · 3/4 (PDF 78) · Variação A",
+      "summary": "Toque exatamente as notas e o ritmo impressos. Pare na indicação «etc.».",
+      "practiceTips": [
+        "No modo de duas mãos, toque a primeira passagem com a direita e a segunda com a esquerda."
+      ]
+    },
+    "p78-variation-b": {
+      "title": "Extensão 1–2 / 5–4 · 4/4 (PDF 78) · Variação B",
+      "summary": "Toque exatamente as notas e o ritmo impressos. Pare na indicação «etc.».",
+      "practiceTips": [
+        "No modo de duas mãos, toque a primeira passagem com a direita e a segunda com a esquerda."
+      ]
+    },
+    "p78-variation-c": {
+      "title": "Extensão 1–2 / 5–4 · 4/4 (PDF 78) · Variação C",
+      "summary": "Toque exatamente as notas e o ritmo impressos. Pare na indicação «etc.».",
+      "practiceTips": [
+        "No modo de duas mãos, toque a primeira passagem com a direita e a segunda com a esquerda."
+      ]
+    },
+    "p79-variation-a": {
+      "title": "Extensão 1–2 / 5–4 · 3/4 (PDF 79) · Variação A",
+      "summary": "Toque exatamente as notas e o ritmo impressos. Pare na indicação «etc.».",
+      "practiceTips": [
+        "No modo de duas mãos, toque a primeira passagem com a direita e a segunda com a esquerda."
+      ]
+    },
+    "p79-variation-b": {
+      "title": "Extensão 1–2 / 5–4 · 4/4 (PDF 79) · Variação B",
+      "summary": "Toque exatamente as notas e o ritmo impressos. Pare na indicação «etc.».",
+      "practiceTips": [
+        "No modo de duas mãos, toque a primeira passagem com a direita e a segunda com a esquerda."
+      ]
+    },
+    "p79-variation-c": {
+      "title": "Extensão 1–2 / 5–4 · 4/4 (PDF 79) · Variação C",
+      "summary": "Toque exatamente as notas e o ritmo impressos. Pare na indicação «etc.».",
+      "practiceTips": [
+        "No modo de duas mãos, toque a primeira passagem com a direita e a segunda com a esquerda."
+      ]
+    },
+    "p80-variation-a": {
+      "title": "Extensão 1–3 / 5–3 · 4/4 (PDF 80) · Variação A",
+      "summary": "Toque exatamente as notas e o ritmo impressos. Pare na indicação «etc.».",
+      "practiceTips": [
+        "No modo de duas mãos, toque a primeira passagem com a direita e a segunda com a esquerda."
+      ]
+    },
+    "p80-variation-b": {
+      "title": "Extensão 1–3 / 5–3 · 3/4 (PDF 80) · Variação B",
+      "summary": "Toque exatamente as notas e o ritmo impressos. Pare na indicação «etc.».",
+      "practiceTips": [
+        "No modo de duas mãos, toque a primeira passagem com a direita e a segunda com a esquerda."
+      ]
+    },
+    "p80-variation-c": {
+      "title": "Extensão 1–3 / 5–3 · 6/8 (PDF 80) · Variação C",
+      "summary": "Toque exatamente as notas e o ritmo impressos. Pare na indicação «etc.».",
+      "practiceTips": [
+        "No modo de duas mãos, toque a primeira passagem com a direita e a segunda com a esquerda."
+      ]
+    },
+    "p81-extension-9-variation-a": {
+      "title": "Extensões dos dedos · 9 · 3/4 · Variação A",
+      "summary": "Toque as duas mãos juntas, com uma oitava de distância. Pare em «etc.»."
+    },
+    "p81-extension-9-variation-b": {
+      "title": "Extensões dos dedos · 9 · 4/4 · Variação B",
+      "summary": "Toque as duas mãos juntas, com uma oitava de distância. Pare em «etc.»."
+    },
+    "p81-extension-9-variation-c": {
+      "title": "Extensões dos dedos · 9 · 2/2 · Variação C",
+      "summary": "Toque as duas mãos juntas, com uma oitava de distância. Pare em «etc.»."
+    },
+    "p81-extension-10-variation-a": {
+      "title": "Extensões dos dedos · 10 · 3/4 · Variação A",
+      "summary": "Toque as duas mãos juntas, com uma oitava de distância. Pare em «etc.»."
+    },
+    "p81-extension-10-variation-b": {
+      "title": "Extensões dos dedos · 10 · 9/8 · Variação B",
+      "summary": "Toque as duas mãos juntas, com uma oitava de distância. Pare em «etc.»."
+    },
+    "p81-extension-10-variation-c": {
+      "title": "Extensões dos dedos · 10 · 9/8 · Variação C",
+      "summary": "Toque as duas mãos juntas, com uma oitava de distância. Pare em «etc.»."
+    },
+    "p82-extension-variation-a": {
+      "title": "Extensão 1–4 / 5–2 · 3/4 · Variação A",
+      "summary": "Toque as duas mãos juntas, com uma oitava de distância. Pare em «etc.»."
+    },
+    "p82-extension-variation-b": {
+      "title": "Extensão 1–4 / 5–2 · 4/4 · Variação B",
+      "summary": "Toque as duas mãos juntas, com uma oitava de distância. Pare em «etc.»."
+    },
+    "p82-extension-variation-c": {
+      "title": "Extensão 1–4 / 5–2 · 4/4 · Variação C",
+      "summary": "Toque as duas mãos juntas, com uma oitava de distância. Pare em «etc.»."
+    },
+    "p83-extension-12-variation-a": {
+      "title": "Extensões dos dedos · 12 · 3/4 · Variação A",
+      "summary": "Toque as duas mãos juntas, com uma oitava de distância. Pare em «etc.»."
+    },
+    "p83-extension-12-variation-b": {
+      "title": "Extensões dos dedos · 12 · 4/4 · Variação B",
+      "summary": "Toque as duas mãos juntas, com uma oitava de distância. Pare em «etc.»."
+    },
+    "p83-extension-12-variation-c": {
+      "title": "Extensões dos dedos · 12 · 4/4 · Variação C",
+      "summary": "Toque as duas mãos juntas, com uma oitava de distância. Pare em «etc.»."
+    },
+    "p83-extension-13-variation-a": {
+      "title": "Extensões dos dedos · 13 · 4/4 · Variação A",
+      "summary": "Toque as duas mãos juntas, com uma oitava de distância. Pare em «etc.»."
+    },
+    "p83-extension-13-variation-b": {
+      "title": "Extensões dos dedos · 13 · 3/4 · Variação B",
+      "summary": "Toque as duas mãos juntas, com uma oitava de distância. Pare em «etc.»."
+    },
+    "p83-extension-13-variation-c": {
+      "title": "Extensões dos dedos · 13 · 6/8 · Variação C",
+      "summary": "Toque as duas mãos juntas, com uma oitava de distância. Pare em «etc.»."
+    },
+    "p84-extension-variation-a": {
+      "title": "Extensão 1–5 / 5–1 · 3/4 · Variação A",
+      "summary": "Toque as duas mãos juntas, com uma oitava de distância. Pare em «etc.»."
+    },
+    "p84-extension-variation-b": {
+      "title": "Extensão 1–5 / 5–1 · 4/4 · Variação B",
+      "summary": "Toque as duas mãos juntas, com uma oitava de distância. Pare em «etc.»."
+    },
+    "p84-extension-variation-c": {
+      "title": "Extensão 1–5 / 5–1 · 4/4 · Variação C",
+      "summary": "Toque as duas mãos juntas, com uma oitava de distância. Pare em «etc.»."
+    },
+    "p85-extension-15-variation-a": {
+      "title": "Extensões dos dedos · 15 · 3/4 · Variação A",
+      "summary": "Toque as duas mãos juntas, com uma oitava de distância. Pare em «etc.»."
+    },
+    "p85-extension-15-variation-b": {
+      "title": "Extensões dos dedos · 15 · 4/4 · Variação B",
+      "summary": "Toque as duas mãos juntas, com uma oitava de distância. Pare em «etc.»."
+    },
+    "p85-extension-15-variation-c": {
+      "title": "Extensões dos dedos · 15 · 4/4 · Variação C",
+      "summary": "Toque as duas mãos juntas, com uma oitava de distância. Pare em «etc.»."
+    },
+    "p85-extension-16-variation-a": {
+      "title": "Extensões dos dedos · 16 · 4/4 · Variação A",
+      "summary": "Toque as duas mãos juntas, com uma oitava de distância. Pare em «etc.»."
+    },
+    "p85-extension-16-variation-b": {
+      "title": "Extensões dos dedos · 16 · 6/8 · Variação B",
+      "summary": "Toque as duas mãos juntas, com uma oitava de distância. Pare em «etc.»."
+    },
+    "p85-extension-16-variation-c": {
+      "title": "Extensões dos dedos · 16 · 4/4 · Variação C",
+      "summary": "Toque as duas mãos juntas, com uma oitava de distância. Pare em «etc.»."
+    },
+    "p86-extension-17-variation-a": {
+      "title": "Extensões dos dedos · 17 · 3/4 · Variação A",
+      "summary": "Toque as duas mãos juntas, com uma oitava de distância. Pare em «etc.»."
+    },
+    "p86-extension-17-variation-b": {
+      "title": "Extensões dos dedos · 17 · 4/4 · Variação B",
+      "summary": "Toque as duas mãos juntas, com uma oitava de distância. Pare em «etc.»."
+    },
+    "p86-extension-17-variation-c": {
+      "title": "Extensões dos dedos · 17 · 4/4 · Variação C",
+      "summary": "Toque as duas mãos juntas, com uma oitava de distância. Pare em «etc.»."
+    },
+    "p86-extension-18-variation-a": {
+      "title": "Extensões dos dedos · 18 · 3/4 · Variação A",
+      "summary": "Toque as duas mãos juntas, com uma oitava de distância. Pare em «etc.»."
+    },
+    "p86-extension-18-variation-b": {
+      "title": "Extensões dos dedos · 18 · 4/4 · Variação B",
+      "summary": "Toque as duas mãos juntas, com uma oitava de distância. Pare em «etc.»."
+    },
+    "p86-extension-18-variation-c": {
+      "title": "Extensões dos dedos · 18 · 4/4 · Variação C",
+      "summary": "Toque as duas mãos juntas, com uma oitava de distância. Pare em «etc.»."
+    },
+    "p87-extension-19-variation-a": {
+      "title": "Extensões dos dedos · 19 · 9/8 · Variação A",
+      "summary": "Toque as duas mãos juntas, com uma oitava de distância. Pare em «etc.»."
+    },
+    "p87-extension-19-variation-b": {
+      "title": "Extensões dos dedos · 19 · 9/8 · Variação B",
+      "summary": "Toque as duas mãos juntas, com uma oitava de distância. Pare em «etc.»."
+    },
+    "p87-extension-19-variation-c": {
+      "title": "Extensões dos dedos · 19 · 3/8 · Variação C",
+      "summary": "Toque as duas mãos juntas, com uma oitava de distância. Pare em «etc.»."
+    },
+    "p88-rapprochement-20-variation-a": {
+      "title": "Aproximação dos dedos · 20 · 2/4 · Variação A",
+      "summary": "Toque as duas mãos juntas, com uma oitava de distância. Pare em «etc.»."
+    },
+    "p88-rapprochement-20-variation-b": {
+      "title": "Aproximação dos dedos · 20 · 6/8 · Variação B",
+      "summary": "Toque as duas mãos juntas, com uma oitava de distância. Pare em «etc.»."
+    },
+    "p88-rapprochement-20-variation-c": {
+      "title": "Aproximação dos dedos · 20 · 6/8 · Variação C",
+      "summary": "Toque as duas mãos juntas, com uma oitava de distância. Pare em «etc.»."
+    },
+    "p88-rapprochement-21-variation-a": {
+      "title": "Aproximação dos dedos · 21 · 3/4 · Variação A",
+      "summary": "Toque as duas mãos juntas, com uma oitava de distância. Pare em «etc.»."
+    },
+    "p88-rapprochement-21-variation-b": {
+      "title": "Aproximação dos dedos · 21 · 4/4 · Variação B",
+      "summary": "Toque as duas mãos juntas, com uma oitava de distância. Pare em «etc.»."
+    },
+    "p88-rapprochement-21-variation-c": {
+      "title": "Aproximação dos dedos · 21 · 3/8 · Variação C",
+      "summary": "Toque as duas mãos juntas, com uma oitava de distância. Pare em «etc.»."
+    },
+    "p89-rapprochement-22-variation-a": {
+      "title": "Aproximação dos dedos · 22 · 4/4 · Variação A",
+      "summary": "Toque as duas mãos juntas, com uma oitava de distância. Pare em «etc.»."
+    },
+    "p89-rapprochement-22-variation-b": {
+      "title": "Aproximação dos dedos · 22 · 4/4 · Variação B",
+      "summary": "Toque as duas mãos juntas, com uma oitava de distância. Pare em «etc.»."
+    },
+    "p89-rapprochement-22-variation-c": {
+      "title": "Aproximação dos dedos · 22 · 2/4 · Variação C",
+      "summary": "Toque as duas mãos juntas, com uma oitava de distância. Pare em «etc.»."
+    },
+    "p90-rapprochement-23-variation-a": {
+      "title": "Aproximação dos dedos · 23 · 6/8 · Variação A",
+      "summary": "Toque as duas mãos juntas, com uma oitava de distância. Pare em «etc.»."
+    },
+    "p90-rapprochement-23-variation-b": {
+      "title": "Aproximação dos dedos · 23 · 3/4 · Variação B",
+      "summary": "Toque as duas mãos juntas, com uma oitava de distância. Pare em «etc.»."
+    },
+    "p90-rapprochement-23-variation-c": {
+      "title": "Aproximação dos dedos · 23 · 3/4 · Variação C",
+      "summary": "Toque as duas mãos juntas, com uma oitava de distância. Pare em «etc.»."
+    },
+    "p90-rapprochement-24-variation-a": {
+      "title": "Aproximação dos dedos · 24 · 3/4 · Variação A",
+      "summary": "Toque as duas mãos juntas, com uma oitava de distância. Pare em «etc.»."
+    },
+    "p90-rapprochement-24-variation-b": {
+      "title": "Aproximação dos dedos · 24 · 4/4 · Variação B",
+      "summary": "Toque as duas mãos juntas, com uma oitava de distância. Pare em «etc.»."
+    },
+    "p90-rapprochement-24-variation-c": {
+      "title": "Aproximação dos dedos · 24 · 4/4 · Variação C",
+      "summary": "Toque as duas mãos juntas, com uma oitava de distância. Pare em «etc.»."
+    },
+    "p91-rapprochement-25-variation-a": {
+      "title": "Aproximação dos dedos · 25 · 12/8 · Variação A",
+      "summary": "Toque as duas mãos juntas, com uma oitava de distância. Pare em «etc.»."
+    },
+    "p91-rapprochement-25-variation-b": {
+      "title": "Aproximação dos dedos · 25 · 12/8 · Variação B",
+      "summary": "Toque as duas mãos juntas, com uma oitava de distância. Pare em «etc.»."
+    },
+    "p93-rapprochement-28-variation-a": {
+      "title": "Aproximação dos dedos · 28 · 6/8 · Variação A",
+      "summary": "Toque as duas mãos juntas, com uma oitava de distância. Pare em «etc.»."
+    },
+    "p93-rapprochement-28-variation-b": {
+      "title": "Aproximação dos dedos · 28 · 4/4 · Variação B",
+      "summary": "Toque as duas mãos juntas, com uma oitava de distância. Pare em «etc.»."
+    },
+    "p93-rapprochement-28-variation-c": {
+      "title": "Aproximação dos dedos · 28 · 4/4 · Variação C",
+      "summary": "Toque as duas mãos juntas, com uma oitava de distância. Pare em «etc.»."
+    },
+    "p92-rapprochement-26-variation-a": {
+      "title": "Aproximação dos dedos · 26 · 2/4 · Variação A",
+      "summary": "Toque as duas mãos juntas, com uma oitava de distância. Pare em «etc.»."
+    },
+    "p92-rapprochement-26-variation-b": {
+      "title": "Aproximação dos dedos · 26 · 6/8 · Variação B",
+      "summary": "Toque as duas mãos juntas, com uma oitava de distância. Pare em «etc.»."
+    },
+    "p92-rapprochement-26-variation-c": {
+      "title": "Aproximação dos dedos · 26 · 6/8 · Variação C",
+      "summary": "Toque as duas mãos juntas, com uma oitava de distância. Pare em «etc.»."
+    },
+    "p92-rapprochement-27-variation-a": {
+      "title": "Aproximação dos dedos · 27 · 6/8 · Variação A",
+      "summary": "Toque as duas mãos juntas, com uma oitava de distância. Pare em «etc.»."
+    },
+    "p92-rapprochement-27-variation-b": {
+      "title": "Aproximação dos dedos · 27 · 4/4 · Variação B",
+      "summary": "Toque as duas mãos juntas, com uma oitava de distância. Pare em «etc.»."
+    },
+    "p92-rapprochement-27-variation-c": {
+      "title": "Aproximação dos dedos · 27 · 3/4 · Variação C",
+      "summary": "Toque as duas mãos juntas, com uma oitava de distância. Pare em «etc.»."
+    },
+    "p92-rapprochement-27-variation-d": {
+      "title": "Aproximação dos dedos · 27 · 3/4 · Variação D",
+      "summary": "Toque as duas mãos juntas, com uma oitava de distância. Pare em «etc.»."
+    },
+    "p94-rapprochement-29-variation-a": {
+      "title": "Aproximação dos dedos · 29 · 3/4 · Variação A",
+      "summary": "Toque as duas mãos juntas, com uma oitava de distância. Pare em «etc.»."
+    },
+    "p94-rapprochement-29-variation-b": {
+      "title": "Aproximação dos dedos · 29 · 9/8 · Variação B",
+      "summary": "Toque as duas mãos juntas, com uma oitava de distância. Pare em «etc.»."
+    },
+    "p94-rapprochement-29-variation-c": {
+      "title": "Aproximação dos dedos · 29 · 9/8 · Variação C",
+      "summary": "Toque as duas mãos juntas, com uma oitava de distância. Pare em «etc.»."
+    },
+    "p94-rapprochement-30-variation-a": {
+      "title": "Aproximação dos dedos · 30 · 6/8 · Variação A",
+      "summary": "Toque as duas mãos juntas, com uma oitava de distância. Pare em «etc.»."
+    },
+    "p94-rapprochement-30-variation-b": {
+      "title": "Aproximação dos dedos · 30 · 4/4 · Variação B",
+      "summary": "Toque as duas mãos juntas, com uma oitava de distância. Pare em «etc.»."
+    },
+    "p94-rapprochement-30-variation-c": {
+      "title": "Aproximação dos dedos · 30 · 4/4 · Variação C",
+      "summary": "Toque as duas mãos juntas, com uma oitava de distância. Pare em «etc.»."
+    },
+    "p95-rapprochement-31-variation-a": {
+      "title": "Aproximação dos dedos · 31 · 6/8 · Variação A",
+      "summary": "Toque as duas mãos juntas, com uma oitava de distância. Pare em «etc.»."
+    },
+    "p95-rapprochement-31-variation-b": {
+      "title": "Aproximação dos dedos · 31 · 4/4 · Variação B",
+      "summary": "Toque as duas mãos juntas, com uma oitava de distância. Pare em «etc.»."
+    },
+    "p95-rapprochement-31-variation-c": {
+      "title": "Aproximação dos dedos · 31 · 2/4 · Variação C",
+      "summary": "Toque as duas mãos juntas, com uma oitava de distância. Pare em «etc.»."
+    },
+    "p96-extension-32-variation-b": {
+      "title": "Extensões avançadas · 32 · 4/4 · Variação B",
+      "summary": "Toque as duas mãos juntas, com uma oitava de distância. Pare em «etc.»."
+    },
+    "p96-extension-33-variation-b": {
+      "title": "Extensões avançadas · 33 · 4/4 · Variação B",
+      "summary": "Toque as duas mãos juntas, com uma oitava de distância. Pare em «etc.»."
+    },
+    "p96-extension-32-variation-c": {
+      "title": "Extensões avançadas · 32 · 4/4 · Variação C",
+      "summary": "Toque as duas mãos juntas, com uma oitava de distância. Pare em «etc.»."
+    },
+    "p96-extension-33-variation-c": {
+      "title": "Extensões avançadas · 33 · 2/4 · Variação C",
+      "summary": "Toque as duas mãos juntas, com uma oitava de distância. Pare em «etc.»."
+    },
+    "p96-extension-32-variation-a": {
+      "title": "Extensões avançadas · 32 · 6/8 · Variação A",
+      "summary": "Toque as duas mãos juntas, com uma oitava de distância. Pare em «etc.»."
+    },
+    "p96-extension-33-variation-a": {
+      "title": "Extensões avançadas · 33 · 6/8 · Variação A",
+      "summary": "Toque as duas mãos juntas, com uma oitava de distância. Pare em «etc.»."
+    },
+    "p97-extension-34-variation-a": {
+      "title": "Extensões avançadas · 34 · 4/4 · Variação A",
+      "summary": "Toque as duas mãos juntas, com uma oitava de distância. Pare em «etc.»."
+    },
+    "p97-extension-34-variation-b": {
+      "title": "Extensões avançadas · 34 · 3/4 · Variação B",
+      "summary": "Toque as duas mãos juntas, com uma oitava de distância. Pare em «etc.»."
+    },
+    "p97-extension-34-variation-c": {
+      "title": "Extensões avançadas · 34 · 3/4 · Variação C",
+      "summary": "Toque as duas mãos juntas, com uma oitava de distância. Pare em «etc.»."
+    },
+    "p99-extension-35-variation": {
+      "title": "Extensões avançadas · 35 · 6/8 · Variação",
+      "summary": "Toque as duas mãos juntas, com uma oitava de distância. Pare em «etc.»."
+    },
+    "p99-extension-36-variation": {
+      "title": "Extensões avançadas · 36 · 6/8 · Variação",
+      "summary": "Toque as duas mãos juntas, com uma oitava de distância. Pare em «etc.»."
+    },
+    "p99-extension-37-variation": {
+      "title": "Extensões avançadas · 37 · 6/8 · Variação",
+      "summary": "Toque as duas mãos juntas, com uma oitava de distância. Pare em «etc.»."
+    },
+    "p100-doigts-faibles-38-variation-a": {
+      "title": "Exercícios para os dedos mais fracos · 38 · 4/4 · Variação A",
+      "summary": "Toque as duas mãos juntas, com uma oitava de distância."
+    },
+    "p100-doigts-faibles-38-variation-b": {
+      "title": "Exercícios para os dedos mais fracos · 38 · 4/4 · Variação B",
+      "summary": "Toque as duas mãos juntas, com uma oitava de distância."
+    },
+    "p100-doigts-faibles-38-variation-c": {
+      "title": "Exercícios para os dedos mais fracos · 38 · 4/4 · Variação C",
+      "summary": "Toque as duas mãos juntas, com uma oitava de distância."
+    },
+    "p100-doigts-faibles-39-variation-a": {
+      "title": "Exercícios para os dedos mais fracos · 39 · 4/4 · Variação A",
+      "summary": "Toque as duas mãos juntas, com uma oitava de distância. Pare em «etc.»."
+    },
+    "p100-doigts-faibles-39-variation-b": {
+      "title": "Exercícios para os dedos mais fracos · 39 · 4/4 · Variação B",
+      "summary": "Toque as duas mãos juntas, com uma oitava de distância. Pare em «etc.»."
+    },
+    "p05-legato-loure": {
+      "title": "Legato–louré · Método de estudo",
+      "summary": "Legato–louré: ligar as notas, marcando suavemente cada ataque.",
+      "practiceTips": [
+        "No modo de duas mãos, toque a primeira passagem com a direita e a segunda com a esquerda."
+      ]
+    },
+    "p03-tenues-main-droite": {
+      "title": "Notas sustentadas — Mão direita",
+      "summary": "Sustente o dó central com o polegar enquanto toca duas vezes cada padrão repetido.",
+      "practiceTips": [
+        "Toque devagar e regularmente; use os dedos 2–3 ou 3–4 no padrão móvel."
+      ]
+    }
+  },
+  "scoreText": {
+    "Main droite": "Mão direita",
+    "Main gauche": "Mão esquerda"
+  }
+}

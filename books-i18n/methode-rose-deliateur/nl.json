@@ -1,0 +1,1713 @@
+{
+  "locale": "nl",
+  "book": {
+    "title": "Le Déliateur",
+    "author": "Ernest Van de Velde",
+    "subtitle": "Geleidelijke cursus pianotechniek",
+    "description": "Geleidelijke cursus pianotechniek — herziene editie 1963",
+    "levelLabel": "Pianotechniek"
+  },
+  "chapters": {
+    "ch-tenues": {
+      "title": "Aangehouden noten en voorbereidende oefeningen"
+    },
+    "ch-methode": {
+      "title": "Studiemethode en articulaties"
+    },
+    "ch-gammes": {
+      "title": "Toonladders — Kruis- en enharmonische toonsoorten",
+      "subtitle": "PDF p. 23–34"
+    },
+    "ch-poignet-pouce": {
+      "title": "Polsontspanning, duimpassage en polsrotatie",
+      "subtitle": "PDF p. 16–22"
+    },
+    "ch-gammes-suite": {
+      "title": "Toonladders — Moltoonsoorten, chromatiek en formules",
+      "subtitle": "PDF p. 35–46"
+    },
+    "ch-arpeges": {
+      "title": "Arpeggio’s",
+      "subtitle": "PDF p. 47–56"
+    },
+    "ch-rythme-articulations": {
+      "title": "Ritme, syncopen en articulaties",
+      "subtitle": "PDF p. 6–15"
+    },
+    "ch-doubles-notes": {
+      "title": "Dubbelgrepen — Tertsen, sexten en gebonden octaven",
+      "subtitle": "PDF p. 57–68"
+    },
+    "ch-deplacements-accords": {
+      "title": "Handverplaatsingen en akkoorden",
+      "subtitle": "PDF 69–75"
+    },
+    "ch-extensions": {
+      "title": "Vingerspreidingen",
+      "subtitle": "PDF 76–87"
+    },
+    "ch-rapprochements": {
+      "title": "Vingers naar elkaar toe brengen",
+      "subtitle": "PDF 88–95"
+    },
+    "ch-extensions-avancees": {
+      "title": "Gevorderde spreidoefeningen",
+      "subtitle": "PDF 96–105"
+    }
+  },
+  "lessons": {
+    "tenues-introduction": {
+      "title": "Aangehouden noten",
+      "summary": "Houd de hele noten aan om de onafhankelijkheid van de vingers te ontwikkelen.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Aangehouden noten en onafhankelijke vingers"
+        },
+        {
+          "kind": "paragraph",
+          "text": "De oefeningen aan het begin van het boek kunnen twee of drie minuten aan de piano worden geoefend. De aangehouden noten zijn bedoeld om de vingers onafhankelijk te maken. De vingers die de hele noten vasthouden, moeten gedurende de hele notenduur stevig op de bodem van de toets blijven."
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Luisteren en souplesse",
+          "text": "Speel langzaam en soepel, druk de vingers diep in en luister naar een ronde, volle klank."
+        }
+      ]
+    },
+    "methode-de-travail": {
+      "title": "Studiemethode",
+      "summary": "Wissel de aangegeven articulaties af; blijf soepel en forceer nooit.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Drie articulaties"
+        },
+        {
+          "kind": "list",
+          "ordered": true,
+          "items": [
+            "Legato–louré: verbind de noten en geef elke aanslag een zacht accent.",
+            "Vingerstaccato — los gespeelde noten.",
+            "Legatissimo — zeer gebonden noten."
+          ]
+        },
+        {
+          "kind": "paragraph",
+          "text": "De langzame oefening moet soepel worden uitgevoerd, met aandacht voor de klank en zonder ooit te forceren. Houd de vingers rond en iets boven het klavier, druk elke toets diep in zonder hardheid en houd pols en arm volkomen soepel."
+        }
+      ]
+    },
+    "tenues-deux-mains": {
+      "title": "Aangehouden noten — Beide handen",
+      "summary": "In 4/4 houdt elke hand één hele noot vier tellen aan en speelt tegelijk met de andere vingers de herhaalde noot. Houd de aangehouden vinger ingedrukt zoals genoteerd.",
+      "practiceTips": [
+        "Houd in elke hand één hele noot vier tellen aan.",
+        "Speel na de achtste rust de herhaalde noot gelijkmatig met de andere vingers en laat de aangehouden vinger niet los."
+      ]
+    },
+    "tenues-grandes-mains": {
+      "title": "Aangehouden noten — Alleen voor grote handen",
+      "summary": "Alleen voor grote handen. In elke hand houdt de duim een hele noot vast terwijl de overige vingers een noot op een sext afstand herhalen. Oefen de zes gedrukte maten; “etc.” markeert ingekorte delen. Forceer de spreiding nooit.",
+      "practiceTips": [
+        "Volg de gedrukte noten en sleutels; de sleutel verandert tijdens de oefening.",
+        "Houd de hele noot ingedrukt en speel de herhalingen ontspannen en licht."
+      ]
+    },
+    "conseils-gammes": {
+      "title": "Toonladders oefenen",
+      "summary": "Leer de twee duimposities van elke toonladder uit het hoofd. Ze bepalen de beginvinger en de volgorde van groepen van drie en vier vingers.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Vingerzettingsregels van deze methode"
+        },
+        {
+          "kind": "list",
+          "ordered": true,
+          "items": [
+            "Houd de duim op witte toetsen.",
+            "Begint de toonladder op een witte toets, begin rechts met de duim en links met de pink. In B majeur en B mineur begint links vinger 4, zodat de duim F♯ vermijdt.",
+            "Begint de toonladder op een zwarte toets, plaats de hand zo dat de duim de eerste daaropvolgende witte toets speelt.",
+            "Wissel groepen van drie en vier vingers af. Keer de volgorde zo nodig om om zwarte toetsen met de duim te vermijden: rechts 123 1234 123 of 1234 123 1234; links 321 4321 321."
+          ]
+        },
+        {
+          "kind": "paragraph",
+          "text": "Begin langzaam met losse handen. Speel legato op mp, druk de toetsen volledig in en laat de duim soepel glijden. Speel bij het samenvoegen de bijbehorende noten precies tegelijk."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Oefen voor een gelijkmatige klank en zonder op de duimen te steunen in groepen van drie of vier noten, zoals in het voorbeeld op gedrukte pagina 50."
+        }
+      ]
+    },
+    "rhythm-syncopation": {
+      "title": "Ritme en syncopen",
+      "summary": "Begin langzaam en voer het tempo geleidelijk op. Houd je strikt aan de aangegeven ritmes.",
+      "theoryBlocks": [
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Syncopen",
+          "text": "Benadruk elke syncope krachtig en haast je vooral niet."
+        }
+      ]
+    },
+    "p24-gamme-do-majeur": {
+      "title": "C-groot toonladder",
+      "summary": "Voorbereidende oefeningen (4× herhalen), toonladder over 2 octaven, tertsen, decimen, sexten en cadensen."
+    },
+    "p24-gamme-la-mineur": {
+      "title": "a-klein toonladder",
+      "summary": "Harmonisch mineur (verhoogde 7e trap): vooroefeningen, toonladder over 2 octaven, tertsen, decimen, sexten en cadensen. Let op gis."
+    },
+    "p25-gamme-sol-majeur": {
+      "title": "G-groot toonladder",
+      "summary": "Voorbereidende oefeningen (4× herhalen), toonladder over 2 octaven, tertsen, decimen, sexten en cadensen."
+    },
+    "p25-gamme-mi-mineur": {
+      "title": "e-klein toonladder",
+      "summary": "Harmonisch mineur (verhoogde 7e trap): vooroefeningen, toonladder over 2 octaven, tertsen, decimen, sexten en cadensen. Let op dis."
+    },
+    "p26-gamme-re-majeur": {
+      "title": "D-groot toonladder",
+      "summary": "Voorbereidende oefeningen (4× herhalen), toonladder over 2 octaven, tertsen, decimen, sexten en cadensen."
+    },
+    "p26-gamme-si-mineur": {
+      "title": "b-klein toonladder",
+      "summary": "Harmonisch mineur (verhoogde 7e trap): vooroefeningen, toonladder over 2 octaven, tertsen, decimen, sexten en cadensen. Let op ais; linkerhand begint op vinger 4."
+    },
+    "p27-gamme-la-majeur": {
+      "title": "A-groot toonladder",
+      "summary": "Voorbereidende oefeningen (4× herhalen), toonladder over 2 octaven, tertsen, decimen, sexten en cadensen."
+    },
+    "p27-gamme-fa-diese-mineur": {
+      "title": "fis-klein toonladder",
+      "summary": "Harmonisch mineur (verhoogde 7e trap): vooroefeningen, toonladder over 2 octaven, tertsen, decimen, sexten en cadensen. Let op eis; begin op zwarte toetsen."
+    },
+    "p28-gamme-mi-majeur": {
+      "title": "E-groot toonladder",
+      "summary": "Voorbereidende oefeningen (4× herhalen), toonladder over 2 octaven, tertsen, decimen, sexten en cadensen."
+    },
+    "p28-gamme-ut-diese-mineur": {
+      "title": "cis-klein toonladder",
+      "summary": "Harmonisch mineur (verhoogde 7e trap): vooroefeningen, toonladder over 2 octaven, tertsen, decimen, sexten en cadensen. Let op bis; begin op zwarte toetsen."
+    },
+    "p29-gamme-si-majeur": {
+      "title": "B-groot (of Ces-groot)",
+      "summary": "Voorbereidende oefeningen (4× herhalen), toonladder over 2 octaven, tertsen, decimen, sexten en cadensen. Linkerhand begint op vinger 4. Enharmonisch met Ces-groot; cadens op PDF p. 30."
+    },
+    "p30-gamme-sol-diese-mineur": {
+      "title": "gis-klein (of as-klein)",
+      "summary": "Harmonisch mineur (verhoogde 7e trap): vooroefeningen, toonladder over 2 octaven, tertsen, decimen, sexten en cadensen. Let op fisis (Fx). Enharmonisch met as-klein."
+    },
+    "p31-gamme-sol-bemol-majeur": {
+      "title": "Ges-groot (of Fis-groot)",
+      "summary": "Voorbereidende oefeningen (4× herhalen), toonladder over 2 octaven, tertsen, decimen, sexten en cadensen. Enharmonisch met Fis-groot (6 mollen / 6 kruisen); cadens op PDF p. 32."
+    },
+    "p32-gamme-mi-bemol-mineur": {
+      "title": "es-klein (of dis-klein)",
+      "summary": "Harmonisch mineur (verhoogde 7e trap): vooroefeningen, toonladder over 2 octaven, tertsen, decimen, sexten en cadensen. Let op d (D♮). Enharmonisch met dis-klein."
+    },
+    "p33-gamme-re-bemol-majeur": {
+      "title": "Des-groot (of Cis-groot)",
+      "summary": "Voorbereidende oefeningen (4× herhalen), toonladder over 2 octaven, tertsen, decimen, sexten en cadensen. Enharmonisch met Cis-groot (5 mollen / 5 kruisen); cadens op PDF p. 34."
+    },
+    "p34-gamme-si-bemol-mineur": {
+      "title": "bes-klein (of ais-klein)",
+      "summary": "Harmonisch mineur (verhoogde 7e trap): vooroefeningen, toonladder over 2 octaven, tertsen, decimen, sexten en cadensen. Let op a (A♮). Enharmonisch met ais-klein."
+    },
+    "p16-poignet-decontraction-guide": {
+      "title": "Theorie — Pols ontspannen",
+      "summary": "3-stappenhandleiding voor armgewicht en pedaal.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Ontspannen polsbeweging (verticale val)"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Gebruik het natuurlijke gewicht van arm en hand voor een volle klank zonder polsspanning."
+        },
+        {
+          "kind": "list",
+          "ordered": true,
+          "items": [
+            "Til de arm op met een volledig ontspannen pols.",
+            "Laat arm en hand door hun eigen gewicht neerkomen.",
+            "Laat de pols na het aanslaan soepel onder het klavier doorzakken."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Pedaaltip",
+          "text": "Trap het pedaal in zodra de hand omhoog gaat en laat precies los bij het aanslaan van het volgende akkoord."
+        }
+      ]
+    },
+    "p16-decontraction-1": {
+      "title": "Ontspanning — Nr. 1",
+      "summary": "Langzame hele noten in 2/2 (C–G–C) over 4 tellen."
+    },
+    "p16-decontraction-2-3": {
+      "title": "Ontspanning — Nr. 2–3",
+      "summary": "Tertsen (2/2) en octaven (4/4) met pedaalaanwijzingen."
+    },
+    "p16-decontraction-4": {
+      "title": "Ontspanning — Nr. 4 (A)",
+      "summary": "2/4: eerste noot accentueren, tweede optillen met de pols. Vingerzetting B, C, D."
+    },
+    "p16-decontraction-5": {
+      "title": "Ontspanning — Nr. 5",
+      "summary": "2/4: groepen van 3 noten legato–staccato (A/B)."
+    },
+    "p16-decontraction-6": {
+      "title": "Ontspanning — Nr. 6 (A)",
+      "summary": "2/4: gebonden en gelichte tertsen (alternatief B)."
+    },
+    "p17-poignet-rebondissement-guide": {
+      "title": "Theorie — Terugvering (Staccato)",
+      "summary": "2-stappenhandleiding voor veerkrachtig staccato.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Losmaken van de pols door terugvering (Staccato)"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Train een scherpe, elastische staccato vanuit de pols met rustige, losse arm."
+        },
+        {
+          "kind": "list",
+          "ordered": true,
+          "items": [
+            "Houd de hand bijna verticaal boven de toets met de onderarm iets hoger.",
+            "Laat de hand snel en precies neerkomen en direct terugveren naar de beginstand."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Tempo en lichtheid",
+          "text": "Begin zeer langzaam en versnel in Vite/Plus vite pas wanneer de pols vrij terugveert (pp leggiero)."
+        }
+      ]
+    },
+    "p17-rebondissement-1": {
+      "title": "Terugvering — Nr. 1",
+      "summary": "Zeer langzaam in 4/4: staccatissimo-32sten met rusten."
+    },
+    "p17-rebondissement-2": {
+      "title": "Terugvering — Nr. 2",
+      "summary": "2/3/4 geaccentueerde 32sten en Vite pp leggiero."
+    },
+    "p17-rebondissement-3": {
+      "title": "Terugvering — Nr. 3",
+      "summary": "Staccatissimo-tertsen (1/2/3/5) met Plus vite pp."
+    },
+    "p17-rebondissement-4": {
+      "title": "Terugvering — Nr. 4",
+      "summary": "Staccatissimo-octaven (1/2/3/5) met Plus vite pp."
+    },
+    "p18-passage-pouce-guide": {
+      "title": "Theorie — Duimpassage",
+      "summary": "C–D–E–F-diagrammen voor glijden en polsrotatie.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "De duimpassage en polsmobiliteit"
+        },
+        {
+          "kind": "paragraph",
+          "text": "De basis voor toonladders en arpeggio’s in twee fasen (C–D–E–F)."
+        },
+        {
+          "kind": "list",
+          "ordered": true,
+          "items": [
+            "De duim glijdt onder de hand door met vingers en elleboog als draaipunt.",
+            "De pols draait rond de duim: zodra de duim F speelt, richt de pols zich op voor vinger 2 op G."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Onder de 3e en 4e vinger",
+          "text": "De beweging onder de 3e vinger is precies dezelfde als onder de 4e vinger."
+        }
+      ]
+    },
+    "p19-glissement-3doigts-1": {
+      "title": "Duimglijden (3 vingers) — Nr. 1",
+      "summary": "Cis–Dis vasthouden, duim staccatissimo in 4 herhaalde maten."
+    },
+    "p19-glissement-3doigts-2-7": {
+      "title": "Duimglijden (3 vingers) — Nr. 2–7",
+      "summary": "Vastgehouden tweeklanken in 3/4; 2–3× herhalen."
+    },
+    "p19-glissement-3doigts-8": {
+      "title": "Duimglijden (3 vingers) — Nr. 8",
+      "summary": "Achtste triolen in 3/4 van Cis–Dis naar witte toetsen."
+    },
+    "p19-glissement-3doigts-9": {
+      "title": "Duimglijden (3 vingers) — Nr. 9",
+      "summary": "Achtste triolen in 3/4 naar Des–Es."
+    },
+    "p19-glissement-variantes-8-9": {
+      "title": "Varianten op nr. 8 en 9",
+      "summary": "Herhaalde 16den in 2/4 voor soepel glijden."
+    },
+    "p20-glissement-4doigts-1-4": {
+      "title": "Duimglijden (4 vingers) — Nr. 1–4",
+      "summary": "Vastgehouden drieklanken in 3/4 (3# naar 3b); 2–3× herhalen."
+    },
+    "p20-glissement-4doigts-5": {
+      "title": "Duimglijden (4 vingers) — Nr. 5",
+      "summary": "16den in 3/4 van 3 kruisen naar 1 kruis."
+    },
+    "p20-glissement-4doigts-6": {
+      "title": "Duimglijden (4 vingers) — Nr. 6",
+      "summary": "16den in 3/4 van witte toetsen naar 1 en 3 mollen."
+    },
+    "p21-glissement-4doigts-7-8": {
+      "title": "Duimglijden (4 vingers) — Nr. 7–8",
+      "summary": "16den in 2/4 met 3×, 3× en 2× herhalingen."
+    },
+    "p21-rotation-poignet-1-3": {
+      "title": "Polsrotatie — Nr. 1–3",
+      "summary": "Vastgehouden duim in 3/4 met staccatissimo-sprongen."
+    },
+    "p21-rotation-poignet-4": {
+      "title": "Polsrotatie — Nr. 4",
+      "summary": "Achtsten rond de duim in 3/4, 2× herhaald."
+    },
+    "p21-rotation-poignet-5": {
+      "title": "Polsrotatie — Nr. 5",
+      "summary": "16den in 4/4 met eerste maat 2× herhaald."
+    },
+    "p22-recap-1": {
+      "title": "Samenvatting — Nr. 1 (A, Legato)",
+      "summary": "Legato-studie in 4/4. Varianten B/C met “etc.”."
+    },
+    "p22-recap-2": {
+      "title": "Samenvatting — Nr. 2 (A)",
+      "summary": "4 lange gedrukte maten (10/4, 12/4, 10/4, 12/4). Var. B–E “etc.”."
+    },
+    "p22-recap-3": {
+      "title": "Samenvatting — Nr. 3 (A)",
+      "summary": "12/8 in bassleutel (LH gedrukt, RH +8va); maat 1 4×. B “etc.”."
+    },
+    "p22-recap-4": {
+      "title": "Samenvatting — Nr. 4",
+      "summary": "16 maten 16den in 2/4."
+    },
+    "p22-recap-5": {
+      "title": "Samenvatting — Nr. 5",
+      "summary": "8 maten 2/4 in bassleutel (LH gedrukt, RH +8va)."
+    },
+    "p35-gamme-la-bemol-majeur": {
+      "title": "As-groot toonladder",
+      "summary": "Vooroefeningen (4×), toonladder over 2 octaven, tertsen, decimen, sexten en cadensen. 4 mollen; cadens op PDF p. 36."
+    },
+    "p36-gamme-fa-mineur": {
+      "title": "f-klein toonladder",
+      "summary": "Harmonisch mineur (verhoogde 7e trap): vooroefeningen, 2 octaven, tertsen, decimen, sexten en cadensen. Let op e♮."
+    },
+    "p37-gamme-mi-bemol-majeur": {
+      "title": "Es-groot toonladder",
+      "summary": "Vooroefeningen (4×), toonladder over 2 octaven, tertsen, decimen, sexten en cadensen. 3 mollen; cadens op PDF p. 38."
+    },
+    "p38-gamme-ut-mineur": {
+      "title": "c-klein toonladder",
+      "summary": "Harmonisch mineur (verhoogde 7e trap): vooroefeningen, 2 octaven, tertsen, decimen, sexten en cadensen. Let op b♮."
+    },
+    "p39-gamme-si-bemol-majeur": {
+      "title": "Bes-groot toonladder",
+      "summary": "Vooroefeningen (4×), toonladder over 2 octaven, tertsen, decimen, sexten en cadensen. 2 mollen; cadens op PDF p. 40."
+    },
+    "p40-gamme-sol-mineur": {
+      "title": "g-klein toonladder",
+      "summary": "Harmonisch mineur (verhoogde 7e trap): vooroefeningen, 2 octaven, tertsen, decimen, sexten en cadensen. Let op fis."
+    },
+    "p41-gamme-fa-majeur": {
+      "title": "F-groot toonladder",
+      "summary": "Vooroefeningen (4×), toonladder over 2 octaven, tertsen, decimen, sexten en cadensen. 1 mol; R.H. 1-2-3-4-1; cadens op PDF p. 42."
+    },
+    "p42-gamme-re-mineur": {
+      "title": "d-klein toonladder",
+      "summary": "Harmonisch mineur (verhoogde 7e trap): vooroefeningen, 2 octaven, tertsen, decimen, sexten en cadensen. Let op cis."
+    },
+    "p43-formules-contraire": {
+      "title": "Toonladderformule nr. 1 — Tegenbeweging",
+      "summary": "Tegenbeweging op het octaaf en korte etc.-incipits in tertsen en sexten (8va)."
+    },
+    "p43-formules-2-octaves": {
+      "title": "Toonladderformule nr. 2 — Twee octaven (2/4)",
+      "summary": "C-groot over twee octaven parallel (L.H. een octaaf lager), 2/4 achtsten."
+    },
+    "p43-formules-3-octaves": {
+      "title": "Toonladderformule nr. 3 — Drie octaven (6/8)",
+      "summary": "C-groot over drie octaven parallel, 6/8 achtsten."
+    },
+    "p43-formules-4-octaves": {
+      "title": "Toonladderformule nr. 4 — Vier octaven (2/4)",
+      "summary": "C-groot over vier octaven parallel, 2/4 zestienden (met 8va)."
+    },
+    "p44-gammes-fusees": {
+      "title": "Sneltoonladders (Gammes fusées, nr. 5–7)",
+      "summary": "Snelle toonladders over 1 en 2 octaven met 32ste-voorslagen; nr. 7 oefent 3 eindvingerzettingen (1, 2, 3)."
+    },
+    "p44-preparation-chromatique": {
+      "title": "Voorbereiding chromatische toonladders (A–F)",
+      "summary": "Zes korte herhalingsoefeningen (A–F) voor de twee chromatische hoofdvingerzettingen (a genoteerd)."
+    },
+    "p45-chromatique-unisson": {
+      "title": "Chromatische toonladder nr. 1 — In octaven",
+      "summary": "Chromatische toonladder over 2 octaven in 6/8 op het octaaf (vingerzetting a)."
+    },
+    "p45-chromatique-10me-maj": {
+      "title": "Chromatische toonladder nr. 2 — Grote decime",
+      "summary": "Chromatische toonladder over 2 octaven in grote decimen (R.H. E4, L.H. C3)."
+    },
+    "p45-chromatique-10me-min": {
+      "title": "Chromatische toonladder nr. 3 — Kleine decime",
+      "summary": "Chromatische toonladder over 2 octaven in kleine decimen (R.H. Eb4, L.H. C3)."
+    },
+    "p46-chromatique-6te-maj": {
+      "title": "Chromatische toonladder nr. 4 — Grote sext (C4 / E3)",
+      "summary": "Chromatische toonladder „6te majeure“ (gedrukte omkering van gr. terts: R.H. C4, L.H. E3)."
+    },
+    "p46-chromatique-6te-min": {
+      "title": "Chromatische toonladder nr. 5 — Kleine sext (C4 / Eb3)",
+      "summary": "Chromatische toonladder „6te mineure“ (gedrukte omkering van kl. terts: R.H. C4, L.H. Eb3)."
+    },
+    "p46-chromatique-contraire": {
+      "title": "Chromatische toonladder nr. 6 — Tegenbeweging",
+      "summary": "Chromatische toonladder over 2 octaven in tegenbeweging vanuit C4."
+    },
+    "p47-arpeges-prep-1": {
+      "title": "Voorbereidende arpeggio-oefening nr. 1",
+      "summary": "Duimpasseren zoals bij toonladders, maar ruimer (E-groot / C-groot, 3/4)."
+    },
+    "p47-arpeges-prep-2": {
+      "title": "Voorbereidende arpeggio-oefening nr. 2",
+      "summary": "Alleen voor grote handen — elke hand apart oefenen (3/4)."
+    },
+    "p47-arpeges-prep-3": {
+      "title": "Voorbereidende arpeggio-oefening nr. 3",
+      "summary": "Van Langzaam (3/4, f/mp) naar Sneller (4/4, 2×)."
+    },
+    "p48-arpeges-prep-4": {
+      "title": "Voorbereidende arpeggio-oefening nr. 4",
+      "summary": "Duimpasseren tussen G-groot en Es-groot (3/4 naar 4/4)."
+    },
+    "p48-arpeges-prep-5": {
+      "title": "Voorbereidende arpeggio-oefening nr. 5",
+      "summary": "Achtstenreeks in C-groot (4/4)."
+    },
+    "p48-arpeges-prep-6": {
+      "title": "Voorbereidende arpeggio-oefening nr. 6",
+      "summary": "Gebroken drieklanken op- en neergaand in C-groot (2 systemen)."
+    },
+    "p49-arpeges-speciaux-1": {
+      "title": "Speciale oefening nr. 1 (Grondligging)",
+      "summary": "Op elk arpeggio toepassen: Langzaam (3/4), Zeer matig (3/4), Vrij levendig (4/4). Samen gespeeld ligt de linkerhand een octaaf lager."
+    },
+    "p49-arpeges-speciaux-2": {
+      "title": "Speciale oefening nr. 2 (Grondligging)",
+      "summary": "Op elk arpeggio toepassen: Langzaam (3/4), Zeer matig (3/4), Vrij levendig (4/4). Samen gespeeld ligt de linkerhand een octaaf lager."
+    },
+    "p49-arpeges-speciaux-3": {
+      "title": "Speciale oefening nr. 3 (1e omkering)",
+      "summary": "Op elk arpeggio toepassen: Langzaam (3/4), Zeer matig (3/4), Vrij levendig (4/4). Samen gespeeld ligt de linkerhand een octaaf lager."
+    },
+    "p50-arpeges-speciaux-4": {
+      "title": "Speciale oefening nr. 4 (1e omkering)",
+      "summary": "Op elk arpeggio toepassen: Langzaam (3/4), Zeer matig (3/4), Vrij levendig (4/4). Samen gespeeld ligt de linkerhand een octaaf lager."
+    },
+    "p50-arpeges-speciaux-5": {
+      "title": "Speciale oefening nr. 5 (2e omkering)",
+      "summary": "Op elk arpeggio toepassen: Langzaam (3/4), Zeer matig (3/4), Vrij levendig (4/4). Samen gespeeld ligt de linkerhand een octaaf lager."
+    },
+    "p50-arpeges-speciaux-6": {
+      "title": "Speciale oefening nr. 6 (2e omkering)",
+      "summary": "Op elk arpeggio toepassen: Langzaam (3/4), Zeer matig (3/4), Vrij levendig (4/4). Samen gespeeld ligt de linkerhand een octaaf lager."
+    },
+    "p51-arpeges-regles-doigtes": {
+      "title": "Theorie — Algemene vingerzettingsregels voor arpeggio’s",
+      "summary": "Duimregels voor rechter- en linkerhand uit de arpeggiotabel.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Algemene vingerzettingsregels"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Voor alle grote en kleine arpeggio’s over twee octaven gelden twee regels:"
+        },
+        {
+          "kind": "list",
+          "ordered": true,
+          "items": [
+            "Rechterhand: zet de duim (1) op de eerste witte toets die zich voordoet.",
+            "Linkerhand: zet de duim (1) op de laatste witte toets (op de eerste als er maar één is)."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Oefentip",
+          "text": "In de tabellen speelt de linkerhand een octaaf lager dan genoteerd."
+        }
+      ]
+    },
+    "p51-tableau-majeurs-fond": {
+      "title": "Tabel van majeur-arpeggio’s — Grondligging",
+      "summary": "Alle 12 majeurtoonsoorten over 2 octaven (l.h. een octaaf lager)."
+    },
+    "p51-tableau-majeurs-1er": {
+      "title": "Tabel van majeur-arpeggio’s — 1e omkering",
+      "summary": "Alle 12 majeurtoonsoorten over 2 octaven (l.h. een octaaf lager)."
+    },
+    "p51-tableau-majeurs-2e": {
+      "title": "Tabel van majeur-arpeggio’s — 2e omkering",
+      "summary": "Alle 12 majeurtoonsoorten over 2 octaven (l.h. een octaaf lager)."
+    },
+    "p52-tableau-mineurs-fond": {
+      "title": "Tabel van mineur-arpeggio’s — Grondligging",
+      "summary": "Alle 12 mineurtoonsoorten over 2 octaven (l.h. een octaaf lager)."
+    },
+    "p52-tableau-mineurs-1er": {
+      "title": "Tabel van mineur-arpeggio’s — 1e omkering",
+      "summary": "Alle 12 mineurtoonsoorten over 2 octaven (l.h. een octaaf lager)."
+    },
+    "p52-tableau-mineurs-2e": {
+      "title": "Tabel van mineur-arpeggio’s — 2e omkering",
+      "summary": "Alle 12 mineurtoonsoorten over 2 octaven (l.h. een octaaf lager)."
+    },
+    "p53-arp7-prep-1-fond": {
+      "title": "Dominantseptiem-arpeggio’s — I (Grondligging)",
+      "summary": "Zeer langzaam, handen apart op G7 (6/8)."
+    },
+    "p53-arp7-prep-1-1er": {
+      "title": "Dominantseptiem-arpeggio’s — I (1e omkering)",
+      "summary": "Zeer langzaam, handen apart op G7 (6/8)."
+    },
+    "p54-arp7-prep-1-2e": {
+      "title": "Dominantseptiem-arpeggio’s — I (2e omkering)",
+      "summary": "Zeer langzaam, handen apart op G7 (6/8)."
+    },
+    "p54-arp7-prep-1-3e": {
+      "title": "Dominantseptiem-arpeggio’s — I (3e omkering)",
+      "summary": "Zeer langzaam, handen apart op G7 (6/8)."
+    },
+    "p54-arp7-prep-2-vite": {
+      "title": "Dominantseptiem-arpeggio’s — II (Snel, samen)",
+      "summary": "Snel (2/4, samen): elke maat 2× door alle 4 liggingen van G7."
+    },
+    "p55-tableau-arp7-dieses": {
+      "title": "Dominantseptiemtabel — Kruistoonsorten",
+      "summary": "C (G7), G (D7), D (A7), A (E7), E (B7), B/Ces (F#7): 3 octaven grondligging en aanzetten van de omkeringen (etc.)."
+    },
+    "p56-tableau-arp7-bemols": {
+      "title": "Dominantseptiemtabel — Moltoonsoorten",
+      "summary": "Ges/Fis (Db7), Des/Cis (Ab7), As (Eb7), Es (Bb7), Bes (F7), F (C7): identiek in mineur."
+    },
+    "p06-rythme-01-06": {
+      "title": "Ritmeoefeningen (1–6)",
+      "summary": "Zes 4/4-patronen met gepuncteerde achtsten en zestienden; „etc.“-aanwijzingen behouden."
+    },
+    "p06-rythme-07-12": {
+      "title": "Ritmeoefeningen (7–12)",
+      "summary": "Zes 2/4- en 4/4-patronen met onderverdelingen en arpeggio’s."
+    },
+    "p07-mesures-composees-13-19": {
+      "title": "Samengestelde maatsoorten (13–19)",
+      "summary": "Zeven studies in 6/8, 9/8 en 12/8 (dubbele scan PDF 9). Begin langzaam."
+    },
+    "p07-syncopes-20-23": {
+      "title": "Syncopen (20–23)",
+      "summary": "Vier syncopenstudies in 3/4, 4/4 en 6/8. Accentueer elke syncope zonder te haasten."
+    },
+    "p08-articulations-01-07": {
+      "title": "Articulatieoefeningen (1–7)",
+      "summary": "Chopin–Van de Velde-ligging (E–F#–G#–A#–B) met Legatissimo en Staccato (dubbele scan PDF 10)."
+    },
+    "p08-legato-staccato-08-11": {
+      "title": "Legato–Staccato (8–11)",
+      "summary": "Vier studies in E-groot (4/4 en 12/8); „%“-maten uitgeschreven."
+    },
+    "p11-articulations-12-15": {
+      "title": "Articulatieoefeningen vervolg (12–15)",
+      "summary": "Vervolg in C-groot met herhaalde 12/8-patronen en zestiende-contrasten."
+    },
+    "p12-trille-01-06": {
+      "title": "Trillervoorbereiding (1–6)",
+      "summary": "Zes tweestemmige oefeningen met liggende toon en beweeglijke vingers."
+    },
+    "p12-trille-07": {
+      "title": "Trillervoorbereiding (7)",
+      "summary": "Volledige zestiendenstudie met chromatische wisselnoten in C-groot."
+    },
+    "p13-exercice-type-trille": {
+      "title": "Modeloefening voor vingeronafhankelijkheid en triller",
+      "summary": "Afwisselend oefenen: mf zeer gematigd, staccato iets sneller, p legato snel."
+    },
+    "p13-variantes-trille-a-f": {
+      "title": "Varianten A–F en vingerwissel-trillers",
+      "summary": "Zes ritmevarianten en vier trilleroefeningen met vingerwisseling."
+    },
+    "p14-echange-doigts-01-02": {
+      "title": "Vingerwisseling (1–2)",
+      "summary": "Twee vingerwisseloefeningen in 12/8 en 6/8 met varianten A–F."
+    },
+    "p14-echange-doigts-03-06": {
+      "title": "Vingerwisseling (3–6)",
+      "summary": "Vier symmetrische 4/4-patronen met varianten in 6/8 en 4/4."
+    },
+    "p15-notes-repetees-01-04": {
+      "title": "Herhaalde tonen (1–4)",
+      "summary": "Vier oefeningen met wisselende vingerzettingen (A–C bij 1–3; A volledig en B–F bij 4)."
+    },
+    "p15-notes-repetees-05-09": {
+      "title": "Herhaalde tonen (5–9)",
+      "summary": "Vijf oefeningen in 6/8, 4/4, 9/8 en 3/4, eindigend met chromatische paren (nr. 9)."
+    },
+    "p57-prep-tierces-1": {
+      "title": "Voorbereiding tertsen — Oef. 1 (Stille noten)",
+      "summary": "Zeer langzaam oefenen met stille noten terwijl de vrije vingers staccato tertsen spelen; vingerzetting a) dan b)."
+    },
+    "p57-prep-tierces-2": {
+      "title": "Voorbereiding tertsen — Oef. 2 (Modéré)",
+      "summary": "Stapsgewijze dubbeltertsen in 4/4 met vingerzetting a) en b)."
+    },
+    "p58-prep-tierces-3ab": {
+      "title": "Voorbereiding tertsen — Oef. 3a–3b (Triolen)",
+      "summary": "Oef. 3a (2/2 kwarttriolen) en 3b (4/4 achtstetriolen) voor gelijktijdige aanslag."
+    },
+    "p58-prep-tierces-4-5": {
+      "title": "Voorbereiding tertsen — Oef. 4–5 (Achtsten & zestienden)",
+      "summary": "Tertsen in achtsten (Oef. 4) en zestienden (Oef. 5); l.h. een octaaf lager."
+    },
+    "p58-prep-tierces-6": {
+      "title": "Voorbereiding tertsen — Oef. 6a–6c (Ritmische patronen)",
+      "summary": "Drie ritmische patronen 6a, 6b, 6c (met etc.) voor alle tertsentoonladders."
+    },
+    "p59-tierces-majeures-dieses": {
+      "title": "Majeur toonladders in tertsen (C, G, D, A, E, B)",
+      "summary": "Zes majeurtoonladders in tertsen (C, G, D, A, E, B) met originele vingerzetting."
+    },
+    "p60-tierces-majeures-bemols": {
+      "title": "Majeur toonladders in tertsen (Ges, Des, As, Es, Bes, F)",
+      "summary": "Zes mol-majeurtoonladders en F-groot in tertsen."
+    },
+    "p61-tierces-mineures-dieses": {
+      "title": "Mineur toonladders in tertsen (a, e, b, fis, cis, gis)",
+      "summary": "Zes harmonische mineurtoonladders in tertsen (a, e, b, fis, cis, gis); let op leidtoon en fisis."
+    },
+    "p62-tierces-mineures-bemols": {
+      "title": "Mineur toonladders in tertsen (es, bes, f, c, g, d)",
+      "summary": "Zes harmonische mineurtoonladders in tertsen (es, bes, f, c, g, d)."
+    },
+    "p63-chromatiques-tierces": {
+      "title": "Chromatische tertsen-toonladders (Oef. 1–2)",
+      "summary": "Chromatische grote (Oef. 1) en kleine tertsen (Oef. 2) met duim- en wijsvingerglijden."
+    },
+    "p63-gammes-quartes": {
+      "title": "Kwartentoonladders (Oef. 3–5)",
+      "summary": "Diatonische (Oef. 3–4) en chromatische kwarten (Oef. 5)."
+    },
+    "p64-sixtes-6-7": {
+      "title": "Sexten — Oef. 6–7 (Vrije val, 2/4)",
+      "summary": "Sexten met ontspannen vrije val van de pols in 2/4."
+    },
+    "p64-sixtes-8-9": {
+      "title": "Sexten — Oef. 8–9 (Gehouden & herhaalde noten)",
+      "summary": "Gehouden en herhaalde sexten (met etc.)."
+    },
+    "p64-sixtes-10": {
+      "title": "Sexten — Oef. 10 (C-groot toonladder)",
+      "summary": "C-groot toonladder in sexten voor beide handen."
+    },
+    "p65-staccato-tierces": {
+      "title": "Staccato dubbelgrepen — Tertsen (Oef. 1–3)",
+      "summary": "Staccato tertsen: langzame polssprong, triolen en snelle pp-achtsten."
+    },
+    "p65-staccato-sixtes": {
+      "title": "Staccato dubbelgrepen — Sexten (Oef. 4–6)",
+      "summary": "Staccato sexten: langzame polssprong, triolen en snelle pp-achtsten."
+    },
+    "p66-staccato-octaves": {
+      "title": "Staccato dubbelgrepen — Octaven (Oef. 7–9)",
+      "summary": "Staccato octaven: l.h. in Oef. 7 twee octaven lager; triolen in Oef. 8–9."
+    },
+    "p66-gammes-octaves": {
+      "title": "Octaventoonladders (Oef. 10–11)",
+      "summary": "Octaventoonladders: C-groot over 2 octaven (Oef. 10) en chromatisch (Oef. 11) met vinger 4 op zwarte toetsen."
+    },
+    "p67-octaves-liees-1": {
+      "title": "Gebonden octaven — Duimvooroefening & Oef. 1",
+      "summary": "Duimglij-vooroefening en Oef. 1 met aangehouden 5e/4e vinger."
+    },
+    "p67-octaves-liees-2": {
+      "title": "Gebonden octaven — Oef. 2 (Modéré)",
+      "summary": "Stapsgewijze gebonden octaven en C-groot octaventoonladder."
+    },
+    "p68-octaves-liees-3": {
+      "title": "Gebonden octaven — Oef. 3 (Chromatisch, Modéré)",
+      "summary": "Chromatische gebonden octaven met soepele 4–5-wissel."
+    },
+    "p68-octaves-liees-4": {
+      "title": "Gebonden octaven — Oef. 4 (Chromatische toonladder)",
+      "summary": "Chromatische toonladder over 2 octaven in gebonden octaven (bas–viool–bas)."
+    },
+    "p72-extension-1": {
+      "title": "Vingerspreiding 1–2 / 5–4 · 4/4 (PDF 72)",
+      "summary": "Oefen de gedrukte spreiding met beide handen en houd de noten en het ritme aan.",
+      "practiceTips": [
+        "Bestudeer elke oefening acht keer, zoals in het voorbeeld op pagina 3."
+      ]
+    },
+    "p76-extension-6-8": {
+      "title": "Vingerspreiding 1–2 / 5–4 · 6/8 (PDF 76)",
+      "summary": "Oefen de gedrukte spreiding met beide handen en houd de noten en het ritme aan."
+    },
+    "p77-extension": {
+      "title": "Vingerspreiding 1–2 / 5–4 · 4/4 (PDF 77)",
+      "summary": "Oefen de gedrukte spreiding met beide handen en houd de noten en het ritme aan."
+    },
+    "p79-extension": {
+      "title": "Vingerspreiding 1–2 / 5–4 · 4/4 (PDF 79)",
+      "summary": "Oefen de gedrukte spreiding met beide handen en houd de noten en het ritme aan."
+    },
+    "p80-extension": {
+      "title": "Vingerspreiding 1–3 / 5–3 · 6/8 (PDF 80)",
+      "summary": "Oefen de gedrukte spreiding met beide handen en houd de noten en het ritme aan."
+    },
+    "p82-extension": {
+      "title": "Vingerspreiding 1–4 / 5–2 · 4/4 (PDF 82)",
+      "summary": "Oefen de gedrukte spreiding met beide handen en houd de noten en het ritme aan."
+    },
+    "p84-extension": {
+      "title": "Vingerspreiding 1–5 / 5–1 · 4/4 (PDF 84)",
+      "summary": "Oefen de gedrukte spreiding met beide handen en houd de noten en het ritme aan."
+    },
+    "p78-extension": {
+      "title": "Vingerspreiding 1–2 / 5–4 · 4/4 (PDF 78)",
+      "summary": "Speel met beide handen een octaaf uit elkaar en houd de slotnoot twee tellen aan."
+    },
+    "p90-rapprochement-24": {
+      "title": "Vingers naar elkaar toe brengen · 24",
+      "summary": "Speel met beide handen een octaaf uit elkaar en houd de slotnoot twee tellen aan."
+    },
+    "p96-extension-32": {
+      "title": "Gevorderde spreidoefeningen · 32",
+      "summary": "Speel met beide handen een octaaf uit elkaar en houd de slotnoot twee tellen aan."
+    },
+    "p96-extension-33": {
+      "title": "Gevorderde spreidoefeningen · 33",
+      "summary": "Speel met beide handen een octaaf uit elkaar en houd de slotnoot twee tellen aan."
+    },
+    "p83-extension-12": {
+      "title": "Vingerspreidingen · 12",
+      "summary": "Speel een octaaf uit elkaar en houd de slotnoot vier tellen aan."
+    },
+    "p86-extension-17": {
+      "title": "Vingerspreidingen · 17",
+      "summary": "Speel een octaaf uit elkaar en houd de slotnoot vier tellen aan."
+    },
+    "p88-rapprochement-21": {
+      "title": "Vingers naar elkaar toe brengen · 21",
+      "summary": "Speel een octaaf uit elkaar en houd de slotnoot vier tellen aan."
+    },
+    "p74-extension-2": {
+      "title": "Vingerspreidingen · 2",
+      "summary": "Speel een octaaf uit elkaar en houd de slotnoot vier tellen aan."
+    },
+    "p73-variations-sight-reading": {
+      "title": "Variaties en van blad spelen",
+      "theoryBlocks": [
+        {
+          "kind": "paragraph",
+          "text": "Herhaal de oefeningen met de afgedrukte varianten nadat je ritme en articulatie hebt bestudeerd. Noem bij de eerste keer de notennamen hardop en wissel daarbij de viool- en bassleutel af."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Oefen vanaf bladzijde 25 de variaties en speel daarna de oorspronkelijke oefening sneller."
+        }
+      ]
+    },
+    "p77-advice-plante": {
+      "title": "Advies van Francis Planté",
+      "theoryBlocks": [
+        {
+          "kind": "paragraph",
+          "text": "Goed pianospel vraagt om een degelijke techniek. De aanslag van de pianist bepaalt de klank, ook als de piano droog en gelijkmatig lijkt te klinken."
+        }
+      ]
+    },
+    "p87-advice-legato": {
+      "title": "Ronde hand en legato",
+      "theoryBlocks": [
+        {
+          "kind": "paragraph",
+          "text": "Houd de hand rond en sla de toets van dichtbij aan. Druk haar helemaal in en til de vinger pas op wanneer de volgende toon klinkt voor een vloeiende legato."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Houd toetsen niet langer ingedrukt dan nodig, zodat klanken niet door elkaar lopen. — H. Parent"
+        }
+      ]
+    },
+    "p89-advice-finger-pads": {
+      "title": "Spelen met de vingertoppen",
+      "theoryBlocks": [
+        {
+          "kind": "paragraph",
+          "text": "Houd de hand ontspannen en soepel boven het klavier, met gebogen vingers. Sla het midden van elke toets aan met de vingertop, niet met de nagel. — Philipp"
+        }
+      ]
+    },
+    "p91-advice-attentive-study": {
+      "title": "Aandachtig oefenen",
+      "theoryBlocks": [
+        {
+          "kind": "paragraph",
+          "text": "Ook eenvoudige techniek vraagt aandacht en concentratie. Mechanische vingeroefeningen zonder opletten zijn tijdverspilling. — Marmontel"
+        }
+      ]
+    },
+    "p93-advice-hand-isolation": {
+      "title": "Handen apart oefenen",
+      "theoryBlocks": [
+        {
+          "kind": "paragraph",
+          "text": "Oefen een moeilijke spreiding of samentrekking met iedere hand apart. Werk aan een gelijkmatige aanslag voor een gelijkmatige klank."
+        }
+      ]
+    },
+    "p95-advice-weak-fingers": {
+      "title": "Zwakkere vingers versterken",
+      "theoryBlocks": [
+        {
+          "kind": "paragraph",
+          "text": "Besteed tijdens het oefenen van techniek steeds extra aandacht aan de zwakkere vingers, de vierde en vijfde, en til ze hoog op. Sla echter nooit op de toetsen: kracht betekent geen harde aanslag. Kneed als het ware het klavier. — Paul Loyonnet"
+        }
+      ]
+    },
+    "p98-advice-difficult-extensions": {
+      "title": "Lastige spreidingen",
+      "theoryBlocks": [
+        {
+          "kind": "paragraph",
+          "text": "Oefen moeilijke spreidingen langzaam en ontspannen. Stop zodra je vermoeidheid merkt."
+        }
+      ]
+    },
+    "p101-advice-light-touch": {
+      "title": "Lichte aanslag",
+      "theoryBlocks": [
+        {
+          "kind": "paragraph",
+          "text": "Sterke vingers horen de toetsen niet als knuppels te raken. Houd de hand vrij en de aanslag zo licht als een veertje."
+        }
+      ]
+    },
+    "p97-extension-34": {
+      "title": "Gevorderde spreidoefeningen · 34",
+      "summary": "Speel een octaaf uit elkaar en houd de slotnoot vier tellen aan."
+    },
+    "p89-rapprochement-22": {
+      "title": "Vingers naar elkaar toe brengen · 22",
+      "summary": "Speel met beide handen een octaaf uit elkaar en houd de slotnoot twee tellen aan."
+    },
+    "p93-rapprochement-28": {
+      "title": "Vingers naar elkaar toe brengen · 28",
+      "summary": "Speel een octaaf uit elkaar en houd de slotnoot vier tellen aan."
+    },
+    "p98-extension-36": {
+      "title": "Gevorderde spreidoefeningen · 36",
+      "summary": "Speel met beide handen een octaaf uit elkaar en houd de slotnoot twee tellen aan."
+    },
+    "p99-extension-37": {
+      "title": "Gevorderde spreidoefeningen · 37",
+      "summary": "Speel met beide handen een octaaf uit elkaar en houd de slotnoot twee tellen aan."
+    },
+    "p71-staccato-legatissimo": {
+      "title": "Staccato · Legatissimo",
+      "summary": "Speel links staccato en daarna rechts legatissimo, met de vingers dicht bij de toetsen.",
+      "practiceTips": [
+        "Laat elke toets los met een snelle, nauwkeurige vingerbeweging en een heel lichte polsbeweging. Houd de arm stil maar soepel.",
+        "Speel iets sneller. Houd de vingers dicht bij de toetsen en glijd soepel en gelijkmatig van noot naar noot, zonder schokken."
+      ]
+    },
+    "p75-extension-3": {
+      "title": "Vingerspreidingen · 3",
+      "summary": "Speel met beide handen een octaaf uit elkaar en houd de slotnoot twee tellen aan."
+    },
+    "p81-extension-9": {
+      "title": "Vingerspreidingen · 9",
+      "summary": "Speel een octaaf uit elkaar en houd de slotnoot vier tellen aan."
+    },
+    "p85-extension-15": {
+      "title": "Vingerspreidingen · 15",
+      "summary": "Speel een octaaf uit elkaar en houd de slotnoot vier tellen aan."
+    },
+    "p86-extension-18": {
+      "title": "Vingerspreidingen · 18",
+      "summary": "Speel een octaaf uit elkaar en houd de slotnoot vier tellen aan."
+    },
+    "p94-rapprochement-30": {
+      "title": "Vingers naar elkaar toe brengen · 30",
+      "summary": "Speel een octaaf uit elkaar en houd de slotnoot vier tellen aan."
+    },
+    "p98-extension-35": {
+      "title": "Gevorderde spreidoefeningen · 35",
+      "summary": "Speel een octaaf uit elkaar en houd de slotnoot vier tellen aan."
+    },
+    "p100-doigts-faibles-38": {
+      "title": "Oefeningen voor zwakkere vingers · 38",
+      "summary": "Speel met beide handen een octaaf uit elkaar en houd de slotnoot twee tellen aan."
+    },
+    "p81-extension-10": {
+      "title": "Vingerspreidingen · 10 (9/8)",
+      "summary": "Speel met de handen een octaaf uit elkaar en groepeer de achtsten per drie."
+    },
+    "p85-extension-16": {
+      "title": "Vingerspreidingen · 16 (6/8)",
+      "summary": "Speel met de handen een octaaf uit elkaar en groepeer de achtsten per drie."
+    },
+    "p88-rapprochement-20": {
+      "title": "Vingers naar elkaar toe brengen · 20 (6/8)",
+      "summary": "Speel met de handen een octaaf uit elkaar en groepeer de achtsten per drie."
+    },
+    "p90-rapprochement-23": {
+      "title": "Vingers naar elkaar toe brengen · 23 (6/8)",
+      "summary": "Speel met de handen een octaaf uit elkaar en groepeer de achtsten per drie."
+    },
+    "p87-extension-19": {
+      "title": "Vingerspreidingen · 19 (9/8)",
+      "summary": "Speel met de handen een octaaf uit elkaar en groepeer de achtsten per drie."
+    },
+    "p91-rapprochement-25": {
+      "title": "Vingers naar elkaar toe brengen · 25 (12/8)",
+      "summary": "Speel met de handen een octaaf uit elkaar en groepeer de achtsten per drie."
+    },
+    "p94-rapprochement-29": {
+      "title": "Vingers naar elkaar toe brengen · 29 (9/8)",
+      "summary": "Speel met de handen een octaaf uit elkaar en groepeer de achtsten per drie."
+    },
+    "p95-rapprochement-31": {
+      "title": "Vingers naar elkaar toe brengen · 31 (4/4)",
+      "summary": "Speel met beide handen een octaaf uit elkaar en houd de slotnoot twee tellen aan."
+    },
+    "p103-alterations-45": {
+      "title": "Voortekens · 45 (2/4)",
+      "summary": "Let binnen elke maat op kruisen en herstellingstekens."
+    },
+    "p103-alterations-44": {
+      "title": "Voortekens · 44 (2/4)",
+      "summary": "Let bij het stijgen en dalen op de plaats van de kruisen."
+    },
+    "p92-rapprochement-26": {
+      "title": "Vingers naar elkaar toe brengen · 26 (6/8)",
+      "summary": "Speel met de handen een octaaf uit elkaar en groepeer de achtsten per drie."
+    },
+    "p92-rapprochement-27": {
+      "title": "Vingers naar elkaar toe brengen · 27 (4/4)",
+      "summary": "Speel een octaaf uit elkaar en houd de slotnoot vier tellen aan."
+    },
+    "p100-doigts-faibles-39": {
+      "title": "Oefeningen voor zwakkere vingers · 39",
+      "summary": "Speel met beide handen een octaaf uit elkaar en houd de slotnoot twee tellen aan."
+    },
+    "p83-extension-13": {
+      "title": "Vingerspreidingen · 13 (6/8)",
+      "summary": "Speel met de handen een octaaf uit elkaar en groepeer de achtsten per drie."
+    },
+    "p102-alterations-42": {
+      "title": "Voortekens · 42 (3/8)",
+      "summary": "Let bij het stijgen en dalen op de plaats van de kruisen."
+    },
+    "p102-alterations-43": {
+      "title": "Voortekens · 43 (9/8)",
+      "summary": "Let binnen elke maat op kruisen en herstellingstekens."
+    },
+    "p101-doigts-faibles-40": {
+      "title": "Oefeningen voor zwakkere vingers · 40",
+      "summary": "Gedrukt fragment van oefening 40; ‘etc.’ geeft weggelaten muziek aan. Voeg geen noten toe."
+    },
+    "p101-doigts-faibles-41": {
+      "title": "Oefeningen voor zwakkere vingers · 41",
+      "summary": "Gedrukt fragment van oefening 41; ‘etc.’ geeft weggelaten muziek aan. Voeg geen noten toe."
+    },
+    "p104-exercice-type": {
+      "title": "Voorbeeldoefening",
+      "summary": "Speel de zestiende noten in groepjes van vier."
+    },
+    "p104-memoire-r01": {
+      "title": "Geheugenoefeningen · PDF 104/1",
+      "summary": "Speel de afgedrukte fragmenten uit het hoofd."
+    },
+    "p104-memoire-r02": {
+      "title": "Geheugenoefeningen · PDF 104/2",
+      "summary": "Speel de afgedrukte fragmenten uit het hoofd."
+    },
+    "p104-memoire-r03": {
+      "title": "Geheugenoefeningen · PDF 104/3",
+      "summary": "Speel de afgedrukte fragmenten uit het hoofd."
+    },
+    "p104-memoire-r04": {
+      "title": "Geheugenoefeningen · PDF 104/4",
+      "summary": "Speel de afgedrukte fragmenten uit het hoofd."
+    },
+    "p104-memoire-r05": {
+      "title": "Geheugenoefeningen · PDF 104/5",
+      "summary": "Speel de afgedrukte fragmenten uit het hoofd."
+    },
+    "p104-memoire-r06": {
+      "title": "Geheugenoefeningen · PDF 104/6",
+      "summary": "Speel de afgedrukte fragmenten uit het hoofd."
+    },
+    "p104-memoire-r07": {
+      "title": "Geheugenoefeningen · PDF 104/7",
+      "summary": "Speel de afgedrukte fragmenten uit het hoofd."
+    },
+    "p104-memoire-r08": {
+      "title": "Geheugenoefeningen · PDF 104/8",
+      "summary": "Speel de afgedrukte fragmenten uit het hoofd."
+    },
+    "p105-memoire-r04": {
+      "title": "Geheugenoefeningen 13",
+      "summary": "Speel de afgedrukte fragmenten uit het hoofd."
+    },
+    "p105-memoire-r01": {
+      "title": "Geheugenoefeningen 10",
+      "summary": "Speel de afgedrukte fragmenten uit het hoofd."
+    },
+    "p105-memoire-r02": {
+      "title": "Geheugenoefeningen 11",
+      "summary": "Speel de afgedrukte fragmenten uit het hoofd."
+    },
+    "p105-memoire-r03": {
+      "title": "Geheugenoefeningen 12",
+      "summary": "Speel de afgedrukte fragmenten uit het hoofd."
+    },
+    "p105-memoire-r05": {
+      "title": "Geheugenoefeningen 14",
+      "summary": "Speel de afgedrukte fragmenten uit het hoofd."
+    },
+    "p105-memoire-r06": {
+      "title": "Geheugenoefeningen 15",
+      "summary": "Speel de afgedrukte fragmenten uit het hoofd."
+    },
+    "p105-memoire-r07": {
+      "title": "Geheugenoefeningen 16",
+      "summary": "Speel de afgedrukte fragmenten uit het hoofd."
+    },
+    "p105-memoire-r08": {
+      "title": "Geheugenoefeningen 17",
+      "summary": "Speel de afgedrukte fragmenten uit het hoofd."
+    },
+    "p105-memoire-r09": {
+      "title": "Geheugenoefeningen 18",
+      "summary": "Speel de afgedrukte fragmenten uit het hoofd."
+    },
+    "p105-memoire-r10": {
+      "title": "Geheugenoefeningen 19",
+      "summary": "Speel de afgedrukte fragmenten uit het hoofd."
+    },
+    "p105-memoire-r11": {
+      "title": "Geheugenoefeningen 20",
+      "summary": "Speel de afgedrukte fragmenten uit het hoofd."
+    },
+    "p69-deplacements-octaves": {
+      "title": "Octaafverplaatsingen",
+      "summary": "Speel de lijn in groepjes van drie en speel daarna het slotakkoord in het genoteerde register."
+    },
+    "p69-deplacements-accords": {
+      "title": "Akkoordverplaatsingen",
+      "summary": "Groepeer de noten per twee en houd de pols soepel wanneer de hand van positie wisselt."
+    },
+    "p70-accords-grandes-mains": {
+      "title": "Akkoorden voor grote handen",
+      "summary": "Speel heel langzaam. Houd de linkerhand twee octaven onder de rechter. Ontspan de arm en bereid tijdens de rust het volgende akkoord voor."
+    },
+    "p70-accords-petites-mains": {
+      "title": "Akkoorden voor kleine handen",
+      "summary": "Laat bij elk akkoord de laagste noot weg. Speel links één octaaf lager dan rechts."
+    },
+    "p70-arpege-septieme-diminuee": {
+      "title": "Arpeggio van verminderd septiemakkoord",
+      "summary": "Speel de achtsten in groepjes van drie. Herhaal de passage en houd de laatste halve noot aan."
+    },
+    "p70-arpege-septieme-diminuee-02": {
+      "title": "Arpeggio van verminderd septiemakkoord · 2",
+      "summary": "Speel de achtsten in groepjes van drie. Herhaal alleen de genoteerde passage één keer."
+    },
+    "p70-arpege-septieme-diminuee-03": {
+      "title": "Arpeggio van verminderd septiemakkoord · 3",
+      "summary": "Speel de achtsten in groepjes van drie. Herhaal alleen de genoteerde passage één keer."
+    },
+    "p70-arpege-septieme-diminuee-04": {
+      "title": "Arpeggio van verminderd septiemakkoord · 4",
+      "summary": "Speel de achtsten in groepjes van drie. Herhaal alleen de genoteerde passage één keer."
+    },
+    "p70-arpeges-mains-separees-01": {
+      "title": "Arpeggio’s met gescheiden handen · 1",
+      "summary": "Oefen beide handen afzonderlijk. Herhaal de zes groepjes van drie noten en houd daarna de laatste halve noot aan."
+    },
+    "p70-arpeges-mains-separees-02": {
+      "title": "Arpeggio’s met gescheiden handen · 2",
+      "summary": "Oefen beide handen afzonderlijk. Speel de achtsten in groepjes van drie. Herhaal alleen de genoteerde passage één keer."
+    },
+    "p70-arpeges-mains-separees-03": {
+      "title": "Arpeggio’s met gescheiden handen · 3",
+      "summary": "Oefen beide handen afzonderlijk. Speel de achtsten in groepjes van drie. Herhaal alleen de genoteerde passage één keer."
+    },
+    "p70-arpeges-mains-separees-04": {
+      "title": "Arpeggio’s met gescheiden handen · 4",
+      "summary": "Oefen beide handen afzonderlijk. Speel de achtsten in groepjes van drie. Herhaal alleen de genoteerde passage één keer."
+    },
+    "p70-arpeges-mains-separees-05": {
+      "title": "Arpeggio’s met gescheiden handen · 5",
+      "summary": "Oefen elke hand afzonderlijk. Ga chromatisch verder zoals aangegeven.",
+      "practiceTips": [
+        "In de tweehandsmodus speelt rechts de eerste doorgang; links speelt de herhaling en slotnoot."
+      ]
+    },
+    "p70-arpeges-mains-separees-06": {
+      "title": "Arpeggio’s met gescheiden handen · 6",
+      "summary": "Oefen elke hand afzonderlijk. Ga chromatisch verder zoals aangegeven.",
+      "practiceTips": [
+        "In de tweehandsmodus speelt rechts de eerste doorgang; links speelt de herhaling en slotnoot."
+      ]
+    },
+    "p73-variation-a": {
+      "title": "Variatie A",
+      "summary": "Speel de afgedrukte noten en het ritme precies zoals genoteerd. Stop bij het gedrukte ‘etc.’.",
+      "practiceTips": [
+        "In de tweehandsmodus speelt rechts de eerste passage en links de tweede."
+      ]
+    },
+    "p73-variation-b": {
+      "title": "Variatie B",
+      "summary": "Speel de afgedrukte noten en het ritme precies zoals genoteerd. Stop bij het gedrukte ‘etc.’.",
+      "practiceTips": [
+        "In de tweehandsmodus speelt rechts de eerste passage en links de tweede."
+      ]
+    },
+    "p73-variation-c": {
+      "title": "Variatie C",
+      "summary": "Speel de afgedrukte noten en het ritme precies zoals genoteerd. Stop bij het gedrukte ‘etc.’.",
+      "practiceTips": [
+        "In de tweehandsmodus speelt rechts de eerste passage en links de tweede."
+      ]
+    },
+    "p74-variation-a": {
+      "title": "Vingerspreidingen · 2 · Variatie A",
+      "summary": "Speel de afgedrukte noten en het ritme precies zoals genoteerd. Stop bij het gedrukte ‘etc.’.",
+      "practiceTips": [
+        "In de tweehandsmodus speelt rechts de eerste passage en links de tweede."
+      ]
+    },
+    "p74-variation-b": {
+      "title": "Vingerspreidingen · 2 · Variatie B",
+      "summary": "Speel de afgedrukte noten en het ritme precies zoals genoteerd. Stop bij het gedrukte ‘etc.’.",
+      "practiceTips": [
+        "In de tweehandsmodus speelt rechts de eerste passage en links de tweede."
+      ]
+    },
+    "p75-variation-a": {
+      "title": "Vingerspreidingen · 3 · Variatie A",
+      "summary": "Speel de afgedrukte noten en het ritme precies zoals genoteerd. Stop bij het gedrukte ‘etc.’.",
+      "practiceTips": [
+        "In de tweehandsmodus speelt rechts de eerste passage en links de tweede."
+      ]
+    },
+    "p75-variation-b": {
+      "title": "Vingerspreidingen · 3 · Variatie B",
+      "summary": "Speel de afgedrukte noten en het ritme precies zoals genoteerd. Stop bij het gedrukte ‘etc.’.",
+      "practiceTips": [
+        "In de tweehandsmodus speelt rechts de eerste passage en links de tweede."
+      ]
+    },
+    "p76-variation-a": {
+      "title": "Vingerspreiding 1–2 / 5–4 · 4/4 (PDF 76) · Variatie A",
+      "summary": "Speel de afgedrukte noten en het ritme precies zoals genoteerd. Stop bij het gedrukte ‘etc.’.",
+      "practiceTips": [
+        "In de tweehandsmodus speelt rechts de eerste passage en links de tweede."
+      ]
+    },
+    "p76-variation-b": {
+      "title": "Vingerspreiding 1–2 / 5–4 · 6/8 (PDF 76) · Variatie B",
+      "summary": "Speel de afgedrukte noten en het ritme precies zoals genoteerd. Stop bij het gedrukte ‘etc.’.",
+      "practiceTips": [
+        "In de tweehandsmodus speelt rechts de eerste passage en links de tweede."
+      ]
+    },
+    "p76-variation-c": {
+      "title": "Vingerspreiding 1–2 / 5–4 · 2/4 (PDF 76) · Variatie C",
+      "summary": "Speel de afgedrukte noten en het ritme precies zoals genoteerd. Stop bij het gedrukte ‘etc.’.",
+      "practiceTips": [
+        "In de tweehandsmodus speelt rechts de eerste passage en links de tweede."
+      ]
+    },
+    "p77-variation-a": {
+      "title": "Vingerspreiding 1–2 / 5–4 · 3/4 (PDF 77) · Variatie A",
+      "summary": "Speel de afgedrukte noten en het ritme precies zoals genoteerd. Stop bij het gedrukte ‘etc.’.",
+      "practiceTips": [
+        "In de tweehandsmodus speelt rechts de eerste passage en links de tweede."
+      ]
+    },
+    "p77-variation-b": {
+      "title": "Vingerspreiding 1–2 / 5–4 · 4/4 (PDF 77) · Variatie B",
+      "summary": "Speel de afgedrukte noten en het ritme precies zoals genoteerd. Stop bij het gedrukte ‘etc.’.",
+      "practiceTips": [
+        "In de tweehandsmodus speelt rechts de eerste passage en links de tweede."
+      ]
+    },
+    "p77-variation-c": {
+      "title": "Vingerspreiding 1–2 / 5–4 · 4/4 (PDF 77) · Variatie C",
+      "summary": "Speel de afgedrukte noten en het ritme precies zoals genoteerd. Stop bij het gedrukte ‘etc.’.",
+      "practiceTips": [
+        "In de tweehandsmodus speelt rechts de eerste passage en links de tweede."
+      ]
+    },
+    "p78-variation-a": {
+      "title": "Vingerspreiding 1–2 / 5–4 · 3/4 (PDF 78) · Variatie A",
+      "summary": "Speel de afgedrukte noten en het ritme precies zoals genoteerd. Stop bij het gedrukte ‘etc.’.",
+      "practiceTips": [
+        "In de tweehandsmodus speelt rechts de eerste passage en links de tweede."
+      ]
+    },
+    "p78-variation-b": {
+      "title": "Vingerspreiding 1–2 / 5–4 · 4/4 (PDF 78) · Variatie B",
+      "summary": "Speel de afgedrukte noten en het ritme precies zoals genoteerd. Stop bij het gedrukte ‘etc.’.",
+      "practiceTips": [
+        "In de tweehandsmodus speelt rechts de eerste passage en links de tweede."
+      ]
+    },
+    "p78-variation-c": {
+      "title": "Vingerspreiding 1–2 / 5–4 · 4/4 (PDF 78) · Variatie C",
+      "summary": "Speel de afgedrukte noten en het ritme precies zoals genoteerd. Stop bij het gedrukte ‘etc.’.",
+      "practiceTips": [
+        "In de tweehandsmodus speelt rechts de eerste passage en links de tweede."
+      ]
+    },
+    "p79-variation-a": {
+      "title": "Vingerspreiding 1–2 / 5–4 · 3/4 (PDF 79) · Variatie A",
+      "summary": "Speel de afgedrukte noten en het ritme precies zoals genoteerd. Stop bij het gedrukte ‘etc.’.",
+      "practiceTips": [
+        "In de tweehandsmodus speelt rechts de eerste passage en links de tweede."
+      ]
+    },
+    "p79-variation-b": {
+      "title": "Vingerspreiding 1–2 / 5–4 · 4/4 (PDF 79) · Variatie B",
+      "summary": "Speel de afgedrukte noten en het ritme precies zoals genoteerd. Stop bij het gedrukte ‘etc.’.",
+      "practiceTips": [
+        "In de tweehandsmodus speelt rechts de eerste passage en links de tweede."
+      ]
+    },
+    "p79-variation-c": {
+      "title": "Vingerspreiding 1–2 / 5–4 · 4/4 (PDF 79) · Variatie C",
+      "summary": "Speel de afgedrukte noten en het ritme precies zoals genoteerd. Stop bij het gedrukte ‘etc.’.",
+      "practiceTips": [
+        "In de tweehandsmodus speelt rechts de eerste passage en links de tweede."
+      ]
+    },
+    "p80-variation-a": {
+      "title": "Vingerspreiding 1–3 / 5–3 · 4/4 (PDF 80) · Variatie A",
+      "summary": "Speel de afgedrukte noten en het ritme precies zoals genoteerd. Stop bij het gedrukte ‘etc.’.",
+      "practiceTips": [
+        "In de tweehandsmodus speelt rechts de eerste passage en links de tweede."
+      ]
+    },
+    "p80-variation-b": {
+      "title": "Vingerspreiding 1–3 / 5–3 · 3/4 (PDF 80) · Variatie B",
+      "summary": "Speel de afgedrukte noten en het ritme precies zoals genoteerd. Stop bij het gedrukte ‘etc.’.",
+      "practiceTips": [
+        "In de tweehandsmodus speelt rechts de eerste passage en links de tweede."
+      ]
+    },
+    "p80-variation-c": {
+      "title": "Vingerspreiding 1–3 / 5–3 · 6/8 (PDF 80) · Variatie C",
+      "summary": "Speel de afgedrukte noten en het ritme precies zoals genoteerd. Stop bij het gedrukte ‘etc.’.",
+      "practiceTips": [
+        "In de tweehandsmodus speelt rechts de eerste passage en links de tweede."
+      ]
+    },
+    "p81-extension-9-variation-a": {
+      "title": "Vingerspreidingen · 9 · 3/4 · Variatie A",
+      "summary": "Speel beide handen tegelijk, een octaaf uit elkaar. Stop bij ‘etc.’."
+    },
+    "p81-extension-9-variation-b": {
+      "title": "Vingerspreidingen · 9 · 4/4 · Variatie B",
+      "summary": "Speel beide handen tegelijk, een octaaf uit elkaar. Stop bij ‘etc.’."
+    },
+    "p81-extension-9-variation-c": {
+      "title": "Vingerspreidingen · 9 · 2/2 · Variatie C",
+      "summary": "Speel beide handen tegelijk, een octaaf uit elkaar. Stop bij ‘etc.’."
+    },
+    "p81-extension-10-variation-a": {
+      "title": "Vingerspreidingen · 10 · 3/4 · Variatie A",
+      "summary": "Speel beide handen tegelijk, een octaaf uit elkaar. Stop bij ‘etc.’."
+    },
+    "p81-extension-10-variation-b": {
+      "title": "Vingerspreidingen · 10 · 9/8 · Variatie B",
+      "summary": "Speel beide handen tegelijk, een octaaf uit elkaar. Stop bij ‘etc.’."
+    },
+    "p81-extension-10-variation-c": {
+      "title": "Vingerspreidingen · 10 · 9/8 · Variatie C",
+      "summary": "Speel beide handen tegelijk, een octaaf uit elkaar. Stop bij ‘etc.’."
+    },
+    "p82-extension-variation-a": {
+      "title": "Vingerspreiding 1–4 / 5–2 · 3/4 · Variatie A",
+      "summary": "Speel beide handen tegelijk, een octaaf uit elkaar. Stop bij ‘etc.’."
+    },
+    "p82-extension-variation-b": {
+      "title": "Vingerspreiding 1–4 / 5–2 · 4/4 · Variatie B",
+      "summary": "Speel beide handen tegelijk, een octaaf uit elkaar. Stop bij ‘etc.’."
+    },
+    "p82-extension-variation-c": {
+      "title": "Vingerspreiding 1–4 / 5–2 · 4/4 · Variatie C",
+      "summary": "Speel beide handen tegelijk, een octaaf uit elkaar. Stop bij ‘etc.’."
+    },
+    "p83-extension-12-variation-a": {
+      "title": "Vingerspreidingen · 12 · 3/4 · Variatie A",
+      "summary": "Speel beide handen tegelijk, een octaaf uit elkaar. Stop bij ‘etc.’."
+    },
+    "p83-extension-12-variation-b": {
+      "title": "Vingerspreidingen · 12 · 4/4 · Variatie B",
+      "summary": "Speel beide handen tegelijk, een octaaf uit elkaar. Stop bij ‘etc.’."
+    },
+    "p83-extension-12-variation-c": {
+      "title": "Vingerspreidingen · 12 · 4/4 · Variatie C",
+      "summary": "Speel beide handen tegelijk, een octaaf uit elkaar. Stop bij ‘etc.’."
+    },
+    "p83-extension-13-variation-a": {
+      "title": "Vingerspreidingen · 13 · 4/4 · Variatie A",
+      "summary": "Speel beide handen tegelijk, een octaaf uit elkaar. Stop bij ‘etc.’."
+    },
+    "p83-extension-13-variation-b": {
+      "title": "Vingerspreidingen · 13 · 3/4 · Variatie B",
+      "summary": "Speel beide handen tegelijk, een octaaf uit elkaar. Stop bij ‘etc.’."
+    },
+    "p83-extension-13-variation-c": {
+      "title": "Vingerspreidingen · 13 · 6/8 · Variatie C",
+      "summary": "Speel beide handen tegelijk, een octaaf uit elkaar. Stop bij ‘etc.’."
+    },
+    "p84-extension-variation-a": {
+      "title": "Vingerspreiding 1–5 / 5–1 · 3/4 · Variatie A",
+      "summary": "Speel beide handen tegelijk, een octaaf uit elkaar. Stop bij ‘etc.’."
+    },
+    "p84-extension-variation-b": {
+      "title": "Vingerspreiding 1–5 / 5–1 · 4/4 · Variatie B",
+      "summary": "Speel beide handen tegelijk, een octaaf uit elkaar. Stop bij ‘etc.’."
+    },
+    "p84-extension-variation-c": {
+      "title": "Vingerspreiding 1–5 / 5–1 · 4/4 · Variatie C",
+      "summary": "Speel beide handen tegelijk, een octaaf uit elkaar. Stop bij ‘etc.’."
+    },
+    "p85-extension-15-variation-a": {
+      "title": "Vingerspreidingen · 15 · 3/4 · Variatie A",
+      "summary": "Speel beide handen tegelijk, een octaaf uit elkaar. Stop bij ‘etc.’."
+    },
+    "p85-extension-15-variation-b": {
+      "title": "Vingerspreidingen · 15 · 4/4 · Variatie B",
+      "summary": "Speel beide handen tegelijk, een octaaf uit elkaar. Stop bij ‘etc.’."
+    },
+    "p85-extension-15-variation-c": {
+      "title": "Vingerspreidingen · 15 · 4/4 · Variatie C",
+      "summary": "Speel beide handen tegelijk, een octaaf uit elkaar. Stop bij ‘etc.’."
+    },
+    "p85-extension-16-variation-a": {
+      "title": "Vingerspreidingen · 16 · 4/4 · Variatie A",
+      "summary": "Speel beide handen tegelijk, een octaaf uit elkaar. Stop bij ‘etc.’."
+    },
+    "p85-extension-16-variation-b": {
+      "title": "Vingerspreidingen · 16 · 6/8 · Variatie B",
+      "summary": "Speel beide handen tegelijk, een octaaf uit elkaar. Stop bij ‘etc.’."
+    },
+    "p85-extension-16-variation-c": {
+      "title": "Vingerspreidingen · 16 · 4/4 · Variatie C",
+      "summary": "Speel beide handen tegelijk, een octaaf uit elkaar. Stop bij ‘etc.’."
+    },
+    "p86-extension-17-variation-a": {
+      "title": "Vingerspreidingen · 17 · 3/4 · Variatie A",
+      "summary": "Speel beide handen tegelijk, een octaaf uit elkaar. Stop bij ‘etc.’."
+    },
+    "p86-extension-17-variation-b": {
+      "title": "Vingerspreidingen · 17 · 4/4 · Variatie B",
+      "summary": "Speel beide handen tegelijk, een octaaf uit elkaar. Stop bij ‘etc.’."
+    },
+    "p86-extension-17-variation-c": {
+      "title": "Vingerspreidingen · 17 · 4/4 · Variatie C",
+      "summary": "Speel beide handen tegelijk, een octaaf uit elkaar. Stop bij ‘etc.’."
+    },
+    "p86-extension-18-variation-a": {
+      "title": "Vingerspreidingen · 18 · 3/4 · Variatie A",
+      "summary": "Speel beide handen tegelijk, een octaaf uit elkaar. Stop bij ‘etc.’."
+    },
+    "p86-extension-18-variation-b": {
+      "title": "Vingerspreidingen · 18 · 4/4 · Variatie B",
+      "summary": "Speel beide handen tegelijk, een octaaf uit elkaar. Stop bij ‘etc.’."
+    },
+    "p86-extension-18-variation-c": {
+      "title": "Vingerspreidingen · 18 · 4/4 · Variatie C",
+      "summary": "Speel beide handen tegelijk, een octaaf uit elkaar. Stop bij ‘etc.’."
+    },
+    "p87-extension-19-variation-a": {
+      "title": "Vingerspreidingen · 19 · 9/8 · Variatie A",
+      "summary": "Speel beide handen tegelijk, een octaaf uit elkaar. Stop bij ‘etc.’."
+    },
+    "p87-extension-19-variation-b": {
+      "title": "Vingerspreidingen · 19 · 9/8 · Variatie B",
+      "summary": "Speel beide handen tegelijk, een octaaf uit elkaar. Stop bij ‘etc.’."
+    },
+    "p87-extension-19-variation-c": {
+      "title": "Vingerspreidingen · 19 · 3/8 · Variatie C",
+      "summary": "Speel beide handen tegelijk, een octaaf uit elkaar. Stop bij ‘etc.’."
+    },
+    "p88-rapprochement-20-variation-a": {
+      "title": "Vingers naar elkaar toe brengen · 20 · 2/4 · Variatie A",
+      "summary": "Speel beide handen tegelijk, een octaaf uit elkaar. Stop bij ‘etc.’."
+    },
+    "p88-rapprochement-20-variation-b": {
+      "title": "Vingers naar elkaar toe brengen · 20 · 6/8 · Variatie B",
+      "summary": "Speel beide handen tegelijk, een octaaf uit elkaar. Stop bij ‘etc.’."
+    },
+    "p88-rapprochement-20-variation-c": {
+      "title": "Vingers naar elkaar toe brengen · 20 · 6/8 · Variatie C",
+      "summary": "Speel beide handen tegelijk, een octaaf uit elkaar. Stop bij ‘etc.’."
+    },
+    "p88-rapprochement-21-variation-a": {
+      "title": "Vingers naar elkaar toe brengen · 21 · 3/4 · Variatie A",
+      "summary": "Speel beide handen tegelijk, een octaaf uit elkaar. Stop bij ‘etc.’."
+    },
+    "p88-rapprochement-21-variation-b": {
+      "title": "Vingers naar elkaar toe brengen · 21 · 4/4 · Variatie B",
+      "summary": "Speel beide handen tegelijk, een octaaf uit elkaar. Stop bij ‘etc.’."
+    },
+    "p88-rapprochement-21-variation-c": {
+      "title": "Vingers naar elkaar toe brengen · 21 · 3/8 · Variatie C",
+      "summary": "Speel beide handen tegelijk, een octaaf uit elkaar. Stop bij ‘etc.’."
+    },
+    "p89-rapprochement-22-variation-a": {
+      "title": "Vingers naar elkaar toe brengen · 22 · 4/4 · Variatie A",
+      "summary": "Speel beide handen tegelijk, een octaaf uit elkaar. Stop bij ‘etc.’."
+    },
+    "p89-rapprochement-22-variation-b": {
+      "title": "Vingers naar elkaar toe brengen · 22 · 4/4 · Variatie B",
+      "summary": "Speel beide handen tegelijk, een octaaf uit elkaar. Stop bij ‘etc.’."
+    },
+    "p89-rapprochement-22-variation-c": {
+      "title": "Vingers naar elkaar toe brengen · 22 · 2/4 · Variatie C",
+      "summary": "Speel beide handen tegelijk, een octaaf uit elkaar. Stop bij ‘etc.’."
+    },
+    "p90-rapprochement-23-variation-a": {
+      "title": "Vingers naar elkaar toe brengen · 23 · 6/8 · Variatie A",
+      "summary": "Speel beide handen tegelijk, een octaaf uit elkaar. Stop bij ‘etc.’."
+    },
+    "p90-rapprochement-23-variation-b": {
+      "title": "Vingers naar elkaar toe brengen · 23 · 3/4 · Variatie B",
+      "summary": "Speel beide handen tegelijk, een octaaf uit elkaar. Stop bij ‘etc.’."
+    },
+    "p90-rapprochement-23-variation-c": {
+      "title": "Vingers naar elkaar toe brengen · 23 · 3/4 · Variatie C",
+      "summary": "Speel beide handen tegelijk, een octaaf uit elkaar. Stop bij ‘etc.’."
+    },
+    "p90-rapprochement-24-variation-a": {
+      "title": "Vingers naar elkaar toe brengen · 24 · 3/4 · Variatie A",
+      "summary": "Speel beide handen tegelijk, een octaaf uit elkaar. Stop bij ‘etc.’."
+    },
+    "p90-rapprochement-24-variation-b": {
+      "title": "Vingers naar elkaar toe brengen · 24 · 4/4 · Variatie B",
+      "summary": "Speel beide handen tegelijk, een octaaf uit elkaar. Stop bij ‘etc.’."
+    },
+    "p90-rapprochement-24-variation-c": {
+      "title": "Vingers naar elkaar toe brengen · 24 · 4/4 · Variatie C",
+      "summary": "Speel beide handen tegelijk, een octaaf uit elkaar. Stop bij ‘etc.’."
+    },
+    "p91-rapprochement-25-variation-a": {
+      "title": "Vingers naar elkaar toe brengen · 25 · 12/8 · Variatie A",
+      "summary": "Speel beide handen tegelijk, een octaaf uit elkaar. Stop bij ‘etc.’."
+    },
+    "p91-rapprochement-25-variation-b": {
+      "title": "Vingers naar elkaar toe brengen · 25 · 12/8 · Variatie B",
+      "summary": "Speel beide handen tegelijk, een octaaf uit elkaar. Stop bij ‘etc.’."
+    },
+    "p93-rapprochement-28-variation-a": {
+      "title": "Vingers naar elkaar toe brengen · 28 · 6/8 · Variatie A",
+      "summary": "Speel beide handen tegelijk, een octaaf uit elkaar. Stop bij ‘etc.’."
+    },
+    "p93-rapprochement-28-variation-b": {
+      "title": "Vingers naar elkaar toe brengen · 28 · 4/4 · Variatie B",
+      "summary": "Speel beide handen tegelijk, een octaaf uit elkaar. Stop bij ‘etc.’."
+    },
+    "p93-rapprochement-28-variation-c": {
+      "title": "Vingers naar elkaar toe brengen · 28 · 4/4 · Variatie C",
+      "summary": "Speel beide handen tegelijk, een octaaf uit elkaar. Stop bij ‘etc.’."
+    },
+    "p92-rapprochement-26-variation-a": {
+      "title": "Vingers naar elkaar toe brengen · 26 · 2/4 · Variatie A",
+      "summary": "Speel beide handen tegelijk, een octaaf uit elkaar. Stop bij ‘etc.’."
+    },
+    "p92-rapprochement-26-variation-b": {
+      "title": "Vingers naar elkaar toe brengen · 26 · 6/8 · Variatie B",
+      "summary": "Speel beide handen tegelijk, een octaaf uit elkaar. Stop bij ‘etc.’."
+    },
+    "p92-rapprochement-26-variation-c": {
+      "title": "Vingers naar elkaar toe brengen · 26 · 6/8 · Variatie C",
+      "summary": "Speel beide handen tegelijk, een octaaf uit elkaar. Stop bij ‘etc.’."
+    },
+    "p92-rapprochement-27-variation-a": {
+      "title": "Vingers naar elkaar toe brengen · 27 · 6/8 · Variatie A",
+      "summary": "Speel beide handen tegelijk, een octaaf uit elkaar. Stop bij ‘etc.’."
+    },
+    "p92-rapprochement-27-variation-b": {
+      "title": "Vingers naar elkaar toe brengen · 27 · 4/4 · Variatie B",
+      "summary": "Speel beide handen tegelijk, een octaaf uit elkaar. Stop bij ‘etc.’."
+    },
+    "p92-rapprochement-27-variation-c": {
+      "title": "Vingers naar elkaar toe brengen · 27 · 3/4 · Variatie C",
+      "summary": "Speel beide handen tegelijk, een octaaf uit elkaar. Stop bij ‘etc.’."
+    },
+    "p92-rapprochement-27-variation-d": {
+      "title": "Vingers naar elkaar toe brengen · 27 · 3/4 · Variatie D",
+      "summary": "Speel beide handen tegelijk, een octaaf uit elkaar. Stop bij ‘etc.’."
+    },
+    "p94-rapprochement-29-variation-a": {
+      "title": "Vingers naar elkaar toe brengen · 29 · 3/4 · Variatie A",
+      "summary": "Speel beide handen tegelijk, een octaaf uit elkaar. Stop bij ‘etc.’."
+    },
+    "p94-rapprochement-29-variation-b": {
+      "title": "Vingers naar elkaar toe brengen · 29 · 9/8 · Variatie B",
+      "summary": "Speel beide handen tegelijk, een octaaf uit elkaar. Stop bij ‘etc.’."
+    },
+    "p94-rapprochement-29-variation-c": {
+      "title": "Vingers naar elkaar toe brengen · 29 · 9/8 · Variatie C",
+      "summary": "Speel beide handen tegelijk, een octaaf uit elkaar. Stop bij ‘etc.’."
+    },
+    "p94-rapprochement-30-variation-a": {
+      "title": "Vingers naar elkaar toe brengen · 30 · 6/8 · Variatie A",
+      "summary": "Speel beide handen tegelijk, een octaaf uit elkaar. Stop bij ‘etc.’."
+    },
+    "p94-rapprochement-30-variation-b": {
+      "title": "Vingers naar elkaar toe brengen · 30 · 4/4 · Variatie B",
+      "summary": "Speel beide handen tegelijk, een octaaf uit elkaar. Stop bij ‘etc.’."
+    },
+    "p94-rapprochement-30-variation-c": {
+      "title": "Vingers naar elkaar toe brengen · 30 · 4/4 · Variatie C",
+      "summary": "Speel beide handen tegelijk, een octaaf uit elkaar. Stop bij ‘etc.’."
+    },
+    "p95-rapprochement-31-variation-a": {
+      "title": "Vingers naar elkaar toe brengen · 31 · 6/8 · Variatie A",
+      "summary": "Speel beide handen tegelijk, een octaaf uit elkaar. Stop bij ‘etc.’."
+    },
+    "p95-rapprochement-31-variation-b": {
+      "title": "Vingers naar elkaar toe brengen · 31 · 4/4 · Variatie B",
+      "summary": "Speel beide handen tegelijk, een octaaf uit elkaar. Stop bij ‘etc.’."
+    },
+    "p95-rapprochement-31-variation-c": {
+      "title": "Vingers naar elkaar toe brengen · 31 · 2/4 · Variatie C",
+      "summary": "Speel beide handen tegelijk, een octaaf uit elkaar. Stop bij ‘etc.’."
+    },
+    "p96-extension-32-variation-b": {
+      "title": "Gevorderde spreidoefeningen · 32 · 4/4 · Variatie B",
+      "summary": "Speel beide handen tegelijk, een octaaf uit elkaar. Stop bij ‘etc.’."
+    },
+    "p96-extension-33-variation-b": {
+      "title": "Gevorderde spreidoefeningen · 33 · 4/4 · Variatie B",
+      "summary": "Speel beide handen tegelijk, een octaaf uit elkaar. Stop bij ‘etc.’."
+    },
+    "p96-extension-32-variation-c": {
+      "title": "Gevorderde spreidoefeningen · 32 · 4/4 · Variatie C",
+      "summary": "Speel beide handen tegelijk, een octaaf uit elkaar. Stop bij ‘etc.’."
+    },
+    "p96-extension-33-variation-c": {
+      "title": "Gevorderde spreidoefeningen · 33 · 2/4 · Variatie C",
+      "summary": "Speel beide handen tegelijk, een octaaf uit elkaar. Stop bij ‘etc.’."
+    },
+    "p96-extension-32-variation-a": {
+      "title": "Gevorderde spreidoefeningen · 32 · 6/8 · Variatie A",
+      "summary": "Speel beide handen tegelijk, een octaaf uit elkaar. Stop bij ‘etc.’."
+    },
+    "p96-extension-33-variation-a": {
+      "title": "Gevorderde spreidoefeningen · 33 · 6/8 · Variatie A",
+      "summary": "Speel beide handen tegelijk, een octaaf uit elkaar. Stop bij ‘etc.’."
+    },
+    "p97-extension-34-variation-a": {
+      "title": "Gevorderde spreidoefeningen · 34 · 4/4 · Variatie A",
+      "summary": "Speel beide handen tegelijk, een octaaf uit elkaar. Stop bij ‘etc.’."
+    },
+    "p97-extension-34-variation-b": {
+      "title": "Gevorderde spreidoefeningen · 34 · 3/4 · Variatie B",
+      "summary": "Speel beide handen tegelijk, een octaaf uit elkaar. Stop bij ‘etc.’."
+    },
+    "p97-extension-34-variation-c": {
+      "title": "Gevorderde spreidoefeningen · 34 · 3/4 · Variatie C",
+      "summary": "Speel beide handen tegelijk, een octaaf uit elkaar. Stop bij ‘etc.’."
+    },
+    "p99-extension-35-variation": {
+      "title": "Gevorderde spreidoefeningen · 35 · 6/8 · Variatie",
+      "summary": "Speel beide handen tegelijk, een octaaf uit elkaar. Stop bij ‘etc.’."
+    },
+    "p99-extension-36-variation": {
+      "title": "Gevorderde spreidoefeningen · 36 · 6/8 · Variatie",
+      "summary": "Speel beide handen tegelijk, een octaaf uit elkaar. Stop bij ‘etc.’."
+    },
+    "p99-extension-37-variation": {
+      "title": "Gevorderde spreidoefeningen · 37 · 6/8 · Variatie",
+      "summary": "Speel beide handen tegelijk, een octaaf uit elkaar. Stop bij ‘etc.’."
+    },
+    "p100-doigts-faibles-38-variation-a": {
+      "title": "Oefeningen voor zwakkere vingers · 38 · 4/4 · Variatie A",
+      "summary": "Speel beide handen tegelijk, een octaaf uit elkaar."
+    },
+    "p100-doigts-faibles-38-variation-b": {
+      "title": "Oefeningen voor zwakkere vingers · 38 · 4/4 · Variatie B",
+      "summary": "Speel beide handen tegelijk, een octaaf uit elkaar."
+    },
+    "p100-doigts-faibles-38-variation-c": {
+      "title": "Oefeningen voor zwakkere vingers · 38 · 4/4 · Variatie C",
+      "summary": "Speel beide handen tegelijk, een octaaf uit elkaar."
+    },
+    "p100-doigts-faibles-39-variation-a": {
+      "title": "Oefeningen voor zwakkere vingers · 39 · 4/4 · Variatie A",
+      "summary": "Speel beide handen tegelijk, een octaaf uit elkaar. Stop bij ‘etc.’."
+    },
+    "p100-doigts-faibles-39-variation-b": {
+      "title": "Oefeningen voor zwakkere vingers · 39 · 4/4 · Variatie B",
+      "summary": "Speel beide handen tegelijk, een octaaf uit elkaar. Stop bij ‘etc.’."
+    },
+    "p05-legato-loure": {
+      "title": "Legato–louré · Studiemethode",
+      "summary": "Legato–louré: verbind de noten en geef elke aanslag een zacht accent.",
+      "practiceTips": [
+        "In de tweehandsmodus speelt rechts de eerste passage en links de tweede."
+      ]
+    },
+    "p03-tenues-main-droite": {
+      "title": "Aangehouden noten — Rechterhand",
+      "summary": "Houd de middelste C met je duim vast terwijl je elk herhaald patroon twee keer speelt.",
+      "practiceTips": [
+        "Speel langzaam en gelijkmatig; gebruik vingers 2–3 of 3–4 voor het bewegende patroon."
+      ]
+    }
+  },
+  "scoreText": {
+    "Main droite": "Rechterhand",
+    "Main gauche": "Linkerhand"
+  }
+}

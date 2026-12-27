@@ -1,0 +1,1713 @@
+{
+  "locale": "fr",
+  "book": {
+    "title": "Le Déliateur",
+    "author": "Ernest Van de Velde",
+    "subtitle": "Cours gradué de technique pianistique",
+    "description": "Cours gradué de technique pianistique — édition révisée en 1963",
+    "levelLabel": "Technique pianistique"
+  },
+  "chapters": {
+    "ch-tenues": {
+      "title": "Notes tenues et exercices préparatoires"
+    },
+    "ch-methode": {
+      "title": "Méthode de travail et articulations"
+    },
+    "ch-gammes": {
+      "title": "Gammes — Tons diésés et enharmoniques",
+      "subtitle": "PDF p. 23–34"
+    },
+    "ch-poignet-pouce": {
+      "title": "Assouplissement du poignet, passage du pouce et rotation",
+      "subtitle": "PDF p. 16–22"
+    },
+    "ch-gammes-suite": {
+      "title": "Gammes — Tons bémolisés, chromatiques et formules",
+      "subtitle": "PDF p. 35–46"
+    },
+    "ch-arpeges": {
+      "title": "Arpèges",
+      "subtitle": "PDF p. 47–56"
+    },
+    "ch-rythme-articulations": {
+      "title": "Rythme, syncopes et articulations",
+      "subtitle": "PDF p. 6–15"
+    },
+    "ch-doubles-notes": {
+      "title": "Doubles notes — Tierces, sixtes et octaves liées",
+      "subtitle": "PDF p. 57–68"
+    },
+    "ch-deplacements-accords": {
+      "title": "Déplacements et accords",
+      "subtitle": "PDF 69–75"
+    },
+    "ch-extensions": {
+      "title": "Extensions des doigts",
+      "subtitle": "PDF 76–87"
+    },
+    "ch-rapprochements": {
+      "title": "Rapprochements des doigts",
+      "subtitle": "PDF 88–95"
+    },
+    "ch-extensions-avancees": {
+      "title": "Extensions avancées",
+      "subtitle": "PDF 96–105"
+    }
+  },
+  "lessons": {
+    "tenues-introduction": {
+      "title": "Notes tenues",
+      "summary": "Maintenir les rondes pour développer l’indépendance des doigts.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Notes tenues et indépendance des doigts"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Les exercices présentés en début d’ouvrage peuvent être travaillés pendant deux ou trois minutes au piano. Les notes tenues ont pour but de rendre les doigts indépendants. Les doigts qui tiennent les rondes doivent rester fixés au fond des touches pendant toute leur durée."
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Écoute et souplesse",
+          "text": "Jouer lentement, avec souplesse, en enfonçant profondément les touches et en écoutant une sonorité ronde et pleine."
+        }
+      ]
+    },
+    "methode-de-travail": {
+      "title": "Méthode de travail",
+      "summary": "Alterner les articulations indiquées; rester souple et ne jamais forcer.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Trois articulations"
+        },
+        {
+          "kind": "list",
+          "ordered": true,
+          "items": [
+            "Legato–louré : lier les notes en marquant doucement chaque attaque.",
+            "Staccato du doigt — notes détachées.",
+            "Legatissimo — notes très liées."
+          ]
+        },
+        {
+          "kind": "paragraph",
+          "text": "Le travail lent doit être exécuté en souplesse, en écoutant la sonorité, sans jamais forcer. Garder les doigts arrondis et légèrement élevés au-dessus du clavier, enfoncer chaque touche profondément sans dureté et maintenir le poignet et le bras parfaitement souples."
+        }
+      ]
+    },
+    "tenues-deux-mains": {
+      "title": "Notes tenues — Les deux mains",
+      "summary": "En 4/4, chaque main tient une ronde pendant quatre temps tout en jouant la note répétée avec ses autres doigts. Garder le doigt de la note tenue enfoncé comme indiqué.",
+      "practiceTips": [
+        "Tenir une ronde dans chaque main pendant quatre temps.",
+        "Après le silence de croche, jouer régulièrement la note répétée avec les autres doigts sans relâcher le doigt qui tient la ronde."
+      ]
+    },
+    "tenues-grandes-mains": {
+      "title": "Notes tenues — Pour les grandes mains seulement",
+      "summary": "Réservé aux grandes mains. Pour chaque main, le pouce tient une ronde pendant que les autres doigts jouent à plusieurs reprises une note à une sixte de la note tenue. Travailler les six mesures imprimées ; « etc. » indique les endroits où le motif est abrégé. Ne jamais forcer l’écartement.",
+      "practiceTips": [
+        "Suivre les notes et les clés imprimées ; la clé change au cours de l’exercice.",
+        "Garder la ronde enfoncée et jouer les répétitions avec douceur, sans tendre la main."
+      ]
+    },
+    "conseils-gammes": {
+      "title": "Méthode de travail des gammes",
+      "summary": "Mémoriser les deux emplacements du pouce dans chaque gamme. Ils déterminent le doigt de départ et l’ordre des groupes de trois et de quatre doigts.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Règles de doigté de cette méthode"
+        },
+        {
+          "kind": "list",
+          "ordered": true,
+          "items": [
+            "Le pouce ne se pose jamais sur une touche noire.",
+            "Lorsque la gamme commence sur une touche blanche, la main droite commence avec le pouce et la main gauche avec le petit doigt. Pour si majeur et si mineur, la main gauche commence avec le 4e doigt afin que le pouce évite le fa dièse.",
+            "Lorsque la gamme commence sur une touche noire, placer la main de sorte que le pouce joue la première touche blanche qui suit.",
+            "Alterner les groupes de trois et de quatre doigts. L’ordre peut être inversé pour éviter les touches noires avec le pouce : main droite 123 1234 123 ou 1234 123 1234 ; main gauche 321 4321 321."
+          ]
+        },
+        {
+          "kind": "paragraph",
+          "text": "Commencer lentement, mains séparées. Jouer très lié, en nuance mp, en enfonçant pleinement les touches et en glissant le pouce avec souplesse. En réunissant les mains, attaquer simultanément les notes correspondantes."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Pour égaliser le son et éviter de prendre appui sur les pouces, travailler par groupes de trois ou quatre notes, comme l’indiquent les exemples de la page imprimée 50."
+        }
+      ]
+    },
+    "rhythm-syncopation": {
+      "title": "Rythme et syncopes",
+      "summary": "Commencez lentement, puis accélérez progressivement. Respectez rigoureusement les rythmes indiqués.",
+      "theoryBlocks": [
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Syncopes",
+          "text": "Accentuez fortement chaque syncope et, surtout, ne vous pressez pas."
+        }
+      ]
+    },
+    "p24-gamme-do-majeur": {
+      "title": "Do majeur",
+      "summary": "Exercices préparatoires (4 fois chaque reprise), gamme à 2 octaves, à la 3ce, à la 10me, à la 6te et cadences."
+    },
+    "p24-gamme-la-mineur": {
+      "title": "La mineur",
+      "summary": "Mineur harmonique (sensible haussée) : exercices préparatoires, gamme à 2 octaves, à la 3ce, à la 10me, à la 6te et cadences. Sensible sol#."
+    },
+    "p25-gamme-sol-majeur": {
+      "title": "Sol majeur",
+      "summary": "Exercices préparatoires (4 fois chaque reprise), gamme à 2 octaves, à la 3ce, à la 10me, à la 6te et cadences."
+    },
+    "p25-gamme-mi-mineur": {
+      "title": "Mi mineur",
+      "summary": "Mineur harmonique (sensible haussée) : exercices préparatoires, gamme à 2 octaves, à la 3ce, à la 10me, à la 6te et cadences. Sensible ré#."
+    },
+    "p26-gamme-re-majeur": {
+      "title": "Ré majeur",
+      "summary": "Exercices préparatoires (4 fois chaque reprise), gamme à 2 octaves, à la 3ce, à la 10me, à la 6te et cadences."
+    },
+    "p26-gamme-si-mineur": {
+      "title": "Si mineur",
+      "summary": "Mineur harmonique (sensible haussée) : exercices préparatoires, gamme à 2 octaves, à la 3ce, à la 10me, à la 6te et cadences. Sensible la# ; la main gauche part du 4e doigt."
+    },
+    "p27-gamme-la-majeur": {
+      "title": "La majeur",
+      "summary": "Exercices préparatoires (4 fois chaque reprise), gamme à 2 octaves, à la 3ce, à la 10me, à la 6te et cadences."
+    },
+    "p27-gamme-fa-diese-mineur": {
+      "title": "Fa# mineur",
+      "summary": "Mineur harmonique (sensible haussée) : exercices préparatoires, gamme à 2 octaves, à la 3ce, à la 10me, à la 6te et cadences. Sensible mi# ; départ sur touches noires."
+    },
+    "p28-gamme-mi-majeur": {
+      "title": "Mi majeur",
+      "summary": "Exercices préparatoires (4 fois chaque reprise), gamme à 2 octaves, à la 3ce, à la 10me, à la 6te et cadences."
+    },
+    "p28-gamme-ut-diese-mineur": {
+      "title": "Ut# mineur",
+      "summary": "Mineur harmonique (sensible haussée) : exercices préparatoires, gamme à 2 octaves, à la 3ce, à la 10me, à la 6te et cadences. Sensible si# ; départ sur touches noires."
+    },
+    "p29-gamme-si-majeur": {
+      "title": "Si majeur (ou Dob majeur)",
+      "summary": "Exercices préparatoires (4 fois chaque reprise), gamme à 2 octaves, à la 3ce, à la 10me, à la 6te et cadences. La main gauche part du 4e doigt. Enharmonique de dob majeur ; cadence PDF p. 30."
+    },
+    "p30-gamme-sol-diese-mineur": {
+      "title": "Sol# mineur (ou Lab mineur)",
+      "summary": "Mineur harmonique (sensible haussée) : exercices préparatoires, gamme à 2 octaves, à la 3ce, à la 10me, à la 6te et cadences. Sensible fa double-dièse (Fx). Enharmonique de lab mineur."
+    },
+    "p31-gamme-sol-bemol-majeur": {
+      "title": "Solb majeur (ou Fa# majeur)",
+      "summary": "Exercices préparatoires (4 fois chaque reprise), gamme à 2 octaves, à la 3ce, à la 10me, à la 6te et cadences. Enharmonique de fa# majeur (6 bémols / 6 dièses) ; cadence PDF p. 32."
+    },
+    "p32-gamme-mi-bemol-mineur": {
+      "title": "Mib mineur (ou Ré# mineur)",
+      "summary": "Mineur harmonique (sensible haussée) : exercices préparatoires, gamme à 2 octaves, à la 3ce, à la 10me, à la 6te et cadences. Sensible ré bécarre (D♮). Enharmonique de ré# mineur."
+    },
+    "p33-gamme-re-bemol-majeur": {
+      "title": "Réb majeur (ou Ut# majeur)",
+      "summary": "Exercices préparatoires (4 fois chaque reprise), gamme à 2 octaves, à la 3ce, à la 10me, à la 6te et cadences. Enharmonique d’ut# majeur (5 bémols / 5 dièses) ; cadence PDF p. 34."
+    },
+    "p34-gamme-si-bemol-mineur": {
+      "title": "Sib mineur (ou La# mineur)",
+      "summary": "Mineur harmonique (sensible haussée) : exercices préparatoires, gamme à 2 octaves, à la 3ce, à la 10me, à la 6te et cadences. Sensible la bécarre (A♮). Enharmonique de la# mineur."
+    },
+    "p16-poignet-decontraction-guide": {
+      "title": "Théorie — Décontraction du poignet",
+      "summary": "Guide en 3 étapes par le poids naturel du bras et conseil de pédale.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Assouplissement du poignet par la décontraction"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Utiliser le poids naturel du bras et de la main pour obtenir une sonorité ronde sans raideur."
+        },
+        {
+          "kind": "list",
+          "ordered": true,
+          "items": [
+            "Soulever le bras, le poignet complètement détendu.",
+            "Laisser tomber le bras et la main par leur propre poids.",
+            "Les doigts ayant enfoncé les touches, le poignet continue sa chute souple sous le clavier."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Travail de la pédale",
+          "text": "Abaisser la pédale lorsque la main se relève pour prolonger le son, et la relâcher exactement lorsque la main frappe l’accord suivant."
+        }
+      ]
+    },
+    "p16-decontraction-1": {
+      "title": "Décontraction — Ex. 1",
+      "summary": "Rondes lentes à 2/2 (Ut–Sol–Ut) en décomposant le poignet en 4 temps."
+    },
+    "p16-decontraction-2-3": {
+      "title": "Décontraction — Ex. 2–3",
+      "summary": "Tierces (2/2) et octaves (4/4) avec indications de pédale."
+    },
+    "p16-decontraction-4": {
+      "title": "Décontraction — Ex. 4 (A)",
+      "summary": "À 2/4 : attaquer la 1re note et enlever la 2e par le poignet. Autres doigtés B, C, D."
+    },
+    "p16-decontraction-5": {
+      "title": "Décontraction — Ex. 5",
+      "summary": "À 2/4 : motifs de 3 notes liées puis staccato (doigtés A/B)."
+    },
+    "p16-decontraction-6": {
+      "title": "Décontraction — Ex. 6 (A)",
+      "summary": "À 2/4 : tierces liées et enlevées. Autre doigté B indiqué en bas de page."
+    },
+    "p17-poignet-rebondissement-guide": {
+      "title": "Théorie — Rebondissement du poignet (Staccato)",
+      "summary": "Guide en 2 étapes pour un staccato élastique et précis.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Assouplissement du poignet par le rebondissement (Staccato)"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Développer une attaque vive et élastique du poignet tout en gardant le bras souple et immobile."
+        },
+        {
+          "kind": "list",
+          "ordered": true,
+          "items": [
+            "Redresser la main presque verticalement au-dessus de la note, l’avant-bras légèrement au-dessus de sa position habituelle.",
+            "Laisser tomber la main d’une détente précise et rapide ; à peine la note frappée, elle rebondit vers sa position de départ."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Vitesse et légèreté",
+          "text": "Commencer très lentement et n’accélérer aux passages Vite/Plus vite que lorsque le poignet rebondit librement (pp leggiero)."
+        }
+      ]
+    },
+    "p17-rebondissement-1": {
+      "title": "Rebondissement — Ex. 1",
+      "summary": "Très lentement à 4/4 : triples croches staccatissimo avec silences."
+    },
+    "p17-rebondissement-2": {
+      "title": "Rebondissement — Ex. 2",
+      "summary": "Groupes de 2/3/4 triples croches accentuées et passage Vite pp leggiero."
+    },
+    "p17-rebondissement-3": {
+      "title": "Rebondissement — Ex. 3",
+      "summary": "Tierces staccatissimo et répétées (1/2/3/5 notes) avec Plus vite pp."
+    },
+    "p17-rebondissement-4": {
+      "title": "Rebondissement — Ex. 4",
+      "summary": "Octaves staccatissimo et répétées (1/2/3/5 notes) avec Plus vite pp."
+    },
+    "p18-passage-pouce-guide": {
+      "title": "Théorie — Le Passage du Pouce",
+      "summary": "Explication illustrée (Ut–Ré–Mi–Fa) du glissement et de la rotation du poignet.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Le Passage du Pouce (Mobilité du poignet)"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Mécanisme fondamental des gammes et arpèges, décomposé en deux temps à travers les positions UT–RÉ–MI–FA."
+        },
+        {
+          "kind": "list",
+          "ordered": true,
+          "items": [
+            "Glissement du pouce sous la main, les doigts et le coude servant de pivots.",
+            "Rotation du poignet, le pouce servant de pivot : au moment où le pouce frappe FA, le poignet se redresse vivement pour préparer le 2e doigt sur SOL."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Passage sous le 3e et le 4e doigt",
+          "text": "Le mouvement analysé pour le passage sous le 3e doigt est exactement le même pour le 4e doigt."
+        }
+      ]
+    },
+    "p19-glissement-3doigts-1": {
+      "title": "Glissement du pouce (3 doigts) — Ex. 1",
+      "summary": "Tenir Ut#–Ré# pendant que le pouce joue staccatissimo sur 4 mesures répétées."
+    },
+    "p19-glissement-3doigts-2-7": {
+      "title": "Glissement du pouce (3 doigts) — Ex. 2–7",
+      "summary": "Tenues à 3/4 sur touches noires et blanches ; répéter 2 ou 3 fois."
+    },
+    "p19-glissement-3doigts-8": {
+      "title": "Glissement du pouce (3 doigts) — Ex. 8",
+      "summary": "Triolets de croches à 3/4 passant d’Ut#–Ré# aux touches blanches."
+    },
+    "p19-glissement-3doigts-9": {
+      "title": "Glissement du pouce (3 doigts) — Ex. 9",
+      "summary": "Triolets de croches à 3/4 passant aux touches bémolisées Réb–Mib."
+    },
+    "p19-glissement-variantes-8-9": {
+      "title": "Variantes pour les Nos 8 et 9",
+      "summary": "Doubles croches répétées à 2/4 pour automatiser le glissement."
+    },
+    "p20-glissement-4doigts-1-4": {
+      "title": "Glissement du pouce (4 doigts) — Ex. 1–4",
+      "summary": "Trois notes tenues à 3/4 (de 3 dièses à 3 bémols) ; répéter 2 ou 3 fois."
+    },
+    "p20-glissement-4doigts-5": {
+      "title": "Glissement du pouce (4 doigts) — Ex. 5",
+      "summary": "Doubles croches à 3/4 passant de 3 dièses à 1 dièse."
+    },
+    "p20-glissement-4doigts-6": {
+      "title": "Glissement du pouce (4 doigts) — Ex. 6",
+      "summary": "Doubles croches à 3/4 passant des touches blanches à 1 puis 3 bémols."
+    },
+    "p21-glissement-4doigts-7-8": {
+      "title": "Glissement du pouce (4 doigts) — Ex. 7–8",
+      "summary": "Doubles croches à 2/4 avec reprises de 3, 3 et 2 fois."
+    },
+    "p21-rotation-poignet-1-3": {
+      "title": "Rotation du poignet — Ex. 1–3",
+      "summary": "Pouce tenu à 3/4 et notes staccatissimo par rotation au-dessus du pouce."
+    },
+    "p21-rotation-poignet-4": {
+      "title": "Rotation du poignet — Ex. 4",
+      "summary": "Croches à 3/4 autour du pouce avec reprises de 2 fois."
+    },
+    "p21-rotation-poignet-5": {
+      "title": "Rotation du poignet — Ex. 5",
+      "summary": "Doubles croches à 4/4 avec la 1re mesure répétée 2 fois."
+    },
+    "p22-recap-1": {
+      "title": "Récapitulation — Ex. 1 (A, Legato)",
+      "summary": "Étude legato à 4/4 aux deux mains (octaves). Variantes B/C avec « etc. » non développées."
+    },
+    "p22-recap-2": {
+      "title": "Récapitulation — Ex. 2 (A)",
+      "summary": "4 grandes mesures imprimées (10/4, 12/4, 10/4, 12/4). Variantes B–E avec « etc. »."
+    },
+    "p22-recap-3": {
+      "title": "Récapitulation — Ex. 3 (A)",
+      "summary": "12/8 en clé de fa (M.G. imprimée, M.D. +8va) ; 1re mesure 4 fois. Variante B « etc. »."
+    },
+    "p22-recap-4": {
+      "title": "Récapitulation — Ex. 4",
+      "summary": "16 mesures en doubles croches à 2/4, aux deux mains."
+    },
+    "p22-recap-5": {
+      "title": "Récapitulation — Ex. 5",
+      "summary": "8 mesures à 2/4 en clé de fa (M.G. imprimée, M.D. +8va)."
+    },
+    "p35-gamme-la-bemol-majeur": {
+      "title": "Lab majeur",
+      "summary": "Exercices préparatoires (4 fois chaque reprise), gamme à 2 octaves, à la 3ce, à la 10me, à la 6te et cadences. 4 bémols ; cadence PDF p. 36."
+    },
+    "p36-gamme-fa-mineur": {
+      "title": "Fa mineur",
+      "summary": "Mineur harmonique (sensible haussée) : exercices préparatoires, gamme à 2 octaves, 3ce, 10me, 6te et cadences. Sensible mi bécarre (E♮)."
+    },
+    "p37-gamme-mi-bemol-majeur": {
+      "title": "Mib majeur",
+      "summary": "Exercices préparatoires (4 fois chaque reprise), gamme à 2 octaves, à la 3ce, à la 10me, à la 6te et cadences. 3 bémols ; cadence PDF p. 38."
+    },
+    "p38-gamme-ut-mineur": {
+      "title": "Ut mineur",
+      "summary": "Mineur harmonique (sensible haussée) : exercices préparatoires, gamme à 2 octaves, 3ce, 10me, 6te et cadences. Sensible si bécarre (B♮)."
+    },
+    "p39-gamme-si-bemol-majeur": {
+      "title": "Sib majeur",
+      "summary": "Exercices préparatoires (4 fois chaque reprise), gamme à 2 octaves, à la 3ce, à la 10me, à la 6te et cadences. 2 bémols ; cadence PDF p. 40."
+    },
+    "p40-gamme-sol-mineur": {
+      "title": "Sol mineur",
+      "summary": "Mineur harmonique (sensible haussée) : exercices préparatoires, gamme à 2 octaves, 3ce, 10me, 6te et cadences. Sensible fa#."
+    },
+    "p41-gamme-fa-majeur": {
+      "title": "Fa majeur",
+      "summary": "Exercices préparatoires (4 fois chaque reprise), gamme à 2 octaves, à la 3ce, à la 10me, à la 6te et cadences. 1 bémol ; M.D. 1-2-3-4-1 ; cadence PDF p. 42."
+    },
+    "p42-gamme-re-mineur": {
+      "title": "Ré mineur",
+      "summary": "Mineur harmonique (sensible haussée) : exercices préparatoires, gamme à 2 octaves, 3ce, 10me, 6te et cadences. Sensible do#."
+    },
+    "p43-formules-contraire": {
+      "title": "Formule de gamme n° 1 — Mouvement contraire",
+      "summary": "Mouvement contraire à l’octave, puis courts incipits « etc. » à la 3ce et à la 6te (8va). À étudier dans tous les tons."
+    },
+    "p43-formules-2-octaves": {
+      "title": "Formule de gamme n° 2 — Deux octaves (2/4)",
+      "summary": "Gamme de Do majeur sur deux octaves en mouvement semblable (M.G. une octave au-dessous), 2/4 croches avec tenutos."
+    },
+    "p43-formules-3-octaves": {
+      "title": "Formule de gamme n° 3 — Trois octaves (6/8)",
+      "summary": "Gamme de Do majeur sur trois octaves en mouvement semblable, 6/8 croches."
+    },
+    "p43-formules-4-octaves": {
+      "title": "Formule de gamme n° 4 — Quatre octaves (2/4)",
+      "summary": "Gamme de Do majeur sur quatre octaves en mouvement semblable, 2/4 doubles croches (passage 8va)."
+    },
+    "p44-gammes-fusees": {
+      "title": "Gammes fusées (n° 5–7)",
+      "summary": "Gammes fusées à 1 et 2 octaves en traits de triples croches ; le n° 7 travaille trois doigtés finaux (1, 2, 3)."
+    },
+    "p44-preparation-chromatique": {
+      "title": "Préparation aux gammes chromatiques (A–F)",
+      "summary": "Six courts exercices répétés (A–F) préparant les deux doigtés principaux de la gamme chromatique (doigté a noté)."
+    },
+    "p45-chromatique-unisson": {
+      "title": "Gamme chromatique n° 1 — À l’octave",
+      "summary": "Gamme chromatique sur deux octaves en 6/8, mains à l’octave (doigté a)."
+    },
+    "p45-chromatique-10me-maj": {
+      "title": "Gamme chromatique n° 2 — À la 10me majeure",
+      "summary": "Gamme chromatique à la 10me majeure (M.D. Mi4, M.G. Do3)."
+    },
+    "p45-chromatique-10me-min": {
+      "title": "Gamme chromatique n° 3 — À la 10me mineure",
+      "summary": "Gamme chromatique à la 10me mineure (M.D. Mib4, M.G. Do3)."
+    },
+    "p46-chromatique-6te-maj": {
+      "title": "Gamme chromatique n° 4 — À la 6te majeure (Do4 / Mi3)",
+      "summary": "Gamme chromatique intitulée « 6te majeure » (imprimée par renversement de 3ce maj. : M.D. Do4, M.G. Mi3)."
+    },
+    "p46-chromatique-6te-min": {
+      "title": "Gamme chromatique n° 5 — À la 6te mineure (Do4 / Mib3)",
+      "summary": "Gamme chromatique intitulée « 6te mineure » (imprimée par renversement de 3ce min. : M.D. Do4, M.G. Mib3)."
+    },
+    "p46-chromatique-contraire": {
+      "title": "Gamme chromatique n° 6 — Mouvement contraire",
+      "summary": "Gamme chromatique par mouvement contraire sur deux octaves à partir de l’unisson Do4."
+    },
+    "p47-arpeges-prep-1": {
+      "title": "Arpèges — Exercice préparatoire n° 1",
+      "summary": "Le mouvement du passage du pouce est le même que pour les gammes, mais plus amplifié (Mi maj. / Do maj., 3/4)."
+    },
+    "p47-arpeges-prep-2": {
+      "title": "Arpèges — Exercice préparatoire n° 2",
+      "summary": "Pour les grandes mains seulement — exercer chaque main séparément (3/4)."
+    },
+    "p47-arpeges-prep-3": {
+      "title": "Arpèges — Exercice préparatoire n° 3",
+      "summary": "Lent (3/4, contrastes f/mp) puis Plus vite (4/4, 2 fois)."
+    },
+    "p48-arpeges-prep-4": {
+      "title": "Arpèges — Exercice préparatoire n° 4",
+      "summary": "Passage du pouce en Sol majeur et Mib majeur (Lent 3/4 puis Modéré 4/4)."
+    },
+    "p48-arpeges-prep-5": {
+      "title": "Arpèges — Exercice préparatoire n° 5",
+      "summary": "Séquence en croches régulières en Ut majeur (4/4)."
+    },
+    "p48-arpeges-prep-6": {
+      "title": "Arpèges — Exercice préparatoire n° 6",
+      "summary": "Arpèges brisés ascendants et descendants en Ut majeur (2 systèmes)."
+    },
+    "p49-arpeges-speciaux-1": {
+      "title": "Exercice spécial n° 1 (État fondamental)",
+      "summary": "À appliquer sur chaque arpège : Lent (3/4), Très modéré (3/4), Assez vif (4/4). À mains ensemble, la m.g. joue une octave plus bas."
+    },
+    "p49-arpeges-speciaux-2": {
+      "title": "Exercice spécial n° 2 (État fondamental)",
+      "summary": "À appliquer sur chaque arpège : Lent (3/4), Très modéré (3/4), Assez vif (4/4). À mains ensemble, la m.g. joue une octave plus bas."
+    },
+    "p49-arpeges-speciaux-3": {
+      "title": "Exercice spécial n° 3 (1er renversement)",
+      "summary": "À appliquer sur chaque arpège : Lent (3/4), Très modéré (3/4), Assez vif (4/4). À mains ensemble, la m.g. joue une octave plus bas."
+    },
+    "p50-arpeges-speciaux-4": {
+      "title": "Exercice spécial n° 4 (1er renversement)",
+      "summary": "À appliquer sur chaque arpège : Lent (3/4), Très modéré (3/4), Assez vif (4/4). À mains ensemble, la m.g. joue une octave plus bas."
+    },
+    "p50-arpeges-speciaux-5": {
+      "title": "Exercice spécial n° 5 (2e renversement)",
+      "summary": "À appliquer sur chaque arpège : Lent (3/4), Très modéré (3/4), Assez vif (4/4). À mains ensemble, la m.g. joue une octave plus bas."
+    },
+    "p50-arpeges-speciaux-6": {
+      "title": "Exercice spécial n° 6 (2e renversement)",
+      "summary": "À appliquer sur chaque arpège : Lent (3/4), Très modéré (3/4), Assez vif (4/4). À mains ensemble, la m.g. joue une octave plus bas."
+    },
+    "p51-arpeges-regles-doigtes": {
+      "title": "Théorie — Règles générales de doigtés des arpèges",
+      "summary": "Règles de placement du pouce aux deux mains pour le Tableau des Arpèges.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Règles générales de doigtés"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Pour les arpèges majeurs et mineurs, Le Déliateur énonce deux règles essentielles :"
+        },
+        {
+          "kind": "list",
+          "ordered": true,
+          "items": [
+            "À la main droite, mettre le pouce (1) sur la 1re touche blanche qui se présente.",
+            "À la main gauche, mettre le pouce (1) sur la dernière touche blanche (sur la 1re s’il n’y en a qu’une)."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Conseil de lecture",
+          "text": "Dans les tableaux, la main gauche joue une octave au-dessous de la portée écrite en clé de Sol."
+        }
+      ]
+    },
+    "p51-tableau-majeurs-fond": {
+      "title": "Tableau des Arpèges — Majeurs (État fondamental)",
+      "summary": "Les 12 tons majeurs sur 2 octaves (m.g. une octave au-dessous)."
+    },
+    "p51-tableau-majeurs-1er": {
+      "title": "Tableau des Arpèges — Majeurs (1er renversement)",
+      "summary": "Les 12 tons majeurs sur 2 octaves (m.g. une octave au-dessous)."
+    },
+    "p51-tableau-majeurs-2e": {
+      "title": "Tableau des Arpèges — Majeurs (2e renversement)",
+      "summary": "Les 12 tons majeurs sur 2 octaves (m.g. une octave au-dessous)."
+    },
+    "p52-tableau-mineurs-fond": {
+      "title": "Tableau des Arpèges — Mineurs (État fondamental)",
+      "summary": "Les 12 tons mineurs sur 2 octaves (m.g. une octave au-dessous)."
+    },
+    "p52-tableau-mineurs-1er": {
+      "title": "Tableau des Arpèges — Mineurs (1er renversement)",
+      "summary": "Les 12 tons mineurs sur 2 octaves (m.g. une octave au-dessous)."
+    },
+    "p52-tableau-mineurs-2e": {
+      "title": "Tableau des Arpèges — Mineurs (2e renversement)",
+      "summary": "Les 12 tons mineurs sur 2 octaves (m.g. une octave au-dessous)."
+    },
+    "p53-arp7-prep-1-fond": {
+      "title": "Arpèges de 7e de dominante — I (État fondamental)",
+      "summary": "Très lentement, mains séparées sur Sol7 (6/8) : notes tenues pour maîtriser le passage du pouce."
+    },
+    "p53-arp7-prep-1-1er": {
+      "title": "Arpèges de 7e de dominante — I (1er renversement)",
+      "summary": "Très lentement, mains séparées sur Sol7 (6/8) : notes tenues pour maîtriser le passage du pouce."
+    },
+    "p54-arp7-prep-1-2e": {
+      "title": "Arpèges de 7e de dominante — I (2e renversement)",
+      "summary": "Très lentement, mains séparées sur Sol7 (6/8) : notes tenues pour maîtriser le passage du pouce."
+    },
+    "p54-arp7-prep-1-3e": {
+      "title": "Arpèges de 7e de dominante — I (3e renversement)",
+      "summary": "Très lentement, mains séparées sur Sol7 (6/8) : notes tenues pour maîtriser le passage du pouce."
+    },
+    "p54-arp7-prep-2-vite": {
+      "title": "Arpèges de 7e de dominante — II (Vite, mains ensemble)",
+      "summary": "Vite (2/4, mains ensemble) : 2 fois chaque mesure sur les 4 positions de Sol7."
+    },
+    "p55-tableau-arp7-dieses": {
+      "title": "Tableau des Arpèges de 7e de dom. — Tons diésés",
+      "summary": "Ut (G7), Sol (D7), Ré (A7), La (E7), Mi (B7), Si/Dob (F#7) : état fondamental sur 3 octaves et début des renversements 1 à 3 (etc.)."
+    },
+    "p56-tableau-arp7-bemols": {
+      "title": "Tableau des Arpèges de 7e de dom. — Tons bémols",
+      "summary": "Solb/Fa# (Db7), Réb/Ut# (Ab7), Lab (Eb7), Mib (Bb7), Sib (F7), Fa (C7) : exécution identique dans le mode mineur."
+    },
+    "p06-rythme-01-06": {
+      "title": "Exercices de rythme (1–6)",
+      "summary": "Six formules rythmiques à 4/4 (croches pointées/doubles) ; indications « etc. » conservées, jouées en octaves parallèles."
+    },
+    "p06-rythme-07-12": {
+      "title": "Exercices de rythme (7–12)",
+      "summary": "Six formules à 2/4 et 4/4 avec combinaisons de croches, doubles et arpèges ; indications « etc. » conservées."
+    },
+    "p07-mesures-composees-13-19": {
+      "title": "Mesures composées (13–19)",
+      "summary": "Sept exercices en 6/8, 9/8 et 12/8 (double numérisation PDF p. 9). Étudier lentement d’abord."
+    },
+    "p07-syncopes-20-23": {
+      "title": "Syncopes (20–23)",
+      "summary": "Quatre études de syncopes à 3/4, 4/4 et 6/8. Accentuer fortement chaque syncope sans presser."
+    },
+    "p08-articulations-01-07": {
+      "title": "Exercices d’articulations (1–7)",
+      "summary": "Système Chopin–Van de Velde (Mi–Fa#–Sol#–La#–Si) opposant Legatissimo et Staccato (double PDF p. 10)."
+    },
+    "p08-legato-staccato-08-11": {
+      "title": "Legato–Staccato (8–11)",
+      "summary": "Quatre études en mi majeur à 4/4 et 12/8 mêlant liés, piqués et accents ; mesures « % » développées."
+    },
+    "p11-articulations-12-15": {
+      "title": "Exercices d’articulations suite (12–15)",
+      "summary": "Suite en ut majeur avec formules répétées à 12/8 et traits de doubles croches lié/piqué."
+    },
+    "p12-trille-01-06": {
+      "title": "Préparation au trille (1–6)",
+      "summary": "Six exercices à deux voix avec tenue fixe et doigts mobiles (« etc. » conservé pour 4–6)."
+    },
+    "p12-trille-07": {
+      "title": "Préparation au trille (7)",
+      "summary": "Étude complète en doubles croches avec broderies chromatiques ascendantes et descendantes en ut majeur."
+    },
+    "p13-exercice-type-trille": {
+      "title": "Exercice-type (délier les doigts et trille)",
+      "summary": "À étudier alternativement : mf très modéré, staccato un peu plus vite, p et legato vite."
+    },
+    "p13-variantes-trille-a-f": {
+      "title": "Variantes A–F et changements de doigts",
+      "summary": "Six variantes rythmiques (double pointé, 3/4, syncopé, triolets) et quatre exercices de trilles avec changements de doigts."
+    },
+    "p14-echange-doigts-01-02": {
+      "title": "Échange de doigts (1–2)",
+      "summary": "Deux exercices à 12/8 et 6/8 suivis des variantes rythmiques A–F."
+    },
+    "p14-echange-doigts-03-06": {
+      "title": "Échange de doigts (3–6)",
+      "summary": "Quatre exercices symétriques à 4/4 avec variantes à 6/8 et 4/4 (« etc. » conservé)."
+    },
+    "p15-notes-repetees-01-04": {
+      "title": "Notes répétées (1–4)",
+      "summary": "Quatre exercices de notes répétées avec doigtés multiples (A–C sur 1–3 ; Doigté A complet et guides B–F sur 4)."
+    },
+    "p15-notes-repetees-05-09": {
+      "title": "Notes répétées (5–9)",
+      "summary": "Cinq exercices à 6/8, 4/4, 9/8 et 3/4, conclus par des paires chromatiques liées (n° 9)."
+    },
+    "p57-prep-tierces-1": {
+      "title": "Préparation aux tierces — Ex. 1 (Notes muettes)",
+      "summary": "Travail très lent : notes muettes tenues pendant que les autres doigts frappent les tierces staccato ; doigté a) puis b)."
+    },
+    "p57-prep-tierces-2": {
+      "title": "Préparation aux tierces — Ex. 2 (Modéré)",
+      "summary": "Tierces conjointes à 4/4, travailler avec égalité selon les doigtés a) puis b)."
+    },
+    "p58-prep-tierces-3ab": {
+      "title": "Préparation aux tierces — Ex. 3a–3b (Triolets)",
+      "summary": "Ex. 3a (2/2 triolets de noires) et 3b (4/4 triolets de croches) pour l’attaque simultanée."
+    },
+    "p58-prep-tierces-4-5": {
+      "title": "Préparation aux tierces — Ex. 4–5 (Croches & doubles croches)",
+      "summary": "Tierces ascendantes et descendantes en croches (Ex. 4) et doubles croches (Ex. 5) ; m.g. à l’octave inférieure."
+    },
+    "p58-prep-tierces-6": {
+      "title": "Préparation aux tierces — Ex. 6a–6c (Rythmes)",
+      "summary": "Trois formules rythmiques 6a, 6b, 6c (imprimées avec etc.) à appliquer sur toutes les gammes en tierces."
+    },
+    "p59-tierces-majeures-dieses": {
+      "title": "Gammes majeures en tierces (Do, Sol, Ré, La, Mi, Si)",
+      "summary": "Six gammes majeures en tierces (Do, Sol, Ré, La, Mi, Si) avec doigtés imprimés et variantes pour Mi et Si."
+    },
+    "p60-tierces-majeures-bemols": {
+      "title": "Gammes majeures en tierces (Solb, Réb, Lab, Mib, Sib, Fa)",
+      "summary": "Six gammes majeures avec bémols (Solb, Réb, Lab, Mib, Sib, Fa) et doigtés complets."
+    },
+    "p61-tierces-mineures-dieses": {
+      "title": "Gammes mineures en tierces (La, Mi, Si, Fa#, Do#, Sol#)",
+      "summary": "Six gammes mineures harmoniques en tierces (La, Mi, Si, Fa#, Do#, Sol#) ; attention à la sensible et au Fx."
+    },
+    "p62-tierces-mineures-bemols": {
+      "title": "Gammes mineures en tierces (Mib, Sib, Fa, Do, Sol, Ré)",
+      "summary": "Six gammes mineures harmoniques en tierces (Mib, Sib, Fa, Do, Sol, Ré) ; attention aux altérations de la sensible."
+    },
+    "p63-chromatiques-tierces": {
+      "title": "Gammes chromatiques en tierces (Ex. 1–2)",
+      "summary": "Tierces chromatiques majeures (Ex. 1) et mineures (Ex. 2) avec glissement du pouce et de l’index."
+    },
+    "p63-gammes-quartes": {
+      "title": "Gammes en quartes (Ex. 3–5)",
+      "summary": "Gammes diatoniques (Ex. 3–4) et chromatique (Ex. 5) en quartes."
+    },
+    "p64-sixtes-6-7": {
+      "title": "Sixtes — Ex. 6–7 (Chute libre, 2/4)",
+      "summary": "Sixtes jouées en chute libre du poignet à 2/4 (très lent puis lent)."
+    },
+    "p64-sixtes-8-9": {
+      "title": "Sixtes — Ex. 8–9 (Tenues et répétitions)",
+      "summary": "Exercices de sixtes tenues et répétées (imprimés avec etc.)."
+    },
+    "p64-sixtes-10": {
+      "title": "Sixtes — Ex. 10 (Gamme de Do majeur)",
+      "summary": "Gamme de Do majeur en sixtes aux deux mains."
+    },
+    "p65-staccato-tierces": {
+      "title": "Doubles notes en staccato — Tierces (Ex. 1–3)",
+      "summary": "Tierces staccato : rebondissement du poignet (triples croches), triolets modérés et croches très vives (pp)."
+    },
+    "p65-staccato-sixtes": {
+      "title": "Doubles notes en staccato — Sixtes (Ex. 4–6)",
+      "summary": "Sixtes staccato : rebondissement du poignet (triples croches), triolets modérés et croches très vives (pp)."
+    },
+    "p66-staccato-octaves": {
+      "title": "Doubles notes en staccato — Octaves (Ex. 7–9)",
+      "summary": "Octaves staccato : m.g. 2 octaves au-dessous à l’ex. 7 ; triolets aux ex. 8–9."
+    },
+    "p66-gammes-octaves": {
+      "title": "Gammes en octaves (Ex. 10–11)",
+      "summary": "Gammes en octaves : Do majeur sur 2 octaves (Ex. 10) et chromatique (Ex. 11) avec le 4e doigt sur touches noires."
+    },
+    "p67-octaves-liees-1": {
+      "title": "Octaves liées — Exercice du pouce et Ex. 1",
+      "summary": "Préparation au glissement du pouce et Ex. 1 (5e/4e tenus, pouce staccato)."
+    },
+    "p67-octaves-liees-2": {
+      "title": "Octaves liées — Ex. 2 (Modéré)",
+      "summary": "Octaves liées par degrés conjoints et gamme de Do majeur en octaves liées."
+    },
+    "p68-octaves-liees-3": {
+      "title": "Octaves liées — Ex. 3 (Chromatique, Modéré)",
+      "summary": "Octaves liées chromatiques, passage fluide des 4e et 5e doigts."
+    },
+    "p68-octaves-liees-4": {
+      "title": "Octaves liées — Ex. 4 (Gamme chromatique)",
+      "summary": "Gamme chromatique sur 2 octaves en octaves liées (changements de clés Fa–Sol–Fa)."
+    },
+    "p72-extension-1": {
+      "title": "Extension 1–2 / 5–4 · 4/4 (PDF 72)",
+      "summary": "Travaillez à deux mains la figure imprimée, en respectant les notes et le rythme.",
+      "practiceTips": [
+        "Étudiez chaque exercice huit fois, comme dans l’exemple de la page 3."
+      ]
+    },
+    "p76-extension-6-8": {
+      "title": "Extension 1–2 / 5–4 · 6/8 (PDF 76)",
+      "summary": "Travaillez à deux mains la figure imprimée, en respectant les notes et le rythme."
+    },
+    "p77-extension": {
+      "title": "Extension 1–2 / 5–4 · 4/4 (PDF 77)",
+      "summary": "Travaillez à deux mains la figure imprimée, en respectant les notes et le rythme."
+    },
+    "p79-extension": {
+      "title": "Extension 1–2 / 5–4 · 4/4 (PDF 79)",
+      "summary": "Travaillez à deux mains la figure imprimée, en respectant les notes et le rythme."
+    },
+    "p80-extension": {
+      "title": "Extension 1–3 / 5–3 · 6/8 (PDF 80)",
+      "summary": "Travaillez à deux mains la figure imprimée, en respectant les notes et le rythme."
+    },
+    "p82-extension": {
+      "title": "Extension 1–4 / 5–2 · 4/4 (PDF 82)",
+      "summary": "Travaillez à deux mains la figure imprimée, en respectant les notes et le rythme."
+    },
+    "p84-extension": {
+      "title": "Extension 1–5 / 5–1 · 4/4 (PDF 84)",
+      "summary": "Travaillez à deux mains la figure imprimée, en respectant les notes et le rythme."
+    },
+    "p78-extension": {
+      "title": "Extension 1–2 / 5–4 · 4/4 (PDF 78)",
+      "summary": "Jouez les deux mains à une octave de distance et tenez la dernière note deux temps."
+    },
+    "p90-rapprochement-24": {
+      "title": "Rapprochements des doigts · 24",
+      "summary": "Jouez les deux mains à une octave de distance et tenez la dernière note deux temps."
+    },
+    "p96-extension-32": {
+      "title": "Extensions avancées · 32",
+      "summary": "Jouez les deux mains à une octave de distance et tenez la dernière note deux temps."
+    },
+    "p96-extension-33": {
+      "title": "Extensions avancées · 33",
+      "summary": "Jouez les deux mains à une octave de distance et tenez la dernière note deux temps."
+    },
+    "p83-extension-12": {
+      "title": "Extensions des doigts · 12",
+      "summary": "Jouez à une octave de distance et tenez la dernière note quatre temps."
+    },
+    "p86-extension-17": {
+      "title": "Extensions des doigts · 17",
+      "summary": "Jouez à une octave de distance et tenez la dernière note quatre temps."
+    },
+    "p88-rapprochement-21": {
+      "title": "Rapprochements des doigts · 21",
+      "summary": "Jouez à une octave de distance et tenez la dernière note quatre temps."
+    },
+    "p74-extension-2": {
+      "title": "Extensions des doigts · 2",
+      "summary": "Jouez à une octave de distance et tenez la dernière note quatre temps."
+    },
+    "p73-variations-sight-reading": {
+      "title": "Variantes et déchiffrage",
+      "theoryBlocks": [
+        {
+          "kind": "paragraph",
+          "text": "Après avoir étudié les rythmes et les articulations, reprenez les exercices avec les variantes imprimées. Au premier déchiffrage, dites les noms des notes à voix haute en alternant clefs de sol et de fa."
+        },
+        {
+          "kind": "paragraph",
+          "text": "À partir de la page 25, étudiez les variantes, puis reprenez la forme initiale plus vite."
+        }
+      ]
+    },
+    "p77-advice-plante": {
+      "title": "Conseil de Francis Planté",
+      "theoryBlocks": [
+        {
+          "kind": "paragraph",
+          "text": "Une bonne technique est indispensable pour jouer avec musicalité. Le toucher du pianiste façonne le son, même si le piano paraît sec et uniforme."
+        }
+      ]
+    },
+    "p87-advice-legato": {
+      "title": "Main arrondie et legato",
+      "theoryBlocks": [
+        {
+          "kind": "paragraph",
+          "text": "Gardez la main arrondie et attaquez la touche de près. Enfoncez-la complètement et relevez le doigt au moment de la note suivante pour lier en legato."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Ne gardez les touches enfoncées que si nécessaire, afin que les sons ne se confondent pas. — H. Parent"
+        }
+      ]
+    },
+    "p89-advice-finger-pads": {
+      "title": "Jouer avec la pulpe des doigts",
+      "theoryBlocks": [
+        {
+          "kind": "paragraph",
+          "text": "Gardez la main souple au-dessus du clavier et les doigts arrondis. Attaquez chaque touche bien au milieu avec la pulpe du doigt, pas avec l’ongle. — Philipp"
+        }
+      ]
+    },
+    "p91-advice-attentive-study": {
+      "title": "Étude attentive",
+      "theoryBlocks": [
+        {
+          "kind": "paragraph",
+          "text": "Même les exercices élémentaires exigent soin et concentration. Faire bouger les doigts machinalement est une perte de temps. — Marmontel"
+        }
+      ]
+    },
+    "p93-advice-hand-isolation": {
+      "title": "Travail mains séparées",
+      "theoryBlocks": [
+        {
+          "kind": "paragraph",
+          "text": "Lorsqu’un écartement ou un rapprochement est difficile, travaillez chaque main séparément. Égalisez l’attaque pour obtenir un son régulier."
+        }
+      ]
+    },
+    "p95-advice-weak-fingers": {
+      "title": "Renforcer les doigts faibles",
+      "theoryBlocks": [
+        {
+          "kind": "paragraph",
+          "text": "En travaillant la technique, pensez constamment à donner plus de force aux doigts les plus faibles, les quatrième et cinquième, que vous lèverez très haut. Ne frappez pourtant jamais les touches : force ne veut pas dire brutalité. Il faut en quelque sorte « pétrir » son clavier. — Paul Loyonnet"
+        }
+      ]
+    },
+    "p98-advice-difficult-extensions": {
+      "title": "Extensions difficiles",
+      "theoryBlocks": [
+        {
+          "kind": "paragraph",
+          "text": "Travaillez les extensions difficiles lentement et sans crispation. Arrêtez au premier signe de fatigue."
+        }
+      ]
+    },
+    "p101-advice-light-touch": {
+      "title": "Toucher léger",
+      "theoryBlocks": [
+        {
+          "kind": "paragraph",
+          "text": "Les doigts forts ne doivent pas frapper les touches comme une massue. Gardez la main libre et le toucher léger comme une plume."
+        }
+      ]
+    },
+    "p97-extension-34": {
+      "title": "Extensions avancées · 34",
+      "summary": "Jouez à une octave de distance et tenez la dernière note quatre temps."
+    },
+    "p89-rapprochement-22": {
+      "title": "Rapprochements des doigts · 22",
+      "summary": "Jouez les deux mains à une octave de distance et tenez la dernière note deux temps."
+    },
+    "p93-rapprochement-28": {
+      "title": "Rapprochements des doigts · 28",
+      "summary": "Jouez à une octave de distance et tenez la dernière note quatre temps."
+    },
+    "p98-extension-36": {
+      "title": "Extensions avancées · 36",
+      "summary": "Jouez les deux mains à une octave de distance et tenez la dernière note deux temps."
+    },
+    "p99-extension-37": {
+      "title": "Extensions avancées · 37",
+      "summary": "Jouez les deux mains à une octave de distance et tenez la dernière note deux temps."
+    },
+    "p71-staccato-legatissimo": {
+      "title": "Staccato · Legatissimo",
+      "summary": "Jouez staccato de la main gauche, puis legatissimo de la droite, les doigts près des touches.",
+      "practiceTips": [
+        "Relâchez chaque touche d’un mouvement rapide et précis du doigt, aidé d’un très léger mouvement du poignet. Gardez le bras immobile, mais souple.",
+        "Un peu plus vite. Gardez les doigts très près du clavier et glissez d’une note à l’autre sans à-coups, avec régularité."
+      ]
+    },
+    "p75-extension-3": {
+      "title": "Extensions des doigts · 3",
+      "summary": "Jouez les deux mains à une octave de distance et tenez la dernière note deux temps."
+    },
+    "p81-extension-9": {
+      "title": "Extensions des doigts · 9",
+      "summary": "Jouez à une octave de distance et tenez la dernière note quatre temps."
+    },
+    "p85-extension-15": {
+      "title": "Extensions des doigts · 15",
+      "summary": "Jouez à une octave de distance et tenez la dernière note quatre temps."
+    },
+    "p86-extension-18": {
+      "title": "Extensions des doigts · 18",
+      "summary": "Jouez à une octave de distance et tenez la dernière note quatre temps."
+    },
+    "p94-rapprochement-30": {
+      "title": "Rapprochements des doigts · 30",
+      "summary": "Jouez à une octave de distance et tenez la dernière note quatre temps."
+    },
+    "p98-extension-35": {
+      "title": "Extensions avancées · 35",
+      "summary": "Jouez à une octave de distance et tenez la dernière note quatre temps."
+    },
+    "p100-doigts-faibles-38": {
+      "title": "Exercices pour les doigts faibles · 38",
+      "summary": "Jouez les deux mains à une octave de distance et tenez la dernière note deux temps."
+    },
+    "p81-extension-10": {
+      "title": "Extensions des doigts · 10 (9/8)",
+      "summary": "Jouez les mains à une octave de distance et groupez les croches par trois."
+    },
+    "p85-extension-16": {
+      "title": "Extensions des doigts · 16 (6/8)",
+      "summary": "Jouez les mains à une octave de distance et groupez les croches par trois."
+    },
+    "p88-rapprochement-20": {
+      "title": "Rapprochements des doigts · 20 (6/8)",
+      "summary": "Jouez les mains à une octave de distance et groupez les croches par trois."
+    },
+    "p90-rapprochement-23": {
+      "title": "Rapprochements des doigts · 23 (6/8)",
+      "summary": "Jouez les mains à une octave de distance et groupez les croches par trois."
+    },
+    "p87-extension-19": {
+      "title": "Extensions des doigts · 19 (9/8)",
+      "summary": "Jouez les mains à une octave de distance et groupez les croches par trois."
+    },
+    "p91-rapprochement-25": {
+      "title": "Rapprochements des doigts · 25 (12/8)",
+      "summary": "Jouez les mains à une octave de distance et groupez les croches par trois."
+    },
+    "p94-rapprochement-29": {
+      "title": "Rapprochements des doigts · 29 (9/8)",
+      "summary": "Jouez les mains à une octave de distance et groupez les croches par trois."
+    },
+    "p95-rapprochement-31": {
+      "title": "Rapprochements des doigts · 31 (4/4)",
+      "summary": "Jouez les deux mains à une octave de distance et tenez la dernière note deux temps."
+    },
+    "p103-alterations-45": {
+      "title": "Altérations · 45 (2/4)",
+      "summary": "Repérez les dièses et les bécarres dans chaque mesure."
+    },
+    "p103-alterations-44": {
+      "title": "Altérations · 44 (2/4)",
+      "summary": "Repérez les dièses à la montée et à la descente."
+    },
+    "p92-rapprochement-26": {
+      "title": "Rapprochements des doigts · 26 (6/8)",
+      "summary": "Jouez les mains à une octave de distance et groupez les croches par trois."
+    },
+    "p92-rapprochement-27": {
+      "title": "Rapprochements des doigts · 27 (4/4)",
+      "summary": "Jouez à une octave de distance et tenez la dernière note quatre temps."
+    },
+    "p100-doigts-faibles-39": {
+      "title": "Exercices pour les doigts faibles · 39",
+      "summary": "Jouez les deux mains à une octave de distance et tenez la dernière note deux temps."
+    },
+    "p83-extension-13": {
+      "title": "Extensions des doigts · 13 (6/8)",
+      "summary": "Jouez les mains à une octave de distance et groupez les croches par trois."
+    },
+    "p102-alterations-42": {
+      "title": "Altérations · 42 (3/8)",
+      "summary": "Repérez les dièses à la montée et à la descente."
+    },
+    "p102-alterations-43": {
+      "title": "Altérations · 43 (9/8)",
+      "summary": "Repérez les dièses et les bécarres dans chaque mesure."
+    },
+    "p101-doigts-faibles-40": {
+      "title": "Exercices pour les doigts faibles · 40",
+      "summary": "Extrait imprimé de l’exercice 40 ; « etc. » signale la suite omise. Ne pas ajouter de notes."
+    },
+    "p101-doigts-faibles-41": {
+      "title": "Exercices pour les doigts faibles · 41",
+      "summary": "Extrait imprimé de l’exercice 41 ; « etc. » signale la suite omise. Ne pas ajouter de notes."
+    },
+    "p104-exercice-type": {
+      "title": "Exercice-type",
+      "summary": "Groupez les doubles croches par quatre."
+    },
+    "p104-memoire-r01": {
+      "title": "Exercices de mémoire · PDF 104/1",
+      "summary": "Jouez de mémoire les extraits imprimés."
+    },
+    "p104-memoire-r02": {
+      "title": "Exercices de mémoire · PDF 104/2",
+      "summary": "Jouez de mémoire les extraits imprimés."
+    },
+    "p104-memoire-r03": {
+      "title": "Exercices de mémoire · PDF 104/3",
+      "summary": "Jouez de mémoire les extraits imprimés."
+    },
+    "p104-memoire-r04": {
+      "title": "Exercices de mémoire · PDF 104/4",
+      "summary": "Jouez de mémoire les extraits imprimés."
+    },
+    "p104-memoire-r05": {
+      "title": "Exercices de mémoire · PDF 104/5",
+      "summary": "Jouez de mémoire les extraits imprimés."
+    },
+    "p104-memoire-r06": {
+      "title": "Exercices de mémoire · PDF 104/6",
+      "summary": "Jouez de mémoire les extraits imprimés."
+    },
+    "p104-memoire-r07": {
+      "title": "Exercices de mémoire · PDF 104/7",
+      "summary": "Jouez de mémoire les extraits imprimés."
+    },
+    "p104-memoire-r08": {
+      "title": "Exercices de mémoire · PDF 104/8",
+      "summary": "Jouez de mémoire les extraits imprimés."
+    },
+    "p105-memoire-r04": {
+      "title": "Exercices de mémoire 13",
+      "summary": "Jouez de mémoire les extraits imprimés."
+    },
+    "p105-memoire-r01": {
+      "title": "Exercices de mémoire 10",
+      "summary": "Jouez de mémoire les extraits imprimés."
+    },
+    "p105-memoire-r02": {
+      "title": "Exercices de mémoire 11",
+      "summary": "Jouez de mémoire les extraits imprimés."
+    },
+    "p105-memoire-r03": {
+      "title": "Exercices de mémoire 12",
+      "summary": "Jouez de mémoire les extraits imprimés."
+    },
+    "p105-memoire-r05": {
+      "title": "Exercices de mémoire 14",
+      "summary": "Jouez de mémoire les extraits imprimés."
+    },
+    "p105-memoire-r06": {
+      "title": "Exercices de mémoire 15",
+      "summary": "Jouez de mémoire les extraits imprimés."
+    },
+    "p105-memoire-r07": {
+      "title": "Exercices de mémoire 16",
+      "summary": "Jouez de mémoire les extraits imprimés."
+    },
+    "p105-memoire-r08": {
+      "title": "Exercices de mémoire 17",
+      "summary": "Jouez de mémoire les extraits imprimés."
+    },
+    "p105-memoire-r09": {
+      "title": "Exercices de mémoire 18",
+      "summary": "Jouez de mémoire les extraits imprimés."
+    },
+    "p105-memoire-r10": {
+      "title": "Exercices de mémoire 19",
+      "summary": "Jouez de mémoire les extraits imprimés."
+    },
+    "p105-memoire-r11": {
+      "title": "Exercices de mémoire 20",
+      "summary": "Jouez de mémoire les extraits imprimés."
+    },
+    "p69-deplacements-octaves": {
+      "title": "Déplacements d’octaves",
+      "summary": "Jouez la ligne par groupes de trois, puis l’accord final dans son registre noté."
+    },
+    "p69-deplacements-accords": {
+      "title": "Déplacements des accords",
+      "summary": "Regroupez les notes par deux et gardez le poignet souple lors des déplacements de la main."
+    },
+    "p70-accords-grandes-mains": {
+      "title": "Accords pour grandes mains",
+      "summary": "Jouez très lentement. La main gauche se place deux octaves sous la droite. Gardez le bras souple et préparez l’accord suivant pendant le silence."
+    },
+    "p70-accords-petites-mains": {
+      "title": "Accords pour petites mains",
+      "summary": "Supprimez la note la plus grave de chaque accord. La main gauche joue une octave sous la droite."
+    },
+    "p70-arpege-septieme-diminuee": {
+      "title": "Arpège de septième diminuée",
+      "summary": "Jouez les croches par groupes de trois. Répétez le passage, puis tenez la dernière note une blanche."
+    },
+    "p70-arpege-septieme-diminuee-02": {
+      "title": "Arpège de septième diminuée · 2",
+      "summary": "Jouez les croches par groupes de trois. Ne répétez qu’une fois le passage noté."
+    },
+    "p70-arpege-septieme-diminuee-03": {
+      "title": "Arpège de septième diminuée · 3",
+      "summary": "Jouez les croches par groupes de trois. Ne répétez qu’une fois le passage noté."
+    },
+    "p70-arpege-septieme-diminuee-04": {
+      "title": "Arpège de septième diminuée · 4",
+      "summary": "Jouez les croches par groupes de trois. Ne répétez qu’une fois le passage noté."
+    },
+    "p70-arpeges-mains-separees-01": {
+      "title": "Arpèges à mains séparées · 1",
+      "summary": "Travaillez chaque main séparément. Répétez les six groupes de trois notes, puis tenez la dernière blanche."
+    },
+    "p70-arpeges-mains-separees-02": {
+      "title": "Arpèges à mains séparées · 2",
+      "summary": "Travaillez chaque main séparément. Jouez les croches par groupes de trois. Ne répétez qu’une fois le passage noté."
+    },
+    "p70-arpeges-mains-separees-03": {
+      "title": "Arpèges à mains séparées · 3",
+      "summary": "Travaillez chaque main séparément. Jouez les croches par groupes de trois. Ne répétez qu’une fois le passage noté."
+    },
+    "p70-arpeges-mains-separees-04": {
+      "title": "Arpèges à mains séparées · 4",
+      "summary": "Travaillez chaque main séparément. Jouez les croches par groupes de trois. Ne répétez qu’une fois le passage noté."
+    },
+    "p70-arpeges-mains-separees-05": {
+      "title": "Arpèges à mains séparées · 5",
+      "summary": "Travaillez chaque main séparément. Continuez chromatiquement comme indiqué.",
+      "practiceTips": [
+        "En mode deux mains, jouez le premier passage à droite, puis la reprise et la note finale à gauche."
+      ]
+    },
+    "p70-arpeges-mains-separees-06": {
+      "title": "Arpèges à mains séparées · 6",
+      "summary": "Travaillez chaque main séparément. Continuez chromatiquement comme indiqué.",
+      "practiceTips": [
+        "En mode deux mains, jouez le premier passage à droite, puis la reprise et la note finale à gauche."
+      ]
+    },
+    "p73-variation-a": {
+      "title": "Variante A",
+      "summary": "Jouez exactement les notes et le rythme imprimés. Arrêtez-vous au repère « etc. ».",
+      "practiceTips": [
+        "En mode deux mains, jouez le premier passage à droite et le second à gauche."
+      ]
+    },
+    "p73-variation-b": {
+      "title": "Variante B",
+      "summary": "Jouez exactement les notes et le rythme imprimés. Arrêtez-vous au repère « etc. ».",
+      "practiceTips": [
+        "En mode deux mains, jouez le premier passage à droite et le second à gauche."
+      ]
+    },
+    "p73-variation-c": {
+      "title": "Variante C",
+      "summary": "Jouez exactement les notes et le rythme imprimés. Arrêtez-vous au repère « etc. ».",
+      "practiceTips": [
+        "En mode deux mains, jouez le premier passage à droite et le second à gauche."
+      ]
+    },
+    "p74-variation-a": {
+      "title": "Extensions des doigts · 2 · Variante A",
+      "summary": "Jouez exactement les notes et le rythme imprimés. Arrêtez-vous au repère « etc. ».",
+      "practiceTips": [
+        "En mode deux mains, jouez le premier passage à droite et le second à gauche."
+      ]
+    },
+    "p74-variation-b": {
+      "title": "Extensions des doigts · 2 · Variante B",
+      "summary": "Jouez exactement les notes et le rythme imprimés. Arrêtez-vous au repère « etc. ».",
+      "practiceTips": [
+        "En mode deux mains, jouez le premier passage à droite et le second à gauche."
+      ]
+    },
+    "p75-variation-a": {
+      "title": "Extensions des doigts · 3 · Variante A",
+      "summary": "Jouez exactement les notes et le rythme imprimés. Arrêtez-vous au repère « etc. ».",
+      "practiceTips": [
+        "En mode deux mains, jouez le premier passage à droite et le second à gauche."
+      ]
+    },
+    "p75-variation-b": {
+      "title": "Extensions des doigts · 3 · Variante B",
+      "summary": "Jouez exactement les notes et le rythme imprimés. Arrêtez-vous au repère « etc. ».",
+      "practiceTips": [
+        "En mode deux mains, jouez le premier passage à droite et le second à gauche."
+      ]
+    },
+    "p76-variation-a": {
+      "title": "Extension 1–2 / 5–4 · 4/4 (PDF 76) · Variante A",
+      "summary": "Jouez exactement les notes et le rythme imprimés. Arrêtez-vous au repère « etc. ».",
+      "practiceTips": [
+        "En mode deux mains, jouez le premier passage à droite et le second à gauche."
+      ]
+    },
+    "p76-variation-b": {
+      "title": "Extension 1–2 / 5–4 · 6/8 (PDF 76) · Variante B",
+      "summary": "Jouez exactement les notes et le rythme imprimés. Arrêtez-vous au repère « etc. ».",
+      "practiceTips": [
+        "En mode deux mains, jouez le premier passage à droite et le second à gauche."
+      ]
+    },
+    "p76-variation-c": {
+      "title": "Extension 1–2 / 5–4 · 2/4 (PDF 76) · Variante C",
+      "summary": "Jouez exactement les notes et le rythme imprimés. Arrêtez-vous au repère « etc. ».",
+      "practiceTips": [
+        "En mode deux mains, jouez le premier passage à droite et le second à gauche."
+      ]
+    },
+    "p77-variation-a": {
+      "title": "Extension 1–2 / 5–4 · 3/4 (PDF 77) · Variante A",
+      "summary": "Jouez exactement les notes et le rythme imprimés. Arrêtez-vous au repère « etc. ».",
+      "practiceTips": [
+        "En mode deux mains, jouez le premier passage à droite et le second à gauche."
+      ]
+    },
+    "p77-variation-b": {
+      "title": "Extension 1–2 / 5–4 · 4/4 (PDF 77) · Variante B",
+      "summary": "Jouez exactement les notes et le rythme imprimés. Arrêtez-vous au repère « etc. ».",
+      "practiceTips": [
+        "En mode deux mains, jouez le premier passage à droite et le second à gauche."
+      ]
+    },
+    "p77-variation-c": {
+      "title": "Extension 1–2 / 5–4 · 4/4 (PDF 77) · Variante C",
+      "summary": "Jouez exactement les notes et le rythme imprimés. Arrêtez-vous au repère « etc. ».",
+      "practiceTips": [
+        "En mode deux mains, jouez le premier passage à droite et le second à gauche."
+      ]
+    },
+    "p78-variation-a": {
+      "title": "Extension 1–2 / 5–4 · 3/4 (PDF 78) · Variante A",
+      "summary": "Jouez exactement les notes et le rythme imprimés. Arrêtez-vous au repère « etc. ».",
+      "practiceTips": [
+        "En mode deux mains, jouez le premier passage à droite et le second à gauche."
+      ]
+    },
+    "p78-variation-b": {
+      "title": "Extension 1–2 / 5–4 · 4/4 (PDF 78) · Variante B",
+      "summary": "Jouez exactement les notes et le rythme imprimés. Arrêtez-vous au repère « etc. ».",
+      "practiceTips": [
+        "En mode deux mains, jouez le premier passage à droite et le second à gauche."
+      ]
+    },
+    "p78-variation-c": {
+      "title": "Extension 1–2 / 5–4 · 4/4 (PDF 78) · Variante C",
+      "summary": "Jouez exactement les notes et le rythme imprimés. Arrêtez-vous au repère « etc. ».",
+      "practiceTips": [
+        "En mode deux mains, jouez le premier passage à droite et le second à gauche."
+      ]
+    },
+    "p79-variation-a": {
+      "title": "Extension 1–2 / 5–4 · 3/4 (PDF 79) · Variante A",
+      "summary": "Jouez exactement les notes et le rythme imprimés. Arrêtez-vous au repère « etc. ».",
+      "practiceTips": [
+        "En mode deux mains, jouez le premier passage à droite et le second à gauche."
+      ]
+    },
+    "p79-variation-b": {
+      "title": "Extension 1–2 / 5–4 · 4/4 (PDF 79) · Variante B",
+      "summary": "Jouez exactement les notes et le rythme imprimés. Arrêtez-vous au repère « etc. ».",
+      "practiceTips": [
+        "En mode deux mains, jouez le premier passage à droite et le second à gauche."
+      ]
+    },
+    "p79-variation-c": {
+      "title": "Extension 1–2 / 5–4 · 4/4 (PDF 79) · Variante C",
+      "summary": "Jouez exactement les notes et le rythme imprimés. Arrêtez-vous au repère « etc. ».",
+      "practiceTips": [
+        "En mode deux mains, jouez le premier passage à droite et le second à gauche."
+      ]
+    },
+    "p80-variation-a": {
+      "title": "Extension 1–3 / 5–3 · 4/4 (PDF 80) · Variante A",
+      "summary": "Jouez exactement les notes et le rythme imprimés. Arrêtez-vous au repère « etc. ».",
+      "practiceTips": [
+        "En mode deux mains, jouez le premier passage à droite et le second à gauche."
+      ]
+    },
+    "p80-variation-b": {
+      "title": "Extension 1–3 / 5–3 · 3/4 (PDF 80) · Variante B",
+      "summary": "Jouez exactement les notes et le rythme imprimés. Arrêtez-vous au repère « etc. ».",
+      "practiceTips": [
+        "En mode deux mains, jouez le premier passage à droite et le second à gauche."
+      ]
+    },
+    "p80-variation-c": {
+      "title": "Extension 1–3 / 5–3 · 6/8 (PDF 80) · Variante C",
+      "summary": "Jouez exactement les notes et le rythme imprimés. Arrêtez-vous au repère « etc. ».",
+      "practiceTips": [
+        "En mode deux mains, jouez le premier passage à droite et le second à gauche."
+      ]
+    },
+    "p81-extension-9-variation-a": {
+      "title": "Extensions des doigts · 9 · 3/4 · Variante A",
+      "summary": "Jouez les deux mains ensemble, à une octave d’écart. Arrêtez-vous à « etc. »."
+    },
+    "p81-extension-9-variation-b": {
+      "title": "Extensions des doigts · 9 · 4/4 · Variante B",
+      "summary": "Jouez les deux mains ensemble, à une octave d’écart. Arrêtez-vous à « etc. »."
+    },
+    "p81-extension-9-variation-c": {
+      "title": "Extensions des doigts · 9 · 2/2 · Variante C",
+      "summary": "Jouez les deux mains ensemble, à une octave d’écart. Arrêtez-vous à « etc. »."
+    },
+    "p81-extension-10-variation-a": {
+      "title": "Extensions des doigts · 10 · 3/4 · Variante A",
+      "summary": "Jouez les deux mains ensemble, à une octave d’écart. Arrêtez-vous à « etc. »."
+    },
+    "p81-extension-10-variation-b": {
+      "title": "Extensions des doigts · 10 · 9/8 · Variante B",
+      "summary": "Jouez les deux mains ensemble, à une octave d’écart. Arrêtez-vous à « etc. »."
+    },
+    "p81-extension-10-variation-c": {
+      "title": "Extensions des doigts · 10 · 9/8 · Variante C",
+      "summary": "Jouez les deux mains ensemble, à une octave d’écart. Arrêtez-vous à « etc. »."
+    },
+    "p82-extension-variation-a": {
+      "title": "Extension 1–4 / 5–2 · 3/4 · Variante A",
+      "summary": "Jouez les deux mains ensemble, à une octave d’écart. Arrêtez-vous à « etc. »."
+    },
+    "p82-extension-variation-b": {
+      "title": "Extension 1–4 / 5–2 · 4/4 · Variante B",
+      "summary": "Jouez les deux mains ensemble, à une octave d’écart. Arrêtez-vous à « etc. »."
+    },
+    "p82-extension-variation-c": {
+      "title": "Extension 1–4 / 5–2 · 4/4 · Variante C",
+      "summary": "Jouez les deux mains ensemble, à une octave d’écart. Arrêtez-vous à « etc. »."
+    },
+    "p83-extension-12-variation-a": {
+      "title": "Extensions des doigts · 12 · 3/4 · Variante A",
+      "summary": "Jouez les deux mains ensemble, à une octave d’écart. Arrêtez-vous à « etc. »."
+    },
+    "p83-extension-12-variation-b": {
+      "title": "Extensions des doigts · 12 · 4/4 · Variante B",
+      "summary": "Jouez les deux mains ensemble, à une octave d’écart. Arrêtez-vous à « etc. »."
+    },
+    "p83-extension-12-variation-c": {
+      "title": "Extensions des doigts · 12 · 4/4 · Variante C",
+      "summary": "Jouez les deux mains ensemble, à une octave d’écart. Arrêtez-vous à « etc. »."
+    },
+    "p83-extension-13-variation-a": {
+      "title": "Extensions des doigts · 13 · 4/4 · Variante A",
+      "summary": "Jouez les deux mains ensemble, à une octave d’écart. Arrêtez-vous à « etc. »."
+    },
+    "p83-extension-13-variation-b": {
+      "title": "Extensions des doigts · 13 · 3/4 · Variante B",
+      "summary": "Jouez les deux mains ensemble, à une octave d’écart. Arrêtez-vous à « etc. »."
+    },
+    "p83-extension-13-variation-c": {
+      "title": "Extensions des doigts · 13 · 6/8 · Variante C",
+      "summary": "Jouez les deux mains ensemble, à une octave d’écart. Arrêtez-vous à « etc. »."
+    },
+    "p84-extension-variation-a": {
+      "title": "Extension 1–5 / 5–1 · 3/4 · Variante A",
+      "summary": "Jouez les deux mains ensemble, à une octave d’écart. Arrêtez-vous à « etc. »."
+    },
+    "p84-extension-variation-b": {
+      "title": "Extension 1–5 / 5–1 · 4/4 · Variante B",
+      "summary": "Jouez les deux mains ensemble, à une octave d’écart. Arrêtez-vous à « etc. »."
+    },
+    "p84-extension-variation-c": {
+      "title": "Extension 1–5 / 5–1 · 4/4 · Variante C",
+      "summary": "Jouez les deux mains ensemble, à une octave d’écart. Arrêtez-vous à « etc. »."
+    },
+    "p85-extension-15-variation-a": {
+      "title": "Extensions des doigts · 15 · 3/4 · Variante A",
+      "summary": "Jouez les deux mains ensemble, à une octave d’écart. Arrêtez-vous à « etc. »."
+    },
+    "p85-extension-15-variation-b": {
+      "title": "Extensions des doigts · 15 · 4/4 · Variante B",
+      "summary": "Jouez les deux mains ensemble, à une octave d’écart. Arrêtez-vous à « etc. »."
+    },
+    "p85-extension-15-variation-c": {
+      "title": "Extensions des doigts · 15 · 4/4 · Variante C",
+      "summary": "Jouez les deux mains ensemble, à une octave d’écart. Arrêtez-vous à « etc. »."
+    },
+    "p85-extension-16-variation-a": {
+      "title": "Extensions des doigts · 16 · 4/4 · Variante A",
+      "summary": "Jouez les deux mains ensemble, à une octave d’écart. Arrêtez-vous à « etc. »."
+    },
+    "p85-extension-16-variation-b": {
+      "title": "Extensions des doigts · 16 · 6/8 · Variante B",
+      "summary": "Jouez les deux mains ensemble, à une octave d’écart. Arrêtez-vous à « etc. »."
+    },
+    "p85-extension-16-variation-c": {
+      "title": "Extensions des doigts · 16 · 4/4 · Variante C",
+      "summary": "Jouez les deux mains ensemble, à une octave d’écart. Arrêtez-vous à « etc. »."
+    },
+    "p86-extension-17-variation-a": {
+      "title": "Extensions des doigts · 17 · 3/4 · Variante A",
+      "summary": "Jouez les deux mains ensemble, à une octave d’écart. Arrêtez-vous à « etc. »."
+    },
+    "p86-extension-17-variation-b": {
+      "title": "Extensions des doigts · 17 · 4/4 · Variante B",
+      "summary": "Jouez les deux mains ensemble, à une octave d’écart. Arrêtez-vous à « etc. »."
+    },
+    "p86-extension-17-variation-c": {
+      "title": "Extensions des doigts · 17 · 4/4 · Variante C",
+      "summary": "Jouez les deux mains ensemble, à une octave d’écart. Arrêtez-vous à « etc. »."
+    },
+    "p86-extension-18-variation-a": {
+      "title": "Extensions des doigts · 18 · 3/4 · Variante A",
+      "summary": "Jouez les deux mains ensemble, à une octave d’écart. Arrêtez-vous à « etc. »."
+    },
+    "p86-extension-18-variation-b": {
+      "title": "Extensions des doigts · 18 · 4/4 · Variante B",
+      "summary": "Jouez les deux mains ensemble, à une octave d’écart. Arrêtez-vous à « etc. »."
+    },
+    "p86-extension-18-variation-c": {
+      "title": "Extensions des doigts · 18 · 4/4 · Variante C",
+      "summary": "Jouez les deux mains ensemble, à une octave d’écart. Arrêtez-vous à « etc. »."
+    },
+    "p87-extension-19-variation-a": {
+      "title": "Extensions des doigts · 19 · 9/8 · Variante A",
+      "summary": "Jouez les deux mains ensemble, à une octave d’écart. Arrêtez-vous à « etc. »."
+    },
+    "p87-extension-19-variation-b": {
+      "title": "Extensions des doigts · 19 · 9/8 · Variante B",
+      "summary": "Jouez les deux mains ensemble, à une octave d’écart. Arrêtez-vous à « etc. »."
+    },
+    "p87-extension-19-variation-c": {
+      "title": "Extensions des doigts · 19 · 3/8 · Variante C",
+      "summary": "Jouez les deux mains ensemble, à une octave d’écart. Arrêtez-vous à « etc. »."
+    },
+    "p88-rapprochement-20-variation-a": {
+      "title": "Rapprochements des doigts · 20 · 2/4 · Variante A",
+      "summary": "Jouez les deux mains ensemble, à une octave d’écart. Arrêtez-vous à « etc. »."
+    },
+    "p88-rapprochement-20-variation-b": {
+      "title": "Rapprochements des doigts · 20 · 6/8 · Variante B",
+      "summary": "Jouez les deux mains ensemble, à une octave d’écart. Arrêtez-vous à « etc. »."
+    },
+    "p88-rapprochement-20-variation-c": {
+      "title": "Rapprochements des doigts · 20 · 6/8 · Variante C",
+      "summary": "Jouez les deux mains ensemble, à une octave d’écart. Arrêtez-vous à « etc. »."
+    },
+    "p88-rapprochement-21-variation-a": {
+      "title": "Rapprochements des doigts · 21 · 3/4 · Variante A",
+      "summary": "Jouez les deux mains ensemble, à une octave d’écart. Arrêtez-vous à « etc. »."
+    },
+    "p88-rapprochement-21-variation-b": {
+      "title": "Rapprochements des doigts · 21 · 4/4 · Variante B",
+      "summary": "Jouez les deux mains ensemble, à une octave d’écart. Arrêtez-vous à « etc. »."
+    },
+    "p88-rapprochement-21-variation-c": {
+      "title": "Rapprochements des doigts · 21 · 3/8 · Variante C",
+      "summary": "Jouez les deux mains ensemble, à une octave d’écart. Arrêtez-vous à « etc. »."
+    },
+    "p89-rapprochement-22-variation-a": {
+      "title": "Rapprochements des doigts · 22 · 4/4 · Variante A",
+      "summary": "Jouez les deux mains ensemble, à une octave d’écart. Arrêtez-vous à « etc. »."
+    },
+    "p89-rapprochement-22-variation-b": {
+      "title": "Rapprochements des doigts · 22 · 4/4 · Variante B",
+      "summary": "Jouez les deux mains ensemble, à une octave d’écart. Arrêtez-vous à « etc. »."
+    },
+    "p89-rapprochement-22-variation-c": {
+      "title": "Rapprochements des doigts · 22 · 2/4 · Variante C",
+      "summary": "Jouez les deux mains ensemble, à une octave d’écart. Arrêtez-vous à « etc. »."
+    },
+    "p90-rapprochement-23-variation-a": {
+      "title": "Rapprochements des doigts · 23 · 6/8 · Variante A",
+      "summary": "Jouez les deux mains ensemble, à une octave d’écart. Arrêtez-vous à « etc. »."
+    },
+    "p90-rapprochement-23-variation-b": {
+      "title": "Rapprochements des doigts · 23 · 3/4 · Variante B",
+      "summary": "Jouez les deux mains ensemble, à une octave d’écart. Arrêtez-vous à « etc. »."
+    },
+    "p90-rapprochement-23-variation-c": {
+      "title": "Rapprochements des doigts · 23 · 3/4 · Variante C",
+      "summary": "Jouez les deux mains ensemble, à une octave d’écart. Arrêtez-vous à « etc. »."
+    },
+    "p90-rapprochement-24-variation-a": {
+      "title": "Rapprochements des doigts · 24 · 3/4 · Variante A",
+      "summary": "Jouez les deux mains ensemble, à une octave d’écart. Arrêtez-vous à « etc. »."
+    },
+    "p90-rapprochement-24-variation-b": {
+      "title": "Rapprochements des doigts · 24 · 4/4 · Variante B",
+      "summary": "Jouez les deux mains ensemble, à une octave d’écart. Arrêtez-vous à « etc. »."
+    },
+    "p90-rapprochement-24-variation-c": {
+      "title": "Rapprochements des doigts · 24 · 4/4 · Variante C",
+      "summary": "Jouez les deux mains ensemble, à une octave d’écart. Arrêtez-vous à « etc. »."
+    },
+    "p91-rapprochement-25-variation-a": {
+      "title": "Rapprochements des doigts · 25 · 12/8 · Variante A",
+      "summary": "Jouez les deux mains ensemble, à une octave d’écart. Arrêtez-vous à « etc. »."
+    },
+    "p91-rapprochement-25-variation-b": {
+      "title": "Rapprochements des doigts · 25 · 12/8 · Variante B",
+      "summary": "Jouez les deux mains ensemble, à une octave d’écart. Arrêtez-vous à « etc. »."
+    },
+    "p93-rapprochement-28-variation-a": {
+      "title": "Rapprochements des doigts · 28 · 6/8 · Variante A",
+      "summary": "Jouez les deux mains ensemble, à une octave d’écart. Arrêtez-vous à « etc. »."
+    },
+    "p93-rapprochement-28-variation-b": {
+      "title": "Rapprochements des doigts · 28 · 4/4 · Variante B",
+      "summary": "Jouez les deux mains ensemble, à une octave d’écart. Arrêtez-vous à « etc. »."
+    },
+    "p93-rapprochement-28-variation-c": {
+      "title": "Rapprochements des doigts · 28 · 4/4 · Variante C",
+      "summary": "Jouez les deux mains ensemble, à une octave d’écart. Arrêtez-vous à « etc. »."
+    },
+    "p92-rapprochement-26-variation-a": {
+      "title": "Rapprochements des doigts · 26 · 2/4 · Variante A",
+      "summary": "Jouez les deux mains ensemble, à une octave d’écart. Arrêtez-vous à « etc. »."
+    },
+    "p92-rapprochement-26-variation-b": {
+      "title": "Rapprochements des doigts · 26 · 6/8 · Variante B",
+      "summary": "Jouez les deux mains ensemble, à une octave d’écart. Arrêtez-vous à « etc. »."
+    },
+    "p92-rapprochement-26-variation-c": {
+      "title": "Rapprochements des doigts · 26 · 6/8 · Variante C",
+      "summary": "Jouez les deux mains ensemble, à une octave d’écart. Arrêtez-vous à « etc. »."
+    },
+    "p92-rapprochement-27-variation-a": {
+      "title": "Rapprochements des doigts · 27 · 6/8 · Variante A",
+      "summary": "Jouez les deux mains ensemble, à une octave d’écart. Arrêtez-vous à « etc. »."
+    },
+    "p92-rapprochement-27-variation-b": {
+      "title": "Rapprochements des doigts · 27 · 4/4 · Variante B",
+      "summary": "Jouez les deux mains ensemble, à une octave d’écart. Arrêtez-vous à « etc. »."
+    },
+    "p92-rapprochement-27-variation-c": {
+      "title": "Rapprochements des doigts · 27 · 3/4 · Variante C",
+      "summary": "Jouez les deux mains ensemble, à une octave d’écart. Arrêtez-vous à « etc. »."
+    },
+    "p92-rapprochement-27-variation-d": {
+      "title": "Rapprochements des doigts · 27 · 3/4 · Variante D",
+      "summary": "Jouez les deux mains ensemble, à une octave d’écart. Arrêtez-vous à « etc. »."
+    },
+    "p94-rapprochement-29-variation-a": {
+      "title": "Rapprochements des doigts · 29 · 3/4 · Variante A",
+      "summary": "Jouez les deux mains ensemble, à une octave d’écart. Arrêtez-vous à « etc. »."
+    },
+    "p94-rapprochement-29-variation-b": {
+      "title": "Rapprochements des doigts · 29 · 9/8 · Variante B",
+      "summary": "Jouez les deux mains ensemble, à une octave d’écart. Arrêtez-vous à « etc. »."
+    },
+    "p94-rapprochement-29-variation-c": {
+      "title": "Rapprochements des doigts · 29 · 9/8 · Variante C",
+      "summary": "Jouez les deux mains ensemble, à une octave d’écart. Arrêtez-vous à « etc. »."
+    },
+    "p94-rapprochement-30-variation-a": {
+      "title": "Rapprochements des doigts · 30 · 6/8 · Variante A",
+      "summary": "Jouez les deux mains ensemble, à une octave d’écart. Arrêtez-vous à « etc. »."
+    },
+    "p94-rapprochement-30-variation-b": {
+      "title": "Rapprochements des doigts · 30 · 4/4 · Variante B",
+      "summary": "Jouez les deux mains ensemble, à une octave d’écart. Arrêtez-vous à « etc. »."
+    },
+    "p94-rapprochement-30-variation-c": {
+      "title": "Rapprochements des doigts · 30 · 4/4 · Variante C",
+      "summary": "Jouez les deux mains ensemble, à une octave d’écart. Arrêtez-vous à « etc. »."
+    },
+    "p95-rapprochement-31-variation-a": {
+      "title": "Rapprochements des doigts · 31 · 6/8 · Variante A",
+      "summary": "Jouez les deux mains ensemble, à une octave d’écart. Arrêtez-vous à « etc. »."
+    },
+    "p95-rapprochement-31-variation-b": {
+      "title": "Rapprochements des doigts · 31 · 4/4 · Variante B",
+      "summary": "Jouez les deux mains ensemble, à une octave d’écart. Arrêtez-vous à « etc. »."
+    },
+    "p95-rapprochement-31-variation-c": {
+      "title": "Rapprochements des doigts · 31 · 2/4 · Variante C",
+      "summary": "Jouez les deux mains ensemble, à une octave d’écart. Arrêtez-vous à « etc. »."
+    },
+    "p96-extension-32-variation-b": {
+      "title": "Extensions avancées · 32 · 4/4 · Variante B",
+      "summary": "Jouez les deux mains ensemble, à une octave d’écart. Arrêtez-vous à « etc. »."
+    },
+    "p96-extension-33-variation-b": {
+      "title": "Extensions avancées · 33 · 4/4 · Variante B",
+      "summary": "Jouez les deux mains ensemble, à une octave d’écart. Arrêtez-vous à « etc. »."
+    },
+    "p96-extension-32-variation-c": {
+      "title": "Extensions avancées · 32 · 4/4 · Variante C",
+      "summary": "Jouez les deux mains ensemble, à une octave d’écart. Arrêtez-vous à « etc. »."
+    },
+    "p96-extension-33-variation-c": {
+      "title": "Extensions avancées · 33 · 2/4 · Variante C",
+      "summary": "Jouez les deux mains ensemble, à une octave d’écart. Arrêtez-vous à « etc. »."
+    },
+    "p96-extension-32-variation-a": {
+      "title": "Extensions avancées · 32 · 6/8 · Variante A",
+      "summary": "Jouez les deux mains ensemble, à une octave d’écart. Arrêtez-vous à « etc. »."
+    },
+    "p96-extension-33-variation-a": {
+      "title": "Extensions avancées · 33 · 6/8 · Variante A",
+      "summary": "Jouez les deux mains ensemble, à une octave d’écart. Arrêtez-vous à « etc. »."
+    },
+    "p97-extension-34-variation-a": {
+      "title": "Extensions avancées · 34 · 4/4 · Variante A",
+      "summary": "Jouez les deux mains ensemble, à une octave d’écart. Arrêtez-vous à « etc. »."
+    },
+    "p97-extension-34-variation-b": {
+      "title": "Extensions avancées · 34 · 3/4 · Variante B",
+      "summary": "Jouez les deux mains ensemble, à une octave d’écart. Arrêtez-vous à « etc. »."
+    },
+    "p97-extension-34-variation-c": {
+      "title": "Extensions avancées · 34 · 3/4 · Variante C",
+      "summary": "Jouez les deux mains ensemble, à une octave d’écart. Arrêtez-vous à « etc. »."
+    },
+    "p99-extension-35-variation": {
+      "title": "Extensions avancées · 35 · 6/8 · Variante",
+      "summary": "Jouez les deux mains ensemble, à une octave d’écart. Arrêtez-vous à « etc. »."
+    },
+    "p99-extension-36-variation": {
+      "title": "Extensions avancées · 36 · 6/8 · Variante",
+      "summary": "Jouez les deux mains ensemble, à une octave d’écart. Arrêtez-vous à « etc. »."
+    },
+    "p99-extension-37-variation": {
+      "title": "Extensions avancées · 37 · 6/8 · Variante",
+      "summary": "Jouez les deux mains ensemble, à une octave d’écart. Arrêtez-vous à « etc. »."
+    },
+    "p100-doigts-faibles-38-variation-a": {
+      "title": "Exercices pour les doigts faibles · 38 · 4/4 · Variante A",
+      "summary": "Jouez les deux mains ensemble, à une octave d’écart."
+    },
+    "p100-doigts-faibles-38-variation-b": {
+      "title": "Exercices pour les doigts faibles · 38 · 4/4 · Variante B",
+      "summary": "Jouez les deux mains ensemble, à une octave d’écart."
+    },
+    "p100-doigts-faibles-38-variation-c": {
+      "title": "Exercices pour les doigts faibles · 38 · 4/4 · Variante C",
+      "summary": "Jouez les deux mains ensemble, à une octave d’écart."
+    },
+    "p100-doigts-faibles-39-variation-a": {
+      "title": "Exercices pour les doigts faibles · 39 · 4/4 · Variante A",
+      "summary": "Jouez les deux mains ensemble, à une octave d’écart. Arrêtez-vous à « etc. »."
+    },
+    "p100-doigts-faibles-39-variation-b": {
+      "title": "Exercices pour les doigts faibles · 39 · 4/4 · Variante B",
+      "summary": "Jouez les deux mains ensemble, à une octave d’écart. Arrêtez-vous à « etc. »."
+    },
+    "p05-legato-loure": {
+      "title": "Legato–louré · Méthode de travail",
+      "summary": "Legato–louré : lier les notes en marquant doucement chaque attaque.",
+      "practiceTips": [
+        "En mode deux mains, jouez le premier passage à droite et le second à gauche."
+      ]
+    },
+    "p03-tenues-main-droite": {
+      "title": "Notes tenues — Main droite",
+      "summary": "Tenir le do central avec le pouce tout en jouant deux fois chaque motif répété.",
+      "practiceTips": [
+        "Jouer lentement et régulièrement, avec les doigts 2–3 ou 3–4 pour le motif mobile."
+      ]
+    }
+  },
+  "scoreText": {
+    "Main droite": "Main droite",
+    "Main gauche": "Main gauche"
+  }
+}

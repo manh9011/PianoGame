@@ -1,0 +1,845 @@
+{
+  "locale": "ca",
+  "book": {
+    "title": "Essor — Del classic al modern",
+    "author": "Ernest Van de Velde",
+    "subtitle": "Continuació de la Méthode Rose",
+    "description": "Continuació de la Méthode Rose — 1960, Éditions Van de Velde",
+    "levelLabel": "Segon curs de piano"
+  },
+  "chapters": {
+    "ch-intro": {
+      "title": "Presentació"
+    },
+    "ch-premiers-exercices": {
+      "title": "Do major i La menor",
+      "subtitle": "PDF p. 3"
+    },
+    "ch-rythme": {
+      "title": "Referències rítmiques"
+    },
+    "ch-notes-tenues": {
+      "title": "Notes sostingudes"
+    },
+    "ch-premieres-pieces": {
+      "title": "Primeres peces"
+    },
+    "ch-notes-elevees": {
+      "title": "Notes agudes"
+    },
+    "ch-tonalites-do-la": {
+      "title": "Do major i La menor",
+      "subtitle": "PDF pàg. 8–11"
+    },
+    "ch-tonalites-fa-re": {
+      "title": "Fa major i Re menor",
+      "subtitle": "PDF pàg. 12–18"
+    },
+    "ch-tonalites-sib-sol": {
+      "title": "Si bemoll major i Sol menor",
+      "subtitle": "PDF pàg. 28–35"
+    },
+    "ch-tonalites-sol-mi": {
+      "title": "Sol major i Mi menor",
+      "subtitle": "PDF pàg. 19–27"
+    },
+    "ch-tonalites-re-si": {
+      "title": "Re major i Si menor",
+      "subtitle": "PDF pàg. 36–43"
+    },
+    "ch-tonalites-la-fad": {
+      "title": "La major, Fa sostingut menor i tècniques modernes",
+      "subtitle": "PDF pàg. 52–56"
+    },
+    "ch-tonalites-mib-do": {
+      "title": "Mi bemoll major i Do menor",
+      "subtitle": "PDF pàg. 44–51"
+    }
+  },
+  "lessons": {
+    "foreword-essor": {
+      "title": "Èxit — presentació",
+      "summary": "Suite de la Méthode Rose, del folklore al clàssic i al modern.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Del classic al modern"
+        },
+        {
+          "kind": "paragraph",
+          "text": "ESSOR convida el pianista jove a descobrir el folklore, la música clàssica i la música moderna."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Pierre Maillard-Verger, Gran Premi de Roma, i Pierick Houdy, Premi de Roma, han escrit obres especialment per a ESSOR. Les il·lustracions originals són de Paul Guimezanes. © Éditions Van de Velde, 1960."
+        }
+      ]
+    },
+    "ex01-ut-majeur": {
+      "title": "Exercici 1 — Do major",
+      "summary": "Llegiu les notes grans tocant simultàniament els dos pentagrames. Les notes petites també sonen: mostren la línia de l’altra mà. Repreneu des del signe de repetició.",
+      "practiceTips": [
+        "Seguiu la nota impresa en gran amb una mà i després amb l’altra.",
+        "Toqueu totes les notes escrites, incloses les de mida petita."
+      ]
+    },
+    "ex02-la-mineur": {
+      "title": "Exercici 2 — La menor",
+      "summary": "Llegiu les notes grans dels dos pentagrames, tocant també les notes petites. El sol és sostingut al compàs 5.",
+      "practiceTips": [
+        "Manteniu actives totes dues mans: la nota impresa en petit no és opcional.",
+        "Tots dos sols del cinquè compàs són sostinguts."
+      ]
+    },
+    "rhythm-reading-intro": {
+      "title": "Referències rítmiques",
+      "summary": "Llegiu les figures escrites: una negra val dues corxeres.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Practicar bé els valors"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Una negra val dues corxeres. Repreneu els exercicis anteriors amb els ritmes indicats."
+        },
+        {
+          "kind": "diagram",
+          "diagramId": "rhythm-patterns",
+          "caption": "Una negra = dues corxeres"
+        }
+      ]
+    },
+    "ex04-notes-tenues": {
+      "title": "4 — Notes sostingudes",
+      "summary": "A cada mà, mantén Sol al primer sistema fins al silenci de blanca i després Do al segon sistema seguint les lligadures. Toca les negres mòbils amb altres dits.",
+      "practiceTips": [
+        "Mantén premuda la tecla de Sol/Do durant tota la lligadura; no tornis a tocar les notes lligades."
+      ]
+    },
+    "ex03-rythme": {
+      "title": "Exercici 3 — Do major",
+      "summary": "Practica els ritmes de negra i corxera amb passatges melòdics alterns. Segueix les notes grans de la mà indicada; les notes petites de l’altra mà també es toquen a una octava de distància.",
+      "practiceTips": [
+        "Una negra equival a dues corxeres; mantén el pols regular entre grups rítmics.",
+        "Llegeix les notes grans de cada passatge i toca amb totes dues mans, incloses les notes petites."
+      ]
+    },
+    "ex07-coucou": {
+      "title": "7 — Cucut",
+      "summary": "Peça breu en 2/4 amb clau de sol a les dues mans; les veus es responen com un eco. Mantén la dreta suau i l’esquerra clara. D.C.: torna al començament.",
+      "practiceTips": [
+        "Toca la mà dreta suaument (p) i l’esquerra amb claredat (f), com un eco.",
+        "Respecta el mi bemoll i torna al començament a D.C."
+      ]
+    },
+    "ex06-petit-prelude": {
+      "title": "6 — Petit preludi",
+      "summary": "Peça en Do major i compàs de 4/4. La mà esquerra toca notes curtes i separades; la dreta respon amb frases lligades. A l’últim compàs l’esquerra creua fins al do agut.",
+      "practiceTips": [
+        "Comença cada grup amb una nota curta i separada de l’esquerra; la dreta respon amb tres notes lligades.",
+        "A l’últim compàs, creua l’esquerra fins al do agut. Mantén lligades les dues notes de l’acord dret."
+      ]
+    },
+    "ex05-entre-amis": {
+      "title": "Entre amics",
+      "summary": "Peça breu i lírica en do major de P. Maillard-Verger. Llegeix les dues veus i mantén cada nota lligada sense tornar-la a prémer.",
+      "practiceTips": [
+        "Mantén premuts els sol i re llargs mentre toques les notes mòbils amb la mateixa mà.",
+        "Segueix les lligadures impreses; no tornis a atacar una nota lligada."
+      ]
+    },
+    "berceuse": {
+      "title": "Cançó de bressol",
+      "summary": "A partir de F. Schubert. Toca la melodia molt suaument sobre l’acompanyament de la mà esquerra.",
+      "practiceTips": [
+        "A D.C., torna al començament i atura’t a «Fin» al compàs 8."
+      ]
+    },
+    "notes-elevees-2-4": {
+      "title": "Notes agudes — exercicis 2 i 4",
+      "summary": "Llegeix les notes primer i col·loca bé la mà. Toca l’exercici 2 amb la dreta i després l’exercici 4 amb l’esquerra.",
+      "practiceTips": [
+        "Repeteix l’exercici 2 quatre vegades en total i l’exercici 4 dues vegades."
+      ]
+    },
+    "ex04bis-variantes": {
+      "title": "4bis — Variacions",
+      "summary": "Variacions rítmiques de l’exercici 4 en 3/4. Mantén la blanca amb punt lligada al llarg de cada secció.",
+      "practiceTips": [
+        "Toca les dues corxeres lligades amb regularitat sense aixecar el dit sostingut."
+      ]
+    },
+    "il-etait-une-fois": {
+      "title": "Hi havia una vegada!...",
+      "summary": "Peça d’E. Van de Velde en 2/4 i do major. Ambdues mans dialoguen amb grups de quatre corxeres lligades.",
+      "practiceTips": [
+        "Segueix els canvis de dinàmica i frena suaument a «rall.» i «poco rall.»."
+      ]
+    },
+    "carillon": {
+      "title": "Carilló",
+      "summary": "Peça inspirada en campanes en 3/4. Alterna compassos forts (f) amb ecos suaus (p) i acaba amb un acord agut amb 8va.",
+      "practiceTips": [
+        "Atenció als canvis de clau de sol/fa a la mà esquerra i al signe 8va al compàs final."
+      ]
+    },
+    "notes-elevees-1-3": {
+      "title": "Notes agudes — exercicis 1 i 3",
+      "summary": "Llegeix primer les notes i col·loca bé la mà. Toca l’exercici 1 amb la dreta i després el 3 amb l’esquerra (3/4).",
+      "practiceTips": [
+        "Repeteix l’exercici 1 quatre vegades en total i el 3 dues vegades."
+      ]
+    },
+    "serenite": {
+      "title": "Serenitat",
+      "summary": "Peça tranquil·la i dolça de P. Maillard-Verger en 4/4. Mantén les frases ben lligades i un so equilibrat entre mans.",
+      "practiceTips": [
+        "Respecta la lligadura del compàs 4 sense repetir la nota lligada."
+      ]
+    },
+    "accords-2-3-sons": {
+      "title": "Acords de 2 i 3 sons",
+      "summary": "Estudi d’acords en do major i do menor a ritme lent i ben marcat.",
+      "practiceTips": [
+        "Prem totes les notes de cada acord alhora i repeteix cada secció dues vegades."
+      ]
+    },
+    "p08-ex07-la-mineur": {
+      "title": "7 — La menor",
+      "summary": "Lectura i coordinació de les dues mans en la menor en 3/4."
+    },
+    "p08-ex08-passage-pouce-ut": {
+      "title": "8 — Pas del polze (Do major)",
+      "summary": "Preparació per a l’escala de do major amb cadència final d’acords."
+    },
+    "p08-ex09-passage-pouce-la": {
+      "title": "9 — Pas del polze (La menor)",
+      "summary": "Preparació en la menor harmònic (sol#) amb repeticions i acords finals."
+    },
+    "p08-ex10-dissonances": {
+      "title": "10 — Dissonàncies",
+      "summary": "Estudi sostenuto de dissonàncies amb mf/f i calderó. Repetir 3 vegades."
+    },
+    "p09-bourree-dauvergne": {
+      "title": "Bourrée d'Auvergne",
+      "summary": "Dansa alegre i rústica d’Alvèrnia (E. Van de Velde). Accentuar fortament el primer temps."
+    },
+    "p10-andantino-clementi": {
+      "title": "Andantino (Clementi)",
+      "summary": "Peça en 3/4 segons Clementi amb dues repeticions i rallentando final."
+    },
+    "p10-savez-vous-planter-les-choux": {
+      "title": "Savez-vous planter les choux?",
+      "summary": "Cançó popular francesa en 6/8 amb lletra i D.C."
+    },
+    "p11-legato-staccato-1-2": {
+      "title": "Legato–Staccato (núm. 1–2)",
+      "summary": "Ambdues mans en clau de sol contrastant legato, staccato i grups lligats/picats."
+    },
+    "p11-legato-staccato-3-4": {
+      "title": "Legato–Staccato (núm. 3–4)",
+      "summary": "Ambdues mans en clau de fa alternant legato i staccato."
+    },
+    "p11-bavardage": {
+      "title": "Bavardage",
+      "summary": "Diàleg alternat entre les mans en 2/4 mantenint el pols constant."
+    },
+    "p11-etude-de-phrase": {
+      "title": "Étude de phrasé",
+      "summary": "Estudi de fraseig sobre legato, staccato i louré amb cédez final."
+    },
+    "p12-ex07-fa-majeur": {
+      "title": "7 — Fa major",
+      "summary": "Un bemoll (si♭): exercici paral·lel. Practica també les 7 articulacions impreses (staccato, legato, alternat i combinacions)."
+    },
+    "p12-ex08-re-mineur": {
+      "title": "8 — Re menor",
+      "summary": "Exercici paral·lel en re menor harmònic amb do♯."
+    },
+    "p12-ex09-passage-pouce-fa": {
+      "title": "9 — Pas del polze (Fa major)",
+      "summary": "Preparació per a l’escala de fa major amb pas fluid del polze."
+    },
+    "p12-ex10-passage-pouce-re": {
+      "title": "10 — Pas del polze (Re menor)",
+      "summary": "Preparació en re menor harmònic (si♭, do♯) amb dues repeticions."
+    },
+    "p12-ex11-la-caille": {
+      "title": "11 — La Caille",
+      "summary": "Ritme imitatiu en 3/8 amb accents marcats i repetició."
+    },
+    "p13-rondo-diabelli": {
+      "title": "1 — Rondó (Diabelli)",
+      "summary": "Peça Grazioso en 6/8 en do major; canvi a clau de fa a la m.e. al compàs 8."
+    },
+    "p13-au-moulin": {
+      "title": "2 — Au Moulin",
+      "summary": "Arr. E. Van de Velde, Moderato ben marcato amb contrastos dinàmics i rall. final."
+    },
+    "p13-la-tortue-en-marche": {
+      "title": "3 — La Tortue en Marche — Dissonàncies",
+      "summary": "Estudi lent alternant segones m.e. i notes simples m.d."
+    },
+    "p14-la-tour-prends-garde": {
+      "title": "4 — La Tour, Prends Garde!",
+      "summary": "Cançó francesa en 6/8 amb lletra i D.C. (3 vegades)."
+    },
+    "p14-gentil-coquelicot": {
+      "title": "5 — Gentil Coquelicot",
+      "summary": "Cançó en 3/4 i 2/4 alternats amb lletra, poco rit. i D.C."
+    },
+    "p14-a-paris": {
+      "title": "6 — A Paris, à Paris...",
+      "summary": "Cançó decidida en 2/4; repetir 3 vegades i accelerar fins a ff."
+    },
+    "p15-ex01-notes-elevees": {
+      "title": "1 — Notes agudes",
+      "summary": "Lectura de línies addicionals superiors en clau de sol."
+    },
+    "p15-ex02-notes-graves": {
+      "title": "2 — Notes greus",
+      "summary": "Lectura de línies addicionals inferiors en clau de sol."
+    },
+    "p15-ex03-notes-pointees-sol": {
+      "title": "3 — Notes amb punt — Ritmes (Sol)",
+      "summary": "Ritmes amb punt en 4/4 amb ambdues mans en clau de sol."
+    },
+    "p15-ex04-notes-pointees-fa": {
+      "title": "4 — Notes amb punt — Ritmes (Fa)",
+      "summary": "Ritmes amb punt en 3/4 amb ambdues mans en clau de fa."
+    },
+    "p15-jeux-de-lumiere": {
+      "title": "5 — Jeux de Lumière (P. Maillard-Verger)",
+      "summary": "Andantino en 3/4 en re menor amb do♯ i fraseig delicat."
+    },
+    "p16-brise-de-printemps": {
+      "title": "6 — Brise de Printemps (Cànon en Fa major)",
+      "summary": "Cànon a dues veus en fa major en 4/4."
+    },
+    "p16-maree-montante": {
+      "title": "7 — Marée Montante (Cànon en Re menor)",
+      "summary": "Cànon en re menor en 3/4 contrastant staccato i legato."
+    },
+    "p16-etude-en-forme-de-gamme": {
+      "title": "8 — Étude en forme de gamme",
+      "summary": "Estudi d’escala en fa major passant entre les dues mans."
+    },
+    "p16-le-coq": {
+      "title": "9 — Le Coq",
+      "summary": "Ritme imitatiu enèrgic en 4/4 amb \"Co co ri co\" i doble punt."
+    },
+    "p17-allegro-moderato-clementi": {
+      "title": "1 — Allegro-Moderato (segons Clementi)",
+      "summary": "Peça en 3/4 en do major amb contrastos f/p, repeticions i final Lento."
+    },
+    "p17-promenons-nous": {
+      "title": "2 — Promenons-nous",
+      "summary": "Cançó ben marcada en 4/4 en fa major amb lletra i calderó final."
+    },
+    "p18-la-marjolaine": {
+      "title": "3 — La Marjolaine",
+      "summary": "Allegretto en 6/8 en re menor amb canvis de clau a la mà esquerra."
+    },
+    "p18-ah-vous-dirai-je-maman": {
+      "title": "4 — Ah! vous dirai-je, Maman... (Mozart)",
+      "summary": "Diàleg Thème / Réponse de Mozart amb lletra i rall. final."
+    },
+    "p28-ex04-sib-majeur": {
+      "title": "4 — Si bemoll major",
+      "summary": "Patró en octaves paral·leles en si♭ major (inclou dues breus variacions rítmiques en clau de fa)."
+    },
+    "p28-ex05-sol-mineur": {
+      "title": "5 — Sol menor",
+      "summary": "Patró en octaves paral·leles en sol menor amb fa# i mi becaire ascendent."
+    },
+    "p28-ex06-passage-pouce-sib": {
+      "title": "6 — Pas del polze (Si♭ major)",
+      "summary": "Preparació de l’escala de si♭ major amb dues repeticions i cadència forte."
+    },
+    "p28-ex07-passage-pouce-sol": {
+      "title": "7 — Pas del polze (Sol menor)",
+      "summary": "Preparació en negres en sol menor harmònic amb tercera picarda final."
+    },
+    "p28-ex08-cadences-accords": {
+      "title": "8 — Cadències — Acords",
+      "summary": "Cadències d’acords en si♭ major i sol menor amb calderó final."
+    },
+    "p29-toujours-ensemble": {
+      "title": "Toujours ensemble",
+      "summary": "Estudi per reconèixer octaves en do major amb canvis de clau i M.D. 8a sup. al c. 26."
+    },
+    "p30-meunier-tu-dors": {
+      "title": "Meunier, tu dors...",
+      "summary": "Cançó popular en 3/4 en si♭ major amb lletra, matisos i repetició."
+    },
+    "p30-theme-en-sol-mineur": {
+      "title": "Tema en sol menor (Mozart)",
+      "summary": "Tema de Mozart en sol menor (4/4) amb Fin, poco rit., repetició i D.C."
+    },
+    "p30-le-merle": {
+      "title": "Le Merle",
+      "summary": "Ritme imitatiu en 6/8; mà dreta una octava amunt (m.d. 8va) amb D.C."
+    },
+    "p31-au-loin-dans-la-steppe": {
+      "title": "Au loin dans la steppe",
+      "summary": "Peça de Pierick Houdy en 3/4 (un sostingut) amb melodia lligada i baix cromàtic."
+    },
+    "p32-prelude-bref": {
+      "title": "Prélude bref (Cànon)",
+      "summary": "Breu cànon en si♭ major (3/4) amb secció central repetida."
+    },
+    "p32-la-caravane": {
+      "title": "La Caravane (Cànon)",
+      "summary": "Cànon en sol menor (4/4) amb accents, crescendo i rallentando final."
+    },
+    "p33-sur-le-pont-du-nord": {
+      "title": "Sur le pont du Nord",
+      "summary": "Cançó alegre en 2/4 (un sostingut) amb lletra, Segno, canvis de clau i D.C."
+    },
+    "p33-la-bonne-aventure": {
+      "title": "La Bonne Aventure",
+      "summary": "Cançó rítmica en 2/4 (pàg. 33–34) en si♭ major amb lletra i repetició."
+    },
+    "p34-la-mere-michel": {
+      "title": "La Mère Michel",
+      "summary": "Cançó decidida en 2/4 en sol menor amb lletra, accents i canvis de clau."
+    },
+    "p34-le-cheval-au-galop": {
+      "title": "Le Cheval au galop",
+      "summary": "Notes repetides en ritme imitatiu (4/4 a 2/4) amb digitacions simètriques i D.C."
+    },
+    "p35-notes-graves-elevees": {
+      "title": "Notes greus — Notes agudes",
+      "summary": "Dues lectures de línies addicionals en clau de fa per a la mà esquerra."
+    },
+    "p35-etude-chromatique": {
+      "title": "Estudi cromàtic",
+      "summary": "Escala cromàtica ascendent i descendent en paral·lel per a ambdues mans (4/4)."
+    },
+    "p35-patrie-lointaine": {
+      "title": "Patrie lointaine",
+      "summary": "Peça nostàlgica de P. Maillard-Verger en 6/8 (un sostingut) amb rallentando final."
+    },
+    "p19-ex01-sol-majeur": {
+      "title": "1 — Sol major",
+      "summary": "Octaves paral·leles en sol major (1 sostingut)."
+    },
+    "p19-ex02-mi-mineur": {
+      "title": "2 — Mi menor",
+      "summary": "Octaves paral·leles en mi menor amb alteracions cromàtiques."
+    },
+    "p19-ex03-passage-pouce-sol": {
+      "title": "3 — Pas del polze (Sol major)",
+      "summary": "Preparació de sol major en moviment contrari amb repeticions."
+    },
+    "p19-ex04-passage-pouce-mi": {
+      "title": "4 — Pas del polze (Mi menor)",
+      "summary": "Preparació en mi menor harmònic (re#) en negres contràries."
+    },
+    "p19-ex05-cadences-accords": {
+      "title": "5 — Cadències — Acords",
+      "summary": "Cadències d’acords en sol major i mi menor amb calderons."
+    },
+    "p20-le-forgeron": {
+      "title": "6 — Le Forgeron",
+      "summary": "Estudi de la síncope en 4/4 amb accents marcats."
+    },
+    "p20-a-cloche-pied": {
+      "title": "7 — À cloche-pied",
+      "summary": "Ritme saltador alternant accents entre les mans en sol major."
+    },
+    "p20-carillon-sylvestre": {
+      "title": "8 — Carillon sylvestre",
+      "summary": "Estudi del contratemps entre les mans."
+    },
+    "p20-petit-canon": {
+      "title": "9 — Petit canon",
+      "summary": "Petit cànon Largo en mi menor en 3/4 amb repetició."
+    },
+    "p21-minuetto-rameau": {
+      "title": "Minuetto (Rameau)",
+      "summary": "Minuet elegant segons Rameau (sol–do–sol) de f a ppp."
+    },
+    "p22-clochettes-alpes-suisses": {
+      "title": "Clochettes sur les Alpes suisses",
+      "summary": "Campanetes alpines amb 8va, canvis de clau, repeticions i rall."
+    },
+    "p22-la-marguerite": {
+      "title": "La Marguerite",
+      "summary": "Cançó popular francesa en 2/4 amb lletra i D.C."
+    },
+    "p23-croisements": {
+      "title": "1 — Croisements",
+      "summary": "Arpegis creuats en do major en 12/8."
+    },
+    "p23-farandole": {
+      "title": "Farandole",
+      "summary": "Dansa viva en 6/8 (P. Maillard-Verger) en sol major amb poco allarg."
+    },
+    "p24-chacun-son-tour": {
+      "title": "Chacun son tour",
+      "summary": "Cànon en sol major Ben marcato (4/4); repetir 3 vegades el mig."
+    },
+    "p24-conversation": {
+      "title": "Conversation",
+      "summary": "Cànon en mi menor en 6/8 en diàleg."
+    },
+    "p24-reveil-des-oiseaux": {
+      "title": "Réveil des oiseaux",
+      "summary": "Cant dels ocells en sol major i mi menor alternant corxeres."
+    },
+    "p25-la-violette-double": {
+      "title": "La violette double",
+      "summary": "Cançó humorística en 6/8 en fa major (1 bemoll) amb lletra i D.C."
+    },
+    "p25-choral-mehul": {
+      "title": "Choral (Méhul)",
+      "summary": "Coral Largo Maestoso segons Méhul (ff, mf, f, p)."
+    },
+    "p26-invention-a-deux-voix": {
+      "title": "Invention à deux voix",
+      "summary": "Invenció a dues veus en do major (2/4) amb repetició i poco rall."
+    },
+    "p26-la-poule": {
+      "title": "La poule",
+      "summary": "Cançó rítmica alternant 2/4 i 3/4 amb lletra i D.C."
+    },
+    "p26-rythme-imitatif": {
+      "title": "Rythme imitatif",
+      "summary": "Ritme imitatiu (4/4 a 2/4) amb staccato, accents i D.C."
+    },
+    "p27-ex01-mains-alternees": {
+      "title": "1 — Mains alternées",
+      "summary": "Mans alternes en grups de quatre corxeres en claus de fa i sol."
+    },
+    "p27-ex02-croisements": {
+      "title": "2 — Croisements",
+      "summary": "Encreuaments ascendents i descendents; la mà que creua passa per sobre."
+    },
+    "p27-ex03-croisements-accords": {
+      "title": "3 — Croisements (acords)",
+      "summary": "Encreuaments amb acords, canvis de clau i dues repeticions."
+    },
+    "p36-ex05-re-majeur": {
+      "title": "5 — Re major",
+      "summary": "Exercici alternat en re major (4/4) amb repetició dels comp. 1–4."
+    },
+    "p36-ex06-si-mineur": {
+      "title": "6 — Si menor",
+      "summary": "Exercici alternat en si menor harmònic (la#) amb calderó final."
+    },
+    "p36-ex06-var": {
+      "title": "6 (Var.) — Si menor",
+      "summary": "Variació de 8 compassos en clau de sol a l’uníson per a les dues mans."
+    },
+    "p36-ex07-passage-pouce-re": {
+      "title": "7 — Pas del polze (Re major)",
+      "summary": "Preparació de l’escala de re major amb repetició i cadència."
+    },
+    "p36-ex08-si-mineur": {
+      "title": "8 — Si menor",
+      "summary": "Preparació en si menor harmònic en negres amb dues repeticions."
+    },
+    "p37-on-danse-a-la-cour": {
+      "title": "On danse à la cour",
+      "summary": "Peça graciosa de Pierick Houdy (pàg. 37–38) en sol major (3/4)."
+    },
+    "p38-mon-pere-ma-donne-un-mari": {
+      "title": "Mon père m'a donné un mari",
+      "summary": "Cançó popular francesa en 6/8 (do major) amb lletra, calderó i D.C."
+    },
+    "p39-poignet-01": {
+      "title": "Fermesa del canell (núm. 1)",
+      "summary": "Estudi en do major (3/4): brodadures sobre acords mantinguts."
+    },
+    "p39-poignet-02": {
+      "title": "Fermesa del canell (núm. 2)",
+      "summary": "Corxeres cromàtiques a la dreta sobre acords de l’esquerra (4/4)."
+    },
+    "p39-poignet-03": {
+      "title": "Fermesa del canell (núm. 3)",
+      "summary": "Corxeres cromàtiques a l’esquerra sota acords de la dreta (4/4)."
+    },
+    "p40-canon-re-majeur": {
+      "title": "Cànon en re major",
+      "summary": "Cànon legato en 6/8 en re major sobre pedal de la."
+    },
+    "p40-chant-indien": {
+      "title": "Chant indien (Cànon en si menor)",
+      "summary": "Cànon Andantino en si menor harmònic (3/4)."
+    },
+    "p40-etude-main-gauche": {
+      "title": "Estudi per a la mà esquerra",
+      "summary": "Estudi Moderato en re major (4/4) amb clau de sol i 8a sup. al final."
+    },
+    "p40-cascatelle": {
+      "title": "Cascatelle",
+      "summary": "Estudi en si menor (4/4): corxeres fluides a la dreta sobre veus mantingudes."
+    },
+    "p40-dissonances": {
+      "title": "Dissonances",
+      "summary": "Estudi Vif en re major (2/4) en clau de sol amb 8a i repetició."
+    },
+    "p41-andantino-en-fa": {
+      "title": "Andantino en Fa (Steibelt)",
+      "summary": "Peça de Steibelt (pàg. 41–42) en fa major (3/8) amb cadència ad libitum."
+    },
+    "p42-le-petit-chasseur": {
+      "title": "Le petit chasseur",
+      "summary": "Cançó francesa en re major (2/4) amb lletra, canvis de clau i repetició."
+    },
+    "p43-ex01": {
+      "title": "1 (Clau de fa — Do)",
+      "summary": "Arpegis de do major en 6/8 (Lent) amb breu pas a clau de sol."
+    },
+    "p43-ex02": {
+      "title": "2 (Clau de fa — Mi)",
+      "summary": "Arpegis de do major des de mi en 6/8 amb pas a clau de sol."
+    },
+    "p43-ex03": {
+      "title": "3 (Clau de fa — Sol)",
+      "summary": "Arpegis de do major des de sol en 6/8 amb pas a clau de sol."
+    },
+    "p43-ex04-vif": {
+      "title": "4 (Arpegis — Vif)",
+      "summary": "Arpegis alternats vius en do major (6/8)."
+    },
+    "p43-les-roseaux": {
+      "title": "Les Roseaux",
+      "summary": "Peça Modéré en do major (3/4): arpegis primer dreta i després esquerra."
+    },
+    "p43-technique-moderne": {
+      "title": "Technique moderne",
+      "summary": "Estudi Lent 6/8 d’acords bitonals descendents amb final arpegiat."
+    },
+    "p52-ex07-la-majeur": {
+      "title": "7 — La major",
+      "summary": "Tres sostinguts (fa#, do#, sol#): octaves paral·leles en 4/4 (inclou variació impresa en 6/8)."
+    },
+    "p52-ex08-fa-diese-mineur": {
+      "title": "8 — Fa sostingut menor",
+      "summary": "Octaves paral·leles en fa# menor amb mi# (inclou 3 variacions d’articulació impreses)."
+    },
+    "p52-ex09-passage-pouce-la": {
+      "title": "9 — Pas del polze (La major)",
+      "summary": "Preparació de l’escala de la major amb 3 repeticions, accents i diminuendo final."
+    },
+    "p52-ex10-passage-pouce-fad": {
+      "title": "10 — Pas del polze (Fa# menor)",
+      "summary": "Preparació en negres en fa# menor (mi#) amb repetició i acords finals f–p."
+    },
+    "p53-canon-orlando-de-lassus": {
+      "title": "1 — Cànon (Orlando de Lassus)",
+      "summary": "Cànon solemne a dues veus (Largo Maestoso) en la major (4/4) amb legato fluid."
+    },
+    "p53-colin-maillard": {
+      "title": "2 — Colin-Maillard",
+      "summary": "Peça Moderato (f) en fa# menor amb mi# i corxeres picades a la mà esquerra."
+    },
+    "p53-le-furet-du-bois-joli": {
+      "title": "3 — Le Furet du Bois Joli",
+      "summary": "Cançó popular francesa (Allegro Décidé, 2/4) en la major amb lletra, Fin, D.C. i canvis de clau."
+    },
+    "p54-divertissement-en-la": {
+      "title": "4 — Divertissement en la (Pierick Houdy)",
+      "summary": "Peça moderna a dues veus en la major amb acords de quartes/quintes i rit. final."
+    },
+    "p55-la-tartine-de-beurre": {
+      "title": "La tartine de beurre (Mozart)",
+      "summary": "Arranjament d’E. Van de Velde en do major (3/4) amb glissandos, sisets, notes cromàtiques, 2º pp 8a sup., Tre corde i Calando."
+    },
+    "p56-ex01-la-gamme-par-tons": {
+      "title": "1 — Escala per tons",
+      "summary": "Escala per tons des de fa#2 en 6/8 (Modéré) alternant mans en 3 octaves amb repetició."
+    },
+    "p56-ex02-alternances": {
+      "title": "2 — Alternances",
+      "summary": "Semicorxeres suaus (Caressant, 2/4) alternant mans entre tecles negres i blanques."
+    },
+    "p56-ex03-croisement": {
+      "title": "3 — Encreuament",
+      "summary": "Estudi lent (6/8) amb encreuaments dessus/dessous de la mà esquerra i acord arpegiat 8va."
+    },
+    "p56-ex04-arpeges": {
+      "title": "4 — Arpegis",
+      "summary": "Arpegis legato en 2/4 entre les dues mans amb repetició."
+    },
+    "p56-ex05-le-rossignol": {
+      "title": "5 — Le Rossignol (El rossinyol)",
+      "summary": "Ritme imitatiu (3/4, la major): mà dreta una octava amunt (8a Sup.) i trinat final."
+    },
+    "p56-ex06-le-zebre": {
+      "title": "6 — Le Zèbre (La zebra)",
+      "summary": "Miniatura en 2/4 (Modéré – Vite – Rall.) amb acords alterns, calderons i arpegi final."
+    },
+    "p44-ex07-mib-majeur": {
+      "title": "7 — Mi bemoll major",
+      "summary": "Exercici de cinc dits en mi bemoll major (3 bemolls) amb variant de lectura a l’imprès."
+    },
+    "p44-ex08-ut-mineur": {
+      "title": "8 — Do menor",
+      "summary": "Estudi en do menor harmònic amb si becaire i variants rítmiques A–F."
+    },
+    "p44-ex09-passage-pouce-mib": {
+      "title": "9 — Pas del polze (Mi♭ major)",
+      "summary": "Preparació de l’escala de mi bemoll major en moviment contrari amb repetició i acords."
+    },
+    "p44-ex10-passage-pouce-ut": {
+      "title": "10 — Pas del polze (Do menor)",
+      "summary": "Estudi de negres en do menor en moviment contrari amb dues repeticions i cadència."
+    },
+    "p45-rose-de-mai": {
+      "title": "Rose de mai",
+      "summary": "Graciosa cançó francesa en sol major alternant 3/4 i 2/4, amb lletra i D.C."
+    },
+    "p45-la-surprise": {
+      "title": "La Surprise (Haydn)",
+      "summary": "Tema de la simfonia La sorpresa de Haydn en do major (2/4) amb dues repeticions."
+    },
+    "p45-pastourelle": {
+      "title": "Pastourelle",
+      "summary": "Peça pastoral en 6/8 d’E. Van de Velde en fa major amb canvis de clau i acord final 8va."
+    },
+    "p46-les-cigognes": {
+      "title": "Les Cigognes (Valse)",
+      "summary": "Vals moderat en do major amb trio en fa major, Fin, calderons i D.C."
+    },
+    "p47-ex01-accords-do": {
+      "title": "Acords de tres sons (núm. 1 — Do)",
+      "summary": "Tríades en do major i do menor amb abreviatures desplegades en corxeres."
+    },
+    "p47-ex02-accords-sol": {
+      "title": "Acords de tres sons (núm. 2 — Sol)",
+      "summary": "Tríades en sol major i sol menor escrites íntegrament per a les dues mans."
+    },
+    "p47-ex03-accords-fa": {
+      "title": "Acords de tres sons (núm. 3 — Fa)",
+      "summary": "Tríades en fa major i fa menor amb dues repeticions."
+    },
+    "p47-ex04-molto-sostenuto": {
+      "title": "Acords de tres sons (núm. 4 — Molto sostenuto)",
+      "summary": "Progressió sostinguda d’acords en blanques (f) en do major."
+    },
+    "p47-ex05-accords-f": {
+      "title": "Acords de tres sons (núm. 5 — Forte)",
+      "summary": "Melodia accentuada en blanques amb acompanyament d’acords a contratemps."
+    },
+    "p48-les-mesanges": {
+      "title": "Les Mésanges (Estudi en Mi♭)",
+      "summary": "Estudi legatissimo en mi bemoll major amb diàleg suau entre les dues mans."
+    },
+    "p48-ronde-de-nuit": {
+      "title": "Ronde de nuit (Cànon en Do min.)",
+      "summary": "Cànon marcato en 6/8 en do menor acabat amb tercera picarda."
+    },
+    "p48-etude-en-ut-mineur": {
+      "title": "Étude en Ut mineur",
+      "summary": "Estudi d’escales andante sostenuto en do menor i mi bemoll major amb Fin i D.C."
+    },
+    "p49-capriccio-tarentelle": {
+      "title": "Capriccio-Tarentelle",
+      "summary": "Tarantel·la allegro en 6/8 en do major amb canvis de clau i contrastos dinàmics."
+    },
+    "p49-trois-petits-bonshommes": {
+      "title": "Trois petits bonshommes...",
+      "summary": "Cançó alegre en 2/2 en sol major amb lletra francesa, 8va i calderó."
+    },
+    "p50-le-tambourin": {
+      "title": "Le Tambourin (Grétry)",
+      "summary": "Dansa viva de Grétry (arr. E. Van de Velde) en re major amb canvis de clau a l’esquerra."
+    },
+    "p51-notes-graves-elevees": {
+      "title": "Notes greus i agudes (núm. 1–2)",
+      "summary": "Combina el núm. 1 greu en clau de fa (6/8, M.E.) i el núm. 2 agut en clau de sol (3/4, M.D.)."
+    },
+    "p51-substitutions-3-4": {
+      "title": "Substitucions (núm. 3–4)",
+      "summary": "Exercicis a l’uníson de substitució de dits en re menor i la menor (3/4)."
+    },
+    "p51-substitutions-5": {
+      "title": "Substitucions (núm. 5)",
+      "summary": "Estudi paral·lel de substitucions en doble pentagrama en do major (4/4)."
+    },
+    "p51-contretemps-dissonances": {
+      "title": "Contratemps / Dissonàncies (núm. 6)",
+      "summary": "Estudi alegre en 4/4 amb contratemps i dissonàncies."
+    },
+    "ex01-ut-majeur-rythme-a": {
+      "title": "Exercici 1 — Do major · A · 4/4",
+      "summary": "Aplica el ritme A a totes dues mans. Toca també les notes petites.",
+      "practiceTips": [
+        "Toca també les notes petites. Mantén la blanca final durant dos temps."
+      ]
+    },
+    "ex02-la-mineur-rythme-a": {
+      "title": "Exercici 2 — La menor · A · 4/4",
+      "summary": "Aplica el ritme A a totes dues mans. Toca també les notes petites.",
+      "practiceTips": [
+        "Toca també les notes petites. Mantén la blanca final durant dos temps."
+      ]
+    },
+    "ex01-ut-majeur-rythme-b": {
+      "title": "Exercici 1 — Do major · B · 3/8",
+      "summary": "Aplica el ritme B a totes dues mans. Toca també les notes petites.",
+      "practiceTips": [
+        "En aquest arranjament, la blanca final va en un compàs 2/4 separat."
+      ]
+    },
+    "ex02-la-mineur-rythme-b": {
+      "title": "Exercici 2 — La menor · B · 3/8",
+      "summary": "Aplica el ritme B a totes dues mans. Toca també les notes petites.",
+      "practiceTips": [
+        "En aquest arranjament, la blanca final va en un compàs 2/4 separat."
+      ]
+    },
+    "ex01-ut-majeur-rythme-c": {
+      "title": "Exercici 1 — Do major · C · 3/4",
+      "summary": "Aplica el ritme C a totes dues mans. Toca també les notes petites.",
+      "practiceTips": [
+        "Toca també les notes petites. Mantén la blanca final durant dos temps."
+      ]
+    },
+    "ex02-la-mineur-rythme-c": {
+      "title": "Exercici 2 — La menor · C · 3/4",
+      "summary": "Aplica el ritme C a totes dues mans. Toca també les notes petites.",
+      "practiceTips": [
+        "Toca també les notes petites. Mantén la blanca final durant dos temps."
+      ]
+    },
+    "ex01-ut-majeur-rythme-d": {
+      "title": "Exercici 1 — Do major · D · 3/4",
+      "summary": "Aplica el ritme D a totes dues mans. Toca també les notes petites.",
+      "practiceTips": [
+        "Toca també les notes petites. Mantén la blanca final durant dos temps."
+      ]
+    },
+    "ex02-la-mineur-rythme-d": {
+      "title": "Exercici 2 — La menor · D · 3/4",
+      "summary": "Aplica el ritme D a totes dues mans. Toca també les notes petites.",
+      "practiceTips": [
+        "Toca també les notes petites. Mantén la blanca final durant dos temps."
+      ]
+    },
+    "ex01-ut-majeur-rythme-e": {
+      "title": "Exercici 1 — Do major · E · 3/4",
+      "summary": "Aplica el ritme E a totes dues mans. Toca també les notes petites.",
+      "practiceTips": [
+        "Toca també les notes petites. Mantén la blanca final durant dos temps."
+      ]
+    },
+    "ex02-la-mineur-rythme-e": {
+      "title": "Exercici 2 — La menor · E · 3/4",
+      "summary": "Aplica el ritme E a totes dues mans. Toca també les notes petites.",
+      "practiceTips": [
+        "Toca també les notes petites. Mantén la blanca final durant dos temps."
+      ]
+    }
+  },
+  "scoreText": {
+    "Main droite": "Mà dreta",
+    "Main gauche": "Mà esquerra"
+  }
+}

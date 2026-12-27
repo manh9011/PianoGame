@@ -18,6 +18,7 @@ export type BookTheoryBlock =
         | 'treble-keyboard'
         | 'bass-keyboard'
         | 'rhythm-values'
+        | 'rhythm-patterns'
         | 'rests-values'
         | 'accidentals'
         | 'dynamics-scale'
@@ -44,6 +45,8 @@ export interface BookLesson {
   summary?: string
   theoryBlocks?: BookTheoryBlock[]
   musicXmlPath?: string
+  playbackMusicXmlPath?: string
+  alternateHandsOnRepeat?: boolean
   defaultHand?: 'right' | 'left' | 'both'
   allowedHands?: Array<'right' | 'left' | 'both'>
   targetTempoBpm?: number
@@ -115,6 +118,7 @@ export interface BookLocaleBundle {
 export interface BookLessonProgressEntry {
   bestScore: number
   bestByHand?: BookHandScores
+  soloHand?: 'left' | 'right'
   passed: boolean
   attempts: number
   lastScore?: number

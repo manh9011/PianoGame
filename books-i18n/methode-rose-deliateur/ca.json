@@ -1,0 +1,1713 @@
+{
+  "locale": "ca",
+  "book": {
+    "title": "Le Déliateur",
+    "author": "Ernest Van de Velde",
+    "subtitle": "Curs graduat de tècnica pianística",
+    "description": "Curs graduat de tècnica pianística — edició revisada el 1963",
+    "levelLabel": "Tècnica pianística"
+  },
+  "chapters": {
+    "ch-tenues": {
+      "title": "Notes sostingudes i exercicis preparatoris"
+    },
+    "ch-methode": {
+      "title": "Mètode de treball i articulacions"
+    },
+    "ch-gammes": {
+      "title": "Escales — Tonalitats amb sostinguts i enharmòniques",
+      "subtitle": "PDF pàg. 23–34"
+    },
+    "ch-poignet-pouce": {
+      "title": "Relaxació del canell, pas del polze i rotació",
+      "subtitle": "PDF pàg. 16–22"
+    },
+    "ch-gammes-suite": {
+      "title": "Escales — Tonalitats amb bemolls, cromàtiques i fórmules",
+      "subtitle": "PDF pàg. 35–46"
+    },
+    "ch-arpeges": {
+      "title": "Arpegis",
+      "subtitle": "PDF pàg. 47–56"
+    },
+    "ch-rythme-articulations": {
+      "title": "Ritme, síncopes i articulacions",
+      "subtitle": "PDF pàg. 6–15"
+    },
+    "ch-doubles-notes": {
+      "title": "Notes dobles — Terceres, sextes i octaves lligades",
+      "subtitle": "PDF pàg. 57–68"
+    },
+    "ch-deplacements-accords": {
+      "title": "Desplaçaments i acords",
+      "subtitle": "PDF 69–75"
+    },
+    "ch-extensions": {
+      "title": "Extensions dels dits",
+      "subtitle": "PDF 76–87"
+    },
+    "ch-rapprochements": {
+      "title": "Aproximació dels dits",
+      "subtitle": "PDF 88–95"
+    },
+    "ch-extensions-avancees": {
+      "title": "Extensions avançades",
+      "subtitle": "PDF 96–105"
+    }
+  },
+  "lessons": {
+    "tenues-introduction": {
+      "title": "Notes sostingudes",
+      "summary": "Manteniu les rodones premudes per desenvolupar la independència dels dits.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Notes sostingudes i independència dels dits"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Els exercicis que es presenten al començament del llibre es poden practicar al piano durant dos o tres minuts. Les notes sostingudes tenen com a objectiu independitzar els dits. Els dits que mantenen les rodones premudes han de romandre recolzats al fons de la tecla durant tota la seva durada."
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Escolta i flexibilitat",
+          "text": "Toqueu a poc a poc i amb flexibilitat, enfonsant els dits profundament i escoltant un so rodó i ple."
+        }
+      ]
+    },
+    "methode-de-travail": {
+      "title": "Mètode de treball",
+      "summary": "Alterneu les articulacions indicades; manteniu-vos flexibles i no forceu mai.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Tres articulacions"
+        },
+        {
+          "kind": "list",
+          "ordered": true,
+          "items": [
+            "Legato–louré: lligueu les notes marcant suaument cada atac.",
+            "Staccato de dit — notes separades.",
+            "Legatissimo — notes molt lligades."
+          ]
+        },
+        {
+          "kind": "paragraph",
+          "text": "El treball lent s’ha de fer amb flexibilitat, escoltant el so i sense forçar mai. Manteniu els dits corbats i lleugerament elevats per damunt del teclat, enfonsant cada tecla profundament sense rigidesa i mantenint el canell i el braç completament flexibles."
+        }
+      ]
+    },
+    "tenues-deux-mains": {
+      "title": "Notes sostingudes — Totes dues mans",
+      "summary": "En compàs de 4/4, cada mà manté una rodona durant quatre pulsacions mentre toca la nota repetida amb els altres dits. Mantén premut el dit de la nota sostinguda.",
+      "practiceTips": [
+        "Mantén una rodona a cada mà durant les quatre pulsacions.",
+        "Després del silenci de corxera, toca regularment la nota repetida amb els altres dits sense deixar anar el dit que manté la rodona."
+      ]
+    },
+    "tenues-grandes-mains": {
+      "title": "Notes sostingudes — Per a mans grans",
+      "summary": "Només per a mans grans. A cada mà, el polze manté una rodona mentre els altres dits repeteixen una nota a distància de sexta. Practica els sis compassos impresos; «etc.» marca on el patró s’abreuja. No forcis mai l’obertura.",
+      "practiceTips": [
+        "Segueix les notes i les claus impreses; la clau canvia durant l’exercici.",
+        "Mantén la rodona premuda i toca les repeticions suaument, sense tensar la mà."
+      ]
+    },
+    "conseils-gammes": {
+      "title": "Com practicar les escales",
+      "summary": "Memoritza les dues posicions del polze de cada escala. Determinen el dit inicial i l’ordre dels grups de tres i quatre dits.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Regles de digitació d’aquest mètode"
+        },
+        {
+          "kind": "list",
+          "ordered": true,
+          "items": [
+            "Mantén el polze sobre tecles blanques.",
+            "Si l’escala comença en una tecla blanca, la mà dreta comença amb el polze i l’esquerra amb el dit petit. En si major i si menor, l’esquerra comença amb el dit 4 per evitar que el polze toqui fa sostingut.",
+            "Si l’escala comença en una tecla negra, col·loca la mà perquè el polze toqui la primera tecla blanca següent.",
+            "Alterna grups de tres i quatre dits. Es pot invertir l’ordre per evitar les tecles negres amb el polze: mà dreta 123 1234 123 o 1234 123 1234; mà esquerra 321 4321 321."
+          ]
+        },
+        {
+          "kind": "paragraph",
+          "text": "Comença a poc a poc, amb les mans separades. Toca lligat a mp, enfonsant bé les tecles i fent lliscar el polze suaument. En ajuntar les mans, ataca les notes corresponents exactament alhora."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Per mantenir un so uniforme i evitar recolzar-te en els polzes, practica grups de tres o quatre notes com als exemples de la pàgina impresa 50."
+        }
+      ]
+    },
+    "rhythm-syncopation": {
+      "title": "Ritme i síncopes",
+      "summary": "Comença a poc a poc i augmenta gradualment la velocitat. Respecta estrictament els ritmes indicats.",
+      "theoryBlocks": [
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Síncopes",
+          "text": "Marca amb força cada síncope i, sobretot, no t’afanyis."
+        }
+      ]
+    },
+    "p24-gamme-do-majeur": {
+      "title": "Escala de Do major",
+      "summary": "Exercicis preparatoris (4 vegades cada repetició), escala de 2 octaves, terceres, dècimes, sextes i cadències."
+    },
+    "p24-gamme-la-mineur": {
+      "title": "Escala de La menor",
+      "summary": "Menor harmònica (sensible elevada): exercicis preparatoris, escala de 2 octaves, terceres, dècimes, sextes i cadències. Atenció a sol#."
+    },
+    "p25-gamme-sol-majeur": {
+      "title": "Escala de Sol major",
+      "summary": "Exercicis preparatoris (4 vegades cada repetició), escala de 2 octaves, terceres, dècimes, sextes i cadències."
+    },
+    "p25-gamme-mi-mineur": {
+      "title": "Escala de Mi menor",
+      "summary": "Menor harmònica (sensible elevada): exercicis preparatoris, escala de 2 octaves, terceres, dècimes, sextes i cadències. Atenció a re#."
+    },
+    "p26-gamme-re-majeur": {
+      "title": "Escala de Re major",
+      "summary": "Exercicis preparatoris (4 vegades cada repetició), escala de 2 octaves, terceres, dècimes, sextes i cadències."
+    },
+    "p26-gamme-si-mineur": {
+      "title": "Escala de Si menor",
+      "summary": "Menor harmònica (sensible elevada): exercicis preparatoris, escala de 2 octaves, terceres, dècimes, sextes i cadències. Atenció a la#; mà esquerra comença amb el dit 4."
+    },
+    "p27-gamme-la-majeur": {
+      "title": "Escala de La major",
+      "summary": "Exercicis preparatoris (4 vegades cada repetició), escala de 2 octaves, terceres, dècimes, sextes i cadències."
+    },
+    "p27-gamme-fa-diese-mineur": {
+      "title": "Escala de Fa# menor",
+      "summary": "Menor harmònica (sensible elevada): exercicis preparatoris, escala de 2 octaves, terceres, dècimes, sextes i cadències. Atenció a mi#; inici en tecles negres."
+    },
+    "p28-gamme-mi-majeur": {
+      "title": "Escala de Mi major",
+      "summary": "Exercicis preparatoris (4 vegades cada repetició), escala de 2 octaves, terceres, dècimes, sextes i cadències."
+    },
+    "p28-gamme-ut-diese-mineur": {
+      "title": "Escala de Do# menor",
+      "summary": "Menor harmònica (sensible elevada): exercicis preparatoris, escala de 2 octaves, terceres, dècimes, sextes i cadències. Atenció a si#; inici en tecles negres."
+    },
+    "p29-gamme-si-majeur": {
+      "title": "Escala de Si major (o Dob major)",
+      "summary": "Exercicis preparatoris (4 vegades cada repetició), escala de 2 octaves, terceres, dècimes, sextes i cadències. Mà esquerra comença amb el dit 4. Enharmònica de dob major; cadència a PDF pàg. 30."
+    },
+    "p30-gamme-sol-diese-mineur": {
+      "title": "Escala de Sol# menor (o Lab menor)",
+      "summary": "Menor harmònica (sensible elevada): exercicis preparatoris, escala de 2 octaves, terceres, dècimes, sextes i cadències. Atenció a fa doble sostingut (Fx). Enharmònica de lab menor."
+    },
+    "p31-gamme-sol-bemol-majeur": {
+      "title": "Escala de Solb major (o Fa# major)",
+      "summary": "Exercicis preparatoris (4 vegades cada repetició), escala de 2 octaves, terceres, dècimes, sextes i cadències. Enharmònica de fa# major (6 bemolls / 6 sostinguts); cadència a PDF pàg. 32."
+    },
+    "p32-gamme-mi-bemol-mineur": {
+      "title": "Escala de Mib menor (o Re# menor)",
+      "summary": "Menor harmònica (sensible elevada): exercicis preparatoris, escala de 2 octaves, terceres, dècimes, sextes i cadències. Atenció a re becaire (D♮). Enharmònica de re# menor."
+    },
+    "p33-gamme-re-bemol-majeur": {
+      "title": "Escala de Reb major (o Do# major)",
+      "summary": "Exercicis preparatoris (4 vegades cada repetició), escala de 2 octaves, terceres, dècimes, sextes i cadències. Enharmònica de do# major (5 bemolls / 5 sostinguts); cadència a PDF pàg. 34."
+    },
+    "p34-gamme-si-bemol-mineur": {
+      "title": "Escala de Sib menor (o La# menor)",
+      "summary": "Menor harmònica (sensible elevada): exercicis preparatoris, escala de 2 octaves, terceres, dècimes, sextes i cadències. Atenció a la becaire (A♮). Enharmònica de la# menor."
+    },
+    "p16-poignet-decontraction-guide": {
+      "title": "Teoria — Relaxació del canell",
+      "summary": "Guia en 3 passos amb el pes del braç i ús del pedal.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Flexibilitat del canell per relaxació"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Aprofita el pes natural del braç i la mà per aconseguir un so ple sense rigidesa."
+        },
+        {
+          "kind": "list",
+          "ordered": true,
+          "items": [
+            "Aixeca el braç amb el canell completament relaxat.",
+            "Deixa caure el braç i la mà pel seu propi pes.",
+            "Quan els dits enfonsen les tecles, el canell continua baixant suaument sota el teclat."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Ús del pedal",
+          "text": "Prem el pedal en aixecar la mà i deixa’l anar exactament en atacar l’acord següent."
+        }
+      ]
+    },
+    "p16-decontraction-1": {
+      "title": "Relaxació — Ex. 1",
+      "summary": "Rodones lentes en 2/2 (Do–Sol–Do) en 4 temps."
+    },
+    "p16-decontraction-2-3": {
+      "title": "Relaxació — Ex. 2–3",
+      "summary": "Terceres (2/2) i octaves (4/4) amb indicacions de pedal."
+    },
+    "p16-decontraction-4": {
+      "title": "Relaxació — Ex. 4 (A)",
+      "summary": "En 2/4: accentuar la 1a nota i aixecar la 2a amb el canell. Digitacions B, C, D."
+    },
+    "p16-decontraction-5": {
+      "title": "Relaxació — Ex. 5",
+      "summary": "En 2/4: grups de 3 notes lligades i picades (A/B)."
+    },
+    "p16-decontraction-6": {
+      "title": "Relaxació — Ex. 6 (A)",
+      "summary": "En 2/4: terceres lligades i aixecades (alternativa B)."
+    },
+    "p17-poignet-rebondissement-guide": {
+      "title": "Teoria — Rebot del canell (Staccato)",
+      "summary": "Guia en 2 passos per a un staccato elàstic.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Flexibilitat del canell per rebot (Staccato)"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Entrena un atac elàstic i precís des del canell amb el braç tranquil i flexible."
+        },
+        {
+          "kind": "list",
+          "ordered": true,
+          "items": [
+            "Col·loca la mà gairebé vertical sobre la nota, amb l’avantbraç una mica elevat.",
+            "Deixa caure la mà amb rapidesa i precisió; tan bon punt sona la nota, rebota a la posició inicial."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Velocitat i lleugeresa",
+          "text": "Comença molt lentament i accelera a Vite/Plus vite només quan el canell reboti amb soltura (pp leggiero)."
+        }
+      ]
+    },
+    "p17-rebondissement-1": {
+      "title": "Rebot — Ex. 1",
+      "summary": "Molt lent en 4/4: fuses staccatissimo amb silencis."
+    },
+    "p17-rebondissement-2": {
+      "title": "Rebot — Ex. 2",
+      "summary": "Grups de 2/3/4 fuses accentuades i secció Vite pp leggiero."
+    },
+    "p17-rebondissement-3": {
+      "title": "Rebot — Ex. 3",
+      "summary": "Terceres staccatissimo repetides (1/2/3/5) amb Plus vite pp."
+    },
+    "p17-rebondissement-4": {
+      "title": "Rebot — Ex. 4",
+      "summary": "Octaves staccatissimo repetides (1/2/3/5) amb Plus vite pp."
+    },
+    "p18-passage-pouce-guide": {
+      "title": "Teoria — Pas del polze",
+      "summary": "Diagrames DO–RE–MI–FA de lliscament i rotació.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "El pas del polze i la mobilitat del canell"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Fonament d’escales i arpegis en dues fases sobre DO–RE–MI–FA."
+        },
+        {
+          "kind": "list",
+          "ordered": true,
+          "items": [
+            "Lliscament del polze sota la mà fent servir els dits i el colze com a pivots.",
+            "Rotació del canell amb el polze com a eix: en tocar FA, el canell s’adreça preparant el 2n dit sobre SOL."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Sota el 3r i 4t dit",
+          "text": "El moviment sota el tercer dit és exactament igual sota el quart dit."
+        }
+      ]
+    },
+    "p19-glissement-3doigts-1": {
+      "title": "Lliscament (3 dits) — Ex. 1",
+      "summary": "Mantenir Do#–Re# amb el polze staccatissimo en 4 compassos repetits."
+    },
+    "p19-glissement-3doigts-2-7": {
+      "title": "Lliscament (3 dits) — Ex. 2–7",
+      "summary": "Notes mantingudes en 3/4; repetir 2–3 vegades."
+    },
+    "p19-glissement-3doigts-8": {
+      "title": "Lliscament (3 dits) — Ex. 8",
+      "summary": "Tresets de corxeres en 3/4 de Do#–Re# a tecles blanques."
+    },
+    "p19-glissement-3doigts-9": {
+      "title": "Lliscament (3 dits) — Ex. 9",
+      "summary": "Tresets de corxeres en 3/4 cap a Reb–Mib."
+    },
+    "p19-glissement-variantes-8-9": {
+      "title": "Variants per als núm. 8 i 9",
+      "summary": "Semicorxeres repetides en 2/4 per fixar el lliscament."
+    },
+    "p20-glissement-4doigts-1-4": {
+      "title": "Lliscament (4 dits) — Ex. 1–4",
+      "summary": "Tres notes mantingudes en 3/4 (3# a 3b); repetir 2–3 vegades."
+    },
+    "p20-glissement-4doigts-5": {
+      "title": "Lliscament (4 dits) — Ex. 5",
+      "summary": "Semicorxeres en 3/4 de 3 sostinguts a 1 sostingut."
+    },
+    "p20-glissement-4doigts-6": {
+      "title": "Lliscament (4 dits) — Ex. 6",
+      "summary": "Semicorxeres en 3/4 de tecles blanques a 1 i 3 bemolls."
+    },
+    "p21-glissement-4doigts-7-8": {
+      "title": "Lliscament (4 dits) — Ex. 7–8",
+      "summary": "Semicorxeres en 2/4 amb repeticions 3, 3 i 2 vegades."
+    },
+    "p21-rotation-poignet-1-3": {
+      "title": "Rotació del canell — Ex. 1–3",
+      "summary": "Polze mantingut en 3/4 amb salts staccatissimo."
+    },
+    "p21-rotation-poignet-4": {
+      "title": "Rotació del canell — Ex. 4",
+      "summary": "Corxeres en 3/4 al voltant del polze repetides 2 vegades."
+    },
+    "p21-rotation-poignet-5": {
+      "title": "Rotació del canell — Ex. 5",
+      "summary": "Semicorxeres en 4/4 amb el primer compàs repetit 2 vegades."
+    },
+    "p22-recap-1": {
+      "title": "Recapitulació — Ex. 1 (A, Legato)",
+      "summary": "Estudi legato en 4/4. Variants B/C “etc.” no ampliades."
+    },
+    "p22-recap-2": {
+      "title": "Recapitulació — Ex. 2 (A)",
+      "summary": "4 compassos llargs impresos (10/4, 12/4, 10/4, 12/4). Var. B–E “etc.”."
+    },
+    "p22-recap-3": {
+      "title": "Recapitulació — Ex. 3 (A)",
+      "summary": "12/8 en clau de fa (ME impresa, MD +8va); c. 1 ×4. Var. B “etc.”."
+    },
+    "p22-recap-4": {
+      "title": "Recapitulació — Ex. 4",
+      "summary": "16 compassos en semicorxeres en 2/4."
+    },
+    "p22-recap-5": {
+      "title": "Recapitulació — Ex. 5",
+      "summary": "8 compassos en 2/4 en clau de fa (ME impresa, MD +8va)."
+    },
+    "p35-gamme-la-bemol-majeur": {
+      "title": "Escala de Lab major",
+      "summary": "Exercicis preparatoris (4×), escala de 2 octaves, terceres, dècimes, sextes i cadències. 4 bemolls; cadència a PDF pàg. 36."
+    },
+    "p36-gamme-fa-mineur": {
+      "title": "Escala de Fa menor",
+      "summary": "Menor harmònica (sensible elevada): exercicis, 2 octaves, terceres, dècimes, sextes i cadències. Atenció a mi♮."
+    },
+    "p37-gamme-mi-bemol-majeur": {
+      "title": "Escala de Mib major",
+      "summary": "Exercicis preparatoris (4×), escala de 2 octaves, terceres, dècimes, sextes i cadències. 3 bemolls; cadència a PDF pàg. 38."
+    },
+    "p38-gamme-ut-mineur": {
+      "title": "Escala de Do menor",
+      "summary": "Menor harmònica (sensible elevada): exercicis, 2 octaves, terceres, dècimes, sextes i cadències. Atenció a si♮."
+    },
+    "p39-gamme-si-bemol-majeur": {
+      "title": "Escala de Sib major",
+      "summary": "Exercicis preparatoris (4×), escala de 2 octaves, terceres, dècimes, sextes i cadències. 2 bemolls; cadència a PDF pàg. 40."
+    },
+    "p40-gamme-sol-mineur": {
+      "title": "Escala de Sol menor",
+      "summary": "Menor harmònica (sensible elevada): exercicis, 2 octaves, terceres, dècimes, sextes i cadències. Atenció a fa#."
+    },
+    "p41-gamme-fa-majeur": {
+      "title": "Escala de Fa major",
+      "summary": "Exercicis preparatoris (4×), escala de 2 octaves, terceres, dècimes, sextes i cadències. 1 bemoll; M.D. 1-2-3-4-1; cadència a PDF pàg. 42."
+    },
+    "p42-gamme-re-mineur": {
+      "title": "Escala de Re menor",
+      "summary": "Menor harmònica (sensible elevada): exercicis, 2 octaves, terceres, dècimes, sextes i cadències. Atenció a do#."
+    },
+    "p43-formules-contraire": {
+      "title": "Fórmula d’escala núm. 1 — Moviment contrari",
+      "summary": "Moviment contrari a l’octava i breus incipits «etc.» en 3a i 6a (8va)."
+    },
+    "p43-formules-2-octaves": {
+      "title": "Fórmula d’escala núm. 2 — Dues octaves (2/4)",
+      "summary": "Do major en dues octaves paral·leles (M.E. una octava avall), 2/4 corxeres."
+    },
+    "p43-formules-3-octaves": {
+      "title": "Fórmula d’escala núm. 3 — Tres octaves (6/8)",
+      "summary": "Do major en tres octaves paral·leles, 6/8 corxeres."
+    },
+    "p43-formules-4-octaves": {
+      "title": "Fórmula d’escala núm. 4 — Quatre octaves (2/4)",
+      "summary": "Do major en quatre octaves paral·leles, 2/4 semicorxeres (amb 8va)."
+    },
+    "p44-gammes-fusees": {
+      "title": "Escales coet (Gammes fusées, núm. 5–7)",
+      "summary": "Escales ràpides d’1 i 2 octaves amb ornaments de fuses; núm. 7 practica 3 digitacions finals (1, 2, 3)."
+    },
+    "p44-preparation-chromatique": {
+      "title": "Preparació per a les escales cromàtiques (A–F)",
+      "summary": "Sis exercicis curts repetits (A–F) per a les dues digitacions cromàtiques principals (a notada)."
+    },
+    "p45-chromatique-unisson": {
+      "title": "Escala cromàtica núm. 1 — A l’octava",
+      "summary": "Escala cromàtica de 2 octaves en 6/8 a l’octava (digitació a)."
+    },
+    "p45-chromatique-10me-maj": {
+      "title": "Escala cromàtica núm. 2 — Dècima major",
+      "summary": "Escala cromàtica de 2 octaves en dècimes majors (M.D. Mi4, M.E. Do3)."
+    },
+    "p45-chromatique-10me-min": {
+      "title": "Escala cromàtica núm. 3 — Dècima menor",
+      "summary": "Escala cromàtica de 2 octaves en dècimes menors (M.D. Mib4, M.E. Do3)."
+    },
+    "p46-chromatique-6te-maj": {
+      "title": "Escala cromàtica núm. 4 — Sexta major (Do4 / Mi3)",
+      "summary": "Escala cromàtica «6te majeure» (inversió de 3a major impresa: M.D. Do4, M.E. Mi3)."
+    },
+    "p46-chromatique-6te-min": {
+      "title": "Escala cromàtica núm. 5 — Sexta menor (Do4 / Mib3)",
+      "summary": "Escala cromàtica «6te mineure» (inversió de 3a menor impresa: M.D. Do4, M.E. Mib3)."
+    },
+    "p46-chromatique-contraire": {
+      "title": "Escala cromàtica núm. 6 — Moviment contrari",
+      "summary": "Escala cromàtica de 2 octaves en moviment contrari des de Do4."
+    },
+    "p47-arpeges-prep-1": {
+      "title": "Exercici preparatori d’arpegis núm. 1",
+      "summary": "El pas del polze és igual que a les escales però més ampli (Mi major / Do major, 3/4)."
+    },
+    "p47-arpeges-prep-2": {
+      "title": "Exercici preparatori d’arpegis núm. 2",
+      "summary": "Només per a mans grans — practicar cada mà per separat (3/4)."
+    },
+    "p47-arpeges-prep-3": {
+      "title": "Exercici preparatori d’arpegis núm. 3",
+      "summary": "De Lent (3/4, f/mp) a Més ràpid (4/4, 2 vegades)."
+    },
+    "p48-arpeges-prep-4": {
+      "title": "Exercici preparatori d’arpegis núm. 4",
+      "summary": "Pas del polze entre Sol major i Mib major (3/4 a 4/4)."
+    },
+    "p48-arpeges-prep-5": {
+      "title": "Exercici preparatori d’arpegis núm. 5",
+      "summary": "Seqüència de corxeres en Do major (4/4)."
+    },
+    "p48-arpeges-prep-6": {
+      "title": "Exercici preparatori d’arpegis núm. 6",
+      "summary": "Tríades trencades ascendents i descendents en Do major (2 sistemes)."
+    },
+    "p49-arpeges-speciaux-1": {
+      "title": "Exercici especial núm. 1 (Estat fonamental)",
+      "summary": "Aplicar a cada arpegi: Lent (3/4), Molt moderat (3/4), Bastant viu (4/4). Amb dues mans, l’esquerra una octava més baixa."
+    },
+    "p49-arpeges-speciaux-2": {
+      "title": "Exercici especial núm. 2 (Estat fonamental)",
+      "summary": "Aplicar a cada arpegi: Lent (3/4), Molt moderat (3/4), Bastant viu (4/4). Amb dues mans, l’esquerra una octava més baixa."
+    },
+    "p49-arpeges-speciaux-3": {
+      "title": "Exercici especial núm. 3 (1a inversió)",
+      "summary": "Aplicar a cada arpegi: Lent (3/4), Molt moderat (3/4), Bastant viu (4/4). Amb dues mans, l’esquerra una octava més baixa."
+    },
+    "p50-arpeges-speciaux-4": {
+      "title": "Exercici especial núm. 4 (1a inversió)",
+      "summary": "Aplicar a cada arpegi: Lent (3/4), Molt moderat (3/4), Bastant viu (4/4). Amb dues mans, l’esquerra una octava més baixa."
+    },
+    "p50-arpeges-speciaux-5": {
+      "title": "Exercici especial núm. 5 (2a inversió)",
+      "summary": "Aplicar a cada arpegi: Lent (3/4), Molt moderat (3/4), Bastant viu (4/4). Amb dues mans, l’esquerra una octava més baixa."
+    },
+    "p50-arpeges-speciaux-6": {
+      "title": "Exercici especial núm. 6 (2a inversió)",
+      "summary": "Aplicar a cada arpegi: Lent (3/4), Molt moderat (3/4), Bastant viu (4/4). Amb dues mans, l’esquerra una octava més baixa."
+    },
+    "p51-arpeges-regles-doigtes": {
+      "title": "Teoria — Regles generals de digitació d’arpegis",
+      "summary": "Regles del polze per a mà dreta i esquerra de la Taula d’Arpegis.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Regles generals de digitació"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Per a tots els arpegis majors i menors, Le Déliateur estableix:"
+        },
+        {
+          "kind": "list",
+          "ordered": true,
+          "items": [
+            "Mà dreta: posar el polze (1) a la primera tecla blanca que aparegui.",
+            "Mà esquerra: posar el polze (1) a l’última tecla blanca (a la primera si només n’hi ha una)."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Nota de pràctica",
+          "text": "A les taules, la mà esquerra toca una octava per sota de la notació en clau de Sol."
+        }
+      ]
+    },
+    "p51-tableau-majeurs-fond": {
+      "title": "Taula d’arpegis majors — Estat fonamental",
+      "summary": "Les 12 tonalitats majors en 2 octaves (m.e. una octava més baixa)."
+    },
+    "p51-tableau-majeurs-1er": {
+      "title": "Taula d’arpegis majors — 1a inversió",
+      "summary": "Les 12 tonalitats majors en 2 octaves (m.e. una octava més baixa)."
+    },
+    "p51-tableau-majeurs-2e": {
+      "title": "Taula d’arpegis majors — 2a inversió",
+      "summary": "Les 12 tonalitats majors en 2 octaves (m.e. una octava més baixa)."
+    },
+    "p52-tableau-mineurs-fond": {
+      "title": "Taula d’arpegis menors — Estat fonamental",
+      "summary": "Les 12 tonalitats menors en 2 octaves (m.e. una octava més baixa)."
+    },
+    "p52-tableau-mineurs-1er": {
+      "title": "Taula d’arpegis menors — 1a inversió",
+      "summary": "Les 12 tonalitats menors en 2 octaves (m.e. una octava més baixa)."
+    },
+    "p52-tableau-mineurs-2e": {
+      "title": "Taula d’arpegis menors — 2a inversió",
+      "summary": "Les 12 tonalitats menors en 2 octaves (m.e. una octava més baixa)."
+    },
+    "p53-arp7-prep-1-fond": {
+      "title": "Arpegis de 7a de dominant — I (Estat fonamental)",
+      "summary": "Molt lentament, mans separades sobre Sol7 (6/8)."
+    },
+    "p53-arp7-prep-1-1er": {
+      "title": "Arpegis de 7a de dominant — I (1a inversió)",
+      "summary": "Molt lentament, mans separades sobre Sol7 (6/8)."
+    },
+    "p54-arp7-prep-1-2e": {
+      "title": "Arpegis de 7a de dominant — I (2a inversió)",
+      "summary": "Molt lentament, mans separades sobre Sol7 (6/8)."
+    },
+    "p54-arp7-prep-1-3e": {
+      "title": "Arpegis de 7a de dominant — I (3a inversió)",
+      "summary": "Molt lentament, mans separades sobre Sol7 (6/8)."
+    },
+    "p54-arp7-prep-2-vite": {
+      "title": "Arpegis de 7a de dominant — II (Ràpid, mans juntes)",
+      "summary": "Ràpid (2/4, mans juntes): repetir cada compàs 2 vegades en les 4 posicions de Sol7."
+    },
+    "p55-tableau-arp7-dieses": {
+      "title": "Taula d’arpegis de 7a — Sostinguts",
+      "summary": "Do (G7), Sol (D7), Re (A7), La (E7), Mi (B7), Si/Dob (F#7): 3 octaves i inicis de les inversions (etc.)."
+    },
+    "p56-tableau-arp7-bemols": {
+      "title": "Taula d’arpegis de 7a — Bemolls",
+      "summary": "Solb/Fa# (Db7), Reb/Do# (Ab7), Lab (Eb7), Mib (Bb7), Sib (F7), Fa (C7): execució idèntica en mode menor."
+    },
+    "p06-rythme-01-06": {
+      "title": "Exercicis de ritme (1–6)",
+      "summary": "Sis patrons en 4/4 amb corxeres amb puntet i semicorxeres; \"etc.\" preservat."
+    },
+    "p06-rythme-07-12": {
+      "title": "Exercicis de ritme (7–12)",
+      "summary": "Sis patrons en 2/4 i 4/4 amb subdivisions i arpegis."
+    },
+    "p07-mesures-composees-13-19": {
+      "title": "Compassos compostos (13–19)",
+      "summary": "Set estudis rítmics en 6/8, 9/8 i 12/8 (duplicat PDF 9)."
+    },
+    "p07-syncopes-20-23": {
+      "title": "Síncopes (20–23)",
+      "summary": "Quatre estudis de síncope en 3/4, 4/4 i 6/8. Accentuar cada síncope sense córrer."
+    },
+    "p08-articulations-01-07": {
+      "title": "Exercicis d’articulació (1–7)",
+      "summary": "Sistema Chopin–Van de Velde (Mi–Fa#–Sol#–La#–Si) amb Legatissimo i Staccato (duplicat PDF 10)."
+    },
+    "p08-legato-staccato-08-11": {
+      "title": "Legato–Staccato (8–11)",
+      "summary": "Quatre estudis en mi major (4/4 i 12/8); compassos \"%\" desenvolupats."
+    },
+    "p11-articulations-12-15": {
+      "title": "Exercicis d’articulació cont. (12–15)",
+      "summary": "Continuació en do major amb patrons de 12/8 i semicorxeres legato/staccato."
+    },
+    "p12-trille-01-06": {
+      "title": "Preparació al trino (1–6)",
+      "summary": "Sis exercicis a dues veus amb nota sostinguda i dits mòbils."
+    },
+    "p12-trille-07": {
+      "title": "Preparació al trino (7)",
+      "summary": "Estudi complet de semicorxeres amb notes cromàtiques en do major."
+    },
+    "p13-exercice-type-trille": {
+      "title": "Exercici model de trino",
+      "summary": "Alternar: mf molt moderat, staccato més ràpid i p legato ràpid."
+    },
+    "p13-variantes-trille-a-f": {
+      "title": "Variants A–F i trinos amb canvi de dits",
+      "summary": "Sis variants rítmiques i quatre trinos amb canvi de digitació."
+    },
+    "p14-echange-doigts-01-02": {
+      "title": "Canvi de dits (1–2)",
+      "summary": "Dos exercicis en 12/8 i 6/8 amb variants A–F."
+    },
+    "p14-echange-doigts-03-06": {
+      "title": "Canvi de dits (3–6)",
+      "summary": "Quatre patrons simètrics en 4/4 amb variants en 6/8 i 4/4."
+    },
+    "p15-notes-repetees-01-04": {
+      "title": "Notes repetides (1–4)",
+      "summary": "Quatre exercicis amb digitacions alternades (A–C a 1–3; A completa i guies B–F a 4)."
+    },
+    "p15-notes-repetees-05-09": {
+      "title": "Notes repetides (5–9)",
+      "summary": "Cinc exercicis en 6/8, 4/4, 9/8 i 3/4 amb parells cromàtics lligats (núm. 9)."
+    },
+    "p57-prep-tierces-1": {
+      "title": "Preparació de terceres — Ex. 1 (Notes mudes)",
+      "summary": "Practicar molt lentament mantenint notes mudes mentre els dits lliures toquen terceres staccato; digitació a) i b)."
+    },
+    "p57-prep-tierces-2": {
+      "title": "Preparació de terceres — Ex. 2 (Modéré)",
+      "summary": "Terceres per grau conjunt en 4/4 amb digitació a) i b)."
+    },
+    "p58-prep-tierces-3ab": {
+      "title": "Preparació de terceres — Ex. 3a–3b (Tresets)",
+      "summary": "Ex. 3a (2/2 tresets de negra) i 3b (4/4 tresets de corxera)."
+    },
+    "p58-prep-tierces-4-5": {
+      "title": "Preparació de terceres — Ex. 4–5 (Corxeres i semicorxeres)",
+      "summary": "Terceres en corxeres (Ex. 4) i semicorxeres (Ex. 5); m.e. una octava avall."
+    },
+    "p58-prep-tierces-6": {
+      "title": "Preparació de terceres — Ex. 6a–6c (Patrons rítmics)",
+      "summary": "Tres patrons rítmics 6a, 6b, 6c (amb etc.) per aplicar a totes les escales en terceres."
+    },
+    "p59-tierces-majeures-dieses": {
+      "title": "Escales majors en terceres (Do, Sol, Re, La, Mi, Si)",
+      "summary": "Sis escales majors en terceres (Do, Sol, Re, La, Mi, Si) amb digitacions impreses."
+    },
+    "p60-tierces-majeures-bemols": {
+      "title": "Escales majors en terceres (Solb, Reb, Lab, Mib, Sib, Fa)",
+      "summary": "Sis escales majors amb bemolls i Fa major en terceres."
+    },
+    "p61-tierces-mineures-dieses": {
+      "title": "Escales menors en terceres (La, Mi, Si, Fa#, Do#, Sol#)",
+      "summary": "Sis escales menors harmòniques en terceres (La, Mi, Si, Fa#, Do#, Sol#); atenció a Fx."
+    },
+    "p62-tierces-mineures-bemols": {
+      "title": "Escales menors en terceres (Mib, Sib, Fa, Do, Sol, Re)",
+      "summary": "Sis escales menors harmòniques en terceres (Mib, Sib, Fa, Do, Sol, Re)."
+    },
+    "p63-chromatiques-tierces": {
+      "title": "Escales cromàtiques en terceres (Ex. 1–2)",
+      "summary": "Terceres cromàtiques majors (Ex. 1) i menors (Ex. 2) amb lliscament de polze i índex."
+    },
+    "p63-gammes-quartes": {
+      "title": "Escales en quartes (Ex. 3–5)",
+      "summary": "Escales diatòniques (Ex. 3–4) i cromàtica (Ex. 5) en quartes."
+    },
+    "p64-sixtes-6-7": {
+      "title": "Sextes — Ex. 6–7 (Caiguda lliure, 2/4)",
+      "summary": "Sextes amb caiguda lliure del canell en 2/4."
+    },
+    "p64-sixtes-8-9": {
+      "title": "Sextes — Ex. 8–9 (Notes tingudes i repetides)",
+      "summary": "Exercicis de sextes tingudes i repetides (amb etc.)."
+    },
+    "p64-sixtes-10": {
+      "title": "Sextes — Ex. 10 (Escala de Do major)",
+      "summary": "Escala de Do major en sextes a dues mans."
+    },
+    "p65-staccato-tierces": {
+      "title": "Notes dobles staccato — Terceres (Ex. 1–3)",
+      "summary": "Terceres staccato: rebot de canell (fuses), tresets moderats i corxeres ràpides (pp)."
+    },
+    "p65-staccato-sixtes": {
+      "title": "Notes dobles staccato — Sextes (Ex. 4–6)",
+      "summary": "Sextes staccato: rebot de canell (fuses), tresets moderats i corxeres ràpides (pp)."
+    },
+    "p66-staccato-octaves": {
+      "title": "Notes dobles staccato — Octaves (Ex. 7–9)",
+      "summary": "Octaves staccato: m.e. dues octaves avall a l’Ex. 7; tresets als Ex. 8–9."
+    },
+    "p66-gammes-octaves": {
+      "title": "Escales en octaves (Ex. 10–11)",
+      "summary": "Escales en octaves: Do major de 2 octaves (Ex. 10) i cromàtica (Ex. 11) amb el 4t dit a tecles negres."
+    },
+    "p67-octaves-liees-1": {
+      "title": "Octaves lligades — Polze i Ex. 1",
+      "summary": "Exercici preparatori del polze i Ex. 1 aguantant 5è/4t dits."
+    },
+    "p67-octaves-liees-2": {
+      "title": "Octaves lligades — Ex. 2 (Modéré)",
+      "summary": "Octaves lligades per grau conjunt i escala de Do major."
+    },
+    "p68-octaves-liees-3": {
+      "title": "Octaves lligades — Ex. 3 (Cromàtic, Modéré)",
+      "summary": "Octaves lligades cromàtiques amb canvi suau 4–5."
+    },
+    "p68-octaves-liees-4": {
+      "title": "Octaves lligades — Ex. 4 (Escala cromàtica)",
+      "summary": "Escala cromàtica de 2 octaves en octaves lligades (claus Fa–Sol–Fa)."
+    },
+    "p72-extension-1": {
+      "title": "Extensió 1–2 / 5–4 · 4/4 (PDF 72)",
+      "summary": "Practica amb totes dues mans la figura impresa i mantén les notes i el ritme.",
+      "practiceTips": [
+        "Estudieu cada exercici vuit vegades, tal com es mostra a l’exemple de la pàgina 3."
+      ]
+    },
+    "p76-extension-6-8": {
+      "title": "Extensió 1–2 / 5–4 · 6/8 (PDF 76)",
+      "summary": "Practica amb totes dues mans la figura impresa i mantén les notes i el ritme."
+    },
+    "p77-extension": {
+      "title": "Extensió 1–2 / 5–4 · 4/4 (PDF 77)",
+      "summary": "Practica amb totes dues mans la figura impresa i mantén les notes i el ritme."
+    },
+    "p79-extension": {
+      "title": "Extensió 1–2 / 5–4 · 4/4 (PDF 79)",
+      "summary": "Practica amb totes dues mans la figura impresa i mantén les notes i el ritme."
+    },
+    "p80-extension": {
+      "title": "Extensió 1–3 / 5–3 · 6/8 (PDF 80)",
+      "summary": "Practica amb totes dues mans la figura impresa i mantén les notes i el ritme."
+    },
+    "p82-extension": {
+      "title": "Extensió 1–4 / 5–2 · 4/4 (PDF 82)",
+      "summary": "Practica amb totes dues mans la figura impresa i mantén les notes i el ritme."
+    },
+    "p84-extension": {
+      "title": "Extensió 1–5 / 5–1 · 4/4 (PDF 84)",
+      "summary": "Practica amb totes dues mans la figura impresa i mantén les notes i el ritme."
+    },
+    "p78-extension": {
+      "title": "Extensió 1–2 / 5–4 · 4/4 (PDF 78)",
+      "summary": "Toca amb les mans a una octava de distància i mantén l’última nota dos temps."
+    },
+    "p90-rapprochement-24": {
+      "title": "Aproximació dels dits · 24",
+      "summary": "Toca amb les mans a una octava de distància i mantén l’última nota dos temps."
+    },
+    "p96-extension-32": {
+      "title": "Extensions avançades · 32",
+      "summary": "Toca amb les mans a una octava de distància i mantén l’última nota dos temps."
+    },
+    "p96-extension-33": {
+      "title": "Extensions avançades · 33",
+      "summary": "Toca amb les mans a una octava de distància i mantén l’última nota dos temps."
+    },
+    "p83-extension-12": {
+      "title": "Extensions dels dits · 12",
+      "summary": "Toca amb les mans a una octava i mantén la nota final quatre temps."
+    },
+    "p86-extension-17": {
+      "title": "Extensions dels dits · 17",
+      "summary": "Toca amb les mans a una octava i mantén la nota final quatre temps."
+    },
+    "p88-rapprochement-21": {
+      "title": "Aproximació dels dits · 21",
+      "summary": "Toca amb les mans a una octava i mantén la nota final quatre temps."
+    },
+    "p74-extension-2": {
+      "title": "Extensions dels dits · 2",
+      "summary": "Toca amb les mans a una octava i mantén la nota final quatre temps."
+    },
+    "p73-variations-sight-reading": {
+      "title": "Variants i lectura a vista",
+      "theoryBlocks": [
+        {
+          "kind": "paragraph",
+          "text": "Quan hagis estudiat els ritmes i les articulacions, reprèn els exercicis amb les variants impreses. Llegeix els noms de les notes alternant les claus de sol i de fa."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Quan arribis a la pàgina 25, estudia les variants i torna a la forma original més de pressa."
+        }
+      ]
+    },
+    "p77-advice-plante": {
+      "title": "Consell de Francis Planté",
+      "theoryBlocks": [
+        {
+          "kind": "paragraph",
+          "text": "Per a una interpretació musical acurada cal una bona tècnica. El tacte del pianista és qui dona forma al so del piano, encara que pugui semblar sec i uniforme."
+        }
+      ]
+    },
+    "p87-advice-legato": {
+      "title": "Mà arrodonida i legato",
+      "theoryBlocks": [
+        {
+          "kind": "paragraph",
+          "text": "Mantén la mà arrodonida i ataca la tecla des de ben a prop. Prem-la del tot i aixeca el dit quan soni la nota següent per unir-les en legato."
+        },
+        {
+          "kind": "paragraph",
+          "text": "No mantingueu les tecles premudes sense necessitat, per evitar que els sons es confonguin. — H. Parent"
+        }
+      ]
+    },
+    "p89-advice-finger-pads": {
+      "title": "Tocar amb els palpissos dels dits",
+      "theoryBlocks": [
+        {
+          "kind": "paragraph",
+          "text": "Mantén la mà relaxada i flexible sobre el teclat, amb els dits arrodonits. Toca el centre de cada tecla amb la polpa, no amb les ungles. — Philipp"
+        }
+      ]
+    },
+    "p91-advice-attentive-study": {
+      "title": "Estudi atent",
+      "theoryBlocks": [
+        {
+          "kind": "paragraph",
+          "text": "Fins i tot els exercicis tècnics elementals exigeixen atenció. Moure els dits mecànicament sense parar-hi esment és perdre el temps. — Marmontel"
+        }
+      ]
+    },
+    "p93-advice-hand-isolation": {
+      "title": "Estudi amb mans separades",
+      "theoryBlocks": [
+        {
+          "kind": "paragraph",
+          "text": "Davant una extensió o aproximació difícil, treballa cada mà per separat. Iguala l’atac dels dits per aconseguir un so regular."
+        }
+      ]
+    },
+    "p95-advice-weak-fingers": {
+      "title": "Enfortir els dits més febles",
+      "theoryBlocks": [
+        {
+          "kind": "paragraph",
+          "text": "En treballar la tècnica, pensa constantment a donar més força als dits més febles, el quart i el cinquè, i aixeca’ls ben amunt. Però no colpegis mai les tecles: força no vol dir violència. D’alguna manera, cal «pastar» el teclat. — Paul Loyonnet"
+        }
+      ]
+    },
+    "p98-advice-difficult-extensions": {
+      "title": "Extensions difícils",
+      "theoryBlocks": [
+        {
+          "kind": "paragraph",
+          "text": "Treballa les extensions difícils a poc a poc i sense tensió. Para en el primer senyal de cansament."
+        }
+      ]
+    },
+    "p101-advice-light-touch": {
+      "title": "Toc lleuger",
+      "theoryBlocks": [
+        {
+          "kind": "paragraph",
+          "text": "Els dits forts no han de colpejar les tecles. Mantén la mà lliure i un tacte lleuger com una ploma."
+        }
+      ]
+    },
+    "p97-extension-34": {
+      "title": "Extensions avançades · 34",
+      "summary": "Toca amb les mans a una octava i mantén la nota final quatre temps."
+    },
+    "p89-rapprochement-22": {
+      "title": "Aproximació dels dits · 22",
+      "summary": "Toca amb les mans a una octava de distància i mantén l’última nota dos temps."
+    },
+    "p93-rapprochement-28": {
+      "title": "Aproximació dels dits · 28",
+      "summary": "Toca amb les mans a una octava i mantén la nota final quatre temps."
+    },
+    "p98-extension-36": {
+      "title": "Extensions avançades · 36",
+      "summary": "Toca amb les mans a una octava de distància i mantén l’última nota dos temps."
+    },
+    "p99-extension-37": {
+      "title": "Extensions avançades · 37",
+      "summary": "Toca amb les mans a una octava de distància i mantén l’última nota dos temps."
+    },
+    "p71-staccato-legatissimo": {
+      "title": "Staccato · Legatissimo",
+      "summary": "Toca staccato amb l’esquerra i després legatissimo amb la dreta, amb els dits a prop de les tecles.",
+      "practiceTips": [
+        "Deixeu anar cada tecla amb un moviment ràpid i precís del dit, ajudat per un moviment molt lleu del canell. Manteniu el braç quiet i flexible.",
+        "Una mica més de pressa. Manteniu els dits ben a prop del teclat i llisqueu d’una nota a l’altra sense sacsejades i amb molta regularitat."
+      ]
+    },
+    "p75-extension-3": {
+      "title": "Extensions dels dits · 3",
+      "summary": "Toca amb les mans a una octava de distància i mantén l’última nota dos temps."
+    },
+    "p81-extension-9": {
+      "title": "Extensions dels dits · 9",
+      "summary": "Toca amb les mans a una octava i mantén la nota final quatre temps."
+    },
+    "p85-extension-15": {
+      "title": "Extensions dels dits · 15",
+      "summary": "Toca amb les mans a una octava i mantén la nota final quatre temps."
+    },
+    "p86-extension-18": {
+      "title": "Extensions dels dits · 18",
+      "summary": "Toca amb les mans a una octava i mantén la nota final quatre temps."
+    },
+    "p94-rapprochement-30": {
+      "title": "Aproximació dels dits · 30",
+      "summary": "Toca amb les mans a una octava i mantén la nota final quatre temps."
+    },
+    "p98-extension-35": {
+      "title": "Extensions avançades · 35",
+      "summary": "Toca amb les mans a una octava i mantén la nota final quatre temps."
+    },
+    "p100-doigts-faibles-38": {
+      "title": "Exercicis per als dits febles · 38",
+      "summary": "Toca amb les mans a una octava de distància i mantén l’última nota dos temps."
+    },
+    "p81-extension-10": {
+      "title": "Extensions dels dits · 10 (9/8)",
+      "summary": "Toca amb les mans a una octava de distància i agrupa les corxeres de tres en tres."
+    },
+    "p85-extension-16": {
+      "title": "Extensions dels dits · 16 (6/8)",
+      "summary": "Toca amb les mans a una octava de distància i agrupa les corxeres de tres en tres."
+    },
+    "p88-rapprochement-20": {
+      "title": "Aproximació dels dits · 20 (6/8)",
+      "summary": "Toca amb les mans a una octava de distància i agrupa les corxeres de tres en tres."
+    },
+    "p90-rapprochement-23": {
+      "title": "Aproximació dels dits · 23 (6/8)",
+      "summary": "Toca amb les mans a una octava de distància i agrupa les corxeres de tres en tres."
+    },
+    "p87-extension-19": {
+      "title": "Extensions dels dits · 19 (9/8)",
+      "summary": "Toca amb les mans a una octava de distància i agrupa les corxeres de tres en tres."
+    },
+    "p91-rapprochement-25": {
+      "title": "Aproximació dels dits · 25 (12/8)",
+      "summary": "Toca amb les mans a una octava de distància i agrupa les corxeres de tres en tres."
+    },
+    "p94-rapprochement-29": {
+      "title": "Aproximació dels dits · 29 (9/8)",
+      "summary": "Toca amb les mans a una octava de distància i agrupa les corxeres de tres en tres."
+    },
+    "p95-rapprochement-31": {
+      "title": "Aproximació dels dits · 31 (4/4)",
+      "summary": "Toca amb les mans a una octava de distància i mantén l’última nota dos temps."
+    },
+    "p103-alterations-45": {
+      "title": "Alteracions · 45 (2/4)",
+      "summary": "Fixa’t en els sostinguts i els becaires dins del mateix compàs."
+    },
+    "p103-alterations-44": {
+      "title": "Alteracions · 44 (2/4)",
+      "summary": "Fixa’t on apareix el sostingut en pujar i baixar."
+    },
+    "p92-rapprochement-26": {
+      "title": "Aproximació dels dits · 26 (6/8)",
+      "summary": "Toca amb les mans a una octava de distància i agrupa les corxeres de tres en tres."
+    },
+    "p92-rapprochement-27": {
+      "title": "Aproximació dels dits · 27 (4/4)",
+      "summary": "Toca amb les mans a una octava i mantén la nota final quatre temps."
+    },
+    "p100-doigts-faibles-39": {
+      "title": "Exercicis per als dits febles · 39",
+      "summary": "Toca amb les mans a una octava de distància i mantén l’última nota dos temps."
+    },
+    "p83-extension-13": {
+      "title": "Extensions dels dits · 13 (6/8)",
+      "summary": "Toca amb les mans a una octava de distància i agrupa les corxeres de tres en tres."
+    },
+    "p102-alterations-42": {
+      "title": "Alteracions · 42 (3/8)",
+      "summary": "Fixa’t on apareix el sostingut en pujar i baixar."
+    },
+    "p102-alterations-43": {
+      "title": "Alteracions · 43 (9/8)",
+      "summary": "Fixa’t en els sostinguts i els becaires dins del mateix compàs."
+    },
+    "p101-doigts-faibles-40": {
+      "title": "Exercicis per als dits febles · 40",
+      "summary": "Fragment imprès de l’exercici 40; «etc.» assenyala música omesa a la font. No afegeixis notes."
+    },
+    "p101-doigts-faibles-41": {
+      "title": "Exercicis per als dits febles · 41",
+      "summary": "Fragment imprès de l’exercici 41; «etc.» assenyala música omesa a la font. No afegeixis notes."
+    },
+    "p104-exercice-type": {
+      "title": "Exercici model",
+      "summary": "Agrupa les semicorxeres de quatre en quatre."
+    },
+    "p104-memoire-r01": {
+      "title": "Exercicis de memòria · PDF 104/1",
+      "summary": "Toca de memòria els fragments impresos."
+    },
+    "p104-memoire-r02": {
+      "title": "Exercicis de memòria · PDF 104/2",
+      "summary": "Toca de memòria els fragments impresos."
+    },
+    "p104-memoire-r03": {
+      "title": "Exercicis de memòria · PDF 104/3",
+      "summary": "Toca de memòria els fragments impresos."
+    },
+    "p104-memoire-r04": {
+      "title": "Exercicis de memòria · PDF 104/4",
+      "summary": "Toca de memòria els fragments impresos."
+    },
+    "p104-memoire-r05": {
+      "title": "Exercicis de memòria · PDF 104/5",
+      "summary": "Toca de memòria els fragments impresos."
+    },
+    "p104-memoire-r06": {
+      "title": "Exercicis de memòria · PDF 104/6",
+      "summary": "Toca de memòria els fragments impresos."
+    },
+    "p104-memoire-r07": {
+      "title": "Exercicis de memòria · PDF 104/7",
+      "summary": "Toca de memòria els fragments impresos."
+    },
+    "p104-memoire-r08": {
+      "title": "Exercicis de memòria · PDF 104/8",
+      "summary": "Toca de memòria els fragments impresos."
+    },
+    "p105-memoire-r04": {
+      "title": "Exercicis de memòria 13",
+      "summary": "Toca de memòria els fragments impresos."
+    },
+    "p105-memoire-r01": {
+      "title": "Exercicis de memòria 10",
+      "summary": "Toca de memòria els fragments impresos."
+    },
+    "p105-memoire-r02": {
+      "title": "Exercicis de memòria 11",
+      "summary": "Toca de memòria els fragments impresos."
+    },
+    "p105-memoire-r03": {
+      "title": "Exercicis de memòria 12",
+      "summary": "Toca de memòria els fragments impresos."
+    },
+    "p105-memoire-r05": {
+      "title": "Exercicis de memòria 14",
+      "summary": "Toca de memòria els fragments impresos."
+    },
+    "p105-memoire-r06": {
+      "title": "Exercicis de memòria 15",
+      "summary": "Toca de memòria els fragments impresos."
+    },
+    "p105-memoire-r07": {
+      "title": "Exercicis de memòria 16",
+      "summary": "Toca de memòria els fragments impresos."
+    },
+    "p105-memoire-r08": {
+      "title": "Exercicis de memòria 17",
+      "summary": "Toca de memòria els fragments impresos."
+    },
+    "p105-memoire-r09": {
+      "title": "Exercicis de memòria 18",
+      "summary": "Toca de memòria els fragments impresos."
+    },
+    "p105-memoire-r10": {
+      "title": "Exercicis de memòria 19",
+      "summary": "Toca de memòria els fragments impresos."
+    },
+    "p105-memoire-r11": {
+      "title": "Exercicis de memòria 20",
+      "summary": "Toca de memòria els fragments impresos."
+    },
+    "p69-deplacements-octaves": {
+      "title": "Desplaçaments d’octaves",
+      "summary": "Toca la línia en grups de tres i després l’acord final a l’octava indicada."
+    },
+    "p69-deplacements-accords": {
+      "title": "Canvis de posició dels acords",
+      "summary": "Agrupa les notes de dos en dos i relaxa el canell quan la mà canviï de posició."
+    },
+    "p70-accords-grandes-mains": {
+      "title": "Acords per a mans grans",
+      "summary": "Toca molt lentament. La mà esquerra queda dues octaves per sota de la dreta. Relaxa el braç i prepara l’acord següent durant la pausa."
+    },
+    "p70-accords-petites-mains": {
+      "title": "Acords per a mans petites",
+      "summary": "Suprimeix la nota inferior de cada acord. La mà esquerra toca una octava per sota de la dreta."
+    },
+    "p70-arpege-septieme-diminuee": {
+      "title": "Arpegi de sèptima disminuïda",
+      "summary": "Toca les corxeres en grups de tres. Repeteix el passatge i mantén l’última nota una blanca."
+    },
+    "p70-arpege-septieme-diminuee-02": {
+      "title": "Arpegi de sèptima disminuïda · 2",
+      "summary": "Toca les corxeres de tres en tres i repeteix només el fragment escrit una vegada."
+    },
+    "p70-arpege-septieme-diminuee-03": {
+      "title": "Arpegi de sèptima disminuïda · 3",
+      "summary": "Toca les corxeres de tres en tres i repeteix només el fragment escrit una vegada."
+    },
+    "p70-arpege-septieme-diminuee-04": {
+      "title": "Arpegi de sèptima disminuïda · 4",
+      "summary": "Toca les corxeres de tres en tres i repeteix només el fragment escrit una vegada."
+    },
+    "p70-arpeges-mains-separees-01": {
+      "title": "Arpegis amb mans separades · 1",
+      "summary": "Toca cada mà per separat. Repeteix els sis grups de tres notes i mantén l’última blanca."
+    },
+    "p70-arpeges-mains-separees-02": {
+      "title": "Arpegis amb mans separades · 2",
+      "summary": "Toca cada mà per separat. Toca les corxeres de tres en tres i repeteix només el fragment escrit una vegada."
+    },
+    "p70-arpeges-mains-separees-03": {
+      "title": "Arpegis amb mans separades · 3",
+      "summary": "Toca cada mà per separat. Toca les corxeres de tres en tres i repeteix només el fragment escrit una vegada."
+    },
+    "p70-arpeges-mains-separees-04": {
+      "title": "Arpegis amb mans separades · 4",
+      "summary": "Toca cada mà per separat. Toca les corxeres de tres en tres i repeteix només el fragment escrit una vegada."
+    },
+    "p70-arpeges-mains-separees-05": {
+      "title": "Arpegis amb mans separades · 5",
+      "summary": "Practiqueu cada mà per separat. Continueu cromàticament tal com indica la partitura.",
+      "practiceTips": [
+        "En el mode de dues mans, toca la primera passada amb la dreta i la repetició i la nota final amb l’esquerra."
+      ]
+    },
+    "p70-arpeges-mains-separees-06": {
+      "title": "Arpegis amb mans separades · 6",
+      "summary": "Practiqueu cada mà per separat. Continueu cromàticament tal com indica la partitura.",
+      "practiceTips": [
+        "En el mode de dues mans, toca la primera passada amb la dreta i la repetició i la nota final amb l’esquerra."
+      ]
+    },
+    "p73-variation-a": {
+      "title": "Variació A",
+      "summary": "Toca exactament les notes i el ritme impresos; atura’t a «etc.»",
+      "practiceTips": [
+        "En mode de dues mans, toca la primera passada amb la dreta i la segona amb l’esquerra."
+      ]
+    },
+    "p73-variation-b": {
+      "title": "Variació B",
+      "summary": "Toca exactament les notes i el ritme impresos; atura’t a «etc.»",
+      "practiceTips": [
+        "En mode de dues mans, toca la primera passada amb la dreta i la segona amb l’esquerra."
+      ]
+    },
+    "p73-variation-c": {
+      "title": "Variació C",
+      "summary": "Toca exactament les notes i el ritme impresos; atura’t a «etc.»",
+      "practiceTips": [
+        "En mode de dues mans, toca la primera passada amb la dreta i la segona amb l’esquerra."
+      ]
+    },
+    "p74-variation-a": {
+      "title": "Extensions dels dits · 2 · Variació A",
+      "summary": "Toca exactament les notes i el ritme impresos; atura’t a «etc.»",
+      "practiceTips": [
+        "En mode de dues mans, toca la primera passada amb la dreta i la segona amb l’esquerra."
+      ]
+    },
+    "p74-variation-b": {
+      "title": "Extensions dels dits · 2 · Variació B",
+      "summary": "Toca exactament les notes i el ritme impresos; atura’t a «etc.»",
+      "practiceTips": [
+        "En mode de dues mans, toca la primera passada amb la dreta i la segona amb l’esquerra."
+      ]
+    },
+    "p75-variation-a": {
+      "title": "Extensions dels dits · 3 · Variació A",
+      "summary": "Toca exactament les notes i el ritme impresos; atura’t a «etc.»",
+      "practiceTips": [
+        "En mode de dues mans, toca la primera passada amb la dreta i la segona amb l’esquerra."
+      ]
+    },
+    "p75-variation-b": {
+      "title": "Extensions dels dits · 3 · Variació B",
+      "summary": "Toca exactament les notes i el ritme impresos; atura’t a «etc.»",
+      "practiceTips": [
+        "En mode de dues mans, toca la primera passada amb la dreta i la segona amb l’esquerra."
+      ]
+    },
+    "p76-variation-a": {
+      "title": "Extensió 1–2 / 5–4 · 4/4 (PDF 76) · Variació A",
+      "summary": "Toca exactament les notes i el ritme impresos; atura’t a «etc.»",
+      "practiceTips": [
+        "En mode de dues mans, toca la primera passada amb la dreta i la segona amb l’esquerra."
+      ]
+    },
+    "p76-variation-b": {
+      "title": "Extensió 1–2 / 5–4 · 6/8 (PDF 76) · Variació B",
+      "summary": "Toca exactament les notes i el ritme impresos; atura’t a «etc.»",
+      "practiceTips": [
+        "En mode de dues mans, toca la primera passada amb la dreta i la segona amb l’esquerra."
+      ]
+    },
+    "p76-variation-c": {
+      "title": "Extensió 1–2 / 5–4 · 2/4 (PDF 76) · Variació C",
+      "summary": "Toca exactament les notes i el ritme impresos; atura’t a «etc.»",
+      "practiceTips": [
+        "En mode de dues mans, toca la primera passada amb la dreta i la segona amb l’esquerra."
+      ]
+    },
+    "p77-variation-a": {
+      "title": "Extensió 1–2 / 5–4 · 3/4 (PDF 77) · Variació A",
+      "summary": "Toca exactament les notes i el ritme impresos; atura’t a «etc.»",
+      "practiceTips": [
+        "En mode de dues mans, toca la primera passada amb la dreta i la segona amb l’esquerra."
+      ]
+    },
+    "p77-variation-b": {
+      "title": "Extensió 1–2 / 5–4 · 4/4 (PDF 77) · Variació B",
+      "summary": "Toca exactament les notes i el ritme impresos; atura’t a «etc.»",
+      "practiceTips": [
+        "En mode de dues mans, toca la primera passada amb la dreta i la segona amb l’esquerra."
+      ]
+    },
+    "p77-variation-c": {
+      "title": "Extensió 1–2 / 5–4 · 4/4 (PDF 77) · Variació C",
+      "summary": "Toca exactament les notes i el ritme impresos; atura’t a «etc.»",
+      "practiceTips": [
+        "En mode de dues mans, toca la primera passada amb la dreta i la segona amb l’esquerra."
+      ]
+    },
+    "p78-variation-a": {
+      "title": "Extensió 1–2 / 5–4 · 3/4 (PDF 78) · Variació A",
+      "summary": "Toca exactament les notes i el ritme impresos; atura’t a «etc.»",
+      "practiceTips": [
+        "En mode de dues mans, toca la primera passada amb la dreta i la segona amb l’esquerra."
+      ]
+    },
+    "p78-variation-b": {
+      "title": "Extensió 1–2 / 5–4 · 4/4 (PDF 78) · Variació B",
+      "summary": "Toca exactament les notes i el ritme impresos; atura’t a «etc.»",
+      "practiceTips": [
+        "En mode de dues mans, toca la primera passada amb la dreta i la segona amb l’esquerra."
+      ]
+    },
+    "p78-variation-c": {
+      "title": "Extensió 1–2 / 5–4 · 4/4 (PDF 78) · Variació C",
+      "summary": "Toca exactament les notes i el ritme impresos; atura’t a «etc.»",
+      "practiceTips": [
+        "En mode de dues mans, toca la primera passada amb la dreta i la segona amb l’esquerra."
+      ]
+    },
+    "p79-variation-a": {
+      "title": "Extensió 1–2 / 5–4 · 3/4 (PDF 79) · Variació A",
+      "summary": "Toca exactament les notes i el ritme impresos; atura’t a «etc.»",
+      "practiceTips": [
+        "En mode de dues mans, toca la primera passada amb la dreta i la segona amb l’esquerra."
+      ]
+    },
+    "p79-variation-b": {
+      "title": "Extensió 1–2 / 5–4 · 4/4 (PDF 79) · Variació B",
+      "summary": "Toca exactament les notes i el ritme impresos; atura’t a «etc.»",
+      "practiceTips": [
+        "En mode de dues mans, toca la primera passada amb la dreta i la segona amb l’esquerra."
+      ]
+    },
+    "p79-variation-c": {
+      "title": "Extensió 1–2 / 5–4 · 4/4 (PDF 79) · Variació C",
+      "summary": "Toca exactament les notes i el ritme impresos; atura’t a «etc.»",
+      "practiceTips": [
+        "En mode de dues mans, toca la primera passada amb la dreta i la segona amb l’esquerra."
+      ]
+    },
+    "p80-variation-a": {
+      "title": "Extensió 1–3 / 5–3 · 4/4 (PDF 80) · Variació A",
+      "summary": "Toca exactament les notes i el ritme impresos; atura’t a «etc.»",
+      "practiceTips": [
+        "En mode de dues mans, toca la primera passada amb la dreta i la segona amb l’esquerra."
+      ]
+    },
+    "p80-variation-b": {
+      "title": "Extensió 1–3 / 5–3 · 3/4 (PDF 80) · Variació B",
+      "summary": "Toca exactament les notes i el ritme impresos; atura’t a «etc.»",
+      "practiceTips": [
+        "En mode de dues mans, toca la primera passada amb la dreta i la segona amb l’esquerra."
+      ]
+    },
+    "p80-variation-c": {
+      "title": "Extensió 1–3 / 5–3 · 6/8 (PDF 80) · Variació C",
+      "summary": "Toca exactament les notes i el ritme impresos; atura’t a «etc.»",
+      "practiceTips": [
+        "En mode de dues mans, toca la primera passada amb la dreta i la segona amb l’esquerra."
+      ]
+    },
+    "p81-extension-9-variation-a": {
+      "title": "Extensions dels dits · 9 · 3/4 · Variació A",
+      "summary": "Toca amb totes dues mans alhora, separades per una octava. Atura’t a «etc.»."
+    },
+    "p81-extension-9-variation-b": {
+      "title": "Extensions dels dits · 9 · 4/4 · Variació B",
+      "summary": "Toca amb totes dues mans alhora, separades per una octava. Atura’t a «etc.»."
+    },
+    "p81-extension-9-variation-c": {
+      "title": "Extensions dels dits · 9 · 2/2 · Variació C",
+      "summary": "Toca amb totes dues mans alhora, separades per una octava. Atura’t a «etc.»."
+    },
+    "p81-extension-10-variation-a": {
+      "title": "Extensions dels dits · 10 · 3/4 · Variació A",
+      "summary": "Toca amb totes dues mans alhora, a una octava de distància. Atura’t a «etc.»."
+    },
+    "p81-extension-10-variation-b": {
+      "title": "Extensions dels dits · 10 · 9/8 · Variació B",
+      "summary": "Toca amb totes dues mans alhora, a una octava de distància. Atura’t a «etc.»."
+    },
+    "p81-extension-10-variation-c": {
+      "title": "Extensions dels dits · 10 · 9/8 · Variació C",
+      "summary": "Toca amb totes dues mans alhora, a una octava de distància. Atura’t a «etc.»."
+    },
+    "p82-extension-variation-a": {
+      "title": "Extensió 1–4 / 5–2 · 3/4 · Variació A",
+      "summary": "Toca amb totes dues mans alhora, a una octava de distància. Atura’t a «etc.»."
+    },
+    "p82-extension-variation-b": {
+      "title": "Extensió 1–4 / 5–2 · 4/4 · Variació B",
+      "summary": "Toca amb totes dues mans alhora, a una octava de distància. Atura’t a «etc.»."
+    },
+    "p82-extension-variation-c": {
+      "title": "Extensió 1–4 / 5–2 · 4/4 · Variació C",
+      "summary": "Toca amb totes dues mans alhora, a una octava de distància. Atura’t a «etc.»."
+    },
+    "p83-extension-12-variation-a": {
+      "title": "Extensions dels dits · 12 · 3/4 · Variació A",
+      "summary": "Toca amb totes dues mans alhora, a una octava de distància. Atura’t a «etc.»."
+    },
+    "p83-extension-12-variation-b": {
+      "title": "Extensions dels dits · 12 · 4/4 · Variació B",
+      "summary": "Toca amb totes dues mans alhora, a una octava de distància. Atura’t a «etc.»."
+    },
+    "p83-extension-12-variation-c": {
+      "title": "Extensions dels dits · 12 · 4/4 · Variació C",
+      "summary": "Toca amb totes dues mans alhora, a una octava de distància. Atura’t a «etc.»."
+    },
+    "p83-extension-13-variation-a": {
+      "title": "Extensions dels dits · 13 · 4/4 · Variació A",
+      "summary": "Toca amb totes dues mans alhora, a una octava de distància. Atura’t a «etc.»."
+    },
+    "p83-extension-13-variation-b": {
+      "title": "Extensions dels dits · 13 · 3/4 · Variació B",
+      "summary": "Toca amb totes dues mans alhora, a una octava de distància. Atura’t a «etc.»."
+    },
+    "p83-extension-13-variation-c": {
+      "title": "Extensions dels dits · 13 · 6/8 · Variació C",
+      "summary": "Toca amb totes dues mans alhora, a una octava de distància. Atura’t a «etc.»."
+    },
+    "p84-extension-variation-a": {
+      "title": "Extensió 1–5 / 5–1 · 3/4 · Variació A",
+      "summary": "Toca amb totes dues mans alhora, a una octava de distància. Atura’t a «etc.»."
+    },
+    "p84-extension-variation-b": {
+      "title": "Extensió 1–5 / 5–1 · 4/4 · Variació B",
+      "summary": "Toca amb totes dues mans alhora, a una octava de distància. Atura’t a «etc.»."
+    },
+    "p84-extension-variation-c": {
+      "title": "Extensió 1–5 / 5–1 · 4/4 · Variació C",
+      "summary": "Toca amb totes dues mans alhora, a una octava de distància. Atura’t a «etc.»."
+    },
+    "p85-extension-15-variation-a": {
+      "title": "Extensions dels dits · 15 · 3/4 · Variació A",
+      "summary": "Toca amb totes dues mans alhora, a una octava de distància. Atura’t a «etc.»."
+    },
+    "p85-extension-15-variation-b": {
+      "title": "Extensions dels dits · 15 · 4/4 · Variació B",
+      "summary": "Toca amb totes dues mans alhora, a una octava de distància. Atura’t a «etc.»."
+    },
+    "p85-extension-15-variation-c": {
+      "title": "Extensions dels dits · 15 · 4/4 · Variació C",
+      "summary": "Toca amb totes dues mans alhora, a una octava de distància. Atura’t a «etc.»."
+    },
+    "p85-extension-16-variation-a": {
+      "title": "Extensions dels dits · 16 · 4/4 · Variació A",
+      "summary": "Toca amb totes dues mans alhora, a una octava de distància. Atura’t a «etc.»."
+    },
+    "p85-extension-16-variation-b": {
+      "title": "Extensions dels dits · 16 · 6/8 · Variació B",
+      "summary": "Toca amb totes dues mans alhora, a una octava de distància. Atura’t a «etc.»."
+    },
+    "p85-extension-16-variation-c": {
+      "title": "Extensions dels dits · 16 · 4/4 · Variació C",
+      "summary": "Toca amb totes dues mans alhora, a una octava de distància. Atura’t a «etc.»."
+    },
+    "p86-extension-17-variation-a": {
+      "title": "Extensions dels dits · 17 · 3/4 · Variació A",
+      "summary": "Toca amb totes dues mans alhora, a una octava de distància. Atura’t a «etc.»."
+    },
+    "p86-extension-17-variation-b": {
+      "title": "Extensions dels dits · 17 · 4/4 · Variació B",
+      "summary": "Toca amb totes dues mans alhora, a una octava de distància. Atura’t a «etc.»."
+    },
+    "p86-extension-17-variation-c": {
+      "title": "Extensions dels dits · 17 · 4/4 · Variació C",
+      "summary": "Toca amb totes dues mans alhora, a una octava de distància. Atura’t a «etc.»."
+    },
+    "p86-extension-18-variation-a": {
+      "title": "Extensions dels dits · 18 · 3/4 · Variació A",
+      "summary": "Toca amb totes dues mans alhora, a una octava de distància. Atura’t a «etc.»."
+    },
+    "p86-extension-18-variation-b": {
+      "title": "Extensions dels dits · 18 · 4/4 · Variació B",
+      "summary": "Toca amb totes dues mans alhora, a una octava de distància. Atura’t a «etc.»."
+    },
+    "p86-extension-18-variation-c": {
+      "title": "Extensions dels dits · 18 · 4/4 · Variació C",
+      "summary": "Toca amb totes dues mans alhora, a una octava de distància. Atura’t a «etc.»."
+    },
+    "p87-extension-19-variation-a": {
+      "title": "Extensions dels dits · 19 · 9/8 · Variació A",
+      "summary": "Toca amb totes dues mans alhora, a una octava de distància. Atura’t a «etc.»."
+    },
+    "p87-extension-19-variation-b": {
+      "title": "Extensions dels dits · 19 · 9/8 · Variació B",
+      "summary": "Toca amb totes dues mans alhora, a una octava de distància. Atura’t a «etc.»."
+    },
+    "p87-extension-19-variation-c": {
+      "title": "Extensions dels dits · 19 · 3/8 · Variació C",
+      "summary": "Toca amb totes dues mans alhora, a una octava de distància. Atura’t a «etc.»."
+    },
+    "p88-rapprochement-20-variation-a": {
+      "title": "Aproximació dels dits · 20 · 2/4 · Variació A",
+      "summary": "Toca amb totes dues mans alhora, a una octava de distància. Atura’t a «etc.»."
+    },
+    "p88-rapprochement-20-variation-b": {
+      "title": "Aproximació dels dits · 20 · 6/8 · Variació B",
+      "summary": "Toca amb totes dues mans alhora, a una octava de distància. Atura’t a «etc.»."
+    },
+    "p88-rapprochement-20-variation-c": {
+      "title": "Aproximació dels dits · 20 · 6/8 · Variació C",
+      "summary": "Toca amb totes dues mans alhora, a una octava de distància. Atura’t a «etc.»."
+    },
+    "p88-rapprochement-21-variation-a": {
+      "title": "Aproximació dels dits · 21 · 3/4 · Variació A",
+      "summary": "Toca amb totes dues mans alhora, a una octava de distància. Atura’t a «etc.»."
+    },
+    "p88-rapprochement-21-variation-b": {
+      "title": "Aproximació dels dits · 21 · 4/4 · Variació B",
+      "summary": "Toca amb totes dues mans alhora, a una octava de distància. Atura’t a «etc.»."
+    },
+    "p88-rapprochement-21-variation-c": {
+      "title": "Aproximació dels dits · 21 · 3/8 · Variació C",
+      "summary": "Toca amb totes dues mans alhora, a una octava de distància. Atura’t a «etc.»."
+    },
+    "p89-rapprochement-22-variation-a": {
+      "title": "Aproximació dels dits · 22 · 4/4 · Variació A",
+      "summary": "Toca amb totes dues mans alhora, a una octava de distància. Atura’t a «etc.»."
+    },
+    "p89-rapprochement-22-variation-b": {
+      "title": "Aproximació dels dits · 22 · 4/4 · Variació B",
+      "summary": "Toca amb totes dues mans alhora, a una octava de distància. Atura’t a «etc.»."
+    },
+    "p89-rapprochement-22-variation-c": {
+      "title": "Aproximació dels dits · 22 · 2/4 · Variació C",
+      "summary": "Toca amb totes dues mans alhora, a una octava de distància. Atura’t a «etc.»."
+    },
+    "p90-rapprochement-23-variation-a": {
+      "title": "Aproximació dels dits · 23 · 6/8 · Variació A",
+      "summary": "Toca amb totes dues mans alhora, a una octava de distància. Atura’t a «etc.»."
+    },
+    "p90-rapprochement-23-variation-b": {
+      "title": "Aproximació dels dits · 23 · 3/4 · Variació B",
+      "summary": "Toca amb totes dues mans alhora, a una octava de distància. Atura’t a «etc.»."
+    },
+    "p90-rapprochement-23-variation-c": {
+      "title": "Aproximació dels dits · 23 · 3/4 · Variació C",
+      "summary": "Toca amb totes dues mans alhora, a una octava de distància. Atura’t a «etc.»."
+    },
+    "p90-rapprochement-24-variation-a": {
+      "title": "Aproximació dels dits · 24 · 3/4 · Variació A",
+      "summary": "Toca amb totes dues mans alhora, a una octava de distància. Atura’t a «etc.»."
+    },
+    "p90-rapprochement-24-variation-b": {
+      "title": "Aproximació dels dits · 24 · 4/4 · Variació B",
+      "summary": "Toca amb totes dues mans alhora, a una octava de distància. Atura’t a «etc.»."
+    },
+    "p90-rapprochement-24-variation-c": {
+      "title": "Aproximació dels dits · 24 · 4/4 · Variació C",
+      "summary": "Toca amb totes dues mans alhora, a una octava de distància. Atura’t a «etc.»."
+    },
+    "p91-rapprochement-25-variation-a": {
+      "title": "Aproximació dels dits · 25 · 12/8 · Variació A",
+      "summary": "Toca amb totes dues mans alhora, a una octava de distància. Atura’t a «etc.»."
+    },
+    "p91-rapprochement-25-variation-b": {
+      "title": "Aproximació dels dits · 25 · 12/8 · Variació B",
+      "summary": "Toca amb totes dues mans alhora, a una octava de distància. Atura’t a «etc.»."
+    },
+    "p93-rapprochement-28-variation-a": {
+      "title": "Aproximació dels dits · 28 · 6/8 · Variació A",
+      "summary": "Toca amb totes dues mans alhora, a una octava de distància. Atura’t a «etc.»."
+    },
+    "p93-rapprochement-28-variation-b": {
+      "title": "Aproximació dels dits · 28 · 4/4 · Variació B",
+      "summary": "Toca amb totes dues mans alhora, a una octava de distància. Atura’t a «etc.»."
+    },
+    "p93-rapprochement-28-variation-c": {
+      "title": "Aproximació dels dits · 28 · 4/4 · Variació C",
+      "summary": "Toca amb totes dues mans alhora, a una octava de distància. Atura’t a «etc.»."
+    },
+    "p92-rapprochement-26-variation-a": {
+      "title": "Aproximació dels dits · 26 · 2/4 · Variació A",
+      "summary": "Toca amb totes dues mans alhora, a una octava de distància. Atura’t a «etc.»."
+    },
+    "p92-rapprochement-26-variation-b": {
+      "title": "Aproximació dels dits · 26 · 6/8 · Variació B",
+      "summary": "Toca amb totes dues mans alhora, a una octava de distància. Atura’t a «etc.»."
+    },
+    "p92-rapprochement-26-variation-c": {
+      "title": "Aproximació dels dits · 26 · 6/8 · Variació C",
+      "summary": "Toca amb totes dues mans alhora, a una octava de distància. Atura’t a «etc.»."
+    },
+    "p92-rapprochement-27-variation-a": {
+      "title": "Aproximació dels dits · 27 · 6/8 · Variació A",
+      "summary": "Toca amb totes dues mans alhora, a una octava de distància. Atura’t a «etc.»."
+    },
+    "p92-rapprochement-27-variation-b": {
+      "title": "Aproximació dels dits · 27 · 4/4 · Variació B",
+      "summary": "Toca amb totes dues mans alhora, a una octava de distància. Atura’t a «etc.»."
+    },
+    "p92-rapprochement-27-variation-c": {
+      "title": "Aproximació dels dits · 27 · 3/4 · Variació C",
+      "summary": "Toca amb totes dues mans alhora, a una octava de distància. Atura’t a «etc.»."
+    },
+    "p92-rapprochement-27-variation-d": {
+      "title": "Aproximació dels dits · 27 · 3/4 · Variació D",
+      "summary": "Toca amb totes dues mans alhora, a una octava de distància. Atura’t a «etc.»."
+    },
+    "p94-rapprochement-29-variation-a": {
+      "title": "Aproximació dels dits · 29 · 3/4 · Variació A",
+      "summary": "Toca amb totes dues mans alhora, a una octava de distància. Atura’t a «etc.»."
+    },
+    "p94-rapprochement-29-variation-b": {
+      "title": "Aproximació dels dits · 29 · 9/8 · Variació B",
+      "summary": "Toca amb totes dues mans alhora, a una octava de distància. Atura’t a «etc.»."
+    },
+    "p94-rapprochement-29-variation-c": {
+      "title": "Aproximació dels dits · 29 · 9/8 · Variació C",
+      "summary": "Toca amb totes dues mans alhora, a una octava de distància. Atura’t a «etc.»."
+    },
+    "p94-rapprochement-30-variation-a": {
+      "title": "Aproximació dels dits · 30 · 6/8 · Variació A",
+      "summary": "Toca amb totes dues mans alhora, a una octava de distància. Atura’t a «etc.»."
+    },
+    "p94-rapprochement-30-variation-b": {
+      "title": "Aproximació dels dits · 30 · 4/4 · Variació B",
+      "summary": "Toca amb totes dues mans alhora, a una octava de distància. Atura’t a «etc.»."
+    },
+    "p94-rapprochement-30-variation-c": {
+      "title": "Aproximació dels dits · 30 · 4/4 · Variació C",
+      "summary": "Toca amb totes dues mans alhora, a una octava de distància. Atura’t a «etc.»."
+    },
+    "p95-rapprochement-31-variation-a": {
+      "title": "Aproximació dels dits · 31 · 6/8 · Variació A",
+      "summary": "Toca amb totes dues mans alhora, a una octava de distància. Atura’t a «etc.»."
+    },
+    "p95-rapprochement-31-variation-b": {
+      "title": "Aproximació dels dits · 31 · 4/4 · Variació B",
+      "summary": "Toca amb totes dues mans alhora, a una octava de distància. Atura’t a «etc.»."
+    },
+    "p95-rapprochement-31-variation-c": {
+      "title": "Aproximació dels dits · 31 · 2/4 · Variació C",
+      "summary": "Toca amb totes dues mans alhora, a una octava de distància. Atura’t a «etc.»."
+    },
+    "p96-extension-32-variation-b": {
+      "title": "Extensions avançades · 32 · 4/4 · Variació B",
+      "summary": "Toca amb totes dues mans alhora, a una octava de distància. Atura’t a «etc.»."
+    },
+    "p96-extension-33-variation-b": {
+      "title": "Extensions avançades · 33 · 4/4 · Variació B",
+      "summary": "Toca amb totes dues mans alhora, a una octava de distància. Atura’t a «etc.»."
+    },
+    "p96-extension-32-variation-c": {
+      "title": "Extensions avançades · 32 · 4/4 · Variació C",
+      "summary": "Toca amb totes dues mans alhora, a una octava de distància. Atura’t a «etc.»."
+    },
+    "p96-extension-33-variation-c": {
+      "title": "Extensions avançades · 33 · 2/4 · Variació C",
+      "summary": "Toca amb totes dues mans alhora, a una octava de distància. Atura’t a «etc.»."
+    },
+    "p96-extension-32-variation-a": {
+      "title": "Extensions avançades · 32 · 6/8 · Variació A",
+      "summary": "Toca amb totes dues mans alhora, a una octava de distància. Atura’t a «etc.»."
+    },
+    "p96-extension-33-variation-a": {
+      "title": "Extensions avançades · 33 · 6/8 · Variació A",
+      "summary": "Toca amb totes dues mans alhora, a una octava de distància. Atura’t a «etc.»."
+    },
+    "p97-extension-34-variation-a": {
+      "title": "Extensions avançades · 34 · 4/4 · Variació A",
+      "summary": "Toca amb totes dues mans alhora, a una octava de distància. Atura’t a «etc.»."
+    },
+    "p97-extension-34-variation-b": {
+      "title": "Extensions avançades · 34 · 3/4 · Variació B",
+      "summary": "Toca amb totes dues mans alhora, a una octava de distància. Atura’t a «etc.»."
+    },
+    "p97-extension-34-variation-c": {
+      "title": "Extensions avançades · 34 · 3/4 · Variació C",
+      "summary": "Toca amb totes dues mans alhora, a una octava de distància. Atura’t a «etc.»."
+    },
+    "p99-extension-35-variation": {
+      "title": "Extensions avançades · 35 · 6/8 · Variació",
+      "summary": "Toca amb totes dues mans alhora, a una octava de distància. Atura’t a «etc.»."
+    },
+    "p99-extension-36-variation": {
+      "title": "Extensions avançades · 36 · 6/8 · Variació",
+      "summary": "Toca amb totes dues mans alhora, a una octava de distància. Atura’t a «etc.»."
+    },
+    "p99-extension-37-variation": {
+      "title": "Extensions avançades · 37 · 6/8 · Variació",
+      "summary": "Toca amb totes dues mans alhora, a una octava de distància. Atura’t a «etc.»."
+    },
+    "p100-doigts-faibles-38-variation-a": {
+      "title": "Exercicis per als dits febles · 38 · 4/4 · Variació A",
+      "summary": "Toca amb totes dues mans alhora, a una octava de distància."
+    },
+    "p100-doigts-faibles-38-variation-b": {
+      "title": "Exercicis per als dits febles · 38 · 4/4 · Variació B",
+      "summary": "Toca amb totes dues mans alhora, a una octava de distància."
+    },
+    "p100-doigts-faibles-38-variation-c": {
+      "title": "Exercicis per als dits febles · 38 · 4/4 · Variació C",
+      "summary": "Toca amb totes dues mans alhora, a una octava de distància."
+    },
+    "p100-doigts-faibles-39-variation-a": {
+      "title": "Exercicis per als dits febles · 39 · 4/4 · Variació A",
+      "summary": "Toca amb totes dues mans alhora, a una octava de distància. Atura’t a «etc.»."
+    },
+    "p100-doigts-faibles-39-variation-b": {
+      "title": "Exercicis per als dits febles · 39 · 4/4 · Variació B",
+      "summary": "Toca amb totes dues mans alhora, a una octava de distància. Atura’t a «etc.»."
+    },
+    "p05-legato-loure": {
+      "title": "Legato–louré · Mètode de treball",
+      "summary": "Legato–louré: lligueu les notes marcant suaument cada atac.",
+      "practiceTips": [
+        "En mode de dues mans, toca la primera passada amb la dreta i la segona amb l’esquerra."
+      ]
+    },
+    "p03-tenues-main-droite": {
+      "title": "Notes mantingudes — Mà dreta",
+      "summary": "Mantén el do central amb el polze mentre toques dues vegades cada patró repetit.",
+      "practiceTips": [
+        "Toca a poc a poc i amb regularitat; fes servir els dits 2–3 o 3–4 per al patró mòbil."
+      ]
+    }
+  },
+  "scoreText": {
+    "Main droite": "Mà dreta",
+    "Main gauche": "Mà esquerra"
+  }
+}

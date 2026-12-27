@@ -1,0 +1,845 @@
+{
+  "locale": "ko",
+  "book": {
+    "title": "Essor · 에소르 — 클래식에서 현대 음악까지",
+    "author": "Ernest Van de Velde",
+    "subtitle": "메토드 로즈 보충 교재",
+    "description": "메토드 로즈 보충 교재 — 1960년, 반 드 벨드 출판사",
+    "levelLabel": "피아노 2년차"
+  },
+  "chapters": {
+    "ch-intro": {
+      "title": "소개"
+    },
+    "ch-premiers-exercices": {
+      "title": "다장조와 가단조",
+      "subtitle": "PDF 3쪽"
+    },
+    "ch-rythme": {
+      "title": "리듬의 기준"
+    },
+    "ch-notes-tenues": {
+      "title": "지속음"
+    },
+    "ch-premieres-pieces": {
+      "title": "첫 곡"
+    },
+    "ch-notes-elevees": {
+      "title": "높은 음"
+    },
+    "ch-tonalites-do-la": {
+      "title": "다장조와 가단조",
+      "subtitle": "PDF 8–11쪽"
+    },
+    "ch-tonalites-fa-re": {
+      "title": "바장조와 라단조",
+      "subtitle": "PDF 12–18쪽"
+    },
+    "ch-tonalites-sib-sol": {
+      "title": "내림나장조와 사단조",
+      "subtitle": "PDF 28–35쪽"
+    },
+    "ch-tonalites-sol-mi": {
+      "title": "사장조와 마단조",
+      "subtitle": "PDF 19–27쪽"
+    },
+    "ch-tonalites-re-si": {
+      "title": "라장조와 나단조",
+      "subtitle": "PDF 36–43쪽"
+    },
+    "ch-tonalites-la-fad": {
+      "title": "가장조, 올림바단조와 현대 기법",
+      "subtitle": "PDF 52–56쪽"
+    },
+    "ch-tonalites-mib-do": {
+      "title": "내림마장조와 다단조",
+      "subtitle": "PDF 44–51쪽"
+    }
+  },
+  "lessons": {
+    "foreword-essor": {
+      "title": "에소르 — 소개",
+      "summary": "메토드 로즈 보충 교재: 민속 음악에서 클래식과 현대 음악까지.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "클래식에서 현대 음악까지"
+        },
+        {
+          "kind": "paragraph",
+          "text": "에소르는 어린 피아니스트가 민속 음악, 클래식 음악, 현대 음악을 발견하도록 이끕니다."
+        },
+        {
+          "kind": "paragraph",
+          "text": "로마 대상 수상자인 피에르 마이야르-베르제와 로마상 수상자인 피에릭 우디가 에소르를 위해 특별히 작품을 썼습니다. 삽화 원본은 폴 기메잔의 작품입니다. © 반 드 벨드 출판사, 1960년."
+        }
+      ]
+    },
+    "ex01-ut-majeur": {
+      "title": "연습곡 1 — 다장조",
+      "summary": "양손으로 두 단을 동시에 연주하면서 큰 음표를 읽습니다. 작은 음표도 소리가 나므로, 다른 손의 선율을 보여 줍니다. 반복 기호에서 처음으로 돌아가 연주합니다.",
+      "practiceTips": [
+        "한 손으로 큰 글씨로 인쇄된 음표를 따라 연주한 다음, 다른 손으로도 연주합니다.",
+        "작은 크기로 인쇄된 음표까지 포함해 적힌 모든 음표를 연주합니다."
+      ]
+    },
+    "ex02-la-mineur": {
+      "title": "연습곡 2 — 가단조",
+      "summary": "두 단의 큰 음표를 읽으며 작은 음표도 함께 연주합니다. 5마디에서는 솔에 샵이 붙습니다.",
+      "practiceTips": [
+        "양손을 계속 연주합니다. 작게 인쇄된 음표도 생략할 수 없습니다.",
+        "5마디의 두 솔은 모두 솔♯으로 연주하세요."
+      ]
+    },
+    "rhythm-reading-intro": {
+      "title": "리듬의 기준",
+      "summary": "적힌 음가대로 연주합니다. 4분음표 하나는 8분음표 두 개와 같습니다.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "음가를 정확히 익히기"
+        },
+        {
+          "kind": "paragraph",
+          "text": "4분음표 하나는 8분음표 두 개와 같습니다. 앞서 연습한 곡들을 표시된 리듬으로 다시 연주합니다."
+        },
+        {
+          "kind": "diagram",
+          "diagramId": "rhythm-patterns",
+          "caption": "4분음표 하나 = 8분음표 두 개"
+        }
+      ]
+    },
+    "ex04-notes-tenues": {
+      "title": "4 — 지속음",
+      "summary": "양손에서 첫째 줄은 솔을 2분쉼표까지 유지하고, 둘째 줄은 도를 타이대로 유지합니다. 움직이는 4분음표는 다른 손가락으로 연주합니다.",
+      "practiceTips": [
+        "타이로 이어진 솔/도 건반을 계속 누르고 다시 치지 마세요."
+      ]
+    },
+    "ex03-rythme": {
+      "title": "연습곡 3 — 다장조",
+      "summary": "번갈아 나오는 선율 구간에서 4분음표와 8분음표 리듬을 연습하세요. 지정된 손의 큰 음표를 따라가고, 다른 손의 작은 음표도 한 옥타브 간격으로 함께 연주합니다.",
+      "practiceTips": [
+        "4분음표 하나는 8분음표 두 개와 같습니다. 리듬 묶음 사이에서도 박을 일정하게 유지하세요.",
+        "각 구간의 큰 음표를 읽고 작은 음표까지 포함해 양손으로 함께 연주하세요."
+      ]
+    },
+    "ex07-coucou": {
+      "title": "7 — 뻐꾸기",
+      "summary": "양손이 모두 높은음자리표를 사용하는 2/4박자의 짧은 곡입니다. 두 선율이 메아리처럼 주고받습니다. 오른손은 부드럽게, 왼손은 또렷하게 연주하세요. D.C.: 처음으로 돌아갑니다.",
+      "practiceTips": [
+        "오른손은 여리게(p), 왼손은 또렷하게(f) 연주해 메아리처럼 들리게 하세요.",
+        "내림마를 지키고 D.C.에서 처음으로 돌아가세요."
+      ]
+    },
+    "ex06-petit-prelude": {
+      "title": "6 — 작은 전주곡",
+      "summary": "다장조 4/4박자의 짧은 곡입니다. 왼손은 짧게 끊어 연주하고 오른손은 레가토 선율로 응답합니다. 마지막 마디에서는 왼손이 교차해 높은 도를 연주합니다.",
+      "practiceTips": [
+        "각 묶음을 왼손의 짧은 스타카토 음으로 시작하고 오른손의 레가토 세 음으로 응답하세요.",
+        "마지막 마디에서 왼손을 교차해 높은 도를 연주하세요. 오른손 화음의 두 음은 붙임줄대로 유지하세요."
+      ]
+    },
+    "ex05-entre-amis": {
+      "title": "친구들과 함께",
+      "summary": "P. Maillard-Verger의 짧고 서정적인 다장조 곡입니다. 두 성부를 읽고 타이로 연결된 음은 다시 치지 말고 계속 누르세요.",
+      "practiceTips": [
+        "같은 손의 움직이는 음을 연주하는 동안 긴 G와 D를 계속 누르세요.",
+        "인쇄된 타이를 따르고 연결된 음을 다시 치지 마세요."
+      ]
+    },
+    "berceuse": {
+      "title": "자장가",
+      "summary": "F. 슈베르트에 따른 곡입니다. 왼손 반주 위에 선율을 아주 여리고 부드럽게 연주하세요.",
+      "practiceTips": [
+        "D.C.에서 처음으로 돌아가 8마디의 ‘Fin’에서 멈추세요."
+      ]
+    },
+    "notes-elevees-2-4": {
+      "title": "높은 음 — 연습 2와 4",
+      "summary": "먼저 음을 읽고 손을 정확한 위치에 놓으세요. 연습 2를 오른손으로 친 뒤 연습 4를 왼손으로 치세요.",
+      "practiceTips": [
+        "연습 2는 모두 네 번, 연습 4는 두 번 연주하세요."
+      ]
+    },
+    "ex04bis-variantes": {
+      "title": "4bis — 변주",
+      "summary": "3/4박자로 만든 연습 4의 리듬 변주입니다. 각 구간 내내 붙임줄로 이어진 점2분음표를 계속 누르세요.",
+      "practiceTips": [
+        "누르고 있는 손가락을 떼지 말고 묶인 두 개의 8분음표를 고르게 연주하세요."
+      ]
+    },
+    "il-etait-une-fois": {
+      "title": "옛날 옛적에!...",
+      "summary": "E. 판 데 벨데의 다장조(2/4박자) 작품입니다. 양손이 부드러운 네 개의 8분음표 선율을 주고받습니다.",
+      "practiceTips": [
+        "크레센도와 디미누엔도를 살리고 ‘rall.’과 ‘poco rall.’에서 자연스럽게 속도를 늦추세요."
+      ]
+    },
+    "carillon": {
+      "title": "카리용 (종소리)",
+      "summary": "3/4박자의 종소리 같은 곡입니다. 힘찬 마디(f)와 여린 메아리(p)가 교차하고 마지막은 8va로 울려 퍼집니다.",
+      "practiceTips": [
+        "왼손의 높은/낮은음자리표 전환과 마지막 마디의 8va 표시에 유의하세요."
+      ]
+    },
+    "notes-elevees-1-3": {
+      "title": "높은 음 — 연습 1과 3",
+      "summary": "먼저 음을 읽고 손을 바르게 놓으세요. 3/4박자로 연습 1을 오른손, 연습 3을 왼손으로 연주하세요.",
+      "practiceTips": [
+        "연습 1은 모두 네 번, 연습 3은 두 번 연주하세요."
+      ]
+    },
+    "serenite": {
+      "title": "평온 (Sérénité)",
+      "summary": "P. 마야르-베르제의 차분하고 부드러운 4/4박자 곡입니다. 레가토와 양손 균형을 유지하세요.",
+      "practiceTips": [
+        "4마디의 붙임줄로 이어진 레(D4)는 다시 치지 말고 길게 유지하세요."
+      ]
+    },
+    "accords-2-3-sons": {
+      "title": "2음 및 3음 화음",
+      "summary": "다장조와 다단조 화음 연습입니다. 느리고 분명하게(Lento e marcato) 연주하세요.",
+      "practiceTips": [
+        "화음의 모든 음을 동시에 누르고 각 부분을 두 번씩 반복하세요."
+      ]
+    },
+    "p08-ex07-la-mineur": {
+      "title": "7 — 가단조",
+      "summary": "3/4박자 가단조 양손 독보 및 협응 연습."
+    },
+    "p08-ex08-passage-pouce-ut": {
+      "title": "8 — 엄지 넘기기 (다장조)",
+      "summary": "다장조 음계 예비 연습과 종지 화음 진행."
+    },
+    "p08-ex09-passage-pouce-la": {
+      "title": "9 — 엄지 넘기기 (가단조)",
+      "summary": "G#이 포함된 화성 가단조 예비 연습, 도돌이표 및 종지 화음."
+    },
+    "p08-ex10-dissonances": {
+      "title": "10 — 불협화음",
+      "summary": "mf/f와 페르마타가 있는 소스테누토 불협화음 연습. 3회 반복합니다."
+    },
+    "p09-bourree-dauvergne": {
+      "title": "Bourrée d'Auvergne",
+      "summary": "오베르뉴 지방의 소박하고 경쾌한 춤곡(E. 반 데 벨데). 각 마디의 첫 박을 강하게 강조하세요."
+    },
+    "p10-andantino-clementi": {
+      "title": "Andantino (클레멘티)",
+      "summary": "도돌이표 2곳과 마지막 rallentando가 있는 우아한 3/4박자 소품."
+    },
+    "p10-savez-vous-planter-les-choux": {
+      "title": "Savez-vous planter les choux?",
+      "summary": "가사와 D.C. 표시가 있는 6/8박자 프랑스 민요."
+    },
+    "p11-legato-staccato-1-2": {
+      "title": "레가토–스타카토 (1–2)",
+      "summary": "양손 높은음자리표에서 레가토, 스타카토, 슬러·스타카토 대비 연습."
+    },
+    "p11-legato-staccato-3-4": {
+      "title": "레가토–스타카토 (3–4)",
+      "summary": "양손 낮은음자리표에서 레가토와 스타카토 전환 연습."
+    },
+    "p11-bavardage": {
+      "title": "수다 (Bavardage)",
+      "summary": "2/4박자에서 양손이 번갈아 주고받는 선율 연습; 일정한 박자를 유지하세요."
+    },
+    "p11-etude-de-phrase": {
+      "title": "프레이징 연습곡",
+      "summary": "레가토, 스타카토, 루레의 차이와 cédez를 살린 표현 연습."
+    },
+    "p12-ex07-fa-majeur": {
+      "title": "7 — 바장조",
+      "summary": "플랫 하나(B♭)의 병진 연습. 익숙해지면 인쇄된 7가지 아티큘레이션(스타카토, 레가토, 교대 등)으로 연습하세요."
+    },
+    "p12-ex08-re-mineur": {
+      "title": "8 — 라단조",
+      "summary": "C♯이 포함된 화성 라단조의 병진 오지 연습."
+    },
+    "p12-ex09-passage-pouce-fa": {
+      "title": "9 — 엄지 넘기기 (바장조)",
+      "summary": "부드러운 엄지 넘기기로 바장조 음계를 준비하는 연습."
+    },
+    "p12-ex10-passage-pouce-re": {
+      "title": "10 — 엄지 넘기기 (라단조)",
+      "summary": "B♭·C♯이 포함된 화성 라단조 예비 연습(도돌이표 2곳)."
+    },
+    "p12-ex11-la-caille": {
+      "title": "11 — 메추라기 (La Caille)",
+      "summary": "선명한 악센트와 반복이 있는 3/8박자 모방 리듬 연습."
+    },
+    "p13-rondo-diabelli": {
+      "title": "1 — 론도 (디아벨리)",
+      "summary": "다장조 6/8박자 Grazioso 소품. 8마디에서 왼손이 낮은음자리표로 바뀝니다."
+    },
+    "p13-au-moulin": {
+      "title": "2 — 방앗간에서 (Au Moulin)",
+      "summary": "E. 반 데 벨데 편곡. 다이나믹 대비와 마지막 rall.이 있는 Moderato ben marcato."
+    },
+    "p13-la-tortue-en-marche": {
+      "title": "3 — 걷는 거북이 — 불협화음",
+      "summary": "왼손 2도 화음과 오른손 단음을 번갈아 연주하는 느린 연습."
+    },
+    "p14-la-tour-prends-garde": {
+      "title": "4 — La Tour, Prends Garde!",
+      "summary": "가사와 3회 D.C. 표시가 있는 6/8박자 프랑스 민요."
+    },
+    "p14-gentil-coquelicot": {
+      "title": "5 — Gentil Coquelicot",
+      "summary": "3/4와 2/4가 번갈아 나오는 가사·poco rit.·D.C. 프랑스 민요."
+    },
+    "p14-a-paris": {
+      "title": "6 — A Paris, à Paris...",
+      "summary": "2/4박자의 경쾌한 노래. 3회 반복 후 ff까지 점점 빠르게 연주합니다."
+    },
+    "p15-ex01-notes-elevees": {
+      "title": "1 — 높은 덧줄 음",
+      "summary": "높은음자리표 위 덧줄 음(솔–미) 독보 연습."
+    },
+    "p15-ex02-notes-graves": {
+      "title": "2 — 낮은 덧줄 음",
+      "summary": "높은음자리표 아래 덧줄 음(도–솔) 독보 연습."
+    },
+    "p15-ex03-notes-pointees-sol": {
+      "title": "3 — 점음표 리듬 (높은음자리표)",
+      "summary": "4/4박자 양손 높은음자리표 점음표 리듬 연습."
+    },
+    "p15-ex04-notes-pointees-fa": {
+      "title": "4 — 점음표 리듬 (낮은음자리표)",
+      "summary": "3/4박자 양손 낮은음자리표 점음표 리듬 연습."
+    },
+    "p15-jeux-de-lumiere": {
+      "title": "5 — 빛의 유희 (P. 마이야르-베르제)",
+      "summary": "라단조 3/4박자 Andantino. C♯과 섬세한 프레이징에 유의하세요."
+    },
+    "p16-brise-de-printemps": {
+      "title": "6 — 봄바람 (바장조 카논)",
+      "summary": "바장조 4/4박자 두 성부 카논."
+    },
+    "p16-maree-montante": {
+      "title": "7 — 밀물 (라단조 카논)",
+      "summary": "라단조 3/4박자에서 스타카토와 레가토를 대비한 카논."
+    },
+    "p16-etude-en-forme-de-gamme": {
+      "title": "8 — 음계 형식의 연습곡",
+      "summary": "후반부에서 양손이 음계를 주고받는 바장조 연습곡."
+    },
+    "p16-le-coq": {
+      "title": "9 — 수탉 (Le Coq)",
+      "summary": "\"Co co ri co\" 가사와 겹점음표가 있는 활기찬 4/4박자 연습."
+    },
+    "p17-allegro-moderato-clementi": {
+      "title": "1 — 알레그로-모데라토 (클레멘티)",
+      "summary": "f/p 대비·도돌이표·마지막 Lento가 있는 다장조 3/4박자 소품."
+    },
+    "p17-promenons-nous": {
+      "title": "2 — Promenons-nous",
+      "summary": "가사와 페르마타가 있는 바장조 4/4박자 씩씩한 노래."
+    },
+    "p18-la-marjolaine": {
+      "title": "3 — La Marjolaine",
+      "summary": "라단조 6/8박자; 왼손 음자리표가 중간에 바뀝니다."
+    },
+    "p18-ah-vous-dirai-je-maman": {
+      "title": "4 — 아! 어머님께 말씀드릴게요 (모차르트)",
+      "summary": "Thème / Réponse 대화 구성과 가사·마지막 rall.이 있는 모차르트 선율."
+    },
+    "p28-ex04-sib-majeur": {
+      "title": "4 — 내림나장조",
+      "summary": "B♭장조 병행 옥타브 연습(악보에는 낮은음자리표의 짧은 리듬 변주 2개가 함께 실려 있습니다)."
+    },
+    "p28-ex05-sol-mineur": {
+      "title": "5 — 사단조",
+      "summary": "F#과 상행 E 제자리표가 있는 사단조 병행 옥타브 연습."
+    },
+    "p28-ex06-passage-pouce-sib": {
+      "title": "6 — 엄지 넘기기 (내림나장조)",
+      "summary": "도돌이표 2곳과 포르테 종지가 있는 B♭장조 음계 예비 연습."
+    },
+    "p28-ex07-passage-pouce-sol": {
+      "title": "7 — 엄지 넘기기 (사단조)",
+      "summary": "도돌이표와 피카르디 3도 종지로 끝나는 사분음표 화성 사단조 준비 연습."
+    },
+    "p28-ex08-cadences-accords": {
+      "title": "8 — 종지와 화음",
+      "summary": "페르마타로 끝나는 B♭장조와 사단조 화음 종지 진행."
+    },
+    "p29-toujours-ensemble": {
+      "title": "Toujours ensemble",
+      "summary": "잦은 자리표 변경과 26마디의 M.D. 8a sup.가 포함된 다장조 옥타브 연습."
+    },
+    "p30-meunier-tu-dors": {
+      "title": "Meunier, tu dors...",
+      "summary": "가사, 셈여림, 도돌이표가 있는 B♭장조 3/4박자 프랑스 민요."
+    },
+    "p30-theme-en-sol-mineur": {
+      "title": "사단조 주제 (모차르트)",
+      "summary": "Fin, poco rit., 도돌이표, D.C.가 있는 4/4박자 모차르트 주제."
+    },
+    "p30-le-merle": {
+      "title": "Le Merle",
+      "summary": "6/8박자 모방 리듬 연습; 오른손은 왼손보다 한 옥타브 위(m.d. 8va)로 연주하며 D.C."
+    },
+    "p31-au-loin-dans-la-steppe": {
+      "title": "Au loin dans la steppe",
+      "summary": "피에리크 우디의 3/4박자 작품(올림표 1개): 레가토 선율과 반음계 베이스."
+    },
+    "p32-prelude-bref": {
+      "title": "Prélude bref (카논)",
+      "summary": "가운데 도돌이표가 있는 B♭장조 3/4박자 짧은 카논."
+    },
+    "p32-la-caravane": {
+      "title": "La Caravane (카논)",
+      "summary": "악센트, 크레센도, 마지막 rallentando가 있는 사단조 4/4박자 카논."
+    },
+    "p33-sur-le-pont-du-nord": {
+      "title": "Sur le pont du Nord",
+      "summary": "가사, 세뇨, 자리표 변경, D.C.가 있는 경쾌한 2/4박자 민요(올림표 1개)."
+    },
+    "p33-la-bonne-aventure": {
+      "title": "La Bonne Aventure",
+      "summary": "가사와 도돌이표가 있는 B♭장조 2/4박자 리듬 민요(33–34쪽)."
+    },
+    "p34-la-mere-michel": {
+      "title": "La Mère Michel",
+      "summary": "가사, 악센트, 자리표 변경이 있는 사단조 2/4박자 민요."
+    },
+    "p34-le-cheval-au-galop": {
+      "title": "Le Cheval au galop",
+      "summary": "대칭 운지법과 D.C.가 있는 동음 연타 모방 리듬 연습(4/4→2/4)."
+    },
+    "p35-notes-graves-elevees": {
+      "title": "낮은음과 높은음 덧줄 연습",
+      "summary": "왼손 낮은음자리표 덧줄 독보 연습 2곡."
+    },
+    "p35-etude-chromatique": {
+      "title": "반음계 연습곡",
+      "summary": "4/4박자 양손 병행 상·하행 반음계 연습."
+    },
+    "p35-patrie-lointaine": {
+      "title": "Patrie lointaine",
+      "summary": "P. 마이아르-베르제의 6/8박자 작품(올림표 1개), 반음계 베이스와 느려지는 종지."
+    },
+    "p19-ex01-sol-majeur": {
+      "title": "1 — 사장조",
+      "summary": "사장조(샵 1개) 병행 옥타브 5손가락 연습."
+    },
+    "p19-ex02-mi-mineur": {
+      "title": "2 — 마단조",
+      "summary": "반음계 임시표가 있는 마단조 병행 옥타브 연습."
+    },
+    "p19-ex03-passage-pouce-sol": {
+      "title": "3 — 엄지 넘기기 (사장조)",
+      "summary": "반진행과 도돌이표가 있는 사장조 음계 예비 연습."
+    },
+    "p19-ex04-passage-pouce-mi": {
+      "title": "4 — 엄지 넘기기 (마단조)",
+      "summary": "D#이 포함된 화성 마단조 사분음표 반진행 연습."
+    },
+    "p19-ex05-cadences-accords": {
+      "title": "5 — 종지 — 화음",
+      "summary": "페르마타가 있는 사장조·마단조 종지 화음."
+    },
+    "p20-le-forgeron": {
+      "title": "6 — Le Forgeron",
+      "summary": "액센트가 뚜렷한 4/4박자 당김음(싱코페이션) 연습."
+    },
+    "p20-a-cloche-pied": {
+      "title": "7 — À cloche-pied",
+      "summary": "사장조에서 양손 액센트가 경쾌하게 뛰는 리듬 연습."
+    },
+    "p20-carillon-sylvestre": {
+      "title": "8 — Carillon sylvestre",
+      "summary": "엇박(콩트르탕)을 양손으로 주고받는 연습."
+    },
+    "p20-petit-canon": {
+      "title": "9 — Petit canon",
+      "summary": "도돌이표가 있는 마단조 3/4박자 Largo 작은 카논."
+    },
+    "p21-minuetto-rameau": {
+      "title": "Minuetto (라모)",
+      "summary": "G–C–G로 전조하며 f에서 ppp까지 표현하는 우아한 미뉴에트."
+    },
+    "p22-clochettes-alpes-suisses": {
+      "title": "Clochettes sur les Alpes suisses",
+      "summary": "8va, 음자리표 변경, 도돌이표, rall.가 있는 알프스의 종소리."
+    },
+    "p22-la-marguerite": {
+      "title": "La Marguerite",
+      "summary": "가사와 D.C.가 있는 2/4박자 프랑스 민요."
+    },
+    "p23-croisements": {
+      "title": "1 — Croisements",
+      "summary": "12/8박자 다장조 교차 아르페지오 연습."
+    },
+    "p23-farandole": {
+      "title": "Farandole",
+      "summary": "6/8박자 사장조의 경쾌한 춤곡(마야르-베르제)."
+    },
+    "p24-chacun-son-tour": {
+      "title": "Chacun son tour",
+      "summary": "사장조 4/4 Ben marcato 카논; 중간 부분을 3회 반복합니다."
+    },
+    "p24-conversation": {
+      "title": "Conversation",
+      "summary": "마단조 6/8박자 양손 대화 카논."
+    },
+    "p24-reveil-des-oiseaux": {
+      "title": "Réveil des oiseaux",
+      "summary": "사장조와 마단조에서 8분음표를 주고받는 새소리."
+    },
+    "p25-la-violette-double": {
+      "title": "La violette double",
+      "summary": "바장조(플랫 1개) 6/8박자 가사·D.C. 포함 유쾌한 민요."
+    },
+    "p25-choral-mehul": {
+      "title": "Choral (메윌)",
+      "summary": "ff/mf/f/p 대비가 돋보이는 Largo Maestoso 코랄."
+    },
+    "p26-invention-a-deux-voix": {
+      "title": "Invention à deux voix",
+      "summary": "다장조 2/4박자 2성 인벤션(도돌이표·poco rall.)."
+    },
+    "p26-la-poule": {
+      "title": "La poule",
+      "summary": "2/4와 3/4가 교차하는 가사·D.C. 포함 리듬 노래."
+    },
+    "p26-rythme-imitatif": {
+      "title": "Rythme imitatif",
+      "summary": "4/4에서 2/4로 넘어가는 스타카토·액센트·D.C. 모방 리듬."
+    },
+    "p27-ex01-mains-alternees": {
+      "title": "1 — Mains alternées",
+      "summary": "낮은·높은음자리표에서 4개 8분음표 교대 연습."
+    },
+    "p27-ex02-croisements": {
+      "title": "2 — Croisements",
+      "summary": "교차하는 손은 항상 다른 손 위로 지나가는 상하 교차 연습."
+    },
+    "p27-ex03-croisements-accords": {
+      "title": "3 — Croisements (화음)",
+      "summary": "음자리표 변경과 두 개의 도돌이표가 있는 화음 교차 연습."
+    },
+    "p36-ex05-re-majeur": {
+      "title": "5 — 라장조",
+      "summary": "라장조(4/4) 양손 교대 연습. 1–4마디 도돌이표 포함."
+    },
+    "p36-ex06-si-mineur": {
+      "title": "6 — 나단조",
+      "summary": "화성 나단조(A#) 양손 교대 연습, 페르마타 마무리."
+    },
+    "p36-ex06-var": {
+      "title": "6 (변주) — 나단조",
+      "summary": "높은음자리표 한 줄에 기보된 8마디 유니슨 변주."
+    },
+    "p36-ex07-passage-pouce-re": {
+      "title": "7 — 엄지 넘기기 (라장조)",
+      "summary": "도돌이표와 종지 화음이 포함된 라장조 음계 예비 연습."
+    },
+    "p36-ex08-si-mineur": {
+      "title": "8 — 나단조",
+      "summary": "4분음표 화성 나단조 연습, 도돌이표 2곳과 forte 종지."
+    },
+    "p37-on-danse-a-la-cour": {
+      "title": "On danse à la cour",
+      "summary": "피에리크 우디의 우아한 사장조 3/4박자 소품(37–38쪽)."
+    },
+    "p38-mon-pere-ma-donne-un-mari": {
+      "title": "Mon père m'a donné un mari",
+      "summary": "가사, 페르마타, D.C.가 있는 6/8 다장조 프랑스 민요."
+    },
+    "p39-poignet-01": {
+      "title": "손목 안정 (1번)",
+      "summary": "다장조(3/4): 지속 화음 위의 인접음 연습."
+    },
+    "p39-poignet-02": {
+      "title": "손목 안정 (2번)",
+      "summary": "왼손 화음 위 오른손 반음계적 8분음표(4/4)."
+    },
+    "p39-poignet-03": {
+      "title": "손목 안정 (3번)",
+      "summary": "오른손 화음 아래 왼손 반음계적 8분음표(4/4)."
+    },
+    "p40-canon-re-majeur": {
+      "title": "라장조 카논",
+      "summary": "A 지속음 위의 6/8 레가토 2성 카논."
+    },
+    "p40-chant-indien": {
+      "title": "Chant indien (나단조 카논)",
+      "summary": "화성 나단조(3/4) Andantino 2성 카논."
+    },
+    "p40-etude-main-gauche": {
+      "title": "왼손을 위한 연습곡",
+      "summary": "라장조(4/4) Moderato 연습, 마지막 마디 높은음자리표 및 8a sup."
+    },
+    "p40-cascatelle": {
+      "title": "Cascatelle",
+      "summary": "나단조(4/4): 지속 성부 위를 흐르는 오른손 8분음표."
+    },
+    "p40-dissonances": {
+      "title": "불협화음 (Dissonances)",
+      "summary": "높은음자리표 한 줄의 Vif 불협화음 연습(라장조 2/4, 8a 및 반복)."
+    },
+    "p41-andantino-en-fa": {
+      "title": "안단티노 바장조 (슈타이벨트)",
+      "summary": "슈타이벨트의 3/8 소품(41–42쪽), ad libitum 카덴차 포함."
+    },
+    "p42-le-petit-chasseur": {
+      "title": "Le petit chasseur",
+      "summary": "가사, 음자리표 변경, 반복이 있는 라장조 2/4 프랑스 민요."
+    },
+    "p43-ex01": {
+      "title": "1 (낮은음자리표 — C 위치)",
+      "summary": "6/8(Lent) 다장조 분산 화음, 중간에 높은음자리표 전환."
+    },
+    "p43-ex02": {
+      "title": "2 (낮은음자리표 — E 위치)",
+      "summary": "E음으로 시작하는 6/8 다장조 분산 화음."
+    },
+    "p43-ex03": {
+      "title": "3 (낮은음자리표 — G 위치)",
+      "summary": "G음으로 시작하는 6/8 다장조 분산 화음."
+    },
+    "p43-ex04-vif": {
+      "title": "4 (아르페지오 — Vif)",
+      "summary": "다장조(6/8)의 경쾌한 양손 교대 아르페지오."
+    },
+    "p43-les-roseaux": {
+      "title": "Les Roseaux",
+      "summary": "다장조(3/4) Modéré 소품: 전반부 오른손, 후반부 왼손 아르페지오."
+    },
+    "p43-technique-moderne": {
+      "title": "현대 기법 (Technique moderne)",
+      "summary": "Lent 6/8 하행 복조 화음과 아르페지오 종지."
+    },
+    "p52-ex07-la-majeur": {
+      "title": "7 — 가장조",
+      "summary": "샤프 3개(F#, C#, G#): 4/4박자 병진 옥타브 연습 (인쇄본에 6/8 변주 포함)."
+    },
+    "p52-ex08-fa-diese-mineur": {
+      "title": "8 — 올림바단조",
+      "summary": "E#이 포함된 올림바단조 병진 옥타브 연습 (인쇄본에 3가지 아티큘레이션 변주 포함)."
+    },
+    "p52-ex09-passage-pouce-la": {
+      "title": "9 — 엄지 넘기기 (가장조)",
+      "summary": "도돌이표 3곳, 악센트, 마지막 diminuendo가 있는 가장조 음계 예비 연습."
+    },
+    "p52-ex10-passage-pouce-fad": {
+      "title": "10 — 엄지 넘기기 (올림바단조)",
+      "summary": "E#을 포함한 4분음표 올림바단조 예비 연습과 f–p 종지 화음."
+    },
+    "p53-canon-orlando-de-lassus": {
+      "title": "1 — 카논 (오를란도 디 라소)",
+      "summary": "가장조(4/4)의 장엄한 2성 카논(Largo Maestoso). 부드러운 레가토로 연주하세요."
+    },
+    "p53-colin-maillard": {
+      "title": "2 — 눈가림 술래잡기 (Colin-Maillard)",
+      "summary": "E#과 왼손 스타카토 8분음표가 돋보이는 올림바단조 Moderato(f) 소품."
+    },
+    "p53-le-furet-du-bois-joli": {
+      "title": "3 — 예쁜 숲의 페럿 (Le Furet du Bois Joli)",
+      "summary": "가사, Fin, D.C., 왼손 음자리표 전환이 있는 가장조 2/4 프랑스 민요."
+    },
+    "p54-divertissement-en-la": {
+      "title": "4 — 가장조 디베르티스망 (피에리크 우디)",
+      "summary": "4·5도 화음의 색채가 돋보이는 현대적 2성 소품이며 마지막에 rit.로 마무리합니다."
+    },
+    "p55-la-tartine-de-beurre": {
+      "title": "버터 바른 빵 (모차르트)",
+      "summary": "E. 반 데 벨데 편곡 다장조(3/4) 유머 소품: 글리산도, 6잇단음표, 반음계 꾸밈음, 2º pp 8a sup., Tre corde, Calando."
+    },
+    "p56-ex01-la-gamme-par-tons": {
+      "title": "1 — 온음음계",
+      "summary": "F#2에서 시작하는 6/8(Modéré) 온음음계를 양손 교대로 3옥타브 오르내립니다(도돌이표)."
+    },
+    "p56-ex02-alternances": {
+      "title": "2 — 교대 주법 (Alternances)",
+      "summary": "검은 건반과 흰 건반을 부드럽게 번갈아 치는 2/4(Caressant) 16분음표 연습."
+    },
+    "p56-ex03-croisement": {
+      "title": "3 — 손 교차 (Croisement)",
+      "summary": "왼손을 위(dessus)·아래(dessous)로 교차하는 느린 6/8 연습과 8va 아르페지오 종지 화음."
+    },
+    "p56-ex04-arpeges": {
+      "title": "4 — 아르페지오",
+      "summary": "양손이 주고받는 2/4 레가토 아르페지오 연습(도돌이표)."
+    },
+    "p56-ex05-le-rossignol": {
+      "title": "5 — 나이팅게일 (Le Rossignol)",
+      "summary": "3/4 가장조 모방 리듬: 오른손은 한 옥타브 위(8a Sup.)로 연주하며 마지막에 트릴이 있습니다."
+    },
+    "p56-ex06-le-zebre": {
+      "title": "6 — 얼룩말 (Le Zèbre)",
+      "summary": "Modéré – Vite – Rall. 속도 변화와 페르마타, 아르페지오 화음으로 끝나는 2/4 미니어처."
+    },
+    "p44-ex07-mib-majeur": {
+      "title": "7 — 내림마장조",
+      "summary": "내림마장조(플랫 3개) 다섯 손가락 연습; 악보에 독보 변형이 함께 실려 있습니다."
+    },
+    "p44-ex08-ut-mineur": {
+      "title": "8 — 다단조",
+      "summary": "B 제자리표가 있는 화성 다단조 연습; 리듬 변형 A–F가 수록되어 있습니다."
+    },
+    "p44-ex09-passage-pouce-mib": {
+      "title": "9 — 엄지 넘기기 (내림마장조)",
+      "summary": "반진행 내림마장조 음계 예비 연습, 도돌이표 및 종지 화음 포함."
+    },
+    "p44-ex10-passage-pouce-ut": {
+      "title": "10 — 엄지 넘기기 (다단조)",
+      "summary": "4분음표 반진행 다단조 연습, 도돌이표 2곳 및 종지 화음 포함."
+    },
+    "p45-rose-de-mai": {
+      "title": "Rose de mai",
+      "summary": "3/4과 2/4박자가 오가는 우아한 프랑스 민요(사장조), 가사와 D.C. 포함."
+    },
+    "p45-la-surprise": {
+      "title": "La Surprise (하이든)",
+      "summary": "하이든 놀람 교향곡 주제(다장조 2/4), 도돌이표 2개."
+    },
+    "p45-pastourelle": {
+      "title": "Pastourelle",
+      "summary": "바장조 6/8박자의 목가풍 소품(E. 반 데 벨데), 음자리표 전환과 8va 종지."
+    },
+    "p46-les-cigognes": {
+      "title": "Les Cigognes (왈츠)",
+      "summary": "다장조 왈츠와 바장조 트리오; Fin, 페르마타, D.C. 포함."
+    },
+    "p47-ex01-accords-do": {
+      "title": "3화음 (1번 — 다조)",
+      "summary": "다장조·다단조 평행 3화음; 약기법을 8분음표 화음으로 모두 풀어 적음."
+    },
+    "p47-ex02-accords-sol": {
+      "title": "3화음 (2번 — 사조)",
+      "summary": "사장조·사단조 평행 3화음을 양손 모두 온전히 기보한 연습."
+    },
+    "p47-ex03-accords-fa": {
+      "title": "3화음 (3번 — 바조)",
+      "summary": "바장조·바단조 평행 3화음, 도돌이표 2개."
+    },
+    "p47-ex04-molto-sostenuto": {
+      "title": "3화음 (4번 — Molto sostenuto)",
+      "summary": "다장조에서 2분음표 화음을 고르게 지속하는 연습 (f)."
+    },
+    "p47-ex05-accords-f": {
+      "title": "3화음 (5번 — Forte)",
+      "summary": "강조된 2분음표 선율과 엇박 8분음표 3화음 반주의 결합."
+    },
+    "p48-les-mesanges": {
+      "title": "Les Mésanges (E♭ 연습곡)",
+      "summary": "내림마장조에서 양손의 매끄러운 성부 교대를 익히는 레가티시모 연습곡."
+    },
+    "p48-ronde-de-nuit": {
+      "title": "Ronde de nuit (다단조 카논)",
+      "summary": "다단조 6/8박자의 힘찬 마르카토 카논; 피카르디 3도로 마무리됩니다."
+    },
+    "p48-etude-en-ut-mineur": {
+      "title": "Étude en Ut mineur",
+      "summary": "다단조와 내림마장조를 오가는 안단테 소스테누토 음계 연습곡 (Fin·D.C.)."
+    },
+    "p49-capriccio-tarentelle": {
+      "title": "Capriccio-Tarentelle",
+      "summary": "다장조 6/8의 경쾌한 알레그로 타란텔라; 왼손 음자리표 전환과 강약 대비."
+    },
+    "p49-trois-petits-bonshommes": {
+      "title": "Trois petits bonshommes...",
+      "summary": "사장조 2/2의 유쾌한 노래; 프랑스어 가사, 8va, 페르마타 포함."
+    },
+    "p50-le-tambourin": {
+      "title": "Le Tambourin (그레트리)",
+      "summary": "라장조의 경쾌한 춤곡(그레트리); 왼손 음자리표가 자주 바뀝니다."
+    },
+    "p51-notes-graves-elevees": {
+      "title": "낮은음과 높은음 (1–2)",
+      "summary": "1번 낮은음자리표 독보(6/8 왼손)와 2번 높은음자리표 독보(3/4 오른손)를 묶었습니다."
+    },
+    "p51-substitutions-3-4": {
+      "title": "손가락 바꾸기 (3–4)",
+      "summary": "라단조·가단조(3/4)의 유니즌 손가락 교체 연습; 좌우 손가락 번호 수록."
+    },
+    "p51-substitutions-5": {
+      "title": "손가락 바꾸기 (5)",
+      "summary": "다장조(4/4) 큰보표에서 진행하는 평행 손가락 교체 연습."
+    },
+    "p51-contretemps-dissonances": {
+      "title": "엇박 / 불협화음 (6)",
+      "summary": "4/4박자의 경쾌한 엇박 반주와 불협화음 해결 연습."
+    },
+    "ex01-ut-majeur-rythme-a": {
+      "title": "연습곡 1 — 다장조 · A · 4/4",
+      "summary": "양손에 리듬 A를 적용하세요. 작은 음표도 연주하세요.",
+      "practiceTips": [
+        "작은 음표도 연주하세요. 마지막 2분음표를 두 박 유지하세요."
+      ]
+    },
+    "ex02-la-mineur-rythme-a": {
+      "title": "연습곡 2 — 가단조 · A · 4/4",
+      "summary": "양손에 리듬 A를 적용하세요. 작은 음표도 연주하세요.",
+      "practiceTips": [
+        "작은 음표도 연주하세요. 마지막 2분음표를 두 박 유지하세요."
+      ]
+    },
+    "ex01-ut-majeur-rythme-b": {
+      "title": "연습곡 1 — 다장조 · B · 3/8",
+      "summary": "양손에 리듬 B를 적용하세요. 작은 음표도 연주하세요.",
+      "practiceTips": [
+        "이 편곡에서는 마지막 2분음표를 별도의 2/4마디에 둡니다."
+      ]
+    },
+    "ex02-la-mineur-rythme-b": {
+      "title": "연습곡 2 — 가단조 · B · 3/8",
+      "summary": "양손에 리듬 B를 적용하세요. 작은 음표도 연주하세요.",
+      "practiceTips": [
+        "이 편곡에서는 마지막 2분음표를 별도의 2/4마디에 둡니다."
+      ]
+    },
+    "ex01-ut-majeur-rythme-c": {
+      "title": "연습곡 1 — 다장조 · C · 3/4",
+      "summary": "양손에 리듬 C를 적용하세요. 작은 음표도 연주하세요.",
+      "practiceTips": [
+        "작은 음표도 연주하세요. 마지막 2분음표를 두 박 유지하세요."
+      ]
+    },
+    "ex02-la-mineur-rythme-c": {
+      "title": "연습곡 2 — 가단조 · C · 3/4",
+      "summary": "양손에 리듬 C를 적용하세요. 작은 음표도 연주하세요.",
+      "practiceTips": [
+        "작은 음표도 연주하세요. 마지막 2분음표를 두 박 유지하세요."
+      ]
+    },
+    "ex01-ut-majeur-rythme-d": {
+      "title": "연습곡 1 — 다장조 · D · 3/4",
+      "summary": "양손에 리듬 D를 적용하세요. 작은 음표도 연주하세요.",
+      "practiceTips": [
+        "작은 음표도 연주하세요. 마지막 2분음표를 두 박 유지하세요."
+      ]
+    },
+    "ex02-la-mineur-rythme-d": {
+      "title": "연습곡 2 — 가단조 · D · 3/4",
+      "summary": "양손에 리듬 D를 적용하세요. 작은 음표도 연주하세요.",
+      "practiceTips": [
+        "작은 음표도 연주하세요. 마지막 2분음표를 두 박 유지하세요."
+      ]
+    },
+    "ex01-ut-majeur-rythme-e": {
+      "title": "연습곡 1 — 다장조 · E · 3/4",
+      "summary": "양손에 리듬 E를 적용하세요. 작은 음표도 연주하세요.",
+      "practiceTips": [
+        "작은 음표도 연주하세요. 마지막 2분음표를 두 박 유지하세요."
+      ]
+    },
+    "ex02-la-mineur-rythme-e": {
+      "title": "연습곡 2 — 가단조 · E · 3/4",
+      "summary": "양손에 리듬 E를 적용하세요. 작은 음표도 연주하세요.",
+      "practiceTips": [
+        "작은 음표도 연주하세요. 마지막 2분음표를 두 박 유지하세요."
+      ]
+    }
+  },
+  "scoreText": {
+    "Main droite": "오른손",
+    "Main gauche": "왼손"
+  }
+}

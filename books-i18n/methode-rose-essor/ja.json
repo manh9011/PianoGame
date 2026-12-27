@@ -1,0 +1,845 @@
+{
+  "locale": "ja",
+  "book": {
+    "title": "Essor（エッソール）―クラシックから現代へ",
+    "author": "Ernest Van de Velde",
+    "subtitle": "『メトード・ローズ』続編",
+    "description": "『メトード・ローズ』続編―1960年、ヴァン・ド・ヴェルデ出版社",
+    "levelLabel": "ピアノ学習2年目"
+  },
+  "chapters": {
+    "ch-intro": {
+      "title": "序章"
+    },
+    "ch-premiers-exercices": {
+      "title": "ハ長調とイ短調",
+      "subtitle": "PDF 3ページ"
+    },
+    "ch-rythme": {
+      "title": "リズムの目印"
+    },
+    "ch-notes-tenues": {
+      "title": "保持音"
+    },
+    "ch-premieres-pieces": {
+      "title": "はじめての小品"
+    },
+    "ch-notes-elevees": {
+      "title": "高音"
+    },
+    "ch-tonalites-do-la": {
+      "title": "ハ長調とイ短調",
+      "subtitle": "PDF 8–11ページ"
+    },
+    "ch-tonalites-fa-re": {
+      "title": "ヘ長調とニ短調",
+      "subtitle": "PDF 12–18ページ"
+    },
+    "ch-tonalites-sib-sol": {
+      "title": "変ロ長調とト短調",
+      "subtitle": "PDF 28–35ページ"
+    },
+    "ch-tonalites-sol-mi": {
+      "title": "ト長調とホ短調",
+      "subtitle": "PDF 19–27ページ"
+    },
+    "ch-tonalites-re-si": {
+      "title": "ニ長調とロ短調",
+      "subtitle": "PDF 36–43ページ"
+    },
+    "ch-tonalites-la-fad": {
+      "title": "イ長調・嬰ヘ短調と現代奏法",
+      "subtitle": "PDF 52–56ページ"
+    },
+    "ch-tonalites-mib-do": {
+      "title": "変ホ長調とハ短調",
+      "subtitle": "PDF 44–51ページ"
+    }
+  },
+  "lessons": {
+    "foreword-essor": {
+      "title": "エッソール―序章",
+      "summary": "『メトード・ローズ』続編、民謡からクラシック、そして現代へ。",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "クラシックから現代へ"
+        },
+        {
+          "kind": "paragraph",
+          "text": "ESSORは、若いピアニストに民謡、クラシック音楽、現代音楽との出会いを促します。"
+        },
+        {
+          "kind": "paragraph",
+          "text": "ローマ大賞受賞者ピエール・マイヤール＝ヴェルジェと、ローマ賞受賞者ピエリック・ウディが、ESSORのために特別に作品を書きました。オリジナルの挿絵はポール・ギュイマネーズによるものです。© ヴァン・ド・ヴェルデ出版社、1960年。"
+        }
+      ]
+    },
+    "ex01-ut-majeur": {
+      "title": "練習1―ハ長調",
+      "summary": "両方の譜表を同時に弾きながら、大きく印刷された音符を読みましょう。小さく印刷された音符も弾きましょう。反復記号の位置から繰り返します。",
+      "practiceTips": [
+        "まず片方の手で大きく印刷された音符を追い、その後、もう一方の手で大きな音符を追いましょう。",
+        "小さく印刷された音符も含め、書かれた音符をすべて弾きましょう。"
+      ]
+    },
+    "ex02-la-mineur": {
+      "title": "練習2―イ短調",
+      "summary": "両方の譜表の大きな音符を読み、小さな音符も弾きましょう。5小節目のソはシャープです。",
+      "practiceTips": [
+        "両手を常に使いましょう。小さく印刷された音符も省略できません。",
+        "第5小節では、2つのソをどちらもソ♯で弾きます。"
+      ]
+    },
+    "rhythm-reading-intro": {
+      "title": "リズムの目印",
+      "summary": "記譜された音価どおりに読みましょう。四分音符1つは八分音符2つ分です。",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "音価を正しく整える"
+        },
+        {
+          "kind": "paragraph",
+          "text": "四分音符1つは八分音符2つ分です。示されたリズムで、前の練習をもう一度弾きましょう。"
+        },
+        {
+          "kind": "diagram",
+          "diagramId": "rhythm-patterns",
+          "caption": "四分音符1つ＝八分音符2つ"
+        }
+      ]
+    },
+    "ex04-notes-tenues": {
+      "title": "4 — 保持音",
+      "summary": "両手で第1段はソを二分休符まで保持し、第2段はドをタイに沿って保持します。動く四分音符はほかの指で弾きます。",
+      "practiceTips": [
+        "ソ／ドの鍵盤をタイの間ずっと押さえ、タイで結ばれた音を弾き直さないでください。"
+      ]
+    },
+    "ex03-rythme": {
+      "title": "練習 3 — ハ長調",
+      "summary": "交互に現れる旋律で四分音符と八分音符のリズムを練習します。指定された手の大きな音符を追い、もう一方の手の小さな音符もオクターブ違いで演奏します。",
+      "practiceTips": [
+        "四分音符は八分音符二つ分です。リズムのまとまりをまたいでも拍を一定に保ちます。",
+        "各フレーズの大きな音符を読み、小さな音符も含めて両手で同時に演奏します。"
+      ]
+    },
+    "ex07-coucou": {
+      "title": "7 — カッコウ",
+      "summary": "両手ともト音記号の2/4拍子の小品で、旋律がこだまのように応答します。右手は柔らかく、左手ははっきり演奏します。D.C.：冒頭に戻ります。",
+      "practiceTips": [
+        "右手は弱く（p）、左手は明瞭に（f）、こだまのように弾きます。",
+        "変ホに注意し、D.C.で冒頭に戻ります。"
+      ]
+    },
+    "ex06-petit-prelude": {
+      "title": "6 — 小さな前奏曲",
+      "summary": "ハ長調、4/4拍子の小品です。左手は短く切って弾き、右手はレガートのフレーズで応えます。最後の小節では左手を交差して高いドを弾きます。",
+      "practiceTips": [
+        "各グループは左手の短いスタッカート音で始め、右手のレガート三音で応えます。",
+        "最後の小節では左手を交差して高いドを弾きます。右手の和音二音はタイに従って保ちます。"
+      ]
+    },
+    "ex05-entre-amis": {
+      "title": "友だちどうし",
+      "summary": "P. Maillard-Verger によるハ長調の短い叙情的な小品です。両方の声部を読み、タイで結ばれた音は打ち直さずに押さえ続けます。",
+      "practiceTips": [
+        "同じ手で動く音を弾く間、長いソとレを押さえ続けます。",
+        "印刷されたタイに従い、タイで結ばれた音を打ち直さないでください。"
+      ]
+    },
+    "berceuse": {
+      "title": "子守歌",
+      "summary": "F.シューベルトに基づく曲です。左手の伴奏に合わせ、旋律をとても静かにやさしく弾きましょう。",
+      "practiceTips": [
+        "D.C.で冒頭に戻り、第8小節の「Fin」で止めます。"
+      ]
+    },
+    "notes-elevees-2-4": {
+      "title": "高音 — 練習曲 2・4",
+      "summary": "まず音を読み、手を正しい位置に置きます。練習曲2を右手で、その後、練習曲4を左手で弾きます。",
+      "practiceTips": [
+        "練習曲2は合計4回、練習曲4は2回弾きます。"
+      ]
+    },
+    "ex04bis-variantes": {
+      "title": "4bis — 変奏",
+      "summary": "3/4拍子による練習4のリズム変奏です。各セクションを通してタイで結ばれた付点二分音符を押し続けてください。",
+      "practiceTips": [
+        "伸ばしている指を離さずに、2つの八分音符を滑らかに均一に弾きましょう。"
+      ]
+    },
+    "il-etait-une-fois": {
+      "title": "むかしむかし！…",
+      "summary": "E. ヴァン・デ・ヴェルデによるハ長調（2/4拍子）の小品。両手が滑らかな4つの八分音符のフレーズを交わします。",
+      "practiceTips": [
+        "強弱の変化を丁寧に表現し、「rall.」や「poco rall.」でやさしく速度を緩めましょう。"
+      ]
+    },
+    "carillon": {
+      "title": "カリヨン（鐘）",
+      "summary": "3/4拍子の鐘のような曲です。強い和音(f)と静かなやまびこ(p)が交互に現れ、最後は8vaで輝かしく閉じます。",
+      "practiceTips": [
+        "左手のト音・ヘ音記号の切り替えと、最終小節の8va記号に注意しましょう。"
+      ]
+    },
+    "notes-elevees-1-3": {
+      "title": "高音 — 練習曲 1・3",
+      "summary": "まず音を読み、手を正しい位置に置きます。3/4拍子で練習曲1を右手で、続いて練習曲3を左手で弾きます。",
+      "practiceTips": [
+        "練習曲1は合計4回、練習曲3は2回弾きます。"
+      ]
+    },
+    "serenite": {
+      "title": "静けさ（Sérénité）",
+      "summary": "P. マイヤール＝ヴェルジェによる4/4拍子の穏やかで優しい小品。レガートと両手のバランスを保ちましょう。",
+      "practiceTips": [
+        "第4小節のタイで結ばれたレ(D4)は弾き直さずに伸ばします。"
+      ]
+    },
+    "accords-2-3-sons": {
+      "title": "2音と3音の和音",
+      "summary": "ハ長調とハ短調の和音練習です。ゆっくりと力強くはっきり（Lento e marcato）弾きましょう。",
+      "practiceTips": [
+        "和音のすべての音を同時に鳴らし、各セクションを2回ずつ繰り返します。"
+      ]
+    },
+    "p08-ex07-la-mineur": {
+      "title": "7 — イ短調",
+      "summary": "3/4拍子・イ短調の両手譜読みと協調練習。"
+    },
+    "p08-ex08-passage-pouce-ut": {
+      "title": "8 — 親指くぐり（ハ長調）",
+      "summary": "ハ長調音階の予備練習と終止カデンツ和音。"
+    },
+    "p08-ex09-passage-pouce-la": {
+      "title": "9 — 親指くぐり（イ短調）",
+      "summary": "G#を含む和声的イ短調の予備練習、反復記号と終止和音。"
+    },
+    "p08-ex10-dissonances": {
+      "title": "10 — 不協和音",
+      "summary": "mf/fとフェルマータ付きのソステヌート不協和音練習。3回演奏します。"
+    },
+    "p09-bourree-dauvergne": {
+      "title": "Bourrée d'Auvergne",
+      "summary": "オーヴェルニュの素朴で陽気な舞曲（E. ヴァン・デ・ヴェルデ）。各小節の1拍目を強く強調します。"
+    },
+    "p10-andantino-clementi": {
+      "title": "Andantino（クレメンティ）",
+      "summary": "2回の反復と終盤のラレンタンドを伴う3/4拍子の優雅な小品。"
+    },
+    "p10-savez-vous-planter-les-choux": {
+      "title": "Savez-vous planter les choux?",
+      "summary": "歌詞とD.C.付きの6/8拍子フランス民謡。"
+    },
+    "p11-legato-staccato-1-2": {
+      "title": "レガート・スタッカート（1–2）",
+      "summary": "両手ト音記号でレガート、スタッカート、スラー＋スタッカートの対比を練習。"
+    },
+    "p11-legato-staccato-3-4": {
+      "title": "レガート・スタッカート（3–4）",
+      "summary": "両手ヘ音記号でレガートとスタッカートの切り替えを練習。"
+    },
+    "p11-bavardage": {
+      "title": "おしゃべり（Bavardage）",
+      "summary": "2/4拍子で両手が交互に旋律を交わす練習。一定の拍感を保ちましょう。"
+    },
+    "p11-etude-de-phrase": {
+      "title": "フレージング練習曲",
+      "summary": "レガート・スタッカート・ルーレの違いとcédezを生かした表現練習。"
+    },
+    "p12-ex07-fa-majeur": {
+      "title": "7 — ヘ長調",
+      "summary": "フラット1つ（B♭）の平行練習。慣れたら印刷された7種のアーティキュレーション（スタッカート、レガート、交互など）で練習しましょう。"
+    },
+    "p12-ex08-re-mineur": {
+      "title": "8 — ニ短調",
+      "summary": "C♯を含む和声的ニ短調の平行5指練習。"
+    },
+    "p12-ex09-passage-pouce-fa": {
+      "title": "9 — 親指くぐり（ヘ長調）",
+      "summary": "滑らかな親指くぐりによるヘ長調音階の予備練習。"
+    },
+    "p12-ex10-passage-pouce-re": {
+      "title": "10 — 親指くぐり（ニ短調）",
+      "summary": "B♭・C♯を含む和声的ニ短調の音階予備練習（反復2箇所）。"
+    },
+    "p12-ex11-la-caille": {
+      "title": "11 — ウズラ（La Caille）",
+      "summary": "鋭いアクセントと反復を備えた3/8拍子の模倣リズム練習。"
+    },
+    "p13-rondo-diabelli": {
+      "title": "1 — ロンド（ディアベリ）",
+      "summary": "ハ長調6/8拍子の優雅な小品。8小節目で左手がヘ音記号へ変わります。"
+    },
+    "p13-au-moulin": {
+      "title": "2 — 風車小屋で（Au Moulin）",
+      "summary": "E. ヴァン・デ・ヴェルデ編曲。強弱の対比と終盤のrall.を伴うModerato ben marcato。"
+    },
+    "p13-la-tortue-en-marche": {
+      "title": "3 — 歩くカメ — 不協和音",
+      "summary": "左手の2度和音と右手の単音を交互に弾くゆっくりした練習。"
+    },
+    "p14-la-tour-prends-garde": {
+      "title": "4 — La Tour, Prends Garde!",
+      "summary": "歌詞と3回繰り返しのD.C.付き6/8拍子フランス民謡。"
+    },
+    "p14-gentil-coquelicot": {
+      "title": "5 — Gentil Coquelicot",
+      "summary": "3/4と2/4が交替する歌詞・poco rit.・D.C.付きフランス民謡。"
+    },
+    "p14-a-paris": {
+      "title": "6 — A Paris, à Paris...",
+      "summary": "2/4拍子の軽快な歌。3回繰り返してからffまで加速します。"
+    },
+    "p15-ex01-notes-elevees": {
+      "title": "1 — 高い加線の音",
+      "summary": "ト音記号の上の加線音（ソ–ミ）の譜読み練習。"
+    },
+    "p15-ex02-notes-graves": {
+      "title": "2 — 低い加線の音",
+      "summary": "ト音記号の下の加線音（ド–ソ）の譜読み練習。"
+    },
+    "p15-ex03-notes-pointees-sol": {
+      "title": "3 — 付点音符・リズム（ト音記号）",
+      "summary": "4/4拍子・両手ト音記号の付点リズム練習。"
+    },
+    "p15-ex04-notes-pointees-fa": {
+      "title": "4 — 付点音符・リズム（ヘ音記号）",
+      "summary": "3/4拍子・両手ヘ音記号の付点リズム練習。"
+    },
+    "p15-jeux-de-lumiere": {
+      "title": "5 — 光の戯れ（P. マイヤール＝ヴェルジェ）",
+      "summary": "ニ短調3/4拍子のAndantino。C♯と繊細なフレージングに注意。"
+    },
+    "p16-brise-de-printemps": {
+      "title": "6 — 春のそよ風（ヘ長調カノン）",
+      "summary": "ヘ長調4/4拍子の二声カノン。"
+    },
+    "p16-maree-montante": {
+      "title": "7 — 満ち潮（ニ短調カノン）",
+      "summary": "ニ短調3/4拍子でスタッカートとレガートを対比したカノン。"
+    },
+    "p16-etude-en-forme-de-gamme": {
+      "title": "8 — 音階風の練習曲",
+      "summary": "後半で両手に音階を受け渡すヘ長調の練習曲。"
+    },
+    "p16-le-coq": {
+      "title": "9 — おんどり（Le Coq）",
+      "summary": "「Co co ri co」の歌詞と複付点リズムの力強い4/4練習。"
+    },
+    "p17-allegro-moderato-clementi": {
+      "title": "1 — アレグロ＝モデラート（クレメンティ）",
+      "summary": "f/p対比・反復・最後のLentoを備えたハ長調3/4拍子の小品。"
+    },
+    "p17-promenons-nous": {
+      "title": "2 — Promenons-nous",
+      "summary": "歌詞と終止フェルマータ付き・ヘ長調4/4拍子の歯切れよい歌。"
+    },
+    "p18-la-marjolaine": {
+      "title": "3 — La Marjolaine",
+      "summary": "ニ短調6/8拍子。途中で左手の譜表が切り替わります。"
+    },
+    "p18-ah-vous-dirai-je-maman": {
+      "title": "4 — きらきら星変奏（モーツァルト）",
+      "summary": "Thème / Réponseの対話構成、歌詞・最後のrall.付き。"
+    },
+    "p28-ex04-sib-majeur": {
+      "title": "4 — 変ロ長調",
+      "summary": "B♭長調の平行オクターブ練習（譜面にはヘ音記号の短いリズム変奏2つも掲載）。"
+    },
+    "p28-ex05-sol-mineur": {
+      "title": "5 — ト短調",
+      "summary": "F#と上行のE♮を含むト短調の平行オクターブ練習。"
+    },
+    "p28-ex06-passage-pouce-sib": {
+      "title": "6 — 親指くぐり（変ロ長調）",
+      "summary": "2か所の反復とフォルテの終止を伴うB♭長調音階の予備練習。"
+    },
+    "p28-ex07-passage-pouce-sol": {
+      "title": "7 — 親指くぐり（ト短調）",
+      "summary": "四分音符の和声的ト短調予備練習。最後はピカルディの3度で終止。"
+    },
+    "p28-ex08-cadences-accords": {
+      "title": "8 — カデンツと和音",
+      "summary": "変ロ長調とト短調の終止和音カデンツ（各フェルマータ付き）。"
+    },
+    "p29-toujours-ensemble": {
+      "title": "Toujours ensemble",
+      "summary": "ハ長調のオクターブ識別練習。頻繁な音部記号変更と26小節のM.D. 8a sup.を含む。"
+    },
+    "p30-meunier-tu-dors": {
+      "title": "Meunier, tu dors...",
+      "summary": "歌詞・強弱記号・反復付きの変ロ長調3/4フランス民謡。"
+    },
+    "p30-theme-en-sol-mineur": {
+      "title": "ト短調の主題（モーツァルト）",
+      "summary": "Fin・poco rit.・反復・D.C.を伴う4/4ト短調のモーツァルトの主題。"
+    },
+    "p30-le-merle": {
+      "title": "Le Merle",
+      "summary": "6/8拍子の模倣リズム練習。右手は左手の1オクターブ上（m.d. 8va）でD.C.。"
+    },
+    "p31-au-loin-dans-la-steppe": {
+      "title": "Au loin dans la steppe",
+      "summary": "ピエリック・ウディの3/4小品（シャープ1つ）。レガート旋律と半音階ベース。"
+    },
+    "p32-prelude-bref": {
+      "title": "Prélude bref（カノン）",
+      "summary": "中間部を反復する変ロ長調3/4の短い2声カノン。"
+    },
+    "p32-la-caravane": {
+      "title": "La Caravane（カノン）",
+      "summary": "アクセント、クレッシェンド、終盤のラレンタンドを持つト短調4/4カノン。"
+    },
+    "p33-sur-le-pont-du-nord": {
+      "title": "Sur le pont du Nord",
+      "summary": "歌詞・セーニョ・音部記号変更・D.C.付きの軽快な2/4フランス民謡（シャープ1つ）。"
+    },
+    "p33-la-bonne-aventure": {
+      "title": "La Bonne Aventure",
+      "summary": "変ロ長調2/4（33–34ページ）の歌詞・反復付きフランス民謡。"
+    },
+    "p34-la-mere-michel": {
+      "title": "La Mère Michel",
+      "summary": "ト短調2/4の歌詞・アクセント・音部記号変更付きフランス民謡。"
+    },
+    "p34-le-cheval-au-galop": {
+      "title": "Le Cheval au galop",
+      "summary": "対称な指使いとD.C.を伴う同音連打の模倣リズム練習（4/4→2/4）。"
+    },
+    "p35-notes-graves-elevees": {
+      "title": "低音と高音の加線練習",
+      "summary": "左手ヘ音記号の加線読譜練習2題（低音E–F–G、高音C–D–E–F–G）。"
+    },
+    "p35-etude-chromatique": {
+      "title": "半音階練習曲",
+      "summary": "4/4拍子で両手平行に上行・下行する半音階練習。"
+    },
+    "p35-patrie-lointaine": {
+      "title": "Patrie lointaine",
+      "summary": "P. マイヤール＝ヴェルジェの6/8小品（シャープ1つ）。半音階ベースと終盤の減速付き。"
+    },
+    "p19-ex01-sol-majeur": {
+      "title": "1 — ト長調",
+      "summary": "ト長調（シャープ1つ）の並行オクターブ5指練習。"
+    },
+    "p19-ex02-mi-mineur": {
+      "title": "2 — ホ短調",
+      "summary": "半音階的な臨時記号を含むホ短調の並行オクターブ練習。"
+    },
+    "p19-ex03-passage-pouce-sol": {
+      "title": "3 — 親指くぐり（ト長調）",
+      "summary": "反行・反復記号付きのト長調音階予備練習。"
+    },
+    "p19-ex04-passage-pouce-mi": {
+      "title": "4 — 親指くぐり（ホ短調）",
+      "summary": "D#を含む和声的ホ短調の四分音符反行練習。"
+    },
+    "p19-ex05-cadences-accords": {
+      "title": "5 — カデンツ・和音",
+      "summary": "フェルマータ付きのト長調・ホ短調カデンツ和音。"
+    },
+    "p20-le-forgeron": {
+      "title": "6 — Le Forgeron",
+      "summary": "アクセント付きの4/4拍子シンコペーション練習。"
+    },
+    "p20-a-cloche-pied": {
+      "title": "7 — À cloche-pied",
+      "summary": "ト長調で両手のアクセントが弾むリズム練習。"
+    },
+    "p20-carillon-sylvestre": {
+      "title": "8 — Carillon sylvestre",
+      "summary": "裏拍（コントルタン）を両手で交わす練習。"
+    },
+    "p20-petit-canon": {
+      "title": "9 — Petit canon",
+      "summary": "反復付きのホ短調3/4拍子ラルゴ小カノン。"
+    },
+    "p21-minuetto-rameau": {
+      "title": "Minuetto（ラモー）",
+      "summary": "ト–ハ–トと転調し、fからpppまで表現する優雅なメヌエット。"
+    },
+    "p22-clochettes-alpes-suisses": {
+      "title": "Clochettes sur les Alpes suisses",
+      "summary": "8va・音部記号変化・反復・rall.を含むアルプスの鐘。"
+    },
+    "p22-la-marguerite": {
+      "title": "La Marguerite",
+      "summary": "歌詞とD.C.付きの2/4拍子フランス民謡。"
+    },
+    "p23-croisements": {
+      "title": "1 — Croisements",
+      "summary": "12/8拍子のハ長調交差アルペジオ練習。"
+    },
+    "p23-farandole": {
+      "title": "Farandole",
+      "summary": "6/8拍子ト長調の軽快な舞曲（マイヤール＝ヴェルジェ）。"
+    },
+    "p24-chacun-son-tour": {
+      "title": "Chacun son tour",
+      "summary": "ト長調4/4拍子 Ben marcato カノン。中間部を3回演奏します。"
+    },
+    "p24-conversation": {
+      "title": "Conversation",
+      "summary": "ホ短調6/8拍子の両手対話カノン。"
+    },
+    "p24-reveil-des-oiseaux": {
+      "title": "Réveil des oiseaux",
+      "summary": "ト長調・ホ短調で八分音符を受け渡す鳥のさえずり。"
+    },
+    "p25-la-violette-double": {
+      "title": "La violette double",
+      "summary": "ヘ長調（フラット1つ）6/8拍子の歌詞・D.C.付きユーモア歌曲。"
+    },
+    "p25-choral-mehul": {
+      "title": "Choral（メユール）",
+      "summary": "ff/mf/f/pの対比を生かすLargo Maestosoコラール。"
+    },
+    "p26-invention-a-deux-voix": {
+      "title": "Invention à deux voix",
+      "summary": "ハ長調2/4拍子の二声インヴェンション（反復・poco rall.付き）。"
+    },
+    "p26-la-poule": {
+      "title": "La poule",
+      "summary": "2/4と3/4が交替する歌詞・D.C.付きのリズミカルな歌。"
+    },
+    "p26-rythme-imitatif": {
+      "title": "Rythme imitatif",
+      "summary": "4/4から2/4へ進むスタッカート・アクセント・D.C.付きの模倣リズム。"
+    },
+    "p27-ex01-mains-alternees": {
+      "title": "1 — Mains alternées",
+      "summary": "ヘ音・ト音記号で4音八分音符を交互に弾く練習。"
+    },
+    "p27-ex02-croisements": {
+      "title": "2 — Croisements",
+      "summary": "交差する手は必ずもう一方の手の上を通す上下交差練習。"
+    },
+    "p27-ex03-croisements-accords": {
+      "title": "3 — Croisements（和音）",
+      "summary": "音部記号変化と2つの反復を含む和音付き交差練習。"
+    },
+    "p36-ex05-re-majeur": {
+      "title": "5 — ニ長調",
+      "summary": "ニ長調（4/4）の両手交互練習。1–4小節を反復します。"
+    },
+    "p36-ex06-si-mineur": {
+      "title": "6 — ロ短調",
+      "summary": "和声的ロ短調（A#）の両手交互練習。最後にフェルマータ。"
+    },
+    "p36-ex06-var": {
+      "title": "6（変奏）— ロ短調",
+      "summary": "ト音記号1段に書かれた8小節のユニゾン変奏。"
+    },
+    "p36-ex07-passage-pouce-re": {
+      "title": "7 — 親指くぐり（ニ長調）",
+      "summary": "ニ長調音階の予備練習。反復と終止カデンツ付き。"
+    },
+    "p36-ex08-si-mineur": {
+      "title": "8 — ロ短調",
+      "summary": "四分音符による和声的ロ短調の準備練習。2か所の反復とforte終止。"
+    },
+    "p37-on-danse-a-la-cour": {
+      "title": "On danse à la cour",
+      "summary": "ピエリック・ウディの優雅なト長調3/4小品（37–38ページ）。"
+    },
+    "p38-mon-pere-ma-donne-un-mari": {
+      "title": "Mon père m'a donné un mari",
+      "summary": "歌詞・フェルマータ・D.C.付きの6/8フランス民謡（ハ長調）。"
+    },
+    "p39-poignet-01": {
+      "title": "手首の安定（第1番）",
+      "summary": "ハ長調（3/4）：持続和音の上で隣接音を弾く練習。"
+    },
+    "p39-poignet-02": {
+      "title": "手首の安定（第2番）",
+      "summary": "左手和音の上で右手が半音階的な8分音符を演奏（4/4）。"
+    },
+    "p39-poignet-03": {
+      "title": "手首の安定（第3番）",
+      "summary": "右手和音の下で左手が半音階的な8分音符を演奏（4/4）。"
+    },
+    "p40-canon-re-majeur": {
+      "title": "ニ長調のカノン",
+      "summary": "Aの保続音上の6/8レガート2声カノン。"
+    },
+    "p40-chant-indien": {
+      "title": "Chant indien（ロ短調カノン）",
+      "summary": "和声的ロ短調（3/4）のAndantino 2声カノン。"
+    },
+    "p40-etude-main-gauche": {
+      "title": "左手のための練習曲",
+      "summary": "ニ長調（4/4）Moderato練習。最終小節にト音記号と8a sup.。"
+    },
+    "p40-cascatelle": {
+      "title": "Cascatelle",
+      "summary": "ロ短調（4/4）：持続声部の上で右手が滑らかに流れる小品。"
+    },
+    "p40-dissonances": {
+      "title": "不協和音（Dissonances）",
+      "summary": "ト音記号1段のVif不協和音練習（ニ長調2/4、8aと反復付き）。"
+    },
+    "p41-andantino-en-fa": {
+      "title": "アンダンティーノ ヘ長調（シュタイベルト）",
+      "summary": "シュタイベルトの3/8小品（41–42ページ）。ad libitumカデンツ付き。"
+    },
+    "p42-le-petit-chasseur": {
+      "title": "Le petit chasseur",
+      "summary": "歌詞・音部記号変更・反復付きのニ長調2/4フランス民謡。"
+    },
+    "p43-ex01": {
+      "title": "1（ヘ音記号・Cポジション）",
+      "summary": "6/8（Lent）ハ長調分散和音。途中でト音記号へ一時変更。"
+    },
+    "p43-ex02": {
+      "title": "2（ヘ音記号・Eポジション）",
+      "summary": "E音から始まる6/8ハ長調分散和音練習。"
+    },
+    "p43-ex03": {
+      "title": "3（ヘ音記号・Gポジション）",
+      "summary": "G音から始まる6/8ハ長調分散和音練習。"
+    },
+    "p43-ex04-vif": {
+      "title": "4（アルペジオ — Vif）",
+      "summary": "ハ長調（6/8）の両手交互の軽快なアルペジオ。"
+    },
+    "p43-les-roseaux": {
+      "title": "Les Roseaux",
+      "summary": "ハ長調（3/4）Modéré小品。前半は右手、後半は左手がアルペジオ。"
+    },
+    "p43-technique-moderne": {
+      "title": "現代技法（Technique moderne）",
+      "summary": "Lent 6/8の複調的下降和音と分散和音の終止。"
+    },
+    "p52-ex07-la-majeur": {
+      "title": "7 — イ長調",
+      "summary": "シャープ3つ（F#, C#, G#）の4/4並行オクターブ練習（印刷版には6/8のヘ音記号変奏付き）。"
+    },
+    "p52-ex08-fa-diese-mineur": {
+      "title": "8 — 嬰ヘ短調",
+      "summary": "E#を含む嬰ヘ短調の並行オクターブ練習（印刷版に3つのアーティキュレーション変奏付き）。"
+    },
+    "p52-ex09-passage-pouce-la": {
+      "title": "9 — 親指くぐり（イ長調）",
+      "summary": "3つの反復区間、アクセント、最後のディミヌエンドを伴うイ長調音階準備。"
+    },
+    "p52-ex10-passage-pouce-fad": {
+      "title": "10 — 親指くぐり（嬰ヘ短調）",
+      "summary": "E#を含む四分音符の嬰ヘ短調準備練習とf–pの終止和音。"
+    },
+    "p53-canon-orlando-de-lassus": {
+      "title": "1 — カノン（オルランド・ディ・ラッソ）",
+      "summary": "イ長調（4/4）の荘厳な2声カノン（Largo Maestoso）。滑らかなレガートで奏します。"
+    },
+    "p53-colin-maillard": {
+      "title": "2 — 目隠し鬼（Colin-Maillard）",
+      "summary": "E#と左手のスタッカート八分音符が特徴の嬰ヘ短調Moderato（f）。"
+    },
+    "p53-le-furet-du-bois-joli": {
+      "title": "3 — 森のフェレット（Le Furet du Bois Joli）",
+      "summary": "歌詞、Fin、D.C.、左手の記号変換を含むイ長調2/4の陽気なフランス民謡。"
+    },
+    "p54-divertissement-en-la": {
+      "title": "4 — イ調のディヴェルティスマン（P. ウディ）",
+      "summary": "4度・5度系の色彩的な和音を挟むイ長調の現代的2声小品。末尾はrit.で閉じます。"
+    },
+    "p55-la-tartine-de-beurre": {
+      "title": "バターつきパン（モーツァルト）",
+      "summary": "E. ヴァン・デ・ヴェルデ編のハ長調（3/4）ユーモア小品。グリッサンド、6連符、半音階的装飾音、2º pp 8a sup.、Tre corde、Calandoを学びます。"
+    },
+    "p56-ex01-la-gamme-par-tons": {
+      "title": "1 — 全音音階",
+      "summary": "F#2から始まる6/8（Modéré）の全音音階を両手交替で3オクターブ往復（反復付き）。"
+    },
+    "p56-ex02-alternances": {
+      "title": "2 — 交互奏（Alternances）",
+      "summary": "黒鍵と白鍵を両手で優しく交互に弾く2/4（Caressant）の16分音符パッセージ。"
+    },
+    "p56-ex03-croisement": {
+      "title": "3 — 手の交差（Croisement）",
+      "summary": "左手を上（dessus）・下（dessous）に交差させる緩やかな6/8練習。最後は8vaアルペジオ和音。"
+    },
+    "p56-ex04-arpeges": {
+      "title": "4 — アルペジオ",
+      "summary": "2/4拍子のレガート・アルペジオ練習（反復付き）。"
+    },
+    "p56-ex05-le-rossignol": {
+      "title": "5 — ナイチンゲール（Le Rossignol）",
+      "summary": "3/4イ長調の模倣リズム。右手は1オクターブ上（8a Sup.）、終わりにトリル付き。"
+    },
+    "p56-ex06-le-zebre": {
+      "title": "6 — シマウマ（Le Zèbre）",
+      "summary": "Modéré – Vite – Rall.と変化する2/4のユーモラスな小品。フェルマータとアルペジオ和音で終止。"
+    },
+    "p44-ex07-mib-majeur": {
+      "title": "7 — 変ホ長調",
+      "summary": "変ホ長調（フラット3つ）の5指練習。印刷譜には譜読みのヴァリアント付き。"
+    },
+    "p44-ex08-ut-mineur": {
+      "title": "8 — ハ短調",
+      "summary": "Bナチュラルを含む和声的ハ短調の5指練習。リズム変奏A–F付き。"
+    },
+    "p44-ex09-passage-pouce-mib": {
+      "title": "9 — 親指くぐり（変ホ長調）",
+      "summary": "反行形の変ホ長調音階予備練習。反復記号と終止和音付き。"
+    },
+    "p44-ex10-passage-pouce-ut": {
+      "title": "10 — 親指くぐり（ハ短調）",
+      "summary": "4分音符によるハ短調反行音階練習。2つの反復と終止カデンツ付き。"
+    },
+    "p45-rose-de-mai": {
+      "title": "Rose de mai",
+      "summary": "3/4と2/4が交替する優雅なフランス民謡（ト長調）、歌詞とD.C.付き。"
+    },
+    "p45-la-surprise": {
+      "title": "La Surprise（ハイドン）",
+      "summary": "ハイドンの交響曲「驚愕」の主題（ハ長調・2/4）、2つの反復付き。"
+    },
+    "p45-pastourelle": {
+      "title": "Pastourelle",
+      "summary": "E. ヴァン・デ・ヴェルデによるヘ長調6/8の牧歌風小品。音部記号変更と終盤の8va付き。"
+    },
+    "p46-les-cigognes": {
+      "title": "Les Cigognes（ワルツ）",
+      "summary": "ハ長調のワルツからヘ長調のトリオへ進む小品。Fin、フェルマータ、D.C.付き。"
+    },
+    "p47-ex01-accords-do": {
+      "title": "三和音（1 — ハ調）",
+      "summary": "ハ長調・ハ短調の平行三和音。略記を8分音符和音として完全に展開。"
+    },
+    "p47-ex02-accords-sol": {
+      "title": "三和音（2 — ト調）",
+      "summary": "ト長調・ト短調の三和音を両手とも完全に書き出した練習。"
+    },
+    "p47-ex03-accords-fa": {
+      "title": "三和音（3 — ヘ調）",
+      "summary": "ヘ長調・ヘ短調の三和音。2つの反復付き。"
+    },
+    "p47-ex04-molto-sostenuto": {
+      "title": "三和音（4 — Molto sostenuto）",
+      "summary": "ハ長調で2分音符和音を保って響かせる練習（f）。"
+    },
+    "p47-ex05-accords-f": {
+      "title": "三和音（5 — Forte）",
+      "summary": "アクセント付きの2分音符旋律と裏拍の8分音符和音伴奏の組み合わせ。"
+    },
+    "p48-les-mesanges": {
+      "title": "Les Mésanges（変ホ長調の練習曲）",
+      "summary": "変ホ長調で両手の滑らかな受け渡しを養うレガティッシモ練習曲。"
+    },
+    "p48-ronde-de-nuit": {
+      "title": "Ronde de nuit（ハ短調のカノン）",
+      "summary": "ハ短調6/8の力強いマルカート・カノン。ピカルディ終止で閉じます。"
+    },
+    "p48-etude-en-ut-mineur": {
+      "title": "Étude en Ut mineur",
+      "summary": "ハ短調から変ホ長調を巡るアンダンテ・ソステヌートの音階練習曲（Fin・D.C.付き）。"
+    },
+    "p49-capriccio-tarentelle": {
+      "title": "Capriccio-Tarentelle",
+      "summary": "ハ長調6/8の快活なアレグロ・タランテラ。左手音部記号変更と強弱対比が特徴。"
+    },
+    "p49-trois-petits-bonshommes": {
+      "title": "Trois petits bonshommes...",
+      "summary": "ト長調2/2の陽気な歌。フランス語歌詞、8va、フェルマータ付き。"
+    },
+    "p50-le-tambourin": {
+      "title": "Le Tambourin（グレトリ）",
+      "summary": "グレトリの軽快な舞曲（ニ長調）。左手の音部記号変更が頻繁に登場します。"
+    },
+    "p51-notes-graves-elevees": {
+      "title": "低音と高音（1–2）",
+      "summary": "1番のヘ音記号低音読み（6/8・左手）と2番のト音記号高音読み（3/4・右手）を収録。"
+    },
+    "p51-substitutions-3-4": {
+      "title": "指の置き換え（3–4）",
+      "summary": "ニ短調・イ短調（3/4）でのユニゾン指替え練習。左右別の指使い付き。"
+    },
+    "p51-substitutions-5": {
+      "title": "指の置き換え（5）",
+      "summary": "ハ長調（4/4）の大譜表で行う平行指替え練習。"
+    },
+    "p51-contretemps-dissonances": {
+      "title": "裏拍／不協和音（6）",
+      "summary": "ハ長調4/4の陽気なシンコペーションと不協和音の解決を学ぶ練習。"
+    },
+    "ex01-ut-majeur-rythme-a": {
+      "title": "練習1―ハ長調 · A · 4/4",
+      "summary": "両手でリズムAを使って弾きましょう。小さな音符も弾きます。",
+      "practiceTips": [
+        "小さな音符も弾きます。最後の二分音符を2拍保ちます。"
+      ]
+    },
+    "ex02-la-mineur-rythme-a": {
+      "title": "練習2―イ短調 · A · 4/4",
+      "summary": "両手でリズムAを使って弾きましょう。小さな音符も弾きます。",
+      "practiceTips": [
+        "小さな音符も弾きます。最後の二分音符を2拍保ちます。"
+      ]
+    },
+    "ex01-ut-majeur-rythme-b": {
+      "title": "練習1―ハ長調 · B · 3/8",
+      "summary": "両手でリズムBを使って弾きましょう。小さな音符も弾きます。",
+      "practiceTips": [
+        "この編曲では、最後の二分音符を独立した2/4小節に置きます。"
+      ]
+    },
+    "ex02-la-mineur-rythme-b": {
+      "title": "練習2―イ短調 · B · 3/8",
+      "summary": "両手でリズムBを使って弾きましょう。小さな音符も弾きます。",
+      "practiceTips": [
+        "この編曲では、最後の二分音符を独立した2/4小節に置きます。"
+      ]
+    },
+    "ex01-ut-majeur-rythme-c": {
+      "title": "練習1―ハ長調 · C · 3/4",
+      "summary": "両手でリズムCを使って弾きましょう。小さな音符も弾きます。",
+      "practiceTips": [
+        "小さな音符も弾きます。最後の二分音符を2拍保ちます。"
+      ]
+    },
+    "ex02-la-mineur-rythme-c": {
+      "title": "練習2―イ短調 · C · 3/4",
+      "summary": "両手でリズムCを使って弾きましょう。小さな音符も弾きます。",
+      "practiceTips": [
+        "小さな音符も弾きます。最後の二分音符を2拍保ちます。"
+      ]
+    },
+    "ex01-ut-majeur-rythme-d": {
+      "title": "練習1―ハ長調 · D · 3/4",
+      "summary": "両手でリズムDを使って弾きましょう。小さな音符も弾きます。",
+      "practiceTips": [
+        "小さな音符も弾きます。最後の二分音符を2拍保ちます。"
+      ]
+    },
+    "ex02-la-mineur-rythme-d": {
+      "title": "練習2―イ短調 · D · 3/4",
+      "summary": "両手でリズムDを使って弾きましょう。小さな音符も弾きます。",
+      "practiceTips": [
+        "小さな音符も弾きます。最後の二分音符を2拍保ちます。"
+      ]
+    },
+    "ex01-ut-majeur-rythme-e": {
+      "title": "練習1―ハ長調 · E · 3/4",
+      "summary": "両手でリズムEを使って弾きましょう。小さな音符も弾きます。",
+      "practiceTips": [
+        "小さな音符も弾きます。最後の二分音符を2拍保ちます。"
+      ]
+    },
+    "ex02-la-mineur-rythme-e": {
+      "title": "練習2―イ短調 · E · 3/4",
+      "summary": "両手でリズムEを使って弾きましょう。小さな音符も弾きます。",
+      "practiceTips": [
+        "小さな音符も弾きます。最後の二分音符を2拍保ちます。"
+      ]
+    }
+  },
+  "scoreText": {
+    "Main droite": "右手",
+    "Main gauche": "左手"
+  }
+}

@@ -8,6 +8,7 @@ import { loadBookLessonMusicXml, loadBookManifest } from '../modules/books/bookL
 import { applyBookLessonSessionConfig, buildBookLessonSong } from '../modules/books/bookLessonPlayer'
 import { applyBookLocalization, applyCatalogLocalization, loadBookLocaleBundle, localizeBookScore } from '../modules/books/bookI18n'
 import {
+  soloLessonHand,
   difficultyToPlayMode,
   findNextUnlockedLessonId,
   normalizeBookLessonScore,
@@ -104,7 +105,13 @@ export const useBookStore = defineStore('books', {
         await loadBookLessonMusicXml(params.bookId, params.lesson.musicXmlPath),
         params.lesson,
       )
-      const song = await buildBookLessonSong(params.bookId, params.lesson, musicXml)
+      const playbackXml = params.lesson.playbackMusicXmlPath
+        ? await loadBookLessonMusicXml(params.bookId, params.lesson.playbackMusicXmlPath)
+        : undefined
+      const midiBuffer = playbackXml
+        ? await (await import('../modules/musicxml/musicXmlPlaybackCache')).createMidiCacheFromMusicXml(playbackXml)
+        : undefined
+      const song = await buildBookLessonSong(params.bookId, params.lesson, musicXml, midiBuffer)
       const hash = song.playbackHash ?? song.hash ?? ''
       const isListenOnly = Boolean(params.listenOnly)
       const playMode: PlayMode = isListenOnly
@@ -123,7 +130,7 @@ export const useBookStore = defineStore('books', {
         handSelection: effectiveHand,
         isListenOnly,
         song,
-        musicXml,
+        musicXml: playbackXml && params.lesson.allowedHands?.length === 1 && !params.lesson.alternateHandsOnRepeat ? playbackXml : musicXml,
         lesson: params.lesson,
         expectedHash: hash,
       }
@@ -159,6 +166,7 @@ export const useBookStore = defineStore('books', {
         ctx.lessonId,
         score10,
         stats.handSelection,
+        soloLessonHand(ctx.lesson),
       )
       const nextProgress = profiles.bookProgressFor(ctx.bookId)
       const unlockedNextLessonId = manifest

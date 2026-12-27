@@ -1,0 +1,1713 @@
+{
+  "locale": "it",
+  "book": {
+    "title": "Le Déliateur",
+    "author": "Ernest Van de Velde",
+    "subtitle": "Corso progressivo di tecnica pianistica",
+    "description": "Corso progressivo di tecnica pianistica — edizione riveduta nel 1963",
+    "levelLabel": "Tecnica pianistica"
+  },
+  "chapters": {
+    "ch-tenues": {
+      "title": "Note tenute ed esercizi preparatori"
+    },
+    "ch-methode": {
+      "title": "Metodo di studio e articolazioni"
+    },
+    "ch-gammes": {
+      "title": "Scale — Tonalità con diesis ed enarmoniche",
+      "subtitle": "PDF pp. 23–34"
+    },
+    "ch-poignet-pouce": {
+      "title": "Polso rilassato, passaggio del pollice e rotazione",
+      "subtitle": "PDF pp. 16–22"
+    },
+    "ch-gammes-suite": {
+      "title": "Scale — Tonalità con bemolli, cromatiche e formule",
+      "subtitle": "PDF pp. 35–46"
+    },
+    "ch-arpeges": {
+      "title": "Arpeggi",
+      "subtitle": "PDF pp. 47–56"
+    },
+    "ch-rythme-articulations": {
+      "title": "Ritmo, sincopi e articolazioni",
+      "subtitle": "PDF pp. 6–15"
+    },
+    "ch-doubles-notes": {
+      "title": "Note doppie — Terze, seste e ottave legate",
+      "subtitle": "PDF pp. 57–68"
+    },
+    "ch-deplacements-accords": {
+      "title": "Spostamenti e accordi",
+      "subtitle": "PDF 69–75"
+    },
+    "ch-extensions": {
+      "title": "Estensioni delle dita",
+      "subtitle": "PDF 76–87"
+    },
+    "ch-rapprochements": {
+      "title": "Avvicinamento delle dita",
+      "subtitle": "PDF 88–95"
+    },
+    "ch-extensions-avancees": {
+      "title": "Estensioni avanzate",
+      "subtitle": "PDF 96–105"
+    }
+  },
+  "lessons": {
+    "tenues-introduction": {
+      "title": "Note tenute",
+      "summary": "Tenere premute le note intere per sviluppare l’indipendenza delle dita.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Note tenute e indipendenza delle dita"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Gli esercizi presentati all’inizio del volume possono essere studiati al pianoforte per due o tre minuti. Le note tenute servono a rendere indipendenti le dita. Le dita che tengono premute le note intere devono restare appoggiate sul fondo del tasto per tutta la loro durata."
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Ascolto e scioltezza",
+          "text": "Suonare lentamente, con scioltezza, abbassando a fondo le dita e ascoltando un suono rotondo e pieno."
+        }
+      ]
+    },
+    "methode-de-travail": {
+      "title": "Metodo di studio",
+      "summary": "Alternare le articolazioni indicate; mantenersi sciolti e non forzare mai.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Tre articolazioni"
+        },
+        {
+          "kind": "list",
+          "ordered": true,
+          "items": [
+            "Legato–louré: legare le note accentuando delicatamente ogni attacco.",
+            "Staccato di dito — note staccate.",
+            "Legatissimo — note molto legate."
+          ]
+        },
+        {
+          "kind": "paragraph",
+          "text": "Lo studio lento va eseguito con scioltezza, ascoltando il suono e senza mai forzare. Tenere le dita arcuate e leggermente sollevate sopra la tastiera, abbassare a fondo ogni tasto senza durezza e mantenere il polso e il braccio perfettamente sciolti."
+        }
+      ]
+    },
+    "tenues-deux-mains": {
+      "title": "Note tenute — Entrambe le mani",
+      "summary": "In 4/4, ciascuna mano tiene una semibreve per quattro battiti mentre ripete la nota con le altre dita. Mantenere premuto il dito della nota tenuta come indicato.",
+      "practiceTips": [
+        "Tenere una semibreve in ciascuna mano per tutti e quattro i battiti.",
+        "Dopo la pausa di croma, ripetere la nota con le altre dita senza rilasciare il dito che tiene la semibreve."
+      ]
+    },
+    "tenues-grandes-mains": {
+      "title": "Note tenute — Solo per mani grandi",
+      "summary": "Solo per mani grandi. In ciascuna mano il pollice tiene premuta una semibreve mentre le altre dita ripetono una nota distante una sesta. Esercitati sulle sei battute stampate; «etc.» segnala i punti in cui il modello è abbreviato. Non forzare mai l’apertura.",
+      "practiceTips": [
+        "Segui le note e le chiavi stampate; la chiave cambia durante l’esercizio.",
+        "Tieni premuta la semibreve e suona le ripetizioni con leggerezza, senza irrigidire la mano."
+      ]
+    },
+    "conseils-gammes": {
+      "title": "Come studiare le scale",
+      "summary": "Memorizza le due posizioni del pollice in ogni scala. Determinano il dito di partenza e l’ordine dei gruppi di tre e quattro dita.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Regole di diteggiatura di questo metodo"
+        },
+        {
+          "kind": "list",
+          "ordered": true,
+          "items": [
+            "Il pollice deve rimanere sui tasti bianchi.",
+            "Se la scala inizia su un tasto bianco, la destra parte col pollice e la sinistra col mignolo. In si maggiore e si minore, la sinistra parte invece col dito 4, così il pollice evita il fa diesis.",
+            "Se la scala inizia su un tasto nero, posiziona la mano in modo che il pollice suoni il primo tasto bianco successivo.",
+            "Alterna gruppi di tre e quattro dita. Inverti l’ordine se serve a evitare i tasti neri col pollice: destra 123 1234 123 oppure 1234 123 1234; sinistra 321 4321 321."
+          ]
+        },
+        {
+          "kind": "paragraph",
+          "text": "Comincia lentamente, con le mani separate. Suona legato a mp, abbassando bene i tasti e facendo scivolare il pollice con naturalezza. Unendo le mani, attacca le note corrispondenti esattamente insieme."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Per ottenere un suono uniforme ed evitare di appoggiarsi sui pollici, esercitati a gruppi di tre o quattro note come negli esempi stampati a pagina 50."
+        }
+      ]
+    },
+    "rhythm-syncopation": {
+      "title": "Ritmo e sincopi",
+      "summary": "Inizia lentamente, poi aumenta gradualmente la velocità. Rispetta rigorosamente i ritmi indicati.",
+      "theoryBlocks": [
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Sincopi",
+          "text": "Accentua con decisione ogni sincope e, soprattutto, non avere fretta."
+        }
+      ]
+    },
+    "p24-gamme-do-majeur": {
+      "title": "Scala di Do maggiore",
+      "summary": "Esercizi preparatori (4 volte ogni ritornello), scala su 2 ottave, terze, decime, seste e cadenze."
+    },
+    "p24-gamme-la-mineur": {
+      "title": "Scala di La minore",
+      "summary": "Minore armonica (sensibile innalzata): esercizi preparatori, scala su 2 ottave, terze, decime, seste e cadenze. Attenzione al sol#."
+    },
+    "p25-gamme-sol-majeur": {
+      "title": "Scala di Sol maggiore",
+      "summary": "Esercizi preparatori (4 volte ogni ritornello), scala su 2 ottave, terze, decime, seste e cadenze."
+    },
+    "p25-gamme-mi-mineur": {
+      "title": "Scala di Mi minore",
+      "summary": "Minore armonica (sensibile innalzata): esercizi preparatori, scala su 2 ottave, terze, decime, seste e cadenze. Attenzione al re#."
+    },
+    "p26-gamme-re-majeur": {
+      "title": "Scala di Re maggiore",
+      "summary": "Esercizi preparatori (4 volte ogni ritornello), scala su 2 ottave, terze, decime, seste e cadenze."
+    },
+    "p26-gamme-si-mineur": {
+      "title": "Scala di Si minore",
+      "summary": "Minore armonica (sensibile innalzata): esercizi preparatori, scala su 2 ottave, terze, decime, seste e cadenze. Attenzione al la#; mano sinistra parte dal 4° dito."
+    },
+    "p27-gamme-la-majeur": {
+      "title": "Scala di La maggiore",
+      "summary": "Esercizi preparatori (4 volte ogni ritornello), scala su 2 ottave, terze, decime, seste e cadenze."
+    },
+    "p27-gamme-fa-diese-mineur": {
+      "title": "Scala di Fa# minore",
+      "summary": "Minore armonica (sensibile innalzata): esercizi preparatori, scala su 2 ottave, terze, decime, seste e cadenze. Attenzione al mi#; inizio su tasti neri."
+    },
+    "p28-gamme-mi-majeur": {
+      "title": "Scala di Mi maggiore",
+      "summary": "Esercizi preparatori (4 volte ogni ritornello), scala su 2 ottave, terze, decime, seste e cadenze."
+    },
+    "p28-gamme-ut-diese-mineur": {
+      "title": "Scala di Do# minore",
+      "summary": "Minore armonica (sensibile innalzata): esercizi preparatori, scala su 2 ottave, terze, decime, seste e cadenze. Attenzione al si#; inizio su tasti neri."
+    },
+    "p29-gamme-si-majeur": {
+      "title": "Scala di Si maggiore (o Dob maggiore)",
+      "summary": "Esercizi preparatori (4 volte ogni ritornello), scala su 2 ottave, terze, decime, seste e cadenze. Mano sinistra parte dal 4° dito. Enarmonica di dob maggiore; cadenza a PDF p. 30."
+    },
+    "p30-gamme-sol-diese-mineur": {
+      "title": "Scala di Sol# minore (o Lab minore)",
+      "summary": "Minore armonica (sensibile innalzata): esercizi preparatori, scala su 2 ottave, terze, decime, seste e cadenze. Attenzione al fa doppio diesis (Fx). Enarmonica di lab minore."
+    },
+    "p31-gamme-sol-bemol-majeur": {
+      "title": "Scala di Solb maggiore (o Fa# maggiore)",
+      "summary": "Esercizi preparatori (4 volte ogni ritornello), scala su 2 ottave, terze, decime, seste e cadenze. Enarmonica di fa# maggiore (6 bemolli / 6 diesis); cadenza a PDF p. 32."
+    },
+    "p32-gamme-mi-bemol-mineur": {
+      "title": "Scala di Mib minore (o Re# minore)",
+      "summary": "Minore armonica (sensibile innalzata): esercizi preparatori, scala su 2 ottave, terze, decime, seste e cadenze. Attenzione al re bequadro (D♮). Enarmonica di re# minore."
+    },
+    "p33-gamme-re-bemol-majeur": {
+      "title": "Scala di Reb maggiore (o Do# maggiore)",
+      "summary": "Esercizi preparatori (4 volte ogni ritornello), scala su 2 ottave, terze, decime, seste e cadenze. Enarmonica di do# maggiore (5 bemolli / 5 diesis); cadenza a PDF p. 34."
+    },
+    "p34-gamme-si-bemol-mineur": {
+      "title": "Scala di Sib minore (o La# minore)",
+      "summary": "Minore armonica (sensibile innalzata): esercizi preparatori, scala su 2 ottave, terze, decime, seste e cadenze. Attenzione al la bequadro (A♮). Enarmonica di la# minore."
+    },
+    "p16-poignet-decontraction-guide": {
+      "title": "Teoria — Scioltezza del polso",
+      "summary": "Guida in 3 passi per il peso del braccio e uso del pedale.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Scioltezza del polso tramite il rilassamento"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Sfrutta il peso naturale di braccio e mano per ottenere un suono morbido senza tensioni."
+        },
+        {
+          "kind": "list",
+          "ordered": true,
+          "items": [
+            "Solleva il braccio con il polso completamente rilassato.",
+            "Lascia cadere il braccio e la mano per il loro stesso peso.",
+            "Quando le dita abbassano i tasti, il polso prosegue morbidamente sotto la tastiera."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Uso del pedale",
+          "text": "Abbassa il pedale quando la mano si solleva e rilascialo esattamente mentre si colpisce l’accordo successivo."
+        }
+      ]
+    },
+    "p16-decontraction-1": {
+      "title": "Rilassamento — Es. 1",
+      "summary": "Semibrevi lente in 2/2 (Do–Sol–Do) in 4 tempi."
+    },
+    "p16-decontraction-2-3": {
+      "title": "Rilassamento — Es. 2–3",
+      "summary": "Terze (2/2) e ottave (4/4) con indicazioni di pedale."
+    },
+    "p16-decontraction-4": {
+      "title": "Rilassamento — Es. 4 (A)",
+      "summary": "In 2/4: accentare la 1ª nota e staccare la 2ª di polso. Diteggiature B, C, D."
+    },
+    "p16-decontraction-5": {
+      "title": "Rilassamento — Es. 5",
+      "summary": "In 2/4: gruppi di 3 note legate e staccate (A/B)."
+    },
+    "p16-decontraction-6": {
+      "title": "Rilassamento — Es. 6 (A)",
+      "summary": "In 2/4: terze legate e sollevate (alternativa B)."
+    },
+    "p17-poignet-rebondissement-guide": {
+      "title": "Teoria — Rimbalzo del polso (Staccato)",
+      "summary": "Guida in 2 passi per uno staccato elastico.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Scioltezza del polso tramite il rimbalzo (Staccato)"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Allena uno staccato preciso ed elastico partendo dal polso con braccio calmo e sciolto."
+        },
+        {
+          "kind": "list",
+          "ordered": true,
+          "items": [
+            "Mantieni la mano quasi verticale sopra la nota, avambraccio leggermente sollevato.",
+            "Lascia cadere la mano con rapidità e precisione; appena suona la nota, rimbalza alla posizione iniziale."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Velocità e leggerezza",
+          "text": "Inizia molto lentamente e aumenta il tempo nei tratti Vite/Plus vite solo a polso libero (pp leggiero)."
+        }
+      ]
+    },
+    "p17-rebondissement-1": {
+      "title": "Rimbalzo — Es. 1",
+      "summary": "Molto lento in 4/4: biscrome staccatissimo con pause."
+    },
+    "p17-rebondissement-2": {
+      "title": "Rimbalzo — Es. 2",
+      "summary": "Gruppi di 2/3/4 biscrome accentate e sezione Vite pp leggiero."
+    },
+    "p17-rebondissement-3": {
+      "title": "Rimbalzo — Es. 3",
+      "summary": "Terze staccatissimo ripetute (1/2/3/5) con Plus vite pp."
+    },
+    "p17-rebondissement-4": {
+      "title": "Rimbalzo — Es. 4",
+      "summary": "Ottave staccatissimo ripetute (1/2/3/5) con Plus vite pp."
+    },
+    "p18-passage-pouce-guide": {
+      "title": "Teoria — Passaggio del pollice",
+      "summary": "Diagrammi DO–RE–MI–FA di scivolamento e rotazione.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Il passaggio del pollice e la mobilità del polso"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Meccanismo chiave per scale e arpeggi, scomposto in due fasi sulle posizioni DO–RE–MI–FA."
+        },
+        {
+          "kind": "list",
+          "ordered": true,
+          "items": [
+            "Scivolamento del pollice sotto la mano usando dita e gomito come perni.",
+            "Rotazione del polso con il pollice come perno: toccato il FA, il polso si raddrizza per preparare il 2° dito sul SOL."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Sotto il 3° e il 4° dito",
+          "text": "Il movimento sotto il 3° dito è identico a quello sotto il 4° dito."
+        }
+      ]
+    },
+    "p19-glissement-3doigts-1": {
+      "title": "Scivolamento (3 dita) — Es. 1",
+      "summary": "Tenere Do#–Re# con pollice staccatissimo su 4 battute ripetute."
+    },
+    "p19-glissement-3doigts-2-7": {
+      "title": "Scivolamento (3 dita) — Es. 2–7",
+      "summary": "Bicordi tenuti in 3/4; ripetere 2–3 volte."
+    },
+    "p19-glissement-3doigts-8": {
+      "title": "Scivolamento (3 dita) — Es. 8",
+      "summary": "Terzine in 3/4 da Do#–Re# ai tasti bianchi."
+    },
+    "p19-glissement-3doigts-9": {
+      "title": "Scivolamento (3 dita) — Es. 9",
+      "summary": "Terzine in 3/4 verso Reb–Mib."
+    },
+    "p19-glissement-variantes-8-9": {
+      "title": "Varianti per i nn. 8 e 9",
+      "summary": "Semicrome ripetute in 2/4 per automatizzare il passaggio."
+    },
+    "p20-glissement-4doigts-1-4": {
+      "title": "Scivolamento (4 dita) — Es. 1–4",
+      "summary": "Triadi tenute in 3/4 (da 3 diesis a 3 bemolli); ripetere 2–3 volte."
+    },
+    "p20-glissement-4doigts-5": {
+      "title": "Scivolamento (4 dita) — Es. 5",
+      "summary": "Semicrome in 3/4 da 3 diesis a 1 diesis."
+    },
+    "p20-glissement-4doigts-6": {
+      "title": "Scivolamento (4 dita) — Es. 6",
+      "summary": "Semicrome in 3/4 dai tasti bianchi a 1 e 3 bemolli."
+    },
+    "p21-glissement-4doigts-7-8": {
+      "title": "Scivolamento (4 dita) — Es. 7–8",
+      "summary": "Semicrome in 2/4 con ripetizioni 3, 3 e 2 volte."
+    },
+    "p21-rotation-poignet-1-3": {
+      "title": "Rotazione del polso — Es. 1–3",
+      "summary": "Pollice tenuto in 3/4 con salti staccatissimo."
+    },
+    "p21-rotation-poignet-4": {
+      "title": "Rotazione del polso — Es. 4",
+      "summary": "Crome in 3/4 intorno al pollice ripetute 2 volte."
+    },
+    "p21-rotation-poignet-5": {
+      "title": "Rotazione del polso — Es. 5",
+      "summary": "Semicrome in 4/4 con la prima battuta ripetuta 2 volte."
+    },
+    "p22-recap-1": {
+      "title": "Ricapitolazione — Es. 1 (A, Legato)",
+      "summary": "Studio legato in 4/4 a due mani. Varianti B/C “etc.” non espanse."
+    },
+    "p22-recap-2": {
+      "title": "Ricapitolazione — Es. 2 (A)",
+      "summary": "4 lunghe battute stampate (10/4, 12/4, 10/4, 12/4). Varianti B–E “etc.”."
+    },
+    "p22-recap-3": {
+      "title": "Ricapitolazione — Es. 3 (A)",
+      "summary": "12/8 in chiave di basso (MS stampata, MD +8va); batt. 1 ×4. Var. B “etc.”."
+    },
+    "p22-recap-4": {
+      "title": "Ricapitolazione — Es. 4",
+      "summary": "16 battute in semicrome in 2/4 a due mani."
+    },
+    "p22-recap-5": {
+      "title": "Ricapitolazione — Es. 5",
+      "summary": "8 battute in 2/4 in chiave di basso (MS stampata, MD +8va)."
+    },
+    "p35-gamme-la-bemol-majeur": {
+      "title": "Scala di Lab maggiore",
+      "summary": "Esercizi preparatori (4×), scala su 2 ottave, terze, decime, seste e cadenze. 4 bemolli; cadenza a PDF p. 36."
+    },
+    "p36-gamme-fa-mineur": {
+      "title": "Scala di Fa minore",
+      "summary": "Minore armonica (sensibile innalzata): esercizi, 2 ottave, terze, decime, seste e cadenze. Attenzione al mi♮."
+    },
+    "p37-gamme-mi-bemol-majeur": {
+      "title": "Scala di Mib maggiore",
+      "summary": "Esercizi preparatori (4×), scala su 2 ottave, terze, decime, seste e cadenze. 3 bemolli; cadenza a PDF p. 38."
+    },
+    "p38-gamme-ut-mineur": {
+      "title": "Scala di Do minore",
+      "summary": "Minore armonica (sensibile innalzata): esercizi, 2 ottave, terze, decime, seste e cadenze. Attenzione al si♮."
+    },
+    "p39-gamme-si-bemol-majeur": {
+      "title": "Scala di Sib maggiore",
+      "summary": "Esercizi preparatori (4×), scala su 2 ottave, terze, decime, seste e cadenze. 2 bemolli; cadenza a PDF p. 40."
+    },
+    "p40-gamme-sol-mineur": {
+      "title": "Scala di Sol minore",
+      "summary": "Minore armonica (sensibile innalzata): esercizi, 2 ottave, terze, decime, seste e cadenze. Attenzione al fa#."
+    },
+    "p41-gamme-fa-majeur": {
+      "title": "Scala di Fa maggiore",
+      "summary": "Esercizi preparatori (4×), scala su 2 ottave, terze, decime, seste e cadenze. 1 bemolle; M.D. 1-2-3-4-1; cadenza a PDF p. 42."
+    },
+    "p42-gamme-re-mineur": {
+      "title": "Scala di Re minore",
+      "summary": "Minore armonica (sensibile innalzata): esercizi, 2 ottave, terze, decime, seste e cadenze. Attenzione al do#."
+    },
+    "p43-formules-contraire": {
+      "title": "Formula di scala n. 1 — Moto contrario",
+      "summary": "Moto contrario all’ottava e brevi incipit «etc.» alla 3ª e alla 6ª (8va)."
+    },
+    "p43-formules-2-octaves": {
+      "title": "Formula di scala n. 2 — Due ottave (2/4)",
+      "summary": "Do maggiore su due ottave in moto retto (M.S. un’ottava sotto), 2/4 crome."
+    },
+    "p43-formules-3-octaves": {
+      "title": "Formula di scala n. 3 — Tre ottave (6/8)",
+      "summary": "Do maggiore su tre ottave in moto retto, 6/8 crome."
+    },
+    "p43-formules-4-octaves": {
+      "title": "Formula di scala n. 4 — Quattro ottave (2/4)",
+      "summary": "Do maggiore su quattro ottave in moto retto, 2/4 semicrome (con 8va)."
+    },
+    "p44-gammes-fusees": {
+      "title": "Scale a razzo (Gammes fusées, n. 5–7)",
+      "summary": "Scale rapide di 1 e 2 ottave con abbellimenti di biscrome; n. 7 con tre diteggiature finali (1, 2, 3)."
+    },
+    "p44-preparation-chromatique": {
+      "title": "Preparazione alle scale cromatiche (A–F)",
+      "summary": "Sei brevi esercizi ripetuti (A–F) per le due diteggiature cromatiche principali (a notata)."
+    },
+    "p45-chromatique-unisson": {
+      "title": "Scala cromatica n. 1 — All’ottava",
+      "summary": "Scala cromatica di 2 ottave in 6/8 all’ottava (diteggiatura a)."
+    },
+    "p45-chromatique-10me-maj": {
+      "title": "Scala cromatica n. 2 — Decima maggiore",
+      "summary": "Scala cromatica di 2 ottave per decime maggiori (M.D. Mi4, M.S. Do3)."
+    },
+    "p45-chromatique-10me-min": {
+      "title": "Scala cromatica n. 3 — Decima minore",
+      "summary": "Scala cromatica di 2 ottave per decime minori (M.D. Mib4, M.S. Do3)."
+    },
+    "p46-chromatique-6te-maj": {
+      "title": "Scala cromatica n. 4 — Sesta maggiore (Do4 / Mi3)",
+      "summary": "Scala cromatica intitolata «6te majeure» (rivolto di 3ª magg. stampato: M.D. Do4, M.S. Mi3)."
+    },
+    "p46-chromatique-6te-min": {
+      "title": "Scala cromatica n. 5 — Sesta minore (Do4 / Mib3)",
+      "summary": "Scala cromatica intitolata «6te mineure» (rivolto di 3ª min. stampato: M.D. Do4, M.S. Mib3)."
+    },
+    "p46-chromatique-contraire": {
+      "title": "Scala cromatica n. 6 — Moto contrario",
+      "summary": "Scala cromatica di 2 ottave per moto contrario da Do4."
+    },
+    "p47-arpeges-prep-1": {
+      "title": "Esercizio preparatorio di arpeggi n. 1",
+      "summary": "Il passaggio del pollice è uguale alle scale ma più ampio (Mi magg. / Do magg., 3/4)."
+    },
+    "p47-arpeges-prep-2": {
+      "title": "Esercizio preparatorio di arpeggi n. 2",
+      "summary": "Solo per mani grandi — studiare a mani separate (3/4)."
+    },
+    "p47-arpeges-prep-3": {
+      "title": "Esercizio preparatorio di arpeggi n. 3",
+      "summary": "Da Lento (3/4, f/mp) a Più mosso (4/4, 2 volte)."
+    },
+    "p48-arpeges-prep-4": {
+      "title": "Esercizio preparatorio di arpeggi n. 4",
+      "summary": "Passaggio del pollice in Sol maggiore e Mib maggiore (3/4 a 4/4)."
+    },
+    "p48-arpeges-prep-5": {
+      "title": "Esercizio preparatorio di arpeggi n. 5",
+      "summary": "Sequenza di crome in Do maggiore (4/4)."
+    },
+    "p48-arpeges-prep-6": {
+      "title": "Esercizio preparatorio di arpeggi n. 6",
+      "summary": "Triadi spezzate ascendenti e discendenti in Do maggiore (2 sistemi)."
+    },
+    "p49-arpeges-speciaux-1": {
+      "title": "Esercizio speciale n. 1 (Stato fondamentale)",
+      "summary": "Applicare a ogni arpeggio: Lento (3/4), Molto moderato (3/4), Assai vivace (4/4). A mani unite la sinistra un’ottava sotto."
+    },
+    "p49-arpeges-speciaux-2": {
+      "title": "Esercizio speciale n. 2 (Stato fondamentale)",
+      "summary": "Applicare a ogni arpeggio: Lento (3/4), Molto moderato (3/4), Assai vivace (4/4). A mani unite la sinistra un’ottava sotto."
+    },
+    "p49-arpeges-speciaux-3": {
+      "title": "Esercizio speciale n. 3 (1° rivolto)",
+      "summary": "Applicare a ogni arpeggio: Lento (3/4), Molto moderato (3/4), Assai vivace (4/4). A mani unite la sinistra un’ottava sotto."
+    },
+    "p50-arpeges-speciaux-4": {
+      "title": "Esercizio speciale n. 4 (1° rivolto)",
+      "summary": "Applicare a ogni arpeggio: Lento (3/4), Molto moderato (3/4), Assai vivace (4/4). A mani unite la sinistra un’ottava sotto."
+    },
+    "p50-arpeges-speciaux-5": {
+      "title": "Esercizio speciale n. 5 (2° rivolto)",
+      "summary": "Applicare a ogni arpeggio: Lento (3/4), Molto moderato (3/4), Assai vivace (4/4). A mani unite la sinistra un’ottava sotto."
+    },
+    "p50-arpeges-speciaux-6": {
+      "title": "Esercizio speciale n. 6 (2° rivolto)",
+      "summary": "Applicare a ogni arpeggio: Lento (3/4), Molto moderato (3/4), Assai vivace (4/4). A mani unite la sinistra un’ottava sotto."
+    },
+    "p51-arpeges-regles-doigtes": {
+      "title": "Teoria — Regole generali di diteggiatura degli arpeggi",
+      "summary": "Regole del pollice per mano destra e sinistra nella Tabella degli Arpeggi.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Regole generali di diteggiatura"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Le Déliateur riassume la diteggiatura degli arpeggi in due regole:"
+        },
+        {
+          "kind": "list",
+          "ordered": true,
+          "items": [
+            "Mano destra: mettere il pollice (1) sul primo tasto bianco che si presenta.",
+            "Mano sinistra: mettere il pollice (1) sull’ultimo tasto bianco (sul primo se ce n’è uno solo)."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Nota di studio",
+          "text": "Nelle tabelle, la mano sinistra suona un’ottava sotto rispetto alla chiave di violino."
+        }
+      ]
+    },
+    "p51-tableau-majeurs-fond": {
+      "title": "Tabella degli arpeggi maggiori — Stato fondamentale",
+      "summary": "Tutte le 12 tonalità maggiori su 2 ottave (m.s. un’ottava sotto)."
+    },
+    "p51-tableau-majeurs-1er": {
+      "title": "Tabella degli arpeggi maggiori — 1° rivolto",
+      "summary": "Tutte le 12 tonalità maggiori su 2 ottave (m.s. un’ottava sotto)."
+    },
+    "p51-tableau-majeurs-2e": {
+      "title": "Tabella degli arpeggi maggiori — 2° rivolto",
+      "summary": "Tutte le 12 tonalità maggiori su 2 ottave (m.s. un’ottava sotto)."
+    },
+    "p52-tableau-mineurs-fond": {
+      "title": "Tabella degli arpeggi minori — Stato fondamentale",
+      "summary": "Tutte le 12 tonalità minori su 2 ottave (m.s. un’ottava sotto)."
+    },
+    "p52-tableau-mineurs-1er": {
+      "title": "Tabella degli arpeggi minori — 1° rivolto",
+      "summary": "Tutte le 12 tonalità minori su 2 ottave (m.s. un’ottava sotto)."
+    },
+    "p52-tableau-mineurs-2e": {
+      "title": "Tabella degli arpeggi minori — 2° rivolto",
+      "summary": "Tutte le 12 tonalità minori su 2 ottave (m.s. un’ottava sotto)."
+    },
+    "p53-arp7-prep-1-fond": {
+      "title": "Arpeggi di settima di dominante — I (Stato fondamentale)",
+      "summary": "Molto lentamente, mani separate su Sol7 (6/8)."
+    },
+    "p53-arp7-prep-1-1er": {
+      "title": "Arpeggi di settima di dominante — I (1° rivolto)",
+      "summary": "Molto lentamente, mani separate su Sol7 (6/8)."
+    },
+    "p54-arp7-prep-1-2e": {
+      "title": "Arpeggi di settima di dominante — I (2° rivolto)",
+      "summary": "Molto lentamente, mani separate su Sol7 (6/8)."
+    },
+    "p54-arp7-prep-1-3e": {
+      "title": "Arpeggi di settima di dominante — I (3° rivolto)",
+      "summary": "Molto lentamente, mani separate su Sol7 (6/8)."
+    },
+    "p54-arp7-prep-2-vite": {
+      "title": "Arpeggi di settima di dominante — II (Veloce, mani unite)",
+      "summary": "Veloce (2/4, mani unite): 2 volte ogni battuta sulle 4 posizioni di Sol7."
+    },
+    "p55-tableau-arp7-dieses": {
+      "title": "Tabella di settima di dominante — Diesis",
+      "summary": "Do (G7), Sol (D7), Re (A7), La (E7), Mi (B7), Si/Dob (F#7): 3 ottave e incipit dei rivolti (etc.)."
+    },
+    "p56-tableau-arp7-bemols": {
+      "title": "Tabella di settima di dominante — Bemolli",
+      "summary": "Solb/Fa# (Db7), Reb/Do# (Ab7), Lab (Eb7), Mib (Bb7), Sib (F7), Fa (C7): identica esecuzione nel modo minore."
+    },
+    "p06-rythme-01-06": {
+      "title": "Esercizi di ritmo (1–6)",
+      "summary": "Sei schemi in 4/4 con crome puntate e semicrome; indicazioni \"etc.\" mantenute."
+    },
+    "p06-rythme-07-12": {
+      "title": "Esercizi di ritmo (7–12)",
+      "summary": "Sei schemi in 2/4 e 4/4 con suddivisioni e arpeggi; indicazioni \"etc.\" fedeli."
+    },
+    "p07-mesures-composees-13-19": {
+      "title": "Misure composte (13–19)",
+      "summary": "Sette studi ritmici in 6/8, 9/8 e 12/8 (duplicato PDF 9). Studiare lentamente."
+    },
+    "p07-syncopes-20-23": {
+      "title": "Sincopi (20–23)",
+      "summary": "Quattro studi di sincope in 3/4, 4/4 e 6/8. Accentuare bene ogni sincope senza affrettare."
+    },
+    "p08-articulations-01-07": {
+      "title": "Esercizi di articolazione (1–7)",
+      "summary": "Sistema Chopin–Van de Velde (Mi–Fa#–Sol#–La#–Si) tra Legatissimo e Staccato (duplicato PDF 10)."
+    },
+    "p08-legato-staccato-08-11": {
+      "title": "Legato–Staccato (8–11)",
+      "summary": "Quattro studi in mi maggiore (4/4 e 12/8); battute \"%\" scritte per esteso."
+    },
+    "p11-articulations-12-15": {
+      "title": "Esercizi di articolazione seg. (12–15)",
+      "summary": "Seguito in do maggiore con pattern ripetuti in 12/8 e semicrome legato/staccato."
+    },
+    "p12-trille-01-06": {
+      "title": "Preparazione al trillo (1–6)",
+      "summary": "Sei esercizi a due voci con nota tenuta e dita mobili."
+    },
+    "p12-trille-07": {
+      "title": "Preparazione al trillo (7)",
+      "summary": "Studio completo in semicrome con note di volta cromatiche in do maggiore."
+    },
+    "p13-exercice-type-trille": {
+      "title": "Esercizio tipo per il trillo",
+      "summary": "Alternare: mf molto moderato, staccato più mosso e p legato veloce."
+    },
+    "p13-variantes-trille-a-f": {
+      "title": "Varianti A–F e trilli con cambio di dito",
+      "summary": "Sei varianti ritmiche e quattro esercizi di trillo con cambio di diteggiatura."
+    },
+    "p14-echange-doigts-01-02": {
+      "title": "Scambio di dita (1–2)",
+      "summary": "Due esercizi in 12/8 e 6/8 con varianti ritmiche A–F."
+    },
+    "p14-echange-doigts-03-06": {
+      "title": "Scambio di dita (3–6)",
+      "summary": "Quattro schemi simmetrici in 4/4 con varianti in 6/8 e 4/4."
+    },
+    "p15-notes-repetees-01-04": {
+      "title": "Note ripetute (1–4)",
+      "summary": "Quattro esercizi con diteggiature alternate (A–C su 1–3; A completa e guide B–F su 4)."
+    },
+    "p15-notes-repetees-05-09": {
+      "title": "Note ripetute (5–9)",
+      "summary": "Cinque esercizi in 6/8, 4/4, 9/8 e 3/4, chiusi da coppie cromatiche legate (n. 9)."
+    },
+    "p57-prep-tierces-1": {
+      "title": "Preparazione alle terze — Es. 1 (Note mute)",
+      "summary": "Studiare molto lentamente tenendo le note mute mentre le altre dita suonano terze staccato; diteggiatura a) poi b)."
+    },
+    "p57-prep-tierces-2": {
+      "title": "Preparazione alle terze — Es. 2 (Modéré)",
+      "summary": "Terze congiunte in 4/4 con diteggiatura a) poi b)."
+    },
+    "p58-prep-tierces-3ab": {
+      "title": "Preparazione alle terze — Es. 3a–3b (Terzine)",
+      "summary": "Es. 3a (2/2 terzine di semiminime) e 3b (4/4 terzine di crome) per l’attacco simultaneo."
+    },
+    "p58-prep-tierces-4-5": {
+      "title": "Preparazione alle terze — Es. 4–5 (Crome e semicrome)",
+      "summary": "Terze ascendenti e discendenti in crome (Es. 4) e semicrome (Es. 5); m.s. un’ottava sotto."
+    },
+    "p58-prep-tierces-6": {
+      "title": "Preparazione alle terze — Es. 6a–6c (Schemi ritmici)",
+      "summary": "Tre formule ritmiche 6a, 6b, 6c (con etc.) da applicare a tutte le scale in terze."
+    },
+    "p59-tierces-majeures-dieses": {
+      "title": "Scale maggiori in terze (Do, Sol, Re, La, Mi, Si)",
+      "summary": "Sei scale maggiori in terze (Do, Sol, Re, La, Mi, Si) con diteggiature originali."
+    },
+    "p60-tierces-majeures-bemols": {
+      "title": "Scale maggiori in terze (Solb, Reb, Lab, Mib, Sib, Fa)",
+      "summary": "Sei scale maggiori con bemolli e Fa maggiore in terze."
+    },
+    "p61-tierces-mineures-dieses": {
+      "title": "Scale minori in terze (La, Mi, Si, Fa#, Do#, Sol#)",
+      "summary": "Sei scale minori armoniche in terze (La, Mi, Si, Fa#, Do#, Sol#); attenzione alla sensibile e a Fx."
+    },
+    "p62-tierces-mineures-bemols": {
+      "title": "Scale minori in terze (Mib, Sib, Fa, Do, Sol, Re)",
+      "summary": "Sei scale minori armoniche in terze (Mib, Sib, Fa, Do, Sol, Re)."
+    },
+    "p63-chromatiques-tierces": {
+      "title": "Scale cromatiche in terze (Es. 1–2)",
+      "summary": "Terze cromatiche maggiori (Es. 1) e minori (Es. 2) con scivolamento di pollice e indice."
+    },
+    "p63-gammes-quartes": {
+      "title": "Scale in quarte (Es. 3–5)",
+      "summary": "Scale diatoniche (Es. 3–4) e cromatica (Es. 5) in quarte."
+    },
+    "p64-sixtes-6-7": {
+      "title": "Seste — Es. 6–7 (Caduta libera, 2/4)",
+      "summary": "Seste a caduta libera del polso in 2/4."
+    },
+    "p64-sixtes-8-9": {
+      "title": "Seste — Es. 8–9 (Tenute e ribattute)",
+      "summary": "Seste con voce tenuta e note ribattute (con etc.)."
+    },
+    "p64-sixtes-10": {
+      "title": "Seste — Es. 10 (Scala di Do maggiore)",
+      "summary": "Scala di Do maggiore in seste a mani unite."
+    },
+    "p65-staccato-tierces": {
+      "title": "Note doppie staccato — Terze (Es. 1–3)",
+      "summary": "Terze staccato: rimbalzo del polso (biscrome), terzine moderate e crome molto veloci (pp)."
+    },
+    "p65-staccato-sixtes": {
+      "title": "Note doppie staccato — Seste (Es. 4–6)",
+      "summary": "Seste staccato: rimbalzo del polso (biscrome), terzine moderate e crome molto veloci (pp)."
+    },
+    "p66-staccato-octaves": {
+      "title": "Note doppie staccato — Ottave (Es. 7–9)",
+      "summary": "Ottave staccato: nell’Es. 7 la m.s. scende di due ottave; terzine negli Es. 8–9."
+    },
+    "p66-gammes-octaves": {
+      "title": "Scale in ottave (Es. 10–11)",
+      "summary": "Scale in ottave: Do maggiore su 2 ottave (Es. 10) e cromatica (Es. 11) con 4° dito sui tasti neri."
+    },
+    "p67-octaves-liees-1": {
+      "title": "Ottave legate — Pollice ed Es. 1",
+      "summary": "Preparazione del pollice ed Es. 1 con 5°/4° dito tenuti."
+    },
+    "p67-octaves-liees-2": {
+      "title": "Ottave legate — Es. 2 (Modéré)",
+      "summary": "Ottave legate per grado congiunto e scala di Do maggiore."
+    },
+    "p68-octaves-liees-3": {
+      "title": "Ottave legate — Es. 3 (Cromatico, Modéré)",
+      "summary": "Ottave legate cromatiche con passaggio fluido 4–5."
+    },
+    "p68-octaves-liees-4": {
+      "title": "Ottave legate — Es. 4 (Scala cromatica)",
+      "summary": "Scala cromatica di 2 ottave in ottave legate (cambi chiave Fa–Sol–Fa)."
+    },
+    "p72-extension-1": {
+      "title": "Estensione 1–2 / 5–4 · 4/4 (PDF 72)",
+      "summary": "Esercita con entrambe le mani la figura stampata, rispettando note e ritmo.",
+      "practiceTips": [
+        "Studia ogni esercizio otto volte, come nell’esempio a pagina 3."
+      ]
+    },
+    "p76-extension-6-8": {
+      "title": "Estensione 1–2 / 5–4 · 6/8 (PDF 76)",
+      "summary": "Esercita con entrambe le mani la figura stampata, rispettando note e ritmo."
+    },
+    "p77-extension": {
+      "title": "Estensione 1–2 / 5–4 · 4/4 (PDF 77)",
+      "summary": "Esercita con entrambe le mani la figura stampata, rispettando note e ritmo."
+    },
+    "p79-extension": {
+      "title": "Estensione 1–2 / 5–4 · 4/4 (PDF 79)",
+      "summary": "Esercita con entrambe le mani la figura stampata, rispettando note e ritmo."
+    },
+    "p80-extension": {
+      "title": "Estensione 1–3 / 5–3 · 6/8 (PDF 80)",
+      "summary": "Esercita con entrambe le mani la figura stampata, rispettando note e ritmo."
+    },
+    "p82-extension": {
+      "title": "Estensione 1–4 / 5–2 · 4/4 (PDF 82)",
+      "summary": "Esercita con entrambe le mani la figura stampata, rispettando note e ritmo."
+    },
+    "p84-extension": {
+      "title": "Estensione 1–5 / 5–1 · 4/4 (PDF 84)",
+      "summary": "Esercita con entrambe le mani la figura stampata, rispettando note e ritmo."
+    },
+    "p78-extension": {
+      "title": "Estensione 1–2 / 5–4 · 4/4 (PDF 78)",
+      "summary": "Suona a mani unite a distanza di un’ottava e tieni l’ultima nota per due movimenti."
+    },
+    "p90-rapprochement-24": {
+      "title": "Avvicinamento delle dita · 24",
+      "summary": "Suona a mani unite a distanza di un’ottava e tieni l’ultima nota per due movimenti."
+    },
+    "p96-extension-32": {
+      "title": "Estensioni avanzate · 32",
+      "summary": "Suona a mani unite a distanza di un’ottava e tieni l’ultima nota per due movimenti."
+    },
+    "p96-extension-33": {
+      "title": "Estensioni avanzate · 33",
+      "summary": "Suona a mani unite a distanza di un’ottava e tieni l’ultima nota per due movimenti."
+    },
+    "p83-extension-12": {
+      "title": "Estensioni delle dita · 12",
+      "summary": "Suona a distanza di ottava e tieni l’ultima nota per quattro tempi."
+    },
+    "p86-extension-17": {
+      "title": "Estensioni delle dita · 17",
+      "summary": "Suona a distanza di ottava e tieni l’ultima nota per quattro tempi."
+    },
+    "p88-rapprochement-21": {
+      "title": "Avvicinamento delle dita · 21",
+      "summary": "Suona a distanza di ottava e tieni l’ultima nota per quattro tempi."
+    },
+    "p74-extension-2": {
+      "title": "Estensioni delle dita · 2",
+      "summary": "Suona a distanza di ottava e tieni l’ultima nota per quattro tempi."
+    },
+    "p73-variations-sight-reading": {
+      "title": "Varianti e lettura a prima vista",
+      "theoryBlocks": [
+        {
+          "kind": "paragraph",
+          "text": "Dopo aver studiato ritmi e articolazioni, riprendi gli esercizi con le varianti stampate. Alla prima lettura, pronuncia a voce alta i nomi delle note alternando chiave di violino e di basso."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Dalla pagina 25 studia le varianti, poi riprendi la forma originale più velocemente."
+        }
+      ]
+    },
+    "p77-advice-plante": {
+      "title": "Consiglio di Francis Planté",
+      "theoryBlocks": [
+        {
+          "kind": "paragraph",
+          "text": "Per suonare con musicalità serve una buona tecnica. Il tocco del pianista dà forma al suono del pianoforte, anche se può sembrare uniforme e asciutto."
+        }
+      ]
+    },
+    "p87-advice-legato": {
+      "title": "Mano arrotondata e legato",
+      "theoryBlocks": [
+        {
+          "kind": "paragraph",
+          "text": "Tieni la mano rotonda e attacca il tasto da vicino. Abbassalo completamente e solleva il dito all’attacco della nota successiva per legare in legato."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Non tenete premuti i tasti più del necessario, per evitare che i suoni si confondano. — H. Parent"
+        }
+      ]
+    },
+    "p89-advice-finger-pads": {
+      "title": "Suonare con i polpastrelli",
+      "theoryBlocks": [
+        {
+          "kind": "paragraph",
+          "text": "Tieni la mano rilassata e morbida sopra la tastiera, con le dita curve. Premi il centro di ogni tasto con il polpastrello, non con l’unghia. — Philipp"
+        }
+      ]
+    },
+    "p91-advice-attentive-study": {
+      "title": "Studio consapevole",
+      "theoryBlocks": [
+        {
+          "kind": "paragraph",
+          "text": "Anche gli esercizi tecnici elementari richiedono attenzione. Muovere le dita meccanicamente senza concentrarsi è tempo perso. — Marmontel"
+        }
+      ]
+    },
+    "p93-advice-hand-isolation": {
+      "title": "Studio a mani separate",
+      "theoryBlocks": [
+        {
+          "kind": "paragraph",
+          "text": "Se un’estensione o un avvicinamento è difficile, esercita separatamente ciascuna mano. Rendi uniforme l’attacco per ottenere un suono regolare."
+        }
+      ]
+    },
+    "p95-advice-weak-fingers": {
+      "title": "Rinforzare le dita deboli",
+      "theoryBlocks": [
+        {
+          "kind": "paragraph",
+          "text": "Nello studio della tecnica, cerca sempre di rafforzare le dita più deboli, il quarto e il quinto dito, sollevandole bene. Non colpire però mai i tasti: forza non significa violenza. In un certo senso, bisogna «impastare» la tastiera. — Paul Loyonnet"
+        }
+      ]
+    },
+    "p98-advice-difficult-extensions": {
+      "title": "Estensioni difficili",
+      "theoryBlocks": [
+        {
+          "kind": "paragraph",
+          "text": "Esercita le estensioni difficili lentamente e senza irrigidirti. Fermati al primo segno di affaticamento."
+        }
+      ]
+    },
+    "p101-advice-light-touch": {
+      "title": "Tocco leggero",
+      "theoryBlocks": [
+        {
+          "kind": "paragraph",
+          "text": "Le dita forti non devono colpire i tasti come mazze. Tieni la mano libera e il tocco leggero come una piuma."
+        }
+      ]
+    },
+    "p97-extension-34": {
+      "title": "Estensioni avanzate · 34",
+      "summary": "Suona a distanza di ottava e tieni l’ultima nota per quattro tempi."
+    },
+    "p89-rapprochement-22": {
+      "title": "Avvicinamento delle dita · 22",
+      "summary": "Suona a mani unite a distanza di un’ottava e tieni l’ultima nota per due movimenti."
+    },
+    "p93-rapprochement-28": {
+      "title": "Avvicinamento delle dita · 28",
+      "summary": "Suona a distanza di ottava e tieni l’ultima nota per quattro tempi."
+    },
+    "p98-extension-36": {
+      "title": "Estensioni avanzate · 36",
+      "summary": "Suona a mani unite a distanza di un’ottava e tieni l’ultima nota per due movimenti."
+    },
+    "p99-extension-37": {
+      "title": "Estensioni avanzate · 37",
+      "summary": "Suona a mani unite a distanza di un’ottava e tieni l’ultima nota per due movimenti."
+    },
+    "p71-staccato-legatissimo": {
+      "title": "Staccato · Legatissimo",
+      "summary": "Suona staccato con la sinistra, poi legatissimo con la destra tenendo le dita vicine ai tasti.",
+      "practiceTips": [
+        "Rilascia la nota con un movimento rapido e preciso del dito, aiutato da un lievissimo movimento del polso. Tieni il braccio fermo ma morbido.",
+        "Suona un po’ più velocemente. Tieni le dita vicine ai tasti e passa da una nota all’altra senza scosse e con grande regolarità."
+      ]
+    },
+    "p75-extension-3": {
+      "title": "Estensioni delle dita · 3",
+      "summary": "Suona a mani unite a distanza di un’ottava e tieni l’ultima nota per due movimenti."
+    },
+    "p81-extension-9": {
+      "title": "Estensioni delle dita · 9",
+      "summary": "Suona a distanza di ottava e tieni l’ultima nota per quattro tempi."
+    },
+    "p85-extension-15": {
+      "title": "Estensioni delle dita · 15",
+      "summary": "Suona a distanza di ottava e tieni l’ultima nota per quattro tempi."
+    },
+    "p86-extension-18": {
+      "title": "Estensioni delle dita · 18",
+      "summary": "Suona a distanza di ottava e tieni l’ultima nota per quattro tempi."
+    },
+    "p94-rapprochement-30": {
+      "title": "Avvicinamento delle dita · 30",
+      "summary": "Suona a distanza di ottava e tieni l’ultima nota per quattro tempi."
+    },
+    "p98-extension-35": {
+      "title": "Estensioni avanzate · 35",
+      "summary": "Suona a distanza di ottava e tieni l’ultima nota per quattro tempi."
+    },
+    "p100-doigts-faibles-38": {
+      "title": "Esercizi per le dita deboli · 38",
+      "summary": "Suona a mani unite a distanza di un’ottava e tieni l’ultima nota per due movimenti."
+    },
+    "p81-extension-10": {
+      "title": "Estensioni delle dita · 10 (9/8)",
+      "summary": "Suona con le mani a un’ottava di distanza e raggruppa le crome a tre a tre."
+    },
+    "p85-extension-16": {
+      "title": "Estensioni delle dita · 16 (6/8)",
+      "summary": "Suona con le mani a un’ottava di distanza e raggruppa le crome a tre a tre."
+    },
+    "p88-rapprochement-20": {
+      "title": "Avvicinamento delle dita · 20 (6/8)",
+      "summary": "Suona con le mani a un’ottava di distanza e raggruppa le crome a tre a tre."
+    },
+    "p90-rapprochement-23": {
+      "title": "Avvicinamento delle dita · 23 (6/8)",
+      "summary": "Suona con le mani a un’ottava di distanza e raggruppa le crome a tre a tre."
+    },
+    "p87-extension-19": {
+      "title": "Estensioni delle dita · 19 (9/8)",
+      "summary": "Suona con le mani a un’ottava di distanza e raggruppa le crome a tre a tre."
+    },
+    "p91-rapprochement-25": {
+      "title": "Avvicinamento delle dita · 25 (12/8)",
+      "summary": "Suona con le mani a un’ottava di distanza e raggruppa le crome a tre a tre."
+    },
+    "p94-rapprochement-29": {
+      "title": "Avvicinamento delle dita · 29 (9/8)",
+      "summary": "Suona con le mani a un’ottava di distanza e raggruppa le crome a tre a tre."
+    },
+    "p95-rapprochement-31": {
+      "title": "Avvicinamento delle dita · 31 (4/4)",
+      "summary": "Suona a mani unite a distanza di un’ottava e tieni l’ultima nota per due movimenti."
+    },
+    "p103-alterations-45": {
+      "title": "Alterazioni · 45 (2/4)",
+      "summary": "Osserva i diesis e i bequadri nella stessa battuta."
+    },
+    "p103-alterations-44": {
+      "title": "Alterazioni · 44 (2/4)",
+      "summary": "Osserva dove cadono i diesis salendo e scendendo."
+    },
+    "p92-rapprochement-26": {
+      "title": "Avvicinamento delle dita · 26 (6/8)",
+      "summary": "Suona con le mani a un’ottava di distanza e raggruppa le crome a tre a tre."
+    },
+    "p92-rapprochement-27": {
+      "title": "Avvicinamento delle dita · 27 (4/4)",
+      "summary": "Suona a distanza di ottava e tieni l’ultima nota per quattro tempi."
+    },
+    "p100-doigts-faibles-39": {
+      "title": "Esercizi per le dita deboli · 39",
+      "summary": "Suona a mani unite a distanza di un’ottava e tieni l’ultima nota per due movimenti."
+    },
+    "p83-extension-13": {
+      "title": "Estensioni delle dita · 13 (6/8)",
+      "summary": "Suona con le mani a un’ottava di distanza e raggruppa le crome a tre a tre."
+    },
+    "p102-alterations-42": {
+      "title": "Alterazioni · 42 (3/8)",
+      "summary": "Osserva dove cadono i diesis salendo e scendendo."
+    },
+    "p102-alterations-43": {
+      "title": "Alterazioni · 43 (9/8)",
+      "summary": "Osserva i diesis e i bequadri nella stessa battuta."
+    },
+    "p101-doigts-faibles-40": {
+      "title": "Esercizi per le dita deboli · 40",
+      "summary": "Estratto stampato dell’esercizio 40; «etc.» indica musica omessa. Non aggiungere note."
+    },
+    "p101-doigts-faibles-41": {
+      "title": "Esercizi per le dita deboli · 41",
+      "summary": "Estratto stampato dell’esercizio 41; «etc.» indica musica omessa. Non aggiungere note."
+    },
+    "p104-exercice-type": {
+      "title": "Esercizio modello",
+      "summary": "Raggruppa le semicrome a quattro a quattro."
+    },
+    "p104-memoire-r01": {
+      "title": "Esercizi a memoria · PDF 104/1",
+      "summary": "Suona a memoria i frammenti stampati."
+    },
+    "p104-memoire-r02": {
+      "title": "Esercizi a memoria · PDF 104/2",
+      "summary": "Suona a memoria i frammenti stampati."
+    },
+    "p104-memoire-r03": {
+      "title": "Esercizi a memoria · PDF 104/3",
+      "summary": "Suona a memoria i frammenti stampati."
+    },
+    "p104-memoire-r04": {
+      "title": "Esercizi a memoria · PDF 104/4",
+      "summary": "Suona a memoria i frammenti stampati."
+    },
+    "p104-memoire-r05": {
+      "title": "Esercizi a memoria · PDF 104/5",
+      "summary": "Suona a memoria i frammenti stampati."
+    },
+    "p104-memoire-r06": {
+      "title": "Esercizi a memoria · PDF 104/6",
+      "summary": "Suona a memoria i frammenti stampati."
+    },
+    "p104-memoire-r07": {
+      "title": "Esercizi a memoria · PDF 104/7",
+      "summary": "Suona a memoria i frammenti stampati."
+    },
+    "p104-memoire-r08": {
+      "title": "Esercizi a memoria · PDF 104/8",
+      "summary": "Suona a memoria i frammenti stampati."
+    },
+    "p105-memoire-r04": {
+      "title": "Esercizi a memoria 13",
+      "summary": "Suona a memoria i frammenti stampati."
+    },
+    "p105-memoire-r01": {
+      "title": "Esercizi a memoria 10",
+      "summary": "Suona a memoria i frammenti stampati."
+    },
+    "p105-memoire-r02": {
+      "title": "Esercizi a memoria 11",
+      "summary": "Suona a memoria i frammenti stampati."
+    },
+    "p105-memoire-r03": {
+      "title": "Esercizi a memoria 12",
+      "summary": "Suona a memoria i frammenti stampati."
+    },
+    "p105-memoire-r05": {
+      "title": "Esercizi a memoria 14",
+      "summary": "Suona a memoria i frammenti stampati."
+    },
+    "p105-memoire-r06": {
+      "title": "Esercizi a memoria 15",
+      "summary": "Suona a memoria i frammenti stampati."
+    },
+    "p105-memoire-r07": {
+      "title": "Esercizi a memoria 16",
+      "summary": "Suona a memoria i frammenti stampati."
+    },
+    "p105-memoire-r08": {
+      "title": "Esercizi a memoria 17",
+      "summary": "Suona a memoria i frammenti stampati."
+    },
+    "p105-memoire-r09": {
+      "title": "Esercizi a memoria 18",
+      "summary": "Suona a memoria i frammenti stampati."
+    },
+    "p105-memoire-r10": {
+      "title": "Esercizi a memoria 19",
+      "summary": "Suona a memoria i frammenti stampati."
+    },
+    "p105-memoire-r11": {
+      "title": "Esercizi a memoria 20",
+      "summary": "Suona a memoria i frammenti stampati."
+    },
+    "p69-deplacements-octaves": {
+      "title": "Spostamenti d’ottava",
+      "summary": "Suona la linea in gruppi di tre, poi l’accordo finale nella posizione scritta."
+    },
+    "p69-deplacements-accords": {
+      "title": "Spostamenti degli accordi",
+      "summary": "Raggruppa le note a coppie e mantieni il polso morbido quando la mano cambia posizione."
+    },
+    "p70-accords-grandes-mains": {
+      "title": "Accordi per mani grandi",
+      "summary": "Suona molto lentamente. La mano sinistra è due ottave sotto la destra. Rilassa il braccio e prepara l’accordo successivo durante la pausa."
+    },
+    "p70-accords-petites-mains": {
+      "title": "Accordi per mani piccole",
+      "summary": "Ometti la nota più bassa di ogni accordo. La mano sinistra suona un’ottava sotto la destra."
+    },
+    "p70-arpege-septieme-diminuee": {
+      "title": "Arpeggio di settima diminuita",
+      "summary": "Suona le crome in gruppi di tre. Ripeti il passaggio e tieni l’ultima nota per una minima."
+    },
+    "p70-arpege-septieme-diminuee-02": {
+      "title": "Arpeggio di settima diminuita · 2",
+      "summary": "Suona le crome in gruppi di tre. Ripeti una sola volta il passaggio scritto."
+    },
+    "p70-arpege-septieme-diminuee-03": {
+      "title": "Arpeggio di settima diminuita · 3",
+      "summary": "Suona le crome in gruppi di tre. Ripeti una sola volta il passaggio scritto."
+    },
+    "p70-arpege-septieme-diminuee-04": {
+      "title": "Arpeggio di settima diminuita · 4",
+      "summary": "Suona le crome in gruppi di tre. Ripeti una sola volta il passaggio scritto."
+    },
+    "p70-arpeges-mains-separees-01": {
+      "title": "Arpeggi a mani separate · 1",
+      "summary": "Esercita le mani separatamente. Ripeti i sei gruppi di tre note, poi tieni l’ultima minima."
+    },
+    "p70-arpeges-mains-separees-02": {
+      "title": "Arpeggi a mani separate · 2",
+      "summary": "Esercita le mani separatamente. Suona le crome in gruppi di tre. Ripeti una sola volta il passaggio scritto."
+    },
+    "p70-arpeges-mains-separees-03": {
+      "title": "Arpeggi a mani separate · 3",
+      "summary": "Esercita le mani separatamente. Suona le crome in gruppi di tre. Ripeti una sola volta il passaggio scritto."
+    },
+    "p70-arpeges-mains-separees-04": {
+      "title": "Arpeggi a mani separate · 4",
+      "summary": "Esercita le mani separatamente. Suona le crome in gruppi di tre. Ripeti una sola volta il passaggio scritto."
+    },
+    "p70-arpeges-mains-separees-05": {
+      "title": "Arpeggi a mani separate · 5",
+      "summary": "Esercita ogni mano separatamente. Prosegui cromaticamente come indicato.",
+      "practiceTips": [
+        "In modalità a due mani, suona il primo passaggio con la destra e la ripetizione e la nota finale con la sinistra."
+      ]
+    },
+    "p70-arpeges-mains-separees-06": {
+      "title": "Arpeggi a mani separate · 6",
+      "summary": "Esercita ogni mano separatamente. Prosegui cromaticamente come indicato.",
+      "practiceTips": [
+        "In modalità a due mani, suona il primo passaggio con la destra e la ripetizione e la nota finale con la sinistra."
+      ]
+    },
+    "p73-variation-a": {
+      "title": "Variante A",
+      "summary": "Suona esattamente le note e il ritmo stampati. Fermati al segno «etc.».",
+      "practiceTips": [
+        "In modalità a due mani, la destra suona il primo passaggio e la sinistra il secondo."
+      ]
+    },
+    "p73-variation-b": {
+      "title": "Variante B",
+      "summary": "Suona esattamente le note e il ritmo stampati. Fermati al segno «etc.».",
+      "practiceTips": [
+        "In modalità a due mani, la destra suona il primo passaggio e la sinistra il secondo."
+      ]
+    },
+    "p73-variation-c": {
+      "title": "Variante C",
+      "summary": "Suona esattamente le note e il ritmo stampati. Fermati al segno «etc.».",
+      "practiceTips": [
+        "In modalità a due mani, la destra suona il primo passaggio e la sinistra il secondo."
+      ]
+    },
+    "p74-variation-a": {
+      "title": "Estensioni delle dita · 2 · Variante A",
+      "summary": "Suona esattamente le note e il ritmo stampati. Fermati al segno «etc.».",
+      "practiceTips": [
+        "In modalità a due mani, la destra suona il primo passaggio e la sinistra il secondo."
+      ]
+    },
+    "p74-variation-b": {
+      "title": "Estensioni delle dita · 2 · Variante B",
+      "summary": "Suona esattamente le note e il ritmo stampati. Fermati al segno «etc.».",
+      "practiceTips": [
+        "In modalità a due mani, la destra suona il primo passaggio e la sinistra il secondo."
+      ]
+    },
+    "p75-variation-a": {
+      "title": "Estensioni delle dita · 3 · Variante A",
+      "summary": "Suona esattamente le note e il ritmo stampati. Fermati al segno «etc.».",
+      "practiceTips": [
+        "In modalità a due mani, la destra suona il primo passaggio e la sinistra il secondo."
+      ]
+    },
+    "p75-variation-b": {
+      "title": "Estensioni delle dita · 3 · Variante B",
+      "summary": "Suona esattamente le note e il ritmo stampati. Fermati al segno «etc.».",
+      "practiceTips": [
+        "In modalità a due mani, la destra suona il primo passaggio e la sinistra il secondo."
+      ]
+    },
+    "p76-variation-a": {
+      "title": "Estensione 1–2 / 5–4 · 4/4 (PDF 76) · Variante A",
+      "summary": "Suona esattamente le note e il ritmo stampati. Fermati al segno «etc.».",
+      "practiceTips": [
+        "In modalità a due mani, la destra suona il primo passaggio e la sinistra il secondo."
+      ]
+    },
+    "p76-variation-b": {
+      "title": "Estensione 1–2 / 5–4 · 6/8 (PDF 76) · Variante B",
+      "summary": "Suona esattamente le note e il ritmo stampati. Fermati al segno «etc.».",
+      "practiceTips": [
+        "In modalità a due mani, la destra suona il primo passaggio e la sinistra il secondo."
+      ]
+    },
+    "p76-variation-c": {
+      "title": "Estensione 1–2 / 5–4 · 2/4 (PDF 76) · Variante C",
+      "summary": "Suona esattamente le note e il ritmo stampati. Fermati al segno «etc.».",
+      "practiceTips": [
+        "In modalità a due mani, la destra suona il primo passaggio e la sinistra il secondo."
+      ]
+    },
+    "p77-variation-a": {
+      "title": "Estensione 1–2 / 5–4 · 3/4 (PDF 77) · Variante A",
+      "summary": "Suona esattamente le note e il ritmo stampati. Fermati al segno «etc.».",
+      "practiceTips": [
+        "In modalità a due mani, la destra suona il primo passaggio e la sinistra il secondo."
+      ]
+    },
+    "p77-variation-b": {
+      "title": "Estensione 1–2 / 5–4 · 4/4 (PDF 77) · Variante B",
+      "summary": "Suona esattamente le note e il ritmo stampati. Fermati al segno «etc.».",
+      "practiceTips": [
+        "In modalità a due mani, la destra suona il primo passaggio e la sinistra il secondo."
+      ]
+    },
+    "p77-variation-c": {
+      "title": "Estensione 1–2 / 5–4 · 4/4 (PDF 77) · Variante C",
+      "summary": "Suona esattamente le note e il ritmo stampati. Fermati al segno «etc.».",
+      "practiceTips": [
+        "In modalità a due mani, la destra suona il primo passaggio e la sinistra il secondo."
+      ]
+    },
+    "p78-variation-a": {
+      "title": "Estensione 1–2 / 5–4 · 3/4 (PDF 78) · Variante A",
+      "summary": "Suona esattamente le note e il ritmo stampati. Fermati al segno «etc.».",
+      "practiceTips": [
+        "In modalità a due mani, la destra suona il primo passaggio e la sinistra il secondo."
+      ]
+    },
+    "p78-variation-b": {
+      "title": "Estensione 1–2 / 5–4 · 4/4 (PDF 78) · Variante B",
+      "summary": "Suona esattamente le note e il ritmo stampati. Fermati al segno «etc.».",
+      "practiceTips": [
+        "In modalità a due mani, la destra suona il primo passaggio e la sinistra il secondo."
+      ]
+    },
+    "p78-variation-c": {
+      "title": "Estensione 1–2 / 5–4 · 4/4 (PDF 78) · Variante C",
+      "summary": "Suona esattamente le note e il ritmo stampati. Fermati al segno «etc.».",
+      "practiceTips": [
+        "In modalità a due mani, la destra suona il primo passaggio e la sinistra il secondo."
+      ]
+    },
+    "p79-variation-a": {
+      "title": "Estensione 1–2 / 5–4 · 3/4 (PDF 79) · Variante A",
+      "summary": "Suona esattamente le note e il ritmo stampati. Fermati al segno «etc.».",
+      "practiceTips": [
+        "In modalità a due mani, la destra suona il primo passaggio e la sinistra il secondo."
+      ]
+    },
+    "p79-variation-b": {
+      "title": "Estensione 1–2 / 5–4 · 4/4 (PDF 79) · Variante B",
+      "summary": "Suona esattamente le note e il ritmo stampati. Fermati al segno «etc.».",
+      "practiceTips": [
+        "In modalità a due mani, la destra suona il primo passaggio e la sinistra il secondo."
+      ]
+    },
+    "p79-variation-c": {
+      "title": "Estensione 1–2 / 5–4 · 4/4 (PDF 79) · Variante C",
+      "summary": "Suona esattamente le note e il ritmo stampati. Fermati al segno «etc.».",
+      "practiceTips": [
+        "In modalità a due mani, la destra suona il primo passaggio e la sinistra il secondo."
+      ]
+    },
+    "p80-variation-a": {
+      "title": "Estensione 1–3 / 5–3 · 4/4 (PDF 80) · Variante A",
+      "summary": "Suona esattamente le note e il ritmo stampati. Fermati al segno «etc.».",
+      "practiceTips": [
+        "In modalità a due mani, la destra suona il primo passaggio e la sinistra il secondo."
+      ]
+    },
+    "p80-variation-b": {
+      "title": "Estensione 1–3 / 5–3 · 3/4 (PDF 80) · Variante B",
+      "summary": "Suona esattamente le note e il ritmo stampati. Fermati al segno «etc.».",
+      "practiceTips": [
+        "In modalità a due mani, la destra suona il primo passaggio e la sinistra il secondo."
+      ]
+    },
+    "p80-variation-c": {
+      "title": "Estensione 1–3 / 5–3 · 6/8 (PDF 80) · Variante C",
+      "summary": "Suona esattamente le note e il ritmo stampati. Fermati al segno «etc.».",
+      "practiceTips": [
+        "In modalità a due mani, la destra suona il primo passaggio e la sinistra il secondo."
+      ]
+    },
+    "p81-extension-9-variation-a": {
+      "title": "Estensioni delle dita · 9 · 3/4 · Variante A",
+      "summary": "Suona entrambe le mani insieme, a distanza di un’ottava. Fermati a «etc.»."
+    },
+    "p81-extension-9-variation-b": {
+      "title": "Estensioni delle dita · 9 · 4/4 · Variante B",
+      "summary": "Suona entrambe le mani insieme, a distanza di un’ottava. Fermati a «etc.»."
+    },
+    "p81-extension-9-variation-c": {
+      "title": "Estensioni delle dita · 9 · 2/2 · Variante C",
+      "summary": "Suona entrambe le mani insieme, a distanza di un’ottava. Fermati a «etc.»."
+    },
+    "p81-extension-10-variation-a": {
+      "title": "Estensioni delle dita · 10 · 3/4 · Variante A",
+      "summary": "Suona entrambe le mani insieme, a distanza di un’ottava. Fermati a «etc.»."
+    },
+    "p81-extension-10-variation-b": {
+      "title": "Estensioni delle dita · 10 · 9/8 · Variante B",
+      "summary": "Suona entrambe le mani insieme, a distanza di un’ottava. Fermati a «etc.»."
+    },
+    "p81-extension-10-variation-c": {
+      "title": "Estensioni delle dita · 10 · 9/8 · Variante C",
+      "summary": "Suona entrambe le mani insieme, a distanza di un’ottava. Fermati a «etc.»."
+    },
+    "p82-extension-variation-a": {
+      "title": "Estensione 1–4 / 5–2 · 3/4 · Variante A",
+      "summary": "Suona entrambe le mani insieme, a distanza di un’ottava. Fermati a «etc.»."
+    },
+    "p82-extension-variation-b": {
+      "title": "Estensione 1–4 / 5–2 · 4/4 · Variante B",
+      "summary": "Suona entrambe le mani insieme, a distanza di un’ottava. Fermati a «etc.»."
+    },
+    "p82-extension-variation-c": {
+      "title": "Estensione 1–4 / 5–2 · 4/4 · Variante C",
+      "summary": "Suona entrambe le mani insieme, a distanza di un’ottava. Fermati a «etc.»."
+    },
+    "p83-extension-12-variation-a": {
+      "title": "Estensioni delle dita · 12 · 3/4 · Variante A",
+      "summary": "Suona entrambe le mani insieme, a distanza di un’ottava. Fermati a «etc.»."
+    },
+    "p83-extension-12-variation-b": {
+      "title": "Estensioni delle dita · 12 · 4/4 · Variante B",
+      "summary": "Suona entrambe le mani insieme, a distanza di un’ottava. Fermati a «etc.»."
+    },
+    "p83-extension-12-variation-c": {
+      "title": "Estensioni delle dita · 12 · 4/4 · Variante C",
+      "summary": "Suona entrambe le mani insieme, a distanza di un’ottava. Fermati a «etc.»."
+    },
+    "p83-extension-13-variation-a": {
+      "title": "Estensioni delle dita · 13 · 4/4 · Variante A",
+      "summary": "Suona entrambe le mani insieme, a distanza di un’ottava. Fermati a «etc.»."
+    },
+    "p83-extension-13-variation-b": {
+      "title": "Estensioni delle dita · 13 · 3/4 · Variante B",
+      "summary": "Suona entrambe le mani insieme, a distanza di un’ottava. Fermati a «etc.»."
+    },
+    "p83-extension-13-variation-c": {
+      "title": "Estensioni delle dita · 13 · 6/8 · Variante C",
+      "summary": "Suona entrambe le mani insieme, a distanza di un’ottava. Fermati a «etc.»."
+    },
+    "p84-extension-variation-a": {
+      "title": "Estensione 1–5 / 5–1 · 3/4 · Variante A",
+      "summary": "Suona entrambe le mani insieme, a distanza di un’ottava. Fermati a «etc.»."
+    },
+    "p84-extension-variation-b": {
+      "title": "Estensione 1–5 / 5–1 · 4/4 · Variante B",
+      "summary": "Suona entrambe le mani insieme, a distanza di un’ottava. Fermati a «etc.»."
+    },
+    "p84-extension-variation-c": {
+      "title": "Estensione 1–5 / 5–1 · 4/4 · Variante C",
+      "summary": "Suona entrambe le mani insieme, a distanza di un’ottava. Fermati a «etc.»."
+    },
+    "p85-extension-15-variation-a": {
+      "title": "Estensioni delle dita · 15 · 3/4 · Variante A",
+      "summary": "Suona entrambe le mani insieme, a distanza di un’ottava. Fermati a «etc.»."
+    },
+    "p85-extension-15-variation-b": {
+      "title": "Estensioni delle dita · 15 · 4/4 · Variante B",
+      "summary": "Suona entrambe le mani insieme, a distanza di un’ottava. Fermati a «etc.»."
+    },
+    "p85-extension-15-variation-c": {
+      "title": "Estensioni delle dita · 15 · 4/4 · Variante C",
+      "summary": "Suona entrambe le mani insieme, a distanza di un’ottava. Fermati a «etc.»."
+    },
+    "p85-extension-16-variation-a": {
+      "title": "Estensioni delle dita · 16 · 4/4 · Variante A",
+      "summary": "Suona entrambe le mani insieme, a distanza di un’ottava. Fermati a «etc.»."
+    },
+    "p85-extension-16-variation-b": {
+      "title": "Estensioni delle dita · 16 · 6/8 · Variante B",
+      "summary": "Suona entrambe le mani insieme, a distanza di un’ottava. Fermati a «etc.»."
+    },
+    "p85-extension-16-variation-c": {
+      "title": "Estensioni delle dita · 16 · 4/4 · Variante C",
+      "summary": "Suona entrambe le mani insieme, a distanza di un’ottava. Fermati a «etc.»."
+    },
+    "p86-extension-17-variation-a": {
+      "title": "Estensioni delle dita · 17 · 3/4 · Variante A",
+      "summary": "Suona entrambe le mani insieme, a distanza di un’ottava. Fermati a «etc.»."
+    },
+    "p86-extension-17-variation-b": {
+      "title": "Estensioni delle dita · 17 · 4/4 · Variante B",
+      "summary": "Suona entrambe le mani insieme, a distanza di un’ottava. Fermati a «etc.»."
+    },
+    "p86-extension-17-variation-c": {
+      "title": "Estensioni delle dita · 17 · 4/4 · Variante C",
+      "summary": "Suona entrambe le mani insieme, a distanza di un’ottava. Fermati a «etc.»."
+    },
+    "p86-extension-18-variation-a": {
+      "title": "Estensioni delle dita · 18 · 3/4 · Variante A",
+      "summary": "Suona entrambe le mani insieme, a distanza di un’ottava. Fermati a «etc.»."
+    },
+    "p86-extension-18-variation-b": {
+      "title": "Estensioni delle dita · 18 · 4/4 · Variante B",
+      "summary": "Suona entrambe le mani insieme, a distanza di un’ottava. Fermati a «etc.»."
+    },
+    "p86-extension-18-variation-c": {
+      "title": "Estensioni delle dita · 18 · 4/4 · Variante C",
+      "summary": "Suona entrambe le mani insieme, a distanza di un’ottava. Fermati a «etc.»."
+    },
+    "p87-extension-19-variation-a": {
+      "title": "Estensioni delle dita · 19 · 9/8 · Variante A",
+      "summary": "Suona entrambe le mani insieme, a distanza di un’ottava. Fermati a «etc.»."
+    },
+    "p87-extension-19-variation-b": {
+      "title": "Estensioni delle dita · 19 · 9/8 · Variante B",
+      "summary": "Suona entrambe le mani insieme, a distanza di un’ottava. Fermati a «etc.»."
+    },
+    "p87-extension-19-variation-c": {
+      "title": "Estensioni delle dita · 19 · 3/8 · Variante C",
+      "summary": "Suona entrambe le mani insieme, a distanza di un’ottava. Fermati a «etc.»."
+    },
+    "p88-rapprochement-20-variation-a": {
+      "title": "Avvicinamento delle dita · 20 · 2/4 · Variante A",
+      "summary": "Suona entrambe le mani insieme, a distanza di un’ottava. Fermati a «etc.»."
+    },
+    "p88-rapprochement-20-variation-b": {
+      "title": "Avvicinamento delle dita · 20 · 6/8 · Variante B",
+      "summary": "Suona entrambe le mani insieme, a distanza di un’ottava. Fermati a «etc.»."
+    },
+    "p88-rapprochement-20-variation-c": {
+      "title": "Avvicinamento delle dita · 20 · 6/8 · Variante C",
+      "summary": "Suona entrambe le mani insieme, a distanza di un’ottava. Fermati a «etc.»."
+    },
+    "p88-rapprochement-21-variation-a": {
+      "title": "Avvicinamento delle dita · 21 · 3/4 · Variante A",
+      "summary": "Suona entrambe le mani insieme, a distanza di un’ottava. Fermati a «etc.»."
+    },
+    "p88-rapprochement-21-variation-b": {
+      "title": "Avvicinamento delle dita · 21 · 4/4 · Variante B",
+      "summary": "Suona entrambe le mani insieme, a distanza di un’ottava. Fermati a «etc.»."
+    },
+    "p88-rapprochement-21-variation-c": {
+      "title": "Avvicinamento delle dita · 21 · 3/8 · Variante C",
+      "summary": "Suona entrambe le mani insieme, a distanza di un’ottava. Fermati a «etc.»."
+    },
+    "p89-rapprochement-22-variation-a": {
+      "title": "Avvicinamento delle dita · 22 · 4/4 · Variante A",
+      "summary": "Suona entrambe le mani insieme, a distanza di un’ottava. Fermati a «etc.»."
+    },
+    "p89-rapprochement-22-variation-b": {
+      "title": "Avvicinamento delle dita · 22 · 4/4 · Variante B",
+      "summary": "Suona entrambe le mani insieme, a distanza di un’ottava. Fermati a «etc.»."
+    },
+    "p89-rapprochement-22-variation-c": {
+      "title": "Avvicinamento delle dita · 22 · 2/4 · Variante C",
+      "summary": "Suona entrambe le mani insieme, a distanza di un’ottava. Fermati a «etc.»."
+    },
+    "p90-rapprochement-23-variation-a": {
+      "title": "Avvicinamento delle dita · 23 · 6/8 · Variante A",
+      "summary": "Suona entrambe le mani insieme, a distanza di un’ottava. Fermati a «etc.»."
+    },
+    "p90-rapprochement-23-variation-b": {
+      "title": "Avvicinamento delle dita · 23 · 3/4 · Variante B",
+      "summary": "Suona entrambe le mani insieme, a distanza di un’ottava. Fermati a «etc.»."
+    },
+    "p90-rapprochement-23-variation-c": {
+      "title": "Avvicinamento delle dita · 23 · 3/4 · Variante C",
+      "summary": "Suona entrambe le mani insieme, a distanza di un’ottava. Fermati a «etc.»."
+    },
+    "p90-rapprochement-24-variation-a": {
+      "title": "Avvicinamento delle dita · 24 · 3/4 · Variante A",
+      "summary": "Suona entrambe le mani insieme, a distanza di un’ottava. Fermati a «etc.»."
+    },
+    "p90-rapprochement-24-variation-b": {
+      "title": "Avvicinamento delle dita · 24 · 4/4 · Variante B",
+      "summary": "Suona entrambe le mani insieme, a distanza di un’ottava. Fermati a «etc.»."
+    },
+    "p90-rapprochement-24-variation-c": {
+      "title": "Avvicinamento delle dita · 24 · 4/4 · Variante C",
+      "summary": "Suona entrambe le mani insieme, a distanza di un’ottava. Fermati a «etc.»."
+    },
+    "p91-rapprochement-25-variation-a": {
+      "title": "Avvicinamento delle dita · 25 · 12/8 · Variante A",
+      "summary": "Suona entrambe le mani insieme, a distanza di un’ottava. Fermati a «etc.»."
+    },
+    "p91-rapprochement-25-variation-b": {
+      "title": "Avvicinamento delle dita · 25 · 12/8 · Variante B",
+      "summary": "Suona entrambe le mani insieme, a distanza di un’ottava. Fermati a «etc.»."
+    },
+    "p93-rapprochement-28-variation-a": {
+      "title": "Avvicinamento delle dita · 28 · 6/8 · Variante A",
+      "summary": "Suona entrambe le mani insieme, a distanza di un’ottava. Fermati a «etc.»."
+    },
+    "p93-rapprochement-28-variation-b": {
+      "title": "Avvicinamento delle dita · 28 · 4/4 · Variante B",
+      "summary": "Suona entrambe le mani insieme, a distanza di un’ottava. Fermati a «etc.»."
+    },
+    "p93-rapprochement-28-variation-c": {
+      "title": "Avvicinamento delle dita · 28 · 4/4 · Variante C",
+      "summary": "Suona entrambe le mani insieme, a distanza di un’ottava. Fermati a «etc.»."
+    },
+    "p92-rapprochement-26-variation-a": {
+      "title": "Avvicinamento delle dita · 26 · 2/4 · Variante A",
+      "summary": "Suona entrambe le mani insieme, a distanza di un’ottava. Fermati a «etc.»."
+    },
+    "p92-rapprochement-26-variation-b": {
+      "title": "Avvicinamento delle dita · 26 · 6/8 · Variante B",
+      "summary": "Suona entrambe le mani insieme, a distanza di un’ottava. Fermati a «etc.»."
+    },
+    "p92-rapprochement-26-variation-c": {
+      "title": "Avvicinamento delle dita · 26 · 6/8 · Variante C",
+      "summary": "Suona entrambe le mani insieme, a distanza di un’ottava. Fermati a «etc.»."
+    },
+    "p92-rapprochement-27-variation-a": {
+      "title": "Avvicinamento delle dita · 27 · 6/8 · Variante A",
+      "summary": "Suona entrambe le mani insieme, a distanza di un’ottava. Fermati a «etc.»."
+    },
+    "p92-rapprochement-27-variation-b": {
+      "title": "Avvicinamento delle dita · 27 · 4/4 · Variante B",
+      "summary": "Suona entrambe le mani insieme, a distanza di un’ottava. Fermati a «etc.»."
+    },
+    "p92-rapprochement-27-variation-c": {
+      "title": "Avvicinamento delle dita · 27 · 3/4 · Variante C",
+      "summary": "Suona entrambe le mani insieme, a distanza di un’ottava. Fermati a «etc.»."
+    },
+    "p92-rapprochement-27-variation-d": {
+      "title": "Avvicinamento delle dita · 27 · 3/4 · Variante D",
+      "summary": "Suona entrambe le mani insieme, a distanza di un’ottava. Fermati a «etc.»."
+    },
+    "p94-rapprochement-29-variation-a": {
+      "title": "Avvicinamento delle dita · 29 · 3/4 · Variante A",
+      "summary": "Suona entrambe le mani insieme, a distanza di un’ottava. Fermati a «etc.»."
+    },
+    "p94-rapprochement-29-variation-b": {
+      "title": "Avvicinamento delle dita · 29 · 9/8 · Variante B",
+      "summary": "Suona entrambe le mani insieme, a distanza di un’ottava. Fermati a «etc.»."
+    },
+    "p94-rapprochement-29-variation-c": {
+      "title": "Avvicinamento delle dita · 29 · 9/8 · Variante C",
+      "summary": "Suona entrambe le mani insieme, a distanza di un’ottava. Fermati a «etc.»."
+    },
+    "p94-rapprochement-30-variation-a": {
+      "title": "Avvicinamento delle dita · 30 · 6/8 · Variante A",
+      "summary": "Suona entrambe le mani insieme, a distanza di un’ottava. Fermati a «etc.»."
+    },
+    "p94-rapprochement-30-variation-b": {
+      "title": "Avvicinamento delle dita · 30 · 4/4 · Variante B",
+      "summary": "Suona entrambe le mani insieme, a distanza di un’ottava. Fermati a «etc.»."
+    },
+    "p94-rapprochement-30-variation-c": {
+      "title": "Avvicinamento delle dita · 30 · 4/4 · Variante C",
+      "summary": "Suona entrambe le mani insieme, a distanza di un’ottava. Fermati a «etc.»."
+    },
+    "p95-rapprochement-31-variation-a": {
+      "title": "Avvicinamento delle dita · 31 · 6/8 · Variante A",
+      "summary": "Suona entrambe le mani insieme, a distanza di un’ottava. Fermati a «etc.»."
+    },
+    "p95-rapprochement-31-variation-b": {
+      "title": "Avvicinamento delle dita · 31 · 4/4 · Variante B",
+      "summary": "Suona entrambe le mani insieme, a distanza di un’ottava. Fermati a «etc.»."
+    },
+    "p95-rapprochement-31-variation-c": {
+      "title": "Avvicinamento delle dita · 31 · 2/4 · Variante C",
+      "summary": "Suona entrambe le mani insieme, a distanza di un’ottava. Fermati a «etc.»."
+    },
+    "p96-extension-32-variation-b": {
+      "title": "Estensioni avanzate · 32 · 4/4 · Variante B",
+      "summary": "Suona entrambe le mani insieme, a distanza di un’ottava. Fermati a «etc.»."
+    },
+    "p96-extension-33-variation-b": {
+      "title": "Estensioni avanzate · 33 · 4/4 · Variante B",
+      "summary": "Suona entrambe le mani insieme, a distanza di un’ottava. Fermati a «etc.»."
+    },
+    "p96-extension-32-variation-c": {
+      "title": "Estensioni avanzate · 32 · 4/4 · Variante C",
+      "summary": "Suona entrambe le mani insieme, a distanza di un’ottava. Fermati a «etc.»."
+    },
+    "p96-extension-33-variation-c": {
+      "title": "Estensioni avanzate · 33 · 2/4 · Variante C",
+      "summary": "Suona entrambe le mani insieme, a distanza di un’ottava. Fermati a «etc.»."
+    },
+    "p96-extension-32-variation-a": {
+      "title": "Estensioni avanzate · 32 · 6/8 · Variante A",
+      "summary": "Suona entrambe le mani insieme, a distanza di un’ottava. Fermati a «etc.»."
+    },
+    "p96-extension-33-variation-a": {
+      "title": "Estensioni avanzate · 33 · 6/8 · Variante A",
+      "summary": "Suona entrambe le mani insieme, a distanza di un’ottava. Fermati a «etc.»."
+    },
+    "p97-extension-34-variation-a": {
+      "title": "Estensioni avanzate · 34 · 4/4 · Variante A",
+      "summary": "Suona entrambe le mani insieme, a distanza di un’ottava. Fermati a «etc.»."
+    },
+    "p97-extension-34-variation-b": {
+      "title": "Estensioni avanzate · 34 · 3/4 · Variante B",
+      "summary": "Suona entrambe le mani insieme, a distanza di un’ottava. Fermati a «etc.»."
+    },
+    "p97-extension-34-variation-c": {
+      "title": "Estensioni avanzate · 34 · 3/4 · Variante C",
+      "summary": "Suona entrambe le mani insieme, a distanza di un’ottava. Fermati a «etc.»."
+    },
+    "p99-extension-35-variation": {
+      "title": "Estensioni avanzate · 35 · 6/8 · Variante",
+      "summary": "Suona entrambe le mani insieme, a distanza di un’ottava. Fermati a «etc.»."
+    },
+    "p99-extension-36-variation": {
+      "title": "Estensioni avanzate · 36 · 6/8 · Variante",
+      "summary": "Suona entrambe le mani insieme, a distanza di un’ottava. Fermati a «etc.»."
+    },
+    "p99-extension-37-variation": {
+      "title": "Estensioni avanzate · 37 · 6/8 · Variante",
+      "summary": "Suona entrambe le mani insieme, a distanza di un’ottava. Fermati a «etc.»."
+    },
+    "p100-doigts-faibles-38-variation-a": {
+      "title": "Esercizi per le dita deboli · 38 · 4/4 · Variante A",
+      "summary": "Suona entrambe le mani insieme, a distanza di un’ottava."
+    },
+    "p100-doigts-faibles-38-variation-b": {
+      "title": "Esercizi per le dita deboli · 38 · 4/4 · Variante B",
+      "summary": "Suona entrambe le mani insieme, a distanza di un’ottava."
+    },
+    "p100-doigts-faibles-38-variation-c": {
+      "title": "Esercizi per le dita deboli · 38 · 4/4 · Variante C",
+      "summary": "Suona entrambe le mani insieme, a distanza di un’ottava."
+    },
+    "p100-doigts-faibles-39-variation-a": {
+      "title": "Esercizi per le dita deboli · 39 · 4/4 · Variante A",
+      "summary": "Suona entrambe le mani insieme, a distanza di un’ottava. Fermati a «etc.»."
+    },
+    "p100-doigts-faibles-39-variation-b": {
+      "title": "Esercizi per le dita deboli · 39 · 4/4 · Variante B",
+      "summary": "Suona entrambe le mani insieme, a distanza di un’ottava. Fermati a «etc.»."
+    },
+    "p05-legato-loure": {
+      "title": "Legato–louré · Metodo di studio",
+      "summary": "Legato–louré: legare le note accentuando delicatamente ogni attacco.",
+      "practiceTips": [
+        "In modalità a due mani, la destra suona il primo passaggio e la sinistra il secondo."
+      ]
+    },
+    "p03-tenues-main-droite": {
+      "title": "Note tenute — Mano destra",
+      "summary": "Tieni il do centrale con il pollice mentre suoni due volte ogni schema ripetuto.",
+      "practiceTips": [
+        "Suona lentamente e con regolarità; usa le dita 2–3 o 3–4 per lo schema mobile."
+      ]
+    }
+  },
+  "scoreText": {
+    "Main droite": "Mano destra",
+    "Main gauche": "Mano sinistra"
+  }
+}

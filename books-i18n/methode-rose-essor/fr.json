@@ -1,0 +1,845 @@
+{
+  "locale": "fr",
+  "book": {
+    "title": "Essor — Du classique au moderne",
+    "author": "Ernest Van de Velde",
+    "subtitle": "Suite de la Méthode Rose",
+    "description": "Suite de la Méthode Rose — 1960, Éditions Van de Velde",
+    "levelLabel": "Deuxième année de piano"
+  },
+  "chapters": {
+    "ch-intro": {
+      "title": "Présentation"
+    },
+    "ch-premiers-exercices": {
+      "title": "Ut majeur et La mineur",
+      "subtitle": "PDF p. 3"
+    },
+    "ch-rythme": {
+      "title": "Repères de rythme"
+    },
+    "ch-notes-tenues": {
+      "title": "Notes tenues"
+    },
+    "ch-premieres-pieces": {
+      "title": "Premiers morceaux"
+    },
+    "ch-notes-elevees": {
+      "title": "Notes élevées"
+    },
+    "ch-tonalites-do-la": {
+      "title": "Ut majeur et La mineur",
+      "subtitle": "PDF p. 8–11"
+    },
+    "ch-tonalites-fa-re": {
+      "title": "Fa majeur et Ré mineur",
+      "subtitle": "PDF p. 12–18"
+    },
+    "ch-tonalites-sib-sol": {
+      "title": "Si bémol majeur et Sol mineur",
+      "subtitle": "PDF p. 28–35"
+    },
+    "ch-tonalites-sol-mi": {
+      "title": "Sol majeur et Mi mineur",
+      "subtitle": "PDF p. 19–27"
+    },
+    "ch-tonalites-re-si": {
+      "title": "Ré majeur et Si mineur",
+      "subtitle": "PDF p. 36–43"
+    },
+    "ch-tonalites-la-fad": {
+      "title": "La majeur, Fa dièse mineur et traits modernes",
+      "subtitle": "PDF p. 52–56"
+    },
+    "ch-tonalites-mib-do": {
+      "title": "Mi bémol majeur et Ut mineur",
+      "subtitle": "PDF p. 44–51"
+    }
+  },
+  "lessons": {
+    "foreword-essor": {
+      "title": "Essor — présentation",
+      "summary": "Suite de la Méthode Rose, du folklore, du classique et du moderne.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Du classique au moderne"
+        },
+        {
+          "kind": "paragraph",
+          "text": "ESSOR invite le jeune pianiste à découvrir le folklore, la musique classique et la musique moderne."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Pierre Maillard-Verger, Grand Prix de Rome, et Pierick Houdy, Prix de Rome, ont écrit des œuvres spécialement pour ESSOR. Les illustrations originales sont de Paul Guimezanes. © Éditions Van de Velde, 1960."
+        }
+      ]
+    },
+    "ex01-ut-majeur": {
+      "title": "Exercice 1 — Ut majeur",
+      "summary": "Lire les grosses notes en jouant simultanément les deux portées. Les petites notes restent sonores: elles montrent le fil de l’autre main. Reprendre au signe de reprise.",
+      "practiceTips": [
+        "Suivre la note imprimée en grand dans une main, puis dans l’autre.",
+        "Jouer toutes les notes écrites, y compris celles en petite taille."
+      ]
+    },
+    "ex02-la-mineur": {
+      "title": "Exercice 2 — La mineur",
+      "summary": "Lire les grosses notes dans les deux portées, en jouant aussi les petites notes. Le sol est dièse dans la mesure 5.",
+      "practiceTips": [
+        "Garder les deux mains actives: la petite note imprimée n’est pas une note facultative.",
+        "Les deux sols de la mesure 5 sont diésés."
+      ]
+    },
+    "rhythm-reading-intro": {
+      "title": "Repères de rythme",
+      "summary": "Lire les valeurs écrites: une noire vaut deux croches.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Bien mettre en place les valeurs"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Une noire vaut deux croches. Reprendre les exercices précédents avec les rythmes indiqués."
+        },
+        {
+          "kind": "diagram",
+          "diagramId": "rhythm-patterns",
+          "caption": "Une noire = deux croches"
+        }
+      ]
+    },
+    "ex04-notes-tenues": {
+      "title": "4 — Notes tenues",
+      "summary": "Dans chaque main, tenir le sol sur le premier système jusqu’à la demi-pause, puis le do à travers les liaisons du second système. Jouer les noires mobiles avec d’autres doigts.",
+      "practiceTips": [
+        "Garder la touche enfoncée pendant chaque liaison; ne pas rejouer les notes liées."
+      ]
+    },
+    "ex03-rythme": {
+      "title": "Exercice 3 — Ut majeur",
+      "summary": "Travaillez les rythmes de noires et de croches dans des passages mélodiques alternés. Suivez les grosses notes de la main indiquée; les petites notes de l’autre main se jouent aussi, à une octave.",
+      "practiceTips": [
+        "Une noire vaut deux croches; gardez une pulsation régulière entre les groupes rythmiques.",
+        "Lisez les grosses notes de chaque passage et jouez les deux mains ensemble, petites notes comprises."
+      ]
+    },
+    "ex07-coucou": {
+      "title": "7 — Coucou",
+      "summary": "Petite pièce à 2/4 en clef de sol aux deux mains, en écho. Gardez la main droite douce et la main gauche claire. D.C. : reprenez au début.",
+      "practiceTips": [
+        "Jouez la main droite doucement (p) et la gauche plus nettement (f), comme un écho.",
+        "Respectez le mi bémol et reprenez au début à D.C."
+      ]
+    },
+    "ex06-petit-prelude": {
+      "title": "6 — Petit prélude",
+      "summary": "Morceau en ut majeur à quatre temps. Main gauche staccato, main droite en écho lié; dans la dernière mesure, la main gauche monte jusqu’au do aigu.",
+      "practiceTips": [
+        "La main gauche attaque chaque groupe par une note piquée; la main droite répond par trois notes liées.",
+        "Dans la dernière mesure, la main gauche croise vers le do aigu. Gardez les deux notes de l’accord de la main droite liées jusqu’à la fin."
+      ]
+    },
+    "ex05-entre-amis": {
+      "title": "Entre amis",
+      "summary": "Pièce brève et lyrique en do majeur de P. Maillard-Verger. Lire les deux voix et maintenir chaque note liée sans la rejouer.",
+      "practiceTips": [
+        "Garder les longues notes sol et ré enfoncées tout en jouant les notes mobiles de la même main.",
+        "Suivre les liaisons imprimées sans rejouer une note liée."
+      ]
+    },
+    "berceuse": {
+      "title": "Berceuse",
+      "summary": "D’après F. Schubert. Jouez la mélodie très doucement et avec délicatesse sur l’accompagnement de la main gauche.",
+      "practiceTips": [
+        "À D.C., reprenez au début et arrêtez-vous à « Fin », à la mesure 8."
+      ]
+    },
+    "notes-elevees-2-4": {
+      "title": "Notes aiguës — exercices 2 et 4",
+      "summary": "Lisez d’abord les notes et placez correctement la main. Jouez l’exercice 2 de la main droite, puis l’exercice 4 de la main gauche.",
+      "practiceTips": [
+        "Jouez l’exercice 2 quatre fois en tout et l’exercice 4 deux fois."
+      ]
+    },
+    "ex04bis-variantes": {
+      "title": "4bis — Variantes",
+      "summary": "Variantes rythmiques de l’exercice 4 en 3/4. Maintenez la blanche pointée liée tout au long de chaque section.",
+      "practiceTips": [
+        "Jouez les deux croches liées avec régularité sans lever le doigt tenu."
+      ]
+    },
+    "il-etait-une-fois": {
+      "title": "Il était une fois !...",
+      "summary": "Pièce d’E. Van de Velde en ut majeur (2/4). Les deux mains dialoguent en groupes de quatre croches liées.",
+      "practiceTips": [
+        "Suivez les nuances et ralentissez doucement aux indications « rall. » et « poco rall. »."
+      ]
+    },
+    "carillon": {
+      "title": "Carillon",
+      "summary": "Pièce imitant les cloches en 3/4. Elle alterne des mesures fortes (f) et des échos doux (p), et finit sur un accord 8va.",
+      "practiceTips": [
+        "Surveillez les changements de clé en main gauche et l’indication 8va à la dernière mesure."
+      ]
+    },
+    "notes-elevees-1-3": {
+      "title": "Notes élevées — exercices 1 et 3",
+      "summary": "Lisez d’abord les notes puis placez correctement la main. Jouez l’exercice 1 main droite, puis le 3 main gauche (3/4).",
+      "practiceTips": [
+        "Jouez l’exercice 1 quatre fois en tout et l’exercice 3 deux fois."
+      ]
+    },
+    "serenite": {
+      "title": "Sérénité",
+      "summary": "Pièce calme et douce de P. Maillard-Verger en 4/4. Soignez le legato et l’équilibre entre les deux mains.",
+      "practiceTips": [
+        "Respectez la liaison de la mesure 4 sans rejouer la note liée."
+      ]
+    },
+    "accords-2-3-sons": {
+      "title": "Accords de 2 et de 3 sons",
+      "summary": "Étude d’accords en ut majeur et ut mineur, jouée lentement et de manière bien marquée.",
+      "practiceTips": [
+        "Attaquez toutes les notes de chaque accord ensemble et répétez chaque partie deux fois."
+      ]
+    },
+    "p08-ex07-la-mineur": {
+      "title": "7 — La mineur",
+      "summary": "Exercice de lecture et de coordination des deux mains en la mineur à 3/4."
+    },
+    "p08-ex08-passage-pouce-ut": {
+      "title": "8 — Passage du pouce (Ut majeur)",
+      "summary": "Préparation aux gammes en ut majeur avec cadence finale en accords."
+    },
+    "p08-ex09-passage-pouce-la": {
+      "title": "9 — Passage du pouce (La mineur)",
+      "summary": "Préparation à la gamme de la mineur harmonique (sol#) avec reprises et accords finaux."
+    },
+    "p08-ex10-dissonances": {
+      "title": "10 — Dissonances",
+      "summary": "Étude sostenuto des dissonances avec nuances mf/f et point d’orgue. À jouer 3 fois."
+    },
+    "p09-bourree-dauvergne": {
+      "title": "Bourrée d'Auvergne",
+      "summary": "Danse d’Auvergne (E. Van de Velde) d’une gaieté lourde et rustique. Accentuer fortement le 1er temps."
+    },
+    "p10-andantino-clementi": {
+      "title": "Andantino (Clementi)",
+      "summary": "Pièce à 3/4 d’après Clementi avec deux reprises, notes tenues et rallentando final."
+    },
+    "p10-savez-vous-planter-les-choux": {
+      "title": "Savez-vous planter les choux?",
+      "summary": "Chanson populaire française à 6/8 avec paroles et indication D.C."
+    },
+    "p11-legato-staccato-1-2": {
+      "title": "Legato–Staccato (nos 1–2)",
+      "summary": "Deux mains en clé de sol : contraste entre legato, staccato et motifs liés/détachés."
+    },
+    "p11-legato-staccato-3-4": {
+      "title": "Legato–Staccato (nos 3–4)",
+      "summary": "Deux mains en clé de fa : enchaînement fluide du legato et du staccato."
+    },
+    "p11-bavardage": {
+      "title": "Bavardage",
+      "summary": "Dialogue alterné entre les deux mains à 2/4 ; garder une pulsation régulière."
+    },
+    "p11-etude-de-phrase": {
+      "title": "Étude de phrasé",
+      "summary": "Étude de phrasé distinguant legato, staccato et louré, avec nuance expressive et cédez final."
+    },
+    "p12-ex07-fa-majeur": {
+      "title": "7 — Fa majeur",
+      "summary": "Armure à un bémol (si♭) : exercice parallèle. Une fois su, travailler avec les 7 articulations imprimées (staccato, legato, alterné et groupements liés/détachés)."
+    },
+    "p12-ex08-re-mineur": {
+      "title": "8 — Ré mineur",
+      "summary": "Exercice parallèle en ré mineur harmonique avec do♯."
+    },
+    "p12-ex09-passage-pouce-fa": {
+      "title": "9 — Passage du pouce (Fa majeur)",
+      "summary": "Préparation à la gamme de fa majeur avec passage fluide du pouce et reprise finale."
+    },
+    "p12-ex10-passage-pouce-re": {
+      "title": "10 — Passage du pouce (Ré mineur)",
+      "summary": "Préparation en ré mineur harmonique (si♭, do♯) avec deux reprises."
+    },
+    "p12-ex11-la-caille": {
+      "title": "11 — La Caille",
+      "summary": "Rythme imitatif à 3/8 aux accents nets, avec reprises. Noté sur une portée en unisson."
+    },
+    "p13-rondo-diabelli": {
+      "title": "1 — Rondo (Diabelli)",
+      "summary": "Pièce Grazioso à 6/8 en ut majeur ; la m.g. débute en clé de sol puis passe en clé de fa à la mes. 8."
+    },
+    "p13-au-moulin": {
+      "title": "2 — Au Moulin",
+      "summary": "Arr. E. Van de Velde, Moderato ben marcato avec contrastes mf–p–mf–f et rallentando final."
+    },
+    "p13-la-tortue-en-marche": {
+      "title": "3 — La Tortue en Marche — Dissonances",
+      "summary": "Étude lente sur une portée en clé de sol alternant secondes m.g. et notes simples m.d., avec reprise et rit."
+    },
+    "p14-la-tour-prends-garde": {
+      "title": "4 — La Tour, Prends Garde !",
+      "summary": "Chanson française à 6/8 avec paroles, crescendo vers f et D.C. (3 fois)."
+    },
+    "p14-gentil-coquelicot": {
+      "title": "5 — Gentil Coquelicot",
+      "summary": "Chanson à 3/4 et 2/4 alternés avec paroles, poco rit., Gaiement et D.C."
+    },
+    "p14-a-paris": {
+      "title": "6 — A Paris, à Paris...",
+      "summary": "Chanson décidée à 2/4 ; 3 reprises puis en accélérant jusqu’à ff."
+    },
+    "p15-ex01-notes-elevees": {
+      "title": "1 — Notes élevées",
+      "summary": "Lecture des lignes supplémentaires aiguës en clé de sol (sol–la–si–do–ré–mi)."
+    },
+    "p15-ex02-notes-graves": {
+      "title": "2 — Notes graves",
+      "summary": "Lecture des lignes supplémentaires graves en clé de sol (do–si–la–sol)."
+    },
+    "p15-ex03-notes-pointees-sol": {
+      "title": "3 — Notes pointées — Rythmes (Sol)",
+      "summary": "Rythmes pointés à 4/4 pour les deux mains en clé de sol."
+    },
+    "p15-ex04-notes-pointees-fa": {
+      "title": "4 — Notes pointées — Rythmes (Fa)",
+      "summary": "Rythmes pointés à 3/4 pour les deux mains en clé de fa."
+    },
+    "p15-jeux-de-lumiere": {
+      "title": "5 — Jeux de Lumière (P. Maillard-Verger)",
+      "summary": "Andantino à 3/4 en ré mineur ; soigner les do♯ et le jeu lié/détaché."
+    },
+    "p16-brise-de-printemps": {
+      "title": "6 — Brise de Printemps (Canon en Fa maj.)",
+      "summary": "Canon à 4/4 en fa majeur ; équilibrer les deux voix en imitation."
+    },
+    "p16-maree-montante": {
+      "title": "7 — Marée Montante (Canon en Ré min.)",
+      "summary": "Canon à 3/4 en ré mineur opposant staccato et phrases liées."
+    },
+    "p16-etude-en-forme-de-gamme": {
+      "title": "8 — Étude en forme de gamme",
+      "summary": "Étude en fa majeur avec reprises ; la gamme passe d’une main à l’autre dans la 2e partie."
+    },
+    "p16-le-coq": {
+      "title": "9 — Le Coq",
+      "summary": "Rythme imitatif énergique à 4/4 sur « Co co ri co ». Travailler mains séparées puis ensemble."
+    },
+    "p17-allegro-moderato-clementi": {
+      "title": "1 — Allegro-Moderato (d’après Clementi)",
+      "summary": "Pièce à 3/4 en ut majeur avec contrastes f/p, reprises et Lento final."
+    },
+    "p17-promenons-nous": {
+      "title": "2 — Promenons-nous",
+      "summary": "Chanson très scandée à 4/4 en fa majeur avec paroles et point d’orgue."
+    },
+    "p18-la-marjolaine": {
+      "title": "3 — La Marjolaine",
+      "summary": "Allegretto à 6/8 en ré mineur avec changements de clé à la main gauche."
+    },
+    "p18-ah-vous-dirai-je-maman": {
+      "title": "4 — Ah ! vous dirai-je, Maman... (Mozart)",
+      "summary": "Dialogue Thème / Réponse de Mozart ; m.g. en clé de sol à la mes. 2, avec paroles et rall. final."
+    },
+    "p28-ex04-sib-majeur": {
+      "title": "4 — Si bémol majeur",
+      "summary": "Exercice en octaves parallèles en si♭ majeur (la page imprimée propose aussi 2 courtes variantes rythmiques en clé de fa)."
+    },
+    "p28-ex05-sol-mineur": {
+      "title": "5 — Sol mineur",
+      "summary": "Exercice en octaves parallèles en sol mineur avec fa# et mi bécarre ascendant."
+    },
+    "p28-ex06-passage-pouce-sib": {
+      "title": "6 — Passage du pouce (Si♭ majeur)",
+      "summary": "Préparation à la gamme de si♭ majeur avec deux reprises et cadence forte."
+    },
+    "p28-ex07-passage-pouce-sol": {
+      "title": "7 — Passage du pouce (Sol mineur)",
+      "summary": "Préparation en noires à la gamme de sol mineur harmonique avec tierce picarde finale."
+    },
+    "p28-ex08-cadences-accords": {
+      "title": "8 — Cadences — Accords",
+      "summary": "Enchaînements cadentiels en si♭ majeur et sol mineur avec point d’orgue."
+    },
+    "p29-toujours-ensemble": {
+      "title": "Toujours ensemble",
+      "summary": "Étude pour reconnaître les octaves en ut majeur avec changements de clé et M.D. 8a sup. mes. 26."
+    },
+    "p30-meunier-tu-dors": {
+      "title": "Meunier, tu dors...",
+      "summary": "Chanson populaire à 3/4 en si♭ majeur avec paroles, nuances et reprise."
+    },
+    "p30-theme-en-sol-mineur": {
+      "title": "Thème en sol mineur (Mozart)",
+      "summary": "Thème de Mozart en sol mineur (4/4) avec Fin, poco rit., reprise et D.C."
+    },
+    "p30-le-merle": {
+      "title": "Le Merle",
+      "summary": "Rythme imitatif à 6/8 : main droite à l’octave supérieure (m.d. 8va) et D.C."
+    },
+    "p31-au-loin-dans-la-steppe": {
+      "title": "Au loin dans la steppe",
+      "summary": "Pièce de Pierick Houdy à 3/4 (un dièse) mêlant mélodie legato et basse chromatique."
+    },
+    "p32-prelude-bref": {
+      "title": "Prélude bref (Canon)",
+      "summary": "Court canon à deux voix en si♭ majeur (3/4) avec reprise centrale."
+    },
+    "p32-la-caravane": {
+      "title": "La Caravane (Canon)",
+      "summary": "Canon en sol mineur (4/4) avec accents, crescendo et rallentando final."
+    },
+    "p33-sur-le-pont-du-nord": {
+      "title": "Sur le pont du Nord",
+      "summary": "Air d’autrefois à 2/4 (un dièse) avec paroles, signe de renvoi, changements de clé et D.C."
+    },
+    "p33-la-bonne-aventure": {
+      "title": "La Bonne Aventure",
+      "summary": "Chanson très rythmée à 2/4 (p. 33–34) en si♭ majeur avec paroles et reprise."
+    },
+    "p34-la-mere-michel": {
+      "title": "La Mère Michel",
+      "summary": "Chanson très décidée à 2/4 en sol mineur avec paroles, accents et changements de clé."
+    },
+    "p34-le-cheval-au-galop": {
+      "title": "Le Cheval au galop",
+      "summary": "Notes répétées en rythme imitatif (4/4 puis 2/4) avec doigtés symétriques et D.C."
+    },
+    "p35-notes-graves-elevees": {
+      "title": "Notes graves — Notes élevées",
+      "summary": "Deux lectures de lignes supplémentaires en clé de fa pour la main gauche."
+    },
+    "p35-etude-chromatique": {
+      "title": "Étude chromatique",
+      "summary": "Étude chromatique ascendante et descendante aux deux mains en mouvement parallèle."
+    },
+    "p35-patrie-lointaine": {
+      "title": "Patrie lointaine",
+      "summary": "Pièce douce et nostalgique de P. Maillard-Verger (6/8, un dièse) avec ralentissement final."
+    },
+    "p19-ex01-sol-majeur": {
+      "title": "1 — Sol majeur",
+      "summary": "Exercice en octaves parallèles en sol majeur (1 dièse), à varier en rythmes et articulations."
+    },
+    "p19-ex02-mi-mineur": {
+      "title": "2 — Mi mineur",
+      "summary": "Exercice en octaves parallèles en mi mineur avec altérations chromatiques."
+    },
+    "p19-ex03-passage-pouce-sol": {
+      "title": "3 — Passage du pouce (Sol majeur)",
+      "summary": "Préparation à la gamme de sol majeur en mouvement contraire avec reprises."
+    },
+    "p19-ex04-passage-pouce-mi": {
+      "title": "4 — Passage du pouce (Mi mineur)",
+      "summary": "Préparation en mi mineur harmonique (ré#) en noires contraires."
+    },
+    "p19-ex05-cadences-accords": {
+      "title": "5 — Cadences — Accords",
+      "summary": "Cadences d’accords en sol majeur et mi mineur avec points d’orgue."
+    },
+    "p20-le-forgeron": {
+      "title": "6 — Le Forgeron",
+      "summary": "Étude de la syncope à 4/4 avec accents marqués."
+    },
+    "p20-a-cloche-pied": {
+      "title": "7 — À cloche-pied",
+      "summary": "Rythme sautillant alternant les accents entre les deux mains en sol majeur."
+    },
+    "p20-carillon-sylvestre": {
+      "title": "8 — Carillon sylvestre",
+      "summary": "Étude du contretemps entre les deux mains."
+    },
+    "p20-petit-canon": {
+      "title": "9 — Petit canon",
+      "summary": "Petit canon Largo en mi mineur à 3/4 avec reprise."
+    },
+    "p21-minuetto-rameau": {
+      "title": "Minuetto (Rameau)",
+      "summary": "Menuet élégant d’après Rameau (sol–do–sol) avec nuances de f à ppp et poco rit."
+    },
+    "p22-clochettes-alpes-suisses": {
+      "title": "Clochettes sur les Alpes suisses",
+      "summary": "Clochettes alpines avec passages 8va, changements de clé, reprises et rall."
+    },
+    "p22-la-marguerite": {
+      "title": "La Marguerite",
+      "summary": "Chanson française à 2/4 avec paroles, changements de clé MG et D.C."
+    },
+    "p23-croisements": {
+      "title": "1 — Croisements",
+      "summary": "Arpèges croisés en do majeur à 12/8 parcourant le clavier."
+    },
+    "p23-farandole": {
+      "title": "Farandole",
+      "summary": "Danse vive à 6/8 (P. Maillard-Verger) en sol majeur avec poco allarg. final."
+    },
+    "p24-chacun-son-tour": {
+      "title": "Chacun son tour",
+      "summary": "Canon en sol majeur Ben marcato à 4/4 ; jouer la reprise 3 fois."
+    },
+    "p24-conversation": {
+      "title": "Conversation",
+      "summary": "Canon en mi mineur à 6/8 en dialogue équilibré."
+    },
+    "p24-reveil-des-oiseaux": {
+      "title": "Réveil des oiseaux",
+      "summary": "Chants d’oiseaux en sol majeur et mi mineur échangeant les croches entre les mains."
+    },
+    "p25-la-violette-double": {
+      "title": "La violette double",
+      "summary": "Chanson humoristique à 6/8 en fa majeur (1 bémol) avec paroles et D.C."
+    },
+    "p25-choral-mehul": {
+      "title": "Choral (Méhul)",
+      "summary": "Choral Largo Maestoso d’après Méhul aux contrastes ff, mf, f et p."
+    },
+    "p26-invention-a-deux-voix": {
+      "title": "Invention à deux voix",
+      "summary": "Invention à deux voix en do majeur à 2/4 avec reprise et poco rall."
+    },
+    "p26-la-poule": {
+      "title": "La poule",
+      "summary": "Chanson rythmée alternant 2/4 et 3/4 avec paroles, petite note et D.C."
+    },
+    "p26-rythme-imitatif": {
+      "title": "Rythme imitatif",
+      "summary": "Exercice de rythme imitatif (4/4 puis 2/4) avec staccato, accents et D.C."
+    },
+    "p27-ex01-mains-alternees": {
+      "title": "1 — Mains alternées",
+      "summary": "Groupes de quatre croches alternés en clés de fa et de sol."
+    },
+    "p27-ex02-croisements": {
+      "title": "2 — Croisements",
+      "summary": "Croisements ascendants et descendants ; la main qui croise passe par-dessus."
+    },
+    "p27-ex03-croisements-accords": {
+      "title": "3 — Croisements (accords)",
+      "summary": "Étude de croisements en accords avec changements de clé et deux reprises."
+    },
+    "p36-ex05-re-majeur": {
+      "title": "5 — Ré majeur",
+      "summary": "Exercice alterné en ré majeur (4/4) avec reprise des mesures 1–4."
+    },
+    "p36-ex06-si-mineur": {
+      "title": "6 — Si mineur",
+      "summary": "Exercice alterné en si mineur harmonique (la#) avec point d’orgue final."
+    },
+    "p36-ex06-var": {
+      "title": "6 (Var.) — Si mineur",
+      "summary": "Variation de 8 mesures en clé de sol, jouée à l’unisson par les deux mains."
+    },
+    "p36-ex07-passage-pouce-re": {
+      "title": "7 — Passage du pouce (Ré majeur)",
+      "summary": "Préparation à la gamme de ré majeur avec reprise et cadence en accords."
+    },
+    "p36-ex08-si-mineur": {
+      "title": "8 — Si mineur",
+      "summary": "Préparation en si mineur harmonique en noires, deux reprises et accords finaux forte."
+    },
+    "p37-on-danse-a-la-cour": {
+      "title": "On danse à la cour",
+      "summary": "Pièce gracieuse de Pierick Houdy (p. 37–38) en sol majeur à 3/4."
+    },
+    "p38-mon-pere-ma-donne-un-mari": {
+      "title": "Mon père m'a donné un mari",
+      "summary": "Chanson populaire française à 6/8 (ut majeur) avec paroles, point d’orgue et D.C."
+    },
+    "p39-poignet-01": {
+      "title": "Tenue du poignet (n° 1)",
+      "summary": "Étude en ut majeur (3/4) : broderies au-dessus d’accords tenus."
+    },
+    "p39-poignet-02": {
+      "title": "Tenue du poignet (n° 2)",
+      "summary": "Croches chromatiques à la main droite sur accords main gauche (4/4)."
+    },
+    "p39-poignet-03": {
+      "title": "Tenue du poignet (n° 3)",
+      "summary": "Croches chromatiques à la main gauche sous accords main droite (4/4)."
+    },
+    "p40-canon-re-majeur": {
+      "title": "Canon en ré majeur",
+      "summary": "Canon legato à 6/8 en ré majeur sur pédale de la."
+    },
+    "p40-chant-indien": {
+      "title": "Chant indien (Canon en si mineur)",
+      "summary": "Canon Andantino en si mineur harmonique à 3/4."
+    },
+    "p40-etude-main-gauche": {
+      "title": "Étude pour la main gauche",
+      "summary": "Étude Moderato en ré majeur (4/4) avec clé de sol et 8a sup. à la fin."
+    },
+    "p40-cascatelle": {
+      "title": "Cascatelle",
+      "summary": "Étude en si mineur (4/4) : croches fluides main droite sur voix tenues main gauche."
+    },
+    "p40-dissonances": {
+      "title": "Dissonances",
+      "summary": "Étude Vif en ré majeur (2/4) sur une portée de sol, avec 8a et reprise."
+    },
+    "p41-andantino-en-fa": {
+      "title": "Andantino en Fa (Steibelt)",
+      "summary": "Pièce de Steibelt (p. 41–42) en fa majeur (3/8) avec cadence ad libitum."
+    },
+    "p42-le-petit-chasseur": {
+      "title": "Le petit chasseur",
+      "summary": "Chanson française en ré majeur (2/4) avec paroles, changements de clé et reprise."
+    },
+    "p43-ex01": {
+      "title": "1 (Clé de fa — do)",
+      "summary": "Arpèges d’ut majeur à 6/8 (Lent) sur une portée de fa avec passage en sol."
+    },
+    "p43-ex02": {
+      "title": "2 (Clé de fa — mi)",
+      "summary": "Arpèges d’ut majeur à partir de mi à 6/8 avec passage en clé de sol."
+    },
+    "p43-ex03": {
+      "title": "3 (Clé de fa — sol)",
+      "summary": "Arpèges d’ut majeur à partir de sol à 6/8 avec passage en clé de sol."
+    },
+    "p43-ex04-vif": {
+      "title": "4 (Arpèges — Vif)",
+      "summary": "Progression d’arpèges alternés à 6/8 en ut majeur."
+    },
+    "p43-les-roseaux": {
+      "title": "Les Roseaux",
+      "summary": "Pièce Modéré en ut majeur (3/4) : arpèges main droite puis main gauche."
+    },
+    "p43-technique-moderne": {
+      "title": "Technique moderne",
+      "summary": "Étude Lent à 6/8 d’accords polytonaux descendants et accords arpégés finaux."
+    },
+    "p52-ex07-la-majeur": {
+      "title": "7 — La majeur",
+      "summary": "Armure à 3 dièses (fa#, do#, sol#) : exercice en octaves parallèles à 4/4 (variante rythmique à 6/8 imprimée en clé de fa)."
+    },
+    "p52-ex08-fa-diese-mineur": {
+      "title": "8 — Fa dièse mineur",
+      "summary": "Exercice en octaves parallèles en fa# mineur avec mi# (3 variantes d’articulation imprimées)."
+    },
+    "p52-ex09-passage-pouce-la": {
+      "title": "9 — Passage du pouce (La majeur)",
+      "summary": "Préparation à la gamme de la majeur avec 3 reprises, accents et diminuendo final."
+    },
+    "p52-ex10-passage-pouce-fad": {
+      "title": "10 — Passage du pouce (Fa# mineur)",
+      "summary": "Préparation en noires en fa# mineur (mi#) avec reprise centrale et accords finaux f–p."
+    },
+    "p53-canon-orlando-de-lassus": {
+      "title": "1 — Canon (Orlando de Lassus)",
+      "summary": "Canon solennel à deux voix (Largo Maestoso) en la majeur (4/4) : soigner le legato."
+    },
+    "p53-colin-maillard": {
+      "title": "2 — Colin-Maillard",
+      "summary": "Pièce Moderato (f) en fa# mineur avec mi# et croches piquées à la main gauche."
+    },
+    "p53-le-furet-du-bois-joli": {
+      "title": "3 — Le Furet du Bois Joli",
+      "summary": "Chanson populaire française (Allegro Décidé, 2/4) en la majeur avec paroles, Fin, D.C. et changements de clé m.g."
+    },
+    "p54-divertissement-en-la": {
+      "title": "4 — Divertissement en la (Pierick Houdy)",
+      "summary": "Pièce moderne en la majeur mêlant polyphonie à deux voix et accords colorés avant la reprise et le rit. final."
+    },
+    "p55-la-tartine-de-beurre": {
+      "title": "La tartine de beurre (Mozart)",
+      "summary": "Fantaisie humoristique arr. E. Van de Velde en ut majeur (3/4) : glissandos (retourner la main et glisser avec les doigts indiqués), sextolets, petites notes chromatiques, 2º pp 8a sup., Tre corde et Calando."
+    },
+    "p56-ex01-la-gamme-par-tons": {
+      "title": "1 — La gamme par tons",
+      "summary": "Gamme par tons depuis fa#2 à 6/8 (Modéré) alternant les mains sur 3 octaves, avec reprise."
+    },
+    "p56-ex02-alternances": {
+      "title": "2 — Alternances",
+      "summary": "Traits caressants à 2/4 alternant m.g. et m.d. sur touches noires et blanches ; mes. 4 identique à mes. 3."
+    },
+    "p56-ex03-croisement": {
+      "title": "3 — Croisement",
+      "summary": "Étude lente (Lent, 6/8) croisant la main gauche dessus puis dessous, conclue par un accord arpégé 8va."
+    },
+    "p56-ex04-arpeges": {
+      "title": "4 — Arpèges",
+      "summary": "Arpèges legato à 2/4 entre les deux mains (ut majeur 7 / traits diésés), avec reprise."
+    },
+    "p56-ex05-le-rossignol": {
+      "title": "5 — Le Rossignol",
+      "summary": "Rythme imitatif (3/4, la majeur) : main droite à l’octave supérieure (8a Sup.) avec trille final."
+    },
+    "p56-ex06-le-zebre": {
+      "title": "6 — Le Zèbre",
+      "summary": "Miniature à 2/4 (Modéré – Vite – Rall.) mêlant accords alternés en doubles croches, points d’orgue et accord arpégé final."
+    },
+    "p44-ex07-mib-majeur": {
+      "title": "7 — Mi bémol majeur",
+      "summary": "Exercice à cinq doigts en mi bémol majeur (3 bémols) ; variante de lecture incluse sur l’imprimé."
+    },
+    "p44-ex08-ut-mineur": {
+      "title": "8 — Ut mineur",
+      "summary": "Exercice en ut mineur harmonique avec si bécarre ; variantes rythmiques A–F sur l’imprimé."
+    },
+    "p44-ex09-passage-pouce-mib": {
+      "title": "9 — Passage du pouce (Mi♭ majeur)",
+      "summary": "Préparation à la gamme de mi bémol majeur en mouvement contraire avec reprise et accords finaux."
+    },
+    "p44-ex10-passage-pouce-ut": {
+      "title": "10 — Passage du pouce (Ut mineur)",
+      "summary": "Étude en noires en ut mineur en mouvement contraire avec deux reprises et cadence finale."
+    },
+    "p45-rose-de-mai": {
+      "title": "Rose de mai",
+      "summary": "Chanson française gracieuse en sol majeur alternant 3/4 et 2/4, avec paroles et D.C."
+    },
+    "p45-la-surprise": {
+      "title": "La Surprise (Haydn)",
+      "summary": "Thème de la symphonie « La Surprise » de Haydn en ut majeur (2/4) à deux reprises."
+    },
+    "p45-pastourelle": {
+      "title": "Pastourelle",
+      "summary": "Pièce pastorale à 6/8 d’E. Van de Velde en fa majeur avec changements de clé et accord final 8va."
+    },
+    "p46-les-cigognes": {
+      "title": "Les Cigognes (Valse)",
+      "summary": "Valse modérée en ut majeur avec trio en fa majeur, indication Fin, points d’orgue et D.C."
+    },
+    "p47-ex01-accords-do": {
+      "title": "Accords de trois sons (n° 1 — Ut)",
+      "summary": "Enchaînement d’accords parfaits en ut majeur et ut mineur (abréviations développées en croches)."
+    },
+    "p47-ex02-accords-sol": {
+      "title": "Accords de trois sons (n° 2 — Sol)",
+      "summary": "Enchaînement d’accords parfaits en sol majeur et sol mineur développé aux deux mains."
+    },
+    "p47-ex03-accords-fa": {
+      "title": "Accords de trois sons (n° 3 — Fa)",
+      "summary": "Enchaînement d’accords parfaits en fa majeur et fa mineur avec deux reprises."
+    },
+    "p47-ex04-molto-sostenuto": {
+      "title": "Accords de trois sons (n° 4 — Molto sostenuto)",
+      "summary": "Suite d’accords en blanches soutenues (f) en ut majeur pour affermir la main."
+    },
+    "p47-ex05-accords-f": {
+      "title": "Accords de trois sons (n° 5 — Forte)",
+      "summary": "Mélodie accentuée en blanches accompagnée d’accords en croches en contretemps."
+    },
+    "p48-les-mesanges": {
+      "title": "Les Mésanges (Étude en Mi♭)",
+      "summary": "Étude legatissimo en mi bémol majeur travaillant l’enchaînement chantant entre les deux mains."
+    },
+    "p48-ronde-de-nuit": {
+      "title": "Ronde de nuit (Canon en Ut min.)",
+      "summary": "Canon marcato à 6/8 en ut mineur conclu par une tierce picarde."
+    },
+    "p48-etude-en-ut-mineur": {
+      "title": "Étude en Ut mineur",
+      "summary": "Étude de gammes andante sostenuto en ut mineur et mi bémol majeur, avec Fin et D.C."
+    },
+    "p49-capriccio-tarentelle": {
+      "title": "Capriccio-Tarentelle",
+      "summary": "Tarentelle allegro à 6/8 en ut majeur avec changements de clé et contrastes dynamiques."
+    },
+    "p49-trois-petits-bonshommes": {
+      "title": "Trois petits bonshommes...",
+      "summary": "Chanson gaie à 2/2 en sol majeur avec paroles, passage 8va et point d’orgue."
+    },
+    "p50-le-tambourin": {
+      "title": "Le Tambourin (Grétry)",
+      "summary": "Danse vive de Grétry (arr. E. Van de Velde) en ré majeur avec changements de clé à la main gauche."
+    },
+    "p51-notes-graves-elevees": {
+      "title": "Notes graves & Notes élevées (n° 1–2)",
+      "summary": "Réunit le n° 1 en notes graves (6/8, M.G.) et le n° 2 en notes élevées (3/4, M.D.)."
+    },
+    "p51-substitutions-3-4": {
+      "title": "Substitutions (n° 3–4)",
+      "summary": "Exercices de substitution à l’unisson en ré mineur et la mineur (3/4) avec doigtés M.D. et M.G."
+    },
+    "p51-substitutions-5": {
+      "title": "Substitutions (n° 5)",
+      "summary": "Étude de substitutions parallèles sur deux portées en ut majeur (4/4)."
+    },
+    "p51-contretemps-dissonances": {
+      "title": "Contretemps / Dissonances (n° 6)",
+      "summary": "Étude gaie à 4/4 travaillant les contretemps et les frottements dissonants."
+    },
+    "ex01-ut-majeur-rythme-a": {
+      "title": "Exercice 1 — Ut majeur · A · 4/4",
+      "summary": "Appliquez le rythme A aux deux mains. Jouez aussi les petites notes.",
+      "practiceTips": [
+        "Jouez aussi les petites notes. Tenez la blanche finale deux temps."
+      ]
+    },
+    "ex02-la-mineur-rythme-a": {
+      "title": "Exercice 2 — La mineur · A · 4/4",
+      "summary": "Appliquez le rythme A aux deux mains. Jouez aussi les petites notes.",
+      "practiceTips": [
+        "Jouez aussi les petites notes. Tenez la blanche finale deux temps."
+      ]
+    },
+    "ex01-ut-majeur-rythme-b": {
+      "title": "Exercice 1 — Ut majeur · B · 3/8",
+      "summary": "Appliquez le rythme B aux deux mains. Jouez aussi les petites notes.",
+      "practiceTips": [
+        "Dans cet arrangement, la blanche finale est dans une mesure 2/4 séparée."
+      ]
+    },
+    "ex02-la-mineur-rythme-b": {
+      "title": "Exercice 2 — La mineur · B · 3/8",
+      "summary": "Appliquez le rythme B aux deux mains. Jouez aussi les petites notes.",
+      "practiceTips": [
+        "Dans cet arrangement, la blanche finale est dans une mesure 2/4 séparée."
+      ]
+    },
+    "ex01-ut-majeur-rythme-c": {
+      "title": "Exercice 1 — Ut majeur · C · 3/4",
+      "summary": "Appliquez le rythme C aux deux mains. Jouez aussi les petites notes.",
+      "practiceTips": [
+        "Jouez aussi les petites notes. Tenez la blanche finale deux temps."
+      ]
+    },
+    "ex02-la-mineur-rythme-c": {
+      "title": "Exercice 2 — La mineur · C · 3/4",
+      "summary": "Appliquez le rythme C aux deux mains. Jouez aussi les petites notes.",
+      "practiceTips": [
+        "Jouez aussi les petites notes. Tenez la blanche finale deux temps."
+      ]
+    },
+    "ex01-ut-majeur-rythme-d": {
+      "title": "Exercice 1 — Ut majeur · D · 3/4",
+      "summary": "Appliquez le rythme D aux deux mains. Jouez aussi les petites notes.",
+      "practiceTips": [
+        "Jouez aussi les petites notes. Tenez la blanche finale deux temps."
+      ]
+    },
+    "ex02-la-mineur-rythme-d": {
+      "title": "Exercice 2 — La mineur · D · 3/4",
+      "summary": "Appliquez le rythme D aux deux mains. Jouez aussi les petites notes.",
+      "practiceTips": [
+        "Jouez aussi les petites notes. Tenez la blanche finale deux temps."
+      ]
+    },
+    "ex01-ut-majeur-rythme-e": {
+      "title": "Exercice 1 — Ut majeur · E · 3/4",
+      "summary": "Appliquez le rythme E aux deux mains. Jouez aussi les petites notes.",
+      "practiceTips": [
+        "Jouez aussi les petites notes. Tenez la blanche finale deux temps."
+      ]
+    },
+    "ex02-la-mineur-rythme-e": {
+      "title": "Exercice 2 — La mineur · E · 3/4",
+      "summary": "Appliquez le rythme E aux deux mains. Jouez aussi les petites notes.",
+      "practiceTips": [
+        "Jouez aussi les petites notes. Tenez la blanche finale deux temps."
+      ]
+    }
+  },
+  "scoreText": {
+    "Main droite": "Main droite",
+    "Main gauche": "Main gauche"
+  }
+}
