@@ -34,12 +34,6 @@
       </attributes>
       <direction placement="above">
         <direction-type>
-          <metronome>
-            <beat-unit>quarter</beat-unit>
-            <per-minute>96</per-minute>
-          </metronome>
-        </direction-type>
-        <direction-type>
           <words>Sol mineur</words>
         </direction-type>
         <sound tempo="96"/>
@@ -569,7 +563,6 @@
         <duration>1</duration>
         <voice>1</voice>
         <type>eighth</type>
-        <accidental>sharp</accidental>
         <beam number="1">end</beam>
       </note>
     </measure>

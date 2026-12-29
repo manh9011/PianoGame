@@ -757,7 +757,10 @@
     },
     "p67-octaves-liees-1": {
       "title": "Legato Octaves — Thumb Prep & Ex. 1",
-      "summary": "Preparatory thumb-slide exercise followed by Ex. 1 holding fingers 5/4 while the thumb plays staccato."
+      "summary": "Preparatory thumb-slide exercise followed by Ex. 1 holding fingers 5/4 while the thumb plays staccato.",
+      "practiceTips": [
+        "In octave scales, make a very slight sideways wrist shift between octaves to connect the notes as closely as possible. Let the hand weight rest toward fingers 4 and 5; keep the thumb light and supple."
+      ]
     },
     "p67-octaves-liees-2": {
       "title": "Legato Octaves — Ex. 2 (Modéré)",
@@ -892,7 +895,7 @@
       "theoryBlocks": [
         {
           "kind": "paragraph",
-          "text": "When a stretch or contraction is difficult, practise each hand separately. Make each finger’s attack even to develop an even sound."
+          "text": "When a stretch or contraction is difficult, practise each hand separately. Aim for the same touch with every finger, so that both your playing and the sound are even."
         }
       ]
     },
@@ -1137,7 +1140,10 @@
     },
     "p69-deplacements-accords": {
       "title": "Chord position shifts",
-      "summary": "Group notes in pairs and keep the wrist loose as the hand shifts position."
+      "summary": "Group notes in pairs and keep the wrist loose as the hand shifts position.",
+      "practiceTips": [
+        "For rapid position changes, combine an up-and-down forearm motion with a purely sideways wrist motion in the direction of travel."
+      ]
     },
     "p70-accords-grandes-mains": {
       "title": "Chords for large hands",
@@ -1704,6 +1710,33 @@
       "practiceTips": [
         "Play slowly and evenly, using fingers 2–3 or 3–4 for the moving pattern."
       ]
+    },
+    "p03-tenues-main-gauche": {
+      "title": "Sustained Notes — Left Hand",
+      "summary": "Hold middle C with your thumb while playing each repeated pattern twice.",
+      "practiceTips": [
+        "Play slowly and evenly, using fingers 2–3 or 3–4 for the moving pattern."
+      ]
+    },
+    "p04-tenues-cinq-doigts": {
+      "title": "2. Holding four notes",
+      "summary": "Hold four keys while the remaining finger repeats its note. Change the moving finger every two bars.",
+      "practiceTips": [
+        "E4, F♯4, G♯4, A♯4, B4: right hand 1–2–3–4–5, left hand 5–4–3–2–1.",
+        "In both-hands mode, play the first pass with the right hand and the second with the left."
+      ]
+    },
+    "p43-formules-2-octaves-variantes": {
+      "title": "Scale pattern 2 — Rhythmic variations",
+      "summary": "Apply the two printed rhythmic patterns on page 43 to the opening of the two-octave C-major scale; left hand one octave lower. Stop at “etc.”."
+    },
+    "p43-formules-3-octaves-variantes": {
+      "title": "Scale pattern 3 — Rhythmic variations",
+      "summary": "Apply the two printed rhythmic patterns on page 43 to the opening of this scale. Keep the left hand one octave lower and stop at “etc.”."
+    },
+    "p43-formules-4-octaves-variantes": {
+      "title": "Scale pattern 4 — Rhythmic variations",
+      "summary": "Apply the two printed rhythmic patterns on page 43 to the opening of this scale. Keep the left hand one octave lower and stop at “etc.”."
     }
   },
   "scoreText": {

@@ -757,7 +757,10 @@
     },
     "p67-octaves-liees-1": {
       "title": "Octaves lligades — Polze i Ex. 1",
-      "summary": "Exercici preparatori del polze i Ex. 1 aguantant 5è/4t dits."
+      "summary": "Exercici preparatori del polze i Ex. 1 aguantant 5è/4t dits.",
+      "practiceTips": [
+        "En les escales d’octaves, desplaça lleugerament el canell entre octaves per lligar les notes tant com sigui possible. Recolza el pes al costat dels dits 4 i 5 i mantén el polze lleuger i flexible."
+      ]
     },
     "p67-octaves-liees-2": {
       "title": "Octaves lligades — Ex. 2 (Modéré)",
@@ -892,7 +895,7 @@
       "theoryBlocks": [
         {
           "kind": "paragraph",
-          "text": "Davant una extensió o aproximació difícil, treballa cada mà per separat. Iguala l’atac dels dits per aconseguir un so regular."
+          "text": "Quan costi estirar o acostar els dits, practica cada mà per separat. Procura que tots els dits ataquin amb la mateixa uniformitat, perquè tant l’execució com el so siguin uniformes."
         }
       ]
     },
@@ -1137,7 +1140,10 @@
     },
     "p69-deplacements-accords": {
       "title": "Canvis de posició dels acords",
-      "summary": "Agrupa les notes de dos en dos i relaxa el canell quan la mà canviï de posició."
+      "summary": "Agrupa les notes de dos en dos i relaxa el canell quan la mà canviï de posició.",
+      "practiceTips": [
+        "En els canvis ràpids de posició, combina el moviment vertical de l’avantbraç amb un moviment només lateral del canell, en el sentit del desplaçament."
+      ]
     },
     "p70-accords-grandes-mains": {
       "title": "Acords per a mans grans",
@@ -1704,6 +1710,33 @@
       "practiceTips": [
         "Toca a poc a poc i amb regularitat; fes servir els dits 2–3 o 3–4 per al patró mòbil."
       ]
+    },
+    "p03-tenues-main-gauche": {
+      "title": "Notes mantingudes — Mà esquerra",
+      "summary": "Mantén el do central amb el polze mentre toques dues vegades cada patró repetit.",
+      "practiceTips": [
+        "Toca a poc a poc i amb regularitat; fes servir els dits 2–3 o 3–4 per al patró mòbil."
+      ]
+    },
+    "p04-tenues-cinq-doigts": {
+      "title": "2. Mantenir quatre notes",
+      "summary": "Mantén quatre tecles premudes i repeteix una nota amb el dit restant. Canvia el dit que es mou cada dos compassos.",
+      "practiceTips": [
+        "Mi4, Fa♯4, Sol♯4, La♯4, Si4: mà dreta 1–2–3–4–5; mà esquerra 5–4–3–2–1.",
+        "En mode dues mans, toca la primera passada amb la dreta i la segona amb l’esquerra."
+      ]
+    },
+    "p43-formules-2-octaves-variantes": {
+      "title": "Fórmula d’escala 2 — Variants rítmics",
+      "summary": "Aplica els dos patrons rítmics impresos a la pàgina 43 al començament de l’escala de Do major de dues octaves; la mà esquerra una octava més avall. Atura’t a «etc.»."
+    },
+    "p43-formules-3-octaves-variantes": {
+      "title": "Fórmula d’escala 3 — Variants rítmics",
+      "summary": "Aplica els dos patrons rítmics impresos a la pàgina 43 al començament d’aquesta escala; toca amb la mà esquerra una octava més avall i atura’t a «etc.»."
+    },
+    "p43-formules-4-octaves-variantes": {
+      "title": "Fórmula d’escala 4 — Variants rítmics",
+      "summary": "Aplica els dos patrons rítmics impresos a la pàgina 43 al començament d’aquesta escala; toca amb la mà esquerra una octava més avall i atura’t a «etc.»."
     }
   },
   "scoreText": {

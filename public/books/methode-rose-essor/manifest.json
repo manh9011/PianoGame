@@ -169,6 +169,7 @@
       "subtitle": "PDF tr. 28–35",
       "lessonIds": [
         "p28-ex04-sib-majeur",
+        "p28-ex04-variantes",
         "p28-ex05-sol-mineur",
         "p28-ex06-passage-pouce-sib",
         "p28-ex07-passage-pouce-sol",
@@ -227,7 +228,9 @@
       "subtitle": "PDF tr. 44–51",
       "lessonIds": [
         "p44-ex07-mib-majeur",
+        "p44-ex07-variante",
         "p44-ex08-ut-mineur",
+        "p44-ex08-variantes",
         "p44-ex09-passage-pouce-mib",
         "p44-ex10-passage-pouce-ut",
         "p45-rose-de-mai",
@@ -258,7 +261,9 @@
       "subtitle": "PDF tr. 52–56",
       "lessonIds": [
         "p52-ex07-la-majeur",
+        "p52-ex07-variantes",
         "p52-ex08-fa-diese-mineur",
+        "p52-ex08-variantes",
         "p52-ex09-passage-pouce-la",
         "p52-ex10-passage-pouce-fad",
         "p53-canon-orlando-de-lassus",
@@ -2786,16 +2791,12 @@
         "both"
       ],
       "passScore": 8,
+      "alternateHandsOnRepeat": true,
       "trackRoles": [
         {
           "partIndex": 0,
           "role": "right",
           "label": "Tay phải"
-        },
-        {
-          "partIndex": 1,
-          "role": "left",
-          "label": "Tay trái"
         }
       ]
     },
@@ -2916,9 +2917,38 @@
       ]
     },
     {
-      "id": "p28-ex05-sol-mineur",
+      "id": "p28-ex04-variantes",
       "chapterId": "ch-tonalites-sib-sol",
       "order": 2,
+      "pageRef": "PDF 28",
+      "title": "Bài 4 — Hai biến tấu tiết tấu",
+      "type": "exercise",
+      "summary": "Chơi hai tay cách nhau một quãng tám. Nhấn các nốt có dấu > trong mẫu 4/4 và 3/4. Dừng ở dấu chấm lửng của mỗi mẫu.",
+      "musicXmlPath": "scores/p28-ex04-variantes.musicxml",
+      "defaultHand": "both",
+      "allowedHands": [
+        "right",
+        "left",
+        "both"
+      ],
+      "passScore": 8,
+      "trackRoles": [
+        {
+          "partIndex": 0,
+          "role": "right",
+          "label": "Tay phải"
+        },
+        {
+          "partIndex": 1,
+          "role": "left",
+          "label": "Tay trái"
+        }
+      ]
+    },
+    {
+      "id": "p28-ex05-sol-mineur",
+      "chapterId": "ch-tonalites-sib-sol",
+      "order": 3,
       "pageRef": "PDF 28",
       "title": "Bài 5 — Sol thứ",
       "type": "exercise",
@@ -2947,7 +2977,7 @@
     {
       "id": "p28-ex06-passage-pouce-sib",
       "chapterId": "ch-tonalites-sib-sol",
-      "order": 3,
+      "order": 4,
       "pageRef": "PDF 28",
       "title": "Bài 6 — Chuyển ngón cái (Si giáng trưởng)",
       "type": "exercise",
@@ -2976,7 +3006,7 @@
     {
       "id": "p28-ex07-passage-pouce-sol",
       "chapterId": "ch-tonalites-sib-sol",
-      "order": 4,
+      "order": 5,
       "pageRef": "PDF 28",
       "title": "Bài 7 — Chuyển ngón cái (Sol thứ)",
       "type": "exercise",
@@ -3005,7 +3035,7 @@
     {
       "id": "p28-ex08-cadences-accords",
       "chapterId": "ch-tonalites-sib-sol",
-      "order": 5,
+      "order": 6,
       "pageRef": "PDF 28",
       "title": "Bài 8 — Cadences — Accords",
       "type": "exercise",
@@ -3034,7 +3064,7 @@
     {
       "id": "p29-toujours-ensemble",
       "chapterId": "ch-tonalites-sib-sol",
-      "order": 6,
+      "order": 7,
       "pageRef": "PDF 29",
       "title": "Toujours ensemble",
       "type": "exercise",
@@ -3063,7 +3093,7 @@
     {
       "id": "p30-meunier-tu-dors",
       "chapterId": "ch-tonalites-sib-sol",
-      "order": 7,
+      "order": 8,
       "pageRef": "PDF 30",
       "title": "Meunier, tu dors...",
       "type": "piece",
@@ -3092,7 +3122,7 @@
     {
       "id": "p30-theme-en-sol-mineur",
       "chapterId": "ch-tonalites-sib-sol",
-      "order": 8,
+      "order": 9,
       "pageRef": "PDF 30",
       "title": "Thème en sol mineur (Mozart)",
       "type": "piece",
@@ -3121,7 +3151,7 @@
     {
       "id": "p30-le-merle",
       "chapterId": "ch-tonalites-sib-sol",
-      "order": 9,
+      "order": 10,
       "pageRef": "PDF 30",
       "title": "Le Merle",
       "type": "exercise",
@@ -3150,7 +3180,7 @@
     {
       "id": "p31-au-loin-dans-la-steppe",
       "chapterId": "ch-tonalites-sib-sol",
-      "order": 10,
+      "order": 11,
       "pageRef": "PDF 31",
       "title": "Au loin dans la steppe",
       "type": "piece",
@@ -3179,7 +3209,7 @@
     {
       "id": "p32-prelude-bref",
       "chapterId": "ch-tonalites-sib-sol",
-      "order": 11,
+      "order": 12,
       "pageRef": "PDF 32",
       "title": "Prélude bref (Canon)",
       "type": "piece",
@@ -3208,7 +3238,7 @@
     {
       "id": "p32-la-caravane",
       "chapterId": "ch-tonalites-sib-sol",
-      "order": 12,
+      "order": 13,
       "pageRef": "PDF 32",
       "title": "La Caravane (Canon)",
       "type": "piece",
@@ -3237,7 +3267,7 @@
     {
       "id": "p33-sur-le-pont-du-nord",
       "chapterId": "ch-tonalites-sib-sol",
-      "order": 13,
+      "order": 14,
       "pageRef": "PDF 33",
       "title": "Sur le pont du Nord",
       "type": "piece",
@@ -3266,8 +3296,8 @@
     {
       "id": "p33-la-bonne-aventure",
       "chapterId": "ch-tonalites-sib-sol",
-      "order": 14,
-      "pageRef": "PDF 33",
+      "order": 15,
+      "pageRef": "PDF 33–34",
       "title": "La Bonne Aventure",
       "type": "piece",
       "summary": "Dân ca Pháp vui nhịp 2/4 (trải dài tr. 33–34) ở Si giáng trưởng có lời hát và dấu nhắc lại.",
@@ -3295,7 +3325,7 @@
     {
       "id": "p34-la-mere-michel",
       "chapterId": "ch-tonalites-sib-sol",
-      "order": 15,
+      "order": 16,
       "pageRef": "PDF 34",
       "title": "La Mère Michel",
       "type": "piece",
@@ -3324,7 +3354,7 @@
     {
       "id": "p34-le-cheval-au-galop",
       "chapterId": "ch-tonalites-sib-sol",
-      "order": 16,
+      "order": 17,
       "pageRef": "PDF 34",
       "title": "Le Cheval au galop",
       "type": "exercise",
@@ -3353,7 +3383,7 @@
     {
       "id": "p35-notes-graves-elevees",
       "chapterId": "ch-tonalites-sib-sol",
-      "order": 17,
+      "order": 18,
       "pageRef": "PDF 35",
       "title": "Notes graves — Notes élevées",
       "type": "exercise",
@@ -3382,7 +3412,7 @@
     {
       "id": "p35-etude-chromatique",
       "chapterId": "ch-tonalites-sib-sol",
-      "order": 18,
+      "order": 19,
       "pageRef": "PDF 35",
       "title": "Étude chromatique",
       "type": "exercise",
@@ -3411,7 +3441,7 @@
     {
       "id": "p35-patrie-lointaine",
       "chapterId": "ch-tonalites-sib-sol",
-      "order": 19,
+      "order": 20,
       "pageRef": "PDF 35",
       "title": "Patrie lointaine",
       "type": "piece",
@@ -4134,9 +4164,38 @@
       ]
     },
     {
-      "id": "p44-ex08-ut-mineur",
+      "id": "p44-ex07-variante",
       "chapterId": "ch-tonalites-mib-do",
       "order": 2,
+      "pageRef": "PDF 44",
+      "title": "Bài 7 — Mi giáng trưởng — Biến thể",
+      "type": "exercise",
+      "summary": "Biến thể tiết tấu 4/4 in ở trang 44; hai tay chơi cùng đường nét cách nhau một quãng tám.",
+      "musicXmlPath": "scores/p44-ex07-variante.musicxml",
+      "defaultHand": "both",
+      "allowedHands": [
+        "right",
+        "left",
+        "both"
+      ],
+      "passScore": 8,
+      "trackRoles": [
+        {
+          "partIndex": 0,
+          "role": "right",
+          "label": "Tay phải"
+        },
+        {
+          "partIndex": 1,
+          "role": "left",
+          "label": "Tay trái"
+        }
+      ]
+    },
+    {
+      "id": "p44-ex08-ut-mineur",
+      "chapterId": "ch-tonalites-mib-do",
+      "order": 3,
       "pageRef": "PDF 44",
       "title": "Bài 8 — Đô thứ",
       "type": "exercise",
@@ -4163,9 +4222,38 @@
       ]
     },
     {
+      "id": "p44-ex08-variantes",
+      "chapterId": "ch-tonalites-mib-do",
+      "order": 4,
+      "pageRef": "PDF 44",
+      "title": "Bài 8 — Đô thứ — Biến thể A–F",
+      "type": "exercise",
+      "summary": "Luyện dấu luyến và nảy ở A–C, rồi chuyển sang nhịp 3/4 và đổi vị trí nhấn ở D–F.",
+      "musicXmlPath": "scores/p44-ex08-variantes.musicxml",
+      "defaultHand": "both",
+      "allowedHands": [
+        "right",
+        "left",
+        "both"
+      ],
+      "passScore": 8,
+      "trackRoles": [
+        {
+          "partIndex": 0,
+          "role": "right",
+          "label": "Tay phải"
+        },
+        {
+          "partIndex": 1,
+          "role": "left",
+          "label": "Tay trái"
+        }
+      ]
+    },
+    {
       "id": "p44-ex09-passage-pouce-mib",
       "chapterId": "ch-tonalites-mib-do",
-      "order": 3,
+      "order": 5,
       "pageRef": "PDF 44",
       "title": "Bài 9 — Chuyển ngón cái (Mi giáng trưởng)",
       "type": "exercise",
@@ -4194,7 +4282,7 @@
     {
       "id": "p44-ex10-passage-pouce-ut",
       "chapterId": "ch-tonalites-mib-do",
-      "order": 4,
+      "order": 6,
       "pageRef": "PDF 44",
       "title": "Bài 10 — Chuyển ngón cái (Đô thứ)",
       "type": "exercise",
@@ -4223,7 +4311,7 @@
     {
       "id": "p45-rose-de-mai",
       "chapterId": "ch-tonalites-mib-do",
-      "order": 5,
+      "order": 7,
       "pageRef": "PDF 45",
       "title": "Rose de mai",
       "type": "piece",
@@ -4252,7 +4340,7 @@
     {
       "id": "p45-la-surprise",
       "chapterId": "ch-tonalites-mib-do",
-      "order": 6,
+      "order": 8,
       "pageRef": "PDF 45",
       "title": "La Surprise (Haydn)",
       "type": "piece",
@@ -4281,7 +4369,7 @@
     {
       "id": "p45-pastourelle",
       "chapterId": "ch-tonalites-mib-do",
-      "order": 7,
+      "order": 9,
       "pageRef": "PDF 45",
       "title": "Pastourelle",
       "type": "piece",
@@ -4310,7 +4398,7 @@
     {
       "id": "p46-les-cigognes",
       "chapterId": "ch-tonalites-mib-do",
-      "order": 8,
+      "order": 10,
       "pageRef": "PDF 46",
       "title": "Les Cigognes (Valse)",
       "type": "piece",
@@ -4339,7 +4427,7 @@
     {
       "id": "p47-ex01-accords-do",
       "chapterId": "ch-tonalites-mib-do",
-      "order": 9,
+      "order": 11,
       "pageRef": "PDF 47",
       "title": "Hợp âm ba nốt (Bài 1 — Đô)",
       "type": "exercise",
@@ -4368,7 +4456,7 @@
     {
       "id": "p47-ex02-accords-sol",
       "chapterId": "ch-tonalites-mib-do",
-      "order": 10,
+      "order": 12,
       "pageRef": "PDF 47",
       "title": "Hợp âm ba nốt (Bài 2 — Sol)",
       "type": "exercise",
@@ -4397,7 +4485,7 @@
     {
       "id": "p47-ex03-accords-fa",
       "chapterId": "ch-tonalites-mib-do",
-      "order": 11,
+      "order": 13,
       "pageRef": "PDF 47",
       "title": "Hợp âm ba nốt (Bài 3 — Fa)",
       "type": "exercise",
@@ -4426,7 +4514,7 @@
     {
       "id": "p47-ex04-molto-sostenuto",
       "chapterId": "ch-tonalites-mib-do",
-      "order": 12,
+      "order": 14,
       "pageRef": "PDF 47",
       "title": "Hợp âm ba nốt (Bài 4 — Molto sostenuto)",
       "type": "exercise",
@@ -4455,7 +4543,7 @@
     {
       "id": "p47-ex05-accords-f",
       "chapterId": "ch-tonalites-mib-do",
-      "order": 13,
+      "order": 15,
       "pageRef": "PDF 47",
       "title": "Hợp âm ba nốt (Bài 5 — Forte)",
       "type": "exercise",
@@ -4484,7 +4572,7 @@
     {
       "id": "p48-les-mesanges",
       "chapterId": "ch-tonalites-mib-do",
-      "order": 14,
+      "order": 16,
       "pageRef": "PDF 48",
       "title": "Les Mésanges (Étude en Mi♭)",
       "type": "piece",
@@ -4513,7 +4601,7 @@
     {
       "id": "p48-ronde-de-nuit",
       "chapterId": "ch-tonalites-mib-do",
-      "order": 15,
+      "order": 17,
       "pageRef": "PDF 48",
       "title": "Ronde de nuit (Canon en Ut min.)",
       "type": "piece",
@@ -4542,7 +4630,7 @@
     {
       "id": "p48-etude-en-ut-mineur",
       "chapterId": "ch-tonalites-mib-do",
-      "order": 16,
+      "order": 18,
       "pageRef": "PDF 48",
       "title": "Étude en Ut mineur",
       "type": "piece",
@@ -4571,7 +4659,7 @@
     {
       "id": "p49-capriccio-tarentelle",
       "chapterId": "ch-tonalites-mib-do",
-      "order": 17,
+      "order": 19,
       "pageRef": "PDF 49",
       "title": "Capriccio-Tarentelle",
       "type": "piece",
@@ -4600,7 +4688,7 @@
     {
       "id": "p49-trois-petits-bonshommes",
       "chapterId": "ch-tonalites-mib-do",
-      "order": 18,
+      "order": 20,
       "pageRef": "PDF 49",
       "title": "Trois petits bonshommes...",
       "type": "piece",
@@ -4629,7 +4717,7 @@
     {
       "id": "p50-le-tambourin",
       "chapterId": "ch-tonalites-mib-do",
-      "order": 19,
+      "order": 21,
       "pageRef": "PDF 50",
       "title": "Le Tambourin (Grétry)",
       "type": "piece",
@@ -4658,7 +4746,7 @@
     {
       "id": "p51-notes-graves-elevees",
       "chapterId": "ch-tonalites-mib-do",
-      "order": 20,
+      "order": 22,
       "pageRef": "PDF 51",
       "title": "Notes graves & Notes élevées (Bài 1–2)",
       "type": "exercise",
@@ -4687,7 +4775,7 @@
     {
       "id": "p51-substitutions-3-4",
       "chapterId": "ch-tonalites-mib-do",
-      "order": 21,
+      "order": 23,
       "pageRef": "PDF 51",
       "title": "Substitutions (Bài 3–4)",
       "type": "exercise",
@@ -4716,7 +4804,7 @@
     {
       "id": "p51-substitutions-5",
       "chapterId": "ch-tonalites-mib-do",
-      "order": 22,
+      "order": 24,
       "pageRef": "PDF 51",
       "title": "Substitutions (Bài 5)",
       "type": "exercise",
@@ -4745,7 +4833,7 @@
     {
       "id": "p51-contretemps-dissonances",
       "chapterId": "ch-tonalites-mib-do",
-      "order": 23,
+      "order": 25,
       "pageRef": "PDF 51",
       "title": "Contretemps / Dissonances (Bài 6)",
       "type": "exercise",
@@ -4801,9 +4889,38 @@
       ]
     },
     {
-      "id": "p52-ex08-fa-diese-mineur",
+      "id": "p52-ex07-variantes",
       "chapterId": "ch-tonalites-la-fad",
       "order": 2,
+      "pageRef": "PDF 52",
+      "title": "Bài 7 — Biến tấu nhịp 6/8",
+      "type": "exercise",
+      "summary": "Chơi hai tay cách nhau một quãng tám theo mẫu khóa Fa. Lặp ô 9 và 10 rồi kết trên nốt La.",
+      "musicXmlPath": "scores/p52-ex07-variantes.musicxml",
+      "defaultHand": "both",
+      "allowedHands": [
+        "right",
+        "left",
+        "both"
+      ],
+      "passScore": 8,
+      "trackRoles": [
+        {
+          "partIndex": 0,
+          "role": "right",
+          "label": "Tay phải"
+        },
+        {
+          "partIndex": 1,
+          "role": "left",
+          "label": "Tay trái"
+        }
+      ]
+    },
+    {
+      "id": "p52-ex08-fa-diese-mineur",
+      "chapterId": "ch-tonalites-la-fad",
+      "order": 3,
       "pageRef": "PDF 52",
       "title": "Bài 8 — Fa thăng thứ",
       "type": "exercise",
@@ -4830,9 +4947,38 @@
       ]
     },
     {
+      "id": "p52-ex08-variantes",
+      "chapterId": "ch-tonalites-la-fad",
+      "order": 4,
+      "pageRef": "PDF 52",
+      "title": "Bài 8 — Ba kiểu luyến và ngắt",
+      "type": "exercise",
+      "summary": "Chơi cùng tám nốt bằng hai tay cách nhau một quãng tám. Thay đổi vị trí luyến và ngắt theo từng mẫu.",
+      "musicXmlPath": "scores/p52-ex08-variantes.musicxml",
+      "defaultHand": "both",
+      "allowedHands": [
+        "right",
+        "left",
+        "both"
+      ],
+      "passScore": 8,
+      "trackRoles": [
+        {
+          "partIndex": 0,
+          "role": "right",
+          "label": "Tay phải"
+        },
+        {
+          "partIndex": 1,
+          "role": "left",
+          "label": "Tay trái"
+        }
+      ]
+    },
+    {
       "id": "p52-ex09-passage-pouce-la",
       "chapterId": "ch-tonalites-la-fad",
-      "order": 3,
+      "order": 5,
       "pageRef": "PDF 52",
       "title": "Bài 9 — Chuyển ngón cái (La trưởng)",
       "type": "exercise",
@@ -4861,7 +5007,7 @@
     {
       "id": "p52-ex10-passage-pouce-fad",
       "chapterId": "ch-tonalites-la-fad",
-      "order": 4,
+      "order": 6,
       "pageRef": "PDF 52",
       "title": "Bài 10 — Chuyển ngón cái (Fa thăng thứ)",
       "type": "exercise",
@@ -4890,7 +5036,7 @@
     {
       "id": "p53-canon-orlando-de-lassus",
       "chapterId": "ch-tonalites-la-fad",
-      "order": 5,
+      "order": 7,
       "pageRef": "PDF 53",
       "title": "1 — Canon (Orlando de Lassus)",
       "type": "piece",
@@ -4919,7 +5065,7 @@
     {
       "id": "p53-colin-maillard",
       "chapterId": "ch-tonalites-la-fad",
-      "order": 6,
+      "order": 8,
       "pageRef": "PDF 53",
       "title": "2 — Colin-Maillard",
       "type": "piece",
@@ -4948,7 +5094,7 @@
     {
       "id": "p53-le-furet-du-bois-joli",
       "chapterId": "ch-tonalites-la-fad",
-      "order": 7,
+      "order": 9,
       "pageRef": "PDF 53",
       "title": "3 — Le Furet du Bois Joli",
       "type": "piece",
@@ -4977,7 +5123,7 @@
     {
       "id": "p54-divertissement-en-la",
       "chapterId": "ch-tonalites-la-fad",
-      "order": 8,
+      "order": 10,
       "pageRef": "PDF 54",
       "title": "4 — Divertissement en la (Pierick Houdy)",
       "type": "piece",
@@ -5006,7 +5152,7 @@
     {
       "id": "p55-la-tartine-de-beurre",
       "chapterId": "ch-tonalites-la-fad",
-      "order": 9,
+      "order": 11,
       "pageRef": "PDF 55",
       "title": "La tartine de beurre (Mozart)",
       "type": "piece",
@@ -5035,7 +5181,7 @@
     {
       "id": "p56-ex01-la-gamme-par-tons",
       "chapterId": "ch-tonalites-la-fad",
-      "order": 10,
+      "order": 12,
       "pageRef": "PDF 56",
       "title": "1 — La gamme par tons (Âm giai toàn cung)",
       "type": "exercise",
@@ -5064,7 +5210,7 @@
     {
       "id": "p56-ex02-alternances",
       "chapterId": "ch-tonalites-la-fad",
-      "order": 11,
+      "order": 13,
       "pageRef": "PDF 56",
       "title": "2 — Alternances (Luân phiên hai tay)",
       "type": "exercise",
@@ -5093,7 +5239,7 @@
     {
       "id": "p56-ex03-croisement",
       "chapterId": "ch-tonalites-la-fad",
-      "order": 12,
+      "order": 14,
       "pageRef": "PDF 56",
       "title": "3 — Croisement (Chéo tay)",
       "type": "exercise",
@@ -5122,7 +5268,7 @@
     {
       "id": "p56-ex04-arpeges",
       "chapterId": "ch-tonalites-la-fad",
-      "order": 13,
+      "order": 15,
       "pageRef": "PDF 56",
       "title": "4 — Arpèges (Hợp âm rải)",
       "type": "exercise",
@@ -5151,7 +5297,7 @@
     {
       "id": "p56-ex05-le-rossignol",
       "chapterId": "ch-tonalites-la-fad",
-      "order": 14,
+      "order": 16,
       "pageRef": "PDF 56",
       "title": "5 — Le Rossignol (Chim họa mi)",
       "type": "exercise",
@@ -5180,7 +5326,7 @@
     {
       "id": "p56-ex06-le-zebre",
       "chapterId": "ch-tonalites-la-fad",
-      "order": 15,
+      "order": 17,
       "pageRef": "PDF 56",
       "title": "6 — Le Zèbre (Ngựa vằn)",
       "type": "exercise",

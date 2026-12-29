@@ -23,7 +23,7 @@
       "subtitle": "PDF tr. 16–22"
     },
     "ch-gammes-suite": {
-      "title": "Âm giai — Các giọng giáng, âm giai sắc tố và biến tấu",
+      "title": "Âm giai — Các giọng giáng, âm giai bán cung và biến tấu",
       "subtitle": "PDF tr. 35–46"
     },
     "ch-arpeges": {
@@ -467,32 +467,32 @@
       "summary": "Các mẫu âm giai vút nhanh (gammes fusées) 1 và 2 quãng tám dùng nốt hoa mỹ 32; số 7 luyện 3 cách bấm ngón kết thúc (1, 2, 3)."
     },
     "p44-preparation-chromatique": {
-      "title": "Chuẩn bị âm giai sắc tố (A–F)",
-      "summary": "6 mẫu lặp ngắn (A–F) luyện luồn ngón cho hai hệ ngón chính của âm giai sắc tố (doigté a ghi trực tiếp; b in trong bản gốc)."
+      "title": "Chuẩn bị âm giai bán cung (A–F)",
+      "summary": "6 mẫu lặp ngắn (A–F) luyện luồn ngón cho hai hệ ngón chính của âm giai bán cung (doigté a ghi trực tiếp; b in trong bản gốc)."
     },
     "p45-chromatique-unisson": {
-      "title": "Âm giai sắc tố số 1 — Đồng âm (2 quãng tám)",
-      "summary": "Âm giai sắc tố 2 quãng tám lên và xuống theo nhịp 6/8, tay phải và tay trái cách nhau 1 quãng tám (ghi ngón a)."
+      "title": "Âm giai bán cung số 1 — Đồng âm (2 quãng tám)",
+      "summary": "Âm giai bán cung 2 quãng tám lên và xuống theo nhịp 6/8, tay phải và tay trái cách nhau 1 quãng tám (ghi ngón a)."
     },
     "p45-chromatique-10me-maj": {
-      "title": "Âm giai sắc tố số 2 — Quãng 10 trưởng",
-      "summary": "Âm giai sắc tố 2 quãng tám ở quãng 10 trưởng (tay phải từ Mi4, tay trái từ Đô3)."
+      "title": "Âm giai bán cung số 2 — Quãng 10 trưởng",
+      "summary": "Âm giai bán cung 2 quãng tám ở quãng 10 trưởng (tay phải từ Mi4, tay trái từ Đô3)."
     },
     "p45-chromatique-10me-min": {
-      "title": "Âm giai sắc tố số 3 — Quãng 10 thứ",
-      "summary": "Âm giai sắc tố 2 quãng tám ở quãng 10 thứ (tay phải từ Mib4, tay trái từ Đô3)."
+      "title": "Âm giai bán cung số 3 — Quãng 10 thứ",
+      "summary": "Âm giai bán cung 2 quãng tám ở quãng 10 thứ (tay phải từ Mib4, tay trái từ Đô3)."
     },
     "p46-chromatique-6te-maj": {
-      "title": "Âm giai sắc tố số 4 — Quãng 6 trưởng (in M.D. Do / M.G. Mi)",
-      "summary": "Âm giai sắc tố 2 quãng tám theo đề mục \"6te majeure\" (bản gốc in đảo của quãng 3 trưởng: tay phải Đô4, tay trái Mi3)."
+      "title": "Âm giai bán cung số 4 — Quãng 6 trưởng (in M.D. Do / M.G. Mi)",
+      "summary": "Âm giai bán cung 2 quãng tám theo đề mục \"6te majeure\" (bản gốc in đảo của quãng 3 trưởng: tay phải Đô4, tay trái Mi3)."
     },
     "p46-chromatique-6te-min": {
-      "title": "Âm giai sắc tố số 5 — Quãng 6 thứ (in M.D. Do / M.G. Mib)",
-      "summary": "Âm giai sắc tố 2 quãng tám theo đề mục \"6te mineure\" (bản gốc in đảo của quãng 3 thứ: tay phải Đô4, tay trái Mib3)."
+      "title": "Âm giai bán cung số 5 — Quãng 6 thứ (in M.D. Do / M.G. Mib)",
+      "summary": "Âm giai bán cung 2 quãng tám theo đề mục \"6te mineure\" (bản gốc in đảo của quãng 3 thứ: tay phải Đô4, tay trái Mib3)."
     },
     "p46-chromatique-contraire": {
-      "title": "Âm giai sắc tố số 6 — Chuyển động ngược chiều",
-      "summary": "Âm giai sắc tố chuyển động ngược chiều xuất phát từ cùng một nốt Đô4 đi ra 2 quãng tám và quay về."
+      "title": "Âm giai bán cung số 6 — Chuyển động ngược chiều",
+      "summary": "Âm giai bán cung chuyển động ngược chiều xuất phát từ cùng một nốt Đô4 đi ra 2 quãng tám và quay về."
     },
     "p47-arpeges-prep-1": {
       "title": "Bài tập chuẩn bị hợp âm rải số 1",
@@ -720,20 +720,20 @@
       "summary": "6 âm giai thứ hòa âm quãng ba (Mib, Sib, Fa, Do, Sol, Ré); chú ý các dấu bình và thăng của bậc 7."
     },
     "p63-chromatiques-tierces": {
-      "title": "Âm giai sắc tố quãng ba (Trưởng & Thứ — Bài 1–2)",
-      "summary": "Âm giai sắc tố quãng ba trưởng (bài 1) và quãng ba thứ (bài 2) có trượt ngón cái và ngón trỏ."
+      "title": "Âm giai bán cung quãng ba (Trưởng & Thứ — Bài 1–2)",
+      "summary": "Âm giai bán cung quãng ba trưởng (bài 1) và quãng ba thứ (bài 2) có trượt ngón cái và ngón trỏ."
     },
     "p63-gammes-quartes": {
       "title": "Âm giai quãng bốn (Bài 3–5)",
-      "summary": "Âm giai quãng bốn nguyên âm (bài 3–4) và sắc tố (bài 5)."
+      "summary": "Luyện quãng bốn theo âm giai diatonic (bài 3–4) và âm giai bán cung (bài 5)."
     },
     "p64-sixtes-6-7": {
       "title": "Quãng sáu — Bài 6–7 (Thả rơi tự do, 2/4)",
       "summary": "Luyện quãng sáu thả rơi tự do theo nhịp 2/4 (chậm và hơi nhanh hơn)."
     },
     "p64-sixtes-8-9": {
-      "title": "Quãng sáu — Bài 8–9 (Nhấn & lặp nốt)",
-      "summary": "Mẫu giữ một bè và lặp móc kép nốt kia ở quãng sáu (in kèm etc.)."
+      "title": "Quãng sáu — Bài 8–9 (Giữ và lặp nốt)",
+      "summary": "Mỗi tay giữ một nốt trong quãng sáu và đánh nốt còn lại ba lần ở bài 8, hai lần ở bài 9."
     },
     "p64-sixtes-10": {
       "title": "Quãng sáu — Bài 10 (Âm giai Đô trưởng)",
@@ -753,11 +753,14 @@
     },
     "p66-gammes-octaves": {
       "title": "Âm giai quãng tám (Bài 10–11)",
-      "summary": "Âm giai Đô trưởng 2 quãng tám (bài 10) và sắc tố (bài 11) ở quãng tám, dùng ngón 4 trên phím đen."
+      "summary": "Âm giai Đô trưởng hai quãng tám (bài 10) và âm giai bán cung (bài 11) theo quãng tám; ngón 4 đặt trên phím đen."
     },
     "p67-octaves-liees-1": {
       "title": "Quãng tám liền — Tập ngón cái & Bài 1",
-      "summary": "Bài tập trượt ngón cái chuẩn bị và bài 1 giữ ngón 5/4 trong khi ngón cái đánh staccato."
+      "summary": "Tập trượt ngón cái. Ở bài 1, giữ nốt bằng ngón 5 hoặc 4 trong khi ngón cái chơi staccato.",
+      "practiceTips": [
+        "Khi chơi gam quãng tám, dịch cổ tay nhẹ sang bên giữa các quãng tám để nối nốt sát nhất có thể. Dồn trọng lượng về phía ngón 4 và 5; giữ ngón cái nhẹ và mềm."
+      ]
     },
     "p67-octaves-liees-2": {
       "title": "Quãng tám liền — Bài 2 (Modéré)",
@@ -768,8 +771,8 @@
       "summary": "Quãng tám liền nửa cung (chromatic), luyện chuyển ngón 4–5 mượt trên phím đen/trắng."
     },
     "p68-octaves-liees-4": {
-      "title": "Quãng tám liền — Bài 4 (Âm giai sắc tố)",
-      "summary": "Âm giai sắc tố 2 quãng tám bằng quãng tám liền, chuyển khóa Bass–Treble–Bass."
+      "title": "Quãng tám liền — Bài 4 (Âm giai bán cung)",
+      "summary": "Chơi âm giai bán cung trong hai quãng tám, nối liền các quãng tám và đổi khóa Fa–Sol–Fa."
     },
     "p72-extension-1": {
       "title": "Mở rộng 1–2 / 5–4 · 4/4 (PDF 72)",
@@ -892,7 +895,7 @@
       "theoryBlocks": [
         {
           "kind": "paragraph",
-          "text": "Khi gặp đoạn khó mở hoặc thu ngón, luyện riêng từng tay. Giữ lực đánh đều để âm thanh đồng nhất."
+          "text": "Khi gặp khó khăn lúc giãn hoặc thu ngón, hãy tập riêng từng tay. Chú ý để ngón nào cũng nhấn phím đồng đều, nhờ đó cả cách chơi lẫn âm thanh đều đặn."
         }
       ]
     },
@@ -1137,7 +1140,10 @@
     },
     "p69-deplacements-accords": {
       "title": "Dịch chuyển hợp âm",
-      "summary": "Ghép nốt thành từng cặp, thả lỏng cổ tay khi di chuyển tay sang vị trí khác."
+      "summary": "Ghép nốt thành từng cặp, thả lỏng cổ tay khi di chuyển tay sang vị trí khác.",
+      "practiceTips": [
+        "Khi chuyển vị trí nhanh, kết hợp động tác cẳng tay lên xuống với chuyển động cổ tay chỉ theo chiều ngang, đúng hướng dịch chuyển."
+      ]
     },
     "p70-accords-grandes-mains": {
       "title": "Hợp âm cho bàn tay lớn",
@@ -1704,6 +1710,33 @@
       "practiceTips": [
         "Chơi chậm và đều, dùng ngón 2–3 hoặc 3–4 cho mẫu nốt lặp."
       ]
+    },
+    "p03-tenues-main-gauche": {
+      "title": "Nốt ngân dài — Tay trái",
+      "summary": "Giữ nốt Đô giữa bằng ngón cái trong khi chơi mỗi mẫu nốt lặp hai lần.",
+      "practiceTips": [
+        "Chơi chậm và đều, dùng ngón 2–3 hoặc 3–4 cho mẫu nốt lặp."
+      ]
+    },
+    "p04-tenues-cinq-doigts": {
+      "title": "2. Giữ bốn nốt",
+      "summary": "Giữ bốn phím, dùng ngón còn lại để đánh lặp một nốt. Đổi ngón chơi nốt lặp sau mỗi hai ô nhịp.",
+      "practiceTips": [
+        "Mi4, Fa♯4, Sol♯4, La♯4, Si4: tay phải 1–2–3–4–5, tay trái 5–4–3–2–1.",
+        "Ở chế độ hai tay, lượt đầu chơi bằng tay phải, lượt sau bằng tay trái."
+      ]
+    },
+    "p43-formules-2-octaves-variantes": {
+      "title": "Mẫu âm giai số 2 — Biến thể tiết tấu",
+      "summary": "Áp dụng hai mẫu tiết tấu in trên trang 43 vào đoạn đầu của âm giai Đô trưởng hai quãng tám; tay trái thấp hơn một quãng tám. Dừng tại “etc.”."
+    },
+    "p43-formules-3-octaves-variantes": {
+      "title": "Mẫu âm giai số 3 — Biến thể tiết tấu",
+      "summary": "Áp dụng hai mẫu tiết tấu in ở trang 43 vào đoạn đầu âm giai này. Tay trái thấp hơn một quãng tám; dừng ở “etc.”."
+    },
+    "p43-formules-4-octaves-variantes": {
+      "title": "Mẫu âm giai số 4 — Biến thể tiết tấu",
+      "summary": "Áp dụng hai mẫu tiết tấu in ở trang 43 vào đoạn đầu âm giai này. Tay trái thấp hơn một quãng tám; dừng ở “etc.”."
     }
   },
   "scoreText": {

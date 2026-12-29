@@ -1,6 +1,7 @@
 import { loadVerovio } from '../sheet/verovioLoader'
 import { SheetMusicError } from '../sheet/sheetTypes'
 import WebMscore from 'webmscore'
+import { Midi } from '@tonejs/midi'
 import { loadSettings } from '../settings/userSettings'
 
 function binaryStringToBuffer(value: string) {
@@ -59,13 +60,21 @@ export async function createMidiCacheFromMusicXml(musicXml: string): Promise<Arr
   if (settings.advancedConverterMusicXmlToMidi === 'webmscore') {
     try {
       await WebMscore.ready
-      const musicXmlBytes = new TextEncoder().encode(musicXml)
+      // WebMscore treats a bare D.C. as a full repeat even when the score marks Fine.
+      const playbackXml = musicXml.includes('<sound fine="yes"') && musicXml.includes('<sound dacapo="yes"')
+        ? musicXml.replace(/<words>D\.C\.<\/words>(?=\s*<\/direction-type>\s*<sound dacapo="yes")/, '<words>D.C. al Fine</words>')
+        : musicXml
+      const musicXmlBytes = new TextEncoder().encode(playbackXml)
       const musicXmlCopy = new Uint8Array(musicXmlBytes.length) // Pass a copy so the original buffer is not transferred/detached
       musicXmlCopy.set(musicXmlBytes)
       const score = await WebMscore.load('xml', musicXmlCopy, [], false)
       const midiBytes = await score.saveMidi()
       const midiCopy = new Uint8Array(midiBytes)
       score.destroy()
+      // A zero-length grace note is discarded by the player.
+      if (/<grace\b/i.test(musicXml) && new Midi(midiCopy).tracks.some(track => track.notes.some(note => note.durationTicks === 0))) {
+        throw new Error('webmscore exported a zero-duration grace note')
+      }
       return midiCopy.buffer as ArrayBuffer
     } catch (webmscoreError) {
       console.warn('[MusicXML] webmscore fallback to Verovio due to error:', webmscoreError)

@@ -4,6 +4,7 @@
     <work-title>Au loin dans la steppe</work-title>
   </work>
   <identification>
+    <creator type="composer">Pierrick Houdy</creator>
     <encoding>
       <software>PianoGame</software>
     </encoding>
@@ -171,6 +172,7 @@
         <voice>1</voice>
         <type>quarter</type>
         <notations>
+          <slur type="stop" number="1"/>
           <technical>
             <fingering>1</fingering>
           </technical>
@@ -193,6 +195,7 @@
         <voice>1</voice>
         <type>quarter</type>
         <notations>
+          <slur type="start" number="1"/>
           <technical>
             <fingering>3</fingering>
           </technical>
@@ -449,6 +452,7 @@
         <voice>1</voice>
         <type>quarter</type>
         <notations>
+          <slur type="stop" number="1"/>
           <technical>
             <fingering>1</fingering>
           </technical>
@@ -471,6 +475,7 @@
         <voice>1</voice>
         <type>quarter</type>
         <notations>
+          <slur type="start" number="1"/>
           <technical>
             <fingering>3</fingering>
           </technical>
@@ -522,6 +527,12 @@
       </note>
     </measure>
     <measure number="15">
+      <direction placement="below">
+        <direction-type>
+          <wedge type="diminuendo"/>
+        </direction-type>
+        <offset>1</offset>
+      </direction>
       <note>
         <pitch>
           <step>G</step>
@@ -553,11 +564,6 @@
       </note>
     </measure>
     <measure number="16">
-      <direction placement="below">
-        <direction-type>
-          <wedge type="diminuendo"/>
-        </direction-type>
-      </direction>
       <note>
         <pitch>
           <step>E</step>
@@ -1137,7 +1143,7 @@
           </technical>
         </notations>
       </note>
-      <note>
+      <note print-object="no">
         <rest/>
         <duration>1</duration>
         <voice>1</voice>
@@ -1161,9 +1167,6 @@
         <type>quarter</type>
         <notations>
           <slur type="start" number="1"/>
-          <technical>
-            <fingering>5</fingering>
-          </technical>
         </notations>
       </note>
       <note>
@@ -1176,7 +1179,7 @@
         <type>quarter</type>
         <notations>
           <technical>
-            <fingering>4</fingering>
+            <fingering>5</fingering>
           </technical>
         </notations>
       </note>
@@ -1265,6 +1268,7 @@
         <voice>1</voice>
         <type>quarter</type>
         <notations>
+          <slur type="stop" number="1"/>
           <technical>
             <fingering>1</fingering>
           </technical>
@@ -1287,6 +1291,7 @@
         <voice>1</voice>
         <type>quarter</type>
         <notations>
+          <slur type="start" number="1"/>
           <technical>
             <fingering>3</fingering>
           </technical>
@@ -1537,6 +1542,7 @@
         <tie type="stop"/>
         <voice>1</voice>
         <type>quarter</type>
+        <accidental>sharp</accidental>
         <notations>
           <tied type="stop"/>
         </notations>
@@ -1662,12 +1668,10 @@
           <octave>3</octave>
         </pitch>
         <duration>2</duration>
-        <tie type="start"/>
         <voice>1</voice>
         <type>half</type>
         <accidental>sharp</accidental>
         <notations>
-          <tied type="start"/>
           <technical>
             <fingering>3</fingering>
           </technical>
@@ -1755,6 +1759,7 @@
         <tie type="stop"/>
         <voice>1</voice>
         <type>quarter</type>
+        <accidental>sharp</accidental>
         <notations>
           <tied type="stop"/>
         </notations>
@@ -2223,7 +2228,7 @@
     <measure number="25">
       <note>
         <pitch>
-          <step>E</step>
+          <step>A</step>
           <octave>3</octave>
         </pitch>
         <duration>2</duration>
@@ -2237,7 +2242,7 @@
       </note>
       <note>
         <pitch>
-          <step>E</step>
+          <step>A</step>
           <octave>3</octave>
         </pitch>
         <duration>1</duration>
@@ -2541,9 +2546,9 @@
           <step>C</step>
           <octave>4</octave>
         </pitch>
-        <duration>1</duration>
+        <duration>2</duration>
         <voice>1</voice>
-        <type>quarter</type>
+        <type>half</type>
         <accidental>natural</accidental>
         <notations>
           <technical>
@@ -2556,9 +2561,9 @@
           <step>C</step>
           <octave>4</octave>
         </pitch>
-        <duration>2</duration>
+        <duration>1</duration>
         <voice>1</voice>
-        <type>half</type>
+        <type>quarter</type>
         <notations>
           <technical>
             <fingering>2</fingering>

@@ -563,6 +563,7 @@
         </time-modification>
         <beam number="1">begin</beam>
         <notations>
+          <tuplet type="start" number="1" bracket="no" show-number="none"/>
           <technical>
             <fingering>1</fingering>
           </technical>
@@ -601,6 +602,7 @@
         </time-modification>
         <beam number="1">end</beam>
         <notations>
+          <tuplet type="stop" number="1"/>
           <technical>
             <fingering>1</fingering>
           </technical>
@@ -620,6 +622,7 @@
         </time-modification>
         <beam number="1">begin</beam>
         <notations>
+          <tuplet type="start" number="1" bracket="no" show-number="none"/>
           <technical>
             <fingering>2</fingering>
           </technical>
@@ -658,6 +661,7 @@
         </time-modification>
         <beam number="1">end</beam>
         <notations>
+          <tuplet type="stop" number="1"/>
           <technical>
             <fingering>2</fingering>
           </technical>
@@ -677,6 +681,7 @@
         </time-modification>
         <beam number="1">begin</beam>
         <notations>
+          <tuplet type="start" number="1" bracket="no" show-number="none"/>
           <technical>
             <fingering>1</fingering>
           </technical>
@@ -715,6 +720,7 @@
         </time-modification>
         <beam number="1">end</beam>
         <notations>
+          <tuplet type="stop" number="1"/>
           <technical>
             <fingering>1</fingering>
           </technical>
@@ -734,6 +740,7 @@
         </time-modification>
         <beam number="1">begin</beam>
         <notations>
+          <tuplet type="start" number="1" bracket="no" show-number="none"/>
           <technical>
             <fingering>3</fingering>
           </technical>
@@ -772,6 +779,7 @@
         </time-modification>
         <beam number="1">end</beam>
         <notations>
+          <tuplet type="stop" number="1"/>
           <technical>
             <fingering>3</fingering>
           </technical>
@@ -1310,6 +1318,7 @@
         </time-modification>
         <beam number="1">begin</beam>
         <notations>
+          <tuplet type="start" number="1" bracket="no" show-number="none"/>
           <technical>
             <fingering>1</fingering>
           </technical>
@@ -1348,6 +1357,7 @@
         </time-modification>
         <beam number="1">end</beam>
         <notations>
+          <tuplet type="stop" number="1"/>
           <technical>
             <fingering>1</fingering>
           </technical>
@@ -1367,6 +1377,7 @@
         </time-modification>
         <beam number="1">begin</beam>
         <notations>
+          <tuplet type="start" number="1" bracket="no" show-number="none"/>
           <technical>
             <fingering>4</fingering>
           </technical>
@@ -1405,6 +1416,7 @@
         </time-modification>
         <beam number="1">end</beam>
         <notations>
+          <tuplet type="stop" number="1"/>
           <technical>
             <fingering>4</fingering>
           </technical>
@@ -1424,6 +1436,7 @@
         </time-modification>
         <beam number="1">begin</beam>
         <notations>
+          <tuplet type="start" number="1" bracket="no" show-number="none"/>
           <technical>
             <fingering>1</fingering>
           </technical>
@@ -1462,6 +1475,7 @@
         </time-modification>
         <beam number="1">end</beam>
         <notations>
+          <tuplet type="stop" number="1"/>
           <technical>
             <fingering>1</fingering>
           </technical>
@@ -1481,6 +1495,7 @@
         </time-modification>
         <beam number="1">begin</beam>
         <notations>
+          <tuplet type="start" number="1" bracket="no" show-number="none"/>
           <technical>
             <fingering>2</fingering>
           </technical>
@@ -1519,6 +1534,7 @@
         </time-modification>
         <beam number="1">end</beam>
         <notations>
+          <tuplet type="stop" number="1"/>
           <technical>
             <fingering>2</fingering>
           </technical>

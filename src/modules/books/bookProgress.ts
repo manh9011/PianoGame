@@ -61,8 +61,8 @@ function handScore(value: unknown): number {
 
 function handResults(scores: Partial<BookHandScores>, soloHand?: 'left' | 'right') {
   const both = soloHand ? 0 : handScore(scores.both)
-  const left = soloHand === 'left' ? handScore(scores.left) : Math.max(both, handScore(scores.left))
-  const right = soloHand === 'right' ? handScore(scores.right) : Math.max(both, handScore(scores.right))
+  const left = soloHand === 'right' ? 0 : Math.max(both, handScore(scores.left))
+  const right = soloHand === 'left' ? 0 : Math.max(both, handScore(scores.right))
   const bestScore = soloHand ? handScore(scores[soloHand]) : (Math.round(left * 10) + Math.round(right * 10) + Math.round(both * 10)) / 30
   return { bestByHand: { left, right, both }, bestScore, passed: bestScore >= DEFAULT_BOOK_PASS_SCORE, soloHand }
 }

@@ -757,7 +757,10 @@
     },
     "p67-octaves-liees-1": {
       "title": "Octaves liées — Exercice du pouce et Ex. 1",
-      "summary": "Préparation au glissement du pouce et Ex. 1 (5e/4e tenus, pouce staccato)."
+      "summary": "Préparation au glissement du pouce et Ex. 1 (5e/4e tenus, pouce staccato).",
+      "practiceTips": [
+        "Dans les gammes en octaves, faites glisser légèrement le poignet de côté d’une octave à l’autre pour lier les sons autant que possible. Portez le poids de la main vers le côté des 4e et 5e doigts ; gardez le pouce léger et souple."
+      ]
     },
     "p67-octaves-liees-2": {
       "title": "Octaves liées — Ex. 2 (Modéré)",
@@ -892,7 +895,7 @@
       "theoryBlocks": [
         {
           "kind": "paragraph",
-          "text": "Lorsqu’un écartement ou un rapprochement est difficile, travaillez chaque main séparément. Égalisez l’attaque pour obtenir un son régulier."
+          "text": "Lorsqu’un écartement ou un rapprochement est difficile, travaillez chaque main séparément. Veillez à ce que chaque doigt attaque la touche de façon bien uniforme : vous obtiendrez ainsi l’égalité du jeu et du son."
         }
       ]
     },
@@ -1137,7 +1140,10 @@
     },
     "p69-deplacements-accords": {
       "title": "Déplacements des accords",
-      "summary": "Regroupez les notes par deux et gardez le poignet souple lors des déplacements de la main."
+      "summary": "Regroupez les notes par deux et gardez le poignet souple lors des déplacements de la main.",
+      "practiceTips": [
+        "Pour les déplacements rapides, combinez le mouvement vertical de l’avant-bras avec un mouvement du poignet uniquement latéral, dans le sens du déplacement."
+      ]
     },
     "p70-accords-grandes-mains": {
       "title": "Accords pour grandes mains",
@@ -1704,6 +1710,33 @@
       "practiceTips": [
         "Jouer lentement et régulièrement, avec les doigts 2–3 ou 3–4 pour le motif mobile."
       ]
+    },
+    "p03-tenues-main-gauche": {
+      "title": "Notes tenues — Main gauche",
+      "summary": "Tenir le do central avec le pouce tout en jouant deux fois chaque motif répété.",
+      "practiceTips": [
+        "Jouer lentement et régulièrement, avec les doigts 2–3 ou 3–4 pour le motif mobile."
+      ]
+    },
+    "p04-tenues-cinq-doigts": {
+      "title": "2. Tenir quatre notes",
+      "summary": "Gardez quatre touches enfoncées et répétez une note avec le doigt restant. Changez de doigt mobile toutes les deux mesures.",
+      "practiceTips": [
+        "Mi4, fa♯4, sol♯4, la♯4, si4 : main droite 1–2–3–4–5, main gauche 5–4–3–2–1.",
+        "En mode deux mains, jouez le premier passage de la main droite, puis le second de la main gauche."
+      ]
+    },
+    "p43-formules-2-octaves-variantes": {
+      "title": "Formule de gamme 2 — Variantes rythmiques",
+      "summary": "Appliquez les deux formules rythmiques imprimées à la page 43 au début de la gamme de do majeur sur deux octaves ; main gauche une octave plus bas. Arrêtez à « etc. »."
+    },
+    "p43-formules-3-octaves-variantes": {
+      "title": "Formule de gamme 3 — Variantes rythmiques",
+      "summary": "Appliquez les deux formules rythmiques imprimées à la page 43 au début de cette gamme. Gardez la main gauche une octave plus bas et arrêtez à « etc. »."
+    },
+    "p43-formules-4-octaves-variantes": {
+      "title": "Formule de gamme 4 — Variantes rythmiques",
+      "summary": "Appliquez les deux formules rythmiques imprimées à la page 43 au début de cette gamme. Gardez la main gauche une octave plus bas et arrêtez à « etc. »."
     }
   },
   "scoreText": {

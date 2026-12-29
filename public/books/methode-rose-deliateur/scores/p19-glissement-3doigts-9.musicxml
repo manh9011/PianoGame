@@ -398,6 +398,7 @@
         </time-modification>
         <beam number="1">begin</beam>
         <notations>
+          <tuplet type="start" number="1" bracket="no" show-number="none"/>
           <technical>
             <fingering>1</fingering>
           </technical>
@@ -431,6 +432,9 @@
           <normal-notes>2</normal-notes>
         </time-modification>
         <beam number="1">end</beam>
+      <notations>
+          <tuplet type="stop" number="1"/>
+        </notations>
       </note>
       <note>
         <pitch>
@@ -446,6 +450,7 @@
         </time-modification>
         <beam number="1">begin</beam>
         <notations>
+          <tuplet type="start" number="1" bracket="no" show-number="none"/>
           <technical>
             <fingering>1</fingering>
           </technical>
@@ -479,6 +484,9 @@
           <normal-notes>2</normal-notes>
         </time-modification>
         <beam number="1">end</beam>
+      <notations>
+          <tuplet type="stop" number="1"/>
+        </notations>
       </note>
       <note>
         <pitch>
@@ -494,6 +502,7 @@
         </time-modification>
         <beam number="1">begin</beam>
         <notations>
+          <tuplet type="start" number="1" bracket="no" show-number="none"/>
           <technical>
             <fingering>1</fingering>
           </technical>
@@ -527,6 +536,9 @@
           <normal-notes>2</normal-notes>
         </time-modification>
         <beam number="1">end</beam>
+      <notations>
+          <tuplet type="stop" number="1"/>
+        </notations>
       </note>
     </measure>
     <measure number="4">
@@ -544,6 +556,7 @@
         </time-modification>
         <beam number="1">begin</beam>
         <notations>
+          <tuplet type="start" number="1" bracket="no" show-number="none"/>
           <technical>
             <fingering>1</fingering>
           </technical>
@@ -577,6 +590,9 @@
           <normal-notes>2</normal-notes>
         </time-modification>
         <beam number="1">end</beam>
+      <notations>
+          <tuplet type="stop" number="1"/>
+        </notations>
       </note>
       <note>
         <pitch>
@@ -591,6 +607,9 @@
           <normal-notes>2</normal-notes>
         </time-modification>
         <beam number="1">begin</beam>
+      <notations>
+          <tuplet type="start" number="1" bracket="no" show-number="none"/>
+        </notations>
       </note>
       <note>
         <pitch>
@@ -620,6 +639,9 @@
           <normal-notes>2</normal-notes>
         </time-modification>
         <beam number="1">end</beam>
+      <notations>
+          <tuplet type="stop" number="1"/>
+        </notations>
       </note>
       <note>
         <pitch>
@@ -635,6 +657,7 @@
         </time-modification>
         <beam number="1">begin</beam>
         <notations>
+          <tuplet type="start" number="1" bracket="no" show-number="none"/>
           <technical>
             <fingering>1</fingering>
           </technical>
@@ -668,6 +691,9 @@
           <normal-notes>2</normal-notes>
         </time-modification>
         <beam number="1">end</beam>
+      <notations>
+          <tuplet type="stop" number="1"/>
+        </notations>
       </note>
     </measure>
     <measure number="5">
@@ -685,6 +711,7 @@
         </time-modification>
         <beam number="1">begin</beam>
         <notations>
+          <tuplet type="start" number="1" bracket="no" show-number="none"/>
           <technical>
             <fingering>1</fingering>
           </technical>
@@ -719,6 +746,9 @@
           <normal-notes>2</normal-notes>
         </time-modification>
         <beam number="1">end</beam>
+      <notations>
+          <tuplet type="stop" number="1"/>
+        </notations>
       </note>
       <note>
         <pitch>
@@ -734,6 +764,7 @@
         </time-modification>
         <beam number="1">begin</beam>
         <notations>
+          <tuplet type="start" number="1" bracket="no" show-number="none"/>
           <technical>
             <fingering>1</fingering>
           </technical>
@@ -768,6 +799,9 @@
           <normal-notes>2</normal-notes>
         </time-modification>
         <beam number="1">end</beam>
+      <notations>
+          <tuplet type="stop" number="1"/>
+        </notations>
       </note>
       <note>
         <pitch>
@@ -783,6 +817,7 @@
         </time-modification>
         <beam number="1">begin</beam>
         <notations>
+          <tuplet type="start" number="1" bracket="no" show-number="none"/>
           <technical>
             <fingering>1</fingering>
           </technical>
@@ -817,6 +852,9 @@
           <normal-notes>2</normal-notes>
         </time-modification>
         <beam number="1">end</beam>
+      <notations>
+          <tuplet type="stop" number="1"/>
+        </notations>
       </note>
     </measure>
     <measure number="6">
@@ -834,6 +872,7 @@
         </time-modification>
         <beam number="1">begin</beam>
         <notations>
+          <tuplet type="start" number="1" bracket="no" show-number="none"/>
           <technical>
             <fingering>1</fingering>
           </technical>
@@ -868,6 +907,9 @@
           <normal-notes>2</normal-notes>
         </time-modification>
         <beam number="1">end</beam>
+      <notations>
+          <tuplet type="stop" number="1"/>
+        </notations>
       </note>
       <note>
         <pitch>
@@ -882,6 +924,9 @@
           <normal-notes>2</normal-notes>
         </time-modification>
         <beam number="1">begin</beam>
+      <notations>
+          <tuplet type="start" number="1" bracket="no" show-number="none"/>
+        </notations>
       </note>
       <note>
         <pitch>
@@ -912,6 +957,9 @@
           <normal-notes>2</normal-notes>
         </time-modification>
         <beam number="1">end</beam>
+      <notations>
+          <tuplet type="stop" number="1"/>
+        </notations>
       </note>
       <note>
         <pitch>
@@ -927,6 +975,7 @@
         </time-modification>
         <beam number="1">begin</beam>
         <notations>
+          <tuplet type="start" number="1" bracket="no" show-number="none"/>
           <technical>
             <fingering>1</fingering>
           </technical>
@@ -961,6 +1010,9 @@
           <normal-notes>2</normal-notes>
         </time-modification>
         <beam number="1">end</beam>
+      <notations>
+          <tuplet type="stop" number="1"/>
+        </notations>
       </note>
     </measure>
     <measure number="7">
@@ -1363,6 +1415,7 @@
         </time-modification>
         <beam number="1">begin</beam>
         <notations>
+          <tuplet type="start" number="1" bracket="no" show-number="none"/>
           <technical>
             <fingering>1</fingering>
           </technical>
@@ -1396,6 +1449,9 @@
           <normal-notes>2</normal-notes>
         </time-modification>
         <beam number="1">end</beam>
+      <notations>
+          <tuplet type="stop" number="1"/>
+        </notations>
       </note>
       <note>
         <pitch>
@@ -1411,6 +1467,7 @@
         </time-modification>
         <beam number="1">begin</beam>
         <notations>
+          <tuplet type="start" number="1" bracket="no" show-number="none"/>
           <technical>
             <fingering>1</fingering>
           </technical>
@@ -1444,6 +1501,9 @@
           <normal-notes>2</normal-notes>
         </time-modification>
         <beam number="1">end</beam>
+      <notations>
+          <tuplet type="stop" number="1"/>
+        </notations>
       </note>
       <note>
         <pitch>
@@ -1459,6 +1519,7 @@
         </time-modification>
         <beam number="1">begin</beam>
         <notations>
+          <tuplet type="start" number="1" bracket="no" show-number="none"/>
           <technical>
             <fingering>1</fingering>
           </technical>
@@ -1492,6 +1553,9 @@
           <normal-notes>2</normal-notes>
         </time-modification>
         <beam number="1">end</beam>
+      <notations>
+          <tuplet type="stop" number="1"/>
+        </notations>
       </note>
     </measure>
     <measure number="4">
@@ -1509,6 +1573,7 @@
         </time-modification>
         <beam number="1">begin</beam>
         <notations>
+          <tuplet type="start" number="1" bracket="no" show-number="none"/>
           <technical>
             <fingering>1</fingering>
           </technical>
@@ -1542,6 +1607,9 @@
           <normal-notes>2</normal-notes>
         </time-modification>
         <beam number="1">end</beam>
+      <notations>
+          <tuplet type="stop" number="1"/>
+        </notations>
       </note>
       <note>
         <pitch>
@@ -1556,6 +1624,9 @@
           <normal-notes>2</normal-notes>
         </time-modification>
         <beam number="1">begin</beam>
+      <notations>
+          <tuplet type="start" number="1" bracket="no" show-number="none"/>
+        </notations>
       </note>
       <note>
         <pitch>
@@ -1585,6 +1656,9 @@
           <normal-notes>2</normal-notes>
         </time-modification>
         <beam number="1">end</beam>
+      <notations>
+          <tuplet type="stop" number="1"/>
+        </notations>
       </note>
       <note>
         <pitch>
@@ -1600,6 +1674,7 @@
         </time-modification>
         <beam number="1">begin</beam>
         <notations>
+          <tuplet type="start" number="1" bracket="no" show-number="none"/>
           <technical>
             <fingering>1</fingering>
           </technical>
@@ -1633,6 +1708,9 @@
           <normal-notes>2</normal-notes>
         </time-modification>
         <beam number="1">end</beam>
+      <notations>
+          <tuplet type="stop" number="1"/>
+        </notations>
       </note>
     </measure>
     <measure number="5">
@@ -1650,6 +1728,7 @@
         </time-modification>
         <beam number="1">begin</beam>
         <notations>
+          <tuplet type="start" number="1" bracket="no" show-number="none"/>
           <technical>
             <fingering>1</fingering>
           </technical>
@@ -1684,6 +1763,9 @@
           <normal-notes>2</normal-notes>
         </time-modification>
         <beam number="1">end</beam>
+      <notations>
+          <tuplet type="stop" number="1"/>
+        </notations>
       </note>
       <note>
         <pitch>
@@ -1699,6 +1781,7 @@
         </time-modification>
         <beam number="1">begin</beam>
         <notations>
+          <tuplet type="start" number="1" bracket="no" show-number="none"/>
           <technical>
             <fingering>1</fingering>
           </technical>
@@ -1733,6 +1816,9 @@
           <normal-notes>2</normal-notes>
         </time-modification>
         <beam number="1">end</beam>
+      <notations>
+          <tuplet type="stop" number="1"/>
+        </notations>
       </note>
       <note>
         <pitch>
@@ -1748,6 +1834,7 @@
         </time-modification>
         <beam number="1">begin</beam>
         <notations>
+          <tuplet type="start" number="1" bracket="no" show-number="none"/>
           <technical>
             <fingering>1</fingering>
           </technical>
@@ -1782,6 +1869,9 @@
           <normal-notes>2</normal-notes>
         </time-modification>
         <beam number="1">end</beam>
+      <notations>
+          <tuplet type="stop" number="1"/>
+        </notations>
       </note>
     </measure>
     <measure number="6">
@@ -1799,6 +1889,7 @@
         </time-modification>
         <beam number="1">begin</beam>
         <notations>
+          <tuplet type="start" number="1" bracket="no" show-number="none"/>
           <technical>
             <fingering>1</fingering>
           </technical>
@@ -1833,6 +1924,9 @@
           <normal-notes>2</normal-notes>
         </time-modification>
         <beam number="1">end</beam>
+      <notations>
+          <tuplet type="stop" number="1"/>
+        </notations>
       </note>
       <note>
         <pitch>
@@ -1847,6 +1941,9 @@
           <normal-notes>2</normal-notes>
         </time-modification>
         <beam number="1">begin</beam>
+      <notations>
+          <tuplet type="start" number="1" bracket="no" show-number="none"/>
+        </notations>
       </note>
       <note>
         <pitch>
@@ -1877,6 +1974,9 @@
           <normal-notes>2</normal-notes>
         </time-modification>
         <beam number="1">end</beam>
+      <notations>
+          <tuplet type="stop" number="1"/>
+        </notations>
       </note>
       <note>
         <pitch>
@@ -1892,6 +1992,7 @@
         </time-modification>
         <beam number="1">begin</beam>
         <notations>
+          <tuplet type="start" number="1" bracket="no" show-number="none"/>
           <technical>
             <fingering>1</fingering>
           </technical>
@@ -1926,6 +2027,9 @@
           <normal-notes>2</normal-notes>
         </time-modification>
         <beam number="1">end</beam>
+      <notations>
+          <tuplet type="stop" number="1"/>
+        </notations>
       </note>
     </measure>
     <measure number="7">

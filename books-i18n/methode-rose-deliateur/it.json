@@ -757,7 +757,10 @@
     },
     "p67-octaves-liees-1": {
       "title": "Ottave legate — Pollice ed Es. 1",
-      "summary": "Preparazione del pollice ed Es. 1 con 5°/4° dito tenuti."
+      "summary": "Preparazione del pollice ed Es. 1 con 5°/4° dito tenuti.",
+      "practiceTips": [
+        "Nelle scale per ottave, sposta appena il polso lateralmente tra un’ottava e l’altra per legare il più possibile le note. Porta il peso della mano verso il lato delle dita 4 e 5; mantieni il pollice leggero e flessibile."
+      ]
     },
     "p67-octaves-liees-2": {
       "title": "Ottave legate — Es. 2 (Modéré)",
@@ -892,7 +895,7 @@
       "theoryBlocks": [
         {
           "kind": "paragraph",
-          "text": "Se un’estensione o un avvicinamento è difficile, esercita separatamente ciascuna mano. Rendi uniforme l’attacco per ottenere un suono regolare."
+          "text": "Quando è difficile allargare o avvicinare le dita, esercita ogni mano separatamente. Cura l’uniformità dell’attacco di ciascun dito, così il suono e l’esecuzione saranno regolari."
         }
       ]
     },
@@ -1137,7 +1140,10 @@
     },
     "p69-deplacements-accords": {
       "title": "Spostamenti degli accordi",
-      "summary": "Raggruppa le note a coppie e mantieni il polso morbido quando la mano cambia posizione."
+      "summary": "Raggruppa le note a coppie e mantieni il polso morbido quando la mano cambia posizione.",
+      "practiceTips": [
+        "Nei rapidi cambi di posizione, combina il movimento verticale dell’avambraccio con un movimento del polso esclusivamente laterale, nella direzione dello spostamento."
+      ]
     },
     "p70-accords-grandes-mains": {
       "title": "Accordi per mani grandi",
@@ -1704,6 +1710,33 @@
       "practiceTips": [
         "Suona lentamente e con regolarità; usa le dita 2–3 o 3–4 per lo schema mobile."
       ]
+    },
+    "p03-tenues-main-gauche": {
+      "title": "Note tenute — Mano sinistra",
+      "summary": "Tieni il do centrale con il pollice mentre suoni due volte ogni schema ripetuto.",
+      "practiceTips": [
+        "Suona lentamente e con regolarità; usa le dita 2–3 o 3–4 per lo schema mobile."
+      ]
+    },
+    "p04-tenues-cinq-doigts": {
+      "title": "2. Tenere quattro note",
+      "summary": "Tieni premuti quattro tasti e ripeti una nota con il dito restante. Cambia il dito che si muove ogni due battute.",
+      "practiceTips": [
+        "Mi4, Fa♯4, Sol♯4, La♯4, Si4: mano destra 1–2–3–4–5, mano sinistra 5–4–3–2–1.",
+        "Nella modalità a due mani, suona il primo passaggio con la destra e il secondo con la sinistra."
+      ]
+    },
+    "p43-formules-2-octaves-variantes": {
+      "title": "Formula di scala 2 — Varianti ritmiche",
+      "summary": "Applica i due schemi ritmici stampati a pagina 43 all’inizio della scala di Do maggiore su due ottave; mano sinistra un’ottava sotto. Fermati a «etc.»."
+    },
+    "p43-formules-3-octaves-variantes": {
+      "title": "Formula di scala 3 — Varianti ritmiche",
+      "summary": "Applica i due schemi ritmici stampati a pagina 43 all’inizio di questa scala. Tieni la mano sinistra un’ottava più in basso e fermati a «etc.»."
+    },
+    "p43-formules-4-octaves-variantes": {
+      "title": "Formula di scala 4 — Varianti ritmiche",
+      "summary": "Applica i due schemi ritmici stampati a pagina 43 all’inizio di questa scala. Tieni la mano sinistra un’ottava più in basso e fermati a «etc.»."
     }
   },
   "scoreText": {

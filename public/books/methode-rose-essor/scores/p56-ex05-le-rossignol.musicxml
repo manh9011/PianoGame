@@ -146,16 +146,14 @@
       </note>
       <note>
         <pitch>
-          <step>C</step>
-          <alter>1</alter>
-          <octave>6</octave>
+          <step>A</step>
+          <octave>5</octave>
         </pitch>
         <duration>2</duration>
-        <tie type="start"/>
         <voice>1</voice>
         <type>16th</type>
         <notations>
-          <tied type="start"/>
+          <slur type="start" number="1"/>
         </notations>
       </note>
     </measure>
@@ -169,6 +167,9 @@
         <duration>8</duration>
         <voice>1</voice>
         <type>quarter</type>
+        <notations>
+          <slur type="stop" number="1"/>
+        </notations>
       </note>
       <note>
         <rest/>
@@ -647,16 +648,14 @@
       </note>
       <note>
         <pitch>
-          <step>C</step>
-          <alter>1</alter>
-          <octave>5</octave>
+          <step>A</step>
+          <octave>4</octave>
         </pitch>
         <duration>2</duration>
-        <tie type="start"/>
         <voice>1</voice>
         <type>16th</type>
         <notations>
-          <tied type="start"/>
+          <slur type="start" number="1"/>
         </notations>
       </note>
     </measure>
@@ -670,6 +669,9 @@
         <duration>8</duration>
         <voice>1</voice>
         <type>quarter</type>
+        <notations>
+          <slur type="stop" number="1"/>
+        </notations>
       </note>
       <note>
         <rest/>

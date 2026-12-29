@@ -836,6 +836,26 @@
       "practiceTips": [
         "Zagraj także małe nuty. Przytrzymaj końcową półnutę przez dwa uderzenia."
       ]
+    },
+    "p52-ex07-variantes": {
+      "title": "7 — Wariacja rytmiczna 6/8",
+      "summary": "Graj obiema rękami w odstępie oktawy według wzoru w kluczu basowym. Powtórz takty 9 i 10, a potem zakończ na A."
+    },
+    "p52-ex08-variantes": {
+      "title": "8 — Trzy wzory legato i staccato",
+      "summary": "Zagraj te same osiem nut obiema rękami w odstępie oktawy. W każdym wzorze zmień miejsca łuków i staccato."
+    },
+    "p28-ex04-variantes": {
+      "title": "4 — Dwie wariacje rytmiczne",
+      "summary": "Graj obiema rękami w odstępie oktawy. Akcentuj nuty oznaczone > we wzorach 4/4 i 3/4. Zatrzymaj się przy wielokropku każdego wzoru."
+    },
+    "p44-ex07-variante": {
+      "title": "7 — Es-dur — Wariant",
+      "summary": "Drukowany wariant rytmiczny w metrum 4/4 na stronie 44; obie ręce grają tę samą linię w odstępie oktawy."
+    },
+    "p44-ex08-variantes": {
+      "title": "8 — c-moll — Warianty A–F",
+      "summary": "Ćwicz legato i staccato w A–C, a następnie przejdź do 3/4 i zmień rozmieszczenie akcentów w D–F."
     }
   },
   "scoreText": {

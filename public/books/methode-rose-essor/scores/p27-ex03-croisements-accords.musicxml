@@ -1569,8 +1569,8 @@
     <measure number="8">
       <note>
         <pitch>
-          <step>C</step>
-          <octave>3</octave>
+          <step>G</step>
+          <octave>2</octave>
         </pitch>
         <duration>1</duration>
         <voice>1</voice>
@@ -1590,7 +1590,7 @@
       </attributes>
       <note>
         <pitch>
-          <step>C</step>
+          <step>G</step>
           <octave>5</octave>
         </pitch>
         <duration>1</duration>

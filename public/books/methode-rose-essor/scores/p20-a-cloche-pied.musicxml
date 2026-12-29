@@ -836,16 +836,6 @@
         <voice>1</voice>
         <type>whole</type>
       </note>
-      <note>
-        <chord/>
-        <pitch>
-          <step>G</step>
-          <octave>3</octave>
-        </pitch>
-        <duration>4</duration>
-        <voice>1</voice>
-        <type>whole</type>
-      </note>
       <barline location="right">
         <bar-style>light-heavy</bar-style>
       </barline>

@@ -1233,6 +1233,7 @@
         </time-modification>
         <beam number="1">begin</beam>
         <notations>
+          <tuplet type="start" number="1" bracket="no" show-number="none"/>
           <articulations>
             <staccato/>
           </articulations>
@@ -1315,6 +1316,7 @@
         </time-modification>
         <beam number="1">end</beam>
         <notations>
+          <tuplet type="stop" number="1"/>
           <articulations>
             <staccato/>
           </articulations>
@@ -1356,6 +1358,7 @@
         </time-modification>
         <beam number="1">begin</beam>
         <notations>
+          <tuplet type="start" number="1" bracket="no" show-number="none"/>
           <articulations>
             <staccato/>
           </articulations>
@@ -1422,6 +1425,7 @@
         </time-modification>
         <beam number="1">end</beam>
         <notations>
+          <tuplet type="stop" number="1"/>
           <articulations>
             <staccato/>
           </articulations>
@@ -1455,6 +1459,7 @@
         </time-modification>
         <beam number="1">begin</beam>
         <notations>
+          <tuplet type="start" number="1" bracket="no" show-number="none"/>
           <articulations>
             <staccato/>
           </articulations>
@@ -1521,6 +1526,7 @@
         </time-modification>
         <beam number="1">end</beam>
         <notations>
+          <tuplet type="stop" number="1"/>
           <articulations>
             <staccato/>
           </articulations>
@@ -1554,6 +1560,7 @@
         </time-modification>
         <beam number="1">begin</beam>
         <notations>
+          <tuplet type="start" number="1" bracket="no" show-number="none"/>
           <articulations>
             <staccato/>
           </articulations>
@@ -1620,6 +1627,7 @@
         </time-modification>
         <beam number="1">end</beam>
         <notations>
+          <tuplet type="stop" number="1"/>
           <articulations>
             <staccato/>
           </articulations>
@@ -1655,6 +1663,7 @@
         </time-modification>
         <beam number="1">begin</beam>
         <notations>
+          <tuplet type="start" number="1" bracket="no" show-number="none"/>
           <articulations>
             <staccato/>
           </articulations>
@@ -1721,6 +1730,7 @@
         </time-modification>
         <beam number="1">end</beam>
         <notations>
+          <tuplet type="stop" number="1"/>
           <articulations>
             <staccato/>
           </articulations>
@@ -1754,6 +1764,7 @@
         </time-modification>
         <beam number="1">begin</beam>
         <notations>
+          <tuplet type="start" number="1" bracket="no" show-number="none"/>
           <articulations>
             <staccato/>
           </articulations>
@@ -1820,6 +1831,7 @@
         </time-modification>
         <beam number="1">end</beam>
         <notations>
+          <tuplet type="stop" number="1"/>
           <articulations>
             <staccato/>
           </articulations>
@@ -1853,6 +1865,7 @@
         </time-modification>
         <beam number="1">begin</beam>
         <notations>
+          <tuplet type="start" number="1" bracket="no" show-number="none"/>
           <articulations>
             <staccato/>
           </articulations>
@@ -1919,6 +1932,7 @@
         </time-modification>
         <beam number="1">end</beam>
         <notations>
+          <tuplet type="stop" number="1"/>
           <articulations>
             <staccato/>
           </articulations>
@@ -1952,6 +1966,7 @@
         </time-modification>
         <beam number="1">begin</beam>
         <notations>
+          <tuplet type="start" number="1" bracket="no" show-number="none"/>
           <articulations>
             <staccato/>
           </articulations>
@@ -2018,6 +2033,7 @@
         </time-modification>
         <beam number="1">end</beam>
         <notations>
+          <tuplet type="stop" number="1"/>
           <articulations>
             <staccato/>
           </articulations>
@@ -2053,6 +2069,7 @@
         </time-modification>
         <beam number="1">begin</beam>
         <notations>
+          <tuplet type="start" number="1" bracket="no" show-number="none"/>
           <articulations>
             <staccato/>
           </articulations>
@@ -2119,6 +2136,7 @@
         </time-modification>
         <beam number="1">end</beam>
         <notations>
+          <tuplet type="stop" number="1"/>
           <articulations>
             <staccato/>
           </articulations>
@@ -2152,6 +2170,7 @@
         </time-modification>
         <beam number="1">begin</beam>
         <notations>
+          <tuplet type="start" number="1" bracket="no" show-number="none"/>
           <articulations>
             <staccato/>
           </articulations>
@@ -2218,6 +2237,7 @@
         </time-modification>
         <beam number="1">end</beam>
         <notations>
+          <tuplet type="stop" number="1"/>
           <articulations>
             <staccato/>
           </articulations>
@@ -2251,6 +2271,7 @@
         </time-modification>
         <beam number="1">begin</beam>
         <notations>
+          <tuplet type="start" number="1" bracket="no" show-number="none"/>
           <articulations>
             <staccato/>
           </articulations>
@@ -2317,6 +2338,7 @@
         </time-modification>
         <beam number="1">end</beam>
         <notations>
+          <tuplet type="stop" number="1"/>
           <articulations>
             <staccato/>
           </articulations>
@@ -2350,6 +2372,7 @@
         </time-modification>
         <beam number="1">begin</beam>
         <notations>
+          <tuplet type="start" number="1" bracket="no" show-number="none"/>
           <articulations>
             <staccato/>
           </articulations>
@@ -2416,6 +2439,7 @@
         </time-modification>
         <beam number="1">end</beam>
         <notations>
+          <tuplet type="stop" number="1"/>
           <articulations>
             <staccato/>
           </articulations>
@@ -2451,6 +2475,7 @@
         </time-modification>
         <beam number="1">begin</beam>
         <notations>
+          <tuplet type="start" number="1" bracket="no" show-number="none"/>
           <articulations>
             <staccato/>
           </articulations>
@@ -2517,6 +2542,7 @@
         </time-modification>
         <beam number="1">end</beam>
         <notations>
+          <tuplet type="stop" number="1"/>
           <articulations>
             <staccato/>
           </articulations>
@@ -2550,6 +2576,7 @@
         </time-modification>
         <beam number="1">begin</beam>
         <notations>
+          <tuplet type="start" number="1" bracket="no" show-number="none"/>
           <articulations>
             <staccato/>
           </articulations>
@@ -2616,6 +2643,7 @@
         </time-modification>
         <beam number="1">end</beam>
         <notations>
+          <tuplet type="stop" number="1"/>
           <articulations>
             <staccato/>
           </articulations>
@@ -2649,6 +2677,7 @@
         </time-modification>
         <beam number="1">begin</beam>
         <notations>
+          <tuplet type="start" number="1" bracket="no" show-number="none"/>
           <articulations>
             <staccato/>
           </articulations>
@@ -2715,6 +2744,7 @@
         </time-modification>
         <beam number="1">end</beam>
         <notations>
+          <tuplet type="stop" number="1"/>
           <articulations>
             <staccato/>
           </articulations>
@@ -2748,6 +2778,7 @@
         </time-modification>
         <beam number="1">begin</beam>
         <notations>
+          <tuplet type="start" number="1" bracket="no" show-number="none"/>
           <articulations>
             <staccato/>
           </articulations>
@@ -2814,6 +2845,7 @@
         </time-modification>
         <beam number="1">end</beam>
         <notations>
+          <tuplet type="stop" number="1"/>
           <articulations>
             <staccato/>
           </articulations>
@@ -4536,6 +4568,7 @@
         </time-modification>
         <beam number="1">begin</beam>
         <notations>
+          <tuplet type="start" number="1" bracket="no" show-number="none"/>
           <articulations>
             <staccato/>
           </articulations>
@@ -4618,6 +4651,7 @@
         </time-modification>
         <beam number="1">end</beam>
         <notations>
+          <tuplet type="stop" number="1"/>
           <articulations>
             <staccato/>
           </articulations>
@@ -4659,6 +4693,7 @@
         </time-modification>
         <beam number="1">begin</beam>
         <notations>
+          <tuplet type="start" number="1" bracket="no" show-number="none"/>
           <articulations>
             <staccato/>
           </articulations>
@@ -4725,6 +4760,7 @@
         </time-modification>
         <beam number="1">end</beam>
         <notations>
+          <tuplet type="stop" number="1"/>
           <articulations>
             <staccato/>
           </articulations>
@@ -4758,6 +4794,7 @@
         </time-modification>
         <beam number="1">begin</beam>
         <notations>
+          <tuplet type="start" number="1" bracket="no" show-number="none"/>
           <articulations>
             <staccato/>
           </articulations>
@@ -4824,6 +4861,7 @@
         </time-modification>
         <beam number="1">end</beam>
         <notations>
+          <tuplet type="stop" number="1"/>
           <articulations>
             <staccato/>
           </articulations>
@@ -4857,6 +4895,7 @@
         </time-modification>
         <beam number="1">begin</beam>
         <notations>
+          <tuplet type="start" number="1" bracket="no" show-number="none"/>
           <articulations>
             <staccato/>
           </articulations>
@@ -4923,6 +4962,7 @@
         </time-modification>
         <beam number="1">end</beam>
         <notations>
+          <tuplet type="stop" number="1"/>
           <articulations>
             <staccato/>
           </articulations>
@@ -4958,6 +4998,7 @@
         </time-modification>
         <beam number="1">begin</beam>
         <notations>
+          <tuplet type="start" number="1" bracket="no" show-number="none"/>
           <articulations>
             <staccato/>
           </articulations>
@@ -5024,6 +5065,7 @@
         </time-modification>
         <beam number="1">end</beam>
         <notations>
+          <tuplet type="stop" number="1"/>
           <articulations>
             <staccato/>
           </articulations>
@@ -5057,6 +5099,7 @@
         </time-modification>
         <beam number="1">begin</beam>
         <notations>
+          <tuplet type="start" number="1" bracket="no" show-number="none"/>
           <articulations>
             <staccato/>
           </articulations>
@@ -5123,6 +5166,7 @@
         </time-modification>
         <beam number="1">end</beam>
         <notations>
+          <tuplet type="stop" number="1"/>
           <articulations>
             <staccato/>
           </articulations>
@@ -5156,6 +5200,7 @@
         </time-modification>
         <beam number="1">begin</beam>
         <notations>
+          <tuplet type="start" number="1" bracket="no" show-number="none"/>
           <articulations>
             <staccato/>
           </articulations>
@@ -5222,6 +5267,7 @@
         </time-modification>
         <beam number="1">end</beam>
         <notations>
+          <tuplet type="stop" number="1"/>
           <articulations>
             <staccato/>
           </articulations>
@@ -5255,6 +5301,7 @@
         </time-modification>
         <beam number="1">begin</beam>
         <notations>
+          <tuplet type="start" number="1" bracket="no" show-number="none"/>
           <articulations>
             <staccato/>
           </articulations>
@@ -5321,6 +5368,7 @@
         </time-modification>
         <beam number="1">end</beam>
         <notations>
+          <tuplet type="stop" number="1"/>
           <articulations>
             <staccato/>
           </articulations>
@@ -5356,6 +5404,7 @@
         </time-modification>
         <beam number="1">begin</beam>
         <notations>
+          <tuplet type="start" number="1" bracket="no" show-number="none"/>
           <articulations>
             <staccato/>
           </articulations>
@@ -5422,6 +5471,7 @@
         </time-modification>
         <beam number="1">end</beam>
         <notations>
+          <tuplet type="stop" number="1"/>
           <articulations>
             <staccato/>
           </articulations>
@@ -5455,6 +5505,7 @@
         </time-modification>
         <beam number="1">begin</beam>
         <notations>
+          <tuplet type="start" number="1" bracket="no" show-number="none"/>
           <articulations>
             <staccato/>
           </articulations>
@@ -5521,6 +5572,7 @@
         </time-modification>
         <beam number="1">end</beam>
         <notations>
+          <tuplet type="stop" number="1"/>
           <articulations>
             <staccato/>
           </articulations>
@@ -5554,6 +5606,7 @@
         </time-modification>
         <beam number="1">begin</beam>
         <notations>
+          <tuplet type="start" number="1" bracket="no" show-number="none"/>
           <articulations>
             <staccato/>
           </articulations>
@@ -5620,6 +5673,7 @@
         </time-modification>
         <beam number="1">end</beam>
         <notations>
+          <tuplet type="stop" number="1"/>
           <articulations>
             <staccato/>
           </articulations>
@@ -5653,6 +5707,7 @@
         </time-modification>
         <beam number="1">begin</beam>
         <notations>
+          <tuplet type="start" number="1" bracket="no" show-number="none"/>
           <articulations>
             <staccato/>
           </articulations>
@@ -5719,6 +5774,7 @@
         </time-modification>
         <beam number="1">end</beam>
         <notations>
+          <tuplet type="stop" number="1"/>
           <articulations>
             <staccato/>
           </articulations>
@@ -5754,6 +5810,7 @@
         </time-modification>
         <beam number="1">begin</beam>
         <notations>
+          <tuplet type="start" number="1" bracket="no" show-number="none"/>
           <articulations>
             <staccato/>
           </articulations>
@@ -5820,6 +5877,7 @@
         </time-modification>
         <beam number="1">end</beam>
         <notations>
+          <tuplet type="stop" number="1"/>
           <articulations>
             <staccato/>
           </articulations>
@@ -5853,6 +5911,7 @@
         </time-modification>
         <beam number="1">begin</beam>
         <notations>
+          <tuplet type="start" number="1" bracket="no" show-number="none"/>
           <articulations>
             <staccato/>
           </articulations>
@@ -5919,6 +5978,7 @@
         </time-modification>
         <beam number="1">end</beam>
         <notations>
+          <tuplet type="stop" number="1"/>
           <articulations>
             <staccato/>
           </articulations>
@@ -5952,6 +6012,7 @@
         </time-modification>
         <beam number="1">begin</beam>
         <notations>
+          <tuplet type="start" number="1" bracket="no" show-number="none"/>
           <articulations>
             <staccato/>
           </articulations>
@@ -6018,6 +6079,7 @@
         </time-modification>
         <beam number="1">end</beam>
         <notations>
+          <tuplet type="stop" number="1"/>
           <articulations>
             <staccato/>
           </articulations>
@@ -6051,6 +6113,7 @@
         </time-modification>
         <beam number="1">begin</beam>
         <notations>
+          <tuplet type="start" number="1" bracket="no" show-number="none"/>
           <articulations>
             <staccato/>
           </articulations>
@@ -6117,6 +6180,7 @@
         </time-modification>
         <beam number="1">end</beam>
         <notations>
+          <tuplet type="stop" number="1"/>
           <articulations>
             <staccato/>
           </articulations>

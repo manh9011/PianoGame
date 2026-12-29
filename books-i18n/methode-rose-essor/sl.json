@@ -836,6 +836,26 @@
       "practiceTips": [
         "Zaigraj tudi majhne note. Zaključno polovinko drži dve dobi."
       ]
+    },
+    "p52-ex07-variantes": {
+      "title": "7 — Ritmična različica v 6/8",
+      "summary": "Igrajte z obema rokama v razmiku oktave po vzorcu v basovskem ključu. Ponovite takta 9 in 10 ter končajte na tonu A."
+    },
+    "p52-ex08-variantes": {
+      "title": "8 — Trije vzorci legata in staccata",
+      "summary": "Igrajte istih osem tonov z obema rokama v razmiku oktave. V vsakem vzorcu spremenite vezaje in staccate."
+    },
+    "p28-ex04-variantes": {
+      "title": "4 — Dve ritmični različici",
+      "summary": "Igrajte z obema rokama v razmiku oktave. Poudarite note z oznako > v vzorcih 4/4 in 3/4. Pri tropičju vsakega vzorca se ustavite."
+    },
+    "p44-ex07-variante": {
+      "title": "7 — Es-dur — različica",
+      "summary": "Natisnjena ritmična različica v taktu 4/4 na strani 44; obe roki igrata isto linijo z razmikom oktave."
+    },
+    "p44-ex08-variantes": {
+      "title": "8 — c-mol — različice A–F",
+      "summary": "V A–C vadite vezano in staccato, nato preidite v 3/4 in spremenite mesta poudarkov v D–F."
     }
   },
   "scoreText": {

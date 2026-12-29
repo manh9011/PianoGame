@@ -757,7 +757,10 @@
     },
     "p67-octaves-liees-1": {
       "title": "Oitavas ligadas — Polegar e Ex. 1",
-      "summary": "Exercício preparatório do polegar e Ex. 1 segurando 5º/4º dedos."
+      "summary": "Exercício preparatório do polegar e Ex. 1 segurando 5º/4º dedos.",
+      "practiceTips": [
+        "Nas escalas em oitavas, desloque o pulso ligeiramente para o lado entre as oitavas para ligar as notas tanto quanto possível. Apoie o peso da mão mais para o lado dos dedos 4 e 5; mantenha o polegar leve e flexível."
+      ]
     },
     "p67-octaves-liees-2": {
       "title": "Oitavas ligadas — Ex. 2 (Modéré)",
@@ -892,7 +895,7 @@
       "theoryBlocks": [
         {
           "kind": "paragraph",
-          "text": "Se um alongamento ou aproximação for difícil, exercite cada mão separadamente. Iguale os ataques para obter um som uniforme."
+          "text": "Quando for difícil abrir ou aproximar os dedos, pratique cada mão separadamente. Procure atacar cada tecla com a mesma regularidade, para que tanto a execução como o som fiquem uniformes."
         }
       ]
     },
@@ -1137,7 +1140,10 @@
     },
     "p69-deplacements-accords": {
       "title": "Deslocamentos de acordes",
-      "summary": "Agrupe as notas de duas em duas e mantenha o pulso solto ao mudar a posição da mão."
+      "summary": "Agrupe as notas de duas em duas e mantenha o pulso solto ao mudar a posição da mão.",
+      "practiceTips": [
+        "Nas mudanças rápidas de posição, combine o movimento vertical do antebraço com um movimento do pulso apenas lateral, no sentido do deslocamento."
+      ]
     },
     "p70-accords-grandes-mains": {
       "title": "Acordes para mãos grandes",
@@ -1704,6 +1710,33 @@
       "practiceTips": [
         "Toque devagar e regularmente; use os dedos 2–3 ou 3–4 no padrão móvel."
       ]
+    },
+    "p03-tenues-main-gauche": {
+      "title": "Notas sustentadas — Mão esquerda",
+      "summary": "Sustente o dó central com o polegar enquanto toca duas vezes cada padrão repetido.",
+      "practiceTips": [
+        "Toque devagar e regularmente; use os dedos 2–3 ou 3–4 no padrão móvel."
+      ]
+    },
+    "p04-tenues-cinq-doigts": {
+      "title": "2. Manter quatro notas",
+      "summary": "Mantenha quatro teclas pressionadas e repita uma nota com o dedo restante. Troque o dedo que se move a cada dois compassos.",
+      "practiceTips": [
+        "Mi4, Fá♯4, Sol♯4, Lá♯4, Si4: mão direita 1–2–3–4–5, mão esquerda 5–4–3–2–1.",
+        "No modo das duas mãos, toque a primeira passagem com a direita e a segunda com a esquerda."
+      ]
+    },
+    "p43-formules-2-octaves-variantes": {
+      "title": "Fórmula de escala 2 — Variações rítmicas",
+      "summary": "Aplique os dois padrões rítmicos impressos na página 43 ao início da escala de Dó maior em duas oitavas; mão esquerda uma oitava abaixo. Pare em «etc.»."
+    },
+    "p43-formules-3-octaves-variantes": {
+      "title": "Fórmula de escala 3 — Variações rítmicas",
+      "summary": "Aplique os dois padrões rítmicos impressos na página 43 ao início desta escala. Mantenha a mão esquerda uma oitava abaixo e pare em «etc.»."
+    },
+    "p43-formules-4-octaves-variantes": {
+      "title": "Fórmula de escala 4 — Variações rítmicas",
+      "summary": "Aplique os dois padrões rítmicos impressos na página 43 ao início desta escala. Mantenha a mão esquerda uma oitava abaixo e pare em «etc.»."
     }
   },
   "scoreText": {

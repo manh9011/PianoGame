@@ -34,12 +34,6 @@
       </attributes>
       <direction placement="above">
         <direction-type>
-          <metronome>
-            <beat-unit>quarter</beat-unit>
-            <per-minute>112</per-minute>
-          </metronome>
-        </direction-type>
-        <direction-type>
           <words>Avec entrain</words>
         </direction-type>
         <sound tempo="112"/>
@@ -143,6 +137,7 @@
         <voice>1</voice>
         <type>16th</type>
         <beam number="1">continue</beam>
+        <beam number="2">begin</beam>
       </note>
       <note>
         <pitch>
@@ -153,6 +148,7 @@
         <voice>1</voice>
         <type>16th</type>
         <beam number="1">end</beam>
+        <beam number="2">end</beam>
       </note>
       <note>
         <pitch>
@@ -194,6 +190,7 @@
         <voice>1</voice>
         <type>16th</type>
         <beam number="1">continue</beam>
+        <beam number="2">begin</beam>
       </note>
       <note>
         <pitch>
@@ -204,6 +201,7 @@
         <voice>1</voice>
         <type>16th</type>
         <beam number="1">end</beam>
+        <beam number="2">end</beam>
       </note>
     </measure>
     <measure number="3">
@@ -215,6 +213,9 @@
         <duration>4</duration>
         <voice>1</voice>
         <type>quarter</type>
+        <notations>
+          <slur type="start" number="1" placement="above"/>
+        </notations>
       </note>
       <note>
         <pitch>
@@ -224,6 +225,9 @@
         <duration>2</duration>
         <voice>1</voice>
         <type>eighth</type>
+        <notations>
+          <slur type="stop" number="1" placement="above"/>
+        </notations>
       </note>
       <note>
         <rest/>
@@ -231,6 +235,9 @@
         <voice>1</voice>
         <type>eighth</type>
       </note>
+      <barline location="right">
+        <bar-style>light-light</bar-style>
+      </barline>
     </measure>
     <measure number="4">
       <direction placement="above">
@@ -457,7 +464,6 @@
         <duration>2</duration>
         <voice>1</voice>
         <type>eighth</type>
-        <beam number="1">begin</beam>
         <lyric number="1">
           <syllabic>end</syllabic>
           <text>né,</text>
@@ -472,11 +478,6 @@
         <duration>2</duration>
         <voice>1</voice>
         <type>eighth</type>
-        <notations>
-          <technical>
-            <fingering>2</fingering>
-          </technical>
-        </notations>
       </note>
       <note>
         <pitch>
@@ -486,11 +487,16 @@
         <duration>2</duration>
         <voice>1</voice>
         <type>eighth</type>
-        <beam number="1">continue</beam>
+        <beam number="1">begin</beam>
         <lyric number="1">
           <syllabic>single</syllabic>
           <text>su'l</text>
         </lyric>
+        <notations>
+          <technical>
+            <fingering>2</fingering>
+          </technical>
+        </notations>
       </note>
       <note>
         <pitch>
@@ -883,7 +889,6 @@
         <duration>2</duration>
         <voice>1</voice>
         <type>eighth</type>
-        <beam number="1">begin</beam>
         <lyric number="1">
           <syllabic>end</syllabic>
           <text>ler,</text>
@@ -907,7 +912,7 @@
         <duration>2</duration>
         <voice>1</voice>
         <type>eighth</type>
-        <beam number="1">continue</beam>
+        <beam number="1">begin</beam>
         <lyric number="1">
           <syllabic>single</syllabic>
           <text>A</text>
@@ -1143,12 +1148,6 @@
       </note>
     </measure>
     <measure number="18">
-      <direction placement="above">
-        <direction-type>
-          <words>D.C.</words>
-        </direction-type>
-        <sound dacapo="yes"/>
-      </direction>
       <note>
         <pitch>
           <step>G</step>
@@ -1192,6 +1191,12 @@
         <voice>1</voice>
         <type>quarter</type>
       </note>
+      <direction placement="above">
+        <direction-type>
+          <words>D.C.</words>
+        </direction-type>
+        <sound dacapo="yes"/>
+      </direction>
       <barline location="right">
         <bar-style>light-heavy</bar-style>
       </barline>
@@ -1340,6 +1345,9 @@
         <voice>1</voice>
         <type>eighth</type>
       </note>
+      <barline location="right">
+        <bar-style>light-light</bar-style>
+      </barline>
     </measure>
     <measure number="4">
       <note>
@@ -1587,12 +1595,6 @@
         <duration>2</duration>
         <voice>1</voice>
         <type>eighth</type>
-        <beam number="1">begin</beam>
-        <notations>
-          <articulations>
-            <accent/>
-          </articulations>
-        </notations>
       </note>
       <note>
         <chord/>
@@ -1622,13 +1624,13 @@
         <duration>2</duration>
         <voice>1</voice>
         <type>eighth</type>
-        <beam number="1">continue</beam>
+        <beam number="1">begin</beam>
         <notations>
           <articulations>
             <accent/>
           </articulations>
           <technical>
-            <fingering>3</fingering>
+            <fingering>1</fingering>
           </technical>
         </notations>
       </note>
@@ -1646,7 +1648,7 @@
             <accent/>
           </articulations>
           <technical>
-            <fingering>4</fingering>
+            <fingering>3</fingering>
           </technical>
         </notations>
       </note>
@@ -1663,6 +1665,9 @@
           <articulations>
             <accent/>
           </articulations>
+          <technical>
+            <fingering>4</fingering>
+          </technical>
         </notations>
       </note>
     </measure>

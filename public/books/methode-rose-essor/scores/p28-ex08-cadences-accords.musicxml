@@ -34,16 +34,30 @@
       </attributes>
       <direction placement="above">
         <direction-type>
-          <metronome>
-            <beat-unit>quarter</beat-unit>
-            <per-minute>72</per-minute>
-          </metronome>
-        </direction-type>
-        <direction-type>
           <words>Cadences — Accords</words>
         </direction-type>
         <sound tempo="72"/>
       </direction>
+      <note>
+        <pitch>
+          <step>B</step>
+          <alter>-1</alter>
+          <octave>4</octave>
+        </pitch>
+        <duration>4</duration>
+        <tie type="start"/>
+        <voice>2</voice>
+        <type>whole</type>
+        <notations>
+          <tied type="start"/>
+          <technical>
+            <fingering>5</fingering>
+          </technical>
+        </notations>
+      </note>
+      <backup>
+        <duration>4</duration>
+      </backup>
       <note>
         <pitch>
           <step>D</step>
@@ -52,6 +66,7 @@
         <duration>2</duration>
         <voice>1</voice>
         <type>half</type>
+        <stem>down</stem>
         <notations>
           <technical>
             <fingering>1</fingering>
@@ -67,27 +82,10 @@
         <duration>2</duration>
         <voice>1</voice>
         <type>half</type>
+        <stem>down</stem>
         <notations>
           <technical>
             <fingering>2</fingering>
-          </technical>
-        </notations>
-      </note>
-      <note>
-        <chord/>
-        <pitch>
-          <step>B</step>
-          <alter>-1</alter>
-          <octave>4</octave>
-        </pitch>
-        <duration>2</duration>
-        <tie type="start"/>
-        <voice>1</voice>
-        <type>half</type>
-        <notations>
-          <tied type="start"/>
-          <technical>
-            <fingering>5</fingering>
           </technical>
         </notations>
       </note>
@@ -100,6 +98,7 @@
         <duration>2</duration>
         <voice>1</voice>
         <type>half</type>
+        <stem>down</stem>
       </note>
       <note>
         <chord/>
@@ -110,9 +109,11 @@
         <duration>2</duration>
         <voice>1</voice>
         <type>half</type>
+        <stem>down</stem>
       </note>
+    </measure>
+    <measure number="2">
       <note>
-        <chord/>
         <pitch>
           <step>B</step>
           <alter>-1</alter>
@@ -120,14 +121,16 @@
         </pitch>
         <duration>2</duration>
         <tie type="stop"/>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>half</type>
+        <stem>down</stem>
         <notations>
           <tied type="stop"/>
         </notations>
       </note>
-    </measure>
-    <measure number="2">
+      <backup>
+        <duration>2</duration>
+      </backup>
       <note>
         <pitch>
           <step>D</step>
@@ -136,6 +139,7 @@
         <duration>2</duration>
         <voice>1</voice>
         <type>half</type>
+        <stem>down</stem>
       </note>
       <note>
         <chord/>
@@ -146,17 +150,7 @@
         <duration>2</duration>
         <voice>1</voice>
         <type>half</type>
-      </note>
-      <note>
-        <chord/>
-        <pitch>
-          <step>B</step>
-          <alter>-1</alter>
-          <octave>4</octave>
-        </pitch>
-        <duration>2</duration>
-        <voice>1</voice>
-        <type>half</type>
+        <stem>down</stem>
       </note>
       <note>
         <pitch>
@@ -167,6 +161,7 @@
         <duration>2</duration>
         <voice>1</voice>
         <type>half</type>
+        <stem>down</stem>
       </note>
       <note>
         <chord/>
@@ -177,6 +172,7 @@
         <duration>2</duration>
         <voice>1</voice>
         <type>half</type>
+        <stem>down</stem>
       </note>
       <note>
         <chord/>
@@ -187,6 +183,7 @@
         <duration>2</duration>
         <voice>1</voice>
         <type>half</type>
+        <stem>down</stem>
       </note>
     </measure>
     <measure number="3">
@@ -355,6 +352,25 @@
     <measure number="6">
       <note>
         <pitch>
+          <step>G</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>4</duration>
+        <tie type="start"/>
+        <voice>2</voice>
+        <type>whole</type>
+        <notations>
+          <tied type="start"/>
+          <technical>
+            <fingering>5</fingering>
+          </technical>
+        </notations>
+      </note>
+      <backup>
+        <duration>4</duration>
+      </backup>
+      <note>
+        <pitch>
           <step>B</step>
           <alter>-1</alter>
           <octave>4</octave>
@@ -362,6 +378,7 @@
         <duration>2</duration>
         <voice>1</voice>
         <type>half</type>
+        <stem>down</stem>
         <notations>
           <technical>
             <fingering>1</fingering>
@@ -377,26 +394,10 @@
         <duration>2</duration>
         <voice>1</voice>
         <type>half</type>
+        <stem>down</stem>
         <notations>
           <technical>
             <fingering>2</fingering>
-          </technical>
-        </notations>
-      </note>
-      <note>
-        <chord/>
-        <pitch>
-          <step>G</step>
-          <octave>5</octave>
-        </pitch>
-        <duration>2</duration>
-        <tie type="start"/>
-        <voice>1</voice>
-        <type>half</type>
-        <notations>
-          <tied type="start"/>
-          <technical>
-            <fingering>5</fingering>
           </technical>
         </notations>
       </note>
@@ -408,6 +409,7 @@
         <duration>2</duration>
         <voice>1</voice>
         <type>half</type>
+        <stem>down</stem>
       </note>
       <note>
         <chord/>
@@ -419,23 +421,27 @@
         <duration>2</duration>
         <voice>1</voice>
         <type>half</type>
+        <stem>down</stem>
       </note>
+    </measure>
+    <measure number="7">
       <note>
-        <chord/>
         <pitch>
           <step>G</step>
           <octave>5</octave>
         </pitch>
         <duration>2</duration>
         <tie type="stop"/>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>half</type>
+        <stem>down</stem>
         <notations>
           <tied type="stop"/>
         </notations>
       </note>
-    </measure>
-    <measure number="7">
+      <backup>
+        <duration>2</duration>
+      </backup>
       <note>
         <pitch>
           <step>B</step>
@@ -445,6 +451,7 @@
         <duration>2</duration>
         <voice>1</voice>
         <type>half</type>
+        <stem>down</stem>
       </note>
       <note>
         <chord/>
@@ -455,16 +462,7 @@
         <duration>2</duration>
         <voice>1</voice>
         <type>half</type>
-      </note>
-      <note>
-        <chord/>
-        <pitch>
-          <step>G</step>
-          <octave>5</octave>
-        </pitch>
-        <duration>2</duration>
-        <voice>1</voice>
-        <type>half</type>
+        <stem>down</stem>
       </note>
       <note>
         <pitch>
@@ -474,6 +472,7 @@
         <duration>2</duration>
         <voice>1</voice>
         <type>half</type>
+        <stem>down</stem>
       </note>
       <note>
         <chord/>
@@ -484,6 +483,7 @@
         <duration>2</duration>
         <voice>1</voice>
         <type>half</type>
+        <stem>down</stem>
       </note>
       <note>
         <chord/>
@@ -496,6 +496,7 @@
         <voice>1</voice>
         <type>half</type>
         <accidental>sharp</accidental>
+        <stem>down</stem>
       </note>
     </measure>
     <measure number="8">

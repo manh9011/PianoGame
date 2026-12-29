@@ -34,12 +34,6 @@
       </attributes>
       <direction placement="above">
         <direction-type>
-          <metronome>
-            <beat-unit>quarter</beat-unit>
-            <per-minute>108</per-minute>
-          </metronome>
-        </direction-type>
-        <direction-type>
           <words>Allegretto</words>
         </direction-type>
         <sound tempo="108"/>
@@ -380,6 +374,11 @@
         <duration>2</duration>
         <voice>1</voice>
         <type>quarter</type>
+        <notations>
+          <technical>
+            <fingering>5</fingering>
+          </technical>
+        </notations>
       </note>
       <note>
         <pitch>
@@ -391,6 +390,11 @@
         <voice>1</voice>
         <type>quarter</type>
         <accidental>sharp</accidental>
+        <notations>
+          <technical>
+            <fingering>1</fingering>
+          </technical>
+        </notations>
       </note>
       <note>
         <pitch>
@@ -400,6 +404,11 @@
         <duration>2</duration>
         <voice>1</voice>
         <type>quarter</type>
+        <notations>
+          <technical>
+            <fingering>5</fingering>
+          </technical>
+        </notations>
       </note>
     </measure>
     <measure number="7">
@@ -613,11 +622,6 @@
       </note>
     </measure>
     <measure number="10">
-      <direction placement="below">
-        <direction-type>
-          <wedge type="crescendo"/>
-        </direction-type>
-      </direction>
       <note>
         <pitch>
           <step>G</step>
@@ -679,6 +683,11 @@
         <type>eighth</type>
         <beam number="1">continue</beam>
       </note>
+      <direction placement="below">
+        <direction-type>
+          <wedge type="crescendo"/>
+        </direction-type>
+      </direction>
       <note>
         <pitch>
           <step>B</step>
@@ -774,6 +783,11 @@
         <type>eighth</type>
         <beam number="1">continue</beam>
       </note>
+      <direction placement="below">
+        <direction-type>
+          <wedge type="stop"/>
+        </direction-type>
+      </direction>
       <note>
         <pitch>
           <step>A</step>
@@ -784,11 +798,6 @@
         <type>eighth</type>
         <beam number="1">end</beam>
       </note>
-      <direction placement="below">
-        <direction-type>
-          <wedge type="stop"/>
-        </direction-type>
-      </direction>
     </measure>
     <measure number="12">
       <direction placement="below">
@@ -804,7 +813,7 @@
       </note>
       <note>
         <pitch>
-          <step>D</step>
+          <step>C</step>
           <octave>5</octave>
         </pitch>
         <duration>4</duration>
@@ -1121,6 +1130,11 @@
         <duration>2</duration>
         <voice>1</voice>
         <type>quarter</type>
+        <notations>
+          <technical>
+            <fingering>1</fingering>
+          </technical>
+        </notations>
       </note>
       <note>
         <pitch>
@@ -1545,7 +1559,7 @@
         <type>quarter</type>
         <notations>
           <articulations>
-            <tenuto/>
+            <detached-legato/>
           </articulations>
         </notations>
       </note>
@@ -1560,7 +1574,7 @@
         <type>quarter</type>
         <notations>
           <articulations>
-            <tenuto/>
+            <detached-legato/>
           </articulations>
         </notations>
       </note>
@@ -1574,7 +1588,7 @@
         <type>quarter</type>
         <notations>
           <articulations>
-            <tenuto/>
+            <detached-legato/>
           </articulations>
         </notations>
       </note>

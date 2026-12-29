@@ -64,6 +64,7 @@
         <voice>1</voice>
         <type>16th</type>
         <dot/>
+        <stem>up</stem>
         <beam number="1">begin</beam>
         <beam number="2">begin</beam>
         <notations>
@@ -83,9 +84,10 @@
         <duration>1</duration>
         <voice>1</voice>
         <type>32nd</type>
+        <stem>up</stem>
         <beam number="1">end</beam>
         <beam number="2">end</beam>
-        <beam number="3">end</beam>
+        <beam number="3">backward hook</beam>
         <notations>
           <technical>
             <fingering>3</fingering>
@@ -100,6 +102,7 @@
         <duration>8</duration>
         <voice>1</voice>
         <type>quarter</type>
+        <stem>up</stem>
         <notations>
           <technical>
             <fingering>2</fingering>
@@ -117,6 +120,7 @@
         <voice>1</voice>
         <type>16th</type>
         <dot/>
+        <stem>up</stem>
         <beam number="1">begin</beam>
         <beam number="2">begin</beam>
         <notations>
@@ -133,9 +137,10 @@
         <duration>1</duration>
         <voice>1</voice>
         <type>32nd</type>
+        <stem>up</stem>
         <beam number="1">end</beam>
         <beam number="2">end</beam>
-        <beam number="3">end</beam>
+        <beam number="3">backward hook</beam>
       </note>
       <note>
         <pitch>
@@ -145,6 +150,7 @@
         <duration>8</duration>
         <voice>1</voice>
         <type>quarter</type>
+        <stem>up</stem>
       </note>
     </measure>
     <measure number="3">
@@ -157,6 +163,7 @@
         <voice>1</voice>
         <type>16th</type>
         <dot/>
+        <stem>down</stem>
         <beam number="1">begin</beam>
         <beam number="2">begin</beam>
         <notations>
@@ -173,9 +180,10 @@
         <duration>1</duration>
         <voice>1</voice>
         <type>32nd</type>
+        <stem>down</stem>
         <beam number="1">end</beam>
         <beam number="2">end</beam>
-        <beam number="3">end</beam>
+        <beam number="3">backward hook</beam>
       </note>
       <note>
         <pitch>
@@ -185,6 +193,7 @@
         <duration>8</duration>
         <voice>1</voice>
         <type>quarter</type>
+        <stem>down</stem>
       </note>
     </measure>
     <measure number="4">
@@ -197,6 +206,7 @@
         <voice>1</voice>
         <type>16th</type>
         <dot/>
+        <stem>down</stem>
         <beam number="1">begin</beam>
         <beam number="2">begin</beam>
         <notations>
@@ -213,9 +223,10 @@
         <duration>1</duration>
         <voice>1</voice>
         <type>32nd</type>
+        <stem>down</stem>
         <beam number="1">end</beam>
         <beam number="2">end</beam>
-        <beam number="3">end</beam>
+        <beam number="3">backward hook</beam>
       </note>
       <note>
         <pitch>
@@ -225,6 +236,7 @@
         <duration>8</duration>
         <voice>1</voice>
         <type>quarter</type>
+        <stem>down</stem>
       </note>
     </measure>
     <measure number="5">
@@ -237,6 +249,7 @@
         <voice>1</voice>
         <type>16th</type>
         <dot/>
+        <stem>up</stem>
         <beam number="1">begin</beam>
         <beam number="2">begin</beam>
         <notations>
@@ -253,9 +266,10 @@
         <duration>1</duration>
         <voice>1</voice>
         <type>32nd</type>
+        <stem>up</stem>
         <beam number="1">end</beam>
         <beam number="2">end</beam>
-        <beam number="3">end</beam>
+        <beam number="3">backward hook</beam>
       </note>
       <note>
         <pitch>
@@ -265,6 +279,7 @@
         <duration>8</duration>
         <voice>1</voice>
         <type>quarter</type>
+        <stem>up</stem>
       </note>
     </measure>
     <measure number="6">
@@ -277,6 +292,7 @@
         <voice>1</voice>
         <type>16th</type>
         <dot/>
+        <stem>up</stem>
         <beam number="1">begin</beam>
         <beam number="2">begin</beam>
         <notations>
@@ -293,9 +309,10 @@
         <duration>1</duration>
         <voice>1</voice>
         <type>32nd</type>
+        <stem>up</stem>
         <beam number="1">end</beam>
         <beam number="2">end</beam>
-        <beam number="3">end</beam>
+        <beam number="3">backward hook</beam>
       </note>
       <note>
         <pitch>
@@ -305,6 +322,7 @@
         <duration>8</duration>
         <voice>1</voice>
         <type>quarter</type>
+        <stem>up</stem>
       </note>
     </measure>
     <measure number="7">
@@ -317,6 +335,7 @@
         <voice>1</voice>
         <type>16th</type>
         <dot/>
+        <stem>down</stem>
         <beam number="1">begin</beam>
         <beam number="2">begin</beam>
         <notations>
@@ -333,9 +352,10 @@
         <duration>1</duration>
         <voice>1</voice>
         <type>32nd</type>
+        <stem>down</stem>
         <beam number="1">end</beam>
         <beam number="2">end</beam>
-        <beam number="3">end</beam>
+        <beam number="3">backward hook</beam>
       </note>
       <note>
         <pitch>
@@ -345,6 +365,7 @@
         <duration>4</duration>
         <voice>1</voice>
         <type>eighth</type>
+        <stem>down</stem>
         <notations>
           <articulations>
             <staccato/>
@@ -359,6 +380,7 @@
         <duration>4</duration>
         <voice>1</voice>
         <type>eighth</type>
+        <stem>up</stem>
         <notations>
           <articulations>
             <staccato/>
@@ -381,6 +403,7 @@
         <voice>1</voice>
         <type>quarter</type>
         <dot/>
+        <stem>down</stem>
         <notations>
           <technical>
             <fingering>2</fingering>
@@ -423,6 +446,7 @@
         <voice>5</voice>
         <type>16th</type>
         <dot/>
+        <stem>up</stem>
         <beam number="1">begin</beam>
         <beam number="2">begin</beam>
         <notations>
@@ -442,9 +466,10 @@
         <duration>1</duration>
         <voice>5</voice>
         <type>32nd</type>
+        <stem>up</stem>
         <beam number="1">end</beam>
         <beam number="2">end</beam>
-        <beam number="3">end</beam>
+        <beam number="3">backward hook</beam>
         <notations>
           <technical>
             <fingering>2</fingering>
@@ -459,6 +484,7 @@
         <duration>8</duration>
         <voice>5</voice>
         <type>quarter</type>
+        <stem>up</stem>
         <notations>
           <technical>
             <fingering>1</fingering>
@@ -476,6 +502,7 @@
         <voice>5</voice>
         <type>16th</type>
         <dot/>
+        <stem>up</stem>
         <beam number="1">begin</beam>
         <beam number="2">begin</beam>
         <notations>
@@ -492,9 +519,10 @@
         <duration>1</duration>
         <voice>5</voice>
         <type>32nd</type>
+        <stem>up</stem>
         <beam number="1">end</beam>
         <beam number="2">end</beam>
-        <beam number="3">end</beam>
+        <beam number="3">backward hook</beam>
       </note>
       <note>
         <pitch>
@@ -504,6 +532,7 @@
         <duration>8</duration>
         <voice>5</voice>
         <type>quarter</type>
+        <stem>up</stem>
       </note>
     </measure>
     <measure number="3">
@@ -516,6 +545,7 @@
         <voice>5</voice>
         <type>16th</type>
         <dot/>
+        <stem>down</stem>
         <beam number="1">begin</beam>
         <beam number="2">begin</beam>
         <notations>
@@ -532,9 +562,10 @@
         <duration>1</duration>
         <voice>5</voice>
         <type>32nd</type>
+        <stem>down</stem>
         <beam number="1">end</beam>
         <beam number="2">end</beam>
-        <beam number="3">end</beam>
+        <beam number="3">backward hook</beam>
       </note>
       <note>
         <pitch>
@@ -544,6 +575,7 @@
         <duration>8</duration>
         <voice>5</voice>
         <type>quarter</type>
+        <stem>down</stem>
       </note>
     </measure>
     <measure number="4">
@@ -556,6 +588,7 @@
         <voice>5</voice>
         <type>16th</type>
         <dot/>
+        <stem>down</stem>
         <beam number="1">begin</beam>
         <beam number="2">begin</beam>
         <notations>
@@ -572,9 +605,10 @@
         <duration>1</duration>
         <voice>5</voice>
         <type>32nd</type>
+        <stem>down</stem>
         <beam number="1">end</beam>
         <beam number="2">end</beam>
-        <beam number="3">end</beam>
+        <beam number="3">backward hook</beam>
       </note>
       <note>
         <pitch>
@@ -584,6 +618,7 @@
         <duration>8</duration>
         <voice>5</voice>
         <type>quarter</type>
+        <stem>down</stem>
       </note>
     </measure>
     <measure number="5">
@@ -596,6 +631,7 @@
         <voice>5</voice>
         <type>16th</type>
         <dot/>
+        <stem>up</stem>
         <beam number="1">begin</beam>
         <beam number="2">begin</beam>
         <notations>
@@ -612,9 +648,10 @@
         <duration>1</duration>
         <voice>5</voice>
         <type>32nd</type>
+        <stem>up</stem>
         <beam number="1">end</beam>
         <beam number="2">end</beam>
-        <beam number="3">end</beam>
+        <beam number="3">backward hook</beam>
       </note>
       <note>
         <pitch>
@@ -624,6 +661,7 @@
         <duration>8</duration>
         <voice>5</voice>
         <type>quarter</type>
+        <stem>up</stem>
       </note>
     </measure>
     <measure number="6">
@@ -636,6 +674,7 @@
         <voice>5</voice>
         <type>16th</type>
         <dot/>
+        <stem>up</stem>
         <beam number="1">begin</beam>
         <beam number="2">begin</beam>
         <notations>
@@ -652,9 +691,10 @@
         <duration>1</duration>
         <voice>5</voice>
         <type>32nd</type>
+        <stem>up</stem>
         <beam number="1">end</beam>
         <beam number="2">end</beam>
-        <beam number="3">end</beam>
+        <beam number="3">backward hook</beam>
       </note>
       <note>
         <pitch>
@@ -664,6 +704,7 @@
         <duration>8</duration>
         <voice>5</voice>
         <type>quarter</type>
+        <stem>up</stem>
       </note>
     </measure>
     <measure number="7">
@@ -676,6 +717,7 @@
         <voice>5</voice>
         <type>16th</type>
         <dot/>
+        <stem>down</stem>
         <beam number="1">begin</beam>
         <beam number="2">begin</beam>
         <notations>
@@ -692,9 +734,10 @@
         <duration>1</duration>
         <voice>5</voice>
         <type>32nd</type>
+        <stem>down</stem>
         <beam number="1">end</beam>
         <beam number="2">end</beam>
-        <beam number="3">end</beam>
+        <beam number="3">backward hook</beam>
       </note>
       <note>
         <pitch>
@@ -704,6 +747,7 @@
         <duration>4</duration>
         <voice>5</voice>
         <type>eighth</type>
+        <stem>down</stem>
         <notations>
           <articulations>
             <staccato/>
@@ -718,6 +762,7 @@
         <duration>4</duration>
         <voice>5</voice>
         <type>eighth</type>
+        <stem>up</stem>
         <notations>
           <articulations>
             <staccato/>
@@ -735,6 +780,7 @@
         <voice>5</voice>
         <type>quarter</type>
         <dot/>
+        <stem>down</stem>
         <notations>
           <fermata type="upright"/>
         </notations>

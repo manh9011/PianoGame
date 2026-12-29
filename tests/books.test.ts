@@ -378,22 +378,34 @@ test('legacy scores never guess hand records and normalized hand scores survive 
   assert.equal(normalizeBookLessonProgressEntry({ bestByHand: { left: Infinity, right: NaN, both: Infinity }, bestScore: 10, passed: true, attempts: 1 })?.passed, false)
 })
 
-test('single-hand lesson uses its playable hand score for 8/10 unlocks', () => {
+test('single-hand PDF-3 lessons unlock next lesson at 8/10 on their playable hand only', () => {
   const manifest = JSON.parse(fs.readFileSync(path.join(ROOT, 'public/books/methode-rose-deliateur/manifest.json'), 'utf8')) as BookManifest
-  const lesson = manifest.lessons.find(item => item.id === 'p03-tenues-main-droite')!
-  assert.ok(lesson); assert.equal(soloLessonHand(lesson), 'right')
-  const progress = createEmptyBookProgressState(), ids = manifest.chapters.find(chapter => chapter.id === 'ch-tenues')!.lessonIds
-  const next = ids[2]; progress.byDifficulty.easy.lessons[ids[0]] = { bestScore: 10, passed: true, attempts: 1 }
-  const below = recordLessonScore(undefined, 'right', 7.9, 1, soloLessonHand(lesson));progress.byDifficulty.easy.lessons[lesson.id] = below.entry
-  assert.equal(below.passed,false);assert.equal(evaluateLessonStatuses(manifest,progress,'easy')[next].status,'locked')
-  const passed=recordLessonScore(below.entry,'right',8,2,soloLessonHand(lesson));progress.byDifficulty.easy.lessons[lesson.id]=passed.entry
-  assert.equal(passed.passed,true);assert.equal(passed.newlyPassed,true);assert.deepEqual(passed.entry.bestByHand,{left:0,right:8,both:0});assert.equal(passed.entry.bestScore,8)
+  const right = manifest.lessons.find(item => item.id === 'p03-tenues-main-droite')!
+  const left = manifest.lessons.find(item => item.id === 'p03-tenues-main-gauche')!
+  assert.equal(soloLessonHand(right), 'right'); assert.equal(soloLessonHand(left), 'left')
+  const ids = manifest.chapters.find(chapter => chapter.id === 'ch-tenues')!.lessonIds
+  const progress = createEmptyBookProgressState(); progress.byDifficulty.easy.lessons[ids[0]] = { bestScore: 10, passed: true, attempts: 1 }
+  const rhBelow = recordLessonScore(undefined, 'right', 7.9, 1, 'right'); progress.byDifficulty.easy.lessons[right.id] = rhBelow.entry
+  assert.equal(evaluateLessonStatuses(manifest,progress,'easy')[left.id].status,'locked')
+  const rhPass = recordLessonScore(rhBelow.entry,'right',8,2,'right'); progress.byDifficulty.easy.lessons[right.id]=rhPass.entry
+  assert.equal(rhPass.passed,true); assert.equal(rhPass.newlyPassed,true); assert.deepEqual(rhPass.entry.bestByHand,{left:0,right:8,both:0})
+  assert.equal(evaluateLessonStatuses(manifest,normalizeBookProgressState(JSON.parse(JSON.stringify(progress))),'easy')[left.id].status,'unlocked')
+  assert.equal(evaluateLessonStatuses(manifest,progress,'free')[ids[3]].status,'unlocked')
+  const leftBelow = recordLessonScore(undefined,'left',7.9,3,'left'); progress.byDifficulty.easy.lessons[left.id]=leftBelow.entry
+  assert.equal(evaluateLessonStatuses(manifest,progress,'easy')[ids[3]].status,'locked')
+  const leftPass = recordLessonScore(leftBelow.entry,'left',8,4,'left'); progress.byDifficulty.easy.lessons[left.id]=leftPass.entry
+  assert.equal(leftPass.passed,true); assert.equal(leftPass.newlyPassed,true); assert.deepEqual(leftPass.entry.bestByHand,{left:8,right:0,both:0})
   const restored=normalizeBookProgressState(JSON.parse(JSON.stringify(progress)))
-  assert.equal(evaluateLessonStatuses(manifest,restored,'easy')[next].status,'unlocked')
-  assert.equal(evaluateLessonStatuses(manifest,restored,'easy')[lesson.id].bestScore,8)
-  assert.equal(recordLessonScore(passed.entry,'right',7,3,'right').newlyPassed,false)
-  assert.equal(recordLessonScore(undefined,'left',8,4,'left').passed,true)
-  assert.equal(recordLessonScore(undefined,'both',10,5,'right').passed,false)
+  assert.equal(evaluateLessonStatuses(manifest,restored,'easy')[ids[3]].status,'unlocked')
+  restored.byDifficulty.easy.lessons[ids[3]]={...leftPass.entry,passed:true}
+  assert.equal(evaluateLessonStatuses(manifest,restored,'easy')[ids[3]].status,'unlocked')
+  assert.equal(evaluateLessonStatuses(manifest,restored,'easy')[left.id].bestScore,8)
+  const retried=recordLessonScore(leftPass.entry,'left',7,5,'left'); assert.equal(retried.passed,true); assert.equal(retried.newlyPassed,false); assert.equal(retried.entry.passedAt,leftPass.entry.passedAt)
+  assert.equal(recordLessonScore(undefined,'both',10,6,'left').passed,false)
+  assert.equal(recordLessonScore(undefined,'right',10,7,'left').passed,false)
+  const priorOtherHand={bestScore:10,bestByHand:{left:10,right:0,both:10},soloHand:'right' as const,passed:true,attempts:1}
+  const noCredit=recordLessonScore(priorOtherHand,'right',0,6,'right')
+  assert.equal(noCredit.entry.bestScore,0);assert.equal(noCredit.passed,false);assert.equal(noCredit.entry.bestByHand?.left,0);assert.equal(noCredit.entry.bestByHand?.both,0)
   assert.equal(soloLessonHand(manifest.lessons.find(item=>item.id==='tenues-deux-mains')!),undefined)
 })
 
@@ -1235,11 +1247,19 @@ test('Essor and Déliateur books expose verified playable lessons and all 19 loc
       const score = fs.readFileSync(path.join(dir, lesson.musicXmlPath!), 'utf8')
       assert.match(score, /<score-partwise\b/)
       if (lesson.alternateHandsOnRepeat) {
-        assert.ok(id === 'methode-rose-deliateur' && (lesson.id === 'p05-legato-loure' || /^p70-arpeges-mains-separees-0[56]$/.test(lesson.id) || /^p73-variation-[abc]$/.test(lesson.id) || /^(?:p7[45]-variation-[ab]|p(?:7[6-9]|80)-variation-[abc])$/.test(lesson.id)))
+        assert.ok((id === 'methode-rose-essor' && lesson.id === 'p26-rythme-imitatif') || id === 'methode-rose-deliateur' && (lesson.id === 'p05-legato-loure' || lesson.id === 'p04-tenues-cinq-doigts' || /^p70-arpeges-mains-separees-0[56]$/.test(lesson.id) || /^p73-variation-[abc]$/.test(lesson.id) || /^(?:p7[45]-variation-[ab]|p(?:7[6-9]|80)-variation-[abc])$/.test(lesson.id)))
         assert.deepEqual(lesson.trackRoles?.map(role => role.role), ['right'], `${id}: ${lesson.id} single printed part`)
         const scoreParts = [...score.matchAll(/<part\s+id="[^"]+">([\s\S]*?)<\/part>/g)]
         assert.equal(scoreParts.length, 1, `${lesson.id}: one source staff`)
-        if (lesson.id === 'p05-legato-loure') {
+        if (lesson.id === 'p26-rythme-imitatif') {
+          assert.equal((score.match(/<pitch>/g) ?? []).length, 40)
+          assert.match(score, /<sound dacapo="yes"\/>/)
+          assert.equal(lesson.passScore, 8)
+        } else if (lesson.id === 'p04-tenues-cinq-doigts') {
+          assert.deepEqual(lesson.trackRoles?.map(role => role.role), ['right'])
+          assert.equal([...scoreParts[0][1].matchAll(/<pitch>/g)].length, 85)
+          assert.equal([...fs.readFileSync(path.join(dir, lesson.playbackMusicXmlPath!), 'utf8').matchAll(/<pitch>/g)].length, 170)
+        } else if (lesson.id === 'p05-legato-loure') {
           assert.equal([...scoreParts[0][1].matchAll(/<pitch>/g)].length, 113)
           assert.equal([...fs.readFileSync(path.join(dir, lesson.playbackMusicXmlPath!), 'utf8').matchAll(/<pitch>/g)].length, 226)
         } else if (/^(?:p7[45]-variation-[ab]|p(?:7[6-9]|80)-variation-[abc])$/.test(lesson.id)) {
@@ -1263,9 +1283,12 @@ test('Essor and Déliateur books expose verified playable lessons and all 19 loc
           assert.equal((playbackXml.match(/<octave-shift/g) ?? []).length, 0, `${lesson.id}: sounding pitches not octave-shifted twice`)
         }
         assert.ok(lesson.allowedHands?.includes('left') && lesson.allowedHands.includes('right') && lesson.allowedHands.includes('both'))
-      } else if (id === 'methode-rose-deliateur' && lesson.id === 'p03-tenues-main-droite') {
-        assert.deepEqual(lesson.trackRoles?.map(role => role.role), ['right'])
-        assert.deepEqual(lesson.allowedHands, ['right'])
+      } else if (id === 'methode-rose-deliateur' && ['p03-tenues-main-droite', 'p03-tenues-main-gauche'].includes(lesson.id)) {
+        const hand = lesson.id.endsWith('gauche') ? 'left' : 'right'
+        assert.deepEqual(lesson.trackRoles?.map(role => role.role), [hand])
+        assert.deepEqual(lesson.allowedHands, [hand])
+        assert.equal(lesson.defaultHand, hand)
+        assert.equal(lesson.playbackMusicXmlPath, `scores/${lesson.id}-play.musicxml`)
       } else {
         assert.deepEqual(lesson.trackRoles?.map(role => role.role), ['right', 'left'], `${id}: ${lesson.id} hand roles`)
       }
@@ -1564,7 +1587,7 @@ test('Déliateur p3 right-hand sustained exercise preserves source, repeated pla
   const playable=extractMusicXmlFingerings(playback);assert.equal(playable.length,46);assert.ok(playable.some(f=>f.finger===2&&f.partIndex===0));assert.equal(extractMusicXmlFingerings(printed).length,24)
   const locales=['ar','ca','de','en','es','fr','hi','it','ja','ko','nl','pl','pt','ru','sl','th','tr','vi','zh']
   for(const locale of locales){const data=JSON.parse(fs.readFileSync(path.join(ROOT,`books-i18n/methode-rose-deliateur/${locale}.json`),'utf8'));assert.ok(data.lessons['p03-tenues-main-droite'].title,locale)}
-  assert.deepEqual(manifest.chapters.find(item=>item.id==='ch-tenues')?.lessonIds,['tenues-introduction','p03-tenues-main-droite','tenues-deux-mains','tenues-grandes-mains'])
+  assert.deepEqual(manifest.chapters.find(item=>item.id==='ch-tenues')?.lessonIds,['tenues-introduction','p03-tenues-main-droite','p03-tenues-main-gauche','p04-tenues-cinq-doigts','tenues-deux-mains','tenues-grandes-mains'])
 })
 
 test('Déliateur p4 large-hand lesson preserves six printed measures, clef changes and both etc. marks', () => {
@@ -1573,9 +1596,9 @@ test('Déliateur p4 large-hand lesson preserves six printed measures, clef chang
   assert.ok(lesson)
   assert.equal(lesson.pageRef, 'PDF 4')
   assert.equal(lesson.type, 'exercise')
-  assert.equal(lesson.order, 4)
+  assert.equal(lesson.order, 6)
   assert.equal(lesson.title, 'Nốt ngân dài — Chỉ dành cho bàn tay lớn')
-  assert.deepEqual(manifest.chapters.find(item => item.id === 'ch-tenues')?.lessonIds, ['tenues-introduction', 'p03-tenues-main-droite', 'tenues-deux-mains', 'tenues-grandes-mains'])
+  assert.deepEqual(manifest.chapters.find(item => item.id === 'ch-tenues')?.lessonIds, ['tenues-introduction', 'p03-tenues-main-droite', 'p03-tenues-main-gauche', 'p04-tenues-cinq-doigts', 'tenues-deux-mains', 'tenues-grandes-mains'])
   const xml = fs.readFileSync(path.join(ROOT, 'public/books/methode-rose-deliateur', lesson.musicXmlPath!), 'utf8')
   const parts = [...xml.matchAll(/<part\s+id="[^"]+">([\s\S]*?)<\/part>/g)].map(match => match[1])
   assert.equal(parts.length, 2)
@@ -1913,13 +1936,108 @@ test('Déliateur p69 chord shifts keep both hands two octaves apart', () => {
   assert.equal((parts[1].match(/<pedal\b/g) ?? []).length, 2)
 })
 
+test('Essor p47 exercise 5 measure 5 keeps three beamed eighths then two quarter chords', () => {
+  const file = path.join(ROOT, 'public/books/methode-rose-essor/scores/p47-ex05-accords-f.musicxml')
+  const xml = fs.readFileSync(file, 'utf8')
+  const parts = [...xml.matchAll(/<part\s+id="[^"]+">([\s\S]*?)<\/part>/g)].map(match => match[1])
+  const measure = (part: string) => [...part.matchAll(/<measure\b[^>]*>([\s\S]*?)<\/measure>/g)][4][1]
+  const parse = (body: string) => {
+    const attacks = [...body.matchAll(/<note>([\s\S]*?)<\/note>/g)].map(match => match[1]).filter(note => !/<chord\s*\//.test(note))
+    const notePitches = [...body.matchAll(/<pitch>\s*<step>([A-G])<\/step>\s*<octave>(\d+)<\/octave>\s*<\/pitch>/g)].map(match => `${match[1]}${match[2]}`)
+    return { attacks, notePitches }
+  }
+  const right = parse(measure(parts[0]))
+  const left = parse(measure(parts[1]))
+  assert.ok(/<rest\s*\//.test(right.attacks[0]))
+  assert.deepEqual(right.attacks.map(note => [note.match(/<duration>(\d+)<\/duration>/)?.[1], note.match(/<type>([^<]+)<\/type>/)?.[1]]), [
+    ['1', 'eighth'], ['1', 'eighth'], ['1', 'eighth'], ['1', 'eighth'], ['2', 'quarter'], ['2', 'quarter'],
+  ])
+  assert.deepEqual(right.notePitches, ['C5','E5','G5','C5','E5','G5','C5','E5','G5','C5','E5','G5','C5','E5','G5'])
+  assert.deepEqual(right.attacks.map(note => note.match(/<beam[^>]*>([^<]+)<\/beam>/)?.[1]), [undefined,'begin','continue','end',undefined,undefined])
+  assert.deepEqual(left.attacks.map(note => note.match(/<duration>(\d+)<\/duration>/)?.[1]), ['6','2'])
+})
+
+test('Déliateur p63 chromatic thirds print verified accidental cancellations in both hands', () => {
+  const xml = fs.readFileSync(path.join(ROOT, 'public/books/methode-rose-deliateur/scores/p63-chromatiques-tierces.musicxml'), 'utf8')
+  const parts = [...xml.matchAll(/<part id="P[12]">([\s\S]*?)<\/part>/g)]
+  assert.equal(parts.length, 2)
+  const expectedSigns = new Map([[2, 'flat'], [4, 'natural'], [5, 'sharp'], [6, 'flat'], [8, 'natural'], [9, 'sharp'], [12, 'sharp'], [13, 'sharp']])
+  const expectedNotes = ['C4', 'E4', 'Db4', 'F4', 'D4', 'F#4', 'Eb4', 'G4', 'E4', 'G#4', 'F4', 'A4', 'F#4', 'A#4', 'G4', 'B4']
+  parts.forEach((part, hand) => {
+    const opening = part[1].match(/<measure number="1">([\s\S]*?)<\/measure>/)
+    assert.ok(opening)
+    const notes = [...opening[1].matchAll(/<note>([\s\S]*?)<\/note>/g)].map(match => match[1]).filter(note => note.includes('<pitch>'))
+    assert.equal(notes.length, 16)
+    notes.forEach((note, i) => {
+      const octave = note.match(/<octave>(\d+)<\/octave>/)?.[1]
+      assert.equal(note.match(/<step>([A-G])<\/step>/)?.[1], expectedNotes[i][0])
+      const expectedAlter = expectedNotes[i].includes('#') ? '1' : expectedNotes[i].includes('b') ? '-1' : undefined
+      assert.equal(note.match(/<alter>(-?\d+)<\/alter>/)?.[1], expectedAlter)
+      assert.equal(octave, hand === 0 ? '4' : '3')
+      assert.equal(note.match(/<duration>(\d+)<\/duration>/)?.[1], '12')
+      assert.equal(note.includes('<chord/>'), i % 2 === 1)
+      assert.equal(note.match(/<accidental>([^<]+)<\/accidental>/)?.[1], expectedSigns.get(i))
+    })
+    assert.ok(notes.every(note => note.includes('<type>eighth</type>')))
+    for (const [number, expected] of [
+      [2, ['flat', undefined, 'natural', 'sharp', 'flat', undefined, 'natural', 'sharp', undefined, undefined, undefined, 'sharp', 'flat', 'natural', undefined, 'sharp']],
+      [3, ['flat', 'natural']],
+      [5, [undefined, 'flat', 'sharp', 'natural', undefined, undefined, 'sharp', 'sharp', undefined, undefined, undefined, 'flat', 'sharp', 'natural', undefined, 'flat']],
+    ] as const) {
+      const measure = [...part[1].matchAll(/<measure\b[^>]*>([\s\S]*?)<\/measure>/g)].find(match => Number(match[0].match(/number="(\d+)"/)?.[1]) === number)
+      assert.ok(measure)
+      const barNotes = [...measure[1].matchAll(/<note>([\s\S]*?)<\/note>/g)].map(match => match[1]).filter(note => note.includes('<pitch>'))
+      if (number !== 3) assert.equal(barNotes.length, 16)
+      for (const [index, sign] of expected.entries()) {
+        if (index >= barNotes.length) break
+        assert.equal(barNotes[index].match(/<accidental>([^<]+)<\/accidental>/)?.[1], sign, `P${hand + 1} m${number} note ${index}`)
+      }
+    }
+  })
+})
+
+test('Déliateur p61–62 display harmonic minor signs in each hand without changing the opening thirds', () => {
+  for (const [id, steps, signs, opening] of [
+    ['p61-tierces-mineures-dieses', 'GDAEBF', ['sharp', 'sharp', 'sharp', 'sharp', 'sharp', 'double-sharp'], [['A3', 'C4'], ['A2', 'C3']]],
+    ['p62-tierces-mineures-bemols', 'DAEBFC', ['natural', 'natural', 'natural', 'natural', 'sharp', 'sharp'], [['Eb4', 'Gb4'], ['Eb3', 'Gb3']]],
+  ] as const) {
+    const xml = fs.readFileSync(path.join(ROOT, 'public/books/methode-rose-deliateur/scores', `${id}.musicxml`), 'utf8')
+    const parts = [...xml.matchAll(/<part id="P[12]">([\s\S]*?)<\/part>/g)]
+    assert.equal(parts.length, 2)
+    parts.forEach((part, hand) => {
+      const bars = [...part[1].matchAll(/<measure\b[^>]*>([\s\S]*?)<\/measure>/g)]
+      assert.equal(bars.length, 24)
+      bars.forEach((bar, i) => {
+        const notes = [...bar[1].matchAll(/<note>([\s\S]*?)<\/note>/g)].map(m => m[1])
+        const marked = notes.filter(note => note.includes('<accidental>'))
+        const row = Math.floor(i / 4)
+        const reminder = id.startsWith('p61') && i === 0
+        assert.equal(marked.length, reminder || i % 4 === 2 ? 2 : 1)
+        for (const note of marked) {
+          assert.ok(note.includes(`<step>${steps[row]}</step>`))
+          assert.ok(note.includes(`<accidental>${signs[row]}</accidental>`))
+        }
+        if (reminder) assert.deepEqual(marked, [notes[9], notes[12]])
+        if (i === 0) assert.deepEqual(notes.slice(0, 2).map(note => {
+          const pitch = note.match(/<step>([A-G])<\/step>\s*(?:<alter>(-?\d+)<\/alter>\s*)?<octave>(\d+)<\/octave>/)!
+          return pitch[1] + (pitch[2] === '-1' ? 'b' : pitch[2] ?? '') + pitch[3]
+        }), opening[hand])
+      })
+    })
+  }
+})
+
 test('Déliateur p70 large-hand and small-hand chords preserve source octave variants', () => {
   const dir = path.join(ROOT, 'public/books/methode-rose-deliateur/scores')
   const parse = (id: string) => [...fs.readFileSync(path.join(dir, `${id}.musicxml`), 'utf8').matchAll(/<part\s+id="[^"]+">([\s\S]*?)<\/part>/g)].map(match => [...match[1].matchAll(/<pitch>\s*<step>([A-G])<\/step>\s*(?:<alter>-?\d+<\/alter>\s*)?<octave>(\d+)<\/octave>\s*<\/pitch>/g)].map(p => `${p[1]}${p[2]}`))
   const large = parse('p70-accords-grandes-mains')
   const small = parse('p70-accords-petites-mains')
   assert.deepEqual(large.map(part => part.length), [80, 80])
+  assert.deepEqual(large[0].slice(0, 4), ['C4', 'E4', 'G4', 'C5'])
   assert.deepEqual(small.map(part => part.length), [60, 60])
+  assert.deepEqual(large[1].slice(0, 4), ['C2', 'E2', 'G2', 'C3'])
+  assert.deepEqual(small[0].slice(0, 3), ['E4', 'G4', 'C5'])
+  assert.deepEqual(small[1].slice(0, 3), ['E3', 'G3', 'C4'])
   assert.deepEqual(large[0].filter((_, index) => index % 4 !== 0), small[0])
   const book = JSON.parse(fs.readFileSync(path.join(ROOT, 'public/books/methode-rose-deliateur/manifest.json'), 'utf8')) as BookManifest
   const chapter = book.chapters.find(item => item.id === 'ch-deplacements-accords')!
@@ -2756,6 +2874,51 @@ test('Déliateur p5 Legato-louré keeps printed phrase and two complete practice
   assert.ok(playMeasures.at(-1)!.includes('<bar-style>light-heavy</bar-style>'))
 })
 
+test('Essor p11 Étude de phrasé preserves both scanned staves and final ties', () => {
+  const xml=fs.readFileSync(path.join(ROOT,'public/books/methode-rose-essor/scores/p11-etude-de-phrase.musicxml'),'utf8')
+  const parts=xml.split('<part id="').slice(1).map(p=>p.split('</part>')[0]); assert.equal(parts.length,2)
+  const want=[
+    ['A4:1 B4:1 C5:1 D5:1 E5:1 C5:1 B4:1 A4:1','G#4:4 E4:4','A4:1 C5:1 B4:1 A4:1 G4:1 B4:1 A4:1 G4:1','F4:1 A4:1 G4:1 F4:1 E4:4','A4:1 B4:1 C5:1 D5:1 E5:1 C5:1 B4:1 A4:1','F5:4 D5:4','F5:1 E5:1 D5:1 C5:1 E5:1 D5:1 C5:1 B4:1','D5:1 C5:1 B4:1 A4:1 F#4:2 G#4:2','R:1 A4:1 B4:1 C5:1 D5:1 E5:1 F#5:1 G#5:1','C5:8 A5+:8'],
+    ['A3:2 E4:2 C4:2 E4:2','D4:2 E4:1 D4:1 C4:1 D4:1 C4:1 B3:1','C4:2 E4:2 B3:2 D4:2','A3:2 C4:2 R:1 B3:1 G#3:1 E3:1','F3:2 A3:2 E3:2 C4:2','D3:2 D4:1 C4:1 B3:1 C4:1 D4:1 B3:1','C4:2 A3:2 F3:2 B3:2','E3:2 C4:2 D4:1 E4:1 C4:1 B3:1','A3:4 A3:4 E4+:4','A3:8 E4+:8']]
+  for(const[pi,part]of parts.entries()){
+    const bars=part.split('<measure number="').slice(1).map(m=>m.split('</measure>')[0]); assert.equal(bars.length,10)
+    for(const[i,bar]of bars.entries()){
+      const actual=bar.split('<note>').slice(1).map(n=>{const chord=n.includes('<chord/>'),step=/<step>([A-G])<\/step>/.exec(n)?.[1],alter=/<alter>(-?\d+)<\/alter>/.exec(n)?.[1],oct=/<octave>(\d+)<\/octave>/.exec(n)?.[1],dur=/<duration>(\d+)<\/duration>/.exec(n)?.[1];return `${step?step+(alter==='1'?'#':'')+oct:'R'}${chord?'+':''}:${dur}`})
+      assert.deepEqual(actual,want[pi][i].split(' '),`part ${pi+1}, measure ${i+1}`)
+    }
+  }
+  assert.equal((parts[1].match(/<tie type="start"\/>/g)||[]).length,3)
+  assert.equal((parts[1].match(/<tie type="stop"\/>/g)||[]).length,3)
+})
+
+test('Essor p12 La Caille keeps exact repeated-note durations, hooks and stems', () => {
+  const xml = fs.readFileSync(path.join(ROOT, 'public/books/methode-rose-essor/scores/p12-ex11-la-caille.musicxml'), 'utf8')
+  const parts = xml.split('<part id="').slice(1).map(part => part.split('</part>')[0]); assert.equal(parts.length, 2)
+  const bars = [3,3,3,3,3,3,4,1]
+  const directions = ['UUU','UUU','DDD','DDD','UUU','UUU','DDDU','D']
+  for (const part of parts) {
+    const measures = part.split('<measure number="').slice(1).map(measure => measure.split('</measure>')[0]); assert.equal(measures.length, 8)
+    for (const [i, measure] of measures.entries()) {
+      const notes = measure.split('<note>').slice(1).filter(note => note.includes('<pitch>'))
+      const expected = i < 6 ? [3,1,8] : i === 6 ? [3,1,4,4] : [12]
+      assert.equal(notes.length, bars[i]); assert.deepEqual(notes.map(n => Number(n.split('<duration>')[1].split('<')[0])), expected)
+      assert.equal(notes.map(n => /<stem>(up|down)<\/stem>/.exec(n)?.[1][0].toUpperCase()).join(''), directions[i])
+      if (i < 7) assert.ok(notes[1].includes('<beam number="3">backward hook</beam>'))
+      if (i === 7) assert.ok(notes[0].includes('<step>D</step>') && notes[0].includes('<fermata'))
+    }
+  }
+})
+
+test('Essor p8 exercise 8 preserves source thumb-passage pitches in the first two bars', () => {
+  const xml = fs.readFileSync(path.join(ROOT, 'public/books/methode-rose-essor/scores/p08-ex08-passage-pouce-ut.musicxml'), 'utf8')
+  const part = xml.split('<part id=\"P1\">')[1].split('</part>')[0]
+  const measures = [...part.matchAll(/<measure\b[^>]*>([\s\S]*?)<\/measure>/g)].map(match => match[1])
+  const pitches = (bar: string) => [...bar.matchAll(/<note\b[^>]*>([\s\S]*?)<\/note>/g)].map(match => match[1]).filter(note => note.includes('<pitch>')).map(note => /<step>([A-G])<\/step>/.exec(note)![1] + /<octave>(\d+)<\/octave>/.exec(note)![1])
+  assert.deepEqual(pitches(measures[0]), ['C5','D5','E5','F5','E5','F5','E5','D5'])
+  assert.deepEqual(pitches(measures[1]), ['C5','D5','E5','F5','E5','F5','G5','A5'])
+  for (const bar of measures.slice(0, 2)) { const fifth = [...bar.matchAll(/<note\b[^>]*>([\s\S]*?)<\/note>/g)][4][1]; assert.ok(fifth.includes('<fingering>3</fingering>')); assert.ok(fifth.includes('<duration>1</duration>')); assert.ok(fifth.includes('<type>eighth</type>')) }
+})
+
 test('Essor p8 exercise 7 opens with three ascending quarter notes in each hand', () => {
   const xml = fs.readFileSync(path.join(ROOT, 'public/books/methode-rose-essor/scores/p08-ex07-la-mineur.musicxml'), 'utf8')
   const bars = xml.split('<part id="').slice(1).map(part => part.split('</measure>')[0])
@@ -2768,4 +2931,1005 @@ test('Essor p8 exercise 7 opens with three ascending quarter notes in each hand'
     assert.ok(notes[0].includes(`<fingering>${i === 0 ? 1 : 5}</fingering>`))
     if (i === 0) assert.ok(notes.every(n => n.includes('<stem>down</stem>')))
   }
+})
+
+test('Déliateur p3 left-hand sustained exercise preserves printed notes, repeats and fingerings', () => {
+  const dir=path.join(ROOT,'public/books/methode-rose-deliateur'), manifest=JSON.parse(fs.readFileSync(path.join(dir,'manifest.json'),'utf8')) as BookManifest
+  const lesson=manifest.lessons.find(item=>item.id==='p03-tenues-main-gauche')!; assert.ok(lesson)
+  assert.equal(lesson.order,3); assert.equal(lesson.pageRef,'PDF 3'); assert.equal(lesson.targetTempoBpm,60); assert.equal(lesson.passScore,8)
+  assert.equal(lesson.defaultHand,'left'); assert.deepEqual(lesson.allowedHands,['left']); assert.equal(soloLessonHand(lesson),'left')
+  const print=fs.readFileSync(path.join(dir,lesson.musicXmlPath!),'utf8'), play=fs.readFileSync(path.join(dir,lesson.playbackMusicXmlPath!),'utf8')
+  const parts=(xml:string)=>[...xml.matchAll(/<part\s+id="[^"]+">([\s\S]*?)<\/part>/g)].map(m=>m[1]); assert.equal(parts(print).length,1); assert.equal(parts(play).length,1)
+  const one=parts(print)[0],two=parts(play)[0]; assert.equal([...one.matchAll(/<pitch>/g)].length,48); assert.equal([...two.matchAll(/<pitch>/g)].length,93)
+  const measures=(x:string)=>[...x.matchAll(/<measure\b[^>]*>([\s\S]*?)<\/measure>/g)].map(m=>m[1]), pm=measures(one), qm=measures(two)
+  assert.equal(pm.length,11); assert.equal(qm.length,20); assert.equal((one.match(/<backup>/g)??[]).length,9); assert.equal((two.match(/<backup>/g)??[]).length,18)
+  assert.equal((one.match(/<repeat direction="forward"/g)??[]).length,9); assert.equal((one.match(/<repeat direction="backward"/g)??[]).length,9)
+  assert.equal((two.match(/<repeat direction=/g)??[]).length,0)
+  assert.equal((one.match(/<tied type="start"/g)??[]).length,10); assert.equal((one.match(/<tied type="stop"/g)??[]).length,10)
+  assert.equal((two.match(/<tied type="start"/g)??[]).length,19); assert.equal((two.match(/<tied type="stop"/g)??[]).length,19)
+  const pitch=(n:string)=>{const s=/<step>([A-G])<\/step>/.exec(n)![1],o=Number(/<octave>(\d+)<\/octave>/.exec(n)![1]),a=Number(/<alter>(-?\d+)<\/alter>/.exec(n)?.[1]??0);return(o+1)*12+({C:0,D:2,E:4,F:5,G:7,A:9,B:11} as Record<string,number>)[s]+a}
+  const pattern=[[59,58],[59,57],[58,57],[58,56],[57,56],[57,55],[56,55],[56,54],[55,54]]
+  for(let i=0;i<9;i++){
+    const moving=(m:string)=>[...m.matchAll(/<note\b[^>]*>([\s\S]*?)<\/note>/g)].map(n=>n[1]).filter(n=>/<voice>1<\/voice>/.test(n)&&n.includes('<pitch>')).map(pitch)
+    assert.deepEqual(moving(pm[i+1]),[...pattern[i],...pattern[i]]); assert.deepEqual(moving(qm[2*i+1]),[...pattern[i],...pattern[i]]); assert.deepEqual(moving(qm[2*i+2]),[...pattern[i],...pattern[i]])
+  }
+  const last=(m:string)=>[...m.matchAll(/<note\b[^>]*>([\s\S]*?)<\/note>/g)].map(n=>n[1]).filter(n=>n.includes('<pitch>'))
+  for (const measures of [pm, qm]) {
+    const ending = last(measures.at(-1)!)
+    assert.deepEqual(ending.map(pitch), [60, 55])
+    assert.ok(ending.every(n => n.includes('<duration>8</duration>') && n.includes('<type>whole</type>')))
+    assert.ok(ending[1].includes('<chord'))
+  }
+  assert.equal((one.match(/<tenuto/g) ?? []).length, 8)
+  assert.equal((two.match(/<tenuto/g) ?? []).length, 16)
+  assert.deepEqual(extractMusicXmlFingerings(print).map(f => f.finger), [1, ...Array(6).fill([2, 3]).flat(), 2, 2, 2])
+  assert.deepEqual(extractMusicXmlFingerings(play).map(f => f.finger), [1, ...Array(12).fill([2, 3]).flat(), ...Array(6).fill(2)])
+  for(const locale of ['ar','ca','de','en','es','fr','hi','it','ja','ko','nl','pl','pt','ru','sl','th','tr','vi','zh']){
+    const data=JSON.parse(fs.readFileSync(path.join(ROOT,`books-i18n/methode-rose-deliateur/${locale}.json`),'utf8'))
+    assert.ok(data.lessons[lesson.id].title,locale)
+  }
+  assert.deepEqual(manifest.chapters.find(item=>item.id==='ch-tenues')?.lessonIds,['tenues-introduction','p03-tenues-main-droite','p03-tenues-main-gauche','p04-tenues-cinq-doigts','tenues-deux-mains','tenues-grandes-mains'])
+})
+
+
+test('Déliateur p12 held G notes connect across each printed double bar', () => {
+  const xml=fs.readFileSync(path.join(ROOT,'public/books/methode-rose-deliateur/scores/p12-trille-01-06.musicxml'),'utf8')
+  const parts=[...xml.matchAll(/<part id="(P[12])">([\s\S]*?)<\/part>/g)]
+  assert.deepEqual(parts.map(p=>p[1]),['P1','P2'])
+  for(const [index,part] of parts.entries()){
+    const octave=index===0?'4':'3',bars=[...part[2].matchAll(/<measure number="(\d+)">([\s\S]*?)<\/measure>/g)]
+    const third = ['C5B4E4','D5C5F4','E5D5G4','F5E5A4','G5F5B4','A5G5C5','B5A5D5','C6B5E5',
+      'C6B5E5','B5A5D5','A5G5C5','G5F5B4','F5E5A4','E5D5G4','D5C5F4','C5B4E4']
+    for (const [i, upper] of third.entries()) {
+      const bar = bars[18+i][2]
+      const pattern = upper.replace(/[0-9]/g, digit => String(Number(digit)-index))
+      const ending = i===7 || i===15
+      const pair = pattern.slice(0,4)
+      const moving = ending ? pair.repeat(2)+pair.slice(0,2) : pair.repeat(4)
+      assert.equal([...bar.matchAll(/<(?:step|octave)>([A-G0-9])</g)].map(m=>m[1]).join(''), moving+pattern.slice(4))
+      const notes = [...bar.matchAll(/<note>([\s\S]*?)<\/note>/g)].map(m=>m[1])
+      assert.deepEqual(notes.map(n=>Number(n.match(/<duration>(\d+)/)![1])), ending ? [2,2,2,2,8,16] : [2,2,2,2,2,2,2,2,16])
+      assert.match(notes[notes.length-1], /<voice>2<\/voice>/)
+      if (ending) {
+        assert.match(notes[4], /<type>quarter<\/type>/)
+        assert.doesNotMatch(notes[4], /<beam/)
+      }
+    }
+    const printedBars = [
+      [35, 'C5'+'E4F4'.repeat(4)], [36, 'D5'+'F4G4'.repeat(4)],
+      [37, 'C6E5F5E5F5E5'],
+      [38, 'C6'+'E5F5'.repeat(4)], [39, 'B5'+'D5E5'.repeat(4)], [40, 'C5E4F4E4F4E4'],
+      [41, 'C5B4A4B4'.repeat(2)+'E4'], [42, 'D5C5B4C5'.repeat(2)+'F4'],
+      [43, 'C6B5A5B5C6E5'],
+      [44, 'C6B5A5B5'.repeat(2)+'E5'], [45, 'B5A5G5A5'.repeat(2)+'D5'], [46, 'C5B4A4B4C5E4'],
+      [47, 'C5'+'E4F4G4F4'.repeat(2)], [48, 'D5'+'F4G4A4G4'.repeat(2)],
+      [49, 'C6E5F5G5F5E5'],
+      [50, 'C6'+'E5F5G5F5'.repeat(2)], [51, 'B5'+'D5E5F5E5'.repeat(2)], [52, 'C5E4F4G4F4E4'],
+    ] as const
+    for (const [number, upper] of printedBars) {
+      const pitches = [...bars[number-1][2].matchAll(/<(?:step|octave)>([A-G0-9])</g)].map(m => m[1]).join('')
+      assert.equal(pitches, upper.replace(/\d/g, digit => String(Number(digit) - index)))
+      if ([37, 40, 43, 46, 49, 52].includes(number)) {
+        const bar = bars[number-1][2]
+        assert.equal((bar.match(/<type>16th<\/type>/g) ?? []).length, 4)
+        assert.equal((bar.match(/<type>quarter<\/type>/g) ?? []).length, 1)
+        assert.equal((bar.match(/<type>half<\/type>/g) ?? []).length, 1)
+        if (index === 0) assert.ok(bar.includes('<words>etc.</words>'))
+      }
+    }
+    const second = bars.slice(9,18).map(bar => [...bar[2].matchAll(/<step>([A-G])<\/step>/g)].map(m=>m[1]).join(''))
+    assert.deepEqual(second, ['GABA','GABAGABA','GBAB','GBABGBAB','AGBG','AGBGAGBG','ABGB','ABGBABGB','G'].map(notes=>'E'+notes))
+    assert.equal(bars.length,52)
+    for(let number=1;number<=9;number++){
+      const bar=bars.find(m=>Number(m[1])===number)![2]
+      const steps=[...bar.matchAll(/<step>([A-G])<\/step>/g)].map(m=>m[1]).join('')
+      assert.equal(steps,['EDCD','EDCDEDCD','ECDC','ECDCECDC','DECE','DECEDECE','DCEC','DCECDCED','E'][number-1]+'G')
+      const note=[...bar.matchAll(/<note\b[^>]*>([\s\S]*?)<\/note>/g)].map(m=>m[1]).find(n=>n.includes(`<step>G</step>`)&&n.includes(`<octave>${octave}</octave>`)&&n.includes('<duration>32</duration>')&&n.includes('<voice>2</voice>'))!
+      const ties=[...note.matchAll(/<tie type="(start|stop)"\s*\/>/g)].map(m=>m[1]),notation=[...note.matchAll(/<tied type="(start|stop)"\s*\/>/g)].map(m=>m[1])
+      const expected=number===1?['start']:number===9?['stop']:['stop','start']
+      assert.deepEqual(ties,expected,`${parts[index][1]} m${number}`);assert.deepEqual(notation,expected,`${parts[index][1]} m${number} notation`)
+    }
+  }
+})
+
+test('Deliateur p12 trill 7 carries each printed sharp through its measure only', () => {
+  const xml = fs.readFileSync(path.join(ROOT, 'public/books/methode-rose-deliateur/scores/p12-trille-07.musicxml'), 'utf8')
+  const parts = [...xml.matchAll(/<part id="P[12]">([\s\S]*?)<\/part>/g)]
+  assert.equal(parts.length, 2)
+  const raised = ['D4','','F4','G4','A4','','C5','D5','C5','','A4','G4','F4','','D4','']
+  for (const [hand, part] of parts.entries()) {
+    const bars = [...part[1].matchAll(/<measure [^>]+>([\s\S]*?)<\/measure>/g)]
+    assert.equal(bars.length, raised.length)
+    for (const [i, bar] of bars.entries()) {
+      const notes = [...bar[1].matchAll(/<note>([\s\S]*?)<\/note>/g)].map(m => m[1])
+      assert.equal(notes.length, i === 15 ? 1 : 16)
+      const altered = notes.flatMap((n, j) => n.includes('<alter>1</alter>') ? [j] : [])
+      assert.deepEqual(altered, raised[i] ? [2, 6, 10, 14] : [])
+      for (const j of altered) {
+        assert.ok(notes[j].includes(`<step>${raised[i][0]}</step>`))
+        assert.ok(notes[j].includes(`<octave>${Number(raised[i][1]) - hand}</octave>`))
+      }
+    }
+  }
+})
+
+test('Deliateur p64 exercise 8 keeps printed held notes and triplet repetitions', () => {
+  const xml = fs.readFileSync(path.join(ROOT, 'public/books/methode-rose-deliateur/scores/p64-sixtes-8-9.musicxml'), 'utf8')
+  const parts = [...xml.matchAll(/<part id="P[12]">([\s\S]*?)<\/part>/g)]
+  assert.equal(parts.length, 2)
+  const expected = [
+    [['C5','D5','E5','F5','G5'], ['E4','F4','G4','A4','B4']],
+    [['C4','D4','E4','F4','G4'], ['E3','F3','G3','A3','B3']],
+  ]
+  for (const [hand, part] of parts.entries()) {
+    const bar = part[1].match(/<measure number="1" implicit="yes">([\s\S]*?)<\/measure>/)![1]
+    const notes = [...bar.matchAll(/<note>([\s\S]*?)<\/note>/g)].map(m => m[1])
+    assert.equal(notes.length, 20)
+    assert.match(bar, /<backup>\s*<duration>60<\/duration>/)
+    for (const voice of [1, 2]) {
+      const line = notes.filter(n => n.includes(`<voice>${voice}</voice>`))
+      const moving = voice === (hand ? 1 : 2)
+      const expectedPitches = expected[hand][voice - 1]
+      const pitches = line.map(n => n.match(/<step>([A-G])<\/step>\s*<octave>(\d)<\/octave>/)!.slice(1).join(''))
+      assert.deepEqual(pitches, moving ? expectedPitches.flatMap(p => [p, p, p]) : expectedPitches)
+      assert.ok(line.every(n => n.includes(`<duration>${moving ? 4 : 12}</duration>`)))
+      assert.equal(line.filter(n => n.includes('<actual-notes>3</actual-notes>') && n.includes('<normal-notes>2</normal-notes>')).length, moving ? 15 : 0)
+      assert.equal(line.map(n => n.match(/<tuplet type="(start|stop)"/)?.[1] ?? '-').join(''), moving ? 'start-stop'.repeat(5) : '-----')
+    }
+  }
+  const p2 = parts[1][1]
+  assert.equal(p2.slice(0, p2.indexOf('<sign>G</sign>')).split('<note>').length - 1, 12)
+  assert.match(p2, /<measure number="2" implicit="yes">\s*<attributes>\s*<clef>\s*<sign>F<\/sign>\s*<line>4<\/line>/)
+  assert.match(p2, /<attributes>\s*<clef>\s*<sign>G<\/sign>\s*<line>2<\/line>/)
+})
+
+test('Deliateur p64 exercise 9 keeps four printed sixths with opposite repeated voices', () => {
+  const xml = fs.readFileSync(path.join(ROOT, 'public/books/methode-rose-deliateur/scores/p64-sixtes-8-9.musicxml'), 'utf8')
+  const bars = [...xml.matchAll(/<measure number="2" implicit="yes">([\s\S]*?)<\/measure>/g)]
+  assert.equal(bars.length, 2)
+  for (const [hand, bar] of bars.entries()) {
+    const notes = [...bar[1].matchAll(/<note>([\s\S]*?)<\/note>/g)].map(m => m[1])
+    assert.equal(notes.length, 12)
+    assert.match(bar[1], /<backup>\s*<duration>48<\/duration>/)
+    for (const voice of [1, 2]) {
+      const line = notes.filter(n => n.includes(`<voice>${voice}</voice>`))
+      const moving = voice === (hand ? 1 : 2)
+      const pitches = line.map(n => n.match(/<step>([A-G])<\/step>\s*<octave>(\d)<\/octave>/)!.slice(1).join('')).join('')
+      const expected = hand ? (voice === 1 ? 'C4C4D4D4E4E4F4F4' : 'E3F3G3A3') : (voice === 1 ? 'C5D5E5F5' : 'E4E4F4F4G4G4A4A4')
+      assert.equal(pitches, expected)
+      assert.ok(line.every(n => n.includes(`<duration>${moving ? 6 : 12}</duration>`) && n.includes('<beam number="2">') === moving))
+    }
+  }
+})
+
+test('Deliateur p64 exercise 10 keeps the summit, paired beams and left hand clef changes', () => {
+  const xml = fs.readFileSync(path.join(ROOT, 'public/books/methode-rose-deliateur/scores/p64-sixtes-10.musicxml'), 'utf8')
+  const parts = [...xml.matchAll(/<part id="P[12]">([\s\S]*?)<\/part>/g)]
+  const dyads = 'E4C5 F4D5 G4E5 A4F5 B4G5 C5A5 D5B5 E5C6 F5D6 E5C6 D5B5 C5A5 B4G5 A4F5 G4E5 F4D5 E4C5'.replaceAll(' ', '')
+  assert.equal(parts.length, 2)
+  for (const [hand, part] of parts.entries()) {
+    const pitches = [...part[1].matchAll(/<step>([A-G])<\/step>\s*<octave>(\d)<\/octave>/g)]
+    assert.equal(pitches.map(m => m[1] + m[2]).join(''), dyads.replace(/\d/g, d => String(Number(d) - hand)))
+    assert.equal([...part[1].matchAll(/<beam number="1">(\w+)<\/beam>/g)].map(m => m[1]).join(''), 'beginend'.repeat(8))
+    assert.equal([...part[1].matchAll(/<sign>([GF])<\/sign>/g)].map(m => m[1]).join(''), hand ? 'FGF' : 'G')
+  }
+})
+
+test('Deliateur p64 exercises 6 and 7 keep the printed chord sequence in both hands', () => {
+  const xml = fs.readFileSync(path.join(ROOT, 'public/books/methode-rose-deliateur/scores/p64-sixtes-6-7.musicxml'), 'utf8')
+  const chords = 'C4G4 E4C5 D4B4 F4D5 E4C5 G4E5 F4D5 A4F5 G4E5 B4G5 A4F5 C5A5 B4G5 D5B5 E5C6 C5G5 D5B5 B4G5 C5A5 A4F5 B4G5 G4E5 A4F5 F4D5 G4E5 E4C5 F4D5 D4B4 E4C5'.replaceAll(' ', '')
+  const parts = [...xml.matchAll(/<part id="P[12]">([\s\S]*?)<\/part>/g)]
+  assert.equal(parts.length, 2)
+  for (const [index, part] of parts.entries()) {
+    const bars = [...part[1].matchAll(/<measure [^>]+>([\s\S]*?)<\/measure>/g)]
+    assert.equal(bars.length, 23)
+    for (const row of [bars.slice(0,15), bars.slice(15)]) {
+      const notes = row.flatMap(bar => [...bar[1].matchAll(/<note>([\s\S]*?)<\/note>/g)].map(m => m[1]).filter(n => n.includes('<pitch>')))
+      assert.ok(notes.every((n, i) => n.includes('<chord/>') === (i % 2 === 1)))
+      const pitches = notes.map(n => n.match(/<step>([A-G])/)![1] + n.match(/<octave>(\d)/)![1]).join('')
+      assert.equal(pitches, chords.replace(/\d/g, digit => String(Number(digit) - index)))
+    }
+  }
+})
+
+test('Deliateur p57 held chords end in measure 9 before the change of position', () => {
+  const xml = fs.readFileSync(path.join(ROOT, 'public/books/methode-rose-deliateur/scores/p57-prep-tierces-1.musicxml'), 'utf8')
+  const bars = [...xml.matchAll(/<measure number="9">([\s\S]*?)<\/measure>/g)]
+  assert.equal(bars.length, 2)
+  for (const bar of bars) {
+    const held = [...bar[1].matchAll(/<note>([\s\S]*?)<\/note>/g)].filter(n => n[1].includes('<duration>72</duration>'))
+    assert.equal(held.length, 3)
+    for (const n of held) assert.deepEqual([...n[1].matchAll(/<(tied?) type="(\w+)"/g)].map(m => [m[1], m[2]]), [['tie', 'stop'], ['tied', 'stop']])
+  }
+})
+
+test('Essor p31 removes false tie and p56 preserves the printed cross-bar slur', () => {
+  const dir=path.join(ROOT,'public/books/methode-rose-essor/scores')
+  const p31=fs.readFileSync(path.join(dir,'p31-au-loin-dans-la-steppe.musicxml'),'utf8')
+  const left=p31.split('<part id="P2">')[1].split('</part>')[0]
+  const bars=[...left.matchAll(/<measure number="(\d+)">([\s\S]*?)<\/measure>/g)]
+  const m7=bars.find(m=>m[1]==='7')![2],m8=bars.find(m=>m[1]==='8')![2]
+  const note=(bar:string,step:string,octave:string)=>[...bar.matchAll(/<note\b[^>]*>([\s\S]*?)<\/note>/g)].map(m=>m[1]).find(n=>n.includes(`<step>${step}</step>`)&&n.includes(`<octave>${octave}</octave>`))!
+  const aSharp=note(m7,'A','3'),aNatural=note(m8,'A','3')
+  assert.match(aSharp,/<alter>1<\/alter>/);assert.doesNotMatch(aSharp,/<(?:tie|tied)\b/)
+  assert.match(aNatural,/<accidental>natural<\/accidental>/);assert.doesNotMatch(aNatural,/<(?:tie|tied)\b/)
+  const p56=fs.readFileSync(path.join(dir,'p56-ex05-le-rossignol.musicxml'),'utf8')
+  for(const [id,octave,nextOctave] of [['P1','5','6'],['P2','4','5']]){
+    const part=p56.split(`<part id="${id}">`)[1].split('</part>')[0]
+    const measures=[...part.matchAll(/<measure number="(\d+)">([\s\S]*?)<\/measure>/g)]
+    const first=measures.find(m=>m[1]==='1')![2],second=measures.find(m=>m[1]==='2')![2]
+    const lastNote=[...first.matchAll(/<note\b[^>]*>([\s\S]*?)<\/note>/g)].map(m=>m[1]).filter(n=>n.includes('<pitch>')).at(-1)!
+    assert.match(lastNote,new RegExp(`<step>A<\\/step>[\\s\\S]*?<octave>${octave}<\\/octave>`))
+    assert.doesNotMatch(lastNote,/<alter>|<(?:tie|tied)\b/);assert.match(lastNote,/<slur type="start" number="1"\/>/)
+    const opening=[...second.matchAll(/<note\b[^>]*>([\s\S]*?)<\/note>/g)].map(m=>m[1]).find(n=>n.includes('<pitch>'))!
+    assert.match(opening,new RegExp(`<step>C<\\/step>[\\s\\S]*?<alter>1<\\/alter>[\\s\\S]*?<octave>${nextOctave}<\\/octave>`))
+    assert.match(opening,/<duration>8<\/duration>/);assert.match(opening,/<slur type="stop" number="1"\/>/);assert.doesNotMatch(opening,/<(?:tie|tied)\b/)
+  }
+})
+
+test('Essor p13 Rondo left-hand opening chord pitches match the scanned treble staff', () => {
+  const xml=fs.readFileSync(path.join(ROOT,'public/books/methode-rose-essor/scores/p13-rondo-diabelli.musicxml'),'utf8')
+  const right=xml.split('<part id="P1">')[1].split('</part>')[0]
+  const left=xml.split('<part id="P2">')[1].split('</part>')[0]
+  const pitch=(note:string)=>{const s=/<step>([A-G])<\/step>/.exec(note)?.[1],o=Number(/<octave>(\d+)<\/octave>/.exec(note)?.[1]);return `${s}${o}`}
+  const bars=left.split('<measure number="').slice(1).map(m=>m.split('</measure>')[0])
+  assert.equal(bars.length,16)
+  const opening=bars.slice(0,3).map(bar=>[...bar.matchAll(/<note>([\s\S]*?)<\/note>/g)].map(m=>m[1]).filter(note=>note.includes('<pitch>')))
+  assert.deepEqual(opening.map(notes=>notes.map(pitch)),[['C4','E4','F4'],['C4','E4','F4'],['C4','E4']])
+  assert.deepEqual(opening.map(notes=>notes[0].includes('<chord/>')), [false,false,false])
+  assert.deepEqual(opening.map(notes=>notes[1].includes('<chord/>')), [true,true,true])
+  assert.deepEqual(opening[0].slice(0,2).map(note=>Number(/<fingering>(\d+)<\/fingering>/.exec(note)![1])),[4,2])
+  assert.deepEqual(opening.map(notes=>notes.map(n=>Number(/<duration>(\d+)<\/duration>/.exec(n)![1]))),[[3,3,3],[3,3,3],[6,6]])
+  assert.match(right,/<step>C<\/step>[\s\S]*?<octave>5<\/octave>/)
+  assert.match(xml,/<work-title>1 — Rondo \(Diabelli\)<\/work-title>/)
+})
+
+
+test('Essor p13 La Tortue opens with alternating left-hand seconds and right-hand single notes', () => {
+  const xml=fs.readFileSync(path.join(ROOT,'public/books/methode-rose-essor/scores/p13-la-tortue-en-marche.musicxml'),'utf8')
+  const parts=[...xml.matchAll(/<part id="(P[12])">([\s\S]*?)<\/part>/g)]
+  assert.deepEqual(parts.map(m=>m[1]),['P1','P2'])
+  const measures=(part:string)=>[...part.matchAll(/<measure number="(\d+)">([\s\S]*?)<\/measure>/g)].slice(0,6)
+  const events=(measure:string)=>[...measure.matchAll(/<note\b[^>]*>([\s\S]*?)<\/note>/g)].map(m=>{
+    const n=m[1],step=/<step>([A-G])<\/step>/.exec(n)?.[1],octave=/<octave>(\d+)<\/octave>/.exec(n)?.[1],alter=/<alter>(-?\d+)<\/alter>/.exec(n)?.[1],rest=/<rest\s*\/>/.test(n)
+    assert.equal(Boolean(step),!rest)
+    return {pitch:step?`${/<chord\s*\/>/.test(n)?'+':''}${step}${alter==='-1'?'b':''}${octave}`:'R',duration:Number(/<duration>(\d+)<\/duration>/.exec(n)?.[1]),chord:/<chord\s*\/>/.test(n)}
+  })
+  const right=measures(parts[0][2]),left=measures(parts[1][2])
+  assert.deepEqual(right.map(m=>events(m[2]).map(n=>n.pitch)),[['R','F4','R','B4'],['R','F4','R','B4'],['R','D5','R','F5'],['R','D5','R','F5'],['R','E5','R','C6'],['R','E5','R','C6']])
+  assert.deepEqual(left.map(m=>events(m[2]).map(n=>n.pitch)),[['D4','+E4','R','G4','+A4','R'],['D4','+E4','R','G4','+A4','R'],['Ab4','+C5','R','B4','+E5','R'],['Ab4','+C5','R','B4','+E5','R'],['C5','+D5','R','G5','+A5','R'],['C5','+D5','R','G5','+A5','R']])
+  assert.ok([...right,...left].every(m=>{
+    const notes=events(m[2]),main=notes.filter(n=>!n.chord)
+    return notes.every(n=>n.duration===1)&&main.reduce((sum,n)=>sum+n.duration,0)===4
+  }))
+  for(const bar of [right[0][2],right[1][2],left[0][2],left[1][2]])assert.doesNotMatch(bar,/<alter>/)
+  assert.match(left[2][2],/<alter>-1<\/alter>/)
+})
+
+test('Déliateur triplet groups preserve hidden MIDI timing in verified excerpts', () => {
+  const excerpts = [
+    ...['p19-glissement-3doigts-8.musicxml', 'p19-glissement-3doigts-9.musicxml'].map(file => ({ file, measures: [3, 4, 5, 6], leaderCount: 9, duration: 2 })),
+    { file: 'p13-variantes-trille-a-f.musicxml', measures: [21, 22, 23, 24], leaderCount: 12, duration: 8 },
+    { file: 'p15-notes-repetees-01-04.musicxml', measures: [3, 4], leaderCount: 12, duration: 8 },
+    ...['p49-arpeges-speciaux-1.musicxml', 'p49-arpeges-speciaux-2.musicxml', 'p49-arpeges-speciaux-3.musicxml',
+      'p50-arpeges-speciaux-4.musicxml', 'p50-arpeges-speciaux-5.musicxml', 'p50-arpeges-speciaux-6.musicxml'].map(file => ({ file, measures: [8], leaderCount: 12, duration: 4 })),
+    ...['p55-tableau-arp7-dieses.musicxml', 'p56-tableau-arp7-bemols.musicxml'].map(file => ({ file, measures: [1, 2, 7, 8, 13, 14, 19, 20, 25, 26, 31, 32], leaderCount: 12, duration: 8 })),
+    { file: 'p58-prep-tierces-3ab.musicxml', measures: [1, 2], leaderCount: 6, duration: 16 },
+    { file: 'p58-prep-tierces-3ab.musicxml', measures: [4, 5], leaderCount: 12, duration: 8 },
+    ...['p65-staccato-tierces.musicxml', 'p65-staccato-sixtes.musicxml', 'p66-staccato-octaves.musicxml'].map(file => ({ file, measures: [6, 7, 8, 9], leaderCount: 12, duration: 8 })),
+  ]
+  for (const { file, measures: targets, leaderCount, duration } of excerpts) {
+    const xml = fs.readFileSync(path.join(ROOT, 'public/books/methode-rose-deliateur/scores', file), 'utf8')
+    const parts = [...xml.matchAll(/<part id="P[12]">([\s\S]*?)<\/part>/g)]
+    assert.equal(parts.length, 2, file)
+    for (const part of parts) {
+      const bars = [...part[1].matchAll(/<measure number="(\d+)"[^>]*>([\s\S]*?)<\/measure>/g)]
+      for (const target of targets) {
+        const bar = bars.find(m => Number(m[1]) === target)?.[2]
+        assert.ok(bar, `${file} measure ${target}`)
+        const notes = [...bar.matchAll(/<note>([\s\S]*?)<\/note>/g)].map(m => m[1])
+        const leaders = notes.filter(n => !/<chord\s*\/>/.test(n) && n.includes('<time-modification>'))
+        assert.equal(leaders.length, leaderCount, `${file} measure ${target}`)
+        assert.ok(leaders.every(n => n.includes('<actual-notes>3</actual-notes>') && n.includes('<normal-notes>2</normal-notes>') && n.includes(`<duration>${duration}</duration>`)), `${file} measure ${target}`)
+        assert.equal(leaders.map(n => n.match(/<tuplet type="(start|stop)"/)?.[1] ?? '-').join(''), 'start-stop'.repeat(leaderCount / 3), `${file} measure ${target}`)
+        assert.equal((bar.match(/show-number="none"/g) || []).length, leaderCount / 3, `${file} hidden number ${target}`)
+        assert.equal(notes.filter(n => /<chord\s*\/>/.test(n) && /<tuplet type=/.test(n)).length, 0, `${file} follower ${target}`)
+      }
+      if (/p19-glissement/.test(file)) {
+        assert.equal(bars.length, 7)
+        for (const [, num, body] of bars) {
+          if (Number(num) <= 2) assert.equal((body.match(/show-number="none"/g) || []).length, 0)
+          if (Number(num) === 7) assert.equal((body.match(/<tuplet type=/g) || []).length, 0)
+        }
+      }
+    }
+  }
+})
+
+test('Déliateur p67 linked octaves use scanned rising and falling pitch contour', () => {
+  const xml=fs.readFileSync(path.join(ROOT,'public/books/methode-rose-deliateur/scores/p67-octaves-liees-1.musicxml'),'utf8')
+  const parts=[...xml.matchAll(/<part id="P[12]">([\s\S]*?)<\/part>/g)]
+  assert.equal(parts.length,2)
+  const upper='C5 D5 E5 F5 G5 A5 B5 C6 D6 C6 B5 A5 G5 F5 E5 D5'.split(' ')
+  const midi=(pitch:string):number=>{const semitone:Record<string,number>={C:0,D:2,E:4,F:5,G:7,A:9,B:11};return 12*(Number(pitch.slice(1))+1)+semitone[pitch[0]]}
+  for(const [hand,part] of parts.entries()){
+    const measures=[...part[1].matchAll(/<measure number="(\d+)"[^>]*>([\s\S]*?)<\/measure>/g)]
+    assert.equal(measures.length,13)
+    const events=measures.slice(4,12).flatMap(([,num,body])=>[...body.matchAll(/<note>([\s\S]*?)<\/note>/g)].map(m=>m[1]).filter(n=>/<pitch>/.test(n)&&n.includes('<voice>1</voice>')))
+    const expect=upper.map(p=>midi(p)+(hand===0?0:-36))
+    assert.deepEqual(events.map(n=>midi(n.match(/<step>([A-G])<\/step>[\s\S]*?<octave>(\d)<\/octave>/)!.slice(1).join(''))),expect)
+    for(const [,num,body] of measures.slice(4,12)){
+      const pitched=[...body.matchAll(/<note>([\s\S]*?)<\/note>/g)].map(m=>m[1]).filter(n=>/<pitch>/.test(n))
+      assert.deepEqual(pitched.map(n=>Number(n.match(/<duration>(\d+)<\/duration>/)![1])),[48,48,6,6])
+      assert.equal((body.match(/<backup>\s*<duration>96<\/duration>/)||[]).length,1)
+    }
+    const final=[...measures[12][2].matchAll(/<pitch>[\s\S]*?<step>([A-G])<\/step>[\s\S]*?<octave>(\d)<\/octave>/g)].map(m=>m[1]+m[2])
+    assert.deepEqual(final,hand===0?['C4','C5']:['C2','C3'])
+  }
+})
+
+test('Déliateur page-4 held-position score keeps source pitch, timing and alternating hands', () => {
+  const manifest = JSON.parse(fs.readFileSync(path.join(ROOT, 'public/books/methode-rose-deliateur/manifest.json'), 'utf8')) as BookManifest
+  const lesson = manifest.lessons.find(item => item.id === 'p04-tenues-cinq-doigts')!
+  assert.equal(lesson.order, 4); assert.equal(lesson.pageRef, 'PDF 4'); assert.equal(lesson.passScore, 8)
+  assert.deepEqual(lesson.allowedHands, ['right', 'left', 'both']); assert.equal(lesson.alternateHandsOnRepeat, true)
+  const source = fs.readFileSync(path.join(ROOT, 'public/books/methode-rose-deliateur', lesson.musicXmlPath!), 'utf8')
+  const playback = fs.readFileSync(path.join(ROOT, 'public/books/methode-rose-deliateur', lesson.playbackMusicXmlPath!), 'utf8')
+  const pitches = (xml: string) => [...xml.matchAll(/<note\b[^>]*>([\s\S]*?)<\/note>/g)].map(m => m[1]).filter(n => /<pitch>/.test(n))
+  const held = pitches(source)
+  assert.equal(held.length, 85); assert.equal(pitches(playback).length, 170)
+  assert.equal([...source.matchAll(/<tie\b[^>]*type="start"/g)].length, 36); assert.equal([...source.matchAll(/<tie\b[^>]*type="stop"/g)].length, 36)
+  assert.equal(pitches(source).filter(n => !/<tie\b[^>]*type="stop"/.test(n)).length, 49)
+  assert.equal(pitches(playback).filter(n => !/<tie\b[^>]*type="stop"/.test(n)).length, 98)
+  const chapter = manifest.chapters.find(item => item.id === 'ch-tenues')!
+  assert.deepEqual(chapter.lessonIds, ['tenues-introduction','p03-tenues-main-droite','p03-tenues-main-gauche','p04-tenues-cinq-doigts','tenues-deux-mains','tenues-grandes-mains'])
+  const movingNotes=held.filter(note=>/<voice>1<\/voice>/.test(note))
+  assert.equal(movingNotes.length,45)
+  assert.deepEqual(movingNotes.map(note=>Number(/<duration>(\d+)<\/duration>/.exec(note)![1])),Array.from({length:5},()=>[2,2,2,2,1,1,1,1,4]).flat())
+  const played=pitches(playback)
+  assert.deepEqual(played,[...held,...held])
+  assert.equal([...playback.matchAll(/<measure\b/g)].length,20)
+  assert.equal([...playback.matchAll(/<voice>(\d+)<\/voice>/g)].some(m=>Number(m[1])>4),false)
+  const line = [70,68,66,64,...[71,70,68,66,64].flatMap(note => Array<number>(9).fill(note))]
+  const notes = [...line,...line].map((noteId,index) => ({ id:`held-${index}`,noteId,start:(Math.floor(index/49)*49+Math.max(0,index%49-4))*1000,end:(index+1)*1000,velocity:80,trackId:0,hand:'right' as const }))
+  const session = createPlaySession(notes, [], createDefaultTrackProperties([0]), {mode:'practice',handSelection:'both',speed:100,leadInDuration:0,zoomPercent:100,octaveShift:0})
+  for (const selection of ['both','right','left'] as const) {
+    session.handSelection = selection
+    applyBookLessonSessionConfig(session,lesson,source)
+    for (const offset of [0,49]) {
+      const isLeft=selection==='left'||(selection==='both'&&offset===49), pass=session.notes.slice(offset,offset+49)
+      assert.ok(pass.every(n=>n.hand===(isLeft?'left':'right')),`${selection}: pass ${offset}`)
+      assert.deepEqual(pass.slice(0,5).map(n=>n.finger),isLeft?[5,4,3,2,1]:[1,2,3,4,5])
+    }
+  }
+  const locales=fs.readdirSync(path.join(ROOT,'books-i18n/methode-rose-deliateur')).filter(f=>f.endsWith('.json')).map(f=>f.slice(0,-5))
+  assert.equal(locales.length,19)
+  for (const locale of locales) {
+    const data = JSON.parse(fs.readFileSync(path.join(ROOT, `books-i18n/methode-rose-deliateur/${locale}.json`), 'utf8'))
+    assert.ok(data.lessons[lesson.id].title, locale); assert.ok(data.lessons[lesson.id].summary, locale); assert.equal(data.lessons[lesson.id].practiceTips.length,2,locale)
+  }
+})
+
+test('Essor p25 La violette double separates scanned A4–G4 slur and corrects G4 endings', () => {
+  const xml = fs.readFileSync(path.join(ROOT, 'public/books/methode-rose-essor/scores/p25-la-violette-double.musicxml'), 'utf8')
+  const part = xml.split('<part id="P1">')[1].split('</part>')[0]
+  const bar = (number: string) => part.split(`<measure number="${number}"`)[1].split('</measure>')[0]
+  const notes = (number: string) => [...bar(number).matchAll(/<note>([\s\S]*?)<\/note>/g)].map(m => m[1]).filter(n => n.includes('<pitch>'))
+  const pitch = (n: string) => { const [, step, alter, octave] = /<step>([A-G])<\/step>\s*(?:<alter>(-?\d+)<\/alter>\s*)?<octave>(\d+)<\/octave>/.exec(n)!; return `${step}${alter === '-1' ? 'b' : ''}${octave}` }
+  const m6 = notes('6')
+  assert.deepEqual(m6.map(pitch), ['A4','G4','A4','Bb4'])
+  assert.deepEqual(m6.map(n => Number(/<duration>(\d+)<\/duration>/.exec(n)![1])), [2,1,2,1])
+  assert.ok(m6[0].includes('<slur type="start" number="1"/>'))
+  assert.ok(m6[1].includes('<slur type="stop" number="1"/>'))
+  assert.ok(!m6.slice(0,2).some(n => n.includes('<tie')))
+  assert.deepEqual(notes('8').slice(-3).map(pitch), ['A4','A4','G4'])
+  assert.deepEqual(notes('10').slice(-3).map(pitch), ['A4','A4','G4'])
+})
+
+test('Essor p52 variants preserve all written notes and printed articulations', () => {
+  const dir = path.join(ROOT, 'public/books/methode-rose-essor')
+  const manifest = JSON.parse(fs.readFileSync(path.join(dir, 'manifest.json'), 'utf8')) as BookManifest
+  const ids = ['p52-ex07-la-majeur','p52-ex07-variantes','p52-ex08-fa-diese-mineur','p52-ex08-variantes']
+  const chapter = manifest.chapters.find(x => x.id === 'ch-tonalites-la-fad')!
+  assert.deepEqual(chapter.lessonIds.slice(0,4), ids)
+  const chapterLessons = manifest.lessons.filter(x => x.chapterId === chapter.id).slice(0,4)
+  assert.deepEqual(chapterLessons.map(x => x.id), ids)
+  assert.deepEqual(chapterLessons.map(x => x.order), [1,2,3,4])
+  const tag = (n: string, k: string) => n.split(`<${k}`)[1]?.split('>')[1]?.split('<')[0] ?? ''
+  const readNotes = (xml: string, partId: string, measure: number) => {
+    const part = xml.split(`<part id="${partId}">`)[1].split('</part>')[0]
+    const measures = part.split('<measure number="').slice(1)
+    const body = measures.find(m => m.startsWith(`${measure}"`) || m.startsWith(`${measure}" implicit`))!.split('</measure>')[0]
+    return body.split('<note>').slice(1).map(x => x.split('</note>')[0]).filter(n => n.includes('<pitch>'))
+  }
+  const pitch = (n: string) => `${tag(n.split('<pitch>')[1].split('</pitch>')[0], 'step')}${tag(n.split('<pitch>')[1].split('</pitch>')[0], 'alter') === '1' ? '#' : ''}${tag(n.split('<pitch>')[1].split('</pitch>')[0], 'octave')}`
+  const dur = (n: string) => Number(tag(n, 'duration'))
+  const files = ['p52-ex07-variantes.musicxml','p52-ex08-variantes.musicxml']
+  const scores = files.map(f => fs.readFileSync(path.join(dir, 'scores', f), 'utf8'))
+  for (const id of ['p52-ex07-variantes','p52-ex08-variantes']) {
+    const lesson = manifest.lessons.find(x => x.id === id)!
+    assert.equal(lesson.passScore, 8); assert.deepEqual(lesson.allowedHands, ['right','left','both'])
+    assert.deepEqual(lesson.trackRoles?.map(x => x.role), ['right','left'])
+  }
+  const ex07 = scores[0]
+  assert.ok(ex07.includes('<beats>6</beats>'))
+  const lh = [
+    ['A3','G#3','F#3','E3'],['A3','G#3','F#3','E3'],['A3','G#3','A3','B3'],['A3','G#3','F#3','E3'],
+    ['B3','A3','G#3','F#3'],['B3','A3','G#3','F#3'],['B3','A3','G#3','F#3'],['E3','F#3','G#3','B3'],
+    ['A3','E3','B3','E3'],['C#4','E3','F#3','G#3'],['A3'],
+  ]
+  const lengths = [[3,1,1,1],[3,1,1,1],[2,1,2,1],[2,1,2,1],[3,1,1,1],[3,1,1,1],[2,1,2,1],[2,1,2,1],[3,1,1,1],[3,1,1,1],[3]]
+  for (const [partIndex, partId] of ['P1','P2'].entries()) for (let i=1;i<=11;i++) {
+    const notes=readNotes(ex07,partId,i); const octave=partIndex?0:1
+    const expected=lh[i-1].map(p => p.replace(/(\d+)$/,x => String(Number(x)+octave)))
+    assert.deepEqual(notes.map(pitch),expected,`${partId} m${i}`); assert.deepEqual(notes.map(dur),lengths[i-1],`${partId} m${i} rhythm`)
+    assert.equal(notes.filter(n => n.includes('<dot/>')).length,lengths[i-1].filter(x=>x===3).length)
+    const expectedBeam=lengths[i-1].join(',')==='3,1,1,1'?[null,'begin','continue','end']:lengths[i-1].join(',')==='2,1,2,1'?[null,null,null,null]:[null]
+    assert.deepEqual(notes.map(n=>tag(n,'beam')||null),expectedBeam,`${partId} m${i} beams`)
+  }
+  assert.equal((ex07.match(/<fingering>/g)||[]).length,2)
+  assert.ok(readNotes(ex07,'P1',1)[0].includes('<fingering>4</fingering>'))
+  assert.ok(readNotes(ex07,'P2',1)[0].includes('<fingering>2</fingering>'))
+  const e7p1=ex07.split('<part id="P1">')[1]
+  const m9=e7p1.split('<measure number="9">')[1].split('</measure>')[0]
+  const m10=e7p1.split('<measure number="10">')[1].split('</measure>')[0]
+  assert.ok(m9.indexOf('<barline location="left">')<m9.indexOf('<note>'))
+  assert.ok(m10.indexOf('<note>')<m10.indexOf('direction="backward"'))
+  assert.ok(e7p1.split('<measure number="11" implicit="yes">')[1].includes('<barline location="right">'))
+
+  const ex08=scores[1], base=['F#3','G#3','A3','G#3','F#3','G#3','A3','G#3']
+  const marks=['()..()..','..()..()','....(--)']
+  for (const [partIndex,partId] of ['P1','P2'].entries()) for(let i=1;i<=3;i++) {
+    const notes=readNotes(ex08,partId,i), octave=partIndex?0:1
+    assert.deepEqual(notes.map(pitch),base.map(p=>p.replace(/(\d+)$/,x=>String(Number(x)+octave))))
+    assert.deepEqual(notes.map(dur),[1,1,1,1,1,1,1,1])
+    assert.deepEqual(notes.map(n=>n.includes('<staccato/>')?'.':n.includes('<slur type="start"')?'(':n.includes('<slur type="stop"')?')':'-').join(''),marks[i-1],`${partId} m${i} articulation`)
+    assert.deepEqual(notes.map(n=>tag(n,'beam')),['begin','continue','continue','end','begin','continue','continue','end'])
+  }
+  for (const locale of LOCALES) {
+    const lessons=JSON.parse(fs.readFileSync(path.join(ROOT,'books-i18n/methode-rose-essor',`${locale}.json`),'utf8')).lessons
+    assert.ok(lessons['p52-ex07-variantes']?.title && lessons['p52-ex07-variantes']?.summary,locale)
+    assert.ok(lessons['p52-ex08-variantes']?.title && lessons['p52-ex08-variantes']?.summary,locale)
+  }
+})
+
+test('Essor p28 printed 4/4 and 3/4 variations keep exact pitches, accents and truncated endings', () => {
+  const dir=path.join(ROOT,'public/books/methode-rose-essor'),manifest=JSON.parse(fs.readFileSync(path.join(dir,'manifest.json'),'utf8')) as BookManifest
+  const ch=manifest.chapters.find(x=>x.id==='ch-tonalites-sib-sol')!
+  assert.equal(ch.lessonIds[0],'p28-ex04-sib-majeur');assert.equal(ch.lessonIds[1],'p28-ex04-variantes')
+  const lesson=manifest.lessons.find(x=>x.id==='p28-ex04-variantes')!;assert.equal(lesson.order,2);assert.equal(lesson.passScore,8)
+  assert.deepEqual(lesson.allowedHands,['right','left','both']);assert.deepEqual(lesson.trackRoles?.map(x=>x.role),['right','left'])
+  const xml=fs.readFileSync(path.join(dir,'scores/p28-ex04-variantes.musicxml'),'utf8')
+  const pitch=(n:string)=>{const p=n.split('<pitch>')[1].split('</pitch>')[0],tag=(k:string)=>p.split(`<${k}>`)[1]?.split('<')[0]??'';return `${tag('step')}${tag('alter')==='-1'?'b':''}${tag('octave')}`}
+  const dur=(n:string)=>Number(n.split('<duration>')[1].split('<')[0])
+  const notes=(id:string,m:number)=>{const p=xml.split(`<part id="${id}">`)[1].split('</part>')[0],ms=p.split('<measure number="').slice(1),body=ms.find(x=>x.startsWith(`${m}"`)||x.startsWith(`${m}" implicit`))!.split('</measure>')[0];return body.split('<note>').slice(1).map(x=>x.split('</note>')[0]).filter(x=>x.includes('<pitch>'))}
+  const lh=[['Bb3','A3','G3','F3','Bb3','F3','C4','F3'],['D4','F3','Eb4','F3','D4','F3','C4','F3'],['Bb3','A3','G3','F3'],['Bb3','F3','C4','F3'],['D4','F3']]
+  const durations=[[2,2,2,2,3,1,3,1],[2,2,2,2,3,1,3,1],[4,4,2,2],[4,4,2,2],[4,4]]
+  for(const [pi,id] of ['P1','P2'].entries())for(let m=1;m<=5;m++){
+    const ns=notes(id,m),oct=pi?0:1;assert.deepEqual(ns.map(pitch),lh[m-1].map(x=>x.replace(/(\d+)$/,d=>String(Number(d)+oct))),`${id} m${m}`);assert.deepEqual(ns.map(dur),durations[m-1])
+    assert.equal(ns.filter(n=>n.includes('<dot/>')).length,durations[m-1].filter(x=>x===3).length)
+    const accents=ns.map((n,i)=>n.includes('<accent/>')?i+1:0).filter(Boolean);assert.deepEqual(accents,m<=2?[1,2,3,4,5,7]:m<=4?[1,2,3,4]:[])
+    if(m<=2)assert.deepEqual(ns.map(n=>n.split('<beam number="1">')[1]?.split('<')[0]??null),['begin','continue','continue','end','begin','continue','continue','end'])
+    if(m===3||m===4)assert.deepEqual(ns.map(n=>n.split('<beam number="1">')[1]?.split('<')[0]??null),[null,null,'begin','end'])
+  }
+  assert.equal((xml.match(/<fingering>/g)||[]).length,4);assert.ok(notes('P1',1)[0].includes('<fingering>4</fingering>'));assert.ok(notes('P2',1)[0].includes('<fingering>2</fingering>'))
+  assert.ok(xml.includes('<beats>3</beats>') && xml.includes('<beat-type>4</beat-type>'));assert.ok(xml.includes('number="5" implicit="yes"'));assert.equal(notes('P1',5).length,2)
+  assert.ok(xml.includes('<words>…</words>'))
+  for(const locale of LOCALES){const l=JSON.parse(fs.readFileSync(path.join(ROOT,'books-i18n/methode-rose-essor',`${locale}.json`),'utf8')).lessons;assert.ok(l['p28-ex04-variantes']?.title&&l['p28-ex04-variantes']?.summary,locale)}
+})
+
+test('Essor p14 À Paris keeps both bass chords on F3 in measure 8', () => {
+  const xml = fs.readFileSync(path.join(ROOT, 'public/books/methode-rose-essor/scores/p14-a-paris.musicxml'), 'utf8')
+  const bar = xml.split('<part id="P2">')[1].split('<measure number="8">')[1].split('</measure>')[0]
+  const notes = [...bar.matchAll(/<note>([\s\S]*?)<\/note>/g)].map(m => m[1])
+  assert.deepEqual(notes.map(n => {
+    if (n.includes('<rest')) return 'R'
+    const [, step, alter, octave] = /<step>([A-G])<\/step>\s*(?:<alter>(-?\d+)<\/alter>\s*)?<octave>(\d+)<\/octave>/.exec(n)!
+    return `${n.includes('<chord') ? '+' : ''}${step}${alter === '-1' ? 'b' : ''}${octave}`
+  }), ['F3', '+A3', '+C4', 'R', 'F3', '+Bb3', '+C4', 'R'])
+  assert.ok(notes.every(n => n.includes('<duration>2</duration>')))
+})
+
+test('Essor p20 À cloche-pied final bass chord contains only printed G2 and D3', () => {
+  const xml = fs.readFileSync(path.join(ROOT, 'public/books/methode-rose-essor/scores/p20-a-cloche-pied.musicxml'), 'utf8')
+  const parts = [...xml.matchAll(/<part id="(P[12])">([\s\S]*?)<\/part>/g)]
+  const ending = (id: string) => {
+    const part = parts.find(m => m[1] === id)![2]
+    const bar = part.split('<measure number="13">')[1].split('</measure>')[0]
+    return [...bar.matchAll(/<note>([\s\S]*?)<\/note>/g)].map(m => m[1])
+  }
+  const pitch = (n: string) => {
+    if (n.includes('<rest')) return 'R'
+    const [,step,octave] = /<step>([A-G])<\/step>[\s\S]*?<octave>(\d+)<\/octave>/.exec(n)!
+    return `${n.includes('<chord')?'+':''}${step}${octave}`
+  }
+  assert.deepEqual(ending('P1').map(pitch), ['D4','+G4','+B4'])
+  assert.deepEqual(ending('P2').map(pitch), ['G2','+D3'])
+  assert.ok([...ending('P1'),...ending('P2')].every(n => n.includes('<duration>4</duration>') && n.includes('<type>whole</type>')))
+})
+
+test('Essor p30 Meunier measure 8 changes to bass-clef B-flat 2 after the clef mark', () => {
+  const xml = fs.readFileSync(path.join(ROOT, 'public/books/methode-rose-essor/scores/p30-meunier-tu-dors.musicxml'), 'utf8')
+  const bar = xml.split('<part id="P1">')[1].split('<measure number="8"')[1].split('</measure>')[0]
+  const notes = [...bar.matchAll(/<note>([\s\S]*?)<\/note>/g)].map(m => m[1])
+  assert.match(bar, /<sign>F<\/sign>\s*<line>4<\/line>/)
+  assert.deepEqual(notes.map(n => n.includes('<rest') ? 'R' : `${/<step>([A-G])<\/step>/.exec(n)![1]}${n.includes('<alter>-1</alter>')?'b':''}${/<octave>(\d+)<\/octave>/.exec(n)![1]}`), ['Bb4','R','Bb2','R'])
+  assert.ok(notes.every(n => n.includes('<duration>2</duration>') && n.includes('<type>eighth</type>')))
+})
+
+test('Essor p31 main gauche measure 25 repeats scanned A3 at half and quarter durations', () => {
+  const xml = fs.readFileSync(path.join(ROOT, 'public/books/methode-rose-essor/scores/p31-au-loin-dans-la-steppe.musicxml'), 'utf8')
+  const bar = xml.split('<part id="P2">')[1].split('<measure number="25">')[1].split('</measure>')[0]
+  const notes = [...bar.matchAll(/<note>([\s\S]*?)<\/note>/g)].map(m => m[1])
+  assert.deepEqual(notes.map(n => `${/<step>([A-G])<\/step>/.exec(n)![1]}${/<octave>(\d+)<\/octave>/.exec(n)![1]}`), ['A3','A3'])
+  assert.deepEqual(notes.map(n => Number(/<duration>(\d+)<\/duration>/.exec(n)![1])), [2,1])
+  assert.deepEqual(notes.map(n => Number(/<fingering>(\d+)<\/fingering>/.exec(n)![1])), [3,5])
+})
+
+
+test('Essor p44 E-flat variation preserves nine printed 4/4 octave bars', () => {
+  const dir=path.join(ROOT,'public/books/methode-rose-essor'),manifest=JSON.parse(fs.readFileSync(path.join(dir,'manifest.json'),'utf8')) as BookManifest
+  const chapter=manifest.chapters.find(c=>c.id==='ch-tonalites-mib-do')!
+  const lesson=manifest.lessons.find(l=>l.id==='p44-ex07-variante')!
+  assert.equal(chapter.lessonIds[chapter.lessonIds.indexOf(lesson.id)-1],'p44-ex07-mib-majeur')
+  assert.equal(lesson.order,chapter.lessonIds.indexOf(lesson.id)+1)
+  assert.equal(lesson.passScore,8);assert.deepEqual(lesson.allowedHands,['right','left','both'])
+  assert.deepEqual(lesson.trackRoles?.map(x=>x.role),['right','left'])
+  const root=fs.readFileSync(path.join(dir,'scores/p44-ex07-variante.musicxml'),'utf8')
+  const measures=(part:string)=>root.split(`<part id="${part}">`)[1].split('</part>')[0].split('<measure number="').slice(1)
+  const expected=['EDEDED','EFGFGF','EDEDED','EFGEGE','FGFGFG','FEDEDE','FGFGFG','FEDFDF','EGCDCD']
+  const pitch=(note:string)=>{const p=note.split('<pitch>')[1].split('</pitch>')[0],get=(t:string)=>p.split(`<${t}>`)[1]?.split('<')[0]??'';return [get('step'),get('alter'),get('octave')]}
+  for(const [i,part] of ['P1','P2'].entries()){
+    const bars=measures(part);assert.equal(bars.length,9)
+    for(let b=0;b<9;b++){
+      const body=bars[b].split('</measure>')[0],notes=[...body.matchAll(/<note>([\s\S]*?)<\/note>/g)].map(m=>m[1])
+      assert.equal(notes.length,6,`${part} measure ${b+1}`)
+      assert.deepEqual(notes.map(n=>pitch(n)),[...expected[b]].map(c=>[c,c==='E'?'-1':'',String(5-i)]))
+      assert.deepEqual(notes.map(n=>Number(n.match(/<duration>(\d+)<\/duration>/)?.[1])),[2,2,1,1,1,1])
+      assert.deepEqual(notes.map(n=>n.match(/<beam number="1">(.*?)<\/beam>/)?.[1]??null),[null,null,'begin','continue','continue','end'])
+    }
+  }
+  assert.match(root,/<fifths>-3<\/fifths>/);assert.match(root,/<words>…<\/words>/)
+})
+
+
+test('Essor p44 C-minor variations A–F preserve printed slurs, staccato and accents', () => {
+  const dir=path.join(ROOT,'public/books/methode-rose-essor'),manifest=JSON.parse(fs.readFileSync(path.join(dir,'manifest.json'),'utf8')) as BookManifest
+  const chapter=manifest.chapters.find(c=>c.id==='ch-tonalites-mib-do')!,lesson=manifest.lessons.find(l=>l.id==='p44-ex08-variantes')!
+  assert.equal(chapter.lessonIds[chapter.lessonIds.indexOf(lesson.id)-1],'p44-ex08-ut-mineur');assert.equal(lesson.order,chapter.lessonIds.indexOf(lesson.id)+1)
+  assert.equal(lesson.passScore,8);assert.deepEqual(lesson.allowedHands,['right','left','both'])
+  const root=fs.readFileSync(path.join(dir,'scores/p44-ex08-variantes.musicxml'),'utf8'),patterns=['CEDECEDE','CEDECEDE','CEDECEDE','GEFEGEFE','CEDE','CEDE','CEDE']
+  const durations=[[1,1,1,1,1,1,1,1],[1,1,1,1,1,1,1,1],[1,1,1,1,1,1,1,1],[1,1,1,1,1,1,1,1],[1,1,2,2],[2,1,1,2],[2,2,1,1]]
+  const slurs=[[1,2,5,6],[1,4],[1,8],[],[],[],[]],stacc=[[2,3,4,6,7,8],[6,7,8],[],[2,3,4,6,7,8],[],[],[]],accents=[[],[],[],[],[3,4],[1],[1,2]]
+  const pitch=(n:string)=>{const p=n.split('<pitch>')[1].split('</pitch>')[0],g=(t:string)=>p.split(`<${t}>`)[1]?.split('<')[0]??'';return [g('step'),g('alter'),g('octave')]}
+  for(const [pi,id] of ['P1','P2'].entries()){
+    const part=root.split(`<part id="${id}">`)[1].split('</part>')[0],bars=part.split('<measure number="').slice(1);assert.equal(bars.length,7)
+    for(let b=0;b<7;b++){
+      const body=bars[b].split('</measure>')[0],notes=[...body.matchAll(/<note>([\s\S]*?)<\/note>/g)].map(m=>m[1])
+      assert.equal(notes.length,patterns[b].length,`${id} m${b+1}`)
+      assert.deepEqual(notes.map(n=>pitch(n)),[...patterns[b]].map(c=>[c,c==='E'?'-1':'',String(5-pi)]))
+      assert.deepEqual(notes.map(n=>Number(n.match(/<duration>(\d+)<\/duration>/)?.[1])),durations[b])
+      assert.deepEqual(notes.map((n,i)=>n.includes('<slur type="start"')?i+1:n.includes('<slur type="stop"')?i+1:0).filter(Boolean),slurs[b])
+      assert.deepEqual(notes.map((n,i)=>n.includes('<staccato/>')?i+1:0).filter(Boolean),stacc[b])
+      assert.deepEqual(notes.map((n,i)=>n.includes('<accent/>')?i+1:0).filter(Boolean),accents[b])
+    }
+  }
+  assert.match(root,/<fifths>-3<\/fifths>/);assert.equal((root.match(/<words>[ABC]<\/words>/g)||[]).length,3)
+})
+
+
+test('Déliateur p43 two-octave rhythm patterns stop at printed etc.', () => {
+  const dir=path.join(ROOT,'public/books/methode-rose-deliateur'),manifest=JSON.parse(fs.readFileSync(path.join(dir,'manifest.json'),'utf8')) as BookManifest
+  const chapter=manifest.chapters.find(c=>c.id==='ch-gammes-suite')!,lesson=manifest.lessons.find(l=>l.id==='p43-formules-2-octaves-variantes')!
+  assert.equal(chapter.lessonIds[chapter.lessonIds.indexOf(lesson.id)-1],'p43-formules-2-octaves');assert.equal(lesson.order,chapter.lessonIds.indexOf(lesson.id)+1)
+  assert.equal(lesson.passScore,8);assert.deepEqual(lesson.allowedHands,['right','left','both'])
+  const root=fs.readFileSync(path.join(dir,'scores/p43-formules-2-octaves-variantes.musicxml'),'utf8')
+  const letters=['CDEF','GA','CDEF','GA'],durations=[[3,1,3,1],[3,1],[1,3,1,3],[1,3]]
+  for(const [pi,id] of ['P1','P2'].entries()){
+    const part=root.split(`<part id="${id}">`)[1].split('</part>')[0],bars=part.split('<measure number="').slice(1);assert.equal(bars.length,4)
+    for(const [i,bar] of bars.entries()){
+      const notes=bar.split('<note>').slice(1).map(x=>x.split('</note>')[0])
+      const octave=String(3-pi),expected=[...letters[i]].map(c=>c+octave)
+      assert.deepEqual(notes.map(n=>`${n.match(/<step>([A-G])<\/step>/)?.[1]}${n.match(/<octave>(\d+)<\/octave>/)?.[1]}`),expected)
+      assert.deepEqual(notes.map(n=>Number(n.split('<duration>')[1].split('<')[0])),durations[i])
+      assert.deepEqual(notes.map(n=>n.includes('<dot/>')),durations[i].map(d=>d===3))
+      assert.deepEqual(notes.map(n=>n.match(/<beam number="2">(.*?)<\/beam>/)?.[1]??null),durations[i].map((d,j)=>d===1?(i<2?(j%2===1?'backward hook':'forward hook'):(j%2===0?'forward hook':'backward hook')):null))
+      assert.equal(bar.includes('implicit="yes"'),i%2===1)
+      assert.equal(bar.includes('<words>etc.</words>'),pi===0&&i%2===1)
+    }
+  }
+})
+
+test('Déliateur p43 rhythmic groups restart on C for the three- and four-octave excerpts', () => {
+  const dir = path.join(ROOT, 'public/books/methode-rose-deliateur')
+  const manifest = JSON.parse(fs.readFileSync(path.join(dir, 'manifest.json'), 'utf8')) as BookManifest
+  const chapter = manifest.chapters.find(c => c.id === 'ch-gammes-suite')!
+  for (const size of [3, 4]) {
+    const base = `p43-formules-${size}-octaves`, id = `${base}-variantes`
+    const lesson = manifest.lessons.find(l => l.id === id)!
+    assert.equal(chapter.lessonIds[chapter.lessonIds.indexOf(base) + 1], id)
+    assert.equal(lesson.order, chapter.lessonIds.indexOf(id) + 1)
+    assert.equal(lesson.passScore, 8)
+    const xml = fs.readFileSync(path.join(dir, `scores/${id}.musicxml`), 'utf8')
+    const patterns = size === 3 ? [[4,2,2],[6,1,1]] : [[12,4,4,4],[12,3,3,3,3]]
+    for (const [hand, part] of ['P1','P2'].entries()) {
+      const bars = xml.split(`<part id="${part}">`)[1].split('</part>')[0].split('<measure number="').slice(1)
+      assert.equal(bars.length, 4)
+      for (const [i, bar] of bars.entries()) {
+        const group = patterns[i < 2 ? 0 : 1]
+        const expected = i % 2 ? group : [...group, ...group]
+        const offset = i % 2 ? group.length * 2 : 0
+        const notes = bar.split('<note>').slice(1).map(v => v.split('</note>')[0])
+        assert.deepEqual(notes.map(n => Number(n.split('<duration>')[1].split('<')[0])), expected)
+        assert.equal(bar.includes('implicit="yes"'), i % 2 === 1)
+        assert.equal(bar.includes('<words>etc.</words>'), hand === 0 && i % 2 === 1)
+        for (const [j, note] of notes.entries()) {
+          const k = offset + j, pos = j % group.length
+          assert.ok(note.includes(`<step>${'CDEFGAB'[k % 7]}</step>`))
+          assert.ok(note.includes(`<octave>${3 - hand + Math.floor(k / 7)}</octave>`))
+          assert.equal(note.includes('<dot/>'), expected[j] === 6)
+          assert.equal(note.includes('<actual-notes>3</actual-notes>'), size === 4 && i < 2 && pos > 0)
+          assert.equal(note.includes('<beam number="3">'), i >= 2 && pos > 0)
+          assert.equal(note.includes('<beam number="2">'), pos > 0)
+        }
+      }
+    }
+  }
+})
+
+
+test('Essor p23 Farandole m26 uses the printed whole-bar rest without changing the bass cadence', () => {
+  const xml = fs.readFileSync(path.join(ROOT, 'public/books/methode-rose-essor/scores/p23-farandole.musicxml'), 'utf8')
+  const lastBars = [...xml.matchAll(/<measure number="26">([\s\S]*?)<\/measure>/g)].map(match => match[1])
+  assert.equal(lastBars.length, 2)
+  assert.match(lastBars[0], /<note>\s*<rest measure="yes"\s*\/>\s*<duration>6<\/duration>\s*<voice>1<\/voice>\s*<\/note>/)
+  const bass = [...lastBars[1].matchAll(/<note>([\s\S]*?)<\/note>/g)].map(match => match[1])
+  assert.deepEqual(bass.map(note => note.match(/<duration>(\d+)<\/duration>/)?.[1]), ['3', '2', '1'])
+  assert.match(bass[0], /<step>G<\/step>\s*<octave>2<\/octave>[\s\S]*?<tie type="start"/)
+  assert.match(bass[1], /<step>G<\/step>\s*<octave>2<\/octave>[\s\S]*?<tie type="stop"/)
+  assert.match(bass[2], /<rest\s*\/>/)
+})
+
+
+test('Essor p29 Toujours ensemble shows the printed F-sharps in measures 17–18 and 26', () => {
+  const xml = fs.readFileSync(path.join(ROOT, 'public/books/methode-rose-essor/scores/p29-toujours-ensemble.musicxml'), 'utf8')
+  const parts = [...xml.matchAll(/<part id="P[12]">([\s\S]*?)<\/part>/g)]
+  assert.equal(parts.length, 2)
+  parts.forEach((part, hand) => {
+    for (const [number, octave] of (hand === 0 ? [[17, 3], [18, 4]] : [[17, 2], [18, 3], [26, 5]])) {
+      const measure = part[1].match(new RegExp(`<measure number="${number}">([\\s\\S]*?)<\\/measure>`))
+      assert.ok(measure)
+      const notes = [...measure[1].matchAll(/<note>([\s\S]*?)<\/note>/g)]
+      assert.equal(notes.length, 6)
+      assert.match(notes[1][1], new RegExp(`<step>F</step>\\s*<alter>1</alter>\\s*<octave>${octave}</octave>`))
+      assert.match(notes[1][1], /<type>eighth<\/type>\s*<accidental>sharp<\/accidental>/)
+    }
+  })
+})
+
+
+test('Essor p25 Choral matches the printed pitches and durations in corrected measures', () => {
+  const xml = fs.readFileSync(path.join(ROOT, 'public/books/methode-rose-essor/scores/p25-choral-mehul.musicxml'), 'utf8')
+  const parts = [...xml.matchAll(/<part id="P[12]">([\s\S]*?)<\/part>/g)]
+  assert.equal(parts.length, 2)
+  const expected = [
+    { 13: 'C4:4 F4+:4 C4:2 F4+:2 C4:2 F4+:2', 14: 'C4:6 E4+:6 R:2', 16: 'E4:4 C4:4', 17: 'A3:4 C4+:4 D4+:4 B3:4 D4+:4' },
+    { 13: 'C3:4 A3+:4 C3:2 A3+:2 C3:2 A3+:2', 14: 'C3:6 G3+:6 R:2', 16: 'E3:4 G#3+:4 E3:4 A3+:4', 17: 'F3:4 G3:4' },
+  ]
+  parts.forEach((part, hand) => {
+    const bars = new Map([...part[1].matchAll(/<measure number="(\d+)">([\s\S]*?)<\/measure>/g)].map(m => [m[1], m[2]]))
+    for (const [number, sequence] of Object.entries(expected[hand])) {
+      const bar = bars.get(number)
+      assert.ok(bar)
+      const notes = [...bar.matchAll(/<note>([\s\S]*?)<\/note>/g)].map(([, note]) => {
+        const pitch = /<step>([A-G])<\/step>\s*(<alter>1<\/alter>)?\s*<octave>(\d+)<\/octave>/.exec(note)
+        return `${pitch ? pitch[1] + (pitch[2] ? '#' : '') + pitch[3] : 'R'}${note.includes('<chord/>') ? '+' : ''}:${/<duration>(\d+)<\/duration>/.exec(note)?.[1]}`
+      })
+      assert.deepEqual(notes, sequence.split(' '), `part ${hand + 1}, measure ${number}`)
+      if (hand === 1 && number === '16') assert.match(bar, /<accidental>sharp<\/accidental>/)
+    }
+  })
+})
+
+
+test('Essor p25–28 keeps scanned rests, corrected pitches, and sustained voices', () => {
+  const score = (id: string) => fs.readFileSync(path.join(ROOT, `public/books/methode-rose-essor/scores/${id}.musicxml`), 'utf8')
+  const part = (xml: string, hand: number) => xml.split(`<part id="P${hand}">`)[1]?.split('</part>')[0]
+  const bar = (xml: string, hand: number, number: number) => {
+    const section = part(xml, hand)?.match(new RegExp(`<measure number="${number}"[^>]*>([\\s\\S]*?)<\\/measure>`))?.[1]
+    assert.ok(section, `part ${hand}, measure ${number}`)
+    return section
+  }
+  const notes = (xml: string) => [...xml.matchAll(/<note\b[^>]*>([\s\S]*?)<\/note>/g)].map(m => m[1])
+  const value = (xml: string, tag: string) => xml.match(new RegExp(`<${tag}>([^<]*)<\\/${tag}>`))?.[1]
+  const name = (n: string) => n.includes('<pitch>') ? `${value(n, 'step')}${({ '1': '#', '-1': 'b' }[value(n, 'alter') ?? ''] ?? '')}${value(n, 'octave')}` : 'R'
+  const pitches = (xml: string) => notes(xml).map(name)
+
+  const violet = score('p25-la-violette-double')
+  assert.deepEqual(notes(bar(violet, 2, 0)).map(n => [name(n), value(n, 'duration'), value(n, 'type')]), [['R', '2', 'quarter'], ['R', '1', 'eighth']])
+  const invention = score('p26-invention-a-deux-voix')
+  for (const n of [1, 2]) assert.match(bar(invention, 2, n), /<rest measure="yes"\/>\s*<duration>8<\/duration>/)
+  assert.equal((invention.match(/<beam number="2">backward hook<\/beam>/g) ?? []).length, 4)
+  assert.doesNotMatch(invention, /<metronome>/)
+  const poule = score('p26-la-poule')
+  assert.deepEqual(pitches(bar(poule, 2, 2)), ['D2', 'D3', 'C#4', 'D4', 'R'])
+  assert.deepEqual(pitches(bar(poule, 2, 10)), ['C3', 'D3', 'C4'])
+  assert.equal((poule.match(/<beam number="2">backward hook<\/beam>/g) ?? []).length, 2)
+
+  const rhythm = score('p26-rythme-imitatif')
+  assert.equal(part(rhythm, 2), undefined)
+  for (const n of [2, 4]) {
+    const events = notes(bar(rhythm, 1, n)).map(note => [name(note), value(note, 'duration')])
+    assert.deepEqual(events, [['C5', '2'], ['R', '2'], ['C5', '2'], ['R', '1'], ['C5', '1'], ['D5', '8']])
+  }
+  assert.match(bar(rhythm, 1, 1), /<fingering placement="above">2<\/fingering>\s*<fingering placement="below">3<\/fingering>/)
+  const alternate = score('p27-ex01-mains-alternees')
+  assert.deepEqual(pitches(bar(alternate, 2, 14)), ['C3', 'D3', 'E3', 'F3', 'R'])
+  assert.match(bar(alternate, 1, 14), /<fingering>2<\/fingering>/)
+  assert.match(bar(score('p27-ex02-croisements'), 1, 13), /<note print-object="no" print-spacing="yes">\s*<rest\/>/)
+  assert.deepEqual(pitches(bar(score('p27-ex03-croisements-accords'), 2, 8)), ['G2', 'R', 'G5', 'R', 'C3', 'E3', 'G3'])
+
+  const sib = score('p28-ex04-sib-majeur')
+  assert.deepEqual([1, 2].map(hand => notes(part(sib, hand)!).length), [18, 16])
+  for (const [hand, number] of [[1, 3], [2, 2], [2, 4]]) {
+    const empty = bar(sib, hand, number)
+    assert.equal(notes(empty).length, 0)
+    assert.match(empty, /<forward>\s*<duration>8<\/duration>/)
+  }
+  const repeatedSharp = notes(bar(score('p28-ex05-sol-mineur'), 2, 2))[7]
+  assert.equal(name(repeatedSharp), 'F#3')
+  assert.doesNotMatch(repeatedSharp, /<accidental>/)
+  const passage = score('p28-ex06-passage-pouce-sib')
+  assert.deepEqual(pitches(bar(passage, 1, 5)), ['Bb4', 'R', 'D4', 'G4', 'Bb4', 'R'])
+  assert.deepEqual(pitches(bar(passage, 2, 5)), ['Bb3', 'R', 'G3', 'R'])
+  assert.equal(pitches(bar(score('p28-ex07-passage-pouce-sol'), 2, 7)).at(-1), 'C4')
+  const cadences = score('p28-ex08-cadences-accords')
+  for (const [number, pitch] of [[1, 'Bb4'], [6, 'G5']] as const) {
+    const start = bar(cadences, 1, number)
+    const [held] = notes(start)
+    const [end] = notes(bar(cadences, 1, number + 1))
+    assert.deepEqual([name(held), value(held, 'duration'), name(end), value(end, 'duration')], [pitch, '4', pitch, '2'])
+    assert.match(held, /<tie type="start"\/>/)
+    assert.match(end, /<tie type="stop"\/>/)
+    assert.match(start, /<backup>\s*<duration>4<\/duration>/)
+  }
+})
+
+test('Déliateur 84–88 routes printed fingers to their hand and exact note without duplicating uncertain digits', () => {
+  const targets: Record<string, Record<number, [string, string]>> = {
+    'p84-extension': { 1: ['15', '51'], 2: ['15', '51'], 3: ['15', '51'] },
+    'p85-extension-15': {
+      1: ['15234532', '51432134'], 2: ['152', '51'], 3: ['15', '51'], 7: ['15', '51'],
+      8: ['51432134', '15234532'], 9: ['51', '152'], 10: ['51', '152'],
+    },
+    'p85-extension-16': {
+      1: ['5....1', '1....5'], 2: ['5....1', '1....5'], 3: ['5....1', '1....5'], 4: ['5', '1'],
+      5: ['5', ''], 9: ['.....5', ''], 10: ['.....5', ''], 11: ['.....5', ''],
+    },
+    'p86-extension-17': { 1: ['.3', '.3'], 2: ['.3', '53'] },
+    'p86-extension-18': { 1: ['14', '5'], 2: ['14', ''] },
+    'p87-extension-19': { 1: ['13.15', '53.51'], 2: ['1...5', '....1'], 7: ['....5', ''], 8: ['5..5', ''] },
+    'p88-rapprochement-20': { 1: ['15...3', '51...3'], 2: ['15...3', '5....3'], 9: ['51', '15...3'] },
+    'p88-rapprochement-21': { 1: ['135....3', '5.1....3'], 11: ['5', '1'] },
+  }
+  for (const [id, bars] of Object.entries(targets)) {
+    const xml = fs.readFileSync(path.join(ROOT, 'public/books/methode-rose-deliateur/scores', `${id}.musicxml`), 'utf8')
+    const parts = [...xml.matchAll(/<part id="P[12]">([\s\S]*?)<\/part>/g)]
+    assert.equal(parts.length, 2)
+    const hints = extractMusicXmlFingerings(xml)
+    for (const [hand, part] of parts.entries()) {
+      const expected: number[] = []
+      for (const [number, pair] of Object.entries(bars)) {
+        const measure = part[1].split(`<measure number="${number}">`)[1]?.split('</measure>')[0]
+        assert.ok(measure, `${id} m${number}`)
+        const notes = [...measure.matchAll(/<note>([\s\S]*?)<\/note>/g)]
+        for (const [index, digit] of [...pair[hand]].entries()) {
+          if (digit === '.') continue
+          expected.push(Number(digit))
+          assert.ok(notes[index][1].includes(`>${digit}</fingering>`), `${id} P${hand + 1} m${number} n${index + 1}`)
+        }
+        if (id === 'p84-extension') {
+          assert.equal((measure.match(/<bracket type="start"/g) ?? []).length, 1)
+          assert.equal((measure.match(/<bracket type="stop"/g) ?? []).length, 1)
+        }
+      }
+      assert.deepEqual(hints.filter(h => h.partIndex === hand).map(h => h.finger), expected, `${id} P${hand + 1}`)
+    }
+  }
+})
+
+test('Essor 30–34 preserves corrected pitches, split voices, repeat pickups and page joins', () => {
+  const dir = path.join(ROOT, 'public/books/methode-rose-essor')
+  const score = (id: string) => fs.readFileSync(path.join(dir, 'scores', `${id}.musicxml`), 'utf8')
+  const bar = (id: string, part: number, m: number) => {
+    const body = score(id).split(`<part id="P${part}">`)[1].split('</part>')[0]
+    const measure = body.match(new RegExp(`<measure number="${m}"[^>]*>([\\s\\S]*?)<\\/measure>`))?.[1]
+    assert.ok(measure, `${id} P${part} m${m}`)
+    return measure
+  }
+  const events = (id: string, part: number, m: number) =>
+    [...bar(id, part, m).matchAll(/<note\b[^>]*>([\s\S]*?)<\/note>/g)].map(([, note]) => {
+      const value = (tag: string) => new RegExp(`<${tag}>([^<]+)</${tag}>`).exec(note)?.[1]
+      const sign = value('alter') === '-1' ? 'b' : value('alter') === '1' ? '#' : ''
+      const pitch = note.includes('<rest') ? 'R' : `${value('step')}${sign}${value('octave')}`
+      return `${note.includes('<chord/>') ? '+' : ''}${pitch}:${value('duration')}`
+    }).join(' ')
+  const merle = 'p30-le-merle', theme = 'p30-theme-en-sol-mineur', miller = 'p30-meunier-tu-dors'
+  assert.equal(events(merle, 1, 3), 'F5:1 Bb5:1 D6:1 C6:2 F5:1')
+  assert.equal(events(merle, 2, 3), 'F4:1 Bb4:1 D5:1 C5:2 F4:1')
+  assert.equal(events(merle, 2, 4), 'Bb4:3 Bb4:1 R:1 R:1')
+  assert.equal(events(miller, 1, 7), 'C5:4 C5:4 D5:2 C5:2 A4:4 A4:8')
+  assert.doesNotMatch(score(miller), /<repeat direction="forward"/)
+  assert.equal(events(theme, 2, 3), 'Bb3:2 D4:2 Eb4:4')
+  assert.doesNotMatch(score(theme), /<tie\b/)
+  assert.match(bar(theme, 1, 8), /<sound fine="yes"/)
+  assert.match(bar(theme, 1, 13), /<words>D\.C\.<\/words>[\s\S]*<sound dacapo="yes"/)
+  assert.equal(events('p31-au-loin-dans-la-steppe', 2, 35), 'C4:2 C4:1')
+  assert.equal(events('p32-la-caravane', 1, 12), 'R:4 C5:4 G4:8')
+  for (const m of [1, 2]) assert.match(bar('p32-prelude-bref', 1, m), /<rest measure="yes"\/>/)
+  const adventure = 'p33-la-bonne-aventure'
+  const manifest = JSON.parse(fs.readFileSync(path.join(dir, 'manifest.json'), 'utf8')) as BookManifest
+  assert.equal(manifest.lessons.find(l => l.id === adventure)?.pageRef, 'PDF 33–34')
+  for (const m of [2, 6]) assert.equal(events(adventure, 2, m), 'Bb3:4 +D4:4 R:4')
+  assert.equal(events(adventure, 1, 6), 'F4:2 R:2 Bb4:3 C5:1 G4:4')
+  assert.match(bar(adventure, 1, 16), /<repeat direction="backward"/)
+  assert.equal((bar('p33-sur-le-pont-du-nord', 2, 10).match(/<accent\/>/g) ?? []).length, 3)
+  const michel = 'p34-la-mere-michel'
+  assert.equal(events(michel, 1, 11), 'D5:3 D5:1 C5:2 Bb4:2')
+  assert.equal(events(michel, 1, 12), 'A4:4 R:2 A4:2')
+  assert.equal(events(michel, 1, 13), 'C5:3 C5:1 Bb4:2 A4:2')
+  assert.equal(events(michel, 2, 12), 'D4:4 +F#4:4 D4:2 +F#4:2 R:2')
+  assert.equal(events(michel, 2, 13), 'D4:3 +F#4:3 D4:1 E4:2 F#4:2')
+  assert.equal((score('p34-le-cheval-au-galop').match(/<fingering alternate="yes">/g) ?? []).length, 38)
+})
+
+test('Déliateur 89–93 preserves source fingering placement and visible marks', () => {
+  const dir = path.join(ROOT, 'public/books/methode-rose-deliateur/scores')
+  const expected = [
+    ['p89-rapprochement-22', [17, 16], 12],
+    ['p90-rapprochement-23', [19, 19], 16],
+    ['p90-rapprochement-24', [18, 18], 14],
+    ['p91-rapprochement-25', [18, 17], 0],
+    ['p92-rapprochement-26', [21, 21], 14],
+    ['p92-rapprochement-27', [18, 18], 10],
+    ['p93-rapprochement-28', [16, 16], 8],
+  ] as const
+  for (const [id, counts, spans] of expected) {
+    const xml = fs.readFileSync(path.join(dir, `${id}.musicxml`), 'utf8')
+    const parts = [...xml.matchAll(/<part id="P[12]">([\s\S]*?)<\/part>/g)]
+    assert.equal(parts.length, 2, id)
+    const hints = extractMusicXmlFingerings(xml)
+    for (const [hand, part] of parts.entries()) {
+      const digits = [...part[1].matchAll(/<fingering(?:\s+placement="(?:above|below)")?\s*>(\d)<\/fingering>/g)].map(([, d]) => Number(d))
+      assert.equal(digits.length, counts[hand], `${id} P${hand + 1} count`)
+      assert.deepEqual(hints.filter(h => h.partIndex === hand).map(h => h.finger), digits, `${id} P${hand + 1} route`)
+    }
+    assert.equal((xml.match(/<bracket type="start"/g) ?? []).length, spans, `${id} bracket starts`)
+    assert.equal((xml.match(/<bracket type="stop"/g) ?? []).length, spans, `${id} bracket stops`)
+  }
+  for (const id of ['p89-rapprochement-22', 'p91-rapprochement-25']) {
+    const xml = fs.readFileSync(path.join(dir, `${id}.musicxml`), 'utf8')
+    const lower = xml.split('<part id="P2">')[1].split('</part>')[0]
+    assert.doesNotMatch(lower.split('<measure number="9">')[1].split('</measure>')[0].split('</note>')[0], /<fingering\b/)
+  }
+  for (const [id, measure] of [['p89-rapprochement-22', 16], ['p93-rapprochement-28', 8]] as const) {
+    const xml = fs.readFileSync(path.join(dir, `${id}.musicxml`), 'utf8')
+    for (const part of [...xml.matchAll(/<part id="P[12]">([\s\S]*?)<\/part>/g)])
+      assert.match(part[1].split(`<measure number="${measure}">`)[1].split('</measure>')[0], /<barline location="right">\s*<bar-style>light-light<\/bar-style>/)
+  }
+  const common = fs.readFileSync(path.join(dir, 'p92-rapprochement-27.musicxml'), 'utf8')
+  assert.equal((common.match(/<time symbol="common">/g) ?? []).length, 2)
+  const manifest = JSON.parse(fs.readFileSync(path.join(ROOT, 'public/books/methode-rose-deliateur/manifest.json'), 'utf8')) as BookManifest
+  const vi = JSON.parse(fs.readFileSync(path.join(ROOT, 'books-i18n/methode-rose-deliateur/vi.json'), 'utf8'))
+  const en = JSON.parse(fs.readFileSync(path.join(ROOT, 'books-i18n/methode-rose-deliateur/en.json'), 'utf8'))
+  const block = manifest.lessons.find(l => l.id === 'p93-advice-hand-isolation')?.theoryBlocks?.[0]
+  assert.ok(block?.kind === 'paragraph')
+  assert.equal(vi.lessons['p93-advice-hand-isolation'].theoryBlocks[0].text, block.text)
+  assert.match(en.lessons['p93-advice-hand-isolation'].theoryBlocks[0].text, /playing.*sound/i)
+})
+
+test('Essor p39 Poignet 01 keeps printed m7 dotted half and cross-bar triad ties', () => {
+  const xml = fs.readFileSync(path.join(ROOT, 'public/books/methode-rose-essor/scores/p39-poignet-01.musicxml'), 'utf8')
+  const parts = [...xml.matchAll(/<part id="P[12]">([\s\S]*?)<\/part>/g)]
+  assert.equal(parts.length, 2)
+  const bar = (part: number, m: number) => {
+    const body = parts[part][1].split(`<measure number="${m}">`)[1].split('</measure>')[0]
+    assert.ok(body, `m${m}`)
+    return body
+  }
+  const p1m7 = bar(0, 7)
+  assert.match(p1m7, /<step>C<\/step>\s*<octave>6<\/octave>/)
+  assert.match(p1m7, /<duration>6<\/duration>[\s\S]*?<type>half<\/type>\s*<dot\/>/)
+  assert.doesNotMatch(p1m7, /<rest/)
+  for (let m = 8; m <= 13; m++) {
+    const kind = m % 2 === 0 ? 'start' : 'stop'
+    const notes = [...bar(1, m).matchAll(/<note>([\s\S]*?)<\/note>/g)].map(x => x[1])
+    const tones = notes.map(n => /<step>([A-G])<\/step>\s*<octave>(\d)<\/octave>/.exec(n)?.slice(1).join(''))
+    assert.deepEqual(tones, ['C3', 'E3', 'G3'], `m${m} triad`)
+    for (const n of notes) {
+      assert.match(n, /<duration>6<\/duration>/)
+      assert.equal((n.match(new RegExp(`<tie type="${kind}"/>`, 'g')) ?? []).length, 1, `m${m} tie`)
+      assert.equal((n.match(new RegExp(`<tied type="${kind}"/>`, 'g')) ?? []).length, 1, `m${m} tied`)
+    }
+  }
+})
+test('Essor p36 Ex06 Var m7 F sharp and Ex08 bass corrections', () => {
+  const dir = path.join(ROOT, 'public/books/methode-rose-essor/scores')
+  const varXml = fs.readFileSync(path.join(dir, 'p36-ex06-var.musicxml'), 'utf8')
+  const varParts = [...varXml.matchAll(/<part id="P[12]">([\s\S]*?)<\/part>/g)]
+  assert.equal(varParts.length, 2)
+  for (const part of varParts) {
+    const m7 = part[1].split('<measure number="7">')[1].split('</measure>')[0]
+    const notes = [...m7.matchAll(/<note>([\s\S]*?)<\/note>/g)].map(x => x[1])
+    const third = notes[2]
+    assert.match(third, /<step>F<\/step>\s*<alter>1<\/alter>\s*<octave>4<\/octave>/)
+    assert.match(third, /<duration>1<\/duration>[\s\S]*?<type>eighth<\/type>/)
+  }
+  const ex8 = fs.readFileSync(path.join(dir, 'p36-ex08-si-mineur.musicxml'), 'utf8')
+  const ex8Parts = [...ex8.matchAll(/<part id="P[12]">([\s\S]*?)<\/part>/g)]
+  assert.equal(ex8Parts.length, 2)
+  const m = (part: number, n: number) => ex8Parts[part][1].split(`<measure number="${n}">`)[1].split('</measure>')[0]
+  const bass = (n: number) => [...m(1, n).matchAll(/<note>([\s\S]*?)<\/note>/g)].map(x => {
+    const body = x[1]
+    const match = /<step>([A-G])<\/step>(?:\s*<alter>(-?\d)<\/alter>)?\s*<octave>(\d)<\/octave>/.exec(body)
+    const pitch = match ? match[1] + (match[2] === '1' ? '#' : match[2] === '-1' ? 'b' : '') + match[3] : 'rest'
+    return {
+      pitch,
+      natural: body.includes('<accidental>natural</accidental>'),
+    }
+  })
+  assert.deepEqual(bass(1), [{ pitch: 'B3', natural: false }, { pitch: 'A#3', natural: false }, { pitch: 'G3', natural: true }, { pitch: 'F#3', natural: false }])
+  assert.deepEqual(bass(2)[0], { pitch: 'G3', natural: false })
+  assert.deepEqual(bass(3).slice(2), [{ pitch: 'G3', natural: true }, { pitch: 'F#3', natural: false }])
+  for (const part of ex8Parts) {
+    assert.match(part[1].split('<measure number="2">')[1].split('</measure>')[0], /<barline location="right">\s*<bar-style>light-heavy<\/bar-style>\s*<repeat direction="backward" times="2"\/>/)
+    assert.match(part[1].split('<measure number="3">')[1].split('</measure>')[0], /<barline location="left">\s*<bar-style>heavy-light<\/bar-style>\s*<repeat direction="forward"\/>/)
+    assert.match(part[1].split('<measure number="6">')[1].split('</measure>')[0], /<barline location="right">\s*<bar-style>light-heavy<\/bar-style>\s*<repeat direction="backward" times="2"\/>/)
+    assert.match(part[1].split('<measure number="8">')[1].split('</measure>')[0], /<barline location="right">\s*<bar-style>light-heavy<\/bar-style>/)
+  }
+})
+
+
+test('Essor p37 On danse continuation matches scanned pitch and removes false bass tie', () => {
+  const xml = fs.readFileSync(path.join(ROOT, 'public/books/methode-rose-essor/scores/p37-on-danse-a-la-cour.musicxml'), 'utf8')
+  const parts = [...xml.matchAll(/<part id="P[12]">([\s\S]*?)<\/part>/g)]
+  assert.equal(parts.length, 2)
+  const bar = (part: number, n: number) => {
+    const body = parts[part][1].split(`<measure number="${n}">`)[1]?.split('</measure>')[0]
+    assert.ok(body, `m${n}`)
+    return body
+  }
+  const notes = (body: string) => [...body.matchAll(/<note>([\s\S]*?)<\/note>/g)].map(x => {
+    const b = x[1]
+    const pm = /<step>([A-G])<\/step>(?:\s*<alter>(-?\d)<\/alter>)?\s*<octave>(\d)<\/octave>/.exec(b)
+    return {
+      pitch: pm ? `${pm[1]}${pm[2] === '1' ? '#' : pm[2] === '-1' ? 'b' : ''}${pm[3]}` : 'R',
+      dur: Number(/<duration>(\d+)<\/duration>/.exec(b)?.[1]),
+      ties: [...b.matchAll(/<tie type="(start|stop)"\/>/g)].map(x => x[1]),
+      tied: [...b.matchAll(/<tied type="(start|stop)"\/>/g)].map(x => x[1]),
+      alter: pm?.[2],
+      accidental: /<accidental>([^<]+)<\/accidental>/.exec(b)?.[1],
+      fingering: /<fingering>(\d+)<\/fingering>/.exec(b)?.[1],
+    }
+  })
+  const p1 = (n: number) => notes(bar(0, n)).map(x => [x.pitch, x.dur])
+  assert.deepEqual(p1(29), [['E5', 1], ['D5', 1], ['C5', 2], ['B4', 2]])
+  assert.deepEqual(p1(30), [['D5', 1], ['C5', 1], ['B4', 2], ['A4', 2]])
+  assert.deepEqual(p1(31), [['C5', 2], ['B4', 1], ['A4', 1], ['G4', 1], ['F#4', 1]])
+  assert.deepEqual(p1(32), [['F#4', 2], ['G4', 4]])
+  const p1m32n1 = notes(bar(0, 32))[0]
+  assert.equal(p1m32n1.alter, '1')
+  assert.equal(p1m32n1.accidental, undefined)
+  assert.deepEqual(notes(bar(0, 22)).at(-1)?.ties, ['start'])
+  assert.deepEqual(notes(bar(0, 23))[0].ties, ['stop'])
+  assert.deepEqual(notes(bar(1, 22)), [{ pitch: 'E4', dur: 6, ties: [], tied: [], alter: undefined, accidental: undefined, fingering: undefined }])
+  const p2 = (n: number) => notes(bar(1, n)).map(x => [x.pitch, x.dur])
+  assert.deepEqual(p2(23), [['D4', 1], ['B3', 1], ['C4', 1], ['A3', 1], ['D4', 2]])
+  assert.equal(notes(bar(1, 23))[0].fingering, '2')
+  assert.deepEqual(notes(bar(1, 23))[0].ties, [])
+  assert.deepEqual(notes(bar(1, 23))[0].tied, [])
+  assert.deepEqual(p2(29), [['C4', 3], ['E4', 1], ['D4', 1], ['C4', 1]])
+  assert.deepEqual(p2(30), [['B3', 3], ['D4', 1], ['C4', 1], ['B3', 1]])
+  assert.deepEqual(p2(31), [['A3', 1], ['G3', 1], ['D4', 2], ['D3', 2]])
+  assert.deepEqual(p2(32), [['G3', 6]])
 })

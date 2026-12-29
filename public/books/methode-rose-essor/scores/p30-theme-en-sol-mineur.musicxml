@@ -184,25 +184,22 @@
           <octave>4</octave>
         </pitch>
         <duration>2</duration>
-        <tie type="start"/>
         <voice>1</voice>
         <type>quarter</type>
         <notations>
-          <tied type="start"/>
+          <slur type="start" number="2"/>
         </notations>
       </note>
       <note>
         <pitch>
-          <step>B</step>
-          <alter>-1</alter>
+          <step>G</step>
           <octave>4</octave>
         </pitch>
         <duration>2</duration>
-        <tie type="stop"/>
         <voice>1</voice>
         <type>quarter</type>
         <notations>
-          <tied type="stop"/>
+          <slur type="stop" number="2"/>
           <slur type="stop" number="1"/>
         </notations>
       </note>
@@ -360,7 +357,7 @@
     <measure number="4">
       <note>
         <pitch>
-          <step>G</step>
+          <step>A</step>
           <octave>4</octave>
         </pitch>
         <duration>4</duration>
@@ -508,25 +505,22 @@
           <octave>4</octave>
         </pitch>
         <duration>2</duration>
-        <tie type="start"/>
         <voice>1</voice>
         <type>quarter</type>
         <notations>
-          <tied type="start"/>
+          <slur type="start" number="2"/>
         </notations>
       </note>
       <note>
         <pitch>
-          <step>B</step>
-          <alter>-1</alter>
+          <step>G</step>
           <octave>4</octave>
         </pitch>
         <duration>2</duration>
-        <tie type="stop"/>
         <voice>1</voice>
         <type>quarter</type>
         <notations>
-          <tied type="stop"/>
+          <slur type="stop" number="2"/>
           <slur type="stop" number="1"/>
         </notations>
       </note>
@@ -840,24 +834,23 @@
           <octave>5</octave>
         </pitch>
         <duration>2</duration>
-        <tie type="start"/>
         <voice>1</voice>
         <type>quarter</type>
         <notations>
-          <tied type="start"/>
+          <slur type="start" number="2"/>
         </notations>
       </note>
       <note>
         <pitch>
-          <step>D</step>
-          <octave>5</octave>
+          <step>B</step>
+          <alter>-1</alter>
+          <octave>4</octave>
         </pitch>
         <duration>2</duration>
-        <tie type="stop"/>
         <voice>1</voice>
         <type>quarter</type>
         <notations>
-          <tied type="stop"/>
+          <slur type="stop" number="2"/>
           <slur type="stop" number="1"/>
         </notations>
       </note>
@@ -983,8 +976,9 @@
       </direction>
       <note>
         <pitch>
-          <step>D</step>
-          <octave>5</octave>
+          <step>B</step>
+          <alter>-1</alter>
+          <octave>4</octave>
         </pitch>
         <duration>4</duration>
         <voice>1</voice>
@@ -1152,7 +1146,8 @@
       </attributes>
       <note>
         <pitch>
-          <step>A</step>
+          <step>B</step>
+          <alter>-1</alter>
           <octave>3</octave>
         </pitch>
         <duration>2</duration>
@@ -1167,7 +1162,7 @@
       </note>
       <note>
         <pitch>
-          <step>C</step>
+          <step>D</step>
           <octave>4</octave>
         </pitch>
         <duration>2</duration>
@@ -1181,7 +1176,8 @@
       </note>
       <note>
         <pitch>
-          <step>D</step>
+          <step>E</step>
+          <alter>-1</alter>
           <octave>4</octave>
         </pitch>
         <duration>4</duration>
@@ -1362,6 +1358,9 @@
         <duration>2</duration>
         <voice>1</voice>
         <type>quarter</type>
+        <notations>
+          <slur type="stop" number="1"/>
+        </notations>
       </note>
       <note>
         <chord/>
@@ -1384,6 +1383,7 @@
         <voice>1</voice>
         <type>quarter</type>
         <notations>
+          <slur type="start" number="1"/>
           <technical>
             <fingering>3</fingering>
           </technical>
@@ -1633,6 +1633,9 @@
         <duration>2</duration>
         <voice>1</voice>
         <type>quarter</type>
+        <notations>
+          <slur type="stop" number="1"/>
+        </notations>
       </note>
       <note>
         <pitch>
@@ -1642,6 +1645,9 @@
         <duration>2</duration>
         <voice>1</voice>
         <type>quarter</type>
+        <notations>
+          <slur type="start" number="1"/>
+        </notations>
       </note>
       <note>
         <chord/>
@@ -1674,11 +1680,6 @@
         <duration>2</duration>
         <voice>1</voice>
         <type>quarter</type>
-        <notations>
-          <technical>
-            <fingering>3</fingering>
-          </technical>
-        </notations>
       </note>
       <note>
         <chord/>
@@ -1689,11 +1690,6 @@
         <duration>2</duration>
         <voice>1</voice>
         <type>quarter</type>
-        <notations>
-          <technical>
-            <fingering>1</fingering>
-          </technical>
-        </notations>
       </note>
       <note>
         <pitch>

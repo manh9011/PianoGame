@@ -836,6 +836,26 @@
       "practiceTips": [
         "Toque también las notas pequeñas. Mantenga la blanca final durante dos pulsos."
       ]
+    },
+    "p52-ex07-variantes": {
+      "title": "7 — Variación rítmica en 6/8",
+      "summary": "Toca con ambas manos separadas por una octava siguiendo el modelo en clave de fa. Repite los compases 9 y 10 y termina en La."
+    },
+    "p52-ex08-variantes": {
+      "title": "8 — Tres patrones de ligado y staccato",
+      "summary": "Toca las mismas ocho notas con ambas manos separadas por una octava. Cambia los ligados y los staccatos en cada patrón."
+    },
+    "p28-ex04-variantes": {
+      "title": "4 — Dos variaciones rítmicas",
+      "summary": "Toca con ambas manos separadas por una octava. Acentúa las notas marcadas con > en los patrones de 4/4 y 3/4. Detente en los puntos suspensivos de cada patrón."
+    },
+    "p44-ex07-variante": {
+      "title": "7 — Mi bemol mayor — Variante",
+      "summary": "Variación rítmica impresa en 4/4 en la página 44; ambas manos tocan la misma línea a una octava de distancia."
+    },
+    "p44-ex08-variantes": {
+      "title": "8 — Do menor — Variaciones A–F",
+      "summary": "Practica ligaduras y staccato en A–C; después cambia a 3/4 y la posición de los acentos en D–F."
     }
   },
   "scoreText": {

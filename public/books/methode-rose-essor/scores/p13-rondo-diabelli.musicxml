@@ -1073,7 +1073,7 @@
       </attributes>
       <note>
         <pitch>
-          <step>E</step>
+          <step>C</step>
           <octave>4</octave>
         </pitch>
         <duration>3</duration>
@@ -1089,7 +1089,7 @@
       <note>
         <chord/>
         <pitch>
-          <step>G</step>
+          <step>E</step>
           <octave>4</octave>
         </pitch>
         <duration>3</duration>
@@ -1116,7 +1116,7 @@
     <measure number="2">
       <note>
         <pitch>
-          <step>E</step>
+          <step>C</step>
           <octave>4</octave>
         </pitch>
         <duration>3</duration>
@@ -1127,7 +1127,7 @@
       <note>
         <chord/>
         <pitch>
-          <step>G</step>
+          <step>E</step>
           <octave>4</octave>
         </pitch>
         <duration>3</duration>
@@ -1149,7 +1149,7 @@
     <measure number="3">
       <note>
         <pitch>
-          <step>E</step>
+          <step>C</step>
           <octave>4</octave>
         </pitch>
         <duration>6</duration>
@@ -1160,7 +1160,7 @@
       <note>
         <chord/>
         <pitch>
-          <step>G</step>
+          <step>E</step>
           <octave>4</octave>
         </pitch>
         <duration>6</duration>

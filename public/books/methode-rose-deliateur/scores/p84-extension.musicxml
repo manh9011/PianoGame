@@ -23,7 +23,7 @@
         <key>
           <fifths>0</fifths>
         </key>
-        <time>
+        <time symbol="common">
           <beats>4</beats>
           <beat-type>4</beat-type>
         </time>
@@ -32,6 +32,11 @@
           <line>2</line>
         </clef>
       </attributes>
+      <direction placement="above">
+        <direction-type>
+          <bracket type="start" number="1" line-end="down" line-type="solid"/>
+        </direction-type>
+      </direction>
       <note>
         <pitch>
           <step>C</step>
@@ -47,6 +52,11 @@
           </technical>
         </notations>
       </note>
+      <direction placement="above">
+        <direction-type>
+          <bracket type="stop" number="1" line-end="down"/>
+        </direction-type>
+      </direction>
       <note>
         <pitch>
           <step>A</step>
@@ -124,6 +134,11 @@
       </note>
     </measure>
     <measure number="2">
+      <direction placement="above">
+        <direction-type>
+          <bracket type="start" number="1" line-end="down" line-type="solid"/>
+        </direction-type>
+      </direction>
       <note>
         <pitch>
           <step>D</step>
@@ -133,7 +148,17 @@
         <voice>1</voice>
         <type>eighth</type>
         <beam number="1">begin</beam>
+        <notations>
+          <technical>
+            <fingering placement="above">1</fingering>
+          </technical>
+        </notations>
       </note>
+      <direction placement="above">
+        <direction-type>
+          <bracket type="stop" number="1" line-end="down"/>
+        </direction-type>
+      </direction>
       <note>
         <pitch>
           <step>B</step>
@@ -143,6 +168,11 @@
         <voice>1</voice>
         <type>eighth</type>
         <beam number="1">continue</beam>
+        <notations>
+          <technical>
+            <fingering placement="above">5</fingering>
+          </technical>
+        </notations>
       </note>
       <note>
         <pitch>
@@ -206,6 +236,11 @@
       </note>
     </measure>
     <measure number="3">
+      <direction placement="above">
+        <direction-type>
+          <bracket type="start" number="1" line-end="down" line-type="solid"/>
+        </direction-type>
+      </direction>
       <note>
         <pitch>
           <step>E</step>
@@ -215,7 +250,17 @@
         <voice>1</voice>
         <type>eighth</type>
         <beam number="1">begin</beam>
+        <notations>
+          <technical>
+            <fingering placement="above">1</fingering>
+          </technical>
+        </notations>
       </note>
+      <direction placement="above">
+        <direction-type>
+          <bracket type="stop" number="1" line-end="down"/>
+        </direction-type>
+      </direction>
       <note>
         <pitch>
           <step>C</step>
@@ -225,6 +270,11 @@
         <voice>1</voice>
         <type>eighth</type>
         <beam number="1">continue</beam>
+        <notations>
+          <technical>
+            <fingering placement="above">5</fingering>
+          </technical>
+        </notations>
       </note>
       <note>
         <pitch>
@@ -1211,7 +1261,7 @@
         <key>
           <fifths>0</fifths>
         </key>
-        <time>
+        <time symbol="common">
           <beats>4</beats>
           <beat-type>4</beat-type>
         </time>
@@ -1220,6 +1270,11 @@
           <line>4</line>
         </clef>
       </attributes>
+      <direction placement="below">
+        <direction-type>
+          <bracket type="start" number="1" line-end="up" line-type="solid"/>
+        </direction-type>
+      </direction>
       <note>
         <pitch>
           <step>C</step>
@@ -1235,6 +1290,11 @@
           </technical>
         </notations>
       </note>
+      <direction placement="below">
+        <direction-type>
+          <bracket type="stop" number="1" line-end="up"/>
+        </direction-type>
+      </direction>
       <note>
         <pitch>
           <step>A</step>
@@ -1312,6 +1372,11 @@
       </note>
     </measure>
     <measure number="2">
+      <direction placement="below">
+        <direction-type>
+          <bracket type="start" number="1" line-end="up" line-type="solid"/>
+        </direction-type>
+      </direction>
       <note>
         <pitch>
           <step>D</step>
@@ -1321,7 +1386,17 @@
         <voice>1</voice>
         <type>eighth</type>
         <beam number="1">begin</beam>
+        <notations>
+          <technical>
+            <fingering placement="below">5</fingering>
+          </technical>
+        </notations>
       </note>
+      <direction placement="below">
+        <direction-type>
+          <bracket type="stop" number="1" line-end="up"/>
+        </direction-type>
+      </direction>
       <note>
         <pitch>
           <step>B</step>
@@ -1331,6 +1406,11 @@
         <voice>1</voice>
         <type>eighth</type>
         <beam number="1">continue</beam>
+        <notations>
+          <technical>
+            <fingering placement="below">1</fingering>
+          </technical>
+        </notations>
       </note>
       <note>
         <pitch>
@@ -1394,6 +1474,11 @@
       </note>
     </measure>
     <measure number="3">
+      <direction placement="below">
+        <direction-type>
+          <bracket type="start" number="1" line-end="up" line-type="solid"/>
+        </direction-type>
+      </direction>
       <note>
         <pitch>
           <step>E</step>
@@ -1403,7 +1488,17 @@
         <voice>1</voice>
         <type>eighth</type>
         <beam number="1">begin</beam>
+        <notations>
+          <technical>
+            <fingering placement="below">5</fingering>
+          </technical>
+        </notations>
       </note>
+      <direction placement="below">
+        <direction-type>
+          <bracket type="stop" number="1" line-end="up"/>
+        </direction-type>
+      </direction>
       <note>
         <pitch>
           <step>C</step>
@@ -1413,6 +1508,11 @@
         <voice>1</voice>
         <type>eighth</type>
         <beam number="1">continue</beam>
+        <notations>
+          <technical>
+            <fingering placement="below">1</fingering>
+          </technical>
+        </notations>
       </note>
       <note>
         <pitch>

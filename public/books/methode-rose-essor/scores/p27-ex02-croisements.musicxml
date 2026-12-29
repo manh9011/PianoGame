@@ -651,7 +651,7 @@
       </barline>
     </measure>
     <measure number="13">
-      <note>
+      <note print-object="no" print-spacing="yes">
         <rest/>
         <duration>2</duration>
         <voice>1</voice>

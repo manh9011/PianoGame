@@ -41,6 +41,7 @@
         <voice>1</voice>
         <type>eighth</type>
         <beam number="1">begin</beam>
+        <notations><technical><fingering placement="above">1</fingering></technical></notations>
       </note>
       <note>
         <pitch>
@@ -151,6 +152,7 @@
         <voice>1</voice>
         <type>eighth</type>
         <beam number="1">end</beam>
+        <notations><technical><fingering placement="above">4</fingering></technical></notations>
       </note>
     </measure>
     <measure number="2">
@@ -163,6 +165,7 @@
         <voice>1</voice>
         <type>eighth</type>
         <beam number="1">begin</beam>
+        <notations><technical><fingering placement="above">1</fingering></technical></notations>
       </note>
       <note>
         <pitch>
@@ -273,6 +276,7 @@
         <voice>1</voice>
         <type>eighth</type>
         <beam number="1">end</beam>
+        <notations><technical><fingering placement="above">4</fingering></technical></notations>
       </note>
     </measure>
     <measure number="3">
@@ -285,6 +289,7 @@
         <voice>1</voice>
         <type>eighth</type>
         <beam number="1">begin</beam>
+        <notations><technical><fingering placement="above">1</fingering></technical></notations>
       </note>
       <note>
         <pitch>
@@ -395,6 +400,7 @@
         <voice>1</voice>
         <type>eighth</type>
         <beam number="1">end</beam>
+        <notations><technical><fingering placement="above">4</fingering></technical></notations>
       </note>
     </measure>
     <measure number="4">
@@ -407,6 +413,7 @@
         <voice>1</voice>
         <type>eighth</type>
         <beam number="1">begin</beam>
+        <notations><technical><fingering placement="above">1</fingering></technical></notations>
       </note>
       <note>
         <pitch>
@@ -529,6 +536,7 @@
         <voice>1</voice>
         <type>eighth</type>
         <beam number="1">begin</beam>
+        <notations><technical><fingering placement="above">1</fingering></technical></notations>
       </note>
       <note>
         <pitch>
@@ -1017,6 +1025,7 @@
         <voice>1</voice>
         <type>eighth</type>
         <beam number="1">begin</beam>
+        <notations><technical><fingering placement="above">5</fingering></technical></notations>
       </note>
       <note>
         <pitch>
@@ -1127,6 +1136,7 @@
         <voice>1</voice>
         <type>eighth</type>
         <beam number="1">end</beam>
+        <notations><technical><fingering placement="above">2</fingering></technical></notations>
       </note>
     </measure>
     <measure number="10">
@@ -1139,6 +1149,7 @@
         <voice>1</voice>
         <type>eighth</type>
         <beam number="1">begin</beam>
+        <notations><technical><fingering placement="above">5</fingering></technical></notations>
       </note>
       <note>
         <pitch>
@@ -1249,6 +1260,7 @@
         <voice>1</voice>
         <type>eighth</type>
         <beam number="1">end</beam>
+        <notations><technical><fingering placement="above">2</fingering></technical></notations>
       </note>
     </measure>
     <measure number="11">
@@ -1261,6 +1273,7 @@
         <voice>1</voice>
         <type>eighth</type>
         <beam number="1">begin</beam>
+        <notations><technical><fingering placement="above">5</fingering></technical></notations>
       </note>
       <note>
         <pitch>
@@ -1371,6 +1384,7 @@
         <voice>1</voice>
         <type>eighth</type>
         <beam number="1">end</beam>
+        <notations><technical><fingering placement="above">2</fingering></technical></notations>
       </note>
     </measure>
     <measure number="12">
@@ -1383,6 +1397,7 @@
         <voice>1</voice>
         <type>eighth</type>
         <beam number="1">begin</beam>
+        <notations><technical><fingering placement="above">5</fingering></technical></notations>
       </note>
       <note>
         <pitch>
@@ -1505,6 +1520,7 @@
         <voice>1</voice>
         <type>eighth</type>
         <beam number="1">begin</beam>
+        <notations><technical><fingering placement="above">5</fingering></technical></notations>
       </note>
       <note>
         <pitch>
@@ -1859,6 +1875,7 @@
         <voice>1</voice>
         <type>eighth</type>
         <beam number="1">end</beam>
+        <notations><technical><fingering placement="above">2</fingering></technical></notations>
       </note>
     </measure>
     <measure number="16">
@@ -1871,6 +1888,7 @@
         <voice>1</voice>
         <type>eighth</type>
         <beam number="1">begin</beam>
+        <notations><technical><fingering placement="above">5</fingering></technical></notations>
       </note>
       <note>
         <pitch>
@@ -2024,6 +2042,7 @@
         <type>eighth</type>
         <stem>down</stem>
         <beam number="1">begin</beam>
+        <notations><technical><fingering placement="below">5</fingering></technical></notations>
       </note>
       <note>
         <pitch>
@@ -2145,6 +2164,7 @@
         <type>eighth</type>
         <stem>down</stem>
         <beam number="1">end</beam>
+        <notations><technical><fingering placement="below">2</fingering></technical></notations>
       </note>
     </measure>
     <measure number="2">
@@ -2158,6 +2178,7 @@
         <type>eighth</type>
         <stem>down</stem>
         <beam number="1">begin</beam>
+        <notations><technical><fingering placement="below">5</fingering></technical></notations>
       </note>
       <note>
         <pitch>
@@ -2279,6 +2300,7 @@
         <type>eighth</type>
         <stem>down</stem>
         <beam number="1">end</beam>
+        <notations><technical><fingering placement="below">2</fingering></technical></notations>
       </note>
     </measure>
     <measure number="3">
@@ -2292,6 +2314,7 @@
         <type>eighth</type>
         <stem>down</stem>
         <beam number="1">begin</beam>
+        <notations><technical><fingering placement="below">5</fingering></technical></notations>
       </note>
       <note>
         <pitch>
@@ -2413,6 +2436,7 @@
         <type>eighth</type>
         <stem>down</stem>
         <beam number="1">end</beam>
+        <notations><technical><fingering placement="below">2</fingering></technical></notations>
       </note>
     </measure>
     <measure number="4">
@@ -2426,6 +2450,7 @@
         <type>eighth</type>
         <stem>down</stem>
         <beam number="1">begin</beam>
+        <notations><technical><fingering placement="below">5</fingering></technical></notations>
       </note>
       <note>
         <pitch>
@@ -2560,6 +2585,7 @@
         <type>eighth</type>
         <stem>down</stem>
         <beam number="1">begin</beam>
+        <notations><technical><fingering placement="below">5</fingering></technical></notations>
       </note>
       <note>
         <pitch>
@@ -3217,6 +3243,7 @@
         <type>eighth</type>
         <stem>down</stem>
         <beam number="1">end</beam>
+        <notations><technical><fingering placement="below">4</fingering></technical></notations>
       </note>
     </measure>
     <measure number="10">
@@ -3230,6 +3257,7 @@
         <type>eighth</type>
         <stem>down</stem>
         <beam number="1">begin</beam>
+        <notations><technical><fingering placement="below">1</fingering></technical></notations>
       </note>
       <note>
         <pitch>
@@ -3351,6 +3379,7 @@
         <type>eighth</type>
         <stem>down</stem>
         <beam number="1">end</beam>
+        <notations><technical><fingering placement="below">4</fingering></technical></notations>
       </note>
     </measure>
     <measure number="11">
@@ -3364,6 +3393,7 @@
         <type>eighth</type>
         <stem>down</stem>
         <beam number="1">begin</beam>
+        <notations><technical><fingering placement="below">1</fingering></technical></notations>
       </note>
       <note>
         <pitch>
@@ -3485,6 +3515,7 @@
         <type>eighth</type>
         <stem>down</stem>
         <beam number="1">end</beam>
+        <notations><technical><fingering placement="below">4</fingering></technical></notations>
       </note>
     </measure>
     <measure number="12">
@@ -3498,6 +3529,7 @@
         <type>eighth</type>
         <stem>down</stem>
         <beam number="1">begin</beam>
+        <notations><technical><fingering placement="below">1</fingering></technical></notations>
       </note>
       <note>
         <pitch>
@@ -3632,6 +3664,7 @@
         <type>eighth</type>
         <stem>down</stem>
         <beam number="1">begin</beam>
+        <notations><technical><fingering placement="below">1</fingering></technical></notations>
       </note>
       <note>
         <pitch>
@@ -4021,6 +4054,7 @@
         <type>eighth</type>
         <stem>down</stem>
         <beam number="1">end</beam>
+        <notations><technical><fingering placement="below">4</fingering></technical></notations>
       </note>
     </measure>
     <measure number="16">
@@ -4034,6 +4068,7 @@
         <type>eighth</type>
         <stem>down</stem>
         <beam number="1">begin</beam>
+        <notations><technical><fingering placement="below">1</fingering></technical></notations>
       </note>
       <note>
         <pitch>

@@ -836,6 +836,26 @@
       "practiceTips": [
         "Toca també les notes petites. Mantén la blanca final durant dos temps."
       ]
+    },
+    "p52-ex07-variantes": {
+      "title": "7 — Variació rítmica en 6/8",
+      "summary": "Toca amb les dues mans separades una octava seguint el model en clau de fa. Repeteix els compassos 9 i 10 i acaba amb un La."
+    },
+    "p52-ex08-variantes": {
+      "title": "8 — Tres patrons de lligat i picat",
+      "summary": "Toca les mateixes vuit notes amb les dues mans separades una octava. Canvia el lligat i el picat segons cada patró."
+    },
+    "p28-ex04-variantes": {
+      "title": "4 — Dues variacions rítmiques",
+      "summary": "Toca amb les dues mans separades una octava. Accentua les notes amb el signe > en els models de 4/4 i 3/4. Atura’t als punts suspensius de cada model."
+    },
+    "p44-ex07-variante": {
+      "title": "7 — Mi bemoll major — Variant",
+      "summary": "Variant rítmic imprès en 4/4 a la pàgina 44; totes dues mans toquen la mateixa línia separada per una octava."
+    },
+    "p44-ex08-variantes": {
+      "title": "8 — Do menor — Variants A–F",
+      "summary": "Practica lligadures i staccato a A–C; després passa a 3/4 i canvia la posició dels accents a D–F."
     }
   },
   "scoreText": {

@@ -836,6 +836,26 @@
       "practiceTips": [
         "Chơi cả nốt nhỏ. Giữ nốt trắng cuối hai phách."
       ]
+    },
+    "p52-ex07-variantes": {
+      "title": "Bài 7 — Biến tấu nhịp 6/8",
+      "summary": "Chơi hai tay cách nhau một quãng tám theo mẫu khóa Fa. Lặp ô 9 và 10 rồi kết trên nốt La."
+    },
+    "p52-ex08-variantes": {
+      "title": "Bài 8 — Ba kiểu luyến và ngắt",
+      "summary": "Chơi cùng tám nốt bằng hai tay cách nhau một quãng tám. Thay đổi vị trí luyến và ngắt theo từng mẫu."
+    },
+    "p28-ex04-variantes": {
+      "title": "Bài 4 — Hai biến tấu tiết tấu",
+      "summary": "Chơi hai tay cách nhau một quãng tám. Nhấn các nốt có dấu > trong mẫu 4/4 và 3/4. Dừng ở dấu chấm lửng của mỗi mẫu."
+    },
+    "p44-ex07-variante": {
+      "title": "Bài 7 — Mi giáng trưởng — Biến thể",
+      "summary": "Biến thể tiết tấu 4/4 in ở trang 44; hai tay chơi cùng đường nét cách nhau một quãng tám."
+    },
+    "p44-ex08-variantes": {
+      "title": "Bài 8 — Đô thứ — Biến thể A–F",
+      "summary": "Luyện dấu luyến và nảy ở A–C, rồi chuyển sang nhịp 3/4 và đổi vị trí nhấn ở D–F."
     }
   },
   "scoreText": {

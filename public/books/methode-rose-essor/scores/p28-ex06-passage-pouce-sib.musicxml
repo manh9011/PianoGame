@@ -34,12 +34,6 @@
       </attributes>
       <direction placement="above">
         <direction-type>
-          <metronome>
-            <beat-unit>quarter</beat-unit>
-            <per-minute>92</per-minute>
-          </metronome>
-        </direction-type>
-        <direction-type>
           <words>Si♭ majeur</words>
         </direction-type>
         <sound tempo="92"/>
@@ -312,6 +306,11 @@
         <voice>1</voice>
         <type>eighth</type>
         <beam number="1">begin</beam>
+        <notations>
+          <technical>
+            <fingering>1</fingering>
+          </technical>
+        </notations>
       </note>
       <note>
         <pitch>
@@ -322,11 +321,6 @@
         <voice>1</voice>
         <type>eighth</type>
         <beam number="1">continue</beam>
-        <notations>
-          <technical>
-            <fingering>1</fingering>
-          </technical>
-        </notations>
       </note>
       <note>
         <pitch>
@@ -401,6 +395,11 @@
         <voice>1</voice>
         <type>eighth</type>
         <beam number="1">begin</beam>
+        <notations>
+          <technical>
+            <fingering>1</fingering>
+          </technical>
+        </notations>
       </note>
       <note>
         <pitch>
@@ -414,7 +413,7 @@
         <beam number="1">continue</beam>
         <notations>
           <technical>
-            <fingering>1</fingering>
+            <fingering>3</fingering>
           </technical>
         </notations>
       </note>
@@ -427,11 +426,6 @@
         <voice>1</voice>
         <type>eighth</type>
         <beam number="1">continue</beam>
-        <notations>
-          <technical>
-            <fingering>3</fingering>
-          </technical>
-        </notations>
       </note>
       <note>
         <pitch>
@@ -448,13 +442,6 @@
       </barline>
     </measure>
     <measure number="5">
-      <direction placement="below">
-        <direction-type>
-          <dynamics>
-            <f/>
-          </dynamics>
-        </direction-type>
-      </direction>
       <note>
         <pitch>
           <step>B</step>
@@ -471,10 +458,16 @@
         <voice>1</voice>
         <type>quarter</type>
       </note>
+      <direction placement="below">
+        <direction-type>
+          <dynamics>
+            <f/>
+          </dynamics>
+        </direction-type>
+      </direction>
       <note>
         <pitch>
-          <step>E</step>
-          <alter>-1</alter>
+          <step>D</step>
           <octave>4</octave>
         </pitch>
         <duration>2</duration>
@@ -828,6 +821,11 @@
         <voice>1</voice>
         <type>eighth</type>
         <beam number="1">begin</beam>
+        <notations>
+          <technical>
+            <fingering>4</fingering>
+          </technical>
+        </notations>
       </note>
       <note>
         <pitch>
@@ -838,6 +836,11 @@
         <voice>1</voice>
         <type>eighth</type>
         <beam number="1">continue</beam>
+        <notations>
+          <technical>
+            <fingering>1</fingering>
+          </technical>
+        </notations>
       </note>
       <note>
         <pitch>
@@ -902,6 +905,11 @@
         <voice>1</voice>
         <type>eighth</type>
         <beam number="1">end</beam>
+        <notations>
+          <technical>
+            <fingering>1</fingering>
+          </technical>
+        </notations>
       </note>
       <note>
         <pitch>
@@ -915,7 +923,7 @@
         <beam number="1">begin</beam>
         <notations>
           <technical>
-            <fingering>1</fingering>
+            <fingering>4</fingering>
           </technical>
         </notations>
       </note>
@@ -928,11 +936,6 @@
         <voice>1</voice>
         <type>eighth</type>
         <beam number="1">continue</beam>
-        <notations>
-          <technical>
-            <fingering>4</fingering>
-          </technical>
-        </notations>
       </note>
       <note>
         <pitch>
@@ -976,7 +979,10 @@
         <type>quarter</type>
       </note>
       <note>
-        <rest/>
+        <pitch>
+          <step>G</step>
+          <octave>3</octave>
+        </pitch>
         <duration>2</duration>
         <voice>1</voice>
         <type>quarter</type>

@@ -34,12 +34,6 @@
       </attributes>
       <direction placement="above">
         <direction-type>
-          <metronome>
-            <beat-unit>quarter</beat-unit>
-            <per-minute>104</per-minute>
-          </metronome>
-        </direction-type>
-        <direction-type>
           <words>Très rythmé</words>
         </direction-type>
         <sound tempo="104"/>
@@ -418,7 +412,8 @@
       </direction>
       <note>
         <pitch>
-          <step>G</step>
+          <step>B</step>
+          <alter>-1</alter>
           <octave>4</octave>
         </pitch>
         <duration>3</duration>
@@ -428,30 +423,13 @@
         <beam number="1">begin</beam>
         <notations>
           <technical>
-            <fingering>1</fingering>
+            <fingering>3</fingering>
           </technical>
         </notations>
         <lyric number="1">
           <syllabic>single</syllabic>
           <text>Et</text>
         </lyric>
-      </note>
-      <note>
-        <chord/>
-        <pitch>
-          <step>B</step>
-          <alter>-1</alter>
-          <octave>4</octave>
-        </pitch>
-        <duration>3</duration>
-        <voice>1</voice>
-        <type>eighth</type>
-        <dot/>
-        <notations>
-          <technical>
-            <fingering>3</fingering>
-          </technical>
-        </notations>
       </note>
       <note>
         <pitch>
@@ -467,6 +445,24 @@
           <syllabic>single</syllabic>
           <text>les</text>
         </lyric>
+      </note>
+      <backup>
+        <duration>4</duration>
+      </backup>
+      <note>
+        <pitch>
+          <step>G</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>4</duration>
+        <voice>2</voice>
+        <type>quarter</type>
+        <stem>down</stem>
+        <notations>
+          <technical>
+            <fingering>1</fingering>
+          </technical>
+        </notations>
       </note>
     </measure>
     <measure number="7">
@@ -625,7 +621,7 @@
           <tied type="stop"/>
         </notations>
       </note>
-      <note>
+      <note print-object="no">
         <rest/>
         <duration>6</duration>
         <voice>2</voice>
@@ -1276,9 +1272,9 @@
           <alter>-1</alter>
           <octave>3</octave>
         </pitch>
-        <duration>2</duration>
+        <duration>4</duration>
         <voice>1</voice>
-        <type>eighth</type>
+        <type>quarter</type>
       </note>
       <note>
         <chord/>
@@ -1286,15 +1282,9 @@
           <step>D</step>
           <octave>4</octave>
         </pitch>
-        <duration>2</duration>
+        <duration>4</duration>
         <voice>1</voice>
-        <type>eighth</type>
-      </note>
-      <note>
-        <rest/>
-        <duration>2</duration>
-        <voice>1</voice>
-        <type>eighth</type>
+        <type>quarter</type>
       </note>
       <note>
         <rest/>
@@ -1338,7 +1328,7 @@
         <duration>2</duration>
         <voice>1</voice>
         <type>eighth</type>
-        <beam number="1">continue</beam>
+        <beam number="1">end</beam>
         <notations>
           <slur type="start" number="1"/>
           <technical>
@@ -1354,10 +1344,10 @@
         <duration>2</duration>
         <voice>1</voice>
         <type>eighth</type>
-        <beam number="1">continue</beam>
+        <beam number="1">begin</beam>
         <notations>
           <technical>
-            <fingering>4</fingering>
+            <fingering>1</fingering>
           </technical>
         </notations>
       </note>
@@ -1478,9 +1468,9 @@
           <alter>-1</alter>
           <octave>3</octave>
         </pitch>
-        <duration>2</duration>
+        <duration>4</duration>
         <voice>1</voice>
-        <type>eighth</type>
+        <type>quarter</type>
       </note>
       <note>
         <chord/>
@@ -1488,15 +1478,9 @@
           <step>D</step>
           <octave>4</octave>
         </pitch>
-        <duration>2</duration>
+        <duration>4</duration>
         <voice>1</voice>
-        <type>eighth</type>
-      </note>
-      <note>
-        <rest/>
-        <duration>2</duration>
-        <voice>1</voice>
-        <type>eighth</type>
+        <type>quarter</type>
       </note>
       <note>
         <rest/>
@@ -1571,9 +1555,6 @@
         <voice>1</voice>
         <type>eighth</type>
         <beam number="1">end</beam>
-        <notations>
-          <slur type="stop" number="1"/>
-        </notations>
       </note>
     </measure>
     <measure number="8">
@@ -1596,6 +1577,9 @@
         <duration>2</duration>
         <voice>1</voice>
         <type>eighth</type>
+        <notations>
+          <slur type="stop" number="1"/>
+        </notations>
       </note>
       <note>
         <rest/>
@@ -1737,7 +1721,7 @@
           <tied type="stop"/>
         </notations>
       </note>
-      <note>
+      <note print-object="no">
         <rest/>
         <duration>6</duration>
         <voice>2</voice>

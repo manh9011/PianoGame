@@ -757,7 +757,10 @@
     },
     "p67-octaves-liees-1": {
       "title": "Gebundene Oktaven — Daumenvorübung & Üb. 1",
-      "summary": "Daumengleit-Vorübung und Üb. 1 mit gehaltenem 5./4. Finger."
+      "summary": "Daumengleit-Vorübung und Üb. 1 mit gehaltenem 5./4. Finger.",
+      "practiceTips": [
+        "Bei Oktavläufen das Handgelenk zwischen den Oktaven nur leicht seitwärts bewegen, damit die Töne möglichst verbunden klingen. Das Handgewicht liegt eher auf der Außenseite bei Finger 4 und 5; der Daumen bleibt locker und geschmeidig."
+      ]
     },
     "p67-octaves-liees-2": {
       "title": "Gebundene Oktaven — Üb. 2 (Modéré)",
@@ -892,7 +895,7 @@
       "theoryBlocks": [
         {
           "kind": "paragraph",
-          "text": "Bei schwierigen Spreizungen oder Kontraktionen übe jede Hand einzeln. Achte auf gleichmäßigen Anschlag und Klang."
+          "text": "Wenn das Spreizen oder Zusammenführen der Finger schwerfällt, übe jede Hand einzeln. Achte darauf, dass jeder Finger die Taste gleichmäßig anschlägt, damit Spiel und Klang gleichmäßig werden."
         }
       ]
     },
@@ -1137,7 +1140,10 @@
     },
     "p69-deplacements-accords": {
       "title": "Akkordverschiebungen",
-      "summary": "Fasse die Töne paarweise zusammen und halte das Handgelenk locker, wenn die Hand die Lage wechselt."
+      "summary": "Fasse die Töne paarweise zusammen und halte das Handgelenk locker, wenn die Hand die Lage wechselt.",
+      "practiceTips": [
+        "Bei schnellen Lagenwechseln die Auf-und-ab-Bewegung des Unterarms mit einer ausschließlich seitlichen Handgelenkbewegung in Bewegungsrichtung verbinden."
+      ]
     },
     "p70-accords-grandes-mains": {
       "title": "Akkorde für große Hände",
@@ -1704,6 +1710,33 @@
       "practiceTips": [
         "Langsam und gleichmäßig spielen; für das bewegte Muster die Finger 2–3 oder 3–4 verwenden."
       ]
+    },
+    "p03-tenues-main-gauche": {
+      "title": "Gehaltene Noten — Linke Hand",
+      "summary": "Das mittlere C mit dem Daumen halten und dabei jedes wiederholte Muster zweimal spielen.",
+      "practiceTips": [
+        "Langsam und gleichmäßig spielen; für das bewegte Muster die Finger 2–3 oder 3–4 verwenden."
+      ]
+    },
+    "p04-tenues-cinq-doigts": {
+      "title": "2. Vier Töne halten",
+      "summary": "Halte vier Tasten gedrückt und wiederhole den Ton mit dem übrigen Finger. Wechsle den beweglichen Finger alle zwei Takte.",
+      "practiceTips": [
+        "E4, Fis4, Gis4, Ais4, H4: rechte Hand 1–2–3–4–5, linke Hand 5–4–3–2–1.",
+        "Im Modus für beide Hände spielst du den ersten Durchgang rechts und den zweiten links."
+      ]
+    },
+    "p43-formules-2-octaves-variantes": {
+      "title": "Tonleiterformel 2 — Rhythmische Varianten",
+      "summary": "Wende die zwei auf Seite 43 gedruckten Rhythmusmuster auf den Anfang der C-Dur-Tonleiter über zwei Oktaven an; die linke Hand eine Oktave tiefer. Bei „etc.“ enden."
+    },
+    "p43-formules-3-octaves-variantes": {
+      "title": "Tonleiterformel 3 — Rhythmische Varianten",
+      "summary": "Wende die zwei auf Seite 43 gedruckten Rhythmusmuster auf den Anfang dieser Tonleiter an. Die linke Hand spielt eine Oktave tiefer; bei „etc.“ enden."
+    },
+    "p43-formules-4-octaves-variantes": {
+      "title": "Tonleiterformel 4 — Rhythmische Varianten",
+      "summary": "Wende die zwei auf Seite 43 gedruckten Rhythmusmuster auf den Anfang dieser Tonleiter an. Die linke Hand spielt eine Oktave tiefer; bei „etc.“ enden."
     }
   },
   "scoreText": {

@@ -1167,11 +1167,9 @@
     </measure>
     <measure number="26">
       <note>
-        <rest/>
+        <rest measure="yes"/>
         <duration>6</duration>
         <voice>1</voice>
-        <type>half</type>
-        <dot/>
       </note>
       <barline location="right">
         <bar-style>light-heavy</bar-style>

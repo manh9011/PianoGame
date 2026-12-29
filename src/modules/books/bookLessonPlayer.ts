@@ -190,11 +190,12 @@ export function applyBookLessonSessionConfig(
   if (lesson.alternateHandsOnRepeat && sortedTracks.length === 1) {
     const [body, ending] = musicXml.split(/<repeat\b[^>]*direction="backward"[^>]*>/i)
     const pitched = (xml: string) => [...xml.matchAll(/<note\b[^>]*>([\s\S]*?)<\/note>/gi)]
-      .map(match => match[1]).filter(note => pitchBlockToMidi(note) !== null)
+      .map(match => match[1]).filter(note => pitchBlockToMidi(note) !== null && !/<tie\b[^>]*type="stop"/i.test(note))
     const first = pitched(body)
     const played = [...first, ...first, ...pitched(ending ?? '')]
-    const notes = [...session.notes].sort((a, b) => a.start - b.start)
-    const valid = (ending !== undefined || !!lesson.playbackMusicXmlPath) && first.length > 0 && notes.length === played.length &&
+    const notes = [...session.notes].sort((a, b) => a.start - b.start || a.noteId - b.noteId)
+    const repeats = ending !== undefined || !!lesson.playbackMusicXmlPath || /<sound\b[^>]*\bdacapo="yes"/i.test(musicXml)
+    const valid = repeats && first.length > 0 && notes.length === played.length &&
       notes.every((note, index) => note.noteId === pitchBlockToMidi(played[index]))
     session.notes = notes.map((note, index) => {
       const left = session.mode !== 'listen' && (session.handSelection === 'left' ||

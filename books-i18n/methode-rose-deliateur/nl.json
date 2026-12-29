@@ -757,7 +757,10 @@
     },
     "p67-octaves-liees-1": {
       "title": "Gebonden octaven — Duimvooroefening & Oef. 1",
-      "summary": "Duimglij-vooroefening en Oef. 1 met aangehouden 5e/4e vinger."
+      "summary": "Duimglij-vooroefening en Oef. 1 met aangehouden 5e/4e vinger.",
+      "practiceTips": [
+        "Verschuif bij octaafladders de pols heel licht zijwaarts tussen de octaven om de tonen zo veel mogelijk te verbinden. Laat het handgewicht vooral op vingers 4 en 5 rusten en houd de duim licht en soepel."
+      ]
     },
     "p67-octaves-liees-2": {
       "title": "Gebonden octaven — Oef. 2 (Modéré)",
@@ -892,7 +895,7 @@
       "theoryBlocks": [
         {
           "kind": "paragraph",
-          "text": "Oefen een moeilijke spreiding of samentrekking met iedere hand apart. Werk aan een gelijkmatige aanslag voor een gelijkmatige klank."
+          "text": "Als spreiden of sluiten van de vingers lastig is, oefen dan elke hand apart. Let erop dat elke vinger de toets gelijkmatig aanslaat, zodat zowel het spel als de klank gelijkmatig wordt."
         }
       ]
     },
@@ -1137,7 +1140,10 @@
     },
     "p69-deplacements-accords": {
       "title": "Akkoordverplaatsingen",
-      "summary": "Groepeer de noten per twee en houd de pols soepel wanneer de hand van positie wisselt."
+      "summary": "Groepeer de noten per twee en houd de pols soepel wanneer de hand van positie wisselt.",
+      "practiceTips": [
+        "Combineer bij snelle positiewisselingen de op-en-neerbeweging van de onderarm met uitsluitend een zijwaartse polsbeweging in de richting van de verplaatsing."
+      ]
     },
     "p70-accords-grandes-mains": {
       "title": "Akkoorden voor grote handen",
@@ -1704,6 +1710,33 @@
       "practiceTips": [
         "Speel langzaam en gelijkmatig; gebruik vingers 2–3 of 3–4 voor het bewegende patroon."
       ]
+    },
+    "p03-tenues-main-gauche": {
+      "title": "Aangehouden noten — Linkerhand",
+      "summary": "Houd de middelste C met je duim vast terwijl je elk herhaald patroon twee keer speelt.",
+      "practiceTips": [
+        "Speel langzaam en gelijkmatig; gebruik vingers 2–3 of 3–4 voor het bewegende patroon."
+      ]
+    },
+    "p04-tenues-cinq-doigts": {
+      "title": "2. Vier noten aanhouden",
+      "summary": "Houd vier toetsen ingedrukt en herhaal een noot met de overgebleven vinger. Wissel elke twee maten van bewegende vinger.",
+      "practiceTips": [
+        "E4, F♯4, G♯4, A♯4, B4: rechterhand 1–2–3–4–5, linkerhand 5–4–3–2–1.",
+        "Speel in de modus voor beide handen de eerste ronde met rechts en de tweede met links."
+      ]
+    },
+    "p43-formules-2-octaves-variantes": {
+      "title": "Toonladderformule 2 — Ritmische variaties",
+      "summary": "Pas de twee ritmepatronen op pagina 43 toe op het begin van de C-majeurtoonladder over twee octaven; linkerhand één octaaf lager. Stop bij „etc.“."
+    },
+    "p43-formules-3-octaves-variantes": {
+      "title": "Toonladderformule 3 — Ritmische variaties",
+      "summary": "Pas de twee ritmepatronen op pagina 43 toe op het begin van deze toonladder. Houd de linkerhand één octaaf lager en stop bij „etc.“."
+    },
+    "p43-formules-4-octaves-variantes": {
+      "title": "Toonladderformule 4 — Ritmische variaties",
+      "summary": "Pas de twee ritmepatronen op pagina 43 toe op het begin van deze toonladder. Houd de linkerhand één octaaf lager en stop bij „etc.“."
     }
   },
   "scoreText": {

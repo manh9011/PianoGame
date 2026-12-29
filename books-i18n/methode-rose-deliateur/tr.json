@@ -757,7 +757,10 @@
     },
     "p67-octaves-liees-1": {
       "title": "Bağlı Oktavlar — Başparmak ve Al. 1",
-      "summary": "Başparmak kaydırma hazırlığı ve 5./4. parmak tutulu Al. 1."
+      "summary": "Başparmak kaydırma hazırlığı ve 5./4. parmak tutulu Al. 1.",
+      "practiceTips": [
+        "Oktav dizilerinde sesleri olabildiğince bağlı çalmak için oktavlar arasında bileği hafifçe yana kaydırın. Elin ağırlığını 4. ve 5. parmak tarafına verin; başparmak hafif ve esnek kalsın."
+      ]
     },
     "p67-octaves-liees-2": {
       "title": "Bağlı Oktavlar — Al. 2 (Modéré)",
@@ -892,7 +895,7 @@
       "theoryBlocks": [
         {
           "kind": "paragraph",
-          "text": "Zor açılma ya da kapanma hareketlerinde her eli ayrı çalıştır. Eşit bir ses için parmakların vuruşunu dengeli tut."
+          "text": "Parmakları açmak veya birbirine yaklaştırmak zor olduğunda her eli ayrı çalışın. Her parmağın tuşa eşit ve düzenli basmasına özen gösterin; böylece hem çalımınız hem sesiniz dengeli olur."
         }
       ]
     },
@@ -1137,7 +1140,10 @@
     },
     "p69-deplacements-accords": {
       "title": "Akor geçişleri",
-      "summary": "Notaları ikili gruplandırın; elinizi kaydırırken bileğinizi rahat tutun."
+      "summary": "Notaları ikili gruplandırın; elinizi kaydırırken bileğinizi rahat tutun.",
+      "practiceTips": [
+        "Hızlı konum değiştirirken ön kolun yukarı-aşağı hareketini, hareket yönünde yalnızca yana yapılan bir bilek hareketiyle birleştirin."
+      ]
     },
     "p70-accords-grandes-mains": {
       "title": "Büyük eller için akorlar",
@@ -1704,6 +1710,33 @@
       "practiceTips": [
         "Yavaş ve eşit çalın; hareketli kalıp için 2–3 veya 3–4 numaralı parmakları kullanın."
       ]
+    },
+    "p03-tenues-main-gauche": {
+      "title": "Uzatılan notalar — Sol el",
+      "summary": "Tekrarlanan her kalıbı iki kez çalarken orta Do notasını başparmağınızla basılı tutun.",
+      "practiceTips": [
+        "Yavaş ve eşit çalın; hareketli kalıp için 2–3 veya 3–4 numaralı parmakları kullanın."
+      ]
+    },
+    "p04-tenues-cinq-doigts": {
+      "title": "2. Dört notayı basılı tutun",
+      "summary": "Dört tuşu basılı tutun ve kalan parmakla bir notayı tekrarlayın. Hareket eden parmağı her iki ölçüde bir değiştirin.",
+      "practiceTips": [
+        "Mi4, Fa♯4, Sol♯4, La♯4, Si4: sağ el 1–2–3–4–5, sol el 5–4–3–2–1.",
+        "İki el modunda ilk geçişi sağ elle, ikinci geçişi sol elle çalın."
+      ]
+    },
+    "p43-formules-2-octaves-variantes": {
+      "title": "Dizi kalıbı 2 — Ritmik varyasyonlar",
+      "summary": "43. sayfada basılı iki ritim kalıbını iki oktavlık Do majör dizisinin başlangıcına uygulayın; sol el bir oktav aşağıda. “etc.” işaretinde durun."
+    },
+    "p43-formules-3-octaves-variantes": {
+      "title": "Dizi kalıbı 3 — Ritmik varyasyonlar",
+      "summary": "43. sayfada basılı iki ritim kalıbını bu dizinin başlangıcına uygula. Sol el bir oktav aşağıda çalsın ve “etc.” işaretinde dur."
+    },
+    "p43-formules-4-octaves-variantes": {
+      "title": "Dizi kalıbı 4 — Ritmik varyasyonlar",
+      "summary": "43. sayfada basılı iki ritim kalıbını bu dizinin başlangıcına uygula. Sol el bir oktav aşağıda çalsın ve “etc.” işaretinde dur."
     }
   },
   "scoreText": {

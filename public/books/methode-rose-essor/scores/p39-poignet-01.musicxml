@@ -363,15 +363,10 @@
           <step>C</step>
           <octave>6</octave>
         </pitch>
-        <duration>4</duration>
+        <duration>6</duration>
         <voice>1</voice>
         <type>half</type>
-      </note>
-      <note>
-        <rest/>
-        <duration>2</duration>
-        <voice>1</voice>
-        <type>quarter</type>
+        <dot/>
       </note>
     </measure>
     <measure number="8">
@@ -1621,9 +1616,13 @@
           <octave>3</octave>
         </pitch>
         <duration>6</duration>
+        <tie type="start"/>
         <voice>1</voice>
         <type>half</type>
         <dot/>
+        <notations>
+          <tied type="start"/>
+        </notations>
       </note>
       <note>
         <chord/>
@@ -1632,9 +1631,13 @@
           <octave>3</octave>
         </pitch>
         <duration>6</duration>
+        <tie type="start"/>
         <voice>1</voice>
         <type>half</type>
         <dot/>
+        <notations>
+          <tied type="start"/>
+        </notations>
       </note>
       <note>
         <chord/>
@@ -1643,9 +1646,13 @@
           <octave>3</octave>
         </pitch>
         <duration>6</duration>
+        <tie type="start"/>
         <voice>1</voice>
         <type>half</type>
         <dot/>
+        <notations>
+          <tied type="start"/>
+        </notations>
       </note>
     </measure>
     <measure number="9">
@@ -1655,9 +1662,13 @@
           <octave>3</octave>
         </pitch>
         <duration>6</duration>
+        <tie type="stop"/>
         <voice>1</voice>
         <type>half</type>
         <dot/>
+        <notations>
+          <tied type="stop"/>
+        </notations>
       </note>
       <note>
         <chord/>
@@ -1666,9 +1677,13 @@
           <octave>3</octave>
         </pitch>
         <duration>6</duration>
+        <tie type="stop"/>
         <voice>1</voice>
         <type>half</type>
         <dot/>
+        <notations>
+          <tied type="stop"/>
+        </notations>
       </note>
       <note>
         <chord/>
@@ -1677,9 +1692,13 @@
           <octave>3</octave>
         </pitch>
         <duration>6</duration>
+        <tie type="stop"/>
         <voice>1</voice>
         <type>half</type>
         <dot/>
+        <notations>
+          <tied type="stop"/>
+        </notations>
       </note>
     </measure>
     <measure number="10">
@@ -1689,9 +1708,13 @@
           <octave>3</octave>
         </pitch>
         <duration>6</duration>
+        <tie type="start"/>
         <voice>1</voice>
         <type>half</type>
         <dot/>
+        <notations>
+          <tied type="start"/>
+        </notations>
       </note>
       <note>
         <chord/>
@@ -1700,9 +1723,13 @@
           <octave>3</octave>
         </pitch>
         <duration>6</duration>
+        <tie type="start"/>
         <voice>1</voice>
         <type>half</type>
         <dot/>
+        <notations>
+          <tied type="start"/>
+        </notations>
       </note>
       <note>
         <chord/>
@@ -1711,9 +1738,13 @@
           <octave>3</octave>
         </pitch>
         <duration>6</duration>
+        <tie type="start"/>
         <voice>1</voice>
         <type>half</type>
         <dot/>
+        <notations>
+          <tied type="start"/>
+        </notations>
       </note>
     </measure>
     <measure number="11">
@@ -1723,9 +1754,13 @@
           <octave>3</octave>
         </pitch>
         <duration>6</duration>
+        <tie type="stop"/>
         <voice>1</voice>
         <type>half</type>
         <dot/>
+        <notations>
+          <tied type="stop"/>
+        </notations>
       </note>
       <note>
         <chord/>
@@ -1734,9 +1769,13 @@
           <octave>3</octave>
         </pitch>
         <duration>6</duration>
+        <tie type="stop"/>
         <voice>1</voice>
         <type>half</type>
         <dot/>
+        <notations>
+          <tied type="stop"/>
+        </notations>
       </note>
       <note>
         <chord/>
@@ -1745,9 +1784,13 @@
           <octave>3</octave>
         </pitch>
         <duration>6</duration>
+        <tie type="stop"/>
         <voice>1</voice>
         <type>half</type>
         <dot/>
+        <notations>
+          <tied type="stop"/>
+        </notations>
       </note>
     </measure>
     <measure number="12">
@@ -1757,9 +1800,13 @@
           <octave>3</octave>
         </pitch>
         <duration>6</duration>
+        <tie type="start"/>
         <voice>1</voice>
         <type>half</type>
         <dot/>
+        <notations>
+          <tied type="start"/>
+        </notations>
       </note>
       <note>
         <chord/>
@@ -1768,9 +1815,13 @@
           <octave>3</octave>
         </pitch>
         <duration>6</duration>
+        <tie type="start"/>
         <voice>1</voice>
         <type>half</type>
         <dot/>
+        <notations>
+          <tied type="start"/>
+        </notations>
       </note>
       <note>
         <chord/>
@@ -1779,9 +1830,13 @@
           <octave>3</octave>
         </pitch>
         <duration>6</duration>
+        <tie type="start"/>
         <voice>1</voice>
         <type>half</type>
         <dot/>
+        <notations>
+          <tied type="start"/>
+        </notations>
       </note>
     </measure>
     <measure number="13">
@@ -1791,9 +1846,13 @@
           <octave>3</octave>
         </pitch>
         <duration>6</duration>
+        <tie type="stop"/>
         <voice>1</voice>
         <type>half</type>
         <dot/>
+        <notations>
+          <tied type="stop"/>
+        </notations>
       </note>
       <note>
         <chord/>
@@ -1802,9 +1861,13 @@
           <octave>3</octave>
         </pitch>
         <duration>6</duration>
+        <tie type="stop"/>
         <voice>1</voice>
         <type>half</type>
         <dot/>
+        <notations>
+          <tied type="stop"/>
+        </notations>
       </note>
       <note>
         <chord/>
@@ -1813,9 +1876,13 @@
           <octave>3</octave>
         </pitch>
         <duration>6</duration>
+        <tie type="stop"/>
         <voice>1</voice>
         <type>half</type>
         <dot/>
+        <notations>
+          <tied type="stop"/>
+        </notations>
       </note>
     </measure>
     <measure number="14">

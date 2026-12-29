@@ -71,9 +71,6 @@
       </note>
     </measure>
     <measure number="1">
-      <barline location="left">
-        <repeat direction="forward"/>
-      </barline>
       <note>
         <pitch>
           <step>B</step>
@@ -343,8 +340,8 @@
     <measure number="7">
       <note>
         <pitch>
-          <step>A</step>
-          <octave>4</octave>
+          <step>C</step>
+          <octave>5</octave>
         </pitch>
         <duration>4</duration>
         <voice>1</voice>
@@ -355,19 +352,9 @@
         </lyric>
       </note>
       <note>
-        <chord/>
         <pitch>
           <step>C</step>
           <octave>5</octave>
-        </pitch>
-        <duration>4</duration>
-        <voice>1</voice>
-        <type>quarter</type>
-      </note>
-      <note>
-        <pitch>
-          <step>A</step>
-          <octave>4</octave>
         </pitch>
         <duration>4</duration>
         <voice>1</voice>
@@ -376,16 +363,6 @@
           <syllabic>single</syllabic>
           <text>va</text>
         </lyric>
-      </note>
-      <note>
-        <chord/>
-        <pitch>
-          <step>C</step>
-          <octave>5</octave>
-        </pitch>
-        <duration>4</duration>
-        <voice>1</voice>
-        <type>quarter</type>
       </note>
       <note>
         <pitch>
@@ -417,6 +394,27 @@
           <slur type="stop" number="1"/>
         </notations>
       </note>
+      <backup>
+        <duration>12</duration>
+      </backup>
+      <note>
+        <pitch>
+          <step>A</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>4</duration>
+        <voice>2</voice>
+        <type>quarter</type>
+      </note>
+      <note>
+        <pitch>
+          <step>A</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>8</duration>
+        <voice>2</voice>
+        <type>half</type>
+      </note>
     </measure>
     <measure number="8" implicit="yes">
       <note>
@@ -447,8 +445,9 @@
       </attributes>
       <note>
         <pitch>
-          <step>F</step>
-          <octave>3</octave>
+          <step>B</step>
+          <alter>-1</alter>
+          <octave>2</octave>
         </pitch>
         <duration>2</duration>
         <voice>1</voice>
@@ -494,9 +493,6 @@
       </note>
     </measure>
     <measure number="1">
-      <barline location="left">
-        <repeat direction="forward"/>
-      </barline>
       <note>
         <pitch>
           <step>D</step>

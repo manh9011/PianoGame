@@ -34,12 +34,6 @@
       </attributes>
       <direction placement="above">
         <direction-type>
-          <metronome>
-            <beat-unit>quarter</beat-unit>
-            <per-minute>92</per-minute>
-          </metronome>
-        </direction-type>
-        <direction-type>
           <words>Moderato</words>
         </direction-type>
         <sound tempo="92"/>
@@ -52,20 +46,16 @@
         </direction-type>
       </direction>
       <note>
-        <rest/>
+        <rest measure="yes"/>
         <duration>3</duration>
         <voice>1</voice>
-        <type>half</type>
-        <dot/>
       </note>
     </measure>
     <measure number="2">
       <note>
-        <rest/>
+        <rest measure="yes"/>
         <duration>3</duration>
         <voice>1</voice>
-        <type>half</type>
-        <dot/>
       </note>
     </measure>
     <measure number="3">

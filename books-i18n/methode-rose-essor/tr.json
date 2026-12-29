@@ -836,6 +836,26 @@
       "practiceTips": [
         "Küçük notaları da çal. Son ikilik notayı iki vuruş tut."
       ]
+    },
+    "p52-ex07-variantes": {
+      "title": "7 — 6/8 ritim çeşitlemesi",
+      "summary": "Fa anahtarı örneğini izleyerek iki eli bir oktav aralıkla çalın. 9. ve 10. ölçüleri tekrarlayıp La notasında bitirin."
+    },
+    "p52-ex08-variantes": {
+      "title": "8 — Üç legato ve staccato kalıbı",
+      "summary": "Aynı sekiz notayı iki elle bir oktav aralıkla çalın. Her kalıpta legato ve staccato işaretlerinin yerini değiştirin."
+    },
+    "p28-ex04-variantes": {
+      "title": "4 — İki ritim çeşitlemesi",
+      "summary": "İki eli bir oktav aralıkla çalın. 4/4 ve 3/4 kalıplarında > işaretli notaları vurgulayın. Her kalıptaki üç noktada durun."
+    },
+    "p44-ex07-variante": {
+      "title": "7 — Mi bemol Majör — Varyant",
+      "summary": "44. sayfada basılı ritmik 4/4 varyasyonu; iki el aynı çizgiyi bir oktav arayla çalar."
+    },
+    "p44-ex08-variantes": {
+      "title": "8 — Do minör — A–F Varyasyonları",
+      "summary": "A–C’de bağlı ve staccato çalışın; ardından 3/4’e geçip D–F’de vurgu yerlerini değiştirin."
     }
   },
   "scoreText": {

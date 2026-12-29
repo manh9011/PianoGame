@@ -836,6 +836,26 @@
       "practiceTips": [
         "Suona anche le note piccole. Mantieni la minima finale per due battiti."
       ]
+    },
+    "p52-ex07-variantes": {
+      "title": "7 — Variazione ritmica in 6/8",
+      "summary": "Suona con entrambe le mani a un’ottava di distanza seguendo il modello in chiave di basso. Ripeti le battute 9 e 10 e termina sul La."
+    },
+    "p52-ex08-variantes": {
+      "title": "8 — Tre schemi di legato e staccato",
+      "summary": "Suona le stesse otto note con entrambe le mani a un’ottava di distanza. Cambia legature e staccati in ogni schema."
+    },
+    "p28-ex04-variantes": {
+      "title": "4 — Due varianti ritmiche",
+      "summary": "Suona con entrambe le mani a un’ottava di distanza. Accenta le note segnate con > nei modelli in 4/4 e 3/4. Fermati ai puntini di sospensione di ciascun modello."
+    },
+    "p44-ex07-variante": {
+      "title": "7 — Mi bemolle maggiore — Variante",
+      "summary": "Variante ritmica stampata in 4/4 a pagina 44; entrambe le mani eseguono la stessa linea a un’ottava di distanza."
+    },
+    "p44-ex08-variantes": {
+      "title": "8 — Do minore — Varianti A–F",
+      "summary": "Esercitati con legature e staccato in A–C, poi passa al 3/4 e cambia la posizione degli accenti in D–F."
     }
   },
   "scoreText": {

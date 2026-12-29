@@ -34,12 +34,6 @@
       </attributes>
       <direction placement="above">
         <direction-type>
-          <metronome>
-            <beat-unit>quarter</beat-unit>
-            <per-minute>88</per-minute>
-          </metronome>
-        </direction-type>
-        <direction-type>
           <words>Sol mineur</words>
         </direction-type>
         <sound tempo="88"/>
@@ -345,6 +339,11 @@
         <duration>1</duration>
         <voice>1</voice>
         <type>quarter</type>
+        <notations>
+          <technical>
+            <fingering>1</fingering>
+          </technical>
+        </notations>
       </note>
       <note>
         <pitch>
@@ -357,7 +356,7 @@
         <type>quarter</type>
         <notations>
           <technical>
-            <fingering>1</fingering>
+            <fingering>3</fingering>
           </technical>
         </notations>
       </note>
@@ -369,24 +368,12 @@
         <duration>1</duration>
         <voice>1</voice>
         <type>quarter</type>
-        <notations>
-          <technical>
-            <fingering>3</fingering>
-          </technical>
-        </notations>
       </note>
       <barline location="right">
         <repeat direction="backward" times="2"/>
       </barline>
     </measure>
     <measure number="7">
-      <direction placement="below">
-        <direction-type>
-          <dynamics>
-            <f/>
-          </dynamics>
-        </direction-type>
-      </direction>
       <note>
         <pitch>
           <step>G</step>
@@ -402,6 +389,13 @@
         <voice>1</voice>
         <type>quarter</type>
       </note>
+      <direction placement="below">
+        <direction-type>
+          <dynamics>
+            <f/>
+          </dynamics>
+        </direction-type>
+      </direction>
       <note>
         <pitch>
           <step>E</step>
@@ -771,7 +765,7 @@
       </note>
       <note>
         <pitch>
-          <step>D</step>
+          <step>C</step>
           <octave>4</octave>
         </pitch>
         <duration>1</duration>

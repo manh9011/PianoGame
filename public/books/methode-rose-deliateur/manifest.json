@@ -15,6 +15,8 @@
       "lessonIds": [
         "tenues-introduction",
         "p03-tenues-main-droite",
+        "p03-tenues-main-gauche",
+        "p04-tenues-cinq-doigts",
         "tenues-deux-mains",
         "tenues-grandes-mains"
       ]
@@ -117,7 +119,7 @@
     {
       "id": "ch-gammes-suite",
       "order": 6,
-      "title": "Âm giai — Các giọng giáng, âm giai sắc tố và biến tấu",
+      "title": "Âm giai — Các giọng giáng, âm giai bán cung và biến tấu",
       "subtitle": "PDF tr. 35–46",
       "lessonIds": [
         "p35-gamme-la-bemol-majeur",
@@ -130,8 +132,11 @@
         "p42-gamme-re-mineur",
         "p43-formules-contraire",
         "p43-formules-2-octaves",
+        "p43-formules-2-octaves-variantes",
         "p43-formules-3-octaves",
+        "p43-formules-3-octaves-variantes",
         "p43-formules-4-octaves",
+        "p43-formules-4-octaves-variantes",
         "p44-gammes-fusees",
         "p44-preparation-chromatique",
         "p45-chromatique-unisson",
@@ -491,9 +496,67 @@
       ]
     },
     {
-      "id": "tenues-deux-mains",
+      "id": "p03-tenues-main-gauche",
       "chapterId": "ch-tenues",
       "order": 3,
+      "pageRef": "PDF 3",
+      "title": "Nốt ngân dài — Tay trái",
+      "type": "exercise",
+      "summary": "Giữ nốt Đô giữa bằng ngón cái trong khi chơi mỗi mẫu nốt lặp hai lần.",
+      "musicXmlPath": "scores/p03-tenues-main-gauche.musicxml",
+      "playbackMusicXmlPath": "scores/p03-tenues-main-gauche-play.musicxml",
+      "defaultHand": "left",
+      "allowedHands": [
+        "left"
+      ],
+      "targetTempoBpm": 60,
+      "passScore": 8,
+      "trackRoles": [
+        {
+          "partIndex": 0,
+          "role": "left",
+          "label": "Tay trái"
+        }
+      ],
+      "practiceTips": [
+        "Chơi chậm và đều, dùng ngón 2–3 hoặc 3–4 cho mẫu nốt lặp."
+      ]
+    },
+    {
+      "id": "p04-tenues-cinq-doigts",
+      "chapterId": "ch-tenues",
+      "order": 4,
+      "pageRef": "PDF 4",
+      "title": "2. Giữ bốn nốt",
+      "type": "exercise",
+      "summary": "Giữ bốn phím, dùng ngón còn lại để đánh lặp một nốt. Đổi ngón chơi nốt lặp sau mỗi hai ô nhịp.",
+      "musicXmlPath": "scores/p04-tenues-cinq-doigts.musicxml",
+      "playbackMusicXmlPath": "scores/p04-tenues-cinq-doigts-play.musicxml",
+      "defaultHand": "right",
+      "allowedHands": [
+        "right",
+        "left",
+        "both"
+      ],
+      "targetTempoBpm": 60,
+      "passScore": 8,
+      "trackRoles": [
+        {
+          "partIndex": 0,
+          "role": "right",
+          "label": "Tay phải"
+        }
+      ],
+      "alternateHandsOnRepeat": true,
+      "practiceTips": [
+        "Mi4, Fa♯4, Sol♯4, La♯4, Si4: tay phải 1–2–3–4–5, tay trái 5–4–3–2–1.",
+        "Ở chế độ hai tay, lượt đầu chơi bằng tay phải, lượt sau bằng tay trái."
+      ]
+    },
+    {
+      "id": "tenues-deux-mains",
+      "chapterId": "ch-tenues",
+      "order": 5,
       "pageRef": "PDF 4",
       "title": "Nốt ngân dài — Hai tay",
       "type": "exercise",
@@ -527,7 +590,7 @@
     {
       "id": "tenues-grandes-mains",
       "chapterId": "ch-tenues",
-      "order": 4,
+      "order": 6,
       "pageRef": "PDF 4",
       "title": "Nốt ngân dài — Chỉ dành cho bàn tay lớn",
       "type": "exercise",
@@ -2741,9 +2804,39 @@
       ]
     },
     {
-      "id": "p43-formules-3-octaves",
+      "id": "p43-formules-2-octaves-variantes",
       "chapterId": "ch-gammes-suite",
       "order": 11,
+      "pageRef": "PDF 43",
+      "title": "Mẫu âm giai số 2 — Biến thể tiết tấu",
+      "type": "exercise",
+      "summary": "Áp dụng hai mẫu tiết tấu in trên trang 43 vào đoạn đầu của âm giai Đô trưởng hai quãng tám; tay trái thấp hơn một quãng tám. Dừng tại “etc.”.",
+      "musicXmlPath": "scores/p43-formules-2-octaves-variantes.musicxml",
+      "defaultHand": "both",
+      "allowedHands": [
+        "right",
+        "left",
+        "both"
+      ],
+      "targetTempoBpm": 88,
+      "passScore": 8,
+      "trackRoles": [
+        {
+          "partIndex": 0,
+          "role": "right",
+          "label": "Tay phải"
+        },
+        {
+          "partIndex": 1,
+          "role": "left",
+          "label": "Tay trái"
+        }
+      ]
+    },
+    {
+      "id": "p43-formules-3-octaves",
+      "chapterId": "ch-gammes-suite",
+      "order": 12,
       "pageRef": "PDF 43",
       "title": "Mẫu âm giai số 3 — Ba quãng tám (6/8)",
       "type": "exercise",
@@ -2771,9 +2864,39 @@
       ]
     },
     {
+      "id": "p43-formules-3-octaves-variantes",
+      "chapterId": "ch-gammes-suite",
+      "order": 13,
+      "pageRef": "PDF 43",
+      "title": "Mẫu âm giai số 3 — Biến thể tiết tấu",
+      "type": "exercise",
+      "summary": "Áp dụng hai mẫu tiết tấu in ở trang 43 vào đoạn đầu âm giai này. Tay trái thấp hơn một quãng tám; dừng ở “etc.”.",
+      "musicXmlPath": "scores/p43-formules-3-octaves-variantes.musicxml",
+      "defaultHand": "both",
+      "allowedHands": [
+        "right",
+        "left",
+        "both"
+      ],
+      "targetTempoBpm": 88,
+      "passScore": 8,
+      "trackRoles": [
+        {
+          "partIndex": 0,
+          "role": "right",
+          "label": "Tay phải"
+        },
+        {
+          "partIndex": 1,
+          "role": "left",
+          "label": "Tay trái"
+        }
+      ]
+    },
+    {
       "id": "p43-formules-4-octaves",
       "chapterId": "ch-gammes-suite",
-      "order": 12,
+      "order": 14,
       "pageRef": "PDF 43",
       "title": "Mẫu âm giai số 4 — Bốn quãng tám (2/4)",
       "type": "exercise",
@@ -2801,9 +2924,39 @@
       ]
     },
     {
+      "id": "p43-formules-4-octaves-variantes",
+      "chapterId": "ch-gammes-suite",
+      "order": 15,
+      "pageRef": "PDF 43",
+      "title": "Mẫu âm giai số 4 — Biến thể tiết tấu",
+      "type": "exercise",
+      "summary": "Áp dụng hai mẫu tiết tấu in ở trang 43 vào đoạn đầu âm giai này. Tay trái thấp hơn một quãng tám; dừng ở “etc.”.",
+      "musicXmlPath": "scores/p43-formules-4-octaves-variantes.musicxml",
+      "defaultHand": "both",
+      "allowedHands": [
+        "right",
+        "left",
+        "both"
+      ],
+      "targetTempoBpm": 84,
+      "passScore": 8,
+      "trackRoles": [
+        {
+          "partIndex": 0,
+          "role": "right",
+          "label": "Tay phải"
+        },
+        {
+          "partIndex": 1,
+          "role": "left",
+          "label": "Tay trái"
+        }
+      ]
+    },
+    {
       "id": "p44-gammes-fusees",
       "chapterId": "ch-gammes-suite",
-      "order": 13,
+      "order": 16,
       "pageRef": "PDF 44",
       "title": "Âm giai vút nhanh (Gammes fusées, số 5–7)",
       "type": "exercise",
@@ -2833,11 +2986,11 @@
     {
       "id": "p44-preparation-chromatique",
       "chapterId": "ch-gammes-suite",
-      "order": 14,
+      "order": 17,
       "pageRef": "PDF 44",
-      "title": "Chuẩn bị âm giai sắc tố (A–F)",
+      "title": "Chuẩn bị âm giai bán cung (A–F)",
       "type": "exercise",
-      "summary": "6 mẫu lặp ngắn (A–F) luyện luồn ngón cho hai hệ ngón chính của âm giai sắc tố (doigté a ghi trực tiếp; b in trong bản gốc).",
+      "summary": "6 mẫu lặp ngắn (A–F) luyện luồn ngón cho hai hệ ngón chính của âm giai bán cung (doigté a ghi trực tiếp; b in trong bản gốc).",
       "musicXmlPath": "scores/p44-preparation-chromatique.musicxml",
       "defaultHand": "both",
       "allowedHands": [
@@ -2863,11 +3016,11 @@
     {
       "id": "p45-chromatique-unisson",
       "chapterId": "ch-gammes-suite",
-      "order": 15,
+      "order": 18,
       "pageRef": "PDF 45",
-      "title": "Âm giai sắc tố số 1 — Đồng âm (2 quãng tám)",
+      "title": "Âm giai bán cung số 1 — Đồng âm (2 quãng tám)",
       "type": "exercise",
-      "summary": "Âm giai sắc tố 2 quãng tám lên và xuống theo nhịp 6/8, tay phải và tay trái cách nhau 1 quãng tám (ghi ngón a).",
+      "summary": "Âm giai bán cung 2 quãng tám lên và xuống theo nhịp 6/8, tay phải và tay trái cách nhau 1 quãng tám (ghi ngón a).",
       "musicXmlPath": "scores/p45-chromatique-unisson.musicxml",
       "defaultHand": "both",
       "allowedHands": [
@@ -2893,11 +3046,11 @@
     {
       "id": "p45-chromatique-10me-maj",
       "chapterId": "ch-gammes-suite",
-      "order": 16,
+      "order": 19,
       "pageRef": "PDF 45",
-      "title": "Âm giai sắc tố số 2 — Quãng 10 trưởng",
+      "title": "Âm giai bán cung số 2 — Quãng 10 trưởng",
       "type": "exercise",
-      "summary": "Âm giai sắc tố 2 quãng tám ở quãng 10 trưởng (tay phải từ Mi4, tay trái từ Đô3).",
+      "summary": "Âm giai bán cung 2 quãng tám ở quãng 10 trưởng (tay phải từ Mi4, tay trái từ Đô3).",
       "musicXmlPath": "scores/p45-chromatique-10me-maj.musicxml",
       "defaultHand": "both",
       "allowedHands": [
@@ -2923,11 +3076,11 @@
     {
       "id": "p45-chromatique-10me-min",
       "chapterId": "ch-gammes-suite",
-      "order": 17,
+      "order": 20,
       "pageRef": "PDF 45",
-      "title": "Âm giai sắc tố số 3 — Quãng 10 thứ",
+      "title": "Âm giai bán cung số 3 — Quãng 10 thứ",
       "type": "exercise",
-      "summary": "Âm giai sắc tố 2 quãng tám ở quãng 10 thứ (tay phải từ Mib4, tay trái từ Đô3).",
+      "summary": "Âm giai bán cung 2 quãng tám ở quãng 10 thứ (tay phải từ Mib4, tay trái từ Đô3).",
       "musicXmlPath": "scores/p45-chromatique-10me-min.musicxml",
       "defaultHand": "both",
       "allowedHands": [
@@ -2953,11 +3106,11 @@
     {
       "id": "p46-chromatique-6te-maj",
       "chapterId": "ch-gammes-suite",
-      "order": 18,
+      "order": 21,
       "pageRef": "PDF 46",
-      "title": "Âm giai sắc tố số 4 — Quãng 6 trưởng (in M.D. Do / M.G. Mi)",
+      "title": "Âm giai bán cung số 4 — Quãng 6 trưởng (in M.D. Do / M.G. Mi)",
       "type": "exercise",
-      "summary": "Âm giai sắc tố 2 quãng tám theo đề mục \"6te majeure\" (bản gốc in đảo của quãng 3 trưởng: tay phải Đô4, tay trái Mi3).",
+      "summary": "Âm giai bán cung 2 quãng tám theo đề mục \"6te majeure\" (bản gốc in đảo của quãng 3 trưởng: tay phải Đô4, tay trái Mi3).",
       "musicXmlPath": "scores/p46-chromatique-6te-maj.musicxml",
       "defaultHand": "both",
       "allowedHands": [
@@ -2983,11 +3136,11 @@
     {
       "id": "p46-chromatique-6te-min",
       "chapterId": "ch-gammes-suite",
-      "order": 19,
+      "order": 22,
       "pageRef": "PDF 46",
-      "title": "Âm giai sắc tố số 5 — Quãng 6 thứ (in M.D. Do / M.G. Mib)",
+      "title": "Âm giai bán cung số 5 — Quãng 6 thứ (in M.D. Do / M.G. Mib)",
       "type": "exercise",
-      "summary": "Âm giai sắc tố 2 quãng tám theo đề mục \"6te mineure\" (bản gốc in đảo của quãng 3 thứ: tay phải Đô4, tay trái Mib3).",
+      "summary": "Âm giai bán cung 2 quãng tám theo đề mục \"6te mineure\" (bản gốc in đảo của quãng 3 thứ: tay phải Đô4, tay trái Mib3).",
       "musicXmlPath": "scores/p46-chromatique-6te-min.musicxml",
       "defaultHand": "both",
       "allowedHands": [
@@ -3013,11 +3166,11 @@
     {
       "id": "p46-chromatique-contraire",
       "chapterId": "ch-gammes-suite",
-      "order": 20,
+      "order": 23,
       "pageRef": "PDF 46",
-      "title": "Âm giai sắc tố số 6 — Chuyển động ngược chiều",
+      "title": "Âm giai bán cung số 6 — Chuyển động ngược chiều",
       "type": "exercise",
-      "summary": "Âm giai sắc tố chuyển động ngược chiều xuất phát từ cùng một nốt Đô4 đi ra 2 quãng tám và quay về.",
+      "summary": "Âm giai bán cung chuyển động ngược chiều xuất phát từ cùng một nốt Đô4 đi ra 2 quãng tám và quay về.",
       "musicXmlPath": "scores/p46-chromatique-contraire.musicxml",
       "defaultHand": "both",
       "allowedHands": [
@@ -4099,9 +4252,9 @@
       "chapterId": "ch-doubles-notes",
       "order": 10,
       "pageRef": "PDF 63",
-      "title": "Âm giai sắc tố quãng ba (Trưởng & Thứ — Bài 1–2)",
+      "title": "Âm giai bán cung quãng ba (Trưởng & Thứ — Bài 1–2)",
       "type": "exercise",
-      "summary": "Âm giai sắc tố quãng ba trưởng (bài 1) và quãng ba thứ (bài 2) có trượt ngón cái và ngón trỏ.",
+      "summary": "Âm giai bán cung quãng ba trưởng (bài 1) và quãng ba thứ (bài 2) có trượt ngón cái và ngón trỏ.",
       "musicXmlPath": "scores/p63-chromatiques-tierces.musicxml",
       "defaultHand": "both",
       "allowedHands": [
@@ -4131,7 +4284,7 @@
       "pageRef": "PDF 63",
       "title": "Âm giai quãng bốn (Bài 3–5)",
       "type": "exercise",
-      "summary": "Âm giai quãng bốn nguyên âm (bài 3–4) và sắc tố (bài 5).",
+      "summary": "Luyện quãng bốn theo âm giai diatonic (bài 3–4) và âm giai bán cung (bài 5).",
       "musicXmlPath": "scores/p63-gammes-quartes.musicxml",
       "defaultHand": "both",
       "allowedHands": [
@@ -4189,9 +4342,9 @@
       "chapterId": "ch-doubles-notes",
       "order": 13,
       "pageRef": "PDF 64",
-      "title": "Quãng sáu — Bài 8–9 (Nhấn & lặp nốt)",
+      "title": "Quãng sáu — Bài 8–9 (Giữ và lặp nốt)",
       "type": "exercise",
-      "summary": "Mẫu giữ một bè và lặp móc kép nốt kia ở quãng sáu (in kèm etc.).",
+      "summary": "Mỗi tay giữ một nốt trong quãng sáu và đánh nốt còn lại ba lần ở bài 8, hai lần ở bài 9.",
       "musicXmlPath": "scores/p64-sixtes-8-9.musicxml",
       "defaultHand": "both",
       "allowedHands": [
@@ -4341,7 +4494,7 @@
       "pageRef": "PDF 66",
       "title": "Âm giai quãng tám (Bài 10–11)",
       "type": "exercise",
-      "summary": "Âm giai Đô trưởng 2 quãng tám (bài 10) và sắc tố (bài 11) ở quãng tám, dùng ngón 4 trên phím đen.",
+      "summary": "Âm giai Đô trưởng hai quãng tám (bài 10) và âm giai bán cung (bài 11) theo quãng tám; ngón 4 đặt trên phím đen.",
       "musicXmlPath": "scores/p66-gammes-octaves.musicxml",
       "defaultHand": "both",
       "allowedHands": [
@@ -4371,7 +4524,7 @@
       "pageRef": "PDF 67",
       "title": "Quãng tám liền — Tập ngón cái & Bài 1",
       "type": "exercise",
-      "summary": "Bài tập trượt ngón cái chuẩn bị và bài 1 giữ ngón 5/4 trong khi ngón cái đánh staccato.",
+      "summary": "Tập trượt ngón cái. Ở bài 1, giữ nốt bằng ngón 5 hoặc 4 trong khi ngón cái chơi staccato.",
       "musicXmlPath": "scores/p67-octaves-liees-1.musicxml",
       "defaultHand": "both",
       "allowedHands": [
@@ -4392,6 +4545,9 @@
           "role": "left",
           "label": "Tay trái"
         }
+      ],
+      "practiceTips": [
+        "Khi chơi gam quãng tám, dịch cổ tay nhẹ sang bên giữa các quãng tám để nối nốt sát nhất có thể. Dồn trọng lượng về phía ngón 4 và 5; giữ ngón cái nhẹ và mềm."
       ]
     },
     {
@@ -4459,9 +4615,9 @@
       "chapterId": "ch-doubles-notes",
       "order": 22,
       "pageRef": "PDF 68",
-      "title": "Quãng tám liền — Bài 4 (Âm giai sắc tố)",
+      "title": "Quãng tám liền — Bài 4 (Âm giai bán cung)",
       "type": "exercise",
-      "summary": "Âm giai sắc tố 2 quãng tám bằng quãng tám liền, chuyển khóa Bass–Treble–Bass.",
+      "summary": "Chơi âm giai bán cung trong hai quãng tám, nối liền các quãng tám và đổi khóa Fa–Sol–Fa.",
       "musicXmlPath": "scores/p68-octaves-liees-4.musicxml",
       "defaultHand": "both",
       "allowedHands": [
@@ -4512,6 +4668,9 @@
           "role": "left",
           "label": "Tay trái"
         }
+      ],
+      "practiceTips": [
+        "Khi chuyển vị trí nhanh, kết hợp động tác cẳng tay lên xuống với chuyển động cổ tay chỉ theo chiều ngang, đúng hướng dịch chuyển."
       ]
     },
     {
@@ -8205,7 +8364,7 @@
       "theoryBlocks": [
         {
           "kind": "paragraph",
-          "text": "Khi gặp đoạn khó mở hoặc thu ngón, luyện riêng từng tay. Giữ lực đánh đều để âm thanh đồng nhất."
+          "text": "Khi gặp khó khăn lúc giãn hoặc thu ngón, hãy tập riêng từng tay. Chú ý để ngón nào cũng nhấn phím đồng đều, nhờ đó cả cách chơi lẫn âm thanh đều đặn."
         }
       ],
       "order": 35

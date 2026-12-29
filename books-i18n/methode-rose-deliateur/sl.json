@@ -757,7 +757,10 @@
     },
     "p67-octaves-liees-1": {
       "title": "Vezane oktave — Palec in Vaja 1",
-      "summary": "Pripravljalna vaja palca in Vaja 1 z držanim 5./4. prstom."
+      "summary": "Pripravljalna vaja palca in Vaja 1 z držanim 5./4. prstom.",
+      "practiceTips": [
+        "Pri oktavnih lestvicah med oktavami zapestje čisto rahlo premaknite vstran, da note čim bolj povežete. Težo roke usmerite proti 4. in 5. prstu, palec pa naj ostane lahek in prožen."
+      ]
     },
     "p67-octaves-liees-2": {
       "title": "Vezane oktave — Vaja 2 (Modéré)",
@@ -892,7 +895,7 @@
       "theoryBlocks": [
         {
           "kind": "paragraph",
-          "text": "Težavno razpiranje ali približevanje vadi ločeno z vsako roko. Z enakomernim napadom dosežeš enakomeren zvok."
+          "text": "Ko je razširjanje ali približevanje prstov težavno, vadite vsako roko posebej. Pazite na enakomeren udarec z vsakim prstom, da bosta tudi igra in zvok enakomerna."
         }
       ]
     },
@@ -1137,7 +1140,10 @@
     },
     "p69-deplacements-accords": {
       "title": "Premiki akordov",
-      "summary": "Note združujte v pare in sprostite zapestje, ko premaknete roko."
+      "summary": "Note združujte v pare in sprostite zapestje, ko premaknete roko.",
+      "practiceTips": [
+        "Pri hitrih premikih položaja združite gib podlakti navzgor in navzdol z izključno bočnim gibom zapestja v smeri premika."
+      ]
     },
     "p70-accords-grandes-mains": {
       "title": "Akordi za velike roke",
@@ -1704,6 +1710,33 @@
       "practiceTips": [
         "Igrajte počasi in enakomerno; za gibljivo figuro uporabite prsta 2–3 ali 3–4."
       ]
+    },
+    "p03-tenues-main-gauche": {
+      "title": "Zadržane note — Leva roka",
+      "summary": "S palcem držite srednji C in vsako ponovljeno figuro zaigrajte dvakrat.",
+      "practiceTips": [
+        "Igrajte počasi in enakomerno; za gibljivo figuro uporabite prsta 2–3 ali 3–4."
+      ]
+    },
+    "p04-tenues-cinq-doigts": {
+      "title": "2. Zadržite štiri note",
+      "summary": "Pritisnite štiri tipke in s preostalim prstom ponavljajte eno noto. Prst, ki se premika, zamenjajte vsaka dva takta.",
+      "practiceTips": [
+        "E4, F♯4, G♯4, A♯4, H4: desna roka 1–2–3–4–5, leva 5–4–3–2–1.",
+        "V načinu za obe roki prvi prehod odigrajte z desno, drugega pa z levo roko."
+      ]
+    },
+    "p43-formules-2-octaves-variantes": {
+      "title": "Lestvični vzorec 2 — Ritmične različice",
+      "summary": "Dva ritmična vzorca, natisnjena na strani 43, uporabi na začetku dvooktavne lestvice C-dura; leva roka naj bo oktavo nižje. Končaj pri »etc.«."
+    },
+    "p43-formules-3-octaves-variantes": {
+      "title": "Lestvični vzorec 3 — Ritmične različice",
+      "summary": "Dva ritmična vzorca, natisnjena na strani 43, uporabi na začetku te lestvice. Leva roka naj igra oktavo nižje; končaj pri »etc.«."
+    },
+    "p43-formules-4-octaves-variantes": {
+      "title": "Lestvični vzorec 4 — Ritmične različice",
+      "summary": "Dva ritmična vzorca, natisnjena na strani 43, uporabi na začetku te lestvice. Leva roka naj igra oktavo nižje; končaj pri »etc.«."
     }
   },
   "scoreText": {

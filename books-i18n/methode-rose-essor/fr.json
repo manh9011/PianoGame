@@ -836,6 +836,26 @@
       "practiceTips": [
         "Jouez aussi les petites notes. Tenez la blanche finale deux temps."
       ]
+    },
+    "p52-ex07-variantes": {
+      "title": "7 — Variante rythmique en 6/8",
+      "summary": "Jouez des deux mains à une octave d’écart en suivant le modèle en clé de fa. Reprenez les mesures 9 et 10, puis terminez sur un la."
+    },
+    "p52-ex08-variantes": {
+      "title": "8 — Trois motifs de lié et staccato",
+      "summary": "Jouez les mêmes huit notes des deux mains à une octave d’écart. Changez les liaisons et les staccatos selon chaque motif."
+    },
+    "p28-ex04-variantes": {
+      "title": "4 — Deux variantes rythmiques",
+      "summary": "Jouez des deux mains à une octave d’écart. Accentuez les notes marquées > dans les motifs à 4/4 et 3/4. Arrêtez-vous aux points de suspension de chaque motif."
+    },
+    "p44-ex07-variante": {
+      "title": "7 — Mi bémol majeur — Variante",
+      "summary": "Variante rythmique imprimée en 4/4 à la page 44 ; les deux mains jouent la même ligne à une octave d’écart."
+    },
+    "p44-ex08-variantes": {
+      "title": "8 — Ut mineur — Variantes A–F",
+      "summary": "Travaillez les liaisons et le staccato dans A–C, puis passez en 3/4 et changez les accents dans D–F."
     }
   },
   "scoreText": {

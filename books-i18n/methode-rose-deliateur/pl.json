@@ -757,7 +757,10 @@
     },
     "p67-octaves-liees-1": {
       "title": "Oktawy legato — Kciuk i Ćw. 1",
-      "summary": "Ćwiczenie ślizgu kciuka oraz Ćw. 1 z wytrzymywanym 5./4. palcem."
+      "summary": "Ćwiczenie ślizgu kciuka oraz Ćw. 1 z wytrzymywanym 5./4. palcem.",
+      "practiceTips": [
+        "W gamach oktawowych przesuwaj nadgarstek między oktawami tylko nieznacznie w bok, aby możliwie płynnie łączyć dźwięki. Oprzyj ciężar dłoni bardziej na palcach 4 i 5, a kciuk pozostaw lekki i elastyczny."
+      ]
     },
     "p67-octaves-liees-2": {
       "title": "Oktawy legato — Ćw. 2 (Modéré)",
@@ -892,7 +895,7 @@
       "theoryBlocks": [
         {
           "kind": "paragraph",
-          "text": "Trudne rozstawienie lub zbliżenie ćwicz osobno każdą ręką. Wyrównuj atak palców, aby uzyskać jednolite brzmienie."
+          "text": "Gdy rozciąganie lub zbliżanie palców sprawia trudność, ćwicz każdą rękę osobno. Zadbaj o jednakowy atak każdym palcem, aby zarówno gra, jak i brzmienie były równe."
         }
       ]
     },
@@ -1137,7 +1140,10 @@
     },
     "p69-deplacements-accords": {
       "title": "Zmiany położenia akordów",
-      "summary": "Łącz nuty w pary i rozluźniaj nadgarstek przy zmianie położenia ręki."
+      "summary": "Łącz nuty w pary i rozluźniaj nadgarstek przy zmianie położenia ręki.",
+      "practiceTips": [
+        "Przy szybkich zmianach pozycji połącz ruch przedramienia w górę i w dół wyłącznie z bocznym ruchem nadgarstka w kierunku przesunięcia."
+      ]
     },
     "p70-accords-grandes-mains": {
       "title": "Akordy dla dużych dłoni",
@@ -1704,6 +1710,33 @@
       "practiceTips": [
         "Graj wolno i równo; używaj palców 2–3 albo 3–4 do ruchomego wzoru."
       ]
+    },
+    "p03-tenues-main-gauche": {
+      "title": "Przytrzymane dźwięki — Lewa ręka",
+      "summary": "Przytrzymuj środkowe C kciukiem i zagraj każdy powtarzany wzór dwa razy.",
+      "practiceTips": [
+        "Graj wolno i równo; używaj palców 2–3 albo 3–4 do ruchomego wzoru."
+      ]
+    },
+    "p04-tenues-cinq-doigts": {
+      "title": "2. Przytrzymaj cztery dźwięki",
+      "summary": "Przytrzymaj cztery klawisze, a pozostałym palcem powtarzaj jedną nutę. Co dwa takty zmieniaj poruszający się palec.",
+      "practiceTips": [
+        "E4, F♯4, G♯4, A♯4, H4: prawa ręka 1–2–3–4–5, lewa 5–4–3–2–1.",
+        "W trybie obu rąk pierwsze przejście zagraj prawą ręką, a drugie lewą."
+      ]
+    },
+    "p43-formules-2-octaves-variantes": {
+      "title": "Formuła gamy 2 — Warianty rytmiczne",
+      "summary": "Zastosuj dwa wzory rytmiczne wydrukowane na stronie 43 do początku gamy C-dur przez dwie oktawy; lewa ręka oktawę niżej. Zakończ przy „etc.”."
+    },
+    "p43-formules-3-octaves-variantes": {
+      "title": "Formuła gamy 3 — Warianty rytmiczne",
+      "summary": "Zastosuj dwa wzory rytmiczne wydrukowane na stronie 43 na początku tej gamy. Graj lewą ręką oktawę niżej i zakończ przy „etc.”."
+    },
+    "p43-formules-4-octaves-variantes": {
+      "title": "Formuła gamy 4 — Warianty rytmiczne",
+      "summary": "Zastosuj dwa wzory rytmiczne wydrukowane na stronie 43 na początku tej gamy. Graj lewą ręką oktawę niżej i zakończ przy „etc.”."
     }
   },
   "scoreText": {
