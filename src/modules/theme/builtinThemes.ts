@@ -22,8 +22,14 @@ export const BUILTIN_THEMES: readonly PianoGameThemeMod[] = [
     description: 'Classic dark practice studio with warm gold hit sparks.',
     baseMode: 'dark',
     builtin: true,
-    previewAccent: '#fbbf24',
-    cssVariables: {},
+    previewAccent: '#f3f4f6',
+    cssVariables: {
+      '--color-hero-primary-bg': '#89edb4',
+      '--color-hero-primary-hover': '#a6f4c8',
+      '--color-hero-primary-text': '#10281d',
+      '--color-accent-blue': '#e5e7eb',
+      '--color-accent-blue-text': '#111111',
+    },
     customCss: '',
     thumbnail: { kind: 'builtin', builtinPath: 'themes/classic-dark.jpg' },
     stage: {
@@ -522,40 +528,153 @@ export const BUILTIN_THEMES: readonly PianoGameThemeMod[] = [
     builtin: true,
     previewAccent: '#67e8f9',
     cssVariables: {
-      '--color-bg-primary': '#152232',
-      '--color-bg-secondary': '#101b29',
-      '--color-bg-tertiary': '#0b1420',
-      '--color-bg-elevated': 'rgba(20, 34, 52, 0.82)',
-      '--color-bg-elevated-2': 'rgba(14, 24, 38, 0.88)',
-      '--color-bg-header': 'rgba(15, 28, 44, 0.78)',
-      '--color-bg-card': 'rgba(26, 44, 66, 0.68)',
-      '--color-bg-card-hover': 'rgba(34, 56, 84, 0.76)',
-      '--color-bg-input': 'rgba(10, 18, 30, 0.72)',
-      '--color-bg-input-focus': 'rgba(8, 15, 24, 0.86)',
-      '--color-bg-tooltip': 'rgba(14, 26, 42, 0.88)',
-      '--color-bg-subtle': 'rgba(125, 211, 252, 0.08)',
-      '--color-bg-page': '#09111b',
+      '--color-bg-primary': '#0c192a',
+      '--color-bg-secondary': '#091423',
+      '--color-bg-tertiary': 'rgba(8, 18, 32, 0.62)',
+      '--color-bg-elevated': 'rgba(14, 28, 46, 0.52)',
+      '--color-bg-elevated-2': 'rgba(12, 24, 40, 0.62)',
+      '--color-bg-header': 'rgba(12, 24, 42, 0.54)',
+      '--color-bg-card': 'rgba(16, 32, 54, 0.44)',
+      '--color-bg-card-hover': 'rgba(24, 48, 78, 0.56)',
+      '--color-bg-input': 'rgba(10, 20, 34, 0.48)',
+      '--color-bg-input-focus': 'rgba(8, 16, 28, 0.68)',
+      '--color-bg-tooltip': 'rgba(10, 22, 38, 0.78)',
+      '--color-bg-subtle': 'rgba(125, 211, 252, 0.1)',
+      '--color-bg-page': '#07111e',
       '--color-text-primary': '#f0f9ff',
-      '--color-text-secondary': '#9fb8d1',
-      '--color-btn-primary-bg': '#0284c7',
-      '--color-btn-primary-hover': '#0ea5e9',
-      '--color-btn-secondary-bg': 'rgba(56, 89, 122, 0.45)',
-      '--color-btn-secondary-hover': 'rgba(71, 111, 150, 0.58)',
+      '--color-text-secondary': '#a8c3dd',
+      '--color-btn-primary-bg': 'rgba(2, 132, 199, 0.78)',
+      '--color-btn-primary-hover': 'rgba(14, 165, 233, 0.88)',
+      '--color-btn-secondary-bg': 'rgba(56, 89, 122, 0.36)',
+      '--color-btn-secondary-hover': 'rgba(71, 111, 150, 0.52)',
       '--color-btn-secondary-text': '#e0f2fe',
-      '--color-border-default': 'rgba(186, 230, 253, 0.22)',
-      '--color-border-subtle': 'rgba(186, 230, 253, 0.1)',
-      '--color-border-strong': 'rgba(186, 230, 253, 0.36)',
-      '--color-border-input': 'rgba(186, 230, 253, 0.24)',
+      '--color-border-default': 'rgba(186, 230, 253, 0.28)',
+      '--color-border-subtle': 'rgba(186, 230, 253, 0.14)',
+      '--color-border-strong': 'rgba(186, 230, 253, 0.42)',
+      '--color-border-input': 'rgba(186, 230, 253, 0.28)',
       '--color-accent-amber': '#7dd3fc',
       '--color-accent-blue': '#38bdf8',
       '--color-theme-toggle': '#38bdf8',
-      '--color-row-hover': 'rgba(125, 211, 252, 0.1)',
-      '--color-row-selected': '#0c4a6e',
-      '--color-row-selected-hover': '#075985',
+      '--color-row-hover': 'rgba(125, 211, 252, 0.12)',
+      '--color-row-selected': 'rgba(12, 74, 110, 0.68)',
+      '--color-row-selected-hover': 'rgba(7, 89, 133, 0.78)',
       '--color-row-selected-text': '#f0f9ff',
     },
-    customCss: `.play-top-bar {\n  background: rgba(12, 22, 36, 0.58);\n  -webkit-backdrop-filter: blur(12px);\n  backdrop-filter: blur(12px);\n  border-bottom-color: rgba(186, 230, 253, 0.22);\n}`,
-    thumbnail: { kind: 'none' },
+    customCss: `body,
+.home-container,
+.library-page,
+.setup-wrap,
+.track-settings-wrap,
+.settings-view,
+.books-page {
+  background:
+    radial-gradient(circle at 14% 18%, rgba(56, 189, 248, 0.26) 0%, rgba(56, 189, 248, 0) 42%),
+    radial-gradient(circle at 84% 12%, rgba(99, 102, 241, 0.24) 0%, rgba(99, 102, 241, 0) 40%),
+    radial-gradient(circle at 72% 82%, rgba(34, 211, 238, 0.2) 0%, rgba(34, 211, 238, 0) 46%),
+    radial-gradient(circle at 22% 88%, rgba(14, 165, 233, 0.18) 0%, rgba(14, 165, 233, 0) 44%),
+    #07111e !important;
+  background-attachment: fixed;
+}
+
+.play-top-bar,
+.base-toolbar,
+.base-toolbar-header,
+.base-toolbar-footer,
+.settings-topbar {
+  background: rgba(12, 24, 42, 0.54) !important;
+  -webkit-backdrop-filter: blur(18px) saturate(165%);
+  backdrop-filter: blur(18px) saturate(165%);
+  border-color: rgba(186, 230, 253, 0.24) !important;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.22), 0 8px 24px rgba(2, 10, 24, 0.34);
+}
+
+.popover-container,
+.dialog-container,
+.role-dialog,
+.detail-modal,
+.custom-hand-dialog,
+.settings-sidebar,
+.settings-section-body,
+.preset-card,
+.studio-section,
+.studio-panel,
+.studio-card,
+.score-card,
+.utility-card,
+.detail-panel,
+.detail-tab,
+.track-card,
+.library-tools,
+.library-playback,
+.home-card,
+.recent-card,
+.recent-panel,
+.sheet-panel,
+.score-panel,
+.loop-control,
+.performance-overlay,
+.help-overlay {
+  -webkit-backdrop-filter: blur(18px) saturate(165%);
+  backdrop-filter: blur(18px) saturate(165%);
+  border-color: rgba(186, 230, 253, 0.28) !important;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.22), 0 12px 32px rgba(2, 10, 24, 0.38);
+}
+
+.popover-container,
+.dialog-container,
+.role-dialog,
+.detail-modal,
+.custom-hand-dialog {
+  background: rgba(14, 28, 46, 0.58) !important;
+}
+
+.settings-sidebar,
+.settings-section-body,
+.studio-section,
+.studio-panel,
+.studio-card,
+.detail-panel,
+.library-tools,
+.library-playback,
+.home-card,
+.recent-card,
+.recent-panel,
+.sheet-panel,
+.score-panel,
+.loop-control,
+.performance-overlay,
+.help-overlay {
+  background: rgba(16, 32, 54, 0.44) !important;
+}
+
+.preset-card,
+.score-card,
+.utility-card,
+.detail-tab {
+  background: rgba(16, 34, 58, 0.42) !important;
+}
+
+.preset-card:hover,
+.score-card:hover,
+.utility-card:hover,
+.detail-tab:hover,
+.recent-card:hover {
+  background: rgba(28, 56, 90, 0.56) !important;
+  border-color: rgba(125, 211, 252, 0.52) !important;
+}
+
+.track-card {
+  background-image: linear-gradient(180deg, rgba(255, 255, 255, 0.2) 0%, rgba(10, 24, 42, 0.24) 100%);
+}
+
+button,
+input,
+select,
+textarea {
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
+}`,
+    thumbnail: { kind: 'builtin', builtinPath: 'themes/liquid-glass.jpg' },
     stage: {
       ...DEFAULT_DARK_STAGE_STYLE,
       rollBackground: 'linear-gradient(180deg, #0a1422 0%, #13283d 55%, #0c1929 100%)',

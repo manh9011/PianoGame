@@ -390,6 +390,7 @@ export class AutoNotePlayer {
     if (track.mode === 'youPlay' && !isTrackVisible(track)) return true
     if (session.mode === 'listen') return true
     if (track.mode === 'playedAutomatically') return true
+    if (track.mode === 'youPlay' && note.hand === 'unknown') return true
     if (track.mode === 'youPlay' && !isNoteInKeyboardRange(note, session)) return true
     if (track.mode === 'youPlay' && session.handSelection !== 'both' && !handMatches(session.handSelection, note)) return true
     return false
@@ -409,6 +410,7 @@ export class AutoNotePlayer {
       ? (note: SessionNote) => {
           const track = trackLookup.get(note.trackId)
           if (!track || track.mode !== 'youPlay' || !isTrackVisible(track)) return false
+          if (note.hand === 'unknown') return false
           if (!isNoteInKeyboardRange(note, session)) return false
           if (session.mode === 'listen') return false
           // both-hands mode: guide both hands
@@ -421,8 +423,9 @@ export class AutoNotePlayer {
     const autoKey = [
       session.mode,
       session.handSelection,
+      session.fingeringVersion,
       session.keyboardRange ? `${session.keyboardRange.lowNote}:${session.keyboardRange.highNote}` : '',
-      session.tracks.map(track => `${track.trackId}:${track.mode}:${isTrackVisible(track) ? 1 : 0}:${getEffectiveTrackVolume(track)}`).join('|'),
+      session.tracks.map(track => `${track.trackId}:${track.mode}:${track.role ?? ''}:${isTrackVisible(track) ? 1 : 0}:${getEffectiveTrackVolume(track)}`).join('|'),
     ].join('|')
     let state = this.sessionState
     if (!state || state.session !== session || state.notes !== session.notes || state.key !== autoKey || state.lastUs > session.currentUs) {

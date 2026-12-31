@@ -8,7 +8,8 @@ import { usePlayerStore } from '../stores/playerStore'
 import { useSettingsStore } from '../stores/settingsStore'
 import { useToastStore } from '../stores/toastStore'
 import { bindMultipleInputs, requestMidiAccess } from '../modules/midi/webMidi'
-import { scaleVelocity } from '../modules/settings/musicDevices'
+import { bindMicrophoneInput } from '../modules/audio/micMidiInput'
+import { MICROPHONE_DEVICE_ID, scaleVelocity } from '../modules/settings/musicDevices'
 import { getKeyboardRange, getKeyboardViewport } from '../modules/render/keyboardRange'
 import { WHITE_KEY_COUNT } from '../modules/render/pianoGeometry'
 import { createFreePlayMidi } from '../modules/midi/freePlayMidiExport'
@@ -40,6 +41,7 @@ const settings = useSettingsStore()
 const toast = useToastStore()
 
 let unbindMidi: (() => void) | undefined
+let unbindMic: (() => void) | undefined
 let disposed = false
 let unsubscribeNoteInput: (() => void) | undefined
 let resizeObserver: ResizeObserver | null = null
@@ -623,6 +625,34 @@ onMounted(async () => {
       inputDeviceName: deviceName,
     })
   }, undefined, midiShortcutControls.resetMidiNotes)
+  if (settings.microphoneInput.enabled) {
+    const micHandle = await bindMicrophoneInput({
+      audioDeviceId: settings.microphoneInput.audioDeviceId,
+      sensitivity: settings.microphoneInput.sensitivity,
+      a4TuningCents: settings.microphoneInput.a4TuningCents,
+      noteRange: settings.microphoneInput.noteRange,
+      onNote: (note, velocity, on) => {
+        const inputCfg = settings.microphoneInput
+        if (on && inputCfg.noteRange && (note < inputCfg.noteRange.lowNote || note > inputCfg.noteRange.highNote)) return
+        const scaledVelocity = on ? scaleVelocity(velocity, inputCfg.volumeScale) : 0
+        if (on && scaledVelocity <= 0) return
+        player.noteInput(note, on, {
+          velocity: scaledVelocity,
+          source: 'microphone',
+          trackId: freePlay.selectedTrack.id,
+          inputDeviceId: MICROPHONE_DEVICE_ID,
+          inputDeviceName: t('settings.microphoneInput'),
+        })
+      },
+    })
+    if (disposed) {
+      micHandle.stop()
+    } else if (micHandle.error) {
+      toast.showError(t(`settings.${micHandle.error}`))
+    } else {
+      unbindMic = micHandle.stop
+    }
+  }
 
   document.addEventListener('fullscreenchange', updateFullscreenState)
   window.addEventListener('resize', updateFullscreenState)
@@ -642,6 +672,7 @@ onBeforeUnmount(() => {
   stopBackingPlayback()
   disposed = true
   unbindMidi?.()
+  unbindMic?.()
   unsubscribeNoteInput?.()
   stopTimer()
   closeDialogs()

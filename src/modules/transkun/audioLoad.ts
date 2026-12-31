@@ -9,14 +9,28 @@ export async function loadAudioMono(file: File, targetSampleRate: number): Promi
   const arrayBuffer = await file.arrayBuffer()
 
   // Some browsers only resample correctly when decodeAudioData runs against a context
-  // already at the target rate.
+  // already at the target rate; fall back to default AudioContext if a codec/container fails.
   const AudioCtx = window.AudioContext || (window as any).webkitAudioContext
-  const ctx: AudioContext = new AudioCtx({ sampleRate: targetSampleRate })
-  let audioBuffer: AudioBuffer
-  try {
-    audioBuffer = await ctx.decodeAudioData(arrayBuffer.slice(0))
-  } finally {
-    await ctx.close().catch(() => {})
+  let audioBuffer: AudioBuffer | null = null
+  let lastError: unknown = null
+
+  for (const options of [{ sampleRate: targetSampleRate }, undefined]) {
+    const ctx: AudioContext = options ? new AudioCtx(options) : new AudioCtx()
+    try {
+      audioBuffer = await ctx.decodeAudioData(arrayBuffer.slice(0))
+      break
+    } catch (err) {
+      lastError = err
+    } finally {
+      await ctx.close().catch(() => {})
+    }
+  }
+
+  if (!audioBuffer) {
+    const detail = lastError instanceof Error ? ` (${lastError.message})` : ''
+    throw new Error(
+      `Could not decode audio file "${file.name}". Supported formats include WAV, MP3, FLAC, OGG, Opus, M4A/AAC, and WebM.${detail}`
+    )
   }
 
   // Belt-and-suspenders: if the browser still handed back a different sample rate,

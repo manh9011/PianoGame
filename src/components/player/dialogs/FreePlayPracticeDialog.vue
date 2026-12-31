@@ -126,7 +126,7 @@ function submit() {
 .save-btn {
   border: 1px solid rgba(255, 255, 255, 0.08);
   background: var(--color-accent-blue);
-  color: #fff;
+  color: var(--color-accent-blue-text, #ffffff);
 }
 
 .practice-dialog__content {

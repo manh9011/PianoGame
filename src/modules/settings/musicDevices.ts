@@ -1,6 +1,7 @@
 import type {
   KeyboardRange,
   KeyLightsMode,
+  MicrophoneInputConfig,
   MidiOutputChannel,
   MusicInputDeviceConfig,
   MusicOutputDeviceConfig,
@@ -9,7 +10,9 @@ import type {
 
 export const BUILTIN_SYNTH_DEVICE_ID = '__builtin_synth__'
 export const VIRTUAL_PIANO_DEVICE_ID = '__virtual_piano__'
+export const MICROPHONE_DEVICE_ID = '__microphone__'
 export const VIRTUAL_PIANO_DEFAULT_RANGE: KeyboardRange = { lowNote: 60, highNote: 77 }
+export const MICROPHONE_DEFAULT_RANGE: KeyboardRange = { lowNote: 21, highNote: 108 }
 
 const MIN_MIDI_NOTE = 21
 const MAX_MIDI_NOTE = 108
@@ -23,6 +26,18 @@ export function clampDeviceVolumeScale(value: unknown, fallback = 100): number {
   const num = typeof value === 'number' ? value : Number(value)
   if (!Number.isFinite(num)) return fallback
   return Math.max(0, Math.min(200, Math.round(num)))
+}
+
+export function clampMicrophoneSensitivity(value: unknown, fallback = 55): number {
+  const num = typeof value === 'number' ? value : Number(value)
+  if (!Number.isFinite(num)) return fallback
+  return Math.max(0, Math.min(100, Math.round(num)))
+}
+
+export function clampA4TuningCents(value: unknown, fallback = 0): number {
+  const num = typeof value === 'number' ? value : Number(value)
+  if (!Number.isFinite(num)) return fallback
+  return Math.max(-60, Math.min(60, Math.round(num)))
 }
 
 export function normalizeDeviceNoteRange(range: unknown): KeyboardRange | null {
@@ -61,6 +76,18 @@ export function createDefaultVirtualPianoInputConfig(): MusicInputDeviceConfig {
     enabled: true,
     volumeScale: 100,
     noteRange: { ...VIRTUAL_PIANO_DEFAULT_RANGE },
+  }
+}
+
+export function createDefaultMicrophoneInputConfig(): MicrophoneInputConfig {
+  return {
+    enabled: false,
+    volumeScale: 100,
+    noteRange: { ...MICROPHONE_DEFAULT_RANGE },
+    audioDeviceId: '',
+    sensitivity: 55,
+    a4TuningCents: 0,
+    monitorAudio: false,
   }
 }
 
@@ -146,8 +173,33 @@ export function normalizeOutputDeviceConfig(
   }
 }
 
+export function normalizeMicrophoneInputConfig(
+  raw: unknown,
+  fallback: MicrophoneInputConfig,
+): MicrophoneInputConfig {
+  const base = normalizeInputDeviceConfig(raw, fallback)
+  if (!raw || typeof raw !== 'object') {
+    return {
+      ...base,
+      audioDeviceId: fallback.audioDeviceId,
+      sensitivity: fallback.sensitivity,
+      a4TuningCents: fallback.a4TuningCents,
+      monitorAudio: fallback.monitorAudio,
+    }
+  }
+  const obj = raw as Partial<MicrophoneInputConfig>
+  return {
+    ...base,
+    audioDeviceId: typeof obj.audioDeviceId === 'string' ? obj.audioDeviceId.trim() : fallback.audioDeviceId,
+    sensitivity: clampMicrophoneSensitivity(obj.sensitivity, fallback.sensitivity),
+    a4TuningCents: clampA4TuningCents(obj.a4TuningCents, fallback.a4TuningCents),
+    monitorAudio: typeof obj.monitorAudio === 'boolean' ? obj.monitorAudio : fallback.monitorAudio,
+  }
+}
+
 export function migrateMusicDeviceSettings(raw?: Partial<UserSettings> | null): {
   virtualPianoInput: MusicInputDeviceConfig
+  microphoneInput: MicrophoneInputConfig
   builtInSynthOutput: MusicOutputDeviceConfig
   musicInputDevices: Record<string, MusicInputDeviceConfig>
   musicOutputDevices: Record<string, MusicOutputDeviceConfig>
@@ -155,6 +207,10 @@ export function migrateMusicDeviceSettings(raw?: Partial<UserSettings> | null): 
   const virtualPianoInput = raw?.virtualPianoInput
     ? normalizeInputDeviceConfig(raw.virtualPianoInput, createDefaultVirtualPianoInputConfig())
     : createDefaultVirtualPianoInputConfig()
+
+  const microphoneInput = raw?.microphoneInput
+    ? normalizeMicrophoneInputConfig(raw.microphoneInput, createDefaultMicrophoneInputConfig())
+    : createDefaultMicrophoneInputConfig()
 
   const musicInputDevices: Record<string, MusicInputDeviceConfig> = {}
   if (raw?.musicInputDevices && typeof raw.musicInputDevices === 'object') {
@@ -197,6 +253,7 @@ export function migrateMusicDeviceSettings(raw?: Partial<UserSettings> | null): 
 
   return {
     virtualPianoInput,
+    microphoneInput,
     builtInSynthOutput,
     musicInputDevices,
     musicOutputDevices,

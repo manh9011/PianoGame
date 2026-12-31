@@ -25,6 +25,7 @@ import { createDefaultSampleAudioConfig, validateSampleAudioConfig } from '../au
 import type { SoundFontPresetMode } from '../audio/sf2Synth'
 import {
   createDefaultBuiltInSynthOutputConfig,
+  createDefaultMicrophoneInputConfig,
   createDefaultVirtualPianoInputConfig,
   migrateMusicDeviceSettings,
 } from './musicDevices'
@@ -54,6 +55,7 @@ export const defaultSettings: UserSettings = {
   musicDevicesAutoConnectOutput: true,
   musicDevicesPreferBuiltInSynth: true,
   virtualPianoInput: createDefaultVirtualPianoInputConfig(),
+  microphoneInput: createDefaultMicrophoneInputConfig(),
   builtInSynthOutput: createDefaultBuiltInSynthOutputConfig(),
   musicInputDevices: {},
   musicOutputDevices: {},
@@ -227,6 +229,7 @@ function normalizeSettings(value?: Partial<UserSettings> | null): UserSettings {
     midiPianoShortcutsEnabled: value?.midiPianoShortcutsEnabled !== false,
     musicDevicesPreferBuiltInSynth: migratedDevices.builtInSynthOutput.enabled,
     virtualPianoInput: migratedDevices.virtualPianoInput,
+    microphoneInput: migratedDevices.microphoneInput,
     builtInSynthOutput: migratedDevices.builtInSynthOutput,
     musicInputDevices: migratedDevices.musicInputDevices,
     musicOutputDevices: migratedDevices.musicOutputDevices,

@@ -32,6 +32,9 @@ const MIME = {
   '.woff': 'font/woff',
   '.woff2': 'font/woff2',
   '.wasm': 'application/wasm',
+  '.onnx': 'application/octet-stream',
+  '.f32': 'application/octet-stream',
+  '.i32': 'application/octet-stream',
   '.webmanifest': 'application/manifest+json',
 }
 
@@ -240,12 +243,26 @@ ipcMain.on('open-url', (_event, url) => {
 
 app.whenReady().then(() => {
   registerAppProtocol()
-  const permissions = new Set(['midi', 'midiSysex', 'fullscreen'])
+  const permissions = new Set(['midi', 'midiSysex', 'fullscreen', 'media'])
   session.defaultSession.setPermissionRequestHandler((wc, permission, callback, details) => {
-    callback(permissions.has(permission) && isAppUrl(wc.getURL()) && isAppUrl(details.requestingUrl))
+    const allowedOrigin = isAppUrl(wc.getURL()) && isAppUrl(details.requestingUrl)
+    if (!allowedOrigin || !permissions.has(permission)) {
+      callback(false)
+      return
+    }
+    if (permission === 'media') {
+      const audioOnly = !Array.isArray(details.mediaTypes) || details.mediaTypes.every(t => t === 'audio')
+      callback(audioOnly)
+      return
+    }
+    callback(true)
   })
-  session.defaultSession.setPermissionCheckHandler((_wc, permission, origin) => {
-    return permissions.has(permission) && isAppUrl(origin)
+  session.defaultSession.setPermissionCheckHandler((_wc, permission, origin, details) => {
+    if (!permissions.has(permission) || !isAppUrl(origin)) return false
+    if (permission === 'media') {
+      return !details?.mediaType || details.mediaType === 'audio'
+    }
+    return true
   })
   session.defaultSession.webRequest.onHeadersReceived((details, callback) => {
     const headers = { ...details.responseHeaders }

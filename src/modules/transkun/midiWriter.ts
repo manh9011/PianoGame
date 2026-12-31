@@ -98,3 +98,159 @@ export function writeMidi(notes: MidiNote[], pedal: PedalChange[], sampleRate: n
 
   return new Uint8Array(bytes)
 }
+
+export interface MultiTrackMidiNote {
+  pitch: number
+  startTick: number
+  endTick: number
+  velocity: number
+}
+
+export interface MultiTrackMidiControl {
+  tick: number
+  controller: number
+  value: number
+}
+
+export interface MultiTrackMidiTrack {
+  name: string
+  channel: number
+  program?: number
+  notes: MultiTrackMidiNote[]
+  controls?: MultiTrackMidiControl[]
+}
+
+export interface MultiTrackMidiKeyChange {
+  tick: number
+  fifths: number
+  mode: 'major' | 'minor'
+}
+
+export interface MultiTrackMidiOptions {
+  title?: string
+  ppq?: number
+  bpm: number
+  beatsPerBar?: number
+  beatUnit?: number
+  keyChanges?: MultiTrackMidiKeyChange[]
+  tracks: MultiTrackMidiTrack[]
+}
+
+function encodeAscii(str: string): number[] {
+  const out: number[] = []
+  for (let i = 0; i < str.length; i += 1) {
+    out.push(str.charCodeAt(i) & 0x7f)
+  }
+  return out
+}
+
+function buildTrackChunk(trackBytes: number[]): number[] {
+  const chunk: number[] = [0x4d, 0x54, 0x72, 0x6b] // MTrk
+  u32be(chunk, trackBytes.length)
+  chunk.push(...trackBytes)
+  return chunk
+}
+
+/**
+ * Write a Standard MIDI File (format 1, multi-track) with tempo, time signature,
+ * key-signature changes, track names, program changes, note events, and control changes.
+ */
+export function writeMultiTrackMidi(options: MultiTrackMidiOptions): Uint8Array {
+  const ppq = Math.max(24, Math.round(options.ppq ?? 960))
+  const safeBpm = Math.max(10, Math.min(400, Number.isFinite(options.bpm) ? options.bpm : 120))
+  const tempoUs = Math.round(60_000_000 / safeBpm)
+  const beatsPerBar = Math.max(1, Math.min(16, Math.round(options.beatsPerBar ?? 4)))
+  const beatUnit = options.beatUnit ?? 4
+  const denomPow = Math.max(0, Math.min(5, Math.round(Math.log2(Math.max(1, beatUnit)))))
+
+  // Track 0: tempo / time / key metadata
+  const metaEvents: RawEvent[] = []
+  let order = 0
+  const tempoName = Array.from(new TextEncoder().encode(options.title?.trim() || 'PianoGame'))
+  metaEvents.push({ tick: 0, order: order++, bytes: [0xff, 0x03, tempoName.length, ...tempoName] })
+  metaEvents.push({
+    tick: 0,
+    order: order++,
+    bytes: [0xff, 0x51, 0x03, (tempoUs >> 16) & 0xff, (tempoUs >> 8) & 0xff, tempoUs & 0xff],
+  })
+  metaEvents.push({
+    tick: 0,
+    order: order++,
+    bytes: [0xff, 0x58, 0x04, beatsPerBar & 0xff, denomPow & 0xff, 24, 8],
+  })
+
+  const keyChanges = (options.keyChanges ?? [])
+    .slice()
+    .sort((a, b) => a.tick - b.tick)
+  for (const kc of keyChanges) {
+    const tick = Math.max(0, Math.round(kc.tick))
+    const sf = Math.max(-7, Math.min(7, Math.round(kc.fifths))) & 0xff
+    const mi = kc.mode === 'minor' ? 1 : 0
+    metaEvents.push({ tick, order: order++, bytes: [0xff, 0x59, 0x02, sf, mi] })
+  }
+  metaEvents.sort((a, b) => (a.tick !== b.tick ? a.tick - b.tick : a.order - b.order))
+
+  const metaTrack: number[] = []
+  let prevTick = 0
+  for (const ev of metaEvents) {
+    writeVarLen(metaTrack, Math.max(0, ev.tick - prevTick))
+    metaTrack.push(...ev.bytes)
+    prevTick = ev.tick
+  }
+  writeVarLen(metaTrack, 0)
+  metaTrack.push(0xff, 0x2f, 0x00)
+
+  const trackChunks: number[][] = [buildTrackChunk(metaTrack)]
+
+  for (const tr of options.tracks) {
+    const ch = tr.channel & 0x0f
+    const program = (tr.program ?? 0) & 0x7f
+    const trackBytes: number[] = []
+    const nameBytes = encodeAscii(tr.name || `Track ${trackChunks.length}`)
+    writeVarLen(trackBytes, 0)
+    trackBytes.push(0xff, 0x03, nameBytes.length, ...nameBytes)
+    writeVarLen(trackBytes, 0)
+    trackBytes.push(0xc0 | ch, program)
+
+    interface TrackEvent {
+      tick: number
+      priority: number // 0 = noteOff, 1 = CC, 2 = noteOn
+      pitch: number
+      bytes: number[]
+    }
+    const events: TrackEvent[] = []
+    for (const n of tr.notes) {
+      const start = Math.max(0, Math.round(n.startTick))
+      const end = Math.max(start + 1, Math.round(n.endTick))
+      const pitch = Math.max(0, Math.min(127, Math.round(n.pitch)))
+      const vel = Math.max(1, Math.min(127, Math.round(n.velocity)))
+      events.push({ tick: end, priority: 0, pitch, bytes: [0x80 | ch, pitch, 0] })
+      events.push({ tick: start, priority: 2, pitch, bytes: [0x90 | ch, pitch, vel] })
+    }
+    for (const c of tr.controls ?? []) {
+      const tick = Math.max(0, Math.round(c.tick))
+      const ctrl = Math.max(0, Math.min(127, Math.round(c.controller)))
+      const val = Math.max(0, Math.min(127, Math.round(c.value)))
+      events.push({ tick, priority: 1, pitch: ctrl, bytes: [0xb0 | ch, ctrl, val] })
+    }
+    events.sort((a, b) => a.tick - b.tick || a.priority - b.priority || a.pitch - b.pitch)
+
+    let last = 0
+    for (const ev of events) {
+      writeVarLen(trackBytes, Math.max(0, ev.tick - last))
+      trackBytes.push(...ev.bytes)
+      last = ev.tick
+    }
+    writeVarLen(trackBytes, 0)
+    trackBytes.push(0xff, 0x2f, 0x00)
+    trackChunks.push(buildTrackChunk(trackBytes))
+  }
+
+  const out: number[] = [0x4d, 0x54, 0x68, 0x64] // MThd
+  u32be(out, 6)
+  u16be(out, 1) // format 1
+  u16be(out, trackChunks.length)
+  u16be(out, ppq)
+  for (const chunk of trackChunks) out.push(...chunk)
+  return new Uint8Array(out)
+}

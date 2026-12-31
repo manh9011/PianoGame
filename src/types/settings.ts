@@ -62,6 +62,13 @@ export interface MusicInputDeviceConfig {
   noteRange: KeyboardRange | null
 }
 
+export interface MicrophoneInputConfig extends MusicInputDeviceConfig {
+  audioDeviceId: string
+  sensitivity: number
+  a4TuningCents: number
+  monitorAudio: boolean
+}
+
 export interface MusicOutputDeviceConfig {
   enabled: boolean
   myNotes: boolean
@@ -85,6 +92,7 @@ export interface UserSettings {
   musicDevicesAutoConnectOutput: boolean
   musicDevicesPreferBuiltInSynth: boolean
   virtualPianoInput: MusicInputDeviceConfig
+  microphoneInput: MicrophoneInputConfig
   builtInSynthOutput: MusicOutputDeviceConfig
   musicInputDevices: Record<string, MusicInputDeviceConfig>
   musicOutputDevices: Record<string, MusicOutputDeviceConfig>

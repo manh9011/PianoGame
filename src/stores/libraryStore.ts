@@ -13,7 +13,7 @@ import { PLAY_MODE_CONFIGS, createPlaySession, type PlaySession } from '../modul
 import { MidiPlayerClock } from '../modules/midi/midiPlayerClock'
 import { assignHands } from '../modules/game/handAssignment'
 import { AutoNotePlayer } from '../modules/audio/autoNotePlayer'
-import { createImportedSongCandidate, type ImportedSongCandidate } from '../modules/library/songImport'
+import { createHybridTranscribedCandidate, createImportedSongCandidate, type ImportedSongCandidate } from '../modules/library/songImport'
 import { evaluateMidiDifficultyAuto } from '../modules/midi/midiDifficulty'
 import { supportsFileSystemAccess, rescanSongFilesFromFolder, removeSavedFolderHandle } from '../modules/library/fileSystemAccess'
 
@@ -254,6 +254,48 @@ export const useLibraryStore = defineStore('library', {
       if (shouldPersist) {
         this.persist()
       }
+      return song
+    },
+    async importTranscribedSong(payload: { title: string; midiBytes: Uint8Array; musicXml?: string; originalFileName: string }): Promise<SongMetadata> {
+      const midiBuffer = payload.midiBytes.buffer.slice(
+        payload.midiBytes.byteOffset,
+        payload.midiBytes.byteOffset + payload.midiBytes.byteLength,
+      ) as ArrayBuffer
+      const hasXml = Boolean(payload.musicXml && payload.musicXml.trim())
+      const candidate = hasXml
+        ? await createHybridTranscribedCandidate(payload.title, midiBuffer, payload.musicXml!, payload.originalFileName)
+        : await createImportedSongCandidate(new File([midiBuffer], payload.originalFileName, { type: 'audio/midi' }))
+      const importedAt = Date.now()
+      const existing = findMergeTarget(this.songs, candidate)
+      const song: SongMetadata = {
+        id: existing?.id ?? candidate.playbackHash ?? crypto.randomUUID?.() ?? `${payload.originalFileName}-${importedAt}`,
+        title: payload.title.trim() || existing?.title || candidate.title,
+        duration: candidate.duration,
+        trackCount: candidate.trackCount,
+        noteCount: candidate.noteCount,
+        bestScore: existing?.bestScore ?? 0,
+        playCount: existing?.playCount ?? 0,
+        lastPlayed: existing?.lastPlayed ?? 0,
+        importedAt,
+        recent: existing?.recent ?? false,
+        data: candidate.midiData,
+        midiData: candidate.midiData,
+        musicXmlData: hasXml ? candidate.musicXmlData : existing?.musicXmlData,
+        compressedMusicXmlData: hasXml ? undefined : existing?.compressedMusicXmlData,
+        hash: candidate.playbackHash,
+        playbackHash: candidate.playbackHash,
+        notationHash: candidate.notationHash ?? existing?.notationHash,
+        sourceType: hasXml ? 'hybrid' : 'midi',
+        hasMidiSource: true,
+        hasMusicXmlSource: hasXml || Boolean(existing?.hasMusicXmlSource),
+        originalFileName: candidate.originalFileName,
+        rating: existing?.rating,
+        difficulty: candidate.difficulty ?? existing?.difficulty,
+        folderPath: existing?.folderPath,
+      }
+      this.songs = [song, ...this.songs.filter(s => s.id !== song.id && playbackHash(s) !== candidate.playbackHash)]
+      this.selectedSongId ??= song.id
+      this.persist()
       return song
     },
     async importFiles(files: File[], folderPath?: string, isBackground = false): Promise<ImportResult> {

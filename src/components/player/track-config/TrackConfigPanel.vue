@@ -7,6 +7,7 @@ import { getInstrumentByProgram, getInstrumentImageUrl } from '../../../modules/
 import ColorPickerDialog from '../dialogs/ColorPickerDialog.vue'
 import TrackInstrumentDialog from '../dialogs/TrackInstrumentDialog.vue'
 import TrackRoleDialog from '../dialogs/TrackRoleDialog.vue'
+import CustomHandEditorDialog from '../dialogs/CustomHandEditorDialog.vue'
 
 interface Props {
   allowRoleEdit?: boolean
@@ -38,7 +39,7 @@ interface TrackData {
   volume: number
   displayedVolume: number
   role?: TrackRole
-  predominantHand: 'left' | 'right' | 'background'
+  predominantHand: 'left' | 'right' | 'background' | 'custom'
 }
 
 const { t } = useI18n()
@@ -47,6 +48,8 @@ const player = usePlayerStore()
 const showColorPicker = ref(false)
 const showInstrumentDialog = ref(false)
 const showRoleDialog = ref(false)
+const showCustomHandEditor = ref(false)
+const customEditorTrackId = ref<number | null>(null)
 const selectedTrackId = ref<number | null>(null)
 const draggedOverTrackId = ref<number | null>(null)
 const nestedPopupStyle = ref({ top: '0px', left: '0px' })
@@ -64,7 +67,9 @@ const tracksData = computed<TrackData[]>(() => {
     const rightCount = hands.filter(hand => hand === 'right').length
 
     let predominantHand: TrackData['predominantHand']
-    if (track.role === 'background') {
+    if (track.role === 'custom') {
+      predominantHand = 'custom'
+    } else if (track.role === 'background') {
       predominantHand = 'background'
     } else if (track.handAssignment !== undefined) {
       predominantHand = track.handAssignment
@@ -100,6 +105,7 @@ const roleLabelKeys: Record<TrackData['predominantHand'], string> = {
   left: 'trackSettings.left',
   right: 'trackSettings.right',
   background: 'trackSettings.background',
+  custom: 'trackSettings.custom',
 }
 
 const colorLabelKeys: Record<string, string> = {
@@ -171,8 +177,19 @@ function openRoleDialog(event: MouseEvent, trackId: number) {
   if (!props.allowRoleEdit) return
   closeDialogs()
   selectedTrackId.value = trackId
-  positionPopup(event, 290, 176)
+  positionPopup(event, 290, 224)
   showRoleDialog.value = true
+}
+
+function openCustomHandEditor(trackId: number) {
+  closeDialogs()
+  customEditorTrackId.value = trackId
+  showCustomHandEditor.value = true
+}
+
+function closeCustomHandEditor() {
+  showCustomHandEditor.value = false
+  customEditorTrackId.value = null
 }
 
 function handleInstrumentSelect(program: number) {
@@ -184,7 +201,12 @@ function handleColorSelect(color: string) {
 }
 
 function handleRoleSelect(role: TrackRole) {
-  if (selectedTrackId.value !== null) player.setTrackRole(selectedTrackId.value, role)
+  if (selectedTrackId.value === null) return
+  if (role === 'custom') {
+    openCustomHandEditor(selectedTrackId.value)
+    return
+  }
+  player.setTrackRole(selectedTrackId.value, role)
 }
 
 function toggleSound(trackId: number) {
@@ -254,7 +276,11 @@ function onDragStart(event: DragEvent, type: DragType, value: any, track: TrackD
       iconHtml = `<img src="${track.instrumentImageUrl}" style="width: 24px; height: 24px; vertical-align: middle; object-fit: contain;" />`
     } else if (type === 'role') {
       text = t(roleLabelKeys[track.predominantHand])
-      const iconClass = track.predominantHand === 'background' ? 'fas fa-cog' : 'fas fa-hand-paper'
+      const iconClass = track.predominantHand === 'custom'
+        ? 'fas fa-sliders-h'
+        : track.predominantHand === 'background'
+          ? 'fas fa-cog'
+          : 'fas fa-hand-paper'
       const flipped = track.predominantHand === 'left' ? 'display: inline-block; transform: scaleX(-1);' : ''
       iconHtml = `<i class="${iconClass}" style="${flipped}"></i>`
     } else if (type === 'color') {
@@ -351,11 +377,23 @@ function handleDrop(event: DragEvent, targetTrackId: number) {
             <div class="track-meta">{{ t('trackSettings.notes', { count: track.noteCount }) }} • {{
               t('trackSettings.channel', { number: track.channel + 1 }) }}</div>
           </div>
-          <!-- Play preview button shown only in standalone mode -->
-          <button v-if="variant === 'standalone'" class="track-play-btn" :title="t('trackSettings.preview')"
-            @click.stop="player.toggleTrackPreview(track.trackId)">
-            <i :class="player.trackPreviewTrackId === track.trackId && player.trackPreviewRunning ? 'fas fa-stop' : 'fas fa-play'" />
-          </button>
+          <div class="track-header-actions">
+            <button
+              v-if="allowRoleEdit && track.role === 'custom'"
+              type="button"
+              class="track-edit-hands-btn"
+              :title="t('trackSettings.editCustomHands')"
+              :aria-label="t('trackSettings.editCustomHands')"
+              @click.stop="openCustomHandEditor(track.trackId)"
+            >
+              <i class="fas fa-pen" />
+            </button>
+            <!-- Play preview button shown only in standalone mode -->
+            <button v-if="variant === 'standalone'" class="track-play-btn" :title="t('trackSettings.preview')"
+              @click.stop="player.toggleTrackPreview(track.trackId)">
+              <i :class="player.trackPreviewTrackId === track.trackId && player.trackPreviewRunning ? 'fas fa-stop' : 'fas fa-play'" />
+            </button>
+          </div>
         </div>
 
         <div class="track-controls">
@@ -365,7 +403,7 @@ function handleDrop(event: DragEvent, targetTrackId: number) {
             @dragend="onDragEnd"
             @click="(event) => openRoleDialog(event, track.trackId)">
             <i
-              :class="[track.predominantHand === 'background' ? 'fas fa-cog' : 'fas fa-hand-paper', { flipped: track.predominantHand === 'left' }]" />
+              :class="[track.predominantHand === 'custom' ? 'fas fa-sliders-h' : track.predominantHand === 'background' ? 'fas fa-cog' : 'fas fa-hand-paper', { flipped: track.predominantHand === 'left' }]" />
             <span>{{ t(roleLabelKeys[track.predominantHand]) }}</span>
           </button>
           <button class="control-btn" type="button"
@@ -424,6 +462,12 @@ function handleDrop(event: DragEvent, targetTrackId: number) {
     <ColorPickerDialog :show="showColorPicker" :current-color="currentTrack?.color ?? ''"
       :popup-style="nestedPopupStyle" :arrow-style="nestedArrowStyle" :arrow-placement="nestedArrowPlacement"
       @select="handleColorSelect" @close="closeDialogs" />
+
+    <CustomHandEditorDialog
+      :show="showCustomHandEditor"
+      :track-id="customEditorTrackId"
+      @close="closeCustomHandEditor"
+    />
   </div>
 </template>
 
@@ -505,11 +549,35 @@ function handleDrop(event: DragEvent, targetTrackId: number) {
 
 .track-card-header {
   display: grid;
-  grid-template-columns: 54px 1fr;
+  grid-template-columns: 54px 1fr auto;
   align-items: center;
   gap: 8px;
   min-height: 68px;
   padding: 10px 12px 8px;
+}
+
+.track-header-actions {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.track-edit-hands-btn {
+  width: 30px;
+  height: 30px;
+  border-radius: 6px;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  background: rgba(0, 0, 0, 0.25);
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  font-size: 0.85rem;
+}
+
+.track-edit-hands-btn:hover {
+  background: rgba(0, 0, 0, 0.42);
 }
 
 /* Standalone: make room for the play button on the right */

@@ -21,6 +21,7 @@ const options: Array<{ role: TrackRole; labelKey: string; icon: string; disabled
   { role: 'left', labelKey: 'trackSettings.left', icon: 'fas fa-hand-paper', flipped: true },
   { role: 'right', labelKey: 'trackSettings.right', icon: 'fas fa-hand-paper' },
   { role: 'background', labelKey: 'trackSettings.background', icon: 'fas fa-cog' },
+  { role: 'custom', labelKey: 'trackSettings.custom', icon: 'fas fa-sliders-h' },
 ]
 
 function choose(role: TrackRole) {

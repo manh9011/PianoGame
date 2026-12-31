@@ -36,6 +36,9 @@
   --color-btn-primary-bg: #5a9e5a;
   --color-btn-primary-hover: #6ab06a;
   --color-btn-primary-text: #ffffff;
+  --color-hero-primary-bg: var(--color-btn-primary-bg);
+  --color-hero-primary-hover: var(--color-btn-primary-hover);
+  --color-hero-primary-text: var(--color-btn-primary-text);
   --color-btn-secondary-bg: #5D5D5D;
   --color-btn-secondary-hover: #7a7a7a;
   --color-btn-secondary-text: #d0d0d0;
@@ -60,6 +63,7 @@
   --color-accent-green: #4ade80;
   --color-accent-red: #ef4444;
   --color-accent-blue: #3465a4;
+  --color-accent-blue-text: #ffffff;
   --color-success: #22c55e;
   --color-error: #ef4444;
   --color-info: #6366f1;
@@ -69,6 +73,7 @@
   --color-toggle-bg: var(--color-bg-input);
   --color-toggle-active: var(--color-theme-toggle);
   --color-toggle-thumb: linear-gradient(#ffffff, #d8d8d8);
+  --color-toggle-thumb-active: var(--color-toggle-thumb);
   --color-toggle-border: var(--color-border-default);
   --color-toggle-border-active: var(--color-border-strong);
 

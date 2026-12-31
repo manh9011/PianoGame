@@ -23,11 +23,21 @@ import {
   BUILTIN_SYNTH_DEVICE_ID,
   countKeysInRange,
   formatMidiNoteLabel,
+  MICROPHONE_DEFAULT_RANGE,
+  MICROPHONE_DEVICE_ID,
   scaleVelocity,
   summarizeOutputConfig,
   VIRTUAL_PIANO_DEFAULT_RANGE,
   VIRTUAL_PIANO_DEVICE_ID,
 } from '../../modules/settings/musicDevices'
+import { calibrateA4FromMicrophone, centsToA4Hz } from '../../modules/audio/a4Tuner'
+import {
+  bindMicrophoneInput,
+  listAudioInputDevices,
+  type AudioInputDeviceInfo,
+  type MicrophoneFailure,
+  type MicrophoneInputHandle,
+} from '../../modules/audio/micMidiInput'
 import { getVirtualPianoNoteIdFromKey } from '../../modules/render/pianoLabels'
 import { sharedSoundFontEngine } from '../../modules/audio/soundfontEngine'
 import { useSettingsStore } from '../../stores/settingsStore'
@@ -61,6 +71,16 @@ const keyLightsPickerButton = ref<HTMLButtonElement | null>(null)
 const midiChannelPickerButton = ref<HTMLButtonElement | null>(null)
 const pickerReturnFocus = ref<'keyLights' | 'midiChannel' | null>(null)
 const previewActiveNotes = ref(new Set<number>())
+const micDevices = ref<AudioInputDeviceInfo[]>([])
+const micError = ref<MicrophoneFailure | null>(null)
+const micLevel = ref(0)
+const micActiveNotes = ref<number[]>([])
+const calibratingA4 = ref(false)
+const a4Progress = ref(0)
+const a4LiveHz = ref<number | null>(null)
+const a4Error = ref<string | null>(null)
+let micPreviewHandle: MicrophoneInputHandle | null = null
+let micPreviewToken = 0
 let unbindPreviewInput: (() => void) | null = null
 let rangeCaptureFresh = false
 let clickedRangeFirstNote: number | null = null
@@ -72,6 +92,7 @@ const currentInputConfig = computed<MusicInputDeviceConfig | null>(() => {
   const sel = selectedDevice.value
   if (!sel || sel.kind !== 'input') return null
   if (sel.id === VIRTUAL_PIANO_DEVICE_ID) return settings.virtualPianoInput
+  if (sel.id === MICROPHONE_DEVICE_ID) return settings.microphoneInput
   return settings.getMidiInputConfig(sel.id)
 })
 
@@ -83,6 +104,7 @@ const currentOutputConfig = computed<MusicOutputDeviceConfig | null>(() => {
 })
 
 const isVirtualPianoSelected = computed(() => selectedDevice.value?.id === VIRTUAL_PIANO_DEVICE_ID)
+const isMicrophoneSelected = computed(() => selectedDevice.value?.id === MICROPHONE_DEVICE_ID)
 const isBuiltInSynthSelected = computed(() => selectedDevice.value?.id === BUILTIN_SYNTH_DEVICE_ID)
 const isExternalOutputSelected = computed(() => selectedDevice.value?.kind === 'output' && !isBuiltInSynthSelected.value)
 
@@ -92,6 +114,16 @@ const virtualPianoSummary = computed(() => {
   const count = cfg.noteRange ? countKeysInRange(cfg.noteRange) : countKeysInRange(VIRTUAL_PIANO_DEFAULT_RANGE)
   return t('settings.keysCount', { count })
 })
+
+const microphoneSummary = computed(() => {
+  const cfg = settings.microphoneInput
+  if (!cfg.enabled) return t('settings.deviceOff')
+  const count = cfg.noteRange ? countKeysInRange(cfg.noteRange) : countKeysInRange(MICROPHONE_DEFAULT_RANGE)
+  return t('settings.keysCount', { count })
+})
+
+const micLevelPercent = computed(() => Math.min(100, Math.round(micLevel.value * 500)))
+const micActiveNoteLabels = computed(() => micActiveNotes.value.map(n => formatMidiNoteLabel(n)))
 
 function inputDeviceSummary(deviceId: string): string {
   const cfg = settings.getMidiInputConfig(deviceId)
@@ -127,6 +159,11 @@ const canResetNoteRange = computed(() => {
     return !cfg.noteRange ||
       cfg.noteRange.lowNote !== VIRTUAL_PIANO_DEFAULT_RANGE.lowNote ||
       cfg.noteRange.highNote !== VIRTUAL_PIANO_DEFAULT_RANGE.highNote
+  }
+  if (sel.id === MICROPHONE_DEVICE_ID) {
+    return !cfg.noteRange ||
+      cfg.noteRange.lowNote !== MICROPHONE_DEFAULT_RANGE.lowNote ||
+      cfg.noteRange.highNote !== MICROPHONE_DEFAULT_RANGE.highNote
   }
   return cfg.noteRange !== null
 })
@@ -191,7 +228,7 @@ function refreshDevices() {
   inputs.value = listInputs(access)
   outputs.value = listOutputs(access)
   const sel = selectedDevice.value
-  if (sel && sel.id !== VIRTUAL_PIANO_DEVICE_ID && sel.id !== BUILTIN_SYNTH_DEVICE_ID) {
+  if (sel && sel.id !== VIRTUAL_PIANO_DEVICE_ID && sel.id !== MICROPHONE_DEVICE_ID && sel.id !== BUILTIN_SYNTH_DEVICE_ID) {
     if (sel.kind === 'input') {
       const found = inputs.value.find(d => d.id === sel.id)
       if (found) sel.name = found.name
@@ -202,10 +239,14 @@ function refreshDevices() {
   }
 }
 
+async function refreshMicDevices() {
+  micDevices.value = await listAudioInputDevices()
+}
+
 async function reconnect() {
   loading.value = true
   access?.removeEventListener('statechange', refreshDevices)
-  const result = await connectMidi()
+  const [result] = await Promise.all([connectMidi(), refreshMicDevices()])
   if (disposed) return
   access = result.access
   error.value = result.error
@@ -223,6 +264,8 @@ function applyRouteQuerySelection() {
     openOutputDevice(BUILTIN_SYNTH_DEVICE_ID, t('settings.builtInMidiSynthesizer'))
   } else if (qDevice === VIRTUAL_PIANO_DEVICE_ID) {
     openInputDevice(VIRTUAL_PIANO_DEVICE_ID, t('settings.virtualPiano'))
+  } else if (qDevice === MICROPHONE_DEVICE_ID) {
+    openInputDevice(MICROPHONE_DEVICE_ID, t('settings.microphoneInput'))
   } else {
     const inDev = inputs.value.find(d => d.id === qDevice)
     if (inDev) {
@@ -253,9 +296,92 @@ function stopAllPreviewAudio() {
   activeVirtualKeys.clear()
 }
 
+function stopMicPreview() {
+  micPreviewToken += 1
+  micPreviewHandle?.stop()
+  micPreviewHandle = null
+  micLevel.value = 0
+  micActiveNotes.value = []
+}
+
+async function syncMicPreview() {
+  stopMicPreview()
+  micError.value = null
+  if (!isMicrophoneSelected.value || !settings.microphoneInput.enabled || calibratingA4.value || disposed) {
+    return
+  }
+  const token = ++micPreviewToken
+  const handle = await bindMicrophoneInput({
+    audioDeviceId: settings.microphoneInput.audioDeviceId,
+    sensitivity: settings.microphoneInput.sensitivity,
+    a4TuningCents: settings.microphoneInput.a4TuningCents,
+    noteRange: settings.microphoneInput.noteRange,
+    onNote: (note, velocity, on) => {
+      if (token !== micPreviewToken) return
+      setActivePreviewNote(note, on)
+      if (on) {
+        if (settings.microphoneInput.monitorAudio && settings.builtInSynthOutput.enabled) {
+          const volScale = settings.microphoneInput.volumeScale / 100
+          const effScale = Math.max(0, Math.min(1.5, volScale * (settings.builtInSynthOutput.volumeScale / 100)))
+          if (effScale > 0) {
+            void sharedSoundFontEngine.noteOn(PREVIEW_OWNER, `mic-${note}`, note, velocity, 0, effScale, 0)
+          }
+        }
+      } else {
+        sharedSoundFontEngine.noteOff(PREVIEW_OWNER, `mic-${note}`)
+      }
+    },
+    onLevel: (rms, activeNotes) => {
+      if (token !== micPreviewToken) return
+      micLevel.value = rms
+      micActiveNotes.value = activeNotes
+    },
+  })
+  if (token !== micPreviewToken || disposed) {
+    handle.stop()
+    return
+  }
+  if (handle.error) {
+    micError.value = handle.error
+  } else {
+    micPreviewHandle = handle
+    // Re-enumerate so browser exposes real device labels after permission grant
+    void refreshMicDevices()
+  }
+}
+
+async function handleCalibrateA4() {
+  if (calibratingA4.value) return
+  calibratingA4.value = true
+  a4Progress.value = 0
+  a4LiveHz.value = null
+  a4Error.value = null
+  stopMicPreview()
+  try {
+    const res = await calibrateA4FromMicrophone({
+      deviceId: settings.microphoneInput.audioDeviceId || undefined,
+      durationMs: 2800,
+      onProgress: (pct, hz) => {
+        a4Progress.value = pct
+        if (hz !== null) a4LiveHz.value = hz
+      },
+    })
+    settings.updateMicrophoneInput({ a4TuningCents: res.cents })
+    void refreshMicDevices()
+  } catch (err) {
+    a4Error.value = err instanceof Error ? err.message : t('settings.microphoneCalibrationFailed')
+  } finally {
+    calibratingA4.value = false
+    if (isMicrophoneSelected.value && settings.microphoneInput.enabled && !disposed) {
+      void syncMicPreview()
+    }
+  }
+}
+
 function cleanupPreviewInput() {
   unbindPreviewInput?.()
   unbindPreviewInput = null
+  stopMicPreview()
 }
 
 function expandRangeWithNote(noteId: number) {
@@ -279,7 +405,12 @@ function expandRangeWithNote(noteId: number) {
 function syncPreviewInputBinding() {
   cleanupPreviewInput()
   const sel = selectedDevice.value
-  if (!sel || sel.kind !== 'input' || sel.id === VIRTUAL_PIANO_DEVICE_ID || !access) return
+  if (!sel || sel.kind !== 'input' || sel.id === VIRTUAL_PIANO_DEVICE_ID) return
+  if (sel.id === MICROPHONE_DEVICE_ID) {
+    void syncMicPreview()
+    return
+  }
+  if (!access) return
   unbindPreviewInput = bindInput(access, sel.id, (note, velocity, on) => {
     setActivePreviewNote(note, on)
     if (on) {
@@ -300,8 +431,10 @@ function syncPreviewInputBinding() {
 function openInputDevice(id: string, name: string) {
   stopAllPreviewAudio()
   channelPicker.value = null
-  rangeCaptureFresh = id !== VIRTUAL_PIANO_DEVICE_ID
+  rangeCaptureFresh = id !== VIRTUAL_PIANO_DEVICE_ID && id !== MICROPHONE_DEVICE_ID
   clickedRangeFirstNote = null
+  micError.value = null
+  a4Error.value = null
   selectedDevice.value = { kind: 'input', id, name }
   syncPreviewInputBinding()
 }
@@ -330,6 +463,8 @@ function updateCurrentInput(patch: Partial<MusicInputDeviceConfig>) {
   if (!sel || sel.kind !== 'input') return
   if (sel.id === VIRTUAL_PIANO_DEVICE_ID) {
     settings.updateVirtualPianoInput(patch)
+  } else if (sel.id === MICROPHONE_DEVICE_ID) {
+    settings.updateMicrophoneInput(patch)
   } else {
     settings.updateMidiInputDevice(sel.id, patch)
   }
@@ -351,6 +486,9 @@ function resetNoteRange() {
   clickedRangeFirstNote = null
   if (sel.id === VIRTUAL_PIANO_DEVICE_ID) {
     settings.updateVirtualPianoInput({ noteRange: { ...VIRTUAL_PIANO_DEFAULT_RANGE } })
+    rangeCaptureFresh = false
+  } else if (sel.id === MICROPHONE_DEVICE_ID) {
+    settings.updateMicrophoneInput({ noteRange: { ...MICROPHONE_DEFAULT_RANGE } })
     rangeCaptureFresh = false
   } else {
     settings.updateMidiInputDevice(sel.id, { noteRange: null })
@@ -449,6 +587,31 @@ watch(() => route.query.device, () => {
   applyRouteQuerySelection()
 })
 
+watch(
+  () => [settings.microphoneInput.enabled, settings.microphoneInput.audioDeviceId] as const,
+  () => {
+    if (isMicrophoneSelected.value) {
+      void syncMicPreview()
+    }
+  },
+)
+
+watch(
+  () => [
+    settings.microphoneInput.sensitivity,
+    settings.microphoneInput.a4TuningCents,
+    settings.microphoneInput.noteRange?.lowNote,
+    settings.microphoneInput.noteRange?.highNote,
+  ] as const,
+  ([sensitivity, a4TuningCents]) => {
+    micPreviewHandle?.updateConfig({
+      sensitivity,
+      a4TuningCents,
+      noteRange: settings.microphoneInput.noteRange,
+    })
+  },
+)
+
 onMounted(() => {
   void reconnect()
   window.addEventListener('keydown', handleWindowKeyDown)
@@ -478,6 +641,18 @@ onBeforeUnmount(() => {
           <span class="device-row-name">{{ t('settings.virtualPiano') }}</span>
           <span class="device-row-status">
             <span>{{ virtualPianoSummary }}</span>
+            <i class="fa-solid fa-chevron-right" aria-hidden="true" />
+          </span>
+        </button>
+
+        <button
+          type="button"
+          class="device-list-row"
+          @click="openInputDevice(MICROPHONE_DEVICE_ID, t('settings.microphoneInput'))"
+        >
+          <span class="device-row-name">{{ t('settings.microphoneInput') }}</span>
+          <span class="device-row-status">
+            <span>{{ microphoneSummary }}</span>
             <i class="fa-solid fa-chevron-right" aria-hidden="true" />
           </span>
         </button>
@@ -578,6 +753,103 @@ onBeforeUnmount(() => {
           </div>
         </SettingsRow>
       </SettingsSection>
+
+      <SettingsSection v-if="isMicrophoneSelected" :title="t('settings.microphoneInput')">
+        <SettingsRow :title="t('settings.microphoneDevice')">
+          <select
+            class="settings-control"
+            :value="settings.microphoneInput.audioDeviceId"
+            @change="settings.updateMicrophoneInput({ audioDeviceId: ($event.target as HTMLSelectElement).value })"
+          >
+            <option value="">{{ t('settings.microphoneDefaultDevice') }}</option>
+            <option v-for="dev in micDevices" :key="dev.id" :value="dev.id">{{ dev.name }}</option>
+          </select>
+        </SettingsRow>
+
+        <SettingsRow v-if="settings.microphoneInput.enabled" :title="t('settings.microphoneInputLevel')">
+          <div class="mic-level-wrap">
+            <div class="mic-level-meter">
+              <div class="mic-level-fill" :style="{ width: `${micLevelPercent}%` }" />
+            </div>
+            <span class="mic-detected-notes">
+              {{ micActiveNoteLabels.length ? micActiveNoteLabels.join(' · ') : t('settings.microphoneListening') }}
+            </span>
+          </div>
+        </SettingsRow>
+
+        <SettingsRow
+          :title="t('settings.microphoneSensitivity')"
+          :description="t('settings.microphoneSensitivityCaption')"
+        >
+          <div class="volume-scale-control">
+            <i class="fa-solid fa-microphone-lines" aria-hidden="true" />
+            <input
+              type="range"
+              min="0"
+              max="100"
+              step="1"
+              class="volume-range-slider"
+              :value="settings.microphoneInput.sensitivity"
+              @input="settings.updateMicrophoneInput({ sensitivity: Number(($event.target as HTMLInputElement).value) })"
+            />
+            <span class="volume-scale-value">{{ settings.microphoneInput.sensitivity }}%</span>
+          </div>
+        </SettingsRow>
+
+        <SettingsRow
+          :title="t('settings.microphoneA4Calibration')"
+          :description="t('settings.microphoneA4CalibrationCaption')"
+        >
+          <div class="mic-a4-control">
+            <span class="mic-a4-readout">
+              {{ centsToA4Hz(settings.microphoneInput.a4TuningCents).toFixed(1) }} Hz
+              ({{ settings.microphoneInput.a4TuningCents > 0 ? `+${settings.microphoneInput.a4TuningCents}` : settings.microphoneInput.a4TuningCents }}¢)
+            </span>
+            <div class="mic-a4-actions">
+              <BaseButton size="sm" :disabled="calibratingA4" @click="handleCalibrateA4">
+                {{
+                  calibratingA4
+                    ? t('settings.microphoneCalibratingA4', {
+                        progress: a4LiveHz ? `${a4LiveHz.toFixed(1)} Hz` : `${a4Progress}%`,
+                      })
+                    : t('settings.microphoneCalibrateA4')
+                }}
+              </BaseButton>
+              <BaseButton
+                v-if="settings.microphoneInput.a4TuningCents !== 0"
+                size="sm"
+                @click="settings.updateMicrophoneInput({ a4TuningCents: 0 })"
+              >
+                {{ t('settings.microphoneResetA4') }}
+              </BaseButton>
+            </div>
+            <input
+              type="range"
+              min="-60"
+              max="60"
+              step="1"
+              class="volume-range-slider"
+              :value="settings.microphoneInput.a4TuningCents"
+              @input="settings.updateMicrophoneInput({ a4TuningCents: Number(($event.target as HTMLInputElement).value) })"
+            />
+            <span v-if="a4Error" class="mic-error-text">{{ a4Error }}</span>
+          </div>
+        </SettingsRow>
+
+        <SettingsRow
+          :title="t('settings.microphoneMonitorAudio')"
+          :description="t('settings.microphoneMonitorAudioCaption')"
+        >
+          <SettingsToggle
+            :model-value="settings.microphoneInput.monitorAudio"
+            @change="settings.updateMicrophoneInput({ monitorAudio: $event })"
+          />
+        </SettingsRow>
+      </SettingsSection>
+
+      <p v-if="isMicrophoneSelected && micError" class="device-hint-error">
+        {{ t(`settings.${micError}`) }}
+      </p>
 
       <SettingsSection :note="t('settings.noteRangeCaption')">
         <SettingsRow :title="t('settings.noteRange')">
@@ -935,5 +1207,57 @@ onBeforeUnmount(() => {
 
 .picker-check {
   color: var(--color-accent-amber);
+}
+
+.mic-level-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  min-width: min(19rem, 100%);
+}
+
+.mic-level-meter {
+  height: 0.5rem;
+  border-radius: 999px;
+  background: var(--color-bg-input);
+  border: 1px solid var(--color-border-default);
+  overflow: hidden;
+}
+
+.mic-level-fill {
+  height: 100%;
+  border-radius: 999px;
+  background: linear-gradient(90deg, var(--color-progress-fill-start), var(--color-progress-fill-mid));
+  transition: width 60ms linear;
+}
+
+.mic-detected-notes {
+  font-size: 0.8rem;
+  color: var(--color-text-muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.mic-a4-control {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  min-width: min(19rem, 100%);
+}
+
+.mic-a4-readout {
+  font-size: 0.84rem;
+  color: var(--color-text-primary);
+  font-variant-numeric: tabular-nums;
+}
+
+.mic-a4-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.mic-error-text {
+  font-size: 0.78rem;
+  color: var(--color-accent-red, #ef4444);
 }
 </style>

@@ -84,6 +84,7 @@ defineProps<{ title?: string; description?: string; note?: string }>()
 
 .settings-section :deep(.settings-button.primary) {
   background: var(--color-btn-primary-bg);
+  color: var(--color-btn-primary-text);
 }
 
 .settings-section :deep(.settings-button.danger) {

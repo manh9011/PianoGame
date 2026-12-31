@@ -11,7 +11,8 @@ import { useThemeStore } from '../stores/themeStore'
 import { useToastStore } from '../stores/toastStore'
 import { useBookStore } from '../stores/bookStore'
 import { bindMultipleInputs, requestMidiAccess } from '../modules/midi/webMidi'
-import { scaleVelocity } from '../modules/settings/musicDevices'
+import { bindMicrophoneInput } from '../modules/audio/micMidiInput'
+import { MICROPHONE_DEVICE_ID, scaleVelocity } from '../modules/settings/musicDevices'
 import { formatMidiPianoShortcutLabel, createMidiPianoGestureTracker } from '../modules/midi/midiPianoShortcuts'
 import { isShortcutsPaused } from '../composables/useShortcuts'
 import { isPlayableNote } from '../modules/game/hitDetection'
@@ -79,6 +80,7 @@ const bookStore = useBookStore()
 const { confirm } = useConfirmDialog()
 let saved = false
 let unbindMidi: (() => void) | undefined
+let unbindMic: (() => void) | undefined
 let disposed = false
 
 const playLayoutRef = ref<HTMLElement>()
@@ -984,17 +986,22 @@ onMounted(async () => {
   const midiAccess = enabledInputIds.length ? await requestMidiAccess() : null
   if (disposed) return
   const suppressedHeldPitches = new Set<number>()
-  unbindMidi = bindMultipleInputs(
-    midiAccess,
-    enabledInputIds,
-    (note, velocity, on, deviceId, deviceName) => {
-      if (player.autoPlayer.consumeExternalOutputEcho(note, velocity, on, deviceName)) return
-      const inputCfg = settings.musicInputDevices[deviceId]
-      if (on && inputCfg?.noteRange && (note < inputCfg.noteRange.lowNote || note > inputCfg.noteRange.highNote)) return
-      const scaledVelocity = on ? scaleVelocity(velocity, inputCfg?.volumeScale ?? 100) : 0
-      if (on && scaledVelocity <= 0) return
-      const reserved = reservedMidiPitches.value.has(note)
-      if (reserved && on) suppressedHeldPitches.add(note)
+  const handleExternalNote = (
+    note: number,
+    velocity: number,
+    on: boolean,
+    deviceId: string,
+    deviceName: string,
+    source: 'midi' | 'microphone',
+  ) => {
+    if (source === 'midi' && player.autoPlayer.consumeExternalOutputEcho(note, velocity, on, deviceName)) return
+    const inputCfg = source === 'microphone' ? settings.microphoneInput : settings.musicInputDevices[deviceId]
+    if (on && inputCfg?.noteRange && (note < inputCfg.noteRange.lowNote || note > inputCfg.noteRange.highNote)) return
+    const scaledVelocity = on ? scaleVelocity(velocity, inputCfg?.volumeScale ?? 100) : 0
+    if (on && scaledVelocity <= 0) return
+    const reserved = source === 'midi' && reservedMidiPitches.value.has(note)
+    if (reserved && on) suppressedHeldPitches.add(note)
+    if (source === 'midi') {
       if (activeShortcutBindings.value.length && (isShortcutsPaused.value || playbackBlocked.value || hasBlockingOverlay.value || midiShortcutControls.isFocusInInput(document.activeElement))) gestureTracker.value.reset()
       else if (activeShortcutBindings.value.length) {
         const fired = on ? gestureTracker.value.noteOn(note, performance.now()) : gestureTracker.value.noteOff(note, performance.now())
@@ -1004,14 +1011,19 @@ onMounted(async () => {
         if (!on) suppressedHeldPitches.delete(note)
         return
       }
-      if (player.performanceAutoPlay) return
-      player.noteInput(note, on, {
-        velocity: scaledVelocity,
-        source: 'midi',
-        inputDeviceId: deviceId,
-        inputDeviceName: deviceName,
-      })
-    },
+    }
+    if (player.performanceAutoPlay) return
+    player.noteInput(note, on, {
+      velocity: scaledVelocity,
+      source,
+      inputDeviceId: deviceId,
+      inputDeviceName: deviceName,
+    })
+  }
+  unbindMidi = bindMultipleInputs(
+    midiAccess,
+    enabledInputIds,
+    (note, velocity, on, deviceId, deviceName) => handleExternalNote(note, velocity, on, deviceId, deviceName, 'midi'),
     (controller, value) => {
       if (!settings.advancedMidiPedal) return
       if (controller === 64) player.setPedal('sustain', value >= 64, 'midi_keyboard')
@@ -1020,6 +1032,23 @@ onMounted(async () => {
     },
     () => gestureTracker.value.reset()
   )
+  if (settings.microphoneInput.enabled) {
+    const micHandle = await bindMicrophoneInput({
+      audioDeviceId: settings.microphoneInput.audioDeviceId,
+      sensitivity: settings.microphoneInput.sensitivity,
+      a4TuningCents: settings.microphoneInput.a4TuningCents,
+      noteRange: settings.microphoneInput.noteRange,
+      onNote: (note, velocity, on) =>
+        handleExternalNote(note, velocity, on, MICROPHONE_DEVICE_ID, t('settings.microphoneInput'), 'microphone'),
+    })
+    if (disposed) {
+      micHandle.stop()
+    } else if (micHandle.error) {
+      toast.showError(t(`settings.${micHandle.error}`))
+    } else {
+      unbindMic = micHandle.stop
+    }
+  }
 
   document.addEventListener('fullscreenchange', updateFullscreenState)
   window.addEventListener('resize', updateFullscreenState)
@@ -1040,6 +1069,7 @@ onMounted(async () => {
 onBeforeUnmount(() => {
   disposed = true
   unbindMidi?.()
+  unbindMic?.()
   themeStore.setActiveSongId(null)
   themeStore.setDraftOverride(null)
   player.clock?.stop()
@@ -1736,7 +1766,7 @@ watch(() => player.stats, stats => {
 .theme-drawer-icon-btn.active {
   background: var(--color-accent-blue);
   border-color: var(--color-accent-blue);
-  color: #ffffff;
+  color: var(--color-accent-blue-text, #ffffff);
 }
 
 .theme-live-drawer-body {

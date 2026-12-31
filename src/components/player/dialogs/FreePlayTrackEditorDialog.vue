@@ -8,7 +8,7 @@ import { TRACK_SETTINGS_PALETTE } from '../../../modules/game/trackProperties'
 import { clampPitch, editorBeatUs } from '../../../modules/freePlay/editor/freePlayTrackEditorGeometry'
 import { canPlaceTrackEditorNotes, mutateTrackEditorNotes } from '../../../modules/freePlay/editor/freePlayTrackEditorMutations'
 import { FREE_PLAY_EDITOR_SUBDIVISIONS, quarterNoteUs, subdivisionUs, type FreePlayEditorSubdivision } from '../../../modules/freePlay/editor/freePlayTrackEditorSnap'
-import { FREE_PLAY_DEFAULT_TRACK_COLOR, MAX_FREE_PLAY_TRACKS, resolveFreePlayUniqueTrackColor, useFreePlayStore, type FreePlayRecordedNote, type FreePlayTrack } from '../../../stores/freePlayStore'
+import { FREE_PLAY_DEFAULT_TRACK_COLOR, MAX_FREE_PLAY_TRACKS, resolveFreePlayUniqueTrackColor, useFreePlayStore, type FreePlayRecordedNote, type FreePlayTimeSignature, type FreePlayTrack } from '../../../stores/freePlayStore'
 import { usePlayerStore } from '../../../stores/playerStore'
 import FreePlayTrackEditorGrid, { type FreePlayTrackEditorMode, type FreePlayEditorGhostNote } from '../FreePlayTrackEditorGrid.vue'
 import ColorPickerDialog from './ColorPickerDialog.vue'
@@ -20,10 +20,16 @@ import BaseSlider from '../../ui/BaseSlider.vue'
 
 const props = defineProps<{
   show: boolean
+  externalTracks?: FreePlayTrack[]
+  externalBpm?: number
+  externalTimeSignature?: FreePlayTimeSignature
+  externalActiveTrackId?: number | null
+  saveLabel?: string
 }>()
 
 const emit = defineEmits<{
   close: []
+  saveExternal: [tracks: FreePlayTrack[]]
 }>()
 
 const { t } = useI18n()
@@ -71,10 +77,14 @@ const redoStack = ref<FreePlayTrack[][]>([])
 const historyPaused = ref(false)
 const isGhostPasteMode = ref(false)
 
+const isExternalMode = computed(() => Array.isArray(props.externalTracks))
+const effectiveBpm = computed(() => props.externalBpm ?? freePlay.bpm)
+const effectiveTimeSignature = computed(() => props.externalTimeSignature ?? freePlay.timeSignature)
+
 const selectedCount = computed(() => selectedNoteIds.value.length)
 const noteCount = computed(() => draftTracks.value.reduce((total, track) => total + track.notes.length, 0))
-const timelineEndUs = computed(() => Math.max(quarterNoteUs(freePlay.bpm) * 16, Math.max(0, ...draftTracks.value.flatMap(track => track.notes.map(note => note.endUs))) + quarterNoteUs(freePlay.bpm) * 4))
-const editorBeatDurationUs = computed(() => editorBeatUs(freePlay.bpm, freePlay.timeSignature))
+const timelineEndUs = computed(() => Math.max(quarterNoteUs(effectiveBpm.value) * 16, Math.max(0, ...draftTracks.value.flatMap(track => track.notes.map(note => note.endUs))) + quarterNoteUs(effectiveBpm.value) * 4))
+const editorBeatDurationUs = computed(() => editorBeatUs(effectiveBpm.value, effectiveTimeSignature.value))
 const activeTrack = computed(() => draftTracks.value.find(track => track.id === activeTrackId.value) ?? draftTracks.value[0])
 const editingTrack = computed(() => draftTracks.value.find(track => track.id === editingTrackId.value) ?? activeTrack.value ?? draftTracks.value[0])
 const selectedNotes = computed(() => draftTracks.value.flatMap(track => track.notes).filter(note => selectedNoteIds.value.includes(note.id)))
@@ -124,9 +134,9 @@ function resetDraft() {
   stopNoteAudition()
   stopEditorPlayback()
   closeTrackDialogs()
-  draftTracks.value = cloneTracks(freePlay.tracks)
+  draftTracks.value = cloneTracks(isExternalMode.value ? (props.externalTracks ?? []) : freePlay.tracks)
   selectedNoteIds.value = []
-  activeTrackId.value = freePlay.selectedTrackId
+  activeTrackId.value = isExternalMode.value ? (props.externalActiveTrackId ?? draftTracks.value[0]?.id ?? null) : freePlay.selectedTrackId
   mutedTrackIds.value = []
   hiddenTrackIds.value = []
   playheadUs.value = 0
@@ -520,9 +530,9 @@ function setSelectedVelocity(value: number | string) {
 }
 
 function quantizeUnitUs(value = quantizeSubdivision.value) {
-  if (value === '1/1') return quarterNoteUs(freePlay.bpm) * 4
-  if (value === '1/2') return quarterNoteUs(freePlay.bpm) * 2
-  return subdivisionUs(freePlay.bpm, value)
+  if (value === '1/1') return quarterNoteUs(effectiveBpm.value) * 4
+  if (value === '1/2') return quarterNoteUs(effectiveBpm.value) * 2
+  return subdivisionUs(effectiveBpm.value, value)
 }
 
 function quantizeTimeUs(timeUs: number, unitUs = quantizeUnitUs()) {
@@ -738,6 +748,12 @@ function save() {
   stopNoteAudition()
   stopEditorPlayback()
   closeTrackDialogs()
+  if (isExternalMode.value) {
+    emit('saveExternal', cloneTracks(draftTracks.value))
+    dirty.value = false
+    emit('close')
+    return
+  }
   freePlay.commitTrackEditorDraft(draftTracks.value, activeTrackId.value)
   dirty.value = false
   emit('close')
@@ -848,8 +864,9 @@ onBeforeUnmount(() => {
           <span class="editor-brand-icon" :title="t('freePlay.trackEditorTitle')" :aria-label="t('freePlay.trackEditorTitle')">🎹</span>
 
           <div class="primary-actions">
-            <BaseButton variant="primary" :title="t('common.save')" :aria-label="t('common.save')" @click="save">
+            <BaseButton variant="primary" :title="props.saveLabel || t('common.save')" :aria-label="props.saveLabel || t('common.save')" @click="save">
               <i class="fas fa-save"></i>
+              <span v-if="props.saveLabel" style="margin-left: 6px;">{{ props.saveLabel }}</span>
             </BaseButton>
             <BaseButton variant="secondary" :title="t('common.cancel')" :aria-label="t('common.cancel')" @click="requestClose">
               <i class="fas fa-ban"></i>
@@ -986,8 +1003,8 @@ onBeforeUnmount(() => {
             <FreePlayTrackEditorGrid
               ref="gridRef"
               :tracks="draftTracks"
-              :bpm="freePlay.bpm"
-              :time-signature="freePlay.timeSignature"
+              :bpm="effectiveBpm"
+              :time-signature="effectiveTimeSignature"
               :mode="mode"
               :snap-enabled="snapEnabled"
               :snap-subdivision="snapSubdivision"

@@ -24,7 +24,7 @@ import { computeUncroppedFallingNoteRect, shouldUseWebGLNoteStyle } from '../../
 import { getSharedWebGLNoteRenderer, type WebGLNoteInstance } from '../../modules/render/webglNoteRenderer'
 import { getCachedThemeImage, unsubscribeThemeImage } from '../../modules/theme/themeImageCache'
 import { applyNoteLabelEffect, fingerBadgeColor, formatKeySignature, getNoteLabel, isBlackNote, notePitchClass } from '../../modules/render/pianoLabels'
-import { FLAT_GRAY, getBackgroundTrackIds, MISSED_NOTE_COLOR, sortNotesByRenderLayer, TRACK_INVISIBLE_COLOR, type TrackRole } from '../../modules/game/trackProperties'
+import { CUSTOM_NOTE_ROLE_COLORS, FLAT_GRAY, getBackgroundTrackIds, MISSED_NOTE_COLOR, sortNotesByRenderLayer, TRACK_INVISIBLE_COLOR, type TrackRole } from '../../modules/game/trackProperties'
 import { HAND_COLORS, HAND_HIT_COLORS } from '../../modules/game/handAssignment'
 import { drawRollHitLine, ROLL_HIT_LINE_HEIGHT as HIT_LINE_HEIGHT } from '../../modules/render/hitLineRenderer'
 import { drawImpactParticlesStatelessWithSprites } from '../../modules/render/impactParticlesRenderer'
@@ -120,6 +120,20 @@ function color(note: SessionNote) {
   const track = trackRenderMeta.get(note.trackId)
   if (!track) return FLAT_GRAY
   if (note.state === 'missed') return MISSED_NOTE_COLOR
+  if (track.role === 'custom') {
+    if (note.hand === 'unknown') {
+      return note.state === 'hit' ? '#ffffff' : CUSTOM_NOTE_ROLE_COLORS.background
+    }
+    let targetTrack: { color: string; hitColor: string } | undefined
+    for (const meta of trackRenderMeta.values()) {
+      if (meta.role === note.hand) {
+        targetTrack = meta
+        break
+      }
+    }
+    if (note.state === 'hit') return targetTrack?.hitColor || HAND_HIT_COLORS[note.hand]
+    return targetTrack?.color || CUSTOM_NOTE_ROLE_COLORS[note.hand]
+  }
   if (note.hand === 'left' || note.hand === 'right') {
     const oppositeRole =
       (track.role === 'left' && note.hand === 'right')

@@ -83,6 +83,33 @@ function evaluateImportDifficulty(buffer: ArrayBuffer, fileName: string) {
   }
 }
 
+export async function createHybridTranscribedCandidate(
+  title: string,
+  midiBuffer: ArrayBuffer,
+  musicXmlText: string,
+  originalFileName: string,
+): Promise<ImportedSongCandidate> {
+  const playbackHash = await computeMidiHash(midiBuffer)
+  const normalizedXml = normalizeMusicXmlText(musicXmlText)
+  const xmlBytes = new TextEncoder().encode(normalizedXml)
+  const notationHash = await computeMidiHash(arrayBufferFromView(xmlBytes))
+  const { midi, notes, duration } = summarizeMidi(midiBuffer)
+  const difficulty = evaluateImportDifficulty(midiBuffer, originalFileName)
+  return {
+    kind: 'midi',
+    title: title.trim() || stripSupportedExtension(originalFileName) || 'Transcription',
+    originalFileName,
+    midiData: bufferToBase64(midiBuffer),
+    musicXmlData: normalizedXml,
+    playbackHash,
+    notationHash,
+    duration,
+    trackCount: new Set(notes.map(n => n.trackId)).size || midi.tracks.length,
+    noteCount: notes.length,
+    difficulty,
+  }
+}
+
 export async function createImportedSongCandidate(file: File, folderPath?: string): Promise<ImportedSongCandidate> {
   const kind = getSupportedSongFileKind(file.name)
   if (!kind) throw new Error('Unsupported song file')

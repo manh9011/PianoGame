@@ -49,6 +49,8 @@ export class TranskunModel {
         return this.run(features, nFrame, nMels, nWindows)
       }
       throw err
+    } finally {
+      input.dispose()
     }
   }
 }
@@ -70,10 +72,14 @@ export class TranskunHeadsModel {
       return { velLogits: new Float32Array(0), ofRaw: new Float32Array(0) }
     }
     const input = new ort.Tensor('float32', attr, [n, 768])
-    const results = await this.session.run({ attr: input })
-    return {
-      velLogits: results['velLogits'].data as Float32Array,
-      ofRaw: results['ofRaw'].data as Float32Array
+    try {
+      const results = await this.session.run({ attr: input })
+      return {
+        velLogits: results['velLogits'].data as Float32Array,
+        ofRaw: results['ofRaw'].data as Float32Array
+      }
+    } finally {
+      input.dispose()
     }
   }
 }

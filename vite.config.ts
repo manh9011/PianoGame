@@ -124,6 +124,20 @@ export default defineConfig(({ mode }) => {
                       },
                     },
                   },
+                  {
+                    urlPattern: /\/models\/transkun\/.+\.(onnx|f32|i32|json)(\?.*)?$/i,
+                    handler: 'CacheFirst',
+                    options: {
+                      cacheName: 'transkun-model-assets',
+                      expiration: {
+                        maxEntries: 12,
+                        maxAgeSeconds: 60 * 60 * 24 * 365,
+                      },
+                      cacheableResponse: {
+                        statuses: [0, 200],
+                      },
+                    },
+                  },
                 ],
               },
             }),

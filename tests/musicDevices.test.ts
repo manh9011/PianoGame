@@ -11,6 +11,8 @@ import {
   createDefaultMidiOutputDeviceConfig,
   formatMidiNoteLabel,
   isHiddenMidiOutputDevice,
+  MICROPHONE_DEFAULT_RANGE,
+  MICROPHONE_DEVICE_ID,
   migrateMusicDeviceSettings,
   scaleVelocity,
   summarizeOutputConfig,
@@ -56,6 +58,12 @@ test('migrateMusicDeviceSettings handles fresh defaults and legacy settings accu
   const fresh = migrateMusicDeviceSettings(undefined)
   assert.equal(fresh.virtualPianoInput.enabled, true)
   assert.deepEqual(fresh.virtualPianoInput.noteRange, VIRTUAL_PIANO_DEFAULT_RANGE)
+  assert.equal(fresh.microphoneInput.enabled, false)
+  assert.deepEqual(fresh.microphoneInput.noteRange, MICROPHONE_DEFAULT_RANGE)
+  assert.equal(fresh.microphoneInput.sensitivity, 55)
+  assert.equal(fresh.microphoneInput.a4TuningCents, 0)
+  assert.equal(fresh.microphoneInput.monitorAudio, false)
+  assert.equal(MICROPHONE_DEVICE_ID, '__microphone__')
   assert.equal(fresh.builtInSynthOutput.enabled, true)
   assert.equal(fresh.builtInSynthOutput.myNotes, true)
   assert.equal(fresh.builtInSynthOutput.backgroundInstruments, true)
@@ -313,6 +321,18 @@ test('playerStore routes noteInput concurrently and skips loopback on same-named
   player.noteInput(62, true, { source: 'midi', velocity: 90, inputDeviceName: 'Digital Piano' })
   assert.equal(inputSynthOns.length, 2)
   assert.equal(sentMidi.length, afterComputerCount)
+
+  // Microphone input skips built-in synth & MIDI output when monitorAudio is false (acoustic piano)
+  settings.updateMicrophoneInput({ enabled: true, monitorAudio: false })
+  player.noteInput(64, true, { source: 'microphone', velocity: 85 })
+  assert.equal(inputSynthOns.length, 2)
+  assert.equal(sentMidi.length, afterComputerCount)
+
+  // When monitorAudio is explicitly enabled, microphone input routes through synth & outputs
+  settings.updateMicrophoneInput({ monitorAudio: true })
+  player.noteInput(65, true, { source: 'microphone', velocity: 85 })
+  assert.equal(inputSynthOns.length, 3)
+  assert.equal(sentMidi.some(m => m[0] === 0x90 && m[1] === 65 && m[2] === 85), true)
 })
 
 function stubAchievementFetch() {

@@ -6,22 +6,31 @@ import { useAppStore } from '../stores/appStore'
 import { useLibraryStore } from '../stores/libraryStore'
 import { useProfileStore } from '../stores/profileStore'
 import { useSettingsStore } from '../stores/settingsStore'
+import { useThemeStore } from '../stores/themeStore'
 import { listInputs, listOutputs, requestMidiAccess } from '../modules/midi/webMidi'
 import LanguageDropup from '../components/home/LanguageDropup.vue'
 import ProfileManager from '../components/home/ProfileManager.vue'
 import BaseButton from '../components/ui/BaseButton.vue'
 import AboutDialog from '../components/home/AboutDialog.vue'
 import { formatRelativeTime } from '../i18n/formatters'
+import { isTauri } from '@tauri-apps/api/core'
+import { openUrl } from '@tauri-apps/plugin-opener'
+import { isElectron, openExternalUrl } from '../modules/desktopBridge'
 import { name as appName, version as appVersion, copyright as appCopyright } from '../../package.json'
+
+const VPIANO_3D_URL = 'https://vpiano-3d.manh9011.io.vn'
+const CHORD_VISUALIZER_URL = 'https://chordvisualizer.vercel.app/'
 const router = useRouter()
 const { t } = useI18n()
 const app = useAppStore()
 const library = useLibraryStore()
 const profile = useProfileStore()
 const settings = useSettingsStore()
+const themeStore = useThemeStore()
 
-const openMenu = ref<'tools' | 'profile' | null>(null)
+const openMenu = ref<'tools' | 'theme' | 'profile' | null>(null)
 const toolsMenu = ref<HTMLElement | null>(null)
+const themeMenu = ref<HTMLElement | null>(null)
 const profileMenu = ref<HTMLElement | null>(null)
 const showProfileManager = computed(() => openMenu.value === 'profile')
 const showAboutDialog = ref(false)
@@ -30,20 +39,55 @@ const midiOutputNames = ref<Record<string, string>>({})
 
 function closeOnOutsideClick(event: MouseEvent) {
   const target = event.target
-  if (!(target instanceof Node) || (!toolsMenu.value?.contains(target) && !profileMenu.value?.contains(target))) openMenu.value = null
+  if (
+    !(target instanceof Node) ||
+    (!toolsMenu.value?.contains(target) &&
+      !themeMenu.value?.contains(target) &&
+      !profileMenu.value?.contains(target))
+  ) {
+    openMenu.value = null
+  }
 }
 
 function closeOnEscape(event: KeyboardEvent) {
   if (event.key !== 'Escape' || !openMenu.value) return
   const menu = openMenu.value
   openMenu.value = null
-  const anchor = menu === 'tools' ? toolsMenu : profileMenu
+  const anchor = menu === 'tools' ? toolsMenu : menu === 'theme' ? themeMenu : profileMenu
   anchor.value?.querySelector('button')?.focus()
+}
+
+function selectTheme(themeId: string) {
+  themeStore.selectGlobalTheme(themeId)
+  openMenu.value = null
+}
+
+let toolsMediaQuery: MediaQueryList | null = null
+
+function handleToolsMediaChange(event: MediaQueryListEvent) {
+  if (!event.matches && openMenu.value === 'tools') {
+    openMenu.value = null
+  }
+}
+
+async function openExternalLink(url: string) {
+  openMenu.value = null
+  if (isTauri()) {
+    await openUrl(url)
+  } else if (isElectron()) {
+    openExternalUrl(url)
+  } else {
+    window.open(url, '_blank', 'noopener,noreferrer')
+  }
 }
 
 onMounted(async () => {
   document.addEventListener('click', closeOnOutsideClick)
   document.addEventListener('keydown', closeOnEscape)
+  if (typeof window !== 'undefined' && typeof window.matchMedia === 'function') {
+    toolsMediaQuery = window.matchMedia('(max-width: 1320px)')
+    toolsMediaQuery.addEventListener('change', handleToolsMediaChange)
+  }
   if (!settings.enabledMidiInputIds.length && !settings.enabledMidiOutputIds.length) return
   const access = await requestMidiAccess()
   if (!access) return
@@ -54,11 +98,14 @@ onMounted(async () => {
 onBeforeUnmount(() => {
   document.removeEventListener('click', closeOnOutsideClick)
   document.removeEventListener('keydown', closeOnEscape)
+  toolsMediaQuery?.removeEventListener('change', handleToolsMediaChange)
+  toolsMediaQuery = null
 })
 
 const activeInputSummary = computed(() => {
   const parts: string[] = []
   if (settings.virtualPianoInput.enabled) parts.push(t('settings.virtualPiano'))
+  if (settings.microphoneInput.enabled) parts.push(t('settings.microphoneInput'))
   for (const id of settings.enabledMidiInputIds) {
     parts.push(midiInputNames.value[id] || id)
   }
@@ -114,6 +161,30 @@ function toggleProfileManager() {
             <i class="fa-solid fa-book-open" aria-hidden="true" />
             <span>{{ t('home.books') }}</span>
           </BaseButton>
+          <BaseButton variant="text" class="nav-link tool-inline-link" @click="router.push('/transcription')">
+            <i class="fa-solid fa-wave-square" aria-hidden="true" />
+            <span>{{ t('home.transcription') }}</span>
+          </BaseButton>
+          <BaseButton
+            variant="text"
+            class="nav-link tool-inline-link"
+            :title="`${t('home.chordVisualizer')} — chordvisualizer.vercel.app`"
+            @click="openExternalLink(CHORD_VISUALIZER_URL)"
+          >
+            <i class="fa-solid fa-music" aria-hidden="true" />
+            <span>{{ t('home.chordVisualizer') }}</span>
+            <i class="fa-solid fa-arrow-up-right-from-square external-indicator" aria-hidden="true" />
+          </BaseButton>
+          <BaseButton
+            variant="text"
+            class="nav-link tool-inline-link"
+            title="vPiano 3D — vpiano-3d.manh9011.io.vn"
+            @click="openExternalLink(VPIANO_3D_URL)"
+          >
+            <i class="fa-solid fa-cube" aria-hidden="true" />
+            <span>vPiano 3D</span>
+            <i class="fa-solid fa-arrow-up-right-from-square external-indicator" aria-hidden="true" />
+          </BaseButton>
           <div ref="toolsMenu" class="menu-anchor tools-anchor">
             <BaseButton variant="text" class="nav-link tools-trigger" :class="{ 'is-open': openMenu === 'tools' }" :aria-expanded="openMenu === 'tools'" @click="openMenu = openMenu === 'tools' ? null : 'tools'">
               <i class="fa-solid fa-wrench" aria-hidden="true" />
@@ -125,20 +196,65 @@ function toggleProfileManager() {
                 <i class="fa-solid fa-wave-square tool-icon" aria-hidden="true" />
                 <span>{{ t('home.transcription') }}</span>
               </button>
-              <button class="tool-link" type="button" @click="router.push('/chord-visualizer'); openMenu = null">
+              <button
+                class="tool-link"
+                type="button"
+                :title="`${t('home.chordVisualizer')} — chordvisualizer.vercel.app`"
+                @click="openExternalLink(CHORD_VISUALIZER_URL)"
+              >
                 <i class="fa-solid fa-music tool-icon" aria-hidden="true" />
                 <span>{{ t('home.chordVisualizer') }}</span>
+                <i class="fa-solid fa-arrow-up-right-from-square external-indicator tool-external-indicator" aria-hidden="true" />
+              </button>
+              <button class="tool-link" type="button" title="vPiano 3D — vpiano-3d.manh9011.io.vn" @click="openExternalLink(VPIANO_3D_URL)">
+                <i class="fa-solid fa-cube tool-icon" aria-hidden="true" />
+                <span>vPiano 3D</span>
+                <i class="fa-solid fa-arrow-up-right-from-square external-indicator tool-external-indicator" aria-hidden="true" />
               </button>
             </div>
           </div>
         </nav>
       </div>
       <div class="header-right">
-        <BaseButton variant="text" class="header-icon" :aria-label="t('home.about')" :title="t('home.about')" @click="showAboutDialog = true">
-          <i class="fa-solid fa-circle-info" aria-hidden="true" />
-        </BaseButton>
-        <BaseButton variant="text" class="header-icon" :aria-label="t('common.settings')" :title="t('common.settings')" @click="router.push('/settings')">
+        <div ref="themeMenu" class="menu-anchor theme-anchor">
+          <BaseButton
+            variant="text"
+            class="header-action"
+            :class="{ 'is-open': openMenu === 'theme' }"
+            :aria-label="t('settings.colorTheme')"
+            :title="`${t('settings.colorTheme')}: ${themeStore.globalTheme.name}`"
+            :aria-expanded="openMenu === 'theme'"
+            @click="openMenu = openMenu === 'theme' ? null : 'theme'"
+          >
+            <i class="fa-solid fa-palette" aria-hidden="true" />
+            <span class="header-action-label">{{ t('settings.colorTheme') }}</span>
+            <i class="fa-solid fa-chevron-down menu-chevron theme-chevron" aria-hidden="true" />
+          </BaseButton>
+          <div v-if="openMenu === 'theme'" class="theme-dropdown" role="menu">
+            <button
+              v-for="item in themeStore.allThemes"
+              :key="item.id"
+              class="tool-link theme-option"
+              :class="{ 'is-selected': themeStore.globalTheme.id === item.id }"
+              type="button"
+              role="menuitemradio"
+              :aria-checked="themeStore.globalTheme.id === item.id"
+              @click="selectTheme(item.id)"
+            >
+              <span class="theme-swatch-dot" :style="{ background: item.previewAccent }" aria-hidden="true" />
+              <span class="theme-option-name">{{ item.name }}</span>
+              <i v-if="themeStore.globalTheme.id === item.id" class="fa-solid fa-check theme-option-check" aria-hidden="true" />
+            </button>
+            <div class="theme-dropdown-divider" aria-hidden="true" />
+            <button class="tool-link" type="button" role="menuitem" @click="router.push('/settings/color-theme'); openMenu = null">
+              <i class="fa-solid fa-sliders tool-icon" aria-hidden="true" />
+              <span>{{ t('themeStudio.studioTitle') }}</span>
+            </button>
+          </div>
+        </div>
+        <BaseButton variant="text" class="header-action" :aria-label="t('common.settings')" :title="t('common.settings')" @click="router.push('/settings')">
           <i class="fa-solid fa-gear" aria-hidden="true" />
+          <span class="header-action-label">{{ t('common.settings') }}</span>
         </BaseButton>
         <BaseButton v-if="app.isTauriApp" variant="text" class="header-icon" :aria-label="t('home.exit')" :title="t('home.exit')" @click="app.exitApp">
           <i class="fa-solid fa-power-off" aria-hidden="true" />
@@ -215,7 +331,16 @@ function toggleProfileManager() {
       </div>
       <div class="footer-right">
         <span class="version">{{ appVersion }}</span>
-        <span class="copyright">{{ appCopyright }}</span>
+        <button
+          type="button"
+          class="copyright copyright-link"
+          :title="t('home.about')"
+          :aria-label="`${appCopyright} — ${t('home.about')}`"
+          @click="showAboutDialog = true"
+        >
+          <i class="fa-solid fa-circle-info copyright-icon" aria-hidden="true" />
+          <span class="copyright-text">{{ appCopyright }}</span>
+        </button>
       </div>
     </footer>
   </div>
@@ -276,19 +401,30 @@ function toggleProfileManager() {
   .primary-nav {
     gap: .3rem;
   }
-  :deep(.nav-link),:deep(.header-icon),:deep(.username-button) {
+  :deep(.nav-link),:deep(.header-action),:deep(.header-icon),:deep(.username-button) {
     min-height: 2.5rem;
     padding-inline: .7rem;
     color: var(--color-text-secondary);
     font-size: .88rem;
   }
-  :deep(.nav-link) {
-    gap: .48rem;
+  :deep(.nav-link),:deep(.header-action) {
+    gap: .45rem;
+    white-space: nowrap;
   }
-  :deep(.nav-link>.fa-solid),:deep(.nav-link>.fa-regular) {
+  .tools-anchor {
+    display: none;
+  }
+  .external-indicator {
+    font-size: .62rem;
+    opacity: .65;
+  }
+  .tool-external-indicator {
+    margin-inline-start: auto;
+  }
+  :deep(.nav-link>.fa-solid),:deep(.nav-link>.fa-regular),:deep(.header-action>.fa-solid),:deep(.header-action>.fa-regular) {
     font-size: .95rem;
   }
-  :deep(.nav-link:hover),:deep(.header-icon:hover),:deep(.username-button:hover),:deep(.nav-link.is-open) {
+  :deep(.nav-link:hover),:deep(.header-action:hover),:deep(.header-icon:hover),:deep(.username-button:hover),:deep(.nav-link.is-open),:deep(.header-action.is-open) {
     background: var(--color-bg-subtle);
     color: var(--color-text-primary);
   }
@@ -300,7 +436,7 @@ function toggleProfileManager() {
   .menu-anchor {
     position: relative;
   }
-  .tools-dropdown,.profile-dropdown {
+  .tools-dropdown,.theme-dropdown,.profile-dropdown {
     position: absolute;
     top: calc(100% + .5rem);
     z-index: 20;
@@ -315,6 +451,42 @@ function toggleProfileManager() {
     min-width: 14rem;
     max-width: calc(100vw - 2rem);
     padding: .35rem;
+  }
+  .theme-dropdown {
+    inset-inline-end: 0;
+    width: max-content;
+    min-width: 14.5rem;
+    max-width: calc(100vw - 2rem);
+    max-height: min(24rem, 65vh);
+    overflow-y: auto;
+    padding: .35rem;
+  }
+  .theme-option.is-selected {
+    background: var(--color-bg-subtle);
+    font-weight: 600;
+  }
+  .theme-swatch-dot {
+    width: .72rem;
+    height: .72rem;
+    flex: 0 0 auto;
+    border-radius: 50%;
+    border: 1px solid var(--color-border-strong);
+  }
+  .theme-option-name {
+    flex: 1;
+    min-width: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+  .theme-option-check {
+    color: var(--color-accent-green);
+    font-size: .78rem;
+  }
+  .theme-dropdown-divider {
+    height: 1px;
+    margin: .3rem .35rem;
+    background: var(--color-border-subtle);
   }
   .tool-link {
     display: flex;
@@ -403,8 +575,8 @@ function toggleProfileManager() {
     overflow: hidden;
     border: 1px solid var(--color-border-default);
     border-radius: .8rem;
-    background-color: #09110f;
-    background-image: linear-gradient(90deg,#07100e 0%,rgba(7,16,14,.97) 24%,rgba(7,16,14,.7) 46%,rgba(7,16,14,.1) 100%),url('/themes/home-piano.jpg');
+    background-color: #0a0a0c;
+    background-image: linear-gradient(90deg,#09090b 0%,rgba(9,9,11,.97) 24%,rgba(9,9,11,.7) 46%,rgba(9,9,11,.1) 100%),url('/themes/home-piano.jpg');
     background-position: center,center 57%;
     background-size: cover;
     background-repeat: no-repeat;
@@ -438,20 +610,20 @@ function toggleProfileManager() {
   }
   :deep(.hero-primary) {
     border: 1px solid transparent;
-    background: #89edb4;
-    color: #10281d;
+    background: var(--color-hero-primary-bg, var(--color-btn-primary-bg));
+    color: var(--color-hero-primary-text, var(--color-btn-primary-text));
   }
   :deep(.hero-primary:hover:not(:disabled)) {
-    background: #a6f4c8;
-    color: #10281d;
+    background: var(--color-hero-primary-hover, var(--color-btn-primary-hover));
+    color: var(--color-hero-primary-text, var(--color-btn-primary-text));
   }
   :deep(.hero-secondary) {
-    border: 1px solid rgba(239,248,243,.48);
-    background: rgba(11,19,17,.72);
+    border: 1px solid rgba(255,255,255,.45);
+    background: rgba(12,12,14,.72);
     color: #f4f8f6;
   }
   :deep(.hero-secondary:hover:not(:disabled)) {
-    background: rgba(40,58,49,.9);
+    background: rgba(42,42,46,.9);
     color: #fff;
   }
   .recent-section {
@@ -505,10 +677,10 @@ function toggleProfileManager() {
     height: 2rem;
     flex: 0 0 auto;
     place-items: center;
-    border: 1px solid rgba(74,222,128,.2);
+    border: 1px solid color-mix(in srgb, var(--color-accent-green) 24%, transparent);
     border-radius: .45rem;
-    background: rgba(74,222,128,.09);
-    color: var(--color-accent-green,#4ade80);
+    background: color-mix(in srgb, var(--color-accent-green) 11%, transparent);
+    color: var(--color-accent-green);
     font-size: .78rem;
   }
   .song-name {
@@ -622,6 +794,33 @@ function toggleProfileManager() {
     text-overflow: ellipsis;
     white-space: nowrap;
   }
+  .copyright-link {
+    display: inline-flex;
+    align-items: center;
+    gap: .3rem;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    color: inherit;
+    font: inherit;
+    font-size: .68rem;
+    cursor: pointer;
+    text-decoration: none;
+  }
+  .copyright-link:hover,.copyright-link:focus-visible {
+    color: var(--color-text-primary);
+    text-decoration: underline;
+  }
+  .copyright-icon {
+    font-size: .68rem;
+    opacity: .78;
+    flex: 0 0 auto;
+  }
+  .copyright-text {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
   :deep(.language-dropup) {
     z-index: 30;
   }
@@ -633,14 +832,32 @@ function toggleProfileManager() {
     background: var(--color-bg-subtle);
   }
   :root[data-theme='light'] .hero-banner {
-    background-image: linear-gradient(90deg,rgba(7,16,14,.97) 0%,rgba(7,16,14,.93) 30%,rgba(7,16,14,.62) 55%,rgba(7,16,14,.08) 100%),url('/themes/home-piano.jpg');
+    background-image: linear-gradient(90deg,rgba(9,9,11,.97) 0%,rgba(9,9,11,.93) 30%,rgba(9,9,11,.62) 55%,rgba(9,9,11,.08) 100%),url('/themes/home-piano.jpg');
   }
   :root[dir='rtl'] .hero-banner {
-    background-image: linear-gradient(270deg,#07100e 0%,rgba(7,16,14,.97) 24%,rgba(7,16,14,.7) 46%,rgba(7,16,14,.1) 100%),url('/themes/home-piano.jpg');
+    background-image: linear-gradient(270deg,#09090b 0%,rgba(9,9,11,.97) 24%,rgba(9,9,11,.7) 46%,rgba(9,9,11,.1) 100%),url('/themes/home-piano.jpg');
   }
   :root[dir='rtl'][data-theme='light'] .hero-banner {
-    background-image: linear-gradient(270deg,rgba(7,16,14,.97) 0%,rgba(7,16,14,.93) 30%,rgba(7,16,14,.62) 55%,rgba(7,16,14,.08) 100%),url('/themes/home-piano.jpg');
+    background-image: linear-gradient(270deg,rgba(9,9,11,.97) 0%,rgba(9,9,11,.93) 30%,rgba(9,9,11,.62) 55%,rgba(9,9,11,.08) 100%),url('/themes/home-piano.jpg');
   }
+@media (max-width: 1320px) {
+  :deep(.tool-inline-link) {
+    display: none;
+  }
+  .tools-anchor {
+    display: block;
+  }
+}
+@media (max-width: 960px) {
+  .header-action-label,.theme-chevron {
+    display: none;
+  }
+  :deep(.header-action) {
+    min-width: 2.5rem;
+    padding-inline: .5rem;
+    font-size: 1rem;
+  }
+}
 @media (max-width: 760px) {
   .home-header { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: .25rem .5rem; padding: .5rem .75rem; }
   .header-left { display: contents; }
@@ -709,7 +926,7 @@ function toggleProfileManager() {
     padding-inline: .42rem;
     font-size: .76rem;
   }
-  :deep(.header-icon) {
+  :deep(.header-action),:deep(.header-icon) {
     min-width: 2.15rem;
     min-height: 2.2rem;
     padding-inline: .38rem;

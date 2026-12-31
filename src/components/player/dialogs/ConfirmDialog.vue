@@ -138,7 +138,7 @@ watch(
 
 .confirm-dialog__button.primary {
   background: var(--color-accent-blue);
-  color: #fff;
+  color: var(--color-accent-blue-text, #ffffff);
 }
 
 .confirm-dialog__button.danger {

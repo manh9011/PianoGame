@@ -3,8 +3,14 @@ import { DEFAULT_INSTRUMENT_PROGRAM } from '../audio/gmInstrumentCatalog'
 
 export type TrackMode = 'playedAutomatically' | 'youPlay' | 'playedButHidden' | 'notPlayed'
 export type HandAssignment = 'left' | 'right'
-export type TrackRole = 'left' | 'right' | 'background'
+export type NoteCustomRole = 'left' | 'right' | 'background'
+export type TrackRole = 'left' | 'right' | 'background' | 'custom'
 export const DEFAULT_TRACK_VOLUME = 100
+export const CUSTOM_NOTE_ROLE_COLORS: Record<NoteCustomRole, string> = {
+  left: '#729fcf',
+  right: '#4e9a06',
+  background: '#888a85',
+}
 
 export interface TrackProperties {
   trackId: number
@@ -16,6 +22,7 @@ export interface TrackProperties {
   blackColor: string
   handAssignment?: HandAssignment
   role?: TrackRole
+  customNoteHands?: Record<string, NoteCustomRole>
   instrumentProgram: number
   defaultInstrumentProgram?: number
   defaultRole?: TrackRole
@@ -81,8 +88,27 @@ export function resolveTrackModeForSession(track: TrackProperties, playMode: Pla
   return roleToTrackMode(track.role, playMode)
 }
 
+export function hashCustomNoteHands(map?: Record<string, NoteCustomRole> | null): string {
+  if (!map) return 'default'
+  const entries = Object.entries(map)
+    .filter((entry): entry is [string, NoteCustomRole] =>
+      entry[1] === 'left' || entry[1] === 'right' || entry[1] === 'background',
+    )
+    .sort((a, b) => a[0].localeCompare(b[0]))
+  if (!entries.length) return 'default'
+  let hash = 0x811c9dc5
+  for (const [noteId, role] of entries) {
+    const token = `${noteId}:${role};`
+    for (let i = 0; i < token.length; i += 1) {
+      hash ^= token.charCodeAt(i)
+      hash = Math.imul(hash, 0x01000193)
+    }
+  }
+  return (hash >>> 0).toString(16).padStart(8, '0')
+}
+
 export function isTrackRoleComplete(track: TrackProperties): boolean {
-  return track.role === 'left' || track.role === 'right' || track.role === 'background'
+  return track.role === 'left' || track.role === 'right' || track.role === 'background' || track.role === 'custom'
 }
 
 export function isTrackExcludedFromFingering(track: Pick<TrackProperties, 'role'> | null | undefined): boolean {
@@ -141,11 +167,11 @@ export function pickHighestPriorityCandidate<T>(
   return best
 }
 
-export function isRoleIncludedInSheet(role: TrackRole | undefined): role is HandAssignment {
-  return role === 'left' || role === 'right'
+export function isRoleIncludedInSheet(role: TrackRole | undefined): role is HandAssignment | 'custom' {
+  return role === 'left' || role === 'right' || role === 'custom'
 }
 
-type SheetTrackSelectionSource = Array<Pick<TrackProperties, 'trackId' | 'role' | 'color'>>
+type SheetTrackSelectionSource = Array<Pick<TrackProperties, 'trackId' | 'role' | 'color' | 'customNoteHands'>>
 
 export function getSheetTrackIds(tracks: SheetTrackSelectionSource): number[] {
   return tracks
@@ -157,7 +183,9 @@ export function getSheetTrackIds(tracks: SheetTrackSelectionSource): number[] {
 export function getSheetTrackSelectionKey(tracks: SheetTrackSelectionSource): string {
   return tracks
     .filter(track => isRoleIncludedInSheet(track.role) && track.color !== TRACK_INVISIBLE_COLOR)
-    .map(track => `${track.trackId}:${track.role}`)
+    .map(track => track.role === 'custom'
+      ? `${track.trackId}:custom:${hashCustomNoteHands(track.customNoteHands)}`
+      : `${track.trackId}:${track.role}`)
     .sort((a, b) => a.localeCompare(b))
     .join('|')
 }

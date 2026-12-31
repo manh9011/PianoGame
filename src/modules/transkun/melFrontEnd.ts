@@ -17,6 +17,9 @@ export class TranskunMelFrontEnd {
   private readonly rfftBins: number
   private readonly eps: number
   private readonly logEps: number
+  private paddedScratch: Float64Array = new Float64Array(0)
+  private readonly bufScratch: Float64Array
+  private readonly powerScratch: Float64Array
 
   constructor(buffers: TranskunBuffers) {
     this.buffers = buffers
@@ -29,6 +32,8 @@ export class TranskunMelFrontEnd {
     this.eps = p.eps
     this.logEps = Math.log(this.eps)
     this.fft = new Radix2Fft(this.win)
+    this.bufScratch = new Float64Array(this.win)
+    this.powerScratch = new Float64Array(this.rfftBins)
   }
 
   /** Compute featuresBatch [nFrame, nMels, nWindows] (row-major flat) for one segment of mono audio. */
@@ -40,7 +45,14 @@ export class TranskunMelFrontEnd {
     const nFrame = Math.ceil(n / hop) + 1
     const lPad = win >> 1
     const rPad = (nFrame - 1) * hop + (win >> 1) - n
-    const padded = new Float64Array(lPad + n + rPad)
+    const paddedLen = lPad + n + rPad
+    if (this.paddedScratch.length !== paddedLen) {
+      this.paddedScratch = new Float64Array(paddedLen)
+    } else {
+      this.paddedScratch.fill(0, 0, lPad)
+      if (rPad > 0) this.paddedScratch.fill(0, lPad + n, paddedLen)
+    }
+    const padded = this.paddedScratch
     for (let i = 0; i < n; i++) padded[lPad + i] = audio[i]
 
     // (2) gain normalization over ALL framed samples (with overlap), unbiased std.
@@ -69,8 +81,8 @@ export class TranskunMelFrontEnd {
     const freq2mels = this.buffers.freq2mels
     const melFirst = this.buffers.melFirst
     const melLast = this.buffers.melLast
-    const buf = new Float64Array(win)
-    const power = new Float64Array(rfftBins)
+    const buf = this.bufScratch
+    const power = this.powerScratch
 
     for (let f = 0; f < nFrame; f++) {
       const b = f * hop

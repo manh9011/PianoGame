@@ -1,6 +1,7 @@
 import { stripIllegalXmlChars } from '../sheet/xmlSanitize'
 
 const PIANOGAME_NAME = 'PianoGame'
+const PIANOGAME_ARRANGER = 'manh9011'
 const PIANOGAME_COPYRIGHT = 'pianogame.vercel.app'
 
 function escapeXmlText(text: string) {
@@ -22,7 +23,7 @@ export function applyMusicXmlExportMetadata(musicXml: string, title: string) {
   const exportMetadata = [
     `<work><work-title>${exportedTitle}</work-title></work>`,
     `<movement-title>${exportedTitle}</movement-title>`,
-    `<identification><creator type="software">${PIANOGAME_NAME}</creator><rights>${PIANOGAME_COPYRIGHT}</rights><encoding><software>${PIANOGAME_NAME}</software></encoding></identification>`,
+    `<identification><creator type="arranger">${PIANOGAME_ARRANGER}</creator><creator type="software">${PIANOGAME_NAME}</creator><rights>${PIANOGAME_COPYRIGHT}</rights><encoding><software>${PIANOGAME_NAME}</software></encoding></identification>`,
   ].join('')
 
   return stripExportMetadata(musicXml).replace(/<score-(partwise|timewise)\b[^>]*>/i, match => `${match}${exportMetadata}`)

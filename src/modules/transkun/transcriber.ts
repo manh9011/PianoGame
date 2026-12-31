@@ -1,8 +1,8 @@
 import type { TranskunBuffers } from './buffers'
-import { TranskunMelFrontEnd } from './melFrontEnd'
 import { TranskunModel, TranskunHeadsModel } from './onnxModel'
-import { semiCrfDecode, type Interval } from './viterbi'
-import { ATTR_DIM, CTX_DIM, SUSTAIN_SYMBOL, VELOCITY_CLASSES } from './params'
+import { TranskunCpuPool } from './transkunCpuClient'
+import { type Interval } from './viterbi'
+import { SUSTAIN_SYMBOL, VELOCITY_CLASSES } from './params'
 import type { MidiNote, PedalChange } from './midiWriter'
 
 interface TkNote {
@@ -67,7 +67,6 @@ function ofValue(logit: number): number {
  * ported exactly, so a boundary-spanning note is recovered once.
  */
 export class TranskunTranscriber {
-  private readonly mel: TranskunMelFrontEnd
   private readonly fs: number
   private readonly hop: number
   private readonly padSamples: number
@@ -86,7 +85,6 @@ export class TranskunTranscriber {
     private readonly model: TranskunModel,
     private readonly heads: TranskunHeadsModel
   ) {
-    this.mel = new TranskunMelFrontEnd(buffers)
     const p = buffers.params
     this.fs = p.fs
     this.hop = p.hopSize
@@ -114,6 +112,13 @@ export class TranskunTranscriber {
     }
   }
 
+  private extractSegment(x: Float32Array, start: number): Float32Array {
+    const seg = new Float32Array(this.segSamples)
+    const len = Math.min(this.segSamples, x.length - start)
+    seg.set(x.subarray(start, start + len))
+    return seg
+  }
+
   private async decodeAllSegments(
     audio: Float32Array,
     onProgress?: (p: TranscribeProgress) => void
@@ -127,36 +132,77 @@ export class TranskunTranscriber {
     const eventsByType = new Map<number, TkNote[]>()
     const startPos = new Int32Array(nSym).fill(this.startFrameIdx)
 
-    const segmentsTotal = Math.max(1, Math.ceil(n / this.stepSamples))
-    let segIdx = 0
-
-    const segment = new Float32Array(this.segSamples)
+    const segmentStarts: number[] = []
     for (let i = 0; i < n; i += this.stepSamples) {
-      const len = Math.min(this.segSamples, n - i)
-      segment.fill(0)
-      segment.set(x.subarray(i, i + len))
-      const beginTime = i / this.fs - this.padSeconds
+      segmentStarts.push(i)
+    }
+    const segmentsTotal = Math.max(1, segmentStarts.length)
+    const beginTimeOf = (idx: number) => segmentStarts[idx] / this.fs - this.padSeconds
 
-      onProgress?.({ segmentsDone: segIdx, segmentsTotal, stage: 'mel' })
-      const { features, nFrame } = this.mel.compute(segment)
-      // Yield to the event loop so the UI can repaint between the heavy synchronous steps.
-      await new Promise((r) => setTimeout(r, 0))
+    const pool = new TranskunCpuPool(this.buffers)
+    try {
+      // Prime stage 1 (mel) for segment 0.
+      onProgress?.({ segmentsDone: 0, segmentsTotal, stage: 'mel' })
+      let nextMelPromise = pool.computeMel(this.extractSegment(x, segmentStarts[0]))
+      const mel0 = await nextMelPromise
 
-      onProgress?.({ segmentsDone: segIdx, segmentsTotal, stage: 'onnx' })
-      const { s, ctx, t } = await this.model.run(features, nFrame, this.nMels, this.nWindows)
+      // Prefetch mel(1) on melWorker while GPU runs model(0).
+      nextMelPromise =
+        segmentsTotal > 1
+          ? pool.computeMel(this.extractSegment(x, segmentStarts[1]))
+          : Promise.resolve(mel0)
 
-      onProgress?.({ segmentsDone: segIdx, segmentsTotal, stage: 'viterbi' })
-      const intervals = semiCrfDecode(s, t, nSym, startPos)
-      await new Promise((r) => setTimeout(r, 0))
+      onProgress?.({ segmentsDone: 0, segmentsTotal, stage: 'onnx' })
+      let prevOut = await this.model.run(mel0.features, mel0.nFrame, this.nMels, this.nWindows)
 
-      onProgress?.({ segmentsDone: segIdx, segmentsTotal, stage: 'heads' })
-      const curEvents = await this.buildSegmentEvents(intervals, ctx, t, beginTime, startPos)
+      // 3-stage overlapped loop:
+      // While GPU runs model(k), viterbiWorker decodes segment k-1 and melWorker computes segment k+1.
+      for (let k = 1; k < segmentsTotal; k++) {
+        const currMel = await nextMelPromise
+        if (k + 1 < segmentsTotal) {
+          nextMelPromise = pool.computeMel(this.extractSegment(x, segmentStarts[k + 1]))
+        }
 
-      onProgress?.({ segmentsDone: segIdx, segmentsTotal, stage: 'merge' })
-      this.mergeSegment(curEvents, eventsByType)
+        const prevIdx = k - 1
+        onProgress?.({ segmentsDone: prevIdx, segmentsTotal, stage: 'onnx' })
+        const [currOut, prevVit] = await Promise.all([
+          this.model.run(currMel.features, currMel.nFrame, this.nMels, this.nWindows),
+          pool.decodeViterbiAndAttr(prevOut.s, prevOut.ctx, prevOut.t, nSym, startPos),
+        ])
 
-      segIdx++
-      onProgress?.({ segmentsDone: segIdx, segmentsTotal, stage: 'merge' })
+        onProgress?.({ segmentsDone: prevIdx, segmentsTotal, stage: 'heads' })
+        const curEvents = await this.finishSegmentEvents(
+          prevVit.intervals,
+          prevVit.attr,
+          prevVit.nIntervals,
+          beginTimeOf(prevIdx),
+          startPos
+        )
+        onProgress?.({ segmentsDone: prevIdx, segmentsTotal, stage: 'merge' })
+        this.mergeSegment(curEvents, eventsByType)
+        onProgress?.({ segmentsDone: k, segmentsTotal, stage: 'merge' })
+
+        prevOut = currOut
+      }
+
+      // Drain the final segment (segmentsTotal - 1).
+      const lastIdx = segmentsTotal - 1
+      onProgress?.({ segmentsDone: lastIdx, segmentsTotal, stage: 'viterbi' })
+      const lastVit = await pool.decodeViterbiAndAttr(prevOut.s, prevOut.ctx, prevOut.t, nSym, startPos)
+
+      onProgress?.({ segmentsDone: lastIdx, segmentsTotal, stage: 'heads' })
+      const lastEvents = await this.finishSegmentEvents(
+        lastVit.intervals,
+        lastVit.attr,
+        lastVit.nIntervals,
+        beginTimeOf(lastIdx),
+        startPos
+      )
+      onProgress?.({ segmentsDone: lastIdx, segmentsTotal, stage: 'merge' })
+      this.mergeSegment(lastEvents, eventsByType)
+      onProgress?.({ segmentsDone: segmentsTotal, segmentsTotal, stage: 'merge' })
+    } finally {
+      pool.dispose()
     }
 
     // At true EOF force-close the last note per track, then drop any still-open fragment.
@@ -169,36 +215,14 @@ export class TranskunTranscriber {
     return this.resolveOverlapping(all)
   }
 
-  private async buildSegmentEvents(
+  private async finishSegmentEvents(
     intervals: Interval[][],
-    ctx: Float32Array,
-    t: number,
+    attr: Float32Array,
+    nIntervals: number,
     beginTime: number,
     startPos: Int32Array
   ): Promise<TkNote[]> {
     const nSym = this.buffers.symbols.length
-
-    let nIntervals = 0
-    for (let track = 0; track < nSym; track++) nIntervals += intervals[track].length
-
-    const attr = new Float32Array(nIntervals * ATTR_DIM)
-    let row = 0
-    for (let track = 0; track < nSym; track++) {
-      for (const iv of intervals[track]) {
-        const baseA = (track * t + iv.begin) * CTX_DIM
-        const baseB = (track * t + iv.end) * CTX_DIM
-        const o = row * ATTR_DIM
-        for (let d = 0; d < CTX_DIM; d++) {
-          const a = ctx[baseA + d]
-          const b = ctx[baseB + d]
-          attr[o + d] = a
-          attr[o + CTX_DIM + d] = b
-          attr[o + 2 * CTX_DIM + d] = a * b
-        }
-        row++
-      }
-    }
-
     const { velLogits, ofRaw } = await this.heads.run(attr, nIntervals)
 
     const curEvents: TkNote[] = []

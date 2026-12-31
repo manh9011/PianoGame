@@ -43,6 +43,7 @@ import type { SheetErrorCode, SheetGenerationProgress, SheetMessageValues, Sheet
 
 const props = defineProps<{
   expanded?: boolean
+  hideExpand?: boolean
 }>()
 
 const emit = defineEmits<{
@@ -1162,6 +1163,7 @@ onBeforeUnmount(() => {
       <button
         type="button"
         class="sheet-ctrl-btn"
+        v-if="!props.hideExpand"
         :class="{ active: props.expanded }"
         :title="props.expanded ? t('sheetMusic.collapse') : t('sheetMusic.expand')"
         :aria-label="props.expanded ? t('sheetMusic.collapse') : t('sheetMusic.expand')"

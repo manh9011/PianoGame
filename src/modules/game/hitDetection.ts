@@ -46,12 +46,14 @@ function playableKey(tracks: TrackProperties[], handSelection: HandSelection, se
   const range = session?.keyboardRange
   return [
     handSelection,
+    session?.fingeringVersion ?? 0,
     range ? `${range.lowNote}:${range.highNote}` : '',
-    tracks.map(track => `${track.trackId}:${track.mode}:${isTrackVisible(track) ? 1 : 0}`).join('|'),
+    tracks.map(track => `${track.trackId}:${track.mode}:${track.role ?? ''}:${isTrackVisible(track) ? 1 : 0}`).join('|'),
   ].join('|')
 }
 
 export function handMatches(selection: HandSelection, note: SessionNote) {
+  if (note.hand === 'unknown') return false
   return selection === 'both' || note.hand === selection
 }
 

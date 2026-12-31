@@ -2,14 +2,16 @@ import { acceptHMRUpdate, defineStore } from 'pinia'
 import type { SupportedLocale } from '../i18n'
 import { setI18nLocale } from '../i18n'
 import { parseCustomNoteNames } from '../modules/render/pianoLabels'
-import type { FingerBadgeShape, FingeringOverflowVoiceMode, FloatingControllerLayout, Hand3dFingerRing, Hand3dQuality, Hand3dSkinTone, Hand3dVisibleHands, Hand3dWristAccessory, KeyIndicatorShape, KeyOpacityPreviewMode, LabelMode, KeyboardRange, KeyboardRangeMode, MusicInputDeviceConfig, MusicOutputDeviceConfig, RecordVideoOrientation, RecordVideoSize, SheetMusicNoteLabelMode, UserSettings } from '../types/settings'
+import type { FingerBadgeShape, FingeringOverflowVoiceMode, FloatingControllerLayout, Hand3dFingerRing, Hand3dQuality, Hand3dSkinTone, Hand3dVisibleHands, Hand3dWristAccessory, KeyIndicatorShape, KeyOpacityPreviewMode, LabelMode, KeyboardRange, KeyboardRangeMode, MicrophoneInputConfig, MusicInputDeviceConfig, MusicOutputDeviceConfig, RecordVideoOrientation, RecordVideoSize, SheetMusicNoteLabelMode, UserSettings } from '../types/settings'
 import { loadSettings, saveSettings, defaultSettings } from '../modules/settings/userSettings'
 import {
   createDefaultBuiltInSynthOutputConfig,
+  createDefaultMicrophoneInputConfig,
   createDefaultMidiInputDeviceConfig,
   createDefaultMidiOutputDeviceConfig,
   createDefaultVirtualPianoInputConfig,
   normalizeInputDeviceConfig,
+  normalizeMicrophoneInputConfig,
   normalizeOutputDeviceConfig,
 } from '../modules/settings/musicDevices'
 import { clampLeadInDuration, clampOctaveShift, clampZoomPercent, clampSpeed } from '../modules/game/playSession'
@@ -82,6 +84,7 @@ export const useSettingsStore = defineStore('settings', {
     }),
     musicInputRuntimeConfig: (state) => ({
       virtualPiano: state.virtualPianoInput,
+      microphone: state.microphoneInput,
       midiInputs: Object.entries(state.musicInputDevices)
         .filter(([, cfg]) => cfg.enabled)
         .map(([id, config]) => ({ id, config })),
@@ -149,6 +152,11 @@ export const useSettingsStore = defineStore('settings', {
     updateVirtualPianoInput(patch: Partial<MusicInputDeviceConfig>) {
       const current = this.virtualPianoInput ?? createDefaultVirtualPianoInputConfig()
       this.virtualPianoInput = normalizeInputDeviceConfig({ ...current, ...patch }, current)
+      this.persist()
+    },
+    updateMicrophoneInput(patch: Partial<MicrophoneInputConfig>) {
+      const current = this.microphoneInput ?? createDefaultMicrophoneInputConfig()
+      this.microphoneInput = normalizeMicrophoneInputConfig({ ...current, ...patch }, current)
       this.persist()
     },
     updateMidiInputDevice(deviceId: string, patch: Partial<MusicInputDeviceConfig>) {

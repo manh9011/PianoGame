@@ -14,7 +14,7 @@ import { scaleVelocity } from '../../modules/settings/musicDevices'
 import { drawReachedNoteLabel, notesStartingBetween } from '../../modules/render/pianoRollLayout'
 import { collectChordAtStart } from '../../modules/game/hitDetection'
 import { HAND_COLORS } from '../../modules/game/handAssignment'
-import { getNoteRenderLayerPriority, isTrackExcludedFromFingering, isTrackVisible, pickHighestPriorityCandidate, TRACK_INVISIBLE_COLOR } from '../../modules/game/trackProperties'
+import { CUSTOM_NOTE_ROLE_COLORS, getNoteRenderLayerPriority, isTrackExcludedFromFingering, isTrackVisible, pickHighestPriorityCandidate, TRACK_INVISIBLE_COLOR } from '../../modules/game/trackProperties'
 import { getKeyboardRange, getKeyboardViewport, isNoteInRange, type KeyboardRange } from '../../modules/render/keyboardRange'
 import { drawKeyboardHitLine, keyboardWhiteKeyTopOffset } from '../../modules/render/hitLineRenderer'
 import {
@@ -385,6 +385,13 @@ function activeColor(noteId: number) {
   const winner = resolveActiveKeySource(session, noteId)
   if (winner?.color && winner.color !== TRACK_INVISIBLE_COLOR) return winner.color
   const track = trackForId(winner?.trackId)
+  if (track?.role === 'custom') {
+    if (winner?.hand === 'left' || winner?.hand === 'right') {
+      const matchingTrack = session.tracks.find(item => item.role === winner.hand && isTrackVisible(item))
+      return matchingTrack?.color || CUSTOM_NOTE_ROLE_COLORS[winner.hand]
+    }
+    return CUSTOM_NOTE_ROLE_COLORS.background
+  }
   if (track && isTrackVisible(track)) return track.color
   return HAND_COLORS[winner?.hand ?? 'unknown']
 }
@@ -680,16 +687,17 @@ function drawBlackKey(ctx: CanvasRenderingContext2D, rect: KeyRect, isDown = act
 
   const kb = kbTheme.value
   const img = drawDown ? blackKeyPressedImage : blackKeyRaisedImage
-  if (!kb.useCustomBlackKeyColors && img && img.complete && img.naturalWidth > 0) {
+  const drewPngSprite = !kb.useCustomBlackKeyColors && Boolean(img && img.complete && img.naturalWidth > 0)
+  if (drewPngSprite) {
     ctx.drawImage(img, bx, by, bw, bh)
   } else {
     const topCol = kb.useCustomBlackKeyColors ? (kb.blackKeyTopColor || '#303030') : '#303030'
     const botCol = kb.useCustomBlackKeyColors ? (kb.blackKeyBottomColor || '#050505') : '#000000'
     const body = ctx.createLinearGradient(bx, by, bx + bw, by + bh)
     if (drawDown) {
-      body.addColorStop(0, shadeColor(topCol, -28))
-      body.addColorStop(0.55, shadeColor(botCol, 8))
-      body.addColorStop(1, botCol)
+      body.addColorStop(0, mixColors(topCol, accent, 0.74))
+      body.addColorStop(0.55, mixColors(shadeColor(botCol, 12), accent, 0.62))
+      body.addColorStop(1, mixColors(botCol, accent, 0.44))
     } else {
       body.addColorStop(0, topCol)
       body.addColorStop(0.52, shadeColor(botCol, 12))
@@ -698,7 +706,17 @@ function drawBlackKey(ctx: CanvasRenderingContext2D, rect: KeyRect, isDown = act
     pathBlackKeyLip(ctx, bx, by, bw, bh)
     ctx.fillStyle = body
     ctx.fill()
-    if (kb.useCustomBlackKeyColors && !drawDown) {
+    if (drawDown) {
+      const sheen = ctx.createLinearGradient(bx, by, bx, by + bh)
+      sheen.addColorStop(0, 'rgba(255,255,255,0.22)')
+      sheen.addColorStop(0.45, 'rgba(255,255,255,0.03)')
+      sheen.addColorStop(1, 'rgba(0,0,0,0.24)')
+      ctx.fillStyle = sheen
+      ctx.fill()
+      ctx.strokeStyle = 'rgba(255,255,255,0.28)'
+      ctx.lineWidth = 0.75
+      ctx.stroke()
+    } else if (kb.useCustomBlackKeyColors) {
       ctx.strokeStyle = 'rgba(255,255,255,0.22)'
       ctx.lineWidth = 1
       ctx.stroke()
@@ -710,7 +728,7 @@ function drawBlackKey(ctx: CanvasRenderingContext2D, rect: KeyRect, isDown = act
   ctx.shadowOffsetX = 0
   ctx.shadowOffsetY = 0
 
-  if (drawDown) {
+  if (drawDown && drewPngSprite) {
     ctx.globalCompositeOperation = 'multiply'
     ctx.fillStyle = accent
     ctx.beginPath()
@@ -824,6 +842,43 @@ function pathBlackKeyLip(
   ctx.lineTo(x + w - 1, y + h)
 
   ctx.closePath()
+}
+
+function parseCssColorRgb(input: string): { r: number; g: number; b: number } | null {
+  const s = input.trim()
+  if (/^#[\da-f]{3}$/i.test(s)) {
+    return {
+      r: parseInt(s[1] + s[1], 16),
+      g: parseInt(s[2] + s[2], 16),
+      b: parseInt(s[3] + s[3], 16),
+    }
+  }
+  if (/^#[\da-f]{6}$/i.test(s)) {
+    return {
+      r: parseInt(s.slice(1, 3), 16),
+      g: parseInt(s.slice(3, 5), 16),
+      b: parseInt(s.slice(5, 7), 16),
+    }
+  }
+  const m = s.match(/^rgba?\(\s*([\d.]+)\s*,\s*([\d.]+)\s*,\s*([\d.]+)/i)
+  if (m) {
+    return {
+      r: Math.max(0, Math.min(255, Math.round(Number(m[1])))),
+      g: Math.max(0, Math.min(255, Math.round(Number(m[2])))),
+      b: Math.max(0, Math.min(255, Math.round(Number(m[3])))),
+    }
+  }
+  return null
+}
+
+function mixColors(colorA: string, colorB: string, weightB: number): string {
+  const a = parseCssColorRgb(colorA) ?? { r: 24, g: 24, b: 24 }
+  const b = parseCssColorRgb(colorB) ?? { r: 138, g: 226, b: 52 }
+  const w = Math.max(0, Math.min(1, weightB))
+  const r = Math.round(a.r * (1 - w) + b.r * w)
+  const g = Math.round(a.g * (1 - w) + b.g * w)
+  const bl = Math.round(a.b * (1 - w) + b.b * w)
+  return `#${((1 << 24) + (r << 16) + (g << 8) + bl).toString(16).slice(1)}`
 }
 
 function shadeColor(hex: string, percent: number) {

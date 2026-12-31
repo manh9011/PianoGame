@@ -538,6 +538,6 @@ onBeforeUnmount(() => {
   font-size: 0.74rem;
   font-weight: 600;
   background: var(--color-btn-primary-bg);
-  color: #ffffff;
+  color: var(--color-btn-primary-text, #ffffff);
 }
 </style>

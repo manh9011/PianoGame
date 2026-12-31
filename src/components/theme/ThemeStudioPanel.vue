@@ -1278,7 +1278,7 @@ onBeforeUnmount(() => {
 .scope-pill.active {
   background: var(--color-accent-blue);
   border-color: var(--color-accent-blue);
-  color: #ffffff;
+  color: var(--color-accent-blue-text, #ffffff);
 }
 
 .scope-reset-btn {
@@ -1528,7 +1528,7 @@ onBeforeUnmount(() => {
 .source-pill.active {
   background: var(--color-accent-blue);
   border-color: var(--color-accent-blue);
-  color: #ffffff;
+  color: var(--color-accent-blue-text, #ffffff);
 }
 
 .slider-row {
@@ -1664,7 +1664,7 @@ onBeforeUnmount(() => {
 
 .snippet-chip:hover {
   background: var(--color-accent-blue);
-  color: #ffffff;
+  color: var(--color-accent-blue-text, #ffffff);
 }
 
 .css-editor {

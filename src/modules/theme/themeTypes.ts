@@ -173,7 +173,7 @@ export const CSS_VARIABLE_PRESETS: readonly CssVariablePreset[] = [
   { key: '--color-btn-primary-bg', label: 'Primary Button', defaultDark: '#5a9e5a', defaultLight: '#4a9e4a' },
   { key: '--color-btn-secondary-bg', label: 'Secondary Button', defaultDark: '#5D5D5D', defaultLight: '#d8d8d8' },
   { key: '--color-accent-amber', label: 'Accent Amber', defaultDark: '#fbbf24', defaultLight: '#d97706' },
-  { key: '--color-accent-blue', label: 'Accent Blue', defaultDark: '#3465a4', defaultLight: '#4a8ed4' },
+  { key: '--color-accent-blue', label: 'Accent Blue', defaultDark: '#e5e7eb', defaultLight: '#4a8ed4' },
   { key: '--color-theme-toggle', label: 'Active Toggle', defaultDark: '#69c769', defaultLight: '#4a9e4a' },
   { key: '--color-progress-fill-mid', label: 'Progress Fill', defaultDark: '#14a823', defaultLight: '#2563eb' },
 ]

@@ -1,4 +1,4 @@
-import type { TrackMode, TrackRole, HandAssignment } from '../modules/game/trackProperties'
+import type { TrackMode, TrackRole, HandAssignment, NoteCustomRole } from '../modules/game/trackProperties'
 import type { FailureReason, HandSelection, PlayMode } from '../modules/game/playSession'
 import type { AutoPedalMode } from '../modules/game/autoPedal'
 import type { StoredSongThemeAssignment } from '../modules/theme/themeTypes'
@@ -73,6 +73,7 @@ export interface StoredTrackProperties {
   blackColor?: string
   handAssignment?: HandAssignment
   role?: TrackRole
+  customNoteHands?: Record<string, NoteCustomRole>
   instrumentProgram: number
 }
 

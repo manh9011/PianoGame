@@ -1567,6 +1567,7 @@ test('applyMusicXmlExportMetadata embeds pianogame.vercel.app copyright domain',
     },
   ])
   const exported = applyMusicXmlExportMetadata(xml, 'Test Song')
+  assert.match(exported, /<creator type="arranger">manh9011<\/creator>/)
   assert.match(exported, /<rights>pianogame\.vercel\.app<\/rights>/)
   assert.doesNotMatch(exported, /pianogame\.vercel\.io/)
 })

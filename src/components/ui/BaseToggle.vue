@@ -66,6 +66,7 @@ function toggle() {
 
 .base-toggle.active .base-toggle-thumb {
   transform: translateX(1.48rem);
+  background: var(--color-toggle-thumb-active, linear-gradient(#ffffff, #d8d8d8));
 }
 
 .base-toggle:disabled {

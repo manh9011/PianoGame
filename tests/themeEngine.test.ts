@@ -258,3 +258,28 @@ test('normalizeStageStyle preserves legacy off label effects and validates new g
   assert.equal(imported.stage.noteLabelEffectColor, '#112233')
   assert.equal(imported.stage.noteLabelEffectStrength, 0.75)
 })
+
+test('builtin liquid-glass preset ships cover thumbnail and frosted glass blur CSS', () => {
+  const glass = BUILTIN_THEMES.find(t => t.id === 'builtin:liquid-glass')
+  assert.ok(glass)
+  assert.deepEqual(glass.thumbnail, { kind: 'builtin', builtinPath: 'themes/liquid-glass.jpg' })
+  assert.match(glass.customCss, /backdrop-filter:\s*blur\(18px\)/)
+  assert.match(glass.customCss, /-webkit-backdrop-filter:\s*blur\(18px\)/)
+  for (const selector of ['.popover-container', '.dialog-container', '.settings-section-body', '.score-card', '.sheet-panel']) {
+    assert.ok(glass.customCss.includes(selector), `missing glass selector ${selector}`)
+  }
+  assert.doesNotMatch(glass.customCss, /\.settings-section,/)
+})
+
+test('builtin classic-dark preset keeps classic greens and replaces accent blue with white', () => {
+  const classic = BUILTIN_THEMES.find(t => t.id === 'builtin:classic-dark')
+  assert.ok(classic)
+  assert.equal(classic.previewAccent, '#f3f4f6')
+  assert.equal(classic.cssVariables['--color-hero-primary-bg'], '#89edb4')
+  assert.equal(classic.cssVariables['--color-hero-primary-hover'], '#a6f4c8')
+  assert.equal(classic.cssVariables['--color-hero-primary-text'], '#10281d')
+  assert.equal(classic.cssVariables['--color-accent-blue'], '#e5e7eb')
+  assert.equal(classic.cssVariables['--color-accent-blue-text'], '#111111')
+  assert.equal(classic.cssVariables['--color-btn-primary-bg'], undefined)
+  assert.equal(classic.cssVariables['--color-accent-green'], undefined)
+})

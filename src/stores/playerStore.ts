@@ -6,7 +6,7 @@ import { parseMidi } from '../modules/midi/midiParser'
 import { translateControlChanges, translateNotes } from '../modules/midi/midiNoteTranslator'
 import type { MidiBookmarkSource, TranslatedControlChange } from '../modules/midi/midiTypes'
 import { buildTempoMap, pulseToMicroseconds } from '../modules/midi/midiTempo'
-import { clampTrackVolume, createDefaultTrackProperties, DEFAULT_TRACK_VOLUME, getBackgroundTrackIds, getEffectiveTrackVolume, isTrackExcludedFromFingering, isTrackMuted, isTrackRoleComplete, isTrackVisible, resolveTrackModeForSession, roleToHandAssignment, roleToTrackMode, TRACK_ROLE_COLORS, type TrackMode, type TrackProperties, type TrackRole } from '../modules/game/trackProperties'
+import { clampTrackVolume, createDefaultTrackProperties, DEFAULT_TRACK_VOLUME, getBackgroundTrackIds, getEffectiveTrackVolume, isTrackExcludedFromFingering, isTrackMuted, isTrackRoleComplete, isTrackVisible, resolveTrackModeForSession, roleToHandAssignment, roleToTrackMode, TRACK_ROLE_COLORS, type NoteCustomRole, type TrackMode, type TrackProperties, type TrackRole } from '../modules/game/trackProperties'
 import { PLAY_MODE_CONFIGS, clampLeadInDuration, clampOctaveShift, clampZoomPercent, clampSpeed, createBackgroundScores, createPlaySession, type BackgroundScoreHand, type ConfigureSessionOptions, type FailureReason, type LoopState, type PlaySession, type SessionNote } from '../modules/game/playSession'
 import { getKeyboardRange } from '../modules/render/keyboardRange'
 import { getKeySignatureAccidentals } from '../modules/render/pianoLabels'
@@ -14,7 +14,7 @@ import { MidiPlayerClock } from '../modules/midi/midiPlayerClock'
 import { CHORD_START_TOLERANCE_US, collectChordAtStart, evaluateChordCompletion, findEarliestPlayableWaitingStart, findHit, findPlayableWaitingNoteDueBy, HIT_WINDOW_US, isPlayableNote, markMisses, resolveNoteStateAfterSeek } from '../modules/game/hitDetection'
 import { awardHoldPoints, createScoreState, recordHit, recordMiss, recordMisses, recordPassiveRealTime, recordStray, resetSpeedTrackingAnchor, stopHoldsForInput, summarizeScoreWithinRange, trimScoreAfter, updateSpeedTracking, type ScoreState } from '../modules/game/scoring'
 import { summarizeStats, type SongPlayStats } from '../modules/game/songStatistics'
-import { assignHands } from '../modules/game/handAssignment'
+import { assignHands, inferHandByPitch } from '../modules/game/handAssignment'
 import { generateAutoPedalEvents, mergeTemporarySustainPedal, type AutoPedalMode } from '../modules/game/autoPedal'
 import { buildLoopGrid, nearestLoopGridIndex, moveLoopRange } from '../modules/game/loopGrid'
 import { buildKaraokeLines, buildKaraokeLinesFromSyllables, type KaraokeLine } from '../modules/game/karaokeLyrics'
@@ -96,26 +96,86 @@ function handForRole(role: TrackRole | undefined) {
   return undefined
 }
 
-function applyTrackRoleToNotes(session: PlaySession, trackId: number, role: TrackRole | undefined): boolean {
+function applyTrackRoleToNotes(
+  session: PlaySession,
+  trackId: number,
+  role: TrackRole | undefined,
+  options: { clearOverrides?: boolean } = {},
+): boolean {
+  let fingerCleared = false
+  if (role === 'custom') {
+    const track = session.tracks.find(item => item.trackId === trackId)
+    const customMap = track?.customNoteHands ?? {}
+    session.notes = session.notes.map(note => {
+      if (note.trackId !== trackId) return note
+      const custom = customMap[note.id]
+      if (custom === 'background') {
+        const hadFinger = note.finger != null || note.fingerSource !== undefined || note.fingerCost !== undefined
+        if (hadFinger) fingerCleared = true
+        if (note.hand === 'unknown' && note.handOverride && !hadFinger) return note
+        return {
+          ...note,
+          hand: 'unknown',
+          handOverride: true,
+          finger: null,
+          fingerSource: undefined,
+          fingerCost: undefined,
+        }
+      }
+      if (custom === 'left' || custom === 'right') {
+        const clearAutoFinger = note.hand !== custom && note.fingerSource !== 'manual' && note.finger != null
+        if (clearAutoFinger) fingerCleared = true
+        if (note.hand === custom && note.handOverride && !clearAutoFinger) return note
+        return {
+          ...note,
+          hand: custom,
+          handOverride: true,
+          ...(clearAutoFinger ? { finger: null, fingerSource: undefined, fingerCost: undefined } : {}),
+        }
+      }
+      const nextHand = note.defaultHand ?? inferHandByPitch(note.noteId)
+      const clearAutoFinger = note.hand !== nextHand && note.fingerSource !== 'manual' && note.finger != null
+      if (clearAutoFinger) fingerCleared = true
+      if (note.hand === nextHand && !note.handOverride && !clearAutoFinger) return note
+      return {
+        ...note,
+        hand: nextHand,
+        handOverride: undefined,
+        ...(clearAutoFinger ? { finger: null, fingerSource: undefined, fingerCost: undefined } : {}),
+      }
+    })
+    if (fingerCleared) markFingeringChanged(session)
+    else markKeyboardVisualChanged(session)
+    return fingerCleared
+  }
+
   const hand = handForRole(role)
   if (!hand) return false
-  let fingerCleared = false
   if (role === 'background') {
     session.notes = session.notes.map(note => {
       if (note.trackId !== trackId) return note
       const hadFinger = note.finger != null || note.fingerSource !== undefined || note.fingerCost !== undefined
       if (hadFinger) fingerCleared = true
-      if (note.hand === 'unknown' && !hadFinger) return note
+      if (note.hand === 'unknown' && !note.handOverride && !hadFinger) return note
       return {
         ...note,
         hand: 'unknown',
+        handOverride: undefined,
         finger: null,
         fingerSource: undefined,
         fingerCost: undefined,
       }
     })
   } else {
-    session.notes = session.notes.map(note => note.trackId === trackId && !note.handOverride ? { ...note, hand } : note)
+    session.notes = session.notes.map(note => {
+      if (note.trackId !== trackId) return note
+      if (!options.clearOverrides && note.handOverride) return note
+      return {
+        ...note,
+        hand,
+        ...(options.clearOverrides ? { handOverride: undefined } : {}),
+      }
+    })
   }
   if (fingerCleared) markFingeringChanged(session)
   else markKeyboardVisualChanged(session)
@@ -219,6 +279,7 @@ function persistSessionTrackSettings(songId: string | undefined, session: PlaySe
     blackColor: track.blackColor,
     handAssignment: track.handAssignment,
     role: track.role,
+    ...(track.role === 'custom' && track.customNoteHands ? { customNoteHands: { ...track.customNoteHands } } : {}),
     instrumentProgram: track.instrumentProgram,
   })))
 }
@@ -245,6 +306,7 @@ function restoreSavedTrackSettings(songId: string, session: PlaySession) {
       blackColor: savedTrack.blackColor ?? track.blackColor,
       handAssignment: savedTrack.handAssignment ?? roleToHandAssignment(role),
       role,
+      ...(role === 'custom' && savedTrack.customNoteHands ? { customNoteHands: { ...savedTrack.customNoteHands } } : {}),
       instrumentProgram: savedTrack.instrumentProgram,
     }
   })
@@ -258,7 +320,7 @@ function resolveInputTrackForPlayback(session: PlaySession, hit: SessionNote | n
   if (session.mode !== 'listen') {
     const practicedTracks = session.tracks.filter(track =>
       track.mode === 'youPlay' &&
-      (session.handSelection === 'both' || track.role === session.handSelection || track.handAssignment === session.handSelection)
+      (session.handSelection === 'both' || track.role === 'custom' || track.role === session.handSelection || track.handAssignment === session.handSelection)
     )
     if (practicedTracks.length) {
       return practicedTracks.find(track => !isTrackMuted(track)) ?? practicedTracks[0]
@@ -419,7 +481,7 @@ export interface LoopAttemptSummary {
   completedAt: number
 }
 
-export type NoteInputSource = 'midi' | 'pointer' | 'computer' | 'auto'
+export type NoteInputSource = 'midi' | 'pointer' | 'computer' | 'microphone' | 'auto'
 
 export interface NoteInputOptions {
   velocity?: number
@@ -695,7 +757,8 @@ export const usePlayerStore = defineStore('player', {
     } {
       const session = this.session
       if (!session) return { applied: false, pressCount: 0, reason: 'no-session' }
-      const shouldPersist = options.persist !== false && Boolean(this.song?.id)
+      const isEphemeralPreview = Boolean(this.song?.id?.startsWith('transcription-preview:'))
+      const shouldPersist = options.persist !== false && Boolean(this.song?.id) && !isEphemeralPreview
 
       if (mode === 'original') {
         session.controlChanges = this.originalControlChanges.map(cc => ({ ...cc }))
@@ -772,7 +835,8 @@ export const usePlayerStore = defineStore('player', {
       const data = song.data ?? song.midiData ?? await loadSongMidiData(song.id)
       if (!data) throw new Error('Bài hát không có dữ liệu MIDI')
       const midi = parseMidi(base64ToBuffer(data))
-      const { notes, needsManualAssignment } = assignHands(translateNotes(midi))
+      const { notes: assignedNotes, needsManualAssignment } = assignHands(translateNotes(midi))
+      const notes = assignedNotes.map(note => ({ ...note, defaultHand: note.hand }))
       const controlChanges = translateControlChanges(midi)
       const trackIds = [...new Set(notes.map(n => n.trackId))]
       const tracks = createDefaultTrackProperties(trackIds.map(trackId => {
@@ -828,7 +892,7 @@ export const usePlayerStore = defineStore('player', {
       this.restoreSavedUserBookmarks(song.id)
       this.restoreSavedLoopRegion(song.id)
       restoreSavedFingering(song.id, this.session)
-      const savedPedalMode = useProfileStore().autoPedalFor(song.id)
+      const savedPedalMode = song.id.startsWith('transcription-preview:') ? 'original' : useProfileStore().autoPedalFor(song.id)
       if (savedPedalMode !== 'original') {
         this.applyTemporaryPedal(savedPedalMode, { persist: false })
       }
@@ -1568,6 +1632,12 @@ export const usePlayerStore = defineStore('player', {
       const targetTrack = session.tracks.find(track => track.trackId === targetNote.trackId)
       if (isTrackExcludedFromFingering(targetTrack)) return
       if (targetNote.hand === hand && targetNote.handOverride) return
+      if (targetTrack?.role === 'custom') {
+        targetTrack.customNoteHands = {
+          ...(targetTrack.customNoteHands ?? {}),
+          [noteId]: hand,
+        }
+      }
       session.notes = session.notes.map(note => {
         if (note.id !== noteId) return note
         const clearAutoFinger = note.fingerSource !== 'manual' && note.finger != null
@@ -1585,6 +1655,7 @@ export const usePlayerStore = defineStore('player', {
       }
       markFingeringChanged(session)
       markKeyboardVisualChanged(session)
+      if (targetTrack?.role === 'custom') persistSessionTrackSettings(this.song?.id, session)
       persistSessionFingering(this.song?.id, session)
     },
     setNoteFinger(noteId: string, finger: number | null, hand?: 'left' | 'right', source: 'manual' | 'auto' = 'manual') {
@@ -1881,17 +1952,64 @@ export const usePlayerStore = defineStore('player', {
       if (!track) return
       track.role = role
       track.handAssignment = roleToHandAssignment(role)
-      if (role === 'left' || role === 'right') track.color = TRACK_ROLE_COLORS[role]
+      if (role === 'left' || role === 'right') {
+        track.color = TRACK_ROLE_COLORS[role]
+        track.customNoteHands = undefined
+      } else if (role === 'background') {
+        track.customNoteHands = undefined
+      } else if (role === 'custom') {
+        track.customNoteHands ??= {}
+      }
       track.mode = resolveTrackModeForSession(track, session.mode)
-      const fingerCleared = applyTrackRoleToNotes(session, trackId, role)
-      if (role === 'background' && (fingerCleared || (this.song?.id && useProfileStore().fingeringFor(this.song.id)))) {
+      const fingerCleared = applyTrackRoleToNotes(session, trackId, role, { clearOverrides: role !== 'custom' })
+      if ((role === 'background' || role === 'custom') && (fingerCleared || (this.song?.id && useProfileStore().fingeringFor(this.song.id)))) {
         persistSessionFingering(this.song?.id, session)
       }
       this.autoPlayer.refreshAutoActiveVisuals(session)
-      markKeyboardVisualChanged(session)
+      markFingeringChanged(session)
       this.refreshKeyboardRange()
       session.needsTrackConfiguration = session.tracks.some(t => !isTrackRoleComplete(t))
       persistSessionTrackSettings(this.song?.id, session)
+    },
+    setTrackCustomHands(trackId: number, customNoteHands: Record<string, NoteCustomRole>) {
+      const session = this.session
+      if (!session) return
+      if (this.song?.id) {
+        useProfileStore().assignLegacyScoresToTrackSelection(this.song.id, session.tracks.map(track => ({
+          trackId: track.trackId,
+          mode: track.mode,
+          color: track.color,
+          hitColor: track.hitColor,
+          blackColor: track.blackColor,
+          handAssignment: track.handAssignment,
+          role: track.role,
+          customNoteHands: track.customNoteHands ? { ...track.customNoteHands } : undefined,
+          instrumentProgram: track.instrumentProgram,
+        })))
+      }
+      const track = session.tracks.find(t => t.trackId === trackId)
+      if (!track) return
+      track.role = 'custom'
+      track.handAssignment = undefined
+      track.customNoteHands = { ...customNoteHands }
+      track.mode = resolveTrackModeForSession(track, session.mode)
+      const fingerCleared = applyTrackRoleToNotes(session, trackId, 'custom')
+      const trackNoteIds = new Set(session.notes.filter(n => n.trackId === trackId).map(n => n.id))
+      if (Object.keys(this.pendingFingeringSuggestions).some(id => trackNoteIds.has(id))) {
+        const next: Record<string, { hand: 'left' | 'right'; finger: number; cost: number }> = {}
+        for (const [id, sug] of Object.entries(this.pendingFingeringSuggestions)) {
+          if (!trackNoteIds.has(id)) next[id] = sug
+        }
+        this.pendingFingeringSuggestions = next
+      }
+      this.autoPlayer.refreshAutoActiveVisuals(session)
+      markFingeringChanged(session)
+      this.refreshKeyboardRange()
+      session.needsTrackConfiguration = session.tracks.some(t => !isTrackRoleComplete(t))
+      persistSessionTrackSettings(this.song?.id, session)
+      if (fingerCleared || (this.song?.id && useProfileStore().fingeringFor(this.song.id))) {
+        persistSessionFingering(this.song?.id, session)
+      }
     },
     setTrackHandAssignment(trackId: number, hand: 'left' | 'right' | undefined) {
       const session = this.session
@@ -2027,8 +2145,9 @@ export const usePlayerStore = defineStore('player', {
       markKeyboardVisualChanged(session)
       const activeTrack = resolveInputTrackForPlayback(session, hit, options.trackId)
       const trackVolumeScale = getEffectiveTrackVolume(activeTrack) / 100
-      if (trackVolumeScale > 0) {
-        const settings = useSettingsStore()
+      const settings = useSettingsStore()
+      const playMonitorAudio = source !== 'microphone' || settings.microphoneInput.monitorAudio
+      if (trackVolumeScale > 0 && playMonitorAudio) {
         const isPercussion = hit?.channel === 9
         const trackProgram = activeTrack?.instrumentProgram ?? 0
         const bank = isPercussion ? 128 : 0

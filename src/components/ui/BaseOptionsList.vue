@@ -115,7 +115,7 @@ function selectOption(option: BaseOptionItem<T>) {
 }
 
 .base-option-checkmark {
-  color: #4ade80;
+  color: var(--color-accent-green);
   font-size: 1.05rem;
   font-weight: bold;
   margin-left: 0.5rem;

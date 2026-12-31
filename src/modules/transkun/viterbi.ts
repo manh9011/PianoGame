@@ -32,28 +32,45 @@ export function semiCrfDecode(
   const q = new Float32Array(t * nBatch)
   const ptrLen = (t - 1) * nBatch < 0 ? 0 : (t - 1) * nBatch
   const ptr = new Int32Array(ptrLen)
+  const bestArr = new Float32Array(nBatch)
+  const selArr = new Int32Array(nBatch)
 
+  const lastRowOffset = (t - 1) * nBatch
+  const lastDiagOffset = ((t - 1) * t + (t - 1)) * nBatch
   for (let k = 0; k < nBatch; k++) {
-    const d = at(t - 1, t - 1, k)
-    q[(t - 1) * nBatch + k] = d > 0 ? d : 0
+    const d = score[lastDiagOffset + k]
+    q[lastRowOffset + k] = d > 0 ? d : 0
   }
 
   for (let i = 1; i < t; i++) {
     const begin = t - i - 1
+    const nextIdx = t - i
+    const nextRowOffset = nextIdx * nBatch
     for (let k = 0; k < nBatch; k++) {
-      let best = q[(t - i) * nBatch + k] // skip (selection 0 -> ptr -1); noiseScore === 0
-      let sel = 0
-      for (let e = t - i; e < t; e++) {
-        const cand = q[e * nBatch + k] + at(e, begin, k)
-        const s = e - (t - i) + 1 // 1..i
-        if (cand > best) {
-          best = cand
-          sel = s
+      bestArr[k] = q[nextRowOffset + k] // skip (selection 0 -> ptr -1); noiseScore === 0
+      selArr[k] = 0
+    }
+
+    for (let e = nextIdx; e < t; e++) {
+      const s = e - nextIdx + 1 // 1..i
+      const qRowOffset = e * nBatch
+      const scoreRowOffset = (e * t + begin) * nBatch
+      for (let k = 0; k < nBatch; k++) {
+        const cand = q[qRowOffset + k] + score[scoreRowOffset + k]
+        if (cand > bestArr[k]) {
+          bestArr[k] = cand
+          selArr[k] = s
         }
       }
-      ptr[(i - 1) * nBatch + k] = sel - 1
-      const diag = at(begin, begin, k)
-      q[begin * nBatch + k] = best + (diag > 0 ? diag : 0)
+    }
+
+    const ptrRowOffset = (i - 1) * nBatch
+    const beginRowOffset = begin * nBatch
+    const diagRowOffset = (begin * t + begin) * nBatch
+    for (let k = 0; k < nBatch; k++) {
+      ptr[ptrRowOffset + k] = selArr[k] - 1
+      const diag = score[diagRowOffset + k]
+      q[beginRowOffset + k] = bestArr[k] + (diag > 0 ? diag : 0)
     }
   }
 
