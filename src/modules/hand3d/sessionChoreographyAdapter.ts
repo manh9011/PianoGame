@@ -80,6 +80,7 @@ function isHandNotePlayableOnKey(midi: number): boolean {
 
 export function compileSessionChoreography(session: PlaySession): CompiledSessionChoreography {
   const playableTracks = buildPlayableHandTrackMap(session.tracks)
+  const handSelection = session.handSelection
 
   const byHand: Record<Hand3dSide, SessionNote[]> = { left: [], right: [] }
   let unassignedCount = 0
@@ -87,6 +88,7 @@ export function compileSessionChoreography(session: PlaySession): CompiledSessio
 
   for (const note of session.notes) {
     if (note.hand !== 'left' && note.hand !== 'right') continue
+    if (handSelection !== 'both' && note.hand !== handSelection) continue
     if (playableTracks.get(note.trackId) === false) continue
     // Visual piano keys & falling notes always render at note.noteId (octaveShift only remaps MIDI input)
     if (!isHandNotePlayableOnKey(note.noteId)) continue
@@ -282,7 +284,10 @@ export function resolveVisibleHands(
   mode: Hand3dVisibleHands,
   hasLeftNotes: boolean,
   hasRightNotes: boolean,
+  handSelection?: 'left' | 'right' | 'both',
 ): { showLeft: boolean; showRight: boolean } {
+  if (handSelection === 'left') return { showLeft: hasLeftNotes, showRight: false }
+  if (handSelection === 'right') return { showLeft: false, showRight: hasRightNotes }
   if (mode === 'left') return { showLeft: true, showRight: false }
   if (mode === 'right') return { showLeft: false, showRight: true }
   if (mode === 'both') return { showLeft: true, showRight: true }

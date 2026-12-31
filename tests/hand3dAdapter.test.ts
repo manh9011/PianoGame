@@ -60,6 +60,37 @@ test('3D keyboard layout aligns every white and black key center with 2D pianoGe
   }
 })
 
+test('3D choreography and visible hands follow selected one-hand practice mode', () => {
+  const tracks = makeTracks()
+  const notes = [
+    makeNote({ id: 'r1', noteId: 72, start: 0, trackId: 0, hand: 'right', finger: 3 }),
+    makeNote({ id: 'l1', noteId: 48, start: 0, trackId: 1, hand: 'left', finger: 3 }),
+  ]
+  const createSession = (handSelection: 'left' | 'right' | 'both') => createPlaySession(notes, [], tracks, {
+    mode: 'practice', handSelection, speed: 100, leadInDuration: 0, zoomPercent: 100, octaveShift: 0,
+  })
+
+  const right = compileSessionChoreography(createSession('right'))
+  assert.equal(right.hasRightNotes, true)
+  assert.equal(right.hasLeftNotes, false)
+  assert.equal(right.events.length, 1)
+  assert.equal(right.events[0].hand, 'right')
+  assert.deepEqual(resolveVisibleHands('auto', right.hasLeftNotes, right.hasRightNotes, 'right'), { showLeft: false, showRight: true })
+  assert.deepEqual(resolveVisibleHands('both', right.hasLeftNotes, right.hasRightNotes, 'right'), { showLeft: false, showRight: true })
+
+  const left = compileSessionChoreography(createSession('left'))
+  assert.equal(left.hasLeftNotes, true)
+  assert.equal(left.hasRightNotes, false)
+  assert.equal(left.events.length, 1)
+  assert.equal(left.events[0].hand, 'left')
+  assert.deepEqual(resolveVisibleHands('auto', left.hasLeftNotes, left.hasRightNotes, 'left'), { showLeft: true, showRight: false })
+  assert.deepEqual(resolveVisibleHands('both', left.hasLeftNotes, left.hasRightNotes, 'left'), { showLeft: true, showRight: false })
+
+  const both = compileSessionChoreography(createSession('both'))
+  assert.equal(both.events.length, 2)
+  assert.deepEqual(resolveVisibleHands('auto', both.hasLeftNotes, both.hasRightNotes, 'both'), { showLeft: true, showRight: true })
+})
+
 test('compileSessionChoreography respects assigned fingers, skips invisible tracks, and keeps visual note pitch', () => {
   const tracks = makeTracks()
   tracks[1].color = TRACK_INVISIBLE_COLOR

@@ -179,6 +179,7 @@ function tick(nowMs: number) {
     settings.hand3dVisibleHands,
     compiled.hasLeftNotes,
     compiled.hasRightNotes,
+    session.handSelection,
   )
   const waitGuide = resolveWaitGuideNotes(session)
   const isPlaying = Boolean(player.playbackRunning && !session.paused && !session.finished)
