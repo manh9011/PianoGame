@@ -30,6 +30,7 @@ import {
 export const THEME_VARS_STYLE_ID = 'pg-theme-vars'
 export const THEME_MOD_STYLE_ID = 'pg-theme-mod-css'
 
+const CLEAN_HEX_COLOR_RE = /^#[0-9a-f]{6}$/i
 const VALID_AMBIENT = new Set<AmbientParticleKind>(['none', 'snow', 'petals', 'fireflies', 'leaves', 'stars'])
 const VALID_WALLPAPER_KINDS = new Set<WallpaperSourceKind>(['none', 'asset', 'url', 'youtube'])
 const VALID_MEDIA_TYPES = new Set<WallpaperMediaType>(['image', 'video', 'youtube'])
@@ -57,7 +58,7 @@ export function sanitizeThemeCss(css: string): string {
   // Strip legacy IE expression() and javascript: URLs
   out = out.replace(/expression\s*\([^)]*\)/gi, '')
   out = out.replace(/url\s*\(\s*(['"]?)\s*javascript:[^)]*\)/gi, 'none')
-  return out.trim()
+  return out
 }
 
 export function extractYouTubeVideoId(input: string): string | null {
@@ -171,6 +172,7 @@ export function normalizeSheetStyle(raw: unknown): ThemeSheetStyle {
   const fallback = mode === 'dark' ? SHEET_THEME_PRESETS.dark : SHEET_THEME_PRESETS.light
   return {
     mode,
+    backgroundOpacity: clampUnit(obj.backgroundOpacity, 1),
     backgroundColor: cleanColorString(obj.backgroundColor, fallback.backgroundColor),
     inkColor: cleanColorString(obj.inkColor, fallback.inkColor),
     activeNoteColor: cleanColorString(obj.activeNoteColor, fallback.activeNoteColor),
@@ -179,14 +181,16 @@ export function normalizeSheetStyle(raw: unknown): ThemeSheetStyle {
 }
 
 export function resolveSheetColors(sheet: ThemeSheetStyle | undefined | null): Omit<ThemeSheetStyle, 'mode'> {
+  const backgroundOpacity = clampUnit(sheet?.backgroundOpacity, 1)
   if (!sheet || sheet.mode === 'light') {
-    return { ...SHEET_THEME_PRESETS.light }
+    return { ...SHEET_THEME_PRESETS.light, backgroundOpacity }
   }
   if (sheet.mode === 'dark') {
-    return { ...SHEET_THEME_PRESETS.dark }
+    return { ...SHEET_THEME_PRESETS.dark, backgroundOpacity }
   }
   return {
     backgroundColor: cleanColorString(sheet.backgroundColor, SHEET_THEME_PRESETS.light.backgroundColor),
+    backgroundOpacity,
     inkColor: cleanColorString(sheet.inkColor, SHEET_THEME_PRESETS.light.inkColor),
     activeNoteColor: cleanColorString(sheet.activeNoteColor, SHEET_THEME_PRESETS.light.activeNoteColor),
     measureHighlightColor: cleanColorString(sheet.measureHighlightColor, SHEET_THEME_PRESETS.light.measureHighlightColor),
@@ -235,6 +239,7 @@ export function normalizeKeyboardStyle(raw: unknown): ThemeKeyboardStyle {
     ? (obj.pattern as SurfacePatternKind)
     : 'none'
   return {
+    opacity: clampUnit(obj.opacity, 1),
     whiteKeyTopColor: cleanColorString(obj.whiteKeyTopColor, base.whiteKeyTopColor),
     whiteKeyBottomColor: cleanColorString(obj.whiteKeyBottomColor, base.whiteKeyBottomColor),
     whiteKeyBorderColor: cleanColorString(obj.whiteKeyBorderColor, base.whiteKeyBorderColor),
@@ -302,6 +307,9 @@ export function normalizeStageStyle(raw: unknown): ThemePlayStageStyle {
     noteLabelColor: cleanColorString(obj.noteLabelColor, base.noteLabelColor),
     noteLabelStroke: cleanColorString(obj.noteLabelStroke, base.noteLabelStroke),
     noteLabelFontFamily: cleanColorString(obj.noteLabelFontFamily, base.noteLabelFontFamily),
+    noteLabelEffect: obj.noteLabelEffect === 'shadow' || obj.noteLabelEffect === 'glow' ? obj.noteLabelEffect : base.noteLabelEffect,
+    noteLabelEffectColor: typeof obj.noteLabelEffectColor === 'string' && CLEAN_HEX_COLOR_RE.test(obj.noteLabelEffectColor.trim()) ? obj.noteLabelEffectColor.trim() : base.noteLabelEffectColor,
+    noteLabelEffectStrength: Math.round(clampUnit(obj.noteLabelEffectStrength, base.noteLabelEffectStrength) * 100) / 100,
     noteCornerRadius: Math.round(clampRange(obj.noteCornerRadius, 0, 12, base.noteCornerRadius)),
     noteGlowColor: typeof obj.noteGlowColor === 'string' ? obj.noteGlowColor.trim() : '',
     impactColors: impact,
@@ -420,7 +428,7 @@ export function parseImportedThemeFile(content: string, filename = 'theme.pgthem
       description: `Imported from ${filename}`,
       baseMode: 'dark',
       builtin: false,
-      customCss: sanitizeThemeCss(trimmed),
+      customCss: content,
     })
   }
 

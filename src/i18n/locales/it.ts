@@ -1,5 +1,12 @@
 import type { LocaleMessages } from './en'
 export const it = {
+  omrCleanup: {
+    title: "Ripulire le immagini degli spartiti",
+    original: "Immagine originale",
+    cleaned: "Immagine ripulita",
+    instructions: "Scarica il ritaglio originale e invia l’immagine ripulita senza alterare note o simboli. La risposta OMR non cambia.",
+    invalidImage: "Scegli un’immagine PNG o JPEG valida fino a 12 MB.",
+  },
   common: {
     back: "Indietro",
     clear: "Cancella",
@@ -490,6 +497,12 @@ export const it = {
     leftHand: "Mano sinistra",
     rightHand: "Mano destra",
     clearFinger: "Cancella dito",
+    suggestFingers: "Suggerisci",
+    suggestFingersTooltip: "Visualizza in anteprima i suggerimenti di diteggiatura attorno alle dita confermate senza sovrascriverle",
+    suggestPreviewCount: "{count} dita suggerite (anteprima)",
+    acceptSuggestions: "Accetta",
+    dismissSuggestions: "Ignora",
+    suggestEmpty: "Non servono altri suggerimenti di diteggiatura.",
     pickNoteHint: "Fai clic su una nota in caduta per modificarne il numero di dito.",
     exportFingers: "Salva",
     importFingers: "Carica",
@@ -1380,6 +1393,11 @@ export const it = {
     sparkEdge: 'Bordo scintilla',
     noteLabelColor: 'Colore etichette nota',
     noteLabelFont: 'Font etichette nota',
+    noteLabelEffect: "Effetto dell'etichetta nota",
+    effect_shadow: "Ombra",
+    effect_glow: "Bagliore",
+    noteLabelEffectColor: "Colore dell'effetto",
+    noteLabelShadowDepth: "Profondità dell'ombra",
     gridMeasureColor: 'Colore griglia battute',
     enableCustomCss: 'Abilita mod CSS',
     enableCustomCssDesc: 'Interruttore rapido per disattivare il CSS senza eliminare il tema.',

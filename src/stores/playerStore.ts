@@ -115,7 +115,7 @@ function applyTrackRoleToNotes(session: PlaySession, trackId: number, role: Trac
       }
     })
   } else {
-    session.notes = session.notes.map(note => note.trackId === trackId ? { ...note, hand } : note)
+    session.notes = session.notes.map(note => note.trackId === trackId && !note.handOverride ? { ...note, hand } : note)
   }
   if (fingerCleared) markFingeringChanged(session)
   else markKeyboardVisualChanged(session)
@@ -169,13 +169,14 @@ function persistSessionFingering(songId: string | undefined, session: PlaySessio
   if (!songId) return
   const backgroundTrackIds = getBackgroundTrackIds(session.tracks)
   const assignments = session.notes
-    .filter(note => !backgroundTrackIds.has(note.trackId) && note.finger && (note.hand === 'left' || note.hand === 'right'))
+    .filter(note => !backgroundTrackIds.has(note.trackId) && (note.finger || note.handOverride) && (note.hand === 'left' || note.hand === 'right'))
     .map(note => ({
       noteId: note.id,
       hand: note.hand as 'left' | 'right',
-      finger: note.finger as number,
+      finger: note.finger ?? null,
       source: note.fingerSource ?? 'manual' as const,
       cost: note.fingerCost,
+      ...(note.handOverride ? { handOverride: true } : {}),
     }))
   useProfileStore().saveFingering(songId, assignments, handSize)
 }
@@ -188,14 +189,19 @@ function restoreSavedFingering(songId: string, session: PlaySession) {
   session.notes = session.notes.map(note => {
     if (backgroundTrackIds.has(note.trackId)) return note
     const assignment = byNoteId.get(note.id)
-    const finger = toFingerNumber(assignment?.finger)
-    if (!assignment || !finger) return note
+    if (!assignment) return note
+    const finger = toFingerNumber(assignment.finger)
+    const handOverride = Boolean(assignment.handOverride)
+    if (!finger && !handOverride) return note
     return {
       ...note,
       hand: assignment.hand,
-      finger,
-      fingerSource: assignment.source,
-      fingerCost: assignment.cost,
+      ...(handOverride ? { handOverride: true } : {}),
+      ...(finger ? {
+        finger,
+        fingerSource: assignment.source,
+        fingerCost: assignment.cost,
+      } : {}),
     }
   })
   markFingeringChanged(session)
@@ -515,6 +521,7 @@ export const usePlayerStore = defineStore('player', {
     performanceAutoPlayUsed: false,
     fingeringGenerating: false,
     fingeringError: null as string | null,
+    pendingFingeringSuggestions: {} as Record<string, { hand: 'left' | 'right'; finger: number; cost: number }>,
     playbackManuallyStopped: false,
     playbackRunning: false,
     playbackOutputBlocked: false,
@@ -736,6 +743,7 @@ export const usePlayerStore = defineStore('player', {
       this.temporaryPedalVersion += 1
       const track = createDefaultTrackProperties([{ trackId: monitorTrack.trackId ?? 0, role: 'background', instrumentProgram: monitorTrack.instrumentProgram ?? 0 }])[0]
       if (monitorTrack.color) track.color = monitorTrack.color
+      this.pendingFingeringSuggestions = {}
       this.session = createPlaySession([], [], [track], {
         mode: 'listen',
         handSelection: 'both',
@@ -792,6 +800,7 @@ export const usePlayerStore = defineStore('player', {
       this.temporaryPedalMode = 'original'
       this.temporaryPedalVersion += 1
       this.karaokeLines = buildKaraokeLines(midi, duration)
+      this.pendingFingeringSuggestions = {}
       this.session = createPlaySession(notes, controlChanges, tracks, { speed, leadInDuration, zoomPercent, octaveShift, tempoMap, measureGridUs, metronomeBeatGrid, bookmarks, keySignatures, needsTrackConfiguration: needsManualAssignment && tracks.some(track => !isTrackRoleComplete(track)), durationUs: duration })
       if (song.musicXmlData || song.compressedMusicXmlData || song.hasMusicXmlSource) {
         void this.loadKaraokeLinesFromMusicXml(song)
@@ -1551,6 +1560,33 @@ export const usePlayerStore = defineStore('player', {
       })
       if (this.loopAttemptHistory.length > 50) this.loopAttemptHistory.splice(0, this.loopAttemptHistory.length - 50)
     },
+    setNoteHand(noteId: string, hand: 'left' | 'right') {
+      const session = this.session
+      if (!session) return
+      const targetNote = session.notes.find(note => note.id === noteId)
+      if (!targetNote) return
+      const targetTrack = session.tracks.find(track => track.trackId === targetNote.trackId)
+      if (isTrackExcludedFromFingering(targetTrack)) return
+      if (targetNote.hand === hand && targetNote.handOverride) return
+      session.notes = session.notes.map(note => {
+        if (note.id !== noteId) return note
+        const clearAutoFinger = note.fingerSource !== 'manual' && note.finger != null
+        return {
+          ...note,
+          hand,
+          handOverride: true,
+          ...(clearAutoFinger ? { finger: null, fingerSource: undefined, fingerCost: undefined } : {}),
+        }
+      })
+      if (noteId in this.pendingFingeringSuggestions) {
+        const next = { ...this.pendingFingeringSuggestions }
+        delete next[noteId]
+        this.pendingFingeringSuggestions = next
+      }
+      markFingeringChanged(session)
+      markKeyboardVisualChanged(session)
+      persistSessionFingering(this.song?.id, session)
+    },
     setNoteFinger(noteId: string, finger: number | null, hand?: 'left' | 'right', source: 'manual' | 'auto' = 'manual') {
       const session = this.session
       if (!session) return
@@ -1561,20 +1597,30 @@ export const usePlayerStore = defineStore('player', {
       session.notes = session.notes.map(note => {
         if (note.id !== noteId) return note
         const validFinger = finger && finger >= 1 && finger <= 5 ? finger : null
+        const nextHand = hand ?? note.hand
+        const handOverride = Boolean(note.handOverride || (hand && hand !== note.hand))
         return {
           ...note,
-          hand: hand ?? note.hand,
+          hand: nextHand,
+          ...(handOverride ? { handOverride: true } : {}),
           finger: validFinger,
           fingerSource: validFinger ? source : undefined,
           fingerCost: validFinger ? note.fingerCost : undefined,
         }
       })
+      if (noteId in this.pendingFingeringSuggestions) {
+        const next = { ...this.pendingFingeringSuggestions }
+        delete next[noteId]
+        this.pendingFingeringSuggestions = next
+      }
       markFingeringChanged(session)
+      markKeyboardVisualChanged(session)
       persistSessionFingering(this.song?.id, session)
     },
     clearAllFingers() {
       const session = this.session
       if (!session) return
+      this.pendingFingeringSuggestions = {}
       session.notes = session.notes.map(note => ({
         ...note,
         finger: null,
@@ -1587,6 +1633,7 @@ export const usePlayerStore = defineStore('player', {
     applyImportedFingering(assignments: StoredFingeringAssignment[], handSize?: HandSizePreset) {
       const session = this.session
       if (!session) return
+      this.pendingFingeringSuggestions = {}
       const backgroundTrackIds = getBackgroundTrackIds(session.tracks)
       const byNoteId = new Map(assignments.map(assignment => [assignment.noteId, assignment]))
       session.notes = session.notes.map(note => {
@@ -1594,14 +1641,24 @@ export const usePlayerStore = defineStore('player', {
           return {
             ...note,
             hand: 'unknown',
+            handOverride: undefined,
             finger: null,
             fingerSource: undefined,
             fingerCost: undefined,
           }
         }
         const imported = byNoteId.get(note.id)
-        const finger = toFingerNumber(imported?.finger)
-        if (!imported || !finger) {
+        if (!imported) {
+          return {
+            ...note,
+            finger: null,
+            fingerSource: undefined,
+            fingerCost: undefined,
+          }
+        }
+        const finger = toFingerNumber(imported.finger)
+        const handOverride = Boolean(imported.handOverride)
+        if (!finger && !handOverride) {
           return {
             ...note,
             finger: null,
@@ -1612,17 +1669,120 @@ export const usePlayerStore = defineStore('player', {
         return {
           ...note,
           hand: imported.hand,
-          finger,
-          fingerSource: imported.source,
+          ...(handOverride ? { handOverride: true } : {}),
+          finger: finger ?? null,
+          fingerSource: finger ? imported.source : undefined,
           fingerCost: undefined,
         }
       })
       markFingeringChanged(session)
+      markKeyboardVisualChanged(session)
       persistSessionFingering(this.song?.id, session, handSize)
+    },
+    async suggestFingers(handSize: HandSizePreset = 'M', overflowVoiceMode?: OverflowVoiceMode): Promise<number> {
+      const session = this.session
+      if (!session) return 0
+      const mode = overflowVoiceMode ?? useSettingsStore().fingeringOverflowVoiceMode
+      this.fingeringGenerating = true
+      this.fingeringError = null
+      try {
+        const backgroundTrackIds = getBackgroundTrackIds(session.tracks)
+        const useLoopScope = this.loopRegionConfigured && session.loopState.enabled && session.loopState.endUs > session.loopState.startUs
+        const loopStart = useLoopScope ? session.loopState.startUs : undefined
+        const loopEnd = useLoopScope ? session.loopState.endUs : undefined
+        const contextPadUs = 2_000_000
+        const result = await requestPianoFingering(session.notes
+          .filter(note => !backgroundTrackIds.has(note.trackId) && (note.hand === 'left' || note.hand === 'right'))
+          .map(note => ({
+            id: note.id,
+            start: note.start,
+            end: note.end,
+            noteId: note.noteId,
+            hand: note.hand,
+            finger: toFingerNumber(note.finger),
+            fingerSource: note.fingerSource,
+          })), {
+            hand: 'both',
+            handSize,
+            overflowVoiceMode: mode,
+            ...(loopStart !== undefined && loopEnd !== undefined ? {
+              startUs: Math.max(0, loopStart - contextPadUs),
+              endUs: loopEnd + contextPadUs,
+            } : {}),
+          })
+
+        const noteById = new Map(session.notes.map(note => [note.id, note]))
+        const next: Record<string, { hand: 'left' | 'right'; finger: number; cost: number }> = {}
+        for (const a of result.assignments) {
+          const target = noteById.get(a.noteId)
+          if (!target || target.fingerSource === 'manual') continue
+          if (loopStart !== undefined && loopEnd !== undefined) {
+            if (target.start < loopStart || target.start > loopEnd) continue
+          }
+          next[a.noteId] = { hand: a.hand, finger: a.finger, cost: a.cost }
+        }
+        this.pendingFingeringSuggestions = next
+        markFingeringChanged(session)
+        return Object.keys(next).length
+      } catch (error) {
+        this.fingeringError = error instanceof Error ? error.message : String(error)
+        return 0
+      } finally {
+        this.fingeringGenerating = false
+      }
+    },
+    acceptSuggestedFingers(noteId?: string): number {
+      const session = this.session
+      if (!session) return 0
+      const pending = this.pendingFingeringSuggestions
+      const ids = noteId ? (pending[noteId] ? [noteId] : []) : Object.keys(pending)
+      if (!ids.length) return 0
+      const applySet = new Set(ids)
+      let applied = 0
+      session.notes = session.notes.map(note => {
+        if (!applySet.has(note.id) || note.fingerSource === 'manual') return note
+        const sug = pending[note.id]
+        if (!sug) return note
+        applied += 1
+        return {
+          ...note,
+          hand: note.handOverride ? note.hand : sug.hand,
+          finger: sug.finger,
+          fingerSource: 'auto',
+          fingerCost: sug.cost,
+        }
+      })
+      if (noteId) {
+        const next = { ...pending }
+        delete next[noteId]
+        this.pendingFingeringSuggestions = next
+      } else {
+        this.pendingFingeringSuggestions = {}
+      }
+      if (applied > 0) {
+        markFingeringChanged(session)
+        markKeyboardVisualChanged(session)
+        persistSessionFingering(this.song?.id, session)
+      }
+      return applied
+    },
+    dismissSuggestedFingers(noteId?: string) {
+      const session = this.session
+      if (noteId) {
+        if (!(noteId in this.pendingFingeringSuggestions)) return
+        const next = { ...this.pendingFingeringSuggestions }
+        delete next[noteId]
+        this.pendingFingeringSuggestions = next
+      } else {
+        if (!Object.keys(this.pendingFingeringSuggestions).length) return
+        this.pendingFingeringSuggestions = {}
+      }
+      if (session) markFingeringChanged(session)
     },
     async autoAssignFingers(handSize: HandSizePreset = 'M', overflowVoiceMode?: OverflowVoiceMode) {
       const session = this.session
       if (!session) return
+      this.pendingFingeringSuggestions = {}
       const mode = overflowVoiceMode ?? useSettingsStore().fingeringOverflowVoiceMode
       this.fingeringGenerating = true
       this.fingeringError = null

@@ -48,8 +48,8 @@ function decodeRenderedMidi(rendered: string) {
 }
 
 export function isMusicXmlText(text: string) {
-  const sample = text.slice(0, 4096).toLowerCase()
-  return sample.includes('<score-partwise') || sample.includes('<score-timewise') || sample.includes('musicxml')
+  const sample = text.slice(0, 16384)
+  return /<(?:[\w-]+:)?score-(?:partwise|timewise)\b/i.test(sample) || /musicxml/i.test(sample)
 }
 
 export async function createMidiCacheFromMusicXml(musicXml: string): Promise<ArrayBuffer> {

@@ -5,8 +5,11 @@ import PlayStageBackground from '../player/PlayStageBackground.vue'
 import { AmbientParticlesRenderer } from '../../modules/render/ambientParticlesRenderer'
 import { drawRollHitLine, ROLL_HIT_LINE_HEIGHT } from '../../modules/render/hitLineRenderer'
 import { paintFallingNoteDirect } from '../../modules/render/fallingNoteSprites'
+import { shouldUseWebGLNoteStyle } from '../../modules/render/notefall/noteLookProfiles'
+import { getSharedWebGLNoteRenderer, type WebGLNoteInstance } from '../../modules/render/webglNoteRenderer'
 import { drawImpactParticlesStatelessWithSprites, type ImpactLayoutNote } from '../../modules/render/impactParticlesRenderer'
 import { drawPatternOverlay } from '../../modules/render/surfacePatterns'
+import { applyNoteLabelEffect } from '../../modules/render/pianoLabels'
 import { resolveSheetColors } from '../../modules/theme/themeEngine'
 import { getCachedThemeImage, unsubscribeThemeImage } from '../../modules/theme/themeImageCache'
 import type { PianoGameThemeMod } from '../../modules/theme/themeTypes'
@@ -127,12 +130,6 @@ function drawMiniKeyboard() {
   for (let i = 0; i < whiteKeyCount; i += 1) {
     const x = i * kw
     ctx.strokeRect(x + 0.5, 0.5, kw - 1, h - 1)
-    if (i === 0 || i === 7) {
-      ctx.fillStyle = kb.whiteLabelColor || '#111111'
-      ctx.font = '700 8px sans-serif'
-      ctx.textAlign = 'center'
-      ctx.fillText(i === 0 ? 'C4' : 'C5', x + kw / 2, h - 6)
-    }
   }
 
   // Black keys
@@ -155,6 +152,20 @@ function drawMiniKeyboard() {
       ctx.stroke()
     }
   }
+  if (kb.opacity < 1) {
+    ctx.save()
+    ctx.setTransform(1, 0, 0, 1, 0, 0)
+    ctx.globalCompositeOperation = 'destination-in'
+    ctx.globalAlpha = kb.opacity
+    ctx.fillStyle = '#000000'
+    ctx.fillRect(0, 0, canvas.width, canvas.height)
+    ctx.restore()
+  }
+  ctx.fillStyle = kb.whiteLabelColor || '#111111'
+  ctx.font = '700 8px sans-serif'
+  ctx.textAlign = 'center'
+  ctx.fillText('C4', kw / 2, h - 6)
+  ctx.fillText('C5', 7.5 * kw, h - 6)
   ctx.restore()
 }
 
@@ -210,6 +221,9 @@ function drawPreview(nowMs: number) {
   const impactNotes: ImpactLayoutNote[] = []
   const nowUs = cyclePos * 1000
   const windowMs = 2200
+  const webglNotes: WebGLNoteInstance[] = []
+  const labelDraws: Array<{ label: string; x: number; nw: number; bottomY: number }> = []
+  const fallbackDraws: Array<{ color: string; black: boolean; x: number; topY: number; nw: number; nh: number }> = []
 
   for (const n of demoNotes) {
     const startMs = n.offsetMs
@@ -224,34 +238,21 @@ function drawPreview(nowMs: number) {
       const topY = h - ROLL_HIT_LINE_HEIGHT - ((e - cyclePos) / windowMs) * h
       if (bottomY < -20 || topY > h + 20) continue
       const nh = Math.max(10, bottomY - topY)
+      const uncroppedTopY = bottomY - nh
 
-      paintFallingNoteDirect(
-        ctx,
-        {
-          color: n.color,
-          blackKey: n.black,
-          theme: noteTheme,
-          glowColor: stage.noteGlowColor,
-          overlayImage: noteOv.img,
-          overlayImageKey: noteOv.key,
-        },
+      webglNotes.push({
+        id: `${n.id}:${shift}`,
         x,
-        topY,
-        nw,
-        nh,
-      )
+        rawTopY: uncroppedTopY,
+        width: nw,
+        rawHeight: nh,
+        color: n.color,
+        blackKey: n.black,
+      })
+      fallbackDraws.push({ color: n.color, black: n.black, x, topY: uncroppedTopY, nw, nh })
 
       if (bottomY > 18 && bottomY < h - 8) {
-        ctx.save()
-        ctx.font = `600 10px ${stage.noteLabelFontFamily || 'sans-serif'}`
-        ctx.textAlign = 'center'
-        ctx.textBaseline = 'bottom'
-        ctx.lineWidth = 2.5
-        ctx.strokeStyle = stage.noteLabelStroke || 'rgba(0,0,0,0.82)'
-        ctx.fillStyle = stage.noteLabelColor || '#ffffff'
-        ctx.strokeText(n.label, x + nw / 2, bottomY - 3)
-        ctx.fillText(n.label, x + nw / 2, bottomY - 3)
-        ctx.restore()
+        labelDraws.push({ label: n.label, x, nw, bottomY })
       }
 
       if (cyclePos >= s && cyclePos <= e + 900) {
@@ -266,6 +267,61 @@ function drawPreview(nowMs: number) {
         })
       }
     }
+  }
+
+  const webgl = shouldUseWebGLNoteStyle(noteTheme?.style)
+    ? getSharedWebGLNoteRenderer()
+    : null
+  let renderedWithWebGL = false
+  if (webgl && webglNotes.length > 0) {
+    renderedWithWebGL = webgl.renderNotesToContext(ctx, {
+      logicalWidth: w,
+      logicalHeight: h,
+      pixelRatio: dpr,
+      unitPx: w / whiteKeyCount,
+      scrollPx: (cyclePos / windowMs) * h,
+      clipMinYCss: 0,
+      clipMaxYCss: Math.max(0, h - ROLL_HIT_LINE_HEIGHT),
+      notes: webglNotes,
+      theme: noteTheme,
+      glowColor: stage.noteGlowColor,
+      overlayImage: noteOv.img,
+      overlayImageKey: noteOv.key,
+      reduceAnimations: false,
+    })
+  }
+  if (!renderedWithWebGL) {
+    for (const d of fallbackDraws) {
+      paintFallingNoteDirect(
+        ctx,
+        {
+          color: d.color,
+          blackKey: d.black,
+          theme: noteTheme,
+          glowColor: stage.noteGlowColor,
+          overlayImage: noteOv.img,
+          overlayImageKey: noteOv.key,
+        },
+        d.x,
+        d.topY,
+        d.nw,
+        d.nh,
+      )
+    }
+  }
+
+  for (const lbl of labelDraws) {
+    ctx.save()
+    ctx.font = `600 10px ${stage.noteLabelFontFamily || 'sans-serif'}`
+    ctx.textAlign = 'center'
+    ctx.textBaseline = 'bottom'
+    ctx.lineWidth = 2.5
+    ctx.strokeStyle = stage.noteLabelStroke || 'rgba(0,0,0,0.82)'
+    ctx.fillStyle = stage.noteLabelColor || '#ffffff'
+    applyNoteLabelEffect(ctx, stage)
+    ctx.strokeText(lbl.label, lbl.x + lbl.nw / 2, lbl.bottomY - 3)
+    ctx.fillText(lbl.label, lbl.x + lbl.nw / 2, lbl.bottomY - 3)
+    ctx.restore()
   }
 
   drawRollHitLine(ctx, w, h, false, {
@@ -293,6 +349,7 @@ onBeforeUnmount(() => {
 <template>
   <div class="theme-live-preview">
     <div class="preview-chrome">
+      <PlayStageBackground class="preview-wallpaper" :wallpaper="theme.wallpaper" :roll-background="theme.stage.rollBackground" />
       <div class="preview-bar">
         <span class="preview-bar-dot" />
         <span class="preview-bar-title">{{ theme.name }}</span>
@@ -302,10 +359,10 @@ onBeforeUnmount(() => {
       <!-- Mini Sheet Music Preview -->
       <div
         class="preview-sheet"
-        :style="{ background: resolvedSheet.backgroundColor, color: resolvedSheet.inkColor }"
         aria-hidden="true"
       >
         <svg viewBox="0 0 360 54" preserveAspectRatio="none" class="preview-sheet-svg">
+          <rect width="360" height="54" :fill="resolvedSheet.backgroundColor" :opacity="resolvedSheet.backgroundOpacity" />
           <!-- Measure highlight -->
           <rect x="135" y="2" width="110" height="50" :fill="resolvedSheet.measureHighlightColor" />
           <line x1="135" y1="2" x2="135" y2="52" :stroke="resolvedSheet.activeNoteColor" stroke-width="1" stroke-opacity="0.45" />
@@ -346,10 +403,6 @@ onBeforeUnmount(() => {
       </div>
 
       <div class="preview-stage">
-        <PlayStageBackground
-          :wallpaper="theme.wallpaper"
-          :roll-background="theme.stage.rollBackground"
-        />
         <canvas ref="canvasRef" class="preview-canvas" />
       </div>
 
@@ -371,11 +424,19 @@ onBeforeUnmount(() => {
 }
 
 .preview-chrome {
+  position: relative;
+  isolation: isolate;
   border-radius: 12px;
   overflow: hidden;
   border: 1px solid var(--color-border-default);
-  background: var(--color-bg-tertiary);
+  background: transparent;
   box-shadow: 0 12px 28px rgba(0, 0, 0, 0.28);
+}
+
+.preview-chrome > .preview-wallpaper {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
 }
 
 .preview-bar {
@@ -442,7 +503,7 @@ onBeforeUnmount(() => {
 .preview-keyboard {
   position: relative;
   height: 56px;
-  background: #0b0b0c;
+  background: transparent;
   border-top: 1px solid #000;
 }
 

@@ -498,7 +498,7 @@ function drawCanvasIfNeeded() {
   }
 
   const repeatKey = activeRepeatJump ? `${activeRepeatJump.triggerMs}:${activeRepeatJump.loopEndCss}` : 'none'
-  const key = `${w}x${h}@${dpr.toFixed(2)}:${scale.toFixed(3)}:${currentScrollX.toFixed(2)}:${scoreTop.value.toFixed(1)}:${currentMeasureIndex ?? -1}:${bpmLabel}:${activeNoteIds.size}:${repeatKey}:${resolvedSheetTheme.value.backgroundColor}:${resolvedSheetTheme.value.inkColor}:${resolvedSheetTheme.value.activeNoteColor}:${resolvedSheetTheme.value.measureHighlightColor}`
+  const key = `${w}x${h}@${dpr.toFixed(2)}:${scale.toFixed(3)}:${currentScrollX.toFixed(2)}:${scoreTop.value.toFixed(1)}:${currentMeasureIndex ?? -1}:${bpmLabel}:${activeNoteIds.size}:${repeatKey}:${resolvedSheetTheme.value.inkColor}:${resolvedSheetTheme.value.activeNoteColor}:${resolvedSheetTheme.value.measureHighlightColor}`
   if (!canvasDirty && key === lastDrawnKey) return
 
   const ctx = canvas.getContext('2d')
@@ -1134,7 +1134,7 @@ onBeforeUnmount(() => {
     ref="panelRef"
     class="sheet-panel"
     :class="{ expanded: props.expanded }"
-    :style="props.expanded ? { background: resolvedSheetTheme.backgroundColor } : { height: `${displayedPanelHeight}px`, background: resolvedSheetTheme.backgroundColor }"
+    :style="{ height: props.expanded ? undefined : `${displayedPanelHeight}px`, '--sheet-paper': resolvedSheetTheme.backgroundColor, '--sheet-paper-opacity': resolvedSheetTheme.backgroundOpacity }"
     :aria-label="t('sheetMusic.aria')"
   >
     <div v-if="!loading && !errorMessage" class="sheet-controls" @pointerdown.stop>
@@ -1304,10 +1304,20 @@ onBeforeUnmount(() => {
   min-width: 0;
   min-height: 128px;
   max-height: 56dvh;
-  background: #f8fafc;
+  background: transparent;
   border-bottom: 1px solid var(--color-border-default);
   box-shadow: var(--shadow-sm);
   overflow: visible;
+}
+
+.sheet-panel::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background: var(--sheet-paper);
+  opacity: var(--sheet-paper-opacity, 1);
 }
 
 .sheet-resize-handle {

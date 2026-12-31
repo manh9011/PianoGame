@@ -4,6 +4,8 @@ import { readFileSync } from 'node:fs'
 import { createPinia, setActivePinia } from 'pinia'
 import { useConfirmStore } from '../src/stores/confirmStore'
 import { useSettingsStore } from '../src/stores/settingsStore'
+import { useLibraryStore } from '../src/stores/libraryStore'
+import { Midi } from '@tonejs/midi'
 import {
   isScoreSaved,
   loadSavedScores,
@@ -11,7 +13,9 @@ import {
   saveScoreItem,
   scoreUniqueKey,
 } from '../src/modules/scoreLibrary/savedScores'
+import { createCompressedMusicXml } from '../src/modules/musicxml/musicXmlCompression'
 import { pickSongFilesFromFolder } from '../src/modules/library/fileSystemAccess'
+import { getSupportedSongFileKind } from '../src/modules/library/songImport'
 import { parseLibrarySort } from '../src/modules/library/songLibrary'
 import { SONG_SORT_KEYS } from '../src/types/song'
 import type { ScoreLibraryItem } from '../src/types/scoreLibrary'
@@ -99,6 +103,43 @@ test('savedScores handles corrupted JSON gracefully', () => {
   assert.deepEqual(loadSavedScores(), [])
 })
 
+test('pickSongFilesFromFolder recursively collects supported music formats and skips other files', async () => {
+  const previousWindow = (globalThis as unknown as { window?: unknown }).window
+  const previousWarn = console.warn
+  const rootFiles = [
+    new File(['midi'], 'root.MID'),
+    new File(['xml'], 'part.XML'),
+    new File(['musicxml'], 'leaf.MusicXML'),
+    new File(['mxl'], 'archive.MxL'),
+  ]
+  const ignoredFile = { kind: 'file' as const, name: 'skip.txt', getFile: async () => { throw new Error('unsupported file must not be read') } }
+  const directory = (name: string, entries: unknown[]) => ({
+    kind: 'directory' as const,
+    name,
+    async *values() { yield* entries }
+  })
+  const fileEntry = (file: File) => ({ kind: 'file' as const, name: file.name, getFile: async () => file })
+  try {
+    console.warn = (...args: unknown[]) => {
+      if (!String(args[0]).startsWith('[FS Access] Cannot save directory handle')) previousWarn(...args)
+    }
+    ;(globalThis as unknown as { window: unknown }).window = {
+      showDirectoryPicker: async () => directory('Piano', [
+        ...rootFiles.slice(0, 2).map(fileEntry),
+        directory('Nested', [fileEntry(rootFiles[2]), directory('Deep', [fileEntry(rootFiles[3]), ignoredFile])]),
+        ignoredFile,
+      ]),
+    }
+    const result = await pickSongFilesFromFolder()
+    assert.equal(result?.name, 'Piano')
+    assert.deepEqual(result?.files.map(file => file.name), rootFiles.map(file => file.name))
+    assert.deepEqual(result?.files.map(file => getSupportedSongFileKind(file.name)), ['midi', 'musicxml', 'musicxml', 'musicxml'])
+  } finally {
+    console.warn = previousWarn
+    ;(globalThis as unknown as { window?: unknown }).window = previousWindow
+  }
+})
+
 test('pickSongFilesFromFolder returns null on AbortError (including cross-realm objects) and rethrows other errors', async () => {
   const prevWindow = (globalThis as unknown as { window?: unknown }).window
   try {
@@ -117,6 +158,64 @@ test('pickSongFilesFromFolder returns null on AbortError (including cross-realm 
     await assert.rejects(() => pickSongFilesFromFolder(), /SecurityError/)
   } finally {
     ;(globalThis as unknown as { window?: unknown }).window = prevWindow
+  }
+})
+
+test('importing a newer compressed MusicXML replaces stale uncompressed notation', async () => {
+  const settingsStorage = installMockLocalStorage({
+    'piano-game.settings': JSON.stringify({ advancedConverterMusicXmlToMidi: 'verovio' }),
+  })
+  setActivePinia(createPinia())
+  const library = useLibraryStore()
+  const previousWindow = (globalThis as unknown as { window?: unknown }).window
+  const previousDocument = (globalThis as unknown as { document?: unknown }).document
+  const createMidiData = (pitch: number) => {
+    const midi = new Midi()
+    midi.addTrack().addNote({ midi: pitch, time: 0, duration: 0.5 })
+    return Buffer.from(midi.toArray()).toString('base64')
+  }
+  const makeXml = (step: string) => `<?xml version="1.0"?><score-partwise version="4.0"><part-list><score-part id="P1"><part-name>Piano</part-name></score-part></part-list><part id="P1"><measure number="1"><attributes><divisions>1</divisions></attributes><note><pitch><step>${step}</step><octave>4</octave></pitch><duration>1</duration><voice>1</voice><type>quarter</type></note></measure></part></score-partwise>`
+  const firstXml = makeXml('C')
+  const latestXml = makeXml('D')
+  const firstMidi = createMidiData(60)
+  const latestMidi = createMidiData(62)
+  const latestMxl = await createCompressedMusicXml(latestXml)
+  const latestMxlBase64 = Buffer.from(latestMxl).toString('base64')
+
+  try {
+    ;(globalThis as unknown as { window: unknown }).window = {
+      verovio: {
+        module: { calledRun: true },
+        toolkit: class {
+          private midi = ''
+          loadData(xml: string) {
+            assert.equal(xml, firstXml)
+            this.midi = firstMidi
+          }
+          loadZipDataBase64(data: string) {
+            assert.equal(data, latestMxlBase64)
+            this.midi = latestMidi
+          }
+          renderToMIDI() { return this.midi }
+        },
+      },
+    }
+    ;(globalThis as unknown as { document: unknown }).document = {
+      querySelector: () => ({}),
+    }
+    const firstFile = new File([firstXml], 'Shared.musicxml')
+    const song = await library.importFile(firstFile, 'Scores', false)
+    const replacement = await library.importFile(new File([latestMxl], 'Shared.mxl'), 'Scores', false)
+
+    assert.equal(replacement.id, song.id)
+    assert.notEqual(replacement.playbackHash, song.playbackHash)
+    assert.equal(replacement.musicXmlData, undefined)
+    assert.equal(replacement.compressedMusicXmlData, latestMxlBase64)
+    assert.equal(replacement.hasMusicXmlSource, true)
+  } finally {
+    settingsStorage.clear()
+    ;(globalThis as unknown as { window?: unknown }).window = previousWindow
+    ;(globalThis as unknown as { document?: unknown }).document = previousDocument
   }
 })
 

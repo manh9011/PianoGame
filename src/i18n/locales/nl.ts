@@ -1,5 +1,12 @@
 import type { LocaleMessages } from './en'
 export const nl = {
+  omrCleanup: {
+    title: "Bladmuziekafbeeldingen opschonen",
+    original: "Originele afbeelding",
+    cleaned: "Opgeschoonde afbeelding",
+    instructions: "Download de originele uitsnede en stuur de opgeschoonde afbeelding in zonder noten of tekens te wijzigen. Het OMR-antwoord blijft ongewijzigd.",
+    invalidImage: "Kies een geldige PNG- of JPEG-afbeelding van maximaal 12 MB.",
+  },
   common: {
     back: "Terug",
     clear: "Wissen",
@@ -490,6 +497,12 @@ export const nl = {
     leftHand: "Linkerhand",
     rightHand: "Rechterhand",
     clearFinger: "Vinger wissen",
+    suggestFingers: "Voorstellen",
+    suggestFingersTooltip: "Bekijk vingerzettingssuggesties rond bevestigde vingers zonder ze te overschrijven",
+    suggestPreviewCount: "{count} voorgestelde vingers (voorbeeld)",
+    acceptSuggestions: "Accepteren",
+    dismissSuggestions: "Negeren",
+    suggestEmpty: "Geen extra vingersuggesties nodig.",
     pickNoteHint: "Klik op een vallende noot om het vingernummer te bewerken.",
     exportFingers: "Opslaan",
     importFingers: "Laden",
@@ -1380,6 +1393,11 @@ export const nl = {
     sparkEdge: 'Vonkrand',
     noteLabelColor: 'Kleur nootlabels',
     noteLabelFont: 'Lettertype nootlabels',
+    noteLabelEffect: "Notenlabel-effect",
+    effect_shadow: "Schaduw",
+    effect_glow: "Gloed",
+    noteLabelEffectColor: "Effectkleur",
+    noteLabelShadowDepth: "Schaduwdiepte",
     gridMeasureColor: 'Kleur maatraster',
     enableCustomCss: 'Aangepaste CSS-mods inschakelen',
     enableCustomCssDesc: 'Snelle schakelaar om CSS uit te zetten zonder het thema te verwijderen.',

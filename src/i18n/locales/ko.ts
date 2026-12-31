@@ -1,5 +1,12 @@
 import type { LocaleMessages } from './en'
 export const ko = {
+  omrCleanup: {
+    title: "악보 이미지 정리",
+    original: "원본 이미지",
+    cleaned: "정리한 이미지",
+    instructions: "원본에서 잘라낸 부분을 내려받고, 음표나 기호를 바꾸지 않은 정리 이미지를 제출하세요. OMR 답변은 그대로 유지됩니다.",
+    invalidImage: "12 MB 이하의 유효한 PNG 또는 JPEG 이미지를 선택하세요.",
+  },
   common: {
     back: "뒤로",
     clear: "지우기",
@@ -490,6 +497,12 @@ export const ko = {
     leftHand: "왼손",
     rightHand: "오른손",
     clearFinger: "손가락 지우기",
+    suggestFingers: "추천",
+    suggestFingersTooltip: "확정된 손가락 번호를 덮어쓰지 않고 주변 운지 추천을 미리 봅니다",
+    suggestPreviewCount: "추천 운지 {count}개 (미리보기)",
+    acceptSuggestions: "적용",
+    dismissSuggestions: "무시",
+    suggestEmpty: "추가 운지 추천이 필요하지 않습니다.",
     pickNoteHint: "떨어지는 노트를 클릭해 손가락 번호를 편집하세요.",
     exportFingers: "저장",
     importFingers: "불러오기",
@@ -1380,6 +1393,11 @@ export const ko = {
     sparkEdge: '스파크 테두리',
     noteLabelColor: '노트 라벨 색',
     noteLabelFont: '노트 라벨 글꼴',
+    noteLabelEffect: "음표 라벨 효과",
+    effect_shadow: "그림자",
+    effect_glow: "글로우",
+    noteLabelEffectColor: "효과 색상",
+    noteLabelShadowDepth: "그림자 깊이",
     gridMeasureColor: '마디 격자 색',
     enableCustomCss: '커스텀 CSS 모드 활성화',
     enableCustomCssDesc: '테마를 삭제하지 않고 커스텀 CSS만 빠르게 끄는 스위치입니다.',

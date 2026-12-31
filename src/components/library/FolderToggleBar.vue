@@ -89,18 +89,25 @@ async function refreshFolder() {
       // Rescan all saved folders automatically
       toastStore.showLoading(t('library.folderImporting', { count: 0, name: t('library.allFolders') }))
       let totalImported = 0
+      let totalFailed = 0
       for (const folderName of settings.folders) {
         try {
           const result = await rescanSongFilesFromFolder(folderName)
           if (result && result.files.length) {
             const importRes = await library.importFiles(result.files, result.name)
             totalImported += importRes.imported
+            totalFailed += importRes.failed.length
           }
         } catch (error) {
           console.warn('[FolderToggleBar] Failed to rescan folder:', folderName, error)
+          totalFailed += 1
         }
       }
-      toastStore.showSuccess(t('library.folderImportSuccess', { name: t('library.allFolders'), count: totalImported }))
+      if (totalFailed > 0) {
+        toastStore.showError(t('library.folderImportFailed', { name: t('library.allFolders'), imported: totalImported, failed: totalFailed }))
+      } else {
+        toastStore.showSuccess(t('library.folderImportSuccess', { name: t('library.allFolders'), count: totalImported }))
+      }
       return
     } else {
       picked = await pickSongFilesFromFolder()

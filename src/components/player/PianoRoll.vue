@@ -20,8 +20,10 @@ import type { LaidOutNote } from '../../modules/render/pianoRollLayout'
 import { createPianoKeys, WHITE_KEY_COUNT } from '../../modules/render/pianoGeometry'
 import { getKeyboardViewport } from '../../modules/render/keyboardRange'
 import { drawStableFallingNoteSprite, paintFallingNoteDirect } from '../../modules/render/fallingNoteSprites'
+import { computeUncroppedFallingNoteRect, shouldUseWebGLNoteStyle } from '../../modules/render/notefall/noteLookProfiles'
+import { getSharedWebGLNoteRenderer, type WebGLNoteInstance } from '../../modules/render/webglNoteRenderer'
 import { getCachedThemeImage, unsubscribeThemeImage } from '../../modules/theme/themeImageCache'
-import { fingerBadgeColor, formatKeySignature, getNoteLabel, isBlackNote, notePitchClass } from '../../modules/render/pianoLabels'
+import { applyNoteLabelEffect, fingerBadgeColor, formatKeySignature, getNoteLabel, isBlackNote, notePitchClass } from '../../modules/render/pianoLabels'
 import { FLAT_GRAY, getBackgroundTrackIds, MISSED_NOTE_COLOR, sortNotesByRenderLayer, TRACK_INVISIBLE_COLOR, type TrackRole } from '../../modules/game/trackProperties'
 import { HAND_COLORS, HAND_HIT_COLORS } from '../../modules/game/handAssignment'
 import { drawRollHitLine, ROLL_HIT_LINE_HEIGHT as HIT_LINE_HEIGHT } from '../../modules/render/hitLineRenderer'
@@ -118,6 +120,22 @@ function color(note: SessionNote) {
   const track = trackRenderMeta.get(note.trackId)
   if (!track) return FLAT_GRAY
   if (note.state === 'missed') return MISSED_NOTE_COLOR
+  if (note.hand === 'left' || note.hand === 'right') {
+    const oppositeRole =
+      (track.role === 'left' && note.hand === 'right')
+      || (track.role === 'right' && note.hand === 'left')
+    if (oppositeRole) {
+      let targetTrack: { color: string; hitColor: string } | undefined
+      for (const meta of trackRenderMeta.values()) {
+        if (meta.role === note.hand) {
+          targetTrack = meta
+          break
+        }
+      }
+      if (note.state === 'hit') return targetTrack?.hitColor || HAND_HIT_COLORS[note.hand]
+      return targetTrack?.color || HAND_COLORS[note.hand]
+    }
+  }
   if (note.state === 'hit') return track.hitColor || HAND_HIT_COLORS[note.hand]
   return track.color || HAND_COLORS[note.hand]
 }
@@ -502,57 +520,70 @@ function drawLoopRegion(ctx: CanvasRenderingContext2D, session: NonNullable<type
   ctx.restore()
 }
 
-function drawNoteBody(ctx: CanvasRenderingContext2D, note: LaidOutNote<SessionNote>, x: number, y: number, w: number, h: number, fillColor: string) {
-  const effectiveTheme = themeStore.effectiveTheme
-  const noteTheme = effectiveTheme.notes
+function resolveNoteOverlayImage() {
+  const noteTheme = themeStore.effectiveTheme.notes
   const overlaySrc = noteTheme?.overlayImage
-  let overlayImg: HTMLImageElement | null = null
-  let overlayKey = ''
   if (overlaySrc && overlaySrc.kind !== 'none' && overlaySrc.opacity > 0) {
     const resolved = getCachedThemeImage(overlaySrc, onNoteOverlayReady)
     if (activeNoteOverlayKey && activeNoteOverlayKey !== resolved.key) {
       unsubscribeThemeImage(activeNoteOverlayKey, onNoteOverlayReady)
     }
     activeNoteOverlayKey = resolved.key
-    overlayImg = resolved.img
-    overlayKey = resolved.img ? resolved.key : ''
-  } else if (activeNoteOverlayKey) {
+    return { img: resolved.img, key: resolved.img ? resolved.key : '' }
+  }
+  if (activeNoteOverlayKey) {
     unsubscribeThemeImage(activeNoteOverlayKey, onNoteOverlayReady)
     activeNoteOverlayKey = ''
   }
+  return { img: null as HTMLImageElement | null, key: '' }
+}
+
+function drawNoteBody(
+  ctx: CanvasRenderingContext2D,
+  note: LaidOutNote<SessionNote>,
+  x: number,
+  y: number,
+  w: number,
+  h: number,
+  fillColor: string,
+  overlay: { img: HTMLImageElement | null; key: string },
+) {
+  const effectiveTheme = themeStore.effectiveTheme
   const spriteOptions = {
     color: fillColor,
     blackKey: isBlackNote(note.noteId),
     scale: pixelRatio,
-    theme: noteTheme,
+    theme: effectiveTheme.notes,
     glowColor: effectiveTheme.stage.noteGlowColor,
-    overlayImage: overlayImg,
-    overlayImageKey: overlayKey,
+    overlayImage: overlay.img,
+    overlayImageKey: overlay.key,
   }
   drawStableFallingNoteSprite(ctx, spriteOptions, note.id, x, y, w, h, () => paintFallingNoteDirect(ctx, spriteOptions, x, y, w, h))
 }
 
-function drawNote(ctx: CanvasRenderingContext2D, note: LaidOutNote<SessionNote>) {
+function drawNote(ctx: CanvasRenderingContext2D, note: LaidOutNote<SessionNote>, overlay: { img: HTMLImageElement | null; key: string }) {
   const x = note.x
   const y = note.y - note.height
   const w = Math.max(1, Math.round(note.width))
   const h = Math.max(1, Math.round(note.height))
   const fillColor = color(note)
 
-  drawNoteBody(ctx, note, x, y, w, h, fillColor)
+  drawNoteBody(ctx, note, x, y, w, h, fillColor, overlay)
 }
 
-function drawFingerBadge(ctx: CanvasRenderingContext2D, note: LaidOutNote<SessionNote>, bottom: number) {
-  if (!note.finger) return
+function drawFingerBadge(ctx: CanvasRenderingContext2D, note: LaidOutNote<SessionNote>, bottom: number, fingerOverride?: number, ghost = false) {
+  const finger = fingerOverride ?? note.finger
+  if (!finger) return
   drawFingerBadgeOnRoll(ctx, {
     x: note.x,
     width: note.width,
     bottom,
-    finger: note.finger,
-    isSquare: resolveFingerBadgeIsSquare(settings.fingerBadgeShape, note.fingerSource),
+    finger,
+    isSquare: ghost ? false : resolveFingerBadgeIsSquare(settings.fingerBadgeShape, note.fingerSource),
     colored: settings.showColoredFingerHints,
     sizeOffset: settings.fingerBadgeSize,
     offsetY: settings.fingerBadgeOffsetY,
+    ghost,
   })
 }
 
@@ -567,6 +598,7 @@ function drawNoteLabel(ctx: CanvasRenderingContext2D, note: LaidOutNote<SessionN
   ctx.lineWidth = 3
   ctx.strokeStyle = stage.noteLabelStroke || 'rgba(0,0,0,0.82)'
   ctx.fillStyle = stage.noteLabelColor || '#ffffff'
+  applyNoteLabelEffect(ctx, stage)
   const x = note.x + note.width / 2
   ctx.strokeText(text, x, y)
   ctx.fillText(text, x, y)
@@ -642,8 +674,50 @@ function draw(frameProfile: PlaybackProfilerContext | null, dtMs = 16.6) {
         unorderedVisible.push(note)
       }
       visibleNotes = sortNotesByRenderLayer(unorderedVisible, trackRenderMeta)
-      for (const note of visibleNotes) {
-        drawNote(ctx, note)
+      const overlay = resolveNoteOverlayImage()
+      const webgl = shouldUseWebGLNoteStyle(themeStore.effectiveTheme.notes?.style)
+        ? getSharedWebGLNoteRenderer()
+        : null
+      let renderedWithWebGL = false
+      if (webgl && visibleNotes.length > 0) {
+        const windowUs = sessionWindowUs(session)
+        const vp = sessionKeyboardViewport(session)
+        const unitPx = logicalWidth / vp.whiteKeyCount
+        const scrollPx = (session.currentUs / windowUs) * logicalHeight
+        const instances: WebGLNoteInstance[] = new Array(visibleNotes.length)
+        for (let i = 0; i < visibleNotes.length; i += 1) {
+          const note = visibleNotes[i]
+          const rect = computeUncroppedFallingNoteRect(note.start, note.end, session.currentUs, windowUs, logicalHeight, 8)
+          instances[i] = {
+            id: note.id,
+            x: note.x,
+            rawTopY: rect.topY,
+            width: Math.max(1, note.width),
+            rawHeight: rect.height,
+            color: color(note),
+            blackKey: isBlackNote(note.noteId),
+          }
+        }
+        renderedWithWebGL = webgl.renderNotesToContext(ctx, {
+          logicalWidth,
+          logicalHeight,
+          pixelRatio,
+          unitPx,
+          scrollPx,
+          clipMinYCss: 0,
+          clipMaxYCss: logicalHeight,
+          notes: instances,
+          theme: themeStore.effectiveTheme.notes,
+          glowColor: stage.noteGlowColor,
+          overlayImage: overlay.img,
+          overlayImageKey: overlay.key,
+          reduceAnimations: settings.advancedReduceAnimations,
+        })
+      }
+      if (!renderedWithWebGL) {
+        for (const note of visibleNotes) {
+          drawNote(ctx, note, overlay)
+        }
       }
     })
   }
@@ -682,6 +756,12 @@ function draw(frameProfile: PlaybackProfilerContext | null, dtMs = 16.6) {
           if (!backgroundTrackIds.has(note.trackId) && note.finger && fingerVisible) {
             if (fingerLabels) labelsDrawn += 1
             drawFingerBadge(ctx, note, text ? bottom - fontSize - 4 : bottom)
+          } else if (!backgroundTrackIds.has(note.trackId) && !note.finger) {
+            const ghost = player.pendingFingeringSuggestions[note.id]
+            if (ghost && (forceFingerHints || (settings.visibleFingers.includes(ghost.finger) && (fingerLabels ? settings.showNoteLabels : settings.showFingerHints)))) {
+              if (fingerLabels) labelsDrawn += 1
+              drawFingerBadge(ctx, note, text ? bottom - fontSize - 4 : bottom, ghost.finger, true)
+            }
           }
         }
       })

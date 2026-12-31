@@ -44,7 +44,18 @@ function stripSupportedExtension(name: string) {
 }
 
 function normalizeMusicXmlText(text: string) {
-  return text.replace(/^﻿/, '').replace(/\r\n?/g, '\n').trim()
+  return text.replace(/^\uFEFF/, '').replace(/\r\n?/g, '\n').trim()
+}
+
+export function decodeXmlBuffer(buffer: ArrayBuffer): string {
+  const bytes = new Uint8Array(buffer)
+  if (bytes.length >= 2 && bytes[0] === 0xff && bytes[1] === 0xfe) {
+    return new TextDecoder('utf-16le').decode(bytes)
+  }
+  if (bytes.length >= 2 && bytes[0] === 0xfe && bytes[1] === 0xff) {
+    return new TextDecoder('utf-16be').decode(bytes)
+  }
+  return new TextDecoder('utf-8').decode(bytes)
 }
 
 function arrayBufferFromView(view: Uint8Array) {
@@ -99,7 +110,7 @@ export async function createImportedSongCandidate(file: File, folderPath?: strin
 
   const compressed = COMPRESSED_MUSIC_XML_EXTENSION.test(file.name)
   const sourceBuffer = await file.arrayBuffer()
-  const musicXmlData = compressed ? undefined : normalizeMusicXmlText(await file.text())
+  const musicXmlData = compressed ? undefined : normalizeMusicXmlText(decodeXmlBuffer(sourceBuffer))
   if (musicXmlData !== undefined && !isMusicXmlText(musicXmlData)) throw new SheetMusicError('sheetMusic.errors.invalidMusicXml', 'invalidMusicXml')
 
   const notationHash = await computeMidiHash(musicXmlData !== undefined ? arrayBufferFromView(new TextEncoder().encode(musicXmlData)) : sourceBuffer)

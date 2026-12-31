@@ -11,6 +11,7 @@ export interface FallingNoteSpriteOptions {
   scale?: number
   theme?: Partial<ThemeFallingNoteStyle>
   glowColor?: string
+  patternOrigin?: { x: number; y: number }
   overlayImage?: HTMLImageElement | null
   overlayImageKey?: string
 }
@@ -301,35 +302,58 @@ function paintNoteBody(
     ctx.fillStyle = gloss
     ctx.fillRect(x, y, w, h)
   } else if (style === 'crystal') {
-    const dark = adjustHex(baseColor, 0.52)
-    const mid = adjustHex(baseColor, 0.92)
-    const bright = mixHex(baseColor, '#ffffff', 0.52)
-    ctx.fillStyle = dark
+    const dark = adjustHex(baseColor, 0.42)
+    const mid = adjustHex(baseColor, 0.84)
+    const bright = mixHex(baseColor, '#ffffff', 0.66)
+    const rimLight = mixHex(baseColor, '#ffffff', 0.82)
+    const bev = Math.min(w * 0.28, h * 0.34, 7 * s)
+    // Outer gem crown base
+    const baseGrad = ctx.createLinearGradient(x, y, x + w, y + h)
+    baseGrad.addColorStop(0, bright)
+    baseGrad.addColorStop(0.5, mid)
+    baseGrad.addColorStop(1, dark)
+    ctx.fillStyle = baseGrad
     ctx.fillRect(x, y, w, h)
-    const facets: Array<[number, number, number, number, number, number, string]> = [
-      [0, 0, 1, 0, 0.45, 0.34, bright],
-      [0, 0, 0.45, 0.34, 0, 0.68, mid],
-      [1, 0, 1, 0.6, 0.45, 0.34, adjustHex(baseColor, 0.72)],
-      [0, 0.68, 0.45, 0.34, 0.62, 1, mixHex(baseColor, '#ffffff', 0.25)],
-      [1, 0.6, 0.62, 1, 1, 1, adjustHex(baseColor, 0.45)],
-    ]
-    for (const [x1, y1, x2, y2, x3, y3, col] of facets) {
-      ctx.fillStyle = col
-      ctx.beginPath()
-      ctx.moveTo(x + x1 * w, y + y1 * h)
-      ctx.lineTo(x + x2 * w, y + y2 * h)
-      ctx.lineTo(x + x3 * w, y + y3 * h)
-      ctx.closePath()
-      ctx.fill()
-    }
-    ctx.strokeStyle = 'rgba(255,255,255,0.34)'
-    ctx.lineWidth = Math.max(0.7, 0.9 * s)
+    // Fixed-size top/left lit crown bevels
+    ctx.fillStyle = 'rgba(255,255,255,0.42)'
     ctx.beginPath()
-    ctx.moveTo(x, y + h * 0.68)
-    ctx.lineTo(x + w * 0.45, y + h * 0.34)
-    ctx.lineTo(x + w, y)
-    ctx.moveTo(x + w * 0.45, y + h * 0.34)
-    ctx.lineTo(x + w * 0.62, y + h)
+    ctx.moveTo(x, y); ctx.lineTo(x + w, y); ctx.lineTo(x + w - bev, y + bev); ctx.lineTo(x + bev, y + bev)
+    ctx.closePath(); ctx.fill()
+    ctx.fillStyle = 'rgba(255,255,255,0.22)'
+    ctx.beginPath()
+    ctx.moveTo(x, y); ctx.lineTo(x + bev, y + bev); ctx.lineTo(x + bev, y + h - bev); ctx.lineTo(x, y + h)
+    ctx.closePath(); ctx.fill()
+    // Fixed-size bottom/right shadow crown bevels
+    ctx.fillStyle = 'rgba(0,0,0,0.26)'
+    ctx.beginPath()
+    ctx.moveTo(x + w, y); ctx.lineTo(x + w, y + h); ctx.lineTo(x + w - bev, y + h - bev); ctx.lineTo(x + w - bev, y + bev)
+    ctx.closePath(); ctx.fill()
+    ctx.fillStyle = 'rgba(0,0,0,0.34)'
+    ctx.beginPath()
+    ctx.moveTo(x, y + h); ctx.lineTo(x + bev, y + h - bev); ctx.lineTo(x + w - bev, y + h - bev); ctx.lineTo(x + w, y + h)
+    ctx.closePath(); ctx.fill()
+    // Inner gem table with crisp diagonal specular cut
+    const tx = x + bev, ty = y + bev
+    const tw = Math.max(0, w - bev * 2), th = Math.max(0, h - bev * 2)
+    if (tw > 1 && th > 1) {
+      const tableGrad = ctx.createLinearGradient(tx, ty, tx + tw, ty + th)
+      tableGrad.addColorStop(0, mixHex(baseColor, '#ffffff', 0.36))
+      tableGrad.addColorStop(0.5, mid)
+      tableGrad.addColorStop(1, adjustHex(baseColor, 0.62))
+      ctx.fillStyle = tableGrad
+      ctx.fillRect(tx, ty, tw, th)
+      ctx.strokeStyle = rgbaFromHex(rimLight, 0.55)
+      ctx.lineWidth = Math.max(0.75, 0.9 * s)
+      ctx.strokeRect(tx, ty, tw, th)
+    }
+    // Fixed-size corner facet cuts
+    ctx.strokeStyle = rgbaFromHex(rimLight, 0.45)
+    ctx.lineWidth = Math.max(0.75, 0.85 * s)
+    ctx.beginPath()
+    ctx.moveTo(x, y); ctx.lineTo(tx, ty)
+    ctx.moveTo(x + w, y); ctx.lineTo(tx + tw, ty)
+    ctx.moveTo(x, y + h); ctx.lineTo(tx, ty + th)
+    ctx.moveTo(x + w, y + h); ctx.lineTo(tx + tw, ty + th)
     ctx.stroke()
   } else if (style === 'marble') {
     const base = ctx.createLinearGradient(x, y, x + w, y + h)
@@ -348,7 +372,7 @@ function paintNoteBody(
 
   // 3) Procedural pattern overlay
   if (t?.pattern && t.pattern !== 'none' && (t.patternOpacity ?? 0) > 0) {
-    drawPatternOverlay(ctx, t.pattern, t.patternColor || '#ffffff', t.patternOpacity ?? 0, x, y, w, h)
+    drawPatternOverlay(ctx, t.pattern, t.patternColor || '#ffffff', t.patternOpacity ?? 0, x, y, w, h, options.patternOrigin?.x, options.patternOrigin?.y)
   }
 
   // 4) Custom image overlay

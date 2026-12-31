@@ -1,5 +1,12 @@
 import type { LocaleMessages } from './en'
 export const pl = {
+  omrCleanup: {
+    title: "Czyszczenie obrazów nut",
+    original: "Obraz oryginalny",
+    cleaned: "Obraz oczyszczony",
+    instructions: "Pobierz oryginalny wycinek i prześlij oczyszczony obraz bez zmieniania nut ani znaków. Odpowiedź OMR pozostanie bez zmian.",
+    invalidImage: "Wybierz prawidłowy obraz PNG lub JPEG o rozmiarze do 12 MB.",
+  },
   common: {
     back: "Wstecz",
     clear: "Wyczyść",
@@ -490,6 +497,12 @@ export const pl = {
     leftHand: "Lewa ręka",
     rightHand: "Prawa ręka",
     clearFinger: "Wyczyść palec",
+    suggestFingers: "Zasugeruj",
+    suggestFingersTooltip: "Podgląd propozycji palcowania wokół zatwierdzonych palców bez ich nadpisywania",
+    suggestPreviewCount: "{count} proponowanych palców (podgląd)",
+    acceptSuggestions: "Akceptuj",
+    dismissSuggestions: "Odrzuć",
+    suggestEmpty: "Nie potrzeba dodatkowych sugestii palcowania.",
     pickNoteHint: "Kliknij spadającą nutę, aby edytować jej numer palca.",
     exportFingers: "Zapisz",
     importFingers: "Wczytaj",
@@ -1380,6 +1393,11 @@ export const pl = {
     sparkEdge: 'Krawędź iskry',
     noteLabelColor: 'Kolor etykiet nut',
     noteLabelFont: 'Czcionka etykiet nut',
+    noteLabelEffect: "Efekt etykiety nuty",
+    effect_shadow: "Cień",
+    effect_glow: "Poświata",
+    noteLabelEffectColor: "Kolor efektu",
+    noteLabelShadowDepth: "Głębokość cienia",
     gridMeasureColor: 'Kolor siatki taktów',
     enableCustomCss: 'Włącz mody CSS',
     enableCustomCssDesc: 'Szybki przełącznik do wyłączania CSS bez usuwania motywu.',

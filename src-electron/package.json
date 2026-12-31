@@ -13,7 +13,7 @@
   "scripts": {
     "start": "electron .",
     "dist:mac": "electron-builder --mac",
-    "dist:win": "electron-builder --win --x64 --publish never -c.appId=com.pianogame.electron -c.productName=\"PianoGame Electron\"",
+    "dist:win": "electron-builder --win --x64 --publish never -c.appId=com.pianogame.electron -c.productName=\"PianoGame Electron\" -c.extraMetadata.desktopAppId=com.pianogame.electron",
     "dist:linux": "electron-builder --linux",
     "dist:win:local": "electron-builder --win -c.directories.output=../../pg-release-electron"
   },
@@ -23,6 +23,7 @@
   },
   "build": {
     "appId": "com.pianogame.desktop",
+    "extraMetadata": { "desktopAppId": "com.pianogame.desktop" },
     "productName": "PianoGame",
     "directories": {
       "output": "target"

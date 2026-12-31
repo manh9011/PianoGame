@@ -1,5 +1,12 @@
 import type { LocaleMessages } from './en'
 export const hi = {
+  omrCleanup: {
+    title: "स्वरलिपि की छवियाँ साफ़ करें",
+    original: "मूल छवि",
+    cleaned: "साफ़ की गई छवि",
+    instructions: "मूल अंश डाउनलोड करें और स्वर या चिह्न बदले बिना साफ़ छवि भेजें। OMR का उत्तर नहीं बदलेगा।",
+    invalidImage: "12 MB तक की मान्य PNG या JPEG छवि चुनें।",
+  },
   common: {
     back: "वापस",
     clear: "साफ़ करें",
@@ -490,6 +497,12 @@ export const hi = {
     leftHand: "बायाँ हाथ",
     rightHand: "दायाँ हाथ",
     clearFinger: "उँगली साफ़ करें",
+    suggestFingers: "सुझाव दें",
+    suggestFingersTooltip: "पुष्ट उंगलियों को बदले बिना उनके आस-पास उंगली सुझावों का पूर्वावलोकन करें",
+    suggestPreviewCount: "{count} सुझाई गई उंगलियाँ (पूर्वावलोकन)",
+    acceptSuggestions: "स्वीकार करें",
+    dismissSuggestions: "हटाएँ",
+    suggestEmpty: "अतिरिक्त उंगली सुझावों की आवश्यकता नहीं है।",
     pickNoteHint: "उसकी उँगली संख्या संपादित करने के लिए किसी गिरते नोट पर क्लिक करें।",
     exportFingers: "सहेजें",
     importFingers: "लोड करें",
@@ -1380,6 +1393,11 @@ export const hi = {
     sparkEdge: 'चिंगारी किनारा',
     noteLabelColor: 'नोट लेबल रंग',
     noteLabelFont: 'नोट लेबल फ़ॉन्ट',
+    noteLabelEffect: "नोट लेबल प्रभाव",
+    effect_shadow: "छाया",
+    effect_glow: "चमक",
+    noteLabelEffectColor: "प्रभाव रंग",
+    noteLabelShadowDepth: "छाया गहराई",
     gridMeasureColor: 'मेज़र ग्रिड रंग',
     enableCustomCss: 'कस्टम CSS मॉड चालू करें',
     enableCustomCssDesc: 'थीम हटाए बिना कस्टम CSS बंद करने का तेज़ स्विच।',

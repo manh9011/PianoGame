@@ -1,5 +1,8 @@
 ﻿<script setup lang="ts">
+import { useI18n } from 'vue-i18n'
 import { TRACK_INVISIBLE_COLOR, TRACK_SETTINGS_PALETTE } from '../../../modules/game/trackProperties'
+
+const { t } = useI18n()
 
 const props = defineProps<{
   show: boolean
@@ -15,6 +18,19 @@ const emit = defineEmits<{
 }>()
 
 const colors = TRACK_SETTINGS_PALETTE
+
+function customColorValue(): string {
+  return /^#[0-9a-f]{6}$/i.test(props.currentColor) ? props.currentColor : colors[0]
+}
+
+function onCustomColorChange(event: Event) {
+  const value = (event.target as HTMLInputElement).value
+  if (/^#[0-9a-f]{6}$/i.test(value)) selectColor(value)
+}
+
+function customColorAriaLabel() {
+  return t('trackSettings.color') + ': ' + t('trackSettings.custom')
+}
 
 function selectColor(color: string) {
   emit('select', color)
@@ -47,6 +63,17 @@ function close() {
         >
           <div v-if="color === currentColor" class="selected-indicator"></div>
         </button>
+
+        <label class="custom-color-btn" :title="customColorAriaLabel()">
+          <i class="fas fa-palette" aria-hidden="true"></i>
+          <input
+            type="color"
+            class="custom-color-input"
+            :value="customColorValue()"
+            :aria-label="customColorAriaLabel()"
+            @change="onCustomColorChange"
+          />
+        </label>
 
         <button class="close-btn" @click="hideTrack">
           <i class="fas fa-times"></i>
@@ -100,18 +127,24 @@ function close() {
   border-top: none;
 }
 
+.color-picker-shell > * {
+  flex-shrink: 0;
+}
+
 .color-picker-shell {
   display: flex;
   flex-direction: column;
-  gap: 10px;
-  padding: 10px;
+  max-height: calc(100vh - 12px);
+  overflow-y: auto;
+  gap: 6px;
+  padding: 6px 8px;
   background: var(--color-bg-elevated-2);
   border-radius: 8px;
 }
 
 .color-swatch {
   width: 100%;
-  height: 42px;
+  height: 36px;
   border: 0;
   border-radius: 4px;
   padding: 0;
@@ -149,9 +182,40 @@ function close() {
   box-shadow: 0 1px 2px rgba(0, 0, 0, 0.35);
 }
 
+.custom-color-btn {
+  position: relative;
+  width: 100%;
+  height: 36px;
+  border: 1px solid var(--color-border-default);
+  border-radius: 4px;
+  background: var(--color-bg-tertiary);
+  color: var(--color-text-primary);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.custom-color-btn:focus-within {
+  outline: 2px solid var(--color-accent-blue);
+  outline-offset: 1px;
+}
+
+.custom-color-input {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  opacity: 0;
+  cursor: pointer;
+}
+
 .close-btn {
   width: 100%;
-  height: 40px;
+  height: 36px;
   border: 0;
   border-radius: 4px;
   background: linear-gradient(180deg, #7d7d7d, #5a5a5a);

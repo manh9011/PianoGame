@@ -132,6 +132,7 @@ export interface DrawFingerBadgeOptions {
   colored: boolean
   sizeOffset?: number
   offsetY?: number
+  ghost?: boolean
 }
 
 export function drawFingerBadgeOnRoll(ctx: Canvas2DContext, options: DrawFingerBadgeOptions): FingerBadgeGeometry {
@@ -143,9 +144,15 @@ export function drawFingerBadgeOnRoll(ctx: Canvas2DContext, options: DrawFingerB
     options.offsetY,
   )
   ctx.save()
+  if (options.ghost) {
+    ctx.globalAlpha = 0.72
+  }
   ctx.fillStyle = fingerBadgeColor(options.finger, options.colored)
-  ctx.strokeStyle = 'rgba(0,0,0,0.75)'
-  ctx.lineWidth = 2
+  ctx.strokeStyle = options.ghost ? 'rgba(251, 191, 36, 0.95)' : 'rgba(0,0,0,0.75)'
+  ctx.lineWidth = options.ghost ? 2 : 2
+  if (options.ghost && typeof ctx.setLineDash === 'function') {
+    ctx.setLineDash([3, 2])
+  }
   ctx.beginPath()
   if (options.isSquare) {
     traceRoundedSquare(ctx, geom.cx - geom.radius, geom.cy - geom.radius, geom.size, geom.size, 3)
@@ -154,6 +161,9 @@ export function drawFingerBadgeOnRoll(ctx: Canvas2DContext, options: DrawFingerB
   }
   ctx.fill()
   ctx.stroke()
+  if (options.ghost && typeof ctx.setLineDash === 'function') {
+    ctx.setLineDash([])
+  }
   ctx.fillStyle = '#111827'
   ctx.font = `800 ${geom.fontSize}px sans-serif`
   ctx.textAlign = 'center'

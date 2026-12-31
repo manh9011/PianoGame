@@ -1,5 +1,12 @@
 import type { LocaleMessages } from './en'
 export const de = {
+  omrCleanup: {
+    title: "Notenbilder bereinigen",
+    original: "Originalbild",
+    cleaned: "Bereinigtes Bild",
+    instructions: "Lade den Originalausschnitt herunter und reiche das bereinigte Bild ein, ohne Noten oder Zeichen zu ändern. Die OMR-Antwort bleibt unverändert.",
+    invalidImage: "Wähle ein gültiges PNG- oder JPEG-Bild mit höchstens 12 MB.",
+  },
   common: {
     back: "Zurück",
     clear: "Leeren",
@@ -490,6 +497,12 @@ export const de = {
     leftHand: "Linke Hand",
     rightHand: "Rechte Hand",
     clearFinger: "Finger löschen",
+    suggestFingers: "Vorschlagen",
+    suggestFingersTooltip: "Fingersatz-Vorschläge rund um bestätigte Finger vorschauen, ohne sie zu überschreiben",
+    suggestPreviewCount: "{count} vorgeschlagene Finger (Vorschau)",
+    acceptSuggestions: "Übernehmen",
+    dismissSuggestions: "Verwerfen",
+    suggestEmpty: "Keine weiteren Fingersatz-Vorschläge nötig.",
     pickNoteHint: "Klicke auf eine fallende Note, um ihre Fingernummer zu bearbeiten.",
     exportFingers: "Speichern",
     importFingers: "Laden",
@@ -1380,6 +1393,11 @@ export const de = {
     sparkEdge: 'Funkenrand',
     noteLabelColor: 'Notenlabelfarbe',
     noteLabelFont: 'Notenlabelfont',
+    noteLabelEffect: "Notenbezeichnungseffekt",
+    effect_shadow: "Schatten",
+    effect_glow: "Leuchten",
+    noteLabelEffectColor: "Effektfarbe",
+    noteLabelShadowDepth: "Schattentiefe",
     gridMeasureColor: 'Taktlinienfarbe',
     enableCustomCss: 'Benutzerdefiniertes CSS aktivieren',
     enableCustomCssDesc: 'Schnellschalter zum Deaktivieren von eigenem CSS ohne Löschen.',

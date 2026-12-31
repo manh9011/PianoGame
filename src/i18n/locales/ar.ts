@@ -1,5 +1,12 @@
 import type { LocaleMessages } from './en'
 export const ar = {
+  omrCleanup: {
+    title: "تنظيف صور النوتة",
+    original: "الصورة الأصلية",
+    cleaned: "الصورة المنظّفة",
+    instructions: "نزّل المنطقة الأصلية، ثم أرسل صورة منظّفة من دون تغيير النوتات أو الرموز. تبقى نتيجة مراجعة OMR كما هي.",
+    invalidImage: "اختر صورة PNG أو JPEG صالحة لا يزيد حجمها على 12 ميغابايت.",
+  },
   common: {
     back: "رجوع",
     clear: "مسح",
@@ -490,6 +497,12 @@ export const ar = {
     leftHand: "اليد اليسرى",
     rightHand: "اليد اليمنى",
     clearFinger: "مسح الإصبع",
+    suggestFingers: "اقتراح",
+    suggestFingersTooltip: "معاينة اقتراحات ترقيم الأصابع حول الأصابع المؤكدة دون استبدالها",
+    suggestPreviewCount: "{count} أصابع مقترحة (معاينة)",
+    acceptSuggestions: "قبول",
+    dismissSuggestions: "تجاهل",
+    suggestEmpty: "لا حاجة لاقتراحات إضافية للأصابع.",
     pickNoteHint: "انقر نغمة هابطة لتعديل رقم إصبعها.",
     exportFingers: "حفظ",
     importFingers: "تحميل",
@@ -1380,6 +1393,11 @@ export const ar = {
     sparkEdge: 'حافة الشرارة',
     noteLabelColor: 'لون تسمية النوتة',
     noteLabelFont: 'خط تسمية النوتة',
+    noteLabelEffect: "تأثير تسمية النوتة",
+    effect_shadow: "ظل",
+    effect_glow: "توهج",
+    noteLabelEffectColor: "لون التأثير",
+    noteLabelShadowDepth: "عمق الظل",
     gridMeasureColor: 'لون شبكة الميزان',
     enableCustomCss: 'تفعيل تعديلات CSS',
     enableCustomCssDesc: 'مفتاح سريع لتعطيل CSS المخصص دون حذف السمة.',

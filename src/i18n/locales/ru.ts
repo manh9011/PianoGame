@@ -1,5 +1,12 @@
 import type { LocaleMessages } from './en'
 export const ru = {
+  omrCleanup: {
+    title: "Очистка изображений нот",
+    original: "Исходное изображение",
+    cleaned: "Очищенное изображение",
+    instructions: "Скачайте исходный фрагмент и загрузите очищенное изображение, не меняя ноты и обозначения. Ответ OMR останется прежним.",
+    invalidImage: "Выберите корректное изображение PNG или JPEG размером не более 12 МБ.",
+  },
   common: {
     back: "Назад",
     clear: "Очистить",
@@ -490,6 +497,12 @@ export const ru = {
     leftHand: "Левая рука",
     rightHand: "Правая рука",
     clearFinger: "Очистить палец",
+    suggestFingers: "Предложить",
+    suggestFingersTooltip: "Предпросмотр вариантов аппликатуры вокруг подтверждённых пальцев без перезаписи",
+    suggestPreviewCount: "{count} предложенных пальцев (предпросмотр)",
+    acceptSuggestions: "Принять",
+    dismissSuggestions: "Отклонить",
+    suggestEmpty: "Дополнительные предложения по аппликатуре не требуются.",
     pickNoteHint: "Щёлкните падающую ноту, чтобы изменить номер её пальца.",
     exportFingers: "Сохранить",
     importFingers: "Загрузить",
@@ -1380,6 +1393,11 @@ export const ru = {
     sparkEdge: 'Край искры',
     noteLabelColor: 'Цвет подписей нот',
     noteLabelFont: 'Шрифт подписей нот',
+    noteLabelEffect: "Эффект метки ноты",
+    effect_shadow: "Тень",
+    effect_glow: "Свечение",
+    noteLabelEffectColor: "Цвет эффекта",
+    noteLabelShadowDepth: "Глубина тени",
     gridMeasureColor: 'Цвет сетки тактов',
     enableCustomCss: 'Включить CSS-моды',
     enableCustomCssDesc: 'Быстрое отключение пользовательского CSS без удаления темы.',

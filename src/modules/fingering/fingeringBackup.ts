@@ -23,8 +23,9 @@ export interface FingeringBackupAssignment {
   pitch: number
   startUs: number
   hand: 'left' | 'right'
-  finger: FingerNumber
+  finger: FingerNumber | null
   source: FingeringSource
+  handOverride?: boolean
 }
 
 export interface FingeringBackupFile {
@@ -62,7 +63,9 @@ export function createFingeringBackup(
   const assignments: FingeringBackupAssignment[] = []
   for (const note of notes) {
     const finger = toValidFinger(note.finger)
-    if (!finger || (note.hand !== 'left' && note.hand !== 'right')) continue
+    const handOverride = Boolean(note.handOverride)
+    if (note.hand !== 'left' && note.hand !== 'right') continue
+    if (!finger && !handOverride) continue
     assignments.push({
       noteId: note.id,
       pitch: note.noteId,
@@ -70,6 +73,7 @@ export function createFingeringBackup(
       hand: note.hand,
       finger,
       source: note.fingerSource === 'auto' ? 'auto' : 'manual',
+      ...(handOverride ? { handOverride: true } : {}),
     })
   }
 
@@ -125,9 +129,11 @@ export function parseFingeringBackup(rawText: string): FingeringBackupFile {
     if (!item || typeof item !== 'object') continue
     const entry = item as Record<string, unknown>
     const finger = toValidFinger(entry.finger)
+    const handOverride = entry.handOverride === true
     const hand = entry.hand === 'left' || entry.hand === 'right' ? entry.hand : null
     const noteId = typeof entry.noteId === 'string' && entry.noteId.length > 0 ? entry.noteId : null
-    if (!finger || !hand || !noteId) continue
+    if (!hand || !noteId) continue
+    if (!finger && !handOverride) continue
     assignments.push({
       noteId,
       pitch: typeof entry.pitch === 'number' && Number.isFinite(entry.pitch) ? entry.pitch : -1,
@@ -135,6 +141,7 @@ export function parseFingeringBackup(rawText: string): FingeringBackupFile {
       hand,
       finger,
       source: entry.source === 'auto' ? 'auto' : 'manual',
+      ...(handOverride ? { handOverride: true } : {}),
     })
   }
 
@@ -196,8 +203,9 @@ export function matchBackupAssignmentsToNotes(
       matched.push({
         noteId: exactNote.id,
         hand: assignment.hand,
-        finger: assignment.finger,
+        finger: assignment.finger ?? null,
         source: assignment.source,
+        ...(assignment.handOverride ? { handOverride: true } : {}),
       })
     } else {
       unmatchedForFallback.push(assignment)
@@ -226,8 +234,9 @@ export function matchBackupAssignmentsToNotes(
       matched.push({
         noteId: bestNote.id,
         hand: assignment.hand,
-        finger: assignment.finger,
+        finger: assignment.finger ?? null,
         source: assignment.source,
+        ...(assignment.handOverride ? { handOverride: true } : {}),
       })
     }
   }

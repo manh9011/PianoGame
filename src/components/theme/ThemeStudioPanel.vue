@@ -376,7 +376,7 @@ function onCustomCssInput(event: Event) {
 function appendSnippet(css: string) {
   void applyDraftChange(draft => {
     draft.customCss = draft.customCss.trim()
-      ? `${draft.customCss.trim()}\n\n${css}`
+      ? `${draft.customCss}\n\n${css}`
       : css
   })
 }
@@ -857,6 +857,36 @@ onBeforeUnmount(() => {
             @update:model-value="applyDraftChange(d => { d.stage.noteLabelFontFamily = String($event) })"
           />
         </div>
+        <div class="field-row">
+          <span class="field-label">{{ t('themeStudio.noteLabelEffect') }}</span>
+          <BaseSelect
+            :aria-label="t('themeStudio.noteLabelEffect')"
+            :model-value="activeTheme.stage.noteLabelEffect"
+            @update:model-value="applyDraftChange(d => { d.stage.noteLabelEffect = $event as 'none' | 'shadow' | 'glow' })"
+          >
+            <option value="none">{{ t('dialogs.off') }}</option>
+            <option value="shadow">{{ t('themeStudio.effect_shadow') }}</option>
+            <option value="glow">{{ t('themeStudio.effect_glow') }}</option>
+          </BaseSelect>
+        </div>
+        <template v-if="activeTheme.stage.noteLabelEffect !== 'none'">
+          <label class="color-item">
+            <span>{{ t('themeStudio.noteLabelEffectColor') }}</span>
+            <input type="color" :value="colorPickerValue(activeTheme.stage.noteLabelEffectColor, '#000000')" @input="applyDraftChange(d => { d.stage.noteLabelEffectColor = ($event.target as HTMLInputElement).value })" />
+          </label>
+          <label class="slider-row">
+            <div class="slider-top">
+              <span>{{ t(activeTheme.stage.noteLabelEffect === 'shadow' ? 'themeStudio.noteLabelShadowDepth' : 'themeStudio.glowIntensity') }}</span>
+              <span>{{ Math.round(activeTheme.stage.noteLabelEffectStrength * 100) }}%</span>
+            </div>
+            <BaseSlider
+              class="compact"
+              :min="0" :max="100" :step="5"
+              :model-value="Math.round(activeTheme.stage.noteLabelEffectStrength * 100)"
+              @update:model-value="applyDraftChange(d => { d.stage.noteLabelEffectStrength = $event / 100 })"
+            />
+          </label>
+        </template>
 
         <div class="field-row">
           <span class="field-label">{{ t('themeStudio.gridMeasureColor') }}</span>
@@ -875,6 +905,10 @@ onBeforeUnmount(() => {
         <span>{{ t('themeStudio.editingBuiltinHint') }}</span>
       </div>
 
+      <label class="slider-row">
+        <div class="slider-top"><span>{{ t('themeStudio.tab_keyboard') }} / {{ t('themeStudio.opacity') }}</span><span>{{ Math.round(activeTheme.keyboard.opacity * 100) }}%</span></div>
+        <BaseSlider class="compact" :min="0" :max="100" :step="5" :model-value="Math.round(activeTheme.keyboard.opacity * 100)" @update:model-value="applyDraftChange(d => { d.keyboard.opacity = $event / 100 })" />
+      </label>
       <div class="color-grid">
         <label class="color-item">
           <span>{{ t('themeStudio.whiteKeyTop') }}</span>
@@ -1011,6 +1045,10 @@ onBeforeUnmount(() => {
         </div>
       </div>
 
+      <label class="slider-row">
+        <div class="slider-top"><span>{{ t('themeStudio.sheetBackground') }} / {{ t('themeStudio.opacity') }}</span><span>{{ Math.round(activeTheme.sheet.backgroundOpacity * 100) }}%</span></div>
+        <BaseSlider class="compact" :min="0" :max="100" :step="5" :model-value="Math.round(activeTheme.sheet.backgroundOpacity * 100)" @update:model-value="applyDraftChange(d => { d.sheet.backgroundOpacity = $event / 100 })" />
+      </label>
       <div
         class="sheet-mini-card"
         :style="{
@@ -1114,6 +1152,7 @@ onBeforeUnmount(() => {
         <span class="field-label">{{ t('themeStudio.customCssEditor') }}</span>
         <textarea
           class="css-editor"
+          :aria-label="t('themeStudio.customCssEditor')"
           spellcheck="false"
           :value="activeTheme.customCss"
           :placeholder="t('themeStudio.customCssPlaceholder')"

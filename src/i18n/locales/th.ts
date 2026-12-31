@@ -1,5 +1,12 @@
 import type { LocaleMessages } from './en'
 export const th = {
+  omrCleanup: {
+    title: "ทำความสะอาดภาพโน้ตเพลง",
+    original: "ภาพต้นฉบับ",
+    cleaned: "ภาพที่ทำความสะอาดแล้ว",
+    instructions: "ดาวน์โหลดภาพส่วนที่ตัดจากต้นฉบับ แล้วส่งภาพที่ทำความสะอาดโดยไม่เปลี่ยนโน้ตหรือสัญลักษณ์ คำตอบ OMR จะไม่เปลี่ยน",
+    invalidImage: "เลือกภาพ PNG หรือ JPEG ที่ถูกต้อง ขนาดไม่เกิน 12 MB",
+  },
   common: {
     back: "ย้อนกลับ",
     clear: "ล้าง",
@@ -490,6 +497,12 @@ export const th = {
     leftHand: "มือซ้าย",
     rightHand: "มือขวา",
     clearFinger: "ล้างนิ้ว",
+    suggestFingers: "แนะนำ",
+    suggestFingersTooltip: "ดูตัวอย่างคำแนะนำนิ้วรอบนิ้วที่ยืนยันแล้วโดยไม่เขียนทับ",
+    suggestPreviewCount: "คำแนะนำนิ้ว {count} จุด (ตัวอย่าง)",
+    acceptSuggestions: "ยอมรับ",
+    dismissSuggestions: "ละทิ้ง",
+    suggestEmpty: "ไม่จำเป็นต้องแนะนำนิ้วเพิ่มเติม",
     pickNoteHint: "คลิกโน้ตที่ตกลงมาเพื่อแก้ไขหมายเลขนิ้วของโน้ตนั้น",
     exportFingers: "บันทึก",
     importFingers: "โหลด",
@@ -1380,6 +1393,11 @@ export const th = {
     sparkEdge: 'ขอบประกายไฟ',
     noteLabelColor: 'สีป้ายโน้ต',
     noteLabelFont: 'ฟอนต์ป้ายโน้ต',
+    noteLabelEffect: "เอฟเฟกต์ป้ายโน้ต",
+    effect_shadow: "เงา",
+    effect_glow: "เรืองแสง",
+    noteLabelEffectColor: "สีเอฟเฟกต์",
+    noteLabelShadowDepth: "ความลึกของเงา",
     gridMeasureColor: 'สีเส้นห้องเพลง',
     enableCustomCss: 'เปิดใช้ม็อด CSS กำหนดเอง',
     enableCustomCssDesc: 'สวิตช์ปิด CSS กำหนดเองชั่วคราวโดยไม่ต้องลบธีม',

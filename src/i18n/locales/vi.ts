@@ -1,5 +1,12 @@
 import type { LocaleMessages } from './en'
 export const vi = {
+  omrCleanup: {
+    title: "Làm sạch ảnh bản nhạc",
+    original: "Ảnh gốc",
+    cleaned: "Ảnh đã làm sạch",
+    instructions: "Tải vùng ảnh gốc, làm sạch rồi nộp lại. Giữ nguyên nốt và ký hiệu. Nộp ảnh không thay đổi câu trả lời OMR.",
+    invalidImage: "Chọn ảnh PNG hoặc JPEG hợp lệ, tối đa 12 MB.",
+  },
   common: {
     back: "Quay lại",
     clear: "Xóa",
@@ -490,6 +497,12 @@ export const vi = {
     leftHand: "Tay trái",
     rightHand: "Tay phải",
     clearFinger: "Xóa ngón",
+    suggestFingers: "Gợi ý",
+    suggestFingersTooltip: "Xem trước gợi ý ngón tay quanh các ngón đã chốt mà không ghi đè",
+    suggestPreviewCount: "{count} ngón gợi ý (xem trước)",
+    acceptSuggestions: "Chấp nhận",
+    dismissSuggestions: "Bỏ qua",
+    suggestEmpty: "Không cần thêm gợi ý ngón tay nào.",
     pickNoteHint: "Bấm vào một nốt rơi để sửa số ngón.",
     exportFingers: "Lưu",
     importFingers: "Tải",
@@ -1380,6 +1393,11 @@ export const vi = {
     sparkEdge: 'Tia sáng viền',
     noteLabelColor: 'Màu nhãn nốt',
     noteLabelFont: 'Phông nhãn nốt',
+    noteLabelEffect: "Hiệu ứng nhãn nốt",
+    effect_shadow: "Bóng đổ",
+    effect_glow: "Phát sáng",
+    noteLabelEffectColor: "Màu hiệu ứng",
+    noteLabelShadowDepth: "Độ sâu bóng đổ",
     gridMeasureColor: 'Màu lưới ô nhịp',
     enableCustomCss: 'Bật CSS mod tùy chỉnh',
     enableCustomCssDesc: 'Công tắc nhanh để tắt CSS tùy chỉnh mà không cần xóa theme.',

@@ -185,6 +185,9 @@ test('SheetCanvasRenderer.drawFrame snaps staff lines to integer device pixels a
       save() { alphaStack.push(this.globalAlpha) },
       restore() { this.globalAlpha = alphaStack.pop() ?? 1 },
       setTransform() {},
+      clearRect(x: number, y: number, w: number, h: number) {
+        rects.push({ x, y, w, h, alpha: this.globalAlpha })
+      },
       beginPath() {},
       rect() {},
       clip() {},
@@ -210,7 +213,9 @@ test('SheetCanvasRenderer.drawFrame snaps staff lines to integer device pixels a
       allowNewRasters: false,
     })
 
-    // First fillRect clears background; remaining rects should be the 5 crisp staff lines spanning into score body
+    assert.deepEqual(rects[0], { x: 0, y: 0, w: 1200, h: 300, alpha: 1 })
+    assert.equal(rects.filter(r => r.w === 1200 && r.h === 300).length, 1)
+    // Staff lines should remain crisp across score body.
     const staffRects = rects.filter(r => r.y > 0 && r.h <= 2 && r.w > 500)
     assert.equal(staffRects.length, 5, `expected 5 staff lines at dpr=${dpr}`)
     for (const r of staffRects) {
@@ -240,6 +245,7 @@ test('SheetCanvasRenderer.drawFrame clips at repeat barline and draws spliced br
     save() { alphaStack.push(this.globalAlpha) },
     restore() { this.globalAlpha = alphaStack.pop() ?? 1 },
     setTransform() {},
+    clearRect() {},
     beginPath() {},
     rect(x: number, y: number, w: number, h: number) { clipRects.push({ x, y, w, h }) },
     clip() {},

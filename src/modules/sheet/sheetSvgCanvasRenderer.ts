@@ -99,14 +99,12 @@ export interface SheetHeaderState {
 }
 
 export interface SheetRenderTheme {
-  backgroundColor: string
   inkColor: string
   activeNoteColor: string
   measureHighlightColor: string
 }
 
 export const DEFAULT_SHEET_RENDER_THEME: Readonly<SheetRenderTheme> = {
-  backgroundColor: '#f8fafc',
   inkColor: '#111827',
   activeNoteColor: '#0b84d8',
   measureHighlightColor: 'rgba(78, 183, 235, 0.22)',
@@ -1205,15 +1203,13 @@ export class SheetCanvasRenderer {
     } = state
     if (viewportW <= 0 || viewportH <= 0 || scale <= 0) return
 
-    const bgColor = theme.backgroundColor || DEFAULT_SHEET_RENDER_THEME.backgroundColor
     const inkColor = theme.inkColor || DEFAULT_SHEET_RENDER_THEME.inkColor
     const activeColor = theme.activeNoteColor || DEFAULT_SHEET_RENDER_THEME.activeNoteColor
     const measureFill = theme.measureHighlightColor || DEFAULT_SHEET_RENDER_THEME.measureHighlightColor
 
     ctx.save()
     ctx.setTransform(dpr, 0, 0, dpr, 0, 0)
-    ctx.fillStyle = bgColor
-    ctx.fillRect(0, 0, viewportW, viewportH)
+    ctx.clearRect(0, 0, viewportW, viewportH)
 
     const header = this.getHeaderState(playheadCssX)
     const headerWidthPx = header.headerWidthCss * scale
@@ -1400,7 +1396,7 @@ export class SheetCanvasRenderer {
     if (headerWidthPx > 0) {
       const shadowPad = 6
       const totalHeaderCssW = Math.ceil(headerWidthPx + shadowPad)
-      const hKey = `${header.headerWidthCss}@${scale.toFixed(3)}@${dpr.toFixed(2)}@${viewportH}@${snappedScoreTop.toFixed(2)}@${bpmLabel}@${header.fromXCss}@${bgColor}@${inkColor}`
+      const hKey = `${header.headerWidthCss}@${scale.toFixed(3)}@${dpr.toFixed(2)}@${viewportH}@${snappedScoreTop.toFixed(2)}@${bpmLabel}@${header.fromXCss}@${inkColor}`
       const hPxW = Math.max(1, Math.ceil(totalHeaderCssW * dpr))
       const hPxH = Math.max(1, Math.ceil(viewportH * dpr))
       if (!this.headerCanvas || this.headerCacheKey !== hKey) {
@@ -1414,8 +1410,6 @@ export class SheetCanvasRenderer {
           hCtx.save()
           hCtx.setTransform(dpr, 0, 0, dpr, 0, 0)
           hCtx.clearRect(0, 0, totalHeaderCssW, viewportH)
-          hCtx.fillStyle = bgColor
-          hCtx.fillRect(0, 0, headerWidthPx, viewportH)
           const grad = hCtx.createLinearGradient(headerWidthPx, 0, headerWidthPx + shadowPad, 0)
           grad.addColorStop(0, 'rgba(15, 23, 42, 0.14)')
           grad.addColorStop(1, 'rgba(15, 23, 42, 0)')

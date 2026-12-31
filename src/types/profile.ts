@@ -51,9 +51,10 @@ export interface StoredLoopRegion {
 export interface StoredFingeringAssignment {
   noteId: string
   hand: 'left' | 'right'
-  finger: number
+  finger?: number | null
   source: 'manual' | 'auto'
   cost?: number
+  handOverride?: boolean
 }
 
 export interface StoredSongFingering {

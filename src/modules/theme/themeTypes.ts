@@ -52,6 +52,7 @@ export interface ThemeThumbnailConfig {
 
 export interface ThemeSheetStyle {
   mode: SheetThemeMode
+  backgroundOpacity: number
   backgroundColor: string
   inkColor: string
   activeNoteColor: string
@@ -74,6 +75,7 @@ export interface ThemeFallingNoteStyle {
 }
 
 export interface ThemeKeyboardStyle {
+  opacity: number
   whiteKeyTopColor: string
   whiteKeyBottomColor: string
   whiteKeyBorderColor: string
@@ -112,6 +114,9 @@ export interface ThemePlayStageStyle {
   noteLabelColor: string
   noteLabelStroke: string
   noteLabelFontFamily: string
+  noteLabelEffect: 'none' | 'shadow' | 'glow'
+  noteLabelEffectColor: string
+  noteLabelEffectStrength: number
   noteCornerRadius: number
   noteGlowColor: string
   impactColors: [string, string, string]
@@ -199,7 +204,7 @@ export const DEFAULT_THUMBNAIL_CONFIG: Readonly<ThemeThumbnailConfig> = {
   url: '',
 }
 
-export const SHEET_THEME_PRESETS: Record<'light' | 'dark', Readonly<Omit<ThemeSheetStyle, 'mode'>>> = {
+export const SHEET_THEME_PRESETS: Record<'light' | 'dark', Readonly<Omit<ThemeSheetStyle, 'mode' | 'backgroundOpacity'>>> = {
   light: {
     backgroundColor: '#f8fafc',
     inkColor: '#111827',
@@ -216,6 +221,7 @@ export const SHEET_THEME_PRESETS: Record<'light' | 'dark', Readonly<Omit<ThemeSh
 
 export const DEFAULT_SHEET_STYLE: Readonly<ThemeSheetStyle> = {
   mode: 'light',
+  backgroundOpacity: 1,
   ...SHEET_THEME_PRESETS.light,
 }
 
@@ -235,6 +241,7 @@ export const DEFAULT_FALLING_NOTE_STYLE: Readonly<ThemeFallingNoteStyle> = {
 }
 
 export const DEFAULT_KEYBOARD_STYLE: Readonly<ThemeKeyboardStyle> = {
+  opacity: 1,
   whiteKeyTopColor: '#f7f7f3',
   whiteKeyBottomColor: '#d7d8d2',
   whiteKeyBorderColor: '#000000',
@@ -260,6 +267,9 @@ export const DEFAULT_DARK_STAGE_STYLE: Readonly<ThemePlayStageStyle> = {
   noteLabelColor: '#ffffff',
   noteLabelStroke: 'rgba(0,0,0,0.82)',
   noteLabelFontFamily: 'sans-serif',
+  noteLabelEffect: 'none',
+  noteLabelEffectColor: '#000000',
+  noteLabelEffectStrength: 0.5,
   noteCornerRadius: 4,
   noteGlowColor: '',
   impactColors: ['#fff4bf', '#ffd166', '#ffb703'],

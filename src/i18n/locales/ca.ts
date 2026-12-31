@@ -1,5 +1,12 @@
 import type { LocaleMessages } from './en'
 export const ca = {
+  omrCleanup: {
+    title: "Neteja d’imatges de partitures",
+    original: "Imatge original",
+    cleaned: "Imatge netejada",
+    instructions: "Baixa el fragment original i puja la imatge netejada sense canviar les notes ni els símbols. La resposta de l’OMR no canvia.",
+    invalidImage: "Tria una imatge PNG o JPEG vàlida de fins a 12 MB.",
+  },
   common: {
     back: "Enrere",
     clear: "Esborra",
@@ -490,6 +497,12 @@ export const ca = {
     leftHand: "Mà esquerra",
     rightHand: "Mà dreta",
     clearFinger: "Esborra el dit",
+    suggestFingers: "Suggereix",
+    suggestFingersTooltip: "Previsualitza suggeriments de digitació al voltant dels dits confirmats sense sobreescriure'ls",
+    suggestPreviewCount: "{count} dits suggerits (previsualització)",
+    acceptSuggestions: "Accepta",
+    dismissSuggestions: "Descarta",
+    suggestEmpty: "No calen més suggeriments de dits.",
     pickNoteHint: "Fes clic en una nota descendent per editar-ne el número de dit.",
     exportFingers: "Desa",
     importFingers: "Carrega",
@@ -1380,6 +1393,11 @@ export const ca = {
     sparkEdge: 'Vora d’espurna',
     noteLabelColor: 'Color d’etiquetes',
     noteLabelFont: 'Font d’etiquetes',
+    noteLabelEffect: "Efecte de l'etiqueta de nota",
+    effect_shadow: "Ombra",
+    effect_glow: "Resplendor",
+    noteLabelEffectColor: "Color de l'efecte",
+    noteLabelShadowDepth: "Profunditat de l'ombra",
     gridMeasureColor: 'Color de compassos',
     enableCustomCss: 'Activa els mods CSS',
     enableCustomCssDesc: 'Interruptor ràpid per desactivar el CSS sense suprimir el tema.',

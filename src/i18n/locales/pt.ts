@@ -1,5 +1,12 @@
 import type { LocaleMessages } from './en'
 export const pt = {
+  omrCleanup: {
+    title: "Limpar imagens de partituras",
+    original: "Imagem original",
+    cleaned: "Imagem limpa",
+    instructions: "Baixe o recorte original e envie a imagem limpa sem alterar notas ou símbolos. A resposta do OMR não será modificada.",
+    invalidImage: "Escolha uma imagem PNG ou JPEG válida de até 12 MB.",
+  },
   common: {
     back: "Voltar",
     clear: "Limpar",
@@ -490,6 +497,12 @@ export const pt = {
     leftHand: "Mão esquerda",
     rightHand: "Mão direita",
     clearFinger: "Limpar dedo",
+    suggestFingers: "Sugerir",
+    suggestFingersTooltip: "Pré-visualize sugestões de dedilhado ao redor dos dedos confirmados sem sobrescrevê-los",
+    suggestPreviewCount: "{count} dedos sugeridos (pré-visualização)",
+    acceptSuggestions: "Aceitar",
+    dismissSuggestions: "Dispensar",
+    suggestEmpty: "Não há mais sugestões de dedilhado necessárias.",
     pickNoteHint: "Clique em uma nota descendente para editar seu número de dedo.",
     exportFingers: "Salvar",
     importFingers: "Carregar",
@@ -1380,6 +1393,11 @@ export const pt = {
     sparkEdge: 'Borda da faísca',
     noteLabelColor: 'Cor dos rótulos',
     noteLabelFont: 'Fonte dos rótulos',
+    noteLabelEffect: "Efeito do rótulo da nota",
+    effect_shadow: "Sombra",
+    effect_glow: "Brilho",
+    noteLabelEffectColor: "Cor do efeito",
+    noteLabelShadowDepth: "Profundidade da sombra",
     gridMeasureColor: 'Cor da grade de compasso',
     enableCustomCss: 'Ativar mods CSS',
     enableCustomCssDesc: 'Chave rápida para desativar o CSS sem excluir o tema.',

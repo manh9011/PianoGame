@@ -1,5 +1,12 @@
 import type { LocaleMessages } from './en'
 export const tr = {
+  omrCleanup: {
+    title: "Nota görüntülerini temizle",
+    original: "Özgün görüntü",
+    cleaned: "Temizlenmiş görüntü",
+    instructions: "Özgün kesiti indirin ve notaları veya işaretleri değiştirmeden temizlenmiş görüntüyü gönderin. OMR yanıtı değişmez.",
+    invalidImage: "En fazla 12 MB boyutunda geçerli bir PNG veya JPEG görüntüsü seçin.",
+  },
   common: {
     back: "Geri",
     clear: "Temizle",
@@ -490,6 +497,12 @@ export const tr = {
     leftHand: "Sol el",
     rightHand: "Sağ el",
     clearFinger: "Parmağı temizle",
+    suggestFingers: "Öner",
+    suggestFingersTooltip: "Onaylanmış parmakların üzerine yazmadan çevresindeki parmak numarası önerilerini önizle",
+    suggestPreviewCount: "{count} önerilen parmak (önizleme)",
+    acceptSuggestions: "Kabul et",
+    dismissSuggestions: "Yoksay",
+    suggestEmpty: "Ek parmak önerisi gerekmiyor.",
     pickNoteHint: "Parmak numarasını düzenlemek için düşen bir notaya tıklayın.",
     exportFingers: "Kaydet",
     importFingers: "Yükle",
@@ -1379,6 +1392,11 @@ export const tr = {
     sparkEdge: 'Kıvılcım kenarı',
     noteLabelColor: 'Nota etiket rengi',
     noteLabelFont: 'Nota etiket yazı tipi',
+    noteLabelEffect: "Not etiketi efekti",
+    effect_shadow: "Gölge",
+    effect_glow: "Işıma",
+    noteLabelEffectColor: "Efekt rengi",
+    noteLabelShadowDepth: "Gölge derinliği",
     gridMeasureColor: 'Ölçü ızgarası rengi',
     enableCustomCss: 'Özel CSS modlarını etkinleştir',
     enableCustomCssDesc: 'Temayı silmeden özel CSS’i hızlıca kapatma anahtarı.',

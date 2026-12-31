@@ -193,23 +193,55 @@ function paintPatternTile(kind: Exclude<SurfacePatternKind, 'none'>, color: stri
       break
     }
     case 'diamonds': {
-      ctx.lineWidth = 1.1
-      ctx.globalAlpha = 0.52
+      ctx.lineWidth = 1
+      ctx.globalAlpha = 0.3
       ctx.beginPath()
-      ctx.moveTo(32, 4)
-      ctx.lineTo(60, 32)
-      ctx.lineTo(32, 60)
-      ctx.lineTo(4, 32)
+      ctx.moveTo(32, 1)
+      ctx.lineTo(63, 32)
+      ctx.lineTo(32, 63)
+      ctx.lineTo(1, 32)
       ctx.closePath()
       ctx.stroke()
-      ctx.globalAlpha = 0.22
+      ctx.globalAlpha = 0.55
       ctx.beginPath()
-      ctx.moveTo(32, 18)
-      ctx.lineTo(46, 32)
-      ctx.lineTo(32, 46)
-      ctx.lineTo(18, 32)
+      ctx.moveTo(32, 8)
+      ctx.lineTo(56, 32)
+      ctx.lineTo(32, 56)
+      ctx.lineTo(8, 32)
+      ctx.closePath()
+      ctx.stroke()
+      ctx.globalAlpha = 0.18
+      ctx.beginPath()
+      ctx.moveTo(32, 8)
+      ctx.lineTo(32, 32)
+      ctx.lineTo(8, 32)
       ctx.closePath()
       ctx.fill()
+      ctx.beginPath()
+      ctx.moveTo(32, 8)
+      ctx.lineTo(56, 32)
+      ctx.lineTo(32, 32)
+      ctx.closePath()
+      ctx.fill()
+      ctx.globalAlpha = 0.72
+      ctx.lineWidth = 0.8
+      ctx.beginPath()
+      ctx.moveTo(32, 16)
+      ctx.lineTo(48, 32)
+      ctx.lineTo(32, 48)
+      ctx.lineTo(16, 32)
+      ctx.closePath()
+      ctx.stroke()
+      ctx.globalAlpha = 0.5
+      ctx.beginPath()
+      ctx.moveTo(32, 21)
+      ctx.lineTo(43, 32)
+      ctx.lineTo(32, 43)
+      ctx.lineTo(21, 32)
+      ctx.closePath()
+      ctx.fill()
+      ctx.globalAlpha = 0.82
+      drawStar5(ctx, 32, 32, 4.2, 1.7)
       break
     }
     case 'waves': {
@@ -266,12 +298,15 @@ export function drawPatternOverlay(
   y: number,
   w: number,
   h: number,
+  originX = x,
+  originY = y,
 ): void {
   if (kind === 'none' || opacity <= 0 || w <= 0 || h <= 0) return
   const tile = getSurfacePatternCanvas(kind, color)
   if (!tile) return
   const pattern = ctx.createPattern(tile as CanvasImageSource, 'repeat')
   if (!pattern) return
+  pattern.setTransform({ e: originX, f: originY })
   ctx.save()
   ctx.globalAlpha = Math.max(0, Math.min(1, opacity))
   ctx.fillStyle = pattern

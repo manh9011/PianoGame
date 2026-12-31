@@ -1,5 +1,12 @@
 import type { LocaleMessages } from './en'
 export const zh = {
+  omrCleanup: {
+    title: "清理乐谱图片",
+    original: "原始图片",
+    cleaned: "清理后的图片",
+    instructions: "下载原图裁剪区域，提交清理后的图片。请勿改动音符或符号；原有 OMR 答复不会改变。",
+    invalidImage: "请选择不超过 12 MB 的有效 PNG 或 JPEG 图片。",
+  },
   common: {
     back: "返回",
     clear: "清除",
@@ -490,6 +497,12 @@ export const zh = {
     leftHand: "左手",
     rightHand: "右手",
     clearFinger: "清除手指",
+    suggestFingers: "建议",
+    suggestFingersTooltip: "在不覆盖已确认指法的情况下预览周围的指法建议",
+    suggestPreviewCount: "{count} 个建议指法（预览）",
+    acceptSuggestions: "应用",
+    dismissSuggestions: "忽略",
+    suggestEmpty: "无需额外的指法建议。",
     pickNoteHint: "点击一个下落音符以编辑其手指编号。",
     exportFingers: "保存",
     importFingers: "加载",
@@ -1380,6 +1393,11 @@ export const zh = {
     sparkEdge: '火花边缘',
     noteLabelColor: '音符标签颜色',
     noteLabelFont: '音符标签字体',
+    noteLabelEffect: "音符标签效果",
+    effect_shadow: "阴影",
+    effect_glow: "发光",
+    noteLabelEffectColor: "效果颜色",
+    noteLabelShadowDepth: "阴影深度",
     gridMeasureColor: '小节网格颜色',
     enableCustomCss: '启用自定义 CSS 模组',
     enableCustomCssDesc: '快速开关，无需删除主题即可禁用自定义 CSS。',

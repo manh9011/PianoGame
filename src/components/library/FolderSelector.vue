@@ -11,23 +11,29 @@ const library = useLibraryStore()
 const toastStore = useToastStore()
 
 async function pick() {
-  const picked = await pickSongFilesFromFolder()
-  if (!picked) return
-  settings.folders = [...new Set([...settings.folders, picked.name])]
-  settings.persist()
-  if (!picked.files.length) {
-    toastStore.showError(t('library.folderNoSupportedFiles', { name: picked.name }))
-    return
-  }
+  try {
+    const picked = await pickSongFilesFromFolder()
+    if (!picked) return
+    settings.folders = [...new Set([...settings.folders, picked.name])]
+    settings.persist()
+    if (!picked.files.length) {
+      toastStore.showError(t('library.folderNoSupportedFiles', { name: picked.name }))
+      return
+    }
 
-  toastStore.showLoading(t('library.folderImporting', { count: picked.files.length, name: picked.name }))
+    toastStore.showLoading(t('library.folderImporting', { count: picked.files.length, name: picked.name }))
 
-  const result = await library.importFiles(picked.files, picked.name)
+    const result = await library.importFiles(picked.files, picked.name)
 
-  if (result.failed.length) {
-    toastStore.showError(t('library.folderImportFailed', { name: picked.name, imported: result.imported, failed: result.failed.length }))
-  } else {
-    toastStore.showSuccess(t('library.folderImportSuccess', { name: picked.name, count: result.imported }))
+    if (result.failed.length) {
+      toastStore.showError(t('library.folderImportFailed', { name: picked.name, imported: result.imported, failed: result.failed.length }))
+    } else {
+      toastStore.showSuccess(t('library.folderImportSuccess', { name: picked.name, count: result.imported }))
+    }
+  } catch (error) {
+    console.error('[FolderSelector] Failed to pick folder:', error)
+    toastStore.hide()
+    toastStore.showError(error instanceof Error ? error.message : t('library.importUnsupportedFile'))
   }
 }
 </script>

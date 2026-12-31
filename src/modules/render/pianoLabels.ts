@@ -1,4 +1,15 @@
 import type { LabelMode } from '../../types/settings'
+import type { ThemePlayStageStyle } from '../theme/themeTypes'
+
+export function applyNoteLabelEffect(ctx: CanvasRenderingContext2D, stage: Pick<ThemePlayStageStyle, 'noteLabelEffect' | 'noteLabelEffectColor' | 'noteLabelEffectStrength'>): void {
+  if (stage.noteLabelEffect === 'none' || stage.noteLabelEffectStrength <= 0) return
+  const strength = Math.max(0, Math.min(1, stage.noteLabelEffectStrength))
+  const dpr = ctx.getTransform ? Math.min(2, Math.max(1, ctx.getTransform().a || 1)) : 1
+  ctx.shadowColor = stage.noteLabelEffectColor || '#000000'
+  ctx.shadowBlur = strength * (stage.noteLabelEffect === 'shadow' ? 6 : 18) * dpr
+  ctx.shadowOffsetX = stage.noteLabelEffect === 'shadow' ? strength * 2 * dpr : 0
+  ctx.shadowOffsetY = stage.noteLabelEffect === 'shadow' ? strength * 3 * dpr : 0
+}
 
 const WHITE_PITCH_CLASSES = [0, 2, 4, 5, 7, 9, 11] as const
 const WHITE_INDICES = new Set<number>(WHITE_PITCH_CLASSES)

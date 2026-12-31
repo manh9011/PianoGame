@@ -6,6 +6,7 @@ import {
   extractYouTubeVideoId,
   parseImportedThemeFile,
   resolveEffectiveTheme,
+  normalizeStageStyle,
   resolveSheetColors,
   sanitizeThemeCss,
   serializeThemeModForExport,
@@ -13,6 +14,7 @@ import {
 import { BUILTIN_THEMES, cloneThemeMod } from '../src/modules/theme/builtinThemes'
 import { clampHand3dApronScale } from '../src/modules/hand3d/types'
 import { DEFAULT_WALLPAPER_CONFIG } from '../src/modules/theme/themeTypes'
+import { normalizeThemeMod } from '../src/modules/theme/themeEngine'
 
 test('sanitizeThemeCss strips unsafe tags, @import, expression(), and javascript:', () => {
   const raw = [
@@ -29,6 +31,7 @@ test('sanitizeThemeCss strips unsafe tags, @import, expression(), and javascript
   assert.doesNotMatch(cleaned, /expression\s*\(/i)
   assert.doesNotMatch(cleaned, /javascript\s*:/i)
   assert.match(cleaned, /\.play-top-bar\s*\{\s*color:\s*red;\s*\}/)
+  assert.equal(sanitizeThemeCss('  .x { color: red; }  \n'), '  .x { color: red; }  \n')
 })
 
 test('extractYouTubeVideoId parses standard URLs, shorts, embeds, music, and bare IDs', () => {
@@ -72,12 +75,14 @@ test('serializeThemeModForExport and parseImportedThemeFile round-trip JSON and 
 })
 
 test('parseImportedThemeFile imports raw CSS as a custom theme mod', () => {
-  const css = '/* Neon mod */\n.play-top-bar { border-bottom-color: #38bdf8; }'
+  const css = '  /* Neon mod */\n.play-top-bar { border-bottom-color: #38bdf8; }\n  '
   const imported = parseImportedThemeFile(css, 'NeonGlow.css')
   assert.ok(imported)
   assert.equal(imported.builtin, false)
   assert.equal(imported.name, 'NeonGlow')
-  assert.match(imported.customCss, /#38bdf8/)
+  assert.equal(imported.customCss, css)
+  const jsonRoundTrip = parseImportedThemeFile(serializeThemeModForExport(imported), 'roundtrip.pgtheme.json')
+  assert.equal(jsonRoundTrip.customCss, css)
 })
 
 test('resolveEffectiveTheme applies global, song theme, and song wallpaper override precedence', () => {
@@ -138,34 +143,48 @@ test('clampHand3dApronScale clamps to 0..120 in steps of 5 and defaults invalid 
   assert.equal(clampHand3dApronScale(Number.NaN), 100)
 })
 
+test('theme surface opacity clamps into range and defaults legacy values', () => {
+  const base = BUILTIN_THEMES[0]
+  assert.equal(normalizeThemeMod({ ...base, keyboard: { ...base.keyboard, opacity: -1 } }).keyboard.opacity, 0)
+  assert.equal(normalizeThemeMod({ ...base, sheet: { ...base.sheet, backgroundOpacity: 2 } }).sheet.backgroundOpacity, 1)
+  assert.equal(normalizeThemeMod({ ...base, keyboard: { ...base.keyboard, opacity: Number.NaN }, sheet: { ...base.sheet, backgroundOpacity: Number.NaN } }).keyboard.opacity, 1)
+  assert.equal(normalizeThemeMod({ ...base, keyboard: { ...base.keyboard, opacity: Number.NaN }, sheet: { ...base.sheet, backgroundOpacity: Number.NaN } }).sheet.backgroundOpacity, 1)
+})
+
 test('resolveSheetColors supports light, dark, and custom modes', () => {
   const light = resolveSheetColors({
     mode: 'light',
+    backgroundOpacity: 0.4,
     backgroundColor: '#123456',
     inkColor: '#abcdef',
     activeNoteColor: '#ff0000',
     measureHighlightColor: 'rgba(0,0,0,0.1)',
   })
+  assert.equal(light.backgroundOpacity, 0.4)
   assert.equal(light.backgroundColor, '#f8fafc')
   assert.equal(light.inkColor, '#111827')
 
   const dark = resolveSheetColors({
     mode: 'dark',
+    backgroundOpacity: 0.4,
     backgroundColor: '#ffffff',
     inkColor: '#000000',
     activeNoteColor: '#ff0000',
     measureHighlightColor: 'rgba(0,0,0,0.1)',
   })
+  assert.equal(dark.backgroundOpacity, 0.4)
   assert.equal(dark.backgroundColor, '#141821')
   assert.equal(dark.inkColor, '#e5e7eb')
 
   const custom = resolveSheetColors({
     mode: 'custom',
+    backgroundOpacity: 0.4,
     backgroundColor: '#fdf7fa',
     inkColor: '#3b1d33',
     activeNoteColor: '#db2777',
     measureHighlightColor: 'rgba(244, 114, 182, 0.2)',
   })
+  assert.equal(custom.backgroundOpacity, 0.4)
   assert.equal(custom.backgroundColor, '#fdf7fa')
   assert.equal(custom.inkColor, '#3b1d33')
   assert.equal(custom.activeNoteColor, '#db2777')
@@ -181,6 +200,8 @@ test('theme export/import preserves sheet, notes, keyboard, thumbnail and embedd
   })
   const imported = parseImportedThemeFile(json, 'sakura.pgtheme.json')
   assert.equal(imported.sheet.mode, 'custom')
+  assert.equal(imported.sheet.backgroundOpacity, 1)
+  assert.equal(imported.keyboard.opacity, 1)
   assert.equal(imported.sheet.backgroundColor, '#fdf7fa')
   assert.equal(imported.notes.style, 'glass')
   assert.equal(imported.notes.pattern, 'sakura')
@@ -203,8 +224,37 @@ test('parseImportedThemeFile stays backward-compatible with legacy JSON missing 
   const imported = parseImportedThemeFile(legacyJson, 'legacy.pgtheme.json')
   assert.equal(imported.name, 'Legacy Theme')
   assert.equal(imported.sheet.mode, 'light')
+  assert.equal(imported.sheet.backgroundOpacity, 1)
+  assert.equal(imported.keyboard.opacity, 1)
   assert.equal(imported.notes.style, 'classic')
   assert.equal(imported.notes.cornerRadius, 9)
   assert.equal(imported.keyboard.useCustomBlackKeyColors, false)
   assert.equal(imported.thumbnail.kind, 'none')
+})
+
+test('normalizeStageStyle preserves legacy off label effects and validates new glow settings', () => {
+  const legacy = normalizeStageStyle({ noteLabelFontFamily: 'Georgia, serif' })
+  assert.equal(legacy.noteLabelEffect, 'none')
+  assert.equal(legacy.noteLabelEffectColor, '#000000')
+  assert.equal(legacy.noteLabelEffectStrength, 0.5)
+
+  const glow = normalizeStageStyle({ noteLabelEffect: 'glow', noteLabelEffectColor: ' #22d3ee ', noteLabelEffectStrength: 4 })
+  assert.equal(glow.noteLabelEffect, 'glow')
+  assert.equal(glow.noteLabelEffectColor, '#22d3ee')
+  assert.equal(glow.noteLabelEffectStrength, 1)
+
+  const invalid = normalizeStageStyle({ noteLabelEffect: 'blur', noteLabelEffectColor: 'url(evil)', noteLabelEffectStrength: -2 })
+  assert.equal(invalid.noteLabelEffect, 'none')
+  assert.equal(invalid.noteLabelEffectColor, '#000000')
+  assert.equal(invalid.noteLabelEffectStrength, 0)
+
+  const classic = BUILTIN_THEMES.find(t => t.id === 'builtin:classic-dark')!
+  const sakura = BUILTIN_THEMES.find(t => t.id === 'builtin:spring-sakura')!
+  assert.equal(classic.stage.noteLabelEffect, 'none')
+  assert.equal(sakura.stage.noteLabelEffect, 'none')
+  const exported = serializeThemeModForExport({ ...sakura, stage: { ...sakura.stage, noteLabelEffect: 'shadow', noteLabelEffectColor: '#112233', noteLabelEffectStrength: 0.75 } })
+  const imported = parseImportedThemeFile(exported, 'shadow.pgtheme.json')
+  assert.equal(imported.stage.noteLabelEffect, 'shadow')
+  assert.equal(imported.stage.noteLabelEffectColor, '#112233')
+  assert.equal(imported.stage.noteLabelEffectStrength, 0.75)
 })

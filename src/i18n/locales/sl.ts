@@ -1,5 +1,12 @@
 import type { LocaleMessages } from './en'
 export const sl = {
+  omrCleanup: {
+    title: "Čiščenje slik notnega zapisa",
+    original: "Izvirna slika",
+    cleaned: "Očiščena slika",
+    instructions: "Prenesite izvirni izrez in oddajte očiščeno sliko, ne da bi spreminjali note ali znake. Odgovor OMR ostane nespremenjen.",
+    invalidImage: "Izberite veljavno sliko PNG ali JPEG do 12 MB.",
+  },
   common: {
     back: "Nazaj",
     clear: "Počisti",
@@ -490,6 +497,12 @@ export const sl = {
     leftHand: "Leva roka",
     rightHand: "Desna roka",
     clearFinger: "Počisti prst",
+    suggestFingers: "Predlagaj",
+    suggestFingersTooltip: "Predogled predlogov prstnega reda okoli potrjenih prstov brez prepisovanja",
+    suggestPreviewCount: "{count} predlaganih prstov (predogled)",
+    acceptSuggestions: "Sprejmi",
+    dismissSuggestions: "Opusti",
+    suggestEmpty: "Dodatni predlogi prstnega reda niso potrebni.",
     pickNoteHint: "Kliknite padajočo noto, da uredite njeno številko prsta.",
     exportFingers: "Shrani",
     importFingers: "Naloži",
@@ -1380,6 +1393,11 @@ export const sl = {
     sparkEdge: 'Rob iskre',
     noteLabelColor: 'Barva oznak not',
     noteLabelFont: 'Pisava oznak not',
+    noteLabelEffect: "Učinek oznake note",
+    effect_shadow: "Senca",
+    effect_glow: "Sijaj",
+    noteLabelEffectColor: "Barva učinka",
+    noteLabelShadowDepth: "Globina sence",
     gridMeasureColor: 'Barva mreže taktov',
     enableCustomCss: 'Omogoči CSS mode',
     enableCustomCssDesc: 'Hitro stikalo za izklop CSS brez brisanja teme.',

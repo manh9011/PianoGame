@@ -2,7 +2,7 @@ import { defineStore } from 'pinia'
 import type { SongMetadata, SongSortKey, SortDirection } from '../types/song'
 import { base64ToBuffer, deleteSongFromLibrary, loadLibrary, saveLibrary, sortSongs, parseLibrarySort, loadSongCompressedMusicXmlData, loadSongMidiData, loadSongMusicXmlData, migrateSongIdInLibrary } from '../modules/library/songLibrary'
 import { computeSongAchievementScores } from '../modules/game/songAchievements'
-import { persistQueue, deleteRecord, get, put } from '../modules/storage/indexedDb'
+import { persistQueue, get, put } from '../modules/storage/indexedDb'
 import { useProfileStore } from './profileStore'
 import { useSettingsStore } from './settingsStore'
 import { parseMidi } from '../modules/midi/midiParser'
@@ -15,7 +15,7 @@ import { assignHands } from '../modules/game/handAssignment'
 import { AutoNotePlayer } from '../modules/audio/autoNotePlayer'
 import { createImportedSongCandidate, type ImportedSongCandidate } from '../modules/library/songImport'
 import { evaluateMidiDifficultyAuto } from '../modules/midi/midiDifficulty'
-import { supportsFileSystemAccess, rescanSongFilesFromFolder } from '../modules/library/fileSystemAccess'
+import { supportsFileSystemAccess, rescanSongFilesFromFolder, removeSavedFolderHandle } from '../modules/library/fileSystemAccess'
 
 const LIBRARY_SORT_KEY = 'library-sort'
 
@@ -236,8 +236,8 @@ export const useLibraryStore = defineStore('library', {
         recent: existing?.recent ?? false,
         data: candidate.midiData,
         midiData: candidate.midiData,
-        musicXmlData: candidate.musicXmlData ?? existingMusicXmlData,
-        compressedMusicXmlData: candidate.compressedMusicXmlData ?? existingCompressedMusicXmlData,
+        musicXmlData: candidate.kind === 'musicxml' ? candidate.musicXmlData : existingMusicXmlData,
+        compressedMusicXmlData: candidate.kind === 'musicxml' ? candidate.compressedMusicXmlData : existingCompressedMusicXmlData,
         hash: candidate.playbackHash,
         playbackHash: candidate.playbackHash,
         notationHash: candidate.notationHash ?? existing?.notationHash,
@@ -574,11 +574,7 @@ export const useLibraryStore = defineStore('library', {
         ...(settings.lastSelectedFolder === folderName ? { lastSelectedFolder: 'all' } : {}),
       })
 
-      try {
-        await deleteRecord('app-state', `folder-handle:${folderName}`)
-      } catch (e) {
-        console.warn('[Library Store] Could not delete folder handle:', e)
-      }
+      await removeSavedFolderHandle(folderName)
 
       const songsToRemove = this.songs.filter(s => s.folderPath === folderName)
       if (this.previewSongId && songsToRemove.some(s => s.id === this.previewSongId)) {

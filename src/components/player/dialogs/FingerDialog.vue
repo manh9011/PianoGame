@@ -12,6 +12,7 @@ interface Props {
   handSize: HandSizePreset
   overflowVoiceMode: OverflowVoiceMode
   hasAnyFinger?: boolean
+  pendingSuggestionCount?: number
 }
 
 const props = defineProps<Props>()
@@ -20,6 +21,9 @@ const emit = defineEmits<{
   selectOverflowVoiceMode: [mode: OverflowVoiceMode]
   clearAllFingers: []
   autoAssign: []
+  suggestFingers: []
+  acceptSuggestions: []
+  dismissSuggestions: []
   exportFingers: []
   importFingersFile: [file: File]
 }>()
@@ -128,10 +132,35 @@ const overflowVoiceOptions = computed(() => OVERFLOW_VOICE_MODES.map(mode => ({
             </button>
           </div>
         </div>
+        <BaseButton
+          variant="secondary"
+          :disabled="player.fingeringGenerating"
+          :title="t('fingerDialog.suggestFingersTooltip')"
+          @click="emit('suggestFingers')"
+        >
+          <i class="fas fa-lightbulb"></i>
+          {{ t('fingerDialog.suggestFingers') }}
+        </BaseButton>
         <BaseButton variant="primary" :disabled="player.fingeringGenerating" @click="emit('autoAssign')">
           <i class="fas fa-wand-magic-sparkles"></i>
           {{ t('fingerDialog.autoAssign') }}
         </BaseButton>
+      </div>
+
+      <div v-if="(props.pendingSuggestionCount ?? 0) > 0" class="suggest-preview-bar control-box">
+        <span class="suggest-preview-text">
+          {{ t('fingerDialog.suggestPreviewCount', { count: props.pendingSuggestionCount }) }}
+        </span>
+        <div class="suggest-preview-actions">
+          <BaseButton variant="primary" :disabled="player.fingeringGenerating" @click="emit('acceptSuggestions')">
+            <i class="fas fa-check"></i>
+            {{ t('fingerDialog.acceptSuggestions') }}
+          </BaseButton>
+          <BaseButton variant="secondary" :disabled="player.fingeringGenerating" @click="emit('dismissSuggestions')">
+            <i class="fas fa-times"></i>
+            {{ t('fingerDialog.dismissSuggestions') }}
+          </BaseButton>
+        </div>
       </div>
     </section>
   </Transition>
@@ -176,6 +205,9 @@ const overflowVoiceOptions = computed(() => OVERFLOW_VOICE_MODES.map(mode => ({
 .overflow-voice-btn.active.drop { background: rgba(245,158,11,0.28); color: #fde68a; border-color: rgba(251,191,36,0.5); }
 .overflow-voice-btn.active.redistribute { background: rgba(14,165,233,0.28); color: #bae6fd; border-color: rgba(56,189,248,0.5); }
 .overflow-voice-btn.active.keep { background: rgba(16,185,129,0.28); color: #a7f3d0; border-color: rgba(52,211,153,0.5); }
+.suggest-preview-bar { justify-content: space-between; border-color: rgba(251, 191, 36, 0.45); }
+.suggest-preview-text { color: #fde68a; font-size: 0.84rem; font-weight: 600; white-space: nowrap; }
+.suggest-preview-actions { display: flex; align-items: center; gap: 0.45rem; }
 .hint { margin: 0; color: var(--color-text-primary); font-size: 0.9rem; font-weight: 600; line-height: 1.3; white-space: nowrap; }
 .finger-panel-enter-active, .finger-panel-leave-active { transition: opacity 0.16s ease, transform 0.16s ease; }
 .finger-panel-enter-from, .finger-panel-leave-to { opacity: 0; transform: translateY(8px); }

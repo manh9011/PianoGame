@@ -1,5 +1,12 @@
 import type { LocaleMessages } from './en'
 export const ja = {
+  omrCleanup: {
+    title: "楽譜画像の補正",
+    original: "元画像",
+    cleaned: "補正済み画像",
+    instructions: "元の切り抜きをダウンロードし、音符や記号を変えずに補正した画像を送信してください。OMRの回答は変更されません。",
+    invalidImage: "12 MB以下の有効なPNGまたはJPEG画像を選択してください。",
+  },
   common: {
     back: "戻る",
     clear: "クリア",
@@ -490,6 +497,12 @@ export const ja = {
     leftHand: "左手",
     rightHand: "右手",
     clearFinger: "指をクリア",
+    suggestFingers: "提案",
+    suggestFingersTooltip: "確定済みの指番号を上書きせず、その周囲の運指案をプレビューします",
+    suggestPreviewCount: "{count} 個の運指案（プレビュー）",
+    acceptSuggestions: "適用",
+    dismissSuggestions: "破棄",
+    suggestEmpty: "追加の運指提案は必要ありません。",
     pickNoteHint: "落下ノートをクリックして指番号を編集します。",
     exportFingers: "保存",
     importFingers: "読込",
@@ -1380,6 +1393,11 @@ export const ja = {
     sparkEdge: '火花（外側）',
     noteLabelColor: '音符ラベル色',
     noteLabelFont: '音符ラベルフォント',
+    noteLabelEffect: "音符ラベルの効果",
+    effect_shadow: "影",
+    effect_glow: "グロー",
+    noteLabelEffectColor: "エフェクトの色",
+    noteLabelShadowDepth: "影の深さ",
     gridMeasureColor: '小節グリッド色',
     enableCustomCss: 'カスタムCSS MODを有効化',
     enableCustomCssDesc: 'テーマを削除せずにカスタムCSSを一時無効化できます。',

@@ -1,5 +1,12 @@
 import type { LocaleMessages } from './en'
 export const fr = {
+  omrCleanup: {
+    title: "Nettoyer les images de partitions",
+    original: "Image originale",
+    cleaned: "Image nettoyée",
+    instructions: "Téléchargez l’extrait original, puis envoyez l’image nettoyée sans modifier les notes ni les symboles. La réponse OMR reste inchangée.",
+    invalidImage: "Choisissez une image PNG ou JPEG valide de 12 Mo maximum.",
+  },
   common: {
     back: "Retour",
     clear: "Effacer",
@@ -490,6 +497,12 @@ export const fr = {
     leftHand: "Main gauche",
     rightHand: "Main droite",
     clearFinger: "Effacer le doigt",
+    suggestFingers: "Suggérer",
+    suggestFingersTooltip: "Prévisualiser des suggestions de doigtés autour des doigts confirmés sans les écraser",
+    suggestPreviewCount: "{count} doigtés suggérés (aperçu)",
+    acceptSuggestions: "Accepter",
+    dismissSuggestions: "Ignorer",
+    suggestEmpty: "Aucune suggestion de doigté supplémentaire nécessaire.",
     pickNoteHint: "Cliquez sur une note descendante pour modifier son numéro de doigt.",
     exportFingers: "Enregistrer",
     importFingers: "Charger",
@@ -1380,6 +1393,11 @@ export const fr = {
     sparkEdge: 'Bord d’étincelle',
     noteLabelColor: 'Couleur des labels',
     noteLabelFont: 'Police des labels',
+    noteLabelEffect: "Effet de l'étiquette de note",
+    effect_shadow: "Ombre",
+    effect_glow: "Lueur",
+    noteLabelEffectColor: "Couleur de l'effet",
+    noteLabelShadowDepth: "Profondeur de l'ombre",
     gridMeasureColor: 'Couleur des mesures',
     enableCustomCss: 'Activer les mods CSS',
     enableCustomCssDesc: 'Interrupteur rapide pour désactiver le CSS sans supprimer le thème.',

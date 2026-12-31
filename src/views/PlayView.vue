@@ -134,6 +134,11 @@ function triggerOctaveShiftShortcut(delta: number) {
     tone: current === 0 ? 'neutral' : 'shifted',
   }
 }
+const pendingSuggestionCount = computed(() => Object.keys(player.pendingFingeringSuggestions).length)
+const selectedSuggestedFinger = computed(() => {
+  const id = selectedFingerNote.value?.id
+  return id ? (player.pendingFingeringSuggestions[id]?.finger ?? null) : null
+})
 const hasAnyAssignedFinger = computed(() => {
   const session = player.session
   void session?.fingeringVersion
@@ -472,8 +477,8 @@ function openFinger() {
 function openFingerForNote(note: SessionNote, anchor: { x: number; y: number; width: number; height: number }) {
   selectedFingerNote.value = note
   showFingerPicker.value = true
-  const dialogWidth = 250
-  const dialogHeight = 64
+  const dialogWidth = 256
+  const dialogHeight = 104
   const margin = 10
   const gap = 10
   const anchorCenterX = anchor.x + anchor.width / 2
@@ -494,10 +499,48 @@ function closeFingerPicker() {
   }
 }
 
+function changeSelectedNoteHand(hand: 'left' | 'right') {
+  if (!selectedFingerNote.value) return
+  player.setNoteHand(selectedFingerNote.value.id, hand)
+  const updated = player.session?.notes.find(n => n.id === selectedFingerNote.value?.id)
+  selectedFingerNote.value = updated ? { ...updated } : { ...selectedFingerNote.value, hand, handOverride: true }
+}
+
 function assignSelectedFinger(hand: 'left' | 'right', finger: number) {
   if (!selectedFingerNote.value) return
   player.setNoteFinger(selectedFingerNote.value.id, finger, hand)
-  selectedFingerNote.value = { ...selectedFingerNote.value, hand, finger, fingerSource: 'manual' }
+  const updated = player.session?.notes.find(n => n.id === selectedFingerNote.value?.id)
+  selectedFingerNote.value = updated ? { ...updated } : { ...selectedFingerNote.value, hand, finger, fingerSource: 'manual' }
+}
+
+async function suggestFingersPreview() {
+  toast.showLoading(t('fingerDialog.autoAssignLoading'))
+  try {
+    const count = await player.suggestFingers(fingerHandSize.value, settings.fingeringOverflowVoiceMode)
+    if (player.fingeringError) {
+      toast.showError(t('fingerDialog.autoAssignError', { message: player.fingeringError }))
+      return
+    }
+    if (!count) {
+      toast.showSuccess(t('fingerDialog.suggestEmpty'))
+      return
+    }
+    toast.showSuccess(t('fingerDialog.suggestPreviewCount', { count }))
+  } catch (error) {
+    const message = error instanceof Error ? error.message : String(error)
+    toast.showError(t('fingerDialog.autoAssignError', { message }))
+  }
+}
+
+function acceptSuggestedFingers() {
+  const count = player.acceptSuggestedFingers()
+  if (count > 0) {
+    toast.showSuccess(t('fingerDialog.autoAssignSuccess'))
+  }
+}
+
+function dismissSuggestedFingers() {
+  player.dismissSuggestedFingers()
 }
 
 function clearSelectedFinger() {
@@ -1139,6 +1182,7 @@ watch(() => player.stats, stats => {
     :class="{ 'with-sheet': showSheetPanel && !effectiveSheetOnly, 'sheet-only': effectiveSheetOnly, 'no-keyboard': !showKeyboard, 'with-hand-apron': showHandApron }"
     :style="{ '--keyboard-height': `${keyboardHeight}px`, '--black-key-height': `${blackKeyHeight}px`, '--hand-apron-height': `${handApronHeight}px` }"
   >
+    <PlayStageBackground class="play-wallpaper" :wallpaper="themeStore.effectiveTheme.wallpaper" :roll-background="themeStore.effectiveTheme.stage.rollBackground" :reduce-motion="settings.advancedReduceAnimations" />
     <PlayTopBar
       ref="topBarRef"
       :is-fullscreen="isFullscreen"
@@ -1184,11 +1228,6 @@ watch(() => player.stats, stats => {
     <section class="play-stage" @wheel="handleWheel" @touchstart="handleTouchStart" @touchmove="handleTouchMove" @touchend="handleTouchEnd" @touchcancel="handleTouchEnd">
       <SheetMusicPanel v-if="isSheetOnly" v-show="!showFingerDialog" :expanded="true" @ready="handleSheetReady" />
       <section v-if="!effectiveSheetOnly" class="kbd-area">
-        <PlayStageBackground
-          :wallpaper="themeStore.effectiveTheme.wallpaper"
-          :roll-background="themeStore.effectiveTheme.stage.rollBackground"
-          :reduce-motion="settings.advancedReduceAnimations"
-        />
         <PianoRoll
           :bookmark-mode="showBookmarksDialog"
           :benchmark-mode="performanceMode"
@@ -1219,7 +1258,7 @@ watch(() => player.stats, stats => {
       <GameplayFeedbackOverlay :notice="shortcutNotice" />
     </section>
     <section v-if="showKeyboard" ref="keyboardShellRef" class="keyboard-shell">
-      <PianoKeyboard />
+      <PianoKeyboard :transparent-background="themeStore.effectiveTheme.keyboard.opacity < 1" :surface-opacity="themeStore.effectiveTheme.keyboard.opacity" />
     </section>
     <div v-if="showHandApron" class="hand-apron" :class="{ 'reduce-motion': settings.advancedReduceAnimations }" aria-hidden="true">
       <div v-if="handApronHeight >= 48" class="hand-apron-brand" :class="{ compact: handApronHeight < 72 }">
@@ -1241,10 +1280,14 @@ watch(() => player.stats, stats => {
         :hand-size="fingerHandSize"
         :overflow-voice-mode="settings.fingeringOverflowVoiceMode"
         :has-any-finger="hasAnyAssignedFinger"
+        :pending-suggestion-count="pendingSuggestionCount"
         @select-hand-size="fingerHandSize = $event"
         @select-overflow-voice-mode="settings.setFingeringOverflowVoiceMode($event)"
         @clear-all-fingers="clearAllFingers"
         @auto-assign="autoAssignFingers"
+        @suggest-fingers="suggestFingersPreview"
+        @accept-suggestions="acceptSuggestedFingers"
+        @dismiss-suggestions="dismissSuggestedFingers"
         @export-fingers="exportFingers"
         @import-fingers-file="importFingersFile"
       />
@@ -1252,9 +1295,11 @@ watch(() => player.stats, stats => {
     <FingerPickerDialog
       :show="showFingerPicker"
       :selected-note="selectedFingerNote"
+      :suggested-finger="selectedSuggestedFinger"
       :popup-style="fingerPickerStyle"
       :arrow-style="fingerPickerArrowStyle"
       @assign-finger="assignSelectedFinger"
+      @change-hand="changeSelectedNoteHand"
       @clear-finger="clearSelectedFinger"
       @close="closeFingerPicker"
     />
@@ -1385,6 +1430,7 @@ watch(() => player.stats, stats => {
   grid-template-columns: minmax(0, 1fr);
   grid-template-rows: auto auto minmax(0, 1fr) var(--keyboard-height);
   background: var(--color-bg-tertiary);
+  isolation: isolate;
   overflow: hidden;
 }
 
@@ -1433,9 +1479,16 @@ watch(() => player.stats, stats => {
   backdrop-filter: blur(4px);
 }
 
-.play-stage {
+.play-layout > .play-wallpaper {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+}
+
+.play-layout .play-stage {
   position: relative;
   z-index: 1;
+  background: transparent;
   display: grid;
   grid-template-columns: 1fr;
   overflow: hidden;

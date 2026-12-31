@@ -43,6 +43,7 @@ blackKeyPressedImage.onload = () => {
 const props = defineProps<{
   transparentBackground?: boolean
   previewActiveFromTimeline?: boolean
+  surfaceOpacity?: number
 }>()
 
 const keys = createPianoKeys()
@@ -54,6 +55,7 @@ const settings = useSettingsStore()
 const themeStore = useThemeStore()
 const freePlay = useFreePlayStore()
 const kbTheme = computed(() => themeStore.effectiveTheme.keyboard)
+const translucentSurface = computed(() => (props.surfaceOpacity ?? 1) < 1)
 const keyboardHitLineColor = computed(() => {
   const theme = themeStore.effectiveTheme
   if (theme.id === DEFAULT_DARK_THEME_ID && theme.stage.hitLineActiveColor === DEFAULT_DARK_STAGE_STYLE.hitLineActiveColor) {
@@ -606,7 +608,7 @@ function drawWhiteKey(
     ctx.fill()
   }
 
-  if (!skipLabel && settings.showKeyLabels && (settings.keyLabelMode !== 'finger-hint' || drawActive)) drawWhiteLabel(ctx, rect, drawActive)
+  if (!translucentSurface.value && !skipLabel && settings.showKeyLabels && (settings.keyLabelMode !== 'finger-hint' || drawActive)) drawWhiteLabel(ctx, rect, drawActive)
 }
 
 function drawWhiteLabel(ctx: CanvasRenderingContext2D, rect: KeyRect, isActive = active(rect.key.noteId)) {
@@ -736,7 +738,7 @@ function drawBlackKey(ctx: CanvasRenderingContext2D, rect: KeyRect, isDown = act
     ctx.fill()
   }
 
-  if (settings.showKeyLabels && (settings.keyLabelMode !== 'finger-hint' || drawDown)) drawBlackLabel(ctx, rect, drawDown)
+  if (!translucentSurface.value && settings.showKeyLabels && (settings.keyLabelMode !== 'finger-hint' || drawDown)) drawBlackLabel(ctx, rect, drawDown)
 
   ctx.restore()
 }
@@ -908,6 +910,7 @@ function getKeyboardBaseCacheKey() {
     kb.useCustomBlackKeyColors ? `${kb.blackKeyTopColor}|${kb.blackKeyBottomColor}` : 'png',
     kb.whiteLabelColor,
     kb.blackLabelColor,
+    translucentSurface.value,
     kb.pattern,
     kb.patternOpacity,
     kb.patternColor,
@@ -990,7 +993,7 @@ function buildKeyboardBaseLayer(cacheKey: string) {
       }
       ctx.restore()
     }
-    if (settings.showKeyLabels && settings.keyLabelMode !== 'finger-hint') {
+    if (!translucentSurface.value && settings.showKeyLabels && settings.keyLabelMode !== 'finger-hint') {
       for (const key of visibleWhiteKeys.value) {
         drawWhiteLabel(ctx, keyRect(key), false)
       }
@@ -1268,7 +1271,7 @@ function draw() {
   for (const entry of tintedWhiteKeys) {
     const rect = keyRect(entry.key)
     drawWhiteKeyTint(ctx, rect, entry.color, entry.alpha)
-    if (settings.showKeyLabels && settings.keyLabelMode !== 'finger-hint') {
+    if (!translucentSurface.value && settings.showKeyLabels && settings.keyLabelMode !== 'finger-hint') {
       drawWhiteLabel(ctx, rect, false)
     }
   }
@@ -1290,7 +1293,7 @@ function draw() {
   for (const entry of tintedBlackKeys) {
     const rect = keyRect(entry.key)
     drawBlackKeyTint(ctx, rect, entry.color, entry.alpha)
-    if (settings.showKeyLabels && settings.keyLabelMode !== 'finger-hint') {
+    if (!translucentSurface.value && settings.showKeyLabels && settings.keyLabelMode !== 'finger-hint') {
       drawBlackLabel(ctx, rect, false)
     }
   }
@@ -1301,6 +1304,26 @@ function draw() {
       const flash = release ? 0 : pressFlashStrength(key.noteId, nowMs)
       if (release || flash > 0) animatingPressFlash = true
       drawBlackKey(ctx, keyRect(key), !release, false, flash)
+    }
+  }
+
+  if (translucentSurface.value) {
+    ctx.save()
+    ctx.setTransform(1, 0, 0, 1, 0, 0)
+    ctx.globalCompositeOperation = 'destination-in'
+    ctx.globalAlpha = props.surfaceOpacity ?? 1
+    ctx.fillStyle = '#000000'
+    ctx.fillRect(0, 0, canvas.width, canvas.height)
+    ctx.restore()
+    if (settings.showKeyLabels) {
+      for (const key of visibleWhiteKeys.value) {
+        const down = !isKeyDisabled(key.noteId) && active(key.noteId) && !forcingRelease(key.noteId, nowMs)
+        if (settings.keyLabelMode !== 'finger-hint' || down) drawWhiteLabel(ctx, keyRect(key), down)
+      }
+      for (const key of visibleBlackKeys.value) {
+        const down = !isKeyDisabled(key.noteId) && active(key.noteId) && !forcingRelease(key.noteId, nowMs)
+        if (settings.keyLabelMode !== 'finger-hint' || down) drawBlackLabel(ctx, keyRect(key), down)
+      }
     }
   }
 
@@ -1387,6 +1410,7 @@ watch(() => [
   settings.zoomKeyboardToRange,
   props.transparentBackground,
   props.previewActiveFromTimeline,
+  props.surfaceOpacity,
 ], () => {
   requestDraw()
 })

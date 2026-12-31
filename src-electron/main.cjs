@@ -1,6 +1,7 @@
-const { app, BrowserWindow, ipcMain, shell, protocol, session } = require('electron')
+const { app, BrowserWindow, ipcMain, shell, protocol, session, dialog } = require('electron')
 const path = require('node:path')
 const fs = require('node:fs')
+const { desktopAppId } = require('./package.json')
 
 const DIST = app.isPackaged
   ? path.join(process.resourcesPath, 'dist')
@@ -59,6 +60,30 @@ function registerAppProtocol() {
   })
 }
 
+function configureYouTubeEmbedReferer() {
+  if (!app.isPackaged || typeof desktopAppId !== 'string' || !/^[a-z\d]+(?:[.-][a-z\d]+)*$/i.test(desktopAppId)) return
+
+  session.defaultSession.webRequest.onBeforeSendHeaders({
+    urls: ['https://www.youtube-nocookie.com/embed/*'],
+    types: ['subFrame'],
+  }, (details, callback) => {
+    const frame = details.frame
+    const webContents = details.webContents
+    if (!frame?.parent || frame.parent !== frame.top || !webContents || webContents.isDestroyed() || !isAppUrl(webContents.getURL()) || !isAppUrl(frame.parent.url)) {
+      callback({})
+      return
+    }
+
+    const headers = details.requestHeaders
+    const refererKey = Object.keys(headers).find(key => key.toLowerCase() === 'referer') ?? 'Referer'
+    if (headers[refererKey]?.trim()) {
+      callback({})
+      return
+    }
+    callback({ requestHeaders: { ...headers, [refererKey]: `https://${desktopAppId}/` } })
+  })
+}
+
 function createWindow() {
   const win = new BrowserWindow({
     width: 1280,
@@ -102,6 +127,112 @@ function createWindow() {
   return win
 }
 
+const SUPPORTED_SONG_EXT = /\.(mid|midi|rmi|rmid|musicxml|xml|mxl)$/i
+
+function approvedFoldersFile() {
+  return path.join(app.getPath('userData'), 'approved-folders.json')
+}
+
+function loadApprovedFolders() {
+  try {
+    const file = approvedFoldersFile()
+    if (!fs.existsSync(file)) return new Set()
+    const raw = JSON.parse(fs.readFileSync(file, 'utf8'))
+    if (!Array.isArray(raw)) return new Set()
+    return new Set(raw.filter(entry => typeof entry === 'string' && entry.length > 0))
+  } catch {
+    return new Set()
+  }
+}
+
+function saveApprovedFolders(set) {
+  try {
+    const file = approvedFoldersFile()
+    fs.writeFileSync(file, JSON.stringify([...set], null, 2), 'utf8')
+  } catch (error) {
+    console.warn('[folders] Cannot persist approved folders:', error)
+  }
+}
+
+async function scanSongFolder(rootDir) {
+  const files = []
+  let rootStat
+  try {
+    rootStat = await fs.promises.stat(rootDir)
+  } catch {
+    return null
+  }
+  if (!rootStat.isDirectory()) return null
+
+  async function walk(currentDir) {
+    let entries
+    try {
+      entries = await fs.promises.readdir(currentDir, { withFileTypes: true })
+    } catch (error) {
+      console.warn('[folders] Cannot read directory:', currentDir, error)
+      return
+    }
+    for (const entry of entries) {
+      if (entry.isSymbolicLink()) continue
+      const fullPath = path.join(currentDir, entry.name)
+      if (entry.isDirectory()) {
+        await walk(fullPath)
+      } else if (entry.isFile() && SUPPORTED_SONG_EXT.test(entry.name)) {
+        try {
+          const data = await fs.promises.readFile(fullPath)
+          files.push({ name: entry.name, data: new Uint8Array(data) })
+        } catch (error) {
+          console.warn('[folders] Cannot read song file:', fullPath, error)
+        }
+      }
+    }
+  }
+
+  await walk(rootDir)
+  return { name: path.basename(rootDir) || rootDir, folderPath: rootDir, files }
+}
+
+function isTrustedFolderIpcSender(event) {
+  const senderUrl = event?.senderFrame?.url || event?.sender?.getURL?.() || ''
+  return isAppUrl(senderUrl)
+}
+
+function configureFolderIpc() {
+  if (typeof ipcMain.handle !== 'function' || !dialog?.showOpenDialog || typeof app.getPath !== 'function') return
+  const approvedFolders = loadApprovedFolders()
+
+  ipcMain.handle('pick-song-folder', async (event) => {
+    if (!isTrustedFolderIpcSender(event)) return null
+    const owner = BrowserWindow.getAllWindows()[0]
+    const options = { properties: ['openDirectory'] }
+    const result = owner
+      ? await dialog.showOpenDialog(owner, options)
+      : await dialog.showOpenDialog(options)
+    if (result.canceled || !result.filePaths?.length) return null
+    const selected = path.resolve(result.filePaths[0])
+    approvedFolders.add(selected)
+    saveApprovedFolders(approvedFolders)
+    return scanSongFolder(selected)
+  })
+
+  ipcMain.handle('rescan-song-folder', async (event, folderPath) => {
+    if (!isTrustedFolderIpcSender(event)) return null
+    if (typeof folderPath !== 'string' || !folderPath) return null
+    const resolved = path.resolve(folderPath)
+    if (!approvedFolders.has(resolved)) return null
+    return scanSongFolder(resolved)
+  })
+
+  ipcMain.handle('remove-approved-folder', async (event, folderPath) => {
+    if (!isTrustedFolderIpcSender(event)) return false
+    if (typeof folderPath !== 'string' || !folderPath) return false
+    const resolved = path.resolve(folderPath)
+    const deleted = approvedFolders.delete(resolved)
+    if (deleted) saveApprovedFolders(approvedFolders)
+    return deleted
+  })
+}
+
 ipcMain.on('exit-app', () => app.quit())
 ipcMain.on('open-url', (_event, url) => {
   if (typeof url === 'string' && /^https?:\/\//i.test(url)) shell.openExternal(url)
@@ -123,6 +254,8 @@ app.whenReady().then(() => {
     }
     callback({ responseHeaders: headers })
   })
+  configureYouTubeEmbedReferer()
+  configureFolderIpc()
   createWindow()
   app.on('activate', () => {
     if (BrowserWindow.getAllWindows().length === 0) createWindow()

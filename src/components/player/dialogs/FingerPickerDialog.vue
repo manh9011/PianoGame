@@ -1,24 +1,33 @@
 ﻿<script setup lang="ts">
 import { computed } from 'vue'
+import { useI18n } from 'vue-i18n'
 import type { SessionNote } from '../../../modules/game/playSession'
 
 const props = defineProps<{
   show: boolean
   selectedNote?: SessionNote | null
+  suggestedFinger?: number | null
   popupStyle?: { top: string; left: string }
   arrowStyle?: { left: string }
 }>()
 
 const emit = defineEmits<{
   assignFinger: [hand: 'left' | 'right', finger: number]
+  changeHand: [hand: 'left' | 'right']
   clearFinger: []
   close: []
 }>()
 
+const { t } = useI18n()
 const leftFingerButtons = [5, 4, 3, 2, 1]
 const rightFingerButtons = [1, 2, 3, 4, 5]
 const activeHand = computed<'left' | 'right'>(() => props.selectedNote?.hand === 'left' ? 'left' : 'right')
 const fingerButtons = computed(() => activeHand.value === 'left' ? leftFingerButtons : rightFingerButtons)
+
+function selectHand(hand: 'left' | 'right') {
+  if (hand === activeHand.value) return
+  emit('changeHand', hand)
+}
 
 function selectFinger(finger: number) {
   emit('assignFinger', activeHand.value, finger)
@@ -33,6 +42,10 @@ function clearFinger() {
 function isActive(finger: number) {
   return props.selectedNote?.finger === finger
 }
+
+function isSuggested(finger: number) {
+  return !props.selectedNote?.finger && props.suggestedFinger === finger
+}
 </script>
 
 <template>
@@ -41,19 +54,42 @@ function isActive(finger: number) {
       <div class="finger-picker-arrow" :style="arrowStyle"></div>
 
       <div class="finger-picker-shell">
-        <button
-          v-for="finger in fingerButtons"
-          :key="`${activeHand}-${finger}`"
-          class="finger-swatch"
-          :class="[activeHand, { selected: isActive(finger) }]"
-          @click="selectFinger(finger)"
-        >
-          {{ finger }}
-        </button>
+        <div class="hand-switch-row" role="group">
+          <button
+            type="button"
+            class="hand-switch-btn left"
+            :class="{ active: activeHand === 'left' }"
+            :aria-pressed="activeHand === 'left'"
+            @click="selectHand('left')"
+          >
+            {{ t('fingerDialog.leftHand') }}
+          </button>
+          <button
+            type="button"
+            class="hand-switch-btn right"
+            :class="{ active: activeHand === 'right' }"
+            :aria-pressed="activeHand === 'right'"
+            @click="selectHand('right')"
+          >
+            {{ t('fingerDialog.rightHand') }}
+          </button>
+        </div>
 
-        <button class="clear-btn" @click="clearFinger">
-          <i class="fas fa-times"></i>
-        </button>
+        <div class="finger-row">
+          <button
+            v-for="finger in fingerButtons"
+            :key="`${activeHand}-${finger}`"
+            class="finger-swatch"
+            :class="[activeHand, { selected: isActive(finger), suggested: isSuggested(finger) }]"
+            @click="selectFinger(finger)"
+          >
+            {{ finger }}
+          </button>
+
+          <button class="clear-btn" @click="clearFinger">
+            <i class="fas fa-times"></i>
+          </button>
+        </div>
       </div>
     </div>
   </div>
@@ -72,7 +108,7 @@ function isActive(finger: number) {
 
 .finger-picker-dialog {
   position: fixed;
-  width: 250px;
+  width: 256px;
   background: var(--color-bg-elevated-2);
   border: 1px solid var(--color-border-default);
   border-radius: 8px;
@@ -96,16 +132,57 @@ function isActive(finger: number) {
 
 .finger-picker-shell {
   display: flex;
-  flex-direction: row;
-  gap: 10px;
+  flex-direction: column;
+  gap: 8px;
   padding: 10px;
   background: linear-gradient(180deg, #3c3c3c, #282828);
   border-radius: 8px;
 }
 
+.hand-switch-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6px;
+}
+
+.hand-switch-btn {
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 5px;
+  padding: 4px 8px;
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: rgba(255, 255, 255, 0.72);
+  background: rgba(0, 0, 0, 0.25);
+  cursor: pointer;
+  transition: filter 0.14s ease, border-color 0.14s ease, background 0.14s ease, color 0.14s ease;
+}
+
+.hand-switch-btn:hover {
+  color: #ffffff;
+  border-color: rgba(255, 255, 255, 0.3);
+}
+
+.hand-switch-btn.active.left {
+  background: linear-gradient(180deg, #4b8fcb, #2f5f92);
+  border-color: rgba(147, 197, 253, 0.75);
+  color: #ffffff;
+}
+
+.hand-switch-btn.active.right {
+  background: linear-gradient(180deg, #52b66e, #2e7d45);
+  border-color: rgba(134, 239, 172, 0.75);
+  color: #ffffff;
+}
+
+.finger-row {
+  display: flex;
+  flex-direction: row;
+  gap: 8px;
+}
+
 .finger-swatch {
   width: 34px;
-  height: 42px;
+  height: 40px;
   border: 0;
   border-radius: 4px;
   padding: 0;
@@ -149,14 +226,19 @@ function isActive(finger: number) {
     0 1px 2px rgba(0, 0, 0, 0.35);
 }
 
+.finger-swatch.suggested {
+  outline: 2px dashed rgba(251, 191, 36, 0.92);
+  outline-offset: -2px;
+}
+
 .clear-btn {
-  width: 40px;
-  height: 42px;
+  width: 38px;
+  height: 40px;
   border: 0;
   border-radius: 4px;
   background: linear-gradient(180deg, #7d7d7d, #5a5a5a);
   color: #ef4444;
-  font-size: 1.85rem;
+  font-size: 1.7rem;
   cursor: pointer;
   display: flex;
   align-items: center;
@@ -166,4 +248,3 @@ function isActive(finger: number) {
     0 1px 2px rgba(0, 0, 0, 0.35);
 }
 </style>
-

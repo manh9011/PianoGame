@@ -8,8 +8,10 @@ import { useThemeStore } from '../../stores/themeStore'
 import { detectBestChord } from '../../modules/game/chordDetection'
 import { TRACK_INVISIBLE_COLOR } from '../../modules/game/trackProperties'
 import { createPianoKeys } from '../../modules/render/pianoGeometry'
-import { getNoteLabel, isBlackNote } from '../../modules/render/pianoLabels'
+import { applyNoteLabelEffect, getNoteLabel, isBlackNote } from '../../modules/render/pianoLabels'
 import { drawStableFallingNoteSprite, paintFallingNoteDirect } from '../../modules/render/fallingNoteSprites'
+import { computeUncroppedFreePlayNoteRect, shouldUseWebGLNoteStyle } from '../../modules/render/notefall/noteLookProfiles'
+import { getSharedWebGLNoteRenderer, type WebGLNoteInstance } from '../../modules/render/webglNoteRenderer'
 import { drawRollHitLine, ROLL_HIT_LINE_HEIGHT } from '../../modules/render/hitLineRenderer'
 import { drawImpactParticlesStatelessWithSprites } from '../../modules/render/impactParticlesRenderer'
 import { getKeyboardViewport, isNoteInRange } from '../../modules/render/keyboardRange'
@@ -218,6 +220,7 @@ function drawNoteLabel(ctx: CanvasRenderingContext2D, note: DrawableNote, x: num
   ctx.lineWidth = 3
   ctx.strokeStyle = stage.noteLabelStroke || 'rgba(0,0,0,0.72)'
   ctx.fillStyle = stage.noteLabelColor || 'rgba(255,255,255,0.94)'
+  applyNoteLabelEffect(ctx, stage)
   const labelY = y + Math.min(height / 2, Math.max(12, fontSize * 0.75))
   ctx.strokeText(label, x + width / 2, labelY, Math.max(1, width - 2))
   ctx.fillText(label, x + width / 2, labelY, Math.max(1, width - 2))
@@ -230,7 +233,9 @@ function drawNotes(ctx: CanvasRenderingContext2D) {
   const viewStart = now - windowUs
   const range = keyboardRange.value
   const vp = keyboardViewport.value
+  const rHeight = rollHeight()
 
+  const drawItems: Array<{ note: DrawableNote; x: number; y: number; width: number; height: number; rawTopY: number; rawHeight: number }> = []
   for (const note of visibleNotes(now, viewStart)) {
     if (range && !isNoteInRange(note.noteId, range)) continue
     if (note.noteId < vp.lowNote || note.noteId > vp.highNote) continue
@@ -239,12 +244,51 @@ function drawNotes(ctx: CanvasRenderingContext2D) {
     const visibleEnd = Math.min(note.endUs, now)
     const yStart = yForTime(visibleStart, viewStart, windowUs)
     const yEnd = yForTime(visibleEnd, viewStart, windowUs)
-    const rawHeight = yEnd - yStart
-    const height = Math.max(MIN_NOTE_HEIGHT, rawHeight)
+    const clampedH = yEnd - yStart
+    const height = Math.max(MIN_NOTE_HEIGHT, clampedH)
     const column = noteColumn(note.noteId)
-    const y = Math.max(0, rawHeight < MIN_NOTE_HEIGHT ? yEnd - height : yStart)
-    drawNoteBody(ctx, note, column.x, y, column.width, height)
-    drawNoteLabel(ctx, note, column.x, y, column.width, height)
+    const y = Math.max(0, clampedH < MIN_NOTE_HEIGHT ? yEnd - height : yStart)
+    const rawRect = computeUncroppedFreePlayNoteRect(note.startUs, note.endUs, viewStart, windowUs, rHeight, MIN_NOTE_HEIGHT)
+    drawItems.push({ note, x: column.x, y, width: column.width, height, rawTopY: rawRect.topY, rawHeight: rawRect.height })
+  }
+
+  const effectiveTheme = themeStore.effectiveTheme
+  const webgl = shouldUseWebGLNoteStyle(effectiveTheme.notes?.style)
+    ? getSharedWebGLNoteRenderer()
+    : null
+  let renderedWithWebGL = false
+  if (webgl && drawItems.length > 0) {
+    const instances: WebGLNoteInstance[] = drawItems.map(item => ({
+      id: item.note.id,
+      x: item.x,
+      rawTopY: item.rawTopY,
+      width: item.width,
+      rawHeight: item.rawHeight,
+      color: noteColor(item.note),
+      blackKey: isBlackNote(item.note.noteId),
+    }))
+    renderedWithWebGL = webgl.renderNotesToContext(ctx, {
+      logicalWidth,
+      logicalHeight,
+      pixelRatio,
+      unitPx: logicalWidth / vp.whiteKeyCount,
+      scrollPx: -(now / windowUs) * rHeight,
+      clipMinYCss: 0,
+      clipMaxYCss: rHeight,
+      notes: instances,
+      theme: effectiveTheme.notes,
+      glowColor: effectiveTheme.stage.noteGlowColor,
+      reduceAnimations: settings.advancedReduceAnimations,
+    })
+  }
+
+  if (!renderedWithWebGL) {
+    for (const item of drawItems) {
+      drawNoteBody(ctx, item.note, item.x, item.y, item.width, item.height)
+    }
+  }
+  for (const item of drawItems) {
+    drawNoteLabel(ctx, item.note, item.x, item.y, item.width, item.height)
   }
 }
 
