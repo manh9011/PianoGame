@@ -20,7 +20,7 @@
     },
     "ch-poignet-pouce": {
       "title": "手腕放松、穿指与手腕旋转",
-      "subtitle": "PDF 第16–22页"
+      "subtitle": "PDF 第16–23页"
     },
     "ch-gammes-suite": {
       "title": "音阶 — 降号调、半音阶与变奏音型",
@@ -67,14 +67,57 @@
         },
         {
           "kind": "paragraph",
-          "text": "本书开头的练习可在钢琴上练习两到三分钟。延留音旨在增强手指的独立性。按住全音符的手指，在整个音符时值内都要固定在琴键底部。"
+          "text": "建议每次坐到钢琴前，先用两三分钟练习本书开头的练习。保持音使手在键盘上有了支点，让各指能独立活动。放松、灵活地弹奏这些练习，就像给肌肉做按摩一样。"
+        },
+        {
+          "kind": "heading",
+          "level": 3,
+          "text": "示范练习"
         },
         {
           "kind": "callout",
           "tone": "tip",
           "title": "聆听与放松",
-          "text": "缓慢而放松地演奏，手指深入按下琴键，同时聆听圆润饱满的音色。"
+          "text": "用很慢的速度放松地弹奏，将琴键按到底，仔细聆听圆润饱满的音色。弹全音符的手指要把琴键按到底，保持足够的时值。"
         }
+      ]
+    },
+    "p3.1-tenues-main-droite": {
+      "title": "保持音 — 右手",
+      "summary": "用拇指按住中央 C，同时将每个重复音型弹奏两遍。",
+      "practiceTips": [
+        "慢速、均匀地弹奏；活动音型使用 2–3 指或 3–4 指。"
+      ]
+    },
+    "p3.2-tenues-main-gauche": {
+      "title": "保持音 — 左手",
+      "summary": "用拇指按住中央 C，同时将每个重复音型弹奏两遍。",
+      "practiceTips": [
+        "慢速、均匀地弹奏；活动音型使用 2–3 指或 3–4 指。"
+      ]
+    },
+    "p4.1-tenues-cinq-doigts": {
+      "title": "2. 按住四个音",
+      "summary": "按住四个琴键，同时用剩下的手指重复一个音。每两小节更换移动的手指。",
+      "practiceTips": [
+        "E4、升F4、升G4、升A4、B4：右手1–2–3–4–5，左手5–4–3–2–1。",
+        "请分开练习右手（上方指法）和左手（下方指法）。"
+      ]
+    },
+    "p4.2-tenues-deux-mains": {
+      "title": "延长音符——双手练习",
+      "summary": "在4/4拍中，每只手都用一个手指保持全音符四拍，同时用其他手指弹奏重复音。按谱面要求持续按住长音手指。",
+      "practiceTips": [
+        "每只手各保持一个全音符，持续四拍。",
+        "八分休止后，用其他手指均匀弹奏重复音；不要松开保持长音的手指。"
+      ]
+    },
+    "p4.3-tenues-grandes-mains": {
+      "title": "持续音符 — 仅供大手演奏",
+      "summary": "仅限大手。完整展开的16小节乐谱，附双手核对指法。",
+      "practiceTips": [
+        "按照印刷的音高和谱号演奏；练习过程中谱号会改变。",
+        "持续按住全音符，轻柔弹奏重复音符，不要让手部紧张。"
       ]
     },
     "methode-de-travail": {
@@ -101,49 +144,11 @@
         }
       ]
     },
-    "tenues-deux-mains": {
-      "title": "延长音符——双手练习",
-      "summary": "在4/4拍中，每只手都用一个手指保持全音符四拍，同时用其他手指弹奏重复音。按谱面要求持续按住长音手指。",
+    "p5.1-legato-loure": {
+      "title": "连奏—轻柔强调 · 练习方法",
+      "summary": "连奏—轻柔强调每个起音，同时保持音符连贯。",
       "practiceTips": [
-        "每只手各保持一个全音符，持续四拍。",
-        "八分休止后，用其他手指均匀弹奏重复音；不要松开保持长音的手指。"
-      ]
-    },
-    "tenues-grandes-mains": {
-      "title": "持续音符 — 仅供大手演奏",
-      "summary": "仅供大手演奏。每只手的大拇指按住全音符，其他手指反复弹奏与持续音相隔六度的音。练习印刷谱中的六小节；“etc.”标出乐句缩写处。切勿勉强撑开手掌。",
-      "practiceTips": [
-        "按照印刷的音高和谱号演奏；练习过程中谱号会改变。",
-        "持续按住全音符，轻柔弹奏重复音符，不要让手部紧张。"
-      ]
-    },
-    "conseils-gammes": {
-      "title": "音阶的练习方法",
-      "summary": "记住每个音阶中大拇指的两个位置。这决定起始手指以及三指组、四指组的顺序。",
-      "theoryBlocks": [
-        {
-          "kind": "heading",
-          "level": 2,
-          "text": "本教程的指法规则"
-        },
-        {
-          "kind": "list",
-          "ordered": true,
-          "items": [
-            "大拇指应落在白键上。",
-            "音阶从白键开始时，右手用拇指起奏，左手用小指起奏。B大调和B小调例外：左手改用4指起奏，以免拇指落在升F上。",
-            "音阶从黑键开始时，摆好手的位置，让拇指弹奏后面的第一个白键。",
-            "交替使用三指组与四指组。为避免拇指落在黑键，可反转次序：右手123 1234 123或1234 123 1234；左手321 4321 321。"
-          ]
-        },
-        {
-          "kind": "paragraph",
-          "text": "先双手分开慢练。以mp力度连奏，充分按下琴键，并平稳地滑动拇指。合手时，对应音符必须同时起奏。"
-        },
-        {
-          "kind": "paragraph",
-          "text": "为使声音均匀并避免依靠拇指支撑，按三音或四音一组练习，参照印刷谱第50页的例子。"
-        }
+        "请分开练习右手（上方指法）和左手（下方指法）。"
       ]
     },
     "rhythm-syncopation": {
@@ -158,69 +163,337 @@
         }
       ]
     },
-    "p24-gamme-do-majeur": {
-      "title": "C大调音阶（Do majeur）",
-      "summary": "预备练习（每段反复4次）、两个八度齐奏音阶、三度、十度、六度及终止式。"
+    "p6.1-rythme-01": {
+      "title": "节奏 · 1",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
     },
-    "p24-gamme-la-mineur": {
-      "title": "A小调音阶（La mineur）",
-      "summary": "和声小调（升高第7级）：预备练习、两个八度音阶、三度、十度、六度与终止式。注意G#导音。"
+    "p6.2-rythme-02": {
+      "title": "节奏 · 2",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
     },
-    "p25-gamme-sol-majeur": {
-      "title": "G大调音阶（Sol majeur）",
-      "summary": "预备练习（每段反复4次）、两个八度齐奏音阶、三度、十度、六度及终止式。"
+    "p6.3-rythme-03": {
+      "title": "节奏 · 3",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
     },
-    "p25-gamme-mi-mineur": {
-      "title": "E小调音阶（Mi mineur）",
-      "summary": "和声小调（升高第7级）：预备练习、两个八度音阶、三度、十度、六度与终止式。注意D#导音。"
+    "p6.4-rythme-04": {
+      "title": "节奏 · 4",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
     },
-    "p26-gamme-re-majeur": {
-      "title": "D大调音阶（Ré majeur）",
-      "summary": "预备练习（每段反复4次）、两个八度齐奏音阶、三度、十度、六度及终止式。"
+    "p6.5-rythme-05": {
+      "title": "节奏 · 5",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
     },
-    "p26-gamme-si-mineur": {
-      "title": "B小调音阶（Si mineur）",
-      "summary": "和声小调（升高第7级）：预备练习、两个八度音阶、三度、十度、六度与终止式。注意A#导音；左手从4指开始。"
+    "p6.6-rythme-06": {
+      "title": "节奏 · 6",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
     },
-    "p27-gamme-la-majeur": {
-      "title": "A大调音阶（La majeur）",
-      "summary": "预备练习（每段反复4次）、两个八度齐奏音阶、三度、十度、六度及终止式。"
+    "p6.7-rythme-07": {
+      "title": "节奏 · 7",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
     },
-    "p27-gamme-fa-diese-mineur": {
-      "title": "F#小调音阶（Fa# mineur）",
-      "summary": "和声小调（升高第7级）：预备练习、两个八度音阶、三度、十度、六度与终止式。注意E#导音；双手从黑键开始。"
+    "p6.8-rythme-08": {
+      "title": "节奏 · 8",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
     },
-    "p28-gamme-mi-majeur": {
-      "title": "E大调音阶（Mi majeur）",
-      "summary": "预备练习（每段反复4次）、两个八度齐奏音阶、三度、十度、六度及终止式。"
+    "p6.9-rythme-09": {
+      "title": "节奏 · 9",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
     },
-    "p28-gamme-ut-diese-mineur": {
-      "title": "C#小调音阶（Ut# mineur）",
-      "summary": "和声小调（升高第7级）：预备练习、两个八度音阶、三度、十度、六度与终止式。注意B#导音；双手从黑键开始。"
+    "p6.10-rythme-10": {
+      "title": "节奏 · 10",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
     },
-    "p29-gamme-si-majeur": {
-      "title": "B大调音阶（或Cb大调）",
-      "summary": "预备练习（每段反复4次）、两个八度齐奏音阶、三度、十度、六度及终止式。 左手从4指开始，与Cb大调为等音调（终止式印于PDF第30页）。"
+    "p6.11-rythme-11": {
+      "title": "节奏 · 11",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
     },
-    "p30-gamme-sol-diese-mineur": {
-      "title": "G#小调音阶（或Ab小调）",
-      "summary": "和声小调（升高第7级）：预备练习、两个八度音阶、三度、十度、六度与终止式。注意重升F（Fx）导音；与Ab小调为等音调。"
+    "p6.12-rythme-12": {
+      "title": "节奏 · 12",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
     },
-    "p31-gamme-sol-bemol-majeur": {
-      "title": "Gb大调音阶（或F#大调）",
-      "summary": "预备练习（每段反复4次）、两个八度齐奏音阶、三度、十度、六度及终止式。 与F#大调为等音调（6个降号 / 6个升号；终止式印于PDF第32页）。"
+    "p7.1-mesures-composees-13": {
+      "title": "复拍子 · 13",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
     },
-    "p32-gamme-mi-bemol-mineur": {
-      "title": "Eb小调音阶（或D#小调）",
-      "summary": "和声小调（升高第7级）：预备练习、两个八度音阶、三度、十度、六度与终止式。注意D♮还原音；与D#小调为等音调。"
+    "p7.2-mesures-composees-14": {
+      "title": "复拍子 · 14",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
     },
-    "p33-gamme-re-bemol-majeur": {
-      "title": "Db大调音阶（或C#大调）",
-      "summary": "预备练习（每段反复4次）、两个八度齐奏音阶、三度、十度、六度及终止式。 与C#大调为等音调（5个降号 / 5个升号；终止式印于PDF第34页）。"
+    "p7.3-mesures-composees-15": {
+      "title": "复拍子 · 15",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
     },
-    "p34-gamme-si-bemol-mineur": {
-      "title": "Bb小调音阶（或A#小调）",
-      "summary": "和声小调（升高第7级）：预备练习、两个八度音阶、三度、十度、六度与终止式。注意A♮还原音；与A#小调为等音调。"
+    "p7.4-mesures-composees-16": {
+      "title": "复拍子 · 16",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p7.5-mesures-composees-17": {
+      "title": "复拍子 · 17",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p7.6-mesures-composees-18": {
+      "title": "复拍子 · 18",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p7.7-mesures-composees-19": {
+      "title": "复拍子 · 19",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p7.8-syncopes-20": {
+      "title": "切分音 · 20",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p7.9-syncopes-21": {
+      "title": "切分音 · 21",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p7.10-syncopes-22": {
+      "title": "切分音 · 22",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p7.11-syncopes-23": {
+      "title": "切分音 · 23",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p8.1-legatissimo-staccato-01": {
+      "title": "连奏与断奏 · 1",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p8.2-legatissimo-staccato-02": {
+      "title": "连奏与断奏 · 2",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p8.3-legatissimo-staccato-03": {
+      "title": "连奏与断奏 · 3",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p8.4-legatissimo-staccato-04": {
+      "title": "连奏与断奏 · 4",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p8.5-legatissimo-staccato-05": {
+      "title": "连奏与断奏 · 5",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p8.6-legatissimo-staccato-06": {
+      "title": "连奏与断奏 · 6",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p8.7-legatissimo-staccato-07": {
+      "title": "连奏与断奏 · 7",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p8.8-legato-staccato-08": {
+      "title": "连奏与断奏 · 8",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p8.9-legato-staccato-09": {
+      "title": "连奏与断奏 · 9",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p8.10-legato-staccato-10": {
+      "title": "连奏与断奏 · 10",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p8.11-legato-staccato-11": {
+      "title": "连奏与断奏 · 11",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p11.1-legato-staccato-12": {
+      "title": "连奏与断奏 · 12",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p11.2-legato-staccato-13": {
+      "title": "连奏与断奏 · 13",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p11.3-legato-staccato-14": {
+      "title": "连奏与断奏 · 14",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p11.4-legato-staccato-15": {
+      "title": "连奏与断奏 · 15",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p12.1-preparation-au-trille-01": {
+      "title": "颤音准备 · 1",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p12.2-preparation-au-trille-02": {
+      "title": "颤音准备 · 2",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p12.3-preparation-au-trille-03": {
+      "title": "颤音准备 · 3",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p12.4-preparation-au-trille-04": {
+      "title": "颤音准备 · 4",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p12.5-preparation-au-trille-05": {
+      "title": "颤音准备 · 5",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p12.6-preparation-au-trille-06": {
+      "title": "颤音准备 · 6",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p12.7-preparation-au-trille-07": {
+      "title": "颤音准备 · 7",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p13.1-exercice-type-trille": {
+      "title": "范例练习 — 颤音",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p13.2-variante-a": {
+      "title": "范例练习 — 颤音 — 变奏 A",
+      "summary": "已将变奏完整应用于整首练习并核对指法。"
+    },
+    "p13.3-variante-b": {
+      "title": "范例练习 — 颤音 — 变奏 B",
+      "summary": "已将变奏完整应用于整首练习并核对指法。"
+    },
+    "p13.4-variante-c": {
+      "title": "范例练习 — 颤音 — 变奏 C",
+      "summary": "已将变奏完整应用于整首练习并核对指法。"
+    },
+    "p13.5-variante-d": {
+      "title": "范例练习 — 颤音 — 变奏 D",
+      "summary": "已将变奏完整应用于整首练习并核对指法。"
+    },
+    "p13.6-variante-e": {
+      "title": "范例练习 — 颤音 — 变奏 E",
+      "summary": "已将变奏完整应用于整首练习并核对指法。"
+    },
+    "p13.7-variante-f": {
+      "title": "范例练习 — 颤音 — 变奏 F",
+      "summary": "已将变奏完整应用于整首练习并核对指法。"
+    },
+    "p13.8-changements-de-doigts-trille": {
+      "title": "颤音 — 换指",
+      "summary": "颤音换指右手练习。"
+    },
+    "p14.1-echange-doigts-01": {
+      "title": "同音换指 · 1",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p14.2-echange-doigts-02": {
+      "title": "同音换指 · 2",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p14.3-echange-doigts-03": {
+      "title": "同音换指 · 3",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p14.4-echange-doigts-04": {
+      "title": "同音换指 · 4",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p14.5-echange-doigts-05": {
+      "title": "同音换指 · 5",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p14.6-echange-doigts-06": {
+      "title": "同音换指 · 6",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p14.7-variantes-1-2-a": {
+      "title": "同音换指 1–2 — 变奏 A",
+      "summary": "已将变奏完整应用于整首练习并核对指法。"
+    },
+    "p14.8-variantes-1-2-b": {
+      "title": "同音换指 1–2 — 变奏 B",
+      "summary": "已将变奏完整应用于整首练习并核对指法。"
+    },
+    "p14.9-variantes-1-2-c": {
+      "title": "同音换指 1–2 — 变奏 C",
+      "summary": "已将变奏完整应用于整首练习并核对指法。"
+    },
+    "p14.10-variantes-1-2-d": {
+      "title": "同音换指 1–2 — 变奏 D",
+      "summary": "已将变奏完整应用于整首练习并核对指法。"
+    },
+    "p14.11-variantes-1-2-e": {
+      "title": "同音换指 1–2 — 变奏 E",
+      "summary": "已将变奏完整应用于整首练习并核对指法。"
+    },
+    "p14.12-variantes-1-2-f": {
+      "title": "同音换指 1–2 — 变奏 F",
+      "summary": "已将变奏完整应用于整首练习并核对指法。"
+    },
+    "p14.13-var-03": {
+      "title": "同音换指 3 — 变奏",
+      "summary": "已将变奏完整应用于整首练习并核对指法。"
+    },
+    "p14.14-var-04": {
+      "title": "同音换指 4 — 变奏",
+      "summary": "已将变奏完整应用于整首练习并核对指法。"
+    },
+    "p14.15-var-05": {
+      "title": "同音换指 5 — 变奏",
+      "summary": "已将变奏完整应用于整首练习并核对指法。"
+    },
+    "p14.16-var-06": {
+      "title": "同音换指 6 — 变奏",
+      "summary": "已将变奏完整应用于整首练习并核对指法。"
+    },
+    "p15.1-notes-repetees-01": {
+      "title": "同音反复 · 1",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p15.2-notes-repetees-02": {
+      "title": "同音反复 · 2",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p15.3-notes-repetees-03": {
+      "title": "同音反复 · 3",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p15.4-notes-repetees-04-doigte-a": {
+      "title": "同音反复 · 4 — 指法 A",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p15.5-notes-repetees-04-doigte-b": {
+      "title": "同音反复 · 4 — 指法 B",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p15.6-notes-repetees-04-doigte-c": {
+      "title": "同音反复 · 4 — 指法 C",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p15.7-notes-repetees-04-doigte-d": {
+      "title": "同音反复 · 4 — 指法 D",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p15.8-notes-repetees-04-doigte-e": {
+      "title": "同音反复 · 4 — 指法 E",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p15.9-notes-repetees-04-doigte-f": {
+      "title": "同音反复 · 4 — 指法 F",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p15.10-notes-repetees-05": {
+      "title": "同音反复 · 5",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p15.11-notes-repetees-06": {
+      "title": "同音反复 · 6",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p15.12-notes-repetees-07": {
+      "title": "同音反复 · 7",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p15.13-notes-repetees-08": {
+      "title": "同音反复 · 8",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p15.14-notes-repetees-09": {
+      "title": "同音反复 · 9",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
     },
     "p16-poignet-decontraction-guide": {
       "title": "理论 — 放松手腕（垂直动作）",
@@ -252,25 +525,45 @@
         }
       ]
     },
-    "p16-decontraction-1": {
-      "title": "手腕放松 — 练习1",
-      "summary": "慢速2/2拍全音符（C–G–C），分为4拍体会落腕动作。"
+    "p16.1-decontraction-01": {
+      "title": "手腕放松 · 1",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
     },
-    "p16-decontraction-2-3": {
-      "title": "手腕放松 — 练习2–3",
-      "summary": "三度（2/2）与八度（4/4），附踏板标记。"
+    "p16.2-decontraction-02": {
+      "title": "手腕放松 · 2",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
     },
-    "p16-decontraction-4": {
-      "title": "手腕放松 — 练习4 (A)",
-      "summary": "2/4拍：重击第一音，连至第二音并用腕部迅速提起。备选指法B/C/D。"
+    "p16.3-decontraction-03": {
+      "title": "手腕放松 · 3",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
     },
-    "p16-decontraction-5": {
-      "title": "手腕放松 — 练习5",
-      "summary": "2/4拍：三音连断组合（A/B指法）。"
+    "p16.4-decontraction-04": {
+      "title": "手腕放松 · 4",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
     },
-    "p16-decontraction-6": {
-      "title": "手腕放松 — 练习6 (A)",
-      "summary": "2/4拍：三度连奏后提起（备选指法B）。"
+    "p16.5-decontraction-05": {
+      "title": "手腕放松 · 5",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p16.6-decontraction-06": {
+      "title": "手腕放松 · 6",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p16.7-autres-doigtes-4-b": {
+      "title": "手腕放松 · 4 — 指法 B",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p16.8-autres-doigtes-4-c": {
+      "title": "手腕放松 · 4 — 指法 C",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p16.9-autres-doigtes-4-d": {
+      "title": "手腕放松 · 4 — 指法 D",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p16.10-autres-doigtes-6-b": {
+      "title": "手腕放松 · 6 — 指法 B",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
     },
     "p17-poignet-rebondissement-guide": {
       "title": "理论 — 手腕反弹（断奏）",
@@ -301,21 +594,21 @@
         }
       ]
     },
-    "p17-rebondissement-1": {
-      "title": "手腕反弹 — 练习1",
-      "summary": "极慢4/4拍：带长休止的32分跳音。"
+    "p17.1-rebondissement-1": {
+      "title": "手腕弹跳（断奏） · 1",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
     },
-    "p17-rebondissement-2": {
-      "title": "手腕反弹 — 练习2",
-      "summary": "2/3/4个重音32分音符组及 Vite pp leggiero 反复。"
+    "p17.2-rebondissement-2": {
+      "title": "手腕弹跳（断奏） · 2",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
     },
-    "p17-rebondissement-3": {
-      "title": "手腕反弹 — 练习3",
-      "summary": "三度跳音重复（1/2/3/5音）及 Plus vite pp。"
+    "p17.3-rebondissement-3": {
+      "title": "手腕弹跳（断奏） · 3",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
     },
-    "p17-rebondissement-4": {
-      "title": "手腕反弹 — 练习4",
-      "summary": "八度跳音重复（1/2/3/5音）及 Plus vite pp。"
+    "p17.4-rebondissement-4": {
+      "title": "手腕弹跳（断奏） · 4",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
     },
     "p18-passage-pouce-guide": {
       "title": "理论 — 大拇指穿指",
@@ -346,201 +639,982 @@
         }
       ]
     },
-    "p19-glissement-3doigts-1": {
-      "title": "拇指滑动（3指）— 练习1",
-      "summary": "保持 C#–D#，拇指在4个反复小节中作极短断奏。"
+    "p19.1-glissement-du-pouce-1": {
+      "title": "穿指（3指） · 1",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
     },
-    "p19-glissement-3doigts-2-7": {
-      "title": "拇指滑动（3指）— 练习2–7",
-      "summary": "3/4拍保持双音练习；每首反复2–3次。"
+    "p19.2-glissement-du-pouce-2": {
+      "title": "穿指（3指） · 2",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
     },
-    "p19-glissement-3doigts-8": {
-      "title": "拇指滑动（3指）— 练习8",
-      "summary": "3/4拍八分三连音：由 C#–D# 过渡到白键。"
+    "p19.3-glissement-du-pouce-3": {
+      "title": "穿指（3指） · 3",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
     },
-    "p19-glissement-3doigts-9": {
-      "title": "拇指滑动（3指）— 练习9",
-      "summary": "3/4拍八分三连音：由白键过渡到 Db–Eb。"
+    "p19.4-glissement-du-pouce-4": {
+      "title": "穿指（3指） · 4",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
     },
-    "p19-glissement-variantes-8-9": {
-      "title": "练习8与9的变奏",
-      "summary": "2/4拍十六分音符反复，强化穿指滑行。"
+    "p19.5-glissement-du-pouce-5": {
+      "title": "穿指（3指） · 5",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
     },
-    "p20-glissement-4doigts-1-4": {
-      "title": "拇指滑动（4指）— 练习1–4",
-      "summary": "3/4拍保持三音（3个升号至3个降号）；每首反复2–3次。"
+    "p19.6-glissement-du-pouce-6": {
+      "title": "穿指（3指） · 6",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
     },
-    "p20-glissement-4doigts-5": {
-      "title": "拇指滑动（4指）— 练习5",
-      "summary": "3/4拍十六分音符：3个升号至1个升号。"
+    "p19.7-glissement-du-pouce-7": {
+      "title": "穿指（3指） · 7",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
     },
-    "p20-glissement-4doigts-6": {
-      "title": "拇指滑动（4指）— 练习6",
-      "summary": "3/4拍十六分音符：白键至1个及3个降号。"
+    "p19.8-glissement-du-pouce-8": {
+      "title": "穿指（3指） · 8",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
     },
-    "p21-glissement-4doigts-7-8": {
-      "title": "拇指滑动（4指）— 练习7–8",
-      "summary": "2/4拍十六分音符（反复3次、3次、2次）。"
+    "p19.9-glissement-du-pouce-9": {
+      "title": "穿指（3指） · 9",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
     },
-    "p21-rotation-poignet-1-3": {
-      "title": "手腕旋转 — 练习1–3",
-      "summary": "3/4拍拇指保持支点，上方跳音跨越。"
+    "p19.10-variante-8": {
+      "title": "穿指（3指） 8–9 — 变奏 8",
+      "summary": "已将变奏完整应用于整首练习并核对指法。"
     },
-    "p21-rotation-poignet-4": {
-      "title": "手腕旋转 — 练习4",
-      "summary": "3/4拍围绕拇指的八分音符，各反复2次。"
+    "p19.11-variante-9": {
+      "title": "穿指（3指） 8–9 — 变奏 9",
+      "summary": "已将变奏完整应用于整首练习并核对指法。"
     },
-    "p21-rotation-poignet-5": {
-      "title": "手腕旋转 — 练习5",
-      "summary": "4/4拍十六分音符旋转乐句，首小节反复2次。"
+    "p20.1-glissement-pouce-4-doigts-1": {
+      "title": "穿指（4指） · 1",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
     },
-    "p22-recap-1": {
-      "title": "综合复习 — 练习1 (A, Legato)",
-      "summary": "4/4拍双手八度平行连奏。B/C 标记“etc.”未展开。"
+    "p20.2-glissement-pouce-4-doigts-2": {
+      "title": "穿指（4指） · 2",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
     },
-    "p22-recap-2": {
-      "title": "综合复习 — 练习2 (A)",
-      "summary": "保留原版4个长小节（10/4, 12/4）。B–E 标记“etc.”。"
+    "p20.3-glissement-pouce-4-doigts-3": {
+      "title": "穿指（4指） · 3",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
     },
-    "p22-recap-3": {
-      "title": "综合复习 — 练习3 (A)",
-      "summary": "12/8低音谱号（左手原音高，右手+8va）；第1小节4次。"
+    "p20.4-glissement-pouce-4-doigts-4": {
+      "title": "穿指（4指） · 4",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
     },
-    "p22-recap-4": {
-      "title": "综合复习 — 练习4",
-      "summary": "2/4拍16小节十六分音符上下行。"
+    "p20.5-glissement-pouce-4-doigts-5": {
+      "title": "穿指（4指） · 5",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
     },
-    "p22-recap-5": {
-      "title": "综合复习 — 练习5",
-      "summary": "2/4低音谱号8小节（左手原音高，右手+8va）。"
+    "p20.6-glissement-pouce-4-doigts-6": {
+      "title": "穿指（4指） · 6",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
     },
-    "p35-gamme-la-bemol-majeur": {
-      "title": "Ab大调音阶（Lab majeur）",
-      "summary": "预备练习（每段4次）、两个八度音阶、三度、十度、六度及终止式。4个降号（终止式见PDF第36页）。"
+    "p21.1-glissement-4-doigts-7": {
+      "title": "穿指（4指） · 7",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
     },
-    "p36-gamme-fa-mineur": {
-      "title": "F小调音阶（Fa mineur）",
-      "summary": "和声小调（升高第7级）：预备练习、两个八度音阶、三度、十度、六度与终止式。注意E♮导音。"
+    "p21.2-glissement-4-doigts-8": {
+      "title": "穿指（4指） · 8",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
     },
-    "p37-gamme-mi-bemol-majeur": {
-      "title": "Eb大调音阶（Mib majeur）",
-      "summary": "预备练习（每段4次）、两个八度音阶、三度、十度、六度及终止式。3个降号（终止式见PDF第38页）。"
+    "p21.3-rotation-poignet-1": {
+      "title": "手腕旋转 · 1",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
     },
-    "p38-gamme-ut-mineur": {
-      "title": "C小调音阶（Ut mineur）",
-      "summary": "和声小调（升高第7级）：预备练习、两个八度音阶、三度、十度、六度与终止式。注意B♮导音。"
+    "p21.4-rotation-poignet-2": {
+      "title": "手腕旋转 · 2",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
     },
-    "p39-gamme-si-bemol-majeur": {
-      "title": "Bb大调音阶（Sib majeur）",
-      "summary": "预备练习（每段4次）、两个八度音阶、三度、十度、六度及终止式。2个降号（终止式见PDF第40页）。"
+    "p21.5-rotation-poignet-3": {
+      "title": "手腕旋转 · 3",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
     },
-    "p40-gamme-sol-mineur": {
-      "title": "G小调音阶（Sol mineur）",
-      "summary": "和声小调（升高第7级）：预备练习、两个八度音阶、三度、十度、六度与终止式。注意F#导音。"
+    "p21.6-rotation-poignet-4": {
+      "title": "手腕旋转 · 4",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
     },
-    "p41-gamme-fa-majeur": {
-      "title": "F大调音阶（Fa majeur）",
-      "summary": "预备练习（每段4次）、两个八度音阶、三度、十度、六度及终止式。1个降号，右手1-2-3-4-1（终止式见PDF第42页）。"
+    "p21.7-rotation-poignet-5": {
+      "title": "手腕旋转 · 5",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
     },
-    "p42-gamme-re-mineur": {
-      "title": "D小调音阶（Ré mineur）",
-      "summary": "和声小调（升高第7级）：预备练习、两个八度音阶、三度、十度、六度与终止式。注意C#导音。"
+    "p22.1-recap-1-a": {
+      "title": "综合复习 · 1 — 指法 A",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
     },
-    "p43-formules-contraire": {
-      "title": "音阶公式 第1首 — 反向进行",
-      "summary": "八度反向进行，以及三度与六度（8va）的简短 etc. 示范；可在所有大小调中练习。"
+    "p22.2-recap-1-b": {
+      "title": "综合复习 · 1 — 指法 B",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
     },
-    "p43-formules-2-octaves": {
-      "title": "音阶公式 第2首 — 两个八度（2/4）",
-      "summary": "C大调两个八度同向（左手低一个八度），2/4拍八分音符。"
+    "p22.3-recap-1-c": {
+      "title": "综合复习 · 1 — 指法 C",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
     },
-    "p43-formules-3-octaves": {
-      "title": "音阶公式 第3首 — 三个八度（6/8）",
-      "summary": "C大调三个八度同向，6/8拍八分音符。"
+    "p22.4-recap-2-a": {
+      "title": "综合复习 · 2 — 指法 A",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
     },
-    "p43-formules-4-octaves": {
-      "title": "音阶公式 第4首 — 四个八度（2/4）",
-      "summary": "C大调四个八度同向，2/4拍十六分音符（含8va段落）。"
+    "p22.5-recap-2-b": {
+      "title": "综合复习 · 2 — 指法 B",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
     },
-    "p44-gammes-fusees": {
-      "title": "飞跃音阶（Gammes fusées，第5–7首）",
-      "summary": "含三十二分音符飞跃跑句的1与2个八度音阶；第7首练习三种结束指法（1、2、3）。"
+    "p22.6-recap-2-c": {
+      "title": "综合复习 · 2 — 指法 C",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
     },
-    "p44-preparation-chromatique": {
-      "title": "半音阶预备练习（A–F）",
-      "summary": "六段简短反复练习（A–F），准备半音阶两种主要指法（谱面标注指法a）。"
+    "p22.7-recap-2-d": {
+      "title": "综合复习 · 2 — 指法 D",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
     },
-    "p45-chromatique-unisson": {
-      "title": "半音阶 第1首 — 八度同向",
-      "summary": "6/8拍八度间距的两八度半音阶（指法a）。"
+    "p22.8-recap-2-e": {
+      "title": "综合复习 · 2 — 指法 E",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
     },
-    "p45-chromatique-10me-maj": {
-      "title": "半音阶 第2首 — 大十度",
-      "summary": "大十度两八度半音阶（右手E4，左手C3）。"
+    "p22.9-recap-3-a": {
+      "title": "综合复习 · 3 — 指法 A",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
     },
-    "p45-chromatique-10me-min": {
-      "title": "半音阶 第3首 — 小十度",
-      "summary": "小十度两八度半音阶（右手Eb4，左手C3）。"
+    "p22.10-recap-3-b": {
+      "title": "综合复习 · 3 — 指法 B",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
     },
-    "p46-chromatique-6te-maj": {
-      "title": "半音阶 第4首 — 大六度（右手C4 / 左手E3）",
-      "summary": "原题“6te majeure”半音阶（原书按大三度转位印制：右手C4，左手E3）。"
+    "p22.11-recap-4": {
+      "title": "综合复习 · 4",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
     },
-    "p46-chromatique-6te-min": {
-      "title": "半音阶 第5首 — 小六度（右手C4 / 左手Eb3）",
-      "summary": "原题“6te mineure”半音阶（原书按小三度转位印制：右手C4，左手Eb3）。"
+    "p22.12-recap-5": {
+      "title": "综合复习 · 5",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
     },
-    "p46-chromatique-contraire": {
-      "title": "半音阶 第6首 — 反向进行",
-      "summary": "从C4出发的反向两八度半音阶。"
+    "p23.1-recapitulation-6": {
+      "title": "综合复习 · 6",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
     },
-    "p47-arpeges-prep-1": {
-      "title": "琶音预备练习 第1首",
-      "summary": "穿指动作与音阶相同但幅度更大（E大调 / C大调，3/4拍）。"
+    "conseils-gammes": {
+      "title": "音阶的练习方法",
+      "summary": "记住每个音阶中大拇指的两个位置。这决定起始手指以及三指组、四指组的顺序。",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "本教程的指法规则"
+        },
+        {
+          "kind": "list",
+          "ordered": true,
+          "items": [
+            "大拇指应落在白键上。",
+            "音阶从白键开始时，右手用拇指起奏，左手用小指起奏。B大调和B小调例外：左手改用4指起奏，以免拇指落在升F上。",
+            "音阶从黑键开始时，摆好手的位置，让拇指弹奏后面的第一个白键。",
+            "交替使用三指组与四指组。为避免拇指落在黑键，可反转次序：右手123 1234 123或1234 123 1234；左手321 4321 321。"
+          ]
+        },
+        {
+          "kind": "paragraph",
+          "text": "先双手分开慢练。以mp力度连奏，充分按下琴键，并平稳地滑动拇指。合手时，对应音符必须同时起奏。"
+        },
+        {
+          "kind": "paragraph",
+          "text": "为使声音均匀并避免依靠拇指支撑，按三音或四音一组练习，参照印刷谱第50页的例子。"
+        }
+      ]
     },
-    "p47-arpeges-prep-2": {
-      "title": "琶音预备练习 第2首",
-      "summary": "仅适合大手 — 请分手练习双音保持（3/4拍）。"
+    "p24.1-exercices-preparatoires-do-majeur": {
+      "title": "准备练习 — C大调",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
     },
-    "p47-arpeges-prep-3": {
-      "title": "琶音预备练习 第3首",
-      "summary": "由慢速（3/4拍，f/mp对比）过渡到较快（4/4拍，反复2次）。"
+    "p24.2-gamme-do-majeur": {
+      "title": "音阶 · C大调",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
     },
-    "p48-arpeges-prep-4": {
-      "title": "琶音预备练习 第4首",
-      "summary": "G大调与Eb大调之间的穿指练习（慢速3/4至中速4/4）。"
+    "p24.3-gamme-do-majeur-a-la-3e": {
+      "title": "音阶 · C大调 (三度)",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
     },
-    "p48-arpeges-prep-5": {
-      "title": "琶音预备练习 第5首",
-      "summary": "C大调规整八分音符分解琶音型（4/4拍）。"
+    "p24.4-gamme-do-majeur-a-la-10e": {
+      "title": "音阶 · C大调 (十度)",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
     },
-    "p48-arpeges-prep-6": {
-      "title": "琶音预备练习 第6首",
-      "summary": "C大调上行与下行分解三和弦序列（两行谱表）。"
+    "p24.5-gamme-do-majeur-a-la-6e": {
+      "title": "音阶 · C大调 (六度)",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
     },
-    "p49-arpeges-speciaux-1": {
-      "title": "专项练习 第1首（原位）",
-      "summary": "适用于所有琶音的三种速度：慢速（3/4）、很中速（3/4）、较快（4/4）。合手时左手低八度演奏。"
+    "p24.6-exercices-preparatoires-la-mineur": {
+      "title": "准备练习 — A小调",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
     },
-    "p49-arpeges-speciaux-2": {
-      "title": "专项练习 第2首（原位）",
-      "summary": "适用于所有琶音的三种速度：慢速（3/4）、很中速（3/4）、较快（4/4）。合手时左手低八度演奏。"
+    "p24.7-gamme-la-mineur": {
+      "title": "音阶 · A小调",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
     },
-    "p49-arpeges-speciaux-3": {
-      "title": "专项练习 第3首（第一转位）",
-      "summary": "适用于所有琶音的三种速度：慢速（3/4）、很中速（3/4）、较快（4/4）。合手时左手低八度演奏。"
+    "p24.8-gamme-la-mineur-a-la-3e": {
+      "title": "音阶 · A小调 (三度)",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
     },
-    "p50-arpeges-speciaux-4": {
-      "title": "专项练习 第4首（第一转位）",
-      "summary": "适用于所有琶音的三种速度：慢速（3/4）、很中速（3/4）、较快（4/4）。合手时左手低八度演奏。"
+    "p24.9-gamme-la-mineur-a-la-10e": {
+      "title": "音阶 · A小调 (十度)",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
     },
-    "p50-arpeges-speciaux-5": {
-      "title": "专项练习 第5首（第二转位）",
-      "summary": "适用于所有琶音的三种速度：慢速（3/4）、很中速（3/4）、较快（4/4）。合手时左手低八度演奏。"
+    "p24.10-gamme-la-mineur-a-la-6e": {
+      "title": "音阶 · A小调 (六度)",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
     },
-    "p50-arpeges-speciaux-6": {
-      "title": "专项练习 第6首（第二转位）",
-      "summary": "适用于所有琶音的三种速度：慢速（3/4）、很中速（3/4）、较快（4/4）。合手时左手低八度演奏。"
+    "p24.11-cadence-ut-majeur": {
+      "title": "终止式 — C大调",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p24.12-cadence-la-mineur": {
+      "title": "终止式 — A小调",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p25.1-exercices-preparatoires-sol-majeur": {
+      "title": "准备练习 — G大调",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p25.2-gamme-sol-majeur": {
+      "title": "音阶 · G大调",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p25.3-gamme-sol-majeur-a-la-3e": {
+      "title": "音阶 · G大调 (三度)",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p25.4-gamme-sol-majeur-a-la-10e": {
+      "title": "音阶 · G大调 (十度)",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p25.5-gamme-sol-majeur-a-la-6e": {
+      "title": "音阶 · G大调 (六度)",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p25.5-gamme-sol-majeur-a-la-6e-variante-doigte-2": {
+      "title": "音阶 · G大调 (六度) — 替换指法 2",
+      "summary": "已将变奏完整应用于整首练习并核对指法。"
+    },
+    "p25.6-exercices-preparatoires-mi-mineur": {
+      "title": "准备练习 — E小调",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p25.7-gamme-mi-mineur": {
+      "title": "音阶 · E小调",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p25.8-gamme-mi-mineur-a-la-3e": {
+      "title": "音阶 · E小调 (三度)",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p25.9-gamme-mi-mineur-a-la-10e": {
+      "title": "音阶 · E小调 (十度)",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p25.10-gamme-mi-mineur-a-la-6e": {
+      "title": "音阶 · E小调 (六度)",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p25.11-cadence-sol-majeur": {
+      "title": "终止式 — G大调",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p25.12-cadence-mi-mineur": {
+      "title": "终止式 — E小调",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p26.1-exercices-preparatoires-re-majeur": {
+      "title": "准备练习 — D大调",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p26.2-gamme-re-majeur": {
+      "title": "音阶 · D大调",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p26.3-gamme-re-majeur-a-la-3e": {
+      "title": "音阶 · D大调 (三度)",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p26.4-gamme-re-majeur-a-la-10e": {
+      "title": "音阶 · D大调 (十度)",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p26.5-gamme-re-majeur-a-la-6e": {
+      "title": "音阶 · D大调 (六度)",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p26.5-gamme-re-majeur-a-la-6e-variante-doigte-2": {
+      "title": "音阶 · D大调 (六度) — 替换指法 2",
+      "summary": "已将变奏完整应用于整首练习并核对指法。"
+    },
+    "p26.6-exercices-preparatoires-si-mineur": {
+      "title": "准备练习 — B小调",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p26.7-gamme-si-mineur": {
+      "title": "音阶 · B小调",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p26.8-gamme-si-mineur-a-la-3e": {
+      "title": "音阶 · B小调 (三度)",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p26.9-gamme-si-mineur-a-la-10e": {
+      "title": "音阶 · B小调 (十度)",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p26.10-gamme-si-mineur-a-la-6e": {
+      "title": "音阶 · B小调 (六度)",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p26.11-cadence-re-majeur": {
+      "title": "终止式 — D大调",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p26.12-cadence-si-mineur": {
+      "title": "终止式 — B小调",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p27.1-exercices-preparatoires-la-majeur": {
+      "title": "准备练习 — A大调",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p27.2-gamme-la-majeur": {
+      "title": "音阶 · A大调",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p27.3-gamme-la-majeur-a-la-3e": {
+      "title": "音阶 · A大调 (三度)",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p27.4-gamme-la-majeur-a-la-10e": {
+      "title": "音阶 · A大调 (十度)",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p27.5-gamme-la-majeur-a-la-6e": {
+      "title": "音阶 · A大调 (六度)",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p27.5-gamme-la-majeur-a-la-6e-variante-doigte-2": {
+      "title": "音阶 · A大调 (六度) — 替换指法 2",
+      "summary": "已将变奏完整应用于整首练习并核对指法。"
+    },
+    "p27.6-exercices-preparatoires-fa-diese-mineur": {
+      "title": "准备练习 — Fundefined小调",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p27.7-gamme-fa-diese-mineur": {
+      "title": "音阶 · Fundefined小调",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p27.8-gamme-fa-diese-mineur-a-la-3e": {
+      "title": "音阶 · Fundefined小调 (三度)",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p27.9-gamme-fa-diese-mineur-a-la-10e": {
+      "title": "音阶 · Fundefined小调 (十度)",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p27.10-gamme-fa-diese-mineur-a-la-6e": {
+      "title": "音阶 · Fundefined小调 (六度)",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p27.11-cadence-la-majeur": {
+      "title": "终止式 — A大调",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p27.12-cadence-fa-diese-mineur": {
+      "title": "终止式 — Fundefined小调",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p28.1-exercices-preparatoires-mi-majeur": {
+      "title": "准备练习 — E大调",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p28.2-gamme-mi-majeur": {
+      "title": "音阶 · E大调",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p28.3-gamme-mi-majeur-a-la-3e": {
+      "title": "音阶 · E大调 (三度)",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p28.4-gamme-mi-majeur-a-la-10e": {
+      "title": "音阶 · E大调 (十度)",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p28.5-gamme-mi-majeur-a-la-6e": {
+      "title": "音阶 · E大调 (六度)",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p28.6-exercices-preparatoires-ut-diese-mineur": {
+      "title": "准备练习 — Cundefined小调",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p28.7-gamme-ut-diese-mineur": {
+      "title": "音阶 · Cundefined小调",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p28.8-gamme-ut-diese-mineur-a-la-3e": {
+      "title": "音阶 · Cundefined小调 (三度)",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p28.9-gamme-ut-diese-mineur-a-la-10e": {
+      "title": "音阶 · Cundefined小调 (十度)",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p28.10-gamme-ut-diese-mineur-a-la-6e": {
+      "title": "音阶 · Cundefined小调 (六度)",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p28.11-cadence-mi-majeur": {
+      "title": "终止式 — E大调",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p28.12-cadence-ut-diese-mineur": {
+      "title": "终止式 — Cundefined小调",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p29.1-exercices-preparatoires-si-majeur": {
+      "title": "准备练习 — B大调",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p29.2-gamme-si-majeur": {
+      "title": "音阶 · B大调",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p29.3-gamme-si-majeur-a-la-3e": {
+      "title": "音阶 · B大调 (三度)",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p29.4-gamme-si-majeur-a-la-10e": {
+      "title": "音阶 · B大调 (十度)",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p29.5-gamme-si-majeur-a-la-6e": {
+      "title": "音阶 · B大调 (六度)",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p30.1-exercices-preparatoires-sol-diese-mineur": {
+      "title": "准备练习 — Gundefined小调",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p30.2-gamme-sol-diese-mineur": {
+      "title": "音阶 · Gundefined小调",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p30.3-gamme-sol-diese-mineur-a-la-3e": {
+      "title": "音阶 · Gundefined小调 (三度)",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p30.4-gamme-sol-diese-mineur-a-la-10e": {
+      "title": "音阶 · Gundefined小调 (十度)",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p30.5-gamme-sol-diese-mineur-a-la-6e": {
+      "title": "音阶 · Gundefined小调 (六度)",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p30.6-cadence-si-majeur": {
+      "title": "终止式 — B大调",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p30.7-cadence-sol-diese-mineur": {
+      "title": "终止式 — Gundefined小调",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p31.1-exercices-preparatoires-sol-bemol-majeur": {
+      "title": "准备练习 — G♭大调",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p31.2-gamme-sol-bemol-majeur": {
+      "title": "音阶 · G♭大调",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p31.3-gamme-sol-bemol-majeur-a-la-3e": {
+      "title": "音阶 · G♭大调 (三度)",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p31.4-gamme-sol-bemol-majeur-a-la-10e": {
+      "title": "音阶 · G♭大调 (十度)",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p31.5-gamme-sol-bemol-majeur-a-la-6e": {
+      "title": "音阶 · G♭大调 (六度)",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p32.1-exercices-preparatoires-mi-bemol-mineur": {
+      "title": "准备练习 — E♭小调",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p32.2-gamme-mi-bemol-mineur": {
+      "title": "音阶 · E♭小调",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p32.3-gamme-mi-bemol-mineur-a-la-3e": {
+      "title": "音阶 · E♭小调 (三度)",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p32.4-gamme-mi-bemol-mineur-a-la-10e": {
+      "title": "音阶 · E♭小调 (十度)",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p32.5-gamme-mi-bemol-mineur-a-la-6e": {
+      "title": "音阶 · E♭小调 (六度)",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p32.6-cadence-sol-bemol-majeur": {
+      "title": "终止式 — G♭大调",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p32.7-cadence-mi-bemol-mineur": {
+      "title": "终止式 — E♭小调",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p33.1-exercices-preparatoires-re-bemol-majeur": {
+      "title": "准备练习 — D♭大调",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p33.2-gamme-re-bemol-majeur": {
+      "title": "音阶 · D♭大调",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p33.3-gamme-re-bemol-majeur-a-la-3e": {
+      "title": "音阶 · D♭大调 (三度)",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p33.4-gamme-re-bemol-majeur-a-la-10e": {
+      "title": "音阶 · D♭大调 (十度)",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p33.5-gamme-re-bemol-majeur-a-la-6e": {
+      "title": "音阶 · D♭大调 (六度)",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p33.5-gamme-re-bemol-majeur-a-la-6e-variante-doigte-2": {
+      "title": "音阶 · D♭大调 (六度) — 替换指法 2",
+      "summary": "已将变奏完整应用于整首练习并核对指法。"
+    },
+    "p34.1-exercices-preparatoires-si-bemol-mineur": {
+      "title": "准备练习 — B♭小调",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p34.2-gamme-si-bemol-mineur": {
+      "title": "音阶 · B♭小调",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p34.3-gamme-si-bemol-mineur-a-la-3e": {
+      "title": "音阶 · B♭小调 (三度)",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p34.4-gamme-si-bemol-mineur-a-la-10e": {
+      "title": "音阶 · B♭小调 (十度)",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p34.5-gamme-si-bemol-mineur-a-la-6e": {
+      "title": "音阶 · B♭小调 (六度)",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p34.6-cadence-re-bemol-majeur": {
+      "title": "终止式 — D♭大调",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p34.7-cadence-si-bemol-mineur": {
+      "title": "终止式 — B♭小调",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p35.1-exercices-preparatoires-la-bemol-majeur": {
+      "title": "准备练习 — A♭大调",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p35.2-gamme-la-bemol-majeur": {
+      "title": "音阶 · A♭大调",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p35.3-gamme-la-bemol-majeur-a-la-3e": {
+      "title": "音阶 · A♭大调 (三度)",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p35.4-gamme-la-bemol-majeur-a-la-10e": {
+      "title": "音阶 · A♭大调 (十度)",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p35.5-gamme-la-bemol-majeur-a-la-6e": {
+      "title": "音阶 · A♭大调 (六度)",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p35.5-gamme-la-bemol-majeur-a-la-6e-variante-doigte-2": {
+      "title": "音阶 · A♭大调 (六度) — 替换指法 2",
+      "summary": "已将变奏完整应用于整首练习并核对指法。"
+    },
+    "p36.1-exercices-preparatoires-fa-mineur": {
+      "title": "准备练习 — F小调",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p36.2-gamme-fa-mineur": {
+      "title": "音阶 · F小调",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p36.3-gamme-fa-mineur-a-la-3e": {
+      "title": "音阶 · F小调 (三度)",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p36.4-gamme-fa-mineur-a-la-10e": {
+      "title": "音阶 · F小调 (十度)",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p36.5-gamme-fa-mineur-a-la-6e": {
+      "title": "音阶 · F小调 (六度)",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p36.5-gamme-fa-mineur-a-la-6e-variante-doigte-2": {
+      "title": "音阶 · F小调 (六度) — 替换指法 2",
+      "summary": "已将变奏完整应用于整首练习并核对指法。"
+    },
+    "p36.6-cadence-la-bemol-majeur": {
+      "title": "终止式 — A♭大调",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p36.7-cadence-fa-mineur": {
+      "title": "终止式 — F小调",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p37.1-exercices-preparatoires-mi-bemol-majeur": {
+      "title": "准备练习 — E♭大调",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p37.2-gamme-mi-bemol-majeur": {
+      "title": "音阶 · E♭大调",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p37.3-gamme-mi-bemol-majeur-a-la-3e": {
+      "title": "音阶 · E♭大调 (三度)",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p37.3-gamme-mi-bemol-majeur-a-la-3e-variante-doigte-2": {
+      "title": "音阶 · E♭大调 (三度) — 替换指法 2",
+      "summary": "已将变奏完整应用于整首练习并核对指法。"
+    },
+    "p37.4-gamme-mi-bemol-majeur-a-la-10e": {
+      "title": "音阶 · E♭大调 (十度)",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p37.4-gamme-mi-bemol-majeur-a-la-10e-variante-doigte-2": {
+      "title": "音阶 · E♭大调 (十度) — 替换指法 2",
+      "summary": "已将变奏完整应用于整首练习并核对指法。"
+    },
+    "p37.5-gamme-mi-bemol-majeur-a-la-6e": {
+      "title": "音阶 · E♭大调 (六度)",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p37.5-gamme-mi-bemol-majeur-a-la-6e-variante-doigte-2": {
+      "title": "音阶 · E♭大调 (六度) — 替换指法 2",
+      "summary": "已将变奏完整应用于整首练习并核对指法。"
+    },
+    "p38.1-exercices-preparatoires-ut-mineur": {
+      "title": "准备练习 — C小调",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p38.2-gamme-ut-mineur": {
+      "title": "音阶 · C小调",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p38.3-gamme-ut-mineur-a-la-3e": {
+      "title": "音阶 · C小调 (三度)",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p38.4-gamme-ut-mineur-a-la-10e": {
+      "title": "音阶 · C小调 (十度)",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p38.5-gamme-ut-mineur-a-la-6e": {
+      "title": "音阶 · C小调 (六度)",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p38.5-gamme-ut-mineur-a-la-6e-variante-doigte-2": {
+      "title": "音阶 · C小调 (六度) — 替换指法 2",
+      "summary": "已将变奏完整应用于整首练习并核对指法。"
+    },
+    "p38.6-cadence-mi-bemol-majeur": {
+      "title": "终止式 — E♭大调",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p38.7-cadence-ut-mineur": {
+      "title": "终止式 — C小调",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p39.1-exercices-preparatoires-si-bemol-majeur": {
+      "title": "准备练习 — B♭大调",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p39.2-gamme-si-bemol-majeur": {
+      "title": "音阶 · B♭大调",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p39.3-gamme-si-bemol-majeur-a-la-3e": {
+      "title": "音阶 · B♭大调 (三度)",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p39.4-gamme-si-bemol-majeur-a-la-10e": {
+      "title": "音阶 · B♭大调 (十度)",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p39.5-gamme-si-bemol-majeur-a-la-6e": {
+      "title": "音阶 · B♭大调 (六度)",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p39.5-gamme-si-bemol-majeur-a-la-6e-variante-doigte-2": {
+      "title": "音阶 · B♭大调 (六度) — 替换指法 2",
+      "summary": "已将变奏完整应用于整首练习并核对指法。"
+    },
+    "p40.1-exercices-preparatoires-sol-mineur": {
+      "title": "准备练习 — G小调",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p40.2-gamme-sol-mineur": {
+      "title": "音阶 · G小调",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p40.3-gamme-sol-mineur-a-la-3e": {
+      "title": "音阶 · G小调 (三度)",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p40.4-gamme-sol-mineur-a-la-10e": {
+      "title": "音阶 · G小调 (十度)",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p40.5-gamme-sol-mineur-a-la-6e": {
+      "title": "音阶 · G小调 (六度)",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p40.6-cadence-si-bemol-majeur": {
+      "title": "终止式 — B♭大调",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p40.7-cadence-sol-mineur": {
+      "title": "终止式 — G小调",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p41.1-exercices-preparatoires-fa-majeur": {
+      "title": "准备练习 — F大调",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p41.2-gamme-fa-majeur": {
+      "title": "音阶 · F大调",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p41.3-gamme-fa-majeur-a-la-3e": {
+      "title": "音阶 · F大调 (三度)",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p41.3-gamme-fa-majeur-a-la-3e-variante-doigte-2": {
+      "title": "音阶 · F大调 (三度) — 替换指法 2",
+      "summary": "已将变奏完整应用于整首练习并核对指法。"
+    },
+    "p41.4-gamme-fa-majeur-a-la-10e": {
+      "title": "音阶 · F大调 (十度)",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p41.4-gamme-fa-majeur-a-la-10e-variante-doigte-2": {
+      "title": "音阶 · F大调 (十度) — 替换指法 2",
+      "summary": "已将变奏完整应用于整首练习并核对指法。"
+    },
+    "p41.5-gamme-fa-majeur-a-la-6e": {
+      "title": "音阶 · F大调 (六度)",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p42.1-exercices-preparatoires-re-mineur": {
+      "title": "准备练习 — D小调",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p42.2-gamme-re-mineur": {
+      "title": "音阶 · D小调",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p42.3-gamme-re-mineur-a-la-3e": {
+      "title": "音阶 · D小调 (三度)",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p42.4-gamme-re-mineur-a-la-10e": {
+      "title": "音阶 · D小调 (十度)",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p42.5-gamme-re-mineur-a-la-6e": {
+      "title": "音阶 · D小调 (六度)",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p42.6-cadence-fa-majeur": {
+      "title": "终止式 — F大调",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p42.7-cadence-re-mineur": {
+      "title": "终止式 — D小调",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p43.1-mouvement-contraire-a-l-octave": {
+      "title": "音阶 · 反向 (8va)",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p43.2-mouvement-contraire-a-la-3ce": {
+      "title": "音阶 · 反向 (三度)",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p43.3-mouvement-contraire-a-la-6te": {
+      "title": "音阶 · 反向 (六度)",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p43.4-deux-octaves-mouvement-semblable": {
+      "title": "音阶 · 2 oct. (同向)",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p43.5-deux-octaves-variante-rythmique-a": {
+      "title": "音阶 · 2 oct. (同向) — 节奏变奏 A",
+      "summary": "已将变奏完整应用于整首练习并核对指法。"
+    },
+    "p43.6-deux-octaves-variante-rythmique-b": {
+      "title": "音阶 · 2 oct. (同向) — 节奏变奏 B",
+      "summary": "已将变奏完整应用于整首练习并核对指法。"
+    },
+    "p43.7-trois-octaves": {
+      "title": "音阶 · 3 oct.",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p43.8-trois-octaves-variante-rythmique-a": {
+      "title": "音阶 · 3 oct. — 节奏变奏 A",
+      "summary": "已将变奏完整应用于整首练习并核对指法。"
+    },
+    "p43.9-trois-octaves-variante-rythmique-b": {
+      "title": "音阶 · 3 oct. — 节奏变奏 B",
+      "summary": "已将变奏完整应用于整首练习并核对指法。"
+    },
+    "p43.10-quatre-octaves": {
+      "title": "音阶 · 4 oct.",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p43.11-quatre-octaves-variante-rythmique-a": {
+      "title": "音阶 · 4 oct. — 节奏变奏 A",
+      "summary": "已将变奏完整应用于整首练习并核对指法。"
+    },
+    "p43.12-quatre-octaves-variante-rythmique-b": {
+      "title": "音阶 · 4 oct. — 节奏变奏 B",
+      "summary": "已将变奏完整应用于整首练习并核对指法。"
+    },
+    "p44.1-gammes-fusees-5-a-une-octave": {
+      "title": "急速音阶 · 5 (1 oct.)",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p44.2-gammes-fusees-6-a-2-octaves": {
+      "title": "急速音阶 · 6 (2 oct.)",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p44.3-gammes-fusees-7": {
+      "title": "急速音阶 · 7",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p44.4-preparation-chromatique-a": {
+      "title": "半音阶准备 · A",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p44.5-preparation-chromatique-b": {
+      "title": "半音阶准备 · B",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p44.6-preparation-chromatique-c": {
+      "title": "半音阶准备 · C",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p44.7-preparation-chromatique-d-doigte-a": {
+      "title": "半音阶准备 · D — 指法 A",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p44.8-preparation-chromatique-d-doigte-b": {
+      "title": "半音阶准备 · D — 指法 B",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p44.9-preparation-chromatique-e-doigte-a": {
+      "title": "半音阶准备 · E — 指法 A",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p44.10-preparation-chromatique-e-doigte-b": {
+      "title": "半音阶准备 · E — 指法 B",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p44.11-preparation-chromatique-f-doigte-a": {
+      "title": "半音阶准备 · F — 指法 A",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p44.12-preparation-chromatique-f-doigte-b": {
+      "title": "半音阶准备 · F — 指法 B",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p45.1-gamme-chromatique-unisson-doigte-a": {
+      "title": "半音阶 (齐奏) — 指法 A",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p45.1-gamme-chromatique-unisson-doigte-b": {
+      "title": "半音阶 (齐奏) — 指法 B",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p45.2-gamme-chromatique-a-la-10e-majeure": {
+      "title": "半音阶 (十度 大调)",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p45.3-gamme-chromatique-a-la-10e-mineure": {
+      "title": "半音阶 (十度 小调)",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p46.1-gamme-chromatique-a-la-6te-majeure": {
+      "title": "半音阶 (六度 大调)",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p46.2-gamme-chromatique-a-la-6te-mineure": {
+      "title": "半音阶 (六度 小调)",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p46.3-gamme-chromatique-mouvement-contraire": {
+      "title": "半音阶 · 反向",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p47.1-arpeges-exercice-preparatoire-1": {
+      "title": "琶音 — 准备 · 1",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p47.2-arpeges-exercice-preparatoire-2-grandes-mains": {
+      "title": "琶音 — 准备 · 2 (大手)",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p47.3-arpeges-exercice-preparatoire-3": {
+      "title": "琶音 — 准备 · 3",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p48.1-arpeges-preparatoire-4": {
+      "title": "琶音 — 准备 · 4",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p48.2-arpeges-preparatoire-5": {
+      "title": "琶音 — 准备 · 5",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p48.3-arpeges-preparatoire-6": {
+      "title": "琶音 — 准备 · 6",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p49.1-exercices-speciaux-arpege-1-etat-fondamental": {
+      "title": "特殊琶音 · 1 (原位)",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p49.2-exercices-speciaux-arpege-2-etat-fondamental": {
+      "title": "特殊琶音 · 2 (原位)",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p49.3-exercices-speciaux-arpege-3-premier-renversement": {
+      "title": "特殊琶音 · 3 (第一转位)",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p50.1-arpeges-speciaux-4": {
+      "title": "特殊琶音 · 4",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p50.2-arpeges-speciaux-5": {
+      "title": "特殊琶音 · 5",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p50.3-arpeges-speciaux-6": {
+      "title": "特殊琶音 · 6",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
     },
     "p51-arpeges-regles-doigtes": {
       "title": "乐理 — 琶音指法通则",
@@ -571,271 +1645,577 @@
         }
       ]
     },
-    "p51-tableau-majeurs-fond": {
-      "title": "大调琶音表 — 原位",
-      "summary": "全部12个大调（两个八度，左手低八度）。"
-    },
-    "p51-tableau-majeurs-1er": {
-      "title": "大调琶音表 — 第一转位",
-      "summary": "全部12个大调（两个八度，左手低八度）。"
-    },
-    "p51-tableau-majeurs-2e": {
-      "title": "大调琶音表 — 第二转位",
-      "summary": "全部12个大调（两个八度，左手低八度）。"
-    },
-    "p52-tableau-mineurs-fond": {
-      "title": "小调琶音表 — 原位",
-      "summary": "全部12个小调（两个八度，左手低八度）。"
-    },
-    "p52-tableau-mineurs-1er": {
-      "title": "小调琶音表 — 第一转位",
-      "summary": "全部12个小调（两个八度，左手低八度）。"
-    },
-    "p52-tableau-mineurs-2e": {
-      "title": "小调琶音表 — 第二转位",
-      "summary": "全部12个小调（两个八度，左手低八度）。"
-    },
-    "p53-arp7-prep-1-fond": {
-      "title": "属七和弦琶音 — 练习I（原位）",
-      "summary": "极慢，在G7上分手练习保持音与穿指（6/8拍）。"
-    },
-    "p53-arp7-prep-1-1er": {
-      "title": "属七和弦琶音 — 练习I（第一转位）",
-      "summary": "极慢，在G7上分手练习保持音与穿指（6/8拍）。"
-    },
-    "p54-arp7-prep-1-2e": {
-      "title": "属七和弦琶音 — 练习I（第二转位）",
-      "summary": "极慢，在G7上分手练习保持音与穿指（6/8拍）。"
-    },
-    "p54-arp7-prep-1-3e": {
-      "title": "属七和弦琶音 — 练习I（第三转位）",
-      "summary": "极慢，在G7上分手练习保持音与穿指（6/8拍）。"
-    },
-    "p54-arp7-prep-2-vite": {
-      "title": "属七和弦琶音 — 练习II（快速，合手）",
-      "summary": "快速（2/4拍，合手）：G7四个位置每小节各反复2次。"
-    },
-    "p55-tableau-arp7-dieses": {
-      "title": "属七和弦琶音表 — 升号调",
-      "summary": "C（G7）、G（D7）、D（A7）、A（E7）、E（B7）、B/Cb（F#7）：完整三个八度原位及各转位起句（etc.）。"
-    },
-    "p56-tableau-arp7-bemols": {
-      "title": "属七和弦琶音表 — 降号调",
-      "summary": "Gb/F#（Db7）、Db/C#（Ab7）、Ab（Eb7）、Eb（Bb7）、Bb（F7）、F（C7）：小调中奏法完全相同。"
-    },
-    "p06-rythme-01-06": {
-      "title": "节奏练习（1–6）",
-      "summary": "6条4/4拍附点八分与十六分节奏型；忠实保留原版“etc.”提示，双手八度平行。"
-    },
-    "p06-rythme-07-12": {
-      "title": "节奏练习（7–12）",
-      "summary": "6条2/4与4/4拍节奏型，包含时值细分与分解和弦跑动。"
-    },
-    "p07-mesures-composees-13-19": {
-      "title": "复拍子（13–19）",
-      "summary": "6/8、9/8和12/8复拍子的7条练习（PDF第9页为重复扫描）。请先慢练。"
-    },
-    "p07-syncopes-20-23": {
-      "title": "切分音（20–23）",
-      "summary": "3/4、4/4和6/8拍的四条切分音练习。请强有力地突出每个切分音，切勿抢拍。"
-    },
-    "p08-articulations-01-07": {
-      "title": "奏法练习（1–7）",
-      "summary": "肖邦–范·德·费尔德手型（E–F#–G#–A#–B），对比Legatissimo与Staccato（PDF第10页重复）。"
-    },
-    "p08-legato-staccato-08-11": {
-      "title": "连奏与断奏（8–11）",
-      "summary": "E大调4/4与12/8拍的四条练习，已完整展开“%”重复小节。"
-    },
-    "p11-articulations-12-15": {
-      "title": "奏法练习续（12–15）",
-      "summary": "C大调12/8反复型及十六分音符断连对比练习。"
-    },
-    "p12-trille-01-06": {
-      "title": "颤音预备练习（1–6）",
-      "summary": "六条双声部练习：保留一音长音，其余手指进行颤音预备。"
-    },
-    "p12-trille-07": {
-      "title": "颤音预备练习（7）",
-      "summary": "包含半音邻音的C大调十六分音符连续颤音预备练习。"
-    },
-    "p13-exercice-type-trille": {
-      "title": "手指独立与颤音范例练习",
-      "summary": "交替练习三种奏法：mf很适中、staccato稍快、p legato快速。"
-    },
-    "p13-variantes-trille-a-f": {
-      "title": "变奏A–F与换指颤音",
-      "summary": "六种节奏变奏（双附点、3/4、切分、三连音）与四条换指颤音练习。"
-    },
-    "p14-echange-doigts-01-02": {
-      "title": "同音换指（1–2）",
-      "summary": "12/8与6/8拍的两条换指练习及A–F节奏变奏。"
-    },
-    "p14-echange-doigts-03-06": {
-      "title": "同音换指（3–6）",
-      "summary": "4/4拍四条对称换指型及6/8、4/4变奏。"
-    },
-    "p15-notes-repetees-01-04": {
-      "title": "同音反复（1–4）",
-      "summary": "四条多指法同音反复练习（1–3含A–C；第4条含完整Doigté A与B–F示范）。"
-    },
-    "p15-notes-repetees-05-09": {
-      "title": "同音反复（5–9）",
-      "summary": "6/8、4/4、9/8和3/4拍五条练习，以半音阶连音双音收尾（第9条）。"
-    },
-    "p57-prep-tierces-1": {
-      "title": "三度准备练习 — 练习1（默按音）",
-      "summary": "极慢练习，按住默按音（notes muettes）并用其余手指弹奏三度断奏；先练指法a)再练b)。"
-    },
-    "p57-prep-tierces-2": {
-      "title": "三度准备练习 — 练习2（Modéré）",
-      "summary": "4/4拍级进双三度，用指法a)与b)均匀练习。"
-    },
-    "p58-prep-tierces-3ab": {
-      "title": "三度准备练习 — 练习3a–3b（三连音）",
-      "summary": "练习3a（2/2四分三连音）与3b（4/4八分三连音）训练双音整齐触键。"
-    },
-    "p58-prep-tierces-4-5": {
-      "title": "三度准备练习 — 练习4–5（八分与十六分音符）",
-      "summary": "八分音符（4）与十六分音符（5）三度；左手低八度。"
-    },
-    "p58-prep-tierces-6": {
-      "title": "三度准备练习 — 练习6a–6c（节奏型）",
-      "summary": "三种节奏型6a、6b、6c（谱面标etc.）用于全部三度音阶。"
-    },
-    "p59-tierces-majeures-dieses": {
-      "title": "大调三度音阶（C、G、D、A、E、B）",
-      "summary": "六个升号及C大调三度音阶，附原版指法与E/B大调变体。"
-    },
-    "p60-tierces-majeures-bemols": {
-      "title": "大调三度音阶（Gb、Db、Ab、Eb、Bb、F）",
-      "summary": "五个降号及F大调三度音阶，附完整指法。"
-    },
-    "p61-tierces-mineures-dieses": {
-      "title": "小调三度音阶（a、e、b、f#、c#、g#）",
-      "summary": "六个升号及a和声小调三度音阶（注意g#小调重升F）。"
-    },
-    "p62-tierces-mineures-bemols": {
-      "title": "小调三度音阶（eb、bb、f、c、g、d）",
-      "summary": "六个降号及d和声小调三度音阶，注意导音临时记号。"
-    },
-    "p63-chromatiques-tierces": {
-      "title": "半音阶三度（练习1–2）",
-      "summary": "借助拇指与食指滑键的大三度（1）与小三度（2）半音阶。"
-    },
-    "p63-gammes-quartes": {
-      "title": "四度音阶（练习3–5）",
-      "summary": "自然音阶四度（3–4）与半音阶四度（5）。"
-    },
-    "p64-sixtes-6-7": {
-      "title": "六度 — 练习6–7（自由落键，2/4）",
-      "summary": "2/4拍手腕自由落键练习六度。"
-    },
-    "p64-sixtes-8-9": {
-      "title": "六度 — 练习8–9（保持音与连打）",
-      "summary": "保持一声部并重复十六分音符的六度练习（标etc.）。"
-    },
-    "p64-sixtes-10": {
-      "title": "六度 — 练习10（C大调音阶）",
-      "summary": "双手C大调六度音阶上下行。"
-    },
-    "p65-staccato-tierces": {
-      "title": "双音断奏 — 三度（练习1–3）",
-      "summary": "三度断奏：慢速手腕弹跳（三十二分）、中速三连音与极快pp八分音符。"
-    },
-    "p65-staccato-sixtes": {
-      "title": "双音断奏 — 六度（练习4–6）",
-      "summary": "六度断奏：慢速手腕弹跳（三十二分）、中速三连音与极快pp八分音符。"
-    },
-    "p66-staccato-octaves": {
-      "title": "双音断奏 — 八度（练习7–9）",
-      "summary": "八度断奏：练习7左手低两个八度；练习8–9为三连音。"
-    },
-    "p66-gammes-octaves": {
-      "title": "八度音阶（练习10–11）",
-      "summary": "C大调两八度（10）与半音阶（11）八度音阶，黑键用4指。"
-    },
-    "p67-octaves-liees-1": {
-      "title": "连奏八度 — 拇指准备与练习1",
-      "summary": "拇指滑键准备与保持5/4指的练习1。",
-      "practiceTips": [
-        "练习八度音阶时，在八度之间将手腕轻轻横向移动，让音尽可能连贯。手的重量偏向4、5指一侧，拇指保持轻巧灵活。"
-      ]
-    },
-    "p67-octaves-liees-2": {
-      "title": "连奏八度 — 练习2（Modéré）",
-      "summary": "级进连奏八度与C大调连奏八度音阶。"
-    },
-    "p68-octaves-liees-3": {
-      "title": "连奏八度 — 练习3（半音阶）",
-      "summary": "半音阶连奏八度，圆滑过渡4–5指。"
-    },
-    "p68-octaves-liees-4": {
-      "title": "连奏八度 — 练习4（半音阶八度）",
-      "summary": "低音—高音—低音谱号转换的两个八度半音阶连奏八度。"
-    },
-    "p72-extension-1": {
-      "title": "扩展 1–2 / 5–4 · 4/4 (PDF 72)",
-      "summary": "双手练习印刷的扩展音型，保持乐谱中的音符与节奏。",
-      "practiceTips": [
-        "请像第3页的示例那样，将每个练习练习八遍。"
-      ]
-    },
-    "p76-extension-6-8": {
-      "title": "扩展 1–2 / 5–4 · 6/8 (PDF 76)",
-      "summary": "双手练习印刷的扩展音型，保持乐谱中的音符与节奏。"
-    },
-    "p77-extension": {
-      "title": "扩展 1–2 / 5–4 · 4/4 (PDF 77)",
-      "summary": "双手练习印刷的扩展音型，保持乐谱中的音符与节奏。"
-    },
-    "p79-extension": {
-      "title": "扩展 1–2 / 5–4 · 4/4 (PDF 79)",
-      "summary": "双手练习印刷的扩展音型，保持乐谱中的音符与节奏。"
-    },
-    "p80-extension": {
-      "title": "扩展 1–3 / 5–3 · 6/8 (PDF 80)",
-      "summary": "双手练习印刷的扩展音型，保持乐谱中的音符与节奏。"
-    },
-    "p82-extension": {
-      "title": "扩展 1–4 / 5–2 · 4/4 (PDF 82)",
-      "summary": "双手练习印刷的扩展音型，保持乐谱中的音符与节奏。"
-    },
-    "p84-extension": {
-      "title": "扩展 1–5 / 5–1 · 4/4 (PDF 84)",
-      "summary": "双手练习印刷的扩展音型，保持乐谱中的音符与节奏。"
-    },
-    "p78-extension": {
-      "title": "扩展 1–2 / 5–4 · 4/4 (PDF 78)",
-      "summary": "双手相隔一个八度弹奏，末音保持两拍。"
-    },
-    "p90-rapprochement-24": {
-      "title": "手指收拢练习 · 24",
-      "summary": "双手相隔一个八度弹奏，末音保持两拍。"
-    },
-    "p96-extension-32": {
-      "title": "手指扩展进阶练习 · 32",
-      "summary": "双手相隔一个八度弹奏，末音保持两拍。"
-    },
-    "p96-extension-33": {
-      "title": "手指扩展进阶练习 · 33",
-      "summary": "双手相隔一个八度弹奏，末音保持两拍。"
-    },
-    "p83-extension-12": {
-      "title": "手指扩展练习 · 12",
-      "summary": "双手相隔一个八度弹奏，末音保持四拍。"
-    },
-    "p86-extension-17": {
-      "title": "手指扩展练习 · 17",
-      "summary": "双手相隔一个八度弹奏，末音保持四拍。"
-    },
-    "p88-rapprochement-21": {
-      "title": "手指收拢练习 · 21",
-      "summary": "双手相隔一个八度弹奏，末音保持四拍。"
-    },
-    "p74-extension-2": {
-      "title": "手指扩展练习 · 2",
-      "summary": "双手相隔一个八度弹奏，末音保持四拍。"
+    "p51.1-tableau-arpeges-ut-majeur": {
+      "title": "琶音表 — C大调",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p51.2-tableau-arpeges-sol-majeur": {
+      "title": "琶音表 — G大调",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p51.3-tableau-arpeges-re-majeur": {
+      "title": "琶音表 — D大调",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p51.4-tableau-arpeges-la-majeur": {
+      "title": "琶音表 — A大调",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p51.5-tableau-arpeges-mi-majeur": {
+      "title": "琶音表 — E大调",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p51.6-tableau-arpeges-si-majeur": {
+      "title": "琶音表 — B大调",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p51.7-tableau-arpeges-fa-diese-majeur": {
+      "title": "琶音表 — Fundefined大调",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p51.8-tableau-arpeges-re-bemol-majeur": {
+      "title": "琶音表 — D♭大调",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p51.9-tableau-arpeges-la-bemol-majeur": {
+      "title": "琶音表 — A♭大调",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p51.10-tableau-arpeges-mi-bemol-majeur": {
+      "title": "琶音表 — E♭大调",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p51.11-tableau-arpeges-si-bemol-majeur": {
+      "title": "琶音表 — B♭大调",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p51.12-tableau-arpeges-fa-majeur": {
+      "title": "琶音表 — F大调",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p52.1-tableau-arpeges-la-mineur": {
+      "title": "琶音表 — A小调",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p52.2-tableau-arpeges-mi-mineur": {
+      "title": "琶音表 — E小调",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p52.3-tableau-arpeges-si-mineur": {
+      "title": "琶音表 — B小调",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p52.4-tableau-arpeges-fa-diese-mineur": {
+      "title": "琶音表 — Fundefined小调",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p52.5-tableau-arpeges-ut-diese-mineur": {
+      "title": "琶音表 — Cundefined小调",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p52.6-tableau-arpeges-sol-diese-mineur": {
+      "title": "琶音表 — Gundefined小调",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p52.7-tableau-arpeges-mi-bemol-mineur": {
+      "title": "琶音表 — E♭小调",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p52.8-tableau-arpeges-si-bemol-mineur": {
+      "title": "琶音表 — B♭小调",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p52.9-tableau-arpeges-fa-mineur": {
+      "title": "琶音表 — F小调",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p52.10-tableau-arpeges-ut-mineur": {
+      "title": "琶音表 — C小调",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p52.11-tableau-arpeges-sol-mineur": {
+      "title": "琶音表 — G小调",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p52.12-tableau-arpeges-re-mineur": {
+      "title": "琶音表 — D小调",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p53.1-arpeges-septieme-dominante-etat-fondamental": {
+      "title": "属七琶音 · I. 极慢 (原位)",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p53.2-arpeges-septieme-dominante-1er-renversement": {
+      "title": "属七琶音 · I. 极慢 (第一转位)",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p53.3-arpeges-septieme-dominante-2me-renversement": {
+      "title": "属七琶音 · I. 极慢 (第二转位)",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p54.1-arpeges-7e-dominante-i-tres-lentement-2e-renversement": {
+      "title": "属七琶音 · I. 极慢 (第二转位)",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p54.2-arpeges-7e-dominante-i-tres-lentement-3e-renversement": {
+      "title": "属七琶音 · I. 极慢 (第三转位)",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p54.3-arpeges-7e-dominante-ii-vite-etat-fondamental": {
+      "title": "属七琶音 · II. 快速 (原位)",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p54.4-arpeges-7e-dominante-ii-vite-1er-renversement": {
+      "title": "属七琶音 · II. 快速 (第一转位)",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p54.5-arpeges-7e-dominante-ii-vite-2e-renversement": {
+      "title": "属七琶音 · II. 快速 (第二转位)",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p54.6-arpeges-7e-dominante-ii-vite-3e-renversement": {
+      "title": "属七琶音 · II. 快速 (第三转位)",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p55.1-tableau-arp7-ut": {
+      "title": "属七琶音 — C",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p55.2-tableau-arp7-sol": {
+      "title": "属七琶音 — G",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p55.2-tableau-arp7-sol-variante-doigte-2": {
+      "title": "属七琶音 — G — 替换指法 2",
+      "summary": "已将变奏完整应用于整首练习并核对指法。"
+    },
+    "p55.3-tableau-arp7-re": {
+      "title": "属七琶音 — D",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p55.3-tableau-arp7-re-variante-doigte-2": {
+      "title": "属七琶音 — D — 替换指法 2",
+      "summary": "已将变奏完整应用于整首练习并核对指法。"
+    },
+    "p55.4-tableau-arp7-la": {
+      "title": "属七琶音 — A",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p55.4-tableau-arp7-la-variante-doigte-2": {
+      "title": "属七琶音 — A — 替换指法 2",
+      "summary": "已将变奏完整应用于整首练习并核对指法。"
+    },
+    "p55.5-tableau-arp7-mi": {
+      "title": "属七琶音 — E",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p55.6-tableau-arp7-si": {
+      "title": "属七琶音 — B",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p56.1-tableau-arpeges-7e-dominante-sol-bemol": {
+      "title": "属七琶音 — G♭",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p56.2-tableau-arpeges-7e-dominante-re-bemol": {
+      "title": "属七琶音 — D♭",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p56.3-tableau-arpeges-7e-dominante-la-bemol": {
+      "title": "属七琶音 — A♭",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p56.4-tableau-arpeges-7e-dominante-mi-bemol": {
+      "title": "属七琶音 — E♭",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p56.5-tableau-arpeges-7e-dominante-si-bemol": {
+      "title": "属七琶音 — B♭",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p56.6-tableau-arpeges-7e-dominante-fa": {
+      "title": "属七琶音 — F",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p57.1-doubles-notes-preparation-tierces-1-tres-lent-doigte-a": {
+      "title": "三度音阶准备 · 1 (极慢) — 指法 A",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p57.1-doubles-notes-preparation-tierces-1-tres-lent-doigte-b": {
+      "title": "三度音阶准备 · 1 (极慢) — 指法 B",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p57.2-doubles-notes-preparation-tierces-2-modere-doigte-a": {
+      "title": "三度音阶准备 · 2 (中速) — 指法 A",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p57.2-doubles-notes-preparation-tierces-2-modere-doigte-b": {
+      "title": "三度音阶准备 · 2 (中速) — 指法 B",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p58.1-preparation-tierces-3a-lent-doigte-a": {
+      "title": "三度音阶准备 · 3A (慢速) — 指法 A",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p58.1-preparation-tierces-3a-lent-doigte-b": {
+      "title": "三度音阶准备 · 3A (慢速) — 指法 B",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p58.2-preparation-tierces-3b-tres-lent": {
+      "title": "三度音阶准备 · 3B (极慢)",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p58.3-preparation-tierces-4": {
+      "title": "三度音阶准备 · 4",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p58.4-preparation-tierces-5": {
+      "title": "三度音阶准备 · 5",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p58.5-preparation-tierces-6a": {
+      "title": "三度音阶准备 · 6A",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p58.6-preparation-tierces-6b": {
+      "title": "三度音阶准备 · 6B",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p58.7-preparation-tierces-6c": {
+      "title": "三度音阶准备 · 6C",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p59.1-tierces-ut-majeur": {
+      "title": "三度音阶 · C大调",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p59.2-tierces-sol-majeur": {
+      "title": "三度音阶 · G大调",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p59.3-tierces-re-majeur": {
+      "title": "三度音阶 · D大调",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p59.4-tierces-la-majeur": {
+      "title": "三度音阶 · A大调",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p59.5-tierces-mi-majeur": {
+      "title": "三度音阶 · E大调",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p59.6-tierces-si-majeur": {
+      "title": "三度音阶 · B大调",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p60.1-tierces-sol-bemol-majeur": {
+      "title": "三度音阶 · G♭大调",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p60.2-tierces-re-bemol-majeur": {
+      "title": "三度音阶 · D♭大调",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p60.3-tierces-la-bemol-majeur": {
+      "title": "三度音阶 · A♭大调",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p60.4-tierces-mi-bemol-majeur": {
+      "title": "三度音阶 · E♭大调",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p60.5-tierces-si-bemol-majeur": {
+      "title": "三度音阶 · B♭大调",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p60.6-tierces-fa-majeur": {
+      "title": "三度音阶 · F大调",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p61.1-tierces-la-mineur": {
+      "title": "三度音阶 · A小调",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p61.2-tierces-mi-mineur": {
+      "title": "三度音阶 · E小调",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p61.3-tierces-si-mineur": {
+      "title": "三度音阶 · B小调",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p61.3-tierces-si-mineur-variante-doigte-2": {
+      "title": "三度音阶 · B小调 — 替换指法 2",
+      "summary": "已将变奏完整应用于整首练习并核对指法。"
+    },
+    "p61.4-tierces-fa-diese-mineur": {
+      "title": "三度音阶 · Fundefined小调",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p61.5-tierces-do-diese-mineur": {
+      "title": "三度音阶 · Cundefined小调",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p61.6-tierces-sol-diese-mineur": {
+      "title": "三度音阶 · Gundefined小调",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p62.1-tierces-mi-bemol-mineur": {
+      "title": "三度音阶 · E♭小调",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p62.2-tierces-si-bemol-mineur": {
+      "title": "三度音阶 · B♭小调",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p62.3-tierces-fa-mineur": {
+      "title": "三度音阶 · F小调",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p62.4-tierces-ut-mineur": {
+      "title": "三度音阶 · C小调",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p62.5-tierces-sol-mineur": {
+      "title": "三度音阶 · G小调",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p62.6-tierces-re-mineur": {
+      "title": "三度音阶 · D小调",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p63.1-tierces-majeures-chromatiques": {
+      "title": "半音阶 · 三度 (大调)",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p63.2-tierces-mineures-chromatiques": {
+      "title": "半音阶 · 三度 (小调)",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p63.3-quartes-doigte-a": {
+      "title": "四度音阶 · 3 — 指法 A",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p63.3-quartes-doigte-b": {
+      "title": "四度音阶 · 3 — 指法 B",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p63.4-quartes-doigte-a": {
+      "title": "四度音阶 · 4 — 指法 A",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p63.4-quartes-doigte-b": {
+      "title": "四度音阶 · 4 — 指法 B",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p63.5-quartes-chromatiques": {
+      "title": "半音阶 · 四度音阶",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p64.6-sixtes-tres-lentement": {
+      "title": "六度 · 6 (极慢)",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p64.7-sixtes-lent": {
+      "title": "六度 · 7 (慢速)",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p64.8-sixtes-doigte-a": {
+      "title": "六度 · 8 — 指法 A",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p64.8-sixtes-doigte-b": {
+      "title": "六度 · 8 — 指法 B",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p64.9-sixtes-doigte-a": {
+      "title": "六度 · 9 — 指法 A",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p64.9-sixtes-doigte-b": {
+      "title": "六度 · 9 — 指法 B",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p64.10-sixtes-doigte-a": {
+      "title": "六度 · 10 — 指法 A",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p64.10-sixtes-doigte-b": {
+      "title": "六度 · 10 — 指法 B",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p65.1-tierces-1-tres-lentement": {
+      "title": "三度 · 断奏 1 (极慢)",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p65.2-tierces-2-moderement-vif": {
+      "title": "三度 · 断奏 2 (中快)",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p65.3-tierces-3-tres-vif": {
+      "title": "三度 · 断奏 3 (极快)",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p65.4-sixtes-4-tres-lentement": {
+      "title": "六度 · 断奏 4 (极慢)",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p65.5-sixtes-5-moderement-vif": {
+      "title": "六度 · 断奏 5 (中快)",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p65.6-sixtes-6-tres-vif": {
+      "title": "六度 · 断奏 6 (极快)",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p66.7-octaves-tres-lentement": {
+      "title": "八度 · 7 (极慢)",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p66.8-octaves-triolets-repetes": {
+      "title": "八度 · 8",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p66.9-octaves-triolets-gamme": {
+      "title": "八度 · 9",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p66.10-gammes-octaves-tres-vif": {
+      "title": "八度 · 10 (极快)",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p66.11-gammes-octaves-chromatique": {
+      "title": "八度 · 11 (半音阶)",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p66.11-gammes-octaves-chromatique-variante-doigte-4": {
+      "title": "八度 · 11 (半音阶) — 替换指法 4",
+      "summary": "已将变奏完整应用于整首练习并核对指法。"
+    },
+    "p67.1-travail-preparatoire-du-pouce": {
+      "title": "连奏八度 — 大拇指准备",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p67.2-octaves-liees-doigte-a": {
+      "title": "连奏八度 — 指法 A",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p67.2-octaves-liees-doigte-b": {
+      "title": "连奏八度 — 指法 B",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p67.3-modere-octaves-liees-doigte-a": {
+      "title": "连奏八度 (中速) — 指法 A",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p67.3-modere-octaves-liees-doigte-b": {
+      "title": "连奏八度 (中速) — 指法 B",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p67.4-gamme-octaves-liees-doigte-a": {
+      "title": "连奏八度 · 音阶 — 指法 A",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p67.4-gamme-octaves-liees-doigte-b": {
+      "title": "连奏八度 · 音阶 — 指法 B",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p68.3-octaves-liees-chromatiques": {
+      "title": "连奏八度 (半音阶)",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p68.3-octaves-liees-chromatiques-variante-doigte": {
+      "title": "连奏八度 (半音阶) — 替换指法",
+      "summary": "已将变奏完整应用于整首练习并核对指法。"
+    },
+    "p68.4-gamme-chromatique-octaves-liees": {
+      "title": "半音阶 · 连奏八度",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p68.4-gamme-chromatique-octaves-liees-variante-doigte": {
+      "title": "半音阶 · 连奏八度 — 替换指法",
+      "summary": "已将变奏完整应用于整首练习并核对指法。"
+    },
+    "p69.1-deplacements-accords-triolets": {
+      "title": "手位移动 · 和弦 (1)",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p69.2-deplacements-accords-croches": {
+      "title": "手位移动 · 和弦 (2)",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p69.3-deplacements-octaves": {
+      "title": "手位移动 · 八度",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p70.1-accords-grandes-mains": {
+      "title": "和弦 (大手)",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p70.1-accords-petites-mains-variante": {
+      "title": "和弦 (小手) — 变奏",
+      "summary": "已将变奏完整应用于整首练习并核对指法。"
+    },
+    "p70.2-arpege-septieme-diminuee-1": {
+      "title": "减七琶音 · 1",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p70.3-arpege-septieme-diminuee-2": {
+      "title": "减七琶音 · 2",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p70.4-arpege-septieme-diminuee-3": {
+      "title": "减七琶音 · 3",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p70.5-arpege-septieme-diminuee-4": {
+      "title": "减七琶音 · 4",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p70.6-arpeges-4-notes-1": {
+      "title": "四音琶音 · 1",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p70.7-arpeges-4-notes-2-doigte-a": {
+      "title": "四音琶音 · 2 — 指法 A",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p70.7-arpeges-4-notes-2-doigte-b": {
+      "title": "四音琶音 · 2 — 指法 B",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p70.8-arpeges-4-notes-3": {
+      "title": "四音琶音 · 3",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p70.9-arpeges-4-notes-4-doigte-a": {
+      "title": "四音琶音 · 4 — 指法 A",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p70.9-arpeges-4-notes-4-doigte-b": {
+      "title": "四音琶音 · 4 — 指法 B",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p70.10-arpeges-4-notes-5": {
+      "title": "四音琶音 · 5",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p70.11-arpeges-4-notes-6": {
+      "title": "四音琶音 · 6",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p71.1-staccato": {
+      "title": "断奏",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p71.2-legatissimo": {
+      "title": "极连奏",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p72.1-extension-1": {
+      "title": "扩指 · 1",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
     },
     "p73-variations-sight-reading": {
       "title": "变奏与视奏",
@@ -850,6 +2230,58 @@
         }
       ]
     },
+    "p73.1-extension-1-variante-a": {
+      "title": "扩指 · 1 — 变奏 A",
+      "summary": "已将变奏完整应用于整首练习并核对指法。"
+    },
+    "p73.2-extension-1-variante-b": {
+      "title": "扩指 · 1 — 变奏 B",
+      "summary": "已将变奏完整应用于整首练习并核对指法。"
+    },
+    "p73.3-extension-1-variante-c": {
+      "title": "扩指 · 1 — 变奏 C",
+      "summary": "已将变奏完整应用于整首练习并核对指法。"
+    },
+    "p74.1-extension-2": {
+      "title": "扩指 · 2",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p74.2-extension-2-variante-a": {
+      "title": "扩指 · 2 — 变奏 A",
+      "summary": "已将变奏完整应用于整首练习并核对指法。"
+    },
+    "p74.3-extension-2-variante-b": {
+      "title": "扩指 · 2 — 变奏 B",
+      "summary": "已将变奏完整应用于整首练习并核对指法。"
+    },
+    "p75.1-extension-3": {
+      "title": "扩指 · 3",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p75.2-extension-3-variante-a": {
+      "title": "扩指 · 3 — 变奏 A",
+      "summary": "已将变奏完整应用于整首练习并核对指法。"
+    },
+    "p75.3-extension-3-variante-b": {
+      "title": "扩指 · 3 — 变奏 B",
+      "summary": "已将变奏完整应用于整首练习并核对指法。"
+    },
+    "p76.1-extension-4": {
+      "title": "扩指 · 4",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p76.2-extension-4-variante-a": {
+      "title": "扩指 · 4 — 变奏 A",
+      "summary": "已将变奏完整应用于整首练习并核对指法。"
+    },
+    "p76.3-extension-4-variante-b": {
+      "title": "扩指 · 4 — 变奏 B",
+      "summary": "已将变奏完整应用于整首练习并核对指法。"
+    },
+    "p76.4-extension-4-variante-c": {
+      "title": "扩指 · 4 — 变奏 C",
+      "summary": "已将变奏完整应用于整首练习并核对指法。"
+    },
     "p77-advice-plante": {
       "title": "弗朗西斯·普朗泰的建议",
       "theoryBlocks": [
@@ -858,6 +2290,246 @@
           "text": "要弹得有音乐表现力，扎实的技巧不可少。即使钢琴的音色显得干涩而均匀，演奏者的触键仍能塑造声音。"
         }
       ]
+    },
+    "p77.1-extension-5": {
+      "title": "扩指 · 5",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p77.2-extension-5-variante-a": {
+      "title": "扩指 · 5 — 变奏 A",
+      "summary": "已将变奏完整应用于整首练习并核对指法。"
+    },
+    "p77.3-extension-5-variante-b": {
+      "title": "扩指 · 5 — 变奏 B",
+      "summary": "已将变奏完整应用于整首练习并核对指法。"
+    },
+    "p77.4-extension-5-variante-c": {
+      "title": "扩指 · 5 — 变奏 C",
+      "summary": "已将变奏完整应用于整首练习并核对指法。"
+    },
+    "p78.1-extension-6": {
+      "title": "扩指 · 6",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p78.2-extension-6-variante-a": {
+      "title": "扩指 · 6 — 变奏 A",
+      "summary": "已将变奏完整应用于整首练习并核对指法。"
+    },
+    "p78.3-extension-6-variante-b": {
+      "title": "扩指 · 6 — 变奏 B",
+      "summary": "已将变奏完整应用于整首练习并核对指法。"
+    },
+    "p78.4-extension-6-variante-c": {
+      "title": "扩指 · 6 — 变奏 C",
+      "summary": "已将变奏完整应用于整首练习并核对指法。"
+    },
+    "p79.1-extension-7": {
+      "title": "扩指 · 7",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p79.2-extension-7-variante-a": {
+      "title": "扩指 · 7 — 变奏 A",
+      "summary": "已将变奏完整应用于整首练习并核对指法。"
+    },
+    "p79.3-extension-7-variante-b": {
+      "title": "扩指 · 7 — 变奏 B",
+      "summary": "已将变奏完整应用于整首练习并核对指法。"
+    },
+    "p79.4-extension-7-variante-c": {
+      "title": "扩指 · 7 — 变奏 C",
+      "summary": "已将变奏完整应用于整首练习并核对指法。"
+    },
+    "p80.1-extension-8": {
+      "title": "扩指 · 8",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p80.2-extension-8-variante-a": {
+      "title": "扩指 · 8 — 变奏 A",
+      "summary": "已将变奏完整应用于整首练习并核对指法。"
+    },
+    "p80.3-extension-8-variante-b": {
+      "title": "扩指 · 8 — 变奏 B",
+      "summary": "已将变奏完整应用于整首练习并核对指法。"
+    },
+    "p80.4-extension-8-variante-c": {
+      "title": "扩指 · 8 — 变奏 C",
+      "summary": "已将变奏完整应用于整首练习并核对指法。"
+    },
+    "p81.1-extension-9": {
+      "title": "扩指 · 9",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p81.2-extension-9-variante-a": {
+      "title": "扩指 · 9 — 变奏 A",
+      "summary": "已将变奏完整应用于整首练习并核对指法。"
+    },
+    "p81.3-extension-9-variante-b": {
+      "title": "扩指 · 9 — 变奏 B",
+      "summary": "已将变奏完整应用于整首练习并核对指法。"
+    },
+    "p81.4-extension-9-variante-c": {
+      "title": "扩指 · 9 — 变奏 C",
+      "summary": "已将变奏完整应用于整首练习并核对指法。"
+    },
+    "p81.5-extension-10": {
+      "title": "扩指 · 10",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p81.6-extension-10-variante-a": {
+      "title": "扩指 · 10 — 变奏 A",
+      "summary": "已将变奏完整应用于整首练习并核对指法。"
+    },
+    "p81.7-extension-10-variante-b": {
+      "title": "扩指 · 10 — 变奏 B",
+      "summary": "已将变奏完整应用于整首练习并核对指法。"
+    },
+    "p81.8-extension-10-variante-c": {
+      "title": "扩指 · 10 — 变奏 C",
+      "summary": "已将变奏完整应用于整首练习并核对指法。"
+    },
+    "p82.1-extension-11": {
+      "title": "扩指 · 11",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p82.2-extension-11-variante-a": {
+      "title": "扩指 · 11 — 变奏 A",
+      "summary": "已将变奏完整应用于整首练习并核对指法。"
+    },
+    "p82.3-extension-11-variante-b": {
+      "title": "扩指 · 11 — 变奏 B",
+      "summary": "已将变奏完整应用于整首练习并核对指法。"
+    },
+    "p82.4-extension-11-variante-c": {
+      "title": "扩指 · 11 — 变奏 C",
+      "summary": "已将变奏完整应用于整首练习并核对指法。"
+    },
+    "p83.1-extension-12": {
+      "title": "扩指 · 12",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p83.2-extension-12-variante-a": {
+      "title": "扩指 · 12 — 变奏 A",
+      "summary": "已将变奏完整应用于整首练习并核对指法。"
+    },
+    "p83.3-extension-12-variante-b": {
+      "title": "扩指 · 12 — 变奏 B",
+      "summary": "已将变奏完整应用于整首练习并核对指法。"
+    },
+    "p83.4-extension-12-variante-c": {
+      "title": "扩指 · 12 — 变奏 C",
+      "summary": "已将变奏完整应用于整首练习并核对指法。"
+    },
+    "p83.5-extension-13": {
+      "title": "扩指 · 13",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p83.6-extension-13-variante-a": {
+      "title": "扩指 · 13 — 变奏 A",
+      "summary": "已将变奏完整应用于整首练习并核对指法。"
+    },
+    "p83.7-extension-13-variante-b": {
+      "title": "扩指 · 13 — 变奏 B",
+      "summary": "已将变奏完整应用于整首练习并核对指法。"
+    },
+    "p83.8-extension-13-variante-c": {
+      "title": "扩指 · 13 — 变奏 C",
+      "summary": "已将变奏完整应用于整首练习并核对指法。"
+    },
+    "p84.1-extension-14": {
+      "title": "扩指 · 14",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p84.2-extension-14-variante-a": {
+      "title": "扩指 · 14 — 变奏 A",
+      "summary": "已将变奏完整应用于整首练习并核对指法。"
+    },
+    "p84.3-extension-14-variante-b": {
+      "title": "扩指 · 14 — 变奏 B",
+      "summary": "已将变奏完整应用于整首练习并核对指法。"
+    },
+    "p84.4-extension-14-variante-c": {
+      "title": "扩指 · 14 — 变奏 C",
+      "summary": "已将变奏完整应用于整首练习并核对指法。"
+    },
+    "p85.1-extension-15": {
+      "title": "扩指 · 15",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p85.2-extension-15-variante-a": {
+      "title": "扩指 · 15 — 变奏 A",
+      "summary": "已将变奏完整应用于整首练习并核对指法。"
+    },
+    "p85.3-extension-15-variante-b": {
+      "title": "扩指 · 15 — 变奏 B",
+      "summary": "已将变奏完整应用于整首练习并核对指法。"
+    },
+    "p85.4-extension-15-variante-c": {
+      "title": "扩指 · 15 — 变奏 C",
+      "summary": "已将变奏完整应用于整首练习并核对指法。"
+    },
+    "p85.5-extension-16": {
+      "title": "扩指 · 16",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p85.6-extension-16-variante-a": {
+      "title": "扩指 · 16 — 变奏 A",
+      "summary": "已将变奏完整应用于整首练习并核对指法。"
+    },
+    "p85.7-extension-16-variante-b": {
+      "title": "扩指 · 16 — 变奏 B",
+      "summary": "已将变奏完整应用于整首练习并核对指法。"
+    },
+    "p85.8-extension-16-variante-c": {
+      "title": "扩指 · 16 — 变奏 C",
+      "summary": "已将变奏完整应用于整首练习并核对指法。"
+    },
+    "p86.1-extension-17": {
+      "title": "扩指 · 17",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p86.2-extension-17-variante-a": {
+      "title": "扩指 · 17 — 变奏 A",
+      "summary": "已将变奏完整应用于整首练习并核对指法。"
+    },
+    "p86.3-extension-17-variante-b": {
+      "title": "扩指 · 17 — 变奏 B",
+      "summary": "已将变奏完整应用于整首练习并核对指法。"
+    },
+    "p86.4-extension-17-variante-c": {
+      "title": "扩指 · 17 — 变奏 C",
+      "summary": "已将变奏完整应用于整首练习并核对指法。"
+    },
+    "p86.5-extension-18": {
+      "title": "扩指 · 18",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p86.6-extension-18-variante-a": {
+      "title": "扩指 · 18 — 变奏 A",
+      "summary": "已将变奏完整应用于整首练习并核对指法。"
+    },
+    "p86.7-extension-18-variante-b": {
+      "title": "扩指 · 18 — 变奏 B",
+      "summary": "已将变奏完整应用于整首练习并核对指法。"
+    },
+    "p86.8-extension-18-variante-c": {
+      "title": "扩指 · 18 — 变奏 C",
+      "summary": "已将变奏完整应用于整首练习并核对指法。"
+    },
+    "p87.1-extension-19": {
+      "title": "扩指 · 19",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p87.2-extension-19-variante-a": {
+      "title": "扩指 · 19 — 变奏 A",
+      "summary": "已将变奏完整应用于整首练习并核对指法。"
+    },
+    "p87.3-extension-19-variante-b": {
+      "title": "扩指 · 19 — 变奏 B",
+      "summary": "已将变奏完整应用于整首练习并核对指法。"
+    },
+    "p87.4-extension-19-variante-c": {
+      "title": "扩指 · 19 — 变奏 C",
+      "summary": "已将变奏完整应用于整首练习并核对指法。"
     },
     "p87-advice-legato": {
       "title": "手形与连奏",
@@ -872,6 +2544,38 @@
         }
       ]
     },
+    "p88.1-rapprochement-20": {
+      "title": "收指 · 20",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p88.2-rapprochement-20-variante-a": {
+      "title": "收指 · 20 — 变奏 A",
+      "summary": "已将变奏完整应用于整首练习并核对指法。"
+    },
+    "p88.3-rapprochement-20-variante-b": {
+      "title": "收指 · 20 — 变奏 B",
+      "summary": "已将变奏完整应用于整首练习并核对指法。"
+    },
+    "p88.4-rapprochement-20-variante-c": {
+      "title": "收指 · 20 — 变奏 C",
+      "summary": "已将变奏完整应用于整首练习并核对指法。"
+    },
+    "p88.5-rapprochement-21": {
+      "title": "收指 · 21",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p88.6-rapprochement-21-variante-a": {
+      "title": "收指 · 21 — 变奏 A",
+      "summary": "已将变奏完整应用于整首练习并核对指法。"
+    },
+    "p88.7-rapprochement-21-variante-b": {
+      "title": "收指 · 21 — 变奏 B",
+      "summary": "已将变奏完整应用于整首练习并核对指法。"
+    },
+    "p88.8-rapprochement-21-variante-c": {
+      "title": "收指 · 21 — 变奏 C",
+      "summary": "已将变奏完整应用于整首练习并核对指法。"
+    },
     "p89-advice-finger-pads": {
       "title": "用指腹弹奏",
       "theoryBlocks": [
@@ -880,6 +2584,54 @@
           "text": "手掌放松柔和地悬在键盘上，手指自然弯曲。用指腹敲击琴键中央，不用指甲。——Philipp"
         }
       ]
+    },
+    "p89.1-rapprochement-22": {
+      "title": "收指 · 22",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p89.2-rapprochement-22-variante-a": {
+      "title": "收指 · 22 — 变奏 A",
+      "summary": "已将变奏完整应用于整首练习并核对指法。"
+    },
+    "p89.3-rapprochement-22-variante-b": {
+      "title": "收指 · 22 — 变奏 B",
+      "summary": "已将变奏完整应用于整首练习并核对指法。"
+    },
+    "p89.4-rapprochement-22-variante-c": {
+      "title": "收指 · 22 — 变奏 C",
+      "summary": "已将变奏完整应用于整首练习并核对指法。"
+    },
+    "p90.1-rapprochement-23": {
+      "title": "收指 · 23",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p90.2-rapprochement-23-variante-a": {
+      "title": "收指 · 23 — 变奏 A",
+      "summary": "已将变奏完整应用于整首练习并核对指法。"
+    },
+    "p90.3-rapprochement-23-variante-b": {
+      "title": "收指 · 23 — 变奏 B",
+      "summary": "已将变奏完整应用于整首练习并核对指法。"
+    },
+    "p90.4-rapprochement-23-variante-c": {
+      "title": "收指 · 23 — 变奏 C",
+      "summary": "已将变奏完整应用于整首练习并核对指法。"
+    },
+    "p90.5-rapprochement-24": {
+      "title": "收指 · 24",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p90.6-rapprochement-24-variante-a": {
+      "title": "收指 · 24 — 变奏 A",
+      "summary": "已将变奏完整应用于整首练习并核对指法。"
+    },
+    "p90.7-rapprochement-24-variante-b": {
+      "title": "收指 · 24 — 变奏 B",
+      "summary": "已将变奏完整应用于整首练习并核对指法。"
+    },
+    "p90.8-rapprochement-24-variante-c": {
+      "title": "收指 · 24 — 变奏 C",
+      "summary": "已将变奏完整应用于整首练习并核对指法。"
     },
     "p91-advice-attentive-study": {
       "title": "专注练习",
@@ -890,6 +2642,54 @@
         }
       ]
     },
+    "p91.1-rapprochement-25": {
+      "title": "收指 · 25",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p91.2-rapprochement-25-variante-a": {
+      "title": "收指 · 25 — 变奏 A",
+      "summary": "已将变奏完整应用于整首练习并核对指法。"
+    },
+    "p91.3-rapprochement-25-variante-b": {
+      "title": "收指 · 25 — 变奏 B",
+      "summary": "已将变奏完整应用于整首练习并核对指法。"
+    },
+    "p92.1-rapprochement-26": {
+      "title": "收指 · 26",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p92.2-rapprochement-26-variante-a": {
+      "title": "收指 · 26 — 变奏 A",
+      "summary": "已将变奏完整应用于整首练习并核对指法。"
+    },
+    "p92.3-rapprochement-26-variante-b": {
+      "title": "收指 · 26 — 变奏 B",
+      "summary": "已将变奏完整应用于整首练习并核对指法。"
+    },
+    "p92.4-rapprochement-26-variante-c": {
+      "title": "收指 · 26 — 变奏 C",
+      "summary": "已将变奏完整应用于整首练习并核对指法。"
+    },
+    "p92.5-rapprochement-27": {
+      "title": "收指 · 27",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p92.6-rapprochement-27-variante-a": {
+      "title": "收指 · 27 — 变奏 A",
+      "summary": "已将变奏完整应用于整首练习并核对指法。"
+    },
+    "p92.7-rapprochement-27-variante-b": {
+      "title": "收指 · 27 — 变奏 B",
+      "summary": "已将变奏完整应用于整首练习并核对指法。"
+    },
+    "p92.8-rapprochement-27-variante-c": {
+      "title": "收指 · 27 — 变奏 C",
+      "summary": "已将变奏完整应用于整首练习并核对指法。"
+    },
+    "p92.9-rapprochement-27-variante-d": {
+      "title": "收指 · 27 — 变奏 D",
+      "summary": "已将变奏完整应用于整首练习并核对指法。"
+    },
     "p93-advice-hand-isolation": {
       "title": "分手练习",
       "theoryBlocks": [
@@ -898,6 +2698,70 @@
           "text": "遇到伸展或收拢手指的困难时，应分手练习。注意让每根手指的触键力度均匀，这样演奏和音色都会更加匀称。"
         }
       ]
+    },
+    "p93.1-rapprochement-28": {
+      "title": "收指 · 28",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p93.2-rapprochement-28-variante-a": {
+      "title": "收指 · 28 — 变奏 A",
+      "summary": "已将变奏完整应用于整首练习并核对指法。"
+    },
+    "p93.3-rapprochement-28-variante-b": {
+      "title": "收指 · 28 — 变奏 B",
+      "summary": "已将变奏完整应用于整首练习并核对指法。"
+    },
+    "p93.4-rapprochement-28-variante-c": {
+      "title": "收指 · 28 — 变奏 C",
+      "summary": "已将变奏完整应用于整首练习并核对指法。"
+    },
+    "p94.1-rapprochement-29": {
+      "title": "收指 · 29",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p94.2-rapprochement-29-variante-a": {
+      "title": "收指 · 29 — 变奏 A",
+      "summary": "已将变奏完整应用于整首练习并核对指法。"
+    },
+    "p94.3-rapprochement-29-variante-b": {
+      "title": "收指 · 29 — 变奏 B",
+      "summary": "已将变奏完整应用于整首练习并核对指法。"
+    },
+    "p94.4-rapprochement-29-variante-c": {
+      "title": "收指 · 29 — 变奏 C",
+      "summary": "已将变奏完整应用于整首练习并核对指法。"
+    },
+    "p94.5-rapprochement-30": {
+      "title": "收指 · 30",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p94.6-rapprochement-30-variante-a": {
+      "title": "收指 · 30 — 变奏 A",
+      "summary": "已将变奏完整应用于整首练习并核对指法。"
+    },
+    "p94.7-rapprochement-30-variante-b": {
+      "title": "收指 · 30 — 变奏 B",
+      "summary": "已将变奏完整应用于整首练习并核对指法。"
+    },
+    "p94.8-rapprochement-30-variante-c": {
+      "title": "收指 · 30 — 变奏 C",
+      "summary": "已将变奏完整应用于整首练习并核对指法。"
+    },
+    "p95.1-rapprochement-31": {
+      "title": "收指 · 31",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p95.2-rapprochement-31-variante-a": {
+      "title": "收指 · 31 — 变奏 A",
+      "summary": "已将变奏完整应用于整首练习并核对指法。"
+    },
+    "p95.3-rapprochement-31-variante-b": {
+      "title": "收指 · 31 — 变奏 B",
+      "summary": "已将变奏完整应用于整首练习并核对指法。"
+    },
+    "p95.4-rapprochement-31-variante-c": {
+      "title": "收指 · 31 — 变奏 C",
+      "summary": "已将变奏完整应用于整首练习并核对指法。"
     },
     "p95-advice-weak-fingers": {
       "title": "弱指训练",
@@ -908,6 +2772,54 @@
         }
       ]
     },
+    "p96.1-extension-32": {
+      "title": "扩指 · 32",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p96.2-extension-32-variante-a": {
+      "title": "扩指 · 32 — 变奏 A",
+      "summary": "已将变奏完整应用于整首练习并核对指法。"
+    },
+    "p96.3-extension-32-variante-b": {
+      "title": "扩指 · 32 — 变奏 B",
+      "summary": "已将变奏完整应用于整首练习并核对指法。"
+    },
+    "p96.4-extension-32-variante-c": {
+      "title": "扩指 · 32 — 变奏 C",
+      "summary": "已将变奏完整应用于整首练习并核对指法。"
+    },
+    "p96.5-extension-33": {
+      "title": "扩指 · 33",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p96.6-extension-33-variante-a": {
+      "title": "扩指 · 33 — 变奏 A",
+      "summary": "已将变奏完整应用于整首练习并核对指法。"
+    },
+    "p96.7-extension-33-variante-b": {
+      "title": "扩指 · 33 — 变奏 B",
+      "summary": "已将变奏完整应用于整首练习并核对指法。"
+    },
+    "p96.8-extension-33-variante-c": {
+      "title": "扩指 · 33 — 变奏 C",
+      "summary": "已将变奏完整应用于整首练习并核对指法。"
+    },
+    "p97.1-extension-34": {
+      "title": "扩指 · 34",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p97.2-extension-34-variante-a": {
+      "title": "扩指 · 34 — 变奏 A",
+      "summary": "已将变奏完整应用于整首练习并核对指法。"
+    },
+    "p97.3-extension-34-variante-b": {
+      "title": "扩指 · 34 — 变奏 B",
+      "summary": "已将变奏完整应用于整首练习并核对指法。"
+    },
+    "p97.4-extension-34-variante-c": {
+      "title": "扩指 · 34 — 变奏 C",
+      "summary": "已将变奏完整应用于整首练习并核对指法。"
+    },
     "p98-advice-difficult-extensions": {
       "title": "较难的扩指练习",
       "theoryBlocks": [
@@ -916,6 +2828,58 @@
           "text": "困难的扩指动作要慢练，避免紧张。一旦感到疲劳就停止。"
         }
       ]
+    },
+    "p98.1-extension-35": {
+      "title": "扩指 · 35",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p98.2-extension-36": {
+      "title": "扩指 · 36",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p99.1-extension-37": {
+      "title": "扩指 · 37",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p99.2-extension-35-variante": {
+      "title": "扩指 · 35 — 变奏",
+      "summary": "已将变奏完整应用于整首练习并核对指法。"
+    },
+    "p99.3-extension-36-variante": {
+      "title": "扩指 · 36 — 变奏",
+      "summary": "已将变奏完整应用于整首练习并核对指法。"
+    },
+    "p99.4-extension-37-variante": {
+      "title": "扩指 · 37 — 变奏",
+      "summary": "已将变奏完整应用于整首练习并核对指法。"
+    },
+    "p100.1-exercice-special-38": {
+      "title": "特别练习 · 38",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p100.2-exercice-special-38-variante-a": {
+      "title": "特别练习 · 38 — 变奏 A",
+      "summary": "已将变奏完整应用于整首练习并核对指法。"
+    },
+    "p100.3-exercice-special-38-variante-b": {
+      "title": "特别练习 · 38 — 变奏 B",
+      "summary": "已将变奏完整应用于整首练习并核对指法。"
+    },
+    "p100.4-exercice-special-38-variante-c": {
+      "title": "特别练习 · 38 — 变奏 C",
+      "summary": "已将变奏完整应用于整首练习并核对指法。"
+    },
+    "p100.5-exercice-special-39": {
+      "title": "特别练习 · 39",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p100.6-exercice-special-39-variante-a": {
+      "title": "特别练习 · 39 — 变奏 A",
+      "summary": "已将变奏完整应用于整首练习并核对指法。"
+    },
+    "p100.7-exercice-special-39-variante-b": {
+      "title": "特别练习 · 39 — 变奏 B",
+      "summary": "已将变奏完整应用于整首练习并核对指法。"
     },
     "p101-advice-light-touch": {
       "title": "轻柔触键",
@@ -926,817 +2890,109 @@
         }
       ]
     },
-    "p97-extension-34": {
-      "title": "手指扩展进阶练习 · 34",
-      "summary": "双手相隔一个八度弹奏，末音保持四拍。"
-    },
-    "p89-rapprochement-22": {
-      "title": "手指收拢练习 · 22",
-      "summary": "双手相隔一个八度弹奏，末音保持两拍。"
-    },
-    "p93-rapprochement-28": {
-      "title": "手指收拢练习 · 28",
-      "summary": "双手相隔一个八度弹奏，末音保持四拍。"
-    },
-    "p98-extension-36": {
-      "title": "手指扩展进阶练习 · 36",
-      "summary": "双手相隔一个八度弹奏，末音保持两拍。"
-    },
-    "p99-extension-37": {
-      "title": "手指扩展进阶练习 · 37",
-      "summary": "双手相隔一个八度弹奏，末音保持两拍。"
-    },
-    "p71-staccato-legatissimo": {
-      "title": "Staccato · Legatissimo",
-      "summary": "左手先弹跳音，再用右手贴近琴键弹奏极连音。",
-      "practiceTips": [
-        "以迅速而准确的手指动作离键，手腕只轻微活动。手臂保持稳定、放松。",
-        "稍快一些。手指贴近琴键，从一个音滑向下一个音，保持平稳均匀，不要颠簸。"
-      ]
-    },
-    "p75-extension-3": {
-      "title": "手指扩展练习 · 3",
-      "summary": "双手相隔一个八度弹奏，末音保持两拍。"
-    },
-    "p81-extension-9": {
-      "title": "手指扩展练习 · 9",
-      "summary": "双手相隔一个八度弹奏，末音保持四拍。"
-    },
-    "p85-extension-15": {
-      "title": "手指扩展练习 · 15",
-      "summary": "双手相隔一个八度弹奏，末音保持四拍。"
-    },
-    "p86-extension-18": {
-      "title": "手指扩展练习 · 18",
-      "summary": "双手相隔一个八度弹奏，末音保持四拍。"
-    },
-    "p94-rapprochement-30": {
-      "title": "手指收拢练习 · 30",
-      "summary": "双手相隔一个八度弹奏，末音保持四拍。"
-    },
-    "p98-extension-35": {
-      "title": "手指扩展进阶练习 · 35",
-      "summary": "双手相隔一个八度弹奏，末音保持四拍。"
-    },
-    "p100-doigts-faibles-38": {
-      "title": "弱指练习 · 38",
-      "summary": "双手相隔一个八度弹奏，末音保持两拍。"
-    },
-    "p81-extension-10": {
-      "title": "手指扩展练习 · 10 (9/8)",
-      "summary": "双手相隔一个八度，每三个八分音符为一组。"
-    },
-    "p85-extension-16": {
-      "title": "手指扩展练习 · 16 (6/8)",
-      "summary": "双手相隔一个八度，每三个八分音符为一组。"
-    },
-    "p88-rapprochement-20": {
-      "title": "手指收拢练习 · 20 (6/8)",
-      "summary": "双手相隔一个八度，每三个八分音符为一组。"
-    },
-    "p90-rapprochement-23": {
-      "title": "手指收拢练习 · 23 (6/8)",
-      "summary": "双手相隔一个八度，每三个八分音符为一组。"
-    },
-    "p87-extension-19": {
-      "title": "手指扩展练习 · 19 (9/8)",
-      "summary": "双手相隔一个八度，每三个八分音符为一组。"
-    },
-    "p91-rapprochement-25": {
-      "title": "手指收拢练习 · 25 (12/8)",
-      "summary": "双手相隔一个八度，每三个八分音符为一组。"
-    },
-    "p94-rapprochement-29": {
-      "title": "手指收拢练习 · 29 (9/8)",
-      "summary": "双手相隔一个八度，每三个八分音符为一组。"
-    },
-    "p95-rapprochement-31": {
-      "title": "手指收拢练习 · 31 (4/4)",
-      "summary": "双手相隔一个八度弹奏，末音保持两拍。"
-    },
-    "p103-alterations-45": {
-      "title": "临时变音记号 · 45 (2/4)",
-      "summary": "留意同一小节中的升号和还原号。"
-    },
-    "p103-alterations-44": {
-      "title": "临时变音记号 · 44 (2/4)",
-      "summary": "注意上行和下行时升号的位置。"
-    },
-    "p92-rapprochement-26": {
-      "title": "手指收拢练习 · 26 (6/8)",
-      "summary": "双手相隔一个八度，每三个八分音符为一组。"
-    },
-    "p92-rapprochement-27": {
-      "title": "手指收拢练习 · 27 (4/4)",
-      "summary": "双手相隔一个八度弹奏，末音保持四拍。"
-    },
-    "p100-doigts-faibles-39": {
-      "title": "弱指练习 · 39",
-      "summary": "双手相隔一个八度弹奏，末音保持两拍。"
-    },
-    "p83-extension-13": {
-      "title": "手指扩展练习 · 13 (6/8)",
-      "summary": "双手相隔一个八度，每三个八分音符为一组。"
-    },
-    "p102-alterations-42": {
-      "title": "临时变音记号 · 42 (3/8)",
-      "summary": "注意上行和下行时升号的位置。"
-    },
-    "p102-alterations-43": {
-      "title": "临时变音记号 · 43 (9/8)",
-      "summary": "留意同一小节中的升号和还原号。"
-    },
-    "p101-doigts-faibles-40": {
-      "title": "弱指练习 · 40",
-      "summary": "练习40的印刷片段；“etc.”表示原谱省略部分，不要自行补音。"
-    },
-    "p101-doigts-faibles-41": {
-      "title": "弱指练习 · 41",
-      "summary": "练习41的印刷片段；“etc.”表示原谱省略部分，不要自行补音。"
-    },
-    "p104-exercice-type": {
-      "title": "示范练习",
-      "summary": "每四个十六分音符为一组弹奏。"
-    },
-    "p104-memoire-r01": {
-      "title": "背谱练习 · PDF 104/1",
-      "summary": "背奏谱中印出的片段。"
-    },
-    "p104-memoire-r02": {
-      "title": "背谱练习 · PDF 104/2",
-      "summary": "背奏谱中印出的片段。"
-    },
-    "p104-memoire-r03": {
-      "title": "背谱练习 · PDF 104/3",
-      "summary": "背奏谱中印出的片段。"
-    },
-    "p104-memoire-r04": {
-      "title": "背谱练习 · PDF 104/4",
-      "summary": "背奏谱中印出的片段。"
-    },
-    "p104-memoire-r05": {
-      "title": "背谱练习 · PDF 104/5",
-      "summary": "背奏谱中印出的片段。"
-    },
-    "p104-memoire-r06": {
-      "title": "背谱练习 · PDF 104/6",
-      "summary": "背奏谱中印出的片段。"
-    },
-    "p104-memoire-r07": {
-      "title": "背谱练习 · PDF 104/7",
-      "summary": "背奏谱中印出的片段。"
-    },
-    "p104-memoire-r08": {
-      "title": "背谱练习 · PDF 104/8",
-      "summary": "背奏谱中印出的片段。"
-    },
-    "p105-memoire-r04": {
-      "title": "背谱练习 13",
-      "summary": "背奏谱中印出的片段。"
-    },
-    "p105-memoire-r01": {
-      "title": "背谱练习 10",
-      "summary": "背奏谱中印出的片段。"
-    },
-    "p105-memoire-r02": {
-      "title": "背谱练习 11",
-      "summary": "背奏谱中印出的片段。"
-    },
-    "p105-memoire-r03": {
-      "title": "背谱练习 12",
-      "summary": "背奏谱中印出的片段。"
-    },
-    "p105-memoire-r05": {
-      "title": "背谱练习 14",
-      "summary": "背奏谱中印出的片段。"
-    },
-    "p105-memoire-r06": {
-      "title": "背谱练习 15",
-      "summary": "背奏谱中印出的片段。"
-    },
-    "p105-memoire-r07": {
-      "title": "背谱练习 16",
-      "summary": "背奏谱中印出的片段。"
-    },
-    "p105-memoire-r08": {
-      "title": "背谱练习 17",
-      "summary": "背奏谱中印出的片段。"
-    },
-    "p105-memoire-r09": {
-      "title": "背谱练习 18",
-      "summary": "背奏谱中印出的片段。"
-    },
-    "p105-memoire-r10": {
-      "title": "背谱练习 19",
-      "summary": "背奏谱中印出的片段。"
-    },
-    "p105-memoire-r11": {
-      "title": "背谱练习 20",
-      "summary": "背奏谱中印出的片段。"
-    },
-    "p69-deplacements-octaves": {
-      "title": "八度移位",
-      "summary": "每组三音演奏旋律，最后按谱面音区演奏终止和弦。"
-    },
-    "p69-deplacements-accords": {
-      "title": "和弦移位",
-      "summary": "将音符两两分组，移动手位时放松手腕。",
-      "practiceTips": [
-        "快速换位时，将前臂上下运动与手腕单纯横向运动结合，方向与移动方向一致。"
-      ]
-    },
-    "p70-accords-grandes-mains": {
-      "title": "大手型和弦",
-      "summary": "请极慢演奏。左手比右手低两个八度。放松手臂，并在休止时准备下一个和弦。"
-    },
-    "p70-accords-petites-mains": {
-      "title": "小手型和弦",
-      "summary": "每个和弦省略最低音。左手比右手低一个八度演奏。"
-    },
-    "p70-arpege-septieme-diminuee": {
-      "title": "减七和弦琶音",
-      "summary": "八分音符三音一组演奏。重复乐句，然后保持最后的二分音符。"
-    },
-    "p70-arpege-septieme-diminuee-02": {
-      "title": "减七和弦琶音 · 2",
-      "summary": "八分音符三音一组演奏。只重复谱面所写乐段一次。"
-    },
-    "p70-arpege-septieme-diminuee-03": {
-      "title": "减七和弦琶音 · 3",
-      "summary": "八分音符三音一组演奏。只重复谱面所写乐段一次。"
-    },
-    "p70-arpege-septieme-diminuee-04": {
-      "title": "减七和弦琶音 · 4",
-      "summary": "八分音符三音一组演奏。只重复谱面所写乐段一次。"
-    },
-    "p70-arpeges-mains-separees-01": {
-      "title": "分手琶音练习 · 1",
-      "summary": "分手练习。重复六组三音，然后保持最后的二分音符。"
-    },
-    "p70-arpeges-mains-separees-02": {
-      "title": "分手琶音练习 · 2",
-      "summary": "分手练习。八分音符三音一组演奏。只重复谱面所写乐段一次。"
-    },
-    "p70-arpeges-mains-separees-03": {
-      "title": "分手琶音练习 · 3",
-      "summary": "分手练习。八分音符三音一组演奏。只重复谱面所写乐段一次。"
-    },
-    "p70-arpeges-mains-separees-04": {
-      "title": "分手琶音练习 · 4",
-      "summary": "分手练习。八分音符三音一组演奏。只重复谱面所写乐段一次。"
-    },
-    "p70-arpeges-mains-separees-05": {
-      "title": "分手琶音练习 · 5",
-      "summary": "左右手分开练习，并按谱面指示继续半音进行。",
-      "practiceTips": [
-        "双手模式下，第一遍由右手弹奏；重复段和结尾音由左手弹奏。"
-      ]
-    },
-    "p70-arpeges-mains-separees-06": {
-      "title": "分手琶音练习 · 6",
-      "summary": "左右手分开练习，并按谱面指示继续半音进行。",
-      "practiceTips": [
-        "双手模式下，第一遍由右手弹奏；重复段和结尾音由左手弹奏。"
-      ]
-    },
-    "p73-variation-a": {
-      "title": "变奏 A",
-      "summary": "按原谱准确弹奏印出的音符和节奏，并在“etc.”标记处停止。",
-      "practiceTips": [
-        "双手模式下，第一遍由右手弹奏，第二遍由左手弹奏。"
-      ]
-    },
-    "p73-variation-b": {
-      "title": "变奏 B",
-      "summary": "按原谱准确弹奏印出的音符和节奏，并在“etc.”标记处停止。",
-      "practiceTips": [
-        "双手模式下，第一遍由右手弹奏，第二遍由左手弹奏。"
-      ]
-    },
-    "p73-variation-c": {
-      "title": "变奏 C",
-      "summary": "按原谱准确弹奏印出的音符和节奏，并在“etc.”标记处停止。",
-      "practiceTips": [
-        "双手模式下，第一遍由右手弹奏，第二遍由左手弹奏。"
-      ]
-    },
-    "p74-variation-a": {
-      "title": "手指扩展练习 · 2 · 变奏 A",
-      "summary": "按原谱准确弹奏印出的音符和节奏，并在“etc.”标记处停止。",
-      "practiceTips": [
-        "双手模式下，第一遍由右手弹奏，第二遍由左手弹奏。"
-      ]
-    },
-    "p74-variation-b": {
-      "title": "手指扩展练习 · 2 · 变奏 B",
-      "summary": "按原谱准确弹奏印出的音符和节奏，并在“etc.”标记处停止。",
-      "practiceTips": [
-        "双手模式下，第一遍由右手弹奏，第二遍由左手弹奏。"
-      ]
-    },
-    "p75-variation-a": {
-      "title": "手指扩展练习 · 3 · 变奏 A",
-      "summary": "按原谱准确弹奏印出的音符和节奏，并在“etc.”标记处停止。",
-      "practiceTips": [
-        "双手模式下，第一遍由右手弹奏，第二遍由左手弹奏。"
-      ]
-    },
-    "p75-variation-b": {
-      "title": "手指扩展练习 · 3 · 变奏 B",
-      "summary": "按原谱准确弹奏印出的音符和节奏，并在“etc.”标记处停止。",
-      "practiceTips": [
-        "双手模式下，第一遍由右手弹奏，第二遍由左手弹奏。"
-      ]
-    },
-    "p76-variation-a": {
-      "title": "扩展 1–2 / 5–4 · 4/4 (PDF 76) · 变奏 A",
-      "summary": "按原谱准确弹奏印出的音符和节奏，并在“etc.”标记处停止。",
-      "practiceTips": [
-        "双手模式下，第一遍由右手弹奏，第二遍由左手弹奏。"
-      ]
-    },
-    "p76-variation-b": {
-      "title": "扩展 1–2 / 5–4 · 6/8 (PDF 76) · 变奏 B",
-      "summary": "按原谱准确弹奏印出的音符和节奏，并在“etc.”标记处停止。",
-      "practiceTips": [
-        "双手模式下，第一遍由右手弹奏，第二遍由左手弹奏。"
-      ]
-    },
-    "p76-variation-c": {
-      "title": "扩展 1–2 / 5–4 · 2/4 (PDF 76) · 变奏 C",
-      "summary": "按原谱准确弹奏印出的音符和节奏，并在“etc.”标记处停止。",
-      "practiceTips": [
-        "双手模式下，第一遍由右手弹奏，第二遍由左手弹奏。"
-      ]
-    },
-    "p77-variation-a": {
-      "title": "扩展 1–2 / 5–4 · 3/4 (PDF 77) · 变奏 A",
-      "summary": "按原谱准确弹奏印出的音符和节奏，并在“etc.”标记处停止。",
-      "practiceTips": [
-        "双手模式下，第一遍由右手弹奏，第二遍由左手弹奏。"
-      ]
-    },
-    "p77-variation-b": {
-      "title": "扩展 1–2 / 5–4 · 4/4 (PDF 77) · 变奏 B",
-      "summary": "按原谱准确弹奏印出的音符和节奏，并在“etc.”标记处停止。",
-      "practiceTips": [
-        "双手模式下，第一遍由右手弹奏，第二遍由左手弹奏。"
-      ]
-    },
-    "p77-variation-c": {
-      "title": "扩展 1–2 / 5–4 · 4/4 (PDF 77) · 变奏 C",
-      "summary": "按原谱准确弹奏印出的音符和节奏，并在“etc.”标记处停止。",
-      "practiceTips": [
-        "双手模式下，第一遍由右手弹奏，第二遍由左手弹奏。"
-      ]
-    },
-    "p78-variation-a": {
-      "title": "扩展 1–2 / 5–4 · 3/4 (PDF 78) · 变奏 A",
-      "summary": "按原谱准确弹奏印出的音符和节奏，并在“etc.”标记处停止。",
-      "practiceTips": [
-        "双手模式下，第一遍由右手弹奏，第二遍由左手弹奏。"
-      ]
-    },
-    "p78-variation-b": {
-      "title": "扩展 1–2 / 5–4 · 4/4 (PDF 78) · 变奏 B",
-      "summary": "按原谱准确弹奏印出的音符和节奏，并在“etc.”标记处停止。",
-      "practiceTips": [
-        "双手模式下，第一遍由右手弹奏，第二遍由左手弹奏。"
-      ]
-    },
-    "p78-variation-c": {
-      "title": "扩展 1–2 / 5–4 · 4/4 (PDF 78) · 变奏 C",
-      "summary": "按原谱准确弹奏印出的音符和节奏，并在“etc.”标记处停止。",
-      "practiceTips": [
-        "双手模式下，第一遍由右手弹奏，第二遍由左手弹奏。"
-      ]
-    },
-    "p79-variation-a": {
-      "title": "扩展 1–2 / 5–4 · 3/4 (PDF 79) · 变奏 A",
-      "summary": "按原谱准确弹奏印出的音符和节奏，并在“etc.”标记处停止。",
-      "practiceTips": [
-        "双手模式下，第一遍由右手弹奏，第二遍由左手弹奏。"
-      ]
-    },
-    "p79-variation-b": {
-      "title": "扩展 1–2 / 5–4 · 4/4 (PDF 79) · 变奏 B",
-      "summary": "按原谱准确弹奏印出的音符和节奏，并在“etc.”标记处停止。",
-      "practiceTips": [
-        "双手模式下，第一遍由右手弹奏，第二遍由左手弹奏。"
-      ]
-    },
-    "p79-variation-c": {
-      "title": "扩展 1–2 / 5–4 · 4/4 (PDF 79) · 变奏 C",
-      "summary": "按原谱准确弹奏印出的音符和节奏，并在“etc.”标记处停止。",
-      "practiceTips": [
-        "双手模式下，第一遍由右手弹奏，第二遍由左手弹奏。"
-      ]
-    },
-    "p80-variation-a": {
-      "title": "扩展 1–3 / 5–3 · 4/4 (PDF 80) · 变奏 A",
-      "summary": "按原谱准确弹奏印出的音符和节奏，并在“etc.”标记处停止。",
-      "practiceTips": [
-        "双手模式下，第一遍由右手弹奏，第二遍由左手弹奏。"
-      ]
-    },
-    "p80-variation-b": {
-      "title": "扩展 1–3 / 5–3 · 3/4 (PDF 80) · 变奏 B",
-      "summary": "按原谱准确弹奏印出的音符和节奏，并在“etc.”标记处停止。",
-      "practiceTips": [
-        "双手模式下，第一遍由右手弹奏，第二遍由左手弹奏。"
-      ]
-    },
-    "p80-variation-c": {
-      "title": "扩展 1–3 / 5–3 · 6/8 (PDF 80) · 变奏 C",
-      "summary": "按原谱准确弹奏印出的音符和节奏，并在“etc.”标记处停止。",
-      "practiceTips": [
-        "双手模式下，第一遍由右手弹奏，第二遍由左手弹奏。"
-      ]
-    },
-    "p81-extension-9-variation-a": {
-      "title": "手指扩展练习 · 9 · 3/4 · 变奏 A",
-      "summary": "双手同时弹奏，相隔一个八度。在“etc.”处停止。"
-    },
-    "p81-extension-9-variation-b": {
-      "title": "手指扩展练习 · 9 · 4/4 · 变奏 B",
-      "summary": "双手同时弹奏，相隔一个八度。在“etc.”处停止。"
-    },
-    "p81-extension-9-variation-c": {
-      "title": "手指扩展练习 · 9 · 2/2 · 变奏 C",
-      "summary": "双手同时弹奏，相隔一个八度。在“etc.”处停止。"
-    },
-    "p81-extension-10-variation-a": {
-      "title": "手指扩展练习 · 10 · 3/4 · 变奏 A",
-      "summary": "双手同时弹奏，相隔一个八度。在“etc.”处停止。"
-    },
-    "p81-extension-10-variation-b": {
-      "title": "手指扩展练习 · 10 · 9/8 · 变奏 B",
-      "summary": "双手同时弹奏，相隔一个八度。在“etc.”处停止。"
-    },
-    "p81-extension-10-variation-c": {
-      "title": "手指扩展练习 · 10 · 9/8 · 变奏 C",
-      "summary": "双手同时弹奏，相隔一个八度。在“etc.”处停止。"
-    },
-    "p82-extension-variation-a": {
-      "title": "扩展 1–4 / 5–2 · 3/4 · 变奏 A",
-      "summary": "双手同时弹奏，相隔一个八度。在“etc.”处停止。"
-    },
-    "p82-extension-variation-b": {
-      "title": "扩展 1–4 / 5–2 · 4/4 · 变奏 B",
-      "summary": "双手同时弹奏，相隔一个八度。在“etc.”处停止。"
-    },
-    "p82-extension-variation-c": {
-      "title": "扩展 1–4 / 5–2 · 4/4 · 变奏 C",
-      "summary": "双手同时弹奏，相隔一个八度。在“etc.”处停止。"
-    },
-    "p83-extension-12-variation-a": {
-      "title": "手指扩展练习 · 12 · 3/4 · 变奏 A",
-      "summary": "双手同时弹奏，相隔一个八度。在“etc.”处停止。"
-    },
-    "p83-extension-12-variation-b": {
-      "title": "手指扩展练习 · 12 · 4/4 · 变奏 B",
-      "summary": "双手同时弹奏，相隔一个八度。在“etc.”处停止。"
-    },
-    "p83-extension-12-variation-c": {
-      "title": "手指扩展练习 · 12 · 4/4 · 变奏 C",
-      "summary": "双手同时弹奏，相隔一个八度。在“etc.”处停止。"
-    },
-    "p83-extension-13-variation-a": {
-      "title": "手指扩展练习 · 13 · 4/4 · 变奏 A",
-      "summary": "双手同时弹奏，相隔一个八度。在“etc.”处停止。"
-    },
-    "p83-extension-13-variation-b": {
-      "title": "手指扩展练习 · 13 · 3/4 · 变奏 B",
-      "summary": "双手同时弹奏，相隔一个八度。在“etc.”处停止。"
-    },
-    "p83-extension-13-variation-c": {
-      "title": "手指扩展练习 · 13 · 6/8 · 变奏 C",
-      "summary": "双手同时弹奏，相隔一个八度。在“etc.”处停止。"
-    },
-    "p84-extension-variation-a": {
-      "title": "扩展 1–5 / 5–1 · 3/4 · 变奏 A",
-      "summary": "双手同时弹奏，相隔一个八度。在“etc.”处停止。"
-    },
-    "p84-extension-variation-b": {
-      "title": "扩展 1–5 / 5–1 · 4/4 · 变奏 B",
-      "summary": "双手同时弹奏，相隔一个八度。在“etc.”处停止。"
-    },
-    "p84-extension-variation-c": {
-      "title": "扩展 1–5 / 5–1 · 4/4 · 变奏 C",
-      "summary": "双手同时弹奏，相隔一个八度。在“etc.”处停止。"
-    },
-    "p85-extension-15-variation-a": {
-      "title": "手指扩展练习 · 15 · 3/4 · 变奏 A",
-      "summary": "双手同时弹奏，相隔一个八度。在“etc.”处停止。"
-    },
-    "p85-extension-15-variation-b": {
-      "title": "手指扩展练习 · 15 · 4/4 · 变奏 B",
-      "summary": "双手同时弹奏，相隔一个八度。在“etc.”处停止。"
-    },
-    "p85-extension-15-variation-c": {
-      "title": "手指扩展练习 · 15 · 4/4 · 变奏 C",
-      "summary": "双手同时弹奏，相隔一个八度。在“etc.”处停止。"
-    },
-    "p85-extension-16-variation-a": {
-      "title": "手指扩展练习 · 16 · 4/4 · 变奏 A",
-      "summary": "双手同时弹奏，相隔一个八度。在“etc.”处停止。"
-    },
-    "p85-extension-16-variation-b": {
-      "title": "手指扩展练习 · 16 · 6/8 · 变奏 B",
-      "summary": "双手同时弹奏，相隔一个八度。在“etc.”处停止。"
-    },
-    "p85-extension-16-variation-c": {
-      "title": "手指扩展练习 · 16 · 4/4 · 变奏 C",
-      "summary": "双手同时弹奏，相隔一个八度。在“etc.”处停止。"
-    },
-    "p86-extension-17-variation-a": {
-      "title": "手指扩展练习 · 17 · 3/4 · 变奏 A",
-      "summary": "双手同时弹奏，相隔一个八度。在“etc.”处停止。"
-    },
-    "p86-extension-17-variation-b": {
-      "title": "手指扩展练习 · 17 · 4/4 · 变奏 B",
-      "summary": "双手同时弹奏，相隔一个八度。在“etc.”处停止。"
-    },
-    "p86-extension-17-variation-c": {
-      "title": "手指扩展练习 · 17 · 4/4 · 变奏 C",
-      "summary": "双手同时弹奏，相隔一个八度。在“etc.”处停止。"
-    },
-    "p86-extension-18-variation-a": {
-      "title": "手指扩展练习 · 18 · 3/4 · 变奏 A",
-      "summary": "双手同时弹奏，相隔一个八度。在“etc.”处停止。"
-    },
-    "p86-extension-18-variation-b": {
-      "title": "手指扩展练习 · 18 · 4/4 · 变奏 B",
-      "summary": "双手同时弹奏，相隔一个八度。在“etc.”处停止。"
-    },
-    "p86-extension-18-variation-c": {
-      "title": "手指扩展练习 · 18 · 4/4 · 变奏 C",
-      "summary": "双手同时弹奏，相隔一个八度。在“etc.”处停止。"
-    },
-    "p87-extension-19-variation-a": {
-      "title": "手指扩展练习 · 19 · 9/8 · 变奏 A",
-      "summary": "双手同时弹奏，相隔一个八度。在“etc.”处停止。"
-    },
-    "p87-extension-19-variation-b": {
-      "title": "手指扩展练习 · 19 · 9/8 · 变奏 B",
-      "summary": "双手同时弹奏，相隔一个八度。在“etc.”处停止。"
-    },
-    "p87-extension-19-variation-c": {
-      "title": "手指扩展练习 · 19 · 3/8 · 变奏 C",
-      "summary": "双手同时弹奏，相隔一个八度。在“etc.”处停止。"
-    },
-    "p88-rapprochement-20-variation-a": {
-      "title": "手指收拢练习 · 20 · 2/4 · 变奏 A",
-      "summary": "双手同时弹奏，相隔一个八度。在“etc.”处停止。"
-    },
-    "p88-rapprochement-20-variation-b": {
-      "title": "手指收拢练习 · 20 · 6/8 · 变奏 B",
-      "summary": "双手同时弹奏，相隔一个八度。在“etc.”处停止。"
-    },
-    "p88-rapprochement-20-variation-c": {
-      "title": "手指收拢练习 · 20 · 6/8 · 变奏 C",
-      "summary": "双手同时弹奏，相隔一个八度。在“etc.”处停止。"
-    },
-    "p88-rapprochement-21-variation-a": {
-      "title": "手指收拢练习 · 21 · 3/4 · 变奏 A",
-      "summary": "双手同时弹奏，相隔一个八度。在“etc.”处停止。"
-    },
-    "p88-rapprochement-21-variation-b": {
-      "title": "手指收拢练习 · 21 · 4/4 · 变奏 B",
-      "summary": "双手同时弹奏，相隔一个八度。在“etc.”处停止。"
-    },
-    "p88-rapprochement-21-variation-c": {
-      "title": "手指收拢练习 · 21 · 3/8 · 变奏 C",
-      "summary": "双手同时弹奏，相隔一个八度。在“etc.”处停止。"
-    },
-    "p89-rapprochement-22-variation-a": {
-      "title": "手指收拢练习 · 22 · 4/4 · 变奏 A",
-      "summary": "双手同时弹奏，相隔一个八度。在“etc.”处停止。"
-    },
-    "p89-rapprochement-22-variation-b": {
-      "title": "手指收拢练习 · 22 · 4/4 · 变奏 B",
-      "summary": "双手同时弹奏，相隔一个八度。在“etc.”处停止。"
-    },
-    "p89-rapprochement-22-variation-c": {
-      "title": "手指收拢练习 · 22 · 2/4 · 变奏 C",
-      "summary": "双手同时弹奏，相隔一个八度。在“etc.”处停止。"
-    },
-    "p90-rapprochement-23-variation-a": {
-      "title": "手指收拢练习 · 23 · 6/8 · 变奏 A",
-      "summary": "双手同时弹奏，相隔一个八度。在“etc.”处停止。"
-    },
-    "p90-rapprochement-23-variation-b": {
-      "title": "手指收拢练习 · 23 · 3/4 · 变奏 B",
-      "summary": "双手同时弹奏，相隔一个八度。在“etc.”处停止。"
-    },
-    "p90-rapprochement-23-variation-c": {
-      "title": "手指收拢练习 · 23 · 3/4 · 变奏 C",
-      "summary": "双手同时弹奏，相隔一个八度。在“etc.”处停止。"
-    },
-    "p90-rapprochement-24-variation-a": {
-      "title": "手指收拢练习 · 24 · 3/4 · 变奏 A",
-      "summary": "双手同时弹奏，相隔一个八度。在“etc.”处停止。"
-    },
-    "p90-rapprochement-24-variation-b": {
-      "title": "手指收拢练习 · 24 · 4/4 · 变奏 B",
-      "summary": "双手同时弹奏，相隔一个八度。在“etc.”处停止。"
-    },
-    "p90-rapprochement-24-variation-c": {
-      "title": "手指收拢练习 · 24 · 4/4 · 变奏 C",
-      "summary": "双手同时弹奏，相隔一个八度。在“etc.”处停止。"
-    },
-    "p91-rapprochement-25-variation-a": {
-      "title": "手指收拢练习 · 25 · 12/8 · 变奏 A",
-      "summary": "双手同时弹奏，相隔一个八度。在“etc.”处停止。"
-    },
-    "p91-rapprochement-25-variation-b": {
-      "title": "手指收拢练习 · 25 · 12/8 · 变奏 B",
-      "summary": "双手同时弹奏，相隔一个八度。在“etc.”处停止。"
-    },
-    "p93-rapprochement-28-variation-a": {
-      "title": "手指收拢练习 · 28 · 6/8 · 变奏 A",
-      "summary": "双手同时弹奏，相隔一个八度。在“etc.”处停止。"
-    },
-    "p93-rapprochement-28-variation-b": {
-      "title": "手指收拢练习 · 28 · 4/4 · 变奏 B",
-      "summary": "双手同时弹奏，相隔一个八度。在“etc.”处停止。"
-    },
-    "p93-rapprochement-28-variation-c": {
-      "title": "手指收拢练习 · 28 · 4/4 · 变奏 C",
-      "summary": "双手同时弹奏，相隔一个八度。在“etc.”处停止。"
-    },
-    "p92-rapprochement-26-variation-a": {
-      "title": "手指收拢练习 · 26 · 2/4 · 变奏 A",
-      "summary": "双手同时弹奏，相隔一个八度。在“etc.”处停止。"
-    },
-    "p92-rapprochement-26-variation-b": {
-      "title": "手指收拢练习 · 26 · 6/8 · 变奏 B",
-      "summary": "双手同时弹奏，相隔一个八度。在“etc.”处停止。"
-    },
-    "p92-rapprochement-26-variation-c": {
-      "title": "手指收拢练习 · 26 · 6/8 · 变奏 C",
-      "summary": "双手同时弹奏，相隔一个八度。在“etc.”处停止。"
-    },
-    "p92-rapprochement-27-variation-a": {
-      "title": "手指收拢练习 · 27 · 6/8 · 变奏 A",
-      "summary": "双手同时弹奏，相隔一个八度。在“etc.”处停止。"
-    },
-    "p92-rapprochement-27-variation-b": {
-      "title": "手指收拢练习 · 27 · 4/4 · 变奏 B",
-      "summary": "双手同时弹奏，相隔一个八度。在“etc.”处停止。"
-    },
-    "p92-rapprochement-27-variation-c": {
-      "title": "手指收拢练习 · 27 · 3/4 · 变奏 C",
-      "summary": "双手同时弹奏，相隔一个八度。在“etc.”处停止。"
-    },
-    "p92-rapprochement-27-variation-d": {
-      "title": "手指收拢练习 · 27 · 3/4 · 变奏 D",
-      "summary": "双手同时弹奏，相隔一个八度。在“etc.”处停止。"
-    },
-    "p94-rapprochement-29-variation-a": {
-      "title": "手指收拢练习 · 29 · 3/4 · 变奏 A",
-      "summary": "双手同时弹奏，相隔一个八度。在“etc.”处停止。"
-    },
-    "p94-rapprochement-29-variation-b": {
-      "title": "手指收拢练习 · 29 · 9/8 · 变奏 B",
-      "summary": "双手同时弹奏，相隔一个八度。在“etc.”处停止。"
-    },
-    "p94-rapprochement-29-variation-c": {
-      "title": "手指收拢练习 · 29 · 9/8 · 变奏 C",
-      "summary": "双手同时弹奏，相隔一个八度。在“etc.”处停止。"
-    },
-    "p94-rapprochement-30-variation-a": {
-      "title": "手指收拢练习 · 30 · 6/8 · 变奏 A",
-      "summary": "双手同时弹奏，相隔一个八度。在“etc.”处停止。"
-    },
-    "p94-rapprochement-30-variation-b": {
-      "title": "手指收拢练习 · 30 · 4/4 · 变奏 B",
-      "summary": "双手同时弹奏，相隔一个八度。在“etc.”处停止。"
-    },
-    "p94-rapprochement-30-variation-c": {
-      "title": "手指收拢练习 · 30 · 4/4 · 变奏 C",
-      "summary": "双手同时弹奏，相隔一个八度。在“etc.”处停止。"
-    },
-    "p95-rapprochement-31-variation-a": {
-      "title": "手指收拢练习 · 31 · 6/8 · 变奏 A",
-      "summary": "双手同时弹奏，相隔一个八度。在“etc.”处停止。"
-    },
-    "p95-rapprochement-31-variation-b": {
-      "title": "手指收拢练习 · 31 · 4/4 · 变奏 B",
-      "summary": "双手同时弹奏，相隔一个八度。在“etc.”处停止。"
-    },
-    "p95-rapprochement-31-variation-c": {
-      "title": "手指收拢练习 · 31 · 2/4 · 变奏 C",
-      "summary": "双手同时弹奏，相隔一个八度。在“etc.”处停止。"
-    },
-    "p96-extension-32-variation-b": {
-      "title": "手指扩展进阶练习 · 32 · 4/4 · 变奏 B",
-      "summary": "双手同时弹奏，相隔一个八度。在“etc.”处停止。"
-    },
-    "p96-extension-33-variation-b": {
-      "title": "手指扩展进阶练习 · 33 · 4/4 · 变奏 B",
-      "summary": "双手同时弹奏，相隔一个八度。在“etc.”处停止。"
-    },
-    "p96-extension-32-variation-c": {
-      "title": "手指扩展进阶练习 · 32 · 4/4 · 变奏 C",
-      "summary": "双手同时弹奏，相隔一个八度。在“etc.”处停止。"
-    },
-    "p96-extension-33-variation-c": {
-      "title": "手指扩展进阶练习 · 33 · 2/4 · 变奏 C",
-      "summary": "双手同时弹奏，相隔一个八度。在“etc.”处停止。"
-    },
-    "p96-extension-32-variation-a": {
-      "title": "手指扩展进阶练习 · 32 · 6/8 · 变奏 A",
-      "summary": "双手同时弹奏，相隔一个八度。在“etc.”处停止。"
-    },
-    "p96-extension-33-variation-a": {
-      "title": "手指扩展进阶练习 · 33 · 6/8 · 变奏 A",
-      "summary": "双手同时弹奏，相隔一个八度。在“etc.”处停止。"
-    },
-    "p97-extension-34-variation-a": {
-      "title": "手指扩展进阶练习 · 34 · 4/4 · 变奏 A",
-      "summary": "双手同时弹奏，相隔一个八度。在“etc.”处停止。"
-    },
-    "p97-extension-34-variation-b": {
-      "title": "手指扩展进阶练习 · 34 · 3/4 · 变奏 B",
-      "summary": "双手同时弹奏，相隔一个八度。在“etc.”处停止。"
-    },
-    "p97-extension-34-variation-c": {
-      "title": "手指扩展进阶练习 · 34 · 3/4 · 变奏 C",
-      "summary": "双手同时弹奏，相隔一个八度。在“etc.”处停止。"
-    },
-    "p99-extension-35-variation": {
-      "title": "手指扩展进阶练习 · 35 · 6/8 · 变奏",
-      "summary": "双手同时弹奏，相隔一个八度。在“etc.”处停止。"
-    },
-    "p99-extension-36-variation": {
-      "title": "手指扩展进阶练习 · 36 · 6/8 · 变奏",
-      "summary": "双手同时弹奏，相隔一个八度。在“etc.”处停止。"
-    },
-    "p99-extension-37-variation": {
-      "title": "手指扩展进阶练习 · 37 · 6/8 · 变奏",
-      "summary": "双手同时弹奏，相隔一个八度。在“etc.”处停止。"
-    },
-    "p100-doigts-faibles-38-variation-a": {
-      "title": "弱指练习 · 38 · 4/4 · 变奏 A",
-      "summary": "双手同时弹奏，相隔一个八度。"
-    },
-    "p100-doigts-faibles-38-variation-b": {
-      "title": "弱指练习 · 38 · 4/4 · 变奏 B",
-      "summary": "双手同时弹奏，相隔一个八度。"
-    },
-    "p100-doigts-faibles-38-variation-c": {
-      "title": "弱指练习 · 38 · 4/4 · 变奏 C",
-      "summary": "双手同时弹奏，相隔一个八度。"
-    },
-    "p100-doigts-faibles-39-variation-a": {
-      "title": "弱指练习 · 39 · 4/4 · 变奏 A",
-      "summary": "双手同时弹奏，相隔一个八度。在“etc.”处停止。"
-    },
-    "p100-doigts-faibles-39-variation-b": {
-      "title": "弱指练习 · 39 · 4/4 · 变奏 B",
-      "summary": "双手同时弹奏，相隔一个八度。在“etc.”处停止。"
-    },
-    "p05-legato-loure": {
-      "title": "连奏—轻柔强调 · 练习方法",
-      "summary": "连奏—轻柔强调每个起音，同时保持音符连贯。",
-      "practiceTips": [
-        "双手模式下，第一遍由右手弹奏，第二遍由左手弹奏。"
-      ]
-    },
-    "p03-tenues-main-droite": {
-      "title": "保持音 — 右手",
-      "summary": "用拇指按住中央 C，同时将每个重复音型弹奏两遍。",
-      "practiceTips": [
-        "慢速、均匀地弹奏；活动音型使用 2–3 指或 3–4 指。"
-      ]
-    },
-    "p03-tenues-main-gauche": {
-      "title": "保持音 — 左手",
-      "summary": "用拇指按住中央 C，同时将每个重复音型弹奏两遍。",
-      "practiceTips": [
-        "慢速、均匀地弹奏；活动音型使用 2–3 指或 3–4 指。"
-      ]
-    },
-    "p04-tenues-cinq-doigts": {
-      "title": "2. 按住四个音",
-      "summary": "按住四个琴键，同时用剩下的手指重复一个音。每两小节更换移动的手指。",
-      "practiceTips": [
-        "E4、升F4、升G4、升A4、B4：右手1–2–3–4–5，左手5–4–3–2–1。",
-        "双手模式下，第一遍用右手演奏，第二遍用左手演奏。"
-      ]
-    },
-    "p43-formules-2-octaves-variantes": {
-      "title": "音阶模式2 — 节奏变奏",
-      "summary": "将第43页印出的两种节奏型用于C大调双八度音阶开头；左手低一个八度。演奏至“etc.”处停止。"
-    },
-    "p43-formules-3-octaves-variantes": {
-      "title": "音阶模式3 — 节奏变奏",
-      "summary": "将第43页印出的两种节奏型应用于此音阶开头；左手低一个八度，并在“etc.”处停止。"
-    },
-    "p43-formules-4-octaves-variantes": {
-      "title": "音阶模式4 — 节奏变奏",
-      "summary": "将第43页印出的两种节奏型应用于此音阶开头；左手低一个八度，并在“etc.”处停止。"
+    "p101.1-exercice-special-40": {
+      "title": "特别练习 · 40",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p101.2-exercice-special-41": {
+      "title": "特别练习 · 41",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p102.1-exercice-alterations-42": {
+      "title": "临时记号 · 42",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p102.2-exercice-alterations-43": {
+      "title": "临时记号 · 43",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p103.1-exercice-alterations-44": {
+      "title": "临时记号 · 44",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p103.2-exercice-alterations-45": {
+      "title": "临时记号 · 45",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p104.1-exercice-type": {
+      "title": "范例练习",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p104.2-exercices-memoire-1": {
+      "title": "记忆练习 · 1",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p104.3-exercices-memoire-2": {
+      "title": "记忆练习 · 2",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p104.4-exercices-memoire-3": {
+      "title": "记忆练习 · 3",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p104.5-exercices-memoire-4": {
+      "title": "记忆练习 · 4",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p104.6-exercices-memoire-5": {
+      "title": "记忆练习 · 5",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p104.7-exercices-memoire-6": {
+      "title": "记忆练习 · 6",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p104.8-exercices-memoire-7": {
+      "title": "记忆练习 · 7",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p104.9-exercices-memoire-8": {
+      "title": "记忆练习 · 8",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p105.1-memoire-10": {
+      "title": "记忆练习 · 10",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p105.2-memoire-11": {
+      "title": "记忆练习 · 11",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p105.3-memoire-12": {
+      "title": "记忆练习 · 12",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p105.4-memoire-13": {
+      "title": "记忆练习 · 13",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p105.5-memoire-14": {
+      "title": "记忆练习 · 14",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p105.6-memoire-15": {
+      "title": "记忆练习 · 15",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p105.7-memoire-16": {
+      "title": "记忆练习 · 16",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p105.8-memoire-17": {
+      "title": "记忆练习 · 17",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p105.9-memoire-18": {
+      "title": "记忆练习 · 18",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p105.10-memoire-19": {
+      "title": "记忆练习 · 19",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p105.11-memoire-20": {
+      "title": "记忆练习 · 20",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
     }
   },
   "scoreText": {

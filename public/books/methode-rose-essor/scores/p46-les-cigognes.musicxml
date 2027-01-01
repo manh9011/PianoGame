@@ -1186,12 +1186,6 @@
       </note>
     </measure>
     <measure number="26" implicit="yes">
-      <direction placement="above">
-        <direction-type>
-          <words>D.C.</words>
-        </direction-type>
-        <sound dacapo="yes"/>
-      </direction>
       <note>
         <pitch>
           <step>F</step>
@@ -1204,6 +1198,12 @@
           <fermata type="upright"/>
         </notations>
       </note>
+      <direction placement="above">
+        <direction-type>
+          <words>D.C.</words>
+        </direction-type>
+        <sound dacapo="yes"/>
+      </direction>
       <barline location="right">
         <bar-style>light-heavy</bar-style>
       </barline>
@@ -1584,7 +1584,7 @@
       </attributes>
       <note>
         <pitch>
-          <step>F</step>
+          <step>G</step>
           <octave>5</octave>
         </pitch>
         <duration>2</duration>
@@ -1637,7 +1637,7 @@
       </attributes>
       <note>
         <pitch>
-          <step>E</step>
+          <step>G</step>
           <octave>5</octave>
         </pitch>
         <duration>2</duration>
@@ -1690,7 +1690,7 @@
       </attributes>
       <note>
         <pitch>
-          <step>F</step>
+          <step>G</step>
           <octave>5</octave>
         </pitch>
         <duration>2</duration>
@@ -1738,7 +1738,7 @@
       </attributes>
       <note>
         <pitch>
-          <step>E</step>
+          <step>G</step>
           <octave>5</octave>
         </pitch>
         <duration>2</duration>
@@ -1770,8 +1770,8 @@
       </note>
       <note>
         <pitch>
-          <step>G</step>
-          <octave>3</octave>
+          <step>C</step>
+          <octave>4</octave>
         </pitch>
         <duration>2</duration>
         <voice>1</voice>
@@ -1995,7 +1995,7 @@
     <measure number="19">
       <note>
         <pitch>
-          <step>F</step>
+          <step>C</step>
           <octave>3</octave>
         </pitch>
         <duration>2</duration>
@@ -2026,7 +2026,7 @@
     <measure number="20">
       <note>
         <pitch>
-          <step>G</step>
+          <step>A</step>
           <octave>3</octave>
         </pitch>
         <duration>1</duration>
@@ -2046,7 +2046,7 @@
       </note>
       <note>
         <pitch>
-          <step>A</step>
+          <step>F</step>
           <octave>3</octave>
         </pitch>
         <duration>2</duration>
@@ -2063,7 +2063,7 @@
     <measure number="21">
       <note>
         <pitch>
-          <step>G</step>
+          <step>E</step>
           <octave>3</octave>
         </pitch>
         <duration>1</duration>
@@ -2073,8 +2073,8 @@
       </note>
       <note>
         <pitch>
-          <step>C</step>
-          <octave>4</octave>
+          <step>G</step>
+          <octave>3</octave>
         </pitch>
         <duration>1</duration>
         <voice>1</voice>
@@ -2137,7 +2137,7 @@
     <measure number="23">
       <note>
         <pitch>
-          <step>F</step>
+          <step>C</step>
           <octave>3</octave>
         </pitch>
         <duration>2</duration>
@@ -2167,7 +2167,7 @@
     <measure number="24">
       <note>
         <pitch>
-          <step>G</step>
+          <step>A</step>
           <octave>3</octave>
         </pitch>
         <duration>1</duration>
@@ -2187,7 +2187,7 @@
       </note>
       <note>
         <pitch>
-          <step>A</step>
+          <step>F</step>
           <octave>3</octave>
         </pitch>
         <duration>2</duration>
@@ -2204,7 +2204,7 @@
     <measure number="25">
       <note>
         <pitch>
-          <step>G</step>
+          <step>E</step>
           <octave>3</octave>
         </pitch>
         <duration>1</duration>
@@ -2214,8 +2214,8 @@
       </note>
       <note>
         <pitch>
-          <step>C</step>
-          <octave>4</octave>
+          <step>G</step>
+          <octave>3</octave>
         </pitch>
         <duration>1</duration>
         <voice>1</voice>

@@ -229,7 +229,7 @@
     },
     "p10-andantino-clementi": {
       "title": "Andantino (Clementi)",
-      "summary": "Tiểu phẩm trữ tình theo Clementi ở nhịp 3/4 với hai dấu nhắc lại, nốt ngân nhẹ và đoạn chậm dần cuối bài."
+      "summary": "Tiểu phẩm theo Clementi ở nhịp 3/4. Lặp lại tám ô đầu, ngân đủ các nốt dài và chậm dần ở cuối bài."
     },
     "p10-savez-vous-planter-les-choux": {
       "title": "Savez-vous planter les choux?",
@@ -253,7 +253,7 @@
     },
     "p12-ex07-fa-majeur": {
       "title": "Bài 7 — Fa trưởng",
-      "summary": "Hệ 1 dấu giáng (Si giáng): luyện ngón song song hai tay. Khi đã thuộc, luyện thêm 7 kiểu nhấn tiếng in kèm: staccato, legato, xen kẽ, 4–4, 2–2, 2–1–1 và 1–1–2."
+      "summary": "Fa trưởng (Si giáng), hai tay song song. Tập bảy mẫu: ngắt cả tám nốt; liền cả tám; ngắt bốn rồi liền bốn; liền bốn rồi ngắt bốn; ngắt hai rồi liền hai; liền hai rồi ngắt hai; liền ba rồi ngắt một. Lặp mỗi nhóm bốn nốt hai lần ở ba mẫu cuối."
     },
     "p12-ex08-re-mineur": {
       "title": "Bài 8 — Rê thứ",
@@ -261,7 +261,7 @@
     },
     "p12-ex09-passage-pouce-fa": {
       "title": "Bài 9 — Chuyển ngón cái (Fa trưởng)",
-      "summary": "Chuẩn bị chơi âm giai Fa trưởng: luồn ngón cái và vắt ngón 4 mềm mại, kết bằng nốt tròn lặp lại."
+      "summary": "Luồn ngón cái và vắt ngón 4 khi luyện âm giai Fa trưởng. Lặp ô 1–5, rồi chơi nốt tròn cuối một lần."
     },
     "p12-ex10-passage-pouce-re": {
       "title": "Bài 10 — Chuyển ngón cái (Rê thứ)",
@@ -425,11 +425,17 @@
     },
     "p19-ex01-sol-majeur": {
       "title": "Bài 1 — Sol trưởng",
-      "summary": "Luyện quãng tám song song ở giọng Sol trưởng (1 dấu thăng). Có thể áp dụng thêm tiết tấu và kỹ thuật diễn đạt."
+      "summary": "Luyện quãng tám song song ở giọng Sol trưởng (1 dấu thăng). Có thể áp dụng thêm tiết tấu và kỹ thuật diễn đạt.",
+      "practiceTips": [
+        "Giáo viên chọn mẫu tiết tấu ở trang 2 và cách nhấn, nối hoặc ngắt tiếng ở trang 11 của sách."
+      ]
     },
     "p19-ex02-mi-mineur": {
       "title": "Bài 2 — Mi thứ",
-      "summary": "Luyện giọng Mi thứ song song với các dấu thăng, dấu bình nửa cung; giữ ngón tay tròn đều."
+      "summary": "Luyện giọng Mi thứ song song với các dấu thăng, dấu bình nửa cung; giữ ngón tay tròn đều.",
+      "practiceTips": [
+        "Giáo viên chọn mẫu tiết tấu ở trang 2 và cách nhấn, nối hoặc ngắt tiếng ở trang 11 của sách."
+      ]
     },
     "p19-ex03-passage-pouce-sol": {
       "title": "Bài 3 — Chuyển ngón cái (Sol trưởng)",
@@ -753,7 +759,11 @@
     },
     "p51-notes-graves-elevees": {
       "title": "Notes graves & Notes élevées (Bài 1–2)",
-      "summary": "Ghép bài 1 đọc nốt trầm khóa Fa (6/8, tay trái) và bài 2 đọc nốt cao khóa Sol (3/4, tay phải)."
+      "summary": "Ghép bài 1 đọc nốt trầm khóa Fa (6/8, tay trái) và bài 2 đọc nốt cao khóa Sol (3/4, tay phải).",
+      "practiceTips": [
+        "Khóa Fa: G2 F2 | E2 D2 C2",
+        "Khóa Sol: C6 D6 | E6 F6 G6"
+      ]
     },
     "p51-substitutions-3-4": {
       "title": "Substitutions (Bài 3–4)",

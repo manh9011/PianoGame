@@ -73,7 +73,7 @@
         <duration>2</duration>
         <voice>1</voice>
         <type>eighth</type>
-        <beam number="1">end</beam>
+        <beam number="1">continue</beam>
         <lyric number="1">
           <syllabic>begin</syllabic>
           <text>des-</text>
@@ -87,6 +87,7 @@
         <duration>2</duration>
         <voice>1</voice>
         <type>eighth</type>
+        <beam number="1">end</beam>
         <lyric number="1">
           <syllabic>middle</syllabic>
           <text>cen-</text>
@@ -156,6 +157,19 @@
           <beat-type>4</beat-type>
         </time>
       </attributes>
+      <note>
+        <pitch>
+          <step>G</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1">
+          <syllabic>end</syllabic>
+          <text>din,</text>
+        </lyric>
+      </note>
       <direction placement="above">
         <direction-type>
           <dynamics>
@@ -165,27 +179,13 @@
       </direction>
       <note>
         <pitch>
-          <step>G</step>
-          <octave>4</octave>
-        </pitch>
-        <duration>2</duration>
-        <voice>1</voice>
-        <type>eighth</type>
-        <beam number="1">begin</beam>
-        <lyric number="1">
-          <syllabic>end</syllabic>
-          <text>din,</text>
-        </lyric>
-      </note>
-      <note>
-        <pitch>
           <step>A</step>
           <octave>4</octave>
         </pitch>
         <duration>2</duration>
         <voice>1</voice>
         <type>eighth</type>
-        <beam number="1">end</beam>
+        <beam number="1">begin</beam>
         <lyric number="1">
           <syllabic>single</syllabic>
           <text>J'ai</text>
@@ -199,7 +199,7 @@
         <duration>2</duration>
         <voice>1</voice>
         <type>eighth</type>
-        <beam number="1">begin</beam>
+        <beam number="1">continue</beam>
         <lyric number="1">
           <syllabic>begin</syllabic>
           <text>des-</text>
@@ -283,13 +283,6 @@
       </note>
     </measure>
     <measure number="4">
-      <direction placement="above">
-        <direction-type>
-          <dynamics>
-            <mf/>
-          </dynamics>
-        </direction-type>
-      </direction>
       <note>
         <pitch>
           <step>G</step>
@@ -309,6 +302,13 @@
         <voice>1</voice>
         <type>eighth</type>
       </note>
+      <direction placement="above">
+        <direction-type>
+          <dynamics>
+            <mf/>
+          </dynamics>
+        </direction-type>
+      </direction>
       <note>
         <pitch>
           <step>G</step>
@@ -317,6 +317,7 @@
         <duration>2</duration>
         <voice>1</voice>
         <type>eighth</type>
+        <beam number="1">begin</beam>
         <notations>
           <technical>
             <fingering>2</fingering>
@@ -335,7 +336,7 @@
         <duration>2</duration>
         <voice>1</voice>
         <type>eighth</type>
-        <beam number="1">begin</beam>
+        <beam number="1">continue</beam>
         <lyric number="1">
           <syllabic>single</syllabic>
           <text>y</text>
@@ -574,6 +575,7 @@
         <voice>1</voice>
         <type>16th</type>
         <beam number="1">end</beam>
+        <beam number="2">backward hook</beam>
         <lyric number="1">
           <syllabic>end</syllabic>
           <text>til</text>
@@ -701,6 +703,7 @@
         <voice>1</voice>
         <type>16th</type>
         <beam number="1">end</beam>
+        <beam number="2">backward hook</beam>
         <lyric number="1">
           <syllabic>end</syllabic>
           <text>til</text>
@@ -978,13 +981,6 @@
       </note>
     </measure>
     <measure number="4">
-      <direction placement="below">
-        <direction-type>
-          <dynamics>
-            <mf/>
-          </dynamics>
-        </direction-type>
-      </direction>
       <note>
         <pitch>
           <step>E</step>
@@ -1021,6 +1017,13 @@
         <voice>5</voice>
         <type>quarter</type>
       </note>
+      <direction placement="below">
+        <direction-type>
+          <dynamics>
+            <mf/>
+          </dynamics>
+        </direction-type>
+      </direction>
       <note>
         <pitch>
           <step>B</step>
@@ -1140,6 +1143,11 @@
         <type>eighth</type>
         <dot/>
         <beam number="1">begin</beam>
+        <notations>
+          <technical>
+            <fingering>2</fingering>
+          </technical>
+        </notations>
       </note>
       <note>
         <pitch>
@@ -1150,6 +1158,7 @@
         <voice>5</voice>
         <type>16th</type>
         <beam number="1">end</beam>
+        <beam number="2">backward hook</beam>
       </note>
       <note>
         <pitch>
@@ -1183,6 +1192,11 @@
         <duration>8</duration>
         <voice>6</voice>
         <type>half</type>
+        <notations>
+          <technical>
+            <fingering>5</fingering>
+          </technical>
+        </notations>
       </note>
     </measure>
     <measure number="8">
@@ -1289,6 +1303,7 @@
         <voice>5</voice>
         <type>16th</type>
         <beam number="1">end</beam>
+        <beam number="2">backward hook</beam>
       </note>
       <note>
         <pitch>

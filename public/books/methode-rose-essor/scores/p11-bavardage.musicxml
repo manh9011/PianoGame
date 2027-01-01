@@ -358,10 +358,9 @@
         </clef>
       </attributes>
       <note>
-        <rest/>
+        <rest measure="yes"/>
         <duration>4</duration>
         <voice>5</voice>
-        <type>half</type>
       </note>
     </measure>
     <measure number="2">
@@ -392,6 +391,11 @@
         <type>eighth</type>
         <stem>down</stem>
         <beam number="1">continue</beam>
+        <notations>
+          <technical>
+            <fingering>1</fingering>
+          </technical>
+        </notations>
       </note>
       <note>
         <pitch>
@@ -416,9 +420,6 @@
         <beam number="1">end</beam>
         <notations>
           <slur type="stop" number="1"/>
-          <technical>
-            <fingering>1</fingering>
-          </technical>
         </notations>
       </note>
     </measure>
@@ -462,6 +463,11 @@
         <type>eighth</type>
         <stem>down</stem>
         <beam number="1">continue</beam>
+        <notations>
+          <technical>
+            <fingering>1</fingering>
+          </technical>
+        </notations>
       </note>
       <note>
         <pitch>
@@ -486,9 +492,6 @@
         <beam number="1">end</beam>
         <notations>
           <slur type="stop" number="1"/>
-          <technical>
-            <fingering>1</fingering>
-          </technical>
         </notations>
       </note>
     </measure>
@@ -532,6 +535,11 @@
         <type>eighth</type>
         <stem>down</stem>
         <beam number="1">continue</beam>
+        <notations>
+          <technical>
+            <fingering>1</fingering>
+          </technical>
+        </notations>
       </note>
       <note>
         <pitch>
@@ -556,9 +564,6 @@
         <beam number="1">end</beam>
         <notations>
           <slur type="stop" number="1"/>
-          <technical>
-            <fingering>1</fingering>
-          </technical>
         </notations>
       </note>
     </measure>
@@ -602,6 +607,11 @@
         <type>eighth</type>
         <stem>down</stem>
         <beam number="1">continue</beam>
+        <notations>
+          <technical>
+            <fingering>1</fingering>
+          </technical>
+        </notations>
       </note>
       <note>
         <pitch>
@@ -626,9 +636,6 @@
         <beam number="1">end</beam>
         <notations>
           <slur type="stop" number="1"/>
-          <technical>
-            <fingering>1</fingering>
-          </technical>
         </notations>
       </note>
     </measure>

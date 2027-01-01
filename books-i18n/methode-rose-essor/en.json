@@ -229,7 +229,7 @@
     },
     "p10-andantino-clementi": {
       "title": "Andantino (Clementi)",
-      "summary": "Graceful 3/4 piece after Clementi with two repeats, tenuto marks, and a closing rallentando."
+      "summary": "A 3/4 piece after Clementi. Repeat the first eight measures, sustain the long notes and slow down at the end."
     },
     "p10-savez-vous-planter-les-choux": {
       "title": "Savez-vous planter les choux?",
@@ -253,7 +253,7 @@
     },
     "p12-ex07-fa-majeur": {
       "title": "7 — F Major",
-      "summary": "One-flat key signature (B♭): parallel two-hand study. Once learned, practice the 7 printed articulations: staccato, legato, alternating, and mixed slur/staccato patterns."
+      "summary": "F major (B♭), hands in parallel. Play eight notes in each pattern: all staccato; all legato; four detached then four slurred; four slurred then four detached; two detached then two slurred; two slurred then two detached; three slurred then one detached. Play each of the last three groups twice."
     },
     "p12-ex08-re-mineur": {
       "title": "8 — D Minor",
@@ -261,7 +261,7 @@
     },
     "p12-ex09-passage-pouce-fa": {
       "title": "9 — Thumb Crossing (F Major)",
-      "summary": "F major scale preparation: smooth thumb under and finger-4 cross, closing on a repeated whole note."
+      "summary": "Prepare the F major scale with a smooth thumb pass and fourth-finger crossover. Repeat bars 1–5, then play the final whole note once."
     },
     "p12-ex10-passage-pouce-re": {
       "title": "10 — Thumb Crossing (D Minor)",
@@ -425,11 +425,17 @@
     },
     "p19-ex01-sol-majeur": {
       "title": "1 — G Major",
-      "summary": "Parallel-octave five-finger exercise in G major (1 sharp); adaptable with varied rhythms and articulations."
+      "summary": "Parallel-octave five-finger exercise in G major (1 sharp); adaptable with varied rhythms and articulations.",
+      "practiceTips": [
+        "Use the rhythm patterns on page 2 and articulations on page 11 of the book as selected by your teacher."
+      ]
     },
     "p19-ex02-mi-mineur": {
       "title": "2 — E Minor",
-      "summary": "Parallel-octave study in E minor with chromatic sharps and naturals."
+      "summary": "Parallel-octave study in E minor with chromatic sharps and naturals.",
+      "practiceTips": [
+        "Use the rhythm patterns on page 2 and articulations on page 11 of the book as selected by your teacher."
+      ]
     },
     "p19-ex03-passage-pouce-sol": {
       "title": "3 — Thumb Crossing (G Major)",
@@ -753,7 +759,11 @@
     },
     "p51-notes-graves-elevees": {
       "title": "Low & High Notes (Nos. 1–2)",
-      "summary": "Combines No. 1 low bass-clef reading (6/8, LH) and No. 2 high treble-clef reading (3/4, RH)."
+      "summary": "Combines No. 1 low bass-clef reading (6/8, LH) and No. 2 high treble-clef reading (3/4, RH).",
+      "practiceTips": [
+        "Bass clef: G2 F2 | E2 D2 C2",
+        "Treble clef: C6 D6 | E6 F6 G6"
+      ]
     },
     "p51-substitutions-3-4": {
       "title": "Finger Substitutions (Nos. 3–4)",

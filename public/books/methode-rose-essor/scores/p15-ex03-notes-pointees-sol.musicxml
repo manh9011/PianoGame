@@ -148,6 +148,9 @@
         <voice>1</voice>
         <type>quarter</type>
       </note>
+      <barline location="right">
+        <bar-style>light-light</bar-style>
+      </barline>
     </measure>
     <measure number="3">
       <note>
@@ -382,6 +385,9 @@
         <voice>1</voice>
         <type>quarter</type>
       </note>
+      <barline location="right">
+        <bar-style>light-light</bar-style>
+      </barline>
     </measure>
     <measure number="7">
       <note>
@@ -733,6 +739,9 @@
         <voice>5</voice>
         <type>quarter</type>
       </note>
+      <barline location="right">
+        <bar-style>light-light</bar-style>
+      </barline>
     </measure>
     <measure number="3">
       <note>
@@ -964,6 +973,9 @@
         <voice>5</voice>
         <type>quarter</type>
       </note>
+      <barline location="right">
+        <bar-style>light-light</bar-style>
+      </barline>
     </measure>
     <measure number="7">
       <note>

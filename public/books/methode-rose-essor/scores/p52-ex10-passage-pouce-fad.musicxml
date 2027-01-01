@@ -201,14 +201,13 @@
       </note>
       <note>
         <pitch>
-          <step>E</step>
+          <step>C</step>
           <alter>1</alter>
           <octave>5</octave>
         </pitch>
         <duration>1</duration>
         <voice>1</voice>
         <type>quarter</type>
-        <accidental>sharp</accidental>
         <notations>
           <technical>
             <fingering>3</fingering>
@@ -217,6 +216,20 @@
       </note>
     </measure>
     <measure number="4">
+      <note>
+        <pitch>
+          <step>B</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <notations>
+          <technical>
+            <fingering>2</fingering>
+          </technical>
+        </notations>
+      </note>
       <note>
         <pitch>
           <step>C</step>
@@ -228,7 +241,7 @@
         <type>quarter</type>
         <notations>
           <technical>
-            <fingering>2</fingering>
+            <fingering>3</fingering>
           </technical>
         </notations>
       </note>
@@ -243,7 +256,7 @@
         <accidental>natural</accidental>
         <notations>
           <technical>
-            <fingering>3</fingering>
+            <fingering>1</fingering>
           </technical>
         </notations>
       </note>
@@ -257,21 +270,6 @@
         <voice>1</voice>
         <type>quarter</type>
         <accidental>sharp</accidental>
-        <notations>
-          <technical>
-            <fingering>1</fingering>
-          </technical>
-        </notations>
-      </note>
-      <note>
-        <pitch>
-          <step>F</step>
-          <alter>1</alter>
-          <octave>5</octave>
-        </pitch>
-        <duration>1</duration>
-        <voice>1</voice>
-        <type>quarter</type>
         <notations>
           <technical>
             <fingering>2</fingering>
@@ -293,7 +291,7 @@
       </direction>
       <note>
         <pitch>
-          <step>G</step>
+          <step>F</step>
           <alter>1</alter>
           <octave>5</octave>
         </pitch>

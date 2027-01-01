@@ -451,7 +451,7 @@
         <beam number="1">begin</beam>
         <notations>
           <technical>
-            <fingering>3</fingering>
+            <fingering placement="below">3</fingering>
           </technical>
         </notations>
       </note>
@@ -496,7 +496,7 @@
         <beam number="1">begin</beam>
         <notations>
           <technical>
-            <fingering>1</fingering>
+            <fingering placement="below">1</fingering>
           </technical>
         </notations>
       </note>
@@ -513,7 +513,7 @@
         <beam number="1">continue</beam>
         <notations>
           <technical>
-            <fingering>4</fingering>
+            <fingering placement="below">4</fingering>
           </technical>
         </notations>
       </note>
@@ -550,7 +550,7 @@
         <beam number="1">begin</beam>
         <notations>
           <technical>
-            <fingering>1</fingering>
+            <fingering placement="below">1</fingering>
           </technical>
         </notations>
       </note>
@@ -567,7 +567,8 @@
         <beam number="1">continue</beam>
         <notations>
           <technical>
-            <fingering>3</fingering>
+            <fingering placement="below">3</fingering>
+            <fingering alternate="yes" placement="below">2</fingering>
           </technical>
         </notations>
       </note>
@@ -582,7 +583,8 @@
         <beam number="1">continue</beam>
         <notations>
           <technical>
-            <fingering>2</fingering>
+            <fingering placement="below">2</fingering>
+            <fingering alternate="yes" placement="below">1</fingering>
           </technical>
         </notations>
       </note>
@@ -597,7 +599,8 @@
         <beam number="1">end</beam>
         <notations>
           <technical>
-            <fingering>1</fingering>
+            <fingering placement="below">1</fingering>
+            <fingering alternate="yes" placement="below">2</fingering>
           </technical>
         </notations>
       </note>
@@ -612,7 +615,8 @@
         <beam number="1">begin</beam>
         <notations>
           <technical>
-            <fingering>2</fingering>
+            <fingering placement="below">2</fingering>
+            <fingering alternate="yes" placement="below">1</fingering>
           </technical>
         </notations>
       </note>
@@ -629,7 +633,8 @@
         <beam number="1">continue</beam>
         <notations>
           <technical>
-            <fingering>3</fingering>
+            <fingering placement="below">3</fingering>
+            <fingering alternate="yes" placement="below">2</fingering>
           </technical>
         </notations>
       </note>
@@ -644,7 +649,7 @@
         <beam number="1">continue</beam>
         <notations>
           <technical>
-            <fingering>1</fingering>
+            <fingering placement="below">1</fingering>
           </technical>
         </notations>
       </note>
@@ -660,7 +665,7 @@
         <beam number="1">end</beam>
         <notations>
           <technical>
-            <fingering>2</fingering>
+            <fingering placement="below">2</fingering>
           </technical>
         </notations>
       </note>
@@ -677,7 +682,7 @@
         <beam number="1">begin</beam>
         <notations>
           <technical>
-            <fingering>3</fingering>
+            <fingering placement="below">3</fingering>
           </technical>
         </notations>
       </note>
@@ -724,7 +729,7 @@
         <beam number="1">begin</beam>
         <notations>
           <technical>
-            <fingering>1</fingering>
+            <fingering placement="below">1</fingering>
           </technical>
         </notations>
       </note>
@@ -741,7 +746,8 @@
         <beam number="1">continue</beam>
         <notations>
           <technical>
-            <fingering>4</fingering>
+            <fingering placement="below">4</fingering>
+            <fingering alternate="yes" placement="below">2</fingering>
           </technical>
         </notations>
       </note>
@@ -778,7 +784,8 @@
         <beam number="1">begin</beam>
         <notations>
           <technical>
-            <fingering>3</fingering>
+            <fingering placement="below">3</fingering>
+            <fingering alternate="yes" placement="below">1</fingering>
           </technical>
         </notations>
       </note>
@@ -795,7 +802,8 @@
         <beam number="1">continue</beam>
         <notations>
           <technical>
-            <fingering>4</fingering>
+            <fingering placement="below">4</fingering>
+            <fingering alternate="yes" placement="below">2</fingering>
           </technical>
         </notations>
       </note>
@@ -810,7 +818,8 @@
         <beam number="1">continue</beam>
         <notations>
           <technical>
-            <fingering>1</fingering>
+            <fingering placement="below">1</fingering>
+            <fingering alternate="yes" placement="below">1</fingering>
           </technical>
         </notations>
       </note>
@@ -848,7 +857,7 @@
         <beam number="1">continue</beam>
         <notations>
           <technical>
-            <fingering>4</fingering>
+            <fingering placement="below">4</fingering>
           </technical>
         </notations>
       </note>
@@ -863,7 +872,7 @@
         <beam number="1">continue</beam>
         <notations>
           <technical>
-            <fingering>1</fingering>
+            <fingering placement="below">1</fingering>
           </technical>
         </notations>
       </note>
@@ -879,7 +888,7 @@
         <beam number="1">end</beam>
         <notations>
           <technical>
-            <fingering>2</fingering>
+            <fingering placement="below">2</fingering>
           </technical>
         </notations>
       </note>
@@ -899,7 +908,7 @@
         <type>half</type>
         <notations>
           <technical>
-            <fingering>3</fingering>
+            <fingering placement="below">3</fingering>
           </technical>
         </notations>
       </note>

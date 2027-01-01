@@ -218,6 +218,7 @@
         <duration>1</duration>
         <voice>1</voice>
         <type>eighth</type>
+        <beam number="1">begin</beam>
         <notations>
           <articulations>
             <staccato/>
@@ -262,6 +263,7 @@
         <duration>1</duration>
         <voice>1</voice>
         <type>eighth</type>
+        <beam number="1">continue</beam>
       </note>
       <note>
         <pitch>
@@ -271,6 +273,7 @@
         <duration>1</duration>
         <voice>1</voice>
         <type>eighth</type>
+        <beam number="1">end</beam>
         <notations>
           <articulations>
             <staccato/>
@@ -345,6 +348,9 @@
         <voice>1</voice>
         <type>quarter</type>
       </note>
+      <barline location="right">
+        <bar-style>light-light</bar-style>
+      </barline>
     </measure>
     <measure number="5">
       <direction placement="below">
@@ -362,6 +368,7 @@
         <duration>1</duration>
         <voice>1</voice>
         <type>eighth</type>
+        <beam number="1">begin</beam>
         <notations>
           <articulations>
             <staccato/>
@@ -376,6 +383,7 @@
         <duration>1</duration>
         <voice>1</voice>
         <type>eighth</type>
+        <beam number="1">continue</beam>
       </note>
       <note>
         <pitch>
@@ -385,6 +393,7 @@
         <duration>1</duration>
         <voice>1</voice>
         <type>eighth</type>
+        <beam number="1">continue</beam>
         <notations>
           <articulations>
             <staccato/>
@@ -399,6 +408,7 @@
         <duration>1</duration>
         <voice>1</voice>
         <type>eighth</type>
+        <beam number="1">continue</beam>
       </note>
       <note>
         <pitch>
@@ -408,6 +418,7 @@
         <duration>1</duration>
         <voice>1</voice>
         <type>eighth</type>
+        <beam number="1">end</beam>
         <notations>
           <articulations>
             <staccato/>
@@ -563,6 +574,7 @@
         <duration>1</duration>
         <voice>1</voice>
         <type>eighth</type>
+        <beam number="1">begin</beam>
         <notations>
           <articulations>
             <staccato/>
@@ -577,6 +589,7 @@
         <duration>1</duration>
         <voice>1</voice>
         <type>eighth</type>
+        <beam number="1">continue</beam>
       </note>
       <note>
         <pitch>
@@ -586,6 +599,7 @@
         <duration>1</duration>
         <voice>1</voice>
         <type>eighth</type>
+        <beam number="1">continue</beam>
         <notations>
           <articulations>
             <staccato/>
@@ -600,6 +614,7 @@
         <duration>1</duration>
         <voice>1</voice>
         <type>eighth</type>
+        <beam number="1">continue</beam>
       </note>
       <note>
         <pitch>
@@ -609,6 +624,7 @@
         <duration>1</duration>
         <voice>1</voice>
         <type>eighth</type>
+        <beam number="1">end</beam>
         <notations>
           <articulations>
             <staccato/>
@@ -847,7 +863,7 @@
     <measure number="15">
       <direction placement="below">
         <direction-type>
-          <wedge type="diminuendo"/>
+          <wedge type="crescendo"/>
         </direction-type>
       </direction>
       <note>
@@ -923,13 +939,6 @@
           <wedge type="stop"/>
         </direction-type>
       </direction>
-      <direction placement="below">
-        <direction-type>
-          <dynamics>
-            <p/>
-          </dynamics>
-        </direction-type>
-      </direction>
       <note>
         <pitch>
           <step>D</step>
@@ -945,6 +954,13 @@
         <voice>1</voice>
         <type>quarter</type>
       </note>
+      <direction placement="below">
+        <direction-type>
+          <dynamics>
+            <p/>
+          </dynamics>
+        </direction-type>
+      </direction>
       <note>
         <pitch>
           <step>G</step>
@@ -981,6 +997,7 @@
         <duration>1</duration>
         <voice>1</voice>
         <type>eighth</type>
+        <beam number="1">begin</beam>
         <notations>
           <slur type="stop" number="1"/>
           <articulations>
@@ -993,6 +1010,7 @@
         <duration>1</duration>
         <voice>1</voice>
         <type>eighth</type>
+        <beam number="1">continue</beam>
       </note>
       <note>
         <pitch>
@@ -1002,6 +1020,7 @@
         <duration>1</duration>
         <voice>1</voice>
         <type>eighth</type>
+        <beam number="1">continue</beam>
         <notations>
           <articulations>
             <staccato/>
@@ -1013,6 +1032,7 @@
         <duration>1</duration>
         <voice>1</voice>
         <type>eighth</type>
+        <beam number="1">continue</beam>
       </note>
       <note>
         <pitch>
@@ -1022,6 +1042,7 @@
         <duration>1</duration>
         <voice>1</voice>
         <type>eighth</type>
+        <beam number="1">end</beam>
         <notations>
           <articulations>
             <staccato/>
@@ -1313,12 +1334,33 @@
       </direction>
       <note>
         <pitch>
+          <step>C</step>
+          <octave>6</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <notations>
+          <articulations>
+            <staccato/>
+          </articulations>
+        </notations>
+      </note>
+      <note>
+        <rest/>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+      </note>
+      <note>
+        <pitch>
           <step>E</step>
           <octave>5</octave>
         </pitch>
         <duration>1</duration>
         <voice>1</voice>
         <type>eighth</type>
+        <beam number="1">begin</beam>
         <notations>
           <articulations>
             <staccato/>
@@ -1340,6 +1382,7 @@
         <duration>1</duration>
         <voice>1</voice>
         <type>eighth</type>
+        <beam number="1">continue</beam>
       </note>
       <note>
         <pitch>
@@ -1349,36 +1392,7 @@
         <duration>1</duration>
         <voice>1</voice>
         <type>eighth</type>
-        <notations>
-          <articulations>
-            <staccato/>
-          </articulations>
-        </notations>
-      </note>
-      <note>
-        <chord/>
-        <pitch>
-          <step>C</step>
-          <octave>6</octave>
-        </pitch>
-        <duration>1</duration>
-        <voice>1</voice>
-        <type>eighth</type>
-      </note>
-      <note>
-        <rest/>
-        <duration>1</duration>
-        <voice>1</voice>
-        <type>eighth</type>
-      </note>
-      <note>
-        <pitch>
-          <step>E</step>
-          <octave>5</octave>
-        </pitch>
-        <duration>1</duration>
-        <voice>1</voice>
-        <type>eighth</type>
+        <beam number="1">end</beam>
         <notations>
           <articulations>
             <staccato/>
@@ -1429,6 +1443,11 @@
         <type>half</type>
         <dot/>
       </note>
+      <direction placement="below">
+        <direction-type>
+          <wedge type="stop"/>
+        </direction-type>
+      </direction>
       <barline location="right">
         <bar-style>light-heavy</bar-style>
       </barline>
@@ -1617,6 +1636,7 @@
         <duration>1</duration>
         <voice>5</voice>
         <type>eighth</type>
+        <beam number="1">begin</beam>
         <notations>
           <articulations>
             <staccato/>
@@ -1638,6 +1658,7 @@
         <duration>1</duration>
         <voice>5</voice>
         <type>eighth</type>
+        <beam number="1">continue</beam>
       </note>
       <note>
         <pitch>
@@ -1647,6 +1668,7 @@
         <duration>1</duration>
         <voice>5</voice>
         <type>eighth</type>
+        <beam number="1">end</beam>
         <notations>
           <articulations>
             <staccato/>
@@ -1701,6 +1723,9 @@
         <voice>5</voice>
         <type>quarter</type>
       </note>
+      <barline location="right">
+        <bar-style>light-light</bar-style>
+      </barline>
     </measure>
     <measure number="5">
       <note>
@@ -1777,6 +1802,16 @@
         <type>eighth</type>
         <beam number="1">continue</beam>
       </note>
+      <direction placement="below">
+        <direction-type>
+          <wedge type="stop"/>
+        </direction-type>
+      </direction>
+      <direction placement="below">
+        <direction-type>
+          <wedge type="diminuendo"/>
+        </direction-type>
+      </direction>
       <note>
         <pitch>
           <step>G</step>
@@ -1934,11 +1969,6 @@
           <wedge type="stop"/>
         </direction-type>
       </direction>
-      <direction placement="below">
-        <direction-type>
-          <wedge type="diminuendo"/>
-        </direction-type>
-      </direction>
       <note>
         <pitch>
           <step>G</step>
@@ -1959,6 +1989,11 @@
         <voice>5</voice>
         <type>eighth</type>
       </note>
+      <direction placement="below">
+        <direction-type>
+          <wedge type="diminuendo"/>
+        </direction-type>
+      </direction>
       <note>
         <pitch>
           <step>G</step>
@@ -2335,6 +2370,7 @@
         <duration>1</duration>
         <voice>5</voice>
         <type>eighth</type>
+        <beam number="1">begin</beam>
         <notations>
           <articulations>
             <staccato/>
@@ -2356,6 +2392,7 @@
         <duration>1</duration>
         <voice>5</voice>
         <type>eighth</type>
+        <beam number="1">continue</beam>
       </note>
       <note>
         <pitch>
@@ -2365,6 +2402,7 @@
         <duration>1</duration>
         <voice>5</voice>
         <type>eighth</type>
+        <beam number="1">end</beam>
         <notations>
           <articulations>
             <staccato/>

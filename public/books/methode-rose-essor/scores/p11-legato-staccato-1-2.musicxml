@@ -269,7 +269,7 @@
       </note>
       <note>
         <pitch>
-          <step>D</step>
+          <step>E</step>
           <octave>4</octave>
         </pitch>
         <duration>1</duration>
@@ -279,7 +279,7 @@
       </note>
       <note>
         <pitch>
-          <step>E</step>
+          <step>D</step>
           <octave>4</octave>
         </pitch>
         <duration>1</duration>
@@ -299,7 +299,7 @@
       </note>
       <note>
         <pitch>
-          <step>G</step>
+          <step>E</step>
           <octave>4</octave>
         </pitch>
         <duration>1</duration>
@@ -309,7 +309,7 @@
       </note>
       <note>
         <pitch>
-          <step>F</step>
+          <step>G</step>
           <octave>4</octave>
         </pitch>
         <duration>1</duration>
@@ -319,7 +319,7 @@
       </note>
       <note>
         <pitch>
-          <step>E</step>
+          <step>F</step>
           <octave>4</octave>
         </pitch>
         <duration>1</duration>
@@ -359,7 +359,7 @@
       </note>
       <note>
         <pitch>
-          <step>D</step>
+          <step>E</step>
           <octave>4</octave>
         </pitch>
         <duration>1</duration>
@@ -374,7 +374,7 @@
       </note>
       <note>
         <pitch>
-          <step>E</step>
+          <step>D</step>
           <octave>4</octave>
         </pitch>
         <duration>1</duration>
@@ -404,7 +404,7 @@
       </note>
       <note>
         <pitch>
-          <step>G</step>
+          <step>E</step>
           <octave>4</octave>
         </pitch>
         <duration>1</duration>
@@ -419,7 +419,7 @@
       </note>
       <note>
         <pitch>
-          <step>F</step>
+          <step>G</step>
           <octave>4</octave>
         </pitch>
         <duration>1</duration>
@@ -434,7 +434,7 @@
       </note>
       <note>
         <pitch>
-          <step>E</step>
+          <step>F</step>
           <octave>4</octave>
         </pitch>
         <duration>1</duration>
@@ -516,6 +516,9 @@
         <beam number="1">continue</beam>
         <notations>
           <slur type="stop" number="1"/>
+          <articulations>
+            <staccato/>
+          </articulations>
           <technical>
             <fingering>5</fingering>
           </technical>
@@ -578,6 +581,9 @@
         <beam number="1">continue</beam>
         <notations>
           <slur type="stop" number="1"/>
+          <articulations>
+            <staccato/>
+          </articulations>
         </notations>
       </note>
       <note>
@@ -639,6 +645,9 @@
         <beam number="1">continue</beam>
         <notations>
           <slur type="stop" number="1"/>
+          <articulations>
+            <staccato/>
+          </articulations>
         </notations>
       </note>
       <note>
@@ -698,6 +707,9 @@
         <beam number="1">continue</beam>
         <notations>
           <slur type="stop" number="1"/>
+          <articulations>
+            <staccato/>
+          </articulations>
         </notations>
       </note>
       <note>
@@ -734,7 +746,7 @@
     <measure number="8">
       <note>
         <pitch>
-          <step>E</step>
+          <step>G</step>
           <octave>4</octave>
         </pitch>
         <duration>1</duration>
@@ -750,7 +762,7 @@
       </note>
       <note>
         <pitch>
-          <step>G</step>
+          <step>E</step>
           <octave>4</octave>
         </pitch>
         <duration>1</duration>
@@ -759,6 +771,9 @@
         <beam number="1">continue</beam>
         <notations>
           <slur type="stop" number="1"/>
+          <articulations>
+            <staccato/>
+          </articulations>
         </notations>
       </note>
       <note>
@@ -778,7 +793,7 @@
       </note>
       <note>
         <pitch>
-          <step>E</step>
+          <step>G</step>
           <octave>4</octave>
         </pitch>
         <duration>1</duration>
@@ -793,7 +808,7 @@
       </note>
       <note>
         <pitch>
-          <step>D</step>
+          <step>F</step>
           <octave>4</octave>
         </pitch>
         <duration>1</duration>
@@ -809,7 +824,7 @@
       </note>
       <note>
         <pitch>
-          <step>F</step>
+          <step>D</step>
           <octave>4</octave>
         </pitch>
         <duration>1</duration>
@@ -818,6 +833,9 @@
         <beam number="1">continue</beam>
         <notations>
           <slur type="stop" number="1"/>
+          <articulations>
+            <staccato/>
+          </articulations>
         </notations>
       </note>
       <note>
@@ -837,7 +855,7 @@
       </note>
       <note>
         <pitch>
-          <step>D</step>
+          <step>F</step>
           <octave>4</octave>
         </pitch>
         <duration>1</duration>
@@ -854,7 +872,7 @@
     <measure number="9">
       <note>
         <pitch>
-          <step>C</step>
+          <step>E</step>
           <octave>4</octave>
         </pitch>
         <duration>1</duration>
@@ -870,7 +888,7 @@
       </note>
       <note>
         <pitch>
-          <step>E</step>
+          <step>C</step>
           <octave>4</octave>
         </pitch>
         <duration>1</duration>
@@ -879,6 +897,9 @@
         <beam number="1">continue</beam>
         <notations>
           <slur type="stop" number="1"/>
+          <articulations>
+            <staccato/>
+          </articulations>
         </notations>
       </note>
       <note>
@@ -898,7 +919,7 @@
       </note>
       <note>
         <pitch>
-          <step>C</step>
+          <step>E</step>
           <octave>4</octave>
         </pitch>
         <duration>1</duration>
@@ -938,6 +959,9 @@
         <beam number="1">continue</beam>
         <notations>
           <slur type="stop" number="1"/>
+          <articulations>
+            <staccato/>
+          </articulations>
         </notations>
       </note>
       <note>
@@ -1234,7 +1258,7 @@
       </note>
       <note>
         <pitch>
-          <step>D</step>
+          <step>E</step>
           <octave>4</octave>
         </pitch>
         <duration>1</duration>
@@ -1244,7 +1268,7 @@
       </note>
       <note>
         <pitch>
-          <step>E</step>
+          <step>D</step>
           <octave>4</octave>
         </pitch>
         <duration>1</duration>
@@ -1264,7 +1288,7 @@
       </note>
       <note>
         <pitch>
-          <step>G</step>
+          <step>E</step>
           <octave>4</octave>
         </pitch>
         <duration>1</duration>
@@ -1274,7 +1298,7 @@
       </note>
       <note>
         <pitch>
-          <step>F</step>
+          <step>G</step>
           <octave>4</octave>
         </pitch>
         <duration>1</duration>
@@ -1284,7 +1308,7 @@
       </note>
       <note>
         <pitch>
-          <step>E</step>
+          <step>F</step>
           <octave>4</octave>
         </pitch>
         <duration>1</duration>
@@ -1324,7 +1348,7 @@
       </note>
       <note>
         <pitch>
-          <step>D</step>
+          <step>E</step>
           <octave>4</octave>
         </pitch>
         <duration>1</duration>
@@ -1339,7 +1363,7 @@
       </note>
       <note>
         <pitch>
-          <step>E</step>
+          <step>D</step>
           <octave>4</octave>
         </pitch>
         <duration>1</duration>
@@ -1369,7 +1393,7 @@
       </note>
       <note>
         <pitch>
-          <step>G</step>
+          <step>E</step>
           <octave>4</octave>
         </pitch>
         <duration>1</duration>
@@ -1384,7 +1408,7 @@
       </note>
       <note>
         <pitch>
-          <step>F</step>
+          <step>G</step>
           <octave>4</octave>
         </pitch>
         <duration>1</duration>
@@ -1399,7 +1423,7 @@
       </note>
       <note>
         <pitch>
-          <step>E</step>
+          <step>F</step>
           <octave>4</octave>
         </pitch>
         <duration>1</duration>
@@ -1478,6 +1502,9 @@
         <beam number="1">continue</beam>
         <notations>
           <slur type="stop" number="1"/>
+          <articulations>
+            <staccato/>
+          </articulations>
           <technical>
             <fingering>1</fingering>
           </technical>
@@ -1537,6 +1564,9 @@
         <beam number="1">continue</beam>
         <notations>
           <slur type="stop" number="1"/>
+          <articulations>
+            <staccato/>
+          </articulations>
         </notations>
       </note>
       <note>
@@ -1595,6 +1625,9 @@
         <beam number="1">continue</beam>
         <notations>
           <slur type="stop" number="1"/>
+          <articulations>
+            <staccato/>
+          </articulations>
         </notations>
       </note>
       <note>
@@ -1651,6 +1684,9 @@
         <beam number="1">continue</beam>
         <notations>
           <slur type="stop" number="1"/>
+          <articulations>
+            <staccato/>
+          </articulations>
         </notations>
       </note>
       <note>
@@ -1687,7 +1723,7 @@
     <measure number="8">
       <note>
         <pitch>
-          <step>E</step>
+          <step>G</step>
           <octave>4</octave>
         </pitch>
         <duration>1</duration>
@@ -1700,7 +1736,7 @@
       </note>
       <note>
         <pitch>
-          <step>G</step>
+          <step>E</step>
           <octave>4</octave>
         </pitch>
         <duration>1</duration>
@@ -1709,6 +1745,9 @@
         <beam number="1">continue</beam>
         <notations>
           <slur type="stop" number="1"/>
+          <articulations>
+            <staccato/>
+          </articulations>
         </notations>
       </note>
       <note>
@@ -1728,7 +1767,7 @@
       </note>
       <note>
         <pitch>
-          <step>E</step>
+          <step>G</step>
           <octave>4</octave>
         </pitch>
         <duration>1</duration>
@@ -1743,7 +1782,7 @@
       </note>
       <note>
         <pitch>
-          <step>D</step>
+          <step>F</step>
           <octave>4</octave>
         </pitch>
         <duration>1</duration>
@@ -1756,7 +1795,7 @@
       </note>
       <note>
         <pitch>
-          <step>F</step>
+          <step>D</step>
           <octave>4</octave>
         </pitch>
         <duration>1</duration>
@@ -1765,6 +1804,9 @@
         <beam number="1">continue</beam>
         <notations>
           <slur type="stop" number="1"/>
+          <articulations>
+            <staccato/>
+          </articulations>
         </notations>
       </note>
       <note>
@@ -1784,7 +1826,7 @@
       </note>
       <note>
         <pitch>
-          <step>D</step>
+          <step>F</step>
           <octave>4</octave>
         </pitch>
         <duration>1</duration>
@@ -1801,7 +1843,7 @@
     <measure number="9">
       <note>
         <pitch>
-          <step>C</step>
+          <step>E</step>
           <octave>4</octave>
         </pitch>
         <duration>1</duration>
@@ -1814,7 +1856,7 @@
       </note>
       <note>
         <pitch>
-          <step>E</step>
+          <step>C</step>
           <octave>4</octave>
         </pitch>
         <duration>1</duration>
@@ -1823,6 +1865,9 @@
         <beam number="1">continue</beam>
         <notations>
           <slur type="stop" number="1"/>
+          <articulations>
+            <staccato/>
+          </articulations>
         </notations>
       </note>
       <note>
@@ -1842,7 +1887,7 @@
       </note>
       <note>
         <pitch>
-          <step>C</step>
+          <step>E</step>
           <octave>4</octave>
         </pitch>
         <duration>1</duration>
@@ -1879,6 +1924,9 @@
         <beam number="1">continue</beam>
         <notations>
           <slur type="stop" number="1"/>
+          <articulations>
+            <staccato/>
+          </articulations>
         </notations>
       </note>
       <note>

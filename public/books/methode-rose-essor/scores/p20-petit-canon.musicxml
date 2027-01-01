@@ -45,11 +45,9 @@
         <sound tempo="56"/>
       </direction>
       <note>
-        <rest/>
+        <rest measure="yes"/>
         <duration>6</duration>
         <voice>1</voice>
-        <type>half</type>
-        <dot/>
       </note>
     </measure>
     <measure number="2">

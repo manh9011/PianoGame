@@ -58,50 +58,105 @@ function pitchBlockToMidi(noteXml: string): number | null {
   return (octave + 1) * 12 + semitone + alter
 }
 
-/**
- * Extract `<fingering>` annotations in chronological order per part/staff.
- * Pure regex parser with no DOM dependency so it runs identically in Node tests and browsers.
- */
-export function extractMusicXmlFingerings(musicXml: string): ExtractedMusicXmlFingering[] {
+/** Count all attacks chronologically per pitch, retaining printed order for callers. */
+export function extractMusicXmlFingerings(
+  musicXml: string,
+  sessionPitchAttacks?: (partIndex: number, pitch: number) => number,
+): ExtractedMusicXmlFingering[] {
   const results: ExtractedMusicXmlFingering[] = []
-  const partRegex = /<part\b[^>]*id="([^"]+)"[^>]*>([\s\S]*?)<\/part>/gi
-  let partMatch: RegExpExecArray | null
-  let partIndex = 0
-
-  while ((partMatch = partRegex.exec(musicXml)) !== null) {
-    const partId = partMatch[1]
-    const partBody = partMatch[2]
-    const noteRegex = /<note\b[^>]*>([\s\S]*?)<\/note>/gi
-    let noteMatch: RegExpExecArray | null
-    const pitchOccurrences = new Map<number, number>()
-
-    while ((noteMatch = noteRegex.exec(partBody)) !== null) {
-      const noteXml = noteMatch[1]
-      if (/<rest\b/i.test(noteXml)) continue
-      // Skip tied continuations (keep fingering on the first note only)
-      if (/<tie\b[^>]*type="stop"/i.test(noteXml)) continue
-      const pitch = pitchBlockToMidi(noteXml)
+  const parts = musicXml.matchAll(/<part\b[^>]*id="([^"]+)"[^>]*>([\s\S]*?)<\/part>/gi)
+  for (const [partIndex, [, partId, body]] of [...parts].entries()) {
+    const polyphonic = /<backup\b/i.test(body)
+    // ponytail: unfold flat repeats only; jumps and alternate endings need a playback map.
+    const followRepeats = sessionPitchAttacks && /<repeat\b/i.test(body) && !/<ending\b|\b(?:dacapo|dalsegno)=/i.test(body)
+    const repeats: { first: number; last: number; times: number }[] = []
+    let first = 1
+    const tokens = polyphonic || followRepeats
+      ? /<measure\b[^>]*>|<repeat\b[^>]*>|<(note|backup|forward)\b[^>]*>[\s\S]*?<\/\1>/gi
+      : /<(note)\b[^>]*>[\s\S]*?<\/note>/gi
+    type Attack = { bar: number; start: number; hint?: ExtractedMusicXmlFingering }
+    const byPitch = new Map<number, Attack[]>()
+    let bar = 0, cursor = 0, previous = 0
+    for (const [xml, tag] of body.matchAll(tokens)) {
+      if (!tag && xml.startsWith('<repeat')) {
+        if (!followRepeats) continue
+        if (xml.includes('direction="forward"')) first = bar
+        if (xml.includes('direction="backward"')) {
+          const times = Number(/\btimes="(\d+)"/.exec(xml)?.[1] ?? 2)
+          if (times > 1 && times <= 16) repeats.push({ first, last: bar, times })
+          first = bar + 1
+        }
+        continue
+      }
+      if (!tag) {
+        bar++
+        cursor = previous = 0
+        continue
+      }
+      const duration = polyphonic ? Number(/<duration>\s*(\d+(?:\.\d+)?)/i.exec(xml)?.[1] ?? 0) : 1
+      if (tag.toLowerCase() !== 'note') {
+        cursor += tag.toLowerCase() === 'backup' ? -duration : duration
+        continue
+      }
+      if (!polyphonic || !/<chord\b/i.test(xml)) {
+        previous = cursor
+        if (!polyphonic || !/<grace\b/i.test(xml)) cursor += duration
+      }
+      if (/<rest\b|<tie\b[^>]*type="stop"/i.test(xml)) continue
+      const pitch = pitchBlockToMidi(xml)
       if (pitch === null) continue
-      const occurrence = pitchOccurrences.get(pitch) ?? 0
-      pitchOccurrences.set(pitch, occurrence + 1)
-      const fingerMatch = /<fingering\b[^>]*>\s*([1-5])(?:[^<]*)<\/fingering>/i.exec(noteXml)
-      if (!fingerMatch) continue
-      const staffMatch = /<staff>\s*(\d+)\s*<\/staff>/i.exec(noteXml)
-      const staff = staffMatch ? Number.parseInt(staffMatch[1], 10) : 1
-      results.push({
-        partIndex,
-        partId,
-        staff,
-        pitch,
-        finger: Number.parseInt(fingerMatch[1], 10),
-        occurrence,
-      })
+      const list = byPitch.get(pitch) ?? []
+      const attack: Attack = { bar, start: previous }
+      list.push(attack)
+      byPitch.set(pitch, list)
+      const finger = /<fingering\b[^>]*>\s*([1-5])/i.exec(xml)?.[1]
+      if (!finger) continue
+      const staff = Number(/<staff>\s*(\d+)\s*<\/staff>/i.exec(xml)?.[1] ?? 1)
+      attack.hint = { partIndex, partId, staff, pitch, finger: Number(finger), occurrence: list.length - 1 }
+      results.push(attack.hint)
     }
-
-    partIndex += 1
+    if (!polyphonic && !repeats.length) continue
+    for (const [pitch, list] of byPitch) {
+      if (!list.some(a => a.hint)) continue
+      list.sort((a,b) => a.bar - b.bar || a.start - b.start)
+      if (repeats.length) {
+        const played: Attack[] = []
+        let index = 0
+        for (const { first, last, times } of repeats) {
+          while (index < list.length && list[index].bar < first) played.push(list[index++])
+          const from = index
+          while (index < list.length && list[index].bar <= last) index++
+          for (let pass = 0; pass < times; pass++) {
+            for (let i = from; i < index; i++) played.push(list[i])
+          }
+        }
+        while (index < list.length) played.push(list[index++])
+        if (played.length > list.length && played.length === sessionPitchAttacks?.(partIndex, pitch)) {
+          played.forEach(({ hint }, occurrence) => {
+            if (!hint) return
+            hint.occurrence = -1
+            results.push({ ...hint, occurrence })
+          })
+          continue
+        }
+      }
+      const distinct = new Set(list.map(a => `${a.bar}:${a.start}`)).size
+      // Some MIDI converters merge simultaneous unisons. Only collapse when the track confirms it.
+      const merge = distinct < list.length && sessionPitchAttacks?.(partIndex, pitch) === distinct
+      let occurrence = -1, marked = false
+      for (const [i, attack] of list.entries()) {
+        const prev = list[i - 1]
+        if (!merge || !prev || prev.bar !== attack.bar || prev.start !== attack.start) {
+          occurrence++
+          marked = false
+        }
+        if (!attack.hint) continue
+        attack.hint.occurrence = marked ? -1 : occurrence
+        marked = true
+      }
+    }
   }
-
-  return results
+  return results.filter(h => h.occurrence >= 0)
 }
 
 const songCache = new Map<string, SongMetadata>()
@@ -195,13 +250,16 @@ export function applyBookLessonSessionConfig(
     const played = [...first, ...first, ...pitched(ending ?? '')]
     const notes = [...session.notes].sort((a, b) => a.start - b.start || a.noteId - b.noteId)
     const repeats = ending !== undefined || !!lesson.playbackMusicXmlPath || /<sound\b[^>]*\bdacapo="yes"/i.test(musicXml)
-    const valid = repeats && first.length > 0 && notes.length === played.length &&
+    const repeatedMatch = repeats && first.length > 0 && notes.length === played.length &&
       notes.every((note, index) => note.noteId === pitchBlockToMidi(played[index]))
+    const singlePassMatch = !repeatedMatch && first.length > 0 && notes.length === first.length &&
+      notes.every((note, index) => note.noteId === pitchBlockToMidi(first[index]))
+    const sourceNotes = repeatedMatch ? played : singlePassMatch ? first : undefined
     session.notes = notes.map((note, index) => {
       const left = session.mode !== 'listen' && (session.handSelection === 'left' ||
-        (valid && session.handSelection === 'both' && index >= first.length))
+        (repeatedMatch && session.handSelection === 'both' && index >= first.length))
       const pattern = left ? /<fingering\b[^>]*placement="below"[^>]*>\s*([1-5])/i : /<fingering\b[^>]*placement="above"[^>]*>\s*([1-5])/i
-      const digit = valid ? pattern.exec(played[index])?.[1] : undefined
+      const digit = sourceNotes ? pattern.exec(sourceNotes[index])?.[1] : undefined
       return { ...note, hand: left ? 'left' : 'right', finger: digit ? Number(digit) : null,
         fingerSource: digit ? 'manual' : undefined, fingerCost: undefined }
     })
@@ -234,7 +292,10 @@ export function applyBookLessonSessionConfig(
   })
 
   // 2. Apply textbook <fingering> annotations extracted from MusicXML to non-background notes
-  const extracted = extractMusicXmlFingerings(musicXml)
+  const extracted = extractMusicXmlFingerings(musicXml, (partIndex, pitch) => {
+    const trackId = sortedTracks[partIndex]?.trackId
+    return session.notes.filter(n => n.trackId === trackId && n.noteId === pitch).length
+  })
   if (!extracted.length) {
     session.fingeringVersion += 1
     return

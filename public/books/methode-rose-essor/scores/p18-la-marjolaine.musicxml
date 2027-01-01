@@ -601,15 +601,15 @@
         <accidental>sharp</accidental>
       </note>
     </measure>
-    <measure number="12" implicit="yes">
+    <measure number="12">
       <note>
         <pitch>
           <step>F</step>
           <octave>4</octave>
         </pitch>
-        <duration>3</duration>
+        <duration>6</duration>
         <voice>1</voice>
-        <type>quarter</type>
+        <type>half</type>
         <dot/>
       </note>
       <note>
@@ -618,9 +618,9 @@
           <step>A</step>
           <octave>4</octave>
         </pitch>
-        <duration>3</duration>
+        <duration>6</duration>
         <voice>1</voice>
-        <type>quarter</type>
+        <type>half</type>
         <dot/>
       </note>
       <note>
@@ -629,9 +629,9 @@
           <step>D</step>
           <octave>5</octave>
         </pitch>
-        <duration>3</duration>
+        <duration>6</duration>
         <voice>1</voice>
-        <type>quarter</type>
+        <type>half</type>
         <dot/>
       </note>
       <barline location="right">
@@ -892,8 +892,9 @@
       </note>
       <note>
         <pitch>
-          <step>C</step>
-          <octave>4</octave>
+          <step>B</step>
+          <alter>-1</alter>
+          <octave>3</octave>
         </pitch>
         <duration>3</duration>
         <voice>6</voice>
@@ -909,7 +910,7 @@
     <measure number="7">
       <note>
         <pitch>
-          <step>E</step>
+          <step>F</step>
           <octave>4</octave>
         </pitch>
         <duration>3</duration>
@@ -935,16 +936,9 @@
           <step>A</step>
           <octave>3</octave>
         </pitch>
-        <duration>3</duration>
+        <duration>6</duration>
         <voice>6</voice>
-        <type>quarter</type>
-        <dot/>
-      </note>
-      <note print-object="no">
-        <rest/>
-        <duration>3</duration>
-        <voice>6</voice>
-        <type>quarter</type>
+        <type>half</type>
         <dot/>
       </note>
     </measure>
@@ -1143,15 +1137,15 @@
         <type>eighth</type>
       </note>
     </measure>
-    <measure number="12" implicit="yes">
+    <measure number="12">
       <note>
         <pitch>
           <step>D</step>
           <octave>3</octave>
         </pitch>
-        <duration>3</duration>
+        <duration>6</duration>
         <voice>5</voice>
-        <type>quarter</type>
+        <type>half</type>
         <dot/>
       </note>
       <note>
@@ -1160,9 +1154,9 @@
           <step>A</step>
           <octave>3</octave>
         </pitch>
-        <duration>3</duration>
+        <duration>6</duration>
         <voice>5</voice>
-        <type>quarter</type>
+        <type>half</type>
         <dot/>
       </note>
       <barline location="right">

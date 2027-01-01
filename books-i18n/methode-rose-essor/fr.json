@@ -229,7 +229,7 @@
     },
     "p10-andantino-clementi": {
       "title": "Andantino (Clementi)",
-      "summary": "Pièce à 3/4 d’après Clementi avec deux reprises, notes tenues et rallentando final."
+      "summary": "Pièce à 3/4 d’après Clementi. Reprendre les huit premières mesures, tenir les notes longues et ralentir à la fin."
     },
     "p10-savez-vous-planter-les-choux": {
       "title": "Savez-vous planter les choux?",
@@ -253,7 +253,7 @@
     },
     "p12-ex07-fa-majeur": {
       "title": "7 — Fa majeur",
-      "summary": "Armure à un bémol (si♭) : exercice parallèle. Une fois su, travailler avec les 7 articulations imprimées (staccato, legato, alterné et groupements liés/détachés)."
+      "summary": "Fa majeur (si♭), mains parallèles. Sur huit notes : toutes détachées ; toutes liées ; quatre détachées puis quatre liées ; quatre liées puis quatre détachées ; deux détachées puis deux liées ; deux liées puis deux détachées ; trois liées puis une détachée. Jouer deux fois chacun des trois derniers groupes."
     },
     "p12-ex08-re-mineur": {
       "title": "8 — Ré mineur",
@@ -261,7 +261,7 @@
     },
     "p12-ex09-passage-pouce-fa": {
       "title": "9 — Passage du pouce (Fa majeur)",
-      "summary": "Préparation à la gamme de fa majeur avec passage fluide du pouce et reprise finale."
+      "summary": "Préparer la gamme de fa majeur en passant le pouce avec souplesse. Reprendre les mesures 1 à 5, puis jouer une seule fois la ronde finale."
     },
     "p12-ex10-passage-pouce-re": {
       "title": "10 — Passage du pouce (Ré mineur)",
@@ -425,11 +425,17 @@
     },
     "p19-ex01-sol-majeur": {
       "title": "1 — Sol majeur",
-      "summary": "Exercice en octaves parallèles en sol majeur (1 dièse), à varier en rythmes et articulations."
+      "summary": "Exercice en octaves parallèles en sol majeur (1 dièse), à varier en rythmes et articulations.",
+      "practiceTips": [
+        "Le professeur choisit les formules rythmiques de la page 2 et les articulations de la page 11 du livre."
+      ]
     },
     "p19-ex02-mi-mineur": {
       "title": "2 — Mi mineur",
-      "summary": "Exercice en octaves parallèles en mi mineur avec altérations chromatiques."
+      "summary": "Exercice en octaves parallèles en mi mineur avec altérations chromatiques.",
+      "practiceTips": [
+        "Le professeur choisit les formules rythmiques de la page 2 et les articulations de la page 11 du livre."
+      ]
     },
     "p19-ex03-passage-pouce-sol": {
       "title": "3 — Passage du pouce (Sol majeur)",
@@ -753,7 +759,11 @@
     },
     "p51-notes-graves-elevees": {
       "title": "Notes graves & Notes élevées (n° 1–2)",
-      "summary": "Réunit le n° 1 en notes graves (6/8, M.G.) et le n° 2 en notes élevées (3/4, M.D.)."
+      "summary": "Réunit le n° 1 en notes graves (6/8, M.G.) et le n° 2 en notes élevées (3/4, M.D.).",
+      "practiceTips": [
+        "Clé de fa : G2 F2 | E2 D2 C2",
+        "Clé de sol : C6 D6 | E6 F6 G6"
+      ]
     },
     "p51-substitutions-3-4": {
       "title": "Substitutions (n° 3–4)",

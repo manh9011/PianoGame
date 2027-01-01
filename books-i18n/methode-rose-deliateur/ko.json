@@ -20,7 +20,7 @@
     },
     "ch-poignet-pouce": {
       "title": "손목 이완, 엄지 넘기기, 손목 회전",
-      "subtitle": "PDF 16–22쪽"
+      "subtitle": "PDF 16–23쪽"
     },
     "ch-gammes-suite": {
       "title": "음계 — 플랫 조성, 반음계와 음계 변형",
@@ -67,14 +67,57 @@
         },
         {
           "kind": "paragraph",
-          "text": "책 앞부분에 제시된 연습은 피아노로 2~3분간 연습할 수 있습니다. 지속음 연습은 손가락을 독립적으로 움직이게 하는 데 목적이 있습니다. 온음표를 유지하는 손가락은 음이 지속되는 동안 건반을 끝까지 누른 채 움직이지 않아야 합니다."
+          "text": "피아노 앞에 앉으면 먼저 책 첫머리의 연습에 2~3분을 할애하는 것이 좋습니다. 음을 누르고 있는 손가락이 건반 위에서 손을 받쳐 주므로 다른 손가락을 독립적으로 움직일 수 있습니다. 부드럽게 연주하면 근육을 마사지하는 것과 같은 효과가 있습니다."
+        },
+        {
+          "kind": "heading",
+          "level": 3,
+          "text": "연습 예시"
         },
         {
           "kind": "callout",
           "tone": "tip",
           "title": "잘 듣고 유연하게",
-          "text": "천천히 유연하게 연주합니다. 손가락을 깊이 눌러 둥글고 풍부한 음색을 들으며 연주합니다."
+          "text": "아주 천천히 유연하게 연주하세요. 건반을 끝까지 누르고 둥글고 풍부한 소리에 귀를 기울이세요. 온음표를 맡은 손가락은 음이 끝날 때까지 건반을 끝까지 누른 상태로 유지하세요."
         }
+      ]
+    },
+    "p3.1-tenues-main-droite": {
+      "title": "지속음 — 오른손",
+      "summary": "엄지로 가운데 도를 누른 채 반복되는 각 패턴을 두 번씩 연주하세요.",
+      "practiceTips": [
+        "천천히 고르게 연주하고, 움직이는 패턴에는 2–3번 또는 3–4번 손가락을 사용하세요."
+      ]
+    },
+    "p3.2-tenues-main-gauche": {
+      "title": "지속음 — 왼손",
+      "summary": "엄지로 가운데 도를 누른 채 반복되는 각 패턴을 두 번씩 연주하세요.",
+      "practiceTips": [
+        "천천히 고르게 연주하고, 움직이는 패턴에는 2–3번 또는 3–4번 손가락을 사용하세요."
+      ]
+    },
+    "p4.1-tenues-cinq-doigts": {
+      "title": "2. 네 음 유지하기",
+      "summary": "네 건반을 누른 채 남은 손가락으로 한 음을 반복합니다. 두 마디마다 움직이는 손가락을 바꾸세요.",
+      "practiceTips": [
+        "미4·파♯4·솔♯4·라♯4·시4: 오른손 1–2–3–4–5, 왼손 5–4–3–2–1.",
+        "오른손(위쪽 운지)과 왼손(아래쪽 운지)을 따로 연습하세요."
+      ]
+    },
+    "p4.2-tenues-deux-mains": {
+      "title": "지속음 — 양손 연습",
+      "summary": "4/4박자에서 양손은 각각 온음표를 네 박 동안 유지하면서 다른 손가락으로 반복음을 연주합니다. 악보대로 지속음을 누르는 손가락을 떼지 마세요.",
+      "practiceTips": [
+        "양손 각각 온음표 하나를 네 박 동안 유지하세요.",
+        "8분쉼표 뒤 다른 손가락으로 반복음을 고르게 연주하고 지속음을 누르는 손가락은 떼지 마세요."
+      ]
+    },
+    "p4.3-tenues-grandes-mains": {
+      "title": "지속음 — 큰 손 전용",
+      "summary": "큰 손 전용. 양손 검증 운지가 포함된 16마디 전체 악보입니다.",
+      "practiceTips": [
+        "인쇄된 음과 음자리표를 따르세요. 연습 중 음자리표가 바뀝니다.",
+        "온음표를 계속 누르고 반복음은 손에 힘을 주지 말고 부드럽게 연주하세요."
       ]
     },
     "methode-de-travail": {
@@ -101,49 +144,11 @@
         }
       ]
     },
-    "tenues-deux-mains": {
-      "title": "지속음 — 양손 연습",
-      "summary": "4/4박자에서 양손은 각각 온음표를 네 박 동안 유지하면서 다른 손가락으로 반복음을 연주합니다. 악보대로 지속음을 누르는 손가락을 떼지 마세요.",
+    "p5.1-legato-loure": {
+      "title": "레가토–루레 · 연습 방법",
+      "summary": "레가토–루레: 음을 이어 연주하면서 각 음의 시작을 부드럽게 살립니다.",
       "practiceTips": [
-        "양손 각각 온음표 하나를 네 박 동안 유지하세요.",
-        "8분쉼표 뒤 다른 손가락으로 반복음을 고르게 연주하고 지속음을 누르는 손가락은 떼지 마세요."
-      ]
-    },
-    "tenues-grandes-mains": {
-      "title": "지속음 — 큰 손 전용",
-      "summary": "큰 손 전용입니다. 각 손에서 엄지손가락으로 온음표를 누르고 다른 손가락으로 6도 떨어진 음을 반복합니다. 인쇄된 여섯 마디를 연습하세요. ‘etc.’는 패턴을 생략한 위치를 뜻합니다. 손을 무리하게 벌리지 마세요.",
-      "practiceTips": [
-        "인쇄된 음과 음자리표를 따르세요. 연습 중 음자리표가 바뀝니다.",
-        "온음표를 계속 누르고 반복음은 손에 힘을 주지 말고 부드럽게 연주하세요."
-      ]
-    },
-    "conseils-gammes": {
-      "title": "음계 연습 방법",
-      "summary": "각 음계에서 엄지손가락의 두 위치를 외우세요. 이 위치에 따라 시작 손가락과 세 손가락·네 손가락 그룹의 순서가 정해집니다.",
-      "theoryBlocks": [
-        {
-          "kind": "heading",
-          "level": 2,
-          "text": "이 교본의 운지 규칙"
-        },
-        {
-          "kind": "list",
-          "ordered": true,
-          "items": [
-            "엄지손가락은 흰 건반에 놓으세요.",
-            "음계가 흰 건반에서 시작하면 오른손은 엄지, 왼손은 새끼손가락으로 시작합니다. B장조와 B단조는 엄지가 F♯를 피하도록 왼손을 4번 손가락으로 시작합니다.",
-            "음계가 검은 건반에서 시작하면 엄지손가락이 다음에 오는 첫 흰 건반을 칠 수 있도록 손을 놓으세요.",
-            "세 손가락 그룹과 네 손가락 그룹을 번갈아 사용합니다. 엄지가 검은 건반을 누르지 않도록 순서를 바꿀 수도 있습니다. 오른손 123 1234 123 또는 1234 123 1234, 왼손 321 4321 321."
-          ]
-        },
-        {
-          "kind": "paragraph",
-          "text": "먼저 양손을 따로 천천히 연습하세요. mp로 부드럽게 연결해 연주하고 건반을 충분히 누르며 엄지를 매끄럽게 이동하세요. 양손을 함께 칠 때는 대응하는 음을 정확히 동시에 누르세요."
-        },
-        {
-          "kind": "paragraph",
-          "text": "소리를 고르게 하고 엄지에 기대지 않도록 인쇄 악보 50쪽의 예처럼 세 음 또는 네 음씩 묶어 연습하세요."
-        }
+        "오른손(위쪽 운지)과 왼손(아래쪽 운지)을 따로 연습하세요."
       ]
     },
     "rhythm-syncopation": {
@@ -158,69 +163,337 @@
         }
       ]
     },
-    "p24-gamme-do-majeur": {
-      "title": "다장조 음계 (C Major)",
-      "summary": "예비 연습(각 4회 반복), 2옥타브 음계, 3도·10도·6도 및 종지 카덴츠."
+    "p6.1-rythme-01": {
+      "title": "리듬 · 1",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
     },
-    "p24-gamme-la-mineur": {
-      "title": "가단조 음계 (A Minor)",
-      "summary": "화성 단음계(7음 올림): 예비 연습, 2옥타브 음계, 3도·10도·6도, 카덴츠. G# 주의."
+    "p6.2-rythme-02": {
+      "title": "리듬 · 2",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
     },
-    "p25-gamme-sol-majeur": {
-      "title": "사장조 음계 (G Major)",
-      "summary": "예비 연습(각 4회 반복), 2옥타브 음계, 3도·10도·6도 및 종지 카덴츠."
+    "p6.3-rythme-03": {
+      "title": "리듬 · 3",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
     },
-    "p25-gamme-mi-mineur": {
-      "title": "마단조 음계 (E Minor)",
-      "summary": "화성 단음계(7음 올림): 예비 연습, 2옥타브 음계, 3도·10도·6도, 카덴츠. D# 주의."
+    "p6.4-rythme-04": {
+      "title": "리듬 · 4",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
     },
-    "p26-gamme-re-majeur": {
-      "title": "라장조 음계 (D Major)",
-      "summary": "예비 연습(각 4회 반복), 2옥타브 음계, 3도·10도·6도 및 종지 카덴츠."
+    "p6.5-rythme-05": {
+      "title": "리듬 · 5",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
     },
-    "p26-gamme-si-mineur": {
-      "title": "나단조 음계 (B Minor)",
-      "summary": "화성 단음계(7음 올림): 예비 연습, 2옥타브 음계, 3도·10도·6도, 카덴츠. A# 주의; 왼손은 4번 손가락으로 시작."
+    "p6.6-rythme-06": {
+      "title": "리듬 · 6",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
     },
-    "p27-gamme-la-majeur": {
-      "title": "가장조 음계 (A Major)",
-      "summary": "예비 연습(각 4회 반복), 2옥타브 음계, 3도·10도·6도 및 종지 카덴츠."
+    "p6.7-rythme-07": {
+      "title": "리듬 · 7",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
     },
-    "p27-gamme-fa-diese-mineur": {
-      "title": "올림바단조 음계 (F# Minor)",
-      "summary": "화성 단음계(7음 올림): 예비 연습, 2옥타브 음계, 3도·10도·6도, 카덴츠. E# 주의; 검은 건반에서 시작."
+    "p6.8-rythme-08": {
+      "title": "리듬 · 8",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
     },
-    "p28-gamme-mi-majeur": {
-      "title": "마장조 음계 (E Major)",
-      "summary": "예비 연습(각 4회 반복), 2옥타브 음계, 3도·10도·6도 및 종지 카덴츠."
+    "p6.9-rythme-09": {
+      "title": "리듬 · 9",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
     },
-    "p28-gamme-ut-diese-mineur": {
-      "title": "올림다단조 음계 (C# Minor)",
-      "summary": "화성 단음계(7음 올림): 예비 연습, 2옥타브 음계, 3도·10도·6도, 카덴츠. B# 주의; 검은 건반에서 시작."
+    "p6.10-rythme-10": {
+      "title": "리듬 · 10",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
     },
-    "p29-gamme-si-majeur": {
-      "title": "나장조 음계 (또는 내림다장조)",
-      "summary": "예비 연습(각 4회 반복), 2옥타브 음계, 3도·10도·6도 및 종지 카덴츠. 왼손은 4번 손가락으로 시작. 내림다장조와 이명동음(카덴츠는 PDF 30쪽)."
+    "p6.11-rythme-11": {
+      "title": "리듬 · 11",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
     },
-    "p30-gamme-sol-diese-mineur": {
-      "title": "올림사단조 음계 (또는 내림가단조)",
-      "summary": "화성 단음계(7음 올림): 예비 연습, 2옥타브 음계, 3도·10도·6도, 카덴츠. 겹올림 바(Fx) 주의. 내림가단조와 이명동음."
+    "p6.12-rythme-12": {
+      "title": "리듬 · 12",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
     },
-    "p31-gamme-sol-bemol-majeur": {
-      "title": "내림사장조 음계 (또는 올림바장조)",
-      "summary": "예비 연습(각 4회 반복), 2옥타브 음계, 3도·10도·6도 및 종지 카덴츠. 올림바장조와 이명동음(6♭ / 6#, 카덴츠는 PDF 32쪽)."
+    "p7.1-mesures-composees-13": {
+      "title": "복합박자 · 13",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
     },
-    "p32-gamme-mi-bemol-mineur": {
-      "title": "내림마단조 음계 (또는 올림라단조)",
-      "summary": "화성 단음계(7음 올림): 예비 연습, 2옥타브 음계, 3도·10도·6도, 카덴츠. D♮ 주의. 올림라단조와 이명동음."
+    "p7.2-mesures-composees-14": {
+      "title": "복합박자 · 14",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
     },
-    "p33-gamme-re-bemol-majeur": {
-      "title": "내림라장조 음계 (또는 올림다장조)",
-      "summary": "예비 연습(각 4회 반복), 2옥타브 음계, 3도·10도·6도 및 종지 카덴츠. 올림다장조와 이명동음(5♭ / 5#, 카덴츠는 PDF 34쪽)."
+    "p7.3-mesures-composees-15": {
+      "title": "복합박자 · 15",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
     },
-    "p34-gamme-si-bemol-mineur": {
-      "title": "내림나단조 음계 (또는 올림가단조)",
-      "summary": "화성 단음계(7음 올림): 예비 연습, 2옥타브 음계, 3도·10도·6도, 카덴츠. A♮ 주의. 올림가단조와 이명동음."
+    "p7.4-mesures-composees-16": {
+      "title": "복합박자 · 16",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p7.5-mesures-composees-17": {
+      "title": "복합박자 · 17",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p7.6-mesures-composees-18": {
+      "title": "복합박자 · 18",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p7.7-mesures-composees-19": {
+      "title": "복합박자 · 19",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p7.8-syncopes-20": {
+      "title": "당김음 · 20",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p7.9-syncopes-21": {
+      "title": "당김음 · 21",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p7.10-syncopes-22": {
+      "title": "당김음 · 22",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p7.11-syncopes-23": {
+      "title": "당김음 · 23",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p8.1-legatissimo-staccato-01": {
+      "title": "레가티시모와 스타카토 · 1",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p8.2-legatissimo-staccato-02": {
+      "title": "레가티시모와 스타카토 · 2",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p8.3-legatissimo-staccato-03": {
+      "title": "레가티시모와 스타카토 · 3",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p8.4-legatissimo-staccato-04": {
+      "title": "레가티시모와 스타카토 · 4",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p8.5-legatissimo-staccato-05": {
+      "title": "레가티시모와 스타카토 · 5",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p8.6-legatissimo-staccato-06": {
+      "title": "레가티시모와 스타카토 · 6",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p8.7-legatissimo-staccato-07": {
+      "title": "레가티시모와 스타카토 · 7",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p8.8-legato-staccato-08": {
+      "title": "레가토와 스타카토 · 8",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p8.9-legato-staccato-09": {
+      "title": "레가토와 스타카토 · 9",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p8.10-legato-staccato-10": {
+      "title": "레가토와 스타카토 · 10",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p8.11-legato-staccato-11": {
+      "title": "레가토와 스타카토 · 11",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p11.1-legato-staccato-12": {
+      "title": "레가토와 스타카토 · 12",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p11.2-legato-staccato-13": {
+      "title": "레가토와 스타카토 · 13",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p11.3-legato-staccato-14": {
+      "title": "레가토와 스타카토 · 14",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p11.4-legato-staccato-15": {
+      "title": "레가토와 스타카토 · 15",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p12.1-preparation-au-trille-01": {
+      "title": "트릴 준비 · 1",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p12.2-preparation-au-trille-02": {
+      "title": "트릴 준비 · 2",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p12.3-preparation-au-trille-03": {
+      "title": "트릴 준비 · 3",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p12.4-preparation-au-trille-04": {
+      "title": "트릴 준비 · 4",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p12.5-preparation-au-trille-05": {
+      "title": "트릴 준비 · 5",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p12.6-preparation-au-trille-06": {
+      "title": "트릴 준비 · 6",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p12.7-preparation-au-trille-07": {
+      "title": "트릴 준비 · 7",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p13.1-exercice-type-trille": {
+      "title": "모범 연습 — 트릴",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p13.2-variante-a": {
+      "title": "모범 연습 — 트릴 — 변주 A",
+      "summary": "검증된 운지로 연습 전체에 적용된 변주입니다."
+    },
+    "p13.3-variante-b": {
+      "title": "모범 연습 — 트릴 — 변주 B",
+      "summary": "검증된 운지로 연습 전체에 적용된 변주입니다."
+    },
+    "p13.4-variante-c": {
+      "title": "모범 연습 — 트릴 — 변주 C",
+      "summary": "검증된 운지로 연습 전체에 적용된 변주입니다."
+    },
+    "p13.5-variante-d": {
+      "title": "모범 연습 — 트릴 — 변주 D",
+      "summary": "검증된 운지로 연습 전체에 적용된 변주입니다."
+    },
+    "p13.6-variante-e": {
+      "title": "모범 연습 — 트릴 — 변주 E",
+      "summary": "검증된 운지로 연습 전체에 적용된 변주입니다."
+    },
+    "p13.7-variante-f": {
+      "title": "모범 연습 — 트릴 — 변주 F",
+      "summary": "검증된 운지로 연습 전체에 적용된 변주입니다."
+    },
+    "p13.8-changements-de-doigts-trille": {
+      "title": "트릴 — 손가락 바꾸기",
+      "summary": "트릴의 손가락 바꾸기를 위한 오른손 연습입니다."
+    },
+    "p14.1-echange-doigts-01": {
+      "title": "같은 음 손가락 바꾸기 · 1",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p14.2-echange-doigts-02": {
+      "title": "같은 음 손가락 바꾸기 · 2",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p14.3-echange-doigts-03": {
+      "title": "같은 음 손가락 바꾸기 · 3",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p14.4-echange-doigts-04": {
+      "title": "같은 음 손가락 바꾸기 · 4",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p14.5-echange-doigts-05": {
+      "title": "같은 음 손가락 바꾸기 · 5",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p14.6-echange-doigts-06": {
+      "title": "같은 음 손가락 바꾸기 · 6",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p14.7-variantes-1-2-a": {
+      "title": "같은 음 손가락 바꾸기 1–2 — 변주 A",
+      "summary": "검증된 운지로 연습 전체에 적용된 변주입니다."
+    },
+    "p14.8-variantes-1-2-b": {
+      "title": "같은 음 손가락 바꾸기 1–2 — 변주 B",
+      "summary": "검증된 운지로 연습 전체에 적용된 변주입니다."
+    },
+    "p14.9-variantes-1-2-c": {
+      "title": "같은 음 손가락 바꾸기 1–2 — 변주 C",
+      "summary": "검증된 운지로 연습 전체에 적용된 변주입니다."
+    },
+    "p14.10-variantes-1-2-d": {
+      "title": "같은 음 손가락 바꾸기 1–2 — 변주 D",
+      "summary": "검증된 운지로 연습 전체에 적용된 변주입니다."
+    },
+    "p14.11-variantes-1-2-e": {
+      "title": "같은 음 손가락 바꾸기 1–2 — 변주 E",
+      "summary": "검증된 운지로 연습 전체에 적용된 변주입니다."
+    },
+    "p14.12-variantes-1-2-f": {
+      "title": "같은 음 손가락 바꾸기 1–2 — 변주 F",
+      "summary": "검증된 운지로 연습 전체에 적용된 변주입니다."
+    },
+    "p14.13-var-03": {
+      "title": "같은 음 손가락 바꾸기 3 — 변주",
+      "summary": "검증된 운지로 연습 전체에 적용된 변주입니다."
+    },
+    "p14.14-var-04": {
+      "title": "같은 음 손가락 바꾸기 4 — 변주",
+      "summary": "검증된 운지로 연습 전체에 적용된 변주입니다."
+    },
+    "p14.15-var-05": {
+      "title": "같은 음 손가락 바꾸기 5 — 변주",
+      "summary": "검증된 운지로 연습 전체에 적용된 변주입니다."
+    },
+    "p14.16-var-06": {
+      "title": "같은 음 손가락 바꾸기 6 — 변주",
+      "summary": "검증된 운지로 연습 전체에 적용된 변주입니다."
+    },
+    "p15.1-notes-repetees-01": {
+      "title": "반복음 · 1",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p15.2-notes-repetees-02": {
+      "title": "반복음 · 2",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p15.3-notes-repetees-03": {
+      "title": "반복음 · 3",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p15.4-notes-repetees-04-doigte-a": {
+      "title": "반복음 · 4 — 운지 A",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p15.5-notes-repetees-04-doigte-b": {
+      "title": "반복음 · 4 — 운지 B",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p15.6-notes-repetees-04-doigte-c": {
+      "title": "반복음 · 4 — 운지 C",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p15.7-notes-repetees-04-doigte-d": {
+      "title": "반복음 · 4 — 운지 D",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p15.8-notes-repetees-04-doigte-e": {
+      "title": "반복음 · 4 — 운지 E",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p15.9-notes-repetees-04-doigte-f": {
+      "title": "반복음 · 4 — 운지 F",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p15.10-notes-repetees-05": {
+      "title": "반복음 · 5",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p15.11-notes-repetees-06": {
+      "title": "반복음 · 6",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p15.12-notes-repetees-07": {
+      "title": "반복음 · 7",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p15.13-notes-repetees-08": {
+      "title": "반복음 · 8",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p15.14-notes-repetees-09": {
+      "title": "반복음 · 9",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
     },
     "p16-poignet-decontraction-guide": {
       "title": "이론 — 손목 이완 (수직 움직임)",
@@ -252,25 +525,45 @@
         }
       ]
     },
-    "p16-decontraction-1": {
-      "title": "이완 — 연습 1",
-      "summary": "2/2 느린 온음표(도–솔–도)를 4박으로 나누어 연습."
+    "p16.1-decontraction-01": {
+      "title": "손목 이완 · 1",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
     },
-    "p16-decontraction-2-3": {
-      "title": "이완 — 연습 2–3",
-      "summary": "3도(2/2)와 옥타브(4/4) 및 페달 표시."
+    "p16.2-decontraction-02": {
+      "title": "손목 이완 · 2",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
     },
-    "p16-decontraction-4": {
-      "title": "이완 — 연습 4 (A)",
-      "summary": "2/4: 첫 음을 강하게 치고 둘째 음을 손목으로 빠르게 뗍니다. B, C, D 손가락."
+    "p16.3-decontraction-03": {
+      "title": "손목 이완 · 3",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
     },
-    "p16-decontraction-5": {
-      "title": "이완 — 연습 5",
-      "summary": "2/4: 3음 슬러+스타카토(A/B 손가락)."
+    "p16.4-decontraction-04": {
+      "title": "손목 이완 · 4",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
     },
-    "p16-decontraction-6": {
-      "title": "이완 — 연습 6 (A)",
-      "summary": "2/4: 이어 치고 들어 올리는 3도(보조 B)."
+    "p16.5-decontraction-05": {
+      "title": "손목 이완 · 5",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p16.6-decontraction-06": {
+      "title": "손목 이완 · 6",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p16.7-autres-doigtes-4-b": {
+      "title": "손목 이완 · 4 — 운지 B",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p16.8-autres-doigtes-4-c": {
+      "title": "손목 이완 · 4 — 운지 C",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p16.9-autres-doigtes-4-d": {
+      "title": "손목 이완 · 4 — 운지 D",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p16.10-autres-doigtes-6-b": {
+      "title": "손목 이완 · 6 — 운지 B",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
     },
     "p17-poignet-rebondissement-guide": {
       "title": "이론 — 손목 반동 (스타카토)",
@@ -301,21 +594,21 @@
         }
       ]
     },
-    "p17-rebondissement-1": {
-      "title": "반동 — 연습 1",
-      "summary": "4/4 매우 느리게: 긴 쉼표와 32분 스타카티시모."
+    "p17.1-rebondissement-1": {
+      "title": "손목 반동 (스타카토) · 1",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
     },
-    "p17-rebondissement-2": {
-      "title": "반동 — 연습 2",
-      "summary": "2/3/4연 32분음표와 Vite pp leggiero 반복."
+    "p17.2-rebondissement-2": {
+      "title": "손목 반동 (스타카토) · 2",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
     },
-    "p17-rebondissement-3": {
-      "title": "반동 — 연습 3",
-      "summary": "스타카티시모 3도(1/2/3/5)와 Plus vite pp."
+    "p17.3-rebondissement-3": {
+      "title": "손목 반동 (스타카토) · 3",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
     },
-    "p17-rebondissement-4": {
-      "title": "반동 — 연습 4",
-      "summary": "스타카티시모 옥타브(1/2/3/5)와 Plus vite pp."
+    "p17.4-rebondissement-4": {
+      "title": "손목 반동 (스타카토) · 4",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
     },
     "p18-passage-pouce-guide": {
       "title": "이론 — 엄지 넘기기",
@@ -346,201 +639,982 @@
         }
       ]
     },
-    "p19-glissement-3doigts-1": {
-      "title": "엄지 미끄럼(3손가락) — 연습 1",
-      "summary": "C#–D#를 누른 채 엄지가 스타카티시모로 4마디 반복."
+    "p19.1-glissement-du-pouce-1": {
+      "title": "엄지 넘기기 (3손가락) · 1",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
     },
-    "p19-glissement-3doigts-2-7": {
-      "title": "엄지 미끄럼(3손가락) — 연습 2–7",
-      "summary": "3/4 유지 화음 연습; 각 2–3회 반복."
+    "p19.2-glissement-du-pouce-2": {
+      "title": "엄지 넘기기 (3손가락) · 2",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
     },
-    "p19-glissement-3doigts-8": {
-      "title": "엄지 미끄럼(3손가락) — 연습 8",
-      "summary": "3/4 셋잇단음표: C#–D#에서 흰건반으로."
+    "p19.3-glissement-du-pouce-3": {
+      "title": "엄지 넘기기 (3손가락) · 3",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
     },
-    "p19-glissement-3doigts-9": {
-      "title": "엄지 미끄럼(3손가락) — 연습 9",
-      "summary": "3/4 셋잇단음표: 흰건반에서 Db–Eb로."
+    "p19.4-glissement-du-pouce-4": {
+      "title": "엄지 넘기기 (3손가락) · 4",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
     },
-    "p19-glissement-variantes-8-9": {
-      "title": "연습 8·9 변형",
-      "summary": "2/4 16분음표 반복으로 미끄럼 강화."
+    "p19.5-glissement-du-pouce-5": {
+      "title": "엄지 넘기기 (3손가락) · 5",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
     },
-    "p20-glissement-4doigts-1-4": {
-      "title": "엄지 미끄럼(4손가락) — 연습 1–4",
-      "summary": "3/4 3화음 유지(3#–3b); 각 2–3회 반복."
+    "p19.6-glissement-du-pouce-6": {
+      "title": "엄지 넘기기 (3손가락) · 6",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
     },
-    "p20-glissement-4doigts-5": {
-      "title": "엄지 미끄럼(4손가락) — 연습 5",
-      "summary": "3/4 16분음표: 샵 3개에서 1개로."
+    "p19.7-glissement-du-pouce-7": {
+      "title": "엄지 넘기기 (3손가락) · 7",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
     },
-    "p20-glissement-4doigts-6": {
-      "title": "엄지 미끄럼(4손가락) — 연습 6",
-      "summary": "3/4 16분음표: 흰건반에서 플랫 1·3개로."
+    "p19.8-glissement-du-pouce-8": {
+      "title": "엄지 넘기기 (3손가락) · 8",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
     },
-    "p21-glissement-4doigts-7-8": {
-      "title": "엄지 미끄럼(4손가락) — 연습 7–8",
-      "summary": "2/4 16분음표(3회·3회·2회 반복)."
+    "p19.9-glissement-du-pouce-9": {
+      "title": "엄지 넘기기 (3손가락) · 9",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
     },
-    "p21-rotation-poignet-1-3": {
-      "title": "손목 회전 — 연습 1–3",
-      "summary": "3/4 엄지 유지 위에서 스타카티시모 도약."
+    "p19.10-variante-8": {
+      "title": "엄지 넘기기 (3손가락) 8–9 — 변주 8",
+      "summary": "검증된 운지로 연습 전체에 적용된 변주입니다."
     },
-    "p21-rotation-poignet-4": {
-      "title": "손목 회전 — 연습 4",
-      "summary": "3/4 엄지 주변 8분음표 2회 반복."
+    "p19.11-variante-9": {
+      "title": "엄지 넘기기 (3손가락) 8–9 — 변주 9",
+      "summary": "검증된 운지로 연습 전체에 적용된 변주입니다."
     },
-    "p21-rotation-poignet-5": {
-      "title": "손목 회전 — 연습 5",
-      "summary": "4/4 16분음표 회전(첫 마디 2회)."
+    "p20.1-glissement-pouce-4-doigts-1": {
+      "title": "엄지 넘기기 (4손가락) · 1",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
     },
-    "p22-recap-1": {
-      "title": "총정리 — 연습 1 (A, Legato)",
-      "summary": "4/4 레가토 양손 연습. B/C “etc.” 미확장."
+    "p20.2-glissement-pouce-4-doigts-2": {
+      "title": "엄지 넘기기 (4손가락) · 2",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
     },
-    "p22-recap-2": {
-      "title": "총정리 — 연습 2 (A)",
-      "summary": "원본 그대로의 긴 4마디(10/4, 12/4). B–E “etc.”."
+    "p20.3-glissement-pouce-4-doigts-3": {
+      "title": "엄지 넘기기 (4손가락) · 3",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
     },
-    "p22-recap-3": {
-      "title": "총정리 — 연습 3 (A)",
-      "summary": "12/8 낮은음자리표(왼손 원음·오른손 +8va), 1마디 4회."
+    "p20.4-glissement-pouce-4-doigts-4": {
+      "title": "엄지 넘기기 (4손가락) · 4",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
     },
-    "p22-recap-4": {
-      "title": "총정리 — 연습 4",
-      "summary": "2/4 16분음표 16마디."
+    "p20.5-glissement-pouce-4-doigts-5": {
+      "title": "엄지 넘기기 (4손가락) · 5",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
     },
-    "p22-recap-5": {
-      "title": "총정리 — 연습 5",
-      "summary": "2/4 낮은음자리표 8마디(왼손 원음·오른손 +8va)."
+    "p20.6-glissement-pouce-4-doigts-6": {
+      "title": "엄지 넘기기 (4손가락) · 6",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
     },
-    "p35-gamme-la-bemol-majeur": {
-      "title": "내림가장조 음계 (Ab Major)",
-      "summary": "예비 연습(각 4회), 2옥타브 음계, 3도·10도·6도 및 카덴츠. ♭ 4개(카덴츠는 PDF 36쪽)."
+    "p21.1-glissement-4-doigts-7": {
+      "title": "엄지 넘기기 (4손가락) · 7",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
     },
-    "p36-gamme-fa-mineur": {
-      "title": "바단조 음계 (F Minor)",
-      "summary": "화성 단음계(7음 올림): 예비 연습, 2옥타브 음계, 3도·10도·6도, 카덴츠. E♮ 주의."
+    "p21.2-glissement-4-doigts-8": {
+      "title": "엄지 넘기기 (4손가락) · 8",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
     },
-    "p37-gamme-mi-bemol-majeur": {
-      "title": "내림마장조 음계 (Eb Major)",
-      "summary": "예비 연습(각 4회), 2옥타브 음계, 3도·10도·6도 및 카덴츠. ♭ 3개(카덴츠는 PDF 38쪽)."
+    "p21.3-rotation-poignet-1": {
+      "title": "손목 회전 · 1",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
     },
-    "p38-gamme-ut-mineur": {
-      "title": "다단조 음계 (C Minor)",
-      "summary": "화성 단음계(7음 올림): 예비 연습, 2옥타브 음계, 3도·10도·6도, 카덴츠. B♮ 주의."
+    "p21.4-rotation-poignet-2": {
+      "title": "손목 회전 · 2",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
     },
-    "p39-gamme-si-bemol-majeur": {
-      "title": "내림나장조 음계 (Bb Major)",
-      "summary": "예비 연습(각 4회), 2옥타브 음계, 3도·10도·6도 및 카덴츠. ♭ 2개(카덴츠는 PDF 40쪽)."
+    "p21.5-rotation-poignet-3": {
+      "title": "손목 회전 · 3",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
     },
-    "p40-gamme-sol-mineur": {
-      "title": "사단조 음계 (G Minor)",
-      "summary": "화성 단음계(7음 올림): 예비 연습, 2옥타브 음계, 3도·10도·6도, 카덴츠. F# 주의."
+    "p21.6-rotation-poignet-4": {
+      "title": "손목 회전 · 4",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
     },
-    "p41-gamme-fa-majeur": {
-      "title": "바장조 음계 (F Major)",
-      "summary": "예비 연습(각 4회), 2옥타브 음계, 3도·10도·6도 및 카덴츠. ♭ 1개, 오른손 1-2-3-4-1(카덴츠는 PDF 42쪽)."
+    "p21.7-rotation-poignet-5": {
+      "title": "손목 회전 · 5",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
     },
-    "p42-gamme-re-mineur": {
-      "title": "라단조 음계 (D Minor)",
-      "summary": "화성 단음계(7음 올림): 예비 연습, 2옥타브 음계, 3도·10도·6도, 카덴츠. C# 주의."
+    "p22.1-recap-1-a": {
+      "title": "총정리 · 1 — 운지 A",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
     },
-    "p43-formules-contraire": {
-      "title": "음계 공식 1번 — 반진행",
-      "summary": "옥타브 반진행과 3도·6도(8va)의 짧은 etc. 예시. 모든 장·단조로 연습."
+    "p22.2-recap-1-b": {
+      "title": "총정리 · 1 — 운지 B",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
     },
-    "p43-formules-2-octaves": {
-      "title": "음계 공식 2번 — 2옥타브 (2/4)",
-      "summary": "다장조 2옥타브 병진행(왼손 1옥타브 아래), 2/4박자 8분음표."
+    "p22.3-recap-1-c": {
+      "title": "총정리 · 1 — 운지 C",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
     },
-    "p43-formules-3-octaves": {
-      "title": "음계 공식 3번 — 3옥타브 (6/8)",
-      "summary": "다장조 3옥타브 병진행, 6/8박자 8분음표."
+    "p22.4-recap-2-a": {
+      "title": "총정리 · 2 — 운지 A",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
     },
-    "p43-formules-4-octaves": {
-      "title": "음계 공식 4번 — 4옥타브 (2/4)",
-      "summary": "다장조 4옥타브 병진행, 2/4박자 16분음표(8va 구간 포함)."
+    "p22.5-recap-2-b": {
+      "title": "총정리 · 2 — 운지 B",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
     },
-    "p44-gammes-fusees": {
-      "title": "급상승 음계 (Gammes fusées, 5–7번)",
-      "summary": "32분음표 장식 진행의 1·2옥타브 로켓 음계. 7번은 세 가지 끝손가락(1, 2, 3) 연습."
+    "p22.6-recap-2-c": {
+      "title": "총정리 · 2 — 운지 C",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
     },
-    "p44-preparation-chromatique": {
-      "title": "반음계 예비 연습 (A–F)",
-      "summary": "두 가지 주요 반음계 손가락번호를 익히는 6개의 짧은 반복 연습(A–F, a 표기)."
+    "p22.7-recap-2-d": {
+      "title": "총정리 · 2 — 운지 D",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
     },
-    "p45-chromatique-unisson": {
-      "title": "반음계 1번 — 옥타브 병진행",
-      "summary": "6/8박자 옥타브 간격 2옥타브 반음계(손가락번호 a)."
+    "p22.8-recap-2-e": {
+      "title": "총정리 · 2 — 운지 E",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
     },
-    "p45-chromatique-10me-maj": {
-      "title": "반음계 2번 — 장10도",
-      "summary": "장10도 2옥타브 반음계(오른손 E4, 왼손 C3)."
+    "p22.9-recap-3-a": {
+      "title": "총정리 · 3 — 운지 A",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
     },
-    "p45-chromatique-10me-min": {
-      "title": "반음계 3번 — 단10도",
-      "summary": "단10도 2옥타브 반음계(오른손 Eb4, 왼손 C3)."
+    "p22.10-recap-3-b": {
+      "title": "총정리 · 3 — 운지 B",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
     },
-    "p46-chromatique-6te-maj": {
-      "title": "반음계 4번 — 장6도 (오른손 C4 / 왼손 E3)",
-      "summary": "“6te majeure” 반음계(원본은 장3도 전위 표기: 오른손 C4, 왼손 E3)."
+    "p22.11-recap-4": {
+      "title": "총정리 · 4",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
     },
-    "p46-chromatique-6te-min": {
-      "title": "반음계 5번 — 단6도 (오른손 C4 / 왼손 Eb3)",
-      "summary": "“6te mineure” 반음계(원본은 단3도 전위 표기: 오른손 C4, 왼손 Eb3)."
+    "p22.12-recap-5": {
+      "title": "총정리 · 5",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
     },
-    "p46-chromatique-contraire": {
-      "title": "반음계 6번 — 반진행",
-      "summary": "C4에서 시작하는 반진행 2옥타브 반음계."
+    "p23.1-recapitulation-6": {
+      "title": "총정리 · 6",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
     },
-    "p47-arpeges-prep-1": {
-      "title": "아르페지오 예비 연습 1번",
-      "summary": "엄지 넘김은 음계와 같지만 폭이 더 넓습니다 (마장조 / 다장조, 3/4)."
+    "conseils-gammes": {
+      "title": "음계 연습 방법",
+      "summary": "각 음계에서 엄지손가락의 두 위치를 외우세요. 이 위치에 따라 시작 손가락과 세 손가락·네 손가락 그룹의 순서가 정해집니다.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "이 교본의 운지 규칙"
+        },
+        {
+          "kind": "list",
+          "ordered": true,
+          "items": [
+            "엄지손가락은 흰 건반에 놓으세요.",
+            "음계가 흰 건반에서 시작하면 오른손은 엄지, 왼손은 새끼손가락으로 시작합니다. B장조와 B단조는 엄지가 F♯를 피하도록 왼손을 4번 손가락으로 시작합니다.",
+            "음계가 검은 건반에서 시작하면 엄지손가락이 다음에 오는 첫 흰 건반을 칠 수 있도록 손을 놓으세요.",
+            "세 손가락 그룹과 네 손가락 그룹을 번갈아 사용합니다. 엄지가 검은 건반을 누르지 않도록 순서를 바꿀 수도 있습니다. 오른손 123 1234 123 또는 1234 123 1234, 왼손 321 4321 321."
+          ]
+        },
+        {
+          "kind": "paragraph",
+          "text": "먼저 양손을 따로 천천히 연습하세요. mp로 부드럽게 연결해 연주하고 건반을 충분히 누르며 엄지를 매끄럽게 이동하세요. 양손을 함께 칠 때는 대응하는 음을 정확히 동시에 누르세요."
+        },
+        {
+          "kind": "paragraph",
+          "text": "소리를 고르게 하고 엄지에 기대지 않도록 인쇄 악보 50쪽의 예처럼 세 음 또는 네 음씩 묶어 연습하세요."
+        }
+      ]
     },
-    "p47-arpeges-prep-2": {
-      "title": "아르페지오 예비 연습 2번",
-      "summary": "큰 손 전용 — 각 손을 따로 연습하세요 (3/4)."
+    "p24.1-exercices-preparatoires-do-majeur": {
+      "title": "준비 연습 — 다장조",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
     },
-    "p47-arpeges-prep-3": {
-      "title": "아르페지오 예비 연습 3번",
-      "summary": "느리게(3/4, f/mp)에서 빠르게(4/4, 2회 반복)."
+    "p24.2-gamme-do-majeur": {
+      "title": "음계 · 다장조",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
     },
-    "p48-arpeges-prep-4": {
-      "title": "아르페지오 예비 연습 4번",
-      "summary": "사장조와 내림마장조의 엄지 교차 (3/4→4/4)."
+    "p24.3-gamme-do-majeur-a-la-3e": {
+      "title": "음계 · 다장조 (3도)",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
     },
-    "p48-arpeges-prep-5": {
-      "title": "아르페지오 예비 연습 5번",
-      "summary": "다장조의 규칙적인 8분음표 패턴 (4/4)."
+    "p24.4-gamme-do-majeur-a-la-10e": {
+      "title": "음계 · 다장조 (10도)",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
     },
-    "p48-arpeges-prep-6": {
-      "title": "아르페지오 예비 연습 6번",
-      "summary": "다장조에서 상행·하행하는 펼침화음 (2단)."
+    "p24.5-gamme-do-majeur-a-la-6e": {
+      "title": "음계 · 다장조 (6도)",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
     },
-    "p49-arpeges-speciaux-1": {
-      "title": "특별 연습 1번 (기본 위치)",
-      "summary": "모든 아르페지오에 3가지 템포로 적용: 느리게(3/4), 매우 보통으로(3/4), 꽤 빠르게(4/4). 양손 연주 시 왼손은 한 옥타브 아래."
+    "p24.6-exercices-preparatoires-la-mineur": {
+      "title": "준비 연습 — 가단조",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
     },
-    "p49-arpeges-speciaux-2": {
-      "title": "특별 연습 2번 (기본 위치)",
-      "summary": "모든 아르페지오에 3가지 템포로 적용: 느리게(3/4), 매우 보통으로(3/4), 꽤 빠르게(4/4). 양손 연주 시 왼손은 한 옥타브 아래."
+    "p24.7-gamme-la-mineur": {
+      "title": "음계 · 가단조",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
     },
-    "p49-arpeges-speciaux-3": {
-      "title": "특별 연습 3번 (제1전위)",
-      "summary": "모든 아르페지오에 3가지 템포로 적용: 느리게(3/4), 매우 보통으로(3/4), 꽤 빠르게(4/4). 양손 연주 시 왼손은 한 옥타브 아래."
+    "p24.8-gamme-la-mineur-a-la-3e": {
+      "title": "음계 · 가단조 (3도)",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
     },
-    "p50-arpeges-speciaux-4": {
-      "title": "특별 연습 4번 (제1전위)",
-      "summary": "모든 아르페지오에 3가지 템포로 적용: 느리게(3/4), 매우 보통으로(3/4), 꽤 빠르게(4/4). 양손 연주 시 왼손은 한 옥타브 아래."
+    "p24.9-gamme-la-mineur-a-la-10e": {
+      "title": "음계 · 가단조 (10도)",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
     },
-    "p50-arpeges-speciaux-5": {
-      "title": "특별 연습 5번 (제2전위)",
-      "summary": "모든 아르페지오에 3가지 템포로 적용: 느리게(3/4), 매우 보통으로(3/4), 꽤 빠르게(4/4). 양손 연주 시 왼손은 한 옥타브 아래."
+    "p24.10-gamme-la-mineur-a-la-6e": {
+      "title": "음계 · 가단조 (6도)",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
     },
-    "p50-arpeges-speciaux-6": {
-      "title": "특별 연습 6번 (제2전위)",
-      "summary": "모든 아르페지오에 3가지 템포로 적용: 느리게(3/4), 매우 보통으로(3/4), 꽤 빠르게(4/4). 양손 연주 시 왼손은 한 옥타브 아래."
+    "p24.11-cadence-ut-majeur": {
+      "title": "마침꼴 — 다장조",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p24.12-cadence-la-mineur": {
+      "title": "마침꼴 — 가단조",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p25.1-exercices-preparatoires-sol-majeur": {
+      "title": "준비 연습 — 사장조",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p25.2-gamme-sol-majeur": {
+      "title": "음계 · 사장조",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p25.3-gamme-sol-majeur-a-la-3e": {
+      "title": "음계 · 사장조 (3도)",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p25.4-gamme-sol-majeur-a-la-10e": {
+      "title": "음계 · 사장조 (10도)",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p25.5-gamme-sol-majeur-a-la-6e": {
+      "title": "음계 · 사장조 (6도)",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p25.5-gamme-sol-majeur-a-la-6e-variante-doigte-2": {
+      "title": "음계 · 사장조 (6도) — 대체 운지 2",
+      "summary": "검증된 운지로 연습 전체에 적용된 변주입니다."
+    },
+    "p25.6-exercices-preparatoires-mi-mineur": {
+      "title": "준비 연습 — 마단조",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p25.7-gamme-mi-mineur": {
+      "title": "음계 · 마단조",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p25.8-gamme-mi-mineur-a-la-3e": {
+      "title": "음계 · 마단조 (3도)",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p25.9-gamme-mi-mineur-a-la-10e": {
+      "title": "음계 · 마단조 (10도)",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p25.10-gamme-mi-mineur-a-la-6e": {
+      "title": "음계 · 마단조 (6도)",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p25.11-cadence-sol-majeur": {
+      "title": "마침꼴 — 사장조",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p25.12-cadence-mi-mineur": {
+      "title": "마침꼴 — 마단조",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p26.1-exercices-preparatoires-re-majeur": {
+      "title": "준비 연습 — 라장조",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p26.2-gamme-re-majeur": {
+      "title": "음계 · 라장조",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p26.3-gamme-re-majeur-a-la-3e": {
+      "title": "음계 · 라장조 (3도)",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p26.4-gamme-re-majeur-a-la-10e": {
+      "title": "음계 · 라장조 (10도)",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p26.5-gamme-re-majeur-a-la-6e": {
+      "title": "음계 · 라장조 (6도)",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p26.5-gamme-re-majeur-a-la-6e-variante-doigte-2": {
+      "title": "음계 · 라장조 (6도) — 대체 운지 2",
+      "summary": "검증된 운지로 연습 전체에 적용된 변주입니다."
+    },
+    "p26.6-exercices-preparatoires-si-mineur": {
+      "title": "준비 연습 — 나단조",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p26.7-gamme-si-mineur": {
+      "title": "음계 · 나단조",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p26.8-gamme-si-mineur-a-la-3e": {
+      "title": "음계 · 나단조 (3도)",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p26.9-gamme-si-mineur-a-la-10e": {
+      "title": "음계 · 나단조 (10도)",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p26.10-gamme-si-mineur-a-la-6e": {
+      "title": "음계 · 나단조 (6도)",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p26.11-cadence-re-majeur": {
+      "title": "마침꼴 — 라장조",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p26.12-cadence-si-mineur": {
+      "title": "마침꼴 — 나단조",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p27.1-exercices-preparatoires-la-majeur": {
+      "title": "준비 연습 — 가장조",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p27.2-gamme-la-majeur": {
+      "title": "음계 · 가장조",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p27.3-gamme-la-majeur-a-la-3e": {
+      "title": "음계 · 가장조 (3도)",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p27.4-gamme-la-majeur-a-la-10e": {
+      "title": "음계 · 가장조 (10도)",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p27.5-gamme-la-majeur-a-la-6e": {
+      "title": "음계 · 가장조 (6도)",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p27.5-gamme-la-majeur-a-la-6e-variante-doigte-2": {
+      "title": "음계 · 가장조 (6도) — 대체 운지 2",
+      "summary": "검증된 운지로 연습 전체에 적용된 변주입니다."
+    },
+    "p27.6-exercices-preparatoires-fa-diese-mineur": {
+      "title": "준비 연습 — 바undefined단조",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p27.7-gamme-fa-diese-mineur": {
+      "title": "음계 · 바undefined단조",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p27.8-gamme-fa-diese-mineur-a-la-3e": {
+      "title": "음계 · 바undefined단조 (3도)",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p27.9-gamme-fa-diese-mineur-a-la-10e": {
+      "title": "음계 · 바undefined단조 (10도)",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p27.10-gamme-fa-diese-mineur-a-la-6e": {
+      "title": "음계 · 바undefined단조 (6도)",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p27.11-cadence-la-majeur": {
+      "title": "마침꼴 — 가장조",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p27.12-cadence-fa-diese-mineur": {
+      "title": "마침꼴 — 바undefined단조",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p28.1-exercices-preparatoires-mi-majeur": {
+      "title": "준비 연습 — 마장조",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p28.2-gamme-mi-majeur": {
+      "title": "음계 · 마장조",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p28.3-gamme-mi-majeur-a-la-3e": {
+      "title": "음계 · 마장조 (3도)",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p28.4-gamme-mi-majeur-a-la-10e": {
+      "title": "음계 · 마장조 (10도)",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p28.5-gamme-mi-majeur-a-la-6e": {
+      "title": "음계 · 마장조 (6도)",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p28.6-exercices-preparatoires-ut-diese-mineur": {
+      "title": "준비 연습 — 다undefined단조",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p28.7-gamme-ut-diese-mineur": {
+      "title": "음계 · 다undefined단조",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p28.8-gamme-ut-diese-mineur-a-la-3e": {
+      "title": "음계 · 다undefined단조 (3도)",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p28.9-gamme-ut-diese-mineur-a-la-10e": {
+      "title": "음계 · 다undefined단조 (10도)",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p28.10-gamme-ut-diese-mineur-a-la-6e": {
+      "title": "음계 · 다undefined단조 (6도)",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p28.11-cadence-mi-majeur": {
+      "title": "마침꼴 — 마장조",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p28.12-cadence-ut-diese-mineur": {
+      "title": "마침꼴 — 다undefined단조",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p29.1-exercices-preparatoires-si-majeur": {
+      "title": "준비 연습 — 나장조",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p29.2-gamme-si-majeur": {
+      "title": "음계 · 나장조",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p29.3-gamme-si-majeur-a-la-3e": {
+      "title": "음계 · 나장조 (3도)",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p29.4-gamme-si-majeur-a-la-10e": {
+      "title": "음계 · 나장조 (10도)",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p29.5-gamme-si-majeur-a-la-6e": {
+      "title": "음계 · 나장조 (6도)",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p30.1-exercices-preparatoires-sol-diese-mineur": {
+      "title": "준비 연습 — 사undefined단조",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p30.2-gamme-sol-diese-mineur": {
+      "title": "음계 · 사undefined단조",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p30.3-gamme-sol-diese-mineur-a-la-3e": {
+      "title": "음계 · 사undefined단조 (3도)",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p30.4-gamme-sol-diese-mineur-a-la-10e": {
+      "title": "음계 · 사undefined단조 (10도)",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p30.5-gamme-sol-diese-mineur-a-la-6e": {
+      "title": "음계 · 사undefined단조 (6도)",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p30.6-cadence-si-majeur": {
+      "title": "마침꼴 — 나장조",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p30.7-cadence-sol-diese-mineur": {
+      "title": "마침꼴 — 사undefined단조",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p31.1-exercices-preparatoires-sol-bemol-majeur": {
+      "title": "준비 연습 — 사♭장조",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p31.2-gamme-sol-bemol-majeur": {
+      "title": "음계 · 사♭장조",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p31.3-gamme-sol-bemol-majeur-a-la-3e": {
+      "title": "음계 · 사♭장조 (3도)",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p31.4-gamme-sol-bemol-majeur-a-la-10e": {
+      "title": "음계 · 사♭장조 (10도)",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p31.5-gamme-sol-bemol-majeur-a-la-6e": {
+      "title": "음계 · 사♭장조 (6도)",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p32.1-exercices-preparatoires-mi-bemol-mineur": {
+      "title": "준비 연습 — 마♭단조",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p32.2-gamme-mi-bemol-mineur": {
+      "title": "음계 · 마♭단조",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p32.3-gamme-mi-bemol-mineur-a-la-3e": {
+      "title": "음계 · 마♭단조 (3도)",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p32.4-gamme-mi-bemol-mineur-a-la-10e": {
+      "title": "음계 · 마♭단조 (10도)",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p32.5-gamme-mi-bemol-mineur-a-la-6e": {
+      "title": "음계 · 마♭단조 (6도)",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p32.6-cadence-sol-bemol-majeur": {
+      "title": "마침꼴 — 사♭장조",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p32.7-cadence-mi-bemol-mineur": {
+      "title": "마침꼴 — 마♭단조",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p33.1-exercices-preparatoires-re-bemol-majeur": {
+      "title": "준비 연습 — 라♭장조",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p33.2-gamme-re-bemol-majeur": {
+      "title": "음계 · 라♭장조",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p33.3-gamme-re-bemol-majeur-a-la-3e": {
+      "title": "음계 · 라♭장조 (3도)",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p33.4-gamme-re-bemol-majeur-a-la-10e": {
+      "title": "음계 · 라♭장조 (10도)",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p33.5-gamme-re-bemol-majeur-a-la-6e": {
+      "title": "음계 · 라♭장조 (6도)",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p33.5-gamme-re-bemol-majeur-a-la-6e-variante-doigte-2": {
+      "title": "음계 · 라♭장조 (6도) — 대체 운지 2",
+      "summary": "검증된 운지로 연습 전체에 적용된 변주입니다."
+    },
+    "p34.1-exercices-preparatoires-si-bemol-mineur": {
+      "title": "준비 연습 — 나♭단조",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p34.2-gamme-si-bemol-mineur": {
+      "title": "음계 · 나♭단조",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p34.3-gamme-si-bemol-mineur-a-la-3e": {
+      "title": "음계 · 나♭단조 (3도)",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p34.4-gamme-si-bemol-mineur-a-la-10e": {
+      "title": "음계 · 나♭단조 (10도)",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p34.5-gamme-si-bemol-mineur-a-la-6e": {
+      "title": "음계 · 나♭단조 (6도)",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p34.6-cadence-re-bemol-majeur": {
+      "title": "마침꼴 — 라♭장조",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p34.7-cadence-si-bemol-mineur": {
+      "title": "마침꼴 — 나♭단조",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p35.1-exercices-preparatoires-la-bemol-majeur": {
+      "title": "준비 연습 — 가♭장조",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p35.2-gamme-la-bemol-majeur": {
+      "title": "음계 · 가♭장조",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p35.3-gamme-la-bemol-majeur-a-la-3e": {
+      "title": "음계 · 가♭장조 (3도)",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p35.4-gamme-la-bemol-majeur-a-la-10e": {
+      "title": "음계 · 가♭장조 (10도)",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p35.5-gamme-la-bemol-majeur-a-la-6e": {
+      "title": "음계 · 가♭장조 (6도)",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p35.5-gamme-la-bemol-majeur-a-la-6e-variante-doigte-2": {
+      "title": "음계 · 가♭장조 (6도) — 대체 운지 2",
+      "summary": "검증된 운지로 연습 전체에 적용된 변주입니다."
+    },
+    "p36.1-exercices-preparatoires-fa-mineur": {
+      "title": "준비 연습 — 바단조",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p36.2-gamme-fa-mineur": {
+      "title": "음계 · 바단조",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p36.3-gamme-fa-mineur-a-la-3e": {
+      "title": "음계 · 바단조 (3도)",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p36.4-gamme-fa-mineur-a-la-10e": {
+      "title": "음계 · 바단조 (10도)",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p36.5-gamme-fa-mineur-a-la-6e": {
+      "title": "음계 · 바단조 (6도)",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p36.5-gamme-fa-mineur-a-la-6e-variante-doigte-2": {
+      "title": "음계 · 바단조 (6도) — 대체 운지 2",
+      "summary": "검증된 운지로 연습 전체에 적용된 변주입니다."
+    },
+    "p36.6-cadence-la-bemol-majeur": {
+      "title": "마침꼴 — 가♭장조",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p36.7-cadence-fa-mineur": {
+      "title": "마침꼴 — 바단조",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p37.1-exercices-preparatoires-mi-bemol-majeur": {
+      "title": "준비 연습 — 마♭장조",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p37.2-gamme-mi-bemol-majeur": {
+      "title": "음계 · 마♭장조",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p37.3-gamme-mi-bemol-majeur-a-la-3e": {
+      "title": "음계 · 마♭장조 (3도)",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p37.3-gamme-mi-bemol-majeur-a-la-3e-variante-doigte-2": {
+      "title": "음계 · 마♭장조 (3도) — 대체 운지 2",
+      "summary": "검증된 운지로 연습 전체에 적용된 변주입니다."
+    },
+    "p37.4-gamme-mi-bemol-majeur-a-la-10e": {
+      "title": "음계 · 마♭장조 (10도)",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p37.4-gamme-mi-bemol-majeur-a-la-10e-variante-doigte-2": {
+      "title": "음계 · 마♭장조 (10도) — 대체 운지 2",
+      "summary": "검증된 운지로 연습 전체에 적용된 변주입니다."
+    },
+    "p37.5-gamme-mi-bemol-majeur-a-la-6e": {
+      "title": "음계 · 마♭장조 (6도)",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p37.5-gamme-mi-bemol-majeur-a-la-6e-variante-doigte-2": {
+      "title": "음계 · 마♭장조 (6도) — 대체 운지 2",
+      "summary": "검증된 운지로 연습 전체에 적용된 변주입니다."
+    },
+    "p38.1-exercices-preparatoires-ut-mineur": {
+      "title": "준비 연습 — 다단조",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p38.2-gamme-ut-mineur": {
+      "title": "음계 · 다단조",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p38.3-gamme-ut-mineur-a-la-3e": {
+      "title": "음계 · 다단조 (3도)",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p38.4-gamme-ut-mineur-a-la-10e": {
+      "title": "음계 · 다단조 (10도)",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p38.5-gamme-ut-mineur-a-la-6e": {
+      "title": "음계 · 다단조 (6도)",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p38.5-gamme-ut-mineur-a-la-6e-variante-doigte-2": {
+      "title": "음계 · 다단조 (6도) — 대체 운지 2",
+      "summary": "검증된 운지로 연습 전체에 적용된 변주입니다."
+    },
+    "p38.6-cadence-mi-bemol-majeur": {
+      "title": "마침꼴 — 마♭장조",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p38.7-cadence-ut-mineur": {
+      "title": "마침꼴 — 다단조",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p39.1-exercices-preparatoires-si-bemol-majeur": {
+      "title": "준비 연습 — 나♭장조",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p39.2-gamme-si-bemol-majeur": {
+      "title": "음계 · 나♭장조",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p39.3-gamme-si-bemol-majeur-a-la-3e": {
+      "title": "음계 · 나♭장조 (3도)",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p39.4-gamme-si-bemol-majeur-a-la-10e": {
+      "title": "음계 · 나♭장조 (10도)",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p39.5-gamme-si-bemol-majeur-a-la-6e": {
+      "title": "음계 · 나♭장조 (6도)",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p39.5-gamme-si-bemol-majeur-a-la-6e-variante-doigte-2": {
+      "title": "음계 · 나♭장조 (6도) — 대체 운지 2",
+      "summary": "검증된 운지로 연습 전체에 적용된 변주입니다."
+    },
+    "p40.1-exercices-preparatoires-sol-mineur": {
+      "title": "준비 연습 — 사단조",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p40.2-gamme-sol-mineur": {
+      "title": "음계 · 사단조",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p40.3-gamme-sol-mineur-a-la-3e": {
+      "title": "음계 · 사단조 (3도)",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p40.4-gamme-sol-mineur-a-la-10e": {
+      "title": "음계 · 사단조 (10도)",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p40.5-gamme-sol-mineur-a-la-6e": {
+      "title": "음계 · 사단조 (6도)",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p40.6-cadence-si-bemol-majeur": {
+      "title": "마침꼴 — 나♭장조",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p40.7-cadence-sol-mineur": {
+      "title": "마침꼴 — 사단조",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p41.1-exercices-preparatoires-fa-majeur": {
+      "title": "준비 연습 — 바장조",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p41.2-gamme-fa-majeur": {
+      "title": "음계 · 바장조",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p41.3-gamme-fa-majeur-a-la-3e": {
+      "title": "음계 · 바장조 (3도)",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p41.3-gamme-fa-majeur-a-la-3e-variante-doigte-2": {
+      "title": "음계 · 바장조 (3도) — 대체 운지 2",
+      "summary": "검증된 운지로 연습 전체에 적용된 변주입니다."
+    },
+    "p41.4-gamme-fa-majeur-a-la-10e": {
+      "title": "음계 · 바장조 (10도)",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p41.4-gamme-fa-majeur-a-la-10e-variante-doigte-2": {
+      "title": "음계 · 바장조 (10도) — 대체 운지 2",
+      "summary": "검증된 운지로 연습 전체에 적용된 변주입니다."
+    },
+    "p41.5-gamme-fa-majeur-a-la-6e": {
+      "title": "음계 · 바장조 (6도)",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p42.1-exercices-preparatoires-re-mineur": {
+      "title": "준비 연습 — 라단조",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p42.2-gamme-re-mineur": {
+      "title": "음계 · 라단조",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p42.3-gamme-re-mineur-a-la-3e": {
+      "title": "음계 · 라단조 (3도)",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p42.4-gamme-re-mineur-a-la-10e": {
+      "title": "음계 · 라단조 (10도)",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p42.5-gamme-re-mineur-a-la-6e": {
+      "title": "음계 · 라단조 (6도)",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p42.6-cadence-fa-majeur": {
+      "title": "마침꼴 — 바장조",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p42.7-cadence-re-mineur": {
+      "title": "마침꼴 — 라단조",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p43.1-mouvement-contraire-a-l-octave": {
+      "title": "음계 · 반진행 (8va)",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p43.2-mouvement-contraire-a-la-3ce": {
+      "title": "음계 · 반진행 (3도)",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p43.3-mouvement-contraire-a-la-6te": {
+      "title": "음계 · 반진행 (6도)",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p43.4-deux-octaves-mouvement-semblable": {
+      "title": "음계 · 2 oct. (병진행)",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p43.5-deux-octaves-variante-rythmique-a": {
+      "title": "음계 · 2 oct. (병진행) — 리듬 변주 A",
+      "summary": "검증된 운지로 연습 전체에 적용된 변주입니다."
+    },
+    "p43.6-deux-octaves-variante-rythmique-b": {
+      "title": "음계 · 2 oct. (병진행) — 리듬 변주 B",
+      "summary": "검증된 운지로 연습 전체에 적용된 변주입니다."
+    },
+    "p43.7-trois-octaves": {
+      "title": "음계 · 3 oct.",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p43.8-trois-octaves-variante-rythmique-a": {
+      "title": "음계 · 3 oct. — 리듬 변주 A",
+      "summary": "검증된 운지로 연습 전체에 적용된 변주입니다."
+    },
+    "p43.9-trois-octaves-variante-rythmique-b": {
+      "title": "음계 · 3 oct. — 리듬 변주 B",
+      "summary": "검증된 운지로 연습 전체에 적용된 변주입니다."
+    },
+    "p43.10-quatre-octaves": {
+      "title": "음계 · 4 oct.",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p43.11-quatre-octaves-variante-rythmique-a": {
+      "title": "음계 · 4 oct. — 리듬 변주 A",
+      "summary": "검증된 운지로 연습 전체에 적용된 변주입니다."
+    },
+    "p43.12-quatre-octaves-variante-rythmique-b": {
+      "title": "음계 · 4 oct. — 리듬 변주 B",
+      "summary": "검증된 운지로 연습 전체에 적용된 변주입니다."
+    },
+    "p44.1-gammes-fusees-5-a-une-octave": {
+      "title": "급속 음계 · 5 (1 oct.)",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p44.2-gammes-fusees-6-a-2-octaves": {
+      "title": "급속 음계 · 6 (2 oct.)",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p44.3-gammes-fusees-7": {
+      "title": "급속 음계 · 7",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p44.4-preparation-chromatique-a": {
+      "title": "반음계 준비 · A",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p44.5-preparation-chromatique-b": {
+      "title": "반음계 준비 · B",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p44.6-preparation-chromatique-c": {
+      "title": "반음계 준비 · C",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p44.7-preparation-chromatique-d-doigte-a": {
+      "title": "반음계 준비 · D — 운지 A",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p44.8-preparation-chromatique-d-doigte-b": {
+      "title": "반음계 준비 · D — 운지 B",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p44.9-preparation-chromatique-e-doigte-a": {
+      "title": "반음계 준비 · E — 운지 A",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p44.10-preparation-chromatique-e-doigte-b": {
+      "title": "반음계 준비 · E — 운지 B",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p44.11-preparation-chromatique-f-doigte-a": {
+      "title": "반음계 준비 · F — 운지 A",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p44.12-preparation-chromatique-f-doigte-b": {
+      "title": "반음계 준비 · F — 운지 B",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p45.1-gamme-chromatique-unisson-doigte-a": {
+      "title": "반음계 (유니즌) — 운지 A",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p45.1-gamme-chromatique-unisson-doigte-b": {
+      "title": "반음계 (유니즌) — 운지 B",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p45.2-gamme-chromatique-a-la-10e-majeure": {
+      "title": "반음계 (10도 장조)",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p45.3-gamme-chromatique-a-la-10e-mineure": {
+      "title": "반음계 (10도 단조)",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p46.1-gamme-chromatique-a-la-6te-majeure": {
+      "title": "반음계 (6도 장조)",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p46.2-gamme-chromatique-a-la-6te-mineure": {
+      "title": "반음계 (6도 단조)",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p46.3-gamme-chromatique-mouvement-contraire": {
+      "title": "반음계 · 반진행",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p47.1-arpeges-exercice-preparatoire-1": {
+      "title": "아르페지오 — 준비 · 1",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p47.2-arpeges-exercice-preparatoire-2-grandes-mains": {
+      "title": "아르페지오 — 준비 · 2 (큰 손)",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p47.3-arpeges-exercice-preparatoire-3": {
+      "title": "아르페지오 — 준비 · 3",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p48.1-arpeges-preparatoire-4": {
+      "title": "아르페지오 — 준비 · 4",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p48.2-arpeges-preparatoire-5": {
+      "title": "아르페지오 — 준비 · 5",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p48.3-arpeges-preparatoire-6": {
+      "title": "아르페지오 — 준비 · 6",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p49.1-exercices-speciaux-arpege-1-etat-fondamental": {
+      "title": "특수 아르페지오 · 1 (기본위치)",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p49.2-exercices-speciaux-arpege-2-etat-fondamental": {
+      "title": "특수 아르페지오 · 2 (기본위치)",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p49.3-exercices-speciaux-arpege-3-premier-renversement": {
+      "title": "특수 아르페지오 · 3 (1전위)",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p50.1-arpeges-speciaux-4": {
+      "title": "특수 아르페지오 · 4",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p50.2-arpeges-speciaux-5": {
+      "title": "특수 아르페지오 · 5",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p50.3-arpeges-speciaux-6": {
+      "title": "특수 아르페지오 · 6",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
     },
     "p51-arpeges-regles-doigtes": {
       "title": "이론 — 아르페지오 운지법의 일반 규칙",
@@ -571,271 +1645,577 @@
         }
       ]
     },
-    "p51-tableau-majeurs-fond": {
-      "title": "장조 아르페지오 표 — 기본 위치",
-      "summary": "12개 장조 전체 2옥타브 (왼손 한 옥타브 아래)."
-    },
-    "p51-tableau-majeurs-1er": {
-      "title": "장조 아르페지오 표 — 제1전위",
-      "summary": "12개 장조 전체 2옥타브 (왼손 한 옥타브 아래)."
-    },
-    "p51-tableau-majeurs-2e": {
-      "title": "장조 아르페지오 표 — 제2전위",
-      "summary": "12개 장조 전체 2옥타브 (왼손 한 옥타브 아래)."
-    },
-    "p52-tableau-mineurs-fond": {
-      "title": "단조 아르페지오 표 — 기본 위치",
-      "summary": "12개 단조 전체 2옥타브 (왼손 한 옥타브 아래)."
-    },
-    "p52-tableau-mineurs-1er": {
-      "title": "단조 아르페지오 표 — 제1전위",
-      "summary": "12개 단조 전체 2옥타브 (왼손 한 옥타브 아래)."
-    },
-    "p52-tableau-mineurs-2e": {
-      "title": "단조 아르페지오 표 — 제2전위",
-      "summary": "12개 단조 전체 2옥타브 (왼손 한 옥타브 아래)."
-    },
-    "p53-arp7-prep-1-fond": {
-      "title": "딸림7화음 아르페지오 — I (기본 위치)",
-      "summary": "매우 느리게, G7에서 양손 따로 연습 (6/8)."
-    },
-    "p53-arp7-prep-1-1er": {
-      "title": "딸림7화음 아르페지오 — I (제1전위)",
-      "summary": "매우 느리게, G7에서 양손 따로 연습 (6/8)."
-    },
-    "p54-arp7-prep-1-2e": {
-      "title": "딸림7화음 아르페지오 — I (제2전위)",
-      "summary": "매우 느리게, G7에서 양손 따로 연습 (6/8)."
-    },
-    "p54-arp7-prep-1-3e": {
-      "title": "딸림7화음 아르페지오 — I (제3전위)",
-      "summary": "매우 느리게, G7에서 양손 따로 연습 (6/8)."
-    },
-    "p54-arp7-prep-2-vite": {
-      "title": "딸림7화음 아르페지오 — II (빠르게, 양손)",
-      "summary": "빠르게 (2/4, 양손): G7의 4가지 위치에서 각 마디 2회 반복."
-    },
-    "p55-tableau-arp7-dieses": {
-      "title": "딸림7화음 아르페지오 표 — 샵 조성",
-      "summary": "다(G7), 사(D7), 라(A7), 가(E7), 마(B7), 나/내림다(F#7): 3옥타브 기본형과 전위 도입부 (etc.)."
-    },
-    "p56-tableau-arp7-bemols": {
-      "title": "딸림7화음 아르페지오 표 — 플랫 조성",
-      "summary": "내림사/올림바(Db7), 내림라/올림다(Ab7), 내림가(Eb7), 내림마(Bb7), 내림나(F7), 바(C7): 단조에서도 동일."
-    },
-    "p06-rythme-01-06": {
-      "title": "리듬 연습 (1–6)",
-      "summary": "4/4박자 점8분음표·16분음표 6개 패턴. 인쇄된 \"etc.\" 지시를 그대로 유지했습니다."
-    },
-    "p06-rythme-07-12": {
-      "title": "리듬 연습 (7–12)",
-      "summary": "2/4 및 4/4박자의 세분화와 아르페지오를 포함한 6개 패턴."
-    },
-    "p07-mesures-composees-13-19": {
-      "title": "겹박자 (13–19)",
-      "summary": "6/8, 9/8, 12/8박자의 7개 리듬 연습(PDF 9쪽 중복 스캔). 천천히 시작하세요."
-    },
-    "p07-syncopes-20-23": {
-      "title": "당김음 (20–23)",
-      "summary": "3/4, 4/4, 6/8박자 당김음 4개 연습. 모든 당김음을 강하게 강조하고 서두르지 마세요."
-    },
-    "p08-articulations-01-07": {
-      "title": "아티큘레이션 연습 (1–7)",
-      "summary": "쇼팽–반 데 벨데 손 모양(E–F#–G#–A#–B)으로 레가티시모와 스타카토 대비(PDF 10쪽 중복)."
-    },
-    "p08-legato-staccato-08-11": {
-      "title": "레가토–스타카토 (8–11)",
-      "summary": "마장조 4/4·12/8박자 4곡. \"%\" 반복 마디를 모두 풀어 적었습니다."
-    },
-    "p11-articulations-12-15": {
-      "title": "아티큘레이션 연습 계속 (12–15)",
-      "summary": "다장조 12/8 반복형과 16분음표 레가토/스타카토 대비 연습."
-    },
-    "p12-trille-01-06": {
-      "title": "트릴 예비 연습 (1–6)",
-      "summary": "한 음을 지속하면서 다른 손가락으로 트릴하는 6개 2성부 연습."
-    },
-    "p12-trille-07": {
-      "title": "트릴 예비 연습 (7)",
-      "summary": "다장조 반음 보조음이 포함된 16분음표 연속 연습."
-    },
-    "p13-exercice-type-trille": {
-      "title": "손가락 독립 및 트릴 모범 연습",
-      "summary": "mf 매우 보통으로, 스타카토 조금 빠르게, p 레가토 빠르게 번갈아 연습합니다."
-    },
-    "p13-variantes-trille-a-f": {
-      "title": "변주 A–F 및 손가락 교대 트릴",
-      "summary": "6가지 리듬 변주와 4개의 손가락 교대 트릴 연습."
-    },
-    "p14-echange-doigts-01-02": {
-      "title": "손가락 바꾸기 (1–2)",
-      "summary": "12/8 및 6/8박자 2곡과 리듬 변주 A–F."
-    },
-    "p14-echange-doigts-03-06": {
-      "title": "손가락 바꾸기 (3–6)",
-      "summary": "4/4박자 대칭 4개 패턴과 6/8·4/4 변주."
-    },
-    "p15-notes-repetees-01-04": {
-      "title": "같은 음 연타 (1–4)",
-      "summary": "여러 운지법의 4개 연습(1–3번 A–C, 4번 Doigté A 전체 및 B–F 가이드)."
-    },
-    "p15-notes-repetees-05-09": {
-      "title": "같은 음 연타 (5–9)",
-      "summary": "6/8, 4/4, 9/8, 3/4박자 5개 연습과 반음계 슬러 쌍(9번)."
-    },
-    "p57-prep-tierces-1": {
-      "title": "3도 예비 연습 — 1번 (무음 유지)",
-      "summary": "매우 천천히 무음을 누른 채 나머지 손가락으로 3도 스타카토 연주; 손가락번호 a) 후 b)."
-    },
-    "p57-prep-tierces-2": {
-      "title": "3도 예비 연습 — 2번 (Modéré)",
-      "summary": "4/4박자 순차 진행 3도, a)·b) 손가락번호로 연습."
-    },
-    "p58-prep-tierces-3ab": {
-      "title": "3도 예비 연습 — 3a–3b번 (셋잇단음표)",
-      "summary": "동시 타건을 위한 3a(4분 셋잇단)와 3b(8분 셋잇단)."
-    },
-    "p58-prep-tierces-4-5": {
-      "title": "3도 예비 연습 — 4–5번 (8분·16분음표)",
-      "summary": "8분음표(4)와 16분음표(5) 3도; 왼손은 한 옥타브 아래."
-    },
-    "p58-prep-tierces-6": {
-      "title": "3도 예비 연습 — 6a–6c번 (리듬 패턴)",
-      "summary": "모든 3도 음계에 적용하는 3가지 리듬 패턴(6a, 6b, 6c, etc.)."
-    },
-    "p59-tierces-majeures-dieses": {
-      "title": "장조 3도 음계 (C, G, D, A, E, B)",
-      "summary": "샵 계열 6개 장조 3도 음계(원본 손가락번호 포함)."
-    },
-    "p60-tierces-majeures-bemols": {
-      "title": "장조 3도 음계 (Gb, Db, Ab, Eb, Bb, F)",
-      "summary": "플랫 계열 5개와 F장조 3도 음계."
-    },
-    "p61-tierces-mineures-dieses": {
-      "title": "단조 3도 음계 (A, E, B, F#, C#, G#)",
-      "summary": "샵 계열 6개 화성 단음계 3도(G#단조 Fx 주의)."
-    },
-    "p62-tierces-mineures-bemols": {
-      "title": "단조 3도 음계 (Eb, Bb, F, C, G, D)",
-      "summary": "플랫 계열 6개 화성 단음계 3도."
-    },
-    "p63-chromatiques-tierces": {
-      "title": "반음계 3도 (1–2번)",
-      "summary": "엄지와 검지 미끄러짐을 이용한 반음계 장3도(1)·단3도(2)."
-    },
-    "p63-gammes-quartes": {
-      "title": "4도 음계 (3–5번)",
-      "summary": "온음계(3–4)와 반음계(5) 4도 음계."
-    },
-    "p64-sixtes-6-7": {
-      "title": "6도 — 6–7번 (자유 낙하, 2/4)",
-      "summary": "2/4박자 손목 자유 낙하 6도 연습."
-    },
-    "p64-sixtes-8-9": {
-      "title": "6도 — 8–9번 (지속음과 연타)",
-      "summary": "지속음과 연타 6도 연습(etc. 표기)."
-    },
-    "p64-sixtes-10": {
-      "title": "6도 — 10번 (다장조 음계)",
-      "summary": "양손 다장조 6도 음계."
-    },
-    "p65-staccato-tierces": {
-      "title": "스타카토 겹음 — 3도 (1–3번)",
-      "summary": "3도 스타카토: 손목 반동(32분), 셋잇단, 빠른 pp 8분음표."
-    },
-    "p65-staccato-sixtes": {
-      "title": "스타카토 겹음 — 6도 (4–6번)",
-      "summary": "6도 스타카토: 손목 반동(32분), 셋잇단, 빠른 pp 8분음표."
-    },
-    "p66-staccato-octaves": {
-      "title": "스타카토 겹음 — 옥타브 (7–9번)",
-      "summary": "옥타브 스타카토: 7번은 왼손 두 옥타브 아래; 8–9번 셋잇단."
-    },
-    "p66-gammes-octaves": {
-      "title": "옥타브 음계 (10–11번)",
-      "summary": "다장조 2옥타브(10)와 반음계(11) 옥타브 음계, 검은 건반은 4번."
-    },
-    "p67-octaves-liees-1": {
-      "title": "레가토 옥타브 — 엄지 준비 및 1번",
-      "summary": "엄지 슬라이드 예비와 5/4번 유지 1번 연습.",
-      "practiceTips": [
-        "옥타브 음계에서는 음을 최대한 이어 치도록 옥타브 사이에서 손목을 아주 조금 옆으로 옮기세요. 손의 무게는 4·5번 손가락 쪽에 두고 엄지는 가볍고 유연하게 유지하세요."
-      ]
-    },
-    "p67-octaves-liees-2": {
-      "title": "레가토 옥타브 — 2번 (Modéré)",
-      "summary": "순차 진행 레가토 옥타브와 다장조 옥타브 음계."
-    },
-    "p68-octaves-liees-3": {
-      "title": "레가토 옥타브 — 3번 (반음계)",
-      "summary": "부드러운 4–5 전환 반음계 레가토 옥타브."
-    },
-    "p68-octaves-liees-4": {
-      "title": "레가토 옥타브 — 4번 (반음계 옥타브)",
-      "summary": "낮은음–높은음–낮은음자리표 전환 2옥타브 반음계 레가토 옥타브."
-    },
-    "p72-extension-1": {
-      "title": "손가락 벌리기 1–2 / 5–4 · 4/4 (PDF 72)",
-      "summary": "인쇄된 벌리기 패턴을 양손으로 연습하며 악보의 음과 리듬을 지킵니다.",
-      "practiceTips": [
-        "3쪽의 예처럼 각 연습을 여덟 번 연습하세요."
-      ]
-    },
-    "p76-extension-6-8": {
-      "title": "손가락 벌리기 1–2 / 5–4 · 6/8 (PDF 76)",
-      "summary": "인쇄된 벌리기 패턴을 양손으로 연습하며 악보의 음과 리듬을 지킵니다."
-    },
-    "p77-extension": {
-      "title": "손가락 벌리기 1–2 / 5–4 · 4/4 (PDF 77)",
-      "summary": "인쇄된 벌리기 패턴을 양손으로 연습하며 악보의 음과 리듬을 지킵니다."
-    },
-    "p79-extension": {
-      "title": "손가락 벌리기 1–2 / 5–4 · 4/4 (PDF 79)",
-      "summary": "인쇄된 벌리기 패턴을 양손으로 연습하며 악보의 음과 리듬을 지킵니다."
-    },
-    "p80-extension": {
-      "title": "손가락 벌리기 1–3 / 5–3 · 6/8 (PDF 80)",
-      "summary": "인쇄된 벌리기 패턴을 양손으로 연습하며 악보의 음과 리듬을 지킵니다."
-    },
-    "p82-extension": {
-      "title": "손가락 벌리기 1–4 / 5–2 · 4/4 (PDF 82)",
-      "summary": "인쇄된 벌리기 패턴을 양손으로 연습하며 악보의 음과 리듬을 지킵니다."
-    },
-    "p84-extension": {
-      "title": "손가락 벌리기 1–5 / 5–1 · 4/4 (PDF 84)",
-      "summary": "인쇄된 벌리기 패턴을 양손으로 연습하며 악보의 음과 리듬을 지킵니다."
-    },
-    "p78-extension": {
-      "title": "손가락 벌리기 1–2 / 5–4 · 4/4 (PDF 78)",
-      "summary": "양손을 한 옥타브 간격으로 연주하고 마지막 음은 두 박 동안 유지하세요."
-    },
-    "p90-rapprochement-24": {
-      "title": "손가락 모으기 · 24",
-      "summary": "양손을 한 옥타브 간격으로 연주하고 마지막 음은 두 박 동안 유지하세요."
-    },
-    "p96-extension-32": {
-      "title": "고급 손가락 벌리기 · 32",
-      "summary": "양손을 한 옥타브 간격으로 연주하고 마지막 음은 두 박 동안 유지하세요."
-    },
-    "p96-extension-33": {
-      "title": "고급 손가락 벌리기 · 33",
-      "summary": "양손을 한 옥타브 간격으로 연주하고 마지막 음은 두 박 동안 유지하세요."
-    },
-    "p83-extension-12": {
-      "title": "손가락 벌리기 · 12",
-      "summary": "양손을 한 옥타브 간격으로 연주하고 마지막 음을 네 박 동안 유지하세요."
-    },
-    "p86-extension-17": {
-      "title": "손가락 벌리기 · 17",
-      "summary": "양손을 한 옥타브 간격으로 연주하고 마지막 음을 네 박 동안 유지하세요."
-    },
-    "p88-rapprochement-21": {
-      "title": "손가락 모으기 · 21",
-      "summary": "양손을 한 옥타브 간격으로 연주하고 마지막 음을 네 박 동안 유지하세요."
-    },
-    "p74-extension-2": {
-      "title": "손가락 벌리기 · 2",
-      "summary": "양손을 한 옥타브 간격으로 연주하고 마지막 음을 네 박 동안 유지하세요."
+    "p51.1-tableau-arpeges-ut-majeur": {
+      "title": "아르페지오 표 — 다장조",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p51.2-tableau-arpeges-sol-majeur": {
+      "title": "아르페지오 표 — 사장조",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p51.3-tableau-arpeges-re-majeur": {
+      "title": "아르페지오 표 — 라장조",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p51.4-tableau-arpeges-la-majeur": {
+      "title": "아르페지오 표 — 가장조",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p51.5-tableau-arpeges-mi-majeur": {
+      "title": "아르페지오 표 — 마장조",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p51.6-tableau-arpeges-si-majeur": {
+      "title": "아르페지오 표 — 나장조",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p51.7-tableau-arpeges-fa-diese-majeur": {
+      "title": "아르페지오 표 — 바undefined장조",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p51.8-tableau-arpeges-re-bemol-majeur": {
+      "title": "아르페지오 표 — 라♭장조",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p51.9-tableau-arpeges-la-bemol-majeur": {
+      "title": "아르페지오 표 — 가♭장조",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p51.10-tableau-arpeges-mi-bemol-majeur": {
+      "title": "아르페지오 표 — 마♭장조",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p51.11-tableau-arpeges-si-bemol-majeur": {
+      "title": "아르페지오 표 — 나♭장조",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p51.12-tableau-arpeges-fa-majeur": {
+      "title": "아르페지오 표 — 바장조",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p52.1-tableau-arpeges-la-mineur": {
+      "title": "아르페지오 표 — 가단조",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p52.2-tableau-arpeges-mi-mineur": {
+      "title": "아르페지오 표 — 마단조",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p52.3-tableau-arpeges-si-mineur": {
+      "title": "아르페지오 표 — 나단조",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p52.4-tableau-arpeges-fa-diese-mineur": {
+      "title": "아르페지오 표 — 바undefined단조",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p52.5-tableau-arpeges-ut-diese-mineur": {
+      "title": "아르페지오 표 — 다undefined단조",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p52.6-tableau-arpeges-sol-diese-mineur": {
+      "title": "아르페지오 표 — 사undefined단조",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p52.7-tableau-arpeges-mi-bemol-mineur": {
+      "title": "아르페지오 표 — 마♭단조",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p52.8-tableau-arpeges-si-bemol-mineur": {
+      "title": "아르페지오 표 — 나♭단조",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p52.9-tableau-arpeges-fa-mineur": {
+      "title": "아르페지오 표 — 바단조",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p52.10-tableau-arpeges-ut-mineur": {
+      "title": "아르페지오 표 — 다단조",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p52.11-tableau-arpeges-sol-mineur": {
+      "title": "아르페지오 표 — 사단조",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p52.12-tableau-arpeges-re-mineur": {
+      "title": "아르페지오 표 — 라단조",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p53.1-arpeges-septieme-dominante-etat-fondamental": {
+      "title": "속7화음 아르페지오 · I. 매우 느리게 (기본위치)",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p53.2-arpeges-septieme-dominante-1er-renversement": {
+      "title": "속7화음 아르페지오 · I. 매우 느리게 (1전위)",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p53.3-arpeges-septieme-dominante-2me-renversement": {
+      "title": "속7화음 아르페지오 · I. 매우 느리게 (2전위)",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p54.1-arpeges-7e-dominante-i-tres-lentement-2e-renversement": {
+      "title": "속7화음 아르페지오 · I. 매우 느리게 (2전위)",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p54.2-arpeges-7e-dominante-i-tres-lentement-3e-renversement": {
+      "title": "속7화음 아르페지오 · I. 매우 느리게 (3전위)",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p54.3-arpeges-7e-dominante-ii-vite-etat-fondamental": {
+      "title": "속7화음 아르페지오 · II. 빠르게 (기본위치)",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p54.4-arpeges-7e-dominante-ii-vite-1er-renversement": {
+      "title": "속7화음 아르페지오 · II. 빠르게 (1전위)",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p54.5-arpeges-7e-dominante-ii-vite-2e-renversement": {
+      "title": "속7화음 아르페지오 · II. 빠르게 (2전위)",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p54.6-arpeges-7e-dominante-ii-vite-3e-renversement": {
+      "title": "속7화음 아르페지오 · II. 빠르게 (3전위)",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p55.1-tableau-arp7-ut": {
+      "title": "속7화음 아르페지오 — 다",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p55.2-tableau-arp7-sol": {
+      "title": "속7화음 아르페지오 — 사",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p55.2-tableau-arp7-sol-variante-doigte-2": {
+      "title": "속7화음 아르페지오 — 사 — 대체 운지 2",
+      "summary": "검증된 운지로 연습 전체에 적용된 변주입니다."
+    },
+    "p55.3-tableau-arp7-re": {
+      "title": "속7화음 아르페지오 — 라",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p55.3-tableau-arp7-re-variante-doigte-2": {
+      "title": "속7화음 아르페지오 — 라 — 대체 운지 2",
+      "summary": "검증된 운지로 연습 전체에 적용된 변주입니다."
+    },
+    "p55.4-tableau-arp7-la": {
+      "title": "속7화음 아르페지오 — 가",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p55.4-tableau-arp7-la-variante-doigte-2": {
+      "title": "속7화음 아르페지오 — 가 — 대체 운지 2",
+      "summary": "검증된 운지로 연습 전체에 적용된 변주입니다."
+    },
+    "p55.5-tableau-arp7-mi": {
+      "title": "속7화음 아르페지오 — 마",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p55.6-tableau-arp7-si": {
+      "title": "속7화음 아르페지오 — 나",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p56.1-tableau-arpeges-7e-dominante-sol-bemol": {
+      "title": "속7화음 아르페지오 — 사♭",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p56.2-tableau-arpeges-7e-dominante-re-bemol": {
+      "title": "속7화음 아르페지오 — 라♭",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p56.3-tableau-arpeges-7e-dominante-la-bemol": {
+      "title": "속7화음 아르페지오 — 가♭",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p56.4-tableau-arpeges-7e-dominante-mi-bemol": {
+      "title": "속7화음 아르페지오 — 마♭",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p56.5-tableau-arpeges-7e-dominante-si-bemol": {
+      "title": "속7화음 아르페지오 — 나♭",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p56.6-tableau-arpeges-7e-dominante-fa": {
+      "title": "속7화음 아르페지오 — 바",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p57.1-doubles-notes-preparation-tierces-1-tres-lent-doigte-a": {
+      "title": "3도 음계 준비 · 1 (매우 느리게) — 운지 A",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p57.1-doubles-notes-preparation-tierces-1-tres-lent-doigte-b": {
+      "title": "3도 음계 준비 · 1 (매우 느리게) — 운지 B",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p57.2-doubles-notes-preparation-tierces-2-modere-doigte-a": {
+      "title": "3도 음계 준비 · 2 (보통) — 운지 A",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p57.2-doubles-notes-preparation-tierces-2-modere-doigte-b": {
+      "title": "3도 음계 준비 · 2 (보통) — 운지 B",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p58.1-preparation-tierces-3a-lent-doigte-a": {
+      "title": "3도 음계 준비 · 3A (느리게) — 운지 A",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p58.1-preparation-tierces-3a-lent-doigte-b": {
+      "title": "3도 음계 준비 · 3A (느리게) — 운지 B",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p58.2-preparation-tierces-3b-tres-lent": {
+      "title": "3도 음계 준비 · 3B (매우 느리게)",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p58.3-preparation-tierces-4": {
+      "title": "3도 음계 준비 · 4",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p58.4-preparation-tierces-5": {
+      "title": "3도 음계 준비 · 5",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p58.5-preparation-tierces-6a": {
+      "title": "3도 음계 준비 · 6A",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p58.6-preparation-tierces-6b": {
+      "title": "3도 음계 준비 · 6B",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p58.7-preparation-tierces-6c": {
+      "title": "3도 음계 준비 · 6C",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p59.1-tierces-ut-majeur": {
+      "title": "3도 음계 · 다장조",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p59.2-tierces-sol-majeur": {
+      "title": "3도 음계 · 사장조",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p59.3-tierces-re-majeur": {
+      "title": "3도 음계 · 라장조",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p59.4-tierces-la-majeur": {
+      "title": "3도 음계 · 가장조",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p59.5-tierces-mi-majeur": {
+      "title": "3도 음계 · 마장조",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p59.6-tierces-si-majeur": {
+      "title": "3도 음계 · 나장조",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p60.1-tierces-sol-bemol-majeur": {
+      "title": "3도 음계 · 사♭장조",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p60.2-tierces-re-bemol-majeur": {
+      "title": "3도 음계 · 라♭장조",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p60.3-tierces-la-bemol-majeur": {
+      "title": "3도 음계 · 가♭장조",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p60.4-tierces-mi-bemol-majeur": {
+      "title": "3도 음계 · 마♭장조",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p60.5-tierces-si-bemol-majeur": {
+      "title": "3도 음계 · 나♭장조",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p60.6-tierces-fa-majeur": {
+      "title": "3도 음계 · 바장조",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p61.1-tierces-la-mineur": {
+      "title": "3도 음계 · 가단조",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p61.2-tierces-mi-mineur": {
+      "title": "3도 음계 · 마단조",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p61.3-tierces-si-mineur": {
+      "title": "3도 음계 · 나단조",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p61.3-tierces-si-mineur-variante-doigte-2": {
+      "title": "3도 음계 · 나단조 — 대체 운지 2",
+      "summary": "검증된 운지로 연습 전체에 적용된 변주입니다."
+    },
+    "p61.4-tierces-fa-diese-mineur": {
+      "title": "3도 음계 · 바undefined단조",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p61.5-tierces-do-diese-mineur": {
+      "title": "3도 음계 · 다undefined단조",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p61.6-tierces-sol-diese-mineur": {
+      "title": "3도 음계 · 사undefined단조",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p62.1-tierces-mi-bemol-mineur": {
+      "title": "3도 음계 · 마♭단조",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p62.2-tierces-si-bemol-mineur": {
+      "title": "3도 음계 · 나♭단조",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p62.3-tierces-fa-mineur": {
+      "title": "3도 음계 · 바단조",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p62.4-tierces-ut-mineur": {
+      "title": "3도 음계 · 다단조",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p62.5-tierces-sol-mineur": {
+      "title": "3도 음계 · 사단조",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p62.6-tierces-re-mineur": {
+      "title": "3도 음계 · 라단조",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p63.1-tierces-majeures-chromatiques": {
+      "title": "반음계 · 3도 (장조)",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p63.2-tierces-mineures-chromatiques": {
+      "title": "반음계 · 3도 (단조)",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p63.3-quartes-doigte-a": {
+      "title": "4도 음계 · 3 — 운지 A",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p63.3-quartes-doigte-b": {
+      "title": "4도 음계 · 3 — 운지 B",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p63.4-quartes-doigte-a": {
+      "title": "4도 음계 · 4 — 운지 A",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p63.4-quartes-doigte-b": {
+      "title": "4도 음계 · 4 — 운지 B",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p63.5-quartes-chromatiques": {
+      "title": "반음계 · 4도 음계",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p64.6-sixtes-tres-lentement": {
+      "title": "6도 · 6 (매우 느리게)",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p64.7-sixtes-lent": {
+      "title": "6도 · 7 (느리게)",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p64.8-sixtes-doigte-a": {
+      "title": "6도 · 8 — 운지 A",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p64.8-sixtes-doigte-b": {
+      "title": "6도 · 8 — 운지 B",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p64.9-sixtes-doigte-a": {
+      "title": "6도 · 9 — 운지 A",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p64.9-sixtes-doigte-b": {
+      "title": "6도 · 9 — 운지 B",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p64.10-sixtes-doigte-a": {
+      "title": "6도 · 10 — 운지 A",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p64.10-sixtes-doigte-b": {
+      "title": "6도 · 10 — 운지 B",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p65.1-tierces-1-tres-lentement": {
+      "title": "3도 · 스타카토 1 (매우 느리게)",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p65.2-tierces-2-moderement-vif": {
+      "title": "3도 · 스타카토 2 (조금 빠르게)",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p65.3-tierces-3-tres-vif": {
+      "title": "3도 · 스타카토 3 (매우 빠르게)",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p65.4-sixtes-4-tres-lentement": {
+      "title": "6도 · 스타카토 4 (매우 느리게)",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p65.5-sixtes-5-moderement-vif": {
+      "title": "6도 · 스타카토 5 (조금 빠르게)",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p65.6-sixtes-6-tres-vif": {
+      "title": "6도 · 스타카토 6 (매우 빠르게)",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p66.7-octaves-tres-lentement": {
+      "title": "옥타브 · 7 (매우 느리게)",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p66.8-octaves-triolets-repetes": {
+      "title": "옥타브 · 8",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p66.9-octaves-triolets-gamme": {
+      "title": "옥타브 · 9",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p66.10-gammes-octaves-tres-vif": {
+      "title": "옥타브 · 10 (매우 빠르게)",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p66.11-gammes-octaves-chromatique": {
+      "title": "옥타브 · 11 (반음계)",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p66.11-gammes-octaves-chromatique-variante-doigte-4": {
+      "title": "옥타브 · 11 (반음계) — 대체 운지 4",
+      "summary": "검증된 운지로 연습 전체에 적용된 변주입니다."
+    },
+    "p67.1-travail-preparatoire-du-pouce": {
+      "title": "레가토 옥타브 — 엄지 준비",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p67.2-octaves-liees-doigte-a": {
+      "title": "레가토 옥타브 — 운지 A",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p67.2-octaves-liees-doigte-b": {
+      "title": "레가토 옥타브 — 운지 B",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p67.3-modere-octaves-liees-doigte-a": {
+      "title": "레가토 옥타브 (보통) — 운지 A",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p67.3-modere-octaves-liees-doigte-b": {
+      "title": "레가토 옥타브 (보통) — 운지 B",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p67.4-gamme-octaves-liees-doigte-a": {
+      "title": "레가토 옥타브 · 음계 — 운지 A",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p67.4-gamme-octaves-liees-doigte-b": {
+      "title": "레가토 옥타브 · 음계 — 운지 B",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p68.3-octaves-liees-chromatiques": {
+      "title": "레가토 옥타브 (반음계)",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p68.3-octaves-liees-chromatiques-variante-doigte": {
+      "title": "레가토 옥타브 (반음계) — 대체 운지",
+      "summary": "검증된 운지로 연습 전체에 적용된 변주입니다."
+    },
+    "p68.4-gamme-chromatique-octaves-liees": {
+      "title": "반음계 · 레가토 옥타브",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p68.4-gamme-chromatique-octaves-liees-variante-doigte": {
+      "title": "반음계 · 레가토 옥타브 — 대체 운지",
+      "summary": "검증된 운지로 연습 전체에 적용된 변주입니다."
+    },
+    "p69.1-deplacements-accords-triolets": {
+      "title": "자리 이동 · 화음 (1)",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p69.2-deplacements-accords-croches": {
+      "title": "자리 이동 · 화음 (2)",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p69.3-deplacements-octaves": {
+      "title": "자리 이동 · 옥타브",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p70.1-accords-grandes-mains": {
+      "title": "화음 (큰 손)",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p70.1-accords-petites-mains-variante": {
+      "title": "화음 (작은 손) — 변주",
+      "summary": "검증된 운지로 연습 전체에 적용된 변주입니다."
+    },
+    "p70.2-arpege-septieme-diminuee-1": {
+      "title": "감7화음 아르페지오 · 1",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p70.3-arpege-septieme-diminuee-2": {
+      "title": "감7화음 아르페지오 · 2",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p70.4-arpege-septieme-diminuee-3": {
+      "title": "감7화음 아르페지오 · 3",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p70.5-arpege-septieme-diminuee-4": {
+      "title": "감7화음 아르페지오 · 4",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p70.6-arpeges-4-notes-1": {
+      "title": "4음 아르페지오 · 1",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p70.7-arpeges-4-notes-2-doigte-a": {
+      "title": "4음 아르페지오 · 2 — 운지 A",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p70.7-arpeges-4-notes-2-doigte-b": {
+      "title": "4음 아르페지오 · 2 — 운지 B",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p70.8-arpeges-4-notes-3": {
+      "title": "4음 아르페지오 · 3",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p70.9-arpeges-4-notes-4-doigte-a": {
+      "title": "4음 아르페지오 · 4 — 운지 A",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p70.9-arpeges-4-notes-4-doigte-b": {
+      "title": "4음 아르페지오 · 4 — 운지 B",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p70.10-arpeges-4-notes-5": {
+      "title": "4음 아르페지오 · 5",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p70.11-arpeges-4-notes-6": {
+      "title": "4음 아르페지오 · 6",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p71.1-staccato": {
+      "title": "스타카토",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p71.2-legatissimo": {
+      "title": "레가ティ시모",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p72.1-extension-1": {
+      "title": "확장 · 1",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
     },
     "p73-variations-sight-reading": {
       "title": "변형 연습과 초견",
@@ -850,6 +2230,58 @@
         }
       ]
     },
+    "p73.1-extension-1-variante-a": {
+      "title": "확장 · 1 — 변주 A",
+      "summary": "검증된 운지로 연습 전체에 적용된 변주입니다."
+    },
+    "p73.2-extension-1-variante-b": {
+      "title": "확장 · 1 — 변주 B",
+      "summary": "검증된 운지로 연습 전체에 적용된 변주입니다."
+    },
+    "p73.3-extension-1-variante-c": {
+      "title": "확장 · 1 — 변주 C",
+      "summary": "검증된 운지로 연습 전체에 적용된 변주입니다."
+    },
+    "p74.1-extension-2": {
+      "title": "확장 · 2",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p74.2-extension-2-variante-a": {
+      "title": "확장 · 2 — 변주 A",
+      "summary": "검증된 운지로 연습 전체에 적용된 변주입니다."
+    },
+    "p74.3-extension-2-variante-b": {
+      "title": "확장 · 2 — 변주 B",
+      "summary": "검증된 운지로 연습 전체에 적용된 변주입니다."
+    },
+    "p75.1-extension-3": {
+      "title": "확장 · 3",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p75.2-extension-3-variante-a": {
+      "title": "확장 · 3 — 변주 A",
+      "summary": "검증된 운지로 연습 전체에 적용된 변주입니다."
+    },
+    "p75.3-extension-3-variante-b": {
+      "title": "확장 · 3 — 변주 B",
+      "summary": "검증된 운지로 연습 전체에 적용된 변주입니다."
+    },
+    "p76.1-extension-4": {
+      "title": "확장 · 4",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p76.2-extension-4-variante-a": {
+      "title": "확장 · 4 — 변주 A",
+      "summary": "검증된 운지로 연습 전체에 적용된 변주입니다."
+    },
+    "p76.3-extension-4-variante-b": {
+      "title": "확장 · 4 — 변주 B",
+      "summary": "검증된 운지로 연습 전체에 적용된 변주입니다."
+    },
+    "p76.4-extension-4-variante-c": {
+      "title": "확장 · 4 — 변주 C",
+      "summary": "검증된 운지로 연습 전체에 적용된 변주입니다."
+    },
     "p77-advice-plante": {
       "title": "프랑시스 플랑테의 조언",
       "theoryBlocks": [
@@ -858,6 +2290,246 @@
           "text": "음악적으로 연주하려면 탄탄한 기교가 필요합니다. 피아노의 음색은 연주자의 터치가 만들어 냅니다."
         }
       ]
+    },
+    "p77.1-extension-5": {
+      "title": "확장 · 5",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p77.2-extension-5-variante-a": {
+      "title": "확장 · 5 — 변주 A",
+      "summary": "검증된 운지로 연습 전체에 적용된 변주입니다."
+    },
+    "p77.3-extension-5-variante-b": {
+      "title": "확장 · 5 — 변주 B",
+      "summary": "검증된 운지로 연습 전체에 적용된 변주입니다."
+    },
+    "p77.4-extension-5-variante-c": {
+      "title": "확장 · 5 — 변주 C",
+      "summary": "검증된 운지로 연습 전체에 적용된 변주입니다."
+    },
+    "p78.1-extension-6": {
+      "title": "확장 · 6",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p78.2-extension-6-variante-a": {
+      "title": "확장 · 6 — 변주 A",
+      "summary": "검증된 운지로 연습 전체에 적용된 변주입니다."
+    },
+    "p78.3-extension-6-variante-b": {
+      "title": "확장 · 6 — 변주 B",
+      "summary": "검증된 운지로 연습 전체에 적용된 변주입니다."
+    },
+    "p78.4-extension-6-variante-c": {
+      "title": "확장 · 6 — 변주 C",
+      "summary": "검증된 운지로 연습 전체에 적용된 변주입니다."
+    },
+    "p79.1-extension-7": {
+      "title": "확장 · 7",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p79.2-extension-7-variante-a": {
+      "title": "확장 · 7 — 변주 A",
+      "summary": "검증된 운지로 연습 전체에 적용된 변주입니다."
+    },
+    "p79.3-extension-7-variante-b": {
+      "title": "확장 · 7 — 변주 B",
+      "summary": "검증된 운지로 연습 전체에 적용된 변주입니다."
+    },
+    "p79.4-extension-7-variante-c": {
+      "title": "확장 · 7 — 변주 C",
+      "summary": "검증된 운지로 연습 전체에 적용된 변주입니다."
+    },
+    "p80.1-extension-8": {
+      "title": "확장 · 8",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p80.2-extension-8-variante-a": {
+      "title": "확장 · 8 — 변주 A",
+      "summary": "검증된 운지로 연습 전체에 적용된 변주입니다."
+    },
+    "p80.3-extension-8-variante-b": {
+      "title": "확장 · 8 — 변주 B",
+      "summary": "검증된 운지로 연습 전체에 적용된 변주입니다."
+    },
+    "p80.4-extension-8-variante-c": {
+      "title": "확장 · 8 — 변주 C",
+      "summary": "검증된 운지로 연습 전체에 적용된 변주입니다."
+    },
+    "p81.1-extension-9": {
+      "title": "확장 · 9",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p81.2-extension-9-variante-a": {
+      "title": "확장 · 9 — 변주 A",
+      "summary": "검증된 운지로 연습 전체에 적용된 변주입니다."
+    },
+    "p81.3-extension-9-variante-b": {
+      "title": "확장 · 9 — 변주 B",
+      "summary": "검증된 운지로 연습 전체에 적용된 변주입니다."
+    },
+    "p81.4-extension-9-variante-c": {
+      "title": "확장 · 9 — 변주 C",
+      "summary": "검증된 운지로 연습 전체에 적용된 변주입니다."
+    },
+    "p81.5-extension-10": {
+      "title": "확장 · 10",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p81.6-extension-10-variante-a": {
+      "title": "확장 · 10 — 변주 A",
+      "summary": "검증된 운지로 연습 전체에 적용된 변주입니다."
+    },
+    "p81.7-extension-10-variante-b": {
+      "title": "확장 · 10 — 변주 B",
+      "summary": "검증된 운지로 연습 전체에 적용된 변주입니다."
+    },
+    "p81.8-extension-10-variante-c": {
+      "title": "확장 · 10 — 변주 C",
+      "summary": "검증된 운지로 연습 전체에 적용된 변주입니다."
+    },
+    "p82.1-extension-11": {
+      "title": "확장 · 11",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p82.2-extension-11-variante-a": {
+      "title": "확장 · 11 — 변주 A",
+      "summary": "검증된 운지로 연습 전체에 적용된 변주입니다."
+    },
+    "p82.3-extension-11-variante-b": {
+      "title": "확장 · 11 — 변주 B",
+      "summary": "검증된 운지로 연습 전체에 적용된 변주입니다."
+    },
+    "p82.4-extension-11-variante-c": {
+      "title": "확장 · 11 — 변주 C",
+      "summary": "검증된 운지로 연습 전체에 적용된 변주입니다."
+    },
+    "p83.1-extension-12": {
+      "title": "확장 · 12",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p83.2-extension-12-variante-a": {
+      "title": "확장 · 12 — 변주 A",
+      "summary": "검증된 운지로 연습 전체에 적용된 변주입니다."
+    },
+    "p83.3-extension-12-variante-b": {
+      "title": "확장 · 12 — 변주 B",
+      "summary": "검증된 운지로 연습 전체에 적용된 변주입니다."
+    },
+    "p83.4-extension-12-variante-c": {
+      "title": "확장 · 12 — 변주 C",
+      "summary": "검증된 운지로 연습 전체에 적용된 변주입니다."
+    },
+    "p83.5-extension-13": {
+      "title": "확장 · 13",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p83.6-extension-13-variante-a": {
+      "title": "확장 · 13 — 변주 A",
+      "summary": "검증된 운지로 연습 전체에 적용된 변주입니다."
+    },
+    "p83.7-extension-13-variante-b": {
+      "title": "확장 · 13 — 변주 B",
+      "summary": "검증된 운지로 연습 전체에 적용된 변주입니다."
+    },
+    "p83.8-extension-13-variante-c": {
+      "title": "확장 · 13 — 변주 C",
+      "summary": "검증된 운지로 연습 전체에 적용된 변주입니다."
+    },
+    "p84.1-extension-14": {
+      "title": "확장 · 14",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p84.2-extension-14-variante-a": {
+      "title": "확장 · 14 — 변주 A",
+      "summary": "검증된 운지로 연습 전체에 적용된 변주입니다."
+    },
+    "p84.3-extension-14-variante-b": {
+      "title": "확장 · 14 — 변주 B",
+      "summary": "검증된 운지로 연습 전체에 적용된 변주입니다."
+    },
+    "p84.4-extension-14-variante-c": {
+      "title": "확장 · 14 — 변주 C",
+      "summary": "검증된 운지로 연습 전체에 적용된 변주입니다."
+    },
+    "p85.1-extension-15": {
+      "title": "확장 · 15",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p85.2-extension-15-variante-a": {
+      "title": "확장 · 15 — 변주 A",
+      "summary": "검증된 운지로 연습 전체에 적용된 변주입니다."
+    },
+    "p85.3-extension-15-variante-b": {
+      "title": "확장 · 15 — 변주 B",
+      "summary": "검증된 운지로 연습 전체에 적용된 변주입니다."
+    },
+    "p85.4-extension-15-variante-c": {
+      "title": "확장 · 15 — 변주 C",
+      "summary": "검증된 운지로 연습 전체에 적용된 변주입니다."
+    },
+    "p85.5-extension-16": {
+      "title": "확장 · 16",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p85.6-extension-16-variante-a": {
+      "title": "확장 · 16 — 변주 A",
+      "summary": "검증된 운지로 연습 전체에 적용된 변주입니다."
+    },
+    "p85.7-extension-16-variante-b": {
+      "title": "확장 · 16 — 변주 B",
+      "summary": "검증된 운지로 연습 전체에 적용된 변주입니다."
+    },
+    "p85.8-extension-16-variante-c": {
+      "title": "확장 · 16 — 변주 C",
+      "summary": "검증된 운지로 연습 전체에 적용된 변주입니다."
+    },
+    "p86.1-extension-17": {
+      "title": "확장 · 17",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p86.2-extension-17-variante-a": {
+      "title": "확장 · 17 — 변주 A",
+      "summary": "검증된 운지로 연습 전체에 적용된 변주입니다."
+    },
+    "p86.3-extension-17-variante-b": {
+      "title": "확장 · 17 — 변주 B",
+      "summary": "검증된 운지로 연습 전체에 적용된 변주입니다."
+    },
+    "p86.4-extension-17-variante-c": {
+      "title": "확장 · 17 — 변주 C",
+      "summary": "검증된 운지로 연습 전체에 적용된 변주입니다."
+    },
+    "p86.5-extension-18": {
+      "title": "확장 · 18",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p86.6-extension-18-variante-a": {
+      "title": "확장 · 18 — 변주 A",
+      "summary": "검증된 운지로 연습 전체에 적용된 변주입니다."
+    },
+    "p86.7-extension-18-variante-b": {
+      "title": "확장 · 18 — 변주 B",
+      "summary": "검증된 운지로 연습 전체에 적용된 변주입니다."
+    },
+    "p86.8-extension-18-variante-c": {
+      "title": "확장 · 18 — 변주 C",
+      "summary": "검증된 운지로 연습 전체에 적용된 변주입니다."
+    },
+    "p87.1-extension-19": {
+      "title": "확장 · 19",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p87.2-extension-19-variante-a": {
+      "title": "확장 · 19 — 변주 A",
+      "summary": "검증된 운지로 연습 전체에 적용된 변주입니다."
+    },
+    "p87.3-extension-19-variante-b": {
+      "title": "확장 · 19 — 변주 B",
+      "summary": "검증된 운지로 연습 전체에 적용된 변주입니다."
+    },
+    "p87.4-extension-19-variante-c": {
+      "title": "확장 · 19 — 변주 C",
+      "summary": "검증된 운지로 연습 전체에 적용된 변주입니다."
     },
     "p87-advice-legato": {
       "title": "둥근 손 모양과 레가토",
@@ -872,6 +2544,38 @@
         }
       ]
     },
+    "p88.1-rapprochement-20": {
+      "title": "수축 · 20",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p88.2-rapprochement-20-variante-a": {
+      "title": "수축 · 20 — 변주 A",
+      "summary": "검증된 운지로 연습 전체에 적용된 변주입니다."
+    },
+    "p88.3-rapprochement-20-variante-b": {
+      "title": "수축 · 20 — 변주 B",
+      "summary": "검증된 운지로 연습 전체에 적용된 변주입니다."
+    },
+    "p88.4-rapprochement-20-variante-c": {
+      "title": "수축 · 20 — 변주 C",
+      "summary": "검증된 운지로 연습 전체에 적용된 변주입니다."
+    },
+    "p88.5-rapprochement-21": {
+      "title": "수축 · 21",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p88.6-rapprochement-21-variante-a": {
+      "title": "수축 · 21 — 변주 A",
+      "summary": "검증된 운지로 연습 전체에 적용된 변주입니다."
+    },
+    "p88.7-rapprochement-21-variante-b": {
+      "title": "수축 · 21 — 변주 B",
+      "summary": "검증된 운지로 연습 전체에 적용된 변주입니다."
+    },
+    "p88.8-rapprochement-21-variante-c": {
+      "title": "수축 · 21 — 변주 C",
+      "summary": "검증된 운지로 연습 전체에 적용된 변주입니다."
+    },
     "p89-advice-finger-pads": {
       "title": "손가락 끝의 살로 연주하기",
       "theoryBlocks": [
@@ -880,6 +2584,54 @@
           "text": "손을 건반 위에서 편안하고 유연하게 유지하고 손가락을 둥글게 굽히세요. 손톱이 아닌 손끝 살로 건반 중앙을 누르세요. — Philipp"
         }
       ]
+    },
+    "p89.1-rapprochement-22": {
+      "title": "수축 · 22",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p89.2-rapprochement-22-variante-a": {
+      "title": "수축 · 22 — 변주 A",
+      "summary": "검증된 운지로 연습 전체에 적용된 변주입니다."
+    },
+    "p89.3-rapprochement-22-variante-b": {
+      "title": "수축 · 22 — 변주 B",
+      "summary": "검증된 운지로 연습 전체에 적용된 변주입니다."
+    },
+    "p89.4-rapprochement-22-variante-c": {
+      "title": "수축 · 22 — 변주 C",
+      "summary": "검증된 운지로 연습 전체에 적용된 변주입니다."
+    },
+    "p90.1-rapprochement-23": {
+      "title": "수축 · 23",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p90.2-rapprochement-23-variante-a": {
+      "title": "수축 · 23 — 변주 A",
+      "summary": "검증된 운지로 연습 전체에 적용된 변주입니다."
+    },
+    "p90.3-rapprochement-23-variante-b": {
+      "title": "수축 · 23 — 변주 B",
+      "summary": "검증된 운지로 연습 전체에 적용된 변주입니다."
+    },
+    "p90.4-rapprochement-23-variante-c": {
+      "title": "수축 · 23 — 변주 C",
+      "summary": "검증된 운지로 연습 전체에 적용된 변주입니다."
+    },
+    "p90.5-rapprochement-24": {
+      "title": "수축 · 24",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p90.6-rapprochement-24-variante-a": {
+      "title": "수축 · 24 — 변주 A",
+      "summary": "검증된 운지로 연습 전체에 적용된 변주입니다."
+    },
+    "p90.7-rapprochement-24-variante-b": {
+      "title": "수축 · 24 — 변주 B",
+      "summary": "검증된 운지로 연습 전체에 적용된 변주입니다."
+    },
+    "p90.8-rapprochement-24-variante-c": {
+      "title": "수축 · 24 — 변주 C",
+      "summary": "검증된 운지로 연습 전체에 적용된 변주입니다."
     },
     "p91-advice-attentive-study": {
       "title": "집중해서 연습하기",
@@ -890,6 +2642,54 @@
         }
       ]
     },
+    "p91.1-rapprochement-25": {
+      "title": "수축 · 25",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p91.2-rapprochement-25-variante-a": {
+      "title": "수축 · 25 — 변주 A",
+      "summary": "검증된 운지로 연습 전체에 적용된 변주입니다."
+    },
+    "p91.3-rapprochement-25-variante-b": {
+      "title": "수축 · 25 — 변주 B",
+      "summary": "검증된 운지로 연습 전체에 적용된 변주입니다."
+    },
+    "p92.1-rapprochement-26": {
+      "title": "수축 · 26",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p92.2-rapprochement-26-variante-a": {
+      "title": "수축 · 26 — 변주 A",
+      "summary": "검증된 운지로 연습 전체에 적용된 변주입니다."
+    },
+    "p92.3-rapprochement-26-variante-b": {
+      "title": "수축 · 26 — 변주 B",
+      "summary": "검증된 운지로 연습 전체에 적용된 변주입니다."
+    },
+    "p92.4-rapprochement-26-variante-c": {
+      "title": "수축 · 26 — 변주 C",
+      "summary": "검증된 운지로 연습 전체에 적용된 변주입니다."
+    },
+    "p92.5-rapprochement-27": {
+      "title": "수축 · 27",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p92.6-rapprochement-27-variante-a": {
+      "title": "수축 · 27 — 변주 A",
+      "summary": "검증된 운지로 연습 전체에 적용된 변주입니다."
+    },
+    "p92.7-rapprochement-27-variante-b": {
+      "title": "수축 · 27 — 변주 B",
+      "summary": "검증된 운지로 연습 전체에 적용된 변주입니다."
+    },
+    "p92.8-rapprochement-27-variante-c": {
+      "title": "수축 · 27 — 변주 C",
+      "summary": "검증된 운지로 연습 전체에 적용된 변주입니다."
+    },
+    "p92.9-rapprochement-27-variante-d": {
+      "title": "수축 · 27 — 변주 D",
+      "summary": "검증된 운지로 연습 전체에 적용된 변주입니다."
+    },
     "p93-advice-hand-isolation": {
       "title": "한 손씩 연습하기",
       "theoryBlocks": [
@@ -898,6 +2698,70 @@
           "text": "손가락을 벌리거나 모으기가 어려우면 양손을 따로 연습하세요. 각 손가락의 타건을 고르게 하여 연주와 소리가 모두 균일해지도록 하세요."
         }
       ]
+    },
+    "p93.1-rapprochement-28": {
+      "title": "수축 · 28",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p93.2-rapprochement-28-variante-a": {
+      "title": "수축 · 28 — 변주 A",
+      "summary": "검증된 운지로 연습 전체에 적용된 변주입니다."
+    },
+    "p93.3-rapprochement-28-variante-b": {
+      "title": "수축 · 28 — 변주 B",
+      "summary": "검증된 운지로 연습 전체에 적용된 변주입니다."
+    },
+    "p93.4-rapprochement-28-variante-c": {
+      "title": "수축 · 28 — 변주 C",
+      "summary": "검증된 운지로 연습 전체에 적용된 변주입니다."
+    },
+    "p94.1-rapprochement-29": {
+      "title": "수축 · 29",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p94.2-rapprochement-29-variante-a": {
+      "title": "수축 · 29 — 변주 A",
+      "summary": "검증된 운지로 연습 전체에 적용된 변주입니다."
+    },
+    "p94.3-rapprochement-29-variante-b": {
+      "title": "수축 · 29 — 변주 B",
+      "summary": "검증된 운지로 연습 전체에 적용된 변주입니다."
+    },
+    "p94.4-rapprochement-29-variante-c": {
+      "title": "수축 · 29 — 변주 C",
+      "summary": "검증된 운지로 연습 전체에 적용된 변주입니다."
+    },
+    "p94.5-rapprochement-30": {
+      "title": "수축 · 30",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p94.6-rapprochement-30-variante-a": {
+      "title": "수축 · 30 — 변주 A",
+      "summary": "검증된 운지로 연습 전체에 적용된 변주입니다."
+    },
+    "p94.7-rapprochement-30-variante-b": {
+      "title": "수축 · 30 — 변주 B",
+      "summary": "검증된 운지로 연습 전체에 적용된 변주입니다."
+    },
+    "p94.8-rapprochement-30-variante-c": {
+      "title": "수축 · 30 — 변주 C",
+      "summary": "검증된 운지로 연습 전체에 적용된 변주입니다."
+    },
+    "p95.1-rapprochement-31": {
+      "title": "수축 · 31",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p95.2-rapprochement-31-variante-a": {
+      "title": "수축 · 31 — 변주 A",
+      "summary": "검증된 운지로 연습 전체에 적용된 변주입니다."
+    },
+    "p95.3-rapprochement-31-variante-b": {
+      "title": "수축 · 31 — 변주 B",
+      "summary": "검증된 운지로 연습 전체에 적용된 변주입니다."
+    },
+    "p95.4-rapprochement-31-variante-c": {
+      "title": "수축 · 31 — 변주 C",
+      "summary": "검증된 운지로 연습 전체에 적용된 변주입니다."
     },
     "p95-advice-weak-fingers": {
       "title": "약한 손가락 기르기",
@@ -908,6 +2772,54 @@
         }
       ]
     },
+    "p96.1-extension-32": {
+      "title": "확장 · 32",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p96.2-extension-32-variante-a": {
+      "title": "확장 · 32 — 변주 A",
+      "summary": "검증된 운지로 연습 전체에 적용된 변주입니다."
+    },
+    "p96.3-extension-32-variante-b": {
+      "title": "확장 · 32 — 변주 B",
+      "summary": "검증된 운지로 연습 전체에 적용된 변주입니다."
+    },
+    "p96.4-extension-32-variante-c": {
+      "title": "확장 · 32 — 변주 C",
+      "summary": "검증된 운지로 연습 전체에 적용된 변주입니다."
+    },
+    "p96.5-extension-33": {
+      "title": "확장 · 33",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p96.6-extension-33-variante-a": {
+      "title": "확장 · 33 — 변주 A",
+      "summary": "검증된 운지로 연습 전체에 적용된 변주입니다."
+    },
+    "p96.7-extension-33-variante-b": {
+      "title": "확장 · 33 — 변주 B",
+      "summary": "검증된 운지로 연습 전체에 적용된 변주입니다."
+    },
+    "p96.8-extension-33-variante-c": {
+      "title": "확장 · 33 — 변주 C",
+      "summary": "검증된 운지로 연습 전체에 적용된 변주입니다."
+    },
+    "p97.1-extension-34": {
+      "title": "확장 · 34",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p97.2-extension-34-variante-a": {
+      "title": "확장 · 34 — 변주 A",
+      "summary": "검증된 운지로 연습 전체에 적용된 변주입니다."
+    },
+    "p97.3-extension-34-variante-b": {
+      "title": "확장 · 34 — 변주 B",
+      "summary": "검증된 운지로 연습 전체에 적용된 변주입니다."
+    },
+    "p97.4-extension-34-variante-c": {
+      "title": "확장 · 34 — 변주 C",
+      "summary": "검증된 운지로 연습 전체에 적용된 변주입니다."
+    },
     "p98-advice-difficult-extensions": {
       "title": "어려운 손가락 벌리기",
       "theoryBlocks": [
@@ -916,6 +2828,58 @@
           "text": "어려운 벌리기는 천천히, 몸을 굳히지 않고 연습합니다. 피로가 느껴지면 즉시 멈추세요."
         }
       ]
+    },
+    "p98.1-extension-35": {
+      "title": "확장 · 35",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p98.2-extension-36": {
+      "title": "확장 · 36",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p99.1-extension-37": {
+      "title": "확장 · 37",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p99.2-extension-35-variante": {
+      "title": "확장 · 35 — 변주",
+      "summary": "검증된 운지로 연습 전체에 적용된 변주입니다."
+    },
+    "p99.3-extension-36-variante": {
+      "title": "확장 · 36 — 변주",
+      "summary": "검증된 운지로 연습 전체에 적용된 변주입니다."
+    },
+    "p99.4-extension-37-variante": {
+      "title": "확장 · 37 — 변주",
+      "summary": "검증된 운지로 연습 전체에 적용된 변주입니다."
+    },
+    "p100.1-exercice-special-38": {
+      "title": "특별 연습 · 38",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p100.2-exercice-special-38-variante-a": {
+      "title": "특별 연습 · 38 — 변주 A",
+      "summary": "검증된 운지로 연습 전체에 적용된 변주입니다."
+    },
+    "p100.3-exercice-special-38-variante-b": {
+      "title": "특별 연습 · 38 — 변주 B",
+      "summary": "검증된 운지로 연습 전체에 적용된 변주입니다."
+    },
+    "p100.4-exercice-special-38-variante-c": {
+      "title": "특별 연습 · 38 — 변주 C",
+      "summary": "검증된 운지로 연습 전체에 적용된 변주입니다."
+    },
+    "p100.5-exercice-special-39": {
+      "title": "특별 연습 · 39",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p100.6-exercice-special-39-variante-a": {
+      "title": "특별 연습 · 39 — 변주 A",
+      "summary": "검증된 운지로 연습 전체에 적용된 변주입니다."
+    },
+    "p100.7-exercice-special-39-variante-b": {
+      "title": "특별 연습 · 39 — 변주 B",
+      "summary": "검증된 운지로 연습 전체에 적용된 변주입니다."
     },
     "p101-advice-light-touch": {
       "title": "가벼운 터치",
@@ -926,817 +2890,109 @@
         }
       ]
     },
-    "p97-extension-34": {
-      "title": "고급 손가락 벌리기 · 34",
-      "summary": "양손을 한 옥타브 간격으로 연주하고 마지막 음을 네 박 동안 유지하세요."
-    },
-    "p89-rapprochement-22": {
-      "title": "손가락 모으기 · 22",
-      "summary": "양손을 한 옥타브 간격으로 연주하고 마지막 음은 두 박 동안 유지하세요."
-    },
-    "p93-rapprochement-28": {
-      "title": "손가락 모으기 · 28",
-      "summary": "양손을 한 옥타브 간격으로 연주하고 마지막 음을 네 박 동안 유지하세요."
-    },
-    "p98-extension-36": {
-      "title": "고급 손가락 벌리기 · 36",
-      "summary": "양손을 한 옥타브 간격으로 연주하고 마지막 음은 두 박 동안 유지하세요."
-    },
-    "p99-extension-37": {
-      "title": "고급 손가락 벌리기 · 37",
-      "summary": "양손을 한 옥타브 간격으로 연주하고 마지막 음은 두 박 동안 유지하세요."
-    },
-    "p71-staccato-legatissimo": {
-      "title": "Staccato · Legatissimo",
-      "summary": "왼손으로 스타카토를 친 뒤 오른손 손가락을 건반 가까이에 두고 레가티시모로 연주하세요.",
-      "practiceTips": [
-        "손가락을 빠르고 정확하게 놓고 손목은 아주 가볍게 움직이세요. 팔은 움직이지 않되 힘을 빼세요.",
-        "조금 더 빠르게 연주하세요. 손가락을 건반 가까이에 두고 흔들림 없이 고르게 음을 이어 주세요."
-      ]
-    },
-    "p75-extension-3": {
-      "title": "손가락 벌리기 · 3",
-      "summary": "양손을 한 옥타브 간격으로 연주하고 마지막 음은 두 박 동안 유지하세요."
-    },
-    "p81-extension-9": {
-      "title": "손가락 벌리기 · 9",
-      "summary": "양손을 한 옥타브 간격으로 연주하고 마지막 음을 네 박 동안 유지하세요."
-    },
-    "p85-extension-15": {
-      "title": "손가락 벌리기 · 15",
-      "summary": "양손을 한 옥타브 간격으로 연주하고 마지막 음을 네 박 동안 유지하세요."
-    },
-    "p86-extension-18": {
-      "title": "손가락 벌리기 · 18",
-      "summary": "양손을 한 옥타브 간격으로 연주하고 마지막 음을 네 박 동안 유지하세요."
-    },
-    "p94-rapprochement-30": {
-      "title": "손가락 모으기 · 30",
-      "summary": "양손을 한 옥타브 간격으로 연주하고 마지막 음을 네 박 동안 유지하세요."
-    },
-    "p98-extension-35": {
-      "title": "고급 손가락 벌리기 · 35",
-      "summary": "양손을 한 옥타브 간격으로 연주하고 마지막 음을 네 박 동안 유지하세요."
-    },
-    "p100-doigts-faibles-38": {
-      "title": "약한 손가락 연습 · 38",
-      "summary": "양손을 한 옥타브 간격으로 연주하고 마지막 음은 두 박 동안 유지하세요."
-    },
-    "p81-extension-10": {
-      "title": "손가락 벌리기 · 10 (9/8)",
-      "summary": "양손을 한 옥타브 간격으로 두고 8분음표를 세 개씩 묶어 연주하세요."
-    },
-    "p85-extension-16": {
-      "title": "손가락 벌리기 · 16 (6/8)",
-      "summary": "양손을 한 옥타브 간격으로 두고 8분음표를 세 개씩 묶어 연주하세요."
-    },
-    "p88-rapprochement-20": {
-      "title": "손가락 모으기 · 20 (6/8)",
-      "summary": "양손을 한 옥타브 간격으로 두고 8분음표를 세 개씩 묶어 연주하세요."
-    },
-    "p90-rapprochement-23": {
-      "title": "손가락 모으기 · 23 (6/8)",
-      "summary": "양손을 한 옥타브 간격으로 두고 8분음표를 세 개씩 묶어 연주하세요."
-    },
-    "p87-extension-19": {
-      "title": "손가락 벌리기 · 19 (9/8)",
-      "summary": "양손을 한 옥타브 간격으로 두고 8분음표를 세 개씩 묶어 연주하세요."
-    },
-    "p91-rapprochement-25": {
-      "title": "손가락 모으기 · 25 (12/8)",
-      "summary": "양손을 한 옥타브 간격으로 두고 8분음표를 세 개씩 묶어 연주하세요."
-    },
-    "p94-rapprochement-29": {
-      "title": "손가락 모으기 · 29 (9/8)",
-      "summary": "양손을 한 옥타브 간격으로 두고 8분음표를 세 개씩 묶어 연주하세요."
-    },
-    "p95-rapprochement-31": {
-      "title": "손가락 모으기 · 31 (4/4)",
-      "summary": "양손을 한 옥타브 간격으로 연주하고 마지막 음은 두 박 동안 유지하세요."
-    },
-    "p103-alterations-45": {
-      "title": "임시표 · 45 (2/4)",
-      "summary": "한 마디 안에서 올림표와 제자리표에 주의하세요."
-    },
-    "p103-alterations-44": {
-      "title": "임시표 · 44 (2/4)",
-      "summary": "올라갈 때와 내려갈 때 올림표의 위치를 확인하세요."
-    },
-    "p92-rapprochement-26": {
-      "title": "손가락 모으기 · 26 (6/8)",
-      "summary": "양손을 한 옥타브 간격으로 두고 8분음표를 세 개씩 묶어 연주하세요."
-    },
-    "p92-rapprochement-27": {
-      "title": "손가락 모으기 · 27 (4/4)",
-      "summary": "양손을 한 옥타브 간격으로 연주하고 마지막 음을 네 박 동안 유지하세요."
-    },
-    "p100-doigts-faibles-39": {
-      "title": "약한 손가락 연습 · 39",
-      "summary": "양손을 한 옥타브 간격으로 연주하고 마지막 음은 두 박 동안 유지하세요."
-    },
-    "p83-extension-13": {
-      "title": "손가락 벌리기 · 13 (6/8)",
-      "summary": "양손을 한 옥타브 간격으로 두고 8분음표를 세 개씩 묶어 연주하세요."
-    },
-    "p102-alterations-42": {
-      "title": "임시표 · 42 (3/8)",
-      "summary": "올라갈 때와 내려갈 때 올림표의 위치를 확인하세요."
-    },
-    "p102-alterations-43": {
-      "title": "임시표 · 43 (9/8)",
-      "summary": "한 마디 안에서 올림표와 제자리표에 주의하세요."
-    },
-    "p101-doigts-faibles-40": {
-      "title": "약한 손가락 연습 · 40",
-      "summary": "연습 40의 인쇄된 발췌입니다. “etc.”는 생략된 부분을 뜻합니다. 음을 덧붙이지 마세요."
-    },
-    "p101-doigts-faibles-41": {
-      "title": "약한 손가락 연습 · 41",
-      "summary": "연습 41의 인쇄된 발췌입니다. “etc.”는 생략된 부분을 뜻합니다. 음을 덧붙이지 마세요."
-    },
-    "p104-exercice-type": {
-      "title": "모범 연습곡",
-      "summary": "16분음표를 네 음씩 묶어 연주하세요."
-    },
-    "p104-memoire-r01": {
-      "title": "암보 연습 · PDF 104/1",
-      "summary": "인쇄된 각 부분을 암보로 연주하세요."
-    },
-    "p104-memoire-r02": {
-      "title": "암보 연습 · PDF 104/2",
-      "summary": "인쇄된 각 부분을 암보로 연주하세요."
-    },
-    "p104-memoire-r03": {
-      "title": "암보 연습 · PDF 104/3",
-      "summary": "인쇄된 각 부분을 암보로 연주하세요."
-    },
-    "p104-memoire-r04": {
-      "title": "암보 연습 · PDF 104/4",
-      "summary": "인쇄된 각 부분을 암보로 연주하세요."
-    },
-    "p104-memoire-r05": {
-      "title": "암보 연습 · PDF 104/5",
-      "summary": "인쇄된 각 부분을 암보로 연주하세요."
-    },
-    "p104-memoire-r06": {
-      "title": "암보 연습 · PDF 104/6",
-      "summary": "인쇄된 각 부분을 암보로 연주하세요."
-    },
-    "p104-memoire-r07": {
-      "title": "암보 연습 · PDF 104/7",
-      "summary": "인쇄된 각 부분을 암보로 연주하세요."
-    },
-    "p104-memoire-r08": {
-      "title": "암보 연습 · PDF 104/8",
-      "summary": "인쇄된 각 부분을 암보로 연주하세요."
-    },
-    "p105-memoire-r04": {
-      "title": "암보 연습 13",
-      "summary": "인쇄된 각 부분을 암보로 연주하세요."
-    },
-    "p105-memoire-r01": {
-      "title": "암보 연습 10",
-      "summary": "인쇄된 각 부분을 암보로 연주하세요."
-    },
-    "p105-memoire-r02": {
-      "title": "암보 연습 11",
-      "summary": "인쇄된 각 부분을 암보로 연주하세요."
-    },
-    "p105-memoire-r03": {
-      "title": "암보 연습 12",
-      "summary": "인쇄된 각 부분을 암보로 연주하세요."
-    },
-    "p105-memoire-r05": {
-      "title": "암보 연습 14",
-      "summary": "인쇄된 각 부분을 암보로 연주하세요."
-    },
-    "p105-memoire-r06": {
-      "title": "암보 연습 15",
-      "summary": "인쇄된 각 부분을 암보로 연주하세요."
-    },
-    "p105-memoire-r07": {
-      "title": "암보 연습 16",
-      "summary": "인쇄된 각 부분을 암보로 연주하세요."
-    },
-    "p105-memoire-r08": {
-      "title": "암보 연습 17",
-      "summary": "인쇄된 각 부분을 암보로 연주하세요."
-    },
-    "p105-memoire-r09": {
-      "title": "암보 연습 18",
-      "summary": "인쇄된 각 부분을 암보로 연주하세요."
-    },
-    "p105-memoire-r10": {
-      "title": "암보 연습 19",
-      "summary": "인쇄된 각 부분을 암보로 연주하세요."
-    },
-    "p105-memoire-r11": {
-      "title": "암보 연습 20",
-      "summary": "인쇄된 각 부분을 암보로 연주하세요."
-    },
-    "p69-deplacements-octaves": {
-      "title": "옥타브 이동",
-      "summary": "세 음씩 묶어 연주한 뒤 마지막 화음은 악보에 적힌 음역대로 연주하세요."
-    },
-    "p69-deplacements-accords": {
-      "title": "화음 위치 이동",
-      "summary": "음을 두 개씩 묶고 손 위치를 옮길 때 손목의 힘을 빼세요.",
-      "practiceTips": [
-        "빠르게 자리를 옮길 때는 팔뚝을 위아래로 움직이면서 이동 방향으로 손목만 옆으로 움직이세요."
-      ]
-    },
-    "p70-accords-grandes-mains": {
-      "title": "큰 손을 위한 화음",
-      "summary": "매우 느리게 연주하세요. 왼손은 오른손보다 두 옥타브 낮게 둡니다. 팔의 힘을 빼고 쉼표 동안 다음 화음을 준비하세요."
-    },
-    "p70-accords-petites-mains": {
-      "title": "작은 손을 위한 화음",
-      "summary": "각 화음에서 가장 낮은 음을 빼세요. 왼손은 오른손보다 한 옥타브 낮게 연주하세요."
-    },
-    "p70-arpege-septieme-diminuee": {
-      "title": "감7화음 아르페지오",
-      "summary": "8분음표를 세 음씩 묶어 연주하세요. 구간을 반복한 뒤 마지막 2분음표를 유지하세요."
-    },
-    "p70-arpege-septieme-diminuee-02": {
-      "title": "감7화음 아르페지오 · 2",
-      "summary": "8분음표를 세 음씩 묶어 연주하고 악보에 적힌 구간만 한 번 반복하세요."
-    },
-    "p70-arpege-septieme-diminuee-03": {
-      "title": "감7화음 아르페지오 · 3",
-      "summary": "8분음표를 세 음씩 묶어 연주하고 악보에 적힌 구간만 한 번 반복하세요."
-    },
-    "p70-arpege-septieme-diminuee-04": {
-      "title": "감7화음 아르페지오 · 4",
-      "summary": "8분음표를 세 음씩 묶어 연주하고 악보에 적힌 구간만 한 번 반복하세요."
-    },
-    "p70-arpeges-mains-separees-01": {
-      "title": "양손 분리 아르페지오 · 1",
-      "summary": "양손을 따로 연습하세요. 세 음씩 여섯 묶음을 반복한 뒤 마지막 2분음표를 유지하세요."
-    },
-    "p70-arpeges-mains-separees-02": {
-      "title": "양손 분리 아르페지오 · 2",
-      "summary": "양손을 따로 연습하세요. 8분음표를 세 음씩 묶어 연주하고 악보에 적힌 구간만 한 번 반복하세요."
-    },
-    "p70-arpeges-mains-separees-03": {
-      "title": "양손 분리 아르페지오 · 3",
-      "summary": "양손을 따로 연습하세요. 8분음표를 세 음씩 묶어 연주하고 악보에 적힌 구간만 한 번 반복하세요."
-    },
-    "p70-arpeges-mains-separees-04": {
-      "title": "양손 분리 아르페지오 · 4",
-      "summary": "양손을 따로 연습하세요. 8분음표를 세 음씩 묶어 연주하고 악보에 적힌 구간만 한 번 반복하세요."
-    },
-    "p70-arpeges-mains-separees-05": {
-      "title": "양손 분리 아르페지오 · 5",
-      "summary": "각 손을 따로 연습하세요. 악보의 지시대로 반음씩 이어서 연주하세요.",
-      "practiceTips": [
-        "양손 모드에서는 첫 진행을 오른손으로 연주하고, 반복과 마지막 음은 왼손으로 연주하세요."
-      ]
-    },
-    "p70-arpeges-mains-separees-06": {
-      "title": "양손 분리 아르페지오 · 6",
-      "summary": "각 손을 따로 연습하세요. 악보의 지시대로 반음씩 이어서 연주하세요.",
-      "practiceTips": [
-        "양손 모드에서는 첫 진행을 오른손으로 연주하고, 반복과 마지막 음은 왼손으로 연주하세요."
-      ]
-    },
-    "p73-variation-a": {
-      "title": "변형 A",
-      "summary": "인쇄된 음과 리듬 그대로 연주하고 ‘etc.’ 표시에서 멈추세요.",
-      "practiceTips": [
-        "양손 모드에서는 첫 번째는 오른손으로, 두 번째는 왼손으로 연주하세요."
-      ]
-    },
-    "p73-variation-b": {
-      "title": "변형 B",
-      "summary": "인쇄된 음과 리듬 그대로 연주하고 ‘etc.’ 표시에서 멈추세요.",
-      "practiceTips": [
-        "양손 모드에서는 첫 번째는 오른손으로, 두 번째는 왼손으로 연주하세요."
-      ]
-    },
-    "p73-variation-c": {
-      "title": "변형 C",
-      "summary": "인쇄된 음과 리듬 그대로 연주하고 ‘etc.’ 표시에서 멈추세요.",
-      "practiceTips": [
-        "양손 모드에서는 첫 번째는 오른손으로, 두 번째는 왼손으로 연주하세요."
-      ]
-    },
-    "p74-variation-a": {
-      "title": "손가락 벌리기 · 2 · 변형 A",
-      "summary": "인쇄된 음과 리듬 그대로 연주하고 ‘etc.’ 표시에서 멈추세요.",
-      "practiceTips": [
-        "양손 모드에서는 첫 번째는 오른손으로, 두 번째는 왼손으로 연주하세요."
-      ]
-    },
-    "p74-variation-b": {
-      "title": "손가락 벌리기 · 2 · 변형 B",
-      "summary": "인쇄된 음과 리듬 그대로 연주하고 ‘etc.’ 표시에서 멈추세요.",
-      "practiceTips": [
-        "양손 모드에서는 첫 번째는 오른손으로, 두 번째는 왼손으로 연주하세요."
-      ]
-    },
-    "p75-variation-a": {
-      "title": "손가락 벌리기 · 3 · 변형 A",
-      "summary": "인쇄된 음과 리듬 그대로 연주하고 ‘etc.’ 표시에서 멈추세요.",
-      "practiceTips": [
-        "양손 모드에서는 첫 번째는 오른손으로, 두 번째는 왼손으로 연주하세요."
-      ]
-    },
-    "p75-variation-b": {
-      "title": "손가락 벌리기 · 3 · 변형 B",
-      "summary": "인쇄된 음과 리듬 그대로 연주하고 ‘etc.’ 표시에서 멈추세요.",
-      "practiceTips": [
-        "양손 모드에서는 첫 번째는 오른손으로, 두 번째는 왼손으로 연주하세요."
-      ]
-    },
-    "p76-variation-a": {
-      "title": "손가락 벌리기 1–2 / 5–4 · 4/4 (PDF 76) · 변형 A",
-      "summary": "인쇄된 음과 리듬 그대로 연주하고 ‘etc.’ 표시에서 멈추세요.",
-      "practiceTips": [
-        "양손 모드에서는 첫 번째는 오른손으로, 두 번째는 왼손으로 연주하세요."
-      ]
-    },
-    "p76-variation-b": {
-      "title": "손가락 벌리기 1–2 / 5–4 · 6/8 (PDF 76) · 변형 B",
-      "summary": "인쇄된 음과 리듬 그대로 연주하고 ‘etc.’ 표시에서 멈추세요.",
-      "practiceTips": [
-        "양손 모드에서는 첫 번째는 오른손으로, 두 번째는 왼손으로 연주하세요."
-      ]
-    },
-    "p76-variation-c": {
-      "title": "손가락 벌리기 1–2 / 5–4 · 2/4 (PDF 76) · 변형 C",
-      "summary": "인쇄된 음과 리듬 그대로 연주하고 ‘etc.’ 표시에서 멈추세요.",
-      "practiceTips": [
-        "양손 모드에서는 첫 번째는 오른손으로, 두 번째는 왼손으로 연주하세요."
-      ]
-    },
-    "p77-variation-a": {
-      "title": "손가락 벌리기 1–2 / 5–4 · 3/4 (PDF 77) · 변형 A",
-      "summary": "인쇄된 음과 리듬 그대로 연주하고 ‘etc.’ 표시에서 멈추세요.",
-      "practiceTips": [
-        "양손 모드에서는 첫 번째는 오른손으로, 두 번째는 왼손으로 연주하세요."
-      ]
-    },
-    "p77-variation-b": {
-      "title": "손가락 벌리기 1–2 / 5–4 · 4/4 (PDF 77) · 변형 B",
-      "summary": "인쇄된 음과 리듬 그대로 연주하고 ‘etc.’ 표시에서 멈추세요.",
-      "practiceTips": [
-        "양손 모드에서는 첫 번째는 오른손으로, 두 번째는 왼손으로 연주하세요."
-      ]
-    },
-    "p77-variation-c": {
-      "title": "손가락 벌리기 1–2 / 5–4 · 4/4 (PDF 77) · 변형 C",
-      "summary": "인쇄된 음과 리듬 그대로 연주하고 ‘etc.’ 표시에서 멈추세요.",
-      "practiceTips": [
-        "양손 모드에서는 첫 번째는 오른손으로, 두 번째는 왼손으로 연주하세요."
-      ]
-    },
-    "p78-variation-a": {
-      "title": "손가락 벌리기 1–2 / 5–4 · 3/4 (PDF 78) · 변형 A",
-      "summary": "인쇄된 음과 리듬 그대로 연주하고 ‘etc.’ 표시에서 멈추세요.",
-      "practiceTips": [
-        "양손 모드에서는 첫 번째는 오른손으로, 두 번째는 왼손으로 연주하세요."
-      ]
-    },
-    "p78-variation-b": {
-      "title": "손가락 벌리기 1–2 / 5–4 · 4/4 (PDF 78) · 변형 B",
-      "summary": "인쇄된 음과 리듬 그대로 연주하고 ‘etc.’ 표시에서 멈추세요.",
-      "practiceTips": [
-        "양손 모드에서는 첫 번째는 오른손으로, 두 번째는 왼손으로 연주하세요."
-      ]
-    },
-    "p78-variation-c": {
-      "title": "손가락 벌리기 1–2 / 5–4 · 4/4 (PDF 78) · 변형 C",
-      "summary": "인쇄된 음과 리듬 그대로 연주하고 ‘etc.’ 표시에서 멈추세요.",
-      "practiceTips": [
-        "양손 모드에서는 첫 번째는 오른손으로, 두 번째는 왼손으로 연주하세요."
-      ]
-    },
-    "p79-variation-a": {
-      "title": "손가락 벌리기 1–2 / 5–4 · 3/4 (PDF 79) · 변형 A",
-      "summary": "인쇄된 음과 리듬 그대로 연주하고 ‘etc.’ 표시에서 멈추세요.",
-      "practiceTips": [
-        "양손 모드에서는 첫 번째는 오른손으로, 두 번째는 왼손으로 연주하세요."
-      ]
-    },
-    "p79-variation-b": {
-      "title": "손가락 벌리기 1–2 / 5–4 · 4/4 (PDF 79) · 변형 B",
-      "summary": "인쇄된 음과 리듬 그대로 연주하고 ‘etc.’ 표시에서 멈추세요.",
-      "practiceTips": [
-        "양손 모드에서는 첫 번째는 오른손으로, 두 번째는 왼손으로 연주하세요."
-      ]
-    },
-    "p79-variation-c": {
-      "title": "손가락 벌리기 1–2 / 5–4 · 4/4 (PDF 79) · 변형 C",
-      "summary": "인쇄된 음과 리듬 그대로 연주하고 ‘etc.’ 표시에서 멈추세요.",
-      "practiceTips": [
-        "양손 모드에서는 첫 번째는 오른손으로, 두 번째는 왼손으로 연주하세요."
-      ]
-    },
-    "p80-variation-a": {
-      "title": "손가락 벌리기 1–3 / 5–3 · 4/4 (PDF 80) · 변형 A",
-      "summary": "인쇄된 음과 리듬 그대로 연주하고 ‘etc.’ 표시에서 멈추세요.",
-      "practiceTips": [
-        "양손 모드에서는 첫 번째는 오른손으로, 두 번째는 왼손으로 연주하세요."
-      ]
-    },
-    "p80-variation-b": {
-      "title": "손가락 벌리기 1–3 / 5–3 · 3/4 (PDF 80) · 변형 B",
-      "summary": "인쇄된 음과 리듬 그대로 연주하고 ‘etc.’ 표시에서 멈추세요.",
-      "practiceTips": [
-        "양손 모드에서는 첫 번째는 오른손으로, 두 번째는 왼손으로 연주하세요."
-      ]
-    },
-    "p80-variation-c": {
-      "title": "손가락 벌리기 1–3 / 5–3 · 6/8 (PDF 80) · 변형 C",
-      "summary": "인쇄된 음과 리듬 그대로 연주하고 ‘etc.’ 표시에서 멈추세요.",
-      "practiceTips": [
-        "양손 모드에서는 첫 번째는 오른손으로, 두 번째는 왼손으로 연주하세요."
-      ]
-    },
-    "p81-extension-9-variation-a": {
-      "title": "손가락 벌리기 · 9 · 3/4 · 변형 A",
-      "summary": "양손을 한 옥타브 간격으로 함께 연주하고 ‘etc.’에서 멈추세요."
-    },
-    "p81-extension-9-variation-b": {
-      "title": "손가락 벌리기 · 9 · 4/4 · 변형 B",
-      "summary": "양손을 한 옥타브 간격으로 함께 연주하고 ‘etc.’에서 멈추세요."
-    },
-    "p81-extension-9-variation-c": {
-      "title": "손가락 벌리기 · 9 · 2/2 · 변형 C",
-      "summary": "양손을 한 옥타브 간격으로 함께 연주하고 ‘etc.’에서 멈추세요."
-    },
-    "p81-extension-10-variation-a": {
-      "title": "손가락 벌리기 · 10 · 3/4 · 변형 A",
-      "summary": "양손을 한 옥타브 간격으로 함께 연주하고 ‘etc.’에서 멈추세요."
-    },
-    "p81-extension-10-variation-b": {
-      "title": "손가락 벌리기 · 10 · 9/8 · 변형 B",
-      "summary": "양손을 한 옥타브 간격으로 함께 연주하고 ‘etc.’에서 멈추세요."
-    },
-    "p81-extension-10-variation-c": {
-      "title": "손가락 벌리기 · 10 · 9/8 · 변형 C",
-      "summary": "양손을 한 옥타브 간격으로 함께 연주하고 ‘etc.’에서 멈추세요."
-    },
-    "p82-extension-variation-a": {
-      "title": "손가락 벌리기 1–4 / 5–2 · 3/4 · 변형 A",
-      "summary": "양손을 한 옥타브 간격으로 함께 연주하고 ‘etc.’에서 멈추세요."
-    },
-    "p82-extension-variation-b": {
-      "title": "손가락 벌리기 1–4 / 5–2 · 4/4 · 변형 B",
-      "summary": "양손을 한 옥타브 간격으로 함께 연주하고 ‘etc.’에서 멈추세요."
-    },
-    "p82-extension-variation-c": {
-      "title": "손가락 벌리기 1–4 / 5–2 · 4/4 · 변형 C",
-      "summary": "양손을 한 옥타브 간격으로 함께 연주하고 ‘etc.’에서 멈추세요."
-    },
-    "p83-extension-12-variation-a": {
-      "title": "손가락 벌리기 · 12 · 3/4 · 변형 A",
-      "summary": "양손을 한 옥타브 간격으로 함께 연주하고 ‘etc.’에서 멈추세요."
-    },
-    "p83-extension-12-variation-b": {
-      "title": "손가락 벌리기 · 12 · 4/4 · 변형 B",
-      "summary": "양손을 한 옥타브 간격으로 함께 연주하고 ‘etc.’에서 멈추세요."
-    },
-    "p83-extension-12-variation-c": {
-      "title": "손가락 벌리기 · 12 · 4/4 · 변형 C",
-      "summary": "양손을 한 옥타브 간격으로 함께 연주하고 ‘etc.’에서 멈추세요."
-    },
-    "p83-extension-13-variation-a": {
-      "title": "손가락 벌리기 · 13 · 4/4 · 변형 A",
-      "summary": "양손을 한 옥타브 간격으로 함께 연주하고 ‘etc.’에서 멈추세요."
-    },
-    "p83-extension-13-variation-b": {
-      "title": "손가락 벌리기 · 13 · 3/4 · 변형 B",
-      "summary": "양손을 한 옥타브 간격으로 함께 연주하고 ‘etc.’에서 멈추세요."
-    },
-    "p83-extension-13-variation-c": {
-      "title": "손가락 벌리기 · 13 · 6/8 · 변형 C",
-      "summary": "양손을 한 옥타브 간격으로 함께 연주하고 ‘etc.’에서 멈추세요."
-    },
-    "p84-extension-variation-a": {
-      "title": "손가락 벌리기 1–5 / 5–1 · 3/4 · 변형 A",
-      "summary": "양손을 한 옥타브 간격으로 함께 연주하고 ‘etc.’에서 멈추세요."
-    },
-    "p84-extension-variation-b": {
-      "title": "손가락 벌리기 1–5 / 5–1 · 4/4 · 변형 B",
-      "summary": "양손을 한 옥타브 간격으로 함께 연주하고 ‘etc.’에서 멈추세요."
-    },
-    "p84-extension-variation-c": {
-      "title": "손가락 벌리기 1–5 / 5–1 · 4/4 · 변형 C",
-      "summary": "양손을 한 옥타브 간격으로 함께 연주하고 ‘etc.’에서 멈추세요."
-    },
-    "p85-extension-15-variation-a": {
-      "title": "손가락 벌리기 · 15 · 3/4 · 변형 A",
-      "summary": "양손을 한 옥타브 간격으로 함께 연주하고 ‘etc.’에서 멈추세요."
-    },
-    "p85-extension-15-variation-b": {
-      "title": "손가락 벌리기 · 15 · 4/4 · 변형 B",
-      "summary": "양손을 한 옥타브 간격으로 함께 연주하고 ‘etc.’에서 멈추세요."
-    },
-    "p85-extension-15-variation-c": {
-      "title": "손가락 벌리기 · 15 · 4/4 · 변형 C",
-      "summary": "양손을 한 옥타브 간격으로 함께 연주하고 ‘etc.’에서 멈추세요."
-    },
-    "p85-extension-16-variation-a": {
-      "title": "손가락 벌리기 · 16 · 4/4 · 변형 A",
-      "summary": "양손을 한 옥타브 간격으로 함께 연주하고 ‘etc.’에서 멈추세요."
-    },
-    "p85-extension-16-variation-b": {
-      "title": "손가락 벌리기 · 16 · 6/8 · 변형 B",
-      "summary": "양손을 한 옥타브 간격으로 함께 연주하고 ‘etc.’에서 멈추세요."
-    },
-    "p85-extension-16-variation-c": {
-      "title": "손가락 벌리기 · 16 · 4/4 · 변형 C",
-      "summary": "양손을 한 옥타브 간격으로 함께 연주하고 ‘etc.’에서 멈추세요."
-    },
-    "p86-extension-17-variation-a": {
-      "title": "손가락 벌리기 · 17 · 3/4 · 변형 A",
-      "summary": "양손을 한 옥타브 간격으로 함께 연주하고 ‘etc.’에서 멈추세요."
-    },
-    "p86-extension-17-variation-b": {
-      "title": "손가락 벌리기 · 17 · 4/4 · 변형 B",
-      "summary": "양손을 한 옥타브 간격으로 함께 연주하고 ‘etc.’에서 멈추세요."
-    },
-    "p86-extension-17-variation-c": {
-      "title": "손가락 벌리기 · 17 · 4/4 · 변형 C",
-      "summary": "양손을 한 옥타브 간격으로 함께 연주하고 ‘etc.’에서 멈추세요."
-    },
-    "p86-extension-18-variation-a": {
-      "title": "손가락 벌리기 · 18 · 3/4 · 변형 A",
-      "summary": "양손을 한 옥타브 간격으로 함께 연주하고 ‘etc.’에서 멈추세요."
-    },
-    "p86-extension-18-variation-b": {
-      "title": "손가락 벌리기 · 18 · 4/4 · 변형 B",
-      "summary": "양손을 한 옥타브 간격으로 함께 연주하고 ‘etc.’에서 멈추세요."
-    },
-    "p86-extension-18-variation-c": {
-      "title": "손가락 벌리기 · 18 · 4/4 · 변형 C",
-      "summary": "양손을 한 옥타브 간격으로 함께 연주하고 ‘etc.’에서 멈추세요."
-    },
-    "p87-extension-19-variation-a": {
-      "title": "손가락 벌리기 · 19 · 9/8 · 변형 A",
-      "summary": "양손을 한 옥타브 간격으로 함께 연주하고 ‘etc.’에서 멈추세요."
-    },
-    "p87-extension-19-variation-b": {
-      "title": "손가락 벌리기 · 19 · 9/8 · 변형 B",
-      "summary": "양손을 한 옥타브 간격으로 함께 연주하고 ‘etc.’에서 멈추세요."
-    },
-    "p87-extension-19-variation-c": {
-      "title": "손가락 벌리기 · 19 · 3/8 · 변형 C",
-      "summary": "양손을 한 옥타브 간격으로 함께 연주하고 ‘etc.’에서 멈추세요."
-    },
-    "p88-rapprochement-20-variation-a": {
-      "title": "손가락 모으기 · 20 · 2/4 · 변형 A",
-      "summary": "양손을 한 옥타브 간격으로 함께 연주하고 ‘etc.’에서 멈추세요."
-    },
-    "p88-rapprochement-20-variation-b": {
-      "title": "손가락 모으기 · 20 · 6/8 · 변형 B",
-      "summary": "양손을 한 옥타브 간격으로 함께 연주하고 ‘etc.’에서 멈추세요."
-    },
-    "p88-rapprochement-20-variation-c": {
-      "title": "손가락 모으기 · 20 · 6/8 · 변형 C",
-      "summary": "양손을 한 옥타브 간격으로 함께 연주하고 ‘etc.’에서 멈추세요."
-    },
-    "p88-rapprochement-21-variation-a": {
-      "title": "손가락 모으기 · 21 · 3/4 · 변형 A",
-      "summary": "양손을 한 옥타브 간격으로 함께 연주하고 ‘etc.’에서 멈추세요."
-    },
-    "p88-rapprochement-21-variation-b": {
-      "title": "손가락 모으기 · 21 · 4/4 · 변형 B",
-      "summary": "양손을 한 옥타브 간격으로 함께 연주하고 ‘etc.’에서 멈추세요."
-    },
-    "p88-rapprochement-21-variation-c": {
-      "title": "손가락 모으기 · 21 · 3/8 · 변형 C",
-      "summary": "양손을 한 옥타브 간격으로 함께 연주하고 ‘etc.’에서 멈추세요."
-    },
-    "p89-rapprochement-22-variation-a": {
-      "title": "손가락 모으기 · 22 · 4/4 · 변형 A",
-      "summary": "양손을 한 옥타브 간격으로 함께 연주하고 ‘etc.’에서 멈추세요."
-    },
-    "p89-rapprochement-22-variation-b": {
-      "title": "손가락 모으기 · 22 · 4/4 · 변형 B",
-      "summary": "양손을 한 옥타브 간격으로 함께 연주하고 ‘etc.’에서 멈추세요."
-    },
-    "p89-rapprochement-22-variation-c": {
-      "title": "손가락 모으기 · 22 · 2/4 · 변형 C",
-      "summary": "양손을 한 옥타브 간격으로 함께 연주하고 ‘etc.’에서 멈추세요."
-    },
-    "p90-rapprochement-23-variation-a": {
-      "title": "손가락 모으기 · 23 · 6/8 · 변형 A",
-      "summary": "양손을 한 옥타브 간격으로 함께 연주하고 ‘etc.’에서 멈추세요."
-    },
-    "p90-rapprochement-23-variation-b": {
-      "title": "손가락 모으기 · 23 · 3/4 · 변형 B",
-      "summary": "양손을 한 옥타브 간격으로 함께 연주하고 ‘etc.’에서 멈추세요."
-    },
-    "p90-rapprochement-23-variation-c": {
-      "title": "손가락 모으기 · 23 · 3/4 · 변형 C",
-      "summary": "양손을 한 옥타브 간격으로 함께 연주하고 ‘etc.’에서 멈추세요."
-    },
-    "p90-rapprochement-24-variation-a": {
-      "title": "손가락 모으기 · 24 · 3/4 · 변형 A",
-      "summary": "양손을 한 옥타브 간격으로 함께 연주하고 ‘etc.’에서 멈추세요."
-    },
-    "p90-rapprochement-24-variation-b": {
-      "title": "손가락 모으기 · 24 · 4/4 · 변형 B",
-      "summary": "양손을 한 옥타브 간격으로 함께 연주하고 ‘etc.’에서 멈추세요."
-    },
-    "p90-rapprochement-24-variation-c": {
-      "title": "손가락 모으기 · 24 · 4/4 · 변형 C",
-      "summary": "양손을 한 옥타브 간격으로 함께 연주하고 ‘etc.’에서 멈추세요."
-    },
-    "p91-rapprochement-25-variation-a": {
-      "title": "손가락 모으기 · 25 · 12/8 · 변형 A",
-      "summary": "양손을 한 옥타브 간격으로 함께 연주하고 ‘etc.’에서 멈추세요."
-    },
-    "p91-rapprochement-25-variation-b": {
-      "title": "손가락 모으기 · 25 · 12/8 · 변형 B",
-      "summary": "양손을 한 옥타브 간격으로 함께 연주하고 ‘etc.’에서 멈추세요."
-    },
-    "p93-rapprochement-28-variation-a": {
-      "title": "손가락 모으기 · 28 · 6/8 · 변형 A",
-      "summary": "양손을 한 옥타브 간격으로 함께 연주하고 ‘etc.’에서 멈추세요."
-    },
-    "p93-rapprochement-28-variation-b": {
-      "title": "손가락 모으기 · 28 · 4/4 · 변형 B",
-      "summary": "양손을 한 옥타브 간격으로 함께 연주하고 ‘etc.’에서 멈추세요."
-    },
-    "p93-rapprochement-28-variation-c": {
-      "title": "손가락 모으기 · 28 · 4/4 · 변형 C",
-      "summary": "양손을 한 옥타브 간격으로 함께 연주하고 ‘etc.’에서 멈추세요."
-    },
-    "p92-rapprochement-26-variation-a": {
-      "title": "손가락 모으기 · 26 · 2/4 · 변형 A",
-      "summary": "양손을 한 옥타브 간격으로 함께 연주하고 ‘etc.’에서 멈추세요."
-    },
-    "p92-rapprochement-26-variation-b": {
-      "title": "손가락 모으기 · 26 · 6/8 · 변형 B",
-      "summary": "양손을 한 옥타브 간격으로 함께 연주하고 ‘etc.’에서 멈추세요."
-    },
-    "p92-rapprochement-26-variation-c": {
-      "title": "손가락 모으기 · 26 · 6/8 · 변형 C",
-      "summary": "양손을 한 옥타브 간격으로 함께 연주하고 ‘etc.’에서 멈추세요."
-    },
-    "p92-rapprochement-27-variation-a": {
-      "title": "손가락 모으기 · 27 · 6/8 · 변형 A",
-      "summary": "양손을 한 옥타브 간격으로 함께 연주하고 ‘etc.’에서 멈추세요."
-    },
-    "p92-rapprochement-27-variation-b": {
-      "title": "손가락 모으기 · 27 · 4/4 · 변형 B",
-      "summary": "양손을 한 옥타브 간격으로 함께 연주하고 ‘etc.’에서 멈추세요."
-    },
-    "p92-rapprochement-27-variation-c": {
-      "title": "손가락 모으기 · 27 · 3/4 · 변형 C",
-      "summary": "양손을 한 옥타브 간격으로 함께 연주하고 ‘etc.’에서 멈추세요."
-    },
-    "p92-rapprochement-27-variation-d": {
-      "title": "손가락 모으기 · 27 · 3/4 · 변형 D",
-      "summary": "양손을 한 옥타브 간격으로 함께 연주하고 ‘etc.’에서 멈추세요."
-    },
-    "p94-rapprochement-29-variation-a": {
-      "title": "손가락 모으기 · 29 · 3/4 · 변형 A",
-      "summary": "양손을 한 옥타브 간격으로 함께 연주하고 ‘etc.’에서 멈추세요."
-    },
-    "p94-rapprochement-29-variation-b": {
-      "title": "손가락 모으기 · 29 · 9/8 · 변형 B",
-      "summary": "양손을 한 옥타브 간격으로 함께 연주하고 ‘etc.’에서 멈추세요."
-    },
-    "p94-rapprochement-29-variation-c": {
-      "title": "손가락 모으기 · 29 · 9/8 · 변형 C",
-      "summary": "양손을 한 옥타브 간격으로 함께 연주하고 ‘etc.’에서 멈추세요."
-    },
-    "p94-rapprochement-30-variation-a": {
-      "title": "손가락 모으기 · 30 · 6/8 · 변형 A",
-      "summary": "양손을 한 옥타브 간격으로 함께 연주하고 ‘etc.’에서 멈추세요."
-    },
-    "p94-rapprochement-30-variation-b": {
-      "title": "손가락 모으기 · 30 · 4/4 · 변형 B",
-      "summary": "양손을 한 옥타브 간격으로 함께 연주하고 ‘etc.’에서 멈추세요."
-    },
-    "p94-rapprochement-30-variation-c": {
-      "title": "손가락 모으기 · 30 · 4/4 · 변형 C",
-      "summary": "양손을 한 옥타브 간격으로 함께 연주하고 ‘etc.’에서 멈추세요."
-    },
-    "p95-rapprochement-31-variation-a": {
-      "title": "손가락 모으기 · 31 · 6/8 · 변형 A",
-      "summary": "양손을 한 옥타브 간격으로 함께 연주하고 ‘etc.’에서 멈추세요."
-    },
-    "p95-rapprochement-31-variation-b": {
-      "title": "손가락 모으기 · 31 · 4/4 · 변형 B",
-      "summary": "양손을 한 옥타브 간격으로 함께 연주하고 ‘etc.’에서 멈추세요."
-    },
-    "p95-rapprochement-31-variation-c": {
-      "title": "손가락 모으기 · 31 · 2/4 · 변형 C",
-      "summary": "양손을 한 옥타브 간격으로 함께 연주하고 ‘etc.’에서 멈추세요."
-    },
-    "p96-extension-32-variation-b": {
-      "title": "고급 손가락 벌리기 · 32 · 4/4 · 변형 B",
-      "summary": "양손을 한 옥타브 간격으로 함께 연주하고 ‘etc.’에서 멈추세요."
-    },
-    "p96-extension-33-variation-b": {
-      "title": "고급 손가락 벌리기 · 33 · 4/4 · 변형 B",
-      "summary": "양손을 한 옥타브 간격으로 함께 연주하고 ‘etc.’에서 멈추세요."
-    },
-    "p96-extension-32-variation-c": {
-      "title": "고급 손가락 벌리기 · 32 · 4/4 · 변형 C",
-      "summary": "양손을 한 옥타브 간격으로 함께 연주하고 ‘etc.’에서 멈추세요."
-    },
-    "p96-extension-33-variation-c": {
-      "title": "고급 손가락 벌리기 · 33 · 2/4 · 변형 C",
-      "summary": "양손을 한 옥타브 간격으로 함께 연주하고 ‘etc.’에서 멈추세요."
-    },
-    "p96-extension-32-variation-a": {
-      "title": "고급 손가락 벌리기 · 32 · 6/8 · 변형 A",
-      "summary": "양손을 한 옥타브 간격으로 함께 연주하고 ‘etc.’에서 멈추세요."
-    },
-    "p96-extension-33-variation-a": {
-      "title": "고급 손가락 벌리기 · 33 · 6/8 · 변형 A",
-      "summary": "양손을 한 옥타브 간격으로 함께 연주하고 ‘etc.’에서 멈추세요."
-    },
-    "p97-extension-34-variation-a": {
-      "title": "고급 손가락 벌리기 · 34 · 4/4 · 변형 A",
-      "summary": "양손을 한 옥타브 간격으로 함께 연주하고 ‘etc.’에서 멈추세요."
-    },
-    "p97-extension-34-variation-b": {
-      "title": "고급 손가락 벌리기 · 34 · 3/4 · 변형 B",
-      "summary": "양손을 한 옥타브 간격으로 함께 연주하고 ‘etc.’에서 멈추세요."
-    },
-    "p97-extension-34-variation-c": {
-      "title": "고급 손가락 벌리기 · 34 · 3/4 · 변형 C",
-      "summary": "양손을 한 옥타브 간격으로 함께 연주하고 ‘etc.’에서 멈추세요."
-    },
-    "p99-extension-35-variation": {
-      "title": "고급 손가락 벌리기 · 35 · 6/8 · 변형",
-      "summary": "양손을 한 옥타브 간격으로 함께 연주하고 ‘etc.’에서 멈추세요."
-    },
-    "p99-extension-36-variation": {
-      "title": "고급 손가락 벌리기 · 36 · 6/8 · 변형",
-      "summary": "양손을 한 옥타브 간격으로 함께 연주하고 ‘etc.’에서 멈추세요."
-    },
-    "p99-extension-37-variation": {
-      "title": "고급 손가락 벌리기 · 37 · 6/8 · 변형",
-      "summary": "양손을 한 옥타브 간격으로 함께 연주하고 ‘etc.’에서 멈추세요."
-    },
-    "p100-doigts-faibles-38-variation-a": {
-      "title": "약한 손가락 연습 · 38 · 4/4 · 변형 A",
-      "summary": "양손을 한 옥타브 간격으로 함께 연주하세요."
-    },
-    "p100-doigts-faibles-38-variation-b": {
-      "title": "약한 손가락 연습 · 38 · 4/4 · 변형 B",
-      "summary": "양손을 한 옥타브 간격으로 함께 연주하세요."
-    },
-    "p100-doigts-faibles-38-variation-c": {
-      "title": "약한 손가락 연습 · 38 · 4/4 · 변형 C",
-      "summary": "양손을 한 옥타브 간격으로 함께 연주하세요."
-    },
-    "p100-doigts-faibles-39-variation-a": {
-      "title": "약한 손가락 연습 · 39 · 4/4 · 변형 A",
-      "summary": "양손을 한 옥타브 간격으로 함께 연주하고 ‘etc.’에서 멈추세요."
-    },
-    "p100-doigts-faibles-39-variation-b": {
-      "title": "약한 손가락 연습 · 39 · 4/4 · 변형 B",
-      "summary": "양손을 한 옥타브 간격으로 함께 연주하고 ‘etc.’에서 멈추세요."
-    },
-    "p05-legato-loure": {
-      "title": "레가토–루레 · 연습 방법",
-      "summary": "레가토–루레: 음을 이어 연주하면서 각 음의 시작을 부드럽게 살립니다.",
-      "practiceTips": [
-        "양손 모드에서는 첫 번째는 오른손으로, 두 번째는 왼손으로 연주하세요."
-      ]
-    },
-    "p03-tenues-main-droite": {
-      "title": "지속음 — 오른손",
-      "summary": "엄지로 가운데 도를 누른 채 반복되는 각 패턴을 두 번씩 연주하세요.",
-      "practiceTips": [
-        "천천히 고르게 연주하고, 움직이는 패턴에는 2–3번 또는 3–4번 손가락을 사용하세요."
-      ]
-    },
-    "p03-tenues-main-gauche": {
-      "title": "지속음 — 왼손",
-      "summary": "엄지로 가운데 도를 누른 채 반복되는 각 패턴을 두 번씩 연주하세요.",
-      "practiceTips": [
-        "천천히 고르게 연주하고, 움직이는 패턴에는 2–3번 또는 3–4번 손가락을 사용하세요."
-      ]
-    },
-    "p04-tenues-cinq-doigts": {
-      "title": "2. 네 음 유지하기",
-      "summary": "네 건반을 누른 채 남은 손가락으로 한 음을 반복합니다. 두 마디마다 움직이는 손가락을 바꾸세요.",
-      "practiceTips": [
-        "미4·파♯4·솔♯4·라♯4·시4: 오른손 1–2–3–4–5, 왼손 5–4–3–2–1.",
-        "양손 모드에서는 첫 번째 연주를 오른손으로, 두 번째 연주를 왼손으로 하세요."
-      ]
-    },
-    "p43-formules-2-octaves-variantes": {
-      "title": "음계 패턴 2 — 리듬 변주",
-      "summary": "43쪽에 인쇄된 두 리듬형을 C장조 두 옥타브 음계의 시작 부분에 적용합니다. 왼손은 한 옥타브 아래에서 연주하고 “etc.”에서 멈춥니다."
-    },
-    "p43-formules-3-octaves-variantes": {
-      "title": "음계 패턴 3 — 리듬 변주",
-      "summary": "43쪽에 인쇄된 두 리듬형을 이 음계의 시작 부분에 적용합니다. 왼손은 한 옥타브 아래에서 연주하고 “etc.”에서 멈춥니다."
-    },
-    "p43-formules-4-octaves-variantes": {
-      "title": "음계 패턴 4 — 리듬 변주",
-      "summary": "43쪽에 인쇄된 두 리듬형을 이 음계의 시작 부분에 적용합니다. 왼손은 한 옥타브 아래에서 연주하고 “etc.”에서 멈춥니다."
+    "p101.1-exercice-special-40": {
+      "title": "특별 연습 · 40",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p101.2-exercice-special-41": {
+      "title": "특별 연습 · 41",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p102.1-exercice-alterations-42": {
+      "title": "임시표 · 42",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p102.2-exercice-alterations-43": {
+      "title": "임시표 · 43",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p103.1-exercice-alterations-44": {
+      "title": "임시표 · 44",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p103.2-exercice-alterations-45": {
+      "title": "임시표 · 45",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p104.1-exercice-type": {
+      "title": "모범 연습",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p104.2-exercices-memoire-1": {
+      "title": "암기 연습 · 1",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p104.3-exercices-memoire-2": {
+      "title": "암기 연습 · 2",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p104.4-exercices-memoire-3": {
+      "title": "암기 연습 · 3",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p104.5-exercices-memoire-4": {
+      "title": "암기 연습 · 4",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p104.6-exercices-memoire-5": {
+      "title": "암기 연습 · 5",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p104.7-exercices-memoire-6": {
+      "title": "암기 연습 · 6",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p104.8-exercices-memoire-7": {
+      "title": "암기 연습 · 7",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p104.9-exercices-memoire-8": {
+      "title": "암기 연습 · 8",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p105.1-memoire-10": {
+      "title": "암기 연습 · 10",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p105.2-memoire-11": {
+      "title": "암기 연습 · 11",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p105.3-memoire-12": {
+      "title": "암기 연습 · 12",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p105.4-memoire-13": {
+      "title": "암기 연습 · 13",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p105.5-memoire-14": {
+      "title": "암기 연습 · 14",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p105.6-memoire-15": {
+      "title": "암기 연습 · 15",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p105.7-memoire-16": {
+      "title": "암기 연습 · 16",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p105.8-memoire-17": {
+      "title": "암기 연습 · 17",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p105.9-memoire-18": {
+      "title": "암기 연습 · 18",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p105.10-memoire-19": {
+      "title": "암기 연습 · 19",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
+    },
+    "p105.11-memoire-20": {
+      "title": "암기 연습 · 20",
+      "summary": "검증된 운지가 포함된 Le Déliateur 전체 전개 악보입니다. 리듬과 아티큘레이션을 고르게 유지하세요."
     }
   },
   "scoreText": {

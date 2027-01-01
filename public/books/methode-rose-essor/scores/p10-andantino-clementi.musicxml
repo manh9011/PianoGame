@@ -423,10 +423,6 @@
       </barline>
     </measure>
     <measure number="9">
-      <barline location="left">
-        <bar-style>heavy-light</bar-style>
-        <repeat direction="forward"/>
-      </barline>
       <direction placement="below">
         <direction-type>
           <dynamics>
@@ -631,7 +627,7 @@
     <measure number="12">
       <direction placement="below">
         <direction-type>
-          <wedge type="crescendo"/>
+          <wedge type="diminuendo"/>
         </direction-type>
       </direction>
       <note>
@@ -680,6 +676,16 @@
           <slur type="stop" number="1"/>
         </notations>
       </note>
+      <direction placement="below">
+        <direction-type>
+          <wedge type="stop"/>
+        </direction-type>
+      </direction>
+      <direction placement="below">
+        <direction-type>
+          <wedge type="crescendo"/>
+        </direction-type>
+      </direction>
       <note>
         <pitch>
           <step>E</step>
@@ -857,13 +863,6 @@
           <wedge type="stop"/>
         </direction-type>
       </direction>
-      <direction placement="below">
-        <direction-type>
-          <dynamics>
-            <mf/>
-          </dynamics>
-        </direction-type>
-      </direction>
       <note>
         <pitch>
           <step>E</step>
@@ -877,6 +876,11 @@
           <slur type="start" number="1"/>
         </notations>
       </note>
+      <direction placement="below">
+        <direction-type>
+          <wedge type="diminuendo"/>
+        </direction-type>
+      </direction>
       <note>
         <pitch>
           <step>D</step>
@@ -942,6 +946,18 @@
       </note>
     </measure>
     <measure number="17">
+      <direction placement="below">
+        <direction-type>
+          <wedge type="stop"/>
+        </direction-type>
+      </direction>
+      <direction placement="below">
+        <direction-type>
+          <dynamics>
+            <mf/>
+          </dynamics>
+        </direction-type>
+      </direction>
       <note>
         <pitch>
           <step>G</step>
@@ -1044,9 +1060,7 @@
       </direction>
       <direction placement="below">
         <direction-type>
-          <dynamics>
-            <pp/>
-          </dynamics>
+          <wedge type="diminuendo"/>
         </direction-type>
       </direction>
       <note>
@@ -1073,6 +1087,18 @@
           <slur type="stop" number="1"/>
         </notations>
       </note>
+      <direction placement="below">
+        <direction-type>
+          <wedge type="stop"/>
+        </direction-type>
+      </direction>
+      <direction placement="below">
+        <direction-type>
+          <dynamics>
+            <pp/>
+          </dynamics>
+        </direction-type>
+      </direction>
       <note>
         <pitch>
           <step>E</step>
@@ -1245,7 +1271,6 @@
       </note>
       <barline location="right">
         <bar-style>light-heavy</bar-style>
-        <repeat direction="backward"/>
       </barline>
     </measure>
   </part>
@@ -1615,10 +1640,6 @@
       </barline>
     </measure>
     <measure number="9">
-      <barline location="left">
-        <bar-style>heavy-light</bar-style>
-        <repeat direction="forward"/>
-      </barline>
       <note>
         <pitch>
           <step>G</step>
@@ -1890,7 +1911,7 @@
     <measure number="16">
       <note>
         <pitch>
-          <step>G</step>
+          <step>C</step>
           <octave>3</octave>
         </pitch>
         <duration>4</duration>
@@ -2328,7 +2349,6 @@
       </note>
       <barline location="right">
         <bar-style>light-heavy</bar-style>
-        <repeat direction="backward"/>
       </barline>
     </measure>
   </part>

@@ -663,11 +663,6 @@
       </note>
     </measure>
     <measure number="12">
-      <direction placement="below">
-        <direction-type>
-          <wedge type="crescendo"/>
-        </direction-type>
-      </direction>
       <note>
         <pitch>
           <step>D</step>
@@ -688,6 +683,11 @@
         <type>eighth</type>
         <beam number="1">end</beam>
       </note>
+      <direction placement="below">
+        <direction-type>
+          <wedge type="crescendo"/>
+        </direction-type>
+      </direction>
       <note>
         <pitch>
           <step>D</step>
@@ -1321,7 +1321,7 @@
         </notations>
       </note>
       <note>
-        <chord/>
+        <chord />
         <pitch>
           <step>B</step>
           <octave>2</octave>
@@ -1329,11 +1329,26 @@
         <duration>2</duration>
         <voice>1</voice>
         <type>eighth</type>
-        <notations>
-          <technical>
-            <fingering>5</fingering>
-          </technical>
-        </notations>
+      </note>
+      <note>
+        <pitch>
+          <step>G</step>
+          <octave>2</octave>
+        </pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <beam number="1">continue</beam>
+      </note>
+      <note>
+        <chord />
+        <pitch>
+          <step>B</step>
+          <octave>2</octave>
+        </pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>eighth</type>
       </note>
       <note>
         <pitch>
@@ -1346,26 +1361,7 @@
         <beam number="1">end</beam>
       </note>
       <note>
-        <chord/>
-        <pitch>
-          <step>C</step>
-          <octave>3</octave>
-        </pitch>
-        <duration>2</duration>
-        <voice>1</voice>
-        <type>eighth</type>
-      </note>
-      <note>
-        <pitch>
-          <step>G</step>
-          <octave>2</octave>
-        </pitch>
-        <duration>2</duration>
-        <voice>1</voice>
-        <type>eighth</type>
-      </note>
-      <note>
-        <chord/>
+        <chord />
         <pitch>
           <step>B</step>
           <octave>2</octave>
@@ -1375,7 +1371,7 @@
         <type>eighth</type>
       </note>
       <note>
-        <rest/>
+        <rest />
         <duration>2</duration>
         <voice>1</voice>
         <type>eighth</type>

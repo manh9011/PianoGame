@@ -229,7 +229,7 @@
     },
     "p10-andantino-clementi": {
       "title": "Andantino (Clementi)",
-      "summary": "Wdzięczny utwór na 3/4 wg Clementiego z dwiema repetycjami i rallentando."
+      "summary": "Utwór na 3/4 według Clementiego. Powtórz pierwszych osiem taktów i zwolnij na końcu."
     },
     "p10-savez-vous-planter-les-choux": {
       "title": "Savez-vous planter les choux?",
@@ -253,7 +253,7 @@
     },
     "p12-ex07-fa-majeur": {
       "title": "7 — F-dur",
-      "summary": "Jeden bemol (b): ćwiczenie równoległe. Później ćwicz 7 wydrukowanych artykulacji (staccato, legato, naprzemiennie i mieszane)."
+      "summary": "F-dur (jeden bemol), ręce równolegle. Po osiem dźwięków: wszystkie staccato; wszystkie legato; cztery staccato i cztery legato; cztery legato i cztery staccato; dwa staccato i dwa legato; dwa legato i dwa staccato; trzy legato i jeden staccato. Każdą z trzech ostatnich grup zagraj dwa razy."
     },
     "p12-ex08-re-mineur": {
       "title": "8 — d-moll",
@@ -261,7 +261,7 @@
     },
     "p12-ex09-passage-pouce-fa": {
       "title": "9 — Podkładanie kciuka (F-dur)",
-      "summary": "Przygotowanie do gamy F-dur z płynnym podkładaniem kciuka."
+      "summary": "Przygotuj gamę F-dur, płynnie podkładając kciuk. Powtórz takty 1–5, a końcową całą nutę zagraj tylko raz."
     },
     "p12-ex10-passage-pouce-re": {
       "title": "10 — Podkładanie kciuka (d-moll)",
@@ -425,11 +425,17 @@
     },
     "p19-ex01-sol-majeur": {
       "title": "1 — G-dur",
-      "summary": "Równoległe oktawy w G-dur (1 krzyżyk)."
+      "summary": "Równoległe oktawy w G-dur (1 krzyżyk).",
+      "practiceTips": [
+        "Nauczyciel wybiera wzory rytmiczne ze strony 2 i sposoby artykulacji ze strony 11 podręcznika."
+      ]
     },
     "p19-ex02-mi-mineur": {
       "title": "2 — e-moll",
-      "summary": "Równoległe oktawy w e-moll z chromatyką."
+      "summary": "Równoległe oktawy w e-moll z chromatyką.",
+      "practiceTips": [
+        "Nauczyciel wybiera wzory rytmiczne ze strony 2 i sposoby artykulacji ze strony 11 podręcznika."
+      ]
     },
     "p19-ex03-passage-pouce-sol": {
       "title": "3 — Podkładanie kciuka (G-dur)",
@@ -753,7 +759,11 @@
     },
     "p51-notes-graves-elevees": {
       "title": "Nuty niskie i wysokie (nr 1–2)",
-      "summary": "Łączy nr 1 nisko w kluczu basowym (6/8, LH) i nr 2 wysoko w kluczu wiolinowym (3/4, RH)."
+      "summary": "Łączy nr 1 nisko w kluczu basowym (6/8, LH) i nr 2 wysoko w kluczu wiolinowym (3/4, RH).",
+      "practiceTips": [
+        "Klucz basowy: G2 F2 | E2 D2 C2",
+        "Klucz wiolinowy: C6 D6 | E6 F6 G6"
+      ]
     },
     "p51-substitutions-3-4": {
       "title": "Podmiana palców (nr 3–4)",

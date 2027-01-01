@@ -229,7 +229,7 @@
     },
     "p10-andantino-clementi": {
       "title": "Andantino (Clementi)",
-      "summary": "Peça graciosa em 3/4 segundo Clementi com duas repetições e rallentando final."
+      "summary": "Peça em 3/4 segundo Clementi. Repita os oito primeiros compassos e abrande no final."
     },
     "p10-savez-vous-planter-les-choux": {
       "title": "Savez-vous planter les choux?",
@@ -253,7 +253,7 @@
     },
     "p12-ex07-fa-majeur": {
       "title": "7 — Fá maior",
-      "summary": "Um bemol (si♭): exercício paralelo. Pratique também as 7 articulações impressas (staccato, legato, alternado e mistas)."
+      "summary": "Fá maior (si♭), mãos paralelas. Oito notas por padrão: todas destacadas; todas ligadas; quatro destacadas e quatro ligadas; quatro ligadas e quatro destacadas; duas destacadas e duas ligadas; duas ligadas e duas destacadas; três ligadas e uma destacada. Toque duas vezes cada um dos três últimos grupos."
     },
     "p12-ex08-re-mineur": {
       "title": "8 — Ré menor",
@@ -261,7 +261,7 @@
     },
     "p12-ex09-passage-pouce-fa": {
       "title": "9 — Passagem do polegar (Fá maior)",
-      "summary": "Preparação para a escala de fá maior com passagem suave do polegar."
+      "summary": "Prepare a escala de fá maior com uma passagem suave do polegar. Repita os compassos 1 a 5 e toque a semibreve final uma só vez."
     },
     "p12-ex10-passage-pouce-re": {
       "title": "10 — Passagem do polegar (Ré menor)",
@@ -425,11 +425,17 @@
     },
     "p19-ex01-sol-majeur": {
       "title": "1 — Sol maior",
-      "summary": "Oitavas paralelas em sol maior (1 sustenido), adaptáveis a ritmos variados."
+      "summary": "Oitavas paralelas em sol maior (1 sustenido), adaptáveis a ritmos variados.",
+      "practiceTips": [
+        "O professor escolhe os padrões rítmicos da página 2 e as articulações da página 11 do livro."
+      ]
     },
     "p19-ex02-mi-mineur": {
       "title": "2 — Mi menor",
-      "summary": "Oitavas paralelas em mi menor com alterações cromáticas."
+      "summary": "Oitavas paralelas em mi menor com alterações cromáticas.",
+      "practiceTips": [
+        "O professor escolhe os padrões rítmicos da página 2 e as articulações da página 11 do livro."
+      ]
     },
     "p19-ex03-passage-pouce-sol": {
       "title": "3 — Passagem do polegar (Sol maior)",
@@ -753,7 +759,11 @@
     },
     "p51-notes-graves-elevees": {
       "title": "Notas graves e agudas (n.º 1–2)",
-      "summary": "Reúne o n.º 1 grave na clave de fá (6/8, M.E.) e o n.º 2 agudo na clave de sol (3/4, M.D.)."
+      "summary": "Reúne o n.º 1 grave na clave de fá (6/8, M.E.) e o n.º 2 agudo na clave de sol (3/4, M.D.).",
+      "practiceTips": [
+        "Clave de fá: G2 F2 | E2 D2 C2",
+        "Clave de sol: C6 D6 | E6 F6 G6"
+      ]
     },
     "p51-substitutions-3-4": {
       "title": "Substituições (n.º 3–4)",

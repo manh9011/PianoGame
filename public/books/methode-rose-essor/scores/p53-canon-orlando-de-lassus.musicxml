@@ -153,6 +153,7 @@
         <voice>1</voice>
         <type>quarter</type>
         <notations>
+          <slur type="stop" number="1"/>
           <technical>
             <fingering>4</fingering>
           </technical>
@@ -233,6 +234,9 @@
         <duration>2</duration>
         <voice>1</voice>
         <type>quarter</type>
+        <notations>
+          <slur type="stop" number="1"/>
+        </notations>
       </note>
     </measure>
     <measure number="6">

@@ -88,13 +88,11 @@
         <dot/>
       </note>
     </measure>
-    <measure number="6">
+    <measure number="6" implicit="yes">
       <note>
-        <rest/>
-        <duration>6</duration>
+        <rest measure="yes"/>
+        <duration>5</duration>
         <voice>1</voice>
-        <type>half</type>
-        <dot/>
       </note>
       <barline location="right">
         <bar-style>light-heavy</bar-style>
@@ -710,7 +708,7 @@
         <beam number="1">end</beam>
       </note>
     </measure>
-    <measure number="6">
+    <measure number="6" implicit="yes">
       <note>
         <pitch>
           <step>E</step>
@@ -740,15 +738,6 @@
         <voice>1</voice>
         <type>eighth</type>
         <beam number="1">end</beam>
-      </note>
-      <note>
-        <pitch>
-          <step>D</step>
-          <octave>2</octave>
-        </pitch>
-        <duration>1</duration>
-        <voice>1</voice>
-        <type>eighth</type>
       </note>
       <note>
         <pitch>

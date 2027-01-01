@@ -74,6 +74,11 @@
         <duration>2</duration>
         <voice>1</voice>
         <type>quarter</type>
+        <notations>
+          <technical>
+            <fingering placement="above">2</fingering>
+          </technical>
+        </notations>
       </note>
       <note>
         <pitch>
@@ -202,6 +207,11 @@
         <duration>4</duration>
         <voice>1</voice>
         <type>half</type>
+        <notations>
+          <technical>
+            <fingering placement="above">1</fingering>
+          </technical>
+        </notations>
       </note>
     </measure>
     <measure number="5">
@@ -213,6 +223,11 @@
         <duration>4</duration>
         <voice>1</voice>
         <type>half</type>
+        <notations>
+          <technical>
+            <fingering placement="above">3</fingering>
+          </technical>
+        </notations>
       </note>
       <note>
         <pitch>
@@ -222,6 +237,11 @@
         <duration>4</duration>
         <voice>1</voice>
         <type>half</type>
+        <notations>
+          <technical>
+            <fingering placement="above">5</fingering>
+          </technical>
+        </notations>
       </note>
     </measure>
     <measure number="6">
@@ -233,6 +253,11 @@
         <duration>2</duration>
         <voice>1</voice>
         <type>quarter</type>
+        <notations>
+          <technical>
+            <fingering placement="above">2</fingering>
+          </technical>
+        </notations>
       </note>
       <note>
         <pitch>
@@ -262,6 +287,11 @@
         <duration>2</duration>
         <voice>1</voice>
         <type>quarter</type>
+        <notations>
+          <technical>
+            <fingering placement="above">3</fingering>
+          </technical>
+        </notations>
       </note>
       <note>
         <pitch>
@@ -271,6 +301,11 @@
         <duration>2</duration>
         <voice>1</voice>
         <type>quarter</type>
+        <notations>
+          <technical>
+            <fingering placement="above">3</fingering>
+          </technical>
+        </notations>
       </note>
       <note>
         <pitch>
@@ -341,6 +376,11 @@
         <voice>1</voice>
         <type>half</type>
         <dot />
+        <notations>
+          <technical>
+            <fingering placement="above">2</fingering>
+          </technical>
+        </notations>
       </note>
       <note>
         <pitch>
@@ -363,6 +403,11 @@
         <voice>1</voice>
         <type>quarter</type>
         <accidental>flat</accidental>
+        <notations>
+          <technical>
+            <fingering placement="above">3</fingering>
+          </technical>
+        </notations>
       </note>
       <note>
         <pitch>
@@ -435,6 +480,11 @@
         <voice>1</voice>
         <type>half</type>
         <dot />
+        <notations>
+          <technical>
+            <fingering placement="above">2</fingering>
+          </technical>
+        </notations>
       </note>
       <note>
         <pitch>
@@ -558,6 +608,11 @@
         <duration>2</duration>
         <voice>1</voice>
         <type>quarter</type>
+        <notations>
+          <technical>
+            <fingering placement="above">2</fingering>
+          </technical>
+        </notations>
       </note>
       <note>
         <pitch>
@@ -686,6 +741,11 @@
         <duration>4</duration>
         <voice>1</voice>
         <type>half</type>
+        <notations>
+          <technical>
+            <fingering placement="above">1</fingering>
+          </technical>
+        </notations>
       </note>
     </measure>
     <measure number="21">
@@ -697,6 +757,11 @@
         <duration>4</duration>
         <voice>1</voice>
         <type>half</type>
+        <notations>
+          <technical>
+            <fingering placement="above">3</fingering>
+          </technical>
+        </notations>
       </note>
       <note>
         <pitch>
@@ -706,6 +771,11 @@
         <duration>4</duration>
         <voice>1</voice>
         <type>half</type>
+        <notations>
+          <technical>
+            <fingering placement="above">5</fingering>
+          </technical>
+        </notations>
       </note>
     </measure>
     <measure number="22">
@@ -717,6 +787,11 @@
         <duration>2</duration>
         <voice>1</voice>
         <type>quarter</type>
+        <notations>
+          <technical>
+            <fingering placement="above">2</fingering>
+          </technical>
+        </notations>
       </note>
       <note>
         <pitch>
@@ -746,6 +821,11 @@
         <duration>2</duration>
         <voice>1</voice>
         <type>quarter</type>
+        <notations>
+          <technical>
+            <fingering placement="above">3</fingering>
+          </technical>
+        </notations>
       </note>
       <note>
         <pitch>
@@ -755,6 +835,11 @@
         <duration>2</duration>
         <voice>1</voice>
         <type>quarter</type>
+        <notations>
+          <technical>
+            <fingering placement="above">3</fingering>
+          </technical>
+        </notations>
       </note>
       <note>
         <pitch>
@@ -849,6 +934,11 @@
         <duration>2</duration>
         <voice>1</voice>
         <type>quarter</type>
+        <notations>
+          <technical>
+            <fingering placement="above">1</fingering>
+          </technical>
+        </notations>
       </note>
       <note>
         <pitch>
@@ -858,6 +948,11 @@
         <duration>2</duration>
         <voice>1</voice>
         <type>quarter</type>
+        <notations>
+          <technical>
+            <fingering placement="above">3</fingering>
+          </technical>
+        </notations>
       </note>
       <note>
         <pitch>
@@ -867,6 +962,11 @@
         <duration>2</duration>
         <voice>1</voice>
         <type>quarter</type>
+        <notations>
+          <technical>
+            <fingering placement="above">5</fingering>
+          </technical>
+        </notations>
       </note>
       <backup>
         <duration>8</duration>
@@ -880,6 +980,11 @@
         <voice>2</voice>
         <type>half</type>
         <dot />
+        <notations>
+          <technical>
+            <fingering placement="below">5</fingering>
+          </technical>
+        </notations>
       </note>
       <note>
         <rest />
@@ -897,6 +1002,11 @@
         <duration>2</duration>
         <voice>1</voice>
         <type>quarter</type>
+        <notations>
+          <technical>
+            <fingering placement="below">5</fingering>
+          </technical>
+        </notations>
       </note>
       <note>
         <chord />
@@ -907,6 +1017,11 @@
         <duration>2</duration>
         <voice>1</voice>
         <type>quarter</type>
+        <notations>
+          <technical>
+            <fingering placement="below">2</fingering>
+          </technical>
+        </notations>
       </note>
       <note>
         <pitch>
@@ -925,6 +1040,11 @@
         <duration>2</duration>
         <voice>1</voice>
         <type>quarter</type>
+        <notations>
+          <technical>
+            <fingering placement="below">4</fingering>
+          </technical>
+        </notations>
       </note>
       <note>
         <pitch>
@@ -982,6 +1102,11 @@
         <voice>2</voice>
         <type>half</type>
         <dot />
+        <notations>
+          <technical>
+            <fingering placement="below">5</fingering>
+          </technical>
+        </notations>
       </note>
       <note>
         <rest />
@@ -1084,6 +1209,11 @@
         <voice>2</voice>
         <type>half</type>
         <dot />
+        <notations>
+          <technical>
+            <fingering placement="below">5</fingering>
+          </technical>
+        </notations>
       </note>
       <note>
         <rest />
@@ -1101,6 +1231,11 @@
         <duration>2</duration>
         <voice>1</voice>
         <type>quarter</type>
+        <notations>
+          <technical>
+            <fingering placement="below">5</fingering>
+          </technical>
+        </notations>
       </note>
       <note>
         <chord />
@@ -1129,6 +1264,11 @@
         <duration>2</duration>
         <voice>1</voice>
         <type>quarter</type>
+        <notations>
+          <technical>
+            <fingering placement="below">4</fingering>
+          </technical>
+        </notations>
       </note>
       <note>
         <pitch>
@@ -1186,6 +1326,11 @@
         <voice>2</voice>
         <type>half</type>
         <dot />
+        <notations>
+          <technical>
+            <fingering placement="below">5</fingering>
+          </technical>
+        </notations>
       </note>
       <note>
         <rest />
@@ -1203,6 +1348,11 @@
         <duration>2</duration>
         <voice>1</voice>
         <type>quarter</type>
+        <notations>
+          <technical>
+            <fingering placement="below">3</fingering>
+          </technical>
+        </notations>
       </note>
       <note>
         <pitch>
@@ -1238,6 +1388,11 @@
         <duration>2</duration>
         <voice>1</voice>
         <type>quarter</type>
+        <notations>
+          <technical>
+            <fingering placement="below">5</fingering>
+          </technical>
+        </notations>
       </note>
       <note>
         <chord />
@@ -1248,6 +1403,11 @@
         <duration>2</duration>
         <voice>1</voice>
         <type>quarter</type>
+        <notations>
+          <technical>
+            <fingering placement="below">2</fingering>
+          </technical>
+        </notations>
       </note>
       <note>
         <pitch>
@@ -1266,6 +1426,11 @@
         <duration>2</duration>
         <voice>1</voice>
         <type>quarter</type>
+        <notations>
+          <technical>
+            <fingering placement="below">4</fingering>
+          </technical>
+        </notations>
       </note>
       <note>
         <pitch>
@@ -1325,6 +1490,11 @@
         <voice>2</voice>
         <type>half</type>
         <dot />
+        <notations>
+          <technical>
+            <fingering placement="below">5</fingering>
+          </technical>
+        </notations>
       </note>
       <note>
         <rest />
@@ -1398,6 +1568,11 @@
         <duration>2</duration>
         <voice>1</voice>
         <type>quarter</type>
+        <notations>
+          <technical>
+            <fingering placement="below">5</fingering>
+          </technical>
+        </notations>
       </note>
       <note>
         <pitch>
@@ -1523,6 +1698,11 @@
         <voice>2</voice>
         <type>half</type>
         <dot />
+        <notations>
+          <technical>
+            <fingering placement="below">5</fingering>
+          </technical>
+        </notations>
       </note>
       <note>
         <rest />
@@ -1640,6 +1820,11 @@
         <duration>2</duration>
         <voice>1</voice>
         <type>quarter</type>
+        <notations>
+          <technical>
+            <fingering placement="above">1</fingering>
+          </technical>
+        </notations>
       </note>
       <note>
         <pitch>
@@ -1649,6 +1834,11 @@
         <duration>2</duration>
         <voice>1</voice>
         <type>quarter</type>
+        <notations>
+          <technical>
+            <fingering placement="above">3</fingering>
+          </technical>
+        </notations>
       </note>
       <note>
         <pitch>
@@ -1658,6 +1848,11 @@
         <duration>2</duration>
         <voice>1</voice>
         <type>quarter</type>
+        <notations>
+          <technical>
+            <fingering placement="above">5</fingering>
+          </technical>
+        </notations>
       </note>
       <backup>
         <duration>8</duration>
@@ -1671,6 +1866,11 @@
         <voice>2</voice>
         <type>half</type>
         <dot />
+        <notations>
+          <technical>
+            <fingering placement="below">5</fingering>
+          </technical>
+        </notations>
       </note>
       <note>
         <rest />
@@ -1688,6 +1888,11 @@
         <duration>2</duration>
         <voice>1</voice>
         <type>quarter</type>
+        <notations>
+          <technical>
+            <fingering placement="below">5</fingering>
+          </technical>
+        </notations>
       </note>
       <note>
         <chord />
@@ -1698,6 +1903,11 @@
         <duration>2</duration>
         <voice>1</voice>
         <type>quarter</type>
+        <notations>
+          <technical>
+            <fingering placement="below">2</fingering>
+          </technical>
+        </notations>
       </note>
       <note>
         <pitch>
@@ -1716,6 +1926,11 @@
         <duration>2</duration>
         <voice>1</voice>
         <type>quarter</type>
+        <notations>
+          <technical>
+            <fingering placement="below">4</fingering>
+          </technical>
+        </notations>
       </note>
       <note>
         <pitch>
@@ -1773,6 +1988,11 @@
         <voice>2</voice>
         <type>half</type>
         <dot />
+        <notations>
+          <technical>
+            <fingering placement="below">5</fingering>
+          </technical>
+        </notations>
       </note>
       <note>
         <rest />
@@ -1875,6 +2095,11 @@
         <voice>2</voice>
         <type>half</type>
         <dot />
+        <notations>
+          <technical>
+            <fingering placement="below">5</fingering>
+          </technical>
+        </notations>
       </note>
       <note>
         <rest />
@@ -1892,6 +2117,11 @@
         <duration>2</duration>
         <voice>1</voice>
         <type>quarter</type>
+        <notations>
+          <technical>
+            <fingering placement="below">5</fingering>
+          </technical>
+        </notations>
       </note>
       <note>
         <chord />
@@ -1920,6 +2150,11 @@
         <duration>2</duration>
         <voice>1</voice>
         <type>quarter</type>
+        <notations>
+          <technical>
+            <fingering placement="below">4</fingering>
+          </technical>
+        </notations>
       </note>
       <note>
         <pitch>
@@ -1977,6 +2212,11 @@
         <voice>2</voice>
         <type>half</type>
         <dot />
+        <notations>
+          <technical>
+            <fingering placement="below">5</fingering>
+          </technical>
+        </notations>
       </note>
       <note>
         <rest />
@@ -1994,6 +2234,11 @@
         <duration>2</duration>
         <voice>1</voice>
         <type>quarter</type>
+        <notations>
+          <technical>
+            <fingering placement="below">3</fingering>
+          </technical>
+        </notations>
       </note>
       <note>
         <pitch>

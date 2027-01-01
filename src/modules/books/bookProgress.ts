@@ -59,11 +59,18 @@ function handScore(value: unknown): number {
   return typeof value === 'number' && Number.isFinite(value) && value >= 0 && value <= 10 ? round1(value) : 0
 }
 
-function handResults(scores: Partial<BookHandScores>, soloHand?: 'left' | 'right') {
-  const both = soloHand ? 0 : handScore(scores.both)
+export function allowedLessonHands(lesson: BookLesson): HandSelection[] {
+  const hands: HandSelection[] = lesson.allowedHands?.length ? lesson.allowedHands : ['right', 'left', 'both']
+  return lesson.alternateHandsOnRepeat ? hands.filter(hand => hand !== 'both') : hands
+}
+
+function handResults(scores: Partial<BookHandScores>, soloHand?: 'left' | 'right', separateHands = false) {
+  const both = soloHand || separateHands ? 0 : handScore(scores.both)
   const left = soloHand === 'right' ? 0 : Math.max(both, handScore(scores.left))
   const right = soloHand === 'left' ? 0 : Math.max(both, handScore(scores.right))
-  const bestScore = soloHand ? handScore(scores[soloHand]) : (Math.round(left * 10) + Math.round(right * 10) + Math.round(both * 10)) / 30
+  const bestScore = soloHand ? handScore(scores[soloHand]) : separateHands
+    ? (Math.round(left * 10) + Math.round(right * 10)) / 20
+    : (Math.round(left * 10) + Math.round(right * 10) + Math.round(both * 10)) / 30
   return { bestByHand: { left, right, both }, bestScore, passed: bestScore >= DEFAULT_BOOK_PASS_SCORE, soloHand }
 }
 
@@ -156,13 +163,14 @@ export function recordLessonScore(
   score10: number,
   now: number,
   soloHand?: 'left' | 'right',
+  separateHands = false,
 ): { entry: BookLessonProgressEntry; passed: boolean; newlyPassed: boolean } {
   const old = normalizeBookLessonProgressEntry(previous)
   const score = handScore(score10)
   const scores: BookHandScores = { left: 0, right: 0, both: 0, ...old?.bestByHand }
-  scores[hand] = Math.max(scores[hand], score)
-  const result = handResults(scores, soloHand)
-  const wasPassed = Boolean(old?.bestByHand && handResults(old.bestByHand, soloHand).passed)
+  if (!separateHands || hand !== 'both') scores[hand] = Math.max(scores[hand], score)
+  const result = handResults(scores, soloHand, separateHands)
+  const wasPassed = Boolean(old?.bestByHand && handResults(old.bestByHand, soloHand, separateHands).passed)
   const entry: BookLessonProgressEntry = {
     ...result,
     attempts: (old?.attempts ?? 0) + 1,
@@ -234,7 +242,7 @@ export function evaluateLessonStatuses(
 
   for (const lesson of ordered) {
     const entry = diffLessons[lesson.id]
-    const scores = lesson.musicXmlPath && entry?.bestByHand ? handResults(entry.bestByHand, soloLessonHand(lesson)) : undefined
+    const scores = lesson.musicXmlPath && entry?.bestByHand ? handResults(entry.bestByHand, soloLessonHand(lesson), Boolean(lesson.alternateHandsOnRepeat)) : undefined
     const passed = lesson.musicXmlPath ? Boolean(scores?.passed) : Boolean(entry?.passed)
     const status = !previousPassed ? 'locked' : passed ? 'passed' : 'unlocked'
     result[lesson.id] = {

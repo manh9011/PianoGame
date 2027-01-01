@@ -147,11 +147,6 @@
       </note>
     </measure>
     <measure number="2">
-      <direction placement="above">
-        <direction-type>
-          <wedge type="crescendo"/>
-        </direction-type>
-      </direction>
       <note>
         <pitch>
           <step>F</step>
@@ -165,6 +160,11 @@
           <text>tour,</text>
         </lyric>
       </note>
+      <direction placement="above">
+        <direction-type>
+          <wedge type="crescendo"/>
+        </direction-type>
+      </direction>
       <note>
         <pitch>
           <step>G</step>

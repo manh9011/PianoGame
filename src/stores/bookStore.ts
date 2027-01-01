@@ -130,7 +130,7 @@ export const useBookStore = defineStore('books', {
         handSelection: effectiveHand,
         isListenOnly,
         song,
-        musicXml: playbackXml && params.lesson.allowedHands?.length === 1 && !params.lesson.alternateHandsOnRepeat ? playbackXml : musicXml,
+        musicXml: playbackXml && !params.lesson.alternateHandsOnRepeat ? playbackXml : musicXml,
         lesson: params.lesson,
         expectedHash: hash,
       }
@@ -167,6 +167,7 @@ export const useBookStore = defineStore('books', {
         score10,
         stats.handSelection,
         soloLessonHand(ctx.lesson),
+        Boolean(ctx.lesson.alternateHandsOnRepeat),
       )
       const nextProgress = profiles.bookProgressFor(ctx.bookId)
       const unlockedNextLessonId = manifest

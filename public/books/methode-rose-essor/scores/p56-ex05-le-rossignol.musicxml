@@ -493,6 +493,7 @@
         <type>half</type>
         <notations>
           <tied type="start"/>
+          <slur type="stop" number="1"/>
           <ornaments>
             <trill-mark/>
             <wavy-line type="start"/>
@@ -983,6 +984,7 @@
         <type>half</type>
         <notations>
           <tied type="start"/>
+          <slur type="stop" number="1"/>
           <ornaments>
             <trill-mark/>
             <wavy-line type="start"/>

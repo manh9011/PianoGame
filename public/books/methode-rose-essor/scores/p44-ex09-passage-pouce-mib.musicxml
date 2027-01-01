@@ -833,13 +833,6 @@
       </note>
     </measure>
     <measure number="9">
-      <direction placement="below">
-        <direction-type>
-          <dynamics>
-            <f/>
-          </dynamics>
-        </direction-type>
-      </direction>
       <note>
         <pitch>
           <step>E</step>

@@ -54,6 +54,11 @@
           </dynamics>
         </direction-type>
       </direction>
+      <direction placement="above">
+        <direction-type>
+          <words>Echo</words>
+        </direction-type>
+      </direction>
       <note>
         <pitch>
           <step>E</step>

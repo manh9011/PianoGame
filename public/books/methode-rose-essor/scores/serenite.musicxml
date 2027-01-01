@@ -330,6 +330,7 @@
         <type>eighth</type>
         <notations>
           <tied type="stop" />
+          <slur type="stop" number="1" />
         </notations>
       </note>
       <note>
@@ -698,6 +699,7 @@
         <type>eighth</type>
         <beam number="1">begin</beam>
         <notations>
+          <slur type="start" number="1" />
           <technical>
             <fingering>5</fingering>
           </technical>

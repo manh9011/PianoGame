@@ -364,7 +364,7 @@
           <wedge type="stop"/>
         </direction-type>
       </direction>
-      <direction placement="below">
+      <direction placement="above">
         <direction-type>
           <dynamics>
             <f/>

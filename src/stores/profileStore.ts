@@ -436,13 +436,14 @@ export const useProfileStore = defineStore('profiles', {
       score10: number,
       handSelection: HandSelection,
       soloHand?: 'left' | 'right',
+      separateHands = false,
     ): { passed: boolean; newlyPassed: boolean; bestScore: number } {
       const now = Date.now()
       const p = this.activeProfile
       p.bookProgressByBookId ??= {}
       const state = normalizeBookProgressState(p.bookProgressByBookId[bookId])
       const diffState = state.byDifficulty[difficulty]
-      const outcome = recordLessonScore(diffState.lessons[lessonId], handSelection, score10, now, soloHand)
+      const outcome = recordLessonScore(diffState.lessons[lessonId], handSelection, score10, now, soloHand, separateHands)
       diffState.lessons[lessonId] = outcome.entry
       diffState.lastLessonId = lessonId
       diffState.updatedAt = now

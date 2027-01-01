@@ -194,6 +194,13 @@
         <voice>1</voice>
         <type>eighth</type>
       </note>
+      <direction placement="below">
+        <direction-type>
+          <dynamics>
+            <p/>
+          </dynamics>
+        </direction-type>
+      </direction>
       <note>
         <pitch>
           <step>B</step>
@@ -232,13 +239,6 @@
       </note>
     </measure>
     <measure number="3">
-      <direction placement="below">
-        <direction-type>
-          <dynamics>
-            <p/>
-          </dynamics>
-        </direction-type>
-      </direction>
       <note>
         <pitch>
           <step>D</step>
@@ -298,13 +298,6 @@
       </note>
     </measure>
     <measure number="4">
-      <direction placement="below">
-        <direction-type>
-          <dynamics>
-            <mf/>
-          </dynamics>
-        </direction-type>
-      </direction>
       <note>
         <pitch>
           <step>E</step>
@@ -331,6 +324,13 @@
           <text>de,</text>
         </lyric>
       </note>
+      <direction placement="above">
+        <direction-type>
+          <dynamics>
+            <mf/>
+          </dynamics>
+        </direction-type>
+      </direction>
       <note>
         <pitch>
           <step>C</step>
@@ -438,13 +438,6 @@
       </note>
     </measure>
     <measure number="6">
-      <direction placement="below">
-        <direction-type>
-          <dynamics>
-            <f/>
-          </dynamics>
-        </direction-type>
-      </direction>
       <note>
         <pitch>
           <step>C</step>
@@ -475,6 +468,13 @@
         <voice>1</voice>
         <type>eighth</type>
       </note>
+      <direction placement="above">
+        <direction-type>
+          <dynamics>
+            <f/>
+          </dynamics>
+        </direction-type>
+      </direction>
       <note>
         <pitch>
           <step>B</step>
@@ -572,13 +572,6 @@
       </note>
     </measure>
     <measure number="8">
-      <direction placement="below">
-        <direction-type>
-          <dynamics>
-            <f/>
-          </dynamics>
-        </direction-type>
-      </direction>
       <note>
         <pitch>
           <step>C</step>
@@ -604,6 +597,13 @@
         <voice>1</voice>
         <type>eighth</type>
       </note>
+      <direction placement="below">
+        <direction-type>
+          <dynamics>
+            <f/>
+          </dynamics>
+        </direction-type>
+      </direction>
       <note>
         <pitch>
           <step>E</step>
@@ -656,7 +656,6 @@
           <technical>
             <fingering>2</fingering>
           </technical>
-          <fermata type="upright"/>
         </notations>
       </note>
       <barline location="right">
@@ -807,7 +806,7 @@
       <note>
         <chord/>
         <pitch>
-          <step>G</step>
+          <step>A</step>
           <octave>3</octave>
         </pitch>
         <duration>1</duration>
@@ -840,6 +839,13 @@
       </note>
     </measure>
     <measure number="3">
+      <direction placement="below">
+        <direction-type>
+          <dynamics>
+            <p/>
+          </dynamics>
+        </direction-type>
+      </direction>
       <note>
         <pitch>
           <step>A</step>
@@ -1102,7 +1108,7 @@
       <note>
         <chord/>
         <pitch>
-          <step>G</step>
+          <step>A</step>
           <octave>3</octave>
         </pitch>
         <duration>1</duration>
@@ -1255,10 +1261,16 @@
         <voice>5</voice>
         <type>eighth</type>
       </note>
+      <attributes>
+        <clef>
+          <sign>G</sign>
+          <line>2</line>
+        </clef>
+      </attributes>
       <note>
         <pitch>
-          <step>G</step>
-          <octave>4</octave>
+          <step>C</step>
+          <octave>5</octave>
         </pitch>
         <duration>1</duration>
         <voice>5</voice>
@@ -1281,6 +1293,12 @@
         <voice>5</voice>
         <type>eighth</type>
       </note>
+      <attributes>
+        <clef>
+          <sign>F</sign>
+          <line>4</line>
+        </clef>
+      </attributes>
     </measure>
     <measure number="9">
       <note>
@@ -1292,9 +1310,6 @@
         <voice>5</voice>
         <type>half</type>
         <dot/>
-        <notations>
-          <fermata type="upright"/>
-        </notations>
       </note>
       <note>
         <chord/>

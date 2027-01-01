@@ -641,10 +641,6 @@
       </barline>
     </measure>
     <measure number="7">
-      <barline location="left">
-        <bar-style>heavy-light</bar-style>
-        <repeat direction="forward"/>
-      </barline>
       <note>
         <pitch>
           <step>A</step>
@@ -1592,10 +1588,6 @@
       </barline>
     </measure>
     <measure number="7">
-      <barline location="left">
-        <bar-style>heavy-light</bar-style>
-        <repeat direction="forward"/>
-      </barline>
       <note>
         <pitch>
           <step>A</step>

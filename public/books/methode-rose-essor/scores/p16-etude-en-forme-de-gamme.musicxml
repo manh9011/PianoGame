@@ -498,7 +498,7 @@
       <backup>
         <duration>8</duration>
       </backup>
-      <note>
+      <note print-object="no">
         <rest/>
         <duration>4</duration>
         <voice>2</voice>
@@ -656,7 +656,7 @@
         <type>eighth</type>
         <beam number="1">end</beam>
       </note>
-      <note>
+      <note print-object="no">
         <rest/>
         <duration>4</duration>
         <voice>2</voice>
@@ -703,7 +703,7 @@
       <backup>
         <duration>8</duration>
       </backup>
-      <note>
+      <note print-object="no">
         <rest/>
         <duration>4</duration>
         <voice>2</voice>
@@ -831,7 +831,7 @@
         <type>eighth</type>
         <beam number="1">end</beam>
       </note>
-      <note>
+      <note print-object="no">
         <rest/>
         <duration>4</duration>
         <voice>2</voice>
@@ -1147,7 +1147,7 @@
         <type>eighth</type>
         <beam number="1">end</beam>
       </note>
-      <note>
+      <note print-object="no">
         <rest/>
         <duration>4</duration>
         <voice>5</voice>
@@ -1155,7 +1155,7 @@
       </note>
     </measure>
     <measure number="7">
-      <note>
+      <note print-object="no">
         <rest/>
         <duration>4</duration>
         <voice>5</voice>
@@ -1250,7 +1250,7 @@
         <type>eighth</type>
         <beam number="1">end</beam>
       </note>
-      <note>
+      <note print-object="no">
         <rest/>
         <duration>4</duration>
         <voice>5</voice>
@@ -1258,7 +1258,7 @@
       </note>
     </measure>
     <measure number="9">
-      <note>
+      <note print-object="no">
         <rest/>
         <duration>4</duration>
         <voice>5</voice>

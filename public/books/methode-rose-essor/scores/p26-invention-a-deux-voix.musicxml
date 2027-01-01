@@ -381,6 +381,7 @@
       </note>
     </measure>
     <measure number="7">
+      <print new-system="yes"/>
       <note>
         <pitch>
           <step>C</step>
@@ -1038,6 +1039,11 @@
         <voice>1</voice>
         <type>eighth</type>
         <beam number="1">begin</beam>
+        <notations>
+          <technical>
+            <fingering placement="below">1</fingering>
+          </technical>
+        </notations>
       </note>
       <note>
         <pitch>

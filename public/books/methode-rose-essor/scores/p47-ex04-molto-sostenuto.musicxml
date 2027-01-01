@@ -34,12 +34,6 @@
       </attributes>
       <direction placement="above">
         <direction-type>
-          <metronome>
-            <beat-unit>quarter</beat-unit>
-            <per-minute>66</per-minute>
-          </metronome>
-        </direction-type>
-        <direction-type>
           <words>Molto sostenuto</words>
         </direction-type>
         <sound tempo="66"/>

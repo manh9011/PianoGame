@@ -229,7 +229,7 @@
     },
     "p10-andantino-clementi": {
       "title": "Andantino (Clementi)",
-      "summary": "Sierlijk 3/4-stuk naar Clementi met twee herhalingen en rallentando."
+      "summary": "Stuk in 3/4 naar Clementi. Herhaal de eerste acht maten en vertraag aan het einde."
     },
     "p10-savez-vous-planter-les-choux": {
       "title": "Savez-vous planter les choux?",
@@ -253,7 +253,7 @@
     },
     "p12-ex07-fa-majeur": {
       "title": "7 — F-groot",
-      "summary": "Eén mol (b♭): parallelle oefening. Oefen daarna de 7 gedrukte articulaties (staccato, legato, afwisselend en combinaties)."
+      "summary": "F majeur (bes), handen parallel. Acht tonen per patroon: alles los; alles gebonden; vier los en vier gebonden; vier gebonden en vier los; twee los en twee gebonden; twee gebonden en twee los; drie gebonden en één los. Speel de laatste drie groepen elk tweemaal."
     },
     "p12-ex08-re-mineur": {
       "title": "8 — d-klein",
@@ -261,7 +261,7 @@
     },
     "p12-ex09-passage-pouce-fa": {
       "title": "9 — Duimpassage (F-groot)",
-      "summary": "Voorbereiding op de F-groot toonladder met soepele duimpassage."
+      "summary": "Bereid de toonladder van F majeur voor met een soepele duimonderzetting. Herhaal maat 1–5 en speel de laatste hele noot maar één keer."
     },
     "p12-ex10-passage-pouce-re": {
       "title": "10 — Duimpassage (d-klein)",
@@ -425,11 +425,17 @@
     },
     "p19-ex01-sol-majeur": {
       "title": "1 — G-groot",
-      "summary": "Parallelle octaven in G-groot (1 kruis)."
+      "summary": "Parallelle octaven in G-groot (1 kruis).",
+      "practiceTips": [
+        "De docent kiest ritmepatronen op pagina 2 en articulaties op pagina 11 van het boek."
+      ]
     },
     "p19-ex02-mi-mineur": {
       "title": "2 — e-klein",
-      "summary": "Parallelle octaven in e-klein met chromatische voortekens."
+      "summary": "Parallelle octaven in e-klein met chromatische voortekens.",
+      "practiceTips": [
+        "De docent kiest ritmepatronen op pagina 2 en articulaties op pagina 11 van het boek."
+      ]
     },
     "p19-ex03-passage-pouce-sol": {
       "title": "3 — Duimpassage (G-groot)",
@@ -753,7 +759,11 @@
     },
     "p51-notes-graves-elevees": {
       "title": "Lage & hoge noten (nr. 1–2)",
-      "summary": "Combineert nr. 1 laag in bassleutel (6/8, LH) en nr. 2 hoog in vioolsleutel (3/4, RH)."
+      "summary": "Combineert nr. 1 laag in bassleutel (6/8, LH) en nr. 2 hoog in vioolsleutel (3/4, RH).",
+      "practiceTips": [
+        "Bassleutel: G2 F2 | E2 D2 C2",
+        "Vioolsleutel: C6 D6 | E6 F6 G6"
+      ]
     },
     "p51-substitutions-3-4": {
       "title": "Vingerwisselingen (nr. 3–4)",

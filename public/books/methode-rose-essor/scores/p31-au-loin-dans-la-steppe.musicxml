@@ -2406,6 +2406,7 @@
         <duration>1</duration>
         <voice>1</voice>
         <type>quarter</type>
+        <stem>double</stem>
         <notations>
           <technical>
             <fingering>2</fingering>

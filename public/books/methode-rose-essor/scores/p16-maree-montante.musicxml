@@ -600,11 +600,9 @@
         </clef>
       </attributes>
       <note>
-        <rest/>
+        <rest measure="yes" />
         <duration>6</duration>
         <voice>5</voice>
-        <type>half</type>
-        <dot/>
       </note>
     </measure>
     <measure number="2">

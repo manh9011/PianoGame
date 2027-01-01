@@ -2,6 +2,7 @@
 import { computed, ref, watch } from 'vue'
 import { useI18n } from 'vue-i18n'
 import type { BookLesson, BookStudyMode, EvaluatedBookLessonStatus } from '../../types/book'
+import { allowedLessonHands } from '../../modules/books/bookProgress'
 import type { HandSelection, PlayMode } from '../../modules/game/playSession'
 import type { BookAttemptResult } from '../../stores/bookStore'
 import BaseButton from '../ui/BaseButton.vue'
@@ -36,8 +37,8 @@ const freePlayMode = ref<PlayMode>('practice')
 watch(
   () => [props.lesson.id, props.studyMode, props.attemptResult] as const,
   ([lessonId, mode, attempt], previous) => {
-    if (attempt?.lessonId === lessonId && attempt.studyMode === mode) selectedHand.value = attempt.handSelection
-    else if (previous?.[0] !== lessonId) selectedHand.value = props.lesson.defaultHand ?? 'right'
+    if (attempt?.lessonId === lessonId && attempt.studyMode === mode && allowedLessonHands(props.lesson).includes(attempt.handSelection)) selectedHand.value = attempt.handSelection
+    else if (previous?.[0] !== lessonId || !allowedLessonHands(props.lesson).includes(selectedHand.value)) selectedHand.value = props.lesson.defaultHand ?? allowedLessonHands(props.lesson)[0] ?? 'right'
   },
   { immediate: true },
 )
@@ -47,7 +48,7 @@ function averageScore(value: number): string {
 }
 
 const allowedHands = computed<HandSelection[]>(() =>
-  props.lesson.allowedHands?.length ? props.lesson.allowedHands : ['right', 'left', 'both'],
+  allowedLessonHands(props.lesson),
 )
 const scoreHands = computed(() => (['left', 'right', 'both'] as HandSelection[]).filter(hand => allowedHands.value.includes(hand)))
 

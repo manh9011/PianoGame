@@ -39,6 +39,11 @@
         <voice>1</voice>
         <type>eighth</type>
       </note>
+      <direction placement="above">
+        <direction-type>
+          <words font-style="italic">m.d.</words>
+        </direction-type>
+      </direction>
       <note>
         <pitch>
           <step>E</step>
@@ -455,6 +460,11 @@
         <voice>1</voice>
         <type>quarter</type>
       </note>
+      <direction placement="above">
+        <direction-type>
+          <words font-style="italic">m.d.</words>
+        </direction-type>
+      </direction>
       <note>
         <pitch>
           <step>C</step>
@@ -537,6 +547,11 @@
           <line>2</line>
         </clef>
       </attributes>
+      <direction placement="below">
+        <direction-type>
+          <words font-style="italic">m.g.</words>
+        </direction-type>
+      </direction>
       <note>
         <pitch>
           <step>C</step>

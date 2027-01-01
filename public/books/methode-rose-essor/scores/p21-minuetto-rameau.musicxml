@@ -1743,9 +1743,6 @@
         <voice>1</voice>
         <type>eighth</type>
         <beam number="1">end</beam>
-        <notations>
-          <slur type="stop" number="1"/>
-        </notations>
       </note>
     </measure>
     <measure number="24">
@@ -1758,6 +1755,9 @@
         <voice>1</voice>
         <type>half</type>
         <dot/>
+        <notations>
+          <slur type="stop" number="1"/>
+        </notations>
       </note>
       <barline location="right">
         <bar-style>light-heavy</bar-style>
@@ -2045,11 +2045,6 @@
       </note>
     </measure>
     <measure number="8">
-      <direction placement="above">
-        <direction-type>
-          <wedge type="diminuendo"/>
-        </direction-type>
-      </direction>
       <note>
         <pitch>
           <step>G</step>
@@ -2075,6 +2070,11 @@
         <voice>1</voice>
         <type>eighth</type>
       </note>
+      <direction placement="above">
+        <direction-type>
+          <wedge type="crescendo"/>
+        </direction-type>
+      </direction>
       <note>
         <pitch>
           <step>G</step>
@@ -2389,8 +2389,8 @@
       </note>
       <note>
         <pitch>
-          <step>C</step>
-          <octave>3</octave>
+          <step>G</step>
+          <octave>2</octave>
         </pitch>
         <duration>2</duration>
         <voice>1</voice>

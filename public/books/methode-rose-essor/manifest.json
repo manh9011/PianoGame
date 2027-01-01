@@ -1303,7 +1303,7 @@
       "pageRef": "PDF 10",
       "title": "Andantino (Clementi)",
       "type": "piece",
-      "summary": "Tiểu phẩm trữ tình theo Clementi ở nhịp 3/4 với hai dấu nhắc lại, nốt ngân nhẹ và đoạn chậm dần cuối bài.",
+      "summary": "Tiểu phẩm theo Clementi ở nhịp 3/4. Lặp lại tám ô đầu, ngân đủ các nốt dài và chậm dần ở cuối bài.",
       "musicXmlPath": "scores/p10-andantino-clementi.musicxml",
       "defaultHand": "both",
       "allowedHands": [
@@ -1477,7 +1477,7 @@
       "pageRef": "PDF 12",
       "title": "Bài 7 — Fa trưởng",
       "type": "exercise",
-      "summary": "Hệ 1 dấu giáng (Si giáng): luyện ngón song song hai tay. Khi đã thuộc, luyện thêm 7 kiểu nhấn tiếng in kèm: staccato, legato, xen kẽ, 4–4, 2–2, 2–1–1 và 1–1–2.",
+      "summary": "Fa trưởng (Si giáng), hai tay song song. Tập bảy mẫu: ngắt cả tám nốt; liền cả tám; ngắt bốn rồi liền bốn; liền bốn rồi ngắt bốn; ngắt hai rồi liền hai; liền hai rồi ngắt hai; liền ba rồi ngắt một. Lặp mỗi nhóm bốn nốt hai lần ở ba mẫu cuối.",
       "musicXmlPath": "scores/p12-ex07-fa-majeur.musicxml",
       "defaultHand": "both",
       "allowedHands": [
@@ -1535,7 +1535,7 @@
       "pageRef": "PDF 12",
       "title": "Bài 9 — Chuyển ngón cái (Fa trưởng)",
       "type": "exercise",
-      "summary": "Chuẩn bị chơi âm giai Fa trưởng: luồn ngón cái và vắt ngón 4 mềm mại, kết bằng nốt tròn lặp lại.",
+      "summary": "Luồn ngón cái và vắt ngón 4 khi luyện âm giai Fa trưởng. Lặp ô 1–5, rồi chơi nốt tròn cuối một lần.",
       "musicXmlPath": "scores/p12-ex09-passage-pouce-fa.musicxml",
       "defaultHand": "both",
       "allowedHands": [
@@ -1711,6 +1711,7 @@
       "type": "piece",
       "summary": "Dân ca Pháp nhịp 6/8 có lời hát, sắc thái cresc./f và ký hiệu D.C. chơi 3 lần.",
       "musicXmlPath": "scores/p14-la-tour-prends-garde.musicxml",
+      "playbackMusicXmlPath": "scores/p14-la-tour-prends-garde-play.musicxml",
       "defaultHand": "both",
       "allowedHands": [
         "right",
@@ -2193,6 +2194,9 @@
           "role": "left",
           "label": "Tay trái"
         }
+      ],
+      "practiceTips": [
+        "Giáo viên chọn mẫu tiết tấu ở trang 2 và cách nhấn, nối hoặc ngắt tiếng ở trang 11 của sách."
       ]
     },
     {
@@ -2222,6 +2226,9 @@
           "role": "left",
           "label": "Tay trái"
         }
+      ],
+      "practiceTips": [
+        "Giáo viên chọn mẫu tiết tấu ở trang 2 và cách nhấn, nối hoặc ngắt tiếng ở trang 11 của sách."
       ]
     },
     {
@@ -4751,6 +4758,10 @@
       "title": "Notes graves & Notes élevées (Bài 1–2)",
       "type": "exercise",
       "summary": "Ghép bài 1 đọc nốt trầm khóa Fa (6/8, tay trái) và bài 2 đọc nốt cao khóa Sol (3/4, tay phải).",
+      "practiceTips": [
+        "Khóa Fa: G2 F2 | E2 D2 C2",
+        "Khóa Sol: C6 D6 | E6 F6 G6"
+      ],
       "musicXmlPath": "scores/p51-notes-graves-elevees.musicxml",
       "defaultHand": "both",
       "allowedHands": [
@@ -5158,6 +5169,7 @@
       "type": "piece",
       "summary": "Bản chuyển soạn vui nhộn của E. Van de Velde ở Đô trưởng nhịp 3/4: luyện glissando (úp bàn tay lướt nhẹ theo ngón chỉ định), chùm 6, nốt hoa mỹ tăng dần, lặp 2º pp 8a sup., Tre corde và Calando.",
       "musicXmlPath": "scores/p55-la-tartine-de-beurre.musicxml",
+      "playbackMusicXmlPath": "scores/p55-la-tartine-de-beurre-play.musicxml",
       "defaultHand": "both",
       "allowedHands": [
         "right",
