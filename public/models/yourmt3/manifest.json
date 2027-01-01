@@ -1,0 +1,38 @@
+{
+  "vocabFile": "vocab.json",
+  "totalBytes": 190204152,
+  "encoder": {
+    "totalBytes": 97415964,
+    "parts": [
+      {
+        "file": "encoder.onnx.part0",
+        "bytes": 35000000
+      },
+      {
+        "file": "encoder.onnx.part1",
+        "bytes": 35000000
+      },
+      {
+        "file": "encoder.onnx.part2",
+        "bytes": 27415964
+      }
+    ]
+  },
+  "decoder": {
+    "totalBytes": 92788188,
+    "parts": [
+      {
+        "file": "decoder_step.onnx.part0",
+        "bytes": 35000000
+      },
+      {
+        "file": "decoder_step.onnx.part1",
+        "bytes": 35000000
+      },
+      {
+        "file": "decoder_step.onnx.part2",
+        "bytes": 22788188
+      }
+    ]
+  }
+}

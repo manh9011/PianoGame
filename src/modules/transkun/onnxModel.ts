@@ -1,14 +1,35 @@
-import * as ort from 'onnxruntime-web/webgpu'
+// Use the default 'onnxruntime-web' entry (JSEP) instead of 'onnxruntime-web/webgpu' (asyncify):
+// JSEP registers both WebGPU and full CPU float64 WASM kernels needed by HTDemucs's ISTFT.
+import * as ort from 'onnxruntime-web'
 
-// onnxruntime-web ships its own .wasm binaries; point at the matching CDN build
-// so we don't have to fight Vite's asset pipeline over binary wasm files. This
-// runs in the *user's* browser at demo time, so it needs no network access at
-// build time.
-ort.env.wasm.wasmPaths = 'https://cdn.jsdelivr.net/npm/onnxruntime-web@1.27.0/dist/'
-// Cross-origin isolation (COOP/COEP) isn't guaranteed on every static host, so
-// keep threading off — SIMD alone is still fast enough for this demo.
-ort.env.wasm.numThreads = 1
-ort.env.wasm.simd = true
+let ortWasmEnvConfigured = false
+
+// Serve ONNX Runtime's .wasm binary locally from public/ort/ using the object form
+// `{ wasm: ... }` (without `mjs`) so ort.bundle.min.mjs keeps its inline bundled
+// JSEP JS factory instead of dynamically importing `ort-wasm-simd-threaded.jsep.mjs`.
+export function ensureOrtWasmEnv(): void {
+  if (ortWasmEnvConfigured) return
+  const baseUrl =
+    typeof import.meta !== 'undefined' && import.meta.env?.BASE_URL
+      ? import.meta.env.BASE_URL
+      : '/'
+  const normalizedBase = baseUrl.endsWith('/') ? baseUrl : `${baseUrl}/`
+  const relWasmPath = `${normalizedBase}ort/ort-wasm-simd-threaded.jsep.wasm`
+  let wasmUrl = relWasmPath
+  if (typeof window !== 'undefined') {
+    wasmUrl = baseUrl.startsWith('./')
+      ? new URL('ort/ort-wasm-simd-threaded.jsep.wasm', window.location.href).href
+      : new URL(relWasmPath, window.location.origin).href
+  }
+  ort.env.wasm.wasmPaths = { wasm: wasmUrl }
+  // Cross-origin isolation (COOP/COEP) isn't guaranteed on every static host, so
+  // keep threading off — SIMD alone is still fast enough for this demo.
+  ort.env.wasm.numThreads = 1
+  ort.env.wasm.simd = true
+  ortWasmEnvConfigured = true
+}
+
+ensureOrtWasmEnv()
 
 /** Runs the exported Transkun transformer+scorer ONNX: featuresBatch -> (S, ctx). */
 export class TranskunModel {

@@ -9,10 +9,12 @@ import {
   DEFAULT_TOUCH_TAP_MAX_DISTANCE_PX,
   drawFingerBadgeOnRoll,
   findNoteAtPoint,
+  findNotesInTimeXMarquee,
   getRollAnnotationBottom,
   getRollNoteLabelFontSize,
   isTapGesture,
   layoutNotes,
+  normalizeSelectionRect,
   normalizeWheelDeltaY,
   resolveFingerBadgeIsSquare,
 } from '../../modules/render/pianoRollLayout'
@@ -24,7 +26,7 @@ import { computeUncroppedFallingNoteRect, shouldUseWebGLNoteStyle } from '../../
 import { getSharedWebGLNoteRenderer, type WebGLNoteInstance } from '../../modules/render/webglNoteRenderer'
 import { getCachedThemeImage, unsubscribeThemeImage } from '../../modules/theme/themeImageCache'
 import { applyNoteLabelEffect, fingerBadgeColor, formatKeySignature, getNoteLabel, isBlackNote, notePitchClass } from '../../modules/render/pianoLabels'
-import { CUSTOM_NOTE_ROLE_COLORS, FLAT_GRAY, getBackgroundTrackIds, MISSED_NOTE_COLOR, sortNotesByRenderLayer, TRACK_INVISIBLE_COLOR, type TrackRole } from '../../modules/game/trackProperties'
+import { CUSTOM_NOTE_ROLE_COLORS, FLAT_GRAY, getBackgroundTrackIds, MISSED_NOTE_COLOR, sortNotesByRenderLayer, TRACK_INVISIBLE_COLOR, type NoteCustomRole, type TrackRole } from '../../modules/game/trackProperties'
 import { HAND_COLORS, HAND_HIT_COLORS } from '../../modules/game/handAssignment'
 import { drawRollHitLine, ROLL_HIT_LINE_HEIGHT as HIT_LINE_HEIGHT } from '../../modules/render/hitLineRenderer'
 import { drawImpactParticlesStatelessWithSprites } from '../../modules/render/impactParticlesRenderer'
@@ -40,10 +42,17 @@ const props = defineProps<{
   fingerMode?: boolean
   forceShowFingerHints?: boolean
   transparentBackground?: boolean
+  customHandEdit?: {
+    trackId: number
+    activeTool: NoteCustomRole | 'reset'
+    overrides: Record<string, NoteCustomRole>
+  } | null
 }>()
 
 const emit = defineEmits<{
   selectFingerNote: [note: SessionNote, anchor: { x: number; y: number; width: number; height: number }]
+  applyCustomHandNote: [noteId: string, role: NoteCustomRole | 'reset']
+  applyCustomHandBatch: [noteIds: string[], role: NoteCustomRole | 'reset']
 }>()
 
 const USER_BOOKMARK_COLOR = '#FFBB32'
@@ -83,7 +92,23 @@ let mouseDownX = 0
 let mouseDownY = 0
 let mouseDownMs = 0
 let mouseDragged = false
+let mouseButton = 0
 let isMouseSeeking = false
+let customCtrlHeld = false
+let customCursorPos: { x: number; y: number } | null = null
+let hoveredCustomNoteId: string | null = null
+interface CustomMarqueeState {
+  startX: number
+  startY: number
+  currentX: number
+  currentY: number
+  startUs: number
+  currentUs: number
+  dragged: boolean
+  role: NoteCustomRole | 'reset'
+}
+let customMarquee: CustomMarqueeState | null = null
+let customMarqueeSelectedIds = new Set<string>()
 const SCROLL_SENSITIVITY = 2.5 // microseconds per pixel
 const pianoKeys = createPianoKeys()
 // Loop edge dragging state
@@ -116,7 +141,31 @@ function syncTrackRenderMeta(session: NonNullable<typeof player.session>) {
   }
 }
 
+function isCustomHandActive() {
+  return Boolean(props.customHandEdit && !props.fingerMode && !props.bookmarkMode)
+}
+
+function customRoleColor(role: NoteCustomRole | 'reset'): string {
+  if (role === 'left') return CUSTOM_NOTE_ROLE_COLORS.left
+  if (role === 'right') return CUSTOM_NOTE_ROLE_COLORS.right
+  if (role === 'background') return CUSTOM_NOTE_ROLE_COLORS.background
+  return '#f59e0b'
+}
+
+function resolveEffectiveCustomRole(note: SessionNote): NoteCustomRole {
+  const edit = props.customHandEdit
+  const override = edit?.overrides[note.id]
+  if (override === 'left' || override === 'right' || override === 'background') return override
+  if (note.hand === 'left' || note.hand === 'right') return note.hand
+  if (note.defaultHand === 'left' || note.defaultHand === 'right') return note.defaultHand
+  return note.noteId < 60 ? 'left' : 'right'
+}
+
 function color(note: SessionNote) {
+  const edit = props.customHandEdit
+  if (edit && note.trackId === edit.trackId) {
+    return CUSTOM_NOTE_ROLE_COLORS[resolveEffectiveCustomRole(note)]
+  }
   const track = trackRenderMeta.get(note.trackId)
   if (!track) return FLAT_GRAY
   if (note.state === 'missed') return MISSED_NOTE_COLOR
@@ -669,6 +718,32 @@ function draw(frameProfile: PlaybackProfilerContext | null, dtMs = 16.6) {
   measurePlaybackSpan(frameProfile, 'frame.syncTrackRenderMeta', () => syncTrackRenderMeta(session))
   if (props.bookmarkMode) measurePlaybackSpan(frameProfile, 'frame.drawBookmarkGap', () => drawBookmarkGap(ctx))
   if (settings.showGrid) measurePlaybackSpan(frameProfile, 'frame.drawGrid', () => drawGrid(ctx, session))
+  if (props.customHandEdit) {
+    const vp = sessionKeyboardViewport(session)
+    const c4Key = pianoKeys.find(key => key.noteId === 60)
+    if (c4Key) {
+      const c4X = ((c4Key.x - vp.startWhiteX) / vp.whiteKeyCount) * logicalWidth
+      if (c4X >= 0 && c4X <= logicalWidth) {
+        ctx.save()
+        ctx.fillStyle = 'rgba(114, 159, 207, 0.05)'
+        ctx.fillRect(0, 0, c4X, logicalHeight)
+        ctx.fillStyle = 'rgba(78, 154, 6, 0.04)'
+        ctx.fillRect(c4X, 0, logicalWidth - c4X, logicalHeight)
+        ctx.setLineDash([5, 4])
+        ctx.strokeStyle = 'rgba(251, 191, 36, 0.72)'
+        ctx.lineWidth = 1.5
+        ctx.beginPath()
+        ctx.moveTo(c4X, 0)
+        ctx.lineTo(c4X, logicalHeight)
+        ctx.stroke()
+        ctx.setLineDash([])
+        ctx.fillStyle = 'rgba(251, 191, 36, 0.92)'
+        ctx.font = 'bold 11px sans-serif'
+        ctx.fillText('C4', c4X + 4, 16)
+        ctx.restore()
+      }
+    }
+  }
   measurePlaybackSpan(frameProfile, 'frame.drawLoopRegion', () => drawLoopRegion(ctx, session))
   measurePlaybackSpan(frameProfile, 'frame.drawBookmarks', () => drawBookmarks(ctx, session))
   measurePlaybackSpan(frameProfile, 'frame.drawUserBookmarks', () => drawUserBookmarks(ctx, session))
@@ -689,7 +764,7 @@ function draw(frameProfile: PlaybackProfilerContext | null, dtMs = 16.6) {
       }
       visibleNotes = sortNotesByRenderLayer(unorderedVisible, trackRenderMeta)
       const overlay = resolveNoteOverlayImage()
-      const webgl = shouldUseWebGLNoteStyle(themeStore.effectiveTheme.notes?.style)
+      const webgl = !props.customHandEdit && shouldUseWebGLNoteStyle(themeStore.effectiveTheme.notes?.style)
         ? getSharedWebGLNoteRenderer()
         : null
       let renderedWithWebGL = false
@@ -729,8 +804,60 @@ function draw(frameProfile: PlaybackProfilerContext | null, dtMs = 16.6) {
         })
       }
       if (!renderedWithWebGL) {
+        const edit = props.customHandEdit
+        const marqueeColor = customMarquee ? customRoleColor(customMarquee.role) : (edit ? customRoleColor(edit.activeTool) : '#fbbf24')
         for (const note of visibleNotes) {
+          const isTarget = !edit || note.trackId === edit.trackId
+          if (edit && !isTarget) {
+            ctx.save()
+            ctx.globalAlpha = 0.24
+            drawNote(ctx, note, overlay)
+            ctx.restore()
+            continue
+          }
           drawNote(ctx, note, overlay)
+          if (edit) {
+            const x = note.x
+            const y = note.y - note.height
+            const w = Math.max(1, Math.round(note.width))
+            const h = Math.max(1, Math.round(note.height))
+            const isModified = note.id in edit.overrides
+            const isMarqueeSel = Boolean(customMarquee?.dragged && customMarqueeSelectedIds.has(note.id))
+            const isHovered = hoveredCustomNoteId === note.id
+            if (isMarqueeSel) {
+              ctx.save()
+              ctx.fillStyle = `${marqueeColor}44`
+              roundedRect(ctx, x, y, w, h, 4)
+              ctx.fill()
+              ctx.strokeStyle = isHovered ? '#ffffff' : marqueeColor
+              ctx.lineWidth = 2
+              roundedRect(ctx, x, y, w, h, 4)
+              ctx.stroke()
+              ctx.restore()
+            } else if (isHovered) {
+              ctx.save()
+              ctx.strokeStyle = '#ffffff'
+              ctx.lineWidth = 2
+              roundedRect(ctx, x, y, w, h, 4)
+              ctx.stroke()
+              ctx.restore()
+            } else if (isModified) {
+              ctx.save()
+              ctx.strokeStyle = 'rgba(255,255,255,0.7)'
+              ctx.lineWidth = 1.25
+              roundedRect(ctx, x, y, w, h, 4)
+              ctx.stroke()
+              ctx.restore()
+            }
+            if (isModified && w >= 10 && h >= 12) {
+              ctx.save()
+              ctx.fillStyle = '#ffffff'
+              ctx.beginPath()
+              ctx.arc(x + w - 4.5, y + 5, 2, 0, Math.PI * 2)
+              ctx.fill()
+              ctx.restore()
+            }
+          }
         }
       }
     })
@@ -739,6 +866,62 @@ function draw(frameProfile: PlaybackProfilerContext | null, dtMs = 16.6) {
   setPlaybackGauge(frameProfile, 'visibleNotes', visibleNotes.length)
   setPlaybackGauge(frameProfile, 'hiddenNotes', Math.max(0, notes.length - visibleNotes.length))
   const isStopped = session.paused || session.finished
+  if (props.customHandEdit) {
+    const rollH = Math.max(1, logicalHeight - HIT_LINE_HEIGHT)
+    const windowUs = sessionWindowUs(session)
+    if (customMarquee?.dragged) {
+      const mColor = customRoleColor(customMarquee.role)
+      const sy1 = Math.max(0, Math.min(rollH, logicalHeight - ((customMarquee.startUs - session.currentUs) / windowUs) * logicalHeight))
+      const sy2 = Math.max(0, Math.min(rollH, logicalHeight - ((customMarquee.currentUs - session.currentUs) / windowUs) * logicalHeight))
+      const selRect = normalizeSelectionRect(customMarquee.startX, sy1, customMarquee.currentX, sy2)
+      const rectW = Math.max(1, selRect.right - selRect.left)
+      const rectH = Math.max(1, selRect.bottom - selRect.top)
+      ctx.save()
+      ctx.beginPath()
+      ctx.rect(0, 0, logicalWidth, rollH)
+      ctx.clip()
+      ctx.fillStyle = `${mColor}2b`
+      ctx.fillRect(selRect.left, selRect.top, rectW, rectH)
+      ctx.strokeStyle = mColor
+      ctx.lineWidth = 1.5
+      ctx.setLineDash([6, 4])
+      ctx.strokeRect(selRect.left + 0.5, selRect.top + 0.5, Math.max(0, rectW - 1), Math.max(0, rectH - 1))
+      ctx.setLineDash([])
+      if (customMarqueeSelectedIds.size > 0) {
+        const label = `${customMarqueeSelectedIds.size}`
+        ctx.font = 'bold 11px sans-serif'
+        const textW = ctx.measureText(label).width
+        const badgeW = Math.max(20, Math.ceil(textW + 10))
+        const badgeH = 18
+        const badgeX = Math.max(4, Math.min(logicalWidth - badgeW - 4, selRect.right - badgeW))
+        const badgeY = Math.max(4, Math.min(rollH - badgeH - 4, selRect.bottom + 4))
+        ctx.fillStyle = 'rgba(15, 23, 42, 0.9)'
+        ctx.strokeStyle = mColor
+        ctx.lineWidth = 1
+        roundedRect(ctx, badgeX, badgeY, badgeW, badgeH, 4)
+        ctx.fill()
+        ctx.stroke()
+        ctx.fillStyle = '#ffffff'
+        ctx.textAlign = 'center'
+        ctx.textBaseline = 'middle'
+        ctx.fillText(label, badgeX + badgeW / 2, badgeY + badgeH / 2 + 0.5)
+        ctx.textAlign = 'left'
+        ctx.textBaseline = 'alphabetic'
+      }
+      ctx.restore()
+    } else if (customCtrlHeld && customCursorPos && customCursorPos.y <= rollH) {
+      const mColor = customRoleColor(props.customHandEdit.activeTool)
+      ctx.save()
+      ctx.strokeStyle = mColor
+      ctx.fillStyle = `${mColor}26`
+      ctx.lineWidth = 1.5
+      ctx.setLineDash([3, 2])
+      ctx.fillRect(customCursorPos.x - 7, customCursorPos.y - 7, 14, 14)
+      ctx.strokeRect(customCursorPos.x - 7, customCursorPos.y - 7, 14, 14)
+      ctx.setLineDash([])
+      ctx.restore()
+    }
+  }
   measurePlaybackSpan(frameProfile, 'frame.drawHitLine', () => drawHitLine(ctx, isStopped))
   if (showNotes) {
     measurePlaybackSpan(frameProfile, 'frame.drawParticles', () => {
@@ -964,6 +1147,48 @@ function getHoveredLoopEdge(y: number, session: NonNullable<typeof player.sessio
   return null
 }
 
+function getMarqueeSelectedIds(m: CustomMarqueeState): string[] {
+  const session = player.session
+  const edit = props.customHandEdit
+  if (!session || !edit || !logicalWidth || !logicalHeight) return []
+  const targetNotes = session.notes.filter(note => note.trackId === edit.trackId)
+  const selected = findNotesInTimeXMarquee(targetNotes, {
+    minX: m.startX,
+    maxX: m.currentX,
+    minUs: m.startUs,
+    maxUs: m.currentUs,
+    viewportWidth: logicalWidth,
+    viewportHeight: logicalHeight,
+    windowUs: sessionWindowUs(session),
+    viewport: sessionKeyboardViewport(session),
+  })
+  return selected.map(note => note.id)
+}
+
+function refreshCustomMarqueeSelection() {
+  if (!customMarquee || !customMarquee.dragged) {
+    customMarqueeSelectedIds.clear()
+    return
+  }
+  customMarqueeSelectedIds = new Set(getMarqueeSelectedIds(customMarquee))
+}
+
+function cancelCustomMarquee(keepCtrl = false) {
+  customMarquee = null
+  customMarqueeSelectedIds.clear()
+  window.removeEventListener('mousemove', handleMouseMove)
+  window.removeEventListener('mouseup', handleMouseUp)
+  customCtrlHeld = keepCtrl
+}
+
+function findCustomHandNoteAtPoint(x: number, y: number): SessionNote | null {
+  const session = player.session
+  const edit = props.customHandEdit
+  if (!session || !edit) return null
+  const targetNotes = visibleLaidOutNotes(session).filter(note => note.trackId === edit.trackId)
+  return findNoteAtPoint(targetNotes, x, y)
+}
+
 function handleCanvasMouseMove(event: MouseEvent) {
   const canvas = canvasRef.value
   const session = player.session
@@ -972,15 +1197,52 @@ function handleCanvasMouseMove(event: MouseEvent) {
   const coords = getCanvasCoordinates(event)
   if (!coords) return
 
+  customCursorPos = coords
+  customCtrlHeld = event.ctrlKey || event.metaKey || Boolean(customMarquee)
+  if (isCustomHandActive()) {
+    const hovered = findCustomHandNoteAtPoint(coords.x, coords.y)
+    hoveredCustomNoteId = hovered?.id ?? null
+  } else {
+    hoveredCustomNoteId = null
+  }
+
   const edge = getHoveredLoopEdge(coords.y, session)
   if (edge) {
     canvas.style.cursor = 'ns-resize'
+  } else if (isCustomHandActive() && (customCtrlHeld || Boolean(customMarquee))) {
+    canvas.style.cursor = 'crosshair'
+  } else if (isCustomHandActive() && hoveredCustomNoteId) {
+    canvas.style.cursor = 'pointer'
   } else if (props.fingerMode || (canDirectEditFinger() && Boolean(findNoteAtPoint(visibleLaidOutNotes(session), coords.x, coords.y)))) {
     canvas.style.cursor = 'pointer'
   } else if (player.canSeek) {
     canvas.style.cursor = isMouseSeeking || isTouchDragging ? 'grabbing' : 'grab'
   } else {
     canvas.style.cursor = 'default'
+  }
+}
+
+function handleCanvasMouseLeave() {
+  hoveredCustomNoteId = null
+  if (!customMarquee) {
+    customCursorPos = null
+    customCtrlHeld = false
+  }
+}
+
+function handleCustomHandKeyEvent(event: KeyboardEvent) {
+  if (event.type === 'keydown' && event.key === 'Escape' && customMarquee) {
+    event.preventDefault()
+    event.stopPropagation()
+    cancelCustomMarquee(event.ctrlKey || event.metaKey)
+    return
+  }
+  customCtrlHeld = event.ctrlKey || event.metaKey || Boolean(customMarquee)
+}
+
+function handleContextMenu(event: MouseEvent) {
+  if (isCustomHandActive()) {
+    event.preventDefault()
   }
 }
 
@@ -1027,6 +1289,10 @@ function handleWheel(event: WheelEvent) {
   const scrollUs = (-normalizedDeltaY / 100) * (windowUs * 0.1)
 
   player.seekToUs(session.currentUs + scrollUs)
+  if (customMarquee) {
+    customMarquee.currentUs = yToTimeUs(customMarquee.currentY, session)
+    if (customMarquee.dragged) refreshCustomMarqueeSelection()
+  }
 }
 
 function handleBookmarkGapClick(event: MouseEvent) {
@@ -1048,10 +1314,11 @@ function handleBookmarkGapClick(event: MouseEvent) {
 }
 
 function handleMouseDown(event: MouseEvent) {
-  if (event.button !== 0) return
+  const isRightButton = event.button === 2
+  if (event.button !== 0 && !(isRightButton && isCustomHandActive())) return
   if (performance.now() - lastTouchInteractionMs < 400) return
 
-  if (handleBookmarkGapClick(event)) {
+  if (!isRightButton && handleBookmarkGapClick(event)) {
     event.preventDefault()
     return
   }
@@ -1062,17 +1329,47 @@ function handleMouseDown(event: MouseEvent) {
   const coords = getCanvasCoordinates(event)
   if (!coords) return
 
-  const edge = getHoveredLoopEdge(coords.y, session)
-  if (edge) {
-    draggingLoopEdge = edge
-    player.blockPlaybackOutput()
-    window.addEventListener('mousemove', handleLoopEdgeDrag)
-    window.addEventListener('mouseup', handleLoopEdgeDragEnd)
+  if (!isRightButton) {
+    const edge = getHoveredLoopEdge(coords.y, session)
+    if (edge) {
+      draggingLoopEdge = edge
+      player.blockPlaybackOutput()
+      window.addEventListener('mousemove', handleLoopEdgeDrag)
+      window.addEventListener('mouseup', handleLoopEdgeDragEnd)
+      return
+    }
+  }
+
+  if (isCustomHandActive() && props.customHandEdit && (event.ctrlKey || event.metaKey)) {
+    event.preventDefault()
+    const rollH = Math.max(1, logicalHeight - HIT_LINE_HEIGHT)
+    const cx = Math.max(0, Math.min(logicalWidth, coords.x))
+    const cy = Math.max(0, Math.min(rollH, coords.y))
+    const startUs = yToTimeUs(cy, session)
+    customMarquee = {
+      startX: cx,
+      startY: cy,
+      currentX: cx,
+      currentY: cy,
+      startUs,
+      currentUs: startUs,
+      dragged: false,
+      role: isRightButton ? 'right' : props.customHandEdit.activeTool,
+    }
+    customMarqueeSelectedIds.clear()
+    customCtrlHeld = true
+    window.addEventListener('mousemove', handleMouseMove)
+    window.addEventListener('mouseup', handleMouseUp)
     return
   }
 
-  if (!player.canSeek && !canClickNotesForFingerEdit()) return
+  if (isRightButton && isCustomHandActive()) {
+    event.preventDefault()
+  }
 
+  if (!player.canSeek && !canClickNotesForFingerEdit() && !isCustomHandActive()) return
+
+  mouseButton = event.button
   mouseDownX = event.clientX
   mouseDownY = event.clientY
   mouseDownMs = performance.now()
@@ -1086,7 +1383,33 @@ function handleMouseDown(event: MouseEvent) {
 }
 
 function handleMouseMove(event: MouseEvent) {
-  if (!player.session) return
+  const session = player.session
+  if (!session) return
+
+  if (customMarquee) {
+    event.preventDefault()
+    const coords = getCanvasCoordinates(event)
+    if (!coords) return
+    const rollH = Math.max(1, logicalHeight - HIT_LINE_HEIGHT)
+    const cx = Math.max(0, Math.min(logicalWidth, coords.x))
+    const cy = Math.max(0, Math.min(rollH, coords.y))
+    customMarquee.currentX = cx
+    customMarquee.currentY = cy
+    customMarquee.currentUs = yToTimeUs(cy, session)
+    customCursorPos = { x: cx, y: cy }
+    if (!customMarquee.dragged && Math.hypot(cx - customMarquee.startX, cy - customMarquee.startY) > 4) {
+      customMarquee.dragged = true
+    }
+    refreshCustomMarqueeSelection()
+    return
+  }
+
+  if (mouseButton === 2) {
+    if (!mouseDragged && !isTapGesture(mouseDownX, mouseDownY, event.clientX, event.clientY, 0, DEFAULT_TAP_MAX_DISTANCE_PX)) {
+      mouseDragged = true
+    }
+    return
+  }
 
   if (!mouseDragged && !isTapGesture(mouseDownX, mouseDownY, event.clientX, event.clientY, 0, DEFAULT_TAP_MAX_DISTANCE_PX)) {
     mouseDragged = true
@@ -1102,7 +1425,7 @@ function handleMouseMove(event: MouseEvent) {
 
   const deltaY = event.clientY - touchStartY
 
-  const windowUs = sessionWindowUs(player.session)
+  const windowUs = sessionWindowUs(session)
   const usPerPixel = windowUs / logicalHeight * SCROLL_SENSITIVITY
   const deltaUs = deltaY * usPerPixel
 
@@ -1111,14 +1434,43 @@ function handleMouseMove(event: MouseEvent) {
 }
 
 function handleMouseUp(event: MouseEvent) {
+  const activeMarquee = customMarquee
   const wasSeeking = isMouseSeeking
+  const button = mouseButton
+  customMarquee = null
+  customMarqueeSelectedIds.clear()
   if (isMouseSeeking) player.unblockPlaybackOutput()
   isMouseSeeking = false
+  mouseButton = 0
+  customCtrlHeld = event.ctrlKey || event.metaKey
   window.removeEventListener('mousemove', handleMouseMove)
   window.removeEventListener('mouseup', handleMouseUp)
 
+  if (activeMarquee) {
+    if (activeMarquee.dragged) {
+      const ids = getMarqueeSelectedIds(activeMarquee)
+      if (ids.length) emit('applyCustomHandBatch', ids, activeMarquee.role)
+    } else {
+      const note = findCustomHandNoteAtPoint(activeMarquee.startX, activeMarquee.startY)
+      if (note) emit('applyCustomHandNote', note.id, activeMarquee.role)
+    }
+    return
+  }
+
   if (!wasSeeking && !mouseDragged && isTapGesture(mouseDownX, mouseDownY, event.clientX, event.clientY, performance.now() - mouseDownMs, DEFAULT_TAP_MAX_DISTANCE_PX)) {
-    trySelectFingerNoteAtClientPoint(event.clientX, event.clientY)
+    if (isCustomHandActive() && props.customHandEdit) {
+      const coords = getCanvasCoordinates(event)
+      if (coords) {
+        const note = findCustomHandNoteAtPoint(coords.x, coords.y)
+        if (note) {
+          emit('applyCustomHandNote', note.id, button === 2 ? 'right' : props.customHandEdit.activeTool)
+        }
+      }
+      return
+    }
+    if (button === 0) {
+      trySelectFingerNoteAtClientPoint(event.clientX, event.clientY)
+    }
   }
 }
 
@@ -1139,8 +1491,12 @@ onMounted(() => {
     canvas.addEventListener('touchcancel', handleTouchEnd)
     canvas.addEventListener('mousedown', handleMouseDown)
     canvas.addEventListener('mousemove', handleCanvasMouseMove)
+    canvas.addEventListener('mouseleave', handleCanvasMouseLeave)
+    canvas.addEventListener('contextmenu', handleContextMenu)
     canvas.addEventListener('wheel', handleWheel, { passive: false })
   }
+  window.addEventListener('keydown', handleCustomHandKeyEvent, true)
+  window.addEventListener('keyup', handleCustomHandKeyEvent)
   rafId = requestAnimationFrame(drawFrame)
 })
 
@@ -1149,10 +1505,14 @@ onBeforeUnmount(() => {
     unsubscribeThemeImage(activeNoteOverlayKey, onNoteOverlayReady)
     activeNoteOverlayKey = ''
   }
+  customMarquee = null
+  customMarqueeSelectedIds.clear()
   if (isTouchDragging || isMouseSeeking || draggingLoopEdge) player.unblockPlaybackOutput(true)
   if (rafId !== null) cancelAnimationFrame(rafId)
   resizeObserver?.disconnect()
   window.removeEventListener('resize', handleResize)
+  window.removeEventListener('keydown', handleCustomHandKeyEvent, true)
+  window.removeEventListener('keyup', handleCustomHandKeyEvent)
 
   const canvas = canvasRef.value
   if (canvas) {
@@ -1162,6 +1522,8 @@ onBeforeUnmount(() => {
     canvas.removeEventListener('touchcancel', handleTouchEnd)
     canvas.removeEventListener('mousedown', handleMouseDown)
     canvas.removeEventListener('mousemove', handleCanvasMouseMove)
+    canvas.removeEventListener('mouseleave', handleCanvasMouseLeave)
+    canvas.removeEventListener('contextmenu', handleContextMenu)
     canvas.removeEventListener('wheel', handleWheel)
   }
   window.removeEventListener('mousemove', handleMouseMove)

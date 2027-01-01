@@ -66,6 +66,12 @@ function ofValue(logit: number): number {
  * forcedStartPos carry, the merge-across-segments and the final overlap resolution are
  * ported exactly, so a boundary-spanning note is recovered once.
  */
+function throwIfAborted(signal?: AbortSignal): void {
+  if (signal?.aborted) {
+    throw new DOMException('Transcription cancelled.', 'AbortError')
+  }
+}
+
 export class TranskunTranscriber {
   private readonly fs: number
   private readonly hop: number
@@ -102,9 +108,11 @@ export class TranskunTranscriber {
 
   async transcribe(
     audio: Float32Array,
-    onProgress?: (p: TranscribeProgress) => void
+    onProgress?: (p: TranscribeProgress) => void,
+    signal?: AbortSignal
   ): Promise<TranscribeResult> {
-    const events = await this.decodeAllSegments(audio, onProgress)
+    const events = await this.decodeAllSegments(audio, onProgress, signal)
+    throwIfAborted(signal)
     return {
       notes: this.buildNotes(events),
       pedal: this.buildPedal(events),
@@ -121,8 +129,10 @@ export class TranskunTranscriber {
 
   private async decodeAllSegments(
     audio: Float32Array,
-    onProgress?: (p: TranscribeProgress) => void
+    onProgress?: (p: TranscribeProgress) => void,
+    signal?: AbortSignal
   ): Promise<TkNote[]> {
+    throwIfAborted(signal)
     const padSamples = this.padSamples
     const n = padSamples + audio.length + padSamples
     const x = new Float32Array(n)
@@ -142,9 +152,11 @@ export class TranskunTranscriber {
     const pool = new TranskunCpuPool(this.buffers)
     try {
       // Prime stage 1 (mel) for segment 0.
+      throwIfAborted(signal)
       onProgress?.({ segmentsDone: 0, segmentsTotal, stage: 'mel' })
       let nextMelPromise = pool.computeMel(this.extractSegment(x, segmentStarts[0]))
       const mel0 = await nextMelPromise
+      throwIfAborted(signal)
 
       // Prefetch mel(1) on melWorker while GPU runs model(0).
       nextMelPromise =
@@ -154,11 +166,14 @@ export class TranskunTranscriber {
 
       onProgress?.({ segmentsDone: 0, segmentsTotal, stage: 'onnx' })
       let prevOut = await this.model.run(mel0.features, mel0.nFrame, this.nMels, this.nWindows)
+      throwIfAborted(signal)
 
       // 3-stage overlapped loop:
       // While GPU runs model(k), viterbiWorker decodes segment k-1 and melWorker computes segment k+1.
       for (let k = 1; k < segmentsTotal; k++) {
+        throwIfAborted(signal)
         const currMel = await nextMelPromise
+        throwIfAborted(signal)
         if (k + 1 < segmentsTotal) {
           nextMelPromise = pool.computeMel(this.extractSegment(x, segmentStarts[k + 1]))
         }
@@ -169,6 +184,7 @@ export class TranskunTranscriber {
           this.model.run(currMel.features, currMel.nFrame, this.nMels, this.nWindows),
           pool.decodeViterbiAndAttr(prevOut.s, prevOut.ctx, prevOut.t, nSym, startPos),
         ])
+        throwIfAborted(signal)
 
         onProgress?.({ segmentsDone: prevIdx, segmentsTotal, stage: 'heads' })
         const curEvents = await this.finishSegmentEvents(
@@ -178,6 +194,7 @@ export class TranskunTranscriber {
           beginTimeOf(prevIdx),
           startPos
         )
+        throwIfAborted(signal)
         onProgress?.({ segmentsDone: prevIdx, segmentsTotal, stage: 'merge' })
         this.mergeSegment(curEvents, eventsByType)
         onProgress?.({ segmentsDone: k, segmentsTotal, stage: 'merge' })
@@ -186,9 +203,11 @@ export class TranskunTranscriber {
       }
 
       // Drain the final segment (segmentsTotal - 1).
+      throwIfAborted(signal)
       const lastIdx = segmentsTotal - 1
       onProgress?.({ segmentsDone: lastIdx, segmentsTotal, stage: 'viterbi' })
       const lastVit = await pool.decodeViterbiAndAttr(prevOut.s, prevOut.ctx, prevOut.t, nSym, startPos)
+      throwIfAborted(signal)
 
       onProgress?.({ segmentsDone: lastIdx, segmentsTotal, stage: 'heads' })
       const lastEvents = await this.finishSegmentEvents(
@@ -198,6 +217,7 @@ export class TranskunTranscriber {
         beginTimeOf(lastIdx),
         startPos
       )
+      throwIfAborted(signal)
       onProgress?.({ segmentsDone: lastIdx, segmentsTotal, stage: 'merge' })
       this.mergeSegment(lastEvents, eventsByType)
       onProgress?.({ segmentsDone: segmentsTotal, segmentsTotal, stage: 'merge' })

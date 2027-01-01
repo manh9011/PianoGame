@@ -16,12 +16,14 @@ import { MICROPHONE_DEVICE_ID, scaleVelocity } from '../modules/settings/musicDe
 import { formatMidiPianoShortcutLabel, createMidiPianoGestureTracker } from '../modules/midi/midiPianoShortcuts'
 import { isShortcutsPaused } from '../composables/useShortcuts'
 import { isPlayableNote } from '../modules/game/hitDetection'
-import { getBackgroundTrackIds } from '../modules/game/trackProperties'
+import { getBackgroundTrackIds, type NoteCustomRole } from '../modules/game/trackProperties'
+import { splitHandsByC4, splitHandsSmart } from '../modules/game/customHandSplit'
 import { getKeyboardRange, getKeyboardViewport } from '../modules/render/keyboardRange'
 import { WHITE_KEY_COUNT } from '../modules/render/pianoGeometry'
 import { isOverDockTarget, type RectLike } from '../modules/render/floatingControllerPosition'
 import type { HandSelection, PlayMode, SessionNote } from '../modules/game/playSession'
 import PlayTopBar from '../components/player/PlayTopBar.vue'
+import CustomHandEditorBar from '../components/player/CustomHandEditorBar.vue'
 import FloatingPlaybackController from '../components/player/FloatingPlaybackController.vue'
 import TrackProgressBar from '../components/player/TrackProgressBar.vue'
 import SheetMusicPanel from '../components/player/SheetMusicPanel.vue'
@@ -106,6 +108,174 @@ const showSoundFontDialog = ref(false)
 const showHand3dDialog = ref(false)
 const showThemeDrawer = ref(false)
 const themeDrawerDimmed = ref(false)
+const customHandTrackId = ref<number | null>(null)
+const customHandTool = ref<NoteCustomRole | 'reset'>('left')
+const customHandDraft = ref<Record<string, NoteCustomRole>>({})
+const customHandAutoSplitting = ref(false)
+const customHandDirty = ref(false)
+const customHandReturnToTrackSettings = ref(false)
+
+const customHandTrackNotes = computed(() => {
+  if (customHandTrackId.value === null || !player.session) return []
+  return player.session.notes.filter(note => note.trackId === customHandTrackId.value)
+})
+
+const customHandCounts = computed(() => {
+  let left = 0
+  let right = 0
+  let background = 0
+  for (const note of customHandTrackNotes.value) {
+    const override = customHandDraft.value[note.id]
+    const role = override === 'left' || override === 'right' || override === 'background'
+      ? override
+      : (note.defaultHand === 'left' || note.defaultHand === 'right' ? note.defaultHand : (note.noteId < 60 ? 'left' : 'right'))
+    if (role === 'left') left += 1
+    else if (role === 'right') right += 1
+    else background += 1
+  }
+  return { left, right, background }
+})
+
+const customHandEditConfig = computed(() => {
+  if (customHandTrackId.value === null) return null
+  return {
+    trackId: customHandTrackId.value,
+    activeTool: customHandTool.value,
+    overrides: customHandDraft.value,
+  }
+})
+
+function enterCustomHandEdit(trackId: number, returnToTrackSettings = false) {
+  const session = player.session
+  if (!session) return
+  const track = session.tracks.find(item => item.trackId === trackId)
+  if (!track) return
+  closeAllDialogs()
+  if (player.playbackRunning) player.stopPlayback()
+  const draft: Record<string, NoteCustomRole> = {}
+  if (track.customNoteHands) {
+    for (const [noteId, role] of Object.entries(track.customNoteHands)) {
+      if (role === 'left' || role === 'right' || role === 'background') draft[noteId] = role
+    }
+  } else if (track.role === 'left' || track.role === 'right') {
+    for (const note of session.notes) {
+      if (note.trackId === trackId) draft[note.id] = track.role
+    }
+  }
+  customHandTrackId.value = trackId
+  customHandTool.value = 'left'
+  customHandDraft.value = draft
+  customHandDirty.value = false
+  customHandReturnToTrackSettings.value = returnToTrackSettings
+  player.previewTrackCustomHands(trackId, draft)
+  if (session.currentUs < 0) {
+    const trackNotes = session.notes.filter(note => note.trackId === trackId)
+    if (trackNotes.length) {
+      player.seekToUs(Math.max(0, Math.min(...trackNotes.map(note => note.start))))
+    }
+  }
+}
+
+function applyCustomHandNote(noteId: string, role: NoteCustomRole | 'reset') {
+  if (customHandTrackId.value === null) return
+  const next = { ...customHandDraft.value }
+  if (role === 'reset') {
+    if (!(noteId in next)) return
+    delete next[noteId]
+  } else {
+    if (next[noteId] === role) return
+    next[noteId] = role
+  }
+  customHandDraft.value = next
+  customHandDirty.value = true
+  player.previewTrackCustomHands(customHandTrackId.value, next)
+}
+
+function applyCustomHandBatch(noteIds: string[], role: NoteCustomRole | 'reset') {
+  if (customHandTrackId.value === null || !noteIds.length) return
+  let changed = false
+  const next = { ...customHandDraft.value }
+  for (const noteId of noteIds) {
+    if (role === 'reset') {
+      if (noteId in next) {
+        delete next[noteId]
+        changed = true
+      }
+    } else if (next[noteId] !== role) {
+      next[noteId] = role
+      changed = true
+    }
+  }
+  if (!changed) return
+  customHandDraft.value = next
+  customHandDirty.value = true
+  player.previewTrackCustomHands(customHandTrackId.value, next)
+}
+
+async function runCustomHandAutoSplit(kind: 'c4' | 'smart') {
+  const trackId = customHandTrackId.value
+  const notes = customHandTrackNotes.value
+  if (trackId === null || !notes.length) return
+  customHandAutoSplitting.value = true
+  try {
+    await nextTick()
+    const input = notes.map(n => ({
+      id: n.id,
+      noteId: n.noteId,
+      start: n.start,
+      end: n.end,
+      velocity: n.velocity,
+    }))
+    const controlChanges = player.session?.controlChanges ?? []
+    const options = { handSize: fingerHandSize.value }
+    const result = kind === 'c4'
+      ? splitHandsByC4(input, controlChanges, options)
+      : splitHandsSmart(input, controlChanges, options)
+    customHandDraft.value = { ...result.assignments }
+    customHandDirty.value = true
+    player.previewTrackCustomHands(trackId, customHandDraft.value)
+  } finally {
+    customHandAutoSplitting.value = false
+  }
+}
+
+function resetCustomHandDraft() {
+  if (customHandTrackId.value === null) return
+  customHandDraft.value = {}
+  customHandDirty.value = true
+  player.previewTrackCustomHands(customHandTrackId.value, {})
+}
+
+function saveCustomHandEdit() {
+  const trackId = customHandTrackId.value
+  if (trackId === null) return
+  player.setTrackCustomHands(trackId, { ...customHandDraft.value })
+  const returnBack = customHandReturnToTrackSettings.value
+  customHandTrackId.value = null
+  customHandDraft.value = {}
+  customHandDirty.value = false
+  customHandReturnToTrackSettings.value = false
+  if (returnBack) {
+    const hash = player.song?.playbackHash ?? player.song?.hash
+    router.push(hash ? `/track-settings/${hash}` : '/library')
+  }
+}
+
+function cancelCustomHandEdit() {
+  const trackId = customHandTrackId.value
+  if (trackId !== null) {
+    player.restoreTrackCustomHandsPreview(trackId)
+  }
+  const returnBack = customHandReturnToTrackSettings.value
+  customHandTrackId.value = null
+  customHandDraft.value = {}
+  customHandDirty.value = false
+  customHandReturnToTrackSettings.value = false
+  if (returnBack) {
+    const hash = player.song?.playbackHash ?? player.song?.hash
+    router.push(hash ? `/track-settings/${hash}` : '/library')
+  }
+}
 const showFingerPicker = ref(false)
 const selectedFingerNote = ref<SessionNote | null>(null)
 const fingerPickerStyle = ref({ top: '0px', left: '0px' })
@@ -981,7 +1151,18 @@ onMounted(async () => {
     profiles.saveModeSelection(song.id, mode, handSelection)
   }
 
-  startWhenSheetIsReady()
+  const rawCustomTrack = route.query.customHandTrack
+  const customTrackParam = typeof rawCustomTrack === 'string' && rawCustomTrack.trim() !== ''
+    ? Number(rawCustomTrack)
+    : Number.NaN
+  const shouldEnterCustomHand = Number.isInteger(customTrackParam)
+    && Boolean(player.session?.tracks.some(track => track.trackId === customTrackParam))
+
+  if (shouldEnterCustomHand) {
+    enterCustomHandEdit(customTrackParam, route.query.returnTo === 'track-settings')
+  } else {
+    startWhenSheetIsReady()
+  }
   const enabledInputIds = settings.enabledMidiInputIds
   const midiAccess = enabledInputIds.length ? await requestMidiAccess() : null
   if (disposed) return
@@ -1209,7 +1390,7 @@ watch(() => player.stats, stats => {
     v-if="player.session && player.song"
     ref="playLayoutRef"
     class="play-layout"
-    :class="{ 'with-sheet': showSheetPanel && !effectiveSheetOnly, 'sheet-only': effectiveSheetOnly, 'no-keyboard': !showKeyboard, 'with-hand-apron': showHandApron }"
+    :class="{ 'with-sheet': showSheetPanel && !effectiveSheetOnly, 'with-custom-hand-bar': customHandTrackId !== null, 'sheet-only': effectiveSheetOnly, 'no-keyboard': !showKeyboard, 'with-hand-apron': showHandApron }"
     :style="{ '--keyboard-height': `${keyboardHeight}px`, '--black-key-height': `${blackKeyHeight}px`, '--hand-apron-height': `${handApronHeight}px` }"
   >
     <PlayStageBackground class="play-wallpaper" :wallpaper="themeStore.effectiveTheme.wallpaper" :roll-background="themeStore.effectiveTheme.stage.rollBackground" :reduce-motion="settings.advancedReduceAnimations" />
@@ -1231,6 +1412,8 @@ watch(() => player.stats, stats => {
       :benchmark-mode="performanceMode"
       :performance-auto-play="player.performanceAutoPlay"
       :playback-blocked="playbackBlocked"
+      :custom-back="customHandTrackId !== null"
+      @back="cancelCustomHandEdit"
       @open-metronome="openMetronome"
       @open-track-config="openTrackConfig"
       @open-keyboard-range="openKeyboardRange"
@@ -1254,6 +1437,19 @@ watch(() => player.stats, stats => {
       @undock-click="handleTopBarUndockClick"
     />
     <TrackProgressBar :loop-setup-active="showLoopControl" :finger-mode-active="showFingerDialog" />
+    <CustomHandEditorBar
+      v-if="customHandTrackId !== null"
+      :track-id="customHandTrackId"
+      :active-tool="customHandTool"
+      :counts="customHandCounts"
+      :auto-splitting="customHandAutoSplitting"
+      :dirty="customHandDirty"
+      @select-tool="customHandTool = $event"
+      @auto-split="runCustomHandAutoSplit"
+      @reset-all="resetCustomHandDraft"
+      @cancel="cancelCustomHandEdit"
+      @apply="saveCustomHandEdit"
+    />
     <SheetMusicPanel v-if="settings.showSheetMusic && !isSheetOnly" v-show="!showFingerDialog" @ready="handleSheetReady" />
     <section class="play-stage" @wheel="handleWheel" @touchstart="handleTouchStart" @touchmove="handleTouchMove" @touchend="handleTouchEnd" @touchcancel="handleTouchEnd">
       <SheetMusicPanel v-if="isSheetOnly" v-show="!showFingerDialog" :expanded="true" @ready="handleSheetReady" />
@@ -1264,8 +1460,11 @@ watch(() => player.stats, stats => {
           :loop-setup-active="showLoopControl"
           :finger-mode="showFingerDialog"
           :force-show-finger-hints="showFingerPicker"
+          :custom-hand-edit="customHandEditConfig"
           :transparent-background="true"
           @select-finger-note="openFingerForNote"
+          @apply-custom-hand-note="applyCustomHandNote"
+          @apply-custom-hand-batch="applyCustomHandBatch"
         />
         <PedalIndicator />
         <KaraokeSubtitle v-if="settings.showKaraokeSub && player.karaokeLines.length" />
@@ -1389,9 +1588,11 @@ watch(() => player.stats, stats => {
     />
     <TrackConfigDialog
       :show="showTrackConfigDialog"
+      :allow-custom-hand-edit="player.session?.mode !== 'performance'"
       :popup-style="trackConfigPopupStyle"
       :arrow-style="trackConfigArrowStyle"
       :arrow-placement="trackConfigArrowPlacement"
+      @edit-custom-hands="id => { showTrackConfigDialog = false; enterCustomHandEdit(id, false) }"
       @close="showTrackConfigDialog = false"
     />
     <KeyboardRangeDialog
@@ -1468,24 +1669,52 @@ watch(() => player.stats, stats => {
   grid-template-rows: auto auto auto minmax(0, 1fr) var(--keyboard-height);
 }
 
+.play-layout.with-custom-hand-bar {
+  grid-template-rows: auto auto auto minmax(0, 1fr) var(--keyboard-height);
+}
+
+.play-layout.with-sheet.with-custom-hand-bar {
+  grid-template-rows: auto auto auto auto minmax(0, 1fr) var(--keyboard-height);
+}
+
 .play-layout.with-hand-apron {
   grid-template-rows: auto auto minmax(0, 1fr) var(--keyboard-height) var(--hand-apron-height);
+}
+
+.play-layout.with-custom-hand-bar.with-hand-apron {
+  grid-template-rows: auto auto auto minmax(0, 1fr) var(--keyboard-height) var(--hand-apron-height);
 }
 
 .play-layout.with-sheet.with-hand-apron {
   grid-template-rows: auto auto auto minmax(0, 1fr) var(--keyboard-height) var(--hand-apron-height);
 }
 
+.play-layout.with-sheet.with-custom-hand-bar.with-hand-apron {
+  grid-template-rows: auto auto auto auto minmax(0, 1fr) var(--keyboard-height) var(--hand-apron-height);
+}
+
 .play-layout.sheet-only {
   grid-template-rows: auto auto minmax(0, 1fr) var(--keyboard-height);
+}
+
+.play-layout.sheet-only.with-custom-hand-bar {
+  grid-template-rows: auto auto auto minmax(0, 1fr) var(--keyboard-height);
 }
 
 .play-layout.sheet-only.with-hand-apron {
   grid-template-rows: auto auto minmax(0, 1fr) var(--keyboard-height) var(--hand-apron-height);
 }
 
+.play-layout.sheet-only.with-custom-hand-bar.with-hand-apron {
+  grid-template-rows: auto auto auto minmax(0, 1fr) var(--keyboard-height) var(--hand-apron-height);
+}
+
 .play-layout.sheet-only.no-keyboard {
   grid-template-rows: auto auto minmax(0, 1fr);
+}
+
+.play-layout.sheet-only.with-custom-hand-bar.no-keyboard {
+  grid-template-rows: auto auto auto minmax(0, 1fr);
 }
 
 .play-layout.sheet-only :deep(.score-live) {

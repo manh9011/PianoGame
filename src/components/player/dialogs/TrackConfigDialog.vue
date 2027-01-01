@@ -4,6 +4,7 @@ import TrackConfigPanel from '../track-config/TrackConfigPanel.vue'
 
 interface Props {
   show: boolean
+  allowCustomHandEdit?: boolean
   popupStyle?: { top: string; left: string }
   arrowStyle?: { top: string; left?: string; right?: string }
   arrowPlacement?: 'left' | 'right'
@@ -12,6 +13,7 @@ interface Props {
 const props = defineProps<Props>()
 const emit = defineEmits<{
   close: []
+  editCustomHands: [trackId: number]
 }>()
 </script>
 
@@ -24,7 +26,10 @@ const emit = defineEmits<{
     width="420px"
     @close="emit('close')"
   >
-    <TrackConfigPanel />
+    <TrackConfigPanel
+      :allow-custom-hand-edit="props.allowCustomHandEdit"
+      @edit-custom-hands="emit('editCustomHands', $event)"
+    />
   </BasePopover>
 </template>
 

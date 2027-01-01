@@ -4,6 +4,7 @@ export interface VerovioTimemapEntry {
   tstamp: number
   on?: string[]
   off?: string[]
+  measureOn?: string
 }
 
 export interface ActiveTimemapNote {
@@ -59,10 +60,12 @@ export function normalizeVerovioTimemap(raw: unknown): VerovioTimemapEntry[] {
     if (!Number.isFinite(tstamp)) continue
     const on = toStringArray(item.on)
     const off = toStringArray(item.off)
-    if (!on && !off) continue
+    const measureOn = typeof item.measureOn === 'string' && item.measureOn.length > 0 ? item.measureOn : undefined
+    if (!on && !off && !measureOn) continue
     const entry: VerovioTimemapEntry = { tstamp }
     if (on) entry.on = on
     if (off) entry.off = off
+    if (measureOn) entry.measureOn = measureOn
     indexed.push({ entry, order: i })
   }
 
@@ -619,6 +622,7 @@ export class SheetTimemapCursor {
   readonly hasRepeats: boolean
   private cursor = 0
   private lastMs = Number.NEGATIVE_INFINITY
+  private currentMeasureId: string | null = null
   private readonly active = new Map<string, ActiveTimemapNote>()
 
   constructor(entries: VerovioTimemapEntry[]) {
@@ -633,17 +637,19 @@ export class SheetTimemapCursor {
   reset(): void {
     this.cursor = 0
     this.lastMs = Number.NEGATIVE_INFINITY
+    this.currentMeasureId = null
     this.active.clear()
   }
 
   advanceTo(
     currentMs: number,
     toleranceMs = 3,
-  ): { changed: boolean; active: ReadonlyMap<string, ActiveTimemapNote> } {
+  ): { changed: boolean; active: ReadonlyMap<string, ActiveTimemapNote>; measureId: string | null } {
     let changed = false
     if (currentMs < this.lastMs) {
-      if (this.cursor > 0 || this.active.size > 0) changed = true
+      if (this.cursor > 0 || this.active.size > 0 || this.currentMeasureId !== null) changed = true
       this.cursor = 0
+      this.currentMeasureId = null
       this.active.clear()
     }
 
@@ -652,6 +658,13 @@ export class SheetTimemapCursor {
       this.entries[this.cursor].tstamp <= currentMs + toleranceMs
     ) {
       const entry = this.entries[this.cursor++]
+      if (entry.measureOn) {
+        const nextMeasureId = stripRepeatSuffix(entry.measureOn)
+        if (nextMeasureId !== this.currentMeasureId) {
+          this.currentMeasureId = nextMeasureId
+          changed = true
+        }
+      }
       if (entry.off) {
         for (const id of entry.off) {
           if (this.active.delete(id)) changed = true
@@ -666,6 +679,6 @@ export class SheetTimemapCursor {
     }
 
     this.lastMs = currentMs
-    return { changed, active: this.active }
+    return { changed, active: this.active, measureId: this.currentMeasureId }
   }
 }

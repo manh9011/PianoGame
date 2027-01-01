@@ -2171,3 +2171,34 @@ test('preserves clean compound durations in 9/8 and 6/8', () => {
   const m68 = [...extractPartXml(xml68, 'P1').matchAll(/<measure\b[^>]*>([\s\S]*?)<\/measure>/gi)].map(m => m[1])
   assert.deepEqual(summarizePrimary(m68[0]), ['N:half.(72)'])
 })
+
+test('infers lead-sheet <harmony> chords on Part 1 when a MIDI has no chord track', () => {
+  const buffer = buildMidiBuffer((midi, ppq) => {
+    const piano = midi.addTrack()
+    piano.name = 'Piano'
+    const bars: number[][] = [
+      [48, 55, 60, 64, 67], // C
+      [45, 52, 57, 60, 64], // Am
+      [41, 48, 53, 57, 60], // F
+      [43, 50, 55, 59, 62], // G
+    ]
+    bars.forEach((pitches, bar) => {
+      const start = bar * ppq * 4
+      for (const p of pitches) {
+        piano.addNote({ midi: p, ticks: start, durationTicks: ppq * 4, velocity: 0.72 })
+      }
+    })
+  })
+  const source = createSheetSource(buffer)
+  assert.ok((source.harmonies ?? []).length >= 4)
+  assert.deepEqual(source.harmonies!.map(h => h.symbol), ['C', 'Am', 'F', 'G'])
+
+  const plans = createVoicePlans(source)
+  const xml = buildMusicXmlFromVoicePlans(source, plans)
+  const [p1, p2] = [...xml.matchAll(/<part\b[^>]*>([\s\S]*?)<\/part>/gi)].map(m => m[1])
+  assert.match(p1, /<harmony placement="above"><root><root-step>C<\/root-step><\/root><kind text="">major<\/kind><\/harmony>/)
+  assert.match(p1, /<harmony placement="above"><root><root-step>A<\/root-step><\/root><kind text="m">minor<\/kind><\/harmony>/)
+  assert.match(p1, /<harmony placement="above"><root><root-step>F<\/root-step><\/root><kind text="">major<\/kind><\/harmony>/)
+  assert.match(p1, /<harmony placement="above"><root><root-step>G<\/root-step><\/root><kind text="">major<\/kind><\/harmony>/)
+  assert.doesNotMatch(p2, /<harmony\b/)
+})

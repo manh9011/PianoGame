@@ -34,9 +34,11 @@ const props = defineProps<{
   benchmarkMode?: boolean
   performanceAutoPlay?: boolean
   playbackBlocked?: boolean
+  customBack?: boolean
 }>()
 
 const emit = defineEmits<{
+  back: []
   openMetronome: [event: MouseEvent]
   openTrackConfig: [event: MouseEvent]
   openKeyboardRange: [event: MouseEvent]
@@ -79,6 +81,10 @@ const loopActive = computed(() => player.loopRegionConfigured)
 function back() {
   player.clock?.stop()
   player.autoPlayer.allNotesOff(player.session)
+  if (props.customBack) {
+    emit('back')
+    return
+  }
   if (bookStore.activePlayContext && bookStore.activePlayContext.song.id === player.song?.id) {
     const target = `/books/${bookStore.activePlayContext.bookId}/${bookStore.activePlayContext.lessonId}`
     bookStore.clearPlayContext()

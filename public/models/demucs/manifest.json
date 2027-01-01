@@ -1,0 +1,24 @@
+{
+  "graphFile": "htdemucs_6s.onnx",
+  "externalDataPath": "htdemucs_6s.onnx.data",
+  "totalBytes": 115505243,
+  "weightsBytes": 113010688,
+  "parts": [
+    {
+      "file": "htdemucs_6s.onnx.data.part0",
+      "bytes": 30000000
+    },
+    {
+      "file": "htdemucs_6s.onnx.data.part1",
+      "bytes": 30000000
+    },
+    {
+      "file": "htdemucs_6s.onnx.data.part2",
+      "bytes": 30000000
+    },
+    {
+      "file": "htdemucs_6s.onnx.data.part3",
+      "bytes": 23010688
+    }
+  ]
+}

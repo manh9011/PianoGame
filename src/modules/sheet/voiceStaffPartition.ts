@@ -156,6 +156,7 @@ function setTrackStaff(notes: SheetNoteEvent[], staff: 1 | 2) {
 function assignStaffs(model: SheetSourceModel) {
   const playableTracks = model.tracks.filter(track => track.notes.length > 0 && !track.isChordTrack)
   const noteTracks = playableTracks.length ? playableTracks : model.tracks.filter(track => track.notes.length > 0)
+  if (noteTracks.length === 0) return
   if (noteTracks.length === 1) {
     for (const note of noteTracks[0].notes) note.staff = note.pitch < 60 ? 2 : 1
     return

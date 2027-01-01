@@ -48,6 +48,65 @@ export function findNoteAtPoint<T extends { x: number; y: number; width: number;
   return null
 }
 
+export interface SelectionRect {
+  left: number
+  top: number
+  right: number
+  bottom: number
+}
+
+export function normalizeSelectionRect(x1: number, y1: number, x2: number, y2: number): SelectionRect {
+  return {
+    left: Math.min(x1, x2),
+    top: Math.min(y1, y2),
+    right: Math.max(x1, x2),
+    bottom: Math.max(y1, y2),
+  }
+}
+
+export function rectIntersectsNoteBox(
+  rect: SelectionRect,
+  note: Pick<LaidOutNote, 'x' | 'y' | 'width' | 'height'>,
+): boolean {
+  const noteTop = note.y - note.height
+  return note.x + note.width >= rect.left
+    && note.x <= rect.right
+    && note.y >= rect.top
+    && noteTop <= rect.bottom
+}
+
+export interface TimeXMarqueeParams {
+  minX: number
+  maxX: number
+  minUs: number
+  maxUs: number
+  viewportWidth: number
+  viewportHeight: number
+  windowUs: number
+  viewport?: KeyboardViewport
+}
+
+export function findNotesInTimeXMarquee<T extends Pick<TranslatedNote, 'noteId' | 'start' | 'end'>>(
+  notes: readonly T[],
+  params: TimeXMarqueeParams,
+): T[] {
+  const minX = Math.min(params.minX, params.maxX)
+  const maxX = Math.max(params.minX, params.maxX)
+  const minUs = Math.min(params.minUs, params.maxUs)
+  const maxUs = Math.max(params.minUs, params.maxUs)
+  const minVisualDurationUs = (8 / Math.max(1, params.viewportHeight)) * Math.max(1, params.windowUs)
+  const selected: T[] = []
+  for (const note of notes) {
+    if (!isNoteInViewport(note.noteId, params.viewport)) continue
+    if (Math.max(note.end, note.start + minVisualDurationUs) < minUs || note.start > maxUs) continue
+    const col = getNoteColumnGeometry(note.noteId, params.viewportWidth, params.viewport)
+    if (col.x + col.width >= minX && col.x <= maxX) {
+      selected.push(note)
+    }
+  }
+  return selected
+}
+
 export function normalizeWheelDeltaY(deltaY: number, deltaMode: number, pageHeight = 600): number {
   if (deltaMode === 1) return deltaY * 33
   if (deltaMode === 2) return deltaY * (pageHeight || 600)

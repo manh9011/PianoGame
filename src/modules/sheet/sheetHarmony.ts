@@ -1,6 +1,6 @@
 import { Chord, Note } from '@tonaljs/tonal'
 import { stripIllegalXmlChars } from './xmlSanitize'
-import type { SheetHarmonyEvent, SheetKeySignatureEvent, SheetNoteEvent, SheetSourceTrack } from './sheetTypes'
+import type { SheetHarmonyEvent, SheetKeySignatureEvent, SheetNoteEvent, SheetSourceTrack, SheetTimeSignatureEvent } from './sheetTypes'
 
 const FIFTHS_BY_KEY: Record<string, number> = {
   C: 0, G: 1, D: 2, A: 3, E: 4, B: 5, 'F#': 6, 'C#': 7,
@@ -324,6 +324,365 @@ export function detectChordTrackHarmonies(
   }
 
   return [...byTick.values()].sort((a, b) => a.tick - b.tick)
+}
+
+const KRUMHANSL_MAJOR = [6.35, 2.23, 3.48, 2.33, 4.38, 4.09, 2.52, 5.19, 2.39, 3.66, 2.29, 2.88] as const
+const KRUMHANSL_MINOR = [6.33, 2.68, 3.52, 5.38, 2.60, 3.53, 2.54, 4.75, 3.98, 2.69, 3.34, 3.17] as const
+
+const FIFTHS_FROM_MAJOR_PC = [0, -5, 2, -3, 4, -1, 6, 1, -4, 3, -2, 5] as const
+const FIFTHS_FROM_MINOR_PC = [-3, 4, -1, 6, 1, -4, 3, -2, 5, 0, -5, 2] as const
+
+function pearsonCorrelation(x: readonly number[], y: readonly number[]): number {
+  let sx = 0
+  let sy = 0
+  for (let i = 0; i < 12; i += 1) {
+    sx += x[i]
+    sy += y[i]
+  }
+  const mx = sx / 12
+  const my = sy / 12
+  let num = 0
+  let dx2 = 0
+  let dy2 = 0
+  for (let i = 0; i < 12; i += 1) {
+    const dx = x[i] - mx
+    const dy = y[i] - my
+    num += dx * dy
+    dx2 += dx * dx
+    dy2 += dy * dy
+  }
+  const denom = Math.sqrt(dx2 * dy2)
+  return denom > 0 ? num / denom : 0
+}
+
+function estimateGlobalKey(notes: readonly SheetNoteEvent[]): { fifths: number; mode: 'major' | 'minor' } {
+  const chroma = new Array<number>(12).fill(0)
+  for (const note of notes) {
+    const dur = Math.max(1, note.endTick - note.startTick)
+    const bassBoost = note.pitch < 60 ? 1.3 : 1.0
+    chroma[getPitchClass(note.pitch)] += dur * bassBoost * (note.velocity / 127)
+  }
+  let bestScore = -Infinity
+  let bestFifths = 0
+  let bestMode: 'major' | 'minor' = 'major'
+  for (let root = 0; root < 12; root += 1) {
+    const rotated = Array.from({ length: 12 }, (_, i) => chroma[(root + i) % 12])
+    const maj = pearsonCorrelation(rotated, KRUMHANSL_MAJOR)
+    if (maj > bestScore) {
+      bestScore = maj
+      bestFifths = FIFTHS_FROM_MAJOR_PC[root]
+      bestMode = 'major'
+    }
+    const min = pearsonCorrelation(rotated, KRUMHANSL_MINOR)
+    if (min > bestScore) {
+      bestScore = min
+      bestFifths = FIFTHS_FROM_MINOR_PC[root]
+      bestMode = 'minor'
+    }
+  }
+  return { fifths: bestFifths, mode: bestMode }
+}
+
+interface ChordTemplate {
+  suffix: string
+  kind: string
+  kindText: string
+  intervals: readonly number[]
+  weights: readonly number[]
+  isExtended: boolean
+  isDiminished: boolean
+}
+
+const LEAD_SHEET_TEMPLATES: readonly ChordTemplate[] = [
+  { suffix: '', kind: 'major', kindText: '', intervals: [0, 4, 7], weights: [1.3, 1.0, 0.85], isExtended: false, isDiminished: false },
+  { suffix: 'm', kind: 'minor', kindText: 'm', intervals: [0, 3, 7], weights: [1.3, 1.0, 0.85], isExtended: false, isDiminished: false },
+  { suffix: '7', kind: 'dominant', kindText: '7', intervals: [0, 4, 7, 10], weights: [1.25, 0.95, 0.7, 0.9], isExtended: true, isDiminished: false },
+  { suffix: 'm7', kind: 'minor-seventh', kindText: 'm7', intervals: [0, 3, 7, 10], weights: [1.25, 0.95, 0.7, 0.85], isExtended: true, isDiminished: false },
+  { suffix: 'maj7', kind: 'major-seventh', kindText: 'maj7', intervals: [0, 4, 7, 11], weights: [1.25, 0.95, 0.7, 0.85], isExtended: true, isDiminished: false },
+  { suffix: 'sus4', kind: 'suspended-fourth', kindText: 'sus4', intervals: [0, 5, 7], weights: [1.2, 0.9, 0.8], isExtended: true, isDiminished: false },
+  { suffix: 'dim', kind: 'diminished', kindText: 'dim', intervals: [0, 3, 6], weights: [1.2, 0.95, 0.9], isExtended: false, isDiminished: true },
+  { suffix: 'm7b5', kind: 'half-diminished', kindText: 'm7b5', intervals: [0, 3, 6, 10], weights: [1.2, 0.9, 0.85, 0.85], isExtended: true, isDiminished: true },
+]
+
+interface ScoredChordCandidate {
+  rootPc: number
+  template: ChordTemplate
+  bassPc: number | null
+  score: number
+  signature: string
+  event: SheetHarmonyEvent
+}
+
+function buildKeyScale(fifths: number, mode: 'major' | 'minor'): { tonic: number; scale: Set<number> } {
+  const majorTonic = getPitchClass(fifths * 7)
+  const tonic = mode === 'major' ? majorTonic : getPitchClass(majorTonic + 9)
+  const intervals = mode === 'major' ? [0, 2, 4, 5, 7, 9, 11] : [0, 2, 3, 5, 7, 8, 10]
+  return { tonic, scale: new Set(intervals.map(i => getPitchClass(tonic + i))) }
+}
+
+function scoreHarmonyWindow(
+  notes: readonly SheetNoteEvent[],
+  wStart: number,
+  wEnd: number,
+  ppq: number,
+  beatTicks: number,
+  fifths: number,
+  mode: 'major' | 'minor',
+  prevSignature: string | null,
+): ScoredChordCandidate | null {
+  const chroma = new Array<number>(12).fill(0)
+  const bassWeights = new Array<number>(12).fill(0)
+  const distinctPcs = new Set<number>()
+  let totalWeight = 0
+  let totalBassWeight = 0
+  let strongBassWeight = 0
+  let strongBassPc = -1
+
+  for (const note of notes) {
+    if (note.endTick <= wStart || note.startTick >= wEnd) continue
+    const ovStart = Math.max(note.startTick, wStart)
+    const ovEnd = Math.min(note.endTick, wEnd)
+    const overlap = ovEnd - ovStart
+    if (overlap <= 0) continue
+
+    const pc = getPitchClass(note.pitch)
+    distinctPcs.add(pc)
+    const registerWeight = note.pitch < 60 ? 1.6 : note.pitch < 72 ? 1.1 : 0.75
+    const distFromWinStart = Math.max(0, note.startTick - wStart)
+    const beatOffset = beatTicks > 0 ? (distFromWinStart % beatTicks) / beatTicks : 0
+    const metricWeight = distFromWinStart <= ppq * 0.15 || beatOffset <= 0.15 || beatOffset >= 0.85 ? 1.4 : 0.85
+    const velWeight = 0.45 + 0.55 * (Math.max(1, note.velocity) / 127)
+    const w = overlap * registerWeight * metricWeight * velWeight
+
+    chroma[pc] += w
+    totalWeight += w
+
+    if (note.pitch < 64) {
+      const pitchLowBoost = note.pitch < 48 ? 1.6 : note.pitch < 60 ? 1.25 : 0.65
+      const bw = overlap * pitchLowBoost * metricWeight * velWeight
+      bassWeights[pc] += bw
+      totalBassWeight += bw
+      if (note.pitch < 60 && bw > strongBassWeight) {
+        strongBassWeight = bw
+        strongBassPc = pc
+      }
+    }
+  }
+
+  if (totalWeight <= 0 || distinctPcs.size < 2) return null
+
+  const normalized = chroma.map(v => v / totalWeight)
+  const { tonic, scale } = buildKeyScale(fifths, mode)
+  const dominantPc = getPitchClass(tonic + 7)
+  const bassRootPc = strongBassPc >= 0 ? strongBassPc : bassWeights.indexOf(Math.max(...bassWeights))
+  const hasBass = totalBassWeight > 0 && bassRootPc >= 0
+
+  let best: ScoredChordCandidate | null = null
+
+  for (let rootPc = 0; rootPc < 12; rootPc += 1) {
+    for (const template of LEAD_SHEET_TEMPLATES) {
+      const chordPcs = template.intervals.map(i => getPitchClass(rootPc + i))
+      const chordSet = new Set(chordPcs)
+
+      // Require the root and at least one other chord tone to have meaningful support
+      if (normalized[rootPc] < 0.08) continue
+      const presentCount = chordPcs.filter(pc => normalized[pc] >= 0.06).length
+      if (presentCount < 2) continue
+
+      let coverage = 0
+      let maxCoverage = 0
+      for (let i = 0; i < chordPcs.length; i += 1) {
+        const w = template.weights[i]
+        coverage += normalized[chordPcs[i]] * w
+        maxCoverage += w * 0.45
+      }
+      let nonChord = 0
+      for (let pc = 0; pc < 12; pc += 1) {
+        if (!chordSet.has(pc)) nonChord += normalized[pc]
+      }
+
+      let score = (coverage / Math.max(0.5, maxCoverage)) * 2.2 - nonChord * 1.45
+
+      // Extension parsimony: only pick 7th/sus4 when the extension tone carries real weight
+      if (template.isExtended) {
+        const extPc = chordPcs[template.intervals.length - 1]
+        if (normalized[extPc] < 0.12) continue
+        score -= 0.18
+      } else if (template.isDiminished) {
+        score -= 0.25
+      }
+
+      // Diatonic key prior
+      const allDiatonic = chordPcs.every(pc => scale.has(pc))
+      if (allDiatonic) score += 0.42
+      else if (scale.has(rootPc)) score += 0.14
+      else score -= 0.18
+      if (rootPc === tonic && (template.suffix === '' || template.suffix === 'm')) score += 0.14
+      if (rootPc === dominantPc && (template.suffix === '' || template.suffix === '7')) score += 0.08
+
+      // Bass root / inversion bonus
+      if (hasBass) {
+        if (bassRootPc === rootPc) score += 0.72
+        else if (bassRootPc === chordPcs[1] || bassRootPc === chordPcs[2]) score += 0.18
+        else score -= 0.25
+      }
+
+      // Mild continuity bonus
+      const rootName = pitchClassName(rootPc, fifths, mode)
+      const sig = `${rootPc}:${template.suffix}`
+      if (prevSignature && prevSignature === sig) score += 0.12
+
+      if (!best || score > best.score) {
+        let bassPc: number | null = null
+        if (
+          strongBassPc >= 0
+          && strongBassPc !== rootPc
+          && strongBassWeight / Math.max(1e-6, totalBassWeight) >= 0.45
+          && (strongBassPc === chordPcs[1] || strongBassPc === chordPcs[2])
+        ) {
+          bassPc = strongBassPc
+        }
+        const bassSuffix = bassPc !== null ? `/${pitchClassName(bassPc, fifths, mode)}` : ''
+        const event = parseChordSymbol(`${rootName}${template.suffix}${bassSuffix}`, wStart)
+        if (event) {
+          best = {
+            rootPc,
+            template,
+            bassPc,
+            score,
+            signature: `${rootPc}:${template.suffix}:${bassPc ?? ''}`,
+            event,
+          }
+        }
+      }
+    }
+  }
+
+  return best
+}
+
+function buildMeasureWindows(
+  timeSignatures: readonly SheetTimeSignatureEvent[],
+  ppq: number,
+  durationTick: number,
+): Array<{ startTick: number; endTick: number; beatTicks: number; quarterBeats: number }> {
+  const safePpq = Math.max(1, ppq)
+  const sigs = timeSignatures.length
+    ? [...timeSignatures].sort((a, b) => a.tick - b.tick)
+    : [{ tick: 0, numerator: 4, denominator: 4 }]
+  if (sigs[0].tick > 0) sigs.unshift({ tick: 0, numerator: 4, denominator: 4 })
+
+  const windows: Array<{ startTick: number; endTick: number; beatTicks: number; quarterBeats: number }> = []
+  let tick = 0
+  let sigIdx = 0
+  const maxEnd = Math.max(0, durationTick)
+
+  while (tick < maxEnd) {
+    while (sigIdx + 1 < sigs.length && sigs[sigIdx + 1].tick <= tick) {
+      sigIdx += 1
+    }
+    const sig = sigs[sigIdx]
+    const num = Math.max(1, sig.numerator || 4)
+    const den = Math.max(1, sig.denominator || 4)
+    const measureTicks = Math.max(1, Math.round(safePpq * num * (4 / den)))
+    const nextSigTick = sigIdx + 1 < sigs.length ? sigs[sigIdx + 1].tick : Infinity
+    const endTick = Math.min(maxEnd, nextSigTick, tick + measureTicks)
+    if (endTick <= tick) break
+    const beatTicks = Math.max(1, Math.round(safePpq * (4 / den)))
+    const quarterBeats = (endTick - tick) / safePpq
+    windows.push({ startTick: tick, endTick, beatTicks, quarterBeats })
+    tick = endTick
+  }
+
+  return windows
+}
+
+export function inferHarmoniesFromNotes(
+  tracks: readonly SheetSourceTrack[],
+  timeSignatures: readonly SheetTimeSignatureEvent[],
+  keySignatures: readonly SheetKeySignatureEvent[],
+  ppq: number,
+  durationTick: number,
+): SheetHarmonyEvent[] {
+  const notes: SheetNoteEvent[] = []
+  for (const track of tracks) {
+    if (track.channel === 9 || track.isChordTrack) continue
+    for (const note of track.notes) notes.push(note)
+  }
+  if (notes.length < 3 || durationTick <= 0) return []
+  const allPcs = new Set(notes.map(n => getPitchClass(n.pitch)))
+  if (allPcs.size < 2) return []
+
+  const effectiveKeys: readonly SheetKeySignatureEvent[] = keySignatures.length > 0
+    ? keySignatures
+    : (() => {
+        const est = estimateGlobalKey(notes)
+        return [{ tick: 0, key: est.fifths, scale: est.mode }]
+      })()
+
+  const windows = buildMeasureWindows(timeSignatures, ppq, durationTick)
+  const rawEvents: SheetHarmonyEvent[] = []
+  let lastEmittedSymbol: string | null = null
+  let prevSig: string | null = null
+  let noteCursor = 0
+  const sortedNotes = [...notes].sort((a, b) => a.startTick - b.startTick || a.endTick - b.endTick)
+  let activeNotes: SheetNoteEvent[] = []
+
+  for (const win of windows) {
+    // Advance sliding window of overlapping notes
+    while (noteCursor < sortedNotes.length && sortedNotes[noteCursor].startTick < win.endTick) {
+      activeNotes.push(sortedNotes[noteCursor])
+      noteCursor += 1
+    }
+    activeNotes = activeNotes.filter(n => n.endTick > win.startTick)
+
+    if (!activeNotes.length) {
+      lastEmittedSymbol = null
+      prevSig = null
+      continue
+    }
+
+    const { fifths, mode } = activeKeyAt(win.startTick, effectiveKeys)
+    const whole = scoreHarmonyWindow(activeNotes, win.startTick, win.endTick, ppq, win.beatTicks, fifths, mode, prevSig)
+
+    let chosen: ScoredChordCandidate[] = []
+    if (win.quarterBeats >= 3.8) {
+      const midTick = Math.round((win.startTick + win.endTick) / 2)
+      const h1 = scoreHarmonyWindow(activeNotes, win.startTick, midTick, ppq, win.beatTicks, fifths, mode, prevSig)
+      const h2 = scoreHarmonyWindow(activeNotes, midTick, win.endTick, ppq, win.beatTicks, fifths, mode, h1?.signature ?? prevSig)
+      if (h1 && h2 && h1.event.symbol !== h2.event.symbol) {
+        const combined = (h1.score + h2.score) / 2
+        const wholeScore = whole?.score ?? -Infinity
+        const strongBeat3BassShift = h2.bassPc === null && h1.rootPc !== h2.rootPc && h2.score >= wholeScore * 0.92
+        const beatsWhole = wholeScore <= 0
+          ? combined > wholeScore + 0.35
+          : combined >= wholeScore * 1.15
+        if (beatsWhole || (strongBeat3BassShift && combined >= wholeScore * 1.06)) {
+          chosen = [h1, h2]
+        }
+      }
+    }
+
+    if (!chosen.length && whole) {
+      chosen = [whole]
+    }
+
+    if (!chosen.length) {
+      lastEmittedSymbol = null
+      prevSig = null
+      continue
+    }
+
+    for (const item of chosen) {
+      if (item.event.symbol !== lastEmittedSymbol) {
+        rawEvents.push(item.event)
+        lastEmittedSymbol = item.event.symbol
+      }
+      prevSig = `${item.rootPc}:${item.template.suffix}`
+    }
+  }
+
+  return rawEvents.sort((a, b) => a.tick - b.tick)
 }
 
 export function harmonyToMusicXml(harmony: SheetHarmonyEvent, offsetUnits?: number): string {

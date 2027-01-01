@@ -123,6 +123,7 @@ let hasEmittedReadyForLoad = false
 let animationFrame = 0
 let activeNoteIds = new Set<string>()
 let timemapCursor: SheetTimemapCursor | null = null
+let measureIndexById = new Map<string, number>()
 let verovioOnsetFrames: SheetOnsetFrame[] = []
 let timeAligner: SheetTimeAligner | null = null
 let elementTimeCache = new Map<string, number>()
@@ -284,7 +285,7 @@ function updatePlaybackWindow() {
   const nextActiveIds = new Set<string>()
 
   if (timemapCursor) {
-    const { changed, active } = timemapCursor.advanceTo(sheetMs, onsetToleranceMs)
+    const { changed, active, measureId } = timemapCursor.advanceTo(sheetMs, onsetToleranceMs)
     if (activeRepeatJump !== nextJump) {
       activeRepeatJump = nextJump
       markCanvasDirty()
@@ -292,8 +293,17 @@ function updatePlaybackWindow() {
     if (!changed && !soughtBackward) return
     if (active.size === 0) {
       clearHighlights()
-      hideMeasureHighlight()
-      if (currentPlayheadX === 0 && currentUs > 0) {
+      if (measureId !== null) {
+        const mIdx = measureIndexById.get(measureId)
+        if (mIdx !== undefined) {
+          updateMeasureHighlight(mIdx)
+          const m = canvasRenderer.score.measures[mIdx]
+          if (m && currentPlayheadX < m.leftCss) {
+            currentPlayheadX = m.leftCss + Math.min(m.widthCss * 0.25, 24)
+            markCanvasDirty()
+          }
+        }
+      } else if (currentPlayheadX === 0 && currentUs > 0) {
         currentPlayheadX = proportionalPlayheadX(currentUs)
         markCanvasDirty()
       }
@@ -319,7 +329,6 @@ function updatePlaybackWindow() {
     const currentElements = toolkit.getElementsAtTime(sheetMs)
     if (!currentElements || currentElements.page === 0 || !currentElements.notes?.length) {
       clearHighlights()
-      hideMeasureHighlight()
       if (currentPlayheadX === 0 && currentUs > 0) {
         currentPlayheadX = proportionalPlayheadX(currentUs)
         markCanvasDirty()
@@ -346,7 +355,6 @@ function updatePlaybackWindow() {
   syncHighlightedNotes(nextActiveIds)
 
   if (!timedNotes.length) {
-    hideMeasureHighlight()
     if (currentPlayheadX === 0 && currentUs > 0) {
       currentPlayheadX = proportionalPlayheadX(currentUs)
       markCanvasDirty()
@@ -807,6 +815,10 @@ async function applyCanvasRender(svgText: string, token: number) {
   repeatJumps = timemapCursor
     ? extractRepeatJumps(timemapCursor.entries, parsed.notes, parsed.measures, parsed.firstHeaderEndCss)
     : []
+  measureIndexById = new Map()
+  for (const m of parsed.measures) {
+    if (m.id) measureIndexById.set(m.id, m.index)
+  }
   activeRepeatJump = findUpcomingRepeatJump(repeatJumps, 0)
   scoreContentWidth.value = parsed.widthCss
   scoreContentHeight.value = parsed.heightCss
@@ -840,6 +852,7 @@ async function renderArtifact(nextArtifact: SheetMusicArtifact, token: number) {
   disposeCanvasRenderer()
   hasRenderedScore.value = false
   timemapCursor = null
+  measureIndexById.clear()
   repeatJumps = []
   activeRepeatJump = null
   verovioOnsetFrames = []
@@ -897,7 +910,7 @@ async function renderArtifact(nextArtifact: SheetMusicArtifact, token: number) {
   verovioOnsetFrames = extractVerovioMidiOnsets(renderedMidi)
   rebuildTimeAligner()
   try {
-    const rawTimemap = toolkit.renderToTimemap?.({ includeMeasures: false, includeRests: false })
+    const rawTimemap = toolkit.renderToTimemap?.({ includeMeasures: true, includeRests: false })
     const normalized = normalizeVerovioTimemap(rawTimemap)
     timemapCursor = normalized.length > 0 ? new SheetTimemapCursor(normalized) : null
   } catch {
@@ -938,6 +951,7 @@ async function loadSheet(options: { forceRegenerate?: boolean } = {}) {
   hasRenderedScore.value = false
   disposeCanvasRenderer()
   timemapCursor = null
+  measureIndexById.clear()
   repeatJumps = []
   activeRepeatJump = null
   verovioOnsetFrames = []

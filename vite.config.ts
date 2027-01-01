@@ -2,7 +2,28 @@ import { defineConfig, type Plugin } from 'vite'
 import vue from '@vitejs/plugin-vue'
 import { VitePWA } from 'vite-plugin-pwa'
 import path from 'node:path'
+import fs from 'node:fs'
 import { packAllBookI18n } from './scripts/packBookI18n.mjs'
+
+function stripHeavyModelsForAppPlugin(enabled: boolean): Plugin {
+  return {
+    name: 'strip-heavy-models-for-app',
+    apply: 'build',
+    closeBundle() {
+      if (!enabled) return
+      const heavyDirs = [
+        path.resolve(process.cwd(), 'dist/models/yourmt3'),
+        path.resolve(process.cwd(), 'dist/models/demucs'),
+      ]
+      for (const dir of heavyDirs) {
+        if (fs.existsSync(dir)) {
+          fs.rmSync(dir, { recursive: true, force: true })
+          console.log(`[strip-heavy-models] Removed ${path.relative(process.cwd(), dir)} from native app bundle.`)
+        }
+      }
+    },
+  }
+}
 
 function bookI18nZipPlugin(): Plugin {
   return {
@@ -31,12 +52,14 @@ function bookI18nZipPlugin(): Plugin {
 
 export default defineConfig(({ mode }) => {
   const isDesktop = mode === 'electron' || mode === 'tauri'
+  const isNativeApp = isDesktop || Boolean(process.env.TAURI_ENV_PLATFORM)
 
   return {
     base: isDesktop ? './' : '/',
 
     plugins: [
       bookI18nZipPlugin(),
+      stripHeavyModelsForAppPlugin(isNativeApp),
       vue(),
 
       ...(!isDesktop
@@ -131,6 +154,48 @@ export default defineConfig(({ mode }) => {
                       cacheName: 'transkun-model-assets',
                       expiration: {
                         maxEntries: 12,
+                        maxAgeSeconds: 60 * 60 * 24 * 365,
+                      },
+                      cacheableResponse: {
+                        statuses: [0, 200],
+                      },
+                    },
+                  },
+                  {
+                    urlPattern: /\/models\/yourmt3\/.+\.(onnx|part\d+|json)(\?.*)?$/i,
+                    handler: 'CacheFirst',
+                    options: {
+                      cacheName: 'yourmt3-model-assets',
+                      expiration: {
+                        maxEntries: 12,
+                        maxAgeSeconds: 60 * 60 * 24 * 365,
+                      },
+                      cacheableResponse: {
+                        statuses: [0, 200],
+                      },
+                    },
+                  },
+                  {
+                    urlPattern: /\/models\/demucs\/.+\.(onnx|part\d+|json)(\?.*)?$/i,
+                    handler: 'CacheFirst',
+                    options: {
+                      cacheName: 'demucs-model-assets',
+                      expiration: {
+                        maxEntries: 12,
+                        maxAgeSeconds: 60 * 60 * 24 * 365,
+                      },
+                      cacheableResponse: {
+                        statuses: [0, 200],
+                      },
+                    },
+                  },
+                  {
+                    urlPattern: /\/ort\/.+\.wasm(\?.*)?$/i,
+                    handler: 'CacheFirst',
+                    options: {
+                      cacheName: 'ort-wasm-assets',
+                      expiration: {
+                        maxEntries: 4,
                         maxAgeSeconds: 60 * 60 * 24 * 365,
                       },
                       cacheableResponse: {

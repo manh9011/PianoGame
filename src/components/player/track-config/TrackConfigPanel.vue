@@ -1,21 +1,23 @@
 <script setup lang="ts">
 import { computed, ref } from 'vue'
 import { useI18n } from 'vue-i18n'
+import { useRouter } from 'vue-router'
 import { usePlayerStore } from '../../../stores/playerStore'
 import { clampTrackVolume, isTrackMuted, isTrackSounded, type TrackMode, type TrackRole } from '../../../modules/game/trackProperties'
 import { getInstrumentByProgram, getInstrumentImageUrl } from '../../../modules/audio/gmInstrumentCatalog'
 import ColorPickerDialog from '../dialogs/ColorPickerDialog.vue'
 import TrackInstrumentDialog from '../dialogs/TrackInstrumentDialog.vue'
 import TrackRoleDialog from '../dialogs/TrackRoleDialog.vue'
-import CustomHandEditorDialog from '../dialogs/CustomHandEditorDialog.vue'
 
 interface Props {
   allowRoleEdit?: boolean
+  allowCustomHandEdit?: boolean
   variant?: 'standalone' | 'dialog'
 }
 
 const props = withDefaults(defineProps<Props>(), {
   allowRoleEdit: false,
+  allowCustomHandEdit: undefined,
   variant: 'dialog',
 })
 
@@ -24,6 +26,7 @@ export type DragType = 'instrument' | 'role' | 'color' | 'mode'
 const emit = defineEmits<{
   (e: 'drag-start', type: DragType, value: any, trackId: number): void
   (e: 'drag-end'): void
+  (e: 'edit-custom-hands', trackId: number): void
 }>()
 
 interface TrackData {
@@ -43,14 +46,14 @@ interface TrackData {
 }
 
 const { t } = useI18n()
+const router = useRouter()
 const player = usePlayerStore()
 
 const showColorPicker = ref(false)
 const showInstrumentDialog = ref(false)
 const showRoleDialog = ref(false)
-const showCustomHandEditor = ref(false)
-const customEditorTrackId = ref<number | null>(null)
 const selectedTrackId = ref<number | null>(null)
+const canEditCustomHands = computed(() => props.allowCustomHandEdit ?? props.allowRoleEdit)
 const draggedOverTrackId = ref<number | null>(null)
 const nestedPopupStyle = ref({ top: '0px', left: '0px' })
 const nestedArrowStyle = ref<{ top: string; left?: string; right?: string }>({ top: '0px', right: '-7px' })
@@ -183,13 +186,17 @@ function openRoleDialog(event: MouseEvent, trackId: number) {
 
 function openCustomHandEditor(trackId: number) {
   closeDialogs()
-  customEditorTrackId.value = trackId
-  showCustomHandEditor.value = true
-}
-
-function closeCustomHandEditor() {
-  showCustomHandEditor.value = false
-  customEditorTrackId.value = null
+  if (props.variant === 'standalone') {
+    player.stopTrackPreview()
+    const hash = player.song?.playbackHash ?? player.song?.hash
+    if (!hash) return
+    void router.push({
+      path: `/play/${hash}/listen`,
+      query: { customHandTrack: String(trackId), returnTo: 'track-settings' },
+    })
+    return
+  }
+  emit('edit-custom-hands', trackId)
 }
 
 function handleInstrumentSelect(program: number) {
@@ -379,7 +386,7 @@ function handleDrop(event: DragEvent, targetTrackId: number) {
           </div>
           <div class="track-header-actions">
             <button
-              v-if="allowRoleEdit && track.role === 'custom'"
+              v-if="canEditCustomHands && (track.role === 'custom' || allowRoleEdit)"
               type="button"
               class="track-edit-hands-btn"
               :title="t('trackSettings.editCustomHands')"
@@ -462,12 +469,6 @@ function handleDrop(event: DragEvent, targetTrackId: number) {
     <ColorPickerDialog :show="showColorPicker" :current-color="currentTrack?.color ?? ''"
       :popup-style="nestedPopupStyle" :arrow-style="nestedArrowStyle" :arrow-placement="nestedArrowPlacement"
       @select="handleColorSelect" @close="closeDialogs" />
-
-    <CustomHandEditorDialog
-      :show="showCustomHandEditor"
-      :track-id="customEditorTrackId"
-      @close="closeCustomHandEditor"
-    />
   </div>
 </template>
 

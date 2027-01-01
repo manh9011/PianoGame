@@ -347,3 +347,38 @@ test('extractRepeatJumps detects linear, single, 3x, multi-repeat, and Volta rep
   assert.equal(findUpcomingRepeatJump(multiJumps, 4500)?.triggerMs, 8000)
   assert.equal(findUpcomingRepeatJump(multiJumps, 8000), null)
 })
+
+test('normalizeVerovioTimemap keeps measureOn only when present and SheetTimemapCursor holds measureId across rests', () => {
+  const entries = normalizeVerovioTimemap([
+    { tstamp: 0, measureOn: 'm1', on: ['n1'] },
+    { tstamp: 500, off: ['n1'] }, // rest inside m1
+    { tstamp: 1000, measureOn: 'm2-rend2' }, // full-measure rest bar
+    { tstamp: 2000, measureOn: 'm3', on: ['n3'] },
+  ])
+  assert.equal(entries.length, 4)
+  assert.equal(entries[0].measureOn, 'm1')
+  assert.equal('measureOn' in entries[1], false)
+  assert.equal(entries[2].measureOn, 'm2-rend2')
+
+  const cursor = new SheetTimemapCursor(entries)
+  const s0 = cursor.advanceTo(0, 3)
+  assert.equal(s0.measureId, 'm1')
+  assert.equal(s0.active.size, 1)
+
+  // Note off -> both hands rest inside m1, measureId stays 'm1'
+  const s1 = cursor.advanceTo(600, 3)
+  assert.equal(s1.active.size, 0)
+  assert.equal(s1.measureId, 'm1')
+
+  // Full-measure rest bar -> measureId advances to stripped 'm2'
+  const s2 = cursor.advanceTo(1100, 3)
+  assert.equal(s2.changed, true)
+  assert.equal(s2.active.size, 0)
+  assert.equal(s2.measureId, 'm2')
+
+  // Seeking backward to before 0 resets measureId cleanly
+  const sBack = cursor.advanceTo(100, 3)
+  assert.equal(sBack.measureId, 'm1')
+  cursor.reset()
+  assert.equal(cursor.advanceTo(-10, 3).measureId, null)
+})

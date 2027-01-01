@@ -2011,6 +2011,41 @@ export const usePlayerStore = defineStore('player', {
         persistSessionFingering(this.song?.id, session)
       }
     },
+    previewTrackCustomHands(trackId: number, customNoteHands: Record<string, NoteCustomRole>) {
+      const session = this.session
+      if (!session) return
+      let changed = false
+      session.notes = session.notes.map(note => {
+        if (note.trackId !== trackId) return note
+        const override = customNoteHands[note.id]
+        const nextHand = override === 'background'
+          ? 'unknown'
+          : override === 'left' || override === 'right'
+            ? override
+            : (note.defaultHand === 'left' || note.defaultHand === 'right'
+                ? note.defaultHand
+                : (note.noteId < 60 ? 'left' : 'right'))
+        const nextOverride = override === 'left' || override === 'right' || override === 'background' ? true : undefined
+        if (note.hand === nextHand && note.handOverride === nextOverride) return note
+        changed = true
+        const clearAutoFinger = note.hand !== nextHand && note.fingerSource !== 'manual' && note.finger != null
+        return {
+          ...note,
+          hand: nextHand,
+          ...(nextOverride ? { handOverride: true } : { handOverride: undefined }),
+          ...(clearAutoFinger ? { finger: null, fingerSource: undefined, fingerCost: undefined } : {}),
+        }
+      })
+      if (changed) markKeyboardVisualChanged(session)
+    },
+    restoreTrackCustomHandsPreview(trackId: number) {
+      const session = this.session
+      if (!session) return
+      const track = session.tracks.find(t => t.trackId === trackId)
+      if (!track) return
+      applyTrackRoleToNotes(session, trackId, track.role, { clearOverrides: track.role !== 'custom' })
+      markKeyboardVisualChanged(session)
+    },
     setTrackHandAssignment(trackId: number, hand: 'left' | 'right' | undefined) {
       const session = this.session
       if (!session) return

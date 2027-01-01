@@ -45,6 +45,7 @@ export interface SheetHeaderSymbol {
 }
 
 export interface IndexedSheetMeasure {
+  id?: string
   index: number
   leftCss: number
   widthCss: number
@@ -796,6 +797,7 @@ export function parseVerovioSvg(
     }
     const markup = serializer.serializeToString(measureEl)
     measures.push({
+      id: measureEl.getAttribute('id') ?? undefined,
       index: mIdx,
       leftCss,
       widthCss,

@@ -6,7 +6,13 @@ import { CUSTOM_NOTE_ROLE_COLORS, type NoteCustomRole } from '../../../modules/g
 import { splitHandsByC4, splitHandsSmart } from '../../../modules/game/customHandSplit'
 import { createPianoKeys, WHITE_KEY_COUNT } from '../../../modules/render/pianoGeometry'
 import { getKeyboardViewport } from '../../../modules/render/keyboardRange'
-import { layoutNotes, normalizeWheelDeltaY, type LaidOutNote } from '../../../modules/render/pianoRollLayout'
+import {
+  findNotesInTimeXMarquee,
+  layoutNotes,
+  normalizeSelectionRect,
+  normalizeWheelDeltaY,
+  type LaidOutNote,
+} from '../../../modules/render/pianoRollLayout'
 import { notePitchClass } from '../../../modules/render/pianoLabels'
 import { drawRollHitLine } from '../../../modules/render/hitLineRenderer'
 import BaseDialog from '../../ui/BaseDialog.vue'
@@ -51,6 +57,16 @@ const verticalGridLines = [
     .map(key => ({ x: key.x, octave: notePitchClass(key.noteId) === 0 })),
 ].filter((line, index, lines) => line.x >= 0 && line.x <= WHITE_KEY_COUNT && lines.findIndex(item => item.x === line.x) === index)
 
+interface MarqueeSelection {
+  startX: number
+  startY: number
+  currentX: number
+  currentY: number
+  startUs: number
+  currentUs: number
+  dragged: boolean
+}
+
 let resizeObserver: ResizeObserver | null = null
 let rafId: number | null = null
 let logicalWidth = 0
@@ -63,10 +79,8 @@ let scrollDragStartUs = 0
 let mouseDownX = 0
 let mouseDownY = 0
 let mouseDragged = false
-let isBrushing = false
-let lastBrushX = 0
-let lastBrushY = 0
-let brushedThisStroke = new Set<string>()
+let marquee: MarqueeSelection | null = null
+let marqueeSelectedIds = new Set<string>()
 let isTimelineDragging = false
 
 const targetTrack = computed(() => {
@@ -133,6 +147,8 @@ function clampViewUs(next: number): number {
 function initFromSession() {
   showAutoSplitMenu.value = false
   hoveredNoteId.value = null
+  marquee = null
+  marqueeSelectedIds.clear()
   const track = targetTrack.value
   const map: Record<string, NoteCustomRole> = {}
   if (track?.customNoteHands) {
@@ -239,38 +255,50 @@ function pointInRect(x: number, y: number, r: LaidOutNote): boolean {
   return x >= r.x && x <= r.x + r.width && y >= top && y <= r.y
 }
 
-function segmentsIntersect(
-  ax: number, ay: number, bx: number, by: number,
-  cx: number, cy: number, dx: number, dy: number,
-): boolean {
-  const cross = (px: number, py: number, qx: number, qy: number, rx: number, ry: number) =>
-    (qx - px) * (ry - py) - (qy - py) * (rx - px)
-  const d1 = cross(ax, ay, bx, by, cx, cy)
-  const d2 = cross(ax, ay, bx, by, dx, dy)
-  const d3 = cross(cx, cy, dx, dy, ax, ay)
-  const d4 = cross(cx, cy, dx, dy, bx, by)
-  if (((d1 > 0 && d2 < 0) || (d1 < 0 && d2 > 0)) && ((d3 > 0 && d4 < 0) || (d3 < 0 && d4 > 0))) return true
-  const onSeg = (px: number, py: number, qx: number, qy: number, rx: number, ry: number) =>
-    Math.min(px, rx) <= qx && qx <= Math.max(px, rx) && Math.min(py, ry) <= qy && qy <= Math.max(py, ry)
-  if (d1 === 0 && onSeg(ax, ay, cx, cy, bx, by)) return true
-  if (d2 === 0 && onSeg(ax, ay, dx, dy, bx, by)) return true
-  if (d3 === 0 && onSeg(cx, cy, ax, ay, dx, dy)) return true
-  if (d4 === 0 && onSeg(cx, cy, bx, by, dx, dy)) return true
-  return false
+function rollHeight(): number {
+  return Math.max(1, logicalHeight - KEYBOARD_HEIGHT)
 }
 
-function segmentIntersectsRect(x1: number, y1: number, x2: number, y2: number, r: LaidOutNote): boolean {
-  if (pointInRect(x1, y1, r) || pointInRect(x2, y2, r)) return true
-  const left = r.x
-  const right = r.x + r.width
-  const top = noteTop(r)
-  const bottom = r.y
-  return (
-    segmentsIntersect(x1, y1, x2, y2, left, top, right, top)
-    || segmentsIntersect(x1, y1, x2, y2, right, top, right, bottom)
-    || segmentsIntersect(x1, y1, x2, y2, right, bottom, left, bottom)
-    || segmentsIntersect(x1, y1, x2, y2, left, bottom, left, top)
-  )
+function yToUs(y: number, rollH: number): number {
+  return viewUs.value + (1 - y / Math.max(1, rollH)) * windowUs.value
+}
+
+function usToY(us: number, rollH: number): number {
+  return rollH - ((us - viewUs.value) / Math.max(1, windowUs.value)) * rollH
+}
+
+function getMarqueeSelectedNotes(m: MarqueeSelection): SessionNote[] {
+  const session = player.session
+  if (!session || !logicalWidth) return []
+  const rollH = rollHeight()
+  const viewport = getKeyboardViewport(session.keyboardRange, true)
+  return findNotesInTimeXMarquee(trackNotes.value, {
+    minX: m.startX,
+    maxX: m.currentX,
+    minUs: m.startUs,
+    maxUs: m.currentUs,
+    viewportWidth: logicalWidth,
+    viewportHeight: rollH,
+    windowUs: windowUs.value,
+    viewport,
+  })
+}
+
+function refreshMarqueeSelection() {
+  if (!marquee || !marquee.dragged) {
+    marqueeSelectedIds.clear()
+    return
+  }
+  const selected = getMarqueeSelectedNotes(marquee)
+  marqueeSelectedIds = new Set(selected.map(note => note.id))
+}
+
+function cancelMarquee(keepBrushCursor = false) {
+  marquee = null
+  marqueeSelectedIds.clear()
+  window.removeEventListener('mousemove', handleWindowMouseMove)
+  window.removeEventListener('mouseup', handleWindowMouseUp)
+  isBrushMode.value = keepBrushCursor
 }
 
 function hitTestNote(x: number, y: number): SessionNote | null {
@@ -288,12 +316,19 @@ function canvasCoords(event: MouseEvent): { x: number; y: number } {
   return { x: event.clientX - rect.left, y: event.clientY - rect.top }
 }
 
+function clampToRoll(x: number, y: number, rollH: number): { x: number; y: number } {
+  return {
+    x: Math.max(0, Math.min(logicalWidth, x)),
+    y: Math.max(0, Math.min(rollH, y)),
+  }
+}
+
 function handleCanvasMouseDown(event: MouseEvent) {
   if (event.button !== 0) return
   showAutoSplitMenu.value = false
   const { x, y } = canvasCoords(event)
-  const rollHeight = Math.max(1, logicalHeight - KEYBOARD_HEIGHT)
-  if (y > rollHeight) return
+  const rollH = rollHeight()
+  if (y > rollH) return
 
   mouseDownX = x
   mouseDownY = y
@@ -301,19 +336,19 @@ function handleCanvasMouseDown(event: MouseEvent) {
 
   if (event.ctrlKey || event.metaKey) {
     event.preventDefault()
-    isBrushing = true
-    lastBrushX = x
-    lastBrushY = y
-    brushedThisStroke = new Set()
-    const touched: SessionNote[] = []
-    for (let i = lastLaidOutTargetNotes.length - 1; i >= 0; i -= 1) {
-      const entry = lastLaidOutTargetNotes[i]
-      if (pointInRect(x, y, entry.rect) && !brushedThisStroke.has(entry.note.id)) {
-        brushedThisStroke.add(entry.note.id)
-        touched.push(entry.note)
-      }
+    const clamped = clampToRoll(x, y, rollH)
+    const startUs = yToUs(clamped.y, rollH)
+    marquee = {
+      startX: clamped.x,
+      startY: clamped.y,
+      currentX: clamped.x,
+      currentY: clamped.y,
+      startUs,
+      currentUs: startUs,
+      dragged: false,
     }
-    applyToolToNotesBatch(touched)
+    marqueeSelectedIds.clear()
+    isBrushMode.value = true
     window.addEventListener('mousemove', handleWindowMouseMove)
     window.addEventListener('mouseup', handleWindowMouseUp)
     return
@@ -329,21 +364,19 @@ function handleCanvasMouseDown(event: MouseEvent) {
 function handleWindowMouseMove(event: MouseEvent) {
   const { x, y } = canvasCoords(event)
   brushPos.value = { x, y }
-  isBrushMode.value = event.ctrlKey || event.metaKey || isBrushing
+  isBrushMode.value = event.ctrlKey || event.metaKey || Boolean(marquee)
 
-  if (isBrushing) {
+  if (marquee) {
     event.preventDefault()
-    const touched: SessionNote[] = []
-    for (const entry of lastLaidOutTargetNotes) {
-      if (brushedThisStroke.has(entry.note.id)) continue
-      if (segmentIntersectsRect(lastBrushX, lastBrushY, x, y, entry.rect)) {
-        brushedThisStroke.add(entry.note.id)
-        touched.push(entry.note)
-      }
+    const rollH = rollHeight()
+    const clamped = clampToRoll(x, y, rollH)
+    marquee.currentX = clamped.x
+    marquee.currentY = clamped.y
+    marquee.currentUs = yToUs(clamped.y, rollH)
+    if (!marquee.dragged && Math.hypot(clamped.x - marquee.startX, clamped.y - marquee.startY) > 4) {
+      marquee.dragged = true
     }
-    lastBrushX = x
-    lastBrushY = y
-    if (touched.length) applyToolToNotesBatch(touched)
+    refreshMarqueeSelection()
     return
   }
 
@@ -353,24 +386,35 @@ function handleWindowMouseMove(event: MouseEvent) {
     }
     if (!mouseDragged) return
     event.preventDefault()
-    const rollHeight = Math.max(1, logicalHeight - KEYBOARD_HEIGHT)
-    const usPerPixel = windowUs.value / rollHeight
+    const rollH = rollHeight()
+    const usPerPixel = windowUs.value / rollH
     const deltaY = y - scrollDragStartY
     viewUs.value = clampViewUs(scrollDragStartUs + deltaY * usPerPixel)
   }
 }
 
 function handleWindowMouseUp(event: MouseEvent) {
-  const wasBrushing = isBrushing
+  const activeMarquee = marquee
   const wasScrolling = isScrollingDrag
   const dragged = mouseDragged
-  isBrushing = false
+  marquee = null
+  marqueeSelectedIds.clear()
   isScrollingDrag = false
-  brushedThisStroke.clear()
   window.removeEventListener('mousemove', handleWindowMouseMove)
   window.removeEventListener('mouseup', handleWindowMouseUp)
+  isBrushMode.value = event.ctrlKey || event.metaKey
 
-  if (!wasBrushing && wasScrolling && !dragged) {
+  if (activeMarquee) {
+    if (activeMarquee.dragged) {
+      applyToolToNotesBatch(getMarqueeSelectedNotes(activeMarquee))
+    } else {
+      const note = hitTestNote(activeMarquee.startX, activeMarquee.startY)
+      if (note) applyToolToNote(note)
+    }
+    return
+  }
+
+  if (wasScrolling && !dragged) {
     const { x, y } = canvasCoords(event)
     const note = hitTestNote(x, y)
     if (note) applyToolToNote(note)
@@ -380,9 +424,9 @@ function handleWindowMouseUp(event: MouseEvent) {
 function handleCanvasMouseMove(event: MouseEvent) {
   const { x, y } = canvasCoords(event)
   brushPos.value = { x, y }
-  isBrushMode.value = event.ctrlKey || event.metaKey || isBrushing
-  const rollHeight = Math.max(1, logicalHeight - KEYBOARD_HEIGHT)
-  if (y <= rollHeight) {
+  isBrushMode.value = event.ctrlKey || event.metaKey || Boolean(marquee)
+  const rollH = rollHeight()
+  if (y <= rollH) {
     const hit = hitTestNote(x, y)
     hoveredNoteId.value = hit?.id ?? null
   } else {
@@ -392,7 +436,7 @@ function handleCanvasMouseMove(event: MouseEvent) {
 
 function handleCanvasMouseLeave() {
   hoveredNoteId.value = null
-  if (!isBrushing) {
+  if (!marquee) {
     brushPos.value = null
     isBrushMode.value = false
   }
@@ -400,11 +444,15 @@ function handleCanvasMouseLeave() {
 
 function handleWheel(event: WheelEvent) {
   event.preventDefault()
-  const rollHeight = Math.max(1, logicalHeight - KEYBOARD_HEIGHT)
-  const deltaY = normalizeWheelDeltaY(event.deltaY, event.deltaMode, rollHeight)
-  const usPerPixel = windowUs.value / rollHeight
+  const rollH = rollHeight()
+  const deltaY = normalizeWheelDeltaY(event.deltaY, event.deltaMode, rollH)
+  const usPerPixel = windowUs.value / rollH
   // Scrolling down moves backward or forward? Match PianoRoll feel: wheel up advances time into future notes.
   viewUs.value = clampViewUs(viewUs.value - deltaY * usPerPixel * 0.9)
+  if (marquee) {
+    marquee.currentUs = yToUs(marquee.currentY, rollH)
+    if (marquee.dragged) refreshMarqueeSelection()
+  }
 }
 
 function handleTimelinePointer(clientY: number) {
@@ -435,7 +483,13 @@ function handleTimelineUp() {
 }
 
 function handleKeyChange(event: KeyboardEvent) {
-  isBrushMode.value = event.ctrlKey || event.metaKey || isBrushing
+  if (event.type === 'keydown' && event.key === 'Escape' && marquee) {
+    event.preventDefault()
+    event.stopPropagation()
+    cancelMarquee(event.ctrlKey || event.metaKey)
+    return
+  }
+  isBrushMode.value = event.ctrlKey || event.metaKey || Boolean(marquee)
 }
 
 function resizeCanvases() {
@@ -624,6 +678,7 @@ function drawFrame() {
     const role = effectiveRoleForNote(note)
     const isModified = note.id in overrides
     const isHovered = hoveredNoteId.value === note.id
+    const isMarqueeSelected = Boolean(marquee?.dragged && marqueeSelectedIds.has(note.id))
     const baseColor = CUSTOM_NOTE_ROLE_COLORS[role]
     const top = noteTop(rect)
     const noteW = Math.max(2, rect.width - 1)
@@ -637,7 +692,15 @@ function drawFrame() {
     ctx.fillStyle = 'rgba(255,255,255,0.14)'
     ctx.fillRect(rect.x + 1.5, top + 1, Math.max(1, rect.width - 3), Math.min(3, noteH * 0.25))
 
-    if (isHovered) {
+    if (isMarqueeSelected) {
+      ctx.fillStyle = `${toolColor.value}44`
+      roundedRect(ctx, rect.x + 0.5, top, noteW, noteH, 4)
+      ctx.fill()
+      ctx.strokeStyle = isHovered ? '#ffffff' : toolColor.value
+      ctx.lineWidth = 2
+      roundedRect(ctx, rect.x + 0.5, top, noteW, noteH, 4)
+      ctx.stroke()
+    } else if (isHovered) {
       ctx.strokeStyle = '#ffffff'
       ctx.lineWidth = 2
       roundedRect(ctx, rect.x + 0.5, top, noteW, noteH, 4)
@@ -655,6 +718,60 @@ function drawFrame() {
       ctx.arc(rect.x + rect.width - 4.5, top + 5, 2, 0, Math.PI * 2)
       ctx.fill()
     }
+  }
+
+  // Rectangular marquee selection box (clipped to roll area)
+  if (marquee?.dragged) {
+    const sy1 = Math.max(0, Math.min(rollH, usToY(marquee.startUs, rollH)))
+    const sy2 = Math.max(0, Math.min(rollH, usToY(marquee.currentUs, rollH)))
+    const selRect = normalizeSelectionRect(marquee.startX, sy1, marquee.currentX, sy2)
+    const rectW = Math.max(1, selRect.right - selRect.left)
+    const rectH = Math.max(1, selRect.bottom - selRect.top)
+    ctx.save()
+    ctx.beginPath()
+    ctx.rect(0, 0, w, rollH)
+    ctx.clip()
+    ctx.fillStyle = `${toolColor.value}2b`
+    ctx.fillRect(selRect.left, selRect.top, rectW, rectH)
+    ctx.strokeStyle = toolColor.value
+    ctx.lineWidth = 1.5
+    ctx.setLineDash([6, 4])
+    ctx.strokeRect(selRect.left + 0.5, selRect.top + 0.5, Math.max(0, rectW - 1), Math.max(0, rectH - 1))
+    ctx.setLineDash([])
+
+    if (marqueeSelectedIds.size > 0) {
+      const label = `${marqueeSelectedIds.size}`
+      ctx.font = 'bold 11px sans-serif'
+      const textW = ctx.measureText(label).width
+      const badgeW = Math.max(20, Math.ceil(textW + 10))
+      const badgeH = 18
+      const badgeX = Math.max(4, Math.min(w - badgeW - 4, selRect.right - badgeW))
+      const badgeY = Math.max(4, Math.min(rollH - badgeH - 4, selRect.bottom + 4))
+      ctx.fillStyle = 'rgba(15, 23, 42, 0.88)'
+      ctx.strokeStyle = toolColor.value
+      ctx.lineWidth = 1
+      roundedRect(ctx, badgeX, badgeY, badgeW, badgeH, 4)
+      ctx.fill()
+      ctx.stroke()
+      ctx.fillStyle = '#ffffff'
+      ctx.textAlign = 'center'
+      ctx.textBaseline = 'middle'
+      ctx.fillText(label, badgeX + badgeW / 2, badgeY + badgeH / 2 + 0.5)
+      ctx.textAlign = 'left'
+      ctx.textBaseline = 'alphabetic'
+    }
+    ctx.restore()
+  } else if (isBrushMode.value && brushPos.value && brushPos.value.y <= rollH) {
+    // Subtle box-select reticle when holding Ctrl/Meta
+    ctx.save()
+    ctx.strokeStyle = toolColor.value
+    ctx.fillStyle = `${toolColor.value}26`
+    ctx.lineWidth = 1.5
+    ctx.setLineDash([3, 2])
+    ctx.fillRect(brushPos.value.x - 7, brushPos.value.y - 7, 14, 14)
+    ctx.strokeRect(brushPos.value.x - 7, brushPos.value.y - 7, 14, 14)
+    ctx.setLineDash([])
+    ctx.restore()
   }
 
   // Hit line above mini keyboard
@@ -690,19 +807,6 @@ function drawFrame() {
     ctx.fillRect(x, rollH + 1, kw, KEYBOARD_HEIGHT * 0.62)
   }
 
-  // Subtle brush ring when holding Ctrl/Meta
-  if (isBrushMode.value && brushPos.value && brushPos.value.y <= rollH) {
-    ctx.save()
-    ctx.strokeStyle = toolColor.value
-    ctx.fillStyle = `${toolColor.value}33`
-    ctx.lineWidth = 2
-    ctx.beginPath()
-    ctx.arc(brushPos.value.x, brushPos.value.y, 10, 0, Math.PI * 2)
-    ctx.fill()
-    ctx.stroke()
-    ctx.restore()
-  }
-
   ctx.restore()
   drawTimeline()
   rafId = requestAnimationFrame(drawFrame)
@@ -716,7 +820,7 @@ function attachObservers() {
     resizeObserver = new ResizeObserver(() => resizeCanvases())
     resizeObserver.observe(canvas)
   }
-  window.addEventListener('keydown', handleKeyChange)
+  window.addEventListener('keydown', handleKeyChange, true)
   window.addEventListener('keyup', handleKeyChange)
 }
 
@@ -725,9 +829,11 @@ function detachObservers() {
     cancelAnimationFrame(rafId)
     rafId = null
   }
+  marquee = null
+  marqueeSelectedIds.clear()
   resizeObserver?.disconnect()
   resizeObserver = null
-  window.removeEventListener('keydown', handleKeyChange)
+  window.removeEventListener('keydown', handleKeyChange, true)
   window.removeEventListener('keyup', handleKeyChange)
   window.removeEventListener('mousemove', handleWindowMouseMove)
   window.removeEventListener('mouseup', handleWindowMouseUp)

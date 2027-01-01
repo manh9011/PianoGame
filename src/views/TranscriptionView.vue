@@ -18,7 +18,23 @@ import { isTauri } from '@tauri-apps/api/core'
 import { loadTranskunBuffers, type TranskunBuffers } from '../modules/transkun/buffers'
 import { TranskunModel, TranskunHeadsModel } from '../modules/transkun/onnxModel'
 import { TranskunTranscriber, type TranscribeProgress } from '../modules/transkun/transcriber'
-import { loadAudioMono } from '../modules/transkun/audioLoad'
+import { DemucsModel } from '../modules/stemCover/demucsModel'
+import { mixSelectedStems } from '../modules/stemCover/stemCoverMerger'
+import {
+  countYourMt3NotesByGroup,
+  YOURMT3_INSTRUMENT_GROUPS,
+  type YourMt3InstrumentGroup,
+  type YourMt3Note,
+} from '../modules/yourmt3/yourmt3Decoder'
+import { YourMt3Model, type YourMt3TranscribeProgress } from '../modules/yourmt3/yourmt3Model'
+import {
+  DEFAULT_YOURMT3_SELECTION,
+  reduceYourMt3ToPianoCover,
+  YOURMT3_COVER_STYLES,
+  type YourMt3CoverStyle,
+} from '../modules/yourmt3/yourmt3PianoReducer'
+import { YOURMT3_SAMPLE_RATE } from '../modules/yourmt3/yourmt3Spec'
+import { loadAudioMono, loadAudioStereo } from '../modules/transkun/audioLoad'
 import { writeMidi, type MidiNote, type PedalChange } from '../modules/transkun/midiWriter'
 import {
   engraveEditedTracks,
@@ -45,13 +61,40 @@ const libraryStore = useLibraryStore()
 const player = usePlayerStore()
 
 const MODEL_BASE = `${import.meta.env.BASE_URL}models/transkun/`
+const YOURMT3_MODEL_BASE = `${import.meta.env.BASE_URL}models/yourmt3/`
+const DEMUCS_MODEL_BASE = `${import.meta.env.BASE_URL}models/demucs/`
 const PREVIEW_ID_PREFIX = 'transcription-preview:'
 const SPEED_OPTIONS = [50, 75, 100, 125] as const
 
-type Status = 'idle' | 'models' | 'decode' | 'transcribe' | 'postprocess' | 'done' | 'error'
+type Status = 'idle' | 'models' | 'decode' | 'transcribe' | 'postprocess' | 'done' | 'cancelled' | 'error'
 type PreviewViewMode = 'both' | 'sheet' | 'roll'
+type TranscriptionEngineMode = 'transkun' | 'yourmt3'
 
+const engineMode = ref<TranscriptionEngineMode>('transkun')
+const useDemucsInDirect = ref(false)
+const stemVocals = ref(true)
+const stemPiano = ref(true)
+const stemGuitar = ref(true)
+const stemOther = ref(true)
+const stemBass = ref(true)
+const stemDrums = ref(false)
+const hasSelectedStem = computed(
+  () =>
+    stemVocals.value ||
+    stemPiano.value ||
+    stemGuitar.value ||
+    stemOther.value ||
+    stemBass.value ||
+    stemDrums.value,
+)
+const ymt3Selection = ref<Record<YourMt3InstrumentGroup, boolean>>({ ...DEFAULT_YOURMT3_SELECTION })
+const hasSelectedYmt3Group = computed(() =>
+  YOURMT3_INSTRUMENT_GROUPS.some(g => ymt3Selection.value[g]),
+)
+const ymt3CoverStyle = ref<YourMt3CoverStyle>('faithful')
 const status = ref<Status>('idle')
+const cancelling = ref(false)
+let activeAbortController: AbortController | null = null
 const file = ref<File | null>(null)
 const logLines = ref<string[]>([])
 const errorMessage = ref('')
@@ -75,7 +118,11 @@ const notationStyle = ref<'readable' | 'original'>('readable')
 const restoreOctaves = ref(true)
 
 // Result & raw transcription cache (for instant re-render without re-running ONNX)
-const rawTranscription = ref<{ notes: MidiNote[]; pedal: PedalChange[]; fs: number } | null>(null)
+const rawTranscription = ref<{ notes: MidiNote[]; pedal: PedalChange[]; fs: number; detectedBpm?: number } | null>(null)
+const rawYourMt3Data = ref<{ notes: YourMt3Note[]; fs: number } | null>(null)
+const ymt3GroupCounts = computed(() =>
+  rawYourMt3Data.value ? countYourMt3NotesByGroup(rawYourMt3Data.value.notes) : null,
+)
 const postResult = ref<TranskunPostProcessResult | null>(null)
 const rawMidiBytes = ref<Uint8Array | null>(null)
 const rawMidiUrl = ref<string | null>(null)
@@ -106,6 +153,8 @@ let timer: number | null = null
 let buffersCache: TranskunBuffers | null = null
 let modelCache: TranskunModel | null = null
 let headsCache: TranskunHeadsModel | null = null
+let yourMt3Cache: YourMt3Model | null = null
+let demucsCache: DemucsModel | null = null
 
 const stageNames: Record<TranscribeProgress['stage'], string> = {
   mel: 'Mel feature extraction',
@@ -113,6 +162,16 @@ const stageNames: Record<TranscribeProgress['stage'], string> = {
   viterbi: 'Semi-CRF decoding (Viterbi)',
   heads: 'Predicting velocity / auxiliary timing',
   merge: 'Merging segments',
+}
+
+const ymt3StageNames = computed<Record<YourMt3TranscribeProgress['stage'], string>>(() => ({
+  encoding: t('transcription.stageYourMt3Encode'),
+  decoding: t('transcription.stageYourMt3Decode'),
+}))
+
+function instrumentGroupLabel(group: YourMt3InstrumentGroup): string {
+  const key = `transcription.inst${group.charAt(0).toUpperCase()}${group.slice(1)}`
+  return t(key)
 }
 
 const postStageNames = computed<Record<TranskunPostProcessStage, string>>(() => ({
@@ -209,6 +268,13 @@ function log(line: string) {
 async function copyFullLog() {
   const parts = [
     `PianoGame Transcription Log`,
+    `Engine: ${
+      engineMode.value === 'yourmt3'
+        ? `Piano Cover (YourMT3+) [vocals=${ymt3Selection.value.vocals}, piano=${ymt3Selection.value.piano}, guitar=${ymt3Selection.value.guitar}, bass=${ymt3Selection.value.bass}, ensemble=${ymt3Selection.value.ensemble}, drums=${ymt3Selection.value.drums}, style=${ymt3CoverStyle.value}]`
+        : useDemucsInDirect.value
+          ? `Direct + HTDemucs 6s [vocals=${stemVocals.value}, piano=${stemPiano.value}, guitar=${stemGuitar.value}, other=${stemOther.value}, bass=${stemBass.value}, drums=${stemDrums.value}]`
+          : 'Transkun'
+    }`,
     `File: ${file.value?.name ?? baseFilename.value}`,
     `Status: ${status.value}`,
     ...(stageLabel.value ? [`Stage: ${stageLabel.value}`] : []),
@@ -358,9 +424,19 @@ function onSpeedChange(e: Event) {
   if (player.session) player.setSpeed(speed)
 }
 
+function isMidiFile(f: File): boolean {
+  return /\.(mid|midi|kar)$/i.test(f.name)
+}
+
 function onFileChange(e: Event) {
   const input = e.target as HTMLInputElement
-  file.value = input.files?.[0] ?? null
+  const picked = input.files?.[0] ?? null
+  if (picked && isMidiFile(picked)) {
+    toastStore.showError(`"${picked.name}" is already a MIDI file. Please choose an audio file (WAV, MP3, FLAC, OGG, M4A, etc.).`)
+    input.value = ''
+    return
+  }
+  file.value = picked
   resetResult()
 }
 
@@ -368,9 +444,31 @@ function onDrop(e: DragEvent) {
   e.preventDefault()
   const f = e.dataTransfer?.files?.[0]
   if (f) {
+    if (isMidiFile(f)) {
+      toastStore.showError(`"${f.name}" is already a MIDI file. Please choose an audio file (WAV, MP3, FLAC, OGG, M4A, etc.).`)
+      return
+    }
     file.value = f
     resetResult()
   }
+}
+
+function isAbortError(err: unknown): boolean {
+  return (err as { name?: string } | null)?.name === 'AbortError'
+}
+
+function throwIfAborted(signal?: AbortSignal): void {
+  if (signal?.aborted) {
+    throw new DOMException('Transcription cancelled.', 'AbortError')
+  }
+}
+
+function cancelTranscription() {
+  if (!isBusy.value || !activeAbortController || cancelling.value) return
+  cancelling.value = true
+  stageLabel.value = t('transcription.cancelling')
+  log('Cancellation requested — stopping after current step ...')
+  activeAbortController.abort()
 }
 
 function resetResult() {
@@ -389,6 +487,7 @@ function resetResult() {
   elapsedSeconds.value = 0
   transcribeStartSec.value = null
   rawTranscription.value = null
+  rawYourMt3Data.value = null
   postResult.value = null
   rawMidiBytes.value = null
   editedTracks.value = null
@@ -422,6 +521,80 @@ async function ensureModels() {
   return { buffers, model, heads }
 }
 
+async function ensureDemucsModel(signal?: AbortSignal): Promise<DemucsModel> {
+  if (!demucsCache) {
+    stageLabel.value = t('transcription.stageDownloadDemucs')
+    log('Loading HTDemucs 6-stem model (local / cache / pianogame.vercel.app, ~110 MB) ...')
+    const demucs = new DemucsModel(DEMUCS_MODEL_BASE)
+    let lastLoggedMb = -10
+    await demucs.load((loaded, total, source) => {
+      if (signal?.aborted) return
+      const loadedMb = loaded / (1024 * 1024)
+      const totalMb = Math.max(1, total / (1024 * 1024))
+      segDone.value = Math.round(loadedMb)
+      segTotal.value = Math.round(totalMb)
+      if (source === 'local') {
+        if (loaded >= total && lastLoggedMb < totalMb) {
+          lastLoggedMb = totalMb
+          log(`Loaded HTDemucs 6-stem from local bundle (${totalMb.toFixed(1)} MB).`)
+        }
+        return
+      }
+      if (source === 'cache') {
+        if (lastLoggedMb < 0) {
+          lastLoggedMb = totalMb
+          log(`Loaded HTDemucs 6-stem from cache (${totalMb.toFixed(1)} MB).`)
+        }
+        return
+      }
+      if (loadedMb - lastLoggedMb >= 15 || loaded >= total) {
+        lastLoggedMb = loadedMb
+        log(`Downloading HTDemucs 6-stem: ${loadedMb.toFixed(1)} / ${totalMb.toFixed(1)} MB (${Math.round((loadedMb / totalMb) * 100)}%)`)
+      }
+    }, signal)
+    demucsCache = demucs
+    log(`HTDemucs 6-stem model is ready (${demucs.activeProvider.toUpperCase()}).`)
+  }
+  return demucsCache
+}
+
+async function ensureYourMt3Model(signal?: AbortSignal): Promise<YourMt3Model> {
+  if (!yourMt3Cache) {
+    stageLabel.value = t('transcription.stageLoadYourMt3')
+    log('Loading YourMT3+ multi-instrument model (local / cache / pianogame.vercel.app, ~181 MB) ...')
+    const ymt3 = new YourMt3Model(YOURMT3_MODEL_BASE)
+    let lastLoggedMb = -20
+    await ymt3.load((loaded, total, source) => {
+      if (signal?.aborted) return
+      const loadedMb = loaded / (1024 * 1024)
+      const totalMb = Math.max(1, total / (1024 * 1024))
+      segDone.value = Math.round(loadedMb)
+      segTotal.value = Math.round(totalMb)
+      if (source === 'local') {
+        if (loaded >= total && lastLoggedMb < totalMb) {
+          lastLoggedMb = totalMb
+          log(`Loaded YourMT3+ from local bundle (${totalMb.toFixed(1)} MB).`)
+        }
+        return
+      }
+      if (source === 'cache') {
+        if (lastLoggedMb < 0) {
+          lastLoggedMb = totalMb
+          log(`Loaded YourMT3+ from cache (${totalMb.toFixed(1)} MB).`)
+        }
+        return
+      }
+      if (loadedMb - lastLoggedMb >= 20 || loaded >= total) {
+        lastLoggedMb = loadedMb
+        log(`Downloading YourMT3+: ${loadedMb.toFixed(1)} / ${totalMb.toFixed(1)} MB (${Math.round((loadedMb / totalMb) * 100)}%)`)
+      }
+    }, signal)
+    yourMt3Cache = ymt3
+    log(`YourMT3+ is ready (Encoder: ${ymt3.encoderProvider.toUpperCase()}, Decoder: ${ymt3.decoderProvider.toUpperCase()}).`)
+  }
+  return yourMt3Cache
+}
+
 async function runPostProcessFromRaw() {
   const raw = rawTranscription.value
   if (!raw || raw.notes.length === 0) {
@@ -438,6 +611,7 @@ async function runPostProcessFromRaw() {
   stageLabel.value = postStageNames.value.handSplit
   await new Promise(resolve => setTimeout(resolve, 16))
   const { beatsPerBar, beatUnit } = parseTranskunTimeSignature(selectedTimeSignature.value)
+  const effectiveBpm = Number(manualBpm.value) > 0 ? Number(manualBpm.value) : (raw.detectedBpm ?? 0)
   const pp = postProcessTranscription(
     raw.notes,
     raw.pedal,
@@ -448,7 +622,7 @@ async function runPostProcessFromRaw() {
       splitMode: splitMode.value,
       beatsPerBar,
       beatUnit,
-      bpm: Number(manualBpm.value) > 0 ? Number(manualBpm.value) : 0,
+      bpm: effectiveBpm,
       key: selectedKey.value,
       notation: notationStyle.value,
       pedalMode: 'detected',
@@ -475,8 +649,13 @@ async function runPostProcessFromRaw() {
 }
 
 async function runTranscription() {
-  if (!file.value) return
+  if (!file.value || isBusy.value) return
   resetResult()
+
+  const controller = new AbortController()
+  activeAbortController = controller
+  cancelling.value = false
+  const { signal } = controller
 
   const startTime = performance.now()
   timer = window.setInterval(() => {
@@ -484,49 +663,171 @@ async function runTranscription() {
   }, 100)
 
   try {
-    status.value = 'models'
-    const { buffers, model, heads } = await ensureModels()
-
-    status.value = 'decode'
-    log(`Decoding audio "${file.value.name}" and resampling to ${buffers.params.fs} Hz, mono ...`)
-    const audio = await loadAudioMono(file.value, buffers.params.fs)
-    durationSeconds.value = audio.length / buffers.params.fs
-    log(`Audio duration: ${durationSeconds.value.toFixed(1)}s (${audio.length.toLocaleString('en-US')} samples).`)
-
-    status.value = 'transcribe'
-    transcribeStartSec.value = (performance.now() - startTime) / 1000
-    const transcriber = new TranskunTranscriber(buffers, model, heads)
-    let lastLoggedProgressKey = ''
-    const result = await transcriber.transcribe(audio, p => {
-      segDone.value = p.segmentsDone
-      segTotal.value = p.segmentsTotal
-      stageLabel.value = stageNames[p.stage]
-      const progressKey = `${p.stage}:${p.segmentsDone}`
-      if (progressKey !== lastLoggedProgressKey) {
-        lastLoggedProgressKey = progressKey
-        log(`Segment ${p.segmentsDone}/${p.segmentsTotal} — ${stageNames[p.stage]}`)
-      }
-    })
-
     const base = file.value.name.replace(/\.[^.]+$/, '') || 'transcription'
     baseFilename.value = base
-    noteCount.value = result.notes.length
-    log(`Decoding finished: ${result.notes.length} notes, ${Math.round(result.pedal.length / 2)} sustain pedal events.`)
 
-    rawTranscription.value = { notes: result.notes, pedal: result.pedal, fs: buffers.params.fs }
-    const rawBytes = writeMidi(result.notes, result.pedal, buffers.params.fs)
+    let notes: MidiNote[] = []
+    let pedal: PedalChange[] = []
+    let fs = 44100
+    let detectedBpm: number | undefined
+
+    if (engineMode.value === 'yourmt3') {
+      if (!hasSelectedYmt3Group.value) {
+        throw new Error('Select at least one instrument to include.')
+      }
+      status.value = 'models'
+      const ymt3 = await ensureYourMt3Model(signal)
+      throwIfAborted(signal)
+      fs = 44100
+
+      status.value = 'decode'
+      log(`Decoding audio "${file.value.name}" and resampling to ${YOURMT3_SAMPLE_RATE} Hz, mono ...`)
+      const audio16k = await loadAudioMono(file.value, YOURMT3_SAMPLE_RATE)
+      throwIfAborted(signal)
+      durationSeconds.value = audio16k.length / YOURMT3_SAMPLE_RATE
+      log(`Audio duration: ${durationSeconds.value.toFixed(1)}s (${audio16k.length.toLocaleString('en-US')} samples @ ${YOURMT3_SAMPLE_RATE} Hz).`)
+
+      status.value = 'transcribe'
+      transcribeStartSec.value = (performance.now() - startTime) / 1000
+      let lastLoggedKey = ''
+      const ymt3Notes = await ymt3.transcribeAudio(audio16k, p => {
+        if (signal.aborted) return
+        if (p.fallbackMessage) {
+          log(p.fallbackMessage)
+        }
+        segDone.value = p.segmentsDone
+        segTotal.value = p.segmentsTotal
+        stageLabel.value = ymt3StageNames.value[p.stage]
+        const key = `${p.stage}:${p.segmentsDone}`
+        if (key !== lastLoggedKey) {
+          lastLoggedKey = key
+          log(`Segment ${p.segmentsDone}/${p.segmentsTotal} — ${ymt3StageNames.value[p.stage]}`)
+        }
+      }, signal)
+      throwIfAborted(signal)
+
+      rawYourMt3Data.value = { notes: ymt3Notes, fs }
+      const counts = countYourMt3NotesByGroup(ymt3Notes)
+      const countSummary = YOURMT3_INSTRUMENT_GROUPS
+        .filter(g => counts[g] > 0)
+        .map(g => `${g}=${counts[g]}`)
+        .join(', ')
+      log(`YourMT3+ detected ${ymt3Notes.length} notes${countSummary ? ` (${countSummary})` : ''}.`)
+
+      const { beatsPerBar, beatUnit } = parseTranskunTimeSignature(selectedTimeSignature.value)
+      const reduced = reduceYourMt3ToPianoCover(ymt3Notes, {
+        style: ymt3CoverStyle.value,
+        selection: { ...ymt3Selection.value },
+        sampleRate: fs,
+        bpm: Number(manualBpm.value) || 0,
+        beatsPerBar,
+        beatUnit,
+        key: selectedKey.value,
+      })
+      notes = reduced.notes
+      pedal = reduced.pedal
+      detectedBpm = reduced.bpm
+      noteCount.value = reduced.notes.length
+      log(
+        `Piano Cover (${reduced.resolvedStyle}): ${reduced.notes.length} notes (lead=${reduced.leadNoteCount}, accomp=${reduced.accompNoteCount}, included=[${reduced.includedGroups.join(', ')}])${reduced.chordSummary ? ` • Chords: ${reduced.chordSummary}` : ''}.`,
+      )
+    } else {
+      status.value = 'models'
+      const { buffers, model, heads } = await ensureModels()
+      throwIfAborted(signal)
+      const demucs = useDemucsInDirect.value ? await ensureDemucsModel(signal) : null
+      throwIfAborted(signal)
+      fs = buffers.params.fs
+
+      status.value = 'decode'
+      let audio: Float32Array
+      if (demucs) {
+        if (!hasSelectedStem.value) {
+          throw new Error('Select at least one stem to include.')
+        }
+        log(`Decoding audio "${file.value.name}" and resampling to ${fs} Hz, stereo ...`)
+        const stereo = await loadAudioStereo(file.value, fs)
+        throwIfAborted(signal)
+        durationSeconds.value = stereo.left.length / fs
+        log(`Audio duration: ${durationSeconds.value.toFixed(1)}s (${stereo.left.length.toLocaleString('en-US')} samples/ch).`)
+
+        status.value = 'transcribe'
+        transcribeStartSec.value = (performance.now() - startTime) / 1000
+        const sepLabel = t('transcription.stageSeparateStems')
+        let lastSepKey = ''
+        const stems = await demucs.separate(stereo.left, stereo.right, (done, total) => {
+          if (signal.aborted) return
+          segDone.value = done
+          segTotal.value = total
+          stageLabel.value = sepLabel
+          const key = `sep:${done}`
+          if (key !== lastSepKey) {
+            lastSepKey = key
+            log(`${sepLabel} (${done}/${total})`)
+          }
+        }, signal)
+        throwIfAborted(signal)
+        const mixed = mixSelectedStems(stems, {
+          vocals: stemVocals.value,
+          piano: stemPiano.value,
+          guitar: stemGuitar.value,
+          other: stemOther.value,
+          bass: stemBass.value,
+          drums: stemDrums.value,
+        })
+        if (mixed.includedStems.length === 0 || mixed.rms <= 0.0005) {
+          throw new Error('Selected stems are silent or empty.')
+        }
+        log(`HTDemucs finished: transcribing stems [${mixed.includedStems.join(', ')}] (RMS=${mixed.rms.toFixed(4)}).`)
+        audio = mixed.audio
+      } else {
+        log(`Decoding audio "${file.value.name}" and resampling to ${fs} Hz, mono ...`)
+        audio = await loadAudioMono(file.value, fs)
+        throwIfAborted(signal)
+        durationSeconds.value = audio.length / fs
+        log(`Audio duration: ${durationSeconds.value.toFixed(1)}s (${audio.length.toLocaleString('en-US')} samples).`)
+
+        status.value = 'transcribe'
+        transcribeStartSec.value = (performance.now() - startTime) / 1000
+      }
+      const transcriber = new TranskunTranscriber(buffers, model, heads)
+      let lastLoggedProgressKey = ''
+      const result = await transcriber.transcribe(audio, p => {
+        if (signal.aborted) return
+        segDone.value = p.segmentsDone
+        segTotal.value = p.segmentsTotal
+        stageLabel.value = stageNames[p.stage]
+        const progressKey = `${p.stage}:${p.segmentsDone}`
+        if (progressKey !== lastLoggedProgressKey) {
+          lastLoggedProgressKey = progressKey
+          log(`Segment ${p.segmentsDone}/${p.segmentsTotal} — ${stageNames[p.stage]}`)
+        }
+      }, signal)
+      throwIfAborted(signal)
+      notes = result.notes
+      pedal = result.pedal
+      noteCount.value = result.notes.length
+      log(`Decoding finished: ${result.notes.length} notes, ${Math.round(result.pedal.length / 2)} sustain pedal events.`)
+    }
+
+    throwIfAborted(signal)
+    // Single shared post-processing & preview pipeline for both Transkun and YourMT3+.
+    rawTranscription.value = { notes, pedal, fs, detectedBpm }
+    const rawBytes = writeMidi(notes, pedal, fs)
     rawMidiBytes.value = rawBytes
     rawMidiUrl.value = bytesToUrl(rawBytes, 'audio/midi')
 
-    if (enablePostProcess.value && result.notes.length > 0) {
+    if (enablePostProcess.value && notes.length > 0) {
       status.value = 'postprocess'
       await runPostProcessFromRaw()
+      throwIfAborted(signal)
     }
 
     const activeMidi = postResult.value?.quantizedMidi ?? rawBytes
     const activeXml = postResult.value?.musicXml ?? ''
     if (activeMidi.length > 0) {
       await loadPreviewIntoPlayer(activeMidi, activeXml)
+      throwIfAborted(signal)
     }
 
     const totalSec = (performance.now() - startTime) / 1000
@@ -534,14 +835,25 @@ async function runTranscription() {
     status.value = 'done'
     log(`Completed in ${totalSec.toFixed(1)}s.`)
   } catch (err) {
-    console.error(err)
-    errorMessage.value = err instanceof Error ? err.message : String(err)
-    log(`Error: ${errorMessage.value}`)
-    status.value = 'error'
+    if (isAbortError(err) || signal.aborted) {
+      status.value = 'cancelled'
+      stageLabel.value = t('transcription.cancelled')
+      errorMessage.value = ''
+      log('Transcription cancelled.')
+    } else {
+      console.error(err)
+      errorMessage.value = err instanceof Error ? err.message : String(err)
+      log(`Error: ${errorMessage.value}`)
+      status.value = 'error'
+    }
   } finally {
     if (timer !== null) {
       clearInterval(timer)
       timer = null
+    }
+    cancelling.value = false
+    if (activeAbortController === controller) {
+      activeAbortController = null
     }
   }
 }
@@ -605,17 +917,46 @@ async function rerenderFromSettings() {
     if (hasMidiEdits.value && editedTracks.value) {
       stageLabel.value = postStageNames.value.engrave
       await applyEditedTracks(editedTracks.value, true)
-    } else if (enablePostProcess.value && rawTranscription.value?.notes.length) {
-      await runPostProcessFromRaw()
-      const activeMidi = postResult.value?.quantizedMidi ?? rawMidiBytes.value
-      if (activeMidi) await loadPreviewIntoPlayer(activeMidi, postResult.value?.musicXml ?? '')
-    } else if (rawMidiBytes.value) {
-      postResult.value = null
-      if (quantizedMidiUrl.value) URL.revokeObjectURL(quantizedMidiUrl.value)
-      if (musicXmlUrl.value) URL.revokeObjectURL(musicXmlUrl.value)
-      quantizedMidiUrl.value = null
-      musicXmlUrl.value = null
-      await loadPreviewIntoPlayer(rawMidiBytes.value, '')
+    } else {
+      if (engineMode.value === 'yourmt3' && rawYourMt3Data.value) {
+        const ymt3Raw = rawYourMt3Data.value
+        const { beatsPerBar, beatUnit } = parseTranskunTimeSignature(selectedTimeSignature.value)
+        const reduced = reduceYourMt3ToPianoCover(ymt3Raw.notes, {
+          style: ymt3CoverStyle.value,
+          selection: { ...ymt3Selection.value },
+          sampleRate: ymt3Raw.fs,
+          bpm: Number(manualBpm.value) || 0,
+          beatsPerBar,
+          beatUnit,
+          key: selectedKey.value,
+        })
+        rawTranscription.value = {
+          notes: reduced.notes,
+          pedal: reduced.pedal,
+          fs: ymt3Raw.fs,
+          detectedBpm: reduced.bpm,
+        }
+        noteCount.value = reduced.notes.length
+        const rawBytes = writeMidi(reduced.notes, reduced.pedal, ymt3Raw.fs)
+        rawMidiBytes.value = rawBytes
+        if (rawMidiUrl.value) URL.revokeObjectURL(rawMidiUrl.value)
+        rawMidiUrl.value = bytesToUrl(rawBytes, 'audio/midi')
+        log(
+          `Re-arranged Piano Cover (${reduced.resolvedStyle}): ${reduced.notes.length} notes (lead=${reduced.leadNoteCount}, accomp=${reduced.accompNoteCount}, included=[${reduced.includedGroups.join(', ')}])${reduced.chordSummary ? ` • Chords: ${reduced.chordSummary}` : ''}.`,
+        )
+      }
+      if (enablePostProcess.value && rawTranscription.value?.notes.length) {
+        await runPostProcessFromRaw()
+        const activeMidi = postResult.value?.quantizedMidi ?? rawMidiBytes.value
+        if (activeMidi) await loadPreviewIntoPlayer(activeMidi, postResult.value?.musicXml ?? '')
+      } else if (rawMidiBytes.value) {
+        postResult.value = null
+        if (quantizedMidiUrl.value) URL.revokeObjectURL(quantizedMidiUrl.value)
+        if (musicXmlUrl.value) URL.revokeObjectURL(musicXmlUrl.value)
+        quantizedMidiUrl.value = null
+        musicXmlUrl.value = null
+        await loadPreviewIntoPlayer(rawMidiBytes.value, '')
+      }
     }
     status.value = 'done'
   } catch (err) {
@@ -726,6 +1067,8 @@ onMounted(() => {
 })
 
 onBeforeUnmount(() => {
+  activeAbortController?.abort()
+  activeAbortController = null
   if (timer !== null) clearInterval(timer)
   stageResizeObserver?.disconnect()
   revokeUrls()
@@ -829,11 +1172,11 @@ onBeforeUnmount(() => {
       <aside class="control-sidebar">
         <section class="dropzone" :class="{ 'has-file': file, busy: isBusy }" @dragover.prevent @drop="onDrop">
           <label class="dropzone-label">
-            <input type="file" accept=".wav,.mp3,.flac,.ogg,.oga,.opus,.m4a,.aac,.webm,.weba,.aif,.aiff,.mp4,audio/*" @change="onFileChange" :disabled="isBusy" />
+            <input type="file" accept=".wav,.mp3,.flac,.ogg,.oga,.opus,.m4a,.aac,.wma,.webm,.weba,.aif,.aiff,.mp4,.caf,.alac,.amr" @change="onFileChange" :disabled="isBusy" />
             <i class="fas fa-file-audio dropzone-icon" aria-hidden="true"></i>
             <template v-if="!file">
               <strong>{{ t('transcription.dropzoneChoose') }}</strong>
-              <span>{{ t('transcription.dropzoneHint') }}</span>
+              <span>{{ engineMode === 'yourmt3' ? t('transcription.dropzoneHintPopCover') : t('transcription.dropzoneHint') }}</span>
             </template>
             <template v-else>
               <strong class="file-name">{{ file.name }}</strong>
@@ -842,11 +1185,109 @@ onBeforeUnmount(() => {
           </label>
         </section>
 
+        <section class="mode-panel">
+          <div class="mode-panel-label">{{ t('transcription.modeLabel') }}</div>
+          <div class="mode-segmented" role="group" :aria-label="t('transcription.modeLabel')">
+            <button
+              type="button"
+              class="seg-btn mode-seg-btn"
+              :class="{ active: engineMode === 'transkun' }"
+              :disabled="isBusy"
+              @click="engineMode = 'transkun'"
+            >
+              {{ t('transcription.modeDirect') }}
+            </button>
+            <button
+              type="button"
+              class="seg-btn mode-seg-btn"
+              :class="{ active: engineMode === 'yourmt3' }"
+              :disabled="isBusy"
+              @click="engineMode = 'yourmt3'"
+            >
+              {{ t('transcription.modePopCover') }}
+            </button>
+          </div>
+          <div v-if="engineMode === 'yourmt3'" class="stems-panel">
+            <div class="mode-panel-label">{{ t('transcription.instrumentsLabel') }}</div>
+            <div class="stems-grid">
+              <label
+                v-for="group in YOURMT3_INSTRUMENT_GROUPS"
+                :key="group"
+                class="stem-check"
+                :class="{ 'is-empty': ymt3GroupCounts !== null && ymt3GroupCounts[group] === 0 }"
+              >
+                <input v-model="ymt3Selection[group]" type="checkbox" :disabled="isBusy" />
+                <span>
+                  {{ instrumentGroupLabel(group) }}<template v-if="ymt3GroupCounts !== null"><em class="inst-count"> ({{ ymt3GroupCounts[group] }})</em></template>
+                </span>
+              </label>
+            </div>
+            <label class="opt-field accomp-style-field">
+              <span>{{ t('transcription.accompStyleLabel') }}</span>
+              <select v-model="ymt3CoverStyle" :disabled="isBusy">
+                <option v-for="st in YOURMT3_COVER_STYLES" :key="st" :value="st">
+                  {{ t(`transcription.accompStyle${st.charAt(0).toUpperCase()}${st.slice(1)}`) }}
+                </option>
+              </select>
+            </label>
+          </div>
+          <template v-else>
+            <label class="stem-check demucs-toggle">
+              <input v-model="useDemucsInDirect" type="checkbox" :disabled="isBusy" />
+              <span>{{ t('transcription.enableDemucsLabel') }}</span>
+            </label>
+            <div v-if="useDemucsInDirect" class="stems-panel">
+              <div class="mode-panel-label">{{ t('transcription.stemsLabel') }}</div>
+              <div class="stems-grid">
+                <label class="stem-check">
+                  <input v-model="stemVocals" type="checkbox" :disabled="isBusy" />
+                  <span>{{ t('transcription.stemVocals') }}</span>
+                </label>
+                <label class="stem-check">
+                  <input v-model="stemPiano" type="checkbox" :disabled="isBusy" />
+                  <span>{{ t('transcription.stemPiano') }}</span>
+                </label>
+                <label class="stem-check">
+                  <input v-model="stemGuitar" type="checkbox" :disabled="isBusy" />
+                  <span>{{ t('transcription.stemGuitar') }}</span>
+                </label>
+                <label class="stem-check">
+                  <input v-model="stemOther" type="checkbox" :disabled="isBusy" />
+                  <span>{{ t('transcription.stemOther') }}</span>
+                </label>
+                <label class="stem-check">
+                  <input v-model="stemBass" type="checkbox" :disabled="isBusy" />
+                  <span>{{ t('transcription.stemBass') }}</span>
+                </label>
+                <label class="stem-check">
+                  <input v-model="stemDrums" type="checkbox" :disabled="isBusy" />
+                  <span>{{ t('transcription.stemDrums') }}</span>
+                </label>
+              </div>
+            </div>
+          </template>
+        </section>
+
         <div class="primary-actions">
-          <BaseButton class="primary-button" variant="primary" :disabled="!file || isBusy" @click="runTranscription">
-            <i class="fas fa-wave-square"></i>
-            <span v-if="!isBusy">{{ t('transcription.transcribeBtn') }}</span>
-            <span v-else>{{ t('transcription.processingBtn') }}</span>
+          <BaseButton
+            v-if="!isBusy"
+            class="primary-button"
+            variant="primary"
+            :disabled="!file || (engineMode === 'yourmt3' ? !hasSelectedYmt3Group : (useDemucsInDirect && !hasSelectedStem))"
+            @click="runTranscription"
+          >
+            <i :class="engineMode === 'yourmt3' ? 'fas fa-wand-magic-sparkles' : 'fas fa-wave-square'"></i>
+            <span>{{ engineMode === 'yourmt3' ? t('transcription.generateCoverBtn') : t('transcription.transcribeBtn') }}</span>
+          </BaseButton>
+          <BaseButton
+            v-else
+            class="primary-button"
+            variant="danger"
+            :disabled="cancelling"
+            @click="cancelTranscription"
+          >
+            <i :class="cancelling ? 'fas fa-spinner fa-spin' : 'fas fa-stop'"></i>
+            <span>{{ cancelling ? t('transcription.cancelling') : t('common.cancel') }}</span>
           </BaseButton>
         </div>
 
@@ -959,13 +1400,24 @@ onBeforeUnmount(() => {
             <div class="progress-card-header">
               <i
                 class="fas"
-                :class="status === 'error' ? 'fa-triangle-exclamation status-error-icon' : isBusy ? 'fa-spinner fa-spin' : 'fa-circle-check'"
+                :class="status === 'error' ? 'fa-triangle-exclamation status-error-icon' : status === 'cancelled' ? 'fa-ban status-cancelled-icon' : isBusy ? 'fa-spinner fa-spin' : 'fa-circle-check'"
                 aria-hidden="true"
               ></i>
-              <strong>{{ status === 'error' ? t('transcription.errorOccurred') : (stageLabel || t('transcription.processingBtn')) }}</strong>
+              <strong>{{ status === 'error' ? t('transcription.errorOccurred') : status === 'cancelled' ? t('transcription.cancelled') : (stageLabel || t('transcription.processingBtn')) }}</strong>
+              <BaseButton
+                v-if="isBusy"
+                class="cancel-inline-btn"
+                variant="danger"
+                size="sm"
+                :disabled="cancelling"
+                @click="cancelTranscription"
+              >
+                <i :class="cancelling ? 'fas fa-spinner fa-spin' : 'fas fa-stop'"></i>
+                <span>{{ cancelling ? t('transcription.cancelling') : t('common.cancel') }}</span>
+              </BaseButton>
             </div>
 
-            <template v-if="isBusy || segTotal > 0">
+            <template v-if="isBusy || (status !== 'cancelled' && segTotal > 0)">
               <div class="piano-progress">
                 <div class="piano-progress-fill" :style="{ width: progressPercent + '%' }"></div>
               </div>
@@ -1289,6 +1741,101 @@ onBeforeUnmount(() => {
   gap: 8px;
 }
 
+.mode-panel {
+  background: var(--color-bg-primary);
+  border: 1px solid var(--color-border-subtle);
+  border-radius: 10px;
+  padding: 10px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.mode-panel-label {
+  font-size: 0.76rem;
+  font-weight: 600;
+  color: var(--color-text-secondary);
+}
+
+.mode-segmented {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  width: 100%;
+  box-sizing: border-box;
+  border: 1px solid var(--color-border-default);
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.mode-seg-btn {
+  width: 100%;
+  height: 30px;
+  padding: 0 8px;
+  font-weight: 600;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  text-align: center;
+}
+
+.mode-seg-btn:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.stems-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-top: 2px;
+}
+
+.stems-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 6px 8px;
+}
+
+.stem-check {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.78rem;
+  color: var(--color-text-primary);
+  cursor: pointer;
+  user-select: none;
+  min-width: 0;
+}
+
+.stem-check.is-empty {
+  opacity: 0.5;
+}
+
+.inst-count {
+  font-style: normal;
+  opacity: 0.72;
+  font-variant-numeric: tabular-nums;
+}
+
+.demucs-toggle {
+  margin-top: 2px;
+}
+
+.accomp-style-field {
+  margin-top: 4px;
+}
+
+.stem-check span {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.stem-check input[type='checkbox'] {
+  accent-color: var(--color-accent, #4caf50);
+  flex-shrink: 0;
+}
+
 .primary-button {
   width: 100%;
   padding: 11px 14px;
@@ -1564,13 +2111,27 @@ onBeforeUnmount(() => {
   color: var(--color-text-primary);
 }
 
-.progress-card-header i {
+.progress-card-header > i {
   font-size: 1.1rem;
   color: var(--color-accent-blue, #38bdf8);
 }
 
 .status-error-icon {
   color: #ef4444 !important;
+}
+
+.status-cancelled-icon {
+  color: #f59e0b !important;
+}
+
+.cancel-inline-btn {
+  margin-left: auto;
+  flex-shrink: 0;
+}
+
+.cancel-inline-btn i {
+  color: currentColor;
+  font-size: 0.85em;
 }
 
 .progress-meta {

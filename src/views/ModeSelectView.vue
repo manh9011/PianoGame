@@ -10,6 +10,7 @@ import { PLAY_MODE_CONFIGS, type HandSelection, type PlayMode } from '../modules
 import { achievementFromHistory, entryAchievementBreakdown, topAchievementAttempts } from '../modules/game/achievementScoring'
 import { achievementColorStyle } from '../modules/game/achievementColors'
 import { trackSelectionKeyForTracks } from '../modules/game/scoreKeys'
+import { getSessionHandAvailability, isHandSelectionAvailable } from '../modules/game/trackProperties'
 import { HAND_SELECTION_COLORS } from '../modules/game/handAssignment'
 import type { ModeScoreEntry } from '../types/profile'
 import { formatDate } from '../i18n/formatters'
@@ -77,6 +78,21 @@ const selectedAchievementScore = computed(() => selectedAchievementBreakdown.val
 const selectedBestGameplay = computed(() => formatScore(selectedAchievementScore.value))
 const breakdownAttempts = computed(() => topAchievementAttempts(selectedScoreEntries.value))
 const needsTrackConfig = computed(() => player.session?.needsTrackConfiguration ?? false)
+const handAvailability = computed(() => getSessionHandAvailability(player.session?.tracks ?? [], player.session?.notes))
+function isHandDisabled(hand: HandSelection): boolean {
+  return needsTrackConfig.value || !isHandSelectionAvailable(hand, handAvailability.value)
+}
+const missingHandsWarning = computed(() => {
+  if (needsTrackConfig.value) return t('modeSelect.trackConfigWarning')
+  if (!handAvailability.value.hasLeft && !handAvailability.value.hasRight) return t('modeSelect.missingBothHandsWarning')
+  if (!handAvailability.value.hasLeft) return t('modeSelect.missingLeftHandWarning')
+  if (!handAvailability.value.hasRight) return t('modeSelect.missingRightHandWarning')
+  return ''
+})
+const hasTrackAttention = computed(() => Boolean(missingHandsWarning.value))
+function handDisabledTooltip(hand: HandSelection): string | undefined {
+  return isHandDisabled(hand) ? (missingHandsWarning.value || undefined) : undefined
+}
 const currentTrackSelectionKey = computed(() => trackSelectionKeyForTracks(player.session?.tracks))
 const isMusicXml = computed(() => {
   const song = player.song
@@ -254,6 +270,7 @@ onMounted(async () => {
 
   const savedSelection = profiles.modeSelectionFor(song.id)
   applyModeSelection(savedSelection.mode, savedSelection.handSelection)
+  ensureValidSelection()
 
   profiles.markRecent(song.id)
   const celebration = profiles.lastAchievementCelebration
@@ -269,12 +286,28 @@ onBeforeUnmount(() => {
   if (achievementFrameId !== null) cancelAnimationFrame(achievementFrameId)
 })
 
+function ensureValidSelection() {
+  if (mode.value === 'listen') return
+  if (!isHandDisabled(handSelection.value)) return
+  if (!isHandDisabled('right')) handSelection.value = 'right'
+  else if (!isHandDisabled('left')) handSelection.value = 'left'
+  else {
+    mode.value = 'listen'
+    handSelection.value = 'both'
+  }
+}
+
+watch([handAvailability, needsTrackConfig], () => {
+  ensureValidSelection()
+})
+
 function applyModeSelection(nextMode: PlayMode, nextHand: HandSelection = handSelection.value) {
   mode.value = nextMode
   handSelection.value = nextMode === 'listen' ? 'both' : nextHand
 }
 
 function selectMode(nextMode: PlayMode, nextHand: HandSelection = handSelection.value) {
+  if (nextMode !== 'listen' && isHandDisabled(nextHand)) return
   applyModeSelection(nextMode, nextHand)
   profiles.saveModeSelection(player.song?.id ?? initialSongId, mode.value, handSelection.value)
 }
@@ -383,6 +416,7 @@ async function startPlay() {
   const song = player.song
   const hash = song?.playbackHash ?? song?.hash
   if (!song || !hash) return
+  ensureValidSelection()
   await player.prepareAudio(settings.midiOutputId)
   player.configureSession({ mode: mode.value, handSelection: handSelection.value, speed: speed.value })
   const modeId = mode.value === 'listen' ? 'listen' : `${mode.value}-${handSelection.value}`
@@ -390,7 +424,7 @@ async function startPlay() {
 }
 
 async function selectAndStart(nextMode: PlayMode, nextHand: HandSelection) {
-  if (needsTrackConfig.value && nextMode !== 'listen') return
+  if (nextMode !== 'listen' && isHandDisabled(nextHand)) return
   selectMode(nextMode, nextHand)
   await startPlay()
 }
@@ -437,13 +471,13 @@ useShortcuts({
           @dblclick="selectAndStart('listen', 'both')">
           {{ t('modeSelect.listen') }}
         </button>
-        <button class="utility-card" :class="{ 'needs-attention': needsTrackConfig }" @click="goToTrackSettings">
+        <button class="utility-card" :class="{ 'needs-attention': hasTrackAttention }" @click="goToTrackSettings">
           {{ t('modeSelect.trackSettings') }}
         </button>
-        <div v-if="needsTrackConfig" class="config-warning">
+        <button v-if="missingHandsWarning" type="button" class="config-warning" @click="goToTrackSettings">
           <i class="fas fa-exclamation-triangle"></i>
-          <span>{{ t('modeSelect.trackConfigWarning') }}</span>
-        </div>
+          <span>{{ missingHandsWarning }}</span>
+        </button>
       </aside>
 
       <section v-for="item in modeColumns" :key="item.mode" class="mode-column">
@@ -453,8 +487,9 @@ useShortcuts({
         </header>
         <div class="hand-pair">
           <button v-for="hand in (['left', 'right'] as HandSelection[])" :key="hand" class="score-card"
-            :class="{ active: mode === item.mode && handSelection === hand, disabled: needsTrackConfig }"
-            :style="scoreCardStyle(item.mode, hand)" :disabled="needsTrackConfig" @click="selectMode(item.mode, hand)"
+            :class="{ active: mode === item.mode && handSelection === hand, disabled: isHandDisabled(hand) }"
+            :style="scoreCardStyle(item.mode, hand)" :disabled="isHandDisabled(hand)"
+            :title="handDisabledTooltip(hand)" @click="selectMode(item.mode, hand)"
             @dblclick="selectAndStart(item.mode, hand)">
             <span class="card-score">{{ formatScore(scoreValue(item.mode, hand)) }}<small>/{{ maxPoints(hand)
                 }}</small></span>
@@ -463,8 +498,9 @@ useShortcuts({
           </button>
         </div>
         <button class="score-card both-card"
-          :class="{ active: mode === item.mode && handSelection === 'both', disabled: needsTrackConfig }"
-          :style="scoreCardStyle(item.mode, 'both')" :disabled="needsTrackConfig" @click="selectMode(item.mode, 'both')"
+          :class="{ active: mode === item.mode && handSelection === 'both', disabled: isHandDisabled('both') }"
+          :style="scoreCardStyle(item.mode, 'both')" :disabled="isHandDisabled('both')"
+          :title="handDisabledTooltip('both')" @click="selectMode(item.mode, 'both')"
           @dblclick="selectAndStart(item.mode, 'both')">
           <span class="card-score">{{ formatScore(scoreValue(item.mode, 'both')) }}<small>/{{ maxPoints('both')
               }}</small></span>
@@ -722,6 +758,7 @@ useShortcuts({
 }
 
 .config-warning {
+  width: 100%;
   display: flex;
   align-items: center;
   gap: 0.5rem;
@@ -732,6 +769,12 @@ useShortcuts({
   color: #ffa500;
   font-size: 0.85rem;
   text-align: left;
+  cursor: pointer;
+  transition: background 0.15s ease;
+}
+
+.config-warning:hover {
+  background: rgba(255, 165, 0, 0.25);
 }
 
 .config-warning i {

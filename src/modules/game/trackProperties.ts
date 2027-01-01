@@ -1,4 +1,4 @@
-import type { PlayMode } from './playSession'
+import type { HandSelection, PlayMode } from './playSession'
 import { DEFAULT_INSTRUMENT_PROGRAM } from '../audio/gmInstrumentCatalog'
 
 export type TrackMode = 'playedAutomatically' | 'youPlay' | 'playedButHidden' | 'notPlayed'
@@ -171,21 +171,87 @@ export function isRoleIncludedInSheet(role: TrackRole | undefined): role is Hand
   return role === 'left' || role === 'right' || role === 'custom'
 }
 
-type SheetTrackSelectionSource = Array<Pick<TrackProperties, 'trackId' | 'role' | 'color' | 'customNoteHands'>>
+export interface HandAvailability {
+  hasLeft: boolean
+  hasRight: boolean
+}
+
+export function getSessionHandAvailability(
+  tracks: ReadonlyArray<Pick<TrackProperties, 'trackId' | 'role' | 'mode' | 'color'>>,
+  notes?: ReadonlyArray<{ trackId: number; hand?: string }>,
+): HandAvailability {
+  let hasLeft = false
+  let hasRight = false
+
+  const noteHandsByTrack = notes
+    ? new Map<number, { count: number; hasLeft: boolean; hasRight: boolean }>()
+    : null
+
+  if (notes && noteHandsByTrack) {
+    for (const note of notes) {
+      let info = noteHandsByTrack.get(note.trackId)
+      if (!info) {
+        info = { count: 0, hasLeft: false, hasRight: false }
+        noteHandsByTrack.set(note.trackId, info)
+      }
+      info.count += 1
+      if (note.hand === 'left') info.hasLeft = true
+      else if (note.hand === 'right') info.hasRight = true
+    }
+  }
+
+  for (const track of tracks) {
+    if (
+      !track.role
+      || track.role === 'background'
+      || track.mode === 'notPlayed'
+      || track.mode === 'playedButHidden'
+      || track.color === TRACK_INVISIBLE_COLOR
+    ) {
+      continue
+    }
+    const info = noteHandsByTrack?.get(track.trackId)
+    if (track.role === 'left') {
+      if (!noteHandsByTrack || (info && info.count > 0)) hasLeft = true
+    } else if (track.role === 'right') {
+      if (!noteHandsByTrack || (info && info.count > 0)) hasRight = true
+    } else if (track.role === 'custom' && info) {
+      if (info.hasLeft) hasLeft = true
+      if (info.hasRight) hasRight = true
+    }
+    if (hasLeft && hasRight) break
+  }
+
+  return { hasLeft, hasRight }
+}
+
+export function isHandSelectionAvailable(hand: HandSelection, availability: HandAvailability): boolean {
+  if (hand === 'left') return availability.hasLeft
+  if (hand === 'right') return availability.hasRight
+  return availability.hasLeft && availability.hasRight
+}
+
+type SheetTrackSelectionSource = Array<
+  Pick<TrackProperties, 'trackId' | 'role' | 'color' | 'customNoteHands'> & { mode?: TrackMode }
+>
+
+function resolveSheetTracks(tracks: SheetTrackSelectionSource): SheetTrackSelectionSource {
+  const primary = tracks.filter(track => isRoleIncludedInSheet(track.role) && track.color !== TRACK_INVISIBLE_COLOR)
+  if (primary.length > 0) return primary
+  return tracks.filter(track => track.color !== TRACK_INVISIBLE_COLOR && track.mode !== 'playedButHidden')
+}
 
 export function getSheetTrackIds(tracks: SheetTrackSelectionSource): number[] {
-  return tracks
-    .filter(track => isRoleIncludedInSheet(track.role) && track.color !== TRACK_INVISIBLE_COLOR)
+  return resolveSheetTracks(tracks)
     .map(track => track.trackId)
     .sort((a, b) => a - b)
 }
 
 export function getSheetTrackSelectionKey(tracks: SheetTrackSelectionSource): string {
-  return tracks
-    .filter(track => isRoleIncludedInSheet(track.role) && track.color !== TRACK_INVISIBLE_COLOR)
+  return resolveSheetTracks(tracks)
     .map(track => track.role === 'custom'
       ? `${track.trackId}:custom:${hashCustomNoteHands(track.customNoteHands)}`
-      : `${track.trackId}:${track.role}`)
+      : `${track.trackId}:${track.role ?? 'default'}`)
     .sort((a, b) => a.localeCompare(b))
     .join('|')
 }

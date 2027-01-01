@@ -1,6 +1,6 @@
 import { Midi } from '@tonejs/midi'
 import { parseMidi as parseRawMidi } from 'midi-file'
-import { detectChordTrackHarmonies, isChordTrack } from './sheetHarmony'
+import { detectChordTrackHarmonies, inferHarmoniesFromNotes, isChordTrack } from './sheetHarmony'
 import { stripIllegalXmlChars } from './xmlSanitize'
 import type { SheetControlEvent, SheetHarmonyEvent, SheetKeySignatureEvent, SheetLyricEvent, SheetNoteEvent, SheetPitchBendEvent, SheetProgramEvent, SheetSourceModel, SheetSourceTrack, SheetTempoEvent, SheetTimeSignatureEvent } from './sheetTypes'
 
@@ -209,7 +209,10 @@ export function createSheetSource(buffer: ArrayBuffer): SheetSourceModel {
       harmonyByTick.set(harmony.tick, harmony)
     }
   }
-  const harmonies = [...harmonyByTick.values()].sort((a, b) => a.tick - b.tick)
+  let harmonies = [...harmonyByTick.values()].sort((a, b) => a.tick - b.tick)
+  if (harmonies.length === 0) {
+    harmonies = inferHarmoniesFromNotes(nonEmptyTracks, timeSignatures, keySignatures, ppq, durationTick)
+  }
   const lyrics = extractLyricsFromMidiBuffer(buffer)
 
   return {
