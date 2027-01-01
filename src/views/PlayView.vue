@@ -684,8 +684,15 @@ function changeSelectedNoteHand(hand: 'left' | 'right') {
   selectedFingerNote.value = updated ? { ...updated } : { ...selectedFingerNote.value, hand, handOverride: true }
 }
 
+function ensureFingerHintsVisible() {
+  if (!settings.showFingerHints && !(settings.showNoteLabels && settings.noteLabelMode === 'finger-hint')) {
+    settings.setShowFingerHints(true)
+  }
+}
+
 function assignSelectedFinger(hand: 'left' | 'right', finger: number) {
   if (!selectedFingerNote.value) return
+  ensureFingerHintsVisible()
   player.setNoteFinger(selectedFingerNote.value.id, finger, hand)
   const updated = player.session?.notes.find(n => n.id === selectedFingerNote.value?.id)
   selectedFingerNote.value = updated ? { ...updated } : { ...selectedFingerNote.value, hand, finger, fingerSource: 'manual' }
@@ -712,6 +719,7 @@ function toggleFingerFromShortcut(hand: 'left' | 'right', finger: number) {
       selectedFingerNote.value = { ...target, finger: null, fingerSource: undefined }
     }
   } else {
+    ensureFingerHintsVisible()
     player.setNoteFinger(target.id, finger, hand)
     if (selectedFingerNote.value?.id === target.id) {
       const updated = player.session?.notes.find(n => n.id === target.id)

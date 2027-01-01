@@ -1,6 +1,7 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
 import {
+  canDirectEditFingerNotes,
   DEFAULT_TAP_MAX_DISTANCE_PX,
   DEFAULT_TOUCH_TAP_MAX_DISTANCE_PX,
   findNoteAtPoint,
@@ -28,4 +29,70 @@ test('findNoteAtPoint selects topmost overlapping note and handles boundary hits
   assert.equal(findNoteAtPoint(notes, 49, 150), null)
   assert.equal(findNoteAtPoint(notes, 96, 150), null)
   assert.equal(findNoteAtPoint(notes, 70, 201), null)
+})
+
+test('canDirectEditFingerNotes allows direct click when falling notes and directFingerEdit are enabled regardless of showFingerHints', () => {
+  for (const mode of ['practice', 'noteMemory', 'listen']) {
+    assert.equal(
+      canDirectEditFingerNotes({
+        mode,
+        bookmarkMode: false,
+        customHandActive: false,
+        showFallingNotes: true,
+        directFingerEdit: true,
+      }),
+      true,
+    )
+  }
+
+  assert.equal(
+    canDirectEditFingerNotes({
+      mode: 'performance',
+      bookmarkMode: false,
+      customHandActive: false,
+      showFallingNotes: true,
+      directFingerEdit: true,
+    }),
+    false,
+  )
+  assert.equal(
+    canDirectEditFingerNotes({
+      mode: 'practice',
+      bookmarkMode: true,
+      customHandActive: false,
+      showFallingNotes: true,
+      directFingerEdit: true,
+    }),
+    false,
+  )
+  assert.equal(
+    canDirectEditFingerNotes({
+      mode: 'practice',
+      bookmarkMode: false,
+      customHandActive: true,
+      showFallingNotes: true,
+      directFingerEdit: true,
+    }),
+    false,
+  )
+  assert.equal(
+    canDirectEditFingerNotes({
+      mode: 'practice',
+      bookmarkMode: false,
+      customHandActive: false,
+      showFallingNotes: false,
+      directFingerEdit: true,
+    }),
+    false,
+  )
+  assert.equal(
+    canDirectEditFingerNotes({
+      mode: 'practice',
+      bookmarkMode: false,
+      customHandActive: false,
+      showFallingNotes: true,
+      directFingerEdit: false,
+    }),
+    false,
+  )
 })

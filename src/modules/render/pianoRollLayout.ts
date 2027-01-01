@@ -33,6 +33,19 @@ export function isTapGesture(
   return Math.hypot(endX - startX, endY - startY) <= maxDistancePx
 }
 
+export interface DirectFingerEditState {
+  mode: string
+  bookmarkMode: boolean
+  customHandActive: boolean
+  showFallingNotes: boolean
+  directFingerEdit: boolean
+}
+
+export function canDirectEditFingerNotes(state: DirectFingerEditState): boolean {
+  if (state.mode === 'performance' || state.bookmarkMode || state.customHandActive) return false
+  return Boolean(state.showFallingNotes && state.directFingerEdit)
+}
+
 export function findNoteAtPoint<T extends { x: number; y: number; width: number; height: number }>(
   notes: T[],
   x: number,

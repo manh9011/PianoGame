@@ -5,6 +5,7 @@ import { usePlayerStore } from '../../stores/playerStore'
 import { useSettingsStore } from '../../stores/settingsStore'
 import { useThemeStore } from '../../stores/themeStore'
 import {
+  canDirectEditFingerNotes,
   DEFAULT_TAP_MAX_DISTANCE_PX,
   DEFAULT_TOUCH_TAP_MAX_DISTANCE_PX,
   drawFingerBadgeOnRoll,
@@ -99,6 +100,8 @@ let customCtrlHeld = false
 let customCursorPos: { x: number; y: number } | null = null
 let hoveredCustomNoteId: string | null = null
 let hoveredFingerNoteId: string | null = null
+let pendingMouseFingerHit: ReturnType<typeof findFingerNoteAtClientPoint> = null
+let pendingTouchFingerHit: ReturnType<typeof findFingerNoteAtClientPoint> = null
 interface CustomMarqueeState {
   startX: number
   startY: number
@@ -859,18 +862,22 @@ function draw(frameProfile: PlaybackProfilerContext | null, dtMs = 16.6) {
               ctx.fill()
               ctx.restore()
             }
-          } else if (props.fingerMode && hoveredFingerNoteId === note.id) {
-            const x = note.x
-            const y = note.y - note.height
-            const w = Math.max(1, Math.round(note.width))
-            const h = Math.max(1, Math.round(note.height))
-            ctx.save()
-            ctx.strokeStyle = '#ffffff'
-            ctx.lineWidth = 2
-            roundedRect(ctx, x, y, w, h, 4)
-            ctx.stroke()
-            ctx.restore()
           }
+        }
+      }
+      if (props.fingerMode && hoveredFingerNoteId) {
+        const hoveredNote = visibleNotes.find(n => n.id === hoveredFingerNoteId)
+        if (hoveredNote) {
+          const x = hoveredNote.x
+          const y = hoveredNote.y - hoveredNote.height
+          const w = Math.max(1, Math.round(hoveredNote.width))
+          const h = Math.max(1, Math.round(hoveredNote.height))
+          ctx.save()
+          ctx.strokeStyle = '#ffffff'
+          ctx.lineWidth = 2
+          roundedRect(ctx, x, y, w, h, 4)
+          ctx.stroke()
+          ctx.restore()
         }
       }
     })
@@ -1015,9 +1022,14 @@ function drawFrame() {
 
 function canDirectEditFinger() {
   const session = player.session
-  if (!session || session.mode === 'performance' || props.bookmarkMode) return false
-  if (!settings.showFallingNotes || !settings.directFingerEdit) return false
-  return settings.showFingerHints || (settings.showNoteLabels && settings.noteLabelMode === 'finger-hint')
+  if (!session) return false
+  return canDirectEditFingerNotes({
+    mode: session.mode,
+    bookmarkMode: Boolean(props.bookmarkMode),
+    customHandActive: isCustomHandActive(),
+    showFallingNotes: settings.showFallingNotes,
+    directFingerEdit: settings.directFingerEdit,
+  })
 }
 
 function canClickNotesForFingerEdit() {
@@ -1059,9 +1071,13 @@ function findFingerNoteAtClientPoint(clientX: number, clientY: number) {
   }
 }
 
-function trySelectFingerNoteAtClientPoint(clientX: number, clientY: number) {
+function trySelectFingerNoteAtClientPoint(
+  clientX: number,
+  clientY: number,
+  fallbackHit: ReturnType<typeof findFingerNoteAtClientPoint> = null,
+) {
   if (!canClickNotesForFingerEdit()) return false
-  const hit = findFingerNoteAtClientPoint(clientX, clientY)
+  const hit = findFingerNoteAtClientPoint(clientX, clientY) ?? fallbackHit
   if (!hit) return false
   emit('selectFingerNote', hit.note, hit.anchor)
   return true
@@ -1069,7 +1085,10 @@ function trySelectFingerNoteAtClientPoint(clientX: number, clientY: number) {
 
 function handleTouchStart(event: TouchEvent) {
   if (!player.session) return
-  if (event.touches.length !== 1) return
+  if (event.touches.length !== 1) {
+    pendingTouchFingerHit = null
+    return
+  }
 
   const touch = event.touches[0]
   lastTouchInteractionMs = performance.now()
@@ -1079,6 +1098,9 @@ function handleTouchStart(event: TouchEvent) {
   touchStartMs = lastTouchInteractionMs
   touchMoved = false
   isTouchDragging = false
+  pendingTouchFingerHit = canClickNotesForFingerEdit()
+    ? findFingerNoteAtClientPoint(touch.clientX, touch.clientY)
+    : null
 }
 
 function handleTouchMove(event: TouchEvent) {
@@ -1087,12 +1109,14 @@ function handleTouchMove(event: TouchEvent) {
     if (isTouchDragging) player.unblockPlaybackOutput()
     isTouchDragging = false
     touchMoved = true
+    pendingTouchFingerHit = null
     return
   }
 
   const touch = event.touches[0]
   if (!touchMoved && !isTapGesture(touchStartX, touchStartY, touch.clientX, touch.clientY, 0, DEFAULT_TOUCH_TAP_MAX_DISTANCE_PX)) {
     touchMoved = true
+    pendingTouchFingerHit = null
     if (player.canSeek) {
       isTouchDragging = true
       player.blockPlaybackOutput()
@@ -1117,6 +1141,8 @@ function handleTouchMove(event: TouchEvent) {
 
 function handleTouchEnd(event: TouchEvent) {
   const wasDragging = isTouchDragging
+  const capturedHit = pendingTouchFingerHit
+  pendingTouchFingerHit = null
   if (isTouchDragging) player.unblockPlaybackOutput()
   isTouchDragging = false
   lastTouchInteractionMs = performance.now()
@@ -1125,7 +1151,7 @@ function handleTouchEnd(event: TouchEvent) {
     const touch = event.changedTouches[0]
     if (
       isTapGesture(touchStartX, touchStartY, touch.clientX, touch.clientY, lastTouchInteractionMs - touchStartMs, DEFAULT_TOUCH_TAP_MAX_DISTANCE_PX)
-      && trySelectFingerNoteAtClientPoint(touch.clientX, touch.clientY)
+      && trySelectFingerNoteAtClientPoint(touch.clientX, touch.clientY, capturedHit)
     ) {
       if (event.cancelable) event.preventDefault()
     }
@@ -1238,7 +1264,7 @@ function handleCanvasMouseMove(event: MouseEvent) {
     canvas.style.cursor = 'crosshair'
   } else if (isCustomHandActive() && hoveredCustomNoteId) {
     canvas.style.cursor = 'pointer'
-  } else if (props.fingerMode || (canDirectEditFinger() && Boolean(findNoteAtPoint(visibleLaidOutNotes(session), coords.x, coords.y)))) {
+  } else if (props.fingerMode || (canDirectEditFinger() && Boolean(findFingerNoteAtClientPoint(event.clientX, event.clientY)))) {
     canvas.style.cursor = 'pointer'
   } else if (player.canSeek) {
     canvas.style.cursor = isMouseSeeking || isTouchDragging ? 'grabbing' : 'grab'
@@ -1404,6 +1430,9 @@ function handleMouseDown(event: MouseEvent) {
   mouseDownMs = performance.now()
   mouseDragged = false
   isMouseSeeking = false
+  pendingMouseFingerHit = !isRightButton && !isCustomHandActive() && canClickNotesForFingerEdit()
+    ? findFingerNoteAtClientPoint(event.clientX, event.clientY)
+    : null
   touchStartY = event.clientY
   touchStartUs = session.currentUs
 
@@ -1442,6 +1471,7 @@ function handleMouseMove(event: MouseEvent) {
 
   if (!mouseDragged && !isTapGesture(mouseDownX, mouseDownY, event.clientX, event.clientY, 0, DEFAULT_TAP_MAX_DISTANCE_PX)) {
     mouseDragged = true
+    pendingMouseFingerHit = null
     if (player.canSeek) {
       isMouseSeeking = true
       player.blockPlaybackOutput()
@@ -1466,6 +1496,8 @@ function handleMouseUp(event: MouseEvent) {
   const activeMarquee = customMarquee
   const wasSeeking = isMouseSeeking
   const button = mouseButton
+  const capturedHit = pendingMouseFingerHit
+  pendingMouseFingerHit = null
   customMarquee = null
   customMarqueeSelectedIds.clear()
   if (isMouseSeeking) player.unblockPlaybackOutput()
@@ -1498,7 +1530,7 @@ function handleMouseUp(event: MouseEvent) {
       return
     }
     if (button === 0) {
-      trySelectFingerNoteAtClientPoint(event.clientX, event.clientY)
+      trySelectFingerNoteAtClientPoint(event.clientX, event.clientY, capturedHit)
     }
   }
 }
@@ -1536,6 +1568,8 @@ onBeforeUnmount(() => {
   }
   customMarquee = null
   customMarqueeSelectedIds.clear()
+  pendingMouseFingerHit = null
+  pendingTouchFingerHit = null
   if (isTouchDragging || isMouseSeeking || draggingLoopEdge) player.unblockPlaybackOutput(true)
   if (rafId !== null) cancelAnimationFrame(rafId)
   resizeObserver?.disconnect()
