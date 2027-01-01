@@ -51,6 +51,7 @@ const props = defineProps<{
 
 const emit = defineEmits<{
   selectFingerNote: [note: SessionNote, anchor: { x: number; y: number; width: number; height: number }]
+  hoverFingerNote: [note: SessionNote | null]
   applyCustomHandNote: [noteId: string, role: NoteCustomRole | 'reset']
   applyCustomHandBatch: [noteIds: string[], role: NoteCustomRole | 'reset']
 }>()
@@ -97,6 +98,7 @@ let isMouseSeeking = false
 let customCtrlHeld = false
 let customCursorPos: { x: number; y: number } | null = null
 let hoveredCustomNoteId: string | null = null
+let hoveredFingerNoteId: string | null = null
 interface CustomMarqueeState {
   startX: number
   startY: number
@@ -857,6 +859,17 @@ function draw(frameProfile: PlaybackProfilerContext | null, dtMs = 16.6) {
               ctx.fill()
               ctx.restore()
             }
+          } else if (props.fingerMode && hoveredFingerNoteId === note.id) {
+            const x = note.x
+            const y = note.y - note.height
+            const w = Math.max(1, Math.round(note.width))
+            const h = Math.max(1, Math.round(note.height))
+            ctx.save()
+            ctx.strokeStyle = '#ffffff'
+            ctx.lineWidth = 2
+            roundedRect(ctx, x, y, w, h, 4)
+            ctx.stroke()
+            ctx.restore()
           }
         }
       }
@@ -1206,6 +1219,18 @@ function handleCanvasMouseMove(event: MouseEvent) {
     hoveredCustomNoteId = null
   }
 
+  if (props.fingerMode) {
+    const hit = findFingerNoteAtClientPoint(event.clientX, event.clientY)
+    const nextId = hit?.note.id ?? null
+    if (nextId !== hoveredFingerNoteId) {
+      hoveredFingerNoteId = nextId
+      emit('hoverFingerNote', hit?.note ?? null)
+    }
+  } else if (hoveredFingerNoteId !== null) {
+    hoveredFingerNoteId = null
+    emit('hoverFingerNote', null)
+  }
+
   const edge = getHoveredLoopEdge(coords.y, session)
   if (edge) {
     canvas.style.cursor = 'ns-resize'
@@ -1224,6 +1249,10 @@ function handleCanvasMouseMove(event: MouseEvent) {
 
 function handleCanvasMouseLeave() {
   hoveredCustomNoteId = null
+  if (hoveredFingerNoteId !== null) {
+    hoveredFingerNoteId = null
+    emit('hoverFingerNote', null)
+  }
   if (!customMarquee) {
     customCursorPos = null
     customCtrlHeld = false

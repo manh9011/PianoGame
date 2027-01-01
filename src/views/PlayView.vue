@@ -278,6 +278,8 @@ function cancelCustomHandEdit() {
 }
 const showFingerPicker = ref(false)
 const selectedFingerNote = ref<SessionNote | null>(null)
+const hoveredFingerNote = ref<SessionNote | null>(null)
+const isFingerHintEditingActive = computed(() => showFingerPicker.value || showFingerDialog.value)
 const fingerPickerStyle = ref({ top: '0px', left: '0px' })
 const fingerPickerArrowStyle = ref({ left: '50%' })
 const fingerHandSize = ref<HandSizePreset>('M')
@@ -547,6 +549,8 @@ function closeAllDialogs() {
   showLoopControl.value = false
   showFingerDialog.value = false
   showFingerPicker.value = false
+  selectedFingerNote.value = null
+  hoveredFingerNote.value = null
   showSettingsDialog.value = false
   showSheetMusicDialog.value = false
   showSoundFontDialog.value = false
@@ -640,6 +644,8 @@ function openFinger() {
   if (showFingerDialog.value) {
     showFingerDialog.value = false
     showFingerPicker.value = false
+    selectedFingerNote.value = null
+    hoveredFingerNote.value = null
     return
   }
   closeAllDialogs()
@@ -683,6 +689,50 @@ function assignSelectedFinger(hand: 'left' | 'right', finger: number) {
   player.setNoteFinger(selectedFingerNote.value.id, finger, hand)
   const updated = player.session?.notes.find(n => n.id === selectedFingerNote.value?.id)
   selectedFingerNote.value = updated ? { ...updated } : { ...selectedFingerNote.value, hand, finger, fingerSource: 'manual' }
+}
+
+function getActiveFingerShortcutNote(): SessionNote | null {
+  if (showFingerPicker.value && selectedFingerNote.value) {
+    return player.session?.notes.find(n => n.id === selectedFingerNote.value?.id) ?? selectedFingerNote.value
+  }
+  if (showFingerDialog.value) {
+    const candidate = hoveredFingerNote.value ?? selectedFingerNote.value
+    if (!candidate) return null
+    return player.session?.notes.find(n => n.id === candidate.id) ?? candidate
+  }
+  return null
+}
+
+function toggleFingerFromShortcut(hand: 'left' | 'right', finger: number) {
+  const target = getActiveFingerShortcutNote()
+  if (!target) return
+  if (target.finger === finger && target.hand === hand) {
+    player.setNoteFinger(target.id, null)
+    if (selectedFingerNote.value?.id === target.id) {
+      selectedFingerNote.value = { ...target, finger: null, fingerSource: undefined }
+    }
+  } else {
+    player.setNoteFinger(target.id, finger, hand)
+    if (selectedFingerNote.value?.id === target.id) {
+      const updated = player.session?.notes.find(n => n.id === target.id)
+      selectedFingerNote.value = updated ? { ...updated } : { ...target, hand, finger, fingerSource: 'manual' }
+    }
+  }
+  if (showFingerPicker.value) {
+    closeFingerPicker()
+  }
+}
+
+function removeFingerFromShortcut() {
+  const target = getActiveFingerShortcutNote()
+  if (!target) return
+  player.setNoteFinger(target.id, null)
+  if (selectedFingerNote.value?.id === target.id) {
+    selectedFingerNote.value = { ...target, finger: null, fingerSource: undefined }
+  }
+  if (showFingerPicker.value) {
+    closeFingerPicker()
+  }
 }
 
 async function suggestFingersPreview() {
@@ -1035,17 +1085,17 @@ const midiShortcutControls = useShortcuts({
   },
 
   // Finger Hints
-  toggleLeftFinger1: () => assignSelectedFinger('left', 1),
-  toggleLeftFinger2: () => assignSelectedFinger('left', 2),
-  toggleLeftFinger3: () => assignSelectedFinger('left', 3),
-  toggleLeftFinger4: () => assignSelectedFinger('left', 4),
-  toggleLeftFinger5: () => assignSelectedFinger('left', 5),
-  toggleRightFinger1: () => assignSelectedFinger('right', 1),
-  toggleRightFinger2: () => assignSelectedFinger('right', 2),
-  toggleRightFinger3: () => assignSelectedFinger('right', 3),
-  toggleRightFinger4: () => assignSelectedFinger('right', 4),
-  toggleRightFinger5: () => assignSelectedFinger('right', 5),
-  removeFingerHint: () => clearSelectedFinger(),
+  toggleLeftFinger1: () => toggleFingerFromShortcut('left', 1),
+  toggleLeftFinger2: () => toggleFingerFromShortcut('left', 2),
+  toggleLeftFinger3: () => toggleFingerFromShortcut('left', 3),
+  toggleLeftFinger4: () => toggleFingerFromShortcut('left', 4),
+  toggleLeftFinger5: () => toggleFingerFromShortcut('left', 5),
+  toggleRightFinger1: () => toggleFingerFromShortcut('right', 1),
+  toggleRightFinger2: () => toggleFingerFromShortcut('right', 2),
+  toggleRightFinger3: () => toggleFingerFromShortcut('right', 3),
+  toggleRightFinger4: () => toggleFingerFromShortcut('right', 4),
+  toggleRightFinger5: () => toggleFingerFromShortcut('right', 5),
+  removeFingerHint: () => removeFingerFromShortcut(),
 
   // Bookmark Jumps
   ...Object.fromEntries(
@@ -1063,7 +1113,10 @@ const midiShortcutControls = useShortcuts({
       player.seekToUs(-leadInUs.value)
     }
   }
-}, true)
+}, true, {
+  categoryPriority: () => (isFingerHintEditingActive.value ? ['fingerHints'] : []),
+  isCategoryActive: (category) => category !== 'fingerHints' || isFingerHintEditingActive.value,
+})
 
 const shortcutBindings = computed(() => {
   const session = player.session
@@ -1463,6 +1516,7 @@ watch(() => player.stats, stats => {
           :custom-hand-edit="customHandEditConfig"
           :transparent-background="true"
           @select-finger-note="openFingerForNote"
+          @hover-finger-note="hoveredFingerNote = $event"
           @apply-custom-hand-note="applyCustomHandNote"
           @apply-custom-hand-batch="applyCustomHandBatch"
         />
