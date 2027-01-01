@@ -968,6 +968,8 @@ export const zh = {
       duplicate: "此和弦已分配",
       unavailable: "连接或选择 MIDI 设备",
       conflict: "这些快捷键出现在歌曲中：{notes}",
+      conflictNotice: "快捷键与歌曲音符冲突时通知",
+      conflictNoticeHint: "当歌曲包含绑定到 MIDI 钢琴快捷键的音符时显示简短提示。",
     },
     pressKeyPrompt: '请按下快捷键...',
     recording: '正在监听...',

@@ -968,6 +968,8 @@ export const nl = {
       duplicate: "Dit akkoord is al toegewezen",
       unavailable: "Verbind of selecteer een MIDI-apparaat",
       conflict: "Deze sneltoetsen komen voor in het nummer: {notes}",
+      conflictNotice: "Melden wanneer sneltoetsen overlappen met noten in het nummer",
+      conflictNoticeHint: "Toon een korte melding wanneer een nummer noten bevat die aan MIDI-pianosneltoetsen zijn gekoppeld.",
     },
     pressKeyPrompt: "Druk op een toetsencombinatie...",
     recording: "Luisteren...",

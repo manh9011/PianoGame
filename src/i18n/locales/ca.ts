@@ -968,6 +968,8 @@ export const ca = {
       duplicate: "Aquest acord ja està assignat",
       unavailable: "Connecta o selecciona un dispositiu MIDI",
       conflict: "Aquestes tecles de drecera apareixen a la cançó: {notes}",
+      conflictNotice: "Avisa quan les tecles de drecera coincideixin amb notes de la cançó",
+      conflictNoticeHint: "Mostra un avís breu quan una cançó contingui notes assignades a dreceres del piano MIDI.",
     },
     pressKeyPrompt: "Prem la combinació de tecles...",
     recording: "Escoltant...",

@@ -968,6 +968,8 @@ export const ja = {
       duplicate: "このコードはすでに割り当てられています",
       unavailable: "MIDIデバイスを接続または選択してください",
       conflict: "これらのショートカットキーは曲に含まれています: {notes}",
+      conflictNotice: "ショートカットキーが曲の音符と競合したときに通知",
+      conflictNoticeHint: "MIDIピアノのショートカットに割り当てられた音符が曲に含まれる場合、短い通知を表示します。",
     },
     pressKeyPrompt: "キーの組み合わせを押してください...",
     recording: "入力待ち...",

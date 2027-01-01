@@ -968,6 +968,8 @@ export const ko = {
       duplicate: "이 코드는 이미 지정되어 있습니다",
       unavailable: "MIDI 장치를 연결하거나 선택하세요",
       conflict: "다음 단축키가 곡에 포함되어 있습니다: {notes}",
+      conflictNotice: "단축키가 곡의 음표와 충돌할 때 알림",
+      conflictNoticeHint: "곡에 MIDI 피아노 단축키로 지정된 음표가 포함된 경우 짧은 알림을 표시합니다.",
     },
     pressKeyPrompt: "키 조합을 누르세요...",
     recording: "입력 대기 중...",

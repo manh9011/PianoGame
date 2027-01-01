@@ -1145,9 +1145,9 @@ const reservedMidiPitches = computed(() => new Set(activeShortcutBindings.value.
 const gestureTracker = computed(() => createMidiPianoGestureTracker(activeShortcutBindings.value))
 let warnedConflict = false
 watch(conflictLabels, labels => {
-  if (!labels.length || warnedConflict) return
+  if (!settings.midiPianoConflictNoticeEnabled || !labels.length || warnedConflict) return
   warnedConflict = true
-  toast.show(t('settings.midiPiano.conflict', { notes: labels.join(', ') }), 'info')
+  toast.showInfo(t('settings.midiPiano.conflict', { notes: labels.join(', ') }), true, 3000)
 }, { immediate: true })
 watch([playbackBlocked, hasBlockingOverlay], ([blocked, overlay]) => { if (blocked || overlay) gestureTracker.value.reset() })
 

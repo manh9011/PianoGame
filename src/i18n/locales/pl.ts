@@ -968,6 +968,8 @@ export const pl = {
       duplicate: "Ten akord jest już przypisany",
       unavailable: "Podłącz lub wybierz urządzenie MIDI",
       conflict: "Te klawisze skrótu występują w utworze: {notes}",
+      conflictNotice: "Powiadamiaj, gdy klawisze skrótu pokrywają się z nutami utworu",
+      conflictNoticeHint: "Wyświetla krótkie powiadomienie, gdy utwór zawiera nuty przypisane do skrótów pianina MIDI.",
     },
     pressKeyPrompt: "Naciśnij kombinację klawiszy...",
     recording: "Naszłuchiwanie...",

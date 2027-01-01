@@ -377,6 +377,17 @@ onUnmounted(() => {
           <SettingsRow :title="t('settings.midiPiano.enabled')" :description="t('settings.midiPiano.hint')">
             <SettingsToggle :model-value="settingsStore.midiPianoShortcutsEnabled" :label="t('settings.midiPiano.enabled')" @change="settingsStore.patchSettings({ midiPianoShortcutsEnabled: $event })" />
           </SettingsRow>
+          <SettingsRow
+            v-if="settingsStore.midiPianoShortcutsEnabled"
+            :title="t('settings.midiPiano.conflictNotice')"
+            :description="t('settings.midiPiano.conflictNoticeHint')"
+          >
+            <SettingsToggle
+              :model-value="settingsStore.midiPianoConflictNoticeEnabled"
+              :label="t('settings.midiPiano.conflictNotice')"
+              @change="settingsStore.patchSettings({ midiPianoConflictNoticeEnabled: $event })"
+            />
+          </SettingsRow>
         </SettingsSection>
         <SettingsSection v-for="(actions, categoryName) in shortcutsConfig" :key="categoryName"
           :title="getCategoryLabel(categoryName)">

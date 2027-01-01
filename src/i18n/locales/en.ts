@@ -961,6 +961,8 @@ export const en = {
       duplicate: "This chord is already assigned",
       unavailable: "Connect or select a MIDI device",
       conflict: "These shortcut keys occur in song: {notes}",
+      conflictNotice: "Notify when shortcut keys conflict with song notes",
+      conflictNoticeHint: "Show a brief notice when a song contains notes bound to MIDI piano shortcuts.",
     },
     pressKeyPrompt: 'Press key combination...',
     recording: 'Listening...',

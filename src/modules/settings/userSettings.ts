@@ -75,6 +75,7 @@ export const defaultSettings: UserSettings = {
   customNoteNamesText: 'C,D,E,F,G,A,B',
   customNoteNamesEnabled: false,
   midiPianoShortcutsEnabled: true,
+  midiPianoConflictNoticeEnabled: true,
   keyLabelSize: 0,
   noteLabelSize: 0,
   keyIndicatorOutlineThickness: 0,
@@ -190,7 +191,7 @@ function normalizeSoundFontPresetMode(value: unknown): SoundFontPresetMode {
   return value === 'fixed' ? 'fixed' : 'auto-gm'
 }
 
-function normalizeSettings(value?: Partial<UserSettings> | null): UserSettings {
+export function normalizeSettings(value?: Partial<UserSettings> | null): UserSettings {
   const locale = isSupportedLocale(value?.locale) ? value.locale : detectLocaleFromNavigator()
   const shortcuts = normalizeShortcuts(value?.shortcuts)
   const rawMode = value?.keyboardRangeMode
@@ -227,6 +228,7 @@ function normalizeSettings(value?: Partial<UserSettings> | null): UserSettings {
     midiInputId: firstEnabledInputId,
     midiOutputId: firstEnabledOutputId,
     midiPianoShortcutsEnabled: value?.midiPianoShortcutsEnabled !== false,
+    midiPianoConflictNoticeEnabled: value?.midiPianoConflictNoticeEnabled !== false,
     musicDevicesPreferBuiltInSynth: migratedDevices.builtInSynthOutput.enabled,
     virtualPianoInput: migratedDevices.virtualPianoInput,
     microphoneInput: migratedDevices.microphoneInput,

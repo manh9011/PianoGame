@@ -135,11 +135,29 @@ function handleClick() {
 }
 
 .toast--info {
+  top: auto;
+  bottom: 24px;
+  left: 50%;
+  transform: translateX(-50%);
+  min-width: min(320px, calc(100vw - 32px));
+  max-width: min(560px, calc(100vw - 32px));
+  border-radius: 10px;
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.35);
   color: #6366f1;
 }
 
+.toast--info .toast__content {
+  padding: 10px 14px;
+  gap: 10px;
+}
+
 .toast--info .toast__icon {
-  color: #6366f1;
+  font-size: 16px;
+}
+
+.toast--info .toast__message {
+  font-size: 13.5px;
+  line-height: 1.4;
 }
 
 .toast-enter-active {
@@ -158,6 +176,12 @@ function handleClick() {
 .toast-leave-to {
   opacity: 0;
   transform: translate(-50%, -50%) scale(0.7);
+}
+
+.toast--info.toast-enter-from,
+.toast--info.toast-leave-to {
+  opacity: 0;
+  transform: translate(-50%, 12px);
 }
 </style>
 

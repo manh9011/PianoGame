@@ -968,6 +968,8 @@ export const it = {
       duplicate: "Questo accordo è già assegnato",
       unavailable: "Collega o seleziona un dispositivo MIDI",
       conflict: "Questi tasti di scelta rapida compaiono nel brano: {notes}",
+      conflictNotice: "Avvisa quando le scorciatoie sono in conflitto con le note del brano",
+      conflictNoticeHint: "Mostra un breve avviso quando un brano contiene note assegnate alle scorciatoie del piano MIDI.",
     },
     pressKeyPrompt: "Premi una combinazione di tasti...",
     recording: "In ascolto...",

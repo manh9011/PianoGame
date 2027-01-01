@@ -112,6 +112,7 @@ export interface UserSettings {
   customNoteNamesText: string
   customNoteNamesEnabled: boolean
   midiPianoShortcutsEnabled: boolean
+  midiPianoConflictNoticeEnabled: boolean
   keyLabelSize: number
   noteLabelSize: number
   keyIndicatorOutlineThickness: number

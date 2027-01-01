@@ -968,6 +968,8 @@ export const sl = {
       duplicate: "Ta akord je že dodeljen",
       unavailable: "Povežite ali izberite napravo MIDI",
       conflict: "Te bližnjične tipke se pojavijo v skladbi: {notes}",
+      conflictNotice: "Obvesti, ko se bližnjične tipke ujemajo z notami skladbe",
+      conflictNoticeHint: "Prikaže kratko obvestilo, ko skladba vsebuje note, dodeljene bližnjicam za MIDI-klavir.",
     },
     pressKeyPrompt: "Pritisnite kombinacijo tipk...",
     recording: "Poslušanje...",

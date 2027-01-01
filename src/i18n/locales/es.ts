@@ -968,6 +968,8 @@ export const es = {
       duplicate: "Este acorde ya está asignado",
       unavailable: "Conecta o selecciona un dispositivo MIDI",
       conflict: "Estas teclas de atajo aparecen en la canción: {notes}",
+      conflictNotice: "Avisar cuando los atajos coincidan con notas de la canción",
+      conflictNoticeHint: "Muestra un aviso breve cuando una canción contenga notas asignadas a atajos del piano MIDI.",
     },
     pressKeyPrompt: "Presiona la combinación de teclas...",
     recording: "Escuchando...",

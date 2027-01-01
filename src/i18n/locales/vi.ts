@@ -968,6 +968,8 @@ export const vi = {
       duplicate: "Hợp âm này đã được gán",
       unavailable: "Kết nối hoặc chọn thiết bị MIDI",
       conflict: "Các phím tắt này xuất hiện trong bài hát: {notes}",
+      conflictNotice: "Thông báo khi phím tắt trùng nốt trong bài",
+      conflictNoticeHint: "Hiển thị thông báo ngắn khi bài hát có nốt trùng với phím tắt piano MIDI.",
     },
     pressKeyPrompt: 'Nhấn tổ hợp phím...',
     recording: 'Đang lắng nghe...',

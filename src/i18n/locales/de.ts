@@ -968,6 +968,8 @@ export const de = {
       duplicate: "Dieser Akkord ist bereits zugewiesen",
       unavailable: "MIDI-Gerät verbinden oder auswählen",
       conflict: "Diese Tastenkürzel kommen im Lied vor: {notes}",
+      conflictNotice: "Bei Konflikten zwischen Kürzeln und Noten benachrichtigen",
+      conflictNoticeHint: "Zeigt einen kurzen Hinweis, wenn ein Lied Noten enthält, die MIDI-Klavierkürzeln zugewiesen sind.",
     },
     pressKeyPrompt: "Drücken Sie eine Tastenkombination...",
     recording: "Warte auf Taste...",

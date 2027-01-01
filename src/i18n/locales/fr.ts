@@ -968,6 +968,8 @@ export const fr = {
       duplicate: "Cet accord est déjà attribué",
       unavailable: "Connectez ou sélectionnez un appareil MIDI",
       conflict: "Ces touches de raccourci apparaissent dans le morceau : {notes}",
+      conflictNotice: "Avertir lorsque des raccourcis entrent en conflit avec des notes du morceau",
+      conflictNoticeHint: "Affiche un bref avis lorsqu’un morceau contient des notes liées à des raccourcis du piano MIDI.",
     },
     pressKeyPrompt: "Appuyez sur une combinaison de touches...",
     recording: "Écoute...",

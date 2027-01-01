@@ -967,6 +967,8 @@ export const tr = {
       duplicate: "Bu akor zaten atanmış",
       unavailable: "Bir MIDI cihazı bağlayın veya seçin",
       conflict: "Bu kısayol tuşları şarkıda geçiyor: {notes}",
+      conflictNotice: "Kısayol tuşları şarkı notalarıyla çakıştığında bildir",
+      conflictNoticeHint: "Şarkıda MIDI piyano kısayollarına atanmış notalar bulunduğunda kısa bir bildirim gösterir.",
     },
     pressKeyPrompt: "Tuş kombinasyonuna basın...",
     recording: "Dinleniyor...",
