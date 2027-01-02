@@ -108,6 +108,7 @@ export interface UserProfile {
   id: string
   name: string
   createdAt: number
+  deletedAt?: number
   recentSongIds: string[]
   bestScoresBySongMode: Record<string, ModeScoreEntry>
   scoresByMode: Partial<Record<PlayMode, ModeScoreEntry[]>>

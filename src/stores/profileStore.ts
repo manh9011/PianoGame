@@ -9,7 +9,7 @@ import { normalizeWallpaperConfig } from '../modules/theme/themeEngine'
 import { achievementFromHistory } from '../modules/game/achievementScoring'
 import { isBetterModeScore, isSameScoreBucket, LEGACY_TRACK_SELECTION_KEY, normalizeTrackSelectionKey, scoreBucketKey, trackSelectionKeyForTracks } from '../modules/game/scoreKeys'
 import type { SongPlayStats } from '../modules/game/songStatistics'
-import { createDefaultProfile, loadProfiles, saveProfiles, loadActiveProfileId, saveActiveProfileId, migrateLegacyScoresToTrackSelections, normalizeModeSelection } from '../modules/settings/profileStorage'
+import { createDefaultProfile, createOrRestoreProfile, loadProfiles, saveProfiles, loadActiveProfileId, saveActiveProfileId, migrateLegacyScoresToTrackSelections, normalizeModeSelection, partitionProfiles, softDeleteProfile } from '../modules/settings/profileStorage'
 import { persistQueue } from '../modules/storage/indexedDb'
 
 const SCORE_HISTORY_LIMIT = 300
@@ -87,29 +87,38 @@ export interface AchievementCelebration {
 export const useProfileStore = defineStore('profiles', {
   state: () => ({
     profiles: [createDefaultProfile()],
+    archivedProfiles: [] as UserProfile[],
     activeProfileId: '',
     loading: false,
     initialized: false,
     lastAchievementCelebration: null as AchievementCelebration | null,
   }),
-  getters: { activeProfile(state): UserProfile { return state.profiles.find(p => p.id === state.activeProfileId) || state.profiles[0] } },
+  getters: {
+    activeProfile(state): UserProfile { return state.profiles.find(p => p.id === state.activeProfileId) || state.profiles[0] },
+    allProfiles(state): UserProfile[] { return [...state.profiles, ...state.archivedProfiles] },
+  },
   actions: {
     async hydrate() {
       if (this.initialized) return
       this.loading = true
       try {
-        const profiles = await loadProfiles()
-        const activeProfileId = await loadActiveProfileId()
+        const loadedProfiles = await loadProfiles()
+        const { active, archived, createdDefault } = partitionProfiles(loadedProfiles)
+        const loadedActiveProfileId = await loadActiveProfileId()
         let migratedScores = false
-        for (const profile of profiles) {
+        for (const profile of [...active, ...archived]) {
           migratedScores = migrateLegacyScoresToTrackSelections(profile) || migratedScores
         }
-        if (migratedScores) {
-          await saveProfiles(profiles)
+        if (migratedScores || createdDefault) {
+          await saveProfiles([...active, ...archived])
         }
+        const activeProfileId = active.some(p => p.id === loadedActiveProfileId)
+          ? loadedActiveProfileId
+          : active[0].id
         Object.assign(this.$state, {
-          profiles,
-          activeProfileId: activeProfileId || profiles[0].id,
+          profiles: active,
+          archivedProfiles: archived,
+          activeProfileId,
           initialized: true,
           loading: false,
         })
@@ -119,16 +128,35 @@ export const useProfileStore = defineStore('profiles', {
       }
     },
     persist() {
-      const profiles = JSON.parse(JSON.stringify(this.profiles))
+      const profiles = JSON.parse(JSON.stringify([...this.profiles, ...this.archivedProfiles]))
       const activeId = this.activeProfile.id
       persistQueue.enqueue(async () => {
         await saveProfiles(profiles)
         await saveActiveProfileId(activeId)
       })
     },
-    createProfile(name: string) { this.profiles.push(createDefaultProfile(name)); this.activeProfileId = this.profiles[this.profiles.length - 1].id; this.persist() },
-    selectProfile(id: string) { this.activeProfileId = id; this.persist() },
-    deleteProfile(id: string) { if (this.profiles.length <= 1) return; this.profiles = this.profiles.filter(p => p.id !== id); if (this.activeProfileId === id) this.activeProfileId = this.profiles[0].id; this.persist() },
+    createProfile(name: string) {
+      const result = createOrRestoreProfile(this.profiles, this.archivedProfiles, name)
+      if (!result.profile) return null
+      this.profiles = result.active
+      this.archivedProfiles = result.archived
+      this.activeProfileId = result.profile.id
+      this.persist()
+      return { profile: result.profile, restored: result.restored, existed: result.existed }
+    },
+    selectProfile(id: string) {
+      if (!this.profiles.some(p => p.id === id)) return
+      this.activeProfileId = id
+      this.persist()
+    },
+    deleteProfile(id: string) {
+      const result = softDeleteProfile(this.profiles, this.archivedProfiles, id)
+      if (!result.deleted) return
+      this.profiles = result.active
+      this.archivedProfiles = result.archived
+      if (this.activeProfileId === id) this.activeProfileId = this.profiles[0].id
+      this.persist()
+    },
     markRecent(songId: string) { const p = this.activeProfile; p.recentSongIds = [songId, ...p.recentSongIds.filter(id => id !== songId)].slice(0, 8); this.persist() },
     loopRegionFor(songId: string) {
       return this.activeProfile.loopRegionsBySongId?.[songId]
@@ -355,7 +383,7 @@ export const useProfileStore = defineStore('profiles', {
     },
     migrateSongIds(idMap: Map<string, string>) {
       let changed = false
-      for (const p of this.profiles) {
+      for (const p of [...this.profiles, ...this.archivedProfiles]) {
         const newRecent = p.recentSongIds.map(id => idMap.get(id) || id)
         const dedupedRecent = [...new Set(newRecent)]
         if (p.recentSongIds.join() !== dedupedRecent.join()) {

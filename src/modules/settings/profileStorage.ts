@@ -160,13 +160,17 @@ function rebuildBestScoresBySongMode(scoresByMode: UserProfile['scoresByMode']) 
   return bestScoresBySongMode
 }
 
-function normalizeProfile(profile: Partial<UserProfile>): UserProfile {
+export function normalizeProfile(profile: Partial<UserProfile>): UserProfile {
   const trackSettingsBySongId = profile.trackSettingsBySongId ?? {}
   const scoresByMode = normalizeScoresByMode(profile.scoresByMode ?? {}, trackSettingsBySongId)
+  const deletedAt = typeof profile.deletedAt === 'number' && Number.isFinite(profile.deletedAt) && profile.deletedAt > 0
+    ? profile.deletedAt
+    : undefined
   return {
     id: profile.id || makeId(),
     name: profile.name || 'Người chơi',
     createdAt: profile.createdAt || Date.now(),
+    ...(deletedAt !== undefined ? { deletedAt } : {}),
     recentSongIds: profile.recentSongIds ?? [],
     bestScoresBySongMode: rebuildBestScoresBySongMode(scoresByMode),
     scoresByMode,
@@ -180,6 +184,89 @@ function normalizeProfile(profile: Partial<UserProfile>): UserProfile {
     songThemesBySongId: normalizeSongThemesBySongId(profile.songThemesBySongId),
     bookProgressByBookId: normalizeBookProgressByBookId(profile.bookProgressByBookId),
   }
+}
+
+export function normalizeProfileNameKey(name: string): string {
+  return name.normalize('NFC').trim().replace(/\s+/g, ' ').toLocaleLowerCase()
+}
+
+export function partitionProfiles(profiles: UserProfile[]): {
+  active: UserProfile[]
+  archived: UserProfile[]
+  createdDefault: boolean
+} {
+  const active: UserProfile[] = []
+  const archived: UserProfile[] = []
+  for (const profile of profiles) {
+    if (profile.deletedAt) archived.push(profile)
+    else active.push(profile)
+  }
+  if (active.length === 0) {
+    active.push(createDefaultProfile())
+    return { active, archived, createdDefault: true }
+  }
+  return { active, archived, createdDefault: false }
+}
+
+export function softDeleteProfile(
+  active: UserProfile[],
+  archived: UserProfile[],
+  id: string,
+  now = Date.now(),
+): {
+  active: UserProfile[]
+  archived: UserProfile[]
+  deleted: UserProfile | null
+} {
+  if (active.length <= 1) {
+    return { active, archived, deleted: null }
+  }
+  const target = active.find(profile => profile.id === id)
+  if (!target) {
+    return { active, archived, deleted: null }
+  }
+  const deletedProfile: UserProfile = { ...target, deletedAt: now }
+  const nextActive = active.filter(profile => profile.id !== id)
+  const nextArchived = [...archived.filter(profile => profile.id !== id), deletedProfile]
+  return { active: nextActive, archived: nextArchived, deleted: deletedProfile }
+}
+
+export function createOrRestoreProfile(
+  active: UserProfile[],
+  archived: UserProfile[],
+  name: string,
+  now = Date.now(),
+): {
+  active: UserProfile[]
+  archived: UserProfile[]
+  profile: UserProfile | null
+  restored: boolean
+  existed: boolean
+} {
+  const trimmed = name.trim()
+  if (!trimmed) {
+    return { active, archived, profile: null, restored: false, existed: false }
+  }
+  const key = normalizeProfileNameKey(trimmed)
+  const existingActive = active.find(profile => normalizeProfileNameKey(profile.name) === key)
+  if (existingActive) {
+    return { active, archived, profile: existingActive, restored: false, existed: true }
+  }
+
+  const matchingArchived = archived.filter(profile => normalizeProfileNameKey(profile.name) === key)
+  if (matchingArchived.length > 0) {
+    const candidate = matchingArchived.reduce((latest, current) =>
+      (current.deletedAt ?? current.createdAt) >= (latest.deletedAt ?? latest.createdAt) ? current : latest,
+    )
+    const { deletedAt: _removed, ...rest } = candidate
+    const restored: UserProfile = { ...rest, name: trimmed }
+    const nextArchived = archived.filter(profile => profile.id !== candidate.id)
+    const nextActive = [...active, restored]
+    return { active: nextActive, archived: nextArchived, profile: restored, restored: true, existed: false }
+  }
+
+  const created: UserProfile = { ...createDefaultProfile(trimmed), createdAt: now }
+  return { active: [...active, created], archived, profile: created, restored: false, existed: false }
 }
 
 export function migrateLegacyScoresToTrackSelections(profile: UserProfile): boolean {

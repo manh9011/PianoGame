@@ -239,7 +239,7 @@ export const useThemeStore = defineStore('theme', {
         return true
       }
       const profiles = useProfileStore()
-      for (const p of profiles.profiles) {
+      for (const p of profiles.allProfiles) {
         for (const assign of Object.values(p.songThemesBySongId ?? {})) {
           if (assign?.wallpaperOverride?.assetId === assetId) return true
         }
