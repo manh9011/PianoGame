@@ -437,7 +437,17 @@ export const useProfileStore = defineStore('profiles', {
       handSelection: HandSelection,
       soloHand?: 'left' | 'right',
       separateHands = false,
-    ): { passed: boolean; newlyPassed: boolean; bestScore: number } {
+    ): {
+      passed: boolean
+      newlyPassed: boolean
+      bestScore: number
+      previousBestScore: number
+      previousByHand: { left: number; right: number; both: number }
+      bestByHand: { left: number; right: number; both: number }
+      previousHandScore: number
+      nextHandScore: number
+      scoreIncreased: boolean
+    } {
       const now = Date.now()
       const p = this.activeProfile
       p.bookProgressByBookId ??= {}
@@ -450,7 +460,17 @@ export const useProfileStore = defineStore('profiles', {
       state.updatedAt = now
       p.bookProgressByBookId[bookId] = state
       this.persist()
-      return { passed: outcome.passed, newlyPassed: outcome.newlyPassed, bestScore: outcome.entry.bestScore }
+      return {
+        passed: outcome.passed,
+        newlyPassed: outcome.newlyPassed,
+        bestScore: outcome.entry.bestScore,
+        previousBestScore: outcome.previousBestScore,
+        previousByHand: outcome.previousByHand,
+        bestByHand: outcome.entry.bestByHand ?? { left: 0, right: 0, both: 0 },
+        previousHandScore: outcome.previousHandScore,
+        nextHandScore: outcome.nextHandScore,
+        scoreIncreased: outcome.scoreIncreased,
+      }
     },
     markBookTheoryCompleted(
       bookId: string,

@@ -164,13 +164,27 @@ export function recordLessonScore(
   now: number,
   soloHand?: 'left' | 'right',
   separateHands = false,
-): { entry: BookLessonProgressEntry; passed: boolean; newlyPassed: boolean } {
+): {
+  entry: BookLessonProgressEntry
+  passed: boolean
+  newlyPassed: boolean
+  previousBestScore: number
+  previousByHand: BookHandScores
+  previousHandScore: number
+  nextHandScore: number
+  scoreIncreased: boolean
+} {
   const old = normalizeBookLessonProgressEntry(previous)
+  const previousResult = old?.bestByHand
+    ? handResults(old.bestByHand, soloHand, separateHands)
+    : { bestByHand: { left: 0, right: 0, both: 0 }, bestScore: 0, passed: false, soloHand }
   const score = handScore(score10)
   const scores: BookHandScores = { left: 0, right: 0, both: 0, ...old?.bestByHand }
   if (!separateHands || hand !== 'both') scores[hand] = Math.max(scores[hand], score)
   const result = handResults(scores, soloHand, separateHands)
-  const wasPassed = Boolean(old?.bestByHand && handResults(old.bestByHand, soloHand, separateHands).passed)
+  const wasPassed = Boolean(old?.bestByHand && previousResult.passed)
+  const previousHandScore = previousResult.bestByHand[hand]
+  const nextHandScore = result.bestByHand[hand]
   const entry: BookLessonProgressEntry = {
     ...result,
     attempts: (old?.attempts ?? 0) + 1,
@@ -178,7 +192,16 @@ export function recordLessonScore(
     lastPlayedAt: now,
     passedAt: wasPassed ? old?.passedAt : result.passed ? now : undefined,
   }
-  return { entry, passed: result.passed, newlyPassed: result.passed && !wasPassed }
+  return {
+    entry,
+    passed: result.passed,
+    newlyPassed: result.passed && !wasPassed,
+    previousBestScore: previousResult.bestScore,
+    previousByHand: previousResult.bestByHand,
+    previousHandScore,
+    nextHandScore,
+    scoreIncreased: nextHandScore > previousHandScore,
+  }
 }
 
 export function normalizeBookLessonScore(stats: SongPlayStats, difficulty: BookDifficulty): number {

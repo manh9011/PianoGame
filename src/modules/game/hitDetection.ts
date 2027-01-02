@@ -267,3 +267,25 @@ export function markMisses(notes: SessionNote[], tracks: TrackProperties[], hand
   }
   return missed
 }
+
+export function computeAutoPlayReleaseUs(
+  note: Pick<SessionNote, 'start' | 'end'>,
+  currentUs: number,
+  minHoldUs = 80_000,
+): number {
+  return Math.max(note.end, Math.max(currentUs, note.start) + minHoldUs)
+}
+
+export function collectDueAutoPlayReleases(
+  releases: Map<number, number>,
+  currentUs: number,
+): number[] {
+  const due: number[] = []
+  for (const [inputNoteId, releaseUs] of releases) {
+    if (releaseUs <= currentUs) {
+      due.push(inputNoteId)
+      releases.delete(inputNoteId)
+    }
+  }
+  return due
+}

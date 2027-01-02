@@ -5,7 +5,7 @@ import { MidiAssetPlayer } from '../../modules/audio/midiAssetPlayer'
 import type { AchievementCelebration } from '../../stores/profileStore'
 import { useSettingsStore } from '../../stores/settingsStore'
 
-const props = defineProps<{ celebration: AchievementCelebration }>()
+const props = defineProps<{ celebration: Pick<AchievementCelebration, 'from' | 'to'> }>()
 const emit = defineEmits<{ done: [] }>()
 const { t } = useI18n()
 const settings = useSettingsStore()

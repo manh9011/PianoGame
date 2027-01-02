@@ -11,7 +11,7 @@ import { PLAY_MODE_CONFIGS, clampLeadInDuration, clampOctaveShift, clampZoomPerc
 import { getKeyboardRange } from '../modules/render/keyboardRange'
 import { getKeySignatureAccidentals } from '../modules/render/pianoLabels'
 import { MidiPlayerClock } from '../modules/midi/midiPlayerClock'
-import { CHORD_START_TOLERANCE_US, collectChordAtStart, evaluateChordCompletion, findEarliestPlayableWaitingStart, findHit, findPlayableWaitingNoteDueBy, HIT_WINDOW_US, isPlayableNote, markMisses, resolveNoteStateAfterSeek } from '../modules/game/hitDetection'
+import { CHORD_START_TOLERANCE_US, collectChordAtStart, collectDueAutoPlayReleases, computeAutoPlayReleaseUs, evaluateChordCompletion, findEarliestPlayableWaitingStart, findHit, findPlayableWaitingNoteDueBy, HIT_WINDOW_US, isPlayableNote, markMisses, resolveNoteStateAfterSeek } from '../modules/game/hitDetection'
 import { awardHoldPoints, createScoreState, recordHit, recordMiss, recordMisses, recordPassiveRealTime, recordStray, resetSpeedTrackingAnchor, stopHoldsForInput, summarizeScoreWithinRange, trimScoreAfter, updateSpeedTracking, type ScoreState } from '../modules/game/scoring'
 import { summarizeStats, type SongPlayStats } from '../modules/game/songStatistics'
 import { assignHands, inferHandByPitch } from '../modules/game/handAssignment'
@@ -347,7 +347,10 @@ function markFingeringChanged(session: PlaySession) {
   markKeyboardVisualChanged(session)
 }
 
+const performanceAutoPlayReleases = new Map<number, number>()
+
 function clearActiveNoteMetadata(session: PlaySession) {
+  performanceAutoPlayReleases.clear()
   session.activeNotes.clear()
   session.activeNotePlayableIds.clear()
   session.activeNoteHands.clear()
@@ -824,6 +827,7 @@ export const usePlayerStore = defineStore('player', {
       this.currentProgress = 0
       this.performanceAutoPlay = false
       this.performanceAutoPlayUsed = false
+      performanceAutoPlayReleases.clear()
       this.playbackManuallyStopped = false
       this.playbackRunning = false
       this.interactionLocked = false
@@ -883,6 +887,7 @@ export const usePlayerStore = defineStore('player', {
       sharedSoundFontEngine.setPedal(0, 0)
       this.performanceAutoPlay = false
       this.performanceAutoPlayUsed = false
+      performanceAutoPlayReleases.clear()
       this.playbackManuallyStopped = false
       this.playbackRunning = false
       this.interactionLocked = false
@@ -1090,6 +1095,7 @@ export const usePlayerStore = defineStore('player', {
       sharedSoundFontEngine.setPedal(0, 0)
       this.performanceAutoPlay = false
       this.performanceAutoPlayUsed = false
+      performanceAutoPlayReleases.clear()
       this.playbackManuallyStopped = false
       this.playbackRunning = false
       this.interactionLocked = false
@@ -1181,6 +1187,7 @@ export const usePlayerStore = defineStore('player', {
       this.playbackOutputBlocked = true
       this.autoPlayer.allNotesOff(this.session)
       this.inputSynth.allNotesOff()
+      performanceAutoPlayReleases.clear()
       if (this.session) {
         this.session.activeNotes.clear()
         this.session.activeNotePlayableIds.clear()
@@ -1223,15 +1230,29 @@ export const usePlayerStore = defineStore('player', {
       session.speed = clampSpeed(v)
       this.clock?.setSpeed()
     },
+    clearPerformanceAutoPlayReleases(releaseActive = false) {
+      if (!releaseActive) {
+        performanceAutoPlayReleases.clear()
+        return
+      }
+      for (const inputNoteId of [...performanceAutoPlayReleases.keys()]) {
+        performanceAutoPlayReleases.delete(inputNoteId)
+        this.noteInput(inputNoteId, false, { source: 'auto' })
+      }
+    },
     setPerformanceAutoPlay(enabled: boolean) {
       this.performanceAutoPlay = enabled
       if (enabled) this.performanceAutoPlayUsed = true
+      else this.clearPerformanceAutoPlayReleases(true)
       if (enabled && this.session) {
         this.runPerformanceAutoPlay(this.session, this.session.currentUs, performance.now())
       }
     },
     runPerformanceAutoPlay(session: PlaySession, currentUs: number, nowMs: number) {
       if (!this.performanceAutoPlay || session.mode === 'listen' || !session.modeConfig.scoringEnabled) return
+      for (const inputNoteId of collectDueAutoPlayReleases(performanceAutoPlayReleases, currentUs)) {
+        this.noteInput(inputNoteId, false, { source: 'auto' })
+      }
       const notes = playableAutoTestNotes(session, currentUs)
       addActivePlaybackCounter('simulation', 'performanceAutoPlayNotes', notes.length)
       if (!notes.length) return
@@ -1244,15 +1265,13 @@ export const usePlayerStore = defineStore('player', {
     pressNoteForPerformanceAutoPlay(session: PlaySession, note: SessionNote, currentUs: number) {
       if (note.state !== 'waiting') return
       const inputNoteId = note.noteId + session.octaveShift * 12
-      if (session.activeNotes.has(inputNoteId)) return
-      this.noteInput(inputNoteId, true, { source: 'auto' })
-      const speedFactor = Math.max(0.01, session.speed / 100)
-      const holdSongUs = Math.max(80_000, note.end - Math.max(currentUs, note.start))
-      const releaseDelayMs = Math.max(80, Math.min(15_000, holdSongUs / 1000 / speedFactor))
-      window.setTimeout(() => {
-        if (this.session !== session) return
+      if (session.activeNotes.has(inputNoteId)) {
+        if (!performanceAutoPlayReleases.has(inputNoteId)) return
+        performanceAutoPlayReleases.delete(inputNoteId)
         this.noteInput(inputNoteId, false, { source: 'auto' })
-      }, releaseDelayMs)
+      }
+      this.noteInput(inputNoteId, true, { source: 'auto' })
+      performanceAutoPlayReleases.set(inputNoteId, computeAutoPlayReleaseUs(note, currentUs))
     },
     seekToProgress(ratio: number) {
       const durationUs = this.clock?.seekableDurationUs ?? 0
@@ -2144,6 +2163,7 @@ export const usePlayerStore = defineStore('player', {
       const atMs = performance.now()
       const inputVoiceId = `input:${source}:${noteId}`
       if (!on) {
+        performanceAutoPlayReleases.delete(noteId)
         this.autoPlayer.noteOffVoiceExternal(inputVoiceId)
         if (session) {
           const wasActive = session.activeNotes.delete(noteId)
@@ -2283,6 +2303,7 @@ export const usePlayerStore = defineStore('player', {
       session.melodyWaitLatchedNoteIds.clear()
       session.finished = true
       this.clock?.pause()
+      this.clearPerformanceAutoPlayReleases(true)
       this.autoPlayer.allNotesOff(session)
       const completed = summarizeCompletedStats(session)
       this.stats = completed.stats
@@ -2298,6 +2319,7 @@ export const usePlayerStore = defineStore('player', {
       session.melodyWaitLatchedNoteIds.clear()
       session.finished = true
       session.paused = true
+      this.clearPerformanceAutoPlayReleases(true)
       this.autoPlayer.allNotesOff(session)
       const completed = summarizeCompletedStats(session)
       this.stats = completed.stats

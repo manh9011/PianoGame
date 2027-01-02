@@ -1,5 +1,5 @@
 import { defineStore } from 'pinia'
-import type { BookCatalogEntry, BookLesson, BookLocaleBundle, BookManifest, BookStudyMode } from '../types/book'
+import type { BookCatalogEntry, BookDifficulty, BookHandScores, BookLesson, BookLocaleBundle, BookManifest, BookStudyMode } from '../types/book'
 import type { SongMetadata } from '../types/song'
 import type { HandSelection, PlayMode, PlaySession } from '../modules/game/playSession'
 import type { SongPlayStats } from '../modules/game/songStatistics'
@@ -43,6 +43,20 @@ export interface BookAttemptResult {
   timestamp: number
 }
 
+export interface BookScoreCelebration {
+  bookId: string
+  lessonId: string
+  studyMode: BookDifficulty
+  handSelection: HandSelection
+  from: number
+  to: number
+  previousBestScore: number
+  nextBestScore: number
+  previousByHand: BookHandScores
+  nextByHand: BookHandScores
+  playedAt: number
+}
+
 export const useBookStore = defineStore('books', {
   state: () => ({
     catalog: BOOK_CATALOG as BookCatalogEntry[],
@@ -52,6 +66,7 @@ export const useBookStore = defineStore('books', {
     manifestError: null as string | null,
     activePlayContext: null as ActiveBookPlayContext | null,
     lastAttemptResult: null as BookAttemptResult | null,
+    pendingScoreCelebration: null as BookScoreCelebration | null,
   }),
   getters: {
     manifestFor: state => (bookId: string): BookManifest | undefined => state.manifests[bookId],
@@ -154,6 +169,7 @@ export const useBookStore = defineStore('books', {
       // Free mode and Listen mode never record scores or affect unlocks.
       if (ctx.isListenOnly || ctx.studyMode === 'free' || stats.mode === 'listen') {
         this.lastAttemptResult = null
+        this.pendingScoreCelebration = null
         return returnPath
       }
 
@@ -173,6 +189,23 @@ export const useBookStore = defineStore('books', {
       const unlockedNextLessonId = manifest
         ? findNextUnlockedLessonId(manifest, nextProgress, ctx.studyMode, ctx.lessonId)
         : null
+      const playedAt = Date.now()
+
+      this.pendingScoreCelebration = outcome.scoreIncreased
+        ? {
+            bookId: ctx.bookId,
+            lessonId: ctx.lessonId,
+            studyMode: ctx.studyMode,
+            handSelection: stats.handSelection,
+            from: outcome.previousHandScore,
+            to: outcome.nextHandScore,
+            previousBestScore: outcome.previousBestScore,
+            nextBestScore: outcome.bestScore,
+            previousByHand: outcome.previousByHand,
+            nextByHand: outcome.bestByHand,
+            playedAt,
+          }
+        : null
 
       this.lastAttemptResult = {
         bookId: ctx.bookId,
@@ -186,15 +219,25 @@ export const useBookStore = defineStore('books', {
         accuracy: stats.accuracy,
         grade: stats.grade,
         failed: stats.failed,
-        timestamp: Date.now(),
+        timestamp: playedAt,
       }
       return returnPath
+    },
+    consumeScoreCelebration(bookId: string, studyMode: BookStudyMode, lessonId: string): BookScoreCelebration | null {
+      const pending = this.pendingScoreCelebration
+      if (!pending || studyMode === 'free') return null
+      if (pending.bookId !== bookId || pending.studyMode !== studyMode || pending.lessonId !== lessonId) {
+        return null
+      }
+      this.pendingScoreCelebration = null
+      return pending
     },
     clearPlayContext() {
       this.activePlayContext = null
     },
     clearLastAttemptResult() {
       this.lastAttemptResult = null
+      this.pendingScoreCelebration = null
     },
   },
 })

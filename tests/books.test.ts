@@ -1055,3 +1055,54 @@ test('Méthode Rose p.4 instrument SVGs and Essor 14 handbook guides are complet
   const rhythm = es.lessons.find(l => l.id === 'rhythm-reading-intro')!
   assert.ok(rhythm.theoryBlocks?.some(b => b.kind === 'diagram' && b.diagramId === 'rhythm-patterns'))
 })
+
+test('recordLessonScore detects high-score increases accurately for celebration triggers', () => {
+  // Zero score on first play does not celebrate
+  const zero = recordLessonScore(undefined, 'right', 0, 1)
+  assert.equal(zero.scoreIncreased, false)
+  assert.equal(zero.previousHandScore, 0)
+  assert.equal(zero.nextHandScore, 0)
+  assert.equal(zero.previousBestScore, 0)
+  assert.deepEqual(zero.previousByHand, { left: 0, right: 0, both: 0 })
+
+  // First positive score triggers celebration
+  const first = recordLessonScore(zero.entry, 'right', 6.5, 2)
+  assert.equal(first.scoreIncreased, true)
+  assert.equal(first.previousHandScore, 0)
+  assert.equal(first.nextHandScore, 6.5)
+  assert.equal(first.previousBestScore, 0)
+  assert.deepEqual(first.previousByHand, { left: 0, right: 0, both: 0 })
+  assert.deepEqual(first.entry.bestByHand, { left: 0, right: 6.5, both: 0 })
+
+  // Equal or lower score does not celebrate
+  const equal = recordLessonScore(first.entry, 'right', 6.5, 3)
+  assert.equal(equal.scoreIncreased, false)
+  assert.equal(equal.previousHandScore, 6.5)
+  assert.equal(equal.nextHandScore, 6.5)
+
+  const lower = recordLessonScore(equal.entry, 'right', 4.2, 4)
+  assert.equal(lower.scoreIncreased, false)
+  assert.equal(lower.previousHandScore, 6.5)
+  assert.equal(lower.nextHandScore, 6.5)
+
+  // Higher score on same hand triggers celebration with previous → next
+  const higher = recordLessonScore(lower.entry, 'right', 8.3, 5)
+  assert.equal(higher.scoreIncreased, true)
+  assert.equal(higher.previousHandScore, 6.5)
+  assert.equal(higher.nextHandScore, 8.3)
+  assert.equal(higher.previousBestScore, 6.5 / 3)
+
+  // Playing both hands upgrades left/right/both and triggers celebration
+  const bothPlay = recordLessonScore(higher.entry, 'both', 9.0, 6)
+  assert.equal(bothPlay.scoreIncreased, true)
+  assert.equal(bothPlay.previousHandScore, 0)
+  assert.equal(bothPlay.nextHandScore, 9.0)
+  assert.deepEqual(bothPlay.previousByHand, { left: 0, right: 8.3, both: 0 })
+  assert.deepEqual(bothPlay.entry.bestByHand, { left: 9.0, right: 9.0, both: 9.0 })
+
+  // Alternating separateHands lessons ignore 'both' and never celebrate for 'both'
+  const sepBoth = recordLessonScore(undefined, 'both', 10, 7, undefined, true)
+  assert.equal(sepBoth.scoreIncreased, false)
+  assert.equal(sepBoth.previousHandScore, 0)
+  assert.equal(sepBoth.nextHandScore, 0)
+})

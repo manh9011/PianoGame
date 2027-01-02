@@ -28,18 +28,6 @@ import { computeUpcomingKeyPreviews, type UpcomingKeyPreviewItem } from '../../m
 import { createSpriteCanvas } from '../../modules/render/canvasSpriteCache'
 import type { Hand, SessionNote } from '../../modules/game/playSession'
 
-const blackKeyRaisedImage = new Image()
-blackKeyRaisedImage.src = `${import.meta.env.BASE_URL}keys/black-key-raised.png`
-blackKeyRaisedImage.onload = () => {
-  requestDraw()
-}
-
-const blackKeyPressedImage = new Image()
-blackKeyPressedImage.src = `${import.meta.env.BASE_URL}keys/black-key-pressed.png`
-blackKeyPressedImage.onload = () => {
-  requestDraw()
-}
-
 const props = defineProps<{
   transparentBackground?: boolean
   previewActiveFromTimeline?: boolean
@@ -118,6 +106,20 @@ let keyboardBaseKey = ''
 let keyboardBlackLayerCanvas: HTMLCanvasElement | null = null
 let keyboardBlackLayerKey = ''
 let diagnosticLogged = false
+
+const blackKeyRaisedImage = new Image()
+blackKeyRaisedImage.onload = () => {
+  invalidateKeyboardBaseLayer()
+  requestDraw()
+}
+blackKeyRaisedImage.src = `${import.meta.env.BASE_URL}keys/black-key-raised.png`
+
+const blackKeyPressedImage = new Image()
+blackKeyPressedImage.onload = () => {
+  invalidateKeyboardBaseLayer()
+  requestDraw()
+}
+blackKeyPressedImage.src = `${import.meta.env.BASE_URL}keys/black-key-pressed.png`
 
 const keyboardRange = computed<KeyboardRange>(() => {
   const session = player.session
@@ -962,7 +964,9 @@ function getKeyboardBaseCacheKey() {
     kb.whiteKeyTopColor,
     kb.whiteKeyBottomColor,
     kb.whiteKeyBorderColor,
-    kb.useCustomBlackKeyColors ? `${kb.blackKeyTopColor}|${kb.blackKeyBottomColor}` : 'png',
+    kb.useCustomBlackKeyColors
+      ? `${kb.blackKeyTopColor}|${kb.blackKeyBottomColor}`
+      : `png:${blackKeyRaisedImage.complete && blackKeyRaisedImage.naturalWidth > 0 ? 1 : 0}`,
     kb.whiteLabelColor,
     kb.blackLabelColor,
     translucentSurface.value,

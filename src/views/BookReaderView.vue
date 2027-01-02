@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import { computed, onMounted, ref, watch } from 'vue'
+import { computed, onBeforeUnmount, onMounted, ref, watch } from 'vue'
 import { useRoute, useRouter } from 'vue-router'
 import { useI18n } from 'vue-i18n'
-import { useBookStore } from '../stores/bookStore'
+import { useBookStore, type BookScoreCelebration } from '../stores/bookStore'
 import { useProfileStore } from '../stores/profileStore'
 import { useToastStore } from '../stores/toastStore'
 import {
@@ -11,11 +11,12 @@ import {
   findAdjacentLessonIds,
   getOrderedLessons,
 } from '../modules/books/bookProgress'
-import type { BookLesson, BookStudyMode } from '../types/book'
+import type { BookHandScores, BookLesson, BookStudyMode } from '../types/book'
 import type { HandSelection, PlayMode } from '../modules/game/playSession'
 import BaseButton from '../components/ui/BaseButton.vue'
 import BookTocSidebar from '../components/books/BookTocSidebar.vue'
 import BookLessonContent from '../components/books/BookLessonContent.vue'
+import AchievementCelebration from '../components/player/AchievementCelebration.vue'
 
 const route = useRoute()
 const router = useRouter()
@@ -28,6 +29,9 @@ const loading = ref(false)
 const loadError = ref<string | null>(null)
 const launching = ref(false)
 const mobileTocOpen = ref(false)
+const scoreCelebration = ref<BookScoreCelebration | null>(null)
+const animatedScore = ref<{ bestScore: number; bestByHand: BookHandScores; highlightedHands: HandSelection[] } | null>(null)
+let scoreFrameId: number | null = null
 
 const bookId = computed(() => String(route.params.bookId || 'methode-rose'))
 const routeLessonId = computed(() => (route.params.lessonId ? String(route.params.lessonId) : null))
@@ -91,6 +95,52 @@ const nextLessonUnlocked = computed(() => {
   return statuses.value[adjacent.value.nextLessonId]?.status !== 'locked'
 })
 
+function stopScoreCelebration() {
+  if (scoreFrameId !== null) {
+    cancelAnimationFrame(scoreFrameId)
+    scoreFrameId = null
+  }
+  scoreCelebration.value = null
+  animatedScore.value = null
+}
+
+function animateBookScore(celebration: BookScoreCelebration) {
+  if (scoreFrameId !== null) cancelAnimationFrame(scoreFrameId)
+  const highlightedHands = (['left', 'right', 'both'] as HandSelection[])
+    .filter(hand => celebration.nextByHand[hand] > celebration.previousByHand[hand])
+  const startedAt = performance.now()
+  const durationMs = 1400
+  const round1 = (value: number) => Math.round(value * 10) / 10
+  const step = (now: number) => {
+    const progress = Math.min(1, (now - startedAt) / durationMs)
+    const eased = 1 - Math.pow(1 - progress, 3)
+    if (progress >= 1) {
+      animatedScore.value = null
+      scoreFrameId = null
+      return
+    }
+    animatedScore.value = {
+      bestScore: celebration.previousBestScore + (celebration.nextBestScore - celebration.previousBestScore) * eased,
+      bestByHand: {
+        left: round1(celebration.previousByHand.left + (celebration.nextByHand.left - celebration.previousByHand.left) * eased),
+        right: round1(celebration.previousByHand.right + (celebration.nextByHand.right - celebration.previousByHand.right) * eased),
+        both: round1(celebration.previousByHand.both + (celebration.nextByHand.both - celebration.previousByHand.both) * eased),
+      },
+      highlightedHands,
+    }
+    scoreFrameId = requestAnimationFrame(step)
+  }
+  scoreFrameId = requestAnimationFrame(step)
+}
+
+function tryConsumeCelebration() {
+  if (!activeLessonId.value) return
+  const celebration = bookStore.consumeScoreCelebration(bookId.value, studyMode.value, activeLessonId.value)
+  if (!celebration) return
+  scoreCelebration.value = celebration
+  animateBookScore(celebration)
+}
+
 async function loadBook() {
   loading.value = true
   loadError.value = null
@@ -105,6 +155,9 @@ async function loadBook() {
   } finally {
     loading.value = false
   }
+  if (!loadError.value) {
+    tryConsumeCelebration()
+  }
 }
 
 function ensureValidRouteLesson() {
@@ -115,6 +168,7 @@ function ensureValidRouteLesson() {
 }
 
 function selectStudyMode(mode: BookStudyMode) {
+  stopScoreCelebration()
   profiles.setBookActiveMode(bookId.value, mode)
   bookStore.clearLastAttemptResult()
   if (manifest.value) {
@@ -130,6 +184,7 @@ function selectStudyMode(mode: BookStudyMode) {
 
 function selectLesson(lessonId: string) {
   mobileTocOpen.value = false
+  stopScoreCelebration()
   bookStore.clearLastAttemptResult()
   if (studyMode.value !== 'free') {
     profiles.setBookLastLesson(bookId.value, studyMode.value, lessonId)
@@ -171,6 +226,7 @@ async function handleStartPractice(payload: {
 }
 
 watch(bookId, () => {
+  stopScoreCelebration()
   void loadBook()
 })
 
@@ -181,10 +237,19 @@ watch(locale, nextLocale => {
 onMounted(() => {
   void loadBook()
 })
+
+onBeforeUnmount(() => {
+  stopScoreCelebration()
+})
 </script>
 
 <template>
   <div class="reader-page">
+    <AchievementCelebration
+      v-if="scoreCelebration"
+      :celebration="scoreCelebration"
+      @done="scoreCelebration = null"
+    />
     <header class="reader-header">
       <div class="header-left">
         <BaseButton variant="secondary" class="header-back-btn" @click="router.push('/books')">
@@ -277,6 +342,7 @@ onMounted(() => {
           :study-mode="studyMode"
           :lesson-status="statuses[activeLesson.id]"
           :attempt-result="bookStore.lastAttemptResult"
+          :animated-score="animatedScore"
           :prev-lesson-id="adjacent.prevLessonId"
           :next-lesson-id="adjacent.nextLessonId"
           :next-lesson-unlocked="nextLessonUnlocked"

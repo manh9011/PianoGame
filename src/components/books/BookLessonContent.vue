@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { computed, ref, watch } from 'vue'
 import { useI18n } from 'vue-i18n'
-import type { BookLesson, BookStudyMode, EvaluatedBookLessonStatus } from '../../types/book'
+import type { BookHandScores, BookLesson, BookStudyMode, EvaluatedBookLessonStatus } from '../../types/book'
 import { allowedLessonHands } from '../../modules/books/bookProgress'
 import type { HandSelection, PlayMode } from '../../modules/game/playSession'
 import type { BookAttemptResult } from '../../stores/bookStore'
@@ -16,6 +16,11 @@ const props = defineProps<{
   studyMode: BookStudyMode
   lessonStatus: EvaluatedBookLessonStatus
   attemptResult: BookAttemptResult | null
+  animatedScore?: {
+    bestScore: number
+    bestByHand: BookHandScores
+    highlightedHands: HandSelection[]
+  } | null
   prevLessonId: string | null
   nextLessonId: string | null
   nextLessonUnlocked: boolean
@@ -45,6 +50,16 @@ watch(
 
 function averageScore(value: number): string {
   return n(value, { minimumFractionDigits: 2, maximumFractionDigits: 2 })
+}
+
+const displayedBestScore = computed(() => props.animatedScore?.bestScore ?? props.lessonStatus.bestScore)
+
+function displayedHandScore(hand: HandSelection): number {
+  return props.animatedScore?.bestByHand[hand] ?? props.lessonStatus.bestByHand?.[hand] ?? 0
+}
+
+function isHandScoreAnimating(hand: HandSelection): boolean {
+  return Boolean(props.animatedScore?.highlightedHands.includes(hand))
 }
 
 const allowedHands = computed<HandSelection[]>(() =>
@@ -182,13 +197,18 @@ function goPrev() {
           <i class="fa-solid fa-flag-checkered" aria-hidden="true" />
           {{ t('books.passRequirement', { score: lessonStatus.passScore }) }}
         </span>
-        <span v-if="studyMode !== 'free' && isPlayable" class="meta-pill best-pill">
+        <span v-if="studyMode !== 'free' && isPlayable" class="meta-pill best-pill" :class="{ 'score-animating': Boolean(animatedScore) }">
           <i class="fa-solid fa-star" aria-hidden="true" />
-          {{ t('books.bestScore', { score: averageScore(lessonStatus.bestScore) }) }}
+          {{ t('books.bestScore', { score: averageScore(displayedBestScore) }) }}
         </span>
         <template v-if="studyMode !== 'free' && isPlayable">
-          <span v-for="hand in scoreHands" :key="hand" class="meta-pill">
-            {{ handLabel(hand) }}: {{ n(lessonStatus.bestByHand?.[hand] ?? 0, { minimumFractionDigits: 1, maximumFractionDigits: 1 }) }}
+          <span
+            v-for="hand in scoreHands"
+            :key="hand"
+            class="meta-pill"
+            :class="{ 'score-animating': isHandScoreAnimating(hand) }"
+          >
+            {{ handLabel(hand) }}: {{ n(displayedHandScore(hand), { minimumFractionDigits: 1, maximumFractionDigits: 1 }) }}
           </span>
         </template>
         <span v-if="studyMode === 'free'" class="meta-pill free-pill">
@@ -484,6 +504,15 @@ function goPrev() {
 .best-pill {
   border-color: var(--color-accent-green);
   color: var(--color-accent-green);
+}
+
+.meta-pill.score-animating {
+  font-variant-numeric: tabular-nums;
+  border-color: #eab308;
+  color: var(--color-text-primary);
+  background: color-mix(in srgb, #facc15 22%, var(--color-bg-card));
+  box-shadow: 0 0 14px rgba(250, 204, 21, 0.45);
+  transition: border-color 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
 }
 
 .free-pill {

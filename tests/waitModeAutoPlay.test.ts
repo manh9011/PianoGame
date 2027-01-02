@@ -1,6 +1,7 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
 import { AutoNotePlayer } from '../src/modules/audio/autoNotePlayer'
+import { collectDueAutoPlayReleases, computeAutoPlayReleaseUs } from '../src/modules/game/hitDetection'
 import { createPlaySession, type SessionNote } from '../src/modules/game/playSession'
 import { createDefaultTrackProperties } from '../src/modules/game/trackProperties'
 
@@ -293,4 +294,22 @@ test('pauseForMelodyWait preserves sustained MIDI note when clearing overlapping
   assert.equal(session.autoActiveNotes.has(60), true)
   assert.equal(session.autoActiveNoteHands.get(60), 'right', 'surviving long-right hand metadata must remain intact')
   assert.equal(session.autoActiveNoteTrackIds.get(60), 1, 'surviving long-right trackId metadata must remain intact')
+})
+
+test('auto-play release scheduling keeps long tied notes held past 15s until note end', () => {
+  const releases = new Map<number, number>()
+  const longC4 = makeNote({ id: 'C4-tied', trackId: 0, hand: 'right', noteId: 60, start: 0, end: 92_000_000 })
+  const shortCSharp4 = makeNote({ id: 'Cs4-q1', trackId: 0, hand: 'right', noteId: 61, start: 4_000_000, end: 5_000_000 })
+
+  releases.set(60, computeAutoPlayReleaseUs(longC4, 0))
+  releases.set(61, computeAutoPlayReleaseUs(shortCSharp4, 4_000_000))
+
+  assert.equal(releases.get(60), 92_000_000)
+  assert.deepEqual(collectDueAutoPlayReleases(releases, 5_000_000), [61])
+  assert.equal(releases.has(60), true, 'long tied C4 stays held at 5s')
+  assert.deepEqual(collectDueAutoPlayReleases(releases, 15_000_000), [])
+  assert.deepEqual(collectDueAutoPlayReleases(releases, 36_000_000), [])
+  assert.deepEqual(collectDueAutoPlayReleases(releases, 91_999_999), [])
+  assert.deepEqual(collectDueAutoPlayReleases(releases, 92_000_000), [60])
+  assert.equal(releases.size, 0)
 })
