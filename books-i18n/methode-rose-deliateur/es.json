@@ -57,17 +57,21 @@
   },
   "lessons": {
     "tenues-introduction": {
-      "title": "Notas mantenidas",
-      "summary": "Mantener las redondas para desarrollar la independencia de los dedos.",
+      "title": "Notas tenidas — Calentamiento",
+      "summary": "Un calentamiento diario de 2–3 minutos con la mano fija para desarrollar la independencia y flexibilidad de los dedos.",
       "theoryBlocks": [
         {
           "kind": "heading",
           "level": 2,
-          "text": "Notas mantenidas e independencia de los dedos"
+          "text": "Notas tenidas e independencia de los dedos"
         },
         {
           "kind": "paragraph",
-          "text": "Al sentarse al piano, conviene dedicar dos o tres minutos a los ejercicios iniciales. Las notas mantenidas fijan la mano al teclado para que los dedos trabajen con independencia. Si se tocan con soltura, estos ejercicios son como un masaje muscular."
+          "text": "Al sentarse al piano, dedique dos o tres minutos a practicar los ejercicios presentados al comienzo de este libro. Con la mano anclada al teclado mediante notas tenidas, su propósito es hacer que cada dedo sea independiente de los demás."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Ejecutados con total flexibilidad, actúan como un verdadero masaje muscular."
         },
         {
           "kind": "heading",
@@ -77,8 +81,8 @@
         {
           "kind": "callout",
           "tone": "tip",
-          "title": "Escucha y flexibilidad",
-          "text": "Tocar muy despacio y con flexibilidad, hundiendo las teclas hasta el fondo y escuchando un sonido redondo y pleno. Los dedos que sostienen las redondas deben mantener las teclas bajadas hasta el fondo durante todo su valor."
+          "title": "Sonido redondo y anclaje firme",
+          "text": "Practique muy despacio, presionando los dedos profundamente en las teclas mientras escucha un sonido «redondo» y lleno. Los dedos que sostienen las redondas deben permanecer firmemente anclados en el fondo de sus teclas durante toda la duración de la nota."
         }
       ]
     },
@@ -121,26 +125,41 @@
       ]
     },
     "methode-de-travail": {
-      "title": "Método de estudio",
-      "summary": "Alternar las articulaciones indicadas; mantener la flexibilidad y no forzar nunca.",
+      "title": "Método de práctica",
+      "summary": "Sistema Chopin–Van de Velde: las tres articulaciones básicas y la práctica lenta y flexible.",
       "theoryBlocks": [
         {
           "kind": "heading",
           "level": 2,
-          "text": "Tres articulaciones"
+          "text": "El sistema Chopin–Van de Velde"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Trabaje los ejercicios alternando tres articulaciones fundamentales:"
         },
         {
           "kind": "list",
           "ordered": true,
           "items": [
-            "Legato–louré: enlaza las notas con un ligero énfasis en cada ataque.",
-            "Staccato de dedo — notas separadas.",
-            "Legatissimo — notas muy ligadas."
+            "Legato-Louré: conecte las notas suavemente dando a cada sonido un peso delicado.",
+            "Staccato (de dedo): notas nítidas y separadas producidas por una acción precisa del dedo.",
+            "Legatissimo: muy estrechamente ligado, deslizándose de manera uniforme de una tecla a la siguiente."
           ]
         },
         {
+          "kind": "callout",
+          "tone": "note",
+          "title": "Regla de oro del estudio lento",
+          "text": "Recuerde que toda práctica lenta debe realizarse con flexibilidad, escuchando atentamente el sonido y sin forzar jamás."
+        },
+        {
+          "kind": "heading",
+          "level": 3,
+          "text": "1°. Legato-Louré"
+        },
+        {
           "kind": "paragraph",
-          "text": "El estudio lento debe realizarse con flexibilidad, escuchando el sonido y sin forzar nunca. Mantener los dedos curvados y ligeramente elevados sobre el teclado, hundir cada tecla profundamente sin rigidez y mantener la muñeca y el brazo completamente flexibles."
+          "text": "Mantenga los dedos redondeados y ligeramente elevados sobre el teclado, hundiendo cada tecla muy a fondo pero sin dureza. La muñeca y el brazo permanecen siempre completamente flexibles."
         }
       ]
     },
@@ -152,14 +171,25 @@
       ]
     },
     "rhythm-syncopation": {
-      "title": "Ritmo y síncopas",
-      "summary": "Empieza despacio y aumenta la velocidad poco a poco. Sigue con rigor los ritmos indicados.",
+      "title": "Ritmo y síncopa",
+      "summary": "Acentúe cada síncopa sin precipitarse y cultive el aplomo rítmico mediante el estudio.",
       "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Tocar síncopas"
+        },
         {
           "kind": "callout",
           "tone": "tip",
-          "title": "Síncopas",
-          "text": "Acentúa cada síncopa con fuerza y, sobre todo, no te apresures."
+          "title": "Acentuar sin precipitarse",
+          "text": "Acentúe con fuerza cada síncopa y, sobre todo, no se precipite."
+        },
+        {
+          "kind": "callout",
+          "tone": "info",
+          "title": "Consejos de los maestros — Paderewski",
+          "text": "\"El sentido del ritmo es el signo más seguro de un temperamento musical; sin embargo, los alumnos que no lo poseen de forma natural pueden adquirirlo mediante el estudio.\""
         }
       ]
     },
@@ -496,32 +526,56 @@
       "summary": "Partitura completa de Le Déliateur desarrollada con digitaciones verificadas. Mantén constantes el ritmo y la articulación."
     },
     "p16-poignet-decontraction-guide": {
-      "title": "Teoría — Relajación de la muñeca",
-      "summary": "Guía de 3 pasos usando el peso del brazo y consejos de pedal.",
+      "title": "Aflojar la muñeca — por relajación",
+      "summary": "3 pasos ilustrados de caída vertical de la muñeca, descomposición en 4 tiempos, coordinación del pedal y ligaduras de dos notas.",
       "theoryBlocks": [
         {
           "kind": "heading",
           "level": 2,
-          "text": "Flexibilidad de la muñeca por relajación"
+          "text": "a) por relajación (movimientos verticales)"
         },
         {
           "kind": "paragraph",
-          "text": "Aprovecha el peso natural del brazo y la mano para lograr un sonido pleno sin rigidez."
+          "text": "Aproveche el peso natural del brazo y la mano para obtener un sonido redondo y pleno sin tensión ni rigidez alguna en la muñeca."
         },
         {
-          "kind": "list",
-          "ordered": true,
+          "kind": "figures",
+          "columns": 3,
           "items": [
-            "Levanta el brazo con la muñeca completamente relajada.",
-            "Deja caer el brazo y la mano por su propio peso.",
-            "Cuando los dedos hunden las teclas, la muñeca continúa bajando suavemente bajo el teclado."
+            {
+              "imagePath": "images/p16-decontraction-1.webp",
+              "alt": "Mano levantada sobre las teclas del piano con la muñeca completamente relajada",
+              "caption": "1. Levante el brazo con la muñeca completamente relajada."
+            },
+            {
+              "imagePath": "images/p16-decontraction-2.webp",
+              "alt": "Brazo y mano cayendo sobre las teclas por su propio peso natural",
+              "caption": "2. Deje caer el brazo y la mano sobre las teclas por su propio peso."
+            },
+            {
+              "imagePath": "images/p16-decontraction-3.webp",
+              "alt": "Dedos pulsando las teclas mientras la muñeca desciende con flexibilidad por debajo del nivel del teclado",
+              "caption": "3. Una vez que los dedos han bajado las teclas, la muñeca continúa su descenso flexible y baja por debajo del nivel del teclado."
+            }
           ]
         },
         {
           "kind": "callout",
+          "tone": "note",
+          "title": "Ejercicio 1 — Descomposición en cuatro tiempos",
+          "text": "Practique despacio, dividiendo el movimiento de la muñeca en 4 tiempos (4, 1, 2, 3, 4…) para percibir con claridad tanto el descenso relajado como la elevación fluida."
+        },
+        {
+          "kind": "callout",
           "tone": "tip",
-          "title": "Uso del pedal",
-          "text": "Pisa el pedal al levantar la mano para prolongar el sonido y suéltalo exactamente al atacar el siguiente acorde."
+          "title": "Coordinación del pedal",
+          "text": "Una vez comprendido el movimiento de la muñeca, complemente el ejercicio practicando el pedal: píselo cuando la mano se levanta para sostener el sonido y suéltelo en el instante exacto en que la mano ataca el acorde siguiente."
+        },
+        {
+          "kind": "callout",
+          "tone": "info",
+          "title": "Ejercicios 4–6 — Ligaduras de dos notas",
+          "text": "Ataque la primera nota con decisión y únala suavemente a la segunda, levantando la segunda nota con rapidez mediante la acción de la muñeca."
         }
       ]
     },
@@ -566,31 +620,39 @@
       "summary": "Partitura completa de Le Déliateur desarrollada con digitaciones verificadas. Mantén constantes el ritmo y la articulación."
     },
     "p17-poignet-rebondissement-guide": {
-      "title": "Teoría — Rebote de la muñeca (Staccato)",
-      "summary": "Guía en 2 pasos para un staccato elástico y preciso.",
+      "title": "Aflojar la muñeca — por rebote (Staccato)",
+      "summary": "2 pasos ilustrados para lograr un staccato ágil y flexible mediante el rebote vertical de la muñeca.",
       "theoryBlocks": [
         {
           "kind": "heading",
           "level": 2,
-          "text": "Flexibilidad de la muñeca por rebote (Staccato)"
+          "text": "b) por rebote: Staccato (movimientos verticales)"
         },
         {
           "kind": "paragraph",
-          "text": "Entrena un ataque rápido y elástico de la muñeca manteniendo el brazo inmóvil y flexible."
+          "text": "Cultive un rebote nítido y elástico desde la muñeca manteniendo el antebrazo flexible y estable."
         },
         {
-          "kind": "list",
-          "ordered": true,
+          "kind": "figures",
+          "columns": 2,
           "items": [
-            "Coloca la mano casi vertical sobre la tecla, con el antebrazo algo más alto de lo habitual.",
-            "Deja caer la mano con precisión y rapidez; en cuanto suena la nota, rebota a la posición inicial."
+            {
+              "imagePath": "images/p17-rebondissement-1.webp",
+              "alt": "Mano levantada casi verticalmente sobre la tecla del piano",
+              "caption": "1. La mano levantada casi verticalmente sobre la nota que se va a tocar, con el antebrazo ligeramente por encima de su posición habitual."
+            },
+            {
+              "imagePath": "images/p17-rebondissement-2.webp",
+              "alt": "Caída rápida y decidida sobre la tecla seguida de un rebote inmediato hacia arriba",
+              "caption": "2. Manteniendo el brazo inmóvil y flexible, deje caer la mano con un golpe rápido y preciso. En el instante en que se pulsa la tecla, la mano rebota hasta su posición inicial."
+            }
           ]
         },
         {
           "kind": "callout",
           "tone": "tip",
-          "title": "Velocidad y ligereza",
-          "text": "Empieza muy despacio y acelera en Vite/Plus vite solo cuando la muñeca rebote con soltura (pp leggiero)."
+          "title": "Progresión de tempo",
+          "text": "Trabaje primero despacio los ejercicios 1 y 2; pase a las secciones Vite y Plus vite en pp leggiero solo cuando la muñeca rebote libremente y sin tensión."
         }
       ]
     },
@@ -611,31 +673,60 @@
       "summary": "Partitura completa de Le Déliateur desarrollada con digitaciones verificadas. Mantén constantes el ritmo y la articulación."
     },
     "p18-passage-pouce-guide": {
-      "title": "Teoría — Paso del pulgar",
-      "summary": "Diagramas DO–RE–MI–FA del deslizamiento y la rotación de muñeca.",
+      "title": "El paso del pulgar (movimiento lateral de la muñeca)",
+      "summary": "Análisis completo en 5 imágenes de cómo pasar el pulgar suavemente por debajo de la mano (Do–Re–Mi–Fa / C–D–E–F).",
       "theoryBlocks": [
         {
           "kind": "heading",
           "level": 2,
-          "text": "El paso del pulgar y la movilidad de la muñeca"
+          "text": "Mecánica del paso del pulgar"
         },
         {
           "kind": "paragraph",
-          "text": "Base esencial de escalas y arpegios, dividida en dos movimientos sobre las posiciones DO–RE–MI–FA."
+          "text": "Dado que el paso del pulgar es uno de los pilares de la técnica pianística, recomendamos encarecidamente dedicarle abundante tiempo. Antes de estudiar escalas y arpegios —sus aplicaciones más directas—, conviene asimilar a fondo su mecanismo para que después solo sea necesario adaptarlo."
         },
         {
           "kind": "list",
           "ordered": true,
           "items": [
-            "Deslizamiento del pulgar bajo la mano usando los dedos y el codo como pivotes.",
-            "Rotación de la muñeca con el pulgar como eje: al pulsar FA, la muñeca se endereza para preparar el dedo 2 sobre SOL."
+            "Al principio, estos ejercicios ayudan a desglosar con claridad el movimiento: a) deslizar el pulgar por debajo de la mano usando los dedos y el codo como pivotes; b) rotar la muñeca usando el pulgar como pivote.",
+            "Practicados con regularidad después, sirven como una verdadera gimnasia para alcanzar la movilidad completa tanto del pulgar como de la muñeca."
           ]
         },
         {
-          "kind": "callout",
-          "tone": "tip",
-          "title": "Bajo el 3.er y 4.º dedo",
-          "text": "El movimiento del pulgar bajo el tercer dedo es exactamente igual bajo el cuarto dedo."
+          "kind": "paragraph",
+          "text": "Sin esta flexibilidad no puede existir un paso del pulgar correcto en una línea fluida y continua. Este movimiento, analizado a continuación para pasar bajo el 3.er dedo, es exactamente el mismo para pasar bajo el 4.º dedo."
+        },
+        {
+          "kind": "figures",
+          "columns": 2,
+          "items": [
+            {
+              "imagePath": "images/p18-pouce-1-ut.webp",
+              "alt": "Posición normal de la mano sobre Do (C) al comienzo de la escala",
+              "caption": "Do (C / UT). Posición normal de la mano al comienzo de la escala."
+            },
+            {
+              "imagePath": "images/p18-pouce-2-re.webp",
+              "alt": "El segundo dedo ataca Re (D) mientras el pulgar comienza a deslizarse por debajo",
+              "caption": "Re (D / RÉ). Ataque del 2.º dedo. El pulgar comienza a desplazarse bajo el 2.º dedo, deslizándose muy cerca de las teclas con un levísimo desplazamiento lateral de la muñeca hacia la derecha."
+            },
+            {
+              "imagePath": "images/p18-pouce-3-mi.webp",
+              "alt": "El tercer dedo ataca Mi (E) mientras el pulgar continúa por debajo hacia Fa (F)",
+              "caption": "Mi (E / MI). Ataque del 3.er dedo. Continuando su deslizamiento, el pulgar se sitúa sobre Fa (F) mientras la muñeca acentúa su desplazamiento lateral."
+            },
+            {
+              "imagePath": "images/p18-pouce-4-fa-attaque.webp",
+              "alt": "El pulgar ataca Fa (F) mientras la muñeca completa su desplazamiento lateral",
+              "caption": "Fa (F / FA — ataque). El pulgar pulsa Fa (F) mientras la muñeca finaliza su desplazamiento lateral."
+            },
+            {
+              "imagePath": "images/p18-pouce-5-fa-redressement.webp",
+              "alt": "La muñeca se endereza rápidamente con el 2.º dedo listo sobre Sol (G)",
+              "caption": "Fa (F / FA — enderezamiento). La muñeca se endereza rápidamente a su posición normal, dejando el 2.º dedo preparado sobre Sol (G)."
+            }
+          ]
         }
       ]
     },
@@ -788,31 +879,27 @@
       "summary": "Partitura completa de Le Déliateur desarrollada con digitaciones verificadas. Mantén constantes el ritmo y la articulación."
     },
     "conseils-gammes": {
-      "title": "Cómo practicar las escalas",
-      "summary": "Memoriza las dos posiciones del pulgar en cada escala. Determinan el dedo inicial y el orden de los grupos de tres y cuatro dedos.",
+      "title": "Consejos para practicar escalas",
+      "summary": "Memorización, alternancia de grupos de 3 y 4 dedos, legato lento con manos separadas y agrupación rítmica.",
       "theoryBlocks": [
         {
           "kind": "heading",
           "level": 2,
-          "text": "Reglas de digitación de este método"
+          "text": "Cómo estudiar las escalas"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Cada escala mayor y menor debe memorizarse a fondo —como las tablas de multiplicar o las conjugaciones verbales— para que la mano encuentre su digitación sin dudar."
         },
         {
           "kind": "list",
-          "ordered": true,
+          "ordered": false,
           "items": [
-            "Mantén el pulgar en las teclas blancas.",
-            "Si la escala empieza en una tecla blanca, la mano derecha comienza con el pulgar y la izquierda con el meñique. En si mayor y si menor, la izquierda comienza con el dedo 4 para que el pulgar evite el fa sostenido.",
-            "Si la escala empieza en una tecla negra, coloca la mano de modo que el pulgar toque la primera tecla blanca que sigue.",
-            "Alterna grupos de tres y cuatro dedos. Invierte el orden cuando haga falta para que el pulgar no toque teclas negras: mano derecha 123 1234 123 o 1234 123 1234; izquierda 321 4321 321."
+            "a) Grupos alternos: memorice la alternancia regular de grupos de 3 y 4 notas (MD: 1-2-3 / 1-2-3-4; MI: 4-3-2-1 / 3-2-1), recordando excepciones como Fa mayor y Mi♭ mayor para mantener el pulgar fuera de las teclas negras.",
+            "b) Despacio a manos separadas: toque legato en mezzo-piano (mp), escuchando atentamente la igualdad del sonido y un paso del pulgar fluido.",
+            "c) Con ambas manos juntas: asegúrese de que ambas manos ataquen cada par de notas rigurosamente en el mismo instante.",
+            "d) Agrupación rítmica: a medida que aumente la velocidad, agrupe mentalmente de 3 en 3 o de 4 en 4 para evitar apoyarse pesadamente en el pulgar."
           ]
-        },
-        {
-          "kind": "paragraph",
-          "text": "Empieza despacio, con las manos separadas. Toca ligado a mp, hundiendo bien las teclas y deslizando el pulgar con suavidad. Al juntar las manos, ataca las notas correspondientes exactamente a la vez."
-        },
-        {
-          "kind": "paragraph",
-          "text": "Para lograr un sonido uniforme y evitar apoyarte en los pulgares, practica grupos de tres o cuatro notas, como se muestra en la página impresa 50."
         }
       ]
     },
@@ -1617,8 +1704,8 @@
       "summary": "Partitura completa de Le Déliateur desarrollada con digitaciones verificadas. Mantén constantes el ritmo y la articulación."
     },
     "p51-arpeges-regles-doigtes": {
-      "title": "Teoría — Reglas generales de digitación para arpegios",
-      "summary": "Reglas del pulgar para mano derecha e izquierda en la Tabla de Arpegios.",
+      "title": "Arpegios — Reglas generales de digitación",
+      "summary": "Reglas sencillas de colocación del pulgar para mano derecha e izquierda en arpegios mayores, menores y de séptima.",
       "theoryBlocks": [
         {
           "kind": "heading",
@@ -1626,22 +1713,18 @@
           "text": "Reglas generales de digitación"
         },
         {
-          "kind": "paragraph",
-          "text": "Para lograr un paso del pulgar uniforme en todos los arpegios, Le Déliateur indica:"
-        },
-        {
           "kind": "list",
           "ordered": true,
           "items": [
-            "Mano derecha: colocar el pulgar (1) en la primera tecla blanca que aparezca.",
-            "Mano izquierda: colocar el pulgar (1) en la última tecla blanca (o en la primera si solo hay una)."
+            "En la mano derecha, coloque el pulgar en la primera tecla blanca que encuentre.",
+            "En la mano izquierda, coloque el pulgar en la última tecla blanca (o en la primera si solo hay una)."
           ]
         },
         {
           "kind": "callout",
           "tone": "tip",
-          "title": "Nota de práctica",
-          "text": "En las tablas de arpegios, la mano izquierda se toca una octava por debajo de la escritura en clave de Sol."
+          "title": "Aplicación práctica",
+          "text": "Aplique estos puntos de apoyo en las tablas de arpegios mayores, menores y de séptima de dominante para mantener cambios de pulgar coherentes y naturales."
         }
       ]
     },
@@ -2197,14 +2280,6 @@
       "title": "Arpegio de 4 notas · 4 — Digitación B",
       "summary": "Partitura completa de Le Déliateur desarrollada con digitaciones verificadas. Mantén constantes el ritmo y la articulación."
     },
-    "p70.10-arpeges-4-notes-5": {
-      "title": "Arpegio de 4 notas · 5",
-      "summary": "Partitura completa de Le Déliateur desarrollada con digitaciones verificadas. Mantén constantes el ritmo y la articulación."
-    },
-    "p70.11-arpeges-4-notes-6": {
-      "title": "Arpegio de 4 notas · 6",
-      "summary": "Partitura completa de Le Déliateur desarrollada con digitaciones verificadas. Mantén constantes el ritmo y la articulación."
-    },
     "p71.1-staccato": {
       "title": "Staccato",
       "summary": "Partitura completa de Le Déliateur desarrollada con digitaciones verificadas. Mantén constantes el ritmo y la articulación."
@@ -2218,15 +2293,23 @@
       "summary": "Partitura completa de Le Déliateur desarrollada con digitaciones verificadas. Mantén constantes el ritmo y la articulación."
     },
     "p73-variations-sight-reading": {
-      "title": "Variantes y lectura a primera vista",
+      "title": "Variantes y ejercicio de lectura a primera vista",
+      "summary": "Retome los ejercicios con las variantes impresas tras la página 25 del libro y lea las notas en voz alta entre claves.",
       "theoryBlocks": [
         {
-          "kind": "paragraph",
-          "text": "Después de estudiar los ritmos y las articulaciones, retoma los ejercicios con las variantes impresas. Al leerlos por primera vez, di en voz alta los nombres de las notas alternando claves de sol y de fa."
+          "kind": "heading",
+          "level": 2,
+          "text": "Practicar con variantes"
         },
         {
           "kind": "paragraph",
-          "text": "Al llegar a la página 25, estudia las variantes y vuelve al ejercicio original más rápido."
+          "text": "Vuelva a estos ejercicios con las variantes impresas una vez que haya llegado a la página 25 del libro y estudiado los patrones rítmicos y de articulación. Tras dominar las variantes, toque de nuevo la forma original a un tempo más vivo."
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Excelente ejercicio de lectura a primera vista",
+          "text": "En la primera lectura, nombre las notas en voz alta —alternando entre clave de sol y clave de fa."
         }
       ]
     },
@@ -2283,11 +2366,14 @@
       "summary": "Variación aplicada a todo el ejercicio con digitaciones verificadas."
     },
     "p77-advice-plante": {
-      "title": "Consejo de Francis Planté",
+      "title": "Consejos de los maestros — Francis Planté",
+      "summary": "Un mecanismo sólido es esencial porque el toque del pianista da forma al sonido del piano.",
       "theoryBlocks": [
         {
-          "kind": "paragraph",
-          "text": "Una buena técnica es indispensable para una interpretación musical cuidada. El toque del pianista da forma al sonido, aunque el piano parezca seco y uniforme."
+          "kind": "callout",
+          "tone": "info",
+          "title": "Francis Planté",
+          "text": "\"Para lograr una buena interpretación musical, es esencial un mecanismo sólido. La gente critica al piano por su sequedad y uniformidad de timbre… es el toque del pianista lo que crea el sonido del piano.\""
         }
       ]
     },
@@ -2532,15 +2618,18 @@
       "summary": "Variación aplicada a todo el ejercicio con digitaciones verificadas."
     },
     "p87-advice-legato": {
-      "title": "Mano redondeada y legato",
+      "title": "Consejos de los maestros — H. Parent",
+      "summary": "Mano redondeada, ataque cercano y liberación precisa de la tecla para un legato claro e ininterrumpido.",
       "theoryBlocks": [
         {
           "kind": "paragraph",
-          "text": "Mantén la mano redondeada y ataca la tecla desde cerca. Húndela por completo y levanta el dedo al sonar la siguiente nota para ligar en legato."
+          "text": "Mantenga la mano redondeada, ataque cada tecla desde muy cerca, bájela completamente y levante el dedo únicamente en el momento exacto en que suena la nota siguiente para que los sonidos se enlacen sin interrupción (en el juego legato)."
         },
         {
-          "kind": "paragraph",
-          "text": "No mantenga las teclas pulsadas más de lo necesario, para que los sonidos no se confundan. — H. Parent"
+          "kind": "callout",
+          "tone": "info",
+          "title": "H. Parent",
+          "text": "\"No deje nunca los dedos pulsados innecesariamente dentro de las teclas, para evitar emborronar los sonidos entre sí.\""
         }
       ]
     },
@@ -2577,11 +2666,14 @@
       "summary": "Variación aplicada a todo el ejercicio con digitaciones verificadas."
     },
     "p89-advice-finger-pads": {
-      "title": "Tocar con las yemas",
+      "title": "Consejos de los maestros — Isidor Philipp",
+      "summary": "Golpee el centro de cada tecla con la yema carnosa del dedo, nunca con la uña.",
       "theoryBlocks": [
         {
-          "kind": "paragraph",
-          "text": "Mantén la mano relajada y flexible sobre el teclado, con los dedos curvados. Toca el centro de cada tecla con la yema carnosa, no con la uña. — Philipp"
+          "kind": "callout",
+          "tone": "info",
+          "title": "Philipp",
+          "text": "\"La mano —siempre serena y siempre flexible— debe flotar sobre el teclado de modo que los dedos curvados golpeen el centro de cada tecla con su yema carnosa, nunca con la uña.\""
         }
       ]
     },
@@ -2634,11 +2726,14 @@
       "summary": "Variación aplicada a todo el ejercicio con digitaciones verificadas."
     },
     "p91-advice-attentive-study": {
-      "title": "Estudio atento",
+      "title": "Consejos de los maestros — Marmontel",
+      "summary": "Incluso los estudios técnicos elementales exigen pleno cuidado y concentración mental.",
       "theoryBlocks": [
         {
-          "kind": "paragraph",
-          "text": "Hasta los ejercicios técnicos elementales exigen atención. Mover los dedos mecánicamente y sin concentración es perder el tiempo. — Marmontel"
+          "kind": "callout",
+          "tone": "info",
+          "title": "Marmontel",
+          "text": "\"Nunca es excesivo el cuidado y la dedicación que se ponen en los estudios técnicos, incluso en los más elementales. Mover los dedos mecánicamente sobre las teclas mientras la mente está en otra parte es perder el tiempo.\""
         }
       ]
     },
@@ -2691,11 +2786,14 @@
       "summary": "Variación aplicada a todo el ejercicio con digitaciones verificadas."
     },
     "p93-advice-hand-isolation": {
-      "title": "Estudio con manos separadas",
+      "title": "Consejos de los maestros — Manos separadas",
+      "summary": "Aísle cada mano ante extensiones o contracciones difíciles y mantenga ataques uniformes.",
       "theoryBlocks": [
         {
-          "kind": "paragraph",
-          "text": "Cuando cueste abrir o juntar los dedos, practica cada mano por separado. Procura que cada dedo ataque la tecla con la misma uniformidad, para que tanto la ejecución como el sonido sean regulares."
+          "kind": "callout",
+          "tone": "info",
+          "title": "Consejos de los maestros",
+          "text": "\"Siempre que una extensión o contracción plantee dificultad, practique cada mano por separado. Asegúrese de que cada dedo ataque su tecla con la misma uniformidad: así se alcanza la igualdad en la ejecución y en el sonido.\""
         }
       ]
     },
@@ -2764,11 +2862,14 @@
       "summary": "Variación aplicada a todo el ejercicio con digitaciones verificadas."
     },
     "p95-advice-weak-fingers": {
-      "title": "Fortalecer los dedos débiles",
+      "title": "Consejos de los maestros — Paul Loyonnet",
+      "summary": "Fortalezca el 4.º y 5.º dedos sin brutalidad: «amase» el teclado en lugar de golpearlo.",
       "theoryBlocks": [
         {
-          "kind": "paragraph",
-          "text": "Al trabajar la técnica, procura fortalecer constantemente los dedos más débiles, el cuarto y el quinto, y levantarlos bien. Pero nunca golpees las teclas: fuerza no significa violencia. En cierto modo, hay que «amasar» el teclado. — Paul Loyonnet"
+          "kind": "callout",
+          "tone": "info",
+          "title": "Paul Loyonnet",
+          "text": "\"Al practicar técnica, piense constantemente en fortalecer los dedos más débiles —el 4.º y el 5.º— levantándolos alto. Pero no golpee nunca las notas con dureza: la fuerza no significa brutalidad. Piense más bien en «amasar» el teclado.\""
         }
       ]
     },
@@ -2821,11 +2922,14 @@
       "summary": "Variación aplicada a todo el ejercicio con digitaciones verificadas."
     },
     "p98-advice-difficult-extensions": {
-      "title": "Extensiones difíciles",
+      "title": "Extensiones difíciles — Precaución",
+      "summary": "Trabaje los estiramientos amplios despacio y sin tensión; deténgase ante el primer signo de fatiga.",
       "theoryBlocks": [
         {
-          "kind": "paragraph",
-          "text": "Practica los estiramientos difíciles lentamente y sin tensión. Detente ante la primera señal de cansancio."
+          "kind": "callout",
+          "tone": "note",
+          "title": "Extensiones diversas",
+          "text": "Dado que los tres ejercicios siguientes implican estiramientos exigentes, practíquelos solo despacio y sin tensión. Deténgase ante el primer signo de fatiga."
         }
       ]
     },
@@ -2882,11 +2986,14 @@
       "summary": "Variación aplicada a todo el ejercicio con digitaciones verificadas."
     },
     "p101-advice-light-touch": {
-      "title": "Toque ligero",
+      "title": "Consejos de los maestros — Raoul Pugno",
+      "summary": "Evite que los dedos fuertes caigan como mazas; mantenga la mano libre y ligera como una pluma.",
       "theoryBlocks": [
         {
-          "kind": "paragraph",
-          "text": "Los dedos fuertes no deben golpear las teclas. Mantén la mano libre y el toque ligero como una pluma."
+          "kind": "callout",
+          "tone": "info",
+          "title": "Raoul Pugno",
+          "text": "\"Los dedos fuertes no deben caer nunca sobre las teclas como una maza. La mano debe permanecer libre, tan ligera como una pluma.\""
         }
       ]
     },
@@ -2993,6 +3100,276 @@
     "p105.11-memoire-20": {
       "title": "Ejercicio de memoria · 20",
       "summary": "Partitura completa de Le Déliateur desarrollada con digitaciones verificadas. Mantén constantes el ritmo y la articulación."
+    },
+    "p11-advice-lavignac": {
+      "title": "Repaso de variantes y consejo de A. Lavignac",
+      "summary": "Retome los ejercicios anteriores con sus variantes en notas pequeñas y convierta el estudio lento y atento en un hábito.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Retomar los ejercicios con variantes en notas pequeñas"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Ahora que domina numerosas combinaciones de ritmos y articulaciones, resultará muy útil repasar los ejercicios anteriores (desde la página 4 en adelante) utilizando las variantes impresas en notas pequeñas."
+        },
+        {
+          "kind": "callout",
+          "tone": "info",
+          "title": "Consejos de los maestros — A. Lavignac",
+          "text": "\"Acostúmbrese a practicar despacio; resista la tentación de correr en las escalas o pasajes rápidos… Escúchese siempre y busque una bella calidad de sonido.\""
+        }
+      ]
+    },
+    "p14-advice-diemer": {
+      "title": "Consejos de los maestros — Diémer",
+      "summary": "Entrene la geografía táctil del teclado evitando mirar hacia las teclas.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Tocar sin mirar el teclado"
+        },
+        {
+          "kind": "callout",
+          "tone": "info",
+          "title": "Consejos de los maestros — Diémer",
+          "text": "\"Practique estos ejercicios evitando mirar el teclado en la medida de lo posible: mediante la repetición frecuente de los mismos intervalos, los dedos se acostumbrarán a encontrarlos por sí solos con seguridad y soltura.\""
+        }
+      ]
+    },
+    "p15-part2-wrist-intro": {
+      "title": "Segunda parte — Movimientos de la muñeca",
+      "summary": "Paso del trabajo de dedos con muñeca pasiva a los movimientos verticales y laterales de la muñeca.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Movimientos verticales y laterales de la muñeca"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Tras la Primera parte —dedicada al entrenamiento de los dedos mientras la muñeca y el brazo permanecían pasivos—, pasamos ahora a los distintos movimientos de la muñeca: verticales y laterales."
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Los movimientos verticales permiten variar el ataque y el timbre, aportando soltura y seguridad a la interpretación.",
+            "Los movimientos laterales, cuya importancia nunca se destacará lo suficiente, son esenciales en todo cambio de posición de la mano, especialmente en el paso del pulgar."
+          ]
+        },
+        {
+          "kind": "paragraph",
+          "text": "Los movimientos del brazo que requieran especial atención se estudiarán junto con los ejercicios en los que surjan de forma natural."
+        }
+      ]
+    },
+    "p44-gammes-fusees-chromatiques-guide": {
+      "title": "Escalas en fusée y preparación cromática",
+      "summary": "Varíe ataques y dinámicas sin sacrificar la igualdad, y aprenda las dos digitaciones cromáticas principales.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Escalas en fusée — Ataques, dinámicas y control"
+        },
+        {
+          "kind": "paragraph",
+          "text": "A continuación, estudie estas escalas con ataques variados: Legato (despacio), Staccato de dedo (a tempo moderado) y Leggierissimo (rápidamente); y con dinámicas variadas: f, p, pp, pp < f, f > pp, pp < f > pp, f > pp < f, etc."
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Velocidad bajo control",
+          "text": "Desarrolle cada vez mayor velocidad, pero nunca a expensas de la regularidad y la igualdad. Así como un conductor debe permanecer siempre dueño de su vehículo, el pianista debe permanecer siempre dueño de sus dedos y ajustar la velocidad a su control actual."
+        },
+        {
+          "kind": "heading",
+          "level": 3,
+          "text": "Escalas cromáticas"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Es recomendable estudiar las dos digitaciones principales de la escala cromática casi simultáneamente."
+        }
+      ]
+    },
+    "p47-arpeges-intro": {
+      "title": "Introducción a los arpegios",
+      "summary": "Aplicación de un movimiento de paso del pulgar más amplio y aislamiento de extensiones grandes.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "El paso del pulgar en los arpegios"
+        },
+        {
+          "kind": "paragraph",
+          "text": "El movimiento de pasar el pulgar por debajo es exactamente el mismo que en las escalas, solo que de mayor amplitud."
+        },
+        {
+          "kind": "callout",
+          "tone": "note",
+          "title": "Extensiones amplias",
+          "text": "Solo para manos grandes — practique cada mano por separado y sin tensión."
+        }
+      ]
+    },
+    "p57-doubles-notes-tierces-guide": {
+      "title": "Preparación para las escalas en terceras",
+      "summary": "Ataques estrictamente simultáneos, cambios sin sacudidas y práctica de ambas digitaciones a) y b).",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Dobles notas — Preparación de las terceras"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Comience muy despacio con un ataque de dedo decidido. Asegúrese de que las dos notas de cada tercera suenen estrictamente juntas."
+        },
+        {
+          "kind": "list",
+          "ordered": true,
+          "items": [
+            "Evite sacudidas durante los cambios de posición de la mano: 5/3 → 3/1 y 5/3 → 2/1.",
+            "Practique los ejercicios 1, 2 y 3a: primero con la digitación a) y después con la digitación b)."
+          ]
+        }
+      ]
+    },
+    "p63-doubles-notes-chromatiques-guide": {
+      "title": "Escalas cromáticas en terceras y cuartas",
+      "summary": "Deslizamiento del pulgar y del índice facilitado por un desplazamiento lateral de la muñeca y una ligera inclinación de la mano.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Lograr un legato fluido en dobles notas cromáticas"
+        },
+        {
+          "kind": "paragraph",
+          "text": "La digitación recomendada aquí para las escalas cromáticas en terceras y cuartas —con deslizamiento del dedo índice y del pulgar— se facilita mediante un desplazamiento lateral de la muñeca, ayudado por una ligera inclinación de la mano en la dirección de la escala: hacia la derecha al ascender y hacia la izquierda al descender."
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Legato verdadero",
+          "text": "Ejecutada con suavidad, esta digitación produce un legato continuo."
+        }
+      ]
+    },
+    "p65-doubles-notes-staccato-octaves-guide": {
+      "title": "Dobles notas en staccato y octavas",
+      "summary": "Adaptación para manos pequeñas y progresión desde octavas ligeras de muñeca hasta octavas firmes de antebrazo.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Dobles notas en staccato (manos pequeñas)"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Los pianistas con manos más pequeñas que aún no estén listos para las octavas se beneficiarán de estudiar estos dos ejercicios tal como se indica para los núms. 8 y 9."
+        },
+        {
+          "kind": "heading",
+          "level": 3,
+          "text": "Practicar octavas"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Comience pp y leggiero desde la muñeca. Aumente gradualmente el volumen implicando cada vez más el antebrazo, permitiendo que la muñeca se reafirme hasta que muñeca y antebrazo se muevan como una sola unidad cohesionada en f."
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Escalas en octavas",
+          "text": "Practique escalas en octavas en todas las tonalidades mayores y menores: 1) pp, leggierissimo, desde la muñeca; 2) f, separado, desde el antebrazo —utilizando el 4.º dedo en las teclas negras siempre que la extensión de la mano lo permita."
+        }
+      ]
+    },
+    "p67-octaves-liees-guide": {
+      "title": "Octavas ligadas (Legato)",
+      "summary": "Deslizarse suavemente con el peso hacia el borde exterior de la mano (4.º–5.º dedos) y un pulgar ligero y flexible.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Conectar las octavas con suavidad"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Dado que el legato absoluto es imposible en las escalas en octavas, deslícese lo más suavemente posible de una octava a la siguiente con la ayuda de un levísimo desplazamiento lateral de la muñeca."
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Equilibrio del peso",
+          "text": "Equilibre el peso de la mano hacia el borde exterior (4.º y 5.º dedos), manteniendo el pulgar ligero y lo más flexible posible."
+        }
+      ]
+    },
+    "p69-deplacements-accords-guide": {
+      "title": "Saltos, acordes, Staccato y Legatissimo",
+      "summary": "Impulso lateral para saltos, peso corporal para acordes, además de Staccato y Legatissimo de Chopin–Van de Velde.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Saltos rápidos (Déplacements)"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Para dar más impulso a los saltos rápidos, combine un movimiento vertical (arriba y abajo) del antebrazo con un deslizamiento puramente lateral de la muñeca —de izquierda a derecha o de derecha a izquierda según la dirección del desplazamiento."
+        },
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Tocar acordes"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Ataque desde bastante cerca con el brazo flexible, situando la mano directamente sobre el acorde siguiente durante cada silencio. Eleve ligeramente los hombros y los brazos antes de cada acorde para aprovechar el peso corporal con naturalidad. Escuche atentamente para lograr un sonido pleno y «redondo», libre de dureza."
+        },
+        {
+          "kind": "callout",
+          "tone": "note",
+          "title": "Manos pequeñas",
+          "text": "Las manos más pequeñas pueden practicar el mismo principio omitiendo la nota más grave y dejando que la mano izquierda toque solo una octava por debajo."
+        },
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Sistema Chopin–Van de Velde (continuación)"
+        },
+        {
+          "kind": "list",
+          "ordered": true,
+          "items": [
+            "2°. STACCATO: ataque cada nota con un golpe rápido y preciso del dedo ayudado por un levísimo movimiento de la muñeca, manteniendo el brazo estable pero completamente flexible. Defendido por Chopin, el estudio del staccato combate la pesadez e iguala la fuerza de los dedos venciendo la debilidad natural del 4.º y 5.º dedos.",
+            "3°. LEGATISSIMO (muy estrechamente ligado): mantenga los dedos muy cerca de las teclas y deslícese, por así decirlo, de nota en nota con uniformidad y sin ninguna sacudida."
+          ]
+        }
+      ]
+    },
+    "p70.10-arpeges-4-notes-5-a": {
+      "title": "Arpegio de 4 notas · 5 (a — Solo mano derecha)",
+      "summary": "Partitura completa de Le Déliateur desarrollada con digitaciones verificadas. Mantén constantes el ritmo y la articulación. (Solo mano derecha)"
+    },
+    "p70.10-arpeges-4-notes-5-b": {
+      "title": "Arpegio de 4 notas · 5 (b — Solo mano izquierda)",
+      "summary": "Partitura completa de Le Déliateur desarrollada con digitaciones verificadas. Mantén constantes el ritmo y la articulación. (Solo mano izquierda)"
+    },
+    "p70.11-arpeges-4-notes-6-a": {
+      "title": "Arpegio de 4 notas · 6 (a — Solo mano derecha)",
+      "summary": "Partitura completa de Le Déliateur desarrollada con digitaciones verificadas. Mantén constantes el ritmo y la articulación. (Solo mano derecha)"
+    },
+    "p70.11-arpeges-4-notes-6-b": {
+      "title": "Arpegio de 4 notas · 6 (b — Solo mano izquierda)",
+      "summary": "Partitura completa de Le Déliateur desarrollada con digitaciones verificadas. Mantén constantes el ritmo y la articulación. (Solo mano izquierda)"
     }
   },
   "scoreText": {

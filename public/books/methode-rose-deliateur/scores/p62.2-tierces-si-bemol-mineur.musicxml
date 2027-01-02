@@ -1,4 +1,5 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE score-partwise PUBLIC "-//Recordare//DTD MusicXML 3.1 Partwise//EN" "http://www.musicxml.org/dtds/partwise.dtd">
 <score-partwise version="4.0">
   <work>
     <work-title>Le Déliateur — Gammes mineures en tierces, SI♭ min. (trang PDF 62)</work-title>
@@ -1033,6 +1034,7 @@
         <clef>
           <sign>G</sign>
           <line>2</line>
+          <clef-octave-change>-1</clef-octave-change>
         </clef>
       </attributes>
       <note>
@@ -1042,7 +1044,7 @@
           <octave>2</octave>
         </pitch>
         <duration>12</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>eighth</type>
         <stem>down</stem>
         <beam number="1">begin</beam>
@@ -1060,7 +1062,7 @@
           <octave>3</octave>
         </pitch>
         <duration>12</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>eighth</type>
         <stem>down</stem>
         <notations>
@@ -1075,7 +1077,7 @@
           <octave>3</octave>
         </pitch>
         <duration>12</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>eighth</type>
         <stem>down</stem>
         <beam number="1">continue</beam>
@@ -1093,7 +1095,7 @@
           <octave>3</octave>
         </pitch>
         <duration>12</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>eighth</type>
         <stem>down</stem>
         <notations>
@@ -1109,7 +1111,7 @@
           <octave>3</octave>
         </pitch>
         <duration>12</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>eighth</type>
         <stem>down</stem>
         <beam number="1">continue</beam>
@@ -1126,7 +1128,7 @@
           <octave>3</octave>
         </pitch>
         <duration>12</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>eighth</type>
         <stem>down</stem>
         <notations>
@@ -1142,7 +1144,7 @@
           <octave>3</octave>
         </pitch>
         <duration>12</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>eighth</type>
         <stem>down</stem>
         <beam number="1">end</beam>
@@ -1160,7 +1162,7 @@
           <octave>3</octave>
         </pitch>
         <duration>12</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>eighth</type>
         <stem>down</stem>
         <notations>
@@ -1175,7 +1177,7 @@
           <octave>3</octave>
         </pitch>
         <duration>12</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>eighth</type>
         <stem>down</stem>
         <beam number="1">begin</beam>
@@ -1192,7 +1194,7 @@
           <octave>3</octave>
         </pitch>
         <duration>12</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>eighth</type>
         <accidental>natural</accidental>
         <stem>down</stem>
@@ -1209,7 +1211,7 @@
           <octave>3</octave>
         </pitch>
         <duration>12</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>eighth</type>
         <stem>down</stem>
         <beam number="1">continue</beam>
@@ -1227,7 +1229,7 @@
           <octave>3</octave>
         </pitch>
         <duration>12</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>eighth</type>
         <stem>down</stem>
         <notations>
@@ -1242,7 +1244,7 @@
           <octave>3</octave>
         </pitch>
         <duration>12</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>eighth</type>
         <accidental>natural</accidental>
         <stem>down</stem>
@@ -1260,7 +1262,7 @@
           <octave>4</octave>
         </pitch>
         <duration>12</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>eighth</type>
         <stem>down</stem>
         <notations>
@@ -1276,7 +1278,7 @@
           <octave>3</octave>
         </pitch>
         <duration>12</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>eighth</type>
         <stem>down</stem>
         <beam number="1">end</beam>
@@ -1294,7 +1296,7 @@
           <octave>4</octave>
         </pitch>
         <duration>12</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>eighth</type>
         <stem>down</stem>
         <notations>
@@ -1309,7 +1311,7 @@
           <octave>4</octave>
         </pitch>
         <duration>12</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>eighth</type>
         <stem>down</stem>
         <beam number="1">begin</beam>
@@ -1327,7 +1329,7 @@
           <octave>4</octave>
         </pitch>
         <duration>12</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>eighth</type>
         <stem>down</stem>
         <notations>
@@ -1343,7 +1345,7 @@
           <octave>4</octave>
         </pitch>
         <duration>12</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>eighth</type>
         <stem>down</stem>
         <beam number="1">continue</beam>
@@ -1360,7 +1362,7 @@
           <octave>4</octave>
         </pitch>
         <duration>12</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>eighth</type>
         <stem>down</stem>
         <notations>
@@ -1376,7 +1378,7 @@
           <octave>4</octave>
         </pitch>
         <duration>12</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>eighth</type>
         <stem>down</stem>
         <beam number="1">continue</beam>
@@ -1394,7 +1396,7 @@
           <octave>4</octave>
         </pitch>
         <duration>12</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>eighth</type>
         <stem>down</stem>
         <notations>
@@ -1409,7 +1411,7 @@
           <octave>4</octave>
         </pitch>
         <duration>12</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>eighth</type>
         <stem>down</stem>
         <beam number="1">end</beam>
@@ -1426,7 +1428,7 @@
           <octave>4</octave>
         </pitch>
         <duration>12</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>eighth</type>
         <accidental>natural</accidental>
         <stem>down</stem>
@@ -1443,7 +1445,7 @@
           <octave>4</octave>
         </pitch>
         <duration>12</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>eighth</type>
         <stem>down</stem>
         <beam number="1">begin</beam>
@@ -1461,7 +1463,7 @@
           <octave>4</octave>
         </pitch>
         <duration>12</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>eighth</type>
         <stem>down</stem>
         <notations>
@@ -1476,7 +1478,7 @@
           <octave>4</octave>
         </pitch>
         <duration>12</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>eighth</type>
         <accidental>natural</accidental>
         <stem>down</stem>
@@ -1494,7 +1496,7 @@
           <octave>5</octave>
         </pitch>
         <duration>12</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>eighth</type>
         <stem>down</stem>
         <notations>
@@ -1510,7 +1512,7 @@
           <octave>4</octave>
         </pitch>
         <duration>12</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>eighth</type>
         <stem>down</stem>
         <beam number="1">continue</beam>
@@ -1528,7 +1530,7 @@
           <octave>5</octave>
         </pitch>
         <duration>12</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>eighth</type>
         <stem>down</stem>
         <notations>
@@ -1543,7 +1545,7 @@
           <octave>4</octave>
         </pitch>
         <duration>12</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>eighth</type>
         <accidental>natural</accidental>
         <stem>down</stem>
@@ -1561,7 +1563,7 @@
           <octave>5</octave>
         </pitch>
         <duration>12</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>eighth</type>
         <stem>down</stem>
         <notations>
@@ -1577,7 +1579,7 @@
           <octave>4</octave>
         </pitch>
         <duration>12</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>eighth</type>
         <stem>down</stem>
         <beam number="1">begin</beam>
@@ -1595,7 +1597,7 @@
           <octave>4</octave>
         </pitch>
         <duration>12</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>eighth</type>
         <stem>down</stem>
         <notations>
@@ -1610,7 +1612,7 @@
           <octave>4</octave>
         </pitch>
         <duration>12</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>eighth</type>
         <stem>down</stem>
         <beam number="1">continue</beam>
@@ -1627,7 +1629,7 @@
           <octave>4</octave>
         </pitch>
         <duration>12</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>eighth</type>
         <accidental>natural</accidental>
         <stem>down</stem>
@@ -1644,7 +1646,7 @@
           <octave>4</octave>
         </pitch>
         <duration>12</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>eighth</type>
         <stem>down</stem>
         <beam number="1">continue</beam>
@@ -1662,7 +1664,7 @@
           <octave>4</octave>
         </pitch>
         <duration>12</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>eighth</type>
         <stem>down</stem>
         <notations>
@@ -1678,7 +1680,7 @@
           <octave>4</octave>
         </pitch>
         <duration>12</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>eighth</type>
         <stem>down</stem>
         <beam number="1">end</beam>
@@ -1695,7 +1697,7 @@
           <octave>4</octave>
         </pitch>
         <duration>12</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>eighth</type>
         <stem>down</stem>
         <notations>
@@ -1710,7 +1712,7 @@
           <octave>4</octave>
         </pitch>
         <duration>12</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>eighth</type>
         <stem>down</stem>
         <beam number="1">begin</beam>
@@ -1728,7 +1730,7 @@
           <octave>4</octave>
         </pitch>
         <duration>12</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>eighth</type>
         <stem>down</stem>
         <notations>
@@ -1744,7 +1746,7 @@
           <octave>3</octave>
         </pitch>
         <duration>12</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>eighth</type>
         <stem>down</stem>
         <beam number="1">continue</beam>
@@ -1762,7 +1764,7 @@
           <octave>4</octave>
         </pitch>
         <duration>12</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>eighth</type>
         <stem>down</stem>
         <notations>
@@ -1777,7 +1779,7 @@
           <octave>3</octave>
         </pitch>
         <duration>12</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>eighth</type>
         <accidental>natural</accidental>
         <stem>down</stem>
@@ -1795,7 +1797,7 @@
           <octave>4</octave>
         </pitch>
         <duration>12</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>eighth</type>
         <stem>down</stem>
         <notations>
@@ -1811,7 +1813,7 @@
           <octave>3</octave>
         </pitch>
         <duration>12</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>eighth</type>
         <stem>down</stem>
         <beam number="1">end</beam>
@@ -1829,7 +1831,7 @@
           <octave>3</octave>
         </pitch>
         <duration>12</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>eighth</type>
         <stem>down</stem>
         <notations>
@@ -1844,7 +1846,7 @@
           <octave>3</octave>
         </pitch>
         <duration>12</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>eighth</type>
         <stem>down</stem>
         <beam number="1">begin</beam>
@@ -1861,7 +1863,7 @@
           <octave>3</octave>
         </pitch>
         <duration>12</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>eighth</type>
         <accidental>natural</accidental>
         <stem>down</stem>
@@ -1878,7 +1880,7 @@
           <octave>3</octave>
         </pitch>
         <duration>12</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>eighth</type>
         <stem>down</stem>
         <beam number="1">continue</beam>
@@ -1896,7 +1898,7 @@
           <octave>3</octave>
         </pitch>
         <duration>12</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>eighth</type>
         <stem>down</stem>
         <notations>
@@ -1912,7 +1914,7 @@
           <octave>3</octave>
         </pitch>
         <duration>12</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>eighth</type>
         <stem>down</stem>
         <beam number="1">continue</beam>
@@ -1929,7 +1931,7 @@
           <octave>3</octave>
         </pitch>
         <duration>12</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>eighth</type>
         <stem>down</stem>
         <notations>
@@ -1944,7 +1946,7 @@
           <octave>3</octave>
         </pitch>
         <duration>12</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>eighth</type>
         <stem>down</stem>
         <beam number="1">end</beam>
@@ -1962,7 +1964,7 @@
           <octave>3</octave>
         </pitch>
         <duration>12</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>eighth</type>
         <stem>down</stem>
         <notations>
@@ -1986,7 +1988,7 @@
           <octave>2</octave>
         </pitch>
         <duration>48</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>half</type>
         <stem>down</stem>
         <notations>
@@ -2003,7 +2005,7 @@
           <octave>3</octave>
         </pitch>
         <duration>48</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>half</type>
         <stem>down</stem>
         <notations>

@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <rect width="800" height="600" fill="#FAF8F3"/>
+  <g fill="none" stroke="#1E1B18" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Floor shadow -->
+    <ellipse cx="410" cy="512" rx="255" ry="26" fill="#EAE4D7" stroke="none"/>
+
+    <!-- Back straight spine wall & curved bentside stand silhouette (lower case) -->
+    <!-- Cabriole legs (back-left, back-right, front-left, front-right) -->
+    <!-- Back-right leg under tail -->
+    <path d="M582,306 C588,334 574,368 570,404 C567,426 576,448 574,470 L560,474 C558,450 550,428 552,404 C554,370 562,340 558,312 Z" fill="#EFE9DB" stroke-width="2"/>
+    <!-- Middle leg -->
+    <path d="M466,356 C474,386 456,422 454,458 C452,478 460,492 456,506 L440,510 C438,494 434,476 436,456 C438,422 444,392 436,364 Z" fill="#F3EDE0" stroke-width="2.1"/>
+    <!-- Front-left leg -->
+    <path d="M180,368 C176,398 188,434 186,466 C185,484 176,496 180,508 L196,512 C202,498 206,480 206,464 C208,434 202,398 212,374 Z" fill="#E6DFD0" stroke-width="2.2"/>
+    <!-- Front-right leg under cheek -->
+    <path d="M366,412 C376,438 362,468 362,494 C362,506 368,516 362,524 L344,528 C340,518 340,504 342,490 C344,464 346,438 336,418 Z" fill="#EFE9DB" stroke-width="2.3"/>
+    <!-- Leg carving highlights -->
+    <path d="M188,382 C192,408 196,432 194,458 M352,422 C356,446 352,472 350,496 M450,368 C454,394 446,424 446,454" stroke="#7E7668" stroke-width="1"/>
+
+    <!-- Open raised lid (classic winged harpsichord lid) -->
+    <polygon points="154,284 222,126 574,64 622,118 530,224 388,266" fill="#F5EFE3" stroke-width="2.4"/>
+    <path d="M222,126 C298,108 424,84 574,64 C600,82 612,102 622,118 C590,154 552,188 530,224" stroke-width="2"/>
+    <!-- Inner lid frame border -->
+    <polygon points="178,274 238,140 562,84 598,122 520,214 388,252" stroke-width="1.2" opacity="0.65"/>
+    <!-- Lid shading hatching -->
+    <g stroke="#B8AF9F" stroke-width="0.85">
+      <line x1="250" y1="152" x2="544" y2="100"/>
+      <line x1="242" y1="172" x2="554" y2="116"/>
+      <line x1="234" y1="192" x2="538" y2="138"/>
+      <line x1="226" y1="212" x2="518" y2="160"/>
+    </g>
+
+    <!-- Lid prop stick -->
+    <line x1="564" y1="252" x2="586" y2="110" stroke-width="3"/>
+    <line x1="564" y1="252" x2="586" y2="110" stroke="#FAF8F3" stroke-width="0.9"/>
+
+    <!-- Soundboard & curved wing case top -->
+    <path d="M154,296 L390,264 L548,224 C578,216 616,220 622,248 C626,272 588,298 542,318 C482,344 434,344 382,366 L354,378 Z" fill="#F8F4EA" stroke-width="2.4"/>
+    <!-- Soundboard inner border -->
+    <path d="M188,298 L394,270 L542,232 C572,226 598,230 602,248 C604,264 574,284 534,302 C480,326 436,326 382,348" stroke-width="1.2"/>
+
+    <!-- Strings running along the harpsichord length -->
+    <g stroke="#3A352E" stroke-width="0.8">
+      <line x1="236" y1="312" x2="586" y2="236"/>
+      <line x1="252" y1="318" x2="594" y2="244"/>
+      <line x1="268" y1="324" x2="598" y2="252"/>
+      <line x1="284" y1="330" x2="592" y2="262"/>
+      <line x1="300" y1="336" x2="578" y2="274"/>
+      <line x1="316" y1="342" x2="558" y2="286"/>
+      <line x1="332" y1="348" x2="534" y2="298"/>
+      <line x1="348" y1="354" x2="508" y2="310"/>
+    </g>
+
+    <!-- Jackrail bar across soundboard -->
+    <polygon points="210,308 386,282 396,294 220,322" fill="#E6DFD0" stroke-width="1.6"/>
+    <!-- Ornamental rosette -->
+    <g transform="translate(422,286) rotate(-14) scale(1,0.55)">
+      <circle cx="0" cy="0" r="24" fill="#FAF8F3" stroke-width="1.8"/>
+      <circle cx="0" cy="0" r="14" stroke-width="1"/>
+      <circle cx="0" cy="0" r="4" fill="#1E1B18"/>
+    </g>
+
+    <!-- Curved bentside case wall (with Louis XV painted panel outlines) -->
+    <path d="M354,378 L382,366 C434,344 482,344 542,318 C588,298 626,272 622,248 L622,298 C622,320 584,348 542,368 C482,396 434,394 382,418 L354,432 Z" fill="#E8E1D3" stroke-width="2.4"/>
+    <!-- Decorative panel cartouches on bentside -->
+    <path d="M402,374 C442,356 484,356 526,338 L526,364 C484,382 442,382 402,400 Z" stroke-width="1.1"/>
+    <path d="M542,330 C570,318 596,302 606,286 L606,312 C596,328 570,344 542,356 Z" stroke-width="1.1"/>
+    <!-- Vertical engraving shading on bentside -->
+    <g stroke="#8E8678" stroke-width="0.7" opacity="0.6">
+      <line x1="416" y1="370" x2="416" y2="394"/>
+      <line x1="436" y1="364" x2="436" y2="388"/>
+      <line x1="456" y1="358" x2="456" y2="382"/>
+      <line x1="476" y1="354" x2="476" y2="378"/>
+      <line x1="496" y1="348" x2="496" y2="372"/>
+      <line x1="556" y1="326" x2="556" y2="348"/>
+      <line x1="576" y1="316" x2="576" y2="338"/>
+      <line x1="594" y1="304" x2="594" y2="326"/>
+    </g>
+
+    <!-- Front case fascia & cheek around dual keyboards -->
+    <polygon points="154,296 354,378 354,432 154,348" fill="#EFE9DB" stroke-width="2.4"/>
+    <!-- Recessed keywell cavity -->
+    <polygon points="168,312 340,382 340,418 168,346" fill="#DDD5C5" stroke-width="1.8"/>
+
+    <!-- Upper manual (top keyboard) -->
+    <polygon points="184,322 332,382 318,392 170,332" fill="#FFFFFF" stroke-width="1.5"/>
+    <g stroke="#1E1B18" stroke-width="0.75">
+      <line x1="196" y1="327" x2="182" y2="337"/><line x1="208" y1="332" x2="194" y2="342"/>
+      <line x1="220" y1="337" x2="206" y2="347"/><line x1="232" y1="342" x2="218" y2="352"/>
+      <line x1="244" y1="347" x2="230" y2="357"/><line x1="256" y1="352" x2="242" y2="362"/>
+      <line x1="268" y1="357" x2="254" y2="367"/><line x1="280" y1="362" x2="266" y2="372"/>
+      <line x1="292" y1="367" x2="278" y2="377"/><line x1="304" y1="371" x2="290" y2="381"/>
+      <line x1="316" y1="376" x2="302" y2="386"/>
+    </g>
+    <!-- Upper manual black keys -->
+    <g fill="#1E1B18" stroke="none">
+      <polygon points="194,326 199,328 190,334 185,332"/>
+      <polygon points="206,331 211,333 202,339 197,337"/>
+      <polygon points="230,341 235,343 226,349 221,347"/>
+      <polygon points="242,346 247,348 238,354 233,352"/>
+      <polygon points="254,351 259,353 250,359 245,357"/>
+      <polygon points="278,361 283,363 274,369 269,367"/>
+      <polygon points="290,366 295,368 286,374 281,372"/>
+      <polygon points="314,375 319,377 310,383 305,381"/>
+    </g>
+
+    <!-- Step riser between the two keyboards -->
+    <polygon points="170,332 318,392 318,400 170,340" fill="#1E1B18" stroke-width="1"/>
+
+    <!-- Lower manual (bottom keyboard, projecting forward) -->
+    <polygon points="170,340 318,400 302,412 154,352" fill="#FFFFFF" stroke-width="1.6"/>
+    <polygon points="154,352 302,412 302,422 154,362" fill="#EDE7DB" stroke-width="1.4"/>
+    <g stroke="#1E1B18" stroke-width="0.8">
+      <line x1="182" y1="345" x2="166" y2="357"/><line x1="194" y1="350" x2="178" y2="362"/>
+      <line x1="206" y1="355" x2="190" y2="367"/><line x1="218" y1="360" x2="202" y2="372"/>
+      <line x1="230" y1="365" x2="214" y2="377"/><line x1="242" y1="370" x2="226" y2="382"/>
+      <line x1="254" y1="375" x2="238" y2="387"/><line x1="266" y1="380" x2="250" y2="392"/>
+      <line x1="278" y1="385" x2="262" y2="397"/><line x1="290" y1="389" x2="274" y2="401"/>
+      <line x1="302" y1="394" x2="286" y2="406"/>
+    </g>
+    <!-- Lower manual black keys -->
+    <g fill="#1E1B18" stroke="none">
+      <polygon points="180,344 185,346 176,353 171,351"/>
+      <polygon points="192,349 197,351 188,358 183,356"/>
+      <polygon points="216,359 221,361 212,368 207,366"/>
+      <polygon points="228,364 233,366 224,373 219,371"/>
+      <polygon points="240,369 245,371 236,378 231,376"/>
+      <polygon points="264,379 269,381 260,388 255,386"/>
+      <polygon points="276,384 281,386 272,393 267,391"/>
+      <polygon points="300,393 305,395 296,402 291,400"/>
+    </g>
+
+    <!-- Bottom trim molding around lower case -->
+    <path d="M150,366 L354,436 L382,422 C434,398 482,400 542,372 C584,352 624,324 624,300" stroke-width="2.2"/>
+  </g>
+</svg>

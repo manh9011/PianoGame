@@ -57,17 +57,21 @@
   },
   "lessons": {
     "tenues-introduction": {
-      "title": "Notes tenues",
-      "summary": "Maintenir les rondes pour développer l’indépendance des doigts.",
+      "title": "Notes tenues — Mise en train",
+      "summary": "Exercices quotidiens de 2 à 3 minutes à main fixée pour développer l'indépendance et la souplesse des doigts.",
       "theoryBlocks": [
         {
           "kind": "heading",
           "level": 2,
-          "text": "Notes tenues et indépendance des doigts"
+          "text": "Tenues et indépendance des doigts"
         },
         {
           "kind": "paragraph",
-          "text": "Il est recommandé de travailler les exercices du début de l’ouvrage pendant deux ou trois minutes en se mettant au piano. La main fixée au clavier par des notes tenues, les doigts apprennent à travailler indépendamment. Exécutés bien en souplesse, ces exercices constituent un véritable massage musculaire."
+          "text": "Il est recommandé de faire pendant deux ou trois minutes en se mettant au piano les exercices que nous présentons en ce début d'ouvrage. Ces exercices, à main fixée au clavier par des notes tenues, ont pour but de rendre les doigts indépendants les uns des autres."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Exécutés bien en souplesse, ils constituent un véritable massage musculaire."
         },
         {
           "kind": "heading",
@@ -77,8 +81,8 @@
         {
           "kind": "callout",
           "tone": "tip",
-          "title": "Écoute et souplesse",
-          "text": "Jouer très lentement et avec souplesse, en enfonçant les touches à fond et en écoutant la sonorité ronde et pleine. Maintenir les doigts qui tiennent les rondes au fond des touches pendant toute leur durée."
+          "title": "Sonorité ronde et appui stable",
+          "text": "Étudier très lentement en enfonçant profondément les doigts, et en écoutant la sonorité qui doit être « ronde » et pleine. Les doigts qui doivent tenir les rondes resteront bien fixés au fond de la touche pendant toute la durée de la tenue."
         }
       ]
     },
@@ -122,25 +126,40 @@
     },
     "methode-de-travail": {
       "title": "Méthode de travail",
-      "summary": "Alterner les articulations indiquées; rester souple et ne jamais forcer.",
+      "summary": "Système Chopin–Van de Velde : les trois articulations de base et le travail lent en souplesse.",
       "theoryBlocks": [
         {
           "kind": "heading",
           "level": 2,
-          "text": "Trois articulations"
+          "text": "Système « Chopin–Van de Velde »"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Les exercices se travaillent en alternant trois articulations fondamentales :"
         },
         {
           "kind": "list",
           "ordered": true,
           "items": [
-            "Legato–louré : lier les notes en marquant doucement chaque attaque.",
-            "Staccato du doigt — notes détachées.",
-            "Legatissimo — notes très liées."
+            "Legato-Louré : lier les notes en appuyant généreusement chaque son.",
+            "Staccato (du doigt) : notes brèves et détachées par l'action précise du doigt.",
+            "Legatissimo : très lié, en glissant régulièrement d'une touche à l'autre."
           ]
         },
         {
+          "kind": "callout",
+          "tone": "note",
+          "title": "Règle d'or du travail lent",
+          "text": "Rappelons que tout travail lent doit être exécuté en souplesse, en écoutant la sonorité, et sans jamais forcer."
+        },
+        {
+          "kind": "heading",
+          "level": 3,
+          "text": "1°. Legato-Louré"
+        },
+        {
           "kind": "paragraph",
-          "text": "Le travail lent doit être exécuté en souplesse, en écoutant la sonorité, sans jamais forcer. Garder les doigts arrondis et légèrement élevés au-dessus du clavier, enfoncer chaque touche profondément sans dureté et maintenir le poignet et le bras parfaitement souples."
+          "text": "Tenir les doigts arrondis, légèrement élevés au-dessus du clavier, et enfoncer chaque touche très profondément, sans dureté. Le poignet et le bras restent toujours parfaitement souples."
         }
       ]
     },
@@ -152,14 +171,25 @@
       ]
     },
     "rhythm-syncopation": {
-      "title": "Rythme et syncopes",
-      "summary": "Commencez lentement, puis accélérez progressivement. Respectez rigoureusement les rythmes indiqués.",
+      "title": "Rythmes et syncopes",
+      "summary": "Maintenir la pulsation sur les syncopes et cultiver le sentiment du rythme par l'étude.",
       "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Exécution des syncopes"
+        },
         {
           "kind": "callout",
           "tone": "tip",
-          "title": "Syncopes",
-          "text": "Accentuez fortement chaque syncope et, surtout, ne vous pressez pas."
+          "title": "Accentuer sans presser",
+          "text": "Accentuer fortement chaque syncope et surtout ne pas presser."
+        },
+        {
+          "kind": "callout",
+          "tone": "info",
+          "title": "Conseils des Maîtres — Paderewsky",
+          "text": "« Le sentiment du rythme est le signe le plus absolu d'un tempérament musical, mais les élèves qui ne l'ont pas naturellement peuvent l'acquérir par l'étude. »"
         }
       ]
     },
@@ -496,32 +526,56 @@
       "summary": "Partition complète Le Déliateur entièrement développée avec doigtés vérifiés. Respectez le rythme et les articulations."
     },
     "p16-poignet-decontraction-guide": {
-      "title": "Théorie — Décontraction du poignet",
-      "summary": "Guide en 3 étapes par le poids naturel du bras et conseil de pédale.",
+      "title": "Assouplissement du poignet — par la Décontraction",
+      "summary": "Mouvements verticaux en 3 étapes illustrées, décomposition en 4 temps, pédale et liaisons de deux notes.",
       "theoryBlocks": [
         {
           "kind": "heading",
           "level": 2,
-          "text": "Assouplissement du poignet par la décontraction"
+          "text": "a) par la Décontraction (Mouvements verticaux)"
         },
         {
           "kind": "paragraph",
-          "text": "Utiliser le poids naturel du bras et de la main pour obtenir une sonorité ronde sans raideur."
+          "text": "Utiliser le poids naturel du bras et de la main pour obtenir une sonorité ronde et pleine, sans aucune raideur dans le poignet."
         },
         {
-          "kind": "list",
-          "ordered": true,
+          "kind": "figures",
+          "columns": 3,
           "items": [
-            "Soulever le bras, le poignet complètement détendu.",
-            "Laisser tomber le bras et la main par leur propre poids.",
-            "Les doigts ayant enfoncé les touches, le poignet continue sa chute souple sous le clavier."
+            {
+              "imagePath": "images/p16-decontraction-1.webp",
+              "alt": "Main levée au-dessus du clavier, poignet complètement détendu",
+              "caption": "1. Soulever le bras, le poignet complètement détendu."
+            },
+            {
+              "imagePath": "images/p16-decontraction-2.webp",
+              "alt": "Bras et main tombant sur les touches par leur propre poids",
+              "caption": "2. Laisser tomber le bras et la main par leur propre poids."
+            },
+            {
+              "imagePath": "images/p16-decontraction-3.webp",
+              "alt": "Doigts enfonçant les touches tandis que le poignet s'abaisse sous le clavier",
+              "caption": "3. Les doigts ayant enfoncé les touches, le poignet continue son mouvement de chute souple et s'abaisse au-dessous du clavier."
+            }
           ]
+        },
+        {
+          "kind": "callout",
+          "tone": "note",
+          "title": "Exercice 1 — Décomposition en 4 temps",
+          "text": "Étudier lentement, en décomposant le mouvement du poignet en 4 temps (Comptes : 4, 1, 2, 3, 4…) afin de bien sentir la descente souple puis la remontée progressive."
         },
         {
           "kind": "callout",
           "tone": "tip",
           "title": "Travail de la pédale",
-          "text": "Abaisser la pédale lorsque la main se relève pour prolonger le son, et la relâcher exactement lorsque la main frappe l’accord suivant."
+          "text": "Le mouvement du poignet étant compris, on pourra compléter l'exercice en travaillant le jeu de la pédale : au moment où la main se relève, abaisser la pédale pour obtenir la prolongation du son ; la relâcher bien exactement quand la main frappe l'accord qui suit."
+        },
+        {
+          "kind": "callout",
+          "tone": "info",
+          "title": "Exercices 4 à 6 — Deux notes liées",
+          "text": "Attaquer fortement la première note et la lier à la seconde en enlevant rapidement celle-ci par l'action du poignet."
         }
       ]
     },
@@ -566,31 +620,39 @@
       "summary": "Partition complète Le Déliateur entièrement développée avec doigtés vérifiés. Respectez le rythme et les articulations."
     },
     "p17-poignet-rebondissement-guide": {
-      "title": "Théorie — Rebondissement du poignet (Staccato)",
-      "summary": "Guide en 2 étapes pour un staccato élastique et précis.",
+      "title": "Assouplissement du poignet — par le Rebondissement (Staccato)",
+      "summary": "Mouvements verticaux en 2 étapes illustrées pour un staccato de poignet souple et rapide.",
       "theoryBlocks": [
         {
           "kind": "heading",
           "level": 2,
-          "text": "Assouplissement du poignet par le rebondissement (Staccato)"
+          "text": "b) par le Rebondissement : Staccato (Mouvements verticaux)"
         },
         {
           "kind": "paragraph",
-          "text": "Développer une attaque vive et élastique du poignet tout en gardant le bras souple et immobile."
+          "text": "Développer une détente précise et légère du poignet tout en gardant l'avant-bras parfaitement souple et immobile."
         },
         {
-          "kind": "list",
-          "ordered": true,
+          "kind": "figures",
+          "columns": 2,
           "items": [
-            "Redresser la main presque verticalement au-dessus de la note, l’avant-bras légèrement au-dessus de sa position habituelle.",
-            "Laisser tomber la main d’une détente précise et rapide ; à peine la note frappée, elle rebondit vers sa position de départ."
+            {
+              "imagePath": "images/p17-rebondissement-1.webp",
+              "alt": "Main redressée presque verticalement au-dessus de la note",
+              "caption": "1. La main redressée presque verticalement au-dessus de la note à jouer. L'avant-bras un peu au-dessus de sa position habituelle."
+            },
+            {
+              "imagePath": "images/p17-rebondissement-2.webp",
+              "alt": "Chute précise de la main et rebond immédiat après l'attaque",
+              "caption": "2. Le bras restant immobile et souple, laisser tomber la main d'une détente précise et rapide. À peine la note frappée, la main rebondit pour reprendre sa position de départ."
+            }
           ]
         },
         {
           "kind": "callout",
           "tone": "tip",
-          "title": "Vitesse et légèreté",
-          "text": "Commencer très lentement et n’accélérer aux passages Vite/Plus vite que lorsque le poignet rebondit librement (pp leggiero)."
+          "title": "Progression du tempo",
+          "text": "Travailler très lentement les exercices 1 et 2, puis aborder les passages Vite et Plus vite en pp leggiero seulement lorsque le rebond du poignet est parfaitement libre."
         }
       ]
     },
@@ -611,31 +673,60 @@
       "summary": "Partition complète Le Déliateur entièrement développée avec doigtés vérifiés. Respectez le rythme et les articulations."
     },
     "p18-passage-pouce-guide": {
-      "title": "Théorie — Le Passage du Pouce",
-      "summary": "Explication illustrée (Ut–Ré–Mi–Fa) du glissement et de la rotation du poignet.",
+      "title": "Le Passage du Pouce (Mouvement latéral du poignet)",
+      "summary": "Analyse complète illustrée en 5 images du glissement du pouce sous la main (UT–RÉ–MI–FA).",
       "theoryBlocks": [
         {
           "kind": "heading",
           "level": 2,
-          "text": "Le Passage du Pouce (Mobilité du poignet)"
+          "text": "Mécanisme du Passage du Pouce"
         },
         {
           "kind": "paragraph",
-          "text": "Mécanisme fondamental des gammes et arpèges, décomposé en deux temps à travers les positions UT–RÉ–MI–FA."
+          "text": "Le « Passage du Pouce » constituant un des éléments principaux de la technique du piano, nous ne saurions trop conseiller de s'y arrêter longuement. Il serait souhaitable qu'avant d'étudier Gammes et Arpèges — qui en sont l'application la plus directe — l'élève en ait assimilé le mécanisme et n'ait plus qu'à l'adapter."
         },
         {
           "kind": "list",
           "ordered": true,
           "items": [
-            "Glissement du pouce sous la main, les doigts et le coude servant de pivots.",
-            "Rotation du poignet, le pouce servant de pivot : au moment où le pouce frappe FA, le poignet se redresse vivement pour préparer le 2e doigt sur SOL."
+            "Au début, ces exercices permettent de comprendre le mouvement décomposé : a) glissement du pouce sous la main, les doigts et le coude servant de pivots ; b) rotation du poignet, le pouce servant de pivot.",
+            "Pratiqués par la suite régulièrement, ils constituent une véritable gymnastique pour obtenir la mobilité totale du pouce et celle du poignet."
           ]
         },
         {
-          "kind": "callout",
-          "tone": "tip",
-          "title": "Passage sous le 3e et le 4e doigt",
-          "text": "Le mouvement analysé pour le passage sous le 3e doigt est exactement le même pour le 4e doigt."
+          "kind": "paragraph",
+          "text": "Sans un tel assouplissement, il n'est pas de « passage du pouce » correct, dans un enchaînement souple et continu. Ce mouvement, analysé ci-dessous par l'image pour le passage sous le 3e doigt, est exactement le même pour le passage sous le 4e doigt."
+        },
+        {
+          "kind": "figures",
+          "columns": 2,
+          "items": [
+            {
+              "imagePath": "images/p18-pouce-1-ut.webp",
+              "alt": "Position normale de la main sur UT au départ de la gamme",
+              "caption": "UT. Position normale de la main au départ de la gamme."
+            },
+            {
+              "imagePath": "images/p18-pouce-2-re.webp",
+              "alt": "Attaque du 2e doigt sur RÉ, début du glissement du pouce",
+              "caption": "RÉ. Attaque du 2e doigt. Le pouce commence à s'engager sous le 2e doigt, en glissant tout près du clavier, aidé par un très léger déplacement du poignet vers la droite."
+            },
+            {
+              "imagePath": "images/p18-pouce-3-mi.webp",
+              "alt": "Attaque du 3e doigt sur MI, le pouce passe sous la main vers FA",
+              "caption": "MI. Attaque du 3e doigt. Le pouce, continuant son mouvement, va se placer au-dessus du FA ; le poignet accentue son déplacement latéral."
+            },
+            {
+              "imagePath": "images/p18-pouce-4-fa-attaque.webp",
+              "alt": "Le pouce frappe la touche FA avant le redressement du poignet",
+              "caption": "FA (attaque). Le pouce frappe la touche tandis que le poignet achève son déplacement latéral."
+            },
+            {
+              "imagePath": "images/p18-pouce-5-fa-redressement.webp",
+              "alt": "Le poignet se redresse vivement, le 2e doigt prêt au-dessus du SOL",
+              "caption": "FA (redressement). Le poignet se redresse vivement pour reprendre sa position normale, le 2e doigt se trouvant prêt à attaquer le SOL."
+            }
+          ]
         }
       ]
     },
@@ -788,31 +879,27 @@
       "summary": "Partition complète Le Déliateur entièrement développée avec doigtés vérifiés. Respectez le rythme et les articulations."
     },
     "conseils-gammes": {
-      "title": "Méthode de travail des gammes",
-      "summary": "Mémoriser les deux emplacements du pouce dans chaque gamme. Ils déterminent le doigt de départ et l’ordre des groupes de trois et de quatre doigts.",
+      "title": "Conseils pour l'étude des Gammes",
+      "summary": "Méthode complète : mémorisation, alternance des groupes 3 et 4, attaque simultanée et régularité.",
       "theoryBlocks": [
         {
           "kind": "heading",
           "level": 2,
-          "text": "Règles de doigté de cette méthode"
+          "text": "Comment étudier les gammes"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Toutes les gammes majeures et mineures doivent être sues parfaitement par cœur — comme on apprend la table de multiplication ou les conjugaisons de verbes — afin que la main trouve son doigté sans hésitation."
         },
         {
           "kind": "list",
-          "ordered": true,
+          "ordered": false,
           "items": [
-            "Le pouce ne se pose jamais sur une touche noire.",
-            "Lorsque la gamme commence sur une touche blanche, la main droite commence avec le pouce et la main gauche avec le petit doigt. Pour si majeur et si mineur, la main gauche commence avec le 4e doigt afin que le pouce évite le fa dièse.",
-            "Lorsque la gamme commence sur une touche noire, placer la main de sorte que le pouce joue la première touche blanche qui suit.",
-            "Alterner les groupes de trois et de quatre doigts. L’ordre peut être inversé pour éviter les touches noires avec le pouce : main droite 123 1234 123 ou 1234 123 1234 ; main gauche 321 4321 321."
+            "a) Alternance des groupes : mémoriser le retour régulier des séries de 3 et 4 doigts (M.D. : 1-2-3 / 1-2-3-4 ; M.G. : 4-3-2-1 / 3-2-1), en notant les exceptions comme FA majeur et MIb majeur où la symétrie change pour éviter le pouce sur les touches noires.",
+            "b) Travail lent mains séparées : jouer legato, dans la nuance mp, en écoutant attentivement l'égalité du son et la souplesse du passage du pouce.",
+            "c) Mains ensemble : veiller à l'attaque rigoureusement simultanée des deux mains sur chaque note.",
+            "d) Groupement rythmique : à mesure que la vitesse augmente, regrouper mentalement par 3 ou 4 notes pour éviter de peser sur le pouce."
           ]
-        },
-        {
-          "kind": "paragraph",
-          "text": "Commencer lentement, mains séparées. Jouer très lié, en nuance mp, en enfonçant pleinement les touches et en glissant le pouce avec souplesse. En réunissant les mains, attaquer simultanément les notes correspondantes."
-        },
-        {
-          "kind": "paragraph",
-          "text": "Pour égaliser le son et éviter de prendre appui sur les pouces, travailler par groupes de trois ou quatre notes, comme l’indiquent les exemples de la page imprimée 50."
         }
       ]
     },
@@ -1617,8 +1704,8 @@
       "summary": "Partition complète Le Déliateur entièrement développée avec doigtés vérifiés. Respectez le rythme et les articulations."
     },
     "p51-arpeges-regles-doigtes": {
-      "title": "Théorie — Règles générales de doigtés des arpèges",
-      "summary": "Règles de placement du pouce aux deux mains pour le Tableau des Arpèges.",
+      "title": "Arpèges — Règles générales de doigtés",
+      "summary": "Règle simple pour placer le pouce à la main droite et à la main gauche dans tous les arpèges.",
       "theoryBlocks": [
         {
           "kind": "heading",
@@ -1626,22 +1713,18 @@
           "text": "Règles générales de doigtés"
         },
         {
-          "kind": "paragraph",
-          "text": "Pour les arpèges majeurs et mineurs, Le Déliateur énonce deux règles essentielles :"
-        },
-        {
           "kind": "list",
           "ordered": true,
           "items": [
-            "À la main droite, mettre le pouce (1) sur la 1re touche blanche qui se présente.",
-            "À la main gauche, mettre le pouce (1) sur la dernière touche blanche (sur la 1re s’il n’y en a qu’une)."
+            "À la main droite, mettre le pouce sur la 1re touche blanche qui se présente.",
+            "À la main gauche, mettre le pouce sur la dernière touche blanche (sur la 1re s'il n'y en a qu'une)."
           ]
         },
         {
           "kind": "callout",
           "tone": "tip",
-          "title": "Conseil de lecture",
-          "text": "Dans les tableaux, la main gauche joue une octave au-dessous de la portée écrite en clé de Sol."
+          "title": "Application",
+          "text": "Appliquer ces repères sur les tableaux d'arpèges majeurs, mineurs et de septième de dominante afin d'unifier naturellement le passage du pouce."
         }
       ]
     },
@@ -2197,14 +2280,6 @@
       "title": "Arpège à 4 notes · 4 — Doigté B",
       "summary": "Partition complète Le Déliateur entièrement développée avec doigtés vérifiés. Respectez le rythme et les articulations."
     },
-    "p70.10-arpeges-4-notes-5": {
-      "title": "Arpège à 4 notes · 5",
-      "summary": "Partition complète Le Déliateur entièrement développée avec doigtés vérifiés. Respectez le rythme et les articulations."
-    },
-    "p70.11-arpeges-4-notes-6": {
-      "title": "Arpège à 4 notes · 6",
-      "summary": "Partition complète Le Déliateur entièrement développée avec doigtés vérifiés. Respectez le rythme et les articulations."
-    },
     "p71.1-staccato": {
       "title": "Staccato",
       "summary": "Partition complète Le Déliateur entièrement développée avec doigtés vérifiés. Respectez le rythme et les articulations."
@@ -2218,15 +2293,23 @@
       "summary": "Partition complète Le Déliateur entièrement développée avec doigtés vérifiés. Respectez le rythme et les articulations."
     },
     "p73-variations-sight-reading": {
-      "title": "Variantes et déchiffrage",
+      "title": "Variantes et exercice de lecture",
+      "summary": "Revenir aux exercices avec leurs variantes après la page 25 et lire les notes à haute voix.",
       "theoryBlocks": [
         {
-          "kind": "paragraph",
-          "text": "Après avoir étudié les rythmes et les articulations, reprenez les exercices avec les variantes imprimées. Au premier déchiffrage, dites les noms des notes à voix haute en alternant clefs de sol et de fa."
+          "kind": "heading",
+          "level": 2,
+          "text": "Travail avec les variantes"
         },
         {
           "kind": "paragraph",
-          "text": "À partir de la page 25, étudiez les variantes, puis reprenez la forme initiale plus vite."
+          "text": "Nos exercices seront repris avec les Variantes indiquées quand l'élève aura atteint la page 25. Il aura étudié alors les différentes combinaisons de rythmes et d'articulations. Après étude des variantes, reprendre l'exercice dans sa forme initiale, plus vite."
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Excellent exercice de lecture",
+          "text": "Au premier déchiffrage, lire les notes à haute voix, tantôt en clé de Sol, tantôt en clé de Fa."
         }
       ]
     },
@@ -2283,11 +2366,14 @@
       "summary": "Variante appliquée à l’ensemble de l’exercice avec doigtés vérifiés."
     },
     "p77-advice-plante": {
-      "title": "Conseil de Francis Planté",
+      "title": "Conseils des Maîtres — Francis Planté",
+      "summary": "Un bon mécanisme est essentiel : c'est le toucher du pianiste qui crée le son du piano.",
       "theoryBlocks": [
         {
-          "kind": "paragraph",
-          "text": "Une bonne technique est indispensable pour jouer avec musicalité. Le toucher du pianiste façonne le son, même si le piano paraît sec et uniforme."
+          "kind": "callout",
+          "tone": "info",
+          "title": "Francis Planté",
+          "text": "« Pour obtenir une bonne exécution musicale, il est essentiel d'avoir un bon mécanisme. On reproche au piano sa sécheresse et l'uniformité de son timbre… c'est le toucher du pianiste qui fait le son du piano. »"
         }
       ]
     },
@@ -2532,15 +2618,18 @@
       "summary": "Variante appliquée à l’ensemble de l’exercice avec doigtés vérifiés."
     },
     "p87-advice-legato": {
-      "title": "Main arrondie et legato",
+      "title": "Conseils des Maîtres — H. Parent",
+      "summary": "Main arrondie, attaque proche et relâchement précis de chaque touche pour un legato clair.",
       "theoryBlocks": [
         {
           "kind": "paragraph",
-          "text": "Gardez la main arrondie et attaquez la touche de près. Enfoncez-la complètement et relevez le doigt au moment de la note suivante pour lier en legato."
+          "text": "Il faut tenir la main arrondie, attaquer la touche de fort près, l'enfoncer complètement et ne relever le doigt qu'au moment précis où l'on joue la note suivante, de manière à enchaîner les sons sans interruption (pour le jeu legato)."
         },
         {
-          "kind": "paragraph",
-          "text": "Ne gardez les touches enfoncées que si nécessaire, afin que les sons ne se confondent pas. — H. Parent"
+          "kind": "callout",
+          "tone": "info",
+          "title": "H. Parent",
+          "text": "« Que les doigts ne restent jamais, sans nécessité, enfoncés dans les touches, afin d'éviter la confusion des sons. »"
         }
       ]
     },
@@ -2577,11 +2666,14 @@
       "summary": "Variante appliquée à l’ensemble de l’exercice avec doigtés vérifiés."
     },
     "p89-advice-finger-pads": {
-      "title": "Jouer avec la pulpe des doigts",
+      "title": "Conseils des Maîtres — Isidor Philipp",
+      "summary": "Frapper le milieu de la touche avec l'extrémité charnue du doigt, main tranquille et souple.",
       "theoryBlocks": [
         {
-          "kind": "paragraph",
-          "text": "Gardez la main souple au-dessus du clavier et les doigts arrondis. Attaquez chaque touche bien au milieu avec la pulpe du doigt, pas avec l’ongle. — Philipp"
+          "kind": "callout",
+          "tone": "info",
+          "title": "Philipp",
+          "text": "« La main, toujours tranquille et toujours souple, doit se tenir au-dessus du clavier dans une position telle que les doigts arrondis puissent frapper la touche bien au milieu, avec leur extrémité charnue (le gras du doigt) et non avec l'ongle. »"
         }
       ]
     },
@@ -2634,11 +2726,14 @@
       "summary": "Variante appliquée à l’ensemble de l’exercice avec doigtés vérifiés."
     },
     "p91-advice-attentive-study": {
-      "title": "Étude attentive",
+      "title": "Conseils des Maîtres — Marmontel",
+      "summary": "L'étude élémentaire du mécanisme exige autant d'attention que d'application.",
       "theoryBlocks": [
         {
-          "kind": "paragraph",
-          "text": "Même les exercices élémentaires exigent soin et concentration. Faire bouger les doigts machinalement est une perte de temps. — Marmontel"
+          "kind": "callout",
+          "tone": "info",
+          "title": "Marmontel",
+          "text": "« On ne saurait apporter trop de soin et d'application aux études, même élémentaires, de mécanisme. C'est perdre son temps que de remuer machinalement ses doigts sur le clavier si la pensée est ailleurs. »"
         }
       ]
     },
@@ -2691,11 +2786,14 @@
       "summary": "Variante appliquée à l’ensemble de l’exercice avec doigtés vérifiés."
     },
     "p93-advice-hand-isolation": {
-      "title": "Travail mains séparées",
+      "title": "Conseils des Maîtres — Mains séparées",
+      "summary": "Travailler chaque main séparément dans les difficultés d'extension et viser une attaque uniforme.",
       "theoryBlocks": [
         {
-          "kind": "paragraph",
-          "text": "Lorsqu’un écartement ou un rapprochement est difficile, travaillez chaque main séparément. Veillez à ce que chaque doigt attaque la touche de façon bien uniforme : vous obtiendrez ainsi l’égalité du jeu et du son."
+          "kind": "callout",
+          "tone": "info",
+          "title": "Conseils des Maîtres",
+          "text": "« Lorsqu'une difficulté d'extension ou de rapprochement se présente, il faut exercer chaque main séparément. Il faut veiller à ce que l'attaque de la touche par les différents doigts soit bien uniforme : on obtiendra ainsi l'égalité du jeu et du son. »"
         }
       ]
     },
@@ -2764,11 +2862,14 @@
       "summary": "Variante appliquée à l’ensemble de l’exercice avec doigtés vérifiés."
     },
     "p95-advice-weak-fingers": {
-      "title": "Renforcer les doigts faibles",
+      "title": "Conseils des Maîtres — Paul Loyonnet",
+      "summary": "Renforcer les 4e et 5e doigts sans brutalité : « pétrir » le clavier plutôt que le frapper.",
       "theoryBlocks": [
         {
-          "kind": "paragraph",
-          "text": "En travaillant la technique, pensez constamment à donner plus de force aux doigts les plus faibles, les quatrième et cinquième, que vous lèverez très haut. Ne frappez pourtant jamais les touches : force ne veut pas dire brutalité. Il faut en quelque sorte « pétrir » son clavier. — Paul Loyonnet"
+          "kind": "callout",
+          "tone": "info",
+          "title": "Paul Loyonnet",
+          "text": "« En travaillant la technique il faut penser constamment à donner plus de force aux doigts les plus faibles : les 4e et 5e qu'on relèvera très haut. Mais cependant on ne doit jamais donner de coups sur les notes — force ne veut pas dire brutalité — il faut en quelque sorte « pétrir » son clavier. »"
         }
       ]
     },
@@ -2821,11 +2922,14 @@
       "summary": "Variante appliquée à l’ensemble de l’exercice avec doigtés vérifiés."
     },
     "p98-advice-difficult-extensions": {
-      "title": "Extensions difficiles",
+      "title": "Extensions diverses — Précaution",
+      "summary": "Travailler les grandes extensions lentement, sans crispation, et s'arrêter dès la fatigue.",
       "theoryBlocks": [
         {
-          "kind": "paragraph",
-          "text": "Travaillez les extensions difficiles lentement et sans crispation. Arrêtez au premier signe de fatigue."
+          "kind": "callout",
+          "tone": "note",
+          "title": "Extensions diverses",
+          "text": "Les trois exercices suivants étant consacrés à des extensions difficiles, il est conseillé de les faire travailler seulement lentement et sans crispation. Arrêter au premier signe de fatigue."
         }
       ]
     },
@@ -2882,11 +2986,14 @@
       "summary": "Variante appliquée à l’ensemble de l’exercice avec doigtés vérifiés."
     },
     "p101-advice-light-touch": {
-      "title": "Toucher léger",
+      "title": "Conseils des Maîtres — Raoul Pugno",
+      "summary": "Ne pas laisser tomber les doigts forts comme une massue ; garder la main libre et légère.",
       "theoryBlocks": [
         {
-          "kind": "paragraph",
-          "text": "Les doigts forts ne doivent pas frapper les touches comme une massue. Gardez la main libre et le toucher léger comme une plume."
+          "kind": "callout",
+          "tone": "info",
+          "title": "Raoul Pugno",
+          "text": "« Les doigts forts ne doivent pas tomber sur les touches comme une massue. La main doit être libre, légère comme une plume. »"
         }
       ]
     },
@@ -2993,6 +3100,276 @@
     "p105.11-memoire-20": {
       "title": "Exercice de mémoire · 20",
       "summary": "Partition complète Le Déliateur entièrement développée avec doigtés vérifiés. Respectez le rythme et les articulations."
+    },
+    "p11-advice-lavignac": {
+      "title": "Reprise des variantes et conseil de A. Lavignac",
+      "summary": "Reprendre les exercices antérieurs avec les variantes en petites notes et privilégier le travail lent.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Travailler les variantes en petites notes"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Maintenant que l'élève s'est familiarisé avec les nombreuses combinaisons de rythmes et d'articulations, il lui sera très utile de reprendre les exercices (pages 4 et suivantes) avec les variantes indiquées en petites notes."
+        },
+        {
+          "kind": "callout",
+          "tone": "info",
+          "title": "Conseils des Maîtres — A. Lavignac",
+          "text": "« Il faut prendre l'habitude d'étudier lentement, ne pas se laisser aller au plaisir de lancer des gammes ou des traits rapides… Toujours s'écouter et rechercher la bonne qualité du son. »"
+        }
+      ]
+    },
+    "p14-advice-diemer": {
+      "title": "Conseils des Maîtres — Diémer",
+      "summary": "Développer le repérage tactile des intervalles en évitant de regarder le clavier.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Jouer sans regarder le clavier"
+        },
+        {
+          "kind": "callout",
+          "tone": "info",
+          "title": "Conseils des Maîtres — Diémer",
+          "text": "« On jouera les exercices en évitant le plus possible de regarder le clavier : les doigts, par la répétition fréquente des mêmes intervalles, s'habitueront d'eux-mêmes à les franchir avec sûreté et facilité. »"
+        }
+      ]
+    },
+    "p15-part2-wrist-intro": {
+      "title": "Deuxième partie — Les mouvements du poignet",
+      "summary": "Transition du travail passif des doigts vers les déplacements verticaux et latéraux du poignet.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Déplacements verticaux et latéraux du poignet"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Après cette Première Partie consacrée à l'entraînement des doigts, le poignet et le bras n'ayant qu'un rôle passif, nous abordons l'étude des différents mouvements du poignet : déplacements verticaux et latéraux."
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Les déplacements verticaux permettent de varier l'attaque et la sonorité, donnent de l'aisance et de la sûreté au jeu.",
+            "Les déplacements latéraux, sur lesquels nous ne saurions trop insister, sont d'une importance capitale pour tous les changements de position de la main, en particulier pour le passage du pouce."
+          ]
+        },
+        {
+          "kind": "paragraph",
+          "text": "Les mouvements du bras qui méritent une attention spéciale seront étudiés à l'occasion des exercices où ils interviennent."
+        }
+      ]
+    },
+    "p44-gammes-fusees-chromatiques-guide": {
+      "title": "Gammes fusées et préparation chromatique",
+      "summary": "Varier les attaques et les nuances sans jamais sacrifier l'égalité, et travailler les deux doigtés chromatiques.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Gammes fusées — Attaques, nuances et maîtrise"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Étudier ensuite avec des attaques différentes : Legato (lentement), Staccato du doigt (dans un mouvement modéré), Leggierissimo (dans la rapidité) ; avec des nuances différentes : f, p, pp, pp < f, f > pp, pp < f > pp, f > pp < f, etc."
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Vitesse et contrôle",
+          "text": "Acquérir de plus en plus de rapidité, mais jamais au détriment de la régularité et de l'égalité. De même qu'un automobiliste doit toujours être maître de sa voiture, un pianiste doit toujours être maître de ses doigts, et savoir proportionner sa vitesse à ses moyens."
+        },
+        {
+          "kind": "heading",
+          "level": 3,
+          "text": "Gammes chromatiques"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Il est bon d'étudier presque simultanément les deux doigtés principaux de la gamme chromatique."
+        }
+      ]
+    },
+    "p47-arpeges-intro": {
+      "title": "Introduction aux Arpèges",
+      "summary": "Adapter le passage du pouce à de plus grands intervalles et ménager les extensions.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Le passage du pouce dans les arpèges"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Le mouvement du passage du pouce est exactement le même que pour les gammes, mais plus amplifié."
+        },
+        {
+          "kind": "callout",
+          "tone": "note",
+          "title": "Extensions importantes",
+          "text": "Pour les grandes mains seulement — exercer chaque main séparément, sans crispation."
+        }
+      ]
+    },
+    "p57-doubles-notes-tierces-guide": {
+      "title": "Préparation aux gammes en tierces",
+      "summary": "Attaque simultanée rigoureuse, changements de position sans à-coups et étude successive des doigtés a) et b).",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Doubles notes — Préparation aux tierces"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Travail très lent au début. Attaque très franche des doigts. Bien s'assurer que les deux notes sont frappées rigoureusement ensemble."
+        },
+        {
+          "kind": "list",
+          "ordered": true,
+          "items": [
+            "Éviter les à-coups au changement de position de la main : 5/3 → 3/1 et 5/3 → 2/1.",
+            "Travailler les exercices 1, 2 et 3a : 1° d'abord avec le doigté a), 2° ensuite avec le doigté b)."
+          ]
+        }
+      ]
+    },
+    "p63-doubles-notes-chromatiques-guide": {
+      "title": "Gammes chromatiques en tierces et en quartes",
+      "summary": "Glissement de l'index et du pouce facilité par le déplacement latéral du poignet.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Obtenir un legato parfait en doubles notes chromatiques"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Le doigté que nous préconisons ici pour les gammes chromatiques en tierces et en quartes, avec glissement de l'index et du pouce, sera facilité par un mouvement de déplacement latéral du poignet, aidé d'une légère inclinaison de la main dans le sens de la gamme, c'est-à-dire à droite pour la montée, à gauche pour la descente."
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Qualité du lié",
+          "text": "Ce doigté, bien exécuté, permet d'obtenir un legato parfait."
+        }
+      ]
+    },
+    "p65-doubles-notes-staccato-octaves-guide": {
+      "title": "Doubles notes en staccato et Octaves",
+      "summary": "Adapter les exercices aux petites mains et passer progressivement du poignet à l'avant-bras pour les octaves.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Doubles notes en staccato (petites mains)"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Les petites mains, ne pouvant pas encore aborder l'étude des octaves, auront intérêt à travailler ces deux exercices de la façon indiquée pour les nos 8 et 9."
+        },
+        {
+          "kind": "heading",
+          "level": 3,
+          "text": "Travail des octaves"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Travailler d'abord pp et leggiero, du poignet. Puis augmenter progressivement la sonorité, en faisant intervenir de plus en plus l'avant-bras ; le poignet prenant à mesure de plus en plus de fermeté, jusqu'à ne faire plus qu'un seul bloc avec l'avant-bras dans la nuance f."
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Gammes en octaves",
+          "text": "Gammes en Octaves à étudier dans tous les tons majeurs et mineurs : 1° pp, leggierissimo, du poignet ; 2° f, détaché, de l'avant-bras ; en appliquant, si l'extension de la main le permet, le doigté avec 4e doigt sur les touches noires."
+        }
+      ]
+    },
+    "p67-octaves-liees-guide": {
+      "title": "Octaves liées",
+      "summary": "Glisser d'une octave à l'autre avec le poids sur le bord extérieur de la main et un pouce souple.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Lier les octaves avec souplesse"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Le legato absolu étant impossible dans les gammes en octaves, on essaiera de glisser le plus possible d'une octave à l'autre en s'aidant d'un très léger déplacement latéral du poignet."
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Répartition du poids",
+          "text": "Garder le poids de la main sur le côté extérieur de celle-ci (4e et 5e doigts), le pouce restant léger et le plus souple possible."
+        }
+      ]
+    },
+    "p69-deplacements-accords-guide": {
+      "title": "Déplacements, Accords, Staccato et Legatissimo",
+      "summary": "Mouvement combiné pour les déplacements rapides, poids du corps dans les accords, et suite du système Chopin–Van de Velde.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Déplacements rapides"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Afin de donner plus d'« élan » aux déplacements rapides, on peut combiner le mouvement de l'avant-bras — de haut en bas — avec un mouvement uniquement latéral du poignet, de gauche à droite et de droite à gauche selon le sens du déplacement."
+        },
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Jeu des accords"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Attaquer d'assez près, le bras souple, la main venant se placer au-dessus de l'accord suivant pendant le silence. Soulever légèrement les épaules et les bras avant chaque accord pour profiter au maximum du poids du corps. Bien écouter la sonorité qui doit être ample et « ronde » sans aucune dureté."
+        },
+        {
+          "kind": "callout",
+          "tone": "note",
+          "title": "Petites mains",
+          "text": "Les petites mains pourront également travailler cet exercice d'après le même principe, en supprimant la note du bas, la main gauche jouant une octave au-dessous seulement."
+        },
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Système Chopin–Van de Velde (suite)"
+        },
+        {
+          "kind": "list",
+          "ordered": true,
+          "items": [
+            "2°. STACCATO : On attaquera la note par une détente rapide et précise du doigt, aidé d'un très léger mouvement du poignet, le bras immobile mais toujours très souple. Ce travail préconisé par Chopin a pour but de combattre la lourdeur de la main et d'assurer l'égalité de force des doigts en effaçant l'infériorité du 4e et du 5e.",
+            "3°. LEGATISSIMO (très lié) : Tenir les doigts très près du clavier, et les glisser pour ainsi dire d'une note sur l'autre sans secousse et très également."
+          ]
+        }
+      ]
+    },
+    "p70.10-arpeges-4-notes-5-a": {
+      "title": "Arpège à 4 notes · 5 (a — Main droite seule)",
+      "summary": "Partition complète Le Déliateur entièrement développée avec doigtés vérifiés. Respectez le rythme et les articulations. (Main droite seule)"
+    },
+    "p70.10-arpeges-4-notes-5-b": {
+      "title": "Arpège à 4 notes · 5 (b — Main gauche seule)",
+      "summary": "Partition complète Le Déliateur entièrement développée avec doigtés vérifiés. Respectez le rythme et les articulations. (Main gauche seule)"
+    },
+    "p70.11-arpeges-4-notes-6-a": {
+      "title": "Arpège à 4 notes · 6 (a — Main droite seule)",
+      "summary": "Partition complète Le Déliateur entièrement développée avec doigtés vérifiés. Respectez le rythme et les articulations. (Main droite seule)"
+    },
+    "p70.11-arpeges-4-notes-6-b": {
+      "title": "Arpège à 4 notes · 6 (b — Main gauche seule)",
+      "summary": "Partition complète Le Déliateur entièrement développée avec doigtés vérifiés. Respectez le rythme et les articulations. (Main gauche seule)"
     }
   },
   "scoreText": {

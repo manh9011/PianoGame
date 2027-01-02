@@ -110,6 +110,32 @@
           ]
         },
         {
+          "kind": "heading",
+          "level": 2,
+          "text": "Dalla spinetta al pianoforte"
+        },
+        {
+          "kind": "figures",
+          "columns": 3,
+          "items": [
+            {
+              "imagePath": "images/p04-epinette.svg",
+              "alt": "Spinetta poligonale del XVI secolo con tastiera singola e rosetta sulla tavola armonica",
+              "caption": "La spinetta (1564): tavola armonica in legno tenero con corde metalliche (una per nota), ciascuna pizzicata da un plettro di penna azionato dal tasto."
+            },
+            {
+              "imagePath": "images/p04-clavecin.svg",
+              "alt": "Clavicembalo del XVIII secolo a doppio manuale con cassa curva e coperchio sollevato",
+              "caption": "Il clavicembalo (XVIII sec.): dalla forma simile al pianoforte a coda con estensione di 5 ottave, spesso riccamente dipinto e talvolta dotato di due tastiere; 2–3 corde per nota pizzicate da penna di corvo o cuoio."
+            },
+            {
+              "imagePath": "images/p04-pianoforte.svg",
+              "alt": "Antico pianoforte a tavolo con coperchio aperto, barra dei martelletti e tre pedali",
+              "caption": "Il pianoforte: dall'italiano piano (dolce) e forte (intenso). Le corde vengono percosse da martelletti anziché pizzicate: l'invenzione decisiva giunta fino al pianoforte moderno."
+            }
+          ]
+        },
+        {
           "kind": "callout",
           "tone": "tip",
           "title": "Un messaggio da Méthode Rose",

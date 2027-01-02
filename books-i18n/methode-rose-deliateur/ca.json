@@ -57,17 +57,21 @@
   },
   "lessons": {
     "tenues-introduction": {
-      "title": "Notes sostingudes",
-      "summary": "Manteniu les rodones premudes per desenvolupar la independència dels dits.",
+      "title": "Notes mantingudes — Escalfament",
+      "summary": "Un escalfament diari de 2–3 minuts amb la mà fixa per desenvolupar la independència i la flexibilitat dels dits.",
       "theoryBlocks": [
         {
           "kind": "heading",
           "level": 2,
-          "text": "Notes sostingudes i independència dels dits"
+          "text": "Notes mantingudes i independència dels dits"
         },
         {
           "kind": "paragraph",
-          "text": "En seure al piano, convé dedicar dos o tres minuts als exercicis inicials. Les notes mantingudes fixen la mà al teclat perquè els dits treballin amb independència. Fets amb flexibilitat, aquests exercicis són com un massatge muscular."
+          "text": "Quan us assegueu al piano, dediqueu dos o tres minuts a practicar els exercicis que es presenten al principi d'aquest llibre. Amb la mà ancorada al teclat mitjançant notes mantingudes, el seu objectiu és fer que cada dit sigui independent dels altres."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Execultats amb total flexibilitat, actuen com un autèntic massatge muscular."
         },
         {
           "kind": "heading",
@@ -77,8 +81,8 @@
         {
           "kind": "callout",
           "tone": "tip",
-          "title": "Escolta i flexibilitat",
-          "text": "Toqueu molt a poc a poc i amb flexibilitat, premeu les tecles fins al fons i escolteu un so rodó i ple. Els dits que sostenen les rodones han de mantenir les tecles premudes fins al fons durant tot el valor de la nota."
+          "title": "So rodó i ancoratge ferm",
+          "text": "Practiqueu molt lentament, prement els dits fins al fons de les tecles mentre escolteu un so «rodó» i ple. Els dits que mantenen les rodones han de romandre fermament ancorats al fons de les seves tecles durant tota la durada de la nota."
         }
       ]
     },
@@ -121,26 +125,41 @@
       ]
     },
     "methode-de-travail": {
-      "title": "Mètode de treball",
-      "summary": "Alterneu les articulacions indicades; manteniu-vos flexibles i no forceu mai.",
+      "title": "Mètode de pràctica",
+      "summary": "Sistema Chopin–Van de Velde: les tres articulacions bàsiques i l'estudi lent i flexible.",
       "theoryBlocks": [
         {
           "kind": "heading",
           "level": 2,
-          "text": "Tres articulacions"
+          "text": "El sistema Chopin–Van de Velde"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Treballeu els exercicis alternant tres articulacions fonamentals:"
         },
         {
           "kind": "list",
           "ordered": true,
           "items": [
-            "Legato–louré: lligueu les notes marcant suaument cada atac.",
-            "Staccato de dit — notes separades.",
-            "Legatissimo — notes molt lligades."
+            "Legato-Louré: connecteu les notes suaument tot donant a cada so un pes delicat.",
+            "Staccato (de dit): notes nítides i separades produïdes per una acció precisa del dit.",
+            "Legatissimo: molt estretament lligat, lliscant amb uniformitat d'una tecla a la següent."
           ]
         },
         {
+          "kind": "callout",
+          "tone": "note",
+          "title": "Regla d'or de l'estudi lent",
+          "text": "Recordeu que tota pràctica lenta s'ha de fer amb flexibilitat, escoltant atentament el so i sense forçar mai."
+        },
+        {
+          "kind": "heading",
+          "level": 3,
+          "text": "1°. Legato-Louré"
+        },
+        {
           "kind": "paragraph",
-          "text": "El treball lent s’ha de fer amb flexibilitat, escoltant el so i sense forçar mai. Manteniu els dits corbats i lleugerament elevats per damunt del teclat, enfonsant cada tecla profundament sense rigidesa i mantenint el canell i el braç completament flexibles."
+          "text": "Manteniu els dits arrodonits i lleugerament aixecats sobre el teclat, prement cada tecla ben a fons però sense duresa. El canell i el braç romanen sempre completament flexibles."
         }
       ]
     },
@@ -152,14 +171,25 @@
       ]
     },
     "rhythm-syncopation": {
-      "title": "Ritme i síncopes",
-      "summary": "Comença a poc a poc i augmenta gradualment la velocitat. Respecta estrictament els ritmes indicats.",
+      "title": "Ritme i síncope",
+      "summary": "Accentueu cada síncope sense precipitar-vos i conreeu l'aplom rítmic mitjançant l'estudi.",
       "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Tocar les síncopes"
+        },
         {
           "kind": "callout",
           "tone": "tip",
-          "title": "Síncopes",
-          "text": "Marca amb força cada síncope i, sobretot, no t’afanyis."
+          "title": "Accentuar sense precipitar-se",
+          "text": "Accentueu amb força cada síncope i, sobretot, no us precipiteu."
+        },
+        {
+          "kind": "callout",
+          "tone": "info",
+          "title": "Consells dels mestres — Paderewski",
+          "text": "\"El sentit del ritme és el signe més segur d'un temperament musical; tanmateix, els estudiants que no el posseeixen de manera natural el poden adquirir mitjançant l'estudi.\""
         }
       ]
     },
@@ -496,32 +526,56 @@
       "summary": "Partitura completa de Le Déliateur desenvolupada amb digitacions verificades. Mantén constants el ritme i l’articulació."
     },
     "p16-poignet-decontraction-guide": {
-      "title": "Teoria — Relaxació del canell",
-      "summary": "Guia en 3 passos amb el pes del braç i ús del pedal.",
+      "title": "Afluixar el canell — per relaxació",
+      "summary": "3 passos il·lustrats de caiguda vertical del canell, descomposició en 4 temps, coordinació del pedal i lligadures de dues notes.",
       "theoryBlocks": [
         {
           "kind": "heading",
           "level": 2,
-          "text": "Flexibilitat del canell per relaxació"
+          "text": "a) per relaxació (moviments verticals)"
         },
         {
           "kind": "paragraph",
-          "text": "Aprofita el pes natural del braç i la mà per aconseguir un so ple sense rigidesa."
+          "text": "Aprofiteu el pes natural del braç i de la mà per obtenir un so rodó i ple sense cap tensió ni rigidesa al canell."
         },
         {
-          "kind": "list",
-          "ordered": true,
+          "kind": "figures",
+          "columns": 3,
           "items": [
-            "Aixeca el braç amb el canell completament relaxat.",
-            "Deixa caure el braç i la mà pel seu propi pes.",
-            "Quan els dits enfonsen les tecles, el canell continua baixant suaument sota el teclat."
+            {
+              "imagePath": "images/p16-decontraction-1.webp",
+              "alt": "Mà aixecada sobre les tecles del piano amb el canell completament relaxat",
+              "caption": "1. Aixequeu el braç amb el canell completament relaxat."
+            },
+            {
+              "imagePath": "images/p16-decontraction-2.webp",
+              "alt": "Braç i mà caient sobre les tecles pel seu propi pes natural",
+              "caption": "2. Deixeu caure el braç i la mà sobre les tecles pel seu propi pes."
+            },
+            {
+              "imagePath": "images/p16-decontraction-3.webp",
+              "alt": "Dits prement les tecles mentre el canell baixa amb flexibilitat per sota del nivell del teclat",
+              "caption": "3. Un cop els dits han premut les tecles, el canell continua el seu descens flexible i baixa per sota del nivell del teclat."
+            }
           ]
         },
         {
           "kind": "callout",
+          "tone": "note",
+          "title": "Exercici 1 — Descomposició en quatre temps",
+          "text": "Practiqueu lentament, descomponent el moviment del canell en 4 temps (4, 1, 2, 3, 4…) per sentir clarament tant el descens relaxat com l'elevació fluida."
+        },
+        {
+          "kind": "callout",
           "tone": "tip",
-          "title": "Ús del pedal",
-          "text": "Prem el pedal en aixecar la mà i deixa’l anar exactament en atacar l’acord següent."
+          "title": "Coordinació del pedal",
+          "text": "Quan hàgiu comprès el moviment del canell, complementeu l'exercici practicant el pedal: premeu-lo mentre la mà s'aixeca per sostenir el so i deixeu-lo anar en el moment exacte en què la mà ataca l'acord següent."
+        },
+        {
+          "kind": "callout",
+          "tone": "info",
+          "title": "Exercicis 4–6 — Lligadures de dues notes",
+          "text": "Ataqueu la primera nota amb decisió i lligueu-la suaument amb la segona, aixecant la segona nota àgilment mitjançant l'acció del canell."
         }
       ]
     },
@@ -566,31 +620,39 @@
       "summary": "Partitura completa de Le Déliateur desenvolupada amb digitacions verificades. Mantén constants el ritme i l’articulació."
     },
     "p17-poignet-rebondissement-guide": {
-      "title": "Teoria — Rebot del canell (Staccato)",
-      "summary": "Guia en 2 passos per a un staccato elàstic.",
+      "title": "Afluixar el canell — per rebot (Staccato)",
+      "summary": "2 passos il·lustrats per aconseguir un staccato àgil i flexible mitjançant el rebot vertical del canell.",
       "theoryBlocks": [
         {
           "kind": "heading",
           "level": 2,
-          "text": "Flexibilitat del canell per rebot (Staccato)"
+          "text": "b) per rebot: Staccato (moviments verticals)"
         },
         {
           "kind": "paragraph",
-          "text": "Entrena un atac elàstic i precís des del canell amb el braç tranquil i flexible."
+          "text": "Conreeu un rebot nítid i elàstic des del canell mantenint l'avantbraç flexible i estable."
         },
         {
-          "kind": "list",
-          "ordered": true,
+          "kind": "figures",
+          "columns": 2,
           "items": [
-            "Col·loca la mà gairebé vertical sobre la nota, amb l’avantbraç una mica elevat.",
-            "Deixa caure la mà amb rapidesa i precisió; tan bon punt sona la nota, rebota a la posició inicial."
+            {
+              "imagePath": "images/p17-rebondissement-1.webp",
+              "alt": "Mà aixecada gairebé verticalment sobre la tecla del piano",
+              "caption": "1. La mà aixecada gairebé verticalment sobre la nota que s'ha de tocar, amb l'avantbraç lleugerament per sobre de la seva posició habitual."
+            },
+            {
+              "imagePath": "images/p17-rebondissement-2.webp",
+              "alt": "Caiguda ràpida i decidida sobre la tecla seguida d'un rebot immediat cap amunt",
+              "caption": "2. Mantenint el braç immòbil i flexible, deixeu caure la mà amb un cop ràpid i precís. A l'instant que es prem la tecla, la mà rebota fins a la seva posició inicial."
+            }
           ]
         },
         {
           "kind": "callout",
           "tone": "tip",
-          "title": "Velocitat i lleugeresa",
-          "text": "Comença molt lentament i accelera a Vite/Plus vite només quan el canell reboti amb soltura (pp leggiero)."
+          "title": "Progressió de tempo",
+          "text": "Treballeu primer lentament els exercicis 1 i 2; passeu a les seccions Vite i Plus vite en pp leggiero només quan el canell reboti lliurement i sense tensió."
         }
       ]
     },
@@ -611,31 +673,60 @@
       "summary": "Partitura completa de Le Déliateur desenvolupada amb digitacions verificades. Mantén constants el ritme i l’articulació."
     },
     "p18-passage-pouce-guide": {
-      "title": "Teoria — Pas del polze",
-      "summary": "Diagrames DO–RE–MI–FA de lliscament i rotació.",
+      "title": "El pas del polze (moviment lateral del canell)",
+      "summary": "Anàlisi completa en 5 imatges de com passar el polze suaument per sota la mà (Do–Re–Mi–Fa / C–D–E–F).",
       "theoryBlocks": [
         {
           "kind": "heading",
           "level": 2,
-          "text": "El pas del polze i la mobilitat del canell"
+          "text": "Mecànica del pas del polze"
         },
         {
           "kind": "paragraph",
-          "text": "Fonament d’escales i arpegis en dues fases sobre DO–RE–MI–FA."
+          "text": "Com que el pas del polze és una de les pedres angulars de la tècnica pianística, us aconsellem encaridament dedicar-hi força temps. Abans d'estudiar escales i arpegis —les seves aplicacions més directes—, l'estudiant n'ha d'assimilar a fons el mecanisme perquè després només calgui adaptar-lo."
         },
         {
           "kind": "list",
           "ordered": true,
           "items": [
-            "Lliscament del polze sota la mà fent servir els dits i el colze com a pivots.",
-            "Rotació del canell amb el polze com a eix: en tocar FA, el canell s’adreça preparant el 2n dit sobre SOL."
+            "Al principi, aquests exercicis ajuden a desglossar clarament el moviment: a) lliscar el polze per sota la mà amb els dits i el colze com a pivots; b) rotar el canell amb el polze com a pivot.",
+            "Practicats regularment després, serveixen com una autèntica gimnàstica per assolir la mobilitat completa tant del polze com del canell."
           ]
         },
         {
-          "kind": "callout",
-          "tone": "tip",
-          "title": "Sota el 3r i 4t dit",
-          "text": "El moviment sota el tercer dit és exactament igual sota el quart dit."
+          "kind": "paragraph",
+          "text": "Sense aquesta flexibilitat, no hi pot haver un pas del polze correcte dins d'una línia fluida i contínua. Aquest moviment, analitzat tot seguit per passar sota el 3r dit, és exactament el mateix per passar sota el 4t dit."
+        },
+        {
+          "kind": "figures",
+          "columns": 2,
+          "items": [
+            {
+              "imagePath": "images/p18-pouce-1-ut.webp",
+              "alt": "Posició normal de la mà sobre Do (C) al començament de l'escala",
+              "caption": "Do (C / UT). Posició normal de la mà al començament de l'escala."
+            },
+            {
+              "imagePath": "images/p18-pouce-2-re.webp",
+              "alt": "El segon dit ataca Re (D) mentre el polze comença a lliscar per sota",
+              "caption": "Re (D / RÉ). Atac del 2n dit. El polze comença a desplaçar-se per sota del 2n dit, lliscant molt a prop de les tecles amb un lleugeríssim desplaçament lateral del canell cap a la dreta."
+            },
+            {
+              "imagePath": "images/p18-pouce-3-mi.webp",
+              "alt": "El tercer dit ataca Mi (E) mentre el polze continua per sota cap a Fa (F)",
+              "caption": "Mi (E / MI). Atac del 3r dit. Continuant el seu lliscament, el polze se situa sobre Fa (F) mentre el canell accentua el seu desplaçament lateral."
+            },
+            {
+              "imagePath": "images/p18-pouce-4-fa-attaque.webp",
+              "alt": "El polze ataca Fa (F) mentre el canell completa el seu desplaçament lateral",
+              "caption": "Fa (F / FA — atac). El polze prem Fa (F) mentre el canell acaba el seu desplaçament lateral."
+            },
+            {
+              "imagePath": "images/p18-pouce-5-fa-redressement.webp",
+              "alt": "El canell es redreça ràpidament amb el 2n dit preparat sobre Sol (G)",
+              "caption": "Fa (F / FA — redreçament). El canell es redreça ràpidament cap a la seva posició normal, deixant el 2n dit preparat sobre Sol (G)."
+            }
+          ]
         }
       ]
     },
@@ -788,31 +879,27 @@
       "summary": "Partitura completa de Le Déliateur desenvolupada amb digitacions verificades. Mantén constants el ritme i l’articulació."
     },
     "conseils-gammes": {
-      "title": "Com practicar les escales",
-      "summary": "Memoritza les dues posicions del polze de cada escala. Determinen el dit inicial i l’ordre dels grups de tres i quatre dits.",
+      "title": "Consells per practicar escales",
+      "summary": "Memorització, alternança de grups de 3 i 4 dits, legato lent a mans separades i agrupació rítmica.",
       "theoryBlocks": [
         {
           "kind": "heading",
           "level": 2,
-          "text": "Regles de digitació d’aquest mètode"
+          "text": "Com estudiar les escales"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Cada escala major i menor s'ha de memoritzar a fons —com les taules de multiplicar o les conjugacions verbals— perquè la mà trobi la seva digitació sense dubtar."
         },
         {
           "kind": "list",
-          "ordered": true,
+          "ordered": false,
           "items": [
-            "Mantén el polze sobre tecles blanques.",
-            "Si l’escala comença en una tecla blanca, la mà dreta comença amb el polze i l’esquerra amb el dit petit. En si major i si menor, l’esquerra comença amb el dit 4 per evitar que el polze toqui fa sostingut.",
-            "Si l’escala comença en una tecla negra, col·loca la mà perquè el polze toqui la primera tecla blanca següent.",
-            "Alterna grups de tres i quatre dits. Es pot invertir l’ordre per evitar les tecles negres amb el polze: mà dreta 123 1234 123 o 1234 123 1234; mà esquerra 321 4321 321."
+            "a) Grups alternats: memoritzeu l'alternança regular de grups de 3 i 4 notes (MD: 1-2-3 / 1-2-3-4; ME: 4-3-2-1 / 3-2-1), anotant excepcions com Fa major i Mi♭ major per mantenir el polze fora de les tecles negres.",
+            "b) Lentament a mans separades: toqueu legato en mezzo-piano (mp), escoltant atentament la igualtat del so i un pas del polze fluid.",
+            "c) Amb les dues mans juntes: assegureu-vos que ambdues mans ataquin cada parell de notes rigorosament al mateix instant.",
+            "d) Agrupació rítmica: a mesura que augmenta la velocitat, agrupeu mentalment de 3 en 3 o de 4 en 4 per evitar recolzar-vos massa en el polze."
           ]
-        },
-        {
-          "kind": "paragraph",
-          "text": "Comença a poc a poc, amb les mans separades. Toca lligat a mp, enfonsant bé les tecles i fent lliscar el polze suaument. En ajuntar les mans, ataca les notes corresponents exactament alhora."
-        },
-        {
-          "kind": "paragraph",
-          "text": "Per mantenir un so uniforme i evitar recolzar-te en els polzes, practica grups de tres o quatre notes com als exemples de la pàgina impresa 50."
         }
       ]
     },
@@ -1617,8 +1704,8 @@
       "summary": "Partitura completa de Le Déliateur desenvolupada amb digitacions verificades. Mantén constants el ritme i l’articulació."
     },
     "p51-arpeges-regles-doigtes": {
-      "title": "Teoria — Regles generals de digitació d’arpegis",
-      "summary": "Regles del polze per a mà dreta i esquerra de la Taula d’Arpegis.",
+      "title": "Arpegis — Regles generals de digitació",
+      "summary": "Regles senzilles de col·locació del polze per a la mà dreta i l'esquerra en arpegis majors, menors i de sèptima.",
       "theoryBlocks": [
         {
           "kind": "heading",
@@ -1626,22 +1713,18 @@
           "text": "Regles generals de digitació"
         },
         {
-          "kind": "paragraph",
-          "text": "Per a tots els arpegis majors i menors, Le Déliateur estableix:"
-        },
-        {
           "kind": "list",
           "ordered": true,
           "items": [
-            "Mà dreta: posar el polze (1) a la primera tecla blanca que aparegui.",
-            "Mà esquerra: posar el polze (1) a l’última tecla blanca (a la primera si només n’hi ha una)."
+            "En la mà dreta, col·loqueu el polze sobre la primera tecla blanca que trobeu.",
+            "En la mà esquerra, col·loqueu el polze sobre l'última tecla blanca (o sobre la primera si només n'hi ha una)."
           ]
         },
         {
           "kind": "callout",
           "tone": "tip",
-          "title": "Nota de pràctica",
-          "text": "A les taules, la mà esquerra toca una octava per sota de la notació en clau de Sol."
+          "title": "Aplicació pràctica",
+          "text": "Apliqueu aquests punts de referència a les taules d'arpegis majors, menors i de sèptima de dominant per mantenir uns canvis de polze coherents i naturals."
         }
       ]
     },
@@ -2197,14 +2280,6 @@
       "title": "Arpegi de 4 notes · 4 — Digitació B",
       "summary": "Partitura completa de Le Déliateur desenvolupada amb digitacions verificades. Mantén constants el ritme i l’articulació."
     },
-    "p70.10-arpeges-4-notes-5": {
-      "title": "Arpegi de 4 notes · 5",
-      "summary": "Partitura completa de Le Déliateur desenvolupada amb digitacions verificades. Mantén constants el ritme i l’articulació."
-    },
-    "p70.11-arpeges-4-notes-6": {
-      "title": "Arpegi de 4 notes · 6",
-      "summary": "Partitura completa de Le Déliateur desenvolupada amb digitacions verificades. Mantén constants el ritme i l’articulació."
-    },
     "p71.1-staccato": {
       "title": "Staccato",
       "summary": "Partitura completa de Le Déliateur desenvolupada amb digitacions verificades. Mantén constants el ritme i l’articulació."
@@ -2218,15 +2293,23 @@
       "summary": "Partitura completa de Le Déliateur desenvolupada amb digitacions verificades. Mantén constants el ritme i l’articulació."
     },
     "p73-variations-sight-reading": {
-      "title": "Variants i lectura a vista",
+      "title": "Variants i exercici de lectura a vista",
+      "summary": "Torneu als exercicis amb les variants impreses després de la pàgina 25 del llibre i llegiu les notes en veu alta entre claus.",
       "theoryBlocks": [
         {
-          "kind": "paragraph",
-          "text": "Quan hagis estudiat els ritmes i les articulacions, reprèn els exercicis amb les variants impreses. Llegeix els noms de les notes alternant les claus de sol i de fa."
+          "kind": "heading",
+          "level": 2,
+          "text": "Practicar amb variants"
         },
         {
           "kind": "paragraph",
-          "text": "Quan arribis a la pàgina 25, estudia les variants i torna a la forma original més de pressa."
+          "text": "Torneu a aquests exercicis amb les variants impreses un cop hàgiu arribat a la pàgina 25 del llibre i estudiat els patrons rítmics i d'articulació. Després de dominar les variants, torneu a tocar la forma original a un tempo més viu."
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Excel·lent exercici de lectura a vista",
+          "text": "En la primera lectura, anomeneu les notes en veu alta —alternant entre clau de sol i clau de fa."
         }
       ]
     },
@@ -2283,11 +2366,14 @@
       "summary": "Variació aplicada a tot l’exercici amb digitacions verificades."
     },
     "p77-advice-plante": {
-      "title": "Consell de Francis Planté",
+      "title": "Consells dels mestres — Francis Planté",
+      "summary": "Un mecanisme sòlid és essencial perquè el toc del pianista dona forma al so del piano.",
       "theoryBlocks": [
         {
-          "kind": "paragraph",
-          "text": "Per a una interpretació musical acurada cal una bona tècnica. El tacte del pianista és qui dona forma al so del piano, encara que pugui semblar sec i uniforme."
+          "kind": "callout",
+          "tone": "info",
+          "title": "Francis Planté",
+          "text": "\"Per assolir una bona interpretació musical, un mecanisme sòlid és essencial. La gent critica el piano per la sequedat i la uniformitat del timbre… però és el toc del pianista el que crea el so del piano.\""
         }
       ]
     },
@@ -2532,15 +2618,18 @@
       "summary": "Variació aplicada a tot l’exercici amb digitacions verificades."
     },
     "p87-advice-legato": {
-      "title": "Mà arrodonida i legato",
+      "title": "Consells dels mestres — H. Parent",
+      "summary": "Mà arrodonida, atac proper i alliberament precís de la tecla per a un legato clar i continu.",
       "theoryBlocks": [
         {
           "kind": "paragraph",
-          "text": "Mantén la mà arrodonida i ataca la tecla des de ben a prop. Prem-la del tot i aixeca el dit quan soni la nota següent per unir-les en legato."
+          "text": "Manteniu la mà arrodonida, ataqueu cada tecla des de molt a prop, premeu-la del tot i aixequeu el dit només en el moment exacte en què sona la nota següent perquè els sons s'enllacin sense interrupció (per al joc legato)."
         },
         {
-          "kind": "paragraph",
-          "text": "No mantingueu les tecles premudes sense necessitat, per evitar que els sons es confonguin. — H. Parent"
+          "kind": "callout",
+          "tone": "info",
+          "title": "H. Parent",
+          "text": "\"No deixeu mai els dits premuts innecessàriament dins de les tecles, per evitar que els sons es barregin entre si.\""
         }
       ]
     },
@@ -2577,11 +2666,14 @@
       "summary": "Variació aplicada a tot l’exercici amb digitacions verificades."
     },
     "p89-advice-finger-pads": {
-      "title": "Tocar amb els palpissos dels dits",
+      "title": "Consells dels mestres — Isidor Philipp",
+      "summary": "Colpegeu el centre de cada tecla amb el tou carnós de la punta del dit, mai amb l'ungla.",
       "theoryBlocks": [
         {
-          "kind": "paragraph",
-          "text": "Mantén la mà relaxada i flexible sobre el teclat, amb els dits arrodonits. Toca el centre de cada tecla amb la polpa, no amb les ungles. — Philipp"
+          "kind": "callout",
+          "tone": "info",
+          "title": "Philipp",
+          "text": "\"La mà —sempre serena i sempre flexible— ha de surar sobre el teclat de manera que els dits corbats toquin el centre de cada tecla amb el tou carnós del dit, mai amb l'ungla.\""
         }
       ]
     },
@@ -2634,11 +2726,14 @@
       "summary": "Variació aplicada a tot l’exercici amb digitacions verificades."
     },
     "p91-advice-attentive-study": {
-      "title": "Estudi atent",
+      "title": "Consells dels mestres — Marmontel",
+      "summary": "Fins i tot els estudis tècnics elementals exigeixen plena cura i concentració mental.",
       "theoryBlocks": [
         {
-          "kind": "paragraph",
-          "text": "Fins i tot els exercicis tècnics elementals exigeixen atenció. Moure els dits mecànicament sense parar-hi esment és perdre el temps. — Marmontel"
+          "kind": "callout",
+          "tone": "info",
+          "title": "Marmontel",
+          "text": "\"Mai no es pot posar massa cura i dedicació en els estudis tècnics, fins i tot en els elementals. Moure els dits mecànicament sobre les tecles mentre la ment és en un altre lloc és una pèrdua de temps.\""
         }
       ]
     },
@@ -2691,11 +2786,14 @@
       "summary": "Variació aplicada a tot l’exercici amb digitacions verificades."
     },
     "p93-advice-hand-isolation": {
-      "title": "Estudi amb mans separades",
+      "title": "Consells dels mestres — Mans separades",
+      "summary": "Aïlleu cada mà en extensions o contraccions difícils i manteniu atacs uniformes.",
       "theoryBlocks": [
         {
-          "kind": "paragraph",
-          "text": "Quan costi estirar o acostar els dits, practica cada mà per separat. Procura que tots els dits ataquin amb la mateixa uniformitat, perquè tant l’execució com el so siguin uniformes."
+          "kind": "callout",
+          "tone": "info",
+          "title": "Consells dels mestres",
+          "text": "\"Sempre que una extensió o contracció plantegi dificultats, practiqueu cada mà per separat. Assegureu-vos que cada dit ataqui la seva tecla amb la mateixa uniformitat: així s'assoleix la igualtat en el joc i en el so.\""
         }
       ]
     },
@@ -2764,11 +2862,14 @@
       "summary": "Variació aplicada a tot l’exercici amb digitacions verificades."
     },
     "p95-advice-weak-fingers": {
-      "title": "Enfortir els dits més febles",
+      "title": "Consells dels mestres — Paul Loyonnet",
+      "summary": "Enfortiu el 4t i 5è dits sense brutalitat: «pasteu» el teclat en lloc de colpejar-lo.",
       "theoryBlocks": [
         {
-          "kind": "paragraph",
-          "text": "En treballar la tècnica, pensa constantment a donar més força als dits més febles, el quart i el cinquè, i aixeca’ls ben amunt. Però no colpegis mai les tecles: força no vol dir violència. D’alguna manera, cal «pastar» el teclat. — Paul Loyonnet"
+          "kind": "callout",
+          "tone": "info",
+          "title": "Paul Loyonnet",
+          "text": "\"Quan practiqueu tècnica, penseu constantment a enfortir els dits més febles —el 4t i el 5è— aixecant-los ben amunt. Però no colpegeu mai les notes amb duresa: la força no vol dir brutalitat. Penseu més aviat a «pastar» el teclat.\""
         }
       ]
     },
@@ -2821,11 +2922,14 @@
       "summary": "Variació aplicada a tot l’exercici amb digitacions verificades."
     },
     "p98-advice-difficult-extensions": {
-      "title": "Extensions difícils",
+      "title": "Extensions difícils — Precaució",
+      "summary": "Treballeu les obertures àmplies lentament i sense tensió; atureu-vos al primer senyal de fatiga.",
       "theoryBlocks": [
         {
-          "kind": "paragraph",
-          "text": "Treballa les extensions difícils a poc a poc i sense tensió. Para en el primer senyal de cansament."
+          "kind": "callout",
+          "tone": "note",
+          "title": "Extensions diverses",
+          "text": "Com que els tres exercicis següents comporten estiraments exigents, practiqueu-los només lentament i sense tensió. Atureu-vos al primer senyal de fatiga."
         }
       ]
     },
@@ -2882,11 +2986,14 @@
       "summary": "Variació aplicada a tot l’exercici amb digitacions verificades."
     },
     "p101-advice-light-touch": {
-      "title": "Toc lleuger",
+      "title": "Consells dels mestres — Raoul Pugno",
+      "summary": "Eviteu que els dits forts caiguin com maces; deixeu que la mà estigui lliure i lleugera com una ploma.",
       "theoryBlocks": [
         {
-          "kind": "paragraph",
-          "text": "Els dits forts no han de colpejar les tecles. Mantén la mà lliure i un tacte lleuger com una ploma."
+          "kind": "callout",
+          "tone": "info",
+          "title": "Raoul Pugno",
+          "text": "\"Els dits forts no han de caure mai sobre les tecles com una maça. La mà ha de romandre lliure, tan lleugera com una ploma.\""
         }
       ]
     },
@@ -2993,6 +3100,276 @@
     "p105.11-memoire-20": {
       "title": "Exercici de memòria · 20",
       "summary": "Partitura completa de Le Déliateur desenvolupada amb digitacions verificades. Mantén constants el ritme i l’articulació."
+    },
+    "p11-advice-lavignac": {
+      "title": "Repàs de variants i consell d'A. Lavignac",
+      "summary": "Torneu als exercicis anteriors amb les variants en notes petites i feu de l'estudi lent i atent un hàbit.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Reviseu els exercicis amb les variants en notes petites"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Ara que ja domineu nombroses combinacions de ritmes i articulacions, serà molt útil tornar als exercicis anteriors (a partir de la pàgina 4) utilitzant les variants impreses en notes petites."
+        },
+        {
+          "kind": "callout",
+          "tone": "info",
+          "title": "Consells dels mestres — A. Lavignac",
+          "text": "\"Acostumeu-vos a practicar lentament; resistiu la temptació de córrer en les escales o els passatges ràpids… Escolteu-vos sempre i busqueu una bona qualitat de so.\""
+        }
+      ]
+    },
+    "p14-advice-diemer": {
+      "title": "Consells dels mestres — Diémer",
+      "summary": "Entreneu la geografia tàctil del teclat evitant mirar cap a les tecles.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Tocar sense mirar el teclat"
+        },
+        {
+          "kind": "callout",
+          "tone": "info",
+          "title": "Consells dels mestres — Diémer",
+          "text": "\"Practiqueu aquests exercicis evitant mirar el teclat tant com sigui possible: mitjançant la repetició freqüent dels mateixos intervals, els dits s'acostumaran a trobar-los per si sols amb seguretat i facilitat.\""
+        }
+      ]
+    },
+    "p15-part2-wrist-intro": {
+      "title": "Segona part — Moviments del canell",
+      "summary": "Pas del treball dels dits amb canell passiu als moviments verticals i laterals del canell.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Moviments verticals i laterals del canell"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Després de la Primera part —dedicada a l'entrenament dels dits mentre el canell i el braç romanien passius—, passem ara als diferents moviments del canell: verticals i laterals."
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Els moviments verticals us permeten variar l'atac i el timbre, aportant comoditat i seguretat a la interpretació.",
+            "Els moviments laterals, la importància dels quals no es pot subratllar prou, són essencials en cada desplaçament de posició de la mà, especialment en el pas del polze."
+          ]
+        },
+        {
+          "kind": "paragraph",
+          "text": "Els moviments del braç que requereixen una atenció especial s'estudiaran juntament amb els exercicis on sorgeixen de manera natural."
+        }
+      ]
+    },
+    "p44-gammes-fusees-chromatiques-guide": {
+      "title": "Escales en fusée i preparació cromàtica",
+      "summary": "Varieu atacs i dinàmiques sense sacrificar la igualtat, i apreneu les dues digitacions cromàtiques principals.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Escales en fusée — Atacs, dinàmiques i control"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Després, estudieu aquestes escales amb atacs variats: Legato (lentament), Staccato de dit (a tempo moderat) i Leggierissimo (ràpidament); i amb dinàmiques variades: f, p, pp, pp < f, f > pp, pp < f > pp, f > pp < f, etc."
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Velocitat sota control",
+          "text": "Assoliu una velocitat cada vegada més gran, però mai a costa de la regularitat i la igualtat. Igual que un conductor ha de ser sempre amo del vehicle, el pianista ha de ser sempre amo dels seus dits i ajustar la velocitat al control actual."
+        },
+        {
+          "kind": "heading",
+          "level": 3,
+          "text": "Escales cromàtiques"
+        },
+        {
+          "kind": "paragraph",
+          "text": "És una bona pràctica estudiar les dues digitacions principals de l'escala cromàtica gairebé simultàniament."
+        }
+      ]
+    },
+    "p47-arpeges-intro": {
+      "title": "Introducció als arpegis",
+      "summary": "Aplicació d'un pas del polze més ampli i aïllament d'extensions grans.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "El pas del polze en els arpegis"
+        },
+        {
+          "kind": "paragraph",
+          "text": "El moviment de passar el polze per sota és exactament el mateix que en les escales, només que amb més amplitud."
+        },
+        {
+          "kind": "callout",
+          "tone": "note",
+          "title": "Extensions àmplies",
+          "text": "Només per a mans grans — practiqueu cada mà per separat i sense tensió."
+        }
+      ]
+    },
+    "p57-doubles-notes-tierces-guide": {
+      "title": "Preparació per a les escales en terceres",
+      "summary": "Atacs rigorosament simultanis, canvis sense sotracs i pràctica de les dues digitacions a) i b).",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Dobles notes — Preparació de les terceres"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Comenceu molt lentament amb un atac de dit decidit. Assegureu-vos que les dues notes de cada tercera sonin rigorosament juntes."
+        },
+        {
+          "kind": "list",
+          "ordered": true,
+          "items": [
+            "Eviteu els sotracs durant els canvis de posició de la mà: 5/3 → 3/1 i 5/3 → 2/1.",
+            "Practiqueu els exercicis 1, 2 i 3a: primer amb la digitació a) i després amb la digitació b)."
+          ]
+        }
+      ]
+    },
+    "p63-doubles-notes-chromatiques-guide": {
+      "title": "Escales cromàtiques en terceres i quartes",
+      "summary": "Lliscament del polze i de l'índex facilitat per un desplaçament lateral del canell i una lleu inclinació de la mà.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Aconseguir un legato perfecte en dobles notes cromàtiques"
+        },
+        {
+          "kind": "paragraph",
+          "text": "La digitació recomanada aquí per a les escales cromàtiques en terceres i quartes —amb lliscament del dit índex i del polze— es veu facilitada per un desplaçament lateral del canell, ajudat d'una lleugera inclinació de la mà en la direcció de l'escala: cap a la dreta pujant i cap a l'esquerra baixant."
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Legato autèntic",
+          "text": "Quan s'executa amb suavitat, aquesta digitació produeix un legato sense interrupcions."
+        }
+      ]
+    },
+    "p65-doubles-notes-staccato-octaves-guide": {
+      "title": "Dobles notes en staccato i octaves",
+      "summary": "Adaptació per a mans petites i progressió des de les octaves lleugeres de canell fins a les octaves fermes d'avantbraç.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Dobles notes en staccato (mans petites)"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Els intèrprets amb mans més petites que encara no estan preparats per a les octaves es beneficiaran d'estudiar aquests dos exercicis tal com s'indica per als núms. 8 i 9."
+        },
+        {
+          "kind": "heading",
+          "level": 3,
+          "text": "Practicar les octaves"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Comenceu pp i leggiero des del canell. Augmenteu gradualment el volum implicant cada vegada més l'avantbraç, deixant que el canell s'afermi fins que canell i avantbraç es moguin com una sola unitat cohesionada en f."
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Escales en octaves",
+          "text": "Practiqueu escales en octaves en totes les tonalitats majors i menors: 1) pp, leggierissimo, des del canell; 2) f, destacat, des de l'avantbraç —utilitzant el 4t dit sobre les tecles negres sempre que l'obertura de la mà ho permeti."
+        }
+      ]
+    },
+    "p67-octaves-liees-guide": {
+      "title": "Octaves lligades (Legato)",
+      "summary": "Lliscar suaument amb el pes cap a la vora exterior de la mà (4t–5è dits) i un polze lleuger i flexible.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Connectar les octaves amb suavitat"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Atès que el legato absolut és impossible en les escales d'octaves, llisqueu tan suaument com sigui possible d'una octava a la següent amb l'ajuda d'un lleugeríssim desplaçament lateral del canell."
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Equilibri del pes",
+          "text": "Equilibreu el pes de la mà cap a la vora exterior (4t i 5è dits), mantenint el polze lleuger i tan flexible com sigui possible."
+        }
+      ]
+    },
+    "p69-deplacements-accords-guide": {
+      "title": "Salts, acords, Staccato i Legatissimo",
+      "summary": "Impuls lateral per als salts, pes corporal per als acords, i Staccato i Legatissimo de Chopin–Van de Velde.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Salts ràpids (Déplacements)"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Per donar més impuls als salts ràpids, combineu un moviment vertical (amunt i avall) de l'avantbraç amb un lliscament purament lateral del canell —d'esquerra a dreta o de dreta a esquerra segons la direcció del recorregut."
+        },
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Tocar acords"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Ataqueu des de força a prop amb el braç flexible, situant la mà directament sobre l'acord següent durant cada silenci. Aixequeu lleugerament les espatlles i els braços abans de cada acord per aprofitar el pes del cos de manera natural. Escolteu atentament per obtenir un so ple i «rodó», lliure de duresa."
+        },
+        {
+          "kind": "callout",
+          "tone": "note",
+          "title": "Mans petites",
+          "text": "Les mans més petites poden practicar el mateix principi ometent la nota més greu i deixant que la mà esquerra toqui només una octava per sota."
+        },
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Sistema Chopin–Van de Velde (continuació)"
+        },
+        {
+          "kind": "list",
+          "ordered": true,
+          "items": [
+            "2°. STACCATO: ataqueu cada nota amb un cop ràpid i precís del dit ajudat d'un lleugeríssim moviment del canell, mantenint el braç estable però completament flexible. Defensat per Chopin, l'estudi de l'staccato combat la pesantor i iguala la força dels dits tot vencent la debilitat natural del 4t i 5è dits.",
+            "3°. LEGATISSIMO (molt estretament lligat): manteniu els dits molt a prop de les tecles i llisqueu, per dir-ho així, de nota en nota amb uniformitat i sense cap sotrac."
+          ]
+        }
+      ]
+    },
+    "p70.10-arpeges-4-notes-5-a": {
+      "title": "Arpegi de 4 notes · 5 (a — Mà dreta sola)",
+      "summary": "Partitura completa de Le Déliateur desenvolupada amb digitacions verificades. Mantén constants el ritme i l’articulació. (Mà dreta sola)"
+    },
+    "p70.10-arpeges-4-notes-5-b": {
+      "title": "Arpegi de 4 notes · 5 (b — Mà esquerra sola)",
+      "summary": "Partitura completa de Le Déliateur desenvolupada amb digitacions verificades. Mantén constants el ritme i l’articulació. (Mà esquerra sola)"
+    },
+    "p70.11-arpeges-4-notes-6-a": {
+      "title": "Arpegi de 4 notes · 6 (a — Mà dreta sola)",
+      "summary": "Partitura completa de Le Déliateur desenvolupada amb digitacions verificades. Mantén constants el ritme i l’articulació. (Mà dreta sola)"
+    },
+    "p70.11-arpeges-4-notes-6-b": {
+      "title": "Arpegi de 4 notes · 6 (b — Mà esquerra sola)",
+      "summary": "Partitura completa de Le Déliateur desenvolupada amb digitacions verificades. Mantén constants el ritme i l’articulació. (Mà esquerra sola)"
     }
   },
   "scoreText": {

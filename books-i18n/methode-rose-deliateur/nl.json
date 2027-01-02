@@ -57,28 +57,32 @@
   },
   "lessons": {
     "tenues-introduction": {
-      "title": "Aangehouden noten",
-      "summary": "Houd de hele noten aan om de onafhankelijkheid van de vingers te ontwikkelen.",
+      "title": "Aangehouden tonen — Warming-up",
+      "summary": "Een dagelijkse warming-up van 2–3 minuten met gefixeerde hand voor vingeronafhankelijkheid en souplesse.",
       "theoryBlocks": [
         {
           "kind": "heading",
           "level": 2,
-          "text": "Aangehouden noten en onafhankelijke vingers"
+          "text": "Aangehouden tonen en vingeronafhankelijkheid"
         },
         {
           "kind": "paragraph",
-          "text": "Neem bij het plaatsnemen aan de piano twee of drie minuten voor de eerste oefeningen. De aangehouden tonen geven de hand houvast op het klavier, zodat de vingers onafhankelijk kunnen bewegen. Soepel uitgevoerd werken deze oefeningen als een massage voor de spieren."
+          "text": "Besteed bij het gaan zitten aan de piano twee of drie minuten aan de oefeningen aan het begin van dit boek. Met de hand op het klavier verankerd door aangehouden tonen, zijn ze bedoeld om elke vinger onafhankelijk van de andere te maken."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Uitgevoerd met volledige souplesse werken ze als een echte spiermassage."
         },
         {
           "kind": "heading",
           "level": 3,
-          "text": "Voorbeeldoefeningen"
+          "text": "Modeloefeningen"
         },
         {
           "kind": "callout",
           "tone": "tip",
-          "title": "Luisteren en souplesse",
-          "text": "Speel heel langzaam en soepel, druk de toetsen helemaal in en luister naar een ronde, volle klank. Houd met de vingers die hele noten spelen de toetsen gedurende de volledige notenwaarde helemaal ingedrukt."
+          "title": "Ronde klank en stevig anker",
+          "text": "Oefen zeer langzaam, druk de vingers diep in de toetsen en luister naar een 'ronde' en volle klank. De vingers die de hele noten vasthouden, moeten gedurende de volledige duur van de noot stevig op de bodem van hun toets verankerd blijven."
         }
       ]
     },
@@ -121,26 +125,41 @@
       ]
     },
     "methode-de-travail": {
-      "title": "Studiemethode",
-      "summary": "Wissel de aangegeven articulaties af; blijf soepel en forceer nooit.",
+      "title": "Oefenmethode",
+      "summary": "Systeem Chopin–Van de Velde: de drie basisarticulaties en langzaam, soepel studeren.",
       "theoryBlocks": [
         {
           "kind": "heading",
           "level": 2,
-          "text": "Drie articulaties"
+          "text": "Het systeem Chopin–Van de Velde"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Werk de oefeningen door terwijl u drie fundamentele articulaties afwisselt:"
         },
         {
           "kind": "list",
           "ordered": true,
           "items": [
-            "Legato–louré: verbind de noten en geef elke aanslag een zacht accent.",
-            "Vingerstaccato — los gespeelde noten.",
-            "Legatissimo — zeer gebonden noten."
+            "Legato-Louré: verbind de noten soepel en geef elke toon een lichte nadruk en gewicht.",
+            "Staccato (vanuit de vinger): heldere, kort losgelaten noten door een precieze vingeractie.",
+            "Legatissimo: zeer nauw verbonden, gelijkmatig glijdend van de ene toets naar de volgende."
           ]
         },
         {
+          "kind": "callout",
+          "tone": "note",
+          "title": "Gouden regel van langzaam studeren",
+          "text": "Onthoud dat al het langzame oefenen met souplesse moet gebeuren, met aandachtig luisteren naar de klank en nooit forcerend."
+        },
+        {
+          "kind": "heading",
+          "level": 3,
+          "text": "1°. Legato-Louré"
+        },
+        {
           "kind": "paragraph",
-          "text": "De langzame oefening moet soepel worden uitgevoerd, met aandacht voor de klank en zonder ooit te forceren. Houd de vingers rond en iets boven het klavier, druk elke toets diep in zonder hardheid en houd pols en arm volkomen soepel."
+          "text": "Houd de vingers afgerond en licht opgetild boven het klavier, en druk elke toets zeer diep in zonder hardheid. Pols en arm blijven altijd volkomen soepel."
         }
       ]
     },
@@ -153,13 +172,24 @@
     },
     "rhythm-syncopation": {
       "title": "Ritme en syncopen",
-      "summary": "Begin langzaam en voer het tempo geleidelijk op. Houd je strikt aan de aangegeven ritmes.",
+      "summary": "Accentueer elke syncope zonder te haasten en ontwikkel ritmische zekerheid door studie.",
       "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Syncopen spelen"
+        },
         {
           "kind": "callout",
           "tone": "tip",
-          "title": "Syncopen",
-          "text": "Benadruk elke syncope krachtig en haast je vooral niet."
+          "title": "Accentueren zonder te haasten",
+          "text": "Accentueer elke syncope krachtig en haast vooral niet."
+        },
+        {
+          "kind": "callout",
+          "tone": "info",
+          "title": "Advies van de meesters — Paderewski",
+          "text": "\"Gevoel voor ritme is het zekerste teken van een muzikaal temperament, maar leerlingen die het niet van nature bezitten, kunnen het door studie verwerven.\""
         }
       ]
     },
@@ -496,32 +526,56 @@
       "summary": "Volledig uitgeschreven Le Déliateur-partituur met gecontroleerde vingerzettingen. Speel ritme en articulatie gelijkmatig."
     },
     "p16-poignet-decontraction-guide": {
-      "title": "Theorie — Pols ontspannen",
-      "summary": "3-stappenhandleiding voor armgewicht en pedaal.",
+      "title": "De pols losmaken — door ontspanning",
+      "summary": "3 geïllustreerde stappen voor de verticale polsval, 4-telsontleding, pedaalcoördinatie en tweenootsbindingen.",
       "theoryBlocks": [
         {
           "kind": "heading",
           "level": 2,
-          "text": "Ontspannen polsbeweging (verticale val)"
+          "text": "a) door ontspanning (verticale bewegingen)"
         },
         {
           "kind": "paragraph",
-          "text": "Gebruik het natuurlijke gewicht van arm en hand voor een volle klank zonder polsspanning."
+          "text": "Gebruik het natuurlijke gewicht van arm en hand om een ronde, volle klank te vormen zonder enige spanning of stijfheid in de pols."
         },
         {
-          "kind": "list",
-          "ordered": true,
+          "kind": "figures",
+          "columns": 3,
           "items": [
-            "Til de arm op met een volledig ontspannen pols.",
-            "Laat arm en hand door hun eigen gewicht neerkomen.",
-            "Laat de pols na het aanslaan soepel onder het klavier doorzakken."
+            {
+              "imagePath": "images/p16-decontraction-1.webp",
+              "alt": "Hand opgetild boven de pianotoetsen met een volledig ontspannen pols",
+              "caption": "1. Til de arm op met een volledig ontspannen pols."
+            },
+            {
+              "imagePath": "images/p16-decontraction-2.webp",
+              "alt": "Arm en hand vallen door hun eigen natuurlijke gewicht op de toetsen",
+              "caption": "2. Laat arm en hand door hun eigen gewicht op de toetsen vallen."
+            },
+            {
+              "imagePath": "images/p16-decontraction-3.webp",
+              "alt": "Vingers drukken de toetsen in terwijl de pols soepel onder klavierniveau zakt",
+              "caption": "3. Zodra de vingers de toetsen hebben ingedrukt, zet de pols zijn soepele daling voort en zakt tot onder klavierniveau."
+            }
           ]
         },
         {
           "kind": "callout",
+          "tone": "note",
+          "title": "Oefening 1 — Ontleding in vier tellen",
+          "text": "Oefen langzaam en verdeel de polsbeweging in 4 tellen (4, 1, 2, 3, 4…) zodat u zowel de ontspannen daling als het vloeiende optillen duidelijk voelt."
+        },
+        {
+          "kind": "callout",
           "tone": "tip",
-          "title": "Pedaaltip",
-          "text": "Trap het pedaal in zodra de hand omhoog gaat en laat precies los bij het aanslaan van het volgende akkoord."
+          "title": "Pedaalcoördinatie",
+          "text": "Zodra de polsbeweging begrepen is, vult u de oefening aan met pedaalgebruik: druk het pedaal in wanneer de hand omhoog gaat om de klank aan te houden, en laat het precies los op het moment dat de hand het volgende akkoord aanslaat."
+        },
+        {
+          "kind": "callout",
+          "tone": "info",
+          "title": "Oefeningen 4–6 — Tweenootsbindingen",
+          "text": "Sla de eerste noot krachtig aan en verbind haar vloeiend met de tweede; til de tweede noot vlot op vanuit een beweging van de pols."
         }
       ]
     },
@@ -566,31 +620,39 @@
       "summary": "Volledig uitgeschreven Le Déliateur-partituur met gecontroleerde vingerzettingen. Speel ritme en articulatie gelijkmatig."
     },
     "p17-poignet-rebondissement-guide": {
-      "title": "Theorie — Terugvering (Staccato)",
-      "summary": "2-stappenhandleiding voor veerkrachtig staccato.",
+      "title": "De pols losmaken — door terugveerkracht (Staccato)",
+      "summary": "2 geïllustreerde stappen voor een levendig, soepel staccato vanuit verticale polsterugveerkracht.",
       "theoryBlocks": [
         {
           "kind": "heading",
           "level": 2,
-          "text": "Losmaken van de pols door terugvering (Staccato)"
+          "text": "b) door terugveerkracht: Staccato (verticale bewegingen)"
         },
         {
           "kind": "paragraph",
-          "text": "Train een scherpe, elastische staccato vanuit de pols met rustige, losse arm."
+          "text": "Ontwikkel een heldere, elastische terugveerbeweging vanuit de pols terwijl u de onderarm soepel en rustig houdt."
         },
         {
-          "kind": "list",
-          "ordered": true,
+          "kind": "figures",
+          "columns": 2,
           "items": [
-            "Houd de hand bijna verticaal boven de toets met de onderarm iets hoger.",
-            "Laat de hand snel en precies neerkomen en direct terugveren naar de beginstand."
+            {
+              "imagePath": "images/p17-rebondissement-1.webp",
+              "alt": "Hand bijna verticaal boven de pianotoets geheven",
+              "caption": "1. De hand bijna verticaal opgetild boven de te spelen noot, met de onderarm iets hoger dan zijn gebruikelijke stand."
+            },
+            {
+              "imagePath": "images/p17-rebondissement-2.webp",
+              "alt": "Snelle beslissende val op de toets gevolgd door onmiddellijke opwaartse terugveer",
+              "caption": "2. Houd de arm stil en soepel en laat de hand met een snelle, precieze beweging vallen. Op het moment dat de toets wordt geraakt, veert de hand terug naar de beginpositie."
+            }
           ]
         },
         {
           "kind": "callout",
           "tone": "tip",
-          "title": "Tempo en lichtheid",
-          "text": "Begin zeer langzaam en versnel in Vite/Plus vite pas wanneer de pols vrij terugveert (pp leggiero)."
+          "title": "Tempoprogressie",
+          "text": "Oefen eerst langzaam op oefeningen 1 en 2; ga pas over naar de gedeelten Vite en Plus vite in pp leggiero zodra de pols vrij en zonder spanning terugveert."
         }
       ]
     },
@@ -611,31 +673,60 @@
       "summary": "Volledig uitgeschreven Le Déliateur-partituur met gecontroleerde vingerzettingen. Speel ritme en articulatie gelijkmatig."
     },
     "p18-passage-pouce-guide": {
-      "title": "Theorie — Duimpassage",
-      "summary": "C–D–E–F-diagrammen voor glijden en polsrotatie.",
+      "title": "De duimovergang (zijwaartse polsbeweging)",
+      "summary": "Volledige analyse in 5 afbeeldingen van het soepel onderdoorhalen van de duim (C–D–E–F).",
       "theoryBlocks": [
         {
           "kind": "heading",
           "level": 2,
-          "text": "De duimpassage en polsmobiliteit"
+          "text": "Mechaniek van de duimovergang"
         },
         {
           "kind": "paragraph",
-          "text": "De basis voor toonladders en arpeggio’s in twee fasen (C–D–E–F)."
+          "text": "Omdat het onderdoorhalen van de duim een van de hoekstenen van de pianotechniek is, raden wij sterk aan er ruimschoots tijd aan te besteden. Voordat u toonladders en arpeggio's bestudeert — de meest directe toepassingen — moet u het mechanisme grondig beheersen zodat u het later alleen nog hoeft aan te passen."
         },
         {
           "kind": "list",
           "ordered": true,
           "items": [
-            "De duim glijdt onder de hand door met vingers en elleboog als draaipunt.",
-            "De pols draait rond de duim: zodra de duim F speelt, richt de pols zich op voor vinger 2 op G."
+            "In het begin helpen deze oefeningen de beweging helder te ontleden: a) de duim onder de hand doorschuiven met vingers en elleboog als draaipunt; b) de pols draaien met de duim als draaipunt.",
+            "Daarna vormen ze bij regelmatig oefenen een ware gymnastiek om volledige beweeglijkheid van zowel duim als pols te bereiken."
           ]
         },
         {
-          "kind": "callout",
-          "tone": "tip",
-          "title": "Onder de 3e en 4e vinger",
-          "text": "De beweging onder de 3e vinger is precies dezelfde als onder de 4e vinger."
+          "kind": "paragraph",
+          "text": "Zonder deze souplesse is een correcte duimovergang in een soepele, ononderbroken lijn onmogelijk. Deze beweging, hieronder geanalyseerd voor het passeren onder de 3e vinger, is precies dezelfde voor het passeren onder de 4e vinger."
+        },
+        {
+          "kind": "figures",
+          "columns": 2,
+          "items": [
+            {
+              "imagePath": "images/p18-pouce-1-ut.webp",
+              "alt": "Normale handpositie op C aan het begin van de toonladder",
+              "caption": "C (UT). Normale handpositie aan het begin van de toonladder."
+            },
+            {
+              "imagePath": "images/p18-pouce-2-re.webp",
+              "alt": "De tweede vinger slaat D aan terwijl de duim eronder begint te schuiven",
+              "caption": "D (RÉ). Aanslag van de 2e vinger. De duim begint onder de 2e vinger door te bewegen, heel dicht langs de toetsen glijdend met een zeer lichte zijwaartse verschuiving van de pols naar rechts."
+            },
+            {
+              "imagePath": "images/p18-pouce-3-mi.webp",
+              "alt": "De derde vinger slaat E aan terwijl de duim verder onderdoor schuift richting F",
+              "caption": "E (MI). Aanslag van de 3e vinger. De duim vervolgt zijn glijdende beweging en plaatst zich boven F terwijl de pols zijn zijwaartse verschuiving accentueert."
+            },
+            {
+              "imagePath": "images/p18-pouce-4-fa-attaque.webp",
+              "alt": "De duim slaat F aan terwijl de pols zijn zijwaartse verschuiving voltooit",
+              "caption": "F (FA — aanslag). De duim drukt F in terwijl de pols zijn zijwaartse verschuiving afrondt."
+            },
+            {
+              "imagePath": "images/p18-pouce-5-fa-redressement.webp",
+              "alt": "De pols richt zich vlot weer recht met de 2e vinger gereed boven G",
+              "caption": "F (FA — herstel). De pols richt zich vlot terug naar zijn normale stand, zodat de 2e vinger klaarstaat boven G."
+            }
+          ]
         }
       ]
     },
@@ -788,31 +879,27 @@
       "summary": "Volledig uitgeschreven Le Déliateur-partituur met gecontroleerde vingerzettingen. Speel ritme en articulatie gelijkmatig."
     },
     "conseils-gammes": {
-      "title": "Toonladders oefenen",
-      "summary": "Leer de twee duimposities van elke toonladder uit het hoofd. Ze bepalen de beginvinger en de volgorde van groepen van drie en vier vingers.",
+      "title": "Advies voor het oefenen van toonladders",
+      "summary": "Uit het hoofd leren, afwisselende groepen van 3 en 4 vingers, langzaam legato per hand apart en ritmische groepering.",
       "theoryBlocks": [
         {
           "kind": "heading",
           "level": 2,
-          "text": "Vingerzettingsregels van deze methode"
+          "text": "Hoe toonladders te studeren"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Elke majeur- en mineurtoonladder moet grondig uit het hoofd worden geleerd — als tafels van vermenigvuldiging of werkwoordsvervoegingen — zodat de hand haar vingerzetting zonder aarzeling vindt."
         },
         {
           "kind": "list",
-          "ordered": true,
+          "ordered": false,
           "items": [
-            "Houd de duim op witte toetsen.",
-            "Begint de toonladder op een witte toets, begin rechts met de duim en links met de pink. In B majeur en B mineur begint links vinger 4, zodat de duim F♯ vermijdt.",
-            "Begint de toonladder op een zwarte toets, plaats de hand zo dat de duim de eerste daaropvolgende witte toets speelt.",
-            "Wissel groepen van drie en vier vingers af. Keer de volgorde zo nodig om om zwarte toetsen met de duim te vermijden: rechts 123 1234 123 of 1234 123 1234; links 321 4321 321."
+            "a) Afwisselende groepen: onthoud de regelmatige afwisseling van groepen van 3 en 4 noten (RH: 1-2-3 / 1-2-3-4; LH: 4-3-2-1 / 3-2-1), en let op uitzonderingen zoals F-majeur en Es-majeur (E♭) om de duim van zwarte toetsen af te houden.",
+            "b) Langzaam met elke hand apart: speel legato in mezzo-piano (mp) en luister aandachtig naar gelijkmatige klank en een vloeiende duimovergang.",
+            "c) Met beide handen samen: zorg dat beide handen elke bij elkaar horende noot strikt op exact hetzelfde moment aanslaan.",
+            "d) Ritmische groepering: groepeer bij oplopend tempo in gedachten per 3 of 4 noten om niet zwaar op de duim te leunen."
           ]
-        },
-        {
-          "kind": "paragraph",
-          "text": "Begin langzaam met losse handen. Speel legato op mp, druk de toetsen volledig in en laat de duim soepel glijden. Speel bij het samenvoegen de bijbehorende noten precies tegelijk."
-        },
-        {
-          "kind": "paragraph",
-          "text": "Oefen voor een gelijkmatige klank en zonder op de duimen te steunen in groepen van drie of vier noten, zoals in het voorbeeld op gedrukte pagina 50."
         }
       ]
     },
@@ -1617,8 +1704,8 @@
       "summary": "Volledig uitgeschreven Le Déliateur-partituur met gecontroleerde vingerzettingen. Speel ritme en articulatie gelijkmatig."
     },
     "p51-arpeges-regles-doigtes": {
-      "title": "Theorie — Algemene vingerzettingsregels voor arpeggio’s",
-      "summary": "Duimregels voor rechter- en linkerhand uit de arpeggiotabel.",
+      "title": "Arpeggio's — Algemene vingerzettingsregels",
+      "summary": "Eenvoudige regels voor het plaatsen van de duim in rechter- en linkerhand bij majeur-, mineur- en septiemarpeggio's.",
       "theoryBlocks": [
         {
           "kind": "heading",
@@ -1626,22 +1713,18 @@
           "text": "Algemene vingerzettingsregels"
         },
         {
-          "kind": "paragraph",
-          "text": "Voor alle grote en kleine arpeggio’s over twee octaven gelden twee regels:"
-        },
-        {
           "kind": "list",
           "ordered": true,
           "items": [
-            "Rechterhand: zet de duim (1) op de eerste witte toets die zich voordoet.",
-            "Linkerhand: zet de duim (1) op de laatste witte toets (op de eerste als er maar één is)."
+            "Plaats in de rechterhand de duim op de eerste witte toets die u tegenkomt.",
+            "Plaats in de linkerhand de duim op de laatste witte toets (of op de eerste als er slechts één is)."
           ]
         },
         {
           "kind": "callout",
           "tone": "tip",
-          "title": "Oefentip",
-          "text": "In de tabellen speelt de linkerhand een octaaf lager dan genoteerd."
+          "title": "Praktische toepassing",
+          "text": "Pas deze ankerpunten toe op de tabellen voor majeur-, mineur- en dominantseptiemarpeggio's zodat uw duimovergangen consequent en natuurlijk blijven."
         }
       ]
     },
@@ -2197,14 +2280,6 @@
       "title": "4-noots arpeggio · 4 — Vingerzetting B",
       "summary": "Volledig uitgeschreven Le Déliateur-partituur met gecontroleerde vingerzettingen. Speel ritme en articulatie gelijkmatig."
     },
-    "p70.10-arpeges-4-notes-5": {
-      "title": "4-noots arpeggio · 5",
-      "summary": "Volledig uitgeschreven Le Déliateur-partituur met gecontroleerde vingerzettingen. Speel ritme en articulatie gelijkmatig."
-    },
-    "p70.11-arpeges-4-notes-6": {
-      "title": "4-noots arpeggio · 6",
-      "summary": "Volledig uitgeschreven Le Déliateur-partituur met gecontroleerde vingerzettingen. Speel ritme en articulatie gelijkmatig."
-    },
     "p71.1-staccato": {
       "title": "Staccato",
       "summary": "Volledig uitgeschreven Le Déliateur-partituur met gecontroleerde vingerzettingen. Speel ritme en articulatie gelijkmatig."
@@ -2218,15 +2293,23 @@
       "summary": "Volledig uitgeschreven Le Déliateur-partituur met gecontroleerde vingerzettingen. Speel ritme en articulatie gelijkmatig."
     },
     "p73-variations-sight-reading": {
-      "title": "Variaties en van blad spelen",
+      "title": "Varianten & oefening voor het van blad lezen",
+      "summary": "Herhaal oefeningen met gedrukte varianten na boekpagina 25 en benoem noten hardop over beide sleutels.",
       "theoryBlocks": [
         {
-          "kind": "paragraph",
-          "text": "Herhaal de oefeningen met de afgedrukte varianten nadat je ritme en articulatie hebt bestudeerd. Noem bij de eerste keer de notennamen hardop en wissel daarbij de viool- en bassleutel af."
+          "kind": "heading",
+          "level": 2,
+          "text": "Oefenen met varianten"
         },
         {
           "kind": "paragraph",
-          "text": "Oefen vanaf bladzijde 25 de variaties en speel daarna de oorspronkelijke oefening sneller."
+          "text": "Keer terug naar deze oefeningen met de gedrukte varianten zodra u pagina 25 van het boek hebt bereikt en de ritmische en articulatiepatronen hebt bestudeerd. Speel de oorspronkelijke vorm nadat u de varianten beheerst opnieuw in een levendiger tempo."
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Uitstekende oefening voor van blad lezen",
+          "text": "Benoem bij de eerste keer doorlezen de noten hardop — afwisselend tussen vioolsleutel en bassleutel."
         }
       ]
     },
@@ -2283,11 +2366,14 @@
       "summary": "Variatie toegepast op de hele oefening met gecontroleerde vingerzettingen."
     },
     "p77-advice-plante": {
-      "title": "Advies van Francis Planté",
+      "title": "Advies van de meesters — Francis Planté",
+      "summary": "Een solide techniek is onmisbaar omdat de aanslag van de pianist de klank van de piano vormt.",
       "theoryBlocks": [
         {
-          "kind": "paragraph",
-          "text": "Goed pianospel vraagt om een degelijke techniek. De aanslag van de pianist bepaalt de klank, ook als de piano droog en gelijkmatig lijkt te klinken."
+          "kind": "callout",
+          "tone": "info",
+          "title": "Francis Planté",
+          "text": "\"Voor een fraaie muzikale uitvoering is een solide mechanisme onmisbaar. Men verwijt de piano droogheid en eenvormigheid van klankkleur… het is de aanslag van de pianist die het geluid van de piano schept.\""
         }
       ]
     },
@@ -2532,15 +2618,18 @@
       "summary": "Variatie toegepast op de hele oefening met gecontroleerde vingerzettingen."
     },
     "p87-advice-legato": {
-      "title": "Ronde hand en legato",
+      "title": "Advies van de meesters — H. Parent",
+      "summary": "Afgeronde hand, aanslag van dichtbij en precies loslaten voor een helder, ononderbroken legato.",
       "theoryBlocks": [
         {
           "kind": "paragraph",
-          "text": "Houd de hand rond en sla de toets van dichtbij aan. Druk haar helemaal in en til de vinger pas op wanneer de volgende toon klinkt voor een vloeiende legato."
+          "text": "Houd de hand afgerond, sla elke toets van heel dichtbij aan, druk haar volledig in en til de vinger pas op op het exacte moment dat de volgende noot klinkt, zodat de tonen zonder onderbreking aansluiten (voor legato-spel)."
         },
         {
-          "kind": "paragraph",
-          "text": "Houd toetsen niet langer ingedrukt dan nodig, zodat klanken niet door elkaar lopen. — H. Parent"
+          "kind": "callout",
+          "tone": "info",
+          "title": "H. Parent",
+          "text": "\"Laat vingers nooit onnodig in de toetsen ingedrukt staan, om te voorkomen dat de klanken in elkaar overvloeien.\""
         }
       ]
     },
@@ -2577,11 +2666,14 @@
       "summary": "Variatie toegepast op de hele oefening met gecontroleerde vingerzettingen."
     },
     "p89-advice-finger-pads": {
-      "title": "Spelen met de vingertoppen",
+      "title": "Advies van de meesters — Isidor Philipp",
+      "summary": "Raak het midden van elke toets met het zachte vingertopkussentje, nooit met de nagel.",
       "theoryBlocks": [
         {
-          "kind": "paragraph",
-          "text": "Houd de hand ontspannen en soepel boven het klavier, met gebogen vingers. Sla het midden van elke toets aan met de vingertop, niet met de nagel. — Philipp"
+          "kind": "callout",
+          "tone": "info",
+          "title": "Philipp",
+          "text": "\"De hand — altijd kalm en altijd soepel — moet boven het klavier zweven zodat de gebogen vingers het midden van elke toets met hun zachte kussentje raken, nooit met de nagel.\""
         }
       ]
     },
@@ -2634,11 +2726,14 @@
       "summary": "Variatie toegepast op de hele oefening met gecontroleerde vingerzettingen."
     },
     "p91-advice-attentive-study": {
-      "title": "Aandachtig oefenen",
+      "title": "Advies van de meesters — Marmontel",
+      "summary": "Zelfs elementaire technische studies vereisen volledige zorg en geestelijke concentratie.",
       "theoryBlocks": [
         {
-          "kind": "paragraph",
-          "text": "Ook eenvoudige techniek vraagt aandacht en concentratie. Mechanische vingeroefeningen zonder opletten zijn tijdverspilling. — Marmontel"
+          "kind": "callout",
+          "tone": "info",
+          "title": "Marmontel",
+          "text": "\"Men kan niet genoeg zorg en toewijding besteden aan technische studies, zelfs aan de meest elementaire. Mechanisch de vingers over de toetsen bewegen terwijl uw gedachten ergens anders zijn, is tijdverspilling.\""
         }
       ]
     },
@@ -2691,11 +2786,14 @@
       "summary": "Variatie toegepast op de hele oefening met gecontroleerde vingerzettingen."
     },
     "p93-advice-hand-isolation": {
-      "title": "Handen apart oefenen",
+      "title": "Advies van de meesters — Handen apart",
+      "summary": "Isoleer elke hand bij lastige spreidingen of samentrekkingen en houd de aanslag gelijkmatig.",
       "theoryBlocks": [
         {
-          "kind": "paragraph",
-          "text": "Als spreiden of sluiten van de vingers lastig is, oefen dan elke hand apart. Let erop dat elke vinger de toets gelijkmatig aanslaat, zodat zowel het spel als de klank gelijkmatig wordt."
+          "kind": "callout",
+          "tone": "info",
+          "title": "Advies van de meesters",
+          "text": "\"Zodra een spreiding of samentrekking moeilijkheden oplevert, oefen dan elke hand apart. Zorg dat elke vinger zijn toets even gelijkmatig aanslaat — zo bereikt u gelijkheid in spel en klank.\""
         }
       ]
     },
@@ -2764,11 +2862,14 @@
       "summary": "Variatie toegepast op de hele oefening met gecontroleerde vingerzettingen."
     },
     "p95-advice-weak-fingers": {
-      "title": "Zwakkere vingers versterken",
+      "title": "Advies van de meesters — Paul Loyonnet",
+      "summary": "Versterk de 4e en 5e vinger zonder bruutheid: 'kneed' het klavier in plaats van erop te slaan.",
       "theoryBlocks": [
         {
-          "kind": "paragraph",
-          "text": "Besteed tijdens het oefenen van techniek steeds extra aandacht aan de zwakkere vingers, de vierde en vijfde, en til ze hoog op. Sla echter nooit op de toetsen: kracht betekent geen harde aanslag. Kneed als het ware het klavier. — Paul Loyonnet"
+          "kind": "callout",
+          "tone": "info",
+          "title": "Paul Loyonnet",
+          "text": "\"Denk er bij het oefenen van techniek voortdurend aan om de zwakste vingers — de 4e en 5e — te versterken door ze hoog op te tillen. Sla echter nooit hard op de toetsen: kracht betekent geen bruutheid. Denk veeleer aan het 'kneden' van het klavier.\""
         }
       ]
     },
@@ -2821,11 +2922,14 @@
       "summary": "Variatie toegepast op de hele oefening met gecontroleerde vingerzettingen."
     },
     "p98-advice-difficult-extensions": {
-      "title": "Lastige spreidingen",
+      "title": "Moeilijke spreidingen — Voorzichtigheid",
+      "summary": "Oefen wijde spreidingen langzaam en zonder spanning; stop bij het allereerste teken van vermoeidheid.",
       "theoryBlocks": [
         {
-          "kind": "paragraph",
-          "text": "Oefen moeilijke spreidingen langzaam en ontspannen. Stop zodra je vermoeidheid merkt."
+          "kind": "callout",
+          "tone": "note",
+          "title": "Diverse spreidingen",
+          "text": "Omdat de volgende drie oefeningen veeleisende spreidingen bevatten, oefent u ze uitsluitend langzaam en zonder spanning. Stop bij het eerste teken van vermoeidheid."
         }
       ]
     },
@@ -2882,11 +2986,14 @@
       "summary": "Variatie toegepast op de hele oefening met gecontroleerde vingerzettingen."
     },
     "p101-advice-light-touch": {
-      "title": "Lichte aanslag",
+      "title": "Advies van de meesters — Raoul Pugno",
+      "summary": "Laat sterke vingers niet als knotsen neerkomen; houd de hand vrij en zo licht als een veer.",
       "theoryBlocks": [
         {
-          "kind": "paragraph",
-          "text": "Sterke vingers horen de toetsen niet als knuppels te raken. Houd de hand vrij en de aanslag zo licht als een veertje."
+          "kind": "callout",
+          "tone": "info",
+          "title": "Raoul Pugno",
+          "text": "\"Sterke vingers mogen nooit als een knots op de toetsen vallen. De hand moet vrij blijven, zo licht als een veer.\""
         }
       ]
     },
@@ -2993,6 +3100,276 @@
     "p105.11-memoire-20": {
       "title": "Geheugenoefening · 20",
       "summary": "Volledig uitgeschreven Le Déliateur-partituur met gecontroleerde vingerzettingen. Speel ritme en articulatie gelijkmatig."
+    },
+    "p11-advice-lavignac": {
+      "title": "Varianten herhalen & advies van A. Lavignac",
+      "summary": "Herhaal eerdere oefeningen met de varianten in kleine noten en maak van langzaam, aandachtig studeren een gewoonte.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Herhaal oefeningen met varianten in kleine noten"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Nu u vertrouwd bent met talloze combinaties van ritmes en articulaties, is het zeer nuttig om de eerdere oefeningen (vanaf pagina 4) opnieuw te spelen met de varianten die in kleine noten zijn gedrukt."
+        },
+        {
+          "kind": "callout",
+          "tone": "info",
+          "title": "Advies van de meesters — A. Lavignac",
+          "text": "\"Maak er een gewoonte van om langzaam te oefenen; weersta de verleiding om toonladders of snelle passages af te raffelen… Luister altijd naar uzelf en streef naar een mooie klankkwaliteit.\""
+        }
+      ]
+    },
+    "p14-advice-diemer": {
+      "title": "Advies van de meesters — Diémer",
+      "summary": "Train uw tastgevoel op het klavier door zo min mogelijk naar de toetsen te kijken.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Spelen zonder naar het klavier te kijken"
+        },
+        {
+          "kind": "callout",
+          "tone": "info",
+          "title": "Advies van de meesters — Diémer",
+          "text": "\"Oefen deze opgaven terwijl u zo veel mogelijk vermijdt naar het klavier te kijken: door frequente herhaling van dezelfde intervallen zullen de vingers eraan gewend raken ze vanzelf zeker en moeiteloos te vinden.\""
+        }
+      ]
+    },
+    "p15-part2-wrist-intro": {
+      "title": "Deel twee — Polsbewegingen",
+      "summary": "Van vingertraining met een passieve pols naar verticale en zijwaartse polsbewegingen.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Verticale en zijwaartse polsbewegingen"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Na Deel één — gewijd aan vingertraining terwijl pols en arm passief bleven — richten we ons nu op de specifieke bewegingen van de pols: verticaal en zijwaarts."
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Verticale bewegingen laten u aanslag en klankkleur variëren en brengen gemak en zekerheid in uw spel.",
+            "Zijwaartse bewegingen, die niet genoeg benadrukt kunnen worden, zijn essentieel voor elke positiewisseling — vooral bij het onderdoorhalen van de duim."
+          ]
+        },
+        {
+          "kind": "paragraph",
+          "text": "Armbewegingen die bijzondere aandacht vragen, worden bestudeerd bij de oefeningen waarin ze vanzelf naar voren komen."
+        }
+      ]
+    },
+    "p44-gammes-fusees-chromatiques-guide": {
+      "title": "Raket-toonladders & chromatische voorbereiding",
+      "summary": "Varieer aanslag en dynamiek zonder gelijkmatigheid te verliezen en leer beide gangbare chromatische vingerzettingen.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Raket-toonladders — Aanslag, dynamiek en controle"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Bestudeer deze toonladders vervolgens met verschillende aanslagvormen: Legato (langzaam), vinger-Staccato (in matig tempo) en Leggierissimo (snel); en met verschillende dynamieken: f, p, pp, pp < f, f > pp, pp < f > pp, f > pp < f, enzovoort."
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Snelheid onder controle",
+          "text": "Bouw steeds hogere snelheid op, maar nooit ten koste van regelmaat en gelijkmatigheid. Zoals een bestuurder altijd meester over de auto moet blijven, moet een pianist altijd meester over zijn vingers blijven en het tempo afstemmen op de huidige controle."
+        },
+        {
+          "kind": "heading",
+          "level": 3,
+          "text": "Chromatische toonladders"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Het is goede praktijk om beide primaire vingerzettingen van de chromatische toonladder vrijwel gelijktijdig te bestuderen."
+        }
+      ]
+    },
+    "p47-arpeges-intro": {
+      "title": "Inleiding tot arpeggio's",
+      "summary": "Toepassing van een grotere duimovergang en het afzonderlijk oefenen van wijde spreidingen.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "De duimovergang bij arpeggio's"
+        },
+        {
+          "kind": "paragraph",
+          "text": "De beweging van het onderdoorhalen van de duim is precies dezelfde als bij toonladders, alleen met een grotere reikwijdte."
+        },
+        {
+          "kind": "callout",
+          "tone": "note",
+          "title": "Wijde spreidingen",
+          "text": "Alleen voor grote handen — oefen elke hand apart zonder spanning."
+        }
+      ]
+    },
+    "p57-doubles-notes-tierces-guide": {
+      "title": "Voorbereiding op toonladders in tertsen",
+      "summary": "Strikt gelijktijdige aanslag, schokvrije overgangen en het oefenen van beide vingerzettingen a) en b).",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Dubbelgrepen — Tertsen voorbereiden"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Begin zeer langzaam met een beslissende vingeraanslag. Zorg ervoor dat beide tonen van elke terts strikt gelijktijdig klinken."
+        },
+        {
+          "kind": "list",
+          "ordered": true,
+          "items": [
+            "Vermijd schokken bij positiewisselingen: 5/3 → 3/1 en 5/3 → 2/1.",
+            "Oefen opgaven 1, 2 en 3a: eerst met vingerzetting a), daarna met vingerzetting b)."
+          ]
+        }
+      ]
+    },
+    "p63-doubles-notes-chromatiques-guide": {
+      "title": "Chromatische toonladders in tertsen en kwarten",
+      "summary": "Glijden van duim en wijsvinger ondersteund door zijwaartse polsverschuiving en een lichte kanteling van de hand.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Naadloos Legato in chromatische dubbelgrepen bereiken"
+        },
+        {
+          "kind": "paragraph",
+          "text": "De hier aanbevolen vingerzetting voor chromatische toonladders in tertsen en kwarten — met glijden van wijsvinger en duim — wordt vergemakkelijkt door een zijwaartse verschuiving van de pols, ondersteund door een lichte kanteling van de hand in de richting van de toonladder: naar rechts bij het stijgen, naar links bij het dalen."
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Echt Legato",
+          "text": "Bij een soepele uitvoering levert deze vingerzetting een naadloos legato op."
+        }
+      ]
+    },
+    "p65-doubles-notes-staccato-octaves-guide": {
+      "title": "Staccato-dubbelgrepen & octaven",
+      "summary": "Aanpassing voor kleinere handen en opbouw van lichte polsoctaven naar stevige onderarmoctaven.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Staccato-dubbelgrepen (kleine handen)"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Spelers met kleinere handen die nog niet toe zijn aan octaven, hebben baat bij het bestuderen van deze twee oefeningen zoals aangegeven bij nr. 8 en 9."
+        },
+        {
+          "kind": "heading",
+          "level": 3,
+          "text": "Octaven oefenen"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Begin pp en leggiero vanuit de pols. Voer het volume geleidelijk op door de onderarm steeds meer te betrekken en de pols te verstevigen, totdat pols en onderarm in f als één hechte eenheid bewegen."
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Octaaftoonladders",
+          "text": "Oefen octaaftoonladders in elke majeur- en mineurtoonsoort: 1) pp, leggierissimo, vanuit de pols; 2) f, losgespeeld, vanuit de onderarm — met gebruik van de 4e vinger op zwarte toetsen zodra de handspanwijdte dat toelaat."
+        }
+      ]
+    },
+    "p67-octaves-liees-guide": {
+      "title": "Legato-octaven",
+      "summary": "Soepel glijden met het gewicht aan de buitenkant van de hand (4e–5e vinger) en een lichte, soepele duim.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Octaven vloeiend verbinden"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Omdat absoluut legato in octaaftoonladders onmogelijk is, glijdt u zo soepel mogelijk van het ene octaaf naar het volgende met behulp van een zeer lichte zijwaartse polsbeweging."
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Gewichtsbalans",
+          "text": "Verplaats het gewicht van de hand naar de buitenzijde (4e en 5e vinger) en houd de duim licht en zo soepel mogelijk."
+        }
+      ]
+    },
+    "p69-deplacements-accords-guide": {
+      "title": "Sprongen, akkoorden, Staccato & Legatissimo",
+      "summary": "Zijwaartse impuls voor sprongen, lichaamsgewicht voor akkoorden en Chopin–Van de Velde Staccato en Legatissimo.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Snelle sprongen (Déplacements)"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Om snelle sprongen meer schwung te geven, combineert u een op-en-neergaande onderarmbeweging met een zuiver zijwaartse glijbeweging van de pols — van links naar rechts of van rechts naar links, al naargelang de beweegrichting."
+        },
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Akkoorden spelen"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Sla vrij dicht bij de toetsen aan met een soepele arm en plaats de hand tijdens elke rust direct boven het volgende akkoord. Til schouders en armen licht op vóór elk akkoord om het lichaamsgewicht natuurlijk in te zetten. Luister aandachtig naar een volle, 'ronde' klank zonder hardheid."
+        },
+        {
+          "kind": "callout",
+          "tone": "note",
+          "title": "Kleine handen",
+          "text": "Kleinere handen kunnen hetzelfde principe oefenen door de laagste noot weg te laten, zodat de linkerhand slechts een octaaf lager speelt."
+        },
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Systeem Chopin–Van de Velde (vervolg)"
+        },
+        {
+          "kind": "list",
+          "ordered": true,
+          "items": [
+            "2°. STACCATO: Sla elke noot aan met een snelle, precieze vingerimpuls ondersteund door een zeer lichte polsbeweging, terwijl de arm rustig maar volkomen soepel blijft. Staccato-studie, door Chopin aanbevolen, bestrijdt zwaarte en maakt de vingerkracht gelijk door de natuurlijke zwakte van de 4e en 5e vinger te overwinnen.",
+            "3°. LEGATISSIMO (zeer nauw verbonden): Houd de vingers zeer dicht bij de toetsen en glijd als het ware gelijkmatig en zonder enige schok van noot naar noot."
+          ]
+        }
+      ]
+    },
+    "p70.10-arpeges-4-notes-5-a": {
+      "title": "4-noots arpeggio · 5 (a — Alleen rechterhand)",
+      "summary": "Volledig uitgeschreven Le Déliateur-partituur met gecontroleerde vingerzettingen. Speel ritme en articulatie gelijkmatig. (Alleen rechterhand)"
+    },
+    "p70.10-arpeges-4-notes-5-b": {
+      "title": "4-noots arpeggio · 5 (b — Alleen linkerhand)",
+      "summary": "Volledig uitgeschreven Le Déliateur-partituur met gecontroleerde vingerzettingen. Speel ritme en articulatie gelijkmatig. (Alleen linkerhand)"
+    },
+    "p70.11-arpeges-4-notes-6-a": {
+      "title": "4-noots arpeggio · 6 (a — Alleen rechterhand)",
+      "summary": "Volledig uitgeschreven Le Déliateur-partituur met gecontroleerde vingerzettingen. Speel ritme en articulatie gelijkmatig. (Alleen rechterhand)"
+    },
+    "p70.11-arpeges-4-notes-6-b": {
+      "title": "4-noots arpeggio · 6 (b — Alleen linkerhand)",
+      "summary": "Volledig uitgeschreven Le Déliateur-partituur met gecontroleerde vingerzettingen. Speel ritme en articulatie gelijkmatig. (Alleen linkerhand)"
     }
   },
   "scoreText": {

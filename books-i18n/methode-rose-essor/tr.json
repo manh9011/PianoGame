@@ -58,25 +58,42 @@
   },
   "lessons": {
     "foreword-essor": {
-      "title": "Essor — tanıtım",
-      "summary": "Méthode Rose Devamı, folklordan klasiğe ve moderne.",
+      "title": "ESSOR — Giriş ve Çalışma Rutini",
+      "summary": "Méthode Rose'dan halk, klasik ve modern repertuvara 4 adımlı net bir günlük çalışma yöntemiyle geçiş yapın.",
       "theoryBlocks": [
         {
           "kind": "heading",
           "level": 2,
-          "text": "Klasikten moderne"
+          "text": "Méthode Rose'dan Sonra Kanatlanmak"
         },
         {
           "kind": "paragraph",
-          "text": "ESSOR, genç piyanisti folklor, klasik müzik ve modern müzikle tanışmaya davet ediyor."
+          "text": "Bu kitabın adı, genç piyanistinizin müziğin tüm kaynaklarına — Halk, Klasik ve Modern — doğru yükselişinin gerçek bir simgesi olsun. İki seçkin besteci, Pierre Maillard-Verger ve Pierrick Houdy, ESSOR için özel olarak özgün modern parçalar kaleme aldı."
         },
         {
-          "kind": "paragraph",
-          "text": "Roma Büyük Ödülü sahibi Pierre Maillard-Verger ile Roma Ödülü sahibi Pierick Houdy, ESSOR için özel olarak eserler yazdı. Özgün çizimler Paul Guimezanes’e aittir. © Éditions Van de Velde, 1960."
+          "kind": "heading",
+          "level": 3,
+          "text": "4 Adımlı Çalışma Rutininiz"
+        },
+        {
+          "kind": "list",
+          "ordered": true,
+          "items": [
+            "Çalmadan önce okuyun: tuşlara dokunmadan önce donanımı, ölçü sayısını, anahtarları ve en tiz/en pes notaları belirleyin.",
+            "Sakin bir tempoda elleri ayrı ayrı çalışın: doğru parmak numaralarını, akıcı başparmak geçişlerini ve rahat bilekleri kontrol edin.",
+            "İki eli birlikte yavaşça çalışın: eşzamanlı notaları tam hizalayın, melodi ile eşlik arasındaki net dengeyi dinleyin ve eslere özen gösterin.",
+            "Müzikaliteyle parlatın: basılı ritim kalıplarını, artikülasyon çeşitlerini, nüansları ve tempo değişimlerini yalnızca notalar rahatça oturduğunda uygulayın."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Bu El Kitabı Nasıl Kullanılır",
+          "text": "Her bölüm, önünüzdeki zorlukları doğrudan ele alan pratik bir teknik rehberle başlar. Alıştırmalara başlamadan önce kısaca okuyarak her çalışma oturumuna net bir hedef kazandırın."
         }
       ]
     },
-    "ex01-ut-majeur": {
+    "p3.1-tonalites-ut-majeur": {
       "title": "Alıştırma 1 — Do majör",
       "summary": "İki dizeği aynı anda çalarken büyük notaları okuyun. Küçük notalar da seslendirilir: diğer elin melodik çizgisini gösterirler. Tekrar işaretinden yeniden başlayın.",
       "practiceTips": [
@@ -84,7 +101,7 @@
         "Küçük basılmış olanlar dâhil, yazılı tüm notaları çalın."
       ]
     },
-    "ex02-la-mineur": {
+    "p3.2-tonalites-la-mineur": {
       "title": "Alıştırma 2 — La minör",
       "summary": "İki dizekteki büyük notaları okuyun; küçük notaları da çalın. 5. ölçüde sol diyez vardır.",
       "practiceTips": [
@@ -93,33 +110,111 @@
       ]
     },
     "rhythm-reading-intro": {
-      "title": "Ritim işaretleri",
-      "summary": "Yazılı süre değerlerini okuyun: bir dörtlük iki sekizlik eder.",
+      "title": "Ritim İpuçları ve Vuruş Bölümleme",
+      "summary": "Dörtlük notanın iki sekizlik notaya bölümlemesini kavrayın ve A–E ritim kalıplarını Do Majör ile La Minör alıştırmalarında uygulayın.",
       "theoryBlocks": [
         {
           "kind": "heading",
           "level": 2,
-          "text": "Nota sürelerini doğru oturtun"
+          "text": "Nota Değerlerini Doğru Almak"
         },
         {
           "kind": "paragraph",
-          "text": "Bir dörtlük iki sekizlik eder. Önceki alıştırmaları belirtilen ritimlerle tekrarlayın."
+          "text": "Bir dörtlük nota iki sekizlik notaya eşittir. Do Majör ve La Minör'deki başlangıç alıştırmalarını aşağıdaki beş basılı ritim kalıbını kullanarak yeniden çalışın."
         },
         {
           "kind": "diagram",
           "diagramId": "rhythm-patterns",
-          "caption": "Bir dörtlük = iki sekizlik"
+          "caption": "Bir dörtlük nota = iki sekizlik nota"
+        },
+        {
+          "kind": "list",
+          "ordered": true,
+          "items": [
+            "Çalmaya başlamadan önce yüksek sesle sayın; böylece ölçü çizgileri boyunca düzenli nabız sarsılmaz kalır.",
+            "Vurgulu notalara (>) eli kasmadan net ve bilinçli bir itki verin.",
+            "B kalıbında (3/8 ve 2/4 ölçülerde) onaltılık grubunu acele ettirmeden hafif ve eşit tutun."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Önce Sabit Tempo",
+          "text": "A'dan E'ye kalıplar arasında geçiş yaparken yavaş ve şaşmaz bir metronom vuruşu koruyun; doğruluk her zaman hızdan üstündür."
         }
       ]
     },
-    "ex04-notes-tenues": {
-      "title": "4 — Uzatılan Notalar",
-      "summary": "Her elde ilk sistemde Sol’u yarım es’e kadar, ardından ikinci sistemde Do’yu bağlar boyunca basılı tutun. Hareketli dörtlükleri diğer parmaklarla çalın.",
+    "p3.1-tonalites-ut-majeur-rythme-a": {
+      "title": "Alıştırma 1 — Do majör · A · 4/4",
+      "summary": "Her iki elle A ritmini uygula. Küçük notaları da çal.",
       "practiceTips": [
-        "Bağ boyunca Sol/Do tuşunu basılı tutun; bağlı notaları yeniden çalmayın."
+        "Küçük notaları da çal. Son ikilik notayı iki vuruş tut."
       ]
     },
-    "ex03-rythme": {
+    "p3.2-tonalites-la-mineur-rythme-a": {
+      "title": "Alıştırma 2 — La minör · A · 4/4",
+      "summary": "Her iki elle A ritmini uygula. Küçük notaları da çal.",
+      "practiceTips": [
+        "Küçük notaları da çal. Son ikilik notayı iki vuruş tut."
+      ]
+    },
+    "p3.1-tonalites-ut-majeur-rythme-b": {
+      "title": "Alıştırma 1 — Do majör · B · 3/8",
+      "summary": "Her iki elle B ritmini uygula. Küçük notaları da çal.",
+      "practiceTips": [
+        "Bu düzenlemede son ikilik nota ayrı bir 2/4 ölçüde yer alır."
+      ]
+    },
+    "p3.2-tonalites-la-mineur-rythme-b": {
+      "title": "Alıştırma 2 — La minör · B · 3/8",
+      "summary": "Her iki elle B ritmini uygula. Küçük notaları da çal.",
+      "practiceTips": [
+        "Bu düzenlemede son ikilik nota ayrı bir 2/4 ölçüde yer alır."
+      ]
+    },
+    "p3.1-tonalites-ut-majeur-rythme-c": {
+      "title": "Alıştırma 1 — Do majör · C · 3/4",
+      "summary": "Her iki elle C ritmini uygula. Küçük notaları da çal.",
+      "practiceTips": [
+        "Küçük notaları da çal. Son ikilik notayı iki vuruş tut."
+      ]
+    },
+    "p3.2-tonalites-la-mineur-rythme-c": {
+      "title": "Alıştırma 2 — La minör · C · 3/4",
+      "summary": "Her iki elle C ritmini uygula. Küçük notaları da çal.",
+      "practiceTips": [
+        "Küçük notaları da çal. Son ikilik notayı iki vuruş tut."
+      ]
+    },
+    "p3.1-tonalites-ut-majeur-rythme-d": {
+      "title": "Alıştırma 1 — Do majör · D · 3/4",
+      "summary": "Her iki elle D ritmini uygula. Küçük notaları da çal.",
+      "practiceTips": [
+        "Küçük notaları da çal. Son ikilik notayı iki vuruş tut."
+      ]
+    },
+    "p3.2-tonalites-la-mineur-rythme-d": {
+      "title": "Alıştırma 2 — La minör · D · 3/4",
+      "summary": "Her iki elle D ritmini uygula. Küçük notaları da çal.",
+      "practiceTips": [
+        "Küçük notaları da çal. Son ikilik notayı iki vuruş tut."
+      ]
+    },
+    "p3.1-tonalites-ut-majeur-rythme-e": {
+      "title": "Alıştırma 1 — Do majör · E · 3/4",
+      "summary": "Her iki elle E ritmini uygula. Küçük notaları da çal.",
+      "practiceTips": [
+        "Küçük notaları da çal. Son ikilik notayı iki vuruş tut."
+      ]
+    },
+    "p3.2-tonalites-la-mineur-rythme-e": {
+      "title": "Alıştırma 2 — La minör · E · 3/4",
+      "summary": "Her iki elle E ritmini uygula. Küçük notaları da çal.",
+      "practiceTips": [
+        "Küçük notaları da çal. Son ikilik notayı iki vuruş tut."
+      ]
+    },
+    "p3.3-rythmes-ut-majeur": {
       "title": "Alıştırma 3 — Do majör",
       "summary": "Birbirini izleyen melodi bölümlerinde dörtlük ve sekizlik ritimleri çalışın. Belirtilen elin büyük notalarını izleyin; diğer elin küçük notaları da bir oktav aralıkla çalınmalıdır.",
       "practiceTips": [
@@ -127,23 +222,52 @@
         "Her bölümdeki büyük notaları okuyun ve küçük notalar dâhil iki eli birlikte çalın."
       ]
     },
-    "ex07-coucou": {
-      "title": "7 — Guguk kuşu",
-      "summary": "İki elde de sol anahtarıyla yazılmış kısa 2/4’lük parça; ezgiler yankı gibi birbirine cevap verir. Sağ el yumuşak, sol el belirgin çalınır. D.C.: başa dön.",
-      "practiceTips": [
-        "Sağ eli yumuşak (p), sol eli belirgin (f) çal; yankı etkisi oluştur.",
-        "Mi bemole dikkat et ve D.C. işaretinde başa dön."
+    "p04-notes-tenues-premieres-pieces-guide": {
+      "title": "Tutulan Notalar ve İlk Parçalarınız",
+      "summary": "Uzayan parmakları gerilimsizce tuşta tutarken ilk parçalarda yankıları, cümleleri ve tınıyı şekillendirin.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Tutulan Notalarda Bağımsız Parmaklar"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Tutulan nota alıştırmalarında (4 ve 4bis), uzayan parmaklar tuşların dibinde sakince beklerken hareket eden parmaklar üstlerinde temiz ve eşit çalar. Bir notayı tutarken bileğinizi asla sıkmayın veya kilitlemeyin."
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Entre amis ve Petit prélude: sol el eşliğini, sağ elin şarkı söyleyen ve bağlı melodisinin altında yumuşak tutun.",
+            "Coucou (yankılar): her ana çağrıyı hemen ardından gelen daha yumuşak ve zarif bir yankıyla karşılaştırın.",
+            "Berceuse ve Il était une fois: uzun legato cümleleri sakin bir nefes gibi şekillendirin; son akorun huzurla açılıp sönmesine izin verin.",
+            "Carillon: tekrar eden figürlerde çan gibi berrak bir tını ve eşit denge hedefleyin."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Bileğinizi Kontrol Edin",
+          "text": "Cümleler arasında bileğinizin yumuşakça yukarı süzülüp süzülemediğine dikkat edin. Sert hissediyorsanız kol ağırlığını nazikçe bırakın ve tutulan tuşlardaki fazla baskıyı gevşetin."
+        }
       ]
     },
-    "ex06-petit-prelude": {
-      "title": "6 — Küçük prelüd",
-      "summary": "Do majör ve 4/4 ölçüde bir parça. Sol el kısa, ayrı notalar çalar; sağ el bağlı ezgiyle karşılık verir. Son ölçüde sol el çaprazlanarak tiz Do’ya ulaşır.",
+    "p4.1-4-notes-tenues": {
+      "title": "4 — Uzatılan Notalar",
+      "summary": "Her elde ilk sistemde Sol’u yarım es’e kadar, ardından ikinci sistemde Do’yu bağlar boyunca basılı tutun. Hareketli dörtlükleri diğer parmaklarla çalın.",
       "practiceTips": [
-        "Her grubu sol elde kısa ve ayrı bir notayla başlat; sağ el bağlı üç notayla karşılık versin.",
-        "Son ölçüde sol eli çaprazlayıp tiz Do’ya ulaş. Sağ eldeki akorun iki notasını bağlara göre tut."
+        "Bağ boyunca Sol/Do tuşunu basılı tutun; bağlı notaları yeniden çalmayın."
       ]
     },
-    "ex05-entre-amis": {
+    "p4.1-4bis-notes-tenues-variante": {
+      "title": "4bis — Çeşitlemeler",
+      "summary": "3/4 ölçüde 4. alıştırmanın ritmik çeşitlemeleri. Bağlı noktalı ikilik notayı her bölüm boyunca basılı tutun.",
+      "practiceTips": [
+        "Tutulan parmağı kaldırmadan bağlı iki sekizlik notayı düzenli çalın."
+      ]
+    },
+    "p4.2-5-entre-amis": {
       "title": "Dostlar Arasında",
       "summary": "P. Maillard-Verger’in do majörde kısa, lirik parçası. İki partiyi de okuyun; bağlı notayı yeniden vurmadan basılı tutun.",
       "practiceTips": [
@@ -151,721 +275,1100 @@
         "Basılı bağları izleyin; bağlı notaya yeniden vurmayın."
       ]
     },
-    "berceuse": {
+    "p4.3-6-petit-prelude": {
+      "title": "6 — Küçük prelüd",
+      "summary": "Do majör ve 4/4 ölçüde bir parça. Sol el kısa, ayrı notalar çalar; sağ el bağlı ezgiyle karşılık verir. Son ölçüde sol el çaprazlanarak tiz Do’ya ulaşır.",
+      "practiceTips": [
+        "Her grubu sol elde kısa ve ayrı bir notayla başlat; sağ el bağlı üç notayla karşılık versin.",
+        "Son ölçüde sol eli çaprazlayıp tiz Do’ya ulaş. Sağ eldeki akorun iki notasını bağlara göre tut."
+      ]
+    },
+    "p4.4-7-le-coucou": {
+      "title": "7 — Guguk kuşu",
+      "summary": "İki elde de sol anahtarıyla yazılmış kısa 2/4’lük parça; ezgiler yankı gibi birbirine cevap verir. Sağ el yumuşak, sol el belirgin çalınır. D.C.: başa dön.",
+      "practiceTips": [
+        "Sağ eli yumuşak (p), sol eli belirgin (f) çal; yankı etkisi oluştur.",
+        "Mi bemole dikkat et ve D.C. işaretinde başa dön."
+      ]
+    },
+    "p5.1-berceuse": {
       "title": "Ninni",
       "summary": "F. Schubert’ten. Sol el eşliğinin üzerinde ezgiyi çok hafif ve yumuşak çalın.",
       "practiceTips": [
         "D.C. işaretinde başa dönün ve 8. ölçüdeki “Fin” noktasında durun."
       ]
     },
-    "notes-elevees-2-4": {
-      "title": "Tiz notalar — 2. ve 4. alıştırmalar",
-      "summary": "Önce notaları okuyun, sonra elinizi doğru konuma yerleştirin. 2. alıştırmayı sağ, ardından 4. alıştırmayı sol elle çalın.",
-      "practiceTips": [
-        "2. alıştırmayı toplam dört, 4. alıştırmayı iki kez çalın."
-      ]
-    },
-    "ex04bis-variantes": {
-      "title": "4bis — Çeşitlemeler",
-      "summary": "3/4 ölçüde 4. alıştırmanın ritmik çeşitlemeleri. Bağlı noktalı ikilik notayı her bölüm boyunca basılı tutun.",
-      "practiceTips": [
-        "Tutulan parmağı kaldırmadan bağlı iki sekizlik notayı düzenli çalın."
-      ]
-    },
-    "il-etait-une-fois": {
+    "p5.2-il-etait-une-fois": {
       "title": "Bir varmış bir yokmuş!...",
       "summary": "E. Van de Velde’nin Do majör (2/4) parçası. İki el akıcı dört sekizlik notalı cümleleri paylaşır.",
       "practiceTips": [
         "Gürlük işaretlerini izleyin ve “rall.” ile “poco rall.” yerlerinde yumuşakça yavaşlayın."
       ]
     },
-    "carillon": {
+    "p6.1-carillon": {
       "title": "Çanlar (Carillon)",
       "summary": "3/4 ölçüde çan havasında bir parça. Güçlü ölçüler (f) ve hafif yankılar (p) sırayla gelir; son ölçü 8va ile biter.",
       "practiceTips": [
         "Sol eldeki açkı değişimlerine ve son ölçüdeki 8va işaretine dikkat edin."
       ]
     },
-    "notes-elevees-1-3": {
-      "title": "Tiz notalar — 1. ve 3. alıştırmalar",
-      "summary": "Önce notaları okuyun ve elinizi doğru yerleştirin. 3/4 ölçüde 1. alıştırmayı sağ, ardından 3. alıştırmayı sol elle çalın.",
+    "p07-notes-elevees-accords-guide": {
+      "title": "Ek Çizgili Tiz Notalar ve Temel Akorlar",
+      "summary": "Eli yerleştirmeden önce ek çizgili notaları doğru okuyun, Sérénité'de şarkı söyler gibi çalın ve 2 ile 3 notalı akorları dengeleyin.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Portenin Ötesini Okumak"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Tiz bölge alıştırmalarını (Sol anahtarında Sol–La–Si–Do, Fa anahtarında Si–Do–Re–Mi) çalmadan önce kitabın tam talimatını izleyin: önce notaları okuyun, ardından elinizi klavyedeki doğru konuma oturtarak çalın."
+        },
+        {
+          "kind": "list",
+          "ordered": true,
+          "items": [
+            "Parmaklarınızı hareket ettirmeden önce ek çizgili notaları yüksek sesle adlandırın.",
+            "Eski el konumundan körlemesine uzanmak yerine tüm kolu yeni oktava akıcı biçimde taşıyın.",
+            "Sérénité'de (P. Maillard-Verger) sakin ve destekleyici armoniler eşliğinde sıcak, aceleci olmayan şarkılı bir ton hedefleyin."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "note",
+          "title": "2 ve 3 Notalı Akorlar",
+          "text": "Doğal kol ağırlığını kullanarak her akorun tüm notalarının tam olarak aynı anda tınlamasını sağlayın — tuşları yuvarlamaktan veya çarpmaktan kaçının."
+        }
+      ]
+    },
+    "p7.1-1-notes-elevees-sol": {
+      "title": "Tiz notalar — 1. ve 3. alıştırmalar (Alış. 1 — Sol anahtarı)",
+      "summary": "Önce notaları okuyun ve elinizi doğru yerleştirin. 3/4 ölçüde 1. alıştırmayı sağ, ardından 3. alıştırmayı sol elle çalın. (Alış. 1 — Sol anahtarı)",
       "practiceTips": [
         "1. alıştırmayı toplam dört, 3. alıştırmayı iki kez çalın."
       ]
     },
-    "serenite": {
+    "p7.2-2-notes-elevees-sol": {
+      "title": "Tiz notalar — 1. ve 3. alıştırmalar (Alış. 2 — Sol anahtarı)",
+      "summary": "Önce notaları okuyun ve elinizi doğru yerleştirin. 3/4 ölçüde 1. alıştırmayı sağ, ardından 3. alıştırmayı sol elle çalın. (Alış. 2 — Sol anahtarı)",
+      "practiceTips": [
+        "1. alıştırmayı toplam dört, 3. alıştırmayı iki kez çalın."
+      ]
+    },
+    "p7.3-3-notes-elevees-fa": {
+      "title": "Tiz notalar — 2. ve 4. alıştırmalar (Alış. 3 — Fa anahtarı)",
+      "summary": "Önce notaları okuyun, sonra elinizi doğru konuma yerleştirin. 2. alıştırmayı sağ, ardından 4. alıştırmayı sol elle çalın. (Alış. 3 — Fa anahtarı)",
+      "practiceTips": [
+        "2. alıştırmayı toplam dört, 4. alıştırmayı iki kez çalın."
+      ]
+    },
+    "p7.4-4-notes-elevees-fa": {
+      "title": "Tiz notalar — 2. ve 4. alıştırmalar (Alış. 4 — Fa anahtarı)",
+      "summary": "Önce notaları okuyun, sonra elinizi doğru konuma yerleştirin. 2. alıştırmayı sağ, ardından 4. alıştırmayı sol elle çalın. (Alış. 4 — Fa anahtarı)",
+      "practiceTips": [
+        "2. alıştırmayı toplam dört, 4. alıştırmayı iki kez çalın."
+      ]
+    },
+    "p7.5-serenite": {
       "title": "Dinginlik (Sérénité)",
       "summary": "P. Maillard-Verger’in 4/4 ölçüde sakin ve yumuşak parçası. Legato akıcılığını ve iki el dengesini koruyun.",
       "practiceTips": [
         "4. ölçüdeki bağlı D4 notasını yeniden basmadan tutun."
       ]
     },
-    "accords-2-3-sons": {
+    "p7.6-6-accords-2-et-3-sons": {
       "title": "2 ve 3 Sesli Akorlar",
       "summary": "Do majör ve Do minör akor çalışması; yavaş ve belirgin vurgulu çalınır.",
       "practiceTips": [
         "Akorun tüm notalarına aynı anda basın ve her bölümü ikişer kez tekrarlayın."
       ]
     },
-    "p08-ex07-la-mineur": {
+    "p08-tonalites-do-la-guide": {
+      "title": "Do Majör ve La Minör — Legato, Staccato ve Başparmak Geçişleri",
+      "summary": "Akıcı başparmak geçişleri geliştirin, sakin disonansları keşfedin ve keskin staccato ile şarkılı legato arasındaki karşıtlığı vurgulayın.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Gam Hazırlığı ve Artikülasyon Karşıtlığı"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Bu bölüm Do Majör ve La Minör'ü temel gam hazırlığıyla birleştirir: büyük basılı notalar ile küçük ipucu notaları arasındaki farka dikkat edin ve geçiş yapmadan önce başparmağı tuşlara yakın kaydırın."
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Passage du pouce (Alış. 8–9): dirseği kaldırmadan avucun altından rahatça geçebilmesi için başparmağı gevşek ve yatay tutun.",
+            "Dissonances (Alış. 10): her armonik sürtünmeyi sakince tutup sıcaklığa ve konsonansa nasıl çözüldüğünü dinleyin.",
+            "Legato–Staccato (PDF 11): başlangıçta karşıtlığı biraz abartın — legato için derin ve bağlı tuşlar, staccato için hafif ve yaylanan parmak uçları."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Danslar ve Halk Karakteri",
+          "text": "Bourrée d'Auvergne'e canlı bir enerji, Clementi'nin Andantino'suna berrak bir klasik zarafet ve Étude de phrasé'ye net müzikal cümleler katın."
+        }
+      ]
+    },
+    "p8.1-7-tonalites-la-mineur": {
       "title": "7 — La Minör",
       "summary": "3/4 ölçüde la minör iki el okuma ve koordinasyon alıştırması."
     },
-    "p08-ex08-passage-pouce-ut": {
+    "p8.2-8-preparation-gammes-ut-majeur": {
       "title": "8 — Başparmak Geçişi (Do Majör)",
       "summary": "Do majör gamına hazırlık ve kapanış akor kadansı."
     },
-    "p08-ex09-passage-pouce-la": {
+    "p8.3-9-preparation-gammes-la-mineur": {
       "title": "9 — Başparmak Geçişi (La Minör)",
       "summary": "Sol# içeren armonik la minör hazırlığı, tekrarlar ve son akorlar."
     },
-    "p08-ex10-dissonances": {
+    "p8.4-10-dissonances": {
       "title": "10 — Uyumsuz Aralıklar",
       "summary": "mf/f gürlük ve fermata ile sostenuto disonans çalışması. 3 kez çalın."
     },
-    "p09-bourree-dauvergne": {
+    "p9.1-bourree-d-auvergne": {
       "title": "Bourrée d'Auvergne",
       "summary": "Neşeli ve rustik bir Auvergne dansı (E. Van de Velde). Her ölçünün ilk vuruşunu güçlü vurgulayın."
     },
-    "p10-andantino-clementi": {
+    "p10.1-andantino": {
       "title": "Andantino (Clementi)",
       "summary": "Clementi tarzında 3/4’lük parça. İlk sekiz ölçüyü tekrarlayın ve sonda yavaşlayın."
     },
-    "p10-savez-vous-planter-les-choux": {
+    "p10.2-savez-vous-planter-les-choux": {
       "title": "Savez-vous planter les choux?",
       "summary": "Sözleri ve D.C. dönüşü olan 6/8 Fransız halk şarkısı."
     },
-    "p11-legato-staccato-1-2": {
-      "title": "Legato–Staccato (No. 1–2)",
-      "summary": "İki el sol anahtarında legato, staccato ve bağlı/kopuk gruplar."
+    "p11.1-1-legato-staccato": {
+      "title": "Legato–Staccato (No. 1–2) (Alış. 1)",
+      "summary": "İki el sol anahtarında legato, staccato ve bağlı/kopuk gruplar. (Alış. 1)"
     },
-    "p11-legato-staccato-3-4": {
-      "title": "Legato–Staccato (No. 3–4)",
-      "summary": "İki el fa anahtarında legato ve staccato geçişleri."
+    "p11.2-2-legato-staccato": {
+      "title": "Legato–Staccato (No. 1–2) (Alış. 2)",
+      "summary": "İki el sol anahtarında legato, staccato ve bağlı/kopuk gruplar. (Alış. 2)"
     },
-    "p11-bavardage": {
+    "p11.3-3-legato-staccato": {
+      "title": "Legato–Staccato (No. 3–4) (Alış. 3)",
+      "summary": "İki el fa anahtarında legato ve staccato geçişleri. (Alış. 3)"
+    },
+    "p11.4-4-legato-staccato": {
+      "title": "Legato–Staccato (No. 3–4) (Alış. 4)",
+      "summary": "İki el fa anahtarında legato ve staccato geçişleri. (Alış. 4)"
+    },
+    "p11.5-bavardage": {
       "title": "Bavardage",
       "summary": "2/4 ölçüde iki el arasında sırayla akan melodik sohbet."
     },
-    "p11-etude-de-phrase": {
+    "p11.6-etude-de-phrase": {
       "title": "Étude de phrasé",
       "summary": "Legato, staccato ve louré artikülasyonlarını ve cédez bitişini çalıştıran etüt."
     },
-    "p12-ex07-fa-majeur": {
+    "p12-tonalites-fa-re-guide": {
+      "title": "Fa Majör ve Re Minör (1♭) — 7 Artikülasyon ve Noktalı Ritimler",
+      "summary": "Si♭ notasını içselleştirin, PDF 12'deki 7 artikülasyon kalıbını uygulayın, noktalı ritimlerde ustalaşın ve iki sesli kanonları dengeleyin.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Donanım: 1 Bemol (Si♭)"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Başlamadan önce tüm Si notalarını kontrol edin ki Si♭ parmaklarınızın altında kendiliğinden oluşsun. Fa Majör'de başparmak geçişinden önce sağ elin 4. parmak dönüşüne dikkat edin — başparmağı siyah tuşa zorlamayın."
+        },
+        {
+          "kind": "callout",
+          "tone": "note",
+          "title": "PDF 12 — Yedi Artikülasyon Kalıbı",
+          "text": "Her alıştırma güvenle öğrenildiğinde basılı 7 artikülasyonun tamamıyla tekrarlayın: (1) baştan sona staccato, (2) baştan sona legato, (3) dönüşümlü iki notalı bağ ve staccato, ve (4–7) karma ritmik gruplamalar."
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Notes pointées (PDF 15): noktalı figürlerin ağır veya salınımlı değil net kalması için zihninizde onaltılık notalara bölün.",
+            "Kanonlar (Brise de printemps, Marée montante): her iki eli eşit ölçüde dinleyin — ikinci ses, birinciyle aynı net biçimde yanıt vermelidir.",
+            "Klasik parçalar (Diabelli, Clementi, Mozart): her melodinin parlaması için eşlik figürlerini hafif ve eşit tutun."
+          ]
+        }
+      ]
+    },
+    "p12.1-7-tonalites-fa-majeur": {
       "title": "7 — Fa Majör",
       "summary": "Fa majör (si♭), eller paralel. Sekizer nota çalın: hepsi kesik; hepsi bağlı; dört kesik, dört bağlı; dört bağlı, dört kesik; iki kesik, iki bağlı; iki bağlı, iki kesik; üç bağlı, bir kesik. Son üç grubu ayrı ayrı ikişer kez çalın."
     },
-    "p12-ex08-re-mineur": {
+    "p12.1-7-tonalites-fa-majeur-articulation-1": {
+      "title": "7 — Fa Majör (Artikülasyon 1 (staccato))",
+      "summary": "Fa majör (si♭), eller paralel. Sekizer nota çalın: hepsi kesik; hepsi bağlı; dört kesik, dört bağlı; dört bağlı, dört kesik; iki kesik, iki bağlı; iki bağlı, iki kesik; üç bağlı, bir kesik. Son üç grubu ayrı ayrı ikişer kez çalın. (Artikülasyon 1 (staccato))"
+    },
+    "p12.1-7-tonalites-fa-majeur-articulation-2": {
+      "title": "7 — Fa Majör (Artikülasyon 2 (legato))",
+      "summary": "Fa majör (si♭), eller paralel. Sekizer nota çalın: hepsi kesik; hepsi bağlı; dört kesik, dört bağlı; dört bağlı, dört kesik; iki kesik, iki bağlı; iki bağlı, iki kesik; üç bağlı, bir kesik. Son üç grubu ayrı ayrı ikişer kez çalın. (Artikülasyon 2 (legato))"
+    },
+    "p12.1-7-tonalites-fa-majeur-articulation-3": {
+      "title": "7 — Fa Majör (Artikülasyon 3 (dönüşümlü))",
+      "summary": "Fa majör (si♭), eller paralel. Sekizer nota çalın: hepsi kesik; hepsi bağlı; dört kesik, dört bağlı; dört bağlı, dört kesik; iki kesik, iki bağlı; iki bağlı, iki kesik; üç bağlı, bir kesik. Son üç grubu ayrı ayrı ikişer kez çalın. (Artikülasyon 3 (dönüşümlü))"
+    },
+    "p12.1-7-tonalites-fa-majeur-articulation-4": {
+      "title": "7 — Fa Majör (Artikülasyon 4)",
+      "summary": "Fa majör (si♭), eller paralel. Sekizer nota çalın: hepsi kesik; hepsi bağlı; dört kesik, dört bağlı; dört bağlı, dört kesik; iki kesik, iki bağlı; iki bağlı, iki kesik; üç bağlı, bir kesik. Son üç grubu ayrı ayrı ikişer kez çalın. (Artikülasyon 4)"
+    },
+    "p12.1-7-tonalites-fa-majeur-articulation-5": {
+      "title": "7 — Fa Majör (Artikülasyon 5)",
+      "summary": "Fa majör (si♭), eller paralel. Sekizer nota çalın: hepsi kesik; hepsi bağlı; dört kesik, dört bağlı; dört bağlı, dört kesik; iki kesik, iki bağlı; iki bağlı, iki kesik; üç bağlı, bir kesik. Son üç grubu ayrı ayrı ikişer kez çalın. (Artikülasyon 5)"
+    },
+    "p12.1-7-tonalites-fa-majeur-articulation-6": {
+      "title": "7 — Fa Majör (Artikülasyon 6)",
+      "summary": "Fa majör (si♭), eller paralel. Sekizer nota çalın: hepsi kesik; hepsi bağlı; dört kesik, dört bağlı; dört bağlı, dört kesik; iki kesik, iki bağlı; iki bağlı, iki kesik; üç bağlı, bir kesik. Son üç grubu ayrı ayrı ikişer kez çalın. (Artikülasyon 6)"
+    },
+    "p12.1-7-tonalites-fa-majeur-articulation-7": {
+      "title": "7 — Fa Majör (Artikülasyon 7)",
+      "summary": "Fa majör (si♭), eller paralel. Sekizer nota çalın: hepsi kesik; hepsi bağlı; dört kesik, dört bağlı; dört bağlı, dört kesik; iki kesik, iki bağlı; iki bağlı, iki kesik; üç bağlı, bir kesik. Son üç grubu ayrı ayrı ikişer kez çalın. (Artikülasyon 7)"
+    },
+    "p12.2-8-tonalites-re-mineur": {
       "title": "8 — Re Minör",
       "summary": "Do♯ içeren armonik re minör paralel beş parmak alıştırması."
     },
-    "p12-ex09-passage-pouce-fa": {
+    "p12.3-9-passage-du-pouce-fa-majeur": {
       "title": "9 — Başparmak Geçişi (Fa Majör)",
       "summary": "Akıcı bir başparmak geçişiyle fa majör gama hazırlanın. İlk beş ölçüyü tekrarlayıp sondaki birlik notayı yalnızca bir kez çalın."
     },
-    "p12-ex10-passage-pouce-re": {
+    "p12.4-10-passage-du-pouce-re-mineur": {
       "title": "10 — Başparmak Geçişi (Re Minör)",
       "summary": "Si♭ ve do♯ içeren iki tekrarlı re minör hazırlığı."
     },
-    "p12-ex11-la-caille": {
+    "p12.5-11-la-caille": {
       "title": "11 — La Caille",
       "summary": "Keskin vurgulu, tekrarlı 3/8 taklitçi ritim çalışması."
     },
-    "p13-rondo-diabelli": {
+    "p12.5-11-la-caille-variante": {
+      "title": "11 — La Caille (alternatif parmak — Sağ el 3-2-1 / Sol el 4-3-2)",
+      "summary": "Keskin vurgulu, tekrarlı 3/8 taklitçi ritim çalışması. (alternatif parmak — Sağ el 3-2-1 / Sol el 4-3-2)"
+    },
+    "p13.1-rondo-diabelli": {
       "title": "1 — Rondo (Diabelli)",
       "summary": "Do majörde 6/8 Grazioso parça; sol el 8. ölçüde fa anahtarına geçer."
     },
-    "p13-au-moulin": {
+    "p13.2-au-moulin": {
       "title": "2 — Au Moulin",
       "summary": "Düzenleyen E. Van de Velde; dinamik kontrastlı ve rall. bitişli Moderato ben marcato."
     },
-    "p13-la-tortue-en-marche": {
+    "p13.3-la-tortue-en-marche-dissonances": {
       "title": "3 — La Tortue en Marche — Uyumsuz Aralıklar",
       "summary": "Sol elde ikililer ve sağ elde tek notaların sırayla çalındığı yavaş etüt."
     },
-    "p14-la-tour-prends-garde": {
+    "p14.1-4-la-tour-prends-garde": {
       "title": "4 — La Tour, Prends Garde!",
       "summary": "Sözleri ve 3 kez D.C. dönüşü olan 6/8 Fransız halk şarkısı."
     },
-    "p14-gentil-coquelicot": {
+    "p14.2-5-gentil-coquelicot": {
       "title": "5 — Gentil Coquelicot",
       "summary": "3/4 ve 2/4 arasında değişen, sözlü ve D.C. işaretli Fransız şarkısı."
     },
-    "p14-a-paris": {
+    "p14.3-6-a-paris-a-paris": {
       "title": "6 — A Paris, à Paris...",
       "summary": "2/4 enerjik şarkı; ilk bölüm 3 kez tekrarlanır, sonra ff’ye kadar hızlanır."
     },
-    "p15-ex01-notes-elevees": {
+    "p15.0-notes-elevees-graves-tableau": {
+      "title": "1 — Tiz Ek Çizgi Notaları (Okuma tablosu)",
+      "summary": "Sol anahtarının üstündeki ek çizgi notalarını (sol–mi) okuma çalışması. (Okuma tablosu)"
+    },
+    "p15.1-1-notes-elevees": {
       "title": "1 — Tiz Ek Çizgi Notaları",
       "summary": "Sol anahtarının üstündeki ek çizgi notalarını (sol–mi) okuma çalışması."
     },
-    "p15-ex02-notes-graves": {
+    "p15.2-2-notes-graves": {
       "title": "2 — Pes Ek Çizgi Notaları",
       "summary": "Sol anahtarının altındaki ek çizgi notalarını (do–sol) okuma çalışması."
     },
-    "p15-ex03-notes-pointees-sol": {
+    "p15.3-3-notes-pointees-rythmes-sol": {
       "title": "3 — Noktalı Notalar — Ritimler (Sol)",
       "summary": "4/4 ölçüde iki el sol anahtarında noktalı ritimler."
     },
-    "p15-ex04-notes-pointees-fa": {
+    "p15.4-4-notes-pointees-rythmes-fa": {
       "title": "4 — Noktalı Notalar — Ritimler (Fa)",
       "summary": "3/4 ölçüde iki el fa anahtarında noktalı ritimler."
     },
-    "p15-jeux-de-lumiere": {
+    "p15.5-5-jeux-de-lumiere": {
       "title": "5 — Jeux de Lumière (P. Maillard-Verger)",
       "summary": "Re minörde 3/4 Andantino; do♯ değiştirme ve zarif cümlelemesine dikkat edin."
     },
-    "p16-brise-de-printemps": {
+    "p16.1-6-brise-de-printemps": {
       "title": "6 — Brise de Printemps (Fa Majör Kanon)",
       "summary": "4/4 ölçüde iki sesli fa majör kanon."
     },
-    "p16-maree-montante": {
+    "p16.2-7-maree-montante": {
       "title": "7 — Marée Montante (Re Minör Kanon)",
       "summary": "3/4 ölçüde staccato ve legato kontrastlı re minör kanon."
     },
-    "p16-etude-en-forme-de-gamme": {
+    "p16.3-8-etude-en-forme-de-gamme": {
       "title": "8 — Étude en forme de gamme",
       "summary": "İkinci yarıda eller arasında geçişen fa majör gam etüdü."
     },
-    "p16-le-coq": {
+    "p16.4-9-le-coq": {
       "title": "9 — Le Coq",
       "summary": "\"Co co ri co\" sözlü ve çift noktalı enerjik 4/4 ritim çalışması."
     },
-    "p17-allegro-moderato-clementi": {
+    "p17.1-allegro-moderato": {
       "title": "1 — Allegro-Moderato (Clementi’den)",
       "summary": "f/p kontrastlı, tekrarlı ve Lento bitişli 3/4 do majör parça."
     },
-    "p17-promenons-nous": {
+    "p17.2-promenons-nous": {
       "title": "2 — Promenons-nous",
       "summary": "Fa majörde vurgulu 4/4 şarkı, sözler ve son fermata ile."
     },
-    "p18-la-marjolaine": {
+    "p18.1-la-marjolaine": {
       "title": "3 — La Marjolaine",
       "summary": "Re minörde 6/8 Allegretto; sol elde anahtar değişimleri içerir."
     },
-    "p18-ah-vous-dirai-je-maman": {
+    "p18.2-ah-vous-dirai-je-maman": {
       "title": "4 — Ah! vous dirai-je, Maman... (Mozart)",
       "summary": "Mozart’ın Thème / Réponse diyaloğu; sözlü ve rall. bitişli."
     },
-    "p28-ex04-sib-majeur": {
-      "title": "4 — Si Bemol Majör",
-      "summary": "Si♭ majörde paralel oktav alıştırması (sayfada ayrıca fa anahtarında iki kısa ritim çeşitlemesi yer alır)."
+    "p19-tonalites-sol-mi-guide": {
+      "title": "Sol Majör ve Mi Minör (1♯) — Kadanslar ve Rameau'nun Minuetto'su",
+      "summary": "Fa♯ notasını elin altında hazır tutun, alıştırmaları ritim ve artikülasyonlarla eşleştirin ve Rameau'nun Minuetto'sunda tekrarları çeşitlendirin.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Donanım: 1 Diyez (Fa♯)"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Fa♯ göründüğünde son anda öne atılmamak için elinizi siyah tuşlara doğru biraz daha içeride konumlandırın. Isınırken ritim kalıplarını (PDF 3) ve artikülasyon desenlerini (PDF 12) uyarlamaya devam edin."
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Cadences — Accords (Alış. 5): alt akor seslerini eşit dengelerken en üstteki melodi notasını nazikçe öne çıkarın.",
+            "Senkop ve aksak girişler (Le Forgeron, Carillon sylvestre): aksak girişlerin tam zamanında gelmesi için altta sessiz ve sabit bir nabız tutun.",
+            "Clochettes ve La Marguerite: rahat sol el desteği üzerinde şeffaf, gümüş gibi bir tiz cümleleme hedefleyin."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "info",
+          "title": "PDF 21 — Rameau'nun Minuetto'su",
+          "text": "Bu küçük Menüette aynı motif birkaç kez tekrarlanır. Basılı her nüansa saygı gösterip ton rengini ve gürlüğü hafifçe çeşitlendirerek zarafet ve sadelikle çalın."
+        }
+      ]
     },
-    "p28-ex05-sol-mineur": {
-      "title": "5 — Sol Minör",
-      "summary": "Fa# ve çıkışta mi natürel içeren sol minör paralel oktav alıştırması."
-    },
-    "p28-ex06-passage-pouce-sib": {
-      "title": "6 — Başparmak Geçişi (Si♭ Majör)",
-      "summary": "İki tekrarlı ve forte bitişli si♭ majör gam hazırlığı."
-    },
-    "p28-ex07-passage-pouce-sol": {
-      "title": "7 — Başparmak Geçişi (Sol Minör)",
-      "summary": "Tekrarlar ve Pikardi üçlüsüyle biten dörtlük armonik sol minör hazırlığı."
-    },
-    "p28-ex08-cadences-accords": {
-      "title": "8 — Kadanslar — Akorlar",
-      "summary": "Si♭ majör ve sol minörde fermata ile biten akor kadansları."
-    },
-    "p29-toujours-ensemble": {
-      "title": "Toujours ensemble",
-      "summary": "Do majörde sık anahtar değişimli ve 26. ölçüde M.D. 8a sup. içeren oktav çalışması."
-    },
-    "p30-meunier-tu-dors": {
-      "title": "Meunier, tu dors...",
-      "summary": "Si♭ majörde 3/4 Fransız halk şarkısı; sözler, nüanslar ve tekrar içerir."
-    },
-    "p30-theme-en-sol-mineur": {
-      "title": "Sol Minör Tema (Mozart)",
-      "summary": "Fin, poco rit., tekrar ve D.C. içeren 4/4 Mozart teması."
-    },
-    "p30-le-merle": {
-      "title": "Le Merle",
-      "summary": "6/8 taklitçi ritim alıştırması; sağ el bir oktav üstten (m.d. 8va) çalar ve D.C. ile döner."
-    },
-    "p31-au-loin-dans-la-steppe": {
-      "title": "Au loin dans la steppe",
-      "summary": "Pierick Houdy’nin 3/4 (tek diyez) parçası; legato melodi ve kromatik bas çizgisi."
-    },
-    "p32-prelude-bref": {
-      "title": "Prélude bref (Kanon)",
-      "summary": "Orta bölümü tekrarlanan si♭ majör (3/4) kısa kanon."
-    },
-    "p32-la-caravane": {
-      "title": "La Caravane (Kanon)",
-      "summary": "Vurgular, crescendo ve rallentando bitişli sol minör (4/4) kanon."
-    },
-    "p33-sur-le-pont-du-nord": {
-      "title": "Sur le pont du Nord",
-      "summary": "Sözlü, Segno, anahtar değişimi ve D.C. içeren canlı 2/4 (tek diyez) halk şarkısı."
-    },
-    "p33-la-bonne-aventure": {
-      "title": "La Bonne Aventure",
-      "summary": "Si♭ majörde sözlü ve tekrarlı ritmik 2/4 Fransız şarkısı (s. 33–34)."
-    },
-    "p34-la-mere-michel": {
-      "title": "La Mère Michel",
-      "summary": "Sol minörde sözlü, vurgulu ve anahtar değişimli kararlı 2/4 halk şarkısı."
-    },
-    "p34-le-cheval-au-galop": {
-      "title": "Le Cheval au galop",
-      "summary": "Simetrik parmak numaralı ve D.C. dönüşlü tekrarlanan nota etüdü (4/4’ten 2/4’e)."
-    },
-    "p35-notes-graves-elevees": {
-      "title": "Pes Notalar — Tiz Notalar",
-      "summary": "Sol el için fa anahtarında iki ek çizgi okuma alıştırması."
-    },
-    "p35-etude-chromatique": {
-      "title": "Kromatik Etüt",
-      "summary": "4/4 ölçüde iki el paralel çıkan ve inen kromatik gam çalışması."
-    },
-    "p35-patrie-lointaine": {
-      "title": "Patrie lointaine",
-      "summary": "P. Maillard-Verger’in kromatik baslı ve yavaşlayan bitişli 6/8 (tek diyez) parçası."
-    },
-    "p19-ex01-sol-majeur": {
+    "p19.1-1-tonalites-sol-majeur": {
       "title": "1 — Sol Majör",
       "summary": "Sol majörde (1 diyez) paralel oktav alıştırması.",
       "practiceTips": [
         "Öğretmen, kitaptaki 2. sayfadan ritim kalıplarını, 11. sayfadan artikülasyon biçimlerini seçer."
       ]
     },
-    "p19-ex02-mi-mineur": {
+    "p19.2-2-tonalites-mi-mineur": {
       "title": "2 — Mi Minör",
       "summary": "Kromatik değiştiricilerle mi minörde paralel oktavlar.",
       "practiceTips": [
         "Öğretmen, kitaptaki 2. sayfadan ritim kalıplarını, 11. sayfadan artikülasyon biçimlerini seçer."
       ]
     },
-    "p19-ex03-passage-pouce-sol": {
+    "p19.3-3-passage-du-pouce-sol-majeur": {
       "title": "3 — Başparmak Geçişi (Sol Majör)",
       "summary": "Ters harekette tekrarlı sol majör gam hazırlığı."
     },
-    "p19-ex04-passage-pouce-mi": {
+    "p19.4-4-passage-du-pouce-mi-mineur": {
       "title": "4 — Başparmak Geçişi (Mi Minör)",
       "summary": "Ters harekette dörtlüklerle armonik mi minör (re#) hazırlığı."
     },
-    "p19-ex05-cadences-accords": {
+    "p19.5-5-cadences-accords": {
       "title": "5 — Kadanslar — Akorlar",
       "summary": "Fermatalı sol majör ve mi minör akor kadansları."
     },
-    "p20-le-forgeron": {
+    "p20.1-6-le-forgeron": {
       "title": "6 — Le Forgeron",
       "summary": "Belirgin vurgularla 4/4 senkop çalışması."
     },
-    "p20-a-cloche-pied": {
+    "p20.2-7-a-cloche-pied": {
       "title": "7 — À cloche-pied",
       "summary": "Sol majörde iki el arasında zıplayan ritim."
     },
-    "p20-carillon-sylvestre": {
+    "p20.3-8-carillon-sylvestre": {
       "title": "8 — Carillon sylvestre",
       "summary": "İki el arasında vuruş dışı (contretemps) çalışması."
     },
-    "p20-petit-canon": {
+    "p20.4-9-petit-canon": {
       "title": "9 — Petit canon",
       "summary": "3/4 ölçüde mi minörde tekrarlı kısa Largo kanon."
     },
-    "p21-minuetto-rameau": {
+    "p21.1-minuetto": {
       "title": "Minuetto (Rameau)",
       "summary": "Rameau’dan zarif 3/4 menüet (Sol–Do–Sol), f’den ppp’ye."
     },
-    "p22-clochettes-alpes-suisses": {
+    "p22.1-2-cluchettes-sur-les-alpes-suisses": {
       "title": "Clochettes sur les Alpes suisses",
       "summary": "8va bölümleri, anahtar değişimleri, tekrarlar ve rall. ile Alp çanları."
     },
-    "p22-la-marguerite": {
+    "p22.2-3-la-marguerite": {
       "title": "La Marguerite",
       "summary": "Sözlü ve D.C. dönüşlü 2/4 Fransız halk şarkısı."
     },
-    "p23-croisements": {
+    "p23-croisements-mains-alternees-guide": {
+      "title": "El Çaprazlamaları ve Dönüşümlü Eller",
+      "summary": "Altın çaprazlama kuralını (her zaman diğer elin üstünden) uygulayın, dönüşümlü pasajları kesintisiz bağlayın ve iki sesi dengeleyin.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Zarif El Çaprazlamaları"
+        },
+        {
+          "kind": "callout",
+          "tone": "note",
+          "title": "Altın Kural (PDF 27)",
+          "text": "Çapraz geçen el HER ZAMAN diğer elin ÜSTÜNDEN geçmelidir — asla altından değil — omuzlar düşük, dirsekler esnek kalarak çizginin tamamen kesintisiz duyulması sağlanır."
+        },
+        {
+          "kind": "list",
+          "ordered": true,
+          "items": [
+            "Hedef tuşu zahmetsizce bulmak için çaprazlamadan önce sıçramayı gözünüzle hazırlayın.",
+            "Mains alternées'te (PDF 27) el değiştirme noktasını dikkatle dinleyin: dinleyici eller arasında bir ek yeri değil, tek bir kesintisiz akış duymalıdır.",
+            "Invention à deux voix, La poule ve Méhul'ün Choral'inde her melodi sesini net artiküle edilmiş ve bağımsız tutun."
+          ]
+        }
+      ]
+    },
+    "p23.1-1-croisements": {
       "title": "1 — Croisements",
       "summary": "12/8 ölçüde do majör çapraz el arpejleri."
     },
-    "p23-farandole": {
+    "p23.2-2-farandole": {
       "title": "Farandole",
       "summary": "P. Maillard-Verger’den 6/8 canlı dans (Sol majör) ve poco allarg."
     },
-    "p24-chacun-son-tour": {
+    "p24.1-3-chacun-son-tour": {
       "title": "Chacun son tour",
       "summary": "Sol majörde 4/4 Ben marcato kanon; orta bölümü 3 kez tekrarlayın."
     },
-    "p24-conversation": {
+    "p24.2-4-conversation": {
       "title": "Conversation",
       "summary": "6/8 ölçüde mi minörde iki el arasında kanon."
     },
-    "p24-reveil-des-oiseaux": {
+    "p24.3-5-reveil-des-oiseaux": {
       "title": "Réveil des oiseaux",
       "summary": "Sol majör ve mi minörde kuş şarkıları; eller sekizli dizileri paylaşır."
     },
-    "p25-la-violette-double": {
+    "p25.1-la-violette-double": {
       "title": "La violette double",
       "summary": "Fa majörde (1 bemol) sözlü ve D.C. dönüşlü 6/8 esprili şarkı."
     },
-    "p25-choral-mehul": {
+    "p25.2-choral": {
       "title": "Choral (Méhul)",
       "summary": "Méhul’den ff, mf, f ve p karşıtlıklı Largo Maestoso koral."
     },
-    "p26-invention-a-deux-voix": {
+    "p26.1-3-invention-a-deux-voix": {
       "title": "Invention à deux voix",
       "summary": "Do majörde 2/4 tekrarlı ve poco rall. bitişli iki sesli invansiyon."
     },
-    "p26-la-poule": {
+    "p26.2-4-la-poule": {
       "title": "La poule",
       "summary": "2/4 ve 3/4 değişen, sözlü ve D.C. dönüşlü ritmik şarkı."
     },
-    "p26-rythme-imitatif": {
+    "p26.3-5-rythme-imitatif": {
       "title": "Rythme imitatif",
       "summary": "Staccato, vurgu ve D.C. içeren 4/4’ten 2/4’e taklit ritmi."
     },
-    "p27-ex01-mains-alternees": {
+    "p27.1-1-mains-alternees": {
       "title": "1 — Mains alternées",
       "summary": "Fa ve sol anahtarlarında sırayla dörtlü sekizlik gruplar."
     },
-    "p27-ex02-croisements": {
+    "p27.2-2-croisements": {
       "title": "2 — Croisements",
       "summary": "Çıkan ve inen çapraz el alıştırması; geçen el her zaman üstten geçer."
     },
-    "p27-ex03-croisements-accords": {
+    "p27.3-3-croisements": {
       "title": "3 — Croisements (Akorlar)",
       "summary": "Anahtar değişimli ve iki tekrarlı akorlu çapraz el etüdü."
     },
-    "p36-ex05-re-majeur": {
+    "p28-tonalites-sib-sol-guide": {
+      "title": "Si♭ Majör ve Sol Minör (2♭) — Çeşitlemeler ve Kromatik Çalışma",
+      "summary": "Si♭ ve Mi♭ çevresinde doğal biçimde yönlenin, ritmik çeşitlemeleri çalışın, elleri ünisonda hizalayın ve kromatiklerde tuşa yakın kayın.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Donanım: 2 Bemol (Si♭, Mi♭)"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Çalmadan önce parmak uçlarınızı hafifçe Si♭ ve Mi♭ üzerinde dinlendirerek tonun yapısını tanıyın. Bu iki siyah tuş hem başparmak geçişlerine hem el kaydırmalarına doğal birer kılavuz olur."
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Variantes (Alış. 4): parmak zamanlamasını eşitlemek ve zayıf parmakları güçlendirmek için basılı ritmik çeşitlemeleri yavaşça çalışın.",
+            "Toujours ensemble (PDF 29): iki el arasındaki tam ritmik eşzamanlılığı keskin bir dikkatle dinleyin.",
+            "Kanonlar ve halk ezgileri (Prélude bref, La Caravane, Meunier): doğal nefes noktalarını şekillendirmek için melodiyi bir kez yüksek sesle söyleyin.",
+            "Étude chromatique (PDF 35): parmak uçlarını tuşlara iyice yakın tutun ve minimum bilek sıçramasıyla beyaz tuşlardan siyah tuşlara eşit kayın."
+          ]
+        }
+      ]
+    },
+    "p28.1-4-tonalites-si-bemol-majeur": {
+      "title": "4 — Si Bemol Majör",
+      "summary": "Si♭ majörde paralel oktav alıştırması (sayfada ayrıca fa anahtarında iki kısa ritim çeşitlemesi yer alır)."
+    },
+    "p28.1-4-tonalites-si-bemol-majeur-var-1": {
+      "title": "4 — İki ritim çeşitlemesi (Var. 1)",
+      "summary": "İki eli bir oktav aralıkla çalın. 4/4 ve 3/4 kalıplarında > işaretli notaları vurgulayın. Her kalıptaki üç noktada durun. (Var. 1)"
+    },
+    "p28.1-4-tonalites-si-bemol-majeur-var-2": {
+      "title": "4 — İki ritim çeşitlemesi (Var. 2)",
+      "summary": "İki eli bir oktav aralıkla çalın. 4/4 ve 3/4 kalıplarında > işaretli notaları vurgulayın. Her kalıptaki üç noktada durun. (Var. 2)"
+    },
+    "p28.2-5-tonalites-sol-mineur": {
+      "title": "5 — Sol Minör",
+      "summary": "Fa# ve çıkışta mi natürel içeren sol minör paralel oktav alıştırması."
+    },
+    "p28.3-6-passage-du-pouce-si-bemol-majeur": {
+      "title": "6 — Başparmak Geçişi (Si♭ Majör)",
+      "summary": "İki tekrarlı ve forte bitişli si♭ majör gam hazırlığı."
+    },
+    "p28.4-7-passage-du-pouce-sol-mineur": {
+      "title": "7 — Başparmak Geçişi (Sol Minör)",
+      "summary": "Tekrarlar ve Pikardi üçlüsüyle biten dörtlük armonik sol minör hazırlığı."
+    },
+    "p28.5-8-cadences-accords": {
+      "title": "8 — Kadanslar — Akorlar",
+      "summary": "Si♭ majör ve sol minörde fermata ile biten akor kadansları."
+    },
+    "p29.1-toujours-ensemble": {
+      "title": "Toujours ensemble",
+      "summary": "Do majörde sık anahtar değişimli ve 26. ölçüde M.D. 8a sup. içeren oktav çalışması."
+    },
+    "p30.1-2-meunier-tu-dors": {
+      "title": "Meunier, tu dors...",
+      "summary": "Si♭ majörde 3/4 Fransız halk şarkısı; sözler, nüanslar ve tekrar içerir."
+    },
+    "p30.2-3-theme-en-sol-mineur-mozart": {
+      "title": "Sol Minör Tema (Mozart)",
+      "summary": "Fin, poco rit., tekrar ve D.C. içeren 4/4 Mozart teması."
+    },
+    "p30.3-4-le-merle": {
+      "title": "Le Merle",
+      "summary": "6/8 taklitçi ritim alıştırması; sağ el bir oktav üstten (m.d. 8va) çalar ve D.C. ile döner."
+    },
+    "p31.1-au-loin-dans-la-steppe": {
+      "title": "Au loin dans la steppe",
+      "summary": "Pierick Houdy’nin 3/4 (tek diyez) parçası; legato melodi ve kromatik bas çizgisi."
+    },
+    "p32.1-2-prelude-bref": {
+      "title": "Prélude bref (Kanon)",
+      "summary": "Orta bölümü tekrarlanan si♭ majör (3/4) kısa kanon."
+    },
+    "p32.2-3-la-caravane": {
+      "title": "La Caravane (Kanon)",
+      "summary": "Vurgular, crescendo ve rallentando bitişli sol minör (4/4) kanon."
+    },
+    "p33.1-1-sur-le-pont-du-nord": {
+      "title": "Sur le pont du Nord",
+      "summary": "Sözlü, Segno, anahtar değişimi ve D.C. içeren canlı 2/4 (tek diyez) halk şarkısı."
+    },
+    "p33.2-2-la-bonne-aventure": {
+      "title": "La Bonne Aventure",
+      "summary": "Si♭ majörde sözlü ve tekrarlı ritmik 2/4 Fransız şarkısı (s. 33–34)."
+    },
+    "p34.1-3-la-mere-michel": {
+      "title": "La Mère Michel",
+      "summary": "Sol minörde sözlü, vurgulu ve anahtar değişimli kararlı 2/4 halk şarkısı."
+    },
+    "p34.2-4-le-cheval-au-galop": {
+      "title": "Le Cheval au galop",
+      "summary": "Simetrik parmak numaralı ve D.C. dönüşlü tekrarlanan nota etüdü (4/4’ten 2/4’e)."
+    },
+    "p35.0-notes-graves-elevees-tableau": {
+      "title": "Pes Notalar — Tiz Notalar (Okuma tablosu — Sol el)",
+      "summary": "Sol el için fa anahtarında iki ek çizgi okuma alıştırması. (Okuma tablosu — Sol el)"
+    },
+    "p35.1-1-notes-graves": {
+      "title": "Pes Notalar — Tiz Notalar (Alış. 1 — Kalın notalar (Sol el))",
+      "summary": "Sol el için fa anahtarında iki ek çizgi okuma alıştırması. (Alış. 1 — Kalın notalar (Sol el))"
+    },
+    "p35.2-2-notes-elevees": {
+      "title": "Pes Notalar — Tiz Notalar (Alış. 2 — Tiz notalar (Sol el))",
+      "summary": "Sol el için fa anahtarında iki ek çizgi okuma alıştırması. (Alış. 2 — Tiz notalar (Sol el))"
+    },
+    "p35.3-3-etude-chromatique": {
+      "title": "Kromatik Etüt",
+      "summary": "4/4 ölçüde iki el paralel çıkan ve inen kromatik gam çalışması."
+    },
+    "p35.4-4-patrie-lointaine": {
+      "title": "Patrie lointaine",
+      "summary": "P. Maillard-Verger’in kromatik baslı ve yavaşlayan bitişli 6/8 (tek diyez) parçası."
+    },
+    "p36-tonalites-re-si-guide": {
+      "title": "Re Majör ve Si Minör (2♯) — Artikülasyon Çeşitlemeleri ve Danslar",
+      "summary": "Fa♯ ve Do♯ notalarına rahatça yerleşin, ad lib. ritim ve artikülasyon çeşitlemelerini uygulayın ve dans parçalarına canlılık kazandırın.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Donanım: 2 Diyez (Fa♯, Do♯)"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Parmakların düzleşmeden Fa♯ ve Do♯ üzerinde rahatça kıvrılması için elin tuş kapağına biraz daha yakın durmasına izin verin. Kitabın talimatını unutmayın: notalar oturduktan sonra ritim kalıplarını (PDF 3) ve artikülasyon desenlerini (PDF 12) özgürce (ad lib.) uyarlayın."
+        },
+        {
+          "kind": "list",
+          "ordered": true,
+          "items": [
+            "Önce Alış. 6'yı ve basılı çeşitlemesini (Var.) ayrı ayrı çalarak Si Minör'ün tizleştirilmiş yeden sesi (La♯) için berrak tonu dinleyin.",
+            "On danse à la cour ve Mon père m'a donné un mari parçalarında ağır akorlar yerine canlı artikülasyonla hafif ve dans eder gibi bir nabız koruyun."
+          ]
+        }
+      ]
+    },
+    "p36.1-5-tonalites-re-majeur": {
       "title": "5 — Re Majör",
       "summary": "Re majörde (4/4) 1–4. ölçüler tekrarlı dönüşümlü çalışma."
     },
-    "p36-ex06-si-mineur": {
+    "p36.2-6-tonalites-si-mineur": {
       "title": "6 — Si Minör",
       "summary": "Armonik si minörde (la#) fermatalı dönüşümlü çalışma."
     },
-    "p36-ex06-var": {
+    "p36.2-6-tonalites-si-mineur-var": {
       "title": "6 (Var.) — Si Minör",
       "summary": "Sol anahtarında iki el ünison 8 ölçülük varyasyon."
     },
-    "p36-ex07-passage-pouce-re": {
+    "p36.3-7-passage-du-pouce-re-majeur": {
       "title": "7 — Başparmak Geçişi (Re Majör)",
       "summary": "Tekrar ve akor kadanslı re majör gam hazırlığı."
     },
-    "p36-ex08-si-mineur": {
+    "p36.4-8-passage-du-pouce-si-mineur": {
       "title": "8 — Si Minör",
       "summary": "İki tekrarlı ve forte bitişli dörtlük armonik si minör çalışması."
     },
-    "p37-on-danse-a-la-cour": {
+    "p37.1-1-on-danse-a-la-cour": {
       "title": "On danse à la cour",
       "summary": "Pierick Houdy’nin sol majör (3/4) zarif parçası (s. 37–38)."
     },
-    "p38-mon-pere-ma-donne-un-mari": {
+    "p38.1-2-mon-pere-m-a-donne-un-mari": {
       "title": "Mon père m'a donné un mari",
       "summary": "Sözleri, fermata ve D.C. dönüşü olan 6/8 Fransız halk şarkısı."
     },
-    "p39-poignet-01": {
+    "p39-tenue-poignet-guide": {
+      "title": "Doğru Bilek Duruşu ve Fa Anahtarı Akıcılığı",
+      "summary": "Poignet alıştırmalarında düz ve esnek bir bilek koruyun, sol eli güçlendirin ve alt bölgedeki arpejleri temiz okuyun.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Doğru Bilek Duruşu İçin (PDF 39)"
+        },
+        {
+          "kind": "paragraph",
+          "text": "PDF 39'daki üç bilek alıştırması, kıvrımlı parmaklar net ve artiküle işi yaparken bileği sakin, düz ve esnek tutmayı öğretir — ne tuşların altına çökerek ne de yukarı kamburlaşarak."
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Eller ayrı kontrol: elinizin üstünü yandan izleyin; cümleler arasında nazikçe nefes alabilecek kadar dengeli ve özgür hissetmelidir.",
+            "Étude pour la main gauche (PDF 40): sol ele de sağ elden beklediğiniz parlak berraklığı ve kontrolü kazandırın.",
+            "Fa anahtarı okuma (PDF 43 Alış. 1–4): canlı arpej figürlerini çalmadan önce Do, Mi ve Sol el konumlarını sessizce takip edin.",
+            "Les Roseaux ve Technique moderne: pırıltılı dokuları temiz ve aceleci olmayan pedallamayla dengeleyin."
+          ]
+        }
+      ]
+    },
+    "p39.1-1-pour-la-bonne-tenue-du-poignet": {
       "title": "Bilek Kontrolü (No. 1)",
       "summary": "Do majörde (3/4) tutulan akor üzerinde komşu nota çalışması."
     },
-    "p39-poignet-02": {
+    "p39.2-2-pour-la-bonne-tenue-du-poignet": {
       "title": "Bilek Kontrolü (No. 2)",
       "summary": "Sol el akorları üzerinde sağ elde kromatik sekizlikler (4/4)."
     },
-    "p39-poignet-03": {
+    "p39.3-3-pour-la-bonne-tenue-du-poignet": {
       "title": "Bilek Kontrolü (No. 3)",
       "summary": "Sağ el akorları altında sol elde kromatik sekizlikler (4/4)."
     },
-    "p40-canon-re-majeur": {
+    "p40.1-4-canon-en-re-majeur": {
       "title": "Re Majör Kanon",
       "summary": "Re majörde (6/8) la pedal sesi üzerinde legato kanon."
     },
-    "p40-chant-indien": {
+    "p40.2-5-chant-indien-canon-en-si-mineur": {
       "title": "Chant indien (Si Minör Kanon)",
       "summary": "Armonik si minörde (3/4) Andantino iki sesli kanon."
     },
-    "p40-etude-main-gauche": {
+    "p40.3-6-etude-pour-la-main-gauche": {
       "title": "Sol El Etüdü",
       "summary": "Re majörde (4/4) Moderato sol el etüdü; sonda sol anahtarı ve 8a sup."
     },
-    "p40-cascatelle": {
+    "p40.4-7-cascatelle": {
       "title": "Cascatelle",
       "summary": "Si minörde (4/4) tutulan sol el üzerinde akıcı sağ el sekizlikleri."
     },
-    "p40-dissonances": {
+    "p40.5-8-dissonances": {
       "title": "Dissonances",
       "summary": "Sol anahtarında 8a ve tekrarlı Vif disonans çalışması (re majör 2/4)."
     },
-    "p41-andantino-en-fa": {
+    "p41.1-andantino-en-fa": {
       "title": "Andantino Fa Majör (Steibelt)",
       "summary": "Steibelt’in fa majör (3/8) parçası (s. 41–42), ad libitum kadanslı."
     },
-    "p42-le-petit-chasseur": {
+    "p42.1-2-le-petit-chasseur": {
       "title": "Le petit chasseur",
       "summary": "Sözlü, anahtar değişimli ve tekrarlı re majör (2/4) Fransız şarkısı."
     },
-    "p43-ex01": {
+    "p43.1-1-lent": {
       "title": "1 (Fa Anahtarı — Do)",
       "summary": "Lent 6/8 do majör kırık akor çalışması, kısa sol anahtarı geçişli."
     },
-    "p43-ex02": {
+    "p43.2-2-lent": {
       "title": "2 (Fa Anahtarı — Mi)",
       "summary": "Fa anahtarında mi’den başlayan 6/8 do majör kırık akorları."
     },
-    "p43-ex03": {
+    "p43.3-3-lent": {
       "title": "3 (Fa Anahtarı — Sol)",
       "summary": "Fa anahtarında sol’den başlayan 6/8 do majör kırık akorları."
     },
-    "p43-ex04-vif": {
+    "p43.4-4-vif": {
       "title": "4 (Arpejler — Vif)",
       "summary": "Do majörde (6/8) canlı dönüşümlü arpej dizisi."
     },
-    "p43-les-roseaux": {
+    "p43.5-5-les-roseaux": {
       "title": "Les Roseaux",
       "summary": "Do majörde (3/4) Modéré parça: önce sağ el sonra sol el arpejleri."
     },
-    "p43-technique-moderne": {
+    "p43.6-6-technique-moderne": {
       "title": "Technique moderne",
       "summary": "Lent 6/8 inen bitonal akorlar ve arpejli kapanış."
     },
-    "p52-ex07-la-majeur": {
-      "title": "7 — La Majör",
-      "summary": "Üç diyezli ton (fa#, do#, sol#): 4/4 paralel oktav çalışması (basılı 6/8 fa anahtarı varyasyonu ile)."
+    "p44-tonalites-mib-do-guide": {
+      "title": "Mi♭ Majör ve Do Minör (3♭) — Ek Çizgi Okuma ve A–F Çeşitlemeleri",
+      "summary": "Üç bemol üzerinde yönlenin, PDF 44'teki anahtar okuma ipucunu izleyin, A–F artikülasyon çeşitlemelerini çalışın ve Haydn ile vals çizgilerini şekillendirin.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Donanım: 3 Bemol (Si♭, Mi♭, La♭)"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Üç bemol, siyah tuşları uzun parmaklar (2, 3, 4) için rahat dokunsal dayanaklara dönüştürürken başparmak doğal olarak beyaz tuşları tercih eder."
+        },
+        {
+          "kind": "callout",
+          "tone": "note",
+          "title": "PDF 44 Okuma Notu",
+          "text": "Pasajlara başlamadan önce Fa anahtarında portenin altında (Mi♭ Majör için) ve Sol anahtarında portenin üstünde (Do Minör için) basılı notaları dikkatlice okuyun."
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Do Minör A–F çeşitlemeleri: her bağ, staccato noktası ve vurguyu bilinçli çalışarak her çeşitlemenin farklı bir parmak kontrolü geliştirmesini sağlayın.",
+            "La Surprise (Haydn): gerçek bir müzikal espri için narin ve sessiz cümleleri ani ve keskin vurguyla karşılaştırın.",
+            "Les Cigognes (Valse): vals salınımını yakalamak için 1. vuruşu sıcakça vurgulayın ve 2–3. vuruşları hafifçe yükseltin."
+          ]
+        }
+      ]
     },
-    "p52-ex08-fa-diese-mineur": {
-      "title": "8 — Fa Diyez Minör",
-      "summary": "Mi# içeren fa# minör paralel oktav çalışması (3 basılı artikülasyon varyasyonu ile)."
-    },
-    "p52-ex09-passage-pouce-la": {
-      "title": "9 — Başparmak Geçişi (La Majör)",
-      "summary": "3 tekrar, vurgular ve kapanış diminuendo ile la majör gam hazırlığı."
-    },
-    "p52-ex10-passage-pouce-fad": {
-      "title": "10 — Başparmak Geçişi (Fa# Minör)",
-      "summary": "Mi# içeren dörtlük nota fa# minör hazırlığı ve f–p bitiş akorları."
-    },
-    "p53-canon-orlando-de-lassus": {
-      "title": "1 — Kanon (Orlando de Lassus)",
-      "summary": "La majörde (4/4) iki sesli görkemli kanon (Largo Maestoso) ve akıcı legato."
-    },
-    "p53-colin-maillard": {
-      "title": "2 — Colin-Maillard",
-      "summary": "Fa# minörde mi# ve sol elde kısa staccato sekizlikler içeren Moderato (f) parça."
-    },
-    "p53-le-furet-du-bois-joli": {
-      "title": "3 — Le Furet du Bois Joli",
-      "summary": "La majörde (2/4) sözlü, Fin, D.C. ve anahtar değişimli canlı Fransız halk şarkısı."
-    },
-    "p54-divertissement-en-la": {
-      "title": "4 — Divertissement en la (Pierick Houdy)",
-      "summary": "La majörde renkli dörtlü/beşli akorlar ve rit. bitişli modern iki sesli parça."
-    },
-    "p55-la-tartine-de-beurre": {
-      "title": "La tartine de beurre (Mozart)",
-      "summary": "E. Van de Velde düzenlemesiyle do majörde (3/4) glissandolar, altılı gruplar, kromatik çarpma notalar, 2º pp 8a sup., Tre corde ve Calando."
-    },
-    "p56-ex01-la-gamme-par-tons": {
-      "title": "1 — Tam Ton Dizisi",
-      "summary": "Fa#2’den başlayan 6/8 (Modéré) tam ton dizisi, 3 oktav boyunca dönüşümlü eller ve tekrarla."
-    },
-    "p56-ex02-alternances": {
-      "title": "2 — Dönüşümlü Geçişler",
-      "summary": "Siyah ve beyaz tuşlar arasında yumuşak onaltılıklar (Caressant, 2/4)."
-    },
-    "p56-ex03-croisement": {
-      "title": "3 — El Çaprazlama",
-      "summary": "Sol elin üstten (dessus) ve alttan (dessous) geçtiği yavaş 6/8 etüt ve 8va arpej bitiş."
-    },
-    "p56-ex04-arpeges": {
-      "title": "4 — Arpejler",
-      "summary": "İki el arasında 2/4 legato arpejler (Cmaj7 ve diyezli inişler), tekrarlı."
-    },
-    "p56-ex05-le-rossignol": {
-      "title": "5 — Le Rossignol (Bülbül)",
-      "summary": "Taklitçi ritim (3/4, la majör): sağ el bir oktav tiz (8a Sup.) ve kapanış trili ile."
-    },
-    "p56-ex06-le-zebre": {
-      "title": "6 — Le Zèbre (Zebra)",
-      "summary": "Modéré – Vite – Rall. değişimleri, fermatalar ve arpejli bitiş akoru ile 2/4 minyatür."
-    },
-    "p44-ex07-mib-majeur": {
+    "p44.1-7-tonalites-mi-bemol-majeur": {
       "title": "7 — Mi Bemol Majör",
       "summary": "Mi bemol majörde (3 bemol) beş parmak alıştırması; basılı notada sol anahtarı çeşitlemesi yer alır."
     },
-    "p44-ex08-ut-mineur": {
+    "p44.1-7-tonalites-mi-bemol-majeur-var": {
+      "title": "7 — Mi bemol Majör — Varyant",
+      "summary": "44. sayfada basılı ritmik 4/4 varyasyonu; iki el aynı çizgiyi bir oktav arayla çalar."
+    },
+    "p44.2-8-tonalites-ut-mineur": {
       "title": "8 — Do Minör",
       "summary": "Si natürelli armonik do minör beş parmak çalışması; A–F ritim çeşitlemeleri eşlik eder."
     },
-    "p44-ex09-passage-pouce-mib": {
+    "p44.2-8-tonalites-ut-mineur-var-a": {
+      "title": "8 — Do minör — A–F Varyasyonları (Var. A)",
+      "summary": "A–C’de bağlı ve staccato çalışın; ardından 3/4’e geçip D–F’de vurgu yerlerini değiştirin. (Var. A)"
+    },
+    "p44.2-8-tonalites-ut-mineur-var-b": {
+      "title": "8 — Do minör — A–F Varyasyonları (Var. B)",
+      "summary": "A–C’de bağlı ve staccato çalışın; ardından 3/4’e geçip D–F’de vurgu yerlerini değiştirin. (Var. B)"
+    },
+    "p44.2-8-tonalites-ut-mineur-var-c": {
+      "title": "8 — Do minör — A–F Varyasyonları (Var. C)",
+      "summary": "A–C’de bağlı ve staccato çalışın; ardından 3/4’e geçip D–F’de vurgu yerlerini değiştirin. (Var. C)"
+    },
+    "p44.2-8-tonalites-ut-mineur-var-d": {
+      "title": "8 — Do minör — A–F Varyasyonları (Var. D)",
+      "summary": "A–C’de bağlı ve staccato çalışın; ardından 3/4’e geçip D–F’de vurgu yerlerini değiştirin. (Var. D)"
+    },
+    "p44.2-8-tonalites-ut-mineur-var-e": {
+      "title": "8 — Do minör — A–F Varyasyonları (Var. E)",
+      "summary": "A–C’de bağlı ve staccato çalışın; ardından 3/4’e geçip D–F’de vurgu yerlerini değiştirin. (Var. E)"
+    },
+    "p44.2-8-tonalites-ut-mineur-var-f": {
+      "title": "8 — Do minör — A–F Varyasyonları (Var. F)",
+      "summary": "A–C’de bağlı ve staccato çalışın; ardından 3/4’e geçip D–F’de vurgu yerlerini değiştirin. (Var. F)"
+    },
+    "p44.3-9-passage-du-pouce-mi-bemol-majeur": {
       "title": "9 — Başparmak Geçişi (Mi♭ Majör)",
       "summary": "Ters yönde mi bemol majör gam hazırlığı, tekrar işareti ve kapanış akorları."
     },
-    "p44-ex10-passage-pouce-ut": {
+    "p44.4-10-passage-du-pouce-ut-mineur": {
       "title": "10 — Başparmak Geçişi (Do Minör)",
       "summary": "Ters yönde dörtlük notalarla do minör çalışması, iki tekrar ve kadans."
     },
-    "p45-rose-de-mai": {
+    "p45.1-1-rose-de-mai": {
       "title": "Rose de mai",
       "summary": "3/4 ve 2/4 arasında değişen, sözlü ve D.C. işaretli zarif Fransız şarkısı (Sol majör)."
     },
-    "p45-la-surprise": {
+    "p45.2-2-la-surprise": {
       "title": "La Surprise (Haydn)",
       "summary": "Haydn’ın Sürpriz Senfonisi teması (Do majör, 2/4), iki tekrarlı bölüm."
     },
-    "p45-pastourelle": {
+    "p45.3-3-pastourelle": {
       "title": "Pastourelle",
       "summary": "E. Van de Velde’nin Fa majör 6/8 pastoral parçası; anahtar değişiklikleri ve 8va final."
     },
-    "p46-les-cigognes": {
+    "p46.1-4-les-cigognes": {
       "title": "Les Cigognes (Valse)",
       "summary": "Do majör vals ve Fa majör trio; Fin, fermata ve D.C. içerir."
     },
-    "p47-ex01-accords-do": {
+    "p47-accords-substitutions-guide": {
+      "title": "Üç Notalı Akorlar, Parmak Değişimleri ve Aksak Girişler",
+      "summary": "Akorlar için PDF 47'nin elleri ayrı çalışma kuralını izleyin, tutulan tuşlarda sessiz parmak değişimi yapın ve aksak vuruşları dengeli yerleştirin.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Üç Notalı Akorlar (PDF 47)"
+        },
+        {
+          "kind": "callout",
+          "tone": "note",
+          "title": "Kesin Çalışma Kuralı (PDF 47)",
+          "text": "Önce elleri ayrı ayrı, sonra iki eli birlikte çalışın. Kol ağırlığının üç parmak ucundan da eşit biçimde süzülmesine izin verin; böylece akorlar molto sostenuto'dan forte'ye kadar dolgun, kaynaşmış ve tam eşzamanlı tınlar."
+        },
+        {
+          "kind": "heading",
+          "level": 3,
+          "text": "Ek Çizgiler, Parmak Değişimleri ve Aksak Girişler (PDF 51)"
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Notes graves & élevées: kolu konuma taşımadan önce her iki uç bölgeyi sakince okuyun.",
+            "Substitutions (Alış. 3–5): bir parmağı diğeriyle akıcı biçimde değiştirirken tuşu tamamen basılı tutun — sıfır duyulur yeniden vuruş ve sıfır kopukluk.",
+            "Contretemps & Dissonances (Alış. 6): aksak yanıtların hafif ve tam zamanında inmesi için içeriden her vuruşu düzenli sayın."
+          ]
+        }
+      ]
+    },
+    "p47.1-1-accords-de-trois-sons-ut-majeur-mineur": {
       "title": "Üç Sesli Akorlar (No. 1 — Do)",
       "summary": "Do majör ve do minörde paralel üçlü akorlar (sekizliklere açılmış)."
     },
-    "p47-ex02-accords-sol": {
+    "p47.2-2-accords-de-trois-sons-sol-majeur-mineur": {
       "title": "Üç Sesli Akorlar (No. 2 — Sol)",
       "summary": "Sol majör ve sol minörde iki el için eksiksiz yazılmış paralel akorlar."
     },
-    "p47-ex03-accords-fa": {
+    "p47.3-3-accords-de-trois-sons-fa-majeur-mineur": {
       "title": "Üç Sesli Akorlar (No. 3 — Fa)",
       "summary": "Fa majör ve fa minörde iki tekrarlı paralel akorlar."
     },
-    "p47-ex04-molto-sostenuto": {
+    "p47.4-4-molto-sostenuto": {
       "title": "Üç Sesli Akorlar (No. 4 — Molto sostenuto)",
       "summary": "Do majörde sürekli ikilik akor ilerleyişi (f)."
     },
-    "p47-ex05-accords-f": {
+    "p47.5-5-accords-de-trois-sons-ut-majeur": {
       "title": "Üç Sesli Akorlar (No. 5 — Forte)",
       "summary": "Vurgulu ikilik melodiye karşı aksak sekizlik akor eşliği."
     },
-    "p48-les-mesanges": {
+    "p48.1-6-les-mesanges": {
       "title": "Les Mésanges (Mi♭ Etüdü)",
       "summary": "Mi bemol majörde iki el arasında akıcı geçişler çalıştıran legatissimo etüt."
     },
-    "p48-ronde-de-nuit": {
+    "p48.2-7-ronde-de-nuit": {
       "title": "Ronde de nuit (Do Minör Kanon)",
       "summary": "Do minörde güçlü marcato 6/8 kanon; Pikardi üçlüsüyle sona erer."
     },
-    "p48-etude-en-ut-mineur": {
+    "p48.3-8-etude-en-ut-min": {
       "title": "Étude en Ut mineur",
       "summary": "Do minör ve mi bemol majörde andante sostenuto gam etüdü (Fin ve D.C.)."
     },
-    "p49-capriccio-tarentelle": {
+    "p49.1-1-capriccio-tarentelle": {
       "title": "Capriccio-Tarentelle",
       "summary": "Do majörde canlı allegro 6/8 tarantella; anahtar değişiklikleri ve güçlü dinamikler."
     },
-    "p49-trois-petits-bonshommes": {
+    "p49.2-2-trois-petits-bonshommes": {
       "title": "Trois petits bonshommes...",
       "summary": "Sol majörde neşeli 2/2 şarkı; Fransızca sözler, 8va ve fermata içerir."
     },
-    "p50-le-tambourin": {
+    "p50.1-3-le-tambourin": {
       "title": "Le Tambourin (Grétry)",
       "summary": "Grétry’nin Re majörde kıvrak dansı (düzenl. E. Van de Velde), sol elde anahtar değişimleri."
     },
-    "p51-notes-graves-elevees": {
-      "title": "Pes ve Tiz Notalar (No. 1–2)",
-      "summary": "No. 1 fa anahtarı pes okuma (6/8, sol el) ve No. 2 sol anahtarı tiz okuma (3/4, sağ el) bir arada.",
+    "p51.0-notes-graves-elevees-tableau": {
+      "title": "Pes ve Tiz Notalar (No. 1–2) (Okuma tablosu)",
+      "summary": "No. 1 fa anahtarı pes okuma (6/8, sol el) ve No. 2 sol anahtarı tiz okuma (3/4, sağ el) bir arada. (Okuma tablosu)",
       "practiceTips": [
         "Fa anahtarı: G2 F2 | E2 D2 C2",
         "Sol anahtarı: C6 D6 | E6 F6 G6"
       ]
     },
-    "p51-substitutions-3-4": {
-      "title": "Parmak Değiştirme (No. 3–4)",
-      "summary": "Re minör ve la minörde (3/4) tek sesli parmak değiştirme alıştırmaları."
+    "p51.1-1-notes-graves": {
+      "title": "Pes ve Tiz Notalar (No. 1–2) (Alış. 1 — Kalın notalar (Sol el))",
+      "summary": "No. 1 fa anahtarı pes okuma (6/8, sol el) ve No. 2 sol anahtarı tiz okuma (3/4, sağ el) bir arada. (Alış. 1 — Kalın notalar (Sol el))",
+      "practiceTips": [
+        "Fa anahtarı: G2 F2 | E2 D2 C2",
+        "Sol anahtarı: C6 D6 | E6 F6 G6"
+      ]
     },
-    "p51-substitutions-5": {
+    "p51.2-2-notes-elevees": {
+      "title": "Pes ve Tiz Notalar (No. 1–2) (Alış. 2 — Tiz notalar (Sağ el))",
+      "summary": "No. 1 fa anahtarı pes okuma (6/8, sol el) ve No. 2 sol anahtarı tiz okuma (3/4, sağ el) bir arada. (Alış. 2 — Tiz notalar (Sağ el))",
+      "practiceTips": [
+        "Fa anahtarı: G2 F2 | E2 D2 C2",
+        "Sol anahtarı: C6 D6 | E6 F6 G6"
+      ]
+    },
+    "p51.3-3-substitutions": {
+      "title": "Parmak Değiştirme (No. 3–4) (Alış. 3)",
+      "summary": "Re minör ve la minörde (3/4) tek sesli parmak değiştirme alıştırmaları. (Alış. 3)"
+    },
+    "p51.4-4-substitutions": {
+      "title": "Parmak Değiştirme (No. 3–4) (Alış. 4)",
+      "summary": "Re minör ve la minörde (3/4) tek sesli parmak değiştirme alıştırmaları. (Alış. 4)"
+    },
+    "p51.5-5-substitutions": {
       "title": "Parmak Değiştirme (No. 5)",
       "summary": "Do majörde (4/4) çift dizekli paralel parmak değiştirme etüdü."
     },
-    "p51-contretemps-dissonances": {
+    "p51.6-6-contretemps-dissonances": {
       "title": "Senkoplar / Uyumsuzluklar (No. 6)",
       "summary": "4/4 ölçüde aksak eşlik ve uyumsuz aralıkları çalıştıran neşeli etüt."
     },
-    "ex01-ut-majeur-rythme-a": {
-      "title": "Alıştırma 1 — Do majör · A · 4/4",
-      "summary": "Her iki elle A ritmini uygula. Küçük notaları da çal.",
-      "practiceTips": [
-        "Küçük notaları da çal. Son ikilik notayı iki vuruş tut."
+    "p52-tonalites-la-fad-moderne-guide": {
+      "title": "La Majör, Fa♯ Minör (3♯) ve Modern Piyano Dili",
+      "summary": "Essor'u 3 diyez akıcılığı, polifonik kanonlar, Mozart berraklığı ve PDF 56'daki 6 modern eskizin tamamıyla noktalayın.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Donanım: 3 Diyez (Fa♯, Do♯, Sol♯)"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Fa♯, Do♯ ve Sol♯ notalarının uzun parmakların altına rahatça oturması için ellerinizin siyah tuşlar arasında yumuşakça ileri yerleşmesine izin verin. 6/8 ve artikülasyon çeşitlemelerini sakince çalışın; ardından Orlando de Lassus'un Kanon'undaki bağımsız girişleri dengeleyin ve Mozart'ın La tartine de beurre parçasını ışıltılı ve hafif tutun."
+        },
+        {
+          "kind": "heading",
+          "level": 3,
+          "text": "Altı Modern Eskiz (PDF 56 — Quelques traits modernes)"
+        },
+        {
+          "kind": "list",
+          "ordered": true,
+          "items": [
+            "La gamme par tons (tam ton gamı, Modéré 6/8): sol ve sağ eli tek bir pırıltılı, kesintisiz renk akışında birleştirin.",
+            "Alternances (Caressant 2/4): melodi figürlerini ipeksi bir eşitlikle eller arasında zarifçe devredin.",
+            "Croisement (Lent 6/8): rahat omuzlarla basılı dessus (üstten) ve dessous (alttan) işaretlerini doğru izleyin.",
+            "Arpèges (Legato 2/4): eller arası örtüşen arpej kalıplarını boşluksuz ve akıcı biçimde bağlayın.",
+            "Le Rossignol — Rythme imitatif (3/4, 8ª Sup.): üst oktavdaki kuş figürünü hafif, çevik ve ışıltılı tutun.",
+            "Le Zèbre (Modéré → Vite → Rall., 2/4): dönüşümlü akorları keskin biçimde vurun ve belirgin tempo hızlanmasıyla sondaki ritardando'ya uyun."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Bundan Sonra Nereye",
+          "text": "ESSOR'u tamamladığınız için tebrikler! Çevikliği, deşifre hızını ve el bağımsızlığını geliştirmeye devam etmek için günlük çalışmanızı Le Déliateur ile eşleştirin."
+        }
       ]
     },
-    "ex02-la-mineur-rythme-a": {
-      "title": "Alıştırma 2 — La minör · A · 4/4",
-      "summary": "Her iki elle A ritmini uygula. Küçük notaları da çal.",
-      "practiceTips": [
-        "Küçük notaları da çal. Son ikilik notayı iki vuruş tut."
-      ]
+    "p52.1-7-tonalites-la-majeur": {
+      "title": "7 — La Majör",
+      "summary": "Üç diyezli ton (fa#, do#, sol#): 4/4 paralel oktav çalışması (basılı 6/8 fa anahtarı varyasyonu ile)."
     },
-    "ex01-ut-majeur-rythme-b": {
-      "title": "Alıştırma 1 — Do majör · B · 3/8",
-      "summary": "Her iki elle B ritmini uygula. Küçük notaları da çal.",
-      "practiceTips": [
-        "Bu düzenlemede son ikilik nota ayrı bir 2/4 ölçüde yer alır."
-      ]
-    },
-    "ex02-la-mineur-rythme-b": {
-      "title": "Alıştırma 2 — La minör · B · 3/8",
-      "summary": "Her iki elle B ritmini uygula. Küçük notaları da çal.",
-      "practiceTips": [
-        "Bu düzenlemede son ikilik nota ayrı bir 2/4 ölçüde yer alır."
-      ]
-    },
-    "ex01-ut-majeur-rythme-c": {
-      "title": "Alıştırma 1 — Do majör · C · 3/4",
-      "summary": "Her iki elle C ritmini uygula. Küçük notaları da çal.",
-      "practiceTips": [
-        "Küçük notaları da çal. Son ikilik notayı iki vuruş tut."
-      ]
-    },
-    "ex02-la-mineur-rythme-c": {
-      "title": "Alıştırma 2 — La minör · C · 3/4",
-      "summary": "Her iki elle C ritmini uygula. Küçük notaları da çal.",
-      "practiceTips": [
-        "Küçük notaları da çal. Son ikilik notayı iki vuruş tut."
-      ]
-    },
-    "ex01-ut-majeur-rythme-d": {
-      "title": "Alıştırma 1 — Do majör · D · 3/4",
-      "summary": "Her iki elle D ritmini uygula. Küçük notaları da çal.",
-      "practiceTips": [
-        "Küçük notaları da çal. Son ikilik notayı iki vuruş tut."
-      ]
-    },
-    "ex02-la-mineur-rythme-d": {
-      "title": "Alıştırma 2 — La minör · D · 3/4",
-      "summary": "Her iki elle D ritmini uygula. Küçük notaları da çal.",
-      "practiceTips": [
-        "Küçük notaları da çal. Son ikilik notayı iki vuruş tut."
-      ]
-    },
-    "ex01-ut-majeur-rythme-e": {
-      "title": "Alıştırma 1 — Do majör · E · 3/4",
-      "summary": "Her iki elle E ritmini uygula. Küçük notaları da çal.",
-      "practiceTips": [
-        "Küçük notaları da çal. Son ikilik notayı iki vuruş tut."
-      ]
-    },
-    "ex02-la-mineur-rythme-e": {
-      "title": "Alıştırma 2 — La minör · E · 3/4",
-      "summary": "Her iki elle E ritmini uygula. Küçük notaları da çal.",
-      "practiceTips": [
-        "Küçük notaları da çal. Son ikilik notayı iki vuruş tut."
-      ]
-    },
-    "p52-ex07-variantes": {
+    "p52.1-7-tonalites-la-majeur-var": {
       "title": "7 — 6/8 ritim çeşitlemesi",
       "summary": "Fa anahtarı örneğini izleyerek iki eli bir oktav aralıkla çalın. 9. ve 10. ölçüleri tekrarlayıp La notasında bitirin."
     },
-    "p52-ex08-variantes": {
-      "title": "8 — Üç legato ve staccato kalıbı",
-      "summary": "Aynı sekiz notayı iki elle bir oktav aralıkla çalın. Her kalıpta legato ve staccato işaretlerinin yerini değiştirin."
+    "p52.2-8-tonalites-fa-diese-mineur": {
+      "title": "8 — Fa Diyez Minör",
+      "summary": "Mi# içeren fa# minör paralel oktav çalışması (3 basılı artikülasyon varyasyonu ile)."
     },
-    "p28-ex04-variantes": {
-      "title": "4 — İki ritim çeşitlemesi",
-      "summary": "İki eli bir oktav aralıkla çalın. 4/4 ve 3/4 kalıplarında > işaretli notaları vurgulayın. Her kalıptaki üç noktada durun."
+    "p52.2-8-tonalites-fa-diese-mineur-var-1": {
+      "title": "8 — Üç legato ve staccato kalıbı (Var. 1)",
+      "summary": "Aynı sekiz notayı iki elle bir oktav aralıkla çalın. Her kalıpta legato ve staccato işaretlerinin yerini değiştirin. (Var. 1)"
     },
-    "p44-ex07-variante": {
-      "title": "7 — Mi bemol Majör — Varyant",
-      "summary": "44. sayfada basılı ritmik 4/4 varyasyonu; iki el aynı çizgiyi bir oktav arayla çalar."
+    "p52.2-8-tonalites-fa-diese-mineur-var-2": {
+      "title": "8 — Üç legato ve staccato kalıbı (Var. 2)",
+      "summary": "Aynı sekiz notayı iki elle bir oktav aralıkla çalın. Her kalıpta legato ve staccato işaretlerinin yerini değiştirin. (Var. 2)"
     },
-    "p44-ex08-variantes": {
-      "title": "8 — Do minör — A–F Varyasyonları",
-      "summary": "A–C’de bağlı ve staccato çalışın; ardından 3/4’e geçip D–F’de vurgu yerlerini değiştirin."
+    "p52.2-8-tonalites-fa-diese-mineur-var-3": {
+      "title": "8 — Üç legato ve staccato kalıbı (Var. 3)",
+      "summary": "Aynı sekiz notayı iki elle bir oktav aralıkla çalın. Her kalıpta legato ve staccato işaretlerinin yerini değiştirin. (Var. 3)"
+    },
+    "p52.3-9-passage-du-pouce-la-majeur": {
+      "title": "9 — Başparmak Geçişi (La Majör)",
+      "summary": "3 tekrar, vurgular ve kapanış diminuendo ile la majör gam hazırlığı."
+    },
+    "p52.4-10-passage-du-pouce-fa-diese-mineur": {
+      "title": "10 — Başparmak Geçişi (Fa# Minör)",
+      "summary": "Mi# içeren dörtlük nota fa# minör hazırlığı ve f–p bitiş akorları."
+    },
+    "p53.1-1-canon": {
+      "title": "1 — Kanon (Orlando de Lassus)",
+      "summary": "La majörde (4/4) iki sesli görkemli kanon (Largo Maestoso) ve akıcı legato."
+    },
+    "p53.2-2-colin-maillard": {
+      "title": "2 — Colin-Maillard",
+      "summary": "Fa# minörde mi# ve sol elde kısa staccato sekizlikler içeren Moderato (f) parça."
+    },
+    "p53.3-3-le-furet-du-bois-joli": {
+      "title": "3 — Le Furet du Bois Joli",
+      "summary": "La majörde (2/4) sözlü, Fin, D.C. ve anahtar değişimli canlı Fransız halk şarkısı."
+    },
+    "p54.1-4-divertissement-en-la": {
+      "title": "4 — Divertissement en la (Pierick Houdy)",
+      "summary": "La majörde renkli dörtlü/beşli akorlar ve rit. bitişli modern iki sesli parça."
+    },
+    "p55.1-la-tartine-de-beurre": {
+      "title": "La tartine de beurre (Mozart)",
+      "summary": "E. Van de Velde düzenlemesiyle do majörde (3/4) glissandolar, altılı gruplar, kromatik çarpma notalar, 2º pp 8a sup., Tre corde ve Calando."
+    },
+    "p56.1-la-gamme-par-tons": {
+      "title": "1 — Tam Ton Dizisi",
+      "summary": "Fa#2’den başlayan 6/8 (Modéré) tam ton dizisi, 3 oktav boyunca dönüşümlü eller ve tekrarla."
+    },
+    "p56.2-alternances": {
+      "title": "2 — Dönüşümlü Geçişler",
+      "summary": "Siyah ve beyaz tuşlar arasında yumuşak onaltılıklar (Caressant, 2/4)."
+    },
+    "p56.3-croisement": {
+      "title": "3 — El Çaprazlama",
+      "summary": "Sol elin üstten (dessus) ve alttan (dessous) geçtiği yavaş 6/8 etüt ve 8va arpej bitiş."
+    },
+    "p56.4-arpeges": {
+      "title": "4 — Arpejler",
+      "summary": "İki el arasında 2/4 legato arpejler (Cmaj7 ve diyezli inişler), tekrarlı."
+    },
+    "p56.5-le-rossignol-a": {
+      "title": "5 — Le Rossignol (Bülbül) (a — Sağ el)",
+      "summary": "Taklitçi ritim (3/4, la majör): sağ el bir oktav tiz (8a Sup.) ve kapanış trili ile. (a — Sağ el)"
+    },
+    "p56.5-le-rossignol-b": {
+      "title": "5 — Le Rossignol (Bülbül) (b — Sol el)",
+      "summary": "Taklitçi ritim (3/4, la majör): sağ el bir oktav tiz (8a Sup.) ve kapanış trili ile. (b — Sol el)"
+    },
+    "p56.6-le-zebre": {
+      "title": "6 — Le Zèbre (Zebra)",
+      "summary": "Modéré – Vite – Rall. değişimleri, fermatalar ve arpejli bitiş akoru ile 2/4 minyatür."
     }
   },
   "scoreText": {

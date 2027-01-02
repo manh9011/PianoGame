@@ -58,25 +58,42 @@
   },
   "lessons": {
     "foreword-essor": {
-      "title": "Essor — presentatie",
-      "summary": "Vervolg op de Méthode Rose, van volksmuziek tot klassiek en modern.",
+      "title": "ESSOR — Inleiding & Studieroutine",
+      "summary": "Maak de overstap van Méthode Rose naar folk-, klassiek en modern repertoire met een heldere dagelijkse oefenmethode in 4 stappen.",
       "theoryBlocks": [
         {
           "kind": "heading",
           "level": 2,
-          "text": "Van klassiek tot modern"
+          "text": "Uitvliegen na Méthode Rose"
         },
         {
           "kind": "paragraph",
-          "text": "ESSOR nodigt de jonge pianist uit om volksmuziek, klassieke muziek en moderne muziek te ontdekken."
+          "text": "Moge de titel van dit boek werkelijk symbool staan voor de vlucht van de jonge pianist naar alle bronnen van de muziek: folklore, klassiek en modern. Twee vooraanstaande componisten — Pierre Maillard-Verger en Pierrick Houdy — schreven speciaal voor ESSOR oorspronkelijke moderne stukken."
         },
         {
-          "kind": "paragraph",
-          "text": "Pierre Maillard-Verger, winnaar van de Grand Prix de Rome, en Pierick Houdy, Prix de Rome, hebben speciaal voor ESSOR werken geschreven. De originele illustraties zijn van Paul Guimezanes. © Éditions Van de Velde, 1960."
+          "kind": "heading",
+          "level": 3,
+          "text": "Jouw studieroutine in 4 stappen"
+        },
+        {
+          "kind": "list",
+          "ordered": true,
+          "items": [
+            "Lees vóór je speelt: herken de voortekens, de maatsoort, de sleutels en de hoogste en laagste noten voordat je de toetsen aanraakt.",
+            "Handen apart in een rustig tempo: controleer de exacte vingerzettingen, soepele duimonderzettingen en ontspannen polsen.",
+            "Handen samen en langzaam: plaats gelijktijdige noten precies gelijk, luister naar een heldere balans tussen melodie en begeleiding en respecteer de rusten.",
+            "Werk muzikaal af: pas de genoteerde ritmeformules, articulatievarianten, dynamiek en tempowisselingen pas toe zodra de noten moeiteloos lopen."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Hoe gebruik je dit handboek",
+          "text": "Elk hoofdstuk begint met een praktische techniekgids over precies de uitdagingen die volgen. Lees deze kort door voordat je aan de oefeningen begint, zodat elke oefensessie een duidelijk doel heeft."
         }
       ]
     },
-    "ex01-ut-majeur": {
+    "p3.1-tonalites-ut-majeur": {
       "title": "Oefening 1 — C majeur",
       "summary": "Lees de grote noten en speel beide balken tegelijk. De kleine noten klinken ook: ze laten de melodielijn van de andere hand zien. Herhaal vanaf het herhalingsteken.",
       "practiceTips": [
@@ -84,7 +101,7 @@
         "Speel alle genoteerde noten, ook de kleine."
       ]
     },
-    "ex02-la-mineur": {
+    "p3.2-tonalites-la-mineur": {
       "title": "Oefening 2 — A mineur",
       "summary": "Lees de grote noten op beide balken en speel ook de kleine noten. De G is kruis in maat 5.",
       "practiceTips": [
@@ -93,33 +110,111 @@
       ]
     },
     "rhythm-reading-intro": {
-      "title": "Ritme herkennen",
-      "summary": "Lees de genoteerde waarden: een kwartnoot is twee achtsten.",
+      "title": "Ritme-aanwijzingen & Onderverdeling",
+      "summary": "Beheers de onderverdeling van kwartnoten in achtsten en pas ritmeformules A–E toe in de oefeningen in C-majeur en a-mineur.",
       "theoryBlocks": [
         {
           "kind": "heading",
           "level": 2,
-          "text": "De notenwaarden goed instuderen"
+          "text": "De nootwaarden nauwkeurig spelen"
         },
         {
           "kind": "paragraph",
-          "text": "Een kwartnoot is twee achtsten. Herhaal de vorige oefeningen met de aangegeven ritmes."
+          "text": "Eén kwartnoot is gelijk aan twee achtste noten. Herhaal de eerste oefeningen in C-majeur en a-mineur met de vijf onderstaande genoteerde ritmeformules."
         },
         {
           "kind": "diagram",
           "diagramId": "rhythm-patterns",
-          "caption": "Een kwartnoot = twee achtsten"
+          "caption": "Eén kwartnoot = twee achtste noten"
+        },
+        {
+          "kind": "list",
+          "ordered": true,
+          "items": [
+            "Tel hardop voordat je begint te spelen, zodat de gelijkmatige puls over de maatstrepen heen rotsvast blijft.",
+            "Geef de geaccentueerde noten (>) een heldere, bewuste impuls zonder de hand te verstijven.",
+            "Houd in formule B (3/8- en 2/4-maat) het groepje zestiende noten licht en gelijkmatig in plaats van te haasten."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Eerst een vast tempo",
+          "text": "Houd een langzame, onwrikbare metronoompuls aan wanneer je wisselt tussen de formules A tot en met E; precisie gaat altijd boven snelheid."
         }
       ]
     },
-    "ex04-notes-tenues": {
-      "title": "4 — Aangehouden noten",
-      "summary": "Houd in elke hand G in het eerste systeem aan tot aan de halve rust en daarna C in het tweede systeem door de overbindingen. Speel de bewegende kwartnoten met andere vingers.",
+    "p3.1-tonalites-ut-majeur-rythme-a": {
+      "title": "Oefening 1 — C majeur · A · 4/4",
+      "summary": "Speel ritme A met beide handen. Speel ook de kleine noten.",
       "practiceTips": [
-        "Houd de G/C-toets tijdens de hele overbinding ingedrukt; speel gebonden noten niet opnieuw aan."
+        "Speel ook de kleine noten. Houd de halve slotnoot twee tellen aan."
       ]
     },
-    "ex03-rythme": {
+    "p3.2-tonalites-la-mineur-rythme-a": {
+      "title": "Oefening 2 — A mineur · A · 4/4",
+      "summary": "Speel ritme A met beide handen. Speel ook de kleine noten.",
+      "practiceTips": [
+        "Speel ook de kleine noten. Houd de halve slotnoot twee tellen aan."
+      ]
+    },
+    "p3.1-tonalites-ut-majeur-rythme-b": {
+      "title": "Oefening 1 — C majeur · B · 3/8",
+      "summary": "Speel ritme B met beide handen. Speel ook de kleine noten.",
+      "practiceTips": [
+        "In deze bewerking staat de halve slotnoot in een aparte 2/4-maat."
+      ]
+    },
+    "p3.2-tonalites-la-mineur-rythme-b": {
+      "title": "Oefening 2 — A mineur · B · 3/8",
+      "summary": "Speel ritme B met beide handen. Speel ook de kleine noten.",
+      "practiceTips": [
+        "In deze bewerking staat de halve slotnoot in een aparte 2/4-maat."
+      ]
+    },
+    "p3.1-tonalites-ut-majeur-rythme-c": {
+      "title": "Oefening 1 — C majeur · C · 3/4",
+      "summary": "Speel ritme C met beide handen. Speel ook de kleine noten.",
+      "practiceTips": [
+        "Speel ook de kleine noten. Houd de halve slotnoot twee tellen aan."
+      ]
+    },
+    "p3.2-tonalites-la-mineur-rythme-c": {
+      "title": "Oefening 2 — A mineur · C · 3/4",
+      "summary": "Speel ritme C met beide handen. Speel ook de kleine noten.",
+      "practiceTips": [
+        "Speel ook de kleine noten. Houd de halve slotnoot twee tellen aan."
+      ]
+    },
+    "p3.1-tonalites-ut-majeur-rythme-d": {
+      "title": "Oefening 1 — C majeur · D · 3/4",
+      "summary": "Speel ritme D met beide handen. Speel ook de kleine noten.",
+      "practiceTips": [
+        "Speel ook de kleine noten. Houd de halve slotnoot twee tellen aan."
+      ]
+    },
+    "p3.2-tonalites-la-mineur-rythme-d": {
+      "title": "Oefening 2 — A mineur · D · 3/4",
+      "summary": "Speel ritme D met beide handen. Speel ook de kleine noten.",
+      "practiceTips": [
+        "Speel ook de kleine noten. Houd de halve slotnoot twee tellen aan."
+      ]
+    },
+    "p3.1-tonalites-ut-majeur-rythme-e": {
+      "title": "Oefening 1 — C majeur · E · 3/4",
+      "summary": "Speel ritme E met beide handen. Speel ook de kleine noten.",
+      "practiceTips": [
+        "Speel ook de kleine noten. Houd de halve slotnoot twee tellen aan."
+      ]
+    },
+    "p3.2-tonalites-la-mineur-rythme-e": {
+      "title": "Oefening 2 — A mineur · E · 3/4",
+      "summary": "Speel ritme E met beide handen. Speel ook de kleine noten.",
+      "practiceTips": [
+        "Speel ook de kleine noten. Houd de halve slotnoot twee tellen aan."
+      ]
+    },
+    "p3.3-rythmes-ut-majeur": {
       "title": "Oefening 3 — C majeur",
       "summary": "Oefen kwart- en achtsteritmes met afwisselende melodische passages. Volg de grote noten van de aangegeven hand; speel ook de kleine noten van de andere hand, een octaaf lager of hoger.",
       "practiceTips": [
@@ -127,23 +222,52 @@
         "Lees de grote noten van elke passage en speel beide handen tegelijk, ook de kleine noten."
       ]
     },
-    "ex07-coucou": {
-      "title": "7 — Koekoek",
-      "summary": "Kort stuk in 2/4 met g-sleutel voor beide handen; de partijen antwoorden elkaar als een echo. Houd rechts zacht en links duidelijk. D.C.: terug naar het begin.",
-      "practiceTips": [
-        "Speel rechts zacht (p) en links duidelijk (f), als een echo.",
-        "Let op E-mol en keer bij D.C. terug naar het begin."
+    "p04-notes-tenues-premieres-pieces-guide": {
+      "title": "Aangehouden noten & Je eerste stukken",
+      "summary": "Houd aangehouden vingers ontspannen op de toetsen zonder spanning en geef vorm aan echo's, frasen en klank in de eerste stukjes.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Onafhankelijke vingers met aangehouden noten"
+        },
+        {
+          "kind": "paragraph",
+          "text": "In de studies met aangehouden noten (4 en 4bis) blijven de vastgehouden vingers rustig onderin hun toetsen rusten, terwijl de bewegende vingers daarboven helder en gelijkmatig spelen. Knijp nooit en zet je pols niet vast tijdens het aanhouden."
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Entre amis & Petit prélude: houd de linkerhandbegeleiding zacht onder een zangerige, verbonden melodie in de rechterhand.",
+            "Coucou (echo's): zet elke hoofdroep in contrast met een zachtere, verfijnde echo direct daarna.",
+            "Berceuse & Il était une fois: vorm lange legatofrasen als rustig ademhalen; laat het slotakkoord kalm uitklinken.",
+            "Carillon: streef naar klokheldere precisie en een gelijkmatige balans in de herhalende figuren."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Controleer je pols",
+          "text": "Voel tussen de frasen door of je pols zacht omhoog kan zweven. Voelt hij stijf aan, laat dan het armgewicht rustig zakken en verminder de overbodige druk op de aangehouden toetsen."
+        }
       ]
     },
-    "ex06-petit-prelude": {
-      "title": "6 — Klein preludium",
-      "summary": "Stuk in C majeur en vierkwartsmaat. De linkerhand speelt korte, losgemaakte noten; de rechterhand antwoordt met gebonden frasen. In de laatste maat kruist de linkerhand naar hoge C.",
+    "p4.1-4-notes-tenues": {
+      "title": "4 — Aangehouden noten",
+      "summary": "Houd in elke hand G in het eerste systeem aan tot aan de halve rust en daarna C in het tweede systeem door de overbindingen. Speel de bewegende kwartnoten met andere vingers.",
       "practiceTips": [
-        "Begin elke groep links met een kort, losgemaakt accent; de rechterhand antwoordt met drie gebonden noten.",
-        "Kruis in de laatste maat met links naar hoge C. Houd beide noten van het rechterakkoord gebonden."
+        "Houd de G/C-toets tijdens de hele overbinding ingedrukt; speel gebonden noten niet opnieuw aan."
       ]
     },
-    "ex05-entre-amis": {
+    "p4.1-4bis-notes-tenues-variante": {
+      "title": "4bis — Variaties",
+      "summary": "Ritmische variaties op oefening 4 in 3/4-maat. Houd de gebonden gepuncteerde halve noot het hele deel ingedrukt.",
+      "practiceTips": [
+        "Speel de verbonden achtsten gelijkmatig zonder de aangehouden vinger op te tillen."
+      ]
+    },
+    "p4.2-5-entre-amis": {
       "title": "Onder vrienden",
       "summary": "Kort, lyrisch stuk in C majeur van P. Maillard-Verger. Lees beide stemmen en houd gebonden noten ingedrukt zonder ze opnieuw aan te slaan.",
       "practiceTips": [
@@ -151,721 +275,1100 @@
         "Volg de gedrukte overbindingen; sla een gebonden noot niet opnieuw aan."
       ]
     },
-    "berceuse": {
+    "p4.3-6-petit-prelude": {
+      "title": "6 — Klein preludium",
+      "summary": "Stuk in C majeur en vierkwartsmaat. De linkerhand speelt korte, losgemaakte noten; de rechterhand antwoordt met gebonden frasen. In de laatste maat kruist de linkerhand naar hoge C.",
+      "practiceTips": [
+        "Begin elke groep links met een kort, losgemaakt accent; de rechterhand antwoordt met drie gebonden noten.",
+        "Kruis in de laatste maat met links naar hoge C. Houd beide noten van het rechterakkoord gebonden."
+      ]
+    },
+    "p4.4-7-le-coucou": {
+      "title": "7 — Koekoek",
+      "summary": "Kort stuk in 2/4 met g-sleutel voor beide handen; de partijen antwoorden elkaar als een echo. Houd rechts zacht en links duidelijk. D.C.: terug naar het begin.",
+      "practiceTips": [
+        "Speel rechts zacht (p) en links duidelijk (f), als een echo.",
+        "Let op E-mol en keer bij D.C. terug naar het begin."
+      ]
+    },
+    "p5.1-berceuse": {
       "title": "Wiegelied",
       "summary": "Naar F. Schubert. Speel de melodie heel zacht en soepel boven de begeleiding van de linkerhand.",
       "practiceTips": [
         "Ga bij D.C. terug naar het begin en stop bij ‘Fin’ in maat 8."
       ]
     },
-    "notes-elevees-2-4": {
-      "title": "Hoge noten — oefeningen 2 en 4",
-      "summary": "Lees eerst de noten en plaats je hand goed. Speel oefening 2 met rechts en daarna oefening 4 met links.",
-      "practiceTips": [
-        "Speel oefening 2 in totaal vier keer en oefening 4 twee keer."
-      ]
-    },
-    "ex04bis-variantes": {
-      "title": "4bis — Variaties",
-      "summary": "Ritmische variaties op oefening 4 in 3/4-maat. Houd de gebonden gepuncteerde halve noot het hele deel ingedrukt.",
-      "practiceTips": [
-        "Speel de verbonden achtsten gelijkmatig zonder de aangehouden vinger op te tillen."
-      ]
-    },
-    "il-etait-une-fois": {
+    "p5.2-il-etait-une-fois": {
       "title": "Er was eens!...",
       "summary": "Stuk van E. Van de Velde in C-groot (2/4). Beide handen wisselen vloeiende groepen van vier achtsten af.",
       "practiceTips": [
         "Volg de dynamiek en vertraag soepel bij ‘rall.’ en ‘poco rall.’."
       ]
     },
-    "carillon": {
+    "p6.1-carillon": {
       "title": "Beiaard (Carillon)",
       "summary": "Klokachtig stuk in 3/4-maat met krachtige maten (f) en zachte echo’s (p), eindigend met een 8va-akkoord.",
       "practiceTips": [
         "Let goed op de sleutelwissels in de linkerhand en het 8va-teken in de laatste maat."
       ]
     },
-    "notes-elevees-1-3": {
-      "title": "Hoge noten — oefeningen 1 en 3",
-      "summary": "Lees eerst de noten en plaats je hand goed. Speel oefening 1 rechts en daarna 3 links (3/4-maat).",
+    "p07-notes-elevees-accords-guide": {
+      "title": "Hoge hulplijnnoten & Basisakkoorden",
+      "summary": "Lees noten op hulplijnen nauwkeurig vóór je de hand plaatst, laat Sérénité zingen en balanceer 2- en 3-klanken.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Lezen buiten de notenbalk"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Volg vóór het spelen van de hoge oefeningen (G–A–B–C in de vioolsleutel, B–C–D–E in de bassleutel) precies de aanwijzing van het boek: lees eerst de noten en speel daarna door je hand recht in positie op het klavier te plaatsen."
+        },
+        {
+          "kind": "list",
+          "ordered": true,
+          "items": [
+            "Noem de hulplijnnoten hardop voordat je je vingers verplaatst.",
+            "Verplaats de hele arm soepel naar het nieuwe octaaf in plaats van blind te reiken vanuit de oude handpositie.",
+            "Streef in Sérénité (P. Maillard-Verger) naar een warme, onthaaste zangtoon met rustige, dragende harmonieën."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "note",
+          "title": "2- en 3-klanken",
+          "text": "Laat alle tonen van elk akkoord precies tegelijk klinken met natuurlijk armgewicht — vermijd rollen of op de toetsen slaan."
+        }
+      ]
+    },
+    "p7.1-1-notes-elevees-sol": {
+      "title": "Hoge noten — oefeningen 1 en 3 (Oef. 1 — Sol-sleutel)",
+      "summary": "Lees eerst de noten en plaats je hand goed. Speel oefening 1 rechts en daarna 3 links (3/4-maat). (Oef. 1 — Sol-sleutel)",
       "practiceTips": [
         "Speel oefening 1 in totaal vier keer en oefening 3 twee keer."
       ]
     },
-    "serenite": {
+    "p7.2-2-notes-elevees-sol": {
+      "title": "Hoge noten — oefeningen 1 en 3 (Oef. 2 — Sol-sleutel)",
+      "summary": "Lees eerst de noten en plaats je hand goed. Speel oefening 1 rechts en daarna 3 links (3/4-maat). (Oef. 2 — Sol-sleutel)",
+      "practiceTips": [
+        "Speel oefening 1 in totaal vier keer en oefening 3 twee keer."
+      ]
+    },
+    "p7.3-3-notes-elevees-fa": {
+      "title": "Hoge noten — oefeningen 2 en 4 (Oef. 3 — Fa-sleutel)",
+      "summary": "Lees eerst de noten en plaats je hand goed. Speel oefening 2 met rechts en daarna oefening 4 met links. (Oef. 3 — Fa-sleutel)",
+      "practiceTips": [
+        "Speel oefening 2 in totaal vier keer en oefening 4 twee keer."
+      ]
+    },
+    "p7.4-4-notes-elevees-fa": {
+      "title": "Hoge noten — oefeningen 2 en 4 (Oef. 4 — Fa-sleutel)",
+      "summary": "Lees eerst de noten en plaats je hand goed. Speel oefening 2 met rechts en daarna oefening 4 met links. (Oef. 4 — Fa-sleutel)",
+      "practiceTips": [
+        "Speel oefening 2 in totaal vier keer en oefening 4 twee keer."
+      ]
+    },
+    "p7.5-serenite": {
       "title": "Sereniteit",
       "summary": "Rustig en zacht stuk van P. Maillard-Verger in 4/4-maat. Houd het legato vloeiend en de handen in balans.",
       "practiceTips": [
         "Houd de overbinding in maat 4 aan zonder de noot opnieuw aan te slaan."
       ]
     },
-    "accords-2-3-sons": {
+    "p7.6-6-accords-2-et-3-sons": {
       "title": "Twee- en drieklanken",
       "summary": "Akkoordstudie in C-groot en c-klein, langzaam en stevig geaccentueerd gespeeld.",
       "practiceTips": [
         "Sla alle tonen van het akkoord tegelijk aan en herhaal elk deel tweemaal."
       ]
     },
-    "p08-ex07-la-mineur": {
+    "p08-tonalites-do-la-guide": {
+      "title": "C-majeur & a-mineur — Legato, staccato & duimonderzetting",
+      "summary": "Ontwikkel vloeiende duimovergangen, verken rustige dissonanten en contrasteer pittig staccato met zangerig legato.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Toonladders voorbereiden & articulatiecontrast"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Dit hoofdstuk koppelt C-majeur en a-mineur aan de basisvoorbereiding voor toonladders: let op het verschil tussen groot gedrukte noten en kleine hulpmarkeringen, en laat de duim dicht over de toetsen glijden voordat je verplaatst."
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Passage du pouce (Ex. 8–9): houd de duim los en horizontaal zodat hij soepel onder de handpalm doorgaat zonder dat de elleboog omhoogkomt.",
+            "Dissonances (Ex. 10): houd elke harmonische wrijving rustig aan en luister hoe zij oplost in warmte en consonantie.",
+            "Legato–Staccato (PDF 11): overdrijf het contrast eerst — diep verbonden toetsen voor legato, lichte verende vingertoppen voor staccato."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Dans- en folkkarakter",
+          "text": "Breng levendige veerkracht in Bourrée d'Auvergne, heldere klassieke elegantie in Clementi's Andantino en duidelijke muzikale zinnen in Étude de phrasé."
+        }
+      ]
+    },
+    "p8.1-7-tonalites-la-mineur": {
       "title": "7 — a-klein",
       "summary": "Lees- en coördinatieoefening voor beide handen in a-klein in 3/4-maat."
     },
-    "p08-ex08-passage-pouce-ut": {
+    "p8.2-8-preparation-gammes-ut-majeur": {
       "title": "8 — Duimpassage (C-groot)",
       "summary": "Toonladdervoorbereiding in C-groot met slotcadens in akkoorden."
     },
-    "p08-ex09-passage-pouce-la": {
+    "p8.3-9-preparation-gammes-la-mineur": {
       "title": "9 — Duimpassage (a-klein)",
       "summary": "Harmonische a-klein voorbereiding (gis) met herhalingen en slotakkoorden."
     },
-    "p08-ex10-dissonances": {
+    "p8.4-10-dissonances": {
       "title": "10 — Dissonanten",
       "summary": "Sostenuto-studie van dissonanten met mf/f en fermate. 3 keer spelen."
     },
-    "p09-bourree-dauvergne": {
+    "p9.1-bourree-d-auvergne": {
       "title": "Bourrée d'Auvergne",
       "summary": "Vrolijke, rustieke dans uit Auvergne (E. Van de Velde). Benadruk de eerste tel stevig."
     },
-    "p10-andantino-clementi": {
+    "p10.1-andantino": {
       "title": "Andantino (Clementi)",
       "summary": "Stuk in 3/4 naar Clementi. Herhaal de eerste acht maten en vertraag aan het einde."
     },
-    "p10-savez-vous-planter-les-choux": {
+    "p10.2-savez-vous-planter-les-choux": {
       "title": "Savez-vous planter les choux?",
       "summary": "Frans volksliedje in 6/8 met tekst en D.C.-terugkeer."
     },
-    "p11-legato-staccato-1-2": {
-      "title": "Legato–Staccato (nr. 1–2)",
-      "summary": "Beide handen in vioolsleutel: contrast tussen legato, staccato en gebonden/losse noten."
+    "p11.1-1-legato-staccato": {
+      "title": "Legato–Staccato (nr. 1–2) (Oef. 1)",
+      "summary": "Beide handen in vioolsleutel: contrast tussen legato, staccato en gebonden/losse noten. (Oef. 1)"
     },
-    "p11-legato-staccato-3-4": {
-      "title": "Legato–Staccato (nr. 3–4)",
-      "summary": "Beide handen in bassleutel met wisseling tussen legato en staccato."
+    "p11.2-2-legato-staccato": {
+      "title": "Legato–Staccato (nr. 1–2) (Oef. 2)",
+      "summary": "Beide handen in vioolsleutel: contrast tussen legato, staccato en gebonden/losse noten. (Oef. 2)"
     },
-    "p11-bavardage": {
+    "p11.3-3-legato-staccato": {
+      "title": "Legato–Staccato (nr. 3–4) (Oef. 3)",
+      "summary": "Beide handen in bassleutel met wisseling tussen legato en staccato. (Oef. 3)"
+    },
+    "p11.4-4-legato-staccato": {
+      "title": "Legato–Staccato (nr. 3–4) (Oef. 4)",
+      "summary": "Beide handen in bassleutel met wisseling tussen legato en staccato. (Oef. 4)"
+    },
+    "p11.5-bavardage": {
       "title": "Bavardage",
       "summary": "Afwisselend spel tussen beide handen in 2/4; houd de puls gelijkmatig."
     },
-    "p11-etude-de-phrase": {
+    "p11.6-etude-de-phrase": {
       "title": "Étude de phrasé",
       "summary": "Fraseerstudie over legato, staccato en louré met afsluitend cédez."
     },
-    "p12-ex07-fa-majeur": {
+    "p12-tonalites-fa-re-guide": {
+      "title": "F-majeur & d-mineur (1♭) — 7 articulaties & gepuncteerde ritmes",
+      "summary": "Automatiseer de Bes, pas de 7 articulatiepatronen van PDF 12 toe, beheers gepuncteerde ritmes en speel tweestemmige canons.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Voortekens: 1 mol (Bes)"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Controleer elke B voordat je begint, zodat de Bes vanzelf onder je vingers ligt. Let in F-majeur op de draai met de 4e vinger van de rechterhand vóór de duimonderzetting — forceer de duim niet op de zwarte toets."
+        },
+        {
+          "kind": "callout",
+          "tone": "note",
+          "title": "PDF 12 — Zeven articulatiepatronen",
+          "text": "Zodra een oefening zeker zit, herhaal je haar met alle 7 genoteerde articulaties: (1) geheel staccato, (2) geheel legato, (3) afwisselend twee-noots bogen en staccato, en (4–7) gemengde ritmische groeperingen."
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Notes pointées (PDF 15): deel in gedachten onder in zestiende noten zodat gepuncteerde figuren strak blijven en niet loom of swingend klinken.",
+            "Canons (Brise de printemps, Marée montante): luister evenveel naar beide handen — de tweede stem moet met dezelfde heldere vorm antwoorden als de eerste.",
+            "Klassieke stukken (Diabelli, Clementi, Mozart): houd begeleidingsfiguren licht en gelijkmatig zodat elke melodie sprankelt."
+          ]
+        }
+      ]
+    },
+    "p12.1-7-tonalites-fa-majeur": {
       "title": "7 — F-groot",
       "summary": "F majeur (bes), handen parallel. Acht tonen per patroon: alles los; alles gebonden; vier los en vier gebonden; vier gebonden en vier los; twee los en twee gebonden; twee gebonden en twee los; drie gebonden en één los. Speel de laatste drie groepen elk tweemaal."
     },
-    "p12-ex08-re-mineur": {
+    "p12.1-7-tonalites-fa-majeur-articulation-1": {
+      "title": "7 — F-groot (Articulatie 1 (staccato))",
+      "summary": "F majeur (bes), handen parallel. Acht tonen per patroon: alles los; alles gebonden; vier los en vier gebonden; vier gebonden en vier los; twee los en twee gebonden; twee gebonden en twee los; drie gebonden en één los. Speel de laatste drie groepen elk tweemaal. (Articulatie 1 (staccato))"
+    },
+    "p12.1-7-tonalites-fa-majeur-articulation-2": {
+      "title": "7 — F-groot (Articulatie 2 (legato))",
+      "summary": "F majeur (bes), handen parallel. Acht tonen per patroon: alles los; alles gebonden; vier los en vier gebonden; vier gebonden en vier los; twee los en twee gebonden; twee gebonden en twee los; drie gebonden en één los. Speel de laatste drie groepen elk tweemaal. (Articulatie 2 (legato))"
+    },
+    "p12.1-7-tonalites-fa-majeur-articulation-3": {
+      "title": "7 — F-groot (Articulatie 3 (afwisselend))",
+      "summary": "F majeur (bes), handen parallel. Acht tonen per patroon: alles los; alles gebonden; vier los en vier gebonden; vier gebonden en vier los; twee los en twee gebonden; twee gebonden en twee los; drie gebonden en één los. Speel de laatste drie groepen elk tweemaal. (Articulatie 3 (afwisselend))"
+    },
+    "p12.1-7-tonalites-fa-majeur-articulation-4": {
+      "title": "7 — F-groot (Articulatie 4)",
+      "summary": "F majeur (bes), handen parallel. Acht tonen per patroon: alles los; alles gebonden; vier los en vier gebonden; vier gebonden en vier los; twee los en twee gebonden; twee gebonden en twee los; drie gebonden en één los. Speel de laatste drie groepen elk tweemaal. (Articulatie 4)"
+    },
+    "p12.1-7-tonalites-fa-majeur-articulation-5": {
+      "title": "7 — F-groot (Articulatie 5)",
+      "summary": "F majeur (bes), handen parallel. Acht tonen per patroon: alles los; alles gebonden; vier los en vier gebonden; vier gebonden en vier los; twee los en twee gebonden; twee gebonden en twee los; drie gebonden en één los. Speel de laatste drie groepen elk tweemaal. (Articulatie 5)"
+    },
+    "p12.1-7-tonalites-fa-majeur-articulation-6": {
+      "title": "7 — F-groot (Articulatie 6)",
+      "summary": "F majeur (bes), handen parallel. Acht tonen per patroon: alles los; alles gebonden; vier los en vier gebonden; vier gebonden en vier los; twee los en twee gebonden; twee gebonden en twee los; drie gebonden en één los. Speel de laatste drie groepen elk tweemaal. (Articulatie 6)"
+    },
+    "p12.1-7-tonalites-fa-majeur-articulation-7": {
+      "title": "7 — F-groot (Articulatie 7)",
+      "summary": "F majeur (bes), handen parallel. Acht tonen per patroon: alles los; alles gebonden; vier los en vier gebonden; vier gebonden en vier los; twee los en twee gebonden; twee gebonden en twee los; drie gebonden en één los. Speel de laatste drie groepen elk tweemaal. (Articulatie 7)"
+    },
+    "p12.2-8-tonalites-re-mineur": {
       "title": "8 — d-klein",
       "summary": "Parallelle vijfvingeroefening in harmonisch d-klein met c♯."
     },
-    "p12-ex09-passage-pouce-fa": {
+    "p12.3-9-passage-du-pouce-fa-majeur": {
       "title": "9 — Duimpassage (F-groot)",
       "summary": "Bereid de toonladder van F majeur voor met een soepele duimonderzetting. Herhaal maat 1–5 en speel de laatste hele noot maar één keer."
     },
-    "p12-ex10-passage-pouce-re": {
+    "p12.4-10-passage-du-pouce-re-mineur": {
       "title": "10 — Duimpassage (d-klein)",
       "summary": "Harmonisch d-klein voorbereiding (b♭, c♯) met twee herhalingen."
     },
-    "p12-ex11-la-caille": {
+    "p12.5-11-la-caille": {
       "title": "11 — La Caille",
       "summary": "Imitatieve 3/8-ritmeoefening met accenten en herhaling."
     },
-    "p13-rondo-diabelli": {
+    "p12.5-11-la-caille-variante": {
+      "title": "11 — La Caille (alternatieve vingerzetting — Rechterhand 3-2-1 / Linkerhand 4-3-2)",
+      "summary": "Imitatieve 3/8-ritmeoefening met accenten en herhaling. (alternatieve vingerzetting — Rechterhand 3-2-1 / Linkerhand 4-3-2)"
+    },
+    "p13.1-rondo-diabelli": {
       "title": "1 — Rondo (Diabelli)",
       "summary": "Grazioso 6/8-stuk in C-groot; linkerhand wisselt naar bassleutel in maat 8."
     },
-    "p13-au-moulin": {
+    "p13.2-au-moulin": {
       "title": "2 — Au Moulin",
       "summary": "Bew. E. Van de Velde, Moderato ben marcato met contrasten en rall. aan het eind."
     },
-    "p13-la-tortue-en-marche": {
+    "p13.3-la-tortue-en-marche-dissonances": {
       "title": "3 — La Tortue en Marche — Dissonanten",
       "summary": "Langzame oefening die secunden links en losse noten rechts afwisselt."
     },
-    "p14-la-tour-prends-garde": {
+    "p14.1-4-la-tour-prends-garde": {
       "title": "4 — La Tour, Prends Garde!",
       "summary": "Frans liedje in 6/8 met tekst en D.C. (3 keer)."
     },
-    "p14-gentil-coquelicot": {
+    "p14.2-5-gentil-coquelicot": {
       "title": "5 — Gentil Coquelicot",
       "summary": "Frans volksliedje met afwisselend 3/4 en 2/4, tekst en D.C."
     },
-    "p14-a-paris": {
+    "p14.3-6-a-paris-a-paris": {
       "title": "6 — A Paris, à Paris...",
       "summary": "Levendig 2/4-liedje; 3 keer herhalen en versnellen naar ff."
     },
-    "p15-ex01-notes-elevees": {
+    "p15.0-notes-elevees-graves-tableau": {
+      "title": "1 — Hoge hulplijnnoten (Leestabel)",
+      "summary": "Lezen van hoge noten boven de vioolsleutel (g–e). (Leestabel)"
+    },
+    "p15.1-1-notes-elevees": {
       "title": "1 — Hoge hulplijnnoten",
       "summary": "Lezen van hoge noten boven de vioolsleutel (g–e)."
     },
-    "p15-ex02-notes-graves": {
+    "p15.2-2-notes-graves": {
       "title": "2 — Lage hulplijnnoten",
       "summary": "Lezen van lage noten onder de vioolsleutel (c–g)."
     },
-    "p15-ex03-notes-pointees-sol": {
+    "p15.3-3-notes-pointees-rythmes-sol": {
       "title": "3 — Gepunteerde noten — Ritmes (Viool)",
       "summary": "Gepunteerde ritmes in 4/4 voor beide handen in vioolsleutel."
     },
-    "p15-ex04-notes-pointees-fa": {
+    "p15.4-4-notes-pointees-rythmes-fa": {
       "title": "4 — Gepunteerde noten — Ritmes (Bas)",
       "summary": "Gepunteerde ritmes in 3/4 voor beide handen in bassleutel."
     },
-    "p15-jeux-de-lumiere": {
+    "p15.5-5-jeux-de-lumiere": {
       "title": "5 — Jeux de Lumière (P. Maillard-Verger)",
       "summary": "Andantino in 3/4 in d-klein met c♯ en verzorgde frasering."
     },
-    "p16-brise-de-printemps": {
+    "p16.1-6-brise-de-printemps": {
       "title": "6 — Brise de Printemps (Canon in F-groot)",
       "summary": "Tweestemmige canon in F-groot in 4/4."
     },
-    "p16-maree-montante": {
+    "p16.2-7-maree-montante": {
       "title": "7 — Marée Montante (Canon in d-klein)",
       "summary": "Tweestemmige canon in d-klein in 3/4 met staccato en legato."
     },
-    "p16-etude-en-forme-de-gamme": {
+    "p16.3-8-etude-en-forme-de-gamme": {
       "title": "8 — Étude en forme de gamme",
       "summary": "Toonladderstudie in F-groot met handwisseling in deel twee."
     },
-    "p16-le-coq": {
+    "p16.4-9-le-coq": {
       "title": "9 — Le Coq",
       "summary": "Energiek 4/4-ritme met \"Co co ri co\" en dubbelgepunteerde noten."
     },
-    "p17-allegro-moderato-clementi": {
+    "p17.1-allegro-moderato": {
       "title": "1 — Allegro-Moderato (naar Clementi)",
       "summary": "3/4-stuk in C-groot met f/p-contrasten, herhalingen en Lento-slot."
     },
-    "p17-promenons-nous": {
+    "p17.2-promenons-nous": {
       "title": "2 — Promenons-nous",
       "summary": "Sterk geaccentueerd 4/4-liedje in F-groot met tekst en fermate."
     },
-    "p18-la-marjolaine": {
+    "p18.1-la-marjolaine": {
       "title": "3 — La Marjolaine",
       "summary": "Allegretto in 6/8 in d-klein met sleutelwisselingen links."
     },
-    "p18-ah-vous-dirai-je-maman": {
+    "p18.2-ah-vous-dirai-je-maman": {
       "title": "4 — Ah! vous dirai-je, Maman... (Mozart)",
       "summary": "Thème / Réponse dialoog van Mozart met tekst en rall. aan het eind."
     },
-    "p28-ex04-sib-majeur": {
-      "title": "4 — Bes-groot",
-      "summary": "Parallelle octaven in Bes-groot (op de pagina staan ook twee korte ritmische variaties in bassleutel)."
+    "p19-tonalites-sol-mi-guide": {
+      "title": "G-majeur & e-mineur (1♯) — Cadensen & Minuetto van Rameau",
+      "summary": "Houd Fis onder de hand, combineer oefeningen met ritmes en articulaties, en varieer herhalingen in het Minuetto van Rameau.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Voortekens: 1 kruis (Fis)"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Plaats de hand iets dieper richting de zwarte toetsen zodra Fis verschijnt, zodat je niet op het laatste moment naar voren hoeft te reiken. Blijf tijdens het inspelen de ritmeformules (PDF 3) en articulatiepatronen (PDF 12) toepassen."
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Cadences — Accords (Ex. 5): laat de bovenste melodietoon iets zangeriger klinken en balanceer de lagere akkoordtonen gelijkmatig.",
+            "Syncope en offbeats (Le Forgeron, Carillon sylvestre): houd een vaste stille puls aan zodat inzetten tussen de tellen precies op tijd vallen.",
+            "Clochettes & La Marguerite: streef naar transparante, zilverachtige frasering in de discant boven een ontspannen linkerhand."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "info",
+          "title": "PDF 21 — Minuetto van Rameau",
+          "text": "In dit kleine menuet keert hetzelfde motief meerdere keren terug. Speel met elegantie en eenvoud en varieer klankkleur en dynamiek subtiel om elke genoteerde nuance recht te doen."
+        }
+      ]
     },
-    "p28-ex05-sol-mineur": {
-      "title": "5 — g-klein",
-      "summary": "Parallelle octaven in g-klein met fis en stijgende e-herstelling."
-    },
-    "p28-ex06-passage-pouce-sib": {
-      "title": "6 — Duimpassage (Bes-groot)",
-      "summary": "Toonladdervoorbereiding in Bes-groot met twee herhalingen en forte-slot."
-    },
-    "p28-ex07-passage-pouce-sol": {
-      "title": "7 — Duimpassage (g-klein)",
-      "summary": "Harmonische g-klein in kwartnoten met herhalingen en Picardi-terts aan het eind."
-    },
-    "p28-ex08-cadences-accords": {
-      "title": "8 — Cadensen — Akkoorden",
-      "summary": "Akkoordcadensen in Bes-groot en g-klein met fermate."
-    },
-    "p29-toujours-ensemble": {
-      "title": "Toujours ensemble",
-      "summary": "Octaafherkenningsstudie in C-groot met sleutelwisselingen en M.D. 8a sup. in maat 26."
-    },
-    "p30-meunier-tu-dors": {
-      "title": "Meunier, tu dors...",
-      "summary": "Frans volksliedje in 3/4 in Bes-groot met tekst, dynamiek en herhaling."
-    },
-    "p30-theme-en-sol-mineur": {
-      "title": "Thema in g-klein (Mozart)",
-      "summary": "Thema van Mozart in g-klein (4/4) met Fin, poco rit., herhaling en D.C."
-    },
-    "p30-le-merle": {
-      "title": "Le Merle",
-      "summary": "Imiterend ritme in 6/8; rechterhand een octaaf hoger (m.d. 8va) met D.C."
-    },
-    "p31-au-loin-dans-la-steppe": {
-      "title": "Au loin dans la steppe",
-      "summary": "Stuk van Pierick Houdy in 3/4 (één kruis) met legatomelodie en chromatische bas."
-    },
-    "p32-prelude-bref": {
-      "title": "Prélude bref (Canon)",
-      "summary": "Korte tweestemmige canon in Bes-groot (3/4) met herhaald middendeel."
-    },
-    "p32-la-caravane": {
-      "title": "La Caravane (Canon)",
-      "summary": "Canon in g-klein (4/4) met accenten, crescendo en afsluitend rallentando."
-    },
-    "p33-sur-le-pont-du-nord": {
-      "title": "Sur le pont du Nord",
-      "summary": "Levendig volksliedje in 2/4 (één kruis) met tekst, Segno, sleutelwisselingen en D.C."
-    },
-    "p33-la-bonne-aventure": {
-      "title": "La Bonne Aventure",
-      "summary": "Ritmisch volksliedje in 2/4 (p. 33–34) in Bes-groot met tekst en herhaling."
-    },
-    "p34-la-mere-michel": {
-      "title": "La Mère Michel",
-      "summary": "Beslist volksliedje in 2/4 in g-klein met tekst, accenten en sleutelwisselingen."
-    },
-    "p34-le-cheval-au-galop": {
-      "title": "Le Cheval au galop",
-      "summary": "Herhaalde-notenstudie (4/4 naar 2/4) met symmetrische vingerzetting en D.C."
-    },
-    "p35-notes-graves-elevees": {
-      "title": "Lage noten — Hoge noten",
-      "summary": "Twee hulplijn-leesoefeningen in bassleutel voor de linkerhand."
-    },
-    "p35-etude-chromatique": {
-      "title": "Chromatische studie",
-      "summary": "Stijgende en dalende chromatische toonladder parallel met beide handen (4/4)."
-    },
-    "p35-patrie-lointaine": {
-      "title": "Patrie lointaine",
-      "summary": "Nostalgisch 6/8-stuk van P. Maillard-Verger (één kruis) met chromatische bas en vertraging."
-    },
-    "p19-ex01-sol-majeur": {
+    "p19.1-1-tonalites-sol-majeur": {
       "title": "1 — G-groot",
       "summary": "Parallelle octaven in G-groot (1 kruis).",
       "practiceTips": [
         "De docent kiest ritmepatronen op pagina 2 en articulaties op pagina 11 van het boek."
       ]
     },
-    "p19-ex02-mi-mineur": {
+    "p19.2-2-tonalites-mi-mineur": {
       "title": "2 — e-klein",
       "summary": "Parallelle octaven in e-klein met chromatische voortekens.",
       "practiceTips": [
         "De docent kiest ritmepatronen op pagina 2 en articulaties op pagina 11 van het boek."
       ]
     },
-    "p19-ex03-passage-pouce-sol": {
+    "p19.3-3-passage-du-pouce-sol-majeur": {
       "title": "3 — Duimpassage (G-groot)",
       "summary": "Voorbereiding van G-groot in tegenbeweging met herhalingen."
     },
-    "p19-ex04-passage-pouce-mi": {
+    "p19.4-4-passage-du-pouce-mi-mineur": {
       "title": "4 — Duimpassage (e-klein)",
       "summary": "Harmonisch e-klein (dis) in kwartnoten-tegenbeweging."
     },
-    "p19-ex05-cadences-accords": {
+    "p19.5-5-cadences-accords": {
       "title": "5 — Cadensen — Akkoorden",
       "summary": "Akkoordcadensen in G-groot en e-klein met fermates."
     },
-    "p20-le-forgeron": {
+    "p20.1-6-le-forgeron": {
       "title": "6 — Le Forgeron",
       "summary": "Syncopenstudie in 4/4 met duidelijke accenten."
     },
-    "p20-a-cloche-pied": {
+    "p20.2-7-a-cloche-pied": {
       "title": "7 — À cloche-pied",
       "summary": "Speels huppelritme tussen beide handen in G-groot."
     },
-    "p20-carillon-sylvestre": {
+    "p20.3-8-carillon-sylvestre": {
       "title": "8 — Carillon sylvestre",
       "summary": "Tegenritmestudie (contretemps) tussen beide handen."
     },
-    "p20-petit-canon": {
+    "p20.4-9-petit-canon": {
       "title": "9 — Petit canon",
       "summary": "Kleine Largo-canon in e-klein in 3/4 met herhaling."
     },
-    "p21-minuetto-rameau": {
+    "p21.1-minuetto": {
       "title": "Minuetto (Rameau)",
       "summary": "Elegant menuet naar Rameau (G–C–G) van f naar ppp."
     },
-    "p22-clochettes-alpes-suisses": {
+    "p22.1-2-cluchettes-sur-les-alpes-suisses": {
       "title": "Clochettes sur les Alpes suisses",
       "summary": "Alpenklokjes met 8va, sleutelwissels, herhalingen en rall."
     },
-    "p22-la-marguerite": {
+    "p22.2-3-la-marguerite": {
       "title": "La Marguerite",
       "summary": "Frans volksliedje in 2/4 met tekst en D.C."
     },
-    "p23-croisements": {
+    "p23-croisements-mains-alternees-guide": {
+      "title": "Overkruisende & afwisselende handen",
+      "summary": "Pas de gouden regel voor handkruisingen toe (altijd boven de andere hand langs), verbind afwisselende passages naadloos en balanceer twee stemmen.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Soepele handkruisingen"
+        },
+        {
+          "kind": "callout",
+          "tone": "note",
+          "title": "Gouden regel (PDF 27)",
+          "text": "De kruisende hand moet ALTIJD BOVEN de andere hand langsgaan — nooit eronderdoor — met lage schouders en soepele ellebogen zodat de lijn volkomen ononderbroken klinkt."
+        },
+        {
+          "kind": "list",
+          "ordered": true,
+          "items": [
+            "Bereid de sprong visueel voor voordat je kruist, zodat je de doeltoets moeiteloos vindt.",
+            "Luister in Mains alternées (PDF 27) nauwkeurig bij het overdrachtsmoment: de luisteraar moet één doorlopende lijn horen, geen naad tussen de handen.",
+            "Houd in Invention à deux voix, La poule en Méhuls Choral elke melodische stem helder gearticuleerd en zelfstandig."
+          ]
+        }
+      ]
+    },
+    "p23.1-1-croisements": {
       "title": "1 — Croisements",
       "summary": "Overkruisende arpeggio’s in C-groot in 12/8."
     },
-    "p23-farandole": {
+    "p23.2-2-farandole": {
       "title": "Farandole",
       "summary": "Levendige 6/8-dans (P. Maillard-Verger) in G-groot met poco allarg."
     },
-    "p24-chacun-son-tour": {
+    "p24.1-3-chacun-son-tour": {
       "title": "Chacun son tour",
       "summary": "Ben marcato-canon in G-groot (4/4); herhaal het middendeel 3 keer."
     },
-    "p24-conversation": {
+    "p24.2-4-conversation": {
       "title": "Conversation",
       "summary": "Canon in e-klein in 6/8 als dialoog."
     },
-    "p24-reveil-des-oiseaux": {
+    "p24.3-5-reveil-des-oiseaux": {
       "title": "Réveil des oiseaux",
       "summary": "Vogelzang in G-groot en e-klein met wisselende achtsten."
     },
-    "p25-la-violette-double": {
+    "p25.1-la-violette-double": {
       "title": "La violette double",
       "summary": "Humoristisch liedje in 6/8 in F-groot (1 mol) met tekst en D.C."
     },
-    "p25-choral-mehul": {
+    "p25.2-choral": {
       "title": "Choral (Méhul)",
       "summary": "Koraal Largo Maestoso naar Méhul (ff, mf, f, p)."
     },
-    "p26-invention-a-deux-voix": {
+    "p26.1-3-invention-a-deux-voix": {
       "title": "Invention à deux voix",
       "summary": "Tweestemmige inventie in C-groot (2/4) met herhaling en poco rall."
     },
-    "p26-la-poule": {
+    "p26.2-4-la-poule": {
       "title": "La poule",
       "summary": "Ritmisches lied met afwisselend 2/4 en 3/4, tekst en D.C."
     },
-    "p26-rythme-imitatif": {
+    "p26.3-5-rythme-imitatif": {
       "title": "Rythme imitatif",
       "summary": "Imiterend ritme (4/4 naar 2/4) met staccato, accenten en D.C."
     },
-    "p27-ex01-mains-alternees": {
+    "p27.1-1-mains-alternees": {
       "title": "1 — Mains alternées",
       "summary": "Afwisselende achtstengroepen in bas- en vioolsleutel."
     },
-    "p27-ex02-croisements": {
+    "p27.2-2-croisements": {
       "title": "2 — Croisements",
       "summary": "Kruisende handen op en neer; de kruisende hand gaat altijd bovenlangs."
     },
-    "p27-ex03-croisements-accords": {
+    "p27.3-3-croisements": {
       "title": "3 — Croisements (akkoorden)",
       "summary": "Handkruising met akkoorden, sleutelwissels en twee herhalingen."
     },
-    "p36-ex05-re-majeur": {
+    "p28-tonalites-sib-sol-guide": {
+      "title": "Bes-majeur & g-mineur (2♭) — Varianten & chromatische studie",
+      "summary": "Oriënteer je natuurlijk op Bes en Es, werk ritmische varianten uit, speel gelijk in unisono en glijd dicht langs de toetsen in chromatiek.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Voortekens: 2 mollen (Bes, Es)"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Laat je vingertoppen vóór het spelen licht op Bes en Es rusten om de ligging van de toonsoort te voelen. Deze twee zwarte toetsen vormen natuurlijke oriëntatiepunten voor zowel duimonderzettingen als handverplaatsingen."
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Variantes (Ex. 4): oefen de genoteerde ritmische variaties langzaam om de timing gelijk te trekken en zwakkere vingers te versterken.",
+            "Toujours ensemble (PDF 29): luister uiterst scherp naar exact ritmisch samenspel tussen beide handen.",
+            "Canons & volksmelodieën (Prélude bref, La Caravane, Meunier): zing de melodie eenmaal hardop om natuurlijke ademingspunten te vormen.",
+            "Étude chromatique (PDF 35): houd de vingertoppen vlak bij de toetsen en glijd gelijkmatig van witte naar zwarte toetsen met minimale polsbeweging."
+          ]
+        }
+      ]
+    },
+    "p28.1-4-tonalites-si-bemol-majeur": {
+      "title": "4 — Bes-groot",
+      "summary": "Parallelle octaven in Bes-groot (op de pagina staan ook twee korte ritmische variaties in bassleutel)."
+    },
+    "p28.1-4-tonalites-si-bemol-majeur-var-1": {
+      "title": "4 — Twee ritmevariaties (Var. 1)",
+      "summary": "Speel met beide handen een octaaf uit elkaar. Accenteer de noten met > in de patronen van 4/4 en 3/4. Stop bij de beletseltekens van elk patroon. (Var. 1)"
+    },
+    "p28.1-4-tonalites-si-bemol-majeur-var-2": {
+      "title": "4 — Twee ritmevariaties (Var. 2)",
+      "summary": "Speel met beide handen een octaaf uit elkaar. Accenteer de noten met > in de patronen van 4/4 en 3/4. Stop bij de beletseltekens van elk patroon. (Var. 2)"
+    },
+    "p28.2-5-tonalites-sol-mineur": {
+      "title": "5 — g-klein",
+      "summary": "Parallelle octaven in g-klein met fis en stijgende e-herstelling."
+    },
+    "p28.3-6-passage-du-pouce-si-bemol-majeur": {
+      "title": "6 — Duimpassage (Bes-groot)",
+      "summary": "Toonladdervoorbereiding in Bes-groot met twee herhalingen en forte-slot."
+    },
+    "p28.4-7-passage-du-pouce-sol-mineur": {
+      "title": "7 — Duimpassage (g-klein)",
+      "summary": "Harmonische g-klein in kwartnoten met herhalingen en Picardi-terts aan het eind."
+    },
+    "p28.5-8-cadences-accords": {
+      "title": "8 — Cadensen — Akkoorden",
+      "summary": "Akkoordcadensen in Bes-groot en g-klein met fermate."
+    },
+    "p29.1-toujours-ensemble": {
+      "title": "Toujours ensemble",
+      "summary": "Octaafherkenningsstudie in C-groot met sleutelwisselingen en M.D. 8a sup. in maat 26."
+    },
+    "p30.1-2-meunier-tu-dors": {
+      "title": "Meunier, tu dors...",
+      "summary": "Frans volksliedje in 3/4 in Bes-groot met tekst, dynamiek en herhaling."
+    },
+    "p30.2-3-theme-en-sol-mineur-mozart": {
+      "title": "Thema in g-klein (Mozart)",
+      "summary": "Thema van Mozart in g-klein (4/4) met Fin, poco rit., herhaling en D.C."
+    },
+    "p30.3-4-le-merle": {
+      "title": "Le Merle",
+      "summary": "Imiterend ritme in 6/8; rechterhand een octaaf hoger (m.d. 8va) met D.C."
+    },
+    "p31.1-au-loin-dans-la-steppe": {
+      "title": "Au loin dans la steppe",
+      "summary": "Stuk van Pierick Houdy in 3/4 (één kruis) met legatomelodie en chromatische bas."
+    },
+    "p32.1-2-prelude-bref": {
+      "title": "Prélude bref (Canon)",
+      "summary": "Korte tweestemmige canon in Bes-groot (3/4) met herhaald middendeel."
+    },
+    "p32.2-3-la-caravane": {
+      "title": "La Caravane (Canon)",
+      "summary": "Canon in g-klein (4/4) met accenten, crescendo en afsluitend rallentando."
+    },
+    "p33.1-1-sur-le-pont-du-nord": {
+      "title": "Sur le pont du Nord",
+      "summary": "Levendig volksliedje in 2/4 (één kruis) met tekst, Segno, sleutelwisselingen en D.C."
+    },
+    "p33.2-2-la-bonne-aventure": {
+      "title": "La Bonne Aventure",
+      "summary": "Ritmisch volksliedje in 2/4 (p. 33–34) in Bes-groot met tekst en herhaling."
+    },
+    "p34.1-3-la-mere-michel": {
+      "title": "La Mère Michel",
+      "summary": "Beslist volksliedje in 2/4 in g-klein met tekst, accenten en sleutelwisselingen."
+    },
+    "p34.2-4-le-cheval-au-galop": {
+      "title": "Le Cheval au galop",
+      "summary": "Herhaalde-notenstudie (4/4 naar 2/4) met symmetrische vingerzetting en D.C."
+    },
+    "p35.0-notes-graves-elevees-tableau": {
+      "title": "Lage noten — Hoge noten (Leestabel — Linkerhand)",
+      "summary": "Twee hulplijn-leesoefeningen in bassleutel voor de linkerhand. (Leestabel — Linkerhand)"
+    },
+    "p35.1-1-notes-graves": {
+      "title": "Lage noten — Hoge noten (Oef. 1 — Lage noten (Linkerhand))",
+      "summary": "Twee hulplijn-leesoefeningen in bassleutel voor de linkerhand. (Oef. 1 — Lage noten (Linkerhand))"
+    },
+    "p35.2-2-notes-elevees": {
+      "title": "Lage noten — Hoge noten (Oef. 2 — Hoge noten (Linkerhand))",
+      "summary": "Twee hulplijn-leesoefeningen in bassleutel voor de linkerhand. (Oef. 2 — Hoge noten (Linkerhand))"
+    },
+    "p35.3-3-etude-chromatique": {
+      "title": "Chromatische studie",
+      "summary": "Stijgende en dalende chromatische toonladder parallel met beide handen (4/4)."
+    },
+    "p35.4-4-patrie-lointaine": {
+      "title": "Patrie lointaine",
+      "summary": "Nostalgisch 6/8-stuk van P. Maillard-Verger (één kruis) met chromatische bas en vertraging."
+    },
+    "p36-tonalites-re-si-guide": {
+      "title": "D-majeur & b-mineur (2♯) — Articulatievarianten & dansen",
+      "summary": "Vind Fis en Cis ontspannen, pas ad lib. ritme- en articulatievarianten toe en geef dansstukken een levendige veerkracht.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Voortekens: 2 kruisen (Fis, Cis)"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Laat de hand iets dichter bij de klep rusten zodat de vingers ontspannen gebogen over Fis en Cis staan zonder vlak te worden. Vergeet de aanwijzing uit het boek niet: pas de ritmeformules (PDF 3) en articulatiepatronen (PDF 12) vrij (ad lib.) toe zodra de noten zeker zitten."
+        },
+        {
+          "kind": "list",
+          "ordered": true,
+          "items": [
+            "Speel Ex. 6 en de genoteerde variatie (Var.) eerst apart, en luister naar een heldere toon bij de verhoogde leidtoon (Ais) in b-mineur.",
+            "Houd in On danse à la cour en Mon père m'a donné un mari de tel licht en dansant met levendige articulatie in plaats van zware akkoorden."
+          ]
+        }
+      ]
+    },
+    "p36.1-5-tonalites-re-majeur": {
       "title": "5 — D-groot",
       "summary": "Afwisselende oefening in D-groot (4/4) met herhaling van maat 1–4."
     },
-    "p36-ex06-si-mineur": {
+    "p36.2-6-tonalites-si-mineur": {
       "title": "6 — b-klein",
       "summary": "Afwisselende oefening in harmonisch b-klein (ais) met fermate."
     },
-    "p36-ex06-var": {
+    "p36.2-6-tonalites-si-mineur-var": {
       "title": "6 (Var.) — b-klein",
       "summary": "Achtmatige variatie in vioolsleutel, unisono voor beide handen."
     },
-    "p36-ex07-passage-pouce-re": {
+    "p36.3-7-passage-du-pouce-re-majeur": {
       "title": "7 — Duimpassage (D-groot)",
       "summary": "Toonladdervoorbereiding in D-groot met herhaling en akkoordcadens."
     },
-    "p36-ex08-si-mineur": {
+    "p36.4-8-passage-du-pouce-si-mineur": {
       "title": "8 — b-klein",
       "summary": "Harmonisch b-klein in kwarten met twee herhalingen en forte-slot."
     },
-    "p37-on-danse-a-la-cour": {
+    "p37.1-1-on-danse-a-la-cour": {
       "title": "On danse à la cour",
       "summary": "Sierlijk stuk van Pierick Houdy (p. 37–38) in G-groot (3/4)."
     },
-    "p38-mon-pere-ma-donne-un-mari": {
+    "p38.1-2-mon-pere-m-a-donne-un-mari": {
       "title": "Mon père m'a donné un mari",
       "summary": "Frans volksliedje in 6/8 (C-groot) met tekst, fermate en D.C."
     },
-    "p39-poignet-01": {
+    "p39-tenue-poignet-guide": {
+      "title": "Goede polshouding & vlot bassleutel lezen",
+      "summary": "Houd een vlakke, veerkrachtige pols in de Poignet-oefeningen, versterk de linkerhand en lees arpeggio's in het lage register helder.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Voor een goede polshouding (PDF 39)"
+        },
+        {
+          "kind": "paragraph",
+          "text": "De drie polsoefeningen op PDF 39 leren je de pols rustig, horizontaal en veerkrachtig te houden — nooit onder de toetsen gezakt en nooit opgetrokken — terwijl de gebogen vingers het heldere articulatiewerk doen."
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Controle per hand apart: bekijk de rug van je hand van opzij; hij moet in balans zijn en tussen frasen vrij kunnen meebewegen.",
+            "Étude pour la main gauche (PDF 40): geef de linkerhand dezelfde heldere klank en controle die je van de rechterhand verwacht.",
+            "Bassleutel lezen (PDF 43 Ex. 1–4): traceer in stilte eerst de handposities van C, E en G voordat je de levendige arpeggiofiguren speelt.",
+            "Les Roseaux & Technique moderne: balanceer glinsterende klanklagen met zuiver, onthaast pedaalgebruik."
+          ]
+        }
+      ]
+    },
+    "p39.1-1-pour-la-bonne-tenue-du-poignet": {
       "title": "Stabiele pols (nr. 1)",
       "summary": "Oefening in C-groot (3/4): wisselnoten boven aangehouden drieklank."
     },
-    "p39-poignet-02": {
+    "p39.2-2-pour-la-bonne-tenue-du-poignet": {
       "title": "Stabiele pols (nr. 2)",
       "summary": "Chromatische achtsten rechts boven akkoorden links (4/4)."
     },
-    "p39-poignet-03": {
+    "p39.3-3-pour-la-bonne-tenue-du-poignet": {
       "title": "Stabiele pols (nr. 3)",
       "summary": "Chromatische achtsten links onder akkoorden rechts (4/4)."
     },
-    "p40-canon-re-majeur": {
+    "p40.1-4-canon-en-re-majeur": {
       "title": "Canon in D-groot",
       "summary": "Legato-canon in D-groot (6/8) boven aangehouden A-orgelpunt."
     },
-    "p40-chant-indien": {
+    "p40.2-5-chant-indien-canon-en-si-mineur": {
       "title": "Chant indien (Canon in b-klein)",
       "summary": "Andantino-canon in harmonisch b-klein (3/4)."
     },
-    "p40-etude-main-gauche": {
+    "p40.3-6-etude-pour-la-main-gauche": {
       "title": "Studie voor de linkerhand",
       "summary": "Moderato-studie in D-groot (4/4) met vioolsleutel en 8a sup. aan het slot."
     },
-    "p40-cascatelle": {
+    "p40.4-7-cascatelle": {
       "title": "Cascatelle",
       "summary": "Studie in b-klein (4/4): vloeiende achtsten rechts boven gehouden stemmen."
     },
-    "p40-dissonances": {
+    "p40.5-8-dissonances": {
       "title": "Dissonances",
       "summary": "Vif-dissonantenstudie in D-groot (2/4) in vioolsleutel met 8a en herhaling."
     },
-    "p41-andantino-en-fa": {
+    "p41.1-andantino-en-fa": {
       "title": "Andantino in F (Steibelt)",
       "summary": "Stuk van Steibelt (p. 41–42) in F-groot (3/8) met ad-libitum-cadens."
     },
-    "p42-le-petit-chasseur": {
+    "p42.1-2-le-petit-chasseur": {
       "title": "Le petit chasseur",
       "summary": "Frans volksliedje in D-groot (2/4) met tekst, sleutelwisselingen en herhaling."
     },
-    "p43-ex01": {
+    "p43.1-1-lent": {
       "title": "1 (Bassleutel — C)",
       "summary": "Lent 6/8 C-groot akkoordbreking met korte vioolsleutelpassage."
     },
-    "p43-ex02": {
+    "p43.2-2-lent": {
       "title": "2 (Bassleutel — E)",
       "summary": "6/8 C-groot akkoordbreking vanaf E met vioolsleutelpassage."
     },
-    "p43-ex03": {
+    "p43.3-3-lent": {
       "title": "3 (Bassleutel — G)",
       "summary": "6/8 C-groot akkoordbreking vanaf G met vioolsleutelpassage."
     },
-    "p43-ex04-vif": {
+    "p43.4-4-vif": {
       "title": "4 (Arpeggio’s — Vif)",
       "summary": "Levendige afwisselende arpeggio’s in C-groot (6/8)."
     },
-    "p43-les-roseaux": {
+    "p43.5-5-les-roseaux": {
       "title": "Les Roseaux",
       "summary": "Modéré in C-groot (3/4): arpeggio’s eerst rechts, dan links."
     },
-    "p43-technique-moderne": {
+    "p43.6-6-technique-moderne": {
       "title": "Technique moderne",
       "summary": "Lent 6/8 dalende bitonale akkoordenstudie met gearpeggieerd slot."
     },
-    "p52-ex07-la-majeur": {
-      "title": "7 — A-groot",
-      "summary": "Drie kruisen (f#, c#, g#): parallele octaven in 4/4 (met gedrukte 6/8-variatie in bassleutel)."
+    "p44-tonalites-mib-do-guide": {
+      "title": "Es-majeur & c-mineur (3♭) — Hulplijnen lezen & varianten A–F",
+      "summary": "Oriënteer je over drie mollen, volg de leestip van PDF 44, oefen articulatievarianten A–F en vorm lijnen bij Haydn en de wals.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Voortekens: 3 mollen (Bes, Es, As)"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Drie mollen maken de zwarte toetsen tot prettige tastbare ankerpunten voor de langere vingers (2, 3, 4), terwijl de duim van nature de witte toetsen opzoekt."
+        },
+        {
+          "kind": "callout",
+          "tone": "note",
+          "title": "PDF 44 — Leestip",
+          "text": "Lees de noten onder de notenbalk in de bassleutel (voor Es-majeur) en boven de notenbalk in de vioolsleutel (voor c-mineur) zorgvuldig voordat je de passages begint."
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Varianten A–F in c-mineur: oefen elke binding, staccatopunt en accent doelbewust, zodat elke variatie een eigen vingercontrole opbouwt.",
+            "La Surprise (Haydn): contrasteer verfijnde zachte frasen met het plotselinge scherpe accent voor echte muzikale humor.",
+            "Les Cigognes (Valse): leg een warme nadruk op tel 1 en til tel 2–3 licht op voor de wiegende walspuls."
+          ]
+        }
+      ]
     },
-    "p52-ex08-fa-diese-mineur": {
-      "title": "8 — fis-klein",
-      "summary": "Parallele octaven in fis-klein met e# (met 3 gedrukte articulatievariaties)."
-    },
-    "p52-ex09-passage-pouce-la": {
-      "title": "9 — Duimpassage (A-groot)",
-      "summary": "Voorbereiding van de A-groot toonladder met 3 herhalingen, accenten en diminuendo."
-    },
-    "p52-ex10-passage-pouce-fad": {
-      "title": "10 — Duimpassage (fis-klein)",
-      "summary": "Kwartnoten-voorbereiding in fis-klein (e#) met herhaling en f–p-slotakkoorden."
-    },
-    "p53-canon-orlando-de-lassus": {
-      "title": "1 — Canon (Orlando de Lassus)",
-      "summary": "Plechtige tweestemmige canon (Largo Maestoso) in A-groot (4/4) in vloeiend legato."
-    },
-    "p53-colin-maillard": {
-      "title": "2 — Colin-Maillard",
-      "summary": "Moderato-stuk (f) in fis-klein met e# en korte staccato-achtsten links."
-    },
-    "p53-le-furet-du-bois-joli": {
-      "title": "3 — Le Furet du Bois Joli",
-      "summary": "Levendig Frans volksliedje (2/4, A-groot) met tekst, Fin, D.C. en sleutelwisselingen links."
-    },
-    "p54-divertissement-en-la": {
-      "title": "4 — Divertissement en la (Pierick Houdy)",
-      "summary": "Modern tweestemmig stuk in A-groot met kwarten-/kwintenakkoorden en afsluitend rit."
-    },
-    "p55-la-tartine-de-beurre": {
-      "title": "La tartine de beurre (Mozart)",
-      "summary": "Humoristisch arrangement van E. Van de Velde in C-groot (3/4) met glissandi, sextolen, chromatische voorslagen, 2º pp 8a sup., Tre corde en Calando."
-    },
-    "p56-ex01-la-gamme-par-tons": {
-      "title": "1 — Heletoonladder",
-      "summary": "Heletoonladder vanaf f#2 in 6/8 (Modéré) afwisselend over 3 octaven met herhaling."
-    },
-    "p56-ex02-alternances": {
-      "title": "2 — Afwisselingen",
-      "summary": "Zachte zestienden (Caressant, 2/4) afwisselend tussen zwarte en witte toetsen."
-    },
-    "p56-ex03-croisement": {
-      "title": "3 — Kruisen",
-      "summary": "Langzame 6/8-studie (Lent) met linkerhand boven/onder (dessus/dessous) en gebroken 8va-slotakkoord."
-    },
-    "p56-ex04-arpeges": {
-      "title": "4 — Arpeggio’s",
-      "summary": "Legato-arpeggio’s in 2/4 tussen beide handen met herhaling."
-    },
-    "p56-ex05-le-rossignol": {
-      "title": "5 — Le Rossignol (De nachtegaal)",
-      "summary": "Imitatief ritme (3/4, A-groot): rechterhand octaaf hoger (8a Sup.) met slottriller."
-    },
-    "p56-ex06-le-zebre": {
-      "title": "6 — Le Zèbre (De zebra)",
-      "summary": "Miniatuur in 2/4 (Modéré – Vite – Rall.) met afwisselende akkoorden, fermates en arpeggio-slot."
-    },
-    "p44-ex07-mib-majeur": {
+    "p44.1-7-tonalites-mi-bemol-majeur": {
       "title": "7 — Es-groot",
       "summary": "Vijfvingeroefening in Es-groot (3 mollen); met leesvariant in de gedrukte uitgave."
     },
-    "p44-ex08-ut-mineur": {
+    "p44.1-7-tonalites-mi-bemol-majeur-var": {
+      "title": "7 — Es majeur — Variatie",
+      "summary": "Gedrukte ritmische 4/4-variatie op pagina 44; beide handen spelen dezelfde lijn met een octaaf ertussen."
+    },
+    "p44.2-8-tonalites-ut-mineur": {
       "title": "8 — c-klein",
       "summary": "Harmonische c-klein-oefening met b; met ritmische varianten A–F in de druk."
     },
-    "p44-ex09-passage-pouce-mib": {
+    "p44.2-8-tonalites-ut-mineur-var-a": {
+      "title": "8 — c klein — Variaties A–F (Var. A)",
+      "summary": "Oefen legato en staccato in A–C, ga daarna naar 3/4 en verander de accentplaatsing in D–F. (Var. A)"
+    },
+    "p44.2-8-tonalites-ut-mineur-var-b": {
+      "title": "8 — c klein — Variaties A–F (Var. B)",
+      "summary": "Oefen legato en staccato in A–C, ga daarna naar 3/4 en verander de accentplaatsing in D–F. (Var. B)"
+    },
+    "p44.2-8-tonalites-ut-mineur-var-c": {
+      "title": "8 — c klein — Variaties A–F (Var. C)",
+      "summary": "Oefen legato en staccato in A–C, ga daarna naar 3/4 en verander de accentplaatsing in D–F. (Var. C)"
+    },
+    "p44.2-8-tonalites-ut-mineur-var-d": {
+      "title": "8 — c klein — Variaties A–F (Var. D)",
+      "summary": "Oefen legato en staccato in A–C, ga daarna naar 3/4 en verander de accentplaatsing in D–F. (Var. D)"
+    },
+    "p44.2-8-tonalites-ut-mineur-var-e": {
+      "title": "8 — c klein — Variaties A–F (Var. E)",
+      "summary": "Oefen legato en staccato in A–C, ga daarna naar 3/4 en verander de accentplaatsing in D–F. (Var. E)"
+    },
+    "p44.2-8-tonalites-ut-mineur-var-f": {
+      "title": "8 — c klein — Variaties A–F (Var. F)",
+      "summary": "Oefen legato en staccato in A–C, ga daarna naar 3/4 en verander de accentplaatsing in D–F. (Var. F)"
+    },
+    "p44.3-9-passage-du-pouce-mi-bemol-majeur": {
       "title": "9 — Duimpassage (Es-groot)",
       "summary": "Tegenbeweging voor de Es-groot-toonladder met herhaling en slotakkoorden."
     },
-    "p44-ex10-passage-pouce-ut": {
+    "p44.4-10-passage-du-pouce-ut-mineur": {
       "title": "10 — Duimpassage (c-klein)",
       "summary": "Kwartnotenoefening in tegenbeweging in c-klein met twee herhalingen en slotcadens."
     },
-    "p45-rose-de-mai": {
+    "p45.1-1-rose-de-mai": {
       "title": "Rose de mai",
       "summary": "Sierlijk Frans lied in G-groot met afwisselend 3/4 en 2/4, tekst en D.C."
     },
-    "p45-la-surprise": {
+    "p45.2-2-la-surprise": {
       "title": "La Surprise (Haydn)",
       "summary": "Thema uit Haydns Paukenslagsymfonie in C-groot (2/4) met twee herhalingen."
     },
-    "p45-pastourelle": {
+    "p45.3-3-pastourelle": {
       "title": "Pastourelle",
       "summary": "Pastoraal 6/8-stuk van E. Van de Velde in F-groot met sleutelwissels en 8va-slot."
     },
-    "p46-les-cigognes": {
+    "p46.1-4-les-cigognes": {
       "title": "Les Cigognes (Valse)",
       "summary": "Gematigde wals in C-groot met trio in F-groot, Fin, fermates en D.C."
     },
-    "p47-ex01-accords-do": {
+    "p47-accords-substitutions-guide": {
+      "title": "Drieklanken, vingerwisselingen & tegenmaten",
+      "summary": "Volg de regel van PDF 47 om akkoorden eerst apart te oefenen, wissel vingers geruisloos op aangehouden toetsen en plaats tegenmaten beheerst.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Drieklanken (PDF 47)"
+        },
+        {
+          "kind": "callout",
+          "tone": "note",
+          "title": "Exacte oefenregel (PDF 47)",
+          "text": "Oefen eerst de handen apart, daarna samen. Laat het armgewicht gelijkmatig door alle drie de vingertoppen zakken, zodat akkoorden vol, gemengd en precies gelijktijdig klinken van molto sostenuto tot forte."
+        },
+        {
+          "kind": "heading",
+          "level": 3,
+          "text": "Hulplijnen, vingerwisselingen & tegenmaten (PDF 51)"
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Notes graves & élevées: lees beide uiterste registers rustig voordat je de arm in positie brengt.",
+            "Substitutions (Ex. 3–5): houd de toets volledig ingedrukt terwijl je soepel de ene vinger door de andere vervangt — zonder hoorbare heraanslag en zonder onderbreking.",
+            "Contretemps & Dissonances (Ex. 6): tel elke tel gelijkmatig vanbinnen door, zodat antwoorden op de tegenmaat licht en precies landen."
+          ]
+        }
+      ]
+    },
+    "p47.1-1-accords-de-trois-sons-ut-majeur-mineur": {
       "title": "Drieklanken (nr. 1 — C)",
       "summary": "Parallelle drieklanken in C-groot en c-klein, uitgeschreven in achtsten."
     },
-    "p47-ex02-accords-sol": {
+    "p47.2-2-accords-de-trois-sons-sol-majeur-mineur": {
       "title": "Drieklanken (nr. 2 — G)",
       "summary": "Parallelle drieklanken in G-groot en g-klein voor beide handen volledig uitgeschreven."
     },
-    "p47-ex03-accords-fa": {
+    "p47.3-3-accords-de-trois-sons-fa-majeur-mineur": {
       "title": "Drieklanken (nr. 3 — F)",
       "summary": "Parallelle drieklanken in F-groot en f-klein met twee herhalingen."
     },
-    "p47-ex04-molto-sostenuto": {
+    "p47.4-4-molto-sostenuto": {
       "title": "Drieklanken (nr. 4 — Molto sostenuto)",
       "summary": "Gedragen reeks halve akkoorden (f) in C-groot."
     },
-    "p47-ex05-accords-f": {
+    "p47.5-5-accords-de-trois-sons-ut-majeur": {
       "title": "Drieklanken (nr. 5 — Forte)",
       "summary": "Geaccentueerde melodie tegen gesyncopeerde achtsten-drieklanken."
     },
-    "p48-les-mesanges": {
+    "p48.1-6-les-mesanges": {
       "title": "Les Mésanges (Etude in Es)",
       "summary": "Legatissimo-etude in Es-groot met vloeiend samenspel tussen beide handen."
     },
-    "p48-ronde-de-nuit": {
+    "p48.2-7-ronde-de-nuit": {
       "title": "Ronde de nuit (Canon in c-klein)",
       "summary": "Krachtige marcato-canon in 6/8 in c-klein met picardische terts aan het slot."
     },
-    "p48-etude-en-ut-mineur": {
+    "p48.3-8-etude-en-ut-min": {
       "title": "Étude en Ut mineur",
       "summary": "Toonladderetude andante sostenuto in c-klein en Es-groot met Fin en D.C."
     },
-    "p49-capriccio-tarentelle": {
+    "p49.1-1-capriccio-tarentelle": {
       "title": "Capriccio-Tarentelle",
       "summary": "Levendige allegro-tarantella in 6/8 in C-groot met sleutelwissels en contrasten."
     },
-    "p49-trois-petits-bonshommes": {
+    "p49.2-2-trois-petits-bonshommes": {
       "title": "Trois petits bonshommes...",
       "summary": "Vrolijk lied in 2/2 in G-groot met Franse tekst, 8va en fermate."
     },
-    "p50-le-tambourin": {
+    "p50.1-3-le-tambourin": {
       "title": "Le Tambourin (Grétry)",
       "summary": "Levendige dans van Grétry (bew. E. Van de Velde) in D-groot met sleutelwissels links."
     },
-    "p51-notes-graves-elevees": {
-      "title": "Lage & hoge noten (nr. 1–2)",
-      "summary": "Combineert nr. 1 laag in bassleutel (6/8, LH) en nr. 2 hoog in vioolsleutel (3/4, RH).",
+    "p51.0-notes-graves-elevees-tableau": {
+      "title": "Lage & hoge noten (nr. 1–2) (Leestabel)",
+      "summary": "Combineert nr. 1 laag in bassleutel (6/8, LH) en nr. 2 hoog in vioolsleutel (3/4, RH). (Leestabel)",
       "practiceTips": [
         "Bassleutel: G2 F2 | E2 D2 C2",
         "Vioolsleutel: C6 D6 | E6 F6 G6"
       ]
     },
-    "p51-substitutions-3-4": {
-      "title": "Vingerwisselingen (nr. 3–4)",
-      "summary": "Unisono-substitutieoefeningen in d-klein en a-klein (3/4)."
+    "p51.1-1-notes-graves": {
+      "title": "Lage & hoge noten (nr. 1–2) (Oef. 1 — Lage noten (Linkerhand))",
+      "summary": "Combineert nr. 1 laag in bassleutel (6/8, LH) en nr. 2 hoog in vioolsleutel (3/4, RH). (Oef. 1 — Lage noten (Linkerhand))",
+      "practiceTips": [
+        "Bassleutel: G2 F2 | E2 D2 C2",
+        "Vioolsleutel: C6 D6 | E6 F6 G6"
+      ]
     },
-    "p51-substitutions-5": {
+    "p51.2-2-notes-elevees": {
+      "title": "Lage & hoge noten (nr. 1–2) (Oef. 2 — Hoge noten (Rechterhand))",
+      "summary": "Combineert nr. 1 laag in bassleutel (6/8, LH) en nr. 2 hoog in vioolsleutel (3/4, RH). (Oef. 2 — Hoge noten (Rechterhand))",
+      "practiceTips": [
+        "Bassleutel: G2 F2 | E2 D2 C2",
+        "Vioolsleutel: C6 D6 | E6 F6 G6"
+      ]
+    },
+    "p51.3-3-substitutions": {
+      "title": "Vingerwisselingen (nr. 3–4) (Oef. 3)",
+      "summary": "Unisono-substitutieoefeningen in d-klein en a-klein (3/4). (Oef. 3)"
+    },
+    "p51.4-4-substitutions": {
+      "title": "Vingerwisselingen (nr. 3–4) (Oef. 4)",
+      "summary": "Unisono-substitutieoefeningen in d-klein en a-klein (3/4). (Oef. 4)"
+    },
+    "p51.5-5-substitutions": {
       "title": "Vingerwisselingen (nr. 5)",
       "summary": "Parallelle substitutiestudie in C-groot (4/4) op twee notenbalken."
     },
-    "p51-contretemps-dissonances": {
+    "p51.6-6-contretemps-dissonances": {
       "title": "Tegenritmen / Dissonanten (nr. 6)",
       "summary": "Speelse 4/4-studie met tegenkloppen en dissonanten."
     },
-    "ex01-ut-majeur-rythme-a": {
-      "title": "Oefening 1 — C majeur · A · 4/4",
-      "summary": "Speel ritme A met beide handen. Speel ook de kleine noten.",
-      "practiceTips": [
-        "Speel ook de kleine noten. Houd de halve slotnoot twee tellen aan."
+    "p52-tonalites-la-fad-moderne-guide": {
+      "title": "A-majeur, fis-mineur (3♯) & moderne pianostijlen",
+      "summary": "Sluit ESSOR af met vlot spel bij drie kruisen, polyfone canons, helderheid bij Mozart en alle 6 moderne schetsen van PDF 56.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Voortekens: 3 kruisen (Fis, Cis, Gis)"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Laat je handen soepel verder naar voren tussen de zwarte toetsen rusten, zodat Fis, Cis en Gis prettig onder de langere vingers liggen. Oefen de 6/8- en articulatievarianten rustig, balanceer daarna de zelfstandige inzetten in de Canon van Orlando de Lassus en houd Mozarts La tartine de beurre sprankelend en licht."
+        },
+        {
+          "kind": "heading",
+          "level": 3,
+          "text": "Zes moderne schetsen (PDF 56 — Quelques traits modernes)"
+        },
+        {
+          "kind": "list",
+          "ordered": true,
+          "items": [
+            "La gamme par tons (heletonenladder, Modéré 6/8): versmelt LH en RH tot één glinsterende, ononderbroken kleurenstroom.",
+            "Alternances (Caressant 2/4): geef melodische figuren sierlijk en zijdezacht gelijkmatig door tussen beide handen.",
+            "Croisement (Lent 6/8): volg de genoteerde aanduidingen dessus (boven) en dessous (onder) nauwkeurig met ontspannen schouders.",
+            "Arpèges (Legato 2/4): verbind overlappende arpeggiopatronen van hand tot hand vloeiend zonder gaten.",
+            "Le Rossignol — Rythme imitatif (3/4, 8ª Sup.): houd het vogelfiguur in het hoge octaaf licht, lenig en sprankelend.",
+            "Le Zèbre (Modéré → Vite → Rall., 2/4): zet afwisselende akkoorden scherp neer en volg de duidelijke tempoversnelling en het slot-ritardando."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Hoe verder",
+          "text": "Gefeliciteerd met het voltooien van ESSOR! Combineer je dagelijkse studie met Le Déliateur om verder te bouwen aan vingervlugheid, leessnelheid en onafhankelijkheid van de handen."
+        }
       ]
     },
-    "ex02-la-mineur-rythme-a": {
-      "title": "Oefening 2 — A mineur · A · 4/4",
-      "summary": "Speel ritme A met beide handen. Speel ook de kleine noten.",
-      "practiceTips": [
-        "Speel ook de kleine noten. Houd de halve slotnoot twee tellen aan."
-      ]
+    "p52.1-7-tonalites-la-majeur": {
+      "title": "7 — A-groot",
+      "summary": "Drie kruisen (f#, c#, g#): parallele octaven in 4/4 (met gedrukte 6/8-variatie in bassleutel)."
     },
-    "ex01-ut-majeur-rythme-b": {
-      "title": "Oefening 1 — C majeur · B · 3/8",
-      "summary": "Speel ritme B met beide handen. Speel ook de kleine noten.",
-      "practiceTips": [
-        "In deze bewerking staat de halve slotnoot in een aparte 2/4-maat."
-      ]
-    },
-    "ex02-la-mineur-rythme-b": {
-      "title": "Oefening 2 — A mineur · B · 3/8",
-      "summary": "Speel ritme B met beide handen. Speel ook de kleine noten.",
-      "practiceTips": [
-        "In deze bewerking staat de halve slotnoot in een aparte 2/4-maat."
-      ]
-    },
-    "ex01-ut-majeur-rythme-c": {
-      "title": "Oefening 1 — C majeur · C · 3/4",
-      "summary": "Speel ritme C met beide handen. Speel ook de kleine noten.",
-      "practiceTips": [
-        "Speel ook de kleine noten. Houd de halve slotnoot twee tellen aan."
-      ]
-    },
-    "ex02-la-mineur-rythme-c": {
-      "title": "Oefening 2 — A mineur · C · 3/4",
-      "summary": "Speel ritme C met beide handen. Speel ook de kleine noten.",
-      "practiceTips": [
-        "Speel ook de kleine noten. Houd de halve slotnoot twee tellen aan."
-      ]
-    },
-    "ex01-ut-majeur-rythme-d": {
-      "title": "Oefening 1 — C majeur · D · 3/4",
-      "summary": "Speel ritme D met beide handen. Speel ook de kleine noten.",
-      "practiceTips": [
-        "Speel ook de kleine noten. Houd de halve slotnoot twee tellen aan."
-      ]
-    },
-    "ex02-la-mineur-rythme-d": {
-      "title": "Oefening 2 — A mineur · D · 3/4",
-      "summary": "Speel ritme D met beide handen. Speel ook de kleine noten.",
-      "practiceTips": [
-        "Speel ook de kleine noten. Houd de halve slotnoot twee tellen aan."
-      ]
-    },
-    "ex01-ut-majeur-rythme-e": {
-      "title": "Oefening 1 — C majeur · E · 3/4",
-      "summary": "Speel ritme E met beide handen. Speel ook de kleine noten.",
-      "practiceTips": [
-        "Speel ook de kleine noten. Houd de halve slotnoot twee tellen aan."
-      ]
-    },
-    "ex02-la-mineur-rythme-e": {
-      "title": "Oefening 2 — A mineur · E · 3/4",
-      "summary": "Speel ritme E met beide handen. Speel ook de kleine noten.",
-      "practiceTips": [
-        "Speel ook de kleine noten. Houd de halve slotnoot twee tellen aan."
-      ]
-    },
-    "p52-ex07-variantes": {
+    "p52.1-7-tonalites-la-majeur-var": {
       "title": "7 — Ritmevariatie in 6/8",
       "summary": "Speel met beide handen een octaaf uit elkaar volgens het model in de bassleutel. Herhaal maat 9 en 10 en eindig op A."
     },
-    "p52-ex08-variantes": {
-      "title": "8 — Drie patronen met legato en staccato",
-      "summary": "Speel dezelfde acht noten met beide handen een octaaf uit elkaar. Wissel per patroon de legato- en staccatotekens af."
+    "p52.2-8-tonalites-fa-diese-mineur": {
+      "title": "8 — fis-klein",
+      "summary": "Parallele octaven in fis-klein met e# (met 3 gedrukte articulatievariaties)."
     },
-    "p28-ex04-variantes": {
-      "title": "4 — Twee ritmevariaties",
-      "summary": "Speel met beide handen een octaaf uit elkaar. Accenteer de noten met > in de patronen van 4/4 en 3/4. Stop bij de beletseltekens van elk patroon."
+    "p52.2-8-tonalites-fa-diese-mineur-var-1": {
+      "title": "8 — Drie patronen met legato en staccato (Var. 1)",
+      "summary": "Speel dezelfde acht noten met beide handen een octaaf uit elkaar. Wissel per patroon de legato- en staccatotekens af. (Var. 1)"
     },
-    "p44-ex07-variante": {
-      "title": "7 — Es majeur — Variatie",
-      "summary": "Gedrukte ritmische 4/4-variatie op pagina 44; beide handen spelen dezelfde lijn met een octaaf ertussen."
+    "p52.2-8-tonalites-fa-diese-mineur-var-2": {
+      "title": "8 — Drie patronen met legato en staccato (Var. 2)",
+      "summary": "Speel dezelfde acht noten met beide handen een octaaf uit elkaar. Wissel per patroon de legato- en staccatotekens af. (Var. 2)"
     },
-    "p44-ex08-variantes": {
-      "title": "8 — c klein — Variaties A–F",
-      "summary": "Oefen legato en staccato in A–C, ga daarna naar 3/4 en verander de accentplaatsing in D–F."
+    "p52.2-8-tonalites-fa-diese-mineur-var-3": {
+      "title": "8 — Drie patronen met legato en staccato (Var. 3)",
+      "summary": "Speel dezelfde acht noten met beide handen een octaaf uit elkaar. Wissel per patroon de legato- en staccatotekens af. (Var. 3)"
+    },
+    "p52.3-9-passage-du-pouce-la-majeur": {
+      "title": "9 — Duimpassage (A-groot)",
+      "summary": "Voorbereiding van de A-groot toonladder met 3 herhalingen, accenten en diminuendo."
+    },
+    "p52.4-10-passage-du-pouce-fa-diese-mineur": {
+      "title": "10 — Duimpassage (fis-klein)",
+      "summary": "Kwartnoten-voorbereiding in fis-klein (e#) met herhaling en f–p-slotakkoorden."
+    },
+    "p53.1-1-canon": {
+      "title": "1 — Canon (Orlando de Lassus)",
+      "summary": "Plechtige tweestemmige canon (Largo Maestoso) in A-groot (4/4) in vloeiend legato."
+    },
+    "p53.2-2-colin-maillard": {
+      "title": "2 — Colin-Maillard",
+      "summary": "Moderato-stuk (f) in fis-klein met e# en korte staccato-achtsten links."
+    },
+    "p53.3-3-le-furet-du-bois-joli": {
+      "title": "3 — Le Furet du Bois Joli",
+      "summary": "Levendig Frans volksliedje (2/4, A-groot) met tekst, Fin, D.C. en sleutelwisselingen links."
+    },
+    "p54.1-4-divertissement-en-la": {
+      "title": "4 — Divertissement en la (Pierick Houdy)",
+      "summary": "Modern tweestemmig stuk in A-groot met kwarten-/kwintenakkoorden en afsluitend rit."
+    },
+    "p55.1-la-tartine-de-beurre": {
+      "title": "La tartine de beurre (Mozart)",
+      "summary": "Humoristisch arrangement van E. Van de Velde in C-groot (3/4) met glissandi, sextolen, chromatische voorslagen, 2º pp 8a sup., Tre corde en Calando."
+    },
+    "p56.1-la-gamme-par-tons": {
+      "title": "1 — Heletoonladder",
+      "summary": "Heletoonladder vanaf f#2 in 6/8 (Modéré) afwisselend over 3 octaven met herhaling."
+    },
+    "p56.2-alternances": {
+      "title": "2 — Afwisselingen",
+      "summary": "Zachte zestienden (Caressant, 2/4) afwisselend tussen zwarte en witte toetsen."
+    },
+    "p56.3-croisement": {
+      "title": "3 — Kruisen",
+      "summary": "Langzame 6/8-studie (Lent) met linkerhand boven/onder (dessus/dessous) en gebroken 8va-slotakkoord."
+    },
+    "p56.4-arpeges": {
+      "title": "4 — Arpeggio’s",
+      "summary": "Legato-arpeggio’s in 2/4 tussen beide handen met herhaling."
+    },
+    "p56.5-le-rossignol-a": {
+      "title": "5 — Le Rossignol (De nachtegaal) (a — Rechterhand)",
+      "summary": "Imitatief ritme (3/4, A-groot): rechterhand octaaf hoger (8a Sup.) met slottriller. (a — Rechterhand)"
+    },
+    "p56.5-le-rossignol-b": {
+      "title": "5 — Le Rossignol (De nachtegaal) (b — Linkerhand)",
+      "summary": "Imitatief ritme (3/4, A-groot): rechterhand octaaf hoger (8a Sup.) met slottriller. (b — Linkerhand)"
+    },
+    "p56.6-le-zebre": {
+      "title": "6 — Le Zèbre (De zebra)",
+      "summary": "Miniatuur in 2/4 (Modéré – Vite – Rall.) met afwisselende akkoorden, fermates en arpeggio-slot."
     }
   },
   "scoreText": {

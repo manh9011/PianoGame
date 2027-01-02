@@ -57,8 +57,8 @@
   },
   "lessons": {
     "tenues-introduction": {
-      "title": "Nốt ngân dài",
-      "summary": "Giữ các nốt tròn để rèn luyện tính độc lập của các ngón tay.",
+      "title": "Nốt ngân dài — Khởi động",
+      "summary": "Bài khởi động 2–3 phút mỗi ngày với bàn tay cố định giúp rèn tính độc lập và mềm mại cho ngón tay.",
       "theoryBlocks": [
         {
           "kind": "heading",
@@ -67,7 +67,11 @@
         },
         {
           "kind": "paragraph",
-          "text": "Khi mới ngồi vào đàn, nên dành hai hoặc ba phút tập các bài đầu sách. Các nốt ngân giữ bàn tay ổn định trên bàn phím để từng ngón có thể hoạt động độc lập. Khi chơi thật mềm mại, các bài này có tác dụng như xoa bóp cơ bắp."
+          "text": "Nên dành hai đến ba phút ngay khi mới ngồi vào đàn để tập các bài đầu sách. Những bài tập có bàn tay cố định trên phím bằng các nốt ngân dài giúp từng ngón tay trở nên độc lập với nhau."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Khi được tập thật mềm mại, chúng đóng vai trò như một bài xoa bóp cơ bắp thực sự cho bàn tay."
         },
         {
           "kind": "heading",
@@ -77,8 +81,8 @@
         {
           "kind": "callout",
           "tone": "tip",
-          "title": "Lắng nghe và giữ sự mềm mại",
-          "text": "Chơi thật chậm và mềm mại, nhấn phím xuống hết và lắng nghe âm thanh tròn đầy. Các ngón giữ nốt tròn phải giữ phím ở đáy suốt trường độ của nốt."
+          "title": "Âm thanh tròn đầy và điểm tựa ổn định",
+          "text": "Tập thật chậm, nhấn sâu từng ngón tay và lắng nghe âm thanh sao cho “tròn” và đầy đặn. Các ngón giữ nốt tròn phải luôn bám vững ở đáy phím suốt toàn bộ trường độ của nốt."
         }
       ]
     },
@@ -122,25 +126,40 @@
     },
     "methode-de-travail": {
       "title": "Phương pháp luyện tập",
-      "summary": "Luân phiên các cách diễn tấu được chỉ dẫn; giữ sự mềm mại và tuyệt đối không gồng ép.",
+      "summary": "Hệ thống Chopin–Van de Velde: ba cách diễn tấu nền tảng và nguyên tắc tập chậm mềm mại.",
       "theoryBlocks": [
         {
           "kind": "heading",
           "level": 2,
-          "text": "Ba cách diễn tấu"
+          "text": "Hệ thống “Chopin–Van de Velde”"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Luyện các bài tập bằng cách luân phiên ba cách diễn tấu cơ bản:"
         },
         {
           "kind": "list",
           "ordered": true,
           "items": [
-            "Legato–louré: nối liền các nốt, đồng thời nhấn nhẹ từng tiếng.",
-            "Staccato bằng ngón tay — các nốt rời.",
-            "Legatissimo — các nốt nối liền rất mượt."
+            "Legato-Louré: nối liền các nốt đồng thời nhấn sâu nhẹ nhàng cho từng âm.",
+            "Staccato (bằng ngón tay): các nốt ngắn, tách rời nhờ động tác dứt khoát của ngón.",
+            "Legatissimo: rất liền tiếng, lướt đều từ phím này sang phím khác."
           ]
         },
         {
+          "kind": "callout",
+          "tone": "note",
+          "title": "Nguyên tắc vàng khi tập chậm",
+          "text": "Mọi bài tập chậm đều phải thực hiện thật mềm mại, chú tâm lắng nghe âm sắc và tuyệt đối không gồng ép."
+        },
+        {
+          "kind": "heading",
+          "level": 3,
+          "text": "1°. Legato-Louré"
+        },
+        {
           "kind": "paragraph",
-          "text": "Luyện tập chậm phải được thực hiện mềm mại, chú tâm lắng nghe âm thanh và tuyệt đối không gồng ép. Giữ các ngón tay cong tròn, hơi nâng trên bàn phím; ấn sâu từng phím mà không cứng tay, đồng thời giữ cổ tay và cánh tay hoàn toàn thả lỏng."
+          "text": "Giữ các ngón cong tròn, hơi nâng cao trên bàn phím và nhấn sâu từng phím mà không cứng tay. Cổ tay và cánh tay luôn thả lỏng hoàn toàn."
         }
       ]
     },
@@ -153,13 +172,24 @@
     },
     "rhythm-syncopation": {
       "title": "Tiết tấu và đảo phách",
-      "summary": "Bắt đầu chậm rồi tăng tốc dần. Tuân thủ nghiêm ngặt các tiết tấu được chỉ dẫn.",
+      "summary": "Nhấn rõ các nốt đảo phách mà không chơi nhanh dần, rèn cảm thụ nhịp điệu qua luyện tập.",
       "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Thực hiện các nốt đảo phách"
+        },
         {
           "kind": "callout",
           "tone": "tip",
-          "title": "Đảo phách",
-          "text": "Nhấn mạnh từng nốt đảo phách, đặc biệt chú ý không chơi nhanh dần."
+          "title": "Nhấn rõ và giữ vững nhịp",
+          "text": "Nhấn mạnh từng nốt đảo phách và đặc biệt lưu ý không chơi nhanh dần."
+        },
+        {
+          "kind": "callout",
+          "tone": "info",
+          "title": "Lời khuyên của các bậc thầy — Paderewsky",
+          "text": "“Cảm giác về nhịp điệu là dấu hiệu rõ rệt nhất của một tâm hồn âm nhạc, nhưng những học viên chưa có sẵn năng khiếu vẫn có thể rèn luyện được qua học tập.”"
         }
       ]
     },
@@ -496,32 +526,56 @@
       "summary": "Bản nhạc Le Déliateur đầy đủ đã mở rộng trọn bài kèm số ngón đã đối chiếu. Giữ đều nhịp và cách diễn tấu."
     },
     "p16-poignet-decontraction-guide": {
-      "title": "Lý thuyết — Thả lỏng cổ tay (Động tác dọc)",
-      "summary": "3 bước thả lỏng cổ tay bằng trọng lượng cánh tay và hướng dẫn phối hợp pedal.",
+      "title": "Làm mềm cổ tay — bằng sự Thả lỏng",
+      "summary": "3 bước minh họa thả lỏng cổ tay theo chiều dọc, đếm 4 phách, phối hợp pedal và nối 2 nốt.",
       "theoryBlocks": [
         {
           "kind": "heading",
           "level": 2,
-          "text": "Làm mềm cổ tay bằng sự thả lỏng (chuyển động dọc)"
+          "text": "a) bằng sự Thả lỏng (Chuyển động dọc)"
         },
         {
           "kind": "paragraph",
-          "text": "Dùng trọng lượng tự nhiên của cánh tay và bàn tay để tạo âm thanh tròn, không gồng cứng cổ tay."
+          "text": "Tận dụng trọng lượng tự nhiên của cánh tay và bàn tay để tạo âm thanh tròn đầy, hoàn toàn không gồng cứng cổ tay."
         },
         {
-          "kind": "list",
-          "ordered": true,
+          "kind": "figures",
+          "columns": 3,
           "items": [
-            "Nhấc cánh tay lên, giữ cổ tay hoàn toàn thả lỏng.",
-            "Để cánh tay và bàn tay rơi xuống phím bằng chính trọng lượng của chúng.",
-            "Khi ngón tay đã ấn phím, cổ tay tiếp tục hạ mềm xuống dưới mặt phím."
+            {
+              "imagePath": "images/p16-decontraction-1.webp",
+              "alt": "Bàn tay nhấc trên bàn phím với cổ tay hoàn toàn thả lỏng",
+              "caption": "1. Nhấc cánh tay lên, giữ cổ tay hoàn toàn thả lỏng."
+            },
+            {
+              "imagePath": "images/p16-decontraction-2.webp",
+              "alt": "Cánh tay và bàn tay rơi xuống phím bằng trọng lượng tự nhiên",
+              "caption": "2. Để cánh tay và bàn tay rơi xuống phím bằng chính trọng lượng của chúng."
+            },
+            {
+              "imagePath": "images/p16-decontraction-3.webp",
+              "alt": "Ngón tay nhấn phím trong khi cổ tay hạ mềm xuống dưới mặt phím",
+              "caption": "3. Khi các ngón đã nhấn phím xuống, cổ tay tiếp tục rơi mềm và hạ xuống dưới mặt phím."
+            }
           ]
         },
         {
           "kind": "callout",
+          "tone": "note",
+          "title": "Bài 1 — Tách động tác theo 4 phách",
+          "text": "Tập thật chậm, chia chuyển động cổ tay thành 4 phách (đếm: 4, 1, 2, 3, 4…) để cảm nhận rõ cả nhịp hạ mềm lẫn nhịp nâng tay."
+        },
+        {
+          "kind": "callout",
           "tone": "tip",
-          "title": "Mẹo luyện pedal",
-          "text": "Khi hiểu rõ động tác cổ tay, hãy dậm pedal lúc tay nhấc lên để kéo dài âm thanh và thả pedal đúng lúc tay đánh hợp âm tiếp theo."
+          "title": "Phối hợp pedal",
+          "text": "Khi đã nắm rõ động tác cổ tay, hãy kết hợp tập pedal: ngay lúc bàn tay nhấc lên thì đạp pedal để ngân dài âm thanh; thả pedal thật chính xác đúng lúc tay đánh hợp âm tiếp theo."
+        },
+        {
+          "kind": "callout",
+          "tone": "info",
+          "title": "Bài 4–6 — Hai nốt nối liền",
+          "text": "Đánh mạnh nốt đầu tiên rồi nối liền sang nốt thứ hai, nhấc nhanh nốt thứ hai lên bằng chuyển động cổ tay."
         }
       ]
     },
@@ -566,31 +620,39 @@
       "summary": "Bản nhạc Le Déliateur đầy đủ đã mở rộng trọn bài kèm số ngón đã đối chiếu. Giữ đều nhịp và cách diễn tấu."
     },
     "p17-poignet-rebondissement-guide": {
-      "title": "Lý thuyết — Nảy cổ tay (Staccato)",
-      "summary": "2 bước tạo cú chạm nảy gọn và linh hoạt từ cổ tay.",
+      "title": "Làm mềm cổ tay — bằng Động tác nảy (Staccato)",
+      "summary": "2 bước minh họa tạo cú chạm nảy gọn, linh hoạt từ cổ tay.",
       "theoryBlocks": [
         {
           "kind": "heading",
           "level": 2,
-          "text": "Làm mềm cổ tay bằng động tác nảy (Staccato)"
+          "text": "b) bằng Động tác nảy: Staccato (Chuyển động dọc)"
         },
         {
           "kind": "paragraph",
-          "text": "Luyện cú chạm nảy gọn, linh hoạt để chơi staccato sắc nét từ cổ tay mà không căng cánh tay."
+          "text": "Rèn sức bật sắc nét, đàn hồi từ cổ tay trong khi giữ cẳng tay thả lỏng và ổn định."
         },
         {
-          "kind": "list",
-          "ordered": true,
+          "kind": "figures",
+          "columns": 2,
           "items": [
-            "Dựng bàn tay gần như thẳng đứng phía trên nốt cần chơi; cẳng tay cao hơn vị trí bình thường một chút.",
-            "Giữ cánh tay thả lỏng và ổn định, thả bàn tay xuống nhanh, chính xác; ngay khi chạm phím, tay lập tức nảy về vị trí ban đầu."
+            {
+              "imagePath": "images/p17-rebondissement-1.webp",
+              "alt": "Bàn tay dựng gần như thẳng đứng phía trên nốt đàn",
+              "caption": "1. Dựng bàn tay gần như thẳng đứng phía trên nốt cần chơi; cẳng tay cao hơn vị trí thông thường một chút."
+            },
+            {
+              "imagePath": "images/p17-rebondissement-2.webp",
+              "alt": "Thả tay rơi nhanh dứt khoát rồi nảy lên ngay khi chạm phím",
+              "caption": "2. Giữ cánh tay ổn định và thả lỏng, thả bàn tay rơi xuống dứt khoát và nhanh. Vừa chạm vào phím, tay lập tức nảy trở lại vị trí ban đầu."
+            }
           ]
         },
         {
           "kind": "callout",
           "tone": "tip",
-          "title": "Tốc độ và lực đánh",
-          "text": "Bắt đầu thật chậm ở bài 1–2, chỉ tăng tốc ở đoạn Vite/Plus vite khi cổ tay đã hoàn toàn mềm và nảy tự nhiên."
+          "title": "Tăng dần tốc độ",
+          "text": "Tập thật chậm bài 1–2 trước; chỉ chuyển sang các đoạn Vite và Plus vite ở sắc thái pp leggiero khi cổ tay đã nảy tự do không còn căng cứng."
         }
       ]
     },
@@ -611,31 +673,60 @@
       "summary": "Bản nhạc Le Déliateur đầy đủ đã mở rộng trọn bài kèm số ngón đã đối chiếu. Giữ đều nhịp và cách diễn tấu."
     },
     "p18-passage-pouce-guide": {
-      "title": "Lý thuyết — Luồn ngón cái và xoay cổ tay",
-      "summary": "Giải thích cơ chế trượt ngón cái dưới lòng bàn tay và xoay cổ tay qua hình minh họa Đô–Rê–Mi–Pha.",
+      "title": "Luồn ngón cái (Chuyển động ngang của cổ tay)",
+      "summary": "Phân tích đầy đủ kèm 5 hình minh họa cơ chế luồn ngón cái dưới lòng bàn tay (Đô–Rê–Mi–Pha).",
       "theoryBlocks": [
         {
           "kind": "heading",
           "level": 2,
-          "text": "Luồn ngón cái và tính linh hoạt của cổ tay"
+          "text": "Cơ chế luồn ngón cái"
         },
         {
           "kind": "paragraph",
-          "text": "Luồn ngón cái là nền tảng của âm giai và hợp âm rải. Cần nắm vững cơ chế hai phần qua hình minh họa các vị trí Đô–Rê–Mi–Pha."
+          "text": "Vì “luồn ngón cái” là một trong những nền tảng quan trọng nhất của kỹ thuật piano, ta không nên lướt qua nhanh. Trước khi học Âm giai và Hợp âm rải — những ứng dụng trực tiếp nhất — người học cần nắm vững cơ chế này để khi vào bài chỉ cần áp dụng tự nhiên."
         },
         {
           "kind": "list",
           "ordered": true,
           "items": [
-            "Trượt ngón cái dưới lòng bàn tay, dùng các ngón dài và khuỷu tay làm điểm tựa (khi đánh Rê và Mi, ngón cái dần đưa tới trên phím Pha).",
-            "Xoay cổ tay với ngón cái làm trụ: khi ngón cái đánh Pha, cổ tay lập tức xoay thẳng lại để ngón 2 sẵn sàng cho nốt Sol."
+            "Ban đầu, các bài tập giúp tách rõ hai thành phần của chuyển động: a) trượt ngón cái dưới bàn tay với các ngón và khuỷu tay làm trục xoay; b) xoay cổ tay với ngón cái làm trục xoay.",
+            "Khi luyện tập đều đặn về sau, đây là bài thể dục tuyệt vời giúp ngón cái và cổ tay đạt độ linh hoạt tối đa."
           ]
         },
         {
-          "kind": "callout",
-          "tone": "tip",
-          "title": "Áp dụng cho cả ngón 3 và ngón 4",
-          "text": "Động tác luồn ngón cái dưới ngón 3 cũng giống hệt khi luồn dưới ngón 4; hãy luyện đều đặn để giữ đường tiếng liền mạch."
+          "kind": "paragraph",
+          "text": "Nếu thiếu sự mềm dẻo ấy, không thể có động tác luồn ngón cái mượt mà và liên tục. Chuyển động minh họa dưới đây cho bước luồn dưới ngón 3 hoàn toàn giống với khi luồn dưới ngón 4."
+        },
+        {
+          "kind": "figures",
+          "columns": 2,
+          "items": [
+            {
+              "imagePath": "images/p18-pouce-1-ut.webp",
+              "alt": "Vị trí bình thường của bàn tay trên nốt Đô khi bắt đầu âm giai",
+              "caption": "ĐÔ (UT). Vị trí bình thường của bàn tay khi bắt đầu âm giai."
+            },
+            {
+              "imagePath": "images/p18-pouce-2-re.webp",
+              "alt": "Ngón 2 đánh nốt Rê, ngón cái bắt đầu trượt dưới ngón 2",
+              "caption": "RÊ (RÉ). Ngón 2 đánh phím. Ngón cái bắt đầu luồn dưới ngón 2, trượt sát mặt phím với sự dịch chuyển ngang rất nhẹ của cổ tay sang phải."
+            },
+            {
+              "imagePath": "images/p18-pouce-3-mi.webp",
+              "alt": "Ngón 3 đánh nốt Mi, ngón cái luồn sâu hơn tới vị trí nốt Pha",
+              "caption": "MI. Ngón 3 đánh phím. Tiếp tục trượt vào trong, ngón cái di chuyển đến phía trên nốt PHA; cổ tay đẩy rõ chuyển động ngang."
+            },
+            {
+              "imagePath": "images/p18-pouce-4-fa-attaque.webp",
+              "alt": "Ngón cái nhấn nốt Pha khi cổ tay còn đang nghiêng ngang",
+              "caption": "PHA (FA — chạm phím). Ngón cái nhấn phím PHA trong lúc cổ tay hoàn tất chuyển động dịch ngang."
+            },
+            {
+              "imagePath": "images/p18-pouce-5-fa-redressement.webp",
+              "alt": "Cổ tay xoay thẳng lại nhanh chóng, ngón 2 sẵn sàng trên nốt Sol",
+              "caption": "PHA (FA — chỉnh thẳng). Cổ tay nhanh chóng xoay về vị trí bình thường, đưa ngón 2 sẵn sàng phía trên nốt SOL."
+            }
+          ]
         }
       ]
     },
@@ -789,30 +880,26 @@
     },
     "conseils-gammes": {
       "title": "Cách luyện tập gam",
-      "summary": "Học thuộc hai vị trí đặt ngón cái trong mỗi gam. Hai vị trí này quyết định ngón bắt đầu và thứ tự các nhóm ba, bốn ngón.",
+      "summary": "Thuộc lòng các gam, luân phiên nhóm 3–4 ngón, tập chậm riêng tay ở mp và ghép đồng thời.",
       "theoryBlocks": [
         {
           "kind": "heading",
           "level": 2,
-          "text": "Quy tắc đặt ngón trong phương pháp này"
+          "text": "Hướng dẫn luyện âm giai"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Cần thuộc lòng tất cả các âm giai trưởng và thứ như thuộc bảng cửu chương hay cách chia động từ, để bàn tay đặt đúng ngón không chút do dự."
         },
         {
           "kind": "list",
-          "ordered": true,
+          "ordered": false,
           "items": [
-            "Ngón cái chỉ đặt trên phím trắng.",
-            "Nếu gam bắt đầu trên phím trắng, tay phải bắt đầu bằng ngón cái, tay trái bằng ngón út. Riêng Si trưởng và Si thứ, tay trái bắt đầu bằng ngón 4 để tránh để ngón cái rơi vào Fa thăng.",
-            "Nếu gam bắt đầu trên phím đen, đặt tay sao cho ngón cái chơi phím trắng đầu tiên ngay sau đó.",
-            "Luân phiên nhóm ba và bốn ngón. Có thể đảo thứ tự để tránh đặt ngón cái lên phím đen: tay phải 123 1234 123 hoặc 1234 123 1234; tay trái 321 4321 321."
+            "a) Luân phiên nhóm ngón: nhớ nhịp luân phiên 3 và 4 ngón (tay phải: 1-2-3 / 1-2-3-4; tay trái: 4-3-2-1 / 3-2-1), lưu ý các ngoại lệ như Fa trưởng và Mi giáng trưởng để tránh đặt ngón cái lên phím đen.",
+            "b) Tập chậm riêng từng tay: chơi liền tiếng (legato) ở sắc thái vừa nhẹ (mp), lắng nghe độ đều âm và sự mềm mại khi luồn ngón cái.",
+            "c) Ghép hai tay: bảo đảm hai tay đánh các nốt tương ứng vào cùng một thời điểm chính xác.",
+            "d) Chia nhóm tiết tấu: khi tăng tốc độ, nhẩm nhóm 3 hoặc 4 nốt để tránh nhấn nặng vào ngón cái."
           ]
-        },
-        {
-          "kind": "paragraph",
-          "text": "Bắt đầu thật chậm, tách riêng hai tay. Chơi liền tiếng ở sắc thái vừa nhẹ (mp), ấn phím đủ sâu và lướt ngón cái đều đặn. Khi ghép hai tay, đánh các nốt tương ứng cùng một thời điểm."
-        },
-        {
-          "kind": "paragraph",
-          "text": "Để tiếng đàn đều và tránh tì lên ngón cái, hãy luyện theo nhóm ba hoặc bốn nốt như ví dụ ở trang in 50."
         }
       ]
     },
@@ -1617,17 +1704,13 @@
       "summary": "Bản nhạc Le Déliateur đầy đủ đã mở rộng trọn bài kèm số ngón đã đối chiếu. Giữ đều nhịp và cách diễn tấu."
     },
     "p51-arpeges-regles-doigtes": {
-      "title": "Lý thuyết — Quy tắc đặt ngón cho hợp âm rải",
-      "summary": "Quy tắc chung đặt ngón cái ở tay phải và tay trái trên bảng hợp âm rải trưởng/thứ.",
+      "title": "Hợp âm rải — Quy tắc chung về ngón tay",
+      "summary": "Quy tắc đơn giản đặt ngón cái cho tay phải và tay trái trên bảng hợp âm rải.",
       "theoryBlocks": [
         {
           "kind": "heading",
           "level": 2,
-          "text": "Quy tắc chung về ngón tay (Tableau des Arpèges)"
-        },
-        {
-          "kind": "paragraph",
-          "text": "Để chuyển ngón cái mượt mà khi rải các hợp âm 3 âm qua 2 quãng tám, sách Le Déliateur nêu rõ 2 quy tắc:"
+          "text": "Quy tắc chung về ngón tay"
         },
         {
           "kind": "list",
@@ -1640,8 +1723,8 @@
         {
           "kind": "callout",
           "tone": "tip",
-          "title": "Lưu ý khi luyện tập",
-          "text": "Với hợp âm rải 3 âm trên toàn phím trắng (như Đô, Sol, Fa trưởng hoặc La, Mi, Rê thứ), cả hai tay đều có thể dùng khuôn ngón chuẩn. Khi chơi bảng hợp âm rải hai tay, tay trái đánh thấp hơn tay phải một quãng tám."
+          "title": "Áp dụng luyện tập",
+          "text": "Áp dụng quy tắc này vào toàn bộ bảng hợp âm rải trưởng, thứ và bảy át để thống nhất chuyển động luồn ngón cái."
         }
       ]
     },
@@ -2197,14 +2280,6 @@
       "title": "Hợp âm rải 4 nốt · 4 — Cách đặt ngón B",
       "summary": "Bản nhạc Le Déliateur đầy đủ đã mở rộng trọn bài kèm số ngón đã đối chiếu. Giữ đều nhịp và cách diễn tấu."
     },
-    "p70.10-arpeges-4-notes-5": {
-      "title": "Hợp âm rải 4 nốt · 5",
-      "summary": "Bản nhạc Le Déliateur đầy đủ đã mở rộng trọn bài kèm số ngón đã đối chiếu. Giữ đều nhịp và cách diễn tấu."
-    },
-    "p70.11-arpeges-4-notes-6": {
-      "title": "Hợp âm rải 4 nốt · 6",
-      "summary": "Bản nhạc Le Déliateur đầy đủ đã mở rộng trọn bài kèm số ngón đã đối chiếu. Giữ đều nhịp và cách diễn tấu."
-    },
     "p71.1-staccato": {
       "title": "Staccato",
       "summary": "Bản nhạc Le Déliateur đầy đủ đã mở rộng trọn bài kèm số ngón đã đối chiếu. Giữ đều nhịp và cách diễn tấu."
@@ -2219,14 +2294,22 @@
     },
     "p73-variations-sight-reading": {
       "title": "Biến thể và luyện đọc nhạc",
+      "summary": "Quay lại các bài tập kèm biến thể sau trang sách 25 và tập đọc to tên nốt qua hai khóa.",
       "theoryBlocks": [
         {
-          "kind": "paragraph",
-          "text": "Sau khi học các nhịp và cách nhấn, trở lại các bài tập với biến thể in trong sách. Khi đọc lần đầu, đọc to tên nốt và luân phiên khóa Sol với khóa Fa."
+          "kind": "heading",
+          "level": 2,
+          "text": "Luyện tập với các biến thể"
         },
         {
           "kind": "paragraph",
-          "text": "Khi học đến trang 25, tập các biến thể rồi trở lại bài gốc với tốc độ nhanh hơn."
+          "text": "Khi học đến trang 25 và đã nắm các tổ hợp tiết tấu lẫn cách nhấn, hãy quay lại tập các bài trước cùng các biến thể in sẵn. Sau khi thành thạo biến thể, chơi lại bản gốc ở tốc độ nhanh hơn."
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Bài tập thị tấu hiệu quả",
+          "text": "Trong lần đọc đầu tiên, hãy đọc to tên nốt nhạc, lúc theo khóa Sol, lúc theo khóa Fa."
         }
       ]
     },
@@ -2284,10 +2367,13 @@
     },
     "p77-advice-plante": {
       "title": "Lời khuyên của Francis Planté",
+      "summary": "Kỹ thuật tốt là nền tảng vì chính cách chạm phím của nghệ sĩ tạo nên âm sắc piano.",
       "theoryBlocks": [
         {
-          "kind": "paragraph",
-          "text": "Muốn diễn tấu có nhạc tính cần có kỹ thuật tốt. Chính lực chạm và cách nhấn phím của người chơi tạo nên âm sắc piano."
+          "kind": "callout",
+          "tone": "info",
+          "title": "Francis Planté",
+          "text": "“Để có màn trình diễn giàu nhạc tính, điều thiết yếu là phải có kỹ thuật vững vàng. Người ta hay chê piano khô khan và đơn điệu về âm sắc… nhưng chính cách chạm phím của người chơi mới tạo nên tiếng đàn piano.”"
         }
       ]
     },
@@ -2532,15 +2618,18 @@
       "summary": "Biến thể áp dụng trọn toàn bộ bài tập kèm số ngón đã đối chiếu."
     },
     "p87-advice-legato": {
-      "title": "Giữ tay khum khi chơi liền tiếng",
+      "title": "Lời khuyên của H. Parent — Chơi liền tiếng",
+      "summary": "Giữ tay khum, đánh từ gần và nhấc ngón đúng lúc để âm thanh nối liền rõ ràng.",
       "theoryBlocks": [
         {
           "kind": "paragraph",
-          "text": "Giữ bàn tay cong tự nhiên, đánh phím từ gần. Nhấn hết phím rồi nhấc ngón tay đúng lúc nốt kế tiếp vang lên để nối legato."
+          "text": "Hãy giữ bàn tay cong tròn, đánh phím từ rất gần, nhấn phím xuống hết và chỉ nhấc ngón đúng lúc nốt kế tiếp vang lên để các âm nối nhau liền mạch (khi chơi legato)."
         },
         {
-          "kind": "paragraph",
-          "text": "Chỉ giữ phím khi cần thiết để các âm không lẫn vào nhau. — H. Parent"
+          "kind": "callout",
+          "tone": "info",
+          "title": "H. Parent",
+          "text": "“Đừng bao giờ để các ngón nhấn giữ trên phím khi không cần thiết, nhằm tránh các âm thanh bị lẫn vào nhau.”"
         }
       ]
     },
@@ -2577,11 +2666,14 @@
       "summary": "Biến thể áp dụng trọn toàn bộ bài tập kèm số ngón đã đối chiếu."
     },
     "p89-advice-finger-pads": {
-      "title": "Chơi bằng phần thịt đầu ngón tay",
+      "title": "Lời khuyên của Isidor Philipp — Phần thịt đầu ngón",
+      "summary": "Đánh vào giữa phím bằng phần thịt đầu ngón tay, không dùng móng.",
       "theoryBlocks": [
         {
-          "kind": "paragraph",
-          "text": "Giữ bàn tay thư giãn, mềm mại phía trên bàn phím, các ngón cong. Đánh vào giữa phím bằng phần thịt đầu ngón, không dùng móng. — Philipp"
+          "kind": "callout",
+          "tone": "info",
+          "title": "Philipp",
+          "text": "“Bàn tay luôn bình tĩnh và mềm mại phải đặt trên bàn phím sao cho các ngón cong tròn có thể đánh trúng giữa phím bằng phần thịt đầu ngón, chứ không phải bằng móng tay.”"
         }
       ]
     },
@@ -2634,11 +2726,14 @@
       "summary": "Biến thể áp dụng trọn toàn bộ bài tập kèm số ngón đã đối chiếu."
     },
     "p91-advice-attentive-study": {
-      "title": "Tập đàn có chủ đích",
+      "title": "Lời khuyên của Marmontel — Tập đàn có chủ đích",
+      "summary": "Ngay cả bài kỹ thuật cơ bản cũng cần sự chăm chút và tập trung tâm trí.",
       "theoryBlocks": [
         {
-          "kind": "paragraph",
-          "text": "Ngay cả bài kỹ thuật cơ bản cũng cần sự tỉ mỉ và tập trung. Di chuyển ngón tay một cách máy móc, không chú tâm, chỉ phí thời gian. — Marmontel"
+          "kind": "callout",
+          "tone": "info",
+          "title": "Marmontel",
+          "text": "“Không bao giờ có thể dành quá nhiều sự tỉ mỉ và tập trung cho các bài kỹ thuật, dù là cơ bản nhất. Lướt ngón tay một cách máy móc trên phím khi tâm trí ở nơi khác chỉ là phí thời gian.”"
         }
       ]
     },
@@ -2691,11 +2786,14 @@
       "summary": "Biến thể áp dụng trọn toàn bộ bài tập kèm số ngón đã đối chiếu."
     },
     "p93-advice-hand-isolation": {
-      "title": "Tập riêng từng tay",
+      "title": "Lời khuyên của các bậc thầy — Tập riêng từng tay",
+      "summary": "Tách riêng từng tay ở các chỗ giãn/thu khó và giữ lực nhấn đồng đều giữa các ngón.",
       "theoryBlocks": [
         {
-          "kind": "paragraph",
-          "text": "Khi gặp khó khăn lúc giãn hoặc thu ngón, hãy tập riêng từng tay. Chú ý để ngón nào cũng nhấn phím đồng đều, nhờ đó cả cách chơi lẫn âm thanh đều đặn."
+          "kind": "callout",
+          "tone": "info",
+          "title": "Lời khuyên của các bậc thầy",
+          "text": "“Khi gặp khó khăn về giãn hoặc thu ngón, hãy luyện riêng từng tay. Chú ý để mọi ngón nhấn phím đồng đều như nhau: nhờ đó cả lối chơi lẫn âm thanh đều trở nên đều đặn.”"
         }
       ]
     },
@@ -2764,11 +2862,14 @@
       "summary": "Biến thể áp dụng trọn toàn bộ bài tập kèm số ngón đã đối chiếu."
     },
     "p95-advice-weak-fingers": {
-      "title": "Rèn các ngón yếu",
+      "title": "Lời khuyên của Paul Loyonnet — Rèn các ngón yếu",
+      "summary": "Tăng sức cho ngón 4 và 5 không thô bạo: hãy “nhào” bàn phím thay vì đập mạnh.",
       "theoryBlocks": [
         {
-          "kind": "paragraph",
-          "text": "Khi luyện kỹ thuật, hãy chú ý tăng sức cho hai ngón yếu nhất là ngón 4 và 5, đồng thời nhấc chúng lên thật cao. Đừng đập vào phím: có lực không có nghĩa là thô bạo. Hãy hình dung bạn đang “nhào” bàn phím như nhào bột. — Paul Loyonnet"
+          "kind": "callout",
+          "tone": "info",
+          "title": "Paul Loyonnet",
+          "text": "“Khi luyện kỹ thuật, hãy luôn nhớ tăng lực cho hai ngón yếu nhất là ngón 4 và 5 bằng cách nhấc chúng lên thật cao. Tuy nhiên không bao giờ được đập mạnh vào nốt đàn — có lực không có nghĩa là thô bạo — hãy cảm giác như đang ‘nhào’ bàn phím.”"
         }
       ]
     },
@@ -2821,11 +2922,14 @@
       "summary": "Biến thể áp dụng trọn toàn bộ bài tập kèm số ngón đã đối chiếu."
     },
     "p98-advice-difficult-extensions": {
-      "title": "Tập các thế giãn ngón khó",
+      "title": "Các thế giãn ngón khó — Lưu ý an toàn",
+      "summary": "Tập thật chậm, không gồng cứng và dừng lại ngay khi bắt đầu mỏi tay.",
       "theoryBlocks": [
         {
-          "kind": "paragraph",
-          "text": "Luyện các quãng mở ngón khó thật chậm, giữ cơ thể thả lỏng. Dừng lại ngay khi bắt đầu mỏi."
+          "kind": "callout",
+          "tone": "note",
+          "title": "Các thế giãn khác nhau",
+          "text": "Ba bài tập sau đây dành cho các thế giãn khó, do đó chỉ nên tập thật chậm và hoàn toàn không căng cứng. Dừng lại ngay khi thấy dấu hiệu mỏi đầu tiên."
         }
       ]
     },
@@ -2882,11 +2986,14 @@
       "summary": "Biến thể áp dụng trọn toàn bộ bài tập kèm số ngón đã đối chiếu."
     },
     "p101-advice-light-touch": {
-      "title": "Chạm phím nhẹ nhàng",
+      "title": "Lời khuyên của Raoul Pugno — Chạm phím nhẹ nhàng",
+      "summary": "Không để ngón khỏe rơi như búa tạ; giữ bàn tay tự do, nhẹ như lông vũ.",
       "theoryBlocks": [
         {
-          "kind": "paragraph",
-          "text": "Không dùng ngón tay khỏe đánh phím như nện búa. Giữ bàn tay linh hoạt, chạm phím nhẹ như lông vũ."
+          "kind": "callout",
+          "tone": "info",
+          "title": "Raoul Pugno",
+          "text": "“Những ngón tay khỏe không được rơi xuống phím như chiếc chùy nặng. Bàn tay phải luôn tự do và nhẹ như một chiếc lông vũ.”"
         }
       ]
     },
@@ -2993,6 +3100,276 @@
     "p105.11-memoire-20": {
       "title": "Bài tập trí nhớ · 20",
       "summary": "Bản nhạc Le Déliateur đầy đủ đã mở rộng trọn bài kèm số ngón đã đối chiếu. Giữ đều nhịp và cách diễn tấu."
+    },
+    "p11-advice-lavignac": {
+      "title": "Ôn tập biến thể & lời khuyên của A. Lavignac",
+      "summary": "Quay lại các bài trước với phần biến thể in chữ nhỏ và tạo thói quen tập chậm, lắng nghe âm thanh.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Tập lại các biến thể in nốt nhỏ"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Khi đã quen với nhiều tổ hợp tiết tấu và cách nhấn, bạn rất nên quay lại các bài tập từ trang 4 trở đi để tập cùng các biến thể in bằng nốt nhỏ."
+        },
+        {
+          "kind": "callout",
+          "tone": "info",
+          "title": "Lời khuyên của các bậc thầy — A. Lavignac",
+          "text": "“Hãy tập thói quen học chậm, đừng để bị cuốn vào ham muốn phóng nhanh qua các âm giai hay đoạn chạy nốt… Luôn lắng nghe bản thân và tìm kiếm chất lượng âm thanh tốt nhất.”"
+        }
+      ]
+    },
+    "p14-advice-diemer": {
+      "title": "Lời khuyên của các bậc thầy — Diémer",
+      "summary": "Rèn trí nhớ xúc giác trên bàn phím bằng cách hạn chế nhìn xuống phím đàn.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Chơi đàn không nhìn phím"
+        },
+        {
+          "kind": "callout",
+          "tone": "info",
+          "title": "Lời khuyên của các bậc thầy — Diémer",
+          "text": "“Hãy chơi các bài tập và tránh nhìn bàn phím hết mức có thể: nhờ lặp lại thường xuyên cùng các quãng, ngón tay sẽ tự quen với việc tìm đúng phím một cách chắc chắn và dễ dàng.”"
+        }
+      ]
+    },
+    "p15-part2-wrist-intro": {
+      "title": "Phần Hai — Các chuyển động của cổ tay",
+      "summary": "Chuyển từ luyện ngón (cổ tay thụ động) sang các chuyển động dọc và ngang của cổ tay.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Chuyển động dọc và ngang của cổ tay"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Sau Phần Một tập trung rèn luyện ngón tay với cổ tay và cánh tay giữ vai trò thụ động, ta bước sang nghiên cứu các chuyển động khác nhau của cổ tay: chuyển động dọc và chuyển động ngang."
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Chuyển động dọc giúp đa dạng hóa cách chạm phím và âm sắc, mang lại sự thoải mái và vững vàng khi chơi.",
+            "Chuyển động ngang — điều đặc biệt quan trọng — giữ vai trò then chốt trong mọi lần đổi thế tay, nhất là khi luồn ngón cái."
+          ]
+        },
+        {
+          "kind": "paragraph",
+          "text": "Những chuyển động cánh tay cần lưu ý riêng sẽ được giới thiệu cùng các bài tập tương ứng."
+        }
+      ]
+    },
+    "p44-gammes-fusees-chromatiques-guide": {
+      "title": "Âm giai phóng nhanh và chuẩn bị gam bán cung",
+      "summary": "Đổi cách chạm phím và sắc thái mà vẫn đều tiếng; học song song hai cách đặt ngón gam bán cung.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Gam phóng nhanh — Cách chạm, sắc thái và làm chủ tốc độ"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Sau đó tập với nhiều kiểu chạm phím khác nhau: Legato (chậm), Staccato bằng ngón (tốc độ vừa), Leggierissimo (nhanh); kết hợp các sắc thái: f, p, pp, pp < f, f > pp, pp < f > pp, f > pp < f…"
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Nhanh nhưng phải làm chủ được",
+          "text": "Tăng dần tốc độ nhưng tuyệt đối không đánh đổi sự đều đặn. Giống như người lái xe luôn phải làm chủ chiếc xe của mình, người chơi piano phải luôn làm chủ ngón tay và chọn tốc độ vừa sức."
+        },
+        {
+          "kind": "heading",
+          "level": 3,
+          "text": "Âm giai bán cung (chromatique)"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Nên tập gần như song song cả hai cách đặt ngón chính của âm giai bán cung."
+        }
+      ]
+    },
+    "p47-arpeges-intro": {
+      "title": "Giới thiệu về Hợp âm rải",
+      "summary": "Mở rộng biên độ luồn ngón cái trong hợp âm rải và chú ý tập riêng tay ở các thế giãn rộng.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Động tác luồn ngón cái trong hợp âm rải"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Động tác luồn ngón cái trong hợp âm rải hoàn toàn giống với âm giai, chỉ có biên độ rộng hơn."
+        },
+        {
+          "kind": "callout",
+          "tone": "note",
+          "title": "Các thế giãn rộng",
+          "text": "Chỉ dành cho bàn tay lớn — nên tập riêng từng tay, tuyệt đối không gồng cứng."
+        }
+      ]
+    },
+    "p57-doubles-notes-tierces-guide": {
+      "title": "Chuẩn bị chơi âm giai quãng ba",
+      "summary": "Đánh hai nốt cùng lúc thật chuẩn, đổi thế tay mượt mà và lần lượt tập cách ngón a) rồi b).",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Nốt kép — Chuẩn bị cho quãng ba"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Bắt đầu thật chậm với cú chạm dứt khoát. Bảo đảm hai nốt của mỗi quãng ba vang lên hoàn toàn đồng thời."
+        },
+        {
+          "kind": "list",
+          "ordered": true,
+          "items": [
+            "Tránh giật cục khi đổi thế tay: 5/3 → 3/1 và 5/3 → 2/1.",
+            "Tập các bài 1, 2 và 3a: trước hết với cách ngón a), sau đó với cách ngón b)."
+          ]
+        }
+      ]
+    },
+    "p63-doubles-notes-chromatiques-guide": {
+      "title": "Âm giai bán cung quãng ba và quãng tư",
+      "summary": "Trượt ngón trỏ và ngón cái nhờ chuyển động ngang cổ tay và hơi nghiêng bàn tay theo hướng đi.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Tạo độ liền tiếng hoàn hảo ở nốt kép bán cung"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Cách đặt ngón đề xuất cho âm giai bán cung quãng ba và quãng tư — kết hợp trượt ngón trỏ và ngón cái — sẽ dễ dàng hơn nhờ chuyển động ngang của cổ tay, kèm theo hơi nghiêng bàn tay theo chiều âm giai: nghiêng phải khi đi lên, nghiêng trái khi đi xuống."
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Liền tiếng hoàn hảo",
+          "text": "Khi thực hiện đúng kỹ thuật, cách đặt ngón này giúp tạo nên độ legato tuyệt đẹp."
+        }
+      ]
+    },
+    "p65-doubles-notes-staccato-octaves-guide": {
+      "title": "Nốt kép Staccato và Quãng tám",
+      "summary": "Điều chỉnh cho bàn tay nhỏ và phối hợp dần từ cổ tay sang cẳng tay khi chơi quãng tám.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Nốt kép staccato (cho bàn tay nhỏ)"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Những người tay nhỏ chưa sẵn sàng học quãng tám có thể tập hai bài này theo cách hướng dẫn cho bài số 8 và số 9."
+        },
+        {
+          "kind": "heading",
+          "level": 3,
+          "text": "Luyện tập quãng tám"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Trước hết tập pp và leggiero bằng cổ tay. Sau đó tăng dần âm lượng bằng cách huy động thêm cẳng tay; cổ tay dần vững chắc hơn cho tới khi hòa làm một khối với cẳng tay ở sắc thái f."
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Âm giai quãng tám",
+          "text": "Tập âm giai quãng tám ở đủ mọi giọng trưởng và thứ: 1) pp, leggierissimo bằng cổ tay; 2) f, tách rời bằng cẳng tay — dùng ngón 4 trên phím đen nếu tầm với bàn tay cho phép."
+        }
+      ]
+    },
+    "p67-octaves-liees-guide": {
+      "title": "Quãng tám liền tiếng",
+      "summary": "Trượt mượt giữa các quãng tám với trọng lượng dồn ra cạnh ngoài bàn tay và ngón cái nhẹ nhàng.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Nối liền các quãng tám thật mềm mại"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Vì không thể nối legato tuyệt đối ở âm giai quãng tám, hãy cố gắng trượt mượt nhất có thể từ quãng tám này sang quãng tám khác nhờ chuyển động ngang rất nhẹ của cổ tay."
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Phân bổ trọng lượng",
+          "text": "Đặt trọng lượng bàn tay ở phía cạnh ngoài (ngón 4 và ngón 5), giữ ngón cái nhẹ và thả lỏng tối đa."
+        }
+      ]
+    },
+    "p69-deplacements-accords-guide": {
+      "title": "Di chuyển nhanh, Hợp âm, Staccato và Legatissimo",
+      "summary": "Tạo đà ngang khi nhảy phím, dùng trọng lượng cơ thể cho hợp âm và hoàn thiện hệ thống Chopin–Van de Velde.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Các bước nhảy nhanh (Déplacements)"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Để tạo thêm “đà” cho các bước nhảy nhanh, hãy kết hợp chuyển động lên xuống của cẳng tay với chuyển động hoàn toàn theo phương ngang của cổ tay — trái sang phải hoặc phải sang trái tùy hướng di chuyển."
+        },
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Cách đánh hợp âm"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Đánh phím từ cự ly khá gần với cánh tay thả lỏng, đưa bàn tay đặt sẵn phía trên hợp âm kế tiếp ngay trong khoảng lặng. Hơi nâng vai và cánh tay trước mỗi hợp âm để tận dụng tối đa trọng lượng cơ thể. Lắng nghe âm thanh phải đầy đặn và “tròn”, không chói gắt."
+        },
+        {
+          "kind": "callout",
+          "tone": "note",
+          "title": "Cho bàn tay nhỏ",
+          "text": "Người tay nhỏ có thể tập theo cùng nguyên tắc bằng cách bỏ nốt thấp nhất, chỉ để tay trái chơi thấp hơn một quãng tám."
+        },
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Hệ thống Chopin–Van de Velde (tiếp theo)"
+        },
+        {
+          "kind": "list",
+          "ordered": true,
+          "items": [
+            "2°. STACCATO: Đánh nốt bằng cú bật nhanh và chính xác của ngón tay, có cổ tay hỗ trợ rất nhẹ, cánh tay đứng yên nhưng luôn thả lỏng. Lối tập staccato do Chopin đề xuất giúp chống lại sự nặng nề của bàn tay và làm đều lực ngón bằng cách khắc phục điểm yếu của ngón 4 và ngón 5.",
+            "3°. LEGATISSIMO (rất liền tiếng): Giữ các ngón sát phím và như trượt nhẹ từ nốt này sang nốt khác thật đều, không giật cục."
+          ]
+        }
+      ]
+    },
+    "p70.10-arpeges-4-notes-5-a": {
+      "title": "Hợp âm rải 4 nốt · 5 (a — Chỉ tay phải)",
+      "summary": "Bản nhạc Le Déliateur đầy đủ đã mở rộng trọn bài kèm số ngón đã đối chiếu. Giữ đều nhịp và cách diễn tấu. (Chỉ tay phải)"
+    },
+    "p70.10-arpeges-4-notes-5-b": {
+      "title": "Hợp âm rải 4 nốt · 5 (b — Chỉ tay trái)",
+      "summary": "Bản nhạc Le Déliateur đầy đủ đã mở rộng trọn bài kèm số ngón đã đối chiếu. Giữ đều nhịp và cách diễn tấu. (Chỉ tay trái)"
+    },
+    "p70.11-arpeges-4-notes-6-a": {
+      "title": "Hợp âm rải 4 nốt · 6 (a — Chỉ tay phải)",
+      "summary": "Bản nhạc Le Déliateur đầy đủ đã mở rộng trọn bài kèm số ngón đã đối chiếu. Giữ đều nhịp và cách diễn tấu. (Chỉ tay phải)"
+    },
+    "p70.11-arpeges-4-notes-6-b": {
+      "title": "Hợp âm rải 4 nốt · 6 (b — Chỉ tay trái)",
+      "summary": "Bản nhạc Le Déliateur đầy đủ đã mở rộng trọn bài kèm số ngón đã đối chiếu. Giữ đều nhịp và cách diễn tấu. (Chỉ tay trái)"
     }
   },
   "scoreText": {

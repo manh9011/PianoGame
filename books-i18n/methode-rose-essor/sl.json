@@ -58,25 +58,42 @@
   },
   "lessons": {
     "foreword-essor": {
-      "title": "Essor — predstavitev",
-      "summary": "Nadaljevanje Méthode Rose, od ljudske glasbe do klasike in moderne glasbe.",
+      "title": "ESSOR — Uvod in učna rutina",
+      "summary": "Prehod iz Méthode Rose v ljudski, klasični in sodobni repertoar z jasno 4-stopenjsko dnevno metodo vadbe.",
       "theoryBlocks": [
         {
           "kind": "heading",
           "level": 2,
-          "text": "Od klasike do moderne"
+          "text": "Polet po Méthode Rose"
         },
         {
           "kind": "paragraph",
-          "text": "ESSOR vabi mladega pianista, da odkrije ljudsko, klasično in moderno glasbo."
+          "text": "Naj bo naslov te knjige resnično simbol poleta vašega mladega pianista k vsem virom glasbe: ljudski, klasični in sodobni. Dva ugledna skladatelja — Pierre Maillard-Verger in Pierrick Houdy — sta posebej za ESSOR prispevala izvirne sodobne skladbe."
         },
         {
-          "kind": "paragraph",
-          "text": "Pierre Maillard-Verger, dobitnik Grand Prix de Rome, in Pierick Houdy, dobitnik Prix de Rome, sta napisala skladbe posebej za ESSOR. Izvirne ilustracije je ustvaril Paul Guimezanes. © Éditions Van de Velde, 1960."
+          "kind": "heading",
+          "level": 3,
+          "text": "Vaša 4-stopenjska učna rutina"
+        },
+        {
+          "kind": "list",
+          "ordered": true,
+          "items": [
+            "Preberite pred igranjem: prepoznajte predznak, taktovski način, ključa ter najvišje in najnižje tone, preden se dotaknete tipk.",
+            "Vsako roko posebej v mirnem tempu: preverite natančne prstne rede, tekoče prehode palca in sproščeni zapestji.",
+            "Obe roki skupaj počasi: natančno uskladite sočasne tone, poslušajte jasno ravnovesje med melodijo in spremljavo ter upoštevajte pavze.",
+            "Izpilite z muzikalnostjo: tiskane ritmične obrazce, artikulacijske različice, dinamiko in spremembe tempa dodajte šele, ko note stečejo brez napora."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Kako uporabljati ta priročnik",
+          "text": "Vsako poglavje se začne s praktičnim tehničnim vodnikom, ki zajema natanko izzive pred vami. Preden začnete z vajami, ga na kratko preberite, da bo imela vsaka vadba jasen cilj."
         }
       ]
     },
-    "ex01-ut-majeur": {
+    "p3.1-tonalites-ut-majeur": {
       "title": "Vaja 1 — C-dur",
       "summary": "Igrajte hkrati obe črtovji in berite velike note. Tudi majhne note zvenijo: kažejo potek druge roke. Ponovite pri znaku za ponovitev.",
       "practiceTips": [
@@ -84,7 +101,7 @@
         "Igrajte vse zapisane note, tudi tiste, natisnjene z manjšo pisavo."
       ]
     },
-    "ex02-la-mineur": {
+    "p3.2-tonalites-la-mineur": {
       "title": "Vaja 2 — a-mol",
       "summary": "Berite velike note v obeh črtovjih in igrajte tudi majhne note. V 5. taktu je sol zvišan.",
       "practiceTips": [
@@ -93,33 +110,111 @@
       ]
     },
     "rhythm-reading-intro": {
-      "title": "Ritmični opomniki",
-      "summary": "Berite zapisane ritmične vrednosti: četrtinka traja toliko kot dve osminki.",
+      "title": "Ritmični namigi in delitev dob",
+      "summary": "Osvojite delitev četrtinke na osminki in uporabite ritmične obrazce A–E pri vajah v C-duru in a-molu.",
       "theoryBlocks": [
         {
           "kind": "heading",
           "level": 2,
-          "text": "Pravilno izvedite ritmične vrednosti"
+          "text": "Natančne notne vrednosti"
         },
         {
           "kind": "paragraph",
-          "text": "Četrtinka traja toliko kot dve osminki. Ponovite prejšnje vaje z navedenimi ritmi."
+          "text": "Ena četrtinka je enaka dvema osminkama. Ponovno preglejte uvodne vaje v C-duru in a-molu z uporabo petih tiskanih ritmičnih obrazcev spodaj."
         },
         {
           "kind": "diagram",
           "diagramId": "rhythm-patterns",
-          "caption": "Četrtinka = dve osminki"
+          "caption": "Ena četrtinka = dve osminki"
+        },
+        {
+          "kind": "list",
+          "ordered": true,
+          "items": [
+            "Štejte na glas, preden začnete igrati, da bo enakomeren pulz trdno ohranjen čez taktovnice.",
+            "Naglašenim tonom (>) dajte odločen, jasen impulz, ne da bi otrdeli dlan.",
+            "Pri obrazcu B (takta 3/8 in 2/4) naj skupina šestnajstink zveni lahkotno in enakomerno, ne pa prehitro."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Najprej enakomeren tempo",
+          "text": "Pri preklapljanju med obrazci A do E ohranite počasen, neomajen utrip metronoma; natančnost vedno premaga hitrost."
         }
       ]
     },
-    "ex04-notes-tenues": {
-      "title": "4 — Zadržani toni",
-      "summary": "V vsaki roki zadržite G v prvem sistemu do polovinske pavze, nato C v drugem sistemu prek vezajev. Gibljive četrtinke igrajte z drugimi prsti.",
+    "p3.1-tonalites-ut-majeur-rythme-a": {
+      "title": "Vaja 1 — C-dur · A · 4/4",
+      "summary": "Z obema rokama zaigraj ritem A. Zaigraj tudi majhne note.",
       "practiceTips": [
-        "Tipko G/C držite pritisnjeno skozi celoten vezaj; vezanih tonov ne udarite znova."
+        "Zaigraj tudi majhne note. Zaključno polovinko drži dve dobi."
       ]
     },
-    "ex03-rythme": {
+    "p3.2-tonalites-la-mineur-rythme-a": {
+      "title": "Vaja 2 — a-mol · A · 4/4",
+      "summary": "Z obema rokama zaigraj ritem A. Zaigraj tudi majhne note.",
+      "practiceTips": [
+        "Zaigraj tudi majhne note. Zaključno polovinko drži dve dobi."
+      ]
+    },
+    "p3.1-tonalites-ut-majeur-rythme-b": {
+      "title": "Vaja 1 — C-dur · B · 3/8",
+      "summary": "Z obema rokama zaigraj ritem B. Zaigraj tudi majhne note.",
+      "practiceTips": [
+        "V tej priredbi je zaključna polovinka v ločenem taktu 2/4."
+      ]
+    },
+    "p3.2-tonalites-la-mineur-rythme-b": {
+      "title": "Vaja 2 — a-mol · B · 3/8",
+      "summary": "Z obema rokama zaigraj ritem B. Zaigraj tudi majhne note.",
+      "practiceTips": [
+        "V tej priredbi je zaključna polovinka v ločenem taktu 2/4."
+      ]
+    },
+    "p3.1-tonalites-ut-majeur-rythme-c": {
+      "title": "Vaja 1 — C-dur · C · 3/4",
+      "summary": "Z obema rokama zaigraj ritem C. Zaigraj tudi majhne note.",
+      "practiceTips": [
+        "Zaigraj tudi majhne note. Zaključno polovinko drži dve dobi."
+      ]
+    },
+    "p3.2-tonalites-la-mineur-rythme-c": {
+      "title": "Vaja 2 — a-mol · C · 3/4",
+      "summary": "Z obema rokama zaigraj ritem C. Zaigraj tudi majhne note.",
+      "practiceTips": [
+        "Zaigraj tudi majhne note. Zaključno polovinko drži dve dobi."
+      ]
+    },
+    "p3.1-tonalites-ut-majeur-rythme-d": {
+      "title": "Vaja 1 — C-dur · D · 3/4",
+      "summary": "Z obema rokama zaigraj ritem D. Zaigraj tudi majhne note.",
+      "practiceTips": [
+        "Zaigraj tudi majhne note. Zaključno polovinko drži dve dobi."
+      ]
+    },
+    "p3.2-tonalites-la-mineur-rythme-d": {
+      "title": "Vaja 2 — a-mol · D · 3/4",
+      "summary": "Z obema rokama zaigraj ritem D. Zaigraj tudi majhne note.",
+      "practiceTips": [
+        "Zaigraj tudi majhne note. Zaključno polovinko drži dve dobi."
+      ]
+    },
+    "p3.1-tonalites-ut-majeur-rythme-e": {
+      "title": "Vaja 1 — C-dur · E · 3/4",
+      "summary": "Z obema rokama zaigraj ritem E. Zaigraj tudi majhne note.",
+      "practiceTips": [
+        "Zaigraj tudi majhne note. Zaključno polovinko drži dve dobi."
+      ]
+    },
+    "p3.2-tonalites-la-mineur-rythme-e": {
+      "title": "Vaja 2 — a-mol · E · 3/4",
+      "summary": "Z obema rokama zaigraj ritem E. Zaigraj tudi majhne note.",
+      "practiceTips": [
+        "Zaigraj tudi majhne note. Zaključno polovinko drži dve dobi."
+      ]
+    },
+    "p3.3-rythmes-ut-majeur": {
       "title": "Vaja 3 — C-dur",
       "summary": "Vadi četrtinke in osminke v izmenjujočih se melodičnih odsekih. Sledi velikim notam označene roke; zaigraj tudi male note druge roke, oddaljene oktavo.",
       "practiceTips": [
@@ -127,23 +222,52 @@
         "Preberi velike note vsakega odseka in zaigraj z obema rokama hkrati, tudi male note."
       ]
     },
-    "ex07-coucou": {
-      "title": "7 — Kukavica",
-      "summary": "Kratka skladba v taktu 2/4 z violinskim ključem v obeh rokah; melodiji si odgovarjata kot odmev. Desna roka naj bo nežna, leva jasna. D.C.: vrni se na začetek.",
-      "practiceTips": [
-        "Desno roko igraj tiho (p), levo pa jasno (f), kot odmev.",
-        "Upoštevaj Es in se pri D.C. vrni na začetek."
+    "p04-notes-tenues-premieres-pieces-guide": {
+      "title": "Ležeči toni in vaše prve skladbe",
+      "summary": "Zadržane prste držite nežno zasidrane brez napetosti, hkrati pa v prvih skladbah oblikujte odmeve, fraze in zven.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Neodvisni prsti pri ležečih tonih"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Pri vajah z ležečimi toni (4 in 4bis) zadržani prsti mirno počivajo na dnu svojih tipk, medtem ko gibljivi prsti nad njimi igrajo čisto in enakomerno. Pri držanju tona nikoli ne stiskajte in ne zaklepajte zapestja."
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Entre amis in Petit prélude: spremljavo leve roke ohranjajte tiho pod spevno, povezano melodijo desne roke.",
+            "Coucou (odmevi): vsakemu glavnemu klicu takoj postavite nasproti tišji, nežen odmev.",
+            "Berceuse in Il était une fois: oblikujte dolge fraze legato kot mirno dihanje; naj zadnji akord mirno zazveni.",
+            "Carillon: stremite k zvonki jasnosti in enakomernemu ravnovesju v ponavljajočih se figurah."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Preverite zapestje",
+          "text": "Med frazami bodite pozorni, ali lahko zapestje nežno splava navzgor. Če je togo, nežno spustite težo roke in popustite odvečen pritisk na zadržanih tipkah."
+        }
       ]
     },
-    "ex06-petit-prelude": {
-      "title": "6 — Mali preludij",
-      "summary": "Skladba v C-duru in taktu 4/4. Leva roka igra kratke, ločene tone, desna pa odgovarja z vezanimi frazami. V zadnjem taktu leva roka seže čez desno do visokega C.",
+    "p4.1-4-notes-tenues": {
+      "title": "4 — Zadržani toni",
+      "summary": "V vsaki roki zadržite G v prvem sistemu do polovinske pavze, nato C v drugem sistemu prek vezajev. Gibljive četrtinke igrajte z drugimi prsti.",
       "practiceTips": [
-        "Vsako skupino začni s kratkim ločenim tonom leve roke; desna odgovori s tremi vezanimi toni.",
-        "V zadnjem taktu leva roka seže čez desno do visokega C. Oba tona akorda desne roke drži po vezajih."
+        "Tipko G/C držite pritisnjeno skozi celoten vezaj; vezanih tonov ne udarite znova."
       ]
     },
-    "ex05-entre-amis": {
+    "p4.1-4bis-notes-tenues-variante": {
+      "title": "4bis — Različice",
+      "summary": "Ritmične različice vaje 4 v 3/4 taktu. Drži vezano polovinko s piko ves čas vsakega odseka.",
+      "practiceTips": [
+        "Zaigraj povezani osminki enakomerno, ne da bi dvignil držani prst."
+      ]
+    },
+    "p4.2-5-entre-amis": {
       "title": "Med prijatelji",
       "summary": "Kratka, lirična skladba v C-duru skladatelja P. Maillard-Vergerja. Beri oba glasova in drži vezane note brez ponovnega udarca.",
       "practiceTips": [
@@ -151,721 +275,1100 @@
         "Sledi natisnjenim vezajem in vezane note ne udari znova."
       ]
     },
-    "berceuse": {
+    "p4.3-6-petit-prelude": {
+      "title": "6 — Mali preludij",
+      "summary": "Skladba v C-duru in taktu 4/4. Leva roka igra kratke, ločene tone, desna pa odgovarja z vezanimi frazami. V zadnjem taktu leva roka seže čez desno do visokega C.",
+      "practiceTips": [
+        "Vsako skupino začni s kratkim ločenim tonom leve roke; desna odgovori s tremi vezanimi toni.",
+        "V zadnjem taktu leva roka seže čez desno do visokega C. Oba tona akorda desne roke drži po vezajih."
+      ]
+    },
+    "p4.4-7-le-coucou": {
+      "title": "7 — Kukavica",
+      "summary": "Kratka skladba v taktu 2/4 z violinskim ključem v obeh rokah; melodiji si odgovarjata kot odmev. Desna roka naj bo nežna, leva jasna. D.C.: vrni se na začetek.",
+      "practiceTips": [
+        "Desno roko igraj tiho (p), levo pa jasno (f), kot odmev.",
+        "Upoštevaj Es in se pri D.C. vrni na začetek."
+      ]
+    },
+    "p5.1-berceuse": {
       "title": "Uspavanka",
       "summary": "Po F. Schubertu. Melodijo igraj zelo tiho in nežno ob spremljavi leve roke.",
       "practiceTips": [
         "Pri D.C. se vrni na začetek in končaj pri »Fin« v 8. taktu."
       ]
     },
-    "notes-elevees-2-4": {
-      "title": "Visoki toni — vaji 2 in 4",
-      "summary": "Najprej preberi note in pravilno postavi roko. Vajo 2 zaigraj z desno roko, nato vajo 4 z levo.",
-      "practiceTips": [
-        "Vajo 2 zaigraj skupno štirikrat, vajo 4 pa dvakrat."
-      ]
-    },
-    "ex04bis-variantes": {
-      "title": "4bis — Različice",
-      "summary": "Ritmične različice vaje 4 v 3/4 taktu. Drži vezano polovinko s piko ves čas vsakega odseka.",
-      "practiceTips": [
-        "Zaigraj povezani osminki enakomerno, ne da bi dvignil držani prst."
-      ]
-    },
-    "il-etait-une-fois": {
+    "p5.2-il-etait-une-fois": {
       "title": "Nekoč pred davnimi časi!...",
       "summary": "Skladba E. Van de Veldeja v C-duru (2/4). Roki si izmenjujeta tekoče fraze po štiri osminke.",
       "practiceTips": [
         "Upoštevaj dinamiko in nežno upočasni pri »rall.« ter »poco rall.«."
       ]
     },
-    "carillon": {
+    "p6.1-carillon": {
       "title": "Zvončki (Carillon)",
       "summary": "Skladba v 3/4 taktu s karakterjem zvonov. Izmenjujeta se močan (f) in tih odmev (p), konec pa zazveni z 8va.",
       "practiceTips": [
         "Pazi na menjave ključev v levi roki in oznako 8va v zadnjem taktu."
       ]
     },
-    "notes-elevees-1-3": {
-      "title": "Visoki toni — vaji 1 in 3",
-      "summary": "Najprej preberi note in pravilno postavi roko. Vajo 1 zaigraj z desno roko, nato vajo 3 z levo (3/4).",
+    "p07-notes-elevees-accords-guide": {
+      "title": "Visoki toni na pomožnih črtah in osnovni akordi",
+      "summary": "Natančno preberite tone na pomožnih črtah pred postavitvijo roke, zapojte v Sérénité in uravnotežite dvo- in trozvoke.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Branje zunaj notnega črtovja"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Pred igranjem vaj v visokem registru (G–A–H–C v violinskem ključu, H–C–D–E v basovskem ključu) sledite natančnemu navodilu knjige: najprej preberite note, nato pa igrajte tako, da roko natančno postavite na tipkovnico."
+        },
+        {
+          "kind": "list",
+          "ordered": true,
+          "items": [
+            "Preden premaknete prste, na glas poimenujte note na pomožnih črtah.",
+            "Celotno roko tekoče premaknite v novo oktavo, namesto da bi na slepo stegovali prste iz prejšnjega položaja.",
+            "V skladbi Sérénité (P. Maillard-Verger) stremite k toplemu, umirjenemu spevnemu tonu s tihimi, podpornimi harmonijami."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "note",
+          "title": "Dvo- in trozvoki",
+          "text": "Vsi toni posameznega akorda naj zazvenijo povsem sočasno z naravno težo roke — izogibajte se valjenju ali udarjanju po tipkah."
+        }
+      ]
+    },
+    "p7.1-1-notes-elevees-sol": {
+      "title": "Visoki toni — vaji 1 in 3 (Vaja 1 — Violinski ključ)",
+      "summary": "Najprej preberi note in pravilno postavi roko. Vajo 1 zaigraj z desno roko, nato vajo 3 z levo (3/4). (Vaja 1 — Violinski ključ)",
       "practiceTips": [
         "Vajo 1 zaigraj skupno štirikrat, vajo 3 pa dvakrat."
       ]
     },
-    "serenite": {
+    "p7.2-2-notes-elevees-sol": {
+      "title": "Visoki toni — vaji 1 in 3 (Vaja 2 — Violinski ključ)",
+      "summary": "Najprej preberi note in pravilno postavi roko. Vajo 1 zaigraj z desno roko, nato vajo 3 z levo (3/4). (Vaja 2 — Violinski ključ)",
+      "practiceTips": [
+        "Vajo 1 zaigraj skupno štirikrat, vajo 3 pa dvakrat."
+      ]
+    },
+    "p7.3-3-notes-elevees-fa": {
+      "title": "Visoki toni — vaji 2 in 4 (Vaja 3 — Basovski ključ)",
+      "summary": "Najprej preberi note in pravilno postavi roko. Vajo 2 zaigraj z desno roko, nato vajo 4 z levo. (Vaja 3 — Basovski ključ)",
+      "practiceTips": [
+        "Vajo 2 zaigraj skupno štirikrat, vajo 4 pa dvakrat."
+      ]
+    },
+    "p7.4-4-notes-elevees-fa": {
+      "title": "Visoki toni — vaji 2 in 4 (Vaja 4 — Basovski ključ)",
+      "summary": "Najprej preberi note in pravilno postavi roko. Vajo 2 zaigraj z desno roko, nato vajo 4 z levo. (Vaja 4 — Basovski ključ)",
+      "practiceTips": [
+        "Vajo 2 zaigraj skupno štirikrat, vajo 4 pa dvakrat."
+      ]
+    },
+    "p7.5-serenite": {
       "title": "Vedrina (Sérénité)",
       "summary": "Mirna in nežna skladba P. Maillard-Vergerja v 4/4 taktu. Ohrani speven legato in ravnovesje med rokama.",
       "practiceTips": [
         "Drži vezani ton D4 v 4. taktu, ne da bi ga ponovno zaigral."
       ]
     },
-    "accords-2-3-sons": {
+    "p7.6-6-accords-2-et-3-sons": {
       "title": "Akordi iz 2 in 3 tonov",
       "summary": "Akordna vaja v C-duru in c-molu, igrana počasi in izrazito poudarjeno.",
       "practiceTips": [
         "Zaigraj vse tone akorda hkrati in vsak del ponovi dvakrat."
       ]
     },
-    "p08-ex07-la-mineur": {
+    "p08-tonalites-do-la-guide": {
+      "title": "C-dur in a-mol — Legato, staccato in podlaganje palca",
+      "summary": "Razvijajte tekoče prehode palca, spoznajte umirjene disonance ter soočite živahen staccato s spevnim legato.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Priprava lestvic in kontrast artikulacije"
+        },
+        {
+          "kind": "paragraph",
+          "text": "To poglavje združuje C-dur in a-mol z osnovno pripravo na lestvice: opazite razliko med velikimi tiskanimi notami in majhnimi orientacijskimi notami ter pred premikom palec mirno drsite blizu tipk."
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Passage du pouce (vaj. 8–9): palec naj bo sproščen in vodoraven, da tekoče zdrsne pod dlan, ne da bi dvignili komolec.",
+            "Dissonances (vaj. 10): vsako harmonsko trenje mirno zadržite in prisluhnite, kako se razreši v toplino in konsonanco.",
+            "Legato–Staccato (PDF 11): na začetku kontrast nekoliko poudarite — globoke, povezane tipke za legato ter lahke, prožne blazinice prstov za staccato."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Plesi in ljudski značaj",
+          "text": "Vnesite živahno poskočnost v Bourrée d'Auvergne, bistro klasično eleganco v Clementijev Andantino in jasne glasbene stavke v Étude de phrasé."
+        }
+      ]
+    },
+    "p8.1-7-tonalites-la-mineur": {
       "title": "7 — a-mol",
       "summary": "Branje in koordinacija obeh rok v a-molu v 3/4 taktu."
     },
-    "p08-ex08-passage-pouce-ut": {
+    "p8.2-8-preparation-gammes-ut-majeur": {
       "title": "8 — Prehod palca (C-dur)",
       "summary": "Priprava na lestvico C-dur z zaključno akordno kadenco."
     },
-    "p08-ex09-passage-pouce-la": {
+    "p8.3-9-preparation-gammes-la-mineur": {
       "title": "9 — Prehod palca (a-mol)",
       "summary": "Priprava na harmonični a-mol (gis) s ponovitvami in zaključnimi akordi."
     },
-    "p08-ex10-dissonances": {
+    "p8.4-10-dissonances": {
       "title": "10 — Disonance",
       "summary": "Sostenuto vaja za disonance z dinamiko mf/f in fermato. Ponovi 3-krat."
     },
-    "p09-bourree-dauvergne": {
+    "p9.1-bourree-d-auvergne": {
       "title": "Bourrée d'Auvergne",
       "summary": "Živahen, ljudski ples iz Auvergne (E. Van de Velde). Močno poudari prvo dobo."
     },
-    "p10-andantino-clementi": {
+    "p10.1-andantino": {
       "title": "Andantino (Clementi)",
       "summary": "Skladba v 3/4 po Clementiju. Ponovite prvih osem taktov in proti koncu upočasnite."
     },
-    "p10-savez-vous-planter-les-choux": {
+    "p10.2-savez-vous-planter-les-choux": {
       "title": "Savez-vous planter les choux?",
       "summary": "Francoska ljudska pesem v 6/8 z besedilom in oznako D.C."
     },
-    "p11-legato-staccato-1-2": {
-      "title": "Legato–Staccato (št. 1–2)",
-      "summary": "Obe roki v violinskem ključu: legato, staccato ter vezane in odrezane skupine."
+    "p11.1-1-legato-staccato": {
+      "title": "Legato–Staccato (št. 1–2) (Vaja 1)",
+      "summary": "Obe roki v violinskem ključu: legato, staccato ter vezane in odrezane skupine. (Vaja 1)"
     },
-    "p11-legato-staccato-3-4": {
-      "title": "Legato–Staccato (št. 3–4)",
-      "summary": "Obe roki v basovskem ključu z izmenjavo legato in staccato."
+    "p11.2-2-legato-staccato": {
+      "title": "Legato–Staccato (št. 1–2) (Vaja 2)",
+      "summary": "Obe roki v violinskem ključu: legato, staccato ter vezane in odrezane skupine. (Vaja 2)"
     },
-    "p11-bavardage": {
+    "p11.3-3-legato-staccato": {
+      "title": "Legato–Staccato (št. 3–4) (Vaja 3)",
+      "summary": "Obe roki v basovskem ključu z izmenjavo legato in staccato. (Vaja 3)"
+    },
+    "p11.4-4-legato-staccato": {
+      "title": "Legato–Staccato (št. 3–4) (Vaja 4)",
+      "summary": "Obe roki v basovskem ključu z izmenjavo legato in staccato. (Vaja 4)"
+    },
+    "p11.5-bavardage": {
       "title": "Bavardage",
       "summary": "Izmenični pogovor obeh rok v 2/4 taktu ob enakomernem pulzu."
     },
-    "p11-etude-de-phrase": {
+    "p11.6-etude-de-phrase": {
       "title": "Étude de phrasé",
       "summary": "Etuda fraziranja za legato, staccato in louré s zaključnim cédez."
     },
-    "p12-ex07-fa-majeur": {
+    "p12-tonalites-fa-re-guide": {
+      "title": "F-dur in d-mol (1♭) — 7 artikulacij in punktirani ritmi",
+      "summary": "Ponotranjite b (B♭), uporabite 7 artikulacijskih vzorcev iz PDF 12, osvojite punktirane ritme in vodite dvoglasne kanone.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Predznak: 1 nižaj — b (B♭)"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Pred začetkom preverite vsak ton H/B, da bo b (B♭) povsem samodejen pod vašimi prsti. V F-duru opazite obrat 4. prsta desne roke pred prehodom palca — palca ne silite na črno tipko."
+        },
+        {
+          "kind": "callout",
+          "tone": "note",
+          "title": "PDF 12 — Sedem artikulacijskih vzorcev",
+          "text": "Ko je vsaka vaja zanesljivo naučena, jo ponovite z vsemi 7 tiskanimi artikulacijami: (1) vseskozi staccato, (2) vseskozi legato, (3) izmenjavanje dvotonskih lokov in staccato ter (4–7) mešane ritmične skupine."
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Notes pointées (PDF 15): v mislih delite dobe na šestnajstinke, da punktirane figure ostanejo ostre in natančne, ne pa počasne ali zibajoče.",
+            "Kanoni (Brise de printemps, Marée montante): enako pozorno poslušajte obe roki — drugi glas naj odgovarja z enako jasno obliko kot prvi.",
+            "Klasične skladbe (Diabelli, Clementi, Mozart): spremljevalne figure naj bodo lahke in enakomerne, da bo vsaka melodija zasijala."
+          ]
+        }
+      ]
+    },
+    "p12.1-7-tonalites-fa-majeur": {
       "title": "7 — F-dur",
       "summary": "F-dur (en nižaj), roki vzporedno. Po osem tonov: vsi ločeno; vsi vezano; štirje ločeno in štirje vezano; štirje vezano in štirje ločeno; dva ločeno in dva vezano; dva vezano in dva ločeno; trije vezano in eden ločeno. Vsako od zadnjih treh skupin zaigrajte dvakrat."
     },
-    "p12-ex08-re-mineur": {
+    "p12.1-7-tonalites-fa-majeur-articulation-1": {
+      "title": "7 — F-dur (Artikulacija 1 (staccato))",
+      "summary": "F-dur (en nižaj), roki vzporedno. Po osem tonov: vsi ločeno; vsi vezano; štirje ločeno in štirje vezano; štirje vezano in štirje ločeno; dva ločeno in dva vezano; dva vezano in dva ločeno; trije vezano in eden ločeno. Vsako od zadnjih treh skupin zaigrajte dvakrat. (Artikulacija 1 (staccato))"
+    },
+    "p12.1-7-tonalites-fa-majeur-articulation-2": {
+      "title": "7 — F-dur (Artikulacija 2 (legato))",
+      "summary": "F-dur (en nižaj), roki vzporedno. Po osem tonov: vsi ločeno; vsi vezano; štirje ločeno in štirje vezano; štirje vezano in štirje ločeno; dva ločeno in dva vezano; dva vezano in dva ločeno; trije vezano in eden ločeno. Vsako od zadnjih treh skupin zaigrajte dvakrat. (Artikulacija 2 (legato))"
+    },
+    "p12.1-7-tonalites-fa-majeur-articulation-3": {
+      "title": "7 — F-dur (Artikulacija 3 (izmenično))",
+      "summary": "F-dur (en nižaj), roki vzporedno. Po osem tonov: vsi ločeno; vsi vezano; štirje ločeno in štirje vezano; štirje vezano in štirje ločeno; dva ločeno in dva vezano; dva vezano in dva ločeno; trije vezano in eden ločeno. Vsako od zadnjih treh skupin zaigrajte dvakrat. (Artikulacija 3 (izmenično))"
+    },
+    "p12.1-7-tonalites-fa-majeur-articulation-4": {
+      "title": "7 — F-dur (Artikulacija 4)",
+      "summary": "F-dur (en nižaj), roki vzporedno. Po osem tonov: vsi ločeno; vsi vezano; štirje ločeno in štirje vezano; štirje vezano in štirje ločeno; dva ločeno in dva vezano; dva vezano in dva ločeno; trije vezano in eden ločeno. Vsako od zadnjih treh skupin zaigrajte dvakrat. (Artikulacija 4)"
+    },
+    "p12.1-7-tonalites-fa-majeur-articulation-5": {
+      "title": "7 — F-dur (Artikulacija 5)",
+      "summary": "F-dur (en nižaj), roki vzporedno. Po osem tonov: vsi ločeno; vsi vezano; štirje ločeno in štirje vezano; štirje vezano in štirje ločeno; dva ločeno in dva vezano; dva vezano in dva ločeno; trije vezano in eden ločeno. Vsako od zadnjih treh skupin zaigrajte dvakrat. (Artikulacija 5)"
+    },
+    "p12.1-7-tonalites-fa-majeur-articulation-6": {
+      "title": "7 — F-dur (Artikulacija 6)",
+      "summary": "F-dur (en nižaj), roki vzporedno. Po osem tonov: vsi ločeno; vsi vezano; štirje ločeno in štirje vezano; štirje vezano in štirje ločeno; dva ločeno in dva vezano; dva vezano in dva ločeno; trije vezano in eden ločeno. Vsako od zadnjih treh skupin zaigrajte dvakrat. (Artikulacija 6)"
+    },
+    "p12.1-7-tonalites-fa-majeur-articulation-7": {
+      "title": "7 — F-dur (Artikulacija 7)",
+      "summary": "F-dur (en nižaj), roki vzporedno. Po osem tonov: vsi ločeno; vsi vezano; štirje ločeno in štirje vezano; štirje vezano in štirje ločeno; dva ločeno in dva vezano; dva vezano in dva ločeno; trije vezano in eden ločeno. Vsako od zadnjih treh skupin zaigrajte dvakrat. (Artikulacija 7)"
+    },
+    "p12.2-8-tonalites-re-mineur": {
       "title": "8 — d-mol",
       "summary": "Vzporedna petprstna vaja v harmoničnem d-molu s cis."
     },
-    "p12-ex09-passage-pouce-fa": {
+    "p12.3-9-passage-du-pouce-fa-majeur": {
       "title": "9 — Prehod palca (F-dur)",
       "summary": "Priprava na lestvico F-dur s tekočim podlaganjem palca. Ponovite takte 1–5, nato zadnjo celinko zaigrajte samo enkrat."
     },
-    "p12-ex10-passage-pouce-re": {
+    "p12.4-10-passage-du-pouce-re-mineur": {
       "title": "10 — Prehod palca (d-mol)",
       "summary": "Priprava v harmoničnem d-molu (b, cis) z dvema ponovitvama."
     },
-    "p12-ex11-la-caille": {
+    "p12.5-11-la-caille": {
       "title": "11 — La Caille",
       "summary": "Imitativna 3/8 ritmična vaja s poudarki in ponovitvijo."
     },
-    "p13-rondo-diabelli": {
+    "p12.5-11-la-caille-variante": {
+      "title": "11 — La Caille (alternativni prstni red — Desna roka 3-2-1 / Leva roka 4-3-2)",
+      "summary": "Imitativna 3/8 ritmična vaja s poudarki in ponovitvijo. (alternativni prstni red — Desna roka 3-2-1 / Leva roka 4-3-2)"
+    },
+    "p13.1-rondo-diabelli": {
       "title": "1 — Rondo (Diabelli)",
       "summary": "Grazioso skladba v 6/8 v C-duru; prehod v basovski ključ v 8. taktu."
     },
-    "p13-au-moulin": {
+    "p13.2-au-moulin": {
       "title": "2 — Au Moulin",
       "summary": "Prir. E. Van de Velde, Moderato ben marcato z dinamičnimi kontrasti in rall."
     },
-    "p13-la-tortue-en-marche": {
+    "p13.3-la-tortue-en-marche-dissonances": {
       "title": "3 — La Tortue en Marche — Disonance",
       "summary": "Počasna vaja z izmenjavanjem sekund leve in enojnih tonov desne roke."
     },
-    "p14-la-tour-prends-garde": {
+    "p14.1-4-la-tour-prends-garde": {
       "title": "4 — La Tour, Prends Garde!",
       "summary": "Francoska pesem v 6/8 z besedilom in D.C. (3-krat)."
     },
-    "p14-gentil-coquelicot": {
+    "p14.2-5-gentil-coquelicot": {
       "title": "5 — Gentil Coquelicot",
       "summary": "Francoska pesem z izmenjavanjem 3/4 in 2/4, besedilom in D.C."
     },
-    "p14-a-paris": {
+    "p14.3-6-a-paris-a-paris": {
       "title": "6 — A Paris, à Paris...",
       "summary": "Živahna 2/4 pesem; 3-krat ponovi in pospeši do ff."
     },
-    "p15-ex01-notes-elevees": {
+    "p15.0-notes-elevees-graves-tableau": {
+      "title": "1 — Visoki toni na pomožnih črtah (Bralna tabela)",
+      "summary": "Branje visokih tonov nad violinskim ključem (g–e). (Bralna tabela)"
+    },
+    "p15.1-1-notes-elevees": {
       "title": "1 — Visoki toni na pomožnih črtah",
       "summary": "Branje visokih tonov nad violinskim ključem (g–e)."
     },
-    "p15-ex02-notes-graves": {
+    "p15.2-2-notes-graves": {
       "title": "2 — Nizki toni na pomožnih črtah",
       "summary": "Branje nizkih tonov pod violinskim ključem (c–g)."
     },
-    "p15-ex03-notes-pointees-sol": {
+    "p15.3-3-notes-pointees-rythmes-sol": {
       "title": "3 — Ton z piko — Ritmi (Violinski)",
       "summary": "Punktirani ritmi v 4/4 za obe roki v violinskem ključu."
     },
-    "p15-ex04-notes-pointees-fa": {
+    "p15.4-4-notes-pointees-rythmes-fa": {
       "title": "4 — Ton z piko — Ritmi (Basovski)",
       "summary": "Punktirani ritmi v 3/4 za obe roki v basovskem ključu."
     },
-    "p15-jeux-de-lumiere": {
+    "p15.5-5-jeux-de-lumiere": {
       "title": "5 — Jeux de Lumière (P. Maillard-Verger)",
       "summary": "Andantino v 3/4 v d-molu s cis in občutljivim fraziranjem."
     },
-    "p16-brise-de-printemps": {
+    "p16.1-6-brise-de-printemps": {
       "title": "6 — Brise de Printemps (Kanon v F-duru)",
       "summary": "Dvoglasni kanon v F-duru v 4/4 taktu."
     },
-    "p16-maree-montante": {
+    "p16.2-7-maree-montante": {
       "title": "7 — Marée Montante (Kanon v d-molu)",
       "summary": "Dvoglasni kanon v d-molu v 3/4 z izmenjavanjem staccato in legato."
     },
-    "p16-etude-en-forme-de-gamme": {
+    "p16.3-8-etude-en-forme-de-gamme": {
       "title": "8 — Étude en forme de gamme",
       "summary": "Lestvična etuda v F-duru s prenosom med rokama."
     },
-    "p16-le-coq": {
+    "p16.4-9-le-coq": {
       "title": "9 — Le Coq",
       "summary": "Energični 4/4 ritem z \"Co co ri co\" in dvojno punktiranimi notami."
     },
-    "p17-allegro-moderato-clementi": {
+    "p17.1-allegro-moderato": {
       "title": "1 — Allegro-Moderato (po Clementiju)",
       "summary": "3/4 skladba v C-duru s kontrasti f/p, ponovitvami in zaključnim Lento."
     },
-    "p17-promenons-nous": {
+    "p17.2-promenons-nous": {
       "title": "2 — Promenons-nous",
       "summary": "Izrazito poudarjena 4/4 pesem v F-duru z besedilom in fermato."
     },
-    "p18-la-marjolaine": {
+    "p18.1-la-marjolaine": {
       "title": "3 — La Marjolaine",
       "summary": "Allegretto v 6/8 v d-molu s menjavo ključa v levi roki."
     },
-    "p18-ah-vous-dirai-je-maman": {
+    "p18.2-ah-vous-dirai-je-maman": {
       "title": "4 — Ah! vous dirai-je, Maman... (Mozart)",
       "summary": "Mozartov dialog Thème / Réponse z besedilom in zaključnim rall."
     },
-    "p28-ex04-sib-majeur": {
-      "title": "4 — B-dur",
-      "summary": "Vzporedne oktave v B-duru (stran vsebuje tudi dve kratki ritmični variaciji v basovskem ključu)."
+    "p19-tonalites-sol-mi-guide": {
+      "title": "G-dur in e-mol (1♯) — Kadence in Rameaujev Minuetto",
+      "summary": "Ohranite fis (F♯) pod roko, združujte vaje z ritmi in artikulacijami ter v Rameaujevem Minuettu popestrite ponovitve.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Predznak: 1 višaj — fis (F♯)"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Kadarkoli se pojavi fis (F♯), postavite roko nekoliko globlje proti črnim tipkam, da ne boste segali naprej v zadnjem trenutku. Med ogrevanjem še naprej prilagajajte ritmične obrazce (PDF 3) in artikulacijske vzorce (PDF 12)."
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Cadences — Accords (vaj. 5): zgornji melodični ton nežno poudarite, spodnje akordične tone pa enakomerno uravnotežite.",
+            "Sinkope in preddobe (Le Forgeron, Carillon sylvestre): pod njimi ohranjajte tih, enakomeren pulz, da nastopi na preddobah padejo povsem točno.",
+            "Clochettes in La Marguerite: stremite k prozornemu, srebrnemu fraziranju v diskantu ob sproščeni podpori leve roke."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "info",
+          "title": "PDF 21 — Rameaujev Minuetto",
+          "text": "V tem majhnem menuetu se isti motiv večkrat ponovi. Igrajte ga elegantno in preprosto ter rahlo spreminjajte barvo tona in dinamiko, da boste spoštovali vse tiskane nianse."
+        }
+      ]
     },
-    "p28-ex05-sol-mineur": {
-      "title": "5 — g-mol",
-      "summary": "Vzporedne oktave v g-molu s fisom in dvigajočim se e."
-    },
-    "p28-ex06-passage-pouce-sib": {
-      "title": "6 — Prehod palca (B-dur)",
-      "summary": "Priprava na lestvico B-dur z dvema ponovitvama in forte zaključkom."
-    },
-    "p28-ex07-passage-pouce-sol": {
-      "title": "7 — Prehod palca (g-mol)",
-      "summary": "Četrtinska priprava na harmonični g-mol s pikardsko terco na koncu."
-    },
-    "p28-ex08-cadences-accords": {
-      "title": "8 — Kadence — Akordi",
-      "summary": "Akordne kadence v B-duru in g-molu s fermato."
-    },
-    "p29-toujours-ensemble": {
-      "title": "Toujours ensemble",
-      "summary": "Vaja za prepoznavanje oktav v C-duru s menjavami ključa in M.D. 8a sup. v 26. taktu."
-    },
-    "p30-meunier-tu-dors": {
-      "title": "Meunier, tu dors...",
-      "summary": "Francoska ljudska pesem v 3/4 v B-duru z besedilom, dinamiko in ponovitvijo."
-    },
-    "p30-theme-en-sol-mineur": {
-      "title": "Tema v g-molu (Mozart)",
-      "summary": "Mozartova tema v g-molu (4/4) s Fin, poco rit., ponovitvijo in D.C."
-    },
-    "p30-le-merle": {
-      "title": "Le Merle",
-      "summary": "Imitativni ritem v 6/8; desna roka oktavo višje (m.d. 8va) z D.C."
-    },
-    "p31-au-loin-dans-la-steppe": {
-      "title": "Au loin dans la steppe",
-      "summary": "Skladba Piericka Houdyja v 3/4 (en višaj) z legato melodijo in kromatičnim basom."
-    },
-    "p32-prelude-bref": {
-      "title": "Prélude bref (Kanon)",
-      "summary": "Kratek kanon v B-duru (3/4) s ponovljenim srednjim delom."
-    },
-    "p32-la-caravane": {
-      "title": "La Caravane (Kanon)",
-      "summary": "Kanon v g-molu (4/4) s poudarki, crescendom in zaključnim rallentandom."
-    },
-    "p33-sur-le-pont-du-nord": {
-      "title": "Sur le pont du Nord",
-      "summary": "Živahna pesem v 2/4 (en višaj) z besedilom, Segnom, menjavami ključa in D.C."
-    },
-    "p33-la-bonne-aventure": {
-      "title": "La Bonne Aventure",
-      "summary": "Ritmična pesem v 2/4 (str. 33–34) v B-duru z besedilom in ponovitvijo."
-    },
-    "p34-la-mere-michel": {
-      "title": "La Mère Michel",
-      "summary": "Odločna pesem v 2/4 v g-molu z besedilom, poudarki in menjavami ključa."
-    },
-    "p34-le-cheval-au-galop": {
-      "title": "Le Cheval au galop",
-      "summary": "Ponovljeni toni v imitativnem ritmu (4/4 v 2/4) s simetričnim prstnim redom in D.C."
-    },
-    "p35-notes-graves-elevees": {
-      "title": "Nizke note — Visoke note",
-      "summary": "Dve vaji za branje pomožnih črt v basovskem ključu za levo roko."
-    },
-    "p35-etude-chromatique": {
-      "title": "Kromatična etuda",
-      "summary": "Vzpenjajoča in padajoča kromatična lestvica vzporedno za obe roki (4/4)."
-    },
-    "p35-patrie-lointaine": {
-      "title": "Patrie lointaine",
-      "summary": "Nostalgična skladba P. Maillard-Vergerja v 6/8 (en višaj) z upočasnitvijo na koncu."
-    },
-    "p19-ex01-sol-majeur": {
+    "p19.1-1-tonalites-sol-majeur": {
       "title": "1 — G-dur",
       "summary": "Vzporedne oktave v G-duru (1 višaj).",
       "practiceTips": [
         "Učitelj izbere ritmične vzorce na 2. strani in načine artikulacije na 11. strani učbenika."
       ]
     },
-    "p19-ex02-mi-mineur": {
+    "p19.2-2-tonalites-mi-mineur": {
       "title": "2 — e-mol",
       "summary": "Vzporedne oktave v e-molu s kromatičnimi predznaki.",
       "practiceTips": [
         "Učitelj izbere ritmične vzorce na 2. strani in načine artikulacije na 11. strani učbenika."
       ]
     },
-    "p19-ex03-passage-pouce-sol": {
+    "p19.3-3-passage-du-pouce-sol-majeur": {
       "title": "3 — Prehod palca (G-dur)",
       "summary": "Priprava na G-dur v nasprotnem gibanju s ponovitvami."
     },
-    "p19-ex04-passage-pouce-mi": {
+    "p19.4-4-passage-du-pouce-mi-mineur": {
       "title": "4 — Prehod palca (e-mol)",
       "summary": "Harmonični e-mol (dis) v četrtinkah v nasprotnem gibanju."
     },
-    "p19-ex05-cadences-accords": {
+    "p19.5-5-cadences-accords": {
       "title": "5 — Kadence — Akordi",
       "summary": "Akordne kadence v G-duru in e-molu s fermatami."
     },
-    "p20-le-forgeron": {
+    "p20.1-6-le-forgeron": {
       "title": "6 — Le Forgeron",
       "summary": "Študija sinkope v 4/4 z izrazitimi poudarki."
     },
-    "p20-a-cloche-pied": {
+    "p20.2-7-a-cloche-pied": {
       "title": "7 — À cloche-pied",
       "summary": "Poskočni ritem med obema rokama v G-duru."
     },
-    "p20-carillon-sylvestre": {
+    "p20.3-8-carillon-sylvestre": {
       "title": "8 — Carillon sylvestre",
       "summary": "Vaja za preddobni poudarek (contretemps)."
     },
-    "p20-petit-canon": {
+    "p20.4-9-petit-canon": {
       "title": "9 — Petit canon",
       "summary": "Mali kanon Largo v e-molu v 3/4 s ponovitvijo."
     },
-    "p21-minuetto-rameau": {
+    "p21.1-minuetto": {
       "title": "Minuetto (Rameau)",
       "summary": "Eleganten menuet po Rameauju (G–C–G) od f do ppp."
     },
-    "p22-clochettes-alpes-suisses": {
+    "p22.1-2-cluchettes-sur-les-alpes-suisses": {
       "title": "Clochettes sur les Alpes suisses",
       "summary": "Alpski zvončki z 8va, menjavami ključev, ponovitvami in rall."
     },
-    "p22-la-marguerite": {
+    "p22.2-3-la-marguerite": {
       "title": "La Marguerite",
       "summary": "Francoska ljudska pesem v 2/4 z besedilom in D.C."
     },
-    "p23-croisements": {
+    "p23-croisements-mains-alternees-guide": {
+      "title": "Križanje rok in izmenjevanje rok",
+      "summary": "Uporabljajte zlato pravilo križanja (vedno čez drugo roko), neopazno povezujte izmenične prehode in uravnotežite dva glasova.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Elegantno križanje rok"
+        },
+        {
+          "kind": "callout",
+          "tone": "note",
+          "title": "Zlato pravilo (PDF 27)",
+          "text": "Roka, ki križa, mora VEDNO prečkati NAD drugo roko — nikoli pod njo — s spuščenimi rameni in prožnimi komolci, da linija zveni popolnoma neprekinjeno."
+        },
+        {
+          "kind": "list",
+          "ordered": true,
+          "items": [
+            "Skok pripravite s pogledom pred samim križanjem, da boste ciljno tipko našli brez napora.",
+            "Pri Mains alternées (PDF 27) pozorno poslušajte točko predaje: poslušalec naj sliši en sam neprekinjen tok, ne pa šiva med rokama.",
+            "Pri Invention à deux voix, La poule in Méhulovem Choralu ohranite vsak melodični glas jasno artikuliran in neodvisen."
+          ]
+        }
+      ]
+    },
+    "p23.1-1-croisements": {
       "title": "1 — Croisements",
       "summary": "Prekrižani arpeggi v C-duru v 12/8."
     },
-    "p23-farandole": {
+    "p23.2-2-farandole": {
       "title": "Farandole",
       "summary": "Živahen ples v 6/8 (P. Maillard-Verger) v G-duru s poco allarg."
     },
-    "p24-chacun-son-tour": {
+    "p24.1-3-chacun-son-tour": {
       "title": "Chacun son tour",
       "summary": "Kanon v G-duru Ben marcato (4/4); sredino ponovi 3-krat."
     },
-    "p24-conversation": {
+    "p24.2-4-conversation": {
       "title": "Conversation",
       "summary": "Kanon v e-molu v 6/8 v dialogu."
     },
-    "p24-reveil-des-oiseaux": {
+    "p24.3-5-reveil-des-oiseaux": {
       "title": "Réveil des oiseaux",
       "summary": "Ptičje petje v G-duru in e-molu z izmeničnimi osminkami."
     },
-    "p25-la-violette-double": {
+    "p25.1-la-violette-double": {
       "title": "La violette double",
       "summary": "Šaljiva pesem v 6/8 v F-duru (1 nižaj) z besedilom in D.C."
     },
-    "p25-choral-mehul": {
+    "p25.2-choral": {
       "title": "Choral (Méhul)",
       "summary": "Koral Largo Maestoso po Méhulu (ff, mf, f, p)."
     },
-    "p26-invention-a-deux-voix": {
+    "p26.1-3-invention-a-deux-voix": {
       "title": "Invention à deux voix",
       "summary": "Dvoglasna invencija v C-duru (2/4) s ponovitvijo in poco rall."
     },
-    "p26-la-poule": {
+    "p26.2-4-la-poule": {
       "title": "La poule",
       "summary": "Ritmična pesem z menjavo 2/4 in 3/4, besedilom in D.C."
     },
-    "p26-rythme-imitatif": {
+    "p26.3-5-rythme-imitatif": {
       "title": "Rythme imitatif",
       "summary": "Posnemovalni ritem (4/4 v 2/4) s staccatom, poudarki in D.C."
     },
-    "p27-ex01-mains-alternees": {
+    "p27.1-1-mains-alternees": {
       "title": "1 — Mains alternées",
       "summary": "Izmenični štiriosminski skupini v basovskem in violinskem ključu."
     },
-    "p27-ex02-croisements": {
+    "p27.2-2-croisements": {
       "title": "2 — Croisements",
       "summary": "Križanje rok gor in dol; roka, ki križa, gre vedno čez drugo."
     },
-    "p27-ex03-croisements-accords": {
+    "p27.3-3-croisements": {
       "title": "3 — Croisements (akordi)",
       "summary": "Križanje z akordi, menjavami ključev in dvema ponovitvama."
     },
-    "p36-ex05-re-majeur": {
+    "p28-tonalites-sib-sol-guide": {
+      "title": "B-dur in g-mol (2♭) — Različice in kromatična študija",
+      "summary": "Naravno se orientirajte okoli b in es, vadite ritmične različice, uskladite roki v unisonu in tekoče drsite v kromatiki.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Predznak: 2 nižaja — b, es (B♭, E♭)"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Pred igranjem konice prstov narahlo položite na b (B♭) in es (E♭), da začutite obliko tonalitete. Črni tipki služita kot naravna orientacijska točka za prehode palca in premike roke."
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Variantes (vaj. 4): tiskane ritmične različice vadite počasi, da izenačite časovno natančnost prstov in okrepite šibkejše prste.",
+            "Toujours ensemble (PDF 29): z izostrenim posluhom spremljajte popoln ritmični unisono med obema rokama.",
+            "Kanoni in ljudske melodije (Prélude bref, La Caravane, Meunier): melodijo enkrat zapojte na glas, da začutite naravna mesta za dihanje.",
+            "Étude chromatique (PDF 35): blazinice prstov držite tik ob tipkah in enakomerno drsite z belih na črne tipke z minimalnim poskakovanjem zapestja."
+          ]
+        }
+      ]
+    },
+    "p28.1-4-tonalites-si-bemol-majeur": {
+      "title": "4 — B-dur",
+      "summary": "Vzporedne oktave v B-duru (stran vsebuje tudi dve kratki ritmični variaciji v basovskem ključu)."
+    },
+    "p28.1-4-tonalites-si-bemol-majeur-var-1": {
+      "title": "4 — Dve ritmični različici (Var. 1)",
+      "summary": "Igrajte z obema rokama v razmiku oktave. Poudarite note z oznako > v vzorcih 4/4 in 3/4. Pri tropičju vsakega vzorca se ustavite. (Var. 1)"
+    },
+    "p28.1-4-tonalites-si-bemol-majeur-var-2": {
+      "title": "4 — Dve ritmični različici (Var. 2)",
+      "summary": "Igrajte z obema rokama v razmiku oktave. Poudarite note z oznako > v vzorcih 4/4 in 3/4. Pri tropičju vsakega vzorca se ustavite. (Var. 2)"
+    },
+    "p28.2-5-tonalites-sol-mineur": {
+      "title": "5 — g-mol",
+      "summary": "Vzporedne oktave v g-molu s fisom in dvigajočim se e."
+    },
+    "p28.3-6-passage-du-pouce-si-bemol-majeur": {
+      "title": "6 — Prehod palca (B-dur)",
+      "summary": "Priprava na lestvico B-dur z dvema ponovitvama in forte zaključkom."
+    },
+    "p28.4-7-passage-du-pouce-sol-mineur": {
+      "title": "7 — Prehod palca (g-mol)",
+      "summary": "Četrtinska priprava na harmonični g-mol s pikardsko terco na koncu."
+    },
+    "p28.5-8-cadences-accords": {
+      "title": "8 — Kadence — Akordi",
+      "summary": "Akordne kadence v B-duru in g-molu s fermato."
+    },
+    "p29.1-toujours-ensemble": {
+      "title": "Toujours ensemble",
+      "summary": "Vaja za prepoznavanje oktav v C-duru s menjavami ključa in M.D. 8a sup. v 26. taktu."
+    },
+    "p30.1-2-meunier-tu-dors": {
+      "title": "Meunier, tu dors...",
+      "summary": "Francoska ljudska pesem v 3/4 v B-duru z besedilom, dinamiko in ponovitvijo."
+    },
+    "p30.2-3-theme-en-sol-mineur-mozart": {
+      "title": "Tema v g-molu (Mozart)",
+      "summary": "Mozartova tema v g-molu (4/4) s Fin, poco rit., ponovitvijo in D.C."
+    },
+    "p30.3-4-le-merle": {
+      "title": "Le Merle",
+      "summary": "Imitativni ritem v 6/8; desna roka oktavo višje (m.d. 8va) z D.C."
+    },
+    "p31.1-au-loin-dans-la-steppe": {
+      "title": "Au loin dans la steppe",
+      "summary": "Skladba Piericka Houdyja v 3/4 (en višaj) z legato melodijo in kromatičnim basom."
+    },
+    "p32.1-2-prelude-bref": {
+      "title": "Prélude bref (Kanon)",
+      "summary": "Kratek kanon v B-duru (3/4) s ponovljenim srednjim delom."
+    },
+    "p32.2-3-la-caravane": {
+      "title": "La Caravane (Kanon)",
+      "summary": "Kanon v g-molu (4/4) s poudarki, crescendom in zaključnim rallentandom."
+    },
+    "p33.1-1-sur-le-pont-du-nord": {
+      "title": "Sur le pont du Nord",
+      "summary": "Živahna pesem v 2/4 (en višaj) z besedilom, Segnom, menjavami ključa in D.C."
+    },
+    "p33.2-2-la-bonne-aventure": {
+      "title": "La Bonne Aventure",
+      "summary": "Ritmična pesem v 2/4 (str. 33–34) v B-duru z besedilom in ponovitvijo."
+    },
+    "p34.1-3-la-mere-michel": {
+      "title": "La Mère Michel",
+      "summary": "Odločna pesem v 2/4 v g-molu z besedilom, poudarki in menjavami ključa."
+    },
+    "p34.2-4-le-cheval-au-galop": {
+      "title": "Le Cheval au galop",
+      "summary": "Ponovljeni toni v imitativnem ritmu (4/4 v 2/4) s simetričnim prstnim redom in D.C."
+    },
+    "p35.0-notes-graves-elevees-tableau": {
+      "title": "Nizke note — Visoke note (Bralna tabela — Leva roka)",
+      "summary": "Dve vaji za branje pomožnih črt v basovskem ključu za levo roko. (Bralna tabela — Leva roka)"
+    },
+    "p35.1-1-notes-graves": {
+      "title": "Nizke note — Visoke note (Vaja 1 — Nizki toni (Leva roka))",
+      "summary": "Dve vaji za branje pomožnih črt v basovskem ključu za levo roko. (Vaja 1 — Nizki toni (Leva roka))"
+    },
+    "p35.2-2-notes-elevees": {
+      "title": "Nizke note — Visoke note (Vaja 2 — Visoki toni (Leva roka))",
+      "summary": "Dve vaji za branje pomožnih črt v basovskem ključu za levo roko. (Vaja 2 — Visoki toni (Leva roka))"
+    },
+    "p35.3-3-etude-chromatique": {
+      "title": "Kromatična etuda",
+      "summary": "Vzpenjajoča in padajoča kromatična lestvica vzporedno za obe roki (4/4)."
+    },
+    "p35.4-4-patrie-lointaine": {
+      "title": "Patrie lointaine",
+      "summary": "Nostalgična skladba P. Maillard-Vergerja v 6/8 (en višaj) z upočasnitvijo na koncu."
+    },
+    "p36-tonalites-re-si-guide": {
+      "title": "D-dur in h-mol (2♯) — Artikulacijske različice in plesi",
+      "summary": "Udobno si zapomnite fis in cis, uporabljajte ritmične in artikulacijske različice ad lib. ter vnesite lahkotno plesnost.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Predznak: 2 višaja — fis, cis (F♯, C♯)"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Roka naj leži nekoliko bližje pokrovu tipkovnice, da se prsti udobno ukrivijo čez fis (F♯) in cis (C♯) brez izravnavanja. Zapomnite si navodilo knjige: ko so note zanesljive, ritmične obrazce (PDF 3) in artikulacijske vzorce (PDF 12) prosto prilagajajte (ad lib.)."
+        },
+        {
+          "kind": "list",
+          "ordered": true,
+          "items": [
+            "Najprej ločeno preigrajte vaj. 6 in njeno tiskano različico (Var.) ter prisluhnite jasnemu tonu povišane vodilnice ais (A♯) v h-molu.",
+            "V skladbah On danse à la cour in Mon père m'a donné un mari ohranite lahek, plesni utrip z živahno artikulacijo namesto težkih akordov."
+          ]
+        }
+      ]
+    },
+    "p36.1-5-tonalites-re-majeur": {
       "title": "5 — D-dur",
       "summary": "Izmenična vaja v D-duru (4/4) s ponovitvijo taktov 1–4."
     },
-    "p36-ex06-si-mineur": {
+    "p36.2-6-tonalites-si-mineur": {
       "title": "6 — h-mol",
       "summary": "Izmenična vaja v harmoničnem h-molu (ais) s fermato."
     },
-    "p36-ex06-var": {
+    "p36.2-6-tonalites-si-mineur-var": {
       "title": "6 (Var.) — h-mol",
       "summary": "Osemtaktna variacija v violinskem ključu, unisono za obe roki."
     },
-    "p36-ex07-passage-pouce-re": {
+    "p36.3-7-passage-du-pouce-re-majeur": {
       "title": "7 — Prehod palca (D-dur)",
       "summary": "Priprava na lestvico D-dur s ponovitvijo in akordno kadenco."
     },
-    "p36-ex08-si-mineur": {
+    "p36.4-8-passage-du-pouce-si-mineur": {
       "title": "8 — h-mol",
       "summary": "Harmonični h-mol v četrtinkah z dvema ponovitvama in forte zaključkom."
     },
-    "p37-on-danse-a-la-cour": {
+    "p37.1-1-on-danse-a-la-cour": {
       "title": "On danse à la cour",
       "summary": "Graciozna skladba Piericka Houdyja (str. 37–38) v G-duru (3/4)."
     },
-    "p38-mon-pere-ma-donne-un-mari": {
+    "p38.1-2-mon-pere-m-a-donne-un-mari": {
       "title": "Mon père m'a donné un mari",
       "summary": "Francoska ljudska pesem v 6/8 (C-dur) z besedilom, fermato in D.C."
     },
-    "p39-poignet-01": {
+    "p39-tenue-poignet-guide": {
+      "title": "Pravilna drža zapestja in tekoče branje basovskega ključa",
+      "summary": "Ohranite vodoravno, prožno zapestje pri vajah Poignet, okrepite levo roko in čisto berite arpeggie v nižjem registru.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Za pravilno držo zapestja (PDF 39)"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Tri vaje za zapestje na PDF 39 vas učijo, kako ohraniti zapestje mirno, vodoravno in prožno — nikoli vdrto pod raven tipk in nikoli dvignjeno v grbo — medtem ko ukrivljeni prsti opravljajo čisto, jasno artikulacijo."
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Preverjanje vsake roke posebej: poglejte hrbet roke s strani; delovati mora uravnoteženo in svobodno, da lahko med frazami nežno diha.",
+            "Étude pour la main gauche (PDF 40): levi roki namenite enako svetlo jasnost in nadzor, kot ga pričakujete od desne.",
+            "Branje basovskega ključa (PDF 43 vaj. 1–4): preden zaigrate živahne razložene akorde, v mislih tiho poiščite položaje C, E in G.",
+            "Les Roseaux in Technique moderne: uravnotežite bleščeče teksture s čistim, umirjenim pedaliranjem."
+          ]
+        }
+      ]
+    },
+    "p39.1-1-pour-la-bonne-tenue-du-poignet": {
       "title": "Mirno zapestje (št. 1)",
       "summary": "Vaja v C-duru (3/4): izmenični toni nad ležečim trozvokom."
     },
-    "p39-poignet-02": {
+    "p39.2-2-pour-la-bonne-tenue-du-poignet": {
       "title": "Mirno zapestje (št. 2)",
       "summary": "Kromatične osminke desno nad akordi levo (4/4)."
     },
-    "p39-poignet-03": {
+    "p39.3-3-pour-la-bonne-tenue-du-poignet": {
       "title": "Mirno zapestje (št. 3)",
       "summary": "Kromatične osminke levo pod akordi desno (4/4)."
     },
-    "p40-canon-re-majeur": {
+    "p40.1-4-canon-en-re-majeur": {
       "title": "Kanon v D-duru",
       "summary": "Legato kanon v D-duru (6/8) nad pedalnim tonom A."
     },
-    "p40-chant-indien": {
+    "p40.2-5-chant-indien-canon-en-si-mineur": {
       "title": "Chant indien (Kanon v h-molu)",
       "summary": "Andantino kanon v harmoničnem h-molu (3/4)."
     },
-    "p40-etude-main-gauche": {
+    "p40.3-6-etude-pour-la-main-gauche": {
       "title": "Etuda za levo roko",
       "summary": "Moderato vaja v D-duru (4/4) z violinskim ključem in 8a sup. na koncu."
     },
-    "p40-cascatelle": {
+    "p40.4-7-cascatelle": {
       "title": "Cascatelle",
       "summary": "Vaja v h-molu (4/4): tekoče osminke desno nad držanimi glasovi."
     },
-    "p40-dissonances": {
+    "p40.5-8-dissonances": {
       "title": "Dissonances",
       "summary": "Vif vaja disonanc v D-duru (2/4) v violinskem ključu z 8a in ponovitvijo."
     },
-    "p41-andantino-en-fa": {
+    "p41.1-andantino-en-fa": {
       "title": "Andantino v F (Steibelt)",
       "summary": "Steibeltova skladba (str. 41–42) v F-duru (3/8) s kadenco ad libitum."
     },
-    "p42-le-petit-chasseur": {
+    "p42.1-2-le-petit-chasseur": {
       "title": "Le petit chasseur",
       "summary": "Francoska pesem v D-duru (2/4) z besedilom, menjavami ključa in ponovitvijo."
     },
-    "p43-ex01": {
+    "p43.1-1-lent": {
       "title": "1 (Basovski ključ — C)",
       "summary": "Lent 6/8 C-dur razloženi akordi s kratkim prehodom v violinski ključ."
     },
-    "p43-ex02": {
+    "p43.2-2-lent": {
       "title": "2 (Basovski ključ — E)",
       "summary": "6/8 C-dur razloženi akordi od E s prehodom v violinski ključ."
     },
-    "p43-ex03": {
+    "p43.3-3-lent": {
       "title": "3 (Basovski ključ — G)",
       "summary": "6/8 C-dur razloženi akordi od G s prehodom v violinski ključ."
     },
-    "p43-ex04-vif": {
+    "p43.4-4-vif": {
       "title": "4 (Arpeggi — Vif)",
       "summary": "Živahni izmenični arpeggi v C-duru (6/8)."
     },
-    "p43-les-roseaux": {
+    "p43.5-5-les-roseaux": {
       "title": "Les Roseaux",
       "summary": "Modéré v C-duru (3/4): arpeggi najprej desno, nato levo."
     },
-    "p43-technique-moderne": {
+    "p43.6-6-technique-moderne": {
       "title": "Technique moderne",
       "summary": "Lent 6/8 padajoči bitonalni akordi z arpeggiranim zaključkom."
     },
-    "p52-ex07-la-majeur": {
-      "title": "7 — A-dur",
-      "summary": "Trije križci (fis, cis, gis): vzporedne oktave v 4/4 (z natisnjeno 6/8 različico v basovskem ključu)."
+    "p44-tonalites-mib-do-guide": {
+      "title": "Es-dur in c-mol (3♭) — Branje pomožnih črt in različice A–F",
+      "summary": "Orientirajte se po treh nižajih, sledite napotku za branje ključev iz PDF 44, vadite artikulacijske različice A–F ter oblikujte Haydnove fraze in linije valčka.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Predznak: 3 nižaji — b, es, as (B♭, E♭, A♭)"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Trije nižaji spremenijo črne tipke v udobne otipljive oporne točke za daljše prste (2, 3, 4), medtem ko palec naravno najraje ostaja na belih tipkah."
+        },
+        {
+          "kind": "callout",
+          "tone": "note",
+          "title": "PDF 44 — Opomba za branje",
+          "text": "Pred začetkom odlomkov pazljivo preberite note, zapisane pod črtovjem v basovskem ključu (za Es-dur) in nad črtovjem v violinskem ključu (za c-mol)."
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Različice A–F v c-molu: vsak lok, piko staccato in poudarek vadite zavestno, da vsaka različica razvije poseben nadzor prstov.",
+            "La Surprise (Haydn): postavite nežne, tihe fraze v kontrast z nenadnim jasnim poudarkom za pristen glasbeni humor.",
+            "Les Cigognes (Valse): toplo poudarite 1. dobo ter lahkotno dvignite 2. in 3. dobo, da ujamete zibajoči pulz valčka."
+          ]
+        }
+      ]
     },
-    "p52-ex08-fa-diese-mineur": {
-      "title": "8 — fis-mol",
-      "summary": "Vzporedne oktave v fis-molu z eis (s 3 natisnjenimi artikulacijskimi različicami)."
-    },
-    "p52-ex09-passage-pouce-la": {
-      "title": "9 — Prehod palca (A-dur)",
-      "summary": "Priprava na lestvico A-dur s 3 ponovitvami, poudarki in zaključnim diminuendom."
-    },
-    "p52-ex10-passage-pouce-fad": {
-      "title": "10 — Prehod palca (fis-mol)",
-      "summary": "Četrtinska priprava v fis-molu (eis) s ponovitvijo in akordi f–p."
-    },
-    "p53-canon-orlando-de-lassus": {
-      "title": "1 — Kanon (Orlando de Lassus)",
-      "summary": "Slovesni dvoglasni kanon (Largo Maestoso) v A-duru (4/4) v tekočem legatu."
-    },
-    "p53-colin-maillard": {
-      "title": "2 — Colin-Maillard",
-      "summary": "Moderato skladba (f) v fis-molu z eis in kratkimi staccato osminkami levo."
-    },
-    "p53-le-furet-du-bois-joli": {
-      "title": "3 — Le Furet du Bois Joli",
-      "summary": "Živahna francoska ljudska pesem (2/4, A-dur) z besedilom, Fin, D.C. in menjavami ključa."
-    },
-    "p54-divertissement-en-la": {
-      "title": "4 — Divertissement en la (Pierick Houdy)",
-      "summary": "Sodobna dvoglasna skladba v A-duru s kvartno-kvintnimi akordi in zaključnim rit."
-    },
-    "p55-la-tartine-de-beurre": {
-      "title": "La tartine de beurre (Mozart)",
-      "summary": "Zabavna priredba E. Van de Veldeja v C-duru (3/4) z glissandi, sekstolami, kromatičnimi predložkami, 2º pp 8a sup., Tre corde in Calando."
-    },
-    "p56-ex01-la-gamme-par-tons": {
-      "title": "1 — Celtonska lestvica",
-      "summary": "Celtonska lestvica od fis2 v 6/8 (Modéré) z izmenjavo rok skozi 3 oktave in ponovitvijo."
-    },
-    "p56-ex02-alternances": {
-      "title": "2 — Izmenjavanje",
-      "summary": "Mehke šestnajstinke (Caressant, 2/4) med črnimi in belimi tipkami."
-    },
-    "p56-ex03-croisement": {
-      "title": "3 — Križanje rok",
-      "summary": "Počasna 6/8 vaja (Lent) s križanjem leve roke (dessus/dessous) in arpeggio 8va zaključkom."
-    },
-    "p56-ex04-arpeges": {
-      "title": "4 — Arpeggi",
-      "summary": "Legato arpeggi v 2/4 med obema rokama s ponovitvijo."
-    },
-    "p56-ex05-le-rossignol": {
-      "title": "5 — Le Rossignol (Slavec)",
-      "summary": "Imitativni ritem (3/4, A-dur): desna roka oktavo višje (8a Sup.) s končnim trilčkom."
-    },
-    "p56-ex06-le-zebre": {
-      "title": "6 — Le Zèbre (Zebra)",
-      "summary": "Miniatura v 2/4 (Modéré – Vite – Rall.) z izmeničnimi akordi, fermatami in arpeggio zaključkom."
-    },
-    "p44-ex07-mib-majeur": {
+    "p44.1-7-tonalites-mi-bemol-majeur": {
       "title": "7 — Es-dur",
       "summary": "Vaja petih prstov v Es-duru (3 nižaji) z bralno različico v tisku."
     },
-    "p44-ex08-ut-mineur": {
+    "p44.1-7-tonalites-mi-bemol-majeur-var": {
+      "title": "7 — Es-dur — različica",
+      "summary": "Natisnjena ritmična različica v taktu 4/4 na strani 44; obe roki igrata isto linijo z razmikom oktave."
+    },
+    "p44.2-8-tonalites-ut-mineur": {
       "title": "8 — c-mol",
       "summary": "Harmonična vaja v c-molu s tonom h in ritmičnimi različicami A–F."
     },
-    "p44-ex09-passage-pouce-mib": {
+    "p44.2-8-tonalites-ut-mineur-var-a": {
+      "title": "8 — c-mol — različice A–F (Var. A)",
+      "summary": "V A–C vadite vezano in staccato, nato preidite v 3/4 in spremenite mesta poudarkov v D–F. (Var. A)"
+    },
+    "p44.2-8-tonalites-ut-mineur-var-b": {
+      "title": "8 — c-mol — različice A–F (Var. B)",
+      "summary": "V A–C vadite vezano in staccato, nato preidite v 3/4 in spremenite mesta poudarkov v D–F. (Var. B)"
+    },
+    "p44.2-8-tonalites-ut-mineur-var-c": {
+      "title": "8 — c-mol — različice A–F (Var. C)",
+      "summary": "V A–C vadite vezano in staccato, nato preidite v 3/4 in spremenite mesta poudarkov v D–F. (Var. C)"
+    },
+    "p44.2-8-tonalites-ut-mineur-var-d": {
+      "title": "8 — c-mol — različice A–F (Var. D)",
+      "summary": "V A–C vadite vezano in staccato, nato preidite v 3/4 in spremenite mesta poudarkov v D–F. (Var. D)"
+    },
+    "p44.2-8-tonalites-ut-mineur-var-e": {
+      "title": "8 — c-mol — različice A–F (Var. E)",
+      "summary": "V A–C vadite vezano in staccato, nato preidite v 3/4 in spremenite mesta poudarkov v D–F. (Var. E)"
+    },
+    "p44.2-8-tonalites-ut-mineur-var-f": {
+      "title": "8 — c-mol — različice A–F (Var. F)",
+      "summary": "V A–C vadite vezano in staccato, nato preidite v 3/4 in spremenite mesta poudarkov v D–F. (Var. F)"
+    },
+    "p44.3-9-passage-du-pouce-mi-bemol-majeur": {
       "title": "9 — Prehod palca (Es-dur)",
       "summary": "Priprava na lestvico Es-dur v nasprotnem gibanju s ponovitvijo in akordi."
     },
-    "p44-ex10-passage-pouce-ut": {
+    "p44.4-10-passage-du-pouce-ut-mineur": {
       "title": "10 — Prehod palca (c-mol)",
       "summary": "Četrtinska vaja v nasprotnem gibanju v c-molu z dvema ponovitvama in kadenco."
     },
-    "p45-rose-de-mai": {
+    "p45.1-1-rose-de-mai": {
       "title": "Rose de mai",
       "summary": "Graciozna francoska pesem v G-duru z izmenjavo 3/4 in 2/4, besedilom in D.C."
     },
-    "p45-la-surprise": {
+    "p45.2-2-la-surprise": {
       "title": "La Surprise (Haydn)",
       "summary": "Tema iz Haydnove simfonije Presenečenje v C-duru (2/4) z dvema ponovitvama."
     },
-    "p45-pastourelle": {
+    "p45.3-3-pastourelle": {
       "title": "Pastourelle",
       "summary": "Pastoralna skladba v 6/8 E. Van de Veldeja v F-duru s menjavami ključa in zaključkom 8va."
     },
-    "p46-les-cigognes": {
+    "p46.1-4-les-cigognes": {
       "title": "Les Cigognes (Valse)",
       "summary": "Zmeren valček v C-duru s triom v F-duru, Fin, fermatami in D.C."
     },
-    "p47-ex01-accords-do": {
+    "p47-accords-substitutions-guide": {
+      "title": "Trozvoki, zamenjava prstov in preddobe",
+      "summary": "Sledite pravilu iz PDF 47 za vadbo akordov po rokah posebej, tiho zamenjujte prste na zadržanih tipkah in natančno postavljajte preddobe.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Trozvoki (PDF 47)"
+        },
+        {
+          "kind": "callout",
+          "tone": "note",
+          "title": "Natančno pravilo vadbe (PDF 47)",
+          "text": "Najprej vadite vsako roko posebej, nato obe skupaj. Teža roke naj enakomerno tone skozi vse tri blazinice prstov, da akordi zvenijo polno, zlito in povsem sočasno od molto sostenuto do forte."
+        },
+        {
+          "kind": "heading",
+          "level": 3,
+          "text": "Pomožne črte, zamenjave prstov in preddobe (PDF 51)"
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Notes graves & élevées: oba skrajna registra mirno preberite, preden roko premaknete na položaj.",
+            "Substitutions (vaj. 3–5): tipko držite popolnoma pritisnjeno, medtem ko tekoče zamenjate en prst z drugim — brez slišnega ponovnega udarca in brez prekinitve.",
+            "Contretemps & Dissonances (vaj. 6): v mislih enakomerno štejte vsako dobo, da bodo odgovori na preddobah pristali lahkotno in natančno."
+          ]
+        }
+      ]
+    },
+    "p47.1-1-accords-de-trois-sons-ut-majeur-mineur": {
       "title": "Trozvoki (št. 1 — C)",
       "summary": "Vzporedni trozvoki v C-duru in c-molu, razpisani v osminkah."
     },
-    "p47-ex02-accords-sol": {
+    "p47.2-2-accords-de-trois-sons-sol-majeur-mineur": {
       "title": "Trozvoki (št. 2 — G)",
       "summary": "Vzporedni trozvoki v G-duru in g-molu, v celoti izpisani za obe roki."
     },
-    "p47-ex03-accords-fa": {
+    "p47.3-3-accords-de-trois-sons-fa-majeur-mineur": {
       "title": "Trozvoki (št. 3 — F)",
       "summary": "Vzporedni trozvoki v F-duru in f-molu z dvema ponovitvama."
     },
-    "p47-ex04-molto-sostenuto": {
+    "p47.4-4-molto-sostenuto": {
       "title": "Trozvoki (št. 4 — Molto sostenuto)",
       "summary": "Zadržano zaporedje polovičnih akordov (f) v C-duru."
     },
-    "p47-ex05-accords-f": {
+    "p47.5-5-accords-de-trois-sons-ut-majeur": {
       "title": "Trozvoki (št. 5 — Forte)",
       "summary": "Poudarjena melodija v polovinkah ob sinkopiranih osminskih trozvokih."
     },
-    "p48-les-mesanges": {
+    "p48.1-6-les-mesanges": {
       "title": "Les Mésanges (Etuda v Es)",
       "summary": "Legatissimo etuda v Es-duru s tekočim dialogom obeh rok."
     },
-    "p48-ronde-de-nuit": {
+    "p48.2-7-ronde-de-nuit": {
       "title": "Ronde de nuit (Kanon v c-molu)",
       "summary": "Odločen marcato kanon v 6/8 v c-molu s pikardijsko terco na koncu."
     },
-    "p48-etude-en-ut-mineur": {
+    "p48.3-8-etude-en-ut-min": {
       "title": "Étude en Ut mineur",
       "summary": "Lestvična etuda andante sostenuto v c-molu in Es-duru s Fin in D.C."
     },
-    "p49-capriccio-tarentelle": {
+    "p49.1-1-capriccio-tarentelle": {
       "title": "Capriccio-Tarentelle",
       "summary": "Živahna allegro tarantela v 6/8 v C-duru s menjavami ključa in dinamičnimi kontrasti."
     },
-    "p49-trois-petits-bonshommes": {
+    "p49.2-2-trois-petits-bonshommes": {
       "title": "Trois petits bonshommes...",
       "summary": "Vesela pesem v 2/2 v G-duru s francoskim besedilom, 8va in fermato."
     },
-    "p50-le-tambourin": {
+    "p50.1-3-le-tambourin": {
       "title": "Le Tambourin (Grétry)",
       "summary": "Živahen ples Grétryja (prir. E. Van de Velde) v D-duru s pogostimi menjavami ključa levo."
     },
-    "p51-notes-graves-elevees": {
-      "title": "Nizki in visoki toni (št. 1–2)",
-      "summary": "Združuje št. 1 v basovskem ključu (6/8, LR) in št. 2 v violinskem ključu (3/4, DR).",
+    "p51.0-notes-graves-elevees-tableau": {
+      "title": "Nizki in visoki toni (št. 1–2) (Bralna tabela)",
+      "summary": "Združuje št. 1 v basovskem ključu (6/8, LR) in št. 2 v violinskem ključu (3/4, DR). (Bralna tabela)",
       "practiceTips": [
         "Basovski ključ: G2 F2 | E2 D2 C2",
         "Violinski ključ: C6 D6 | E6 F6 G6"
       ]
     },
-    "p51-substitutions-3-4": {
-      "title": "Menjava prstov (št. 3–4)",
-      "summary": "Enoglasni vaji za menjavo prstov v d-molu in a-molu (3/4)."
+    "p51.1-1-notes-graves": {
+      "title": "Nizki in visoki toni (št. 1–2) (Vaja 1 — Nizki toni (Leva roka))",
+      "summary": "Združuje št. 1 v basovskem ključu (6/8, LR) in št. 2 v violinskem ključu (3/4, DR). (Vaja 1 — Nizki toni (Leva roka))",
+      "practiceTips": [
+        "Basovski ključ: G2 F2 | E2 D2 C2",
+        "Violinski ključ: C6 D6 | E6 F6 G6"
+      ]
     },
-    "p51-substitutions-5": {
+    "p51.2-2-notes-elevees": {
+      "title": "Nizki in visoki toni (št. 1–2) (Vaja 2 — Visoki toni (Desna roka))",
+      "summary": "Združuje št. 1 v basovskem ključu (6/8, LR) in št. 2 v violinskem ključu (3/4, DR). (Vaja 2 — Visoki toni (Desna roka))",
+      "practiceTips": [
+        "Basovski ključ: G2 F2 | E2 D2 C2",
+        "Violinski ključ: C6 D6 | E6 F6 G6"
+      ]
+    },
+    "p51.3-3-substitutions": {
+      "title": "Menjava prstov (št. 3–4) (Vaja 3)",
+      "summary": "Enoglasni vaji za menjavo prstov v d-molu in a-molu (3/4). (Vaja 3)"
+    },
+    "p51.4-4-substitutions": {
+      "title": "Menjava prstov (št. 3–4) (Vaja 4)",
+      "summary": "Enoglasni vaji za menjavo prstov v d-molu in a-molu (3/4). (Vaja 4)"
+    },
+    "p51.5-5-substitutions": {
       "title": "Menjava prstov (št. 5)",
       "summary": "Vzporedna vaja za menjavo prstov v C-duru (4/4) na dveh črtovjih."
     },
-    "p51-contretemps-dissonances": {
+    "p51.6-6-contretemps-dissonances": {
       "title": "Protidobe / Disonance (št. 6)",
       "summary": "Igriva etuda v 4/4 s protidobami in disonancami."
     },
-    "ex01-ut-majeur-rythme-a": {
-      "title": "Vaja 1 — C-dur · A · 4/4",
-      "summary": "Z obema rokama zaigraj ritem A. Zaigraj tudi majhne note.",
-      "practiceTips": [
-        "Zaigraj tudi majhne note. Zaključno polovinko drži dve dobi."
+    "p52-tonalites-la-fad-moderne-guide": {
+      "title": "A-dur, fis-mol (3♯) in sodobni klavirski izrazi",
+      "summary": "Zaključite Essor s tekočim igranjem v 3 višajih, polifonimi kanoni, Mozartovo jasnostjo in vsemi 6 sodobnimi skicami iz PDF 56.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Predznak: 3 višaji — fis, cis, gis (F♯, C♯, G♯)"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Roki naj mirno počivata nekoliko globlje med črnimi tipkami, da se fis, cis in gis (F♯, C♯, G♯) udobno namestijo pod daljšimi prsti. Mirno predelajte različice v 6/8 taktu in artikulaciji, nato uravnotežite samostojne nastope v kanonu Orlanda de Lassusa ter ohranite Mozartovo La tartine de beurre iskrivo in lahkotno."
+        },
+        {
+          "kind": "heading",
+          "level": 3,
+          "text": "Šest sodobnih potez (PDF 56 — Quelques traits modernes)"
+        },
+        {
+          "kind": "list",
+          "ordered": true,
+          "items": [
+            "La gamme par tons (celotonska lestvica, Modéré 6/8): zlijte levo in desno roko v en sam lesketajoč se, neprekinjen barvni tok.",
+            "Alternances (Caressant 2/4): melodične figure graciozno podajajte med rokama s svilnato enakomernostjo.",
+            "Croisement (Lent 6/8): natančno in s sproščenimi rameni sledite tiskanim oznakam dessus (nad) in dessous (pod).",
+            "Arpèges (Legato 2/4): prekrivajoče se arpeggio vzorce med rokama povežite tekoče in brez vrzeli.",
+            "Le Rossignol — Rythme imitatif (3/4, 8ª Sup.): ptičja figura v zgornji oktavi naj zveni lahkotno, gibčno in iskrivo.",
+            "Le Zèbre (Modéré → Vite → Rall., 2/4): izmenične akorde udarite ostro in dosledno upoštevajte živahno pospeševanje tempa ter sklepni ritardando."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Kam naprej",
+          "text": "Čestitke ob zaključku zbirke ESSOR! Dnevno vadbo dopolnite z zbirko Le Déliateur, da boste še naprej krepili gibčnost prstov, hitrost branja z lista in neodvisnost rok."
+        }
       ]
     },
-    "ex02-la-mineur-rythme-a": {
-      "title": "Vaja 2 — a-mol · A · 4/4",
-      "summary": "Z obema rokama zaigraj ritem A. Zaigraj tudi majhne note.",
-      "practiceTips": [
-        "Zaigraj tudi majhne note. Zaključno polovinko drži dve dobi."
-      ]
+    "p52.1-7-tonalites-la-majeur": {
+      "title": "7 — A-dur",
+      "summary": "Trije križci (fis, cis, gis): vzporedne oktave v 4/4 (z natisnjeno 6/8 različico v basovskem ključu)."
     },
-    "ex01-ut-majeur-rythme-b": {
-      "title": "Vaja 1 — C-dur · B · 3/8",
-      "summary": "Z obema rokama zaigraj ritem B. Zaigraj tudi majhne note.",
-      "practiceTips": [
-        "V tej priredbi je zaključna polovinka v ločenem taktu 2/4."
-      ]
-    },
-    "ex02-la-mineur-rythme-b": {
-      "title": "Vaja 2 — a-mol · B · 3/8",
-      "summary": "Z obema rokama zaigraj ritem B. Zaigraj tudi majhne note.",
-      "practiceTips": [
-        "V tej priredbi je zaključna polovinka v ločenem taktu 2/4."
-      ]
-    },
-    "ex01-ut-majeur-rythme-c": {
-      "title": "Vaja 1 — C-dur · C · 3/4",
-      "summary": "Z obema rokama zaigraj ritem C. Zaigraj tudi majhne note.",
-      "practiceTips": [
-        "Zaigraj tudi majhne note. Zaključno polovinko drži dve dobi."
-      ]
-    },
-    "ex02-la-mineur-rythme-c": {
-      "title": "Vaja 2 — a-mol · C · 3/4",
-      "summary": "Z obema rokama zaigraj ritem C. Zaigraj tudi majhne note.",
-      "practiceTips": [
-        "Zaigraj tudi majhne note. Zaključno polovinko drži dve dobi."
-      ]
-    },
-    "ex01-ut-majeur-rythme-d": {
-      "title": "Vaja 1 — C-dur · D · 3/4",
-      "summary": "Z obema rokama zaigraj ritem D. Zaigraj tudi majhne note.",
-      "practiceTips": [
-        "Zaigraj tudi majhne note. Zaključno polovinko drži dve dobi."
-      ]
-    },
-    "ex02-la-mineur-rythme-d": {
-      "title": "Vaja 2 — a-mol · D · 3/4",
-      "summary": "Z obema rokama zaigraj ritem D. Zaigraj tudi majhne note.",
-      "practiceTips": [
-        "Zaigraj tudi majhne note. Zaključno polovinko drži dve dobi."
-      ]
-    },
-    "ex01-ut-majeur-rythme-e": {
-      "title": "Vaja 1 — C-dur · E · 3/4",
-      "summary": "Z obema rokama zaigraj ritem E. Zaigraj tudi majhne note.",
-      "practiceTips": [
-        "Zaigraj tudi majhne note. Zaključno polovinko drži dve dobi."
-      ]
-    },
-    "ex02-la-mineur-rythme-e": {
-      "title": "Vaja 2 — a-mol · E · 3/4",
-      "summary": "Z obema rokama zaigraj ritem E. Zaigraj tudi majhne note.",
-      "practiceTips": [
-        "Zaigraj tudi majhne note. Zaključno polovinko drži dve dobi."
-      ]
-    },
-    "p52-ex07-variantes": {
+    "p52.1-7-tonalites-la-majeur-var": {
       "title": "7 — Ritmična različica v 6/8",
       "summary": "Igrajte z obema rokama v razmiku oktave po vzorcu v basovskem ključu. Ponovite takta 9 in 10 ter končajte na tonu A."
     },
-    "p52-ex08-variantes": {
-      "title": "8 — Trije vzorci legata in staccata",
-      "summary": "Igrajte istih osem tonov z obema rokama v razmiku oktave. V vsakem vzorcu spremenite vezaje in staccate."
+    "p52.2-8-tonalites-fa-diese-mineur": {
+      "title": "8 — fis-mol",
+      "summary": "Vzporedne oktave v fis-molu z eis (s 3 natisnjenimi artikulacijskimi različicami)."
     },
-    "p28-ex04-variantes": {
-      "title": "4 — Dve ritmični različici",
-      "summary": "Igrajte z obema rokama v razmiku oktave. Poudarite note z oznako > v vzorcih 4/4 in 3/4. Pri tropičju vsakega vzorca se ustavite."
+    "p52.2-8-tonalites-fa-diese-mineur-var-1": {
+      "title": "8 — Trije vzorci legata in staccata (Var. 1)",
+      "summary": "Igrajte istih osem tonov z obema rokama v razmiku oktave. V vsakem vzorcu spremenite vezaje in staccate. (Var. 1)"
     },
-    "p44-ex07-variante": {
-      "title": "7 — Es-dur — različica",
-      "summary": "Natisnjena ritmična različica v taktu 4/4 na strani 44; obe roki igrata isto linijo z razmikom oktave."
+    "p52.2-8-tonalites-fa-diese-mineur-var-2": {
+      "title": "8 — Trije vzorci legata in staccata (Var. 2)",
+      "summary": "Igrajte istih osem tonov z obema rokama v razmiku oktave. V vsakem vzorcu spremenite vezaje in staccate. (Var. 2)"
     },
-    "p44-ex08-variantes": {
-      "title": "8 — c-mol — različice A–F",
-      "summary": "V A–C vadite vezano in staccato, nato preidite v 3/4 in spremenite mesta poudarkov v D–F."
+    "p52.2-8-tonalites-fa-diese-mineur-var-3": {
+      "title": "8 — Trije vzorci legata in staccata (Var. 3)",
+      "summary": "Igrajte istih osem tonov z obema rokama v razmiku oktave. V vsakem vzorcu spremenite vezaje in staccate. (Var. 3)"
+    },
+    "p52.3-9-passage-du-pouce-la-majeur": {
+      "title": "9 — Prehod palca (A-dur)",
+      "summary": "Priprava na lestvico A-dur s 3 ponovitvami, poudarki in zaključnim diminuendom."
+    },
+    "p52.4-10-passage-du-pouce-fa-diese-mineur": {
+      "title": "10 — Prehod palca (fis-mol)",
+      "summary": "Četrtinska priprava v fis-molu (eis) s ponovitvijo in akordi f–p."
+    },
+    "p53.1-1-canon": {
+      "title": "1 — Kanon (Orlando de Lassus)",
+      "summary": "Slovesni dvoglasni kanon (Largo Maestoso) v A-duru (4/4) v tekočem legatu."
+    },
+    "p53.2-2-colin-maillard": {
+      "title": "2 — Colin-Maillard",
+      "summary": "Moderato skladba (f) v fis-molu z eis in kratkimi staccato osminkami levo."
+    },
+    "p53.3-3-le-furet-du-bois-joli": {
+      "title": "3 — Le Furet du Bois Joli",
+      "summary": "Živahna francoska ljudska pesem (2/4, A-dur) z besedilom, Fin, D.C. in menjavami ključa."
+    },
+    "p54.1-4-divertissement-en-la": {
+      "title": "4 — Divertissement en la (Pierick Houdy)",
+      "summary": "Sodobna dvoglasna skladba v A-duru s kvartno-kvintnimi akordi in zaključnim rit."
+    },
+    "p55.1-la-tartine-de-beurre": {
+      "title": "La tartine de beurre (Mozart)",
+      "summary": "Zabavna priredba E. Van de Veldeja v C-duru (3/4) z glissandi, sekstolami, kromatičnimi predložkami, 2º pp 8a sup., Tre corde in Calando."
+    },
+    "p56.1-la-gamme-par-tons": {
+      "title": "1 — Celtonska lestvica",
+      "summary": "Celtonska lestvica od fis2 v 6/8 (Modéré) z izmenjavo rok skozi 3 oktave in ponovitvijo."
+    },
+    "p56.2-alternances": {
+      "title": "2 — Izmenjavanje",
+      "summary": "Mehke šestnajstinke (Caressant, 2/4) med črnimi in belimi tipkami."
+    },
+    "p56.3-croisement": {
+      "title": "3 — Križanje rok",
+      "summary": "Počasna 6/8 vaja (Lent) s križanjem leve roke (dessus/dessous) in arpeggio 8va zaključkom."
+    },
+    "p56.4-arpeges": {
+      "title": "4 — Arpeggi",
+      "summary": "Legato arpeggi v 2/4 med obema rokama s ponovitvijo."
+    },
+    "p56.5-le-rossignol-a": {
+      "title": "5 — Le Rossignol (Slavec) (a — Desna roka)",
+      "summary": "Imitativni ritem (3/4, A-dur): desna roka oktavo višje (8a Sup.) s končnim trilčkom. (a — Desna roka)"
+    },
+    "p56.5-le-rossignol-b": {
+      "title": "5 — Le Rossignol (Slavec) (b — Leva roka)",
+      "summary": "Imitativni ritem (3/4, A-dur): desna roka oktavo višje (8a Sup.) s končnim trilčkom. (b — Leva roka)"
+    },
+    "p56.6-le-zebre": {
+      "title": "6 — Le Zèbre (Zebra)",
+      "summary": "Miniatura v 2/4 (Modéré – Vite – Rall.) z izmeničnimi akordi, fermatami in arpeggio zaključkom."
     }
   },
   "scoreText": {

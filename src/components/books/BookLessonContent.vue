@@ -200,7 +200,7 @@ function goPrev() {
 
     <!-- Theory blocks (HTML/SVG) -->
     <section v-if="lesson.theoryBlocks?.length" class="lesson-section">
-      <BookTheoryRenderer :blocks="lesson.theoryBlocks" />
+      <BookTheoryRenderer :book-id="bookId" :blocks="lesson.theoryBlocks" />
     </section>
 
     <!-- Duet info note -->

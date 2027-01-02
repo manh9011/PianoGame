@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <rect width="800" height="600" fill="#FAF8F3"/>
+  <g fill="none" stroke="#1E1B18" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Subtle ground shadow -->
+    <polygon points="108,430 698,325 718,342 152,452" fill="#EAE4D7" stroke="none"/>
+
+    <!-- Back raised lid / rim -->
+    <polygon points="130,268 492,162 678,218 678,266 502,216 130,316" fill="#F4EFE4" stroke-width="2.2"/>
+    <polygon points="130,268 492,162 678,218 594,256 178,344" fill="#EFE9DB" stroke-width="2"/>
+    <!-- Lid inner rim molding -->
+    <polyline points="158,274 490,176 654,226" stroke-width="1.2" opacity="0.7"/>
+
+    <!-- Polygonal spinet soundboard top (hexagonal tabletop box) -->
+    <polygon points="102,324 198,278 496,204 662,250 692,296 520,368 176,396" fill="#FAF8F3" stroke-width="2.4"/>
+    <!-- Recessed inner soundboard -->
+    <polygon points="122,326 206,286 492,216 644,256 668,294 514,358 186,384" fill="#F6F1E6" stroke-width="1.4"/>
+
+    <!-- Wood soundboard diagonal grain & bridge shadow -->
+    <path d="M210,366 L612,262 M248,370 L626,272 M286,372 L640,282 M174,350 L548,244" stroke="#B8AF9F" stroke-width="0.9"/>
+
+    <!-- Slanted soundboard bridge -->
+    <path d="M226,348 Q386,304 590,264" stroke-width="3.2"/>
+    <path d="M226,348 Q386,304 590,264" stroke="#EAE4D7" stroke-width="1.4" transform="translate(0,2)"/>
+
+    <!-- Parallel metal strings (one per note) -->
+    <g stroke="#3A352E" stroke-width="0.85">
+      <line x1="210" y1="304" x2="622" y2="254"/>
+      <line x1="224" y1="308" x2="624" y2="259"/>
+      <line x1="238" y1="312" x2="626" y2="264"/>
+      <line x1="252" y1="316" x2="628" y2="269"/>
+      <line x1="266" y1="320" x2="630" y2="274"/>
+      <line x1="280" y1="324" x2="632" y2="279"/>
+      <line x1="294" y1="328" x2="634" y2="284"/>
+      <line x1="308" y1="332" x2="630" y2="289"/>
+      <line x1="322" y1="336" x2="618" y2="294"/>
+      <line x1="336" y1="340" x2="604" y2="299"/>
+      <line x1="350" y1="344" x2="588" y2="305"/>
+      <line x1="364" y1="348" x2="572" y2="311"/>
+      <line x1="378" y1="352" x2="554" y2="317"/>
+      <line x1="392" y1="356" x2="536" y2="323"/>
+      <line x1="406" y1="359" x2="518" y2="329"/>
+      <line x1="420" y1="362" x2="498" y2="336"/>
+    </g>
+
+    <!-- Ornamental circular rosette on soundboard -->
+    <g transform="translate(382,282) rotate(-14) scale(1,0.58)">
+      <circle cx="0" cy="0" r="34" fill="#FAF8F3" stroke="#1E1B18" stroke-width="2"/>
+      <circle cx="0" cy="0" r="27" stroke="#1E1B18" stroke-width="1.1"/>
+      <circle cx="0" cy="0" r="14" stroke="#1E1B18" stroke-width="1.1"/>
+      <path d="M-27,0 L27,0 M0,-27 L0,27 M-19,-19 L19,19 M-19,19 L19,-19" stroke="#1E1B18" stroke-width="0.9"/>
+      <circle cx="0" cy="0" r="4" fill="#1E1B18"/>
+    </g>
+
+    <!-- Tuning pinblock / wrestplank strip on left -->
+    <polygon points="158,314 218,284 268,296 206,326" fill="#E8E1D3" stroke-width="1.4"/>
+    <g fill="#1E1B18" stroke="none">
+      <circle cx="182" cy="312" r="1.8"/><circle cx="192" cy="307" r="1.8"/><circle cx="202" cy="302" r="1.8"/>
+      <circle cx="212" cy="297" r="1.8"/><circle cx="222" cy="292" r="1.8"/><circle cx="196" cy="316" r="1.8"/>
+      <circle cx="206" cy="311" r="1.8"/><circle cx="216" cy="306" r="1.8"/><circle cx="226" cy="301" r="1.8"/>
+      <circle cx="236" cy="296" r="1.8"/><circle cx="210" cy="320" r="1.8"/><circle cx="220" cy="315" r="1.8"/>
+      <circle cx="230" cy="310" r="1.8"/><circle cx="240" cy="305" r="1.8"/>
+    </g>
+
+    <!-- Case side walls (front-left, front, front-right) -->
+    <polygon points="102,324 176,396 176,456 102,382" fill="#E6DFD0" stroke-width="2.4"/>
+    <polygon points="176,396 520,368 520,428 176,456" fill="#EFE9DB" stroke-width="2.4"/>
+    <polygon points="520,368 692,296 692,356 520,428" fill="#E2DAC9" stroke-width="2.4"/>
+
+    <!-- Decorative panel moldings on case walls -->
+    <polygon points="116,352 162,396 162,430 116,386" stroke-width="1.2"/>
+    <polygon points="536,374 676,315 676,348 536,407" stroke-width="1.2"/>
+    <polygon points="442,384 504,379 504,412 442,418" stroke-width="1.2"/>
+    <!-- Delicate hatching on shaded side walls -->
+    <g stroke="#8E8678" stroke-width="0.7" opacity="0.65">
+      <line x1="112" y1="342" x2="112" y2="386"/>
+      <line x1="124" y1="354" x2="124" y2="398"/>
+      <line x1="136" y1="366" x2="136" y2="410"/>
+      <line x1="148" y1="378" x2="148" y2="422"/>
+      <line x1="160" y1="390" x2="160" y2="434"/>
+      <line x1="548" y1="376" x2="548" y2="404"/>
+      <line x1="564" y1="369" x2="564" y2="397"/>
+      <line x1="580" y1="362" x2="580" y2="390"/>
+      <line x1="596" y1="356" x2="596" y2="384"/>
+      <line x1="612" y1="349" x2="612" y2="377"/>
+      <line x1="628" y1="342" x2="628" y2="370"/>
+      <line x1="644" y1="335" x2="644" y2="363"/>
+      <line x1="660" y1="328" x2="660" y2="356"/>
+    </g>
+
+    <!-- Projecting front keyboard well -->
+    <polygon points="184,394 426,374 446,392 446,426 196,448 184,424" fill="#FAF8F3" stroke-width="2.2"/>
+    <polygon points="184,394 196,416 196,448 184,424" fill="#DCD4C3" stroke-width="1.8"/>
+    <!-- Cheek blocks flanking keyboard -->
+    <polygon points="196,412 208,411 208,428 196,430" fill="#EAE3D5" stroke-width="1.4"/>
+    <polygon points="418,392 434,390 434,410 418,412" fill="#EAE3D5" stroke-width="1.4"/>
+
+    <!-- White keys surface -->
+    <polygon points="208,411 418,392 432,406 220,426" fill="#FFFFFF" stroke-width="1.6"/>
+    <polygon points="220,426 432,406 432,418 220,438" fill="#EFEAE0" stroke-width="1.4"/>
+    <!-- White key dividers (18 keys) -->
+    <g stroke="#1E1B18" stroke-width="0.9">
+      <line x1="220" y1="410" x2="232" y2="425"/><line x1="232" y1="409" x2="244" y2="424"/>
+      <line x1="244" y1="408" x2="256" y2="423"/><line x1="256" y1="407" x2="268" y2="422"/>
+      <line x1="268" y1="406" x2="280" y2="421"/><line x1="280" y1="405" x2="292" y2="420"/>
+      <line x1="292" y1="404" x2="304" y2="419"/><line x1="304" y1="402" x2="316" y2="417"/>
+      <line x1="316" y1="401" x2="328" y2="416"/><line x1="328" y1="400" x2="340" y2="415"/>
+      <line x1="340" y1="399" x2="352" y2="414"/><line x1="352" y1="398" x2="364" y2="413"/>
+      <line x1="364" y1="397" x2="376" y2="412"/><line x1="376" y1="396" x2="388" y2="411"/>
+      <line x1="388" y1="395" x2="400" y2="410"/><line x1="400" y1="394" x2="412" y2="408"/>
+      <line x1="412" y1="393" x2="424" y2="407"/>
+    </g>
+    <!-- Black keys (2-3-2-3 pattern) -->
+    <g fill="#1E1B18" stroke="none">
+      <polygon points="218,408 224,407.5 231,416 225,416.5"/>
+      <polygon points="230,407 236,406.5 243,415 237,415.5"/>
+      <polygon points="254,405 260,404.5 267,413 261,413.5"/>
+      <polygon points="266,404 272,403.5 279,412 273,412.5"/>
+      <polygon points="278,403 284,402.5 291,411 285,411.5"/>
+      <polygon points="302,400.5 308,400 315,408.5 309,409"/>
+      <polygon points="314,399.5 320,399 327,407.5 321,408"/>
+      <polygon points="338,397.5 344,397 351,405.5 345,406"/>
+      <polygon points="350,396.5 356,396 363,404.5 357,405"/>
+      <polygon points="362,395.5 368,395 375,403.5 369,404"/>
+      <polygon points="386,393.5 392,393 399,401.5 393,402"/>
+      <polygon points="398,392.5 404,392 411,400.5 405,401"/>
+    </g>
+
+    <!-- Bottom base molding trim -->
+    <polyline points="96,384 176,462 522,434 696,360" stroke-width="2.6"/>
+  </g>
+</svg>

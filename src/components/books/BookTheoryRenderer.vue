@@ -1,9 +1,15 @@
 <script setup lang="ts">
 import type { BookTheoryBlock } from '../../types/book'
+import { resolveBookAssetUrl } from '../../modules/books/bookLoader'
 
-defineProps<{
+const props = defineProps<{
+  bookId?: string
   blocks: BookTheoryBlock[]
 }>()
+
+function resolveFigureUrl(imagePath: string): string {
+  return props.bookId ? resolveBookAssetUrl(props.bookId, imagePath) : imagePath
+}
 
 // 15 consecutive white keys from G3 (Sol3) to G5 (Sol5) for the Treble Clef diagram (Méthode Rose p.11)
 const trebleKeys = [
@@ -109,6 +115,26 @@ function rhythmNoteX(index: number, meter: string) {
             <p class="timeline-desc">{{ item.description }}</p>
           </div>
         </div>
+      </div>
+
+      <div
+        v-else-if="block.kind === 'figures'"
+        class="theory-figures"
+        :class="block.columns === 3 ? 'cols-3' : 'cols-2'"
+      >
+        <figure v-for="(item, i) in block.items" :key="i" class="theory-figure-card">
+          <div class="theory-figure-frame">
+            <img
+              :src="resolveFigureUrl(item.imagePath)"
+              :alt="item.alt"
+              class="theory-figure-img"
+              loading="lazy"
+            />
+          </div>
+          <figcaption v-if="item.caption" class="theory-figure-caption">
+            {{ item.caption }}
+          </figcaption>
+        </figure>
       </div>
 
       <figure v-else-if="block.kind === 'diagram'" class="theory-diagram">
@@ -779,10 +805,68 @@ function rhythmNoteX(index: number, meter: string) {
   color: var(--color-text-secondary);
 }
 
+.theory-figures {
+  display: grid;
+  gap: 14px;
+  margin: 8px 0;
+}
+
+.theory-figures.cols-2 {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.theory-figures.cols-3 {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.theory-figure-card {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 10px;
+  border-radius: 12px;
+  background: var(--color-bg-subtle);
+  border: 1px solid var(--color-border-subtle);
+}
+
+.theory-figure-frame {
+  border-radius: 8px;
+  overflow: hidden;
+  background: #faf8f3;
+  border: 1px solid rgba(0, 0, 0, 0.08);
+}
+
+.theory-figure-img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+.theory-figure-caption {
+  font-size: 0.85rem;
+  line-height: 1.45;
+  color: var(--color-text-secondary);
+}
+
+@media (max-width: 720px) {
+  .theory-figures.cols-3 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
 @media (max-width: 640px) {
   .rhythm-row {
     grid-template-columns: 1fr;
     gap: 4px;
+  }
+}
+
+@media (max-width: 540px) {
+  .theory-figures.cols-2,
+  .theory-figures.cols-3 {
+    grid-template-columns: 1fr;
   }
 }
 </style>

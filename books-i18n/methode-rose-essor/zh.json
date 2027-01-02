@@ -58,25 +58,42 @@
   },
   "lessons": {
     "foreword-essor": {
-      "title": "《启程》——导言",
-      "summary": "《玫瑰钢琴教程》续篇：从民间音乐到古典与现代。",
+      "title": "ESSOR — 导言与学习流程",
+      "summary": "通过清晰的四步日常练习法，从 Méthode Rose 平稳过渡到民间、古典与现代曲目。",
       "theoryBlocks": [
         {
           "kind": "heading",
           "level": 2,
-          "text": "从古典到现代"
+          "text": "在 Méthode Rose 之后振翅高飞"
         },
         {
           "kind": "paragraph",
-          "text": "《启程》邀请年轻的钢琴家探索民间音乐、古典音乐和现代音乐。"
+          "text": "愿本书的书名真正成为小钢琴家飞向各类音乐源泉——民间、古典与现代——的象征。两位杰出作曲家 Pierre Maillard-Verger 与 Pierrick Houdy 特意为 ESSOR 创作了原创现代乐曲。"
         },
         {
-          "kind": "paragraph",
-          "text": "罗马大奖得主皮埃尔·马亚尔-韦尔热和罗马奖得主皮耶里克·乌迪为《启程》创作了专门作品。原版插图由保罗·吉梅赞绘制。©范德维尔德出版社，1960年。"
+          "kind": "heading",
+          "level": 3,
+          "text": "四步日常学习流程"
+        },
+        {
+          "kind": "list",
+          "ordered": true,
+          "items": [
+            "先读后弹：触键前先认清调号、拍号、谱号以及最高与最低音。",
+            "慢速分手：核对准确指法、流畅的穿指动作和放松的手腕。",
+            "慢速合手：精确对齐同时发声的音符，倾听旋律与伴奏之间清晰的平衡，并严格遵守休止符。",
+            "赋予音乐表现力：只有在音符弹得轻松自如之后，才加入谱面标注的节奏型、奏法变化、力度与速度变化。"
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "如何使用本指南",
+          "text": "每一章都以实用的技巧导学开篇，直击即将遇到的技术难点。开始练习前先简要阅读，让每一次练琴都有明确目标。"
         }
       ]
     },
-    "ex01-ut-majeur": {
+    "p3.1-tonalites-ut-majeur": {
       "title": "练习1——C大调",
       "summary": "弹奏两行谱时，读大号音符。小号音符也要弹奏：它们显示另一只手的旋律线。按反复记号返回重弹。",
       "practiceTips": [
@@ -84,7 +101,7 @@
         "弹奏谱面上的所有音符，包括小号音符。"
       ]
     },
-    "ex02-la-mineur": {
+    "p3.2-tonalites-la-mineur": {
       "title": "练习2——A小调",
       "summary": "在两行谱上读取大号音符，同时也要弹奏小号音符。第5小节第3个音符的G音升半音（G♯），该小节后续的G音也保持升号。",
       "practiceTips": [
@@ -93,33 +110,111 @@
       ]
     },
     "rhythm-reading-intro": {
-      "title": "节奏要点",
-      "summary": "按谱面时值演奏：一个四分音符等于两个八分音符。",
+      "title": "节奏提示与细分拍",
+      "summary": "掌握四分音符到八分音符的细分，并在 C 大调与 a 小调练习中运用 A–E 节奏型。",
       "theoryBlocks": [
         {
           "kind": "heading",
           "level": 2,
-          "text": "准确掌握时值"
+          "text": "准确把握音符时值"
         },
         {
           "kind": "paragraph",
-          "text": "一个四分音符等于两个八分音符。按照标出的节奏型重练前面的练习。"
+          "text": "一个四分音符等于两个八分音符。请使用下方印出的五种节奏型，重新练习 C 大调与 a 小调的开篇练习。"
         },
         {
           "kind": "diagram",
           "diagramId": "rhythm-patterns",
-          "caption": "一个四分音符 = 两个八分音符"
+          "caption": "1 个四分音符 = 2 个八分音符"
+        },
+        {
+          "kind": "list",
+          "ordered": true,
+          "items": [
+            "弹奏前先出声数拍，让稳定的律动稳稳跨越小节线。",
+            "重音记号（>）要给出干脆、有意识的推动力，同时避免手部僵硬。",
+            "在 B 节奏型（3/8 与 2/4 拍）中，保持十六分音符音组轻盈均匀，切忌抢拍。"
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "先稳速度",
+          "text": "在 A 至 E 节奏型之间切换时，保持缓慢且丝毫不动摇的节拍器律动；精准永远胜过速度。"
         }
       ]
     },
-    "ex04-notes-tenues": {
-      "title": "4 — 延长音符",
-      "summary": "双手在第一行分别保持 Sol，直到二分休止；第二行分别保持 Do，并按连线延续。移动的四分音符用其他手指弹奏。",
+    "p3.1-tonalites-ut-majeur-rythme-a": {
+      "title": "练习1——C大调 · A · 4/4",
+      "summary": "双手按节奏型 A 弹奏，小音符也要弹。",
       "practiceTips": [
-        "连线期间持续按住 Sol/Do 键，不要重复弹奏连线内的音符。"
+        "小音符也要弹奏。最后的二分音符保持两拍。"
       ]
     },
-    "ex03-rythme": {
+    "p3.2-tonalites-la-mineur-rythme-a": {
+      "title": "练习2——A小调 · A · 4/4",
+      "summary": "双手按节奏型 A 弹奏，小音符也要弹。",
+      "practiceTips": [
+        "小音符也要弹奏。最后的二分音符保持两拍。"
+      ]
+    },
+    "p3.1-tonalites-ut-majeur-rythme-b": {
+      "title": "练习1——C大调 · B · 3/8",
+      "summary": "双手按节奏型 B 弹奏，小音符也要弹。",
+      "practiceTips": [
+        "此改编中，最后的二分音符单独放在一个2/4小节中。"
+      ]
+    },
+    "p3.2-tonalites-la-mineur-rythme-b": {
+      "title": "练习2——A小调 · B · 3/8",
+      "summary": "双手按节奏型 B 弹奏，小音符也要弹。",
+      "practiceTips": [
+        "此改编中，最后的二分音符单独放在一个2/4小节中。"
+      ]
+    },
+    "p3.1-tonalites-ut-majeur-rythme-c": {
+      "title": "练习1——C大调 · C · 3/4",
+      "summary": "双手按节奏型 C 弹奏，小音符也要弹。",
+      "practiceTips": [
+        "小音符也要弹奏。最后的二分音符保持两拍。"
+      ]
+    },
+    "p3.2-tonalites-la-mineur-rythme-c": {
+      "title": "练习2——A小调 · C · 3/4",
+      "summary": "双手按节奏型 C 弹奏，小音符也要弹。",
+      "practiceTips": [
+        "小音符也要弹奏。最后的二分音符保持两拍。"
+      ]
+    },
+    "p3.1-tonalites-ut-majeur-rythme-d": {
+      "title": "练习1——C大调 · D · 3/4",
+      "summary": "双手按节奏型 D 弹奏，小音符也要弹。",
+      "practiceTips": [
+        "小音符也要弹奏。最后的二分音符保持两拍。"
+      ]
+    },
+    "p3.2-tonalites-la-mineur-rythme-d": {
+      "title": "练习2——A小调 · D · 3/4",
+      "summary": "双手按节奏型 D 弹奏，小音符也要弹。",
+      "practiceTips": [
+        "小音符也要弹奏。最后的二分音符保持两拍。"
+      ]
+    },
+    "p3.1-tonalites-ut-majeur-rythme-e": {
+      "title": "练习1——C大调 · E · 3/4",
+      "summary": "双手按节奏型 E 弹奏，小音符也要弹。",
+      "practiceTips": [
+        "小音符也要弹奏。最后的二分音符保持两拍。"
+      ]
+    },
+    "p3.2-tonalites-la-mineur-rythme-e": {
+      "title": "练习2——A小调 · E · 3/4",
+      "summary": "双手按节奏型 E 弹奏，小音符也要弹。",
+      "practiceTips": [
+        "小音符也要弹奏。最后的二分音符保持两拍。"
+      ]
+    },
+    "p3.3-rythmes-ut-majeur": {
       "title": "练习 3 — C大调",
       "summary": "在交替的旋律乐句中练习四分音符与八分音符节奏。跟随指定手的大音符；另一只手的小音符也要弹奏，与之相隔八度。",
       "practiceTips": [
@@ -127,23 +222,52 @@
         "阅读每段的大音符并双手同时弹奏，包括小音符。"
       ]
     },
-    "ex07-coucou": {
-      "title": "7 — 布谷鸟",
-      "summary": "一首2/4拍短曲，双手都用高音谱号，旋律彼此呼应如回声。右手轻柔，左手清晰。D.C.：回到开头。",
-      "practiceTips": [
-        "右手轻弹（p），左手清晰有力（f），形成回声效果。",
-        "注意降E，并在D.C.处回到开头。"
+    "p04-notes-tenues-premieres-pieces-guide": {
+      "title": "保持音与最初的乐曲",
+      "summary": "保持长音手指轻柔贴键不紧张，同时在早期小曲中塑造回声、乐句与共鸣。",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "保持音中的手指独立性"
+        },
+        {
+          "kind": "paragraph",
+          "text": "在保持音练习（4 与 4bis）中，保持音手指平静地停留在琴键底部，同时活动的手指在其上方干净、均匀地弹奏。保持音符时切忌紧捏或锁死手腕。"
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Entre amis 与 Petit prélude：左手伴奏轻柔铺垫在右手歌唱般连贯的旋律之下。",
+            "Coucou（回声）：每次主呼唤后紧接着以更轻、更细腻的回声形成对比。",
+            "Berceuse 与 Il était une fois：像轻柔呼吸一样塑造悠长的 legato 乐句，让最后一个和弦平静绽放。",
+            "Carillon：在重复音型中追求钟声般的清澈感与均匀的平衡。"
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "检查手腕",
+          "text": "在乐句之间留意手腕能否轻柔向上浮起。如果感觉僵硬，请轻缓放下手臂重量，松开保持键上多余的压力。"
+        }
       ]
     },
-    "ex06-petit-prelude": {
-      "title": "6 — 小前奏曲",
-      "summary": "C大调四四拍小曲。左手弹短促断开的音符，右手以连奏乐句回应。最后一小节左手交叉到高音C。",
+    "p4.1-4-notes-tenues": {
+      "title": "4 — 延长音符",
+      "summary": "双手在第一行分别保持 Sol，直到二分休止；第二行分别保持 Do，并按连线延续。移动的四分音符用其他手指弹奏。",
       "practiceTips": [
-        "每组先用左手弹一个短促断开的音符，再由右手弹三个连奏音符回应。",
-        "最后一小节左手交叉到高音C。右手和弦的两个音按连线持续弹奏。"
+        "连线期间持续按住 Sol/Do 键，不要重复弹奏连线内的音符。"
       ]
     },
-    "ex05-entre-amis": {
+    "p4.1-4bis-notes-tenues-variante": {
+      "title": "4bis — 变奏",
+      "summary": "3/4 拍的练习 4 节奏变奏。在每个段落中始终按住带延音线的附点二分音符。",
+      "practiceTips": [
+        "不要抬起长音手指，均匀流畅地弹奏相连的两个八分音符。"
+      ]
+    },
+    "p4.2-5-entre-amis": {
       "title": "朋友之间",
       "summary": "P. Maillard-Verger 创作的 C 大调短小抒情曲。阅读两个声部，并持续按住连线音符，不要重复弹奏。",
       "practiceTips": [
@@ -151,721 +275,1100 @@
         "遵循印刷谱中的连线；不要重新弹奏连线音符。"
       ]
     },
-    "berceuse": {
+    "p4.3-6-petit-prelude": {
+      "title": "6 — 小前奏曲",
+      "summary": "C大调四四拍小曲。左手弹短促断开的音符，右手以连奏乐句回应。最后一小节左手交叉到高音C。",
+      "practiceTips": [
+        "每组先用左手弹一个短促断开的音符，再由右手弹三个连奏音符回应。",
+        "最后一小节左手交叉到高音C。右手和弦的两个音按连线持续弹奏。"
+      ]
+    },
+    "p4.4-7-le-coucou": {
+      "title": "7 — 布谷鸟",
+      "summary": "一首2/4拍短曲，双手都用高音谱号，旋律彼此呼应如回声。右手轻柔，左手清晰。D.C.：回到开头。",
+      "practiceTips": [
+        "右手轻弹（p），左手清晰有力（f），形成回声效果。",
+        "注意降E，并在D.C.处回到开头。"
+      ]
+    },
+    "p5.1-berceuse": {
       "title": "摇篮曲",
       "summary": "据 F. 舒伯特作品改编。在左手伴奏上方，将旋律弹得轻柔而安静。",
       "practiceTips": [
         "遇到 D.C. 回到开头，并在第 8 小节的“Fin”处结束。"
       ]
     },
-    "notes-elevees-2-4": {
-      "title": "高音 — 练习 2 和 4",
-      "summary": "先读谱，再把手放到正确位置。先用右手弹奏练习 2，再用左手弹奏练习 4。",
-      "practiceTips": [
-        "练习 2 总共弹四遍，练习 4 弹两遍。"
-      ]
-    },
-    "ex04bis-variantes": {
-      "title": "4bis — 变奏",
-      "summary": "3/4 拍的练习 4 节奏变奏。在每个段落中始终按住带延音线的附点二分音符。",
-      "practiceTips": [
-        "不要抬起长音手指，均匀流畅地弹奏相连的两个八分音符。"
-      ]
-    },
-    "il-etait-une-fois": {
+    "p5.2-il-etait-une-fois": {
       "title": "从前！……",
       "summary": "E. 范德费尔德创作的 C 大调（2/4 拍）小曲。双手交替弹奏流畅的四连八分音符乐句。",
       "practiceTips": [
         "留意渐强与渐弱，并在“rall.”和“poco rall.”处自然放慢速度。"
       ]
     },
-    "carillon": {
+    "p6.1-carillon": {
       "title": "钟琴（Carillon）",
       "summary": "3/4 拍钟声风格小品。强音小节（f）与轻柔回声（p）交替出现，并以 8va 高八度和弦收尾。",
       "practiceTips": [
         "注意左手高音/低音谱号的切换，以及最后小节的 8va 记号。"
       ]
     },
-    "notes-elevees-1-3": {
-      "title": "高音 — 练习 1 和 3",
-      "summary": "先读谱，再把手放到正确位置。在 3/4 拍中，先用右手弹练习 1，再用左手弹练习 3。",
+    "p07-notes-elevees-accords-guide": {
+      "title": "高音加线音符与基础和弦",
+      "summary": "落手前准确识读加线音符，在 Sérénité 中歌唱般弹奏，并平衡二音与三音和弦。",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "识读五线谱外的音符"
+        },
+        {
+          "kind": "paragraph",
+          "text": "在弹奏高音区练习（高音谱号 G–A–B–C，低音谱号 B–C–D–E）之前，请严格遵循书中的指示：先读谱认音，再将手稳稳放到键盘对应位置弹奏。"
+        },
+        {
+          "kind": "list",
+          "ordered": true,
+          "items": [
+            "移动手指前先出声念出加线音符的音名。",
+            "将整条手臂流畅地移至新八度，而不是从原手位盲目伸展。",
+            "在 Sérénité（P. Maillard-Verger）中，追求温暖从容的歌唱性音色，配以安静柔和的和声支撑。"
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "note",
+          "title": "二音与三音和弦",
+          "text": "借助自然手臂重量，让每个和弦的所有音严格同时发声——避免滚奏或拍击琴键。"
+        }
+      ]
+    },
+    "p7.1-1-notes-elevees-sol": {
+      "title": "高音 — 练习 1 和 3 (练习 1 — 高音谱号)",
+      "summary": "先读谱，再把手放到正确位置。在 3/4 拍中，先用右手弹练习 1，再用左手弹练习 3。 (练习 1 — 高音谱号)",
       "practiceTips": [
         "练习 1 总共弹四遍，练习 3 弹两遍。"
       ]
     },
-    "serenite": {
+    "p7.2-2-notes-elevees-sol": {
+      "title": "高音 — 练习 1 和 3 (练习 2 — 高音谱号)",
+      "summary": "先读谱，再把手放到正确位置。在 3/4 拍中，先用右手弹练习 1，再用左手弹练习 3。 (练习 2 — 高音谱号)",
+      "practiceTips": [
+        "练习 1 总共弹四遍，练习 3 弹两遍。"
+      ]
+    },
+    "p7.3-3-notes-elevees-fa": {
+      "title": "高音 — 练习 2 和 4 (练习 3 — 低音谱号)",
+      "summary": "先读谱，再把手放到正确位置。先用右手弹奏练习 2，再用左手弹奏练习 4。 (练习 3 — 低音谱号)",
+      "practiceTips": [
+        "练习 2 总共弹四遍，练习 4 弹两遍。"
+      ]
+    },
+    "p7.4-4-notes-elevees-fa": {
+      "title": "高音 — 练习 2 和 4 (练习 4 — 低音谱号)",
+      "summary": "先读谱，再把手放到正确位置。先用右手弹奏练习 2，再用左手弹奏练习 4。 (练习 4 — 低音谱号)",
+      "practiceTips": [
+        "练习 2 总共弹四遍，练习 4 弹两遍。"
+      ]
+    },
+    "p7.5-serenite": {
       "title": "宁静（Sérénité）",
       "summary": "P. 马亚尔-韦尔热创作的 4/4 拍安静柔和的小品。保持连奏流畅和双手音量平衡。",
       "practiceTips": [
         "第 4 小节带有延音线的 D4 请保持按下，不要重弹。"
       ]
     },
-    "accords-2-3-sons": {
+    "p7.6-6-accords-2-et-3-sons": {
       "title": "二音与三音和弦",
       "summary": "C 大调与 C 小调和弦练习，用慢速且鲜明有力地弹奏（Lento e marcato）。",
       "practiceTips": [
         "确保和弦中的每个音同时发声，并把每段各重复两遍。"
       ]
     },
-    "p08-ex07-la-mineur": {
+    "p08-tonalites-do-la-guide": {
+      "title": "C 大调与 a 小调 — Legato、Staccato 与穿指",
+      "summary": "建立流畅的穿指动作，体会平静的不协和音，对比清脆的 staccato 与歌唱般的 legato。",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "音阶准备与奏法对比"
+        },
+        {
+          "kind": "paragraph",
+          "text": "本章将 C 大调与 a 小调同基础音阶准备结合起来：注意大号印刷音符与小号提示音符的区别，换位前让大拇指贴近琴键平稳滑过。"
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Passage du pouce（练习 8–9）：大拇指保持松弛平放，在掌心下平滑穿过，不要抬起手肘。",
+            "Dissonances（练习 10）：平静地保持每一处和声碰撞，倾听它如何解决为温暖的协和音响。",
+            "Legato–Staccato（PDF 11）：初期可适当夸大对比——legato 深贴连贯，staccato 指尖轻盈富有弹性。"
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "舞曲与民间性格",
+          "text": "为 Bourrée d'Auvergne 注入轻快的律动，为 Clementi 的 Andantino 赋予清脆的古典雅致，为 Étude de phrasé 塑造清晰的乐句。"
+        }
+      ]
+    },
+    "p8.1-7-tonalites-la-mineur": {
       "title": "7 — A小调",
       "summary": "3/4拍A小调双手识谱与协调练习。"
     },
-    "p08-ex08-passage-pouce-ut": {
+    "p8.2-8-preparation-gammes-ut-majeur": {
       "title": "8 — 大拇指穿指（C大调）",
       "summary": "C大调音阶预备练习及结尾和弦终止式。"
     },
-    "p08-ex09-passage-pouce-la": {
+    "p8.3-9-preparation-gammes-la-mineur": {
       "title": "9 — 大拇指穿指（A小调）",
       "summary": "含G#的和声A小调预备练习，注意反复与结尾和弦指法。"
     },
-    "p08-ex10-dissonances": {
+    "p8.4-10-dissonances": {
       "title": "10 — 不协和音程",
       "summary": "Sostenuto不协和音听觉练习，包含mf/f与延长号，重复3次。"
     },
-    "p09-bourree-dauvergne": {
+    "p9.1-bourree-d-auvergne": {
       "title": "Bourrée d'Auvergne",
       "summary": "奥弗涅民间舞曲（范·德·费尔德），欢快而质朴。请强有力地突出每小节第一拍。"
     },
-    "p10-andantino-clementi": {
+    "p10.1-andantino": {
       "title": "小行板 Andantino（克莱门蒂）",
       "summary": "根据克莱门蒂作品改编的3/4拍小品。反复前八小节，结尾渐慢。"
     },
-    "p10-savez-vous-planter-les-choux": {
+    "p10.2-savez-vous-planter-les-choux": {
       "title": "Savez-vous planter les choux?",
       "summary": "6/8拍法国民谣，附法语歌词与D.C.从头反复标记。"
     },
-    "p11-legato-staccato-1-2": {
-      "title": "连奏与断奏（第1–2首）",
-      "summary": "双手高音谱号练习，对比连奏、断奏以及连断结合的节奏型。"
+    "p11.1-1-legato-staccato": {
+      "title": "连奏与断奏（第1–2首） (练习 1)",
+      "summary": "双手高音谱号练习，对比连奏、断奏以及连断结合的节奏型。 (练习 1)"
     },
-    "p11-legato-staccato-3-4": {
-      "title": "连奏与断奏（第3–4首）",
-      "summary": "双手低音谱号练习，体会连奏与断奏之间的灵活切换。"
+    "p11.2-2-legato-staccato": {
+      "title": "连奏与断奏（第1–2首） (练习 2)",
+      "summary": "双手高音谱号练习，对比连奏、断奏以及连断结合的节奏型。 (练习 2)"
     },
-    "p11-bavardage": {
+    "p11.3-3-legato-staccato": {
+      "title": "连奏与断奏（第3–4首） (练习 3)",
+      "summary": "双手低音谱号练习，体会连奏与断奏之间的灵活切换。 (练习 3)"
+    },
+    "p11.4-4-legato-staccato": {
+      "title": "连奏与断奏（第3–4首） (练习 4)",
+      "summary": "双手低音谱号练习，体会连奏与断奏之间的灵活切换。 (练习 4)"
+    },
+    "p11.5-bavardage": {
       "title": "闲聊 Bavardage",
       "summary": "2/4拍双手交替对话练习，转换声部时保持拍速稳定。"
     },
-    "p11-etude-de-phrase": {
+    "p11.6-etude-de-phrase": {
       "title": "乐句练习曲",
       "summary": "区分连奏（legato）、断奏（staccato）与重连音（louré），结尾自然渐慢（cédez）。"
     },
-    "p12-ex07-fa-majeur": {
+    "p12-tonalites-fa-re-guide": {
+      "title": "F 大调与 d 小调（1♭）— 7 种奏法与附点节奏",
+      "summary": "内化 B♭，运用 PDF 12 的 7 种奏法模式，掌握附点节奏并处理双声部卡农。",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "调号：1 个降号（B♭）"
+        },
+        {
+          "kind": "paragraph",
+          "text": "开始前检查每一个 B 音，让 B♭ 在指下形成条件反射。在 F 大调中，留意右手穿指前的 4 指转换——避免强行把大拇指放到黑键上。"
+        },
+        {
+          "kind": "callout",
+          "tone": "note",
+          "title": "PDF 12 — 七种奏法模式",
+          "text": "每条练习练熟后，用谱面印出的全部 7 种奏法各重复一遍：（1）全曲 staccato，（2）全曲 legato，（3）两音连线与 staccato 交替，以及（4–7）混合节奏分组。"
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Notes pointées（PDF 15）：在心中将拍子细分为十六分音符，使附点音型利落清晰，不拖沓也不变成摇摆感。",
+            "卡农（Brise de printemps、Marée montante）：同等倾听双手——第二声部应以与第一声部同样清晰的线条回应。",
+            "古典小品（Diabelli、Clementi、Mozart）：伴奏音型保持轻盈均匀，让每一段旋律都闪闪发光。"
+          ]
+        }
+      ]
+    },
+    "p12.1-7-tonalites-fa-majeur": {
       "title": "7 — F大调",
       "summary": "F大调（降B），双手平行练习。每种奏法弹八个音：全部断奏；全部连奏；四断四连；四连四断；两断两连；两连两断；三连一断。后三种奏法各将四音组弹两遍。"
     },
-    "p12-ex08-re-mineur": {
+    "p12.1-7-tonalites-fa-majeur-articulation-1": {
+      "title": "7 — F大调 (奏法 1 (staccato))",
+      "summary": "F大调（降B），双手平行练习。每种奏法弹八个音：全部断奏；全部连奏；四断四连；四连四断；两断两连；两连两断；三连一断。后三种奏法各将四音组弹两遍。 (奏法 1 (staccato))"
+    },
+    "p12.1-7-tonalites-fa-majeur-articulation-2": {
+      "title": "7 — F大调 (奏法 2 (legato))",
+      "summary": "F大调（降B），双手平行练习。每种奏法弹八个音：全部断奏；全部连奏；四断四连；四连四断；两断两连；两连两断；三连一断。后三种奏法各将四音组弹两遍。 (奏法 2 (legato))"
+    },
+    "p12.1-7-tonalites-fa-majeur-articulation-3": {
+      "title": "7 — F大调 (奏法 3 (交替))",
+      "summary": "F大调（降B），双手平行练习。每种奏法弹八个音：全部断奏；全部连奏；四断四连；四连四断；两断两连；两连两断；三连一断。后三种奏法各将四音组弹两遍。 (奏法 3 (交替))"
+    },
+    "p12.1-7-tonalites-fa-majeur-articulation-4": {
+      "title": "7 — F大调 (奏法 4)",
+      "summary": "F大调（降B），双手平行练习。每种奏法弹八个音：全部断奏；全部连奏；四断四连；四连四断；两断两连；两连两断；三连一断。后三种奏法各将四音组弹两遍。 (奏法 4)"
+    },
+    "p12.1-7-tonalites-fa-majeur-articulation-5": {
+      "title": "7 — F大调 (奏法 5)",
+      "summary": "F大调（降B），双手平行练习。每种奏法弹八个音：全部断奏；全部连奏；四断四连；四连四断；两断两连；两连两断；三连一断。后三种奏法各将四音组弹两遍。 (奏法 5)"
+    },
+    "p12.1-7-tonalites-fa-majeur-articulation-6": {
+      "title": "7 — F大调 (奏法 6)",
+      "summary": "F大调（降B），双手平行练习。每种奏法弹八个音：全部断奏；全部连奏；四断四连；四连四断；两断两连；两连两断；三连一断。后三种奏法各将四音组弹两遍。 (奏法 6)"
+    },
+    "p12.1-7-tonalites-fa-majeur-articulation-7": {
+      "title": "7 — F大调 (奏法 7)",
+      "summary": "F大调（降B），双手平行练习。每种奏法弹八个音：全部断奏；全部连奏；四断四连；四连四断；两断两连；两连两断；三连一断。后三种奏法各将四音组弹两遍。 (奏法 7)"
+    },
+    "p12.2-8-tonalites-re-mineur": {
       "title": "8 — D小调",
       "summary": "含C♯的和声D小调双手平行五指练习。"
     },
-    "p12-ex09-passage-pouce-fa": {
+    "p12.3-9-passage-du-pouce-fa-majeur": {
       "title": "9 — 大拇指穿指（F大调）",
       "summary": "流畅地穿指，为弹奏F大调音阶做准备。反复第1至5小节，最后的全音符只弹一次。"
     },
-    "p12-ex10-passage-pouce-re": {
+    "p12.4-10-passage-du-pouce-re-mineur": {
       "title": "10 — 大拇指穿指（D小调）",
       "summary": "含B♭、C♯的和声D小调音阶预备练习，含两处反复记号。"
     },
-    "p12-ex11-la-caille": {
+    "p12.5-11-la-caille": {
       "title": "11 — 鹌鹑（La Caille）",
       "summary": "3/8拍模仿节奏练习，附鲜明重音与反复。原谱单行谱表，镜像为双手齐奏。"
     },
-    "p13-rondo-diabelli": {
+    "p12.5-11-la-caille-variante": {
+      "title": "11 — 鹌鹑（La Caille） (替代指法 — 右手 3-2-1 / 左手 4-3-2)",
+      "summary": "3/8拍模仿节奏练习，附鲜明重音与反复。原谱单行谱表，镜像为双手齐奏。 (替代指法 — 右手 3-2-1 / 左手 4-3-2)"
+    },
+    "p13.1-rondo-diabelli": {
       "title": "1 — 回旋曲（迪亚贝利）",
       "summary": "C大调6/8拍Grazioso小品；左手第8小节转为低音谱号。"
     },
-    "p13-au-moulin": {
+    "p13.2-au-moulin": {
       "title": "2 — 磨坊（Au Moulin）",
       "summary": "范·德·费尔德改编，Moderato ben marcato，包含力度对比与结尾渐慢。"
     },
-    "p13-la-tortue-en-marche": {
+    "p13.3-la-tortue-en-marche-dissonances": {
       "title": "3 — 龟行 — 不协和音",
       "summary": "慢速（Lent）单行谱练习，左手二度音程与右手单音交替，含反复与渐慢。"
     },
-    "p14-la-tour-prends-garde": {
+    "p14.1-4-la-tour-prends-garde": {
       "title": "4 — La Tour, Prends Garde!",
       "summary": "6/8拍法国民谣，附歌词、渐强至f及D.C.演奏3次。"
     },
-    "p14-gentil-coquelicot": {
+    "p14.2-5-gentil-coquelicot": {
       "title": "5 — Gentil Coquelicot",
       "summary": "3/4与2/4交替拍法国民谣，附歌词、poco rit.、Gaiement段落与D.C.。"
     },
-    "p14-a-paris": {
+    "p14.3-6-a-paris-a-paris": {
       "title": "6 — A Paris, à Paris...",
       "summary": "2/4拍欢快法国歌曲；第一段反复3次，随后渐快（en accélérant）至ff。"
     },
-    "p15-ex01-notes-elevees": {
+    "p15.0-notes-elevees-graves-tableau": {
+      "title": "1 — 高音加线音符 (识谱表)",
+      "summary": "高音谱表上方加线音（Sol–Mi）识谱与演奏练习。 (识谱表)"
+    },
+    "p15.1-1-notes-elevees": {
       "title": "1 — 高音加线音符",
       "summary": "高音谱表上方加线音（Sol–Mi）识谱与演奏练习。"
     },
-    "p15-ex02-notes-graves": {
+    "p15.2-2-notes-graves": {
       "title": "2 — 低音加线音符",
       "summary": "高音谱表下方加线音（Do–Sol）识谱与演奏练习。"
     },
-    "p15-ex03-notes-pointees-sol": {
+    "p15.3-3-notes-pointees-rythmes-sol": {
       "title": "3 — 附点音符节奏（高音谱号）",
       "summary": "4/4拍双手高音谱号附点节奏练习。"
     },
-    "p15-ex04-notes-pointees-fa": {
+    "p15.4-4-notes-pointees-rythmes-fa": {
       "title": "4 — 附点音符节奏（低音谱号）",
       "summary": "3/4拍双手低音谱号附点节奏练习。"
     },
-    "p15-jeux-de-lumiere": {
+    "p15.5-5-jeux-de-lumiere": {
       "title": "5 — 光影游戏（马亚尔-韦尔热）",
       "summary": "D小调3/4拍Andantino小品，注意C♯及细腻的连断对比。"
     },
-    "p16-brise-de-printemps": {
+    "p16.1-6-brise-de-printemps": {
       "title": "6 — 春风（F大调卡农）",
       "summary": "F大调4/4拍二声部卡农，均衡突出模仿声部。"
     },
-    "p16-maree-montante": {
+    "p16.2-7-maree-montante": {
       "title": "7 — 涨潮（D小调卡农）",
       "summary": "D小调3/4拍卡农，对比断奏进入与连奏乐句。"
     },
-    "p16-etude-en-forme-de-gamme": {
+    "p16.3-8-etude-en-forme-de-gamme": {
       "title": "8 — 音阶式练习曲",
       "summary": "F大调音阶练习，第二段在双手间顺畅传递音阶。"
     },
-    "p16-le-coq": {
+    "p16.4-9-le-coq": {
       "title": "9 — 公鸡（Le Coq）",
       "summary": "4/4拍充满活力的模仿节奏，附“Co co ri co”歌词与复附点节奏。建议先分手再合手。"
     },
-    "p17-allegro-moderato-clementi": {
+    "p17.1-allegro-moderato": {
       "title": "1 — 中速快板（据克莱门蒂）",
       "summary": "C大调3/4拍，包含f/p对比、反复记号与Lento结尾。"
     },
-    "p17-promenons-nous": {
+    "p17.2-promenons-nous": {
       "title": "2 — Promenons-nous",
       "summary": "F大调4/4拍节奏鲜明的法国歌曲，附歌词与延长号。"
     },
-    "p18-la-marjolaine": {
+    "p18.1-la-marjolaine": {
       "title": "3 — La Marjolaine",
       "summary": "D小调6/8拍法国民谣，左手在第1与第8小节切换谱号。"
     },
-    "p18-ah-vous-dirai-je-maman": {
+    "p18.2-ah-vous-dirai-je-maman": {
       "title": "4 — 妈妈请听我说（莫扎特）",
       "summary": "莫扎特经典的Thème / Réponse对话形式，左手第2小节转高音谱号，附歌词与结尾rall.。"
     },
-    "p28-ex04-sib-majeur": {
-      "title": "4 — 降B大调",
-      "summary": "降B大调平行八度五指练习（乐谱页面另有两条低音谱号短节奏变奏）。"
+    "p19-tonalites-sol-mi-guide": {
+      "title": "G 大调与 e 小调（1♯）— 终止式与 Rameau 的 Minuetto",
+      "summary": "将 F♯ 置于手位之下，结合节奏与奏法练习，并在 Rameau 的 Minuetto 中丰富反复变化。",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "调号：1 个升号（F♯）"
+        },
+        {
+          "kind": "paragraph",
+          "text": "每当出现 F♯ 时，把手位置稍稍往黑键深处放一点，避免在最后一刻突然前扑。热身时继续结合运用节奏型（PDF 3）与奏法模式（PDF 12）。"
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Cadences — Accords（练习 5）：柔和地突出最上方的旋律音，同时均匀平衡下方和弦音。",
+            "切分与反拍（Le Forgeron、Carillon sylvestre）：在心底保持稳固的默拍，让反拍进入准确落点。",
+            "Clochettes 与 La Marguerite：在放松的左手支撑上，追求透明如银的高音区乐句。"
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "info",
+          "title": "PDF 21 — Rameau 的 Minuetto",
+          "text": "在这首小巧的小步舞曲中，同一动机反复出现多次。请以优雅与简朴的态度演奏，细腻地变化音色与力度，尊重谱面的每一处细微标记。"
+        }
+      ]
     },
-    "p28-ex05-sol-mineur": {
-      "title": "5 — G小调",
-      "summary": "G小调平行八度练习，含F#与上行还原E。"
-    },
-    "p28-ex06-passage-pouce-sib": {
-      "title": "6 — 大拇指穿指（降B大调）",
-      "summary": "降B大调音阶预备练习，含两处反复与forte终止。"
-    },
-    "p28-ex07-passage-pouce-sol": {
-      "title": "7 — 大拇指穿指（G小调）",
-      "summary": "四分音符和声G小调预备练习，结尾为皮卡第大三和弦。"
-    },
-    "p28-ex08-cadences-accords": {
-      "title": "8 — 终止式与和弦",
-      "summary": "降B大调与G小调和弦终止式，各段以延长号结束。"
-    },
-    "p29-toujours-ensemble": {
-      "title": "Toujours ensemble",
-      "summary": "C大调八度辨识练习，含多处谱号转换与第26小节M.D. 8a sup.。"
-    },
-    "p30-meunier-tu-dors": {
-      "title": "Meunier, tu dors...",
-      "summary": "降B大调3/4拍法国民谣，附歌词、力度记号与反复记号。"
-    },
-    "p30-theme-en-sol-mineur": {
-      "title": "G小调主题（莫扎特）",
-      "summary": "4/4拍莫扎特G小调主题，含Fin、poco rit.、反复与D.C.。"
-    },
-    "p30-le-merle": {
-      "title": "Le Merle",
-      "summary": "6/8拍模仿节奏练习；右手比左手高八度演奏（m.d. 8va），附D.C.。"
-    },
-    "p31-au-loin-dans-la-steppe": {
-      "title": "Au loin dans la steppe",
-      "summary": "皮埃里克·乌迪3/4拍小品（一个升号），连奏旋律配半音阶低音。"
-    },
-    "p32-prelude-bref": {
-      "title": "Prélude bref（卡农）",
-      "summary": "降B大调3/4拍短小二声部卡农，中段反复。"
-    },
-    "p32-la-caravane": {
-      "title": "La Caravane（卡农）",
-      "summary": "G小调4/4拍卡农，含重音、渐强与结尾渐慢。"
-    },
-    "p33-sur-le-pont-du-nord": {
-      "title": "Sur le pont du Nord",
-      "summary": "欢快的2/4拍法国民谣（一个升号），附歌词、Segno、谱号转换与D.C.。"
-    },
-    "p33-la-bonne-aventure": {
-      "title": "La Bonne Aventure",
-      "summary": "降B大调2/4拍节奏民谣（跨33–34页），附歌词与反复。"
-    },
-    "p34-la-mere-michel": {
-      "title": "La Mère Michel",
-      "summary": "G小调2/4拍坚定有力的民谣，附歌词、重音与左手谱号转换。"
-    },
-    "p34-le-cheval-au-galop": {
-      "title": "Le Cheval au galop",
-      "summary": "模仿节奏同音重复练习（4/4转2/4），对称指法并附D.C.。"
-    },
-    "p35-notes-graves-elevees": {
-      "title": "低音与高音加线练习",
-      "summary": "左手低音谱号加线识谱练习两首（低音E–F–G；高音C–D–E–F–G）。"
-    },
-    "p35-etude-chromatique": {
-      "title": "半音阶练习曲",
-      "summary": "4/4拍双手平行上行与下行半音阶练习。"
-    },
-    "p35-patrie-lointaine": {
-      "title": "Patrie lointaine",
-      "summary": "P. 马亚尔-韦尔热6/8拍怀旧小品（一个升号），含半音低音与结尾渐慢。"
-    },
-    "p19-ex01-sol-majeur": {
+    "p19.1-1-tonalites-sol-majeur": {
       "title": "1 — G大调",
       "summary": "G大调（1个升号）平行八度五指练习，可搭配多种节奏与奏法。",
       "practiceTips": [
         "请按老师的选择，采用书中第2页的节奏型和第11页的奏法。"
       ]
     },
-    "p19-ex02-mi-mineur": {
+    "p19.2-2-tonalites-mi-mineur": {
       "title": "2 — E小调",
       "summary": "含半音临时变音记号的E小调平行八度练习。",
       "practiceTips": [
         "请按老师的选择，采用书中第2页的节奏型和第11页的奏法。"
       ]
     },
-    "p19-ex03-passage-pouce-sol": {
+    "p19.3-3-passage-du-pouce-sol-majeur": {
       "title": "3 — 大拇指穿指（G大调）",
       "summary": "G大调音阶预备练习，反向进行并含两处反复。"
     },
-    "p19-ex04-passage-pouce-mi": {
+    "p19.4-4-passage-du-pouce-mi-mineur": {
       "title": "4 — 大拇指穿指（E小调）",
       "summary": "含D#的和声E小调四分音符反向进行练习。"
     },
-    "p19-ex05-cadences-accords": {
+    "p19.5-5-cadences-accords": {
       "title": "5 — 终止式与和弦",
       "summary": "G大调与E小调终止和弦进行，段尾带延长号。"
     },
-    "p20-le-forgeron": {
+    "p20.1-6-le-forgeron": {
       "title": "6 — Le Forgeron",
       "summary": "4/4拍切分音练习，注意清晰的重音标记。"
     },
-    "p20-a-cloche-pied": {
+    "p20.2-7-a-cloche-pied": {
       "title": "7 — À cloche-pied",
       "summary": "G大调双手交替跳跃节奏练习。"
     },
-    "p20-carillon-sylvestre": {
+    "p20.3-8-carillon-sylvestre": {
       "title": "8 — Carillon sylvestre",
       "summary": "双手交替的反拍（contretemps）节奏练习。"
     },
-    "p20-petit-canon": {
+    "p20.4-9-petit-canon": {
       "title": "9 — Petit canon",
       "summary": "3/4拍E小调Largo小卡农，含反复记号。"
     },
-    "p21-minuetto-rameau": {
+    "p21.1-minuetto": {
       "title": "Minuetto（拉莫）",
       "summary": "按G–C–G转调的优雅小步舞曲，力度从f过渡到ppp并含poco rit.。"
     },
-    "p22-clochettes-alpes-suisses": {
+    "p22.1-2-cluchettes-sur-les-alpes-suisses": {
       "title": "Clochettes sur les Alpes suisses",
       "summary": "含8va、谱号转换、反复与结尾渐慢（rall.）的阿尔卑斯山铃铛。"
     },
-    "p22-la-marguerite": {
+    "p22.2-3-la-marguerite": {
       "title": "La Marguerite",
       "summary": "2/4拍法国民谣，附法语歌词、左手谱号转换与D.C.。"
     },
-    "p23-croisements": {
+    "p23-croisements-mains-alternees-guide": {
+      "title": "双手交叉与交替",
+      "summary": "遵循交叉黄金法则（始终从另一只手上方跨过），无缝衔接交替乐句并平衡双声部。",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "优雅的双手交叉"
+        },
+        {
+          "kind": "callout",
+          "tone": "note",
+          "title": "黄金法则（PDF 27）",
+          "text": "交叉的手必须始终从另一只手的上方跨过——绝不从下方穿过——同时沉肩并保持手肘柔软，使乐句听起来完全连贯不断。"
+        },
+        {
+          "kind": "list",
+          "ordered": true,
+          "items": [
+            "交叉前先用目光预瞄落点，以便轻松准确地找到目标琴键。",
+            "在 Mains alternées（PDF 27）中仔细倾听双手交接处：听众应听到一条连续不断的旋律流，而非两手之间的接缝。",
+            "在 Invention à deux voix、La poule 与 Méhul 的 Choral 中，保持每个旋律声部清晰且各自独立。"
+          ]
+        }
+      ]
+    },
+    "p23.1-1-croisements": {
       "title": "1 — Croisements",
       "summary": "12/8拍C大调双手交叉琶音练习。"
     },
-    "p23-farandole": {
+    "p23.2-2-farandole": {
       "title": "Farandole",
       "summary": "6/8拍G大调欢快舞曲（Maillard-Verger），结尾含poco allarg.。"
     },
-    "p24-chacun-son-tour": {
+    "p24.1-3-chacun-son-tour": {
       "title": "Chacun son tour",
       "summary": "G大调4/4拍Ben marcato卡农；中间段落反复3次。"
     },
-    "p24-conversation": {
+    "p24.2-4-conversation": {
       "title": "Conversation",
       "summary": "E小调6/8拍双手对话卡农。"
     },
-    "p24-reveil-des-oiseaux": {
+    "p24.3-5-reveil-des-oiseaux": {
       "title": "Réveil des oiseaux",
       "summary": "G大调与E小调鸟鸣，双手交替演奏八分音符旋律。"
     },
-    "p25-la-violette-double": {
+    "p25.1-la-violette-double": {
       "title": "La violette double",
       "summary": "F大调（1个降号）6/8拍幽默民谣，附歌词与D.C.。"
     },
-    "p25-choral-mehul": {
+    "p25.2-choral": {
       "title": "Choral（梅于尔）",
       "summary": "Largo Maestoso庄严众赞歌，展现ff、mf、f与p力度对比。"
     },
-    "p26-invention-a-deux-voix": {
+    "p26.1-3-invention-a-deux-voix": {
       "title": "Invention à deux voix",
       "summary": "C大调2/4拍二部创意曲，含反复与poco rall.。"
     },
-    "p26-la-poule": {
+    "p26.2-4-la-poule": {
       "title": "La poule",
       "summary": "2/4与3/4交替的趣味歌曲，附歌词、倚音与D.C.。"
     },
-    "p26-rythme-imitatif": {
+    "p26.3-5-rythme-imitatif": {
       "title": "Rythme imitatif",
       "summary": "从4/4过渡到2/4的模仿节奏练习，含断奏、重音与D.C.。"
     },
-    "p27-ex01-mains-alternees": {
+    "p27.1-1-mains-alternees": {
       "title": "1 — Mains alternées",
       "summary": "在低音与高音谱号间双手快速交替演奏四音八分音符组。"
     },
-    "p27-ex02-croisements": {
+    "p27.2-2-croisements": {
       "title": "2 — Croisements",
       "summary": "上下行双手交叉练习；交叉手始终从另一只手上方跨过。"
     },
-    "p27-ex03-croisements-accords": {
+    "p27.3-3-croisements": {
       "title": "3 — Croisements（和弦）",
       "summary": "结合和弦与频繁换谱号的交叉手练习，含两处反复。"
     },
-    "p36-ex05-re-majeur": {
+    "p28-tonalites-sib-sol-guide": {
+      "title": "降 B 大调与 g 小调（2♭）— 变奏与半音练习",
+      "summary": "自然熟悉 B♭ 与 E♭ 的键盘位置，练习节奏变奏，对齐双手齐奏并在半音进行中贴键滑行。",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "调号：2 个降号（B♭、E♭）"
+        },
+        {
+          "kind": "paragraph",
+          "text": "弹奏前先将指尖轻放在 B♭ 与 E♭ 上熟悉调性地形。这两个黑键会成为天然的路标，引导穿指与手位移动。"
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Variantes（练习 4）：慢速练习印出的节奏变奏，以均匀化各指时值并强化较弱手指。",
+            "Toujours ensemble（PDF 29）：高度集中聆听双手之间完全同步的节奏齐奏。",
+            "卡农与民谣旋律（Prélude bref、La Caravane、Meunier）：先出声唱一遍旋律，体会自然的呼吸换气点。",
+            "Étude chromatique（PDF 35）：指尖紧贴琴键，从白键到黑键均匀滑动，尽量减少手腕颠簸。"
+          ]
+        }
+      ]
+    },
+    "p28.1-4-tonalites-si-bemol-majeur": {
+      "title": "4 — 降B大调",
+      "summary": "降B大调平行八度五指练习（乐谱页面另有两条低音谱号短节奏变奏）。"
+    },
+    "p28.1-4-tonalites-si-bemol-majeur-var-1": {
+      "title": "4 — 两种节奏变奏 (变奏 1)",
+      "summary": "双手相隔八度演奏。突出4/4和3/4节奏型中标有>的音符，并在每个节奏型的省略号处停止。 (变奏 1)"
+    },
+    "p28.1-4-tonalites-si-bemol-majeur-var-2": {
+      "title": "4 — 两种节奏变奏 (变奏 2)",
+      "summary": "双手相隔八度演奏。突出4/4和3/4节奏型中标有>的音符，并在每个节奏型的省略号处停止。 (变奏 2)"
+    },
+    "p28.2-5-tonalites-sol-mineur": {
+      "title": "5 — G小调",
+      "summary": "G小调平行八度练习，含F#与上行还原E。"
+    },
+    "p28.3-6-passage-du-pouce-si-bemol-majeur": {
+      "title": "6 — 大拇指穿指（降B大调）",
+      "summary": "降B大调音阶预备练习，含两处反复与forte终止。"
+    },
+    "p28.4-7-passage-du-pouce-sol-mineur": {
+      "title": "7 — 大拇指穿指（G小调）",
+      "summary": "四分音符和声G小调预备练习，结尾为皮卡第大三和弦。"
+    },
+    "p28.5-8-cadences-accords": {
+      "title": "8 — 终止式与和弦",
+      "summary": "降B大调与G小调和弦终止式，各段以延长号结束。"
+    },
+    "p29.1-toujours-ensemble": {
+      "title": "Toujours ensemble",
+      "summary": "C大调八度辨识练习，含多处谱号转换与第26小节M.D. 8a sup.。"
+    },
+    "p30.1-2-meunier-tu-dors": {
+      "title": "Meunier, tu dors...",
+      "summary": "降B大调3/4拍法国民谣，附歌词、力度记号与反复记号。"
+    },
+    "p30.2-3-theme-en-sol-mineur-mozart": {
+      "title": "G小调主题（莫扎特）",
+      "summary": "4/4拍莫扎特G小调主题，含Fin、poco rit.、反复与D.C.。"
+    },
+    "p30.3-4-le-merle": {
+      "title": "Le Merle",
+      "summary": "6/8拍模仿节奏练习；右手比左手高八度演奏（m.d. 8va），附D.C.。"
+    },
+    "p31.1-au-loin-dans-la-steppe": {
+      "title": "Au loin dans la steppe",
+      "summary": "皮埃里克·乌迪3/4拍小品（一个升号），连奏旋律配半音阶低音。"
+    },
+    "p32.1-2-prelude-bref": {
+      "title": "Prélude bref（卡农）",
+      "summary": "降B大调3/4拍短小二声部卡农，中段反复。"
+    },
+    "p32.2-3-la-caravane": {
+      "title": "La Caravane（卡农）",
+      "summary": "G小调4/4拍卡农，含重音、渐强与结尾渐慢。"
+    },
+    "p33.1-1-sur-le-pont-du-nord": {
+      "title": "Sur le pont du Nord",
+      "summary": "欢快的2/4拍法国民谣（一个升号），附歌词、Segno、谱号转换与D.C.。"
+    },
+    "p33.2-2-la-bonne-aventure": {
+      "title": "La Bonne Aventure",
+      "summary": "降B大调2/4拍节奏民谣（跨33–34页），附歌词与反复。"
+    },
+    "p34.1-3-la-mere-michel": {
+      "title": "La Mère Michel",
+      "summary": "G小调2/4拍坚定有力的民谣，附歌词、重音与左手谱号转换。"
+    },
+    "p34.2-4-le-cheval-au-galop": {
+      "title": "Le Cheval au galop",
+      "summary": "模仿节奏同音重复练习（4/4转2/4），对称指法并附D.C.。"
+    },
+    "p35.0-notes-graves-elevees-tableau": {
+      "title": "低音与高音加线练习 (识谱表 — 左手)",
+      "summary": "左手低音谱号加线识谱练习两首（低音E–F–G；高音C–D–E–F–G）。 (识谱表 — 左手)"
+    },
+    "p35.1-1-notes-graves": {
+      "title": "低音与高音加线练习 (练习 1 — 低音 (左手))",
+      "summary": "左手低音谱号加线识谱练习两首（低音E–F–G；高音C–D–E–F–G）。 (练习 1 — 低音 (左手))"
+    },
+    "p35.2-2-notes-elevees": {
+      "title": "低音与高音加线练习 (练习 2 — 高音 (左手))",
+      "summary": "左手低音谱号加线识谱练习两首（低音E–F–G；高音C–D–E–F–G）。 (练习 2 — 高音 (左手))"
+    },
+    "p35.3-3-etude-chromatique": {
+      "title": "半音阶练习曲",
+      "summary": "4/4拍双手平行上行与下行半音阶练习。"
+    },
+    "p35.4-4-patrie-lointaine": {
+      "title": "Patrie lointaine",
+      "summary": "P. 马亚尔-韦尔热6/8拍怀旧小品（一个升号），含半音低音与结尾渐慢。"
+    },
+    "p36-tonalites-re-si-guide": {
+      "title": "D 大调与 b 小调（2♯）— 奏法变体与舞曲",
+      "summary": "舒适定位 F♯ 与 C♯，灵活运用 ad lib. 节奏与奏法变体，赋予舞曲轻盈弹性。",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "调号：2 个升号（F♯、C♯）"
+        },
+        {
+          "kind": "paragraph",
+          "text": "让手略微靠近键盘挡板放置，使手指自然弯曲地落在 F♯ 与 C♯ 上而不塌平。请记住书中提示：音符扎实后，可自由（ad lib.）套用节奏型（PDF 3）与奏法模式（PDF 12）。"
+        },
+        {
+          "kind": "list",
+          "ordered": true,
+          "items": [
+            "先分开弹奏练习 6 及其印刷变奏（Var.），聆听 b 小调升导音（A♯）的清晰音色。",
+            "在 On danse à la cour 与 Mon père m'a donné un mari 中，用活泼的奏法保持轻盈的舞曲律动，避免沉重堆砌和弦。"
+          ]
+        }
+      ]
+    },
+    "p36.1-5-tonalites-re-majeur": {
       "title": "5 — D大调",
       "summary": "D大调（4/4）双手交替练习，先反复第1–4小节。"
     },
-    "p36-ex06-si-mineur": {
+    "p36.2-6-tonalites-si-mineur": {
       "title": "6 — B小调",
       "summary": "和声B小调（A#）双手交替练习，结尾带延长号。"
     },
-    "p36-ex06-var": {
+    "p36.2-6-tonalites-si-mineur-var": {
       "title": "6（变奏）— B小调",
       "summary": "高音谱表8小节齐奏变奏，双手同音演奏。"
     },
-    "p36-ex07-passage-pouce-re": {
+    "p36.3-7-passage-du-pouce-re-majeur": {
       "title": "7 — 大拇指穿指（D大调）",
       "summary": "D大调音阶预备练习，含反复记号与和弦终止式。"
     },
-    "p36-ex08-si-mineur": {
+    "p36.4-8-passage-du-pouce-si-mineur": {
       "title": "8 — B小调",
       "summary": "四分音符和声B小调准备练习，含两处反复与forte结束。"
     },
-    "p37-on-danse-a-la-cour": {
+    "p37.1-1-on-danse-a-la-cour": {
       "title": "On danse à la cour",
       "summary": "皮埃里克·乌迪的优雅G大调3/4小品（第37–38页）。"
     },
-    "p38-mon-pere-ma-donne-un-mari": {
+    "p38.1-2-mon-pere-m-a-donne-un-mari": {
       "title": "Mon père m'a donné un mari",
       "summary": "6/8拍C大调法国民谣，附歌词、延长号与D.C.标记。"
     },
-    "p39-poignet-01": {
+    "p39-tenue-poignet-guide": {
+      "title": "良好的手腕姿态与低音谱号流畅识谱",
+      "summary": "在 Poignet 练习中保持平直有弹性的手腕，强化左手，并清晰识读低音区琶音。",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "养成正确的手腕姿态（PDF 39）"
+        },
+        {
+          "kind": "paragraph",
+          "text": "PDF 39 的三条手腕练习教你让手腕保持平静、平直且有弹性——既不塌到键盘下方，也不向上弓起——同时由弯曲的手指完成利落的奏法动作。"
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "分手自检：从侧面观察手背，应感到平衡自如，能在乐句之间轻柔呼吸。",
+            "Étude pour la main gauche（PDF 40）：赋予左手与右手同等的明亮清晰度与控制力。",
+            "低音谱号识谱（PDF 43 练习 1–4）：弹奏灵动的琶音音型前，先在心中默记 C、E、G 三个手位。",
+            "Les Roseaux 与 Technique moderne：用干净从容的踏板去平衡波光粼粼的音响织体。"
+          ]
+        }
+      ]
+    },
+    "p39.1-1-pour-la-bonne-tenue-du-poignet": {
       "title": "手腕稳定（第1首）",
       "summary": "C大调（3/4）：在持续和弦上演奏邻音旋律。"
     },
-    "p39-poignet-02": {
+    "p39.2-2-pour-la-bonne-tenue-du-poignet": {
       "title": "手腕稳定（第2首）",
       "summary": "左手保持和弦，右手演奏半音邻音八分音符（4/4）。"
     },
-    "p39-poignet-03": {
+    "p39.3-3-pour-la-bonne-tenue-du-poignet": {
       "title": "手腕稳定（第3首）",
       "summary": "右手保持和弦，左手演奏半音邻音八分音符（4/4）。"
     },
-    "p40-canon-re-majeur": {
+    "p40.1-4-canon-en-re-majeur": {
       "title": "D大调卡农",
       "summary": "6/8拍D大调连奏二声部卡农，贯穿A音长音踏板。"
     },
-    "p40-chant-indien": {
+    "p40.2-5-chant-indien-canon-en-si-mineur": {
       "title": "Chant indien（B小调卡农）",
       "summary": "3/4拍和声B小调Andantino二声部卡农。"
     },
-    "p40-etude-main-gauche": {
+    "p40.3-6-etude-pour-la-main-gauche": {
       "title": "左手练习曲",
       "summary": "D大调（4/4）Moderato左手练习，末小节转高音谱号并标8a sup.。"
     },
-    "p40-cascatelle": {
+    "p40.4-7-cascatelle": {
       "title": "Cascatelle",
       "summary": "B小调（4/4）：右手流动八分音符配合左手持续声部。"
     },
-    "p40-dissonances": {
+    "p40.5-8-dissonances": {
       "title": "不协和音（Dissonances）",
       "summary": "单行高音谱表Vif不协和音练习（D大调2/4，含8a与反复）。"
     },
-    "p41-andantino-en-fa": {
+    "p41.1-andantino-en-fa": {
       "title": "F大调小行板（施泰贝尔特）",
       "summary": "施泰贝尔特3/8拍小品（第41–42页），含ad libitum华彩段。"
     },
-    "p42-le-petit-chasseur": {
+    "p42.1-2-le-petit-chasseur": {
       "title": "Le petit chasseur",
       "summary": "2/4拍D大调法国民谣，附歌词、左手换谱号、反复与延长号。"
     },
-    "p43-ex01": {
+    "p43.1-1-lent": {
       "title": "1（低音谱号 — C把位）",
       "summary": "6/8拍（Lent）C大调分解和弦，中段短暂转换高音谱号。"
     },
-    "p43-ex02": {
+    "p43.2-2-lent": {
       "title": "2（低音谱号 — E把位）",
       "summary": "自E音起奏的6/8拍C大调分解和弦练习。"
     },
-    "p43-ex03": {
+    "p43.3-3-lent": {
       "title": "3（低音谱号 — G把位）",
       "summary": "自G音起奏的6/8拍C大调分解和弦练习。"
     },
-    "p43-ex04-vif": {
+    "p43.4-4-vif": {
       "title": "4（琶音 — Vif）",
       "summary": "C大调（6/8）轻快的双手交替琶音进行。"
     },
-    "p43-les-roseaux": {
+    "p43.5-5-les-roseaux": {
       "title": "Les Roseaux",
       "summary": "C大调（3/4）Modéré小品：前段右手琶音，后段双手互换。"
     },
-    "p43-technique-moderne": {
+    "p43.6-6-technique-moderne": {
       "title": "现代技巧（Technique moderne）",
       "summary": "Lent 6/8下行复调性和弦练习，结尾双手琶音。"
     },
-    "p52-ex07-la-majeur": {
-      "title": "7 — A大调",
-      "summary": "三个升号（F#、C#、G#）：4/4拍平行八度练习（原版附低音谱号6/8节奏变奏）。"
+    "p44-tonalites-mib-do-guide": {
+      "title": "降 E 大调与 c 小调（3♭）— 加线识谱与 A–F 变奏",
+      "summary": "熟悉三个降号的键盘布局，遵循 PDF 44 的读谱提示，练习 A–F 奏法变奏，并塑造 Haydn 与圆舞曲线条。",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "调号：3 个降号（B♭、E♭、A♭）"
+        },
+        {
+          "kind": "paragraph",
+          "text": "三个降号使黑键成为较长手指（2、3、4 指）舒适的触觉支点，而大拇指则自然偏向白键。"
+        },
+        {
+          "kind": "callout",
+          "tone": "note",
+          "title": "PDF 44 读谱提示",
+          "text": "开始弹奏乐段前，请仔细识读低音谱表下方（降 E 大调）与高音谱表上方（c 小调）印出的音符。"
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "c 小调变奏 A–F：有意识地练好每一处连线、跳音点和重音，让每种变奏都锻造出独特的手指控制力。",
+            "La Surprise（Haydn）：将细腻安静的乐句与突如其来的干脆重音形成对比，展现真正的音乐幽默感。",
+            "Les Cigognes（Valse）：温暖地强调第 1 拍，轻盈提起第 2、3 拍，捕捉摇曳的圆舞曲律动。"
+          ]
+        }
+      ]
     },
-    "p52-ex08-fa-diese-mineur": {
-      "title": "8 — 升F小调",
-      "summary": "含E#的升F小调平行八度练习（原版附3种触键变奏）。"
-    },
-    "p52-ex09-passage-pouce-la": {
-      "title": "9 — 大拇指穿指（A大调）",
-      "summary": "A大调音阶预备练习，含3处反复、重音与结尾渐弱。"
-    },
-    "p52-ex10-passage-pouce-fad": {
-      "title": "10 — 大拇指穿指（升F小调）",
-      "summary": "含E#的四分音符升F小调预备练习，注意反复与f–p结尾和弦。"
-    },
-    "p53-canon-orlando-de-lassus": {
-      "title": "1 — 卡农（奥兰多·迪·拉索）",
-      "summary": "庄严的A大调（4/4）二声部卡农（Largo Maestoso），注意保持连奏流畅。"
-    },
-    "p53-colin-maillard": {
-      "title": "2 — 捉迷藏（Colin-Maillard）",
-      "summary": "升F小调Moderato（f）小品，包含E#及左手干脆的跳音八分音符。"
-    },
-    "p53-le-furet-du-bois-joli": {
-      "title": "3 — Le Furet du Bois Joli",
-      "summary": "欢快的A大调2/4拍法国民谣，附法语歌词、Fin、D.C.与左手谱号转换。"
-    },
-    "p54-divertissement-en-la": {
-      "title": "4 — A大调嬉游曲（皮埃里克·乌迪）",
-      "summary": "富有现代色彩的二声部复调小品，中段运用四/五度和声，结尾渐慢（rit.）。"
-    },
-    "p55-la-tartine-de-beurre": {
-      "title": "黄油面包（莫扎特）",
-      "summary": "E. 范·德·费尔德改编C大调（3/4）谐谑小品，包含滑音（glissando）、六连音、半音上行倚音、2º pp 8a sup.、Tre corde与Calando。"
-    },
-    "p56-ex01-la-gamme-par-tons": {
-      "title": "1 — 全音音阶",
-      "summary": "从F#2开始的6/8拍（Modéré）全音音阶，双手交替横跨3个八度上下行并反复。"
-    },
-    "p56-ex02-alternances": {
-      "title": "2 — 双手交替（Alternances）",
-      "summary": "2/4拍（Caressant）轻柔十六分音符，双手在黑白键之间交替进行；第4小节重复第3小节。"
-    },
-    "p56-ex03-croisement": {
-      "title": "3 — 双手交叉（Croisement）",
-      "summary": "慢速6/8拍（Lent）练习，左手先后从上方（dessus）和下方（dessous）交叉，以8va琶音和弦结束。"
-    },
-    "p56-ex04-arpeges": {
-      "title": "4 — 琶音（Arpèges）",
-      "summary": "2/4拍Legato双手交替琶音练习（含反复）。"
-    },
-    "p56-ex05-le-rossignol": {
-      "title": "5 — 夜莺（Le Rossignol）",
-      "summary": "3/4拍A大调模仿节奏：右手高八度（8a Sup.）演奏，结尾带颤音（trill）。"
-    },
-    "p56-ex06-le-zebre": {
-      "title": "6 — 斑马（Le Zèbre）",
-      "summary": "2/4拍趣味小品，速度按Modéré – Vite – Rall.变化，含交替和弦、延长号与结尾琶音和弦。"
-    },
-    "p44-ex07-mib-majeur": {
+    "p44.1-7-tonalites-mi-bemol-majeur": {
       "title": "7 — 降E大调",
       "summary": "降E大调（3个降号）五指练习；原谱附高音谱号识谱变奏。"
     },
-    "p44-ex08-ut-mineur": {
+    "p44.1-7-tonalites-mi-bemol-majeur-var": {
+      "title": "7 — 降E大调 — 变奏",
+      "summary": "第44页印刷的4/4节奏变奏；双手演奏相隔一个八度的同一旋律线。"
+    },
+    "p44.2-8-tonalites-ut-mineur": {
       "title": "8 — C小调",
       "summary": "含还原B的和声C小调五指练习；原谱附A–F节奏变奏。"
     },
-    "p44-ex09-passage-pouce-mib": {
+    "p44.2-8-tonalites-ut-mineur-var-a": {
+      "title": "8 — C小调 — A至F变奏 (变奏 A)",
+      "summary": "练习A至C中的连奏与断奏，再切换到3/4拍，并改变D至F中的重音位置。 (变奏 A)"
+    },
+    "p44.2-8-tonalites-ut-mineur-var-b": {
+      "title": "8 — C小调 — A至F变奏 (变奏 B)",
+      "summary": "练习A至C中的连奏与断奏，再切换到3/4拍，并改变D至F中的重音位置。 (变奏 B)"
+    },
+    "p44.2-8-tonalites-ut-mineur-var-c": {
+      "title": "8 — C小调 — A至F变奏 (变奏 C)",
+      "summary": "练习A至C中的连奏与断奏，再切换到3/4拍，并改变D至F中的重音位置。 (变奏 C)"
+    },
+    "p44.2-8-tonalites-ut-mineur-var-d": {
+      "title": "8 — C小调 — A至F变奏 (变奏 D)",
+      "summary": "练习A至C中的连奏与断奏，再切换到3/4拍，并改变D至F中的重音位置。 (变奏 D)"
+    },
+    "p44.2-8-tonalites-ut-mineur-var-e": {
+      "title": "8 — C小调 — A至F变奏 (变奏 E)",
+      "summary": "练习A至C中的连奏与断奏，再切换到3/4拍，并改变D至F中的重音位置。 (变奏 E)"
+    },
+    "p44.2-8-tonalites-ut-mineur-var-f": {
+      "title": "8 — C小调 — A至F变奏 (变奏 F)",
+      "summary": "练习A至C中的连奏与断奏，再切换到3/4拍，并改变D至F中的重音位置。 (变奏 F)"
+    },
+    "p44.3-9-passage-du-pouce-mi-bemol-majeur": {
       "title": "9 — 大拇指穿指（降E大调）",
       "summary": "反向降E大调音阶预备练习，含反复记号与结尾和弦。"
     },
-    "p44-ex10-passage-pouce-ut": {
+    "p44.4-10-passage-du-pouce-ut-mineur": {
       "title": "10 — 大拇指穿指（C小调）",
       "summary": "C小调四分音符反向练习，含两处反复与终止式和弦。"
     },
-    "p45-rose-de-mai": {
+    "p45.1-1-rose-de-mai": {
       "title": "Rose de mai",
       "summary": "G大调优雅的法国民谣，交替使用3/4与2/4拍，附歌词与D.C.。"
     },
-    "p45-la-surprise": {
+    "p45.2-2-la-surprise": {
       "title": "La Surprise（海顿）",
       "summary": "海顿《惊愕交响曲》主题（C大调，2/4拍），包含两段反复。"
     },
-    "p45-pastourelle": {
+    "p45.3-3-pastourelle": {
       "title": "Pastourelle",
       "summary": "F大调6/8拍田园小品（范·德·费尔德），含谱号切换及结尾8va高八度和弦。"
     },
-    "p46-les-cigognes": {
+    "p46.1-4-les-cigognes": {
       "title": "Les Cigognes（圆舞曲）",
       "summary": "C大调圆舞曲接F大调中段，含Fin、延长号与D.C.。"
     },
-    "p47-ex01-accords-do": {
+    "p47-accords-substitutions-guide": {
+      "title": "三音和弦、同音换指与反拍",
+      "summary": "遵循 PDF 47 的和弦分手练习规则，在保持键上无声换指，并沉稳精准地落位反拍。",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "三音和弦（PDF 47）"
+        },
+        {
+          "kind": "callout",
+          "tone": "note",
+          "title": "明确练习规则（PDF 47）",
+          "text": "先分手练习，再双手合练。让手臂重量均匀地沉入三个指尖，使和弦从 molto sostenuto 到 forte 都显得饱满、融合且严格同时发声。"
+        },
+        {
+          "kind": "heading",
+          "level": 3,
+          "text": "加线、同音换指与反拍（PDF 51）"
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Notes graves & élevées：移动手臂落位前，平静地读清高低两个极端音区。",
+            "Substitutions（练习 3–5）：在琴键完全按下的状态下滑顺地交换手指——既不能重新敲响，也不能抬键断开。",
+            "Contretemps & Dissonances（练习 6）：在心中稳定数清每一拍，让反拍回应轻巧而精准地落地。"
+          ]
+        }
+      ]
+    },
+    "p47.1-1-accords-de-trois-sons-ut-majeur-mineur": {
       "title": "三和弦（第1首 — C调）",
       "summary": "C大调与C小调平行三和弦练习，简写拍已全部展开为八分音符和弦。"
     },
-    "p47-ex02-accords-sol": {
+    "p47.2-2-accords-de-trois-sons-sol-majeur-mineur": {
       "title": "三和弦（第2首 — G调）",
       "summary": "G大调与G小调平行三和弦练习，双手完整记谱。"
     },
-    "p47-ex03-accords-fa": {
+    "p47.3-3-accords-de-trois-sons-fa-majeur-mineur": {
       "title": "三和弦（第3首 — F调）",
       "summary": "F大调与F小调平行三和弦练习，含两处反复。"
     },
-    "p47-ex04-molto-sostenuto": {
+    "p47.4-4-molto-sostenuto": {
       "title": "三和弦（第4首 — Molto sostenuto）",
       "summary": "C大调二分音符和弦持续进行（f），稳定手型与和声听觉。"
     },
-    "p47-ex05-accords-f": {
+    "p47.5-5-accords-de-trois-sons-ut-majeur": {
       "title": "三和弦（第5首 — Forte）",
       "summary": "重音二分音符旋律搭配反拍八分音符三和弦伴奏。"
     },
-    "p48-les-mesanges": {
+    "p48.1-6-les-mesanges": {
       "title": "Les Mésanges（降E大调练习曲）",
       "summary": "降E大调连贯柔和（Legatissimo）练习曲，体会双手自然交替。"
     },
-    "p48-ronde-de-nuit": {
+    "p48.2-7-ronde-de-nuit": {
       "title": "Ronde de nuit（C小调卡农）",
       "summary": "C小调6/8拍坚定有力（Marcato）的卡农，以皮卡第大三度结束。"
     },
-    "p48-etude-en-ut-mineur": {
+    "p48.3-8-etude-en-ut-min": {
       "title": "Étude en Ut mineur",
       "summary": "贯穿C小调与降E大调的行板音阶练习曲（Andante sostenuto），含Fin与D.C.。"
     },
-    "p49-capriccio-tarentelle": {
+    "p49.1-1-capriccio-tarentelle": {
       "title": "Capriccio-Tarentelle",
       "summary": "C大调6/8拍欢快的塔兰泰拉舞曲（Allegro），含谱号切换与力度对比。"
     },
-    "p49-trois-petits-bonshommes": {
+    "p49.2-2-trois-petits-bonshommes": {
       "title": "Trois petits bonshommes...",
       "summary": "G大调2/2拍轻快歌曲，附法语歌词、8va及延长号。"
     },
-    "p50-le-tambourin": {
+    "p50.1-3-le-tambourin": {
       "title": "Le Tambourin（格雷特里）",
       "summary": "D大调生动的铃鼓舞曲（范·德·费尔德改编），左手频繁切换谱号。"
     },
-    "p51-notes-graves-elevees": {
-      "title": "低音与高音（第1–2首）",
-      "summary": "合并第1首低音谱号识谱（6/8左手）与第2首高音谱号识谱（3/4右手）。",
+    "p51.0-notes-graves-elevees-tableau": {
+      "title": "低音与高音（第1–2首） (识谱表)",
+      "summary": "合并第1首低音谱号识谱（6/8左手）与第2首高音谱号识谱（3/4右手）。 (识谱表)",
       "practiceTips": [
         "低音谱号：G2 F2 | E2 D2 C2",
         "高音谱号：C6 D6 | E6 F6 G6"
       ]
     },
-    "p51-substitutions-3-4": {
-      "title": "换指练习（第3–4首）",
-      "summary": "D小调与A小调（3/4拍）同音换指练习，附左右手独立指法。"
+    "p51.1-1-notes-graves": {
+      "title": "低音与高音（第1–2首） (练习 1 — 低音 (左手))",
+      "summary": "合并第1首低音谱号识谱（6/8左手）与第2首高音谱号识谱（3/4右手）。 (练习 1 — 低音 (左手))",
+      "practiceTips": [
+        "低音谱号：G2 F2 | E2 D2 C2",
+        "高音谱号：C6 D6 | E6 F6 G6"
+      ]
     },
-    "p51-substitutions-5": {
+    "p51.2-2-notes-elevees": {
+      "title": "低音与高音（第1–2首） (练习 2 — 高音 (右手))",
+      "summary": "合并第1首低音谱号识谱（6/8左手）与第2首高音谱号识谱（3/4右手）。 (练习 2 — 高音 (右手))",
+      "practiceTips": [
+        "低音谱号：G2 F2 | E2 D2 C2",
+        "高音谱号：C6 D6 | E6 F6 G6"
+      ]
+    },
+    "p51.3-3-substitutions": {
+      "title": "换指练习（第3–4首） (练习 3)",
+      "summary": "D小调与A小调（3/4拍）同音换指练习，附左右手独立指法。 (练习 3)"
+    },
+    "p51.4-4-substitutions": {
+      "title": "换指练习（第3–4首） (练习 4)",
+      "summary": "D小调与A小调（3/4拍）同音换指练习，附左右手独立指法。 (练习 4)"
+    },
+    "p51.5-5-substitutions": {
       "title": "换指练习（第5首）",
       "summary": "C大调（4/4拍）大谱表平行换指练习，保持连奏流畅。"
     },
-    "p51-contretemps-dissonances": {
+    "p51.6-6-contretemps-dissonances": {
       "title": "切分反拍与不协和音（第6首）",
       "summary": "轻快活泼（Gai，4/4拍）的反拍和弦与不协和音解决练习。"
     },
-    "ex01-ut-majeur-rythme-a": {
-      "title": "练习1——C大调 · A · 4/4",
-      "summary": "双手按节奏型 A 弹奏，小音符也要弹。",
-      "practiceTips": [
-        "小音符也要弹奏。最后的二分音符保持两拍。"
+    "p52-tonalites-la-fad-moderne-guide": {
+      "title": "A 大调、升 f 小调（3♯）与现代钢琴语汇",
+      "summary": "以流畅的 3 个升号调性、复调卡农、Mozart 的晶莹感以及 PDF 56 的全部 6 首现代小品圆满完成 Essor。",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "调号：3 个升号（F♯、C♯、G♯）"
+        },
+        {
+          "kind": "paragraph",
+          "text": "让双手顺畅前移至黑键之间，使 F♯、C♯ 和 G♯ 舒适地落在较长手指之下。平静地练习 6/8 拍与奏法变奏，然后平衡 Orlando de Lassus 卡农中的独立声部进入，并让 Mozart 的 La tartine de beurre 保持闪亮轻盈。"
+        },
+        {
+          "kind": "heading",
+          "level": 3,
+          "text": "六首现代特征小品（PDF 56 — Quelques traits modernes）"
+        },
+        {
+          "kind": "list",
+          "ordered": true,
+          "items": [
+            "La gamme par tons（全音音阶，Modéré 6/8）：将左手与右手融合为一股波光粼粼、绵延不断的色彩流。",
+            "Alternances（Caressant 2/4）：以丝滑的均匀度在双手之间优雅传递旋律音型。",
+            "Croisement（Lent 6/8）：放松双肩，准确遵循谱面上的 dessus（上方）与 dessous（下方）标记。",
+            "Arpèges（Legato 2/4）：平滑衔接双手交叠的琶音音型，不留任何空隙。",
+            "Le Rossignol — Rythme imitatif（3/4，8ª Sup.）：让高八度的鸟鸣音型轻盈、灵巧而璀璨。",
+            "Le Zèbre（Modéré → Vite → Rall.，2/4）：干脆利落地弹出交替和弦，并严格做好明快的速度加快与结尾渐慢。"
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "下一步方向",
+          "text": "恭喜完成 ESSOR！建议在日常练习中搭配 Le Déliateur，持续提升手指机能、视奏速度与双手独立性。"
+        }
       ]
     },
-    "ex02-la-mineur-rythme-a": {
-      "title": "练习2——A小调 · A · 4/4",
-      "summary": "双手按节奏型 A 弹奏，小音符也要弹。",
-      "practiceTips": [
-        "小音符也要弹奏。最后的二分音符保持两拍。"
-      ]
+    "p52.1-7-tonalites-la-majeur": {
+      "title": "7 — A大调",
+      "summary": "三个升号（F#、C#、G#）：4/4拍平行八度练习（原版附低音谱号6/8节奏变奏）。"
     },
-    "ex01-ut-majeur-rythme-b": {
-      "title": "练习1——C大调 · B · 3/8",
-      "summary": "双手按节奏型 B 弹奏，小音符也要弹。",
-      "practiceTips": [
-        "此改编中，最后的二分音符单独放在一个2/4小节中。"
-      ]
-    },
-    "ex02-la-mineur-rythme-b": {
-      "title": "练习2——A小调 · B · 3/8",
-      "summary": "双手按节奏型 B 弹奏，小音符也要弹。",
-      "practiceTips": [
-        "此改编中，最后的二分音符单独放在一个2/4小节中。"
-      ]
-    },
-    "ex01-ut-majeur-rythme-c": {
-      "title": "练习1——C大调 · C · 3/4",
-      "summary": "双手按节奏型 C 弹奏，小音符也要弹。",
-      "practiceTips": [
-        "小音符也要弹奏。最后的二分音符保持两拍。"
-      ]
-    },
-    "ex02-la-mineur-rythme-c": {
-      "title": "练习2——A小调 · C · 3/4",
-      "summary": "双手按节奏型 C 弹奏，小音符也要弹。",
-      "practiceTips": [
-        "小音符也要弹奏。最后的二分音符保持两拍。"
-      ]
-    },
-    "ex01-ut-majeur-rythme-d": {
-      "title": "练习1——C大调 · D · 3/4",
-      "summary": "双手按节奏型 D 弹奏，小音符也要弹。",
-      "practiceTips": [
-        "小音符也要弹奏。最后的二分音符保持两拍。"
-      ]
-    },
-    "ex02-la-mineur-rythme-d": {
-      "title": "练习2——A小调 · D · 3/4",
-      "summary": "双手按节奏型 D 弹奏，小音符也要弹。",
-      "practiceTips": [
-        "小音符也要弹奏。最后的二分音符保持两拍。"
-      ]
-    },
-    "ex01-ut-majeur-rythme-e": {
-      "title": "练习1——C大调 · E · 3/4",
-      "summary": "双手按节奏型 E 弹奏，小音符也要弹。",
-      "practiceTips": [
-        "小音符也要弹奏。最后的二分音符保持两拍。"
-      ]
-    },
-    "ex02-la-mineur-rythme-e": {
-      "title": "练习2——A小调 · E · 3/4",
-      "summary": "双手按节奏型 E 弹奏，小音符也要弹。",
-      "practiceTips": [
-        "小音符也要弹奏。最后的二分音符保持两拍。"
-      ]
-    },
-    "p52-ex07-variantes": {
+    "p52.1-7-tonalites-la-majeur-var": {
       "title": "7 — 6/8节奏变奏",
       "summary": "按照低音谱号范例，双手相隔八度演奏。重复第9和第10小节，然后以A音结束。"
     },
-    "p52-ex08-variantes": {
-      "title": "8 — 三种连奏与断奏型",
-      "summary": "双手相隔八度演奏相同的八个音。每个型中改变连线和断奏的位置。"
+    "p52.2-8-tonalites-fa-diese-mineur": {
+      "title": "8 — 升F小调",
+      "summary": "含E#的升F小调平行八度练习（原版附3种触键变奏）。"
     },
-    "p28-ex04-variantes": {
-      "title": "4 — 两种节奏变奏",
-      "summary": "双手相隔八度演奏。突出4/4和3/4节奏型中标有>的音符，并在每个节奏型的省略号处停止。"
+    "p52.2-8-tonalites-fa-diese-mineur-var-1": {
+      "title": "8 — 三种连奏与断奏型 (变奏 1)",
+      "summary": "双手相隔八度演奏相同的八个音。每个型中改变连线和断奏的位置。 (变奏 1)"
     },
-    "p44-ex07-variante": {
-      "title": "7 — 降E大调 — 变奏",
-      "summary": "第44页印刷的4/4节奏变奏；双手演奏相隔一个八度的同一旋律线。"
+    "p52.2-8-tonalites-fa-diese-mineur-var-2": {
+      "title": "8 — 三种连奏与断奏型 (变奏 2)",
+      "summary": "双手相隔八度演奏相同的八个音。每个型中改变连线和断奏的位置。 (变奏 2)"
     },
-    "p44-ex08-variantes": {
-      "title": "8 — C小调 — A至F变奏",
-      "summary": "练习A至C中的连奏与断奏，再切换到3/4拍，并改变D至F中的重音位置。"
+    "p52.2-8-tonalites-fa-diese-mineur-var-3": {
+      "title": "8 — 三种连奏与断奏型 (变奏 3)",
+      "summary": "双手相隔八度演奏相同的八个音。每个型中改变连线和断奏的位置。 (变奏 3)"
+    },
+    "p52.3-9-passage-du-pouce-la-majeur": {
+      "title": "9 — 大拇指穿指（A大调）",
+      "summary": "A大调音阶预备练习，含3处反复、重音与结尾渐弱。"
+    },
+    "p52.4-10-passage-du-pouce-fa-diese-mineur": {
+      "title": "10 — 大拇指穿指（升F小调）",
+      "summary": "含E#的四分音符升F小调预备练习，注意反复与f–p结尾和弦。"
+    },
+    "p53.1-1-canon": {
+      "title": "1 — 卡农（奥兰多·迪·拉索）",
+      "summary": "庄严的A大调（4/4）二声部卡农（Largo Maestoso），注意保持连奏流畅。"
+    },
+    "p53.2-2-colin-maillard": {
+      "title": "2 — 捉迷藏（Colin-Maillard）",
+      "summary": "升F小调Moderato（f）小品，包含E#及左手干脆的跳音八分音符。"
+    },
+    "p53.3-3-le-furet-du-bois-joli": {
+      "title": "3 — Le Furet du Bois Joli",
+      "summary": "欢快的A大调2/4拍法国民谣，附法语歌词、Fin、D.C.与左手谱号转换。"
+    },
+    "p54.1-4-divertissement-en-la": {
+      "title": "4 — A大调嬉游曲（皮埃里克·乌迪）",
+      "summary": "富有现代色彩的二声部复调小品，中段运用四/五度和声，结尾渐慢（rit.）。"
+    },
+    "p55.1-la-tartine-de-beurre": {
+      "title": "黄油面包（莫扎特）",
+      "summary": "E. 范·德·费尔德改编C大调（3/4）谐谑小品，包含滑音（glissando）、六连音、半音上行倚音、2º pp 8a sup.、Tre corde与Calando。"
+    },
+    "p56.1-la-gamme-par-tons": {
+      "title": "1 — 全音音阶",
+      "summary": "从F#2开始的6/8拍（Modéré）全音音阶，双手交替横跨3个八度上下行并反复。"
+    },
+    "p56.2-alternances": {
+      "title": "2 — 双手交替（Alternances）",
+      "summary": "2/4拍（Caressant）轻柔十六分音符，双手在黑白键之间交替进行；第4小节重复第3小节。"
+    },
+    "p56.3-croisement": {
+      "title": "3 — 双手交叉（Croisement）",
+      "summary": "慢速6/8拍（Lent）练习，左手先后从上方（dessus）和下方（dessous）交叉，以8va琶音和弦结束。"
+    },
+    "p56.4-arpeges": {
+      "title": "4 — 琶音（Arpèges）",
+      "summary": "2/4拍Legato双手交替琶音练习（含反复）。"
+    },
+    "p56.5-le-rossignol-a": {
+      "title": "5 — 夜莺（Le Rossignol） (a — 右手)",
+      "summary": "3/4拍A大调模仿节奏：右手高八度（8a Sup.）演奏，结尾带颤音（trill）。 (a — 右手)"
+    },
+    "p56.5-le-rossignol-b": {
+      "title": "5 — 夜莺（Le Rossignol） (b — 左手)",
+      "summary": "3/4拍A大调模仿节奏：右手高八度（8a Sup.）演奏，结尾带颤音（trill）。 (b — 左手)"
+    },
+    "p56.6-le-zebre": {
+      "title": "6 — 斑马（Le Zèbre）",
+      "summary": "2/4拍趣味小品，速度按Modéré – Vite – Rall.变化，含交替和弦、延长号与结尾琶音和弦。"
     }
   },
   "scoreText": {

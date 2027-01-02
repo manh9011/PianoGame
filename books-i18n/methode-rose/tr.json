@@ -110,6 +110,32 @@
           ]
         },
         {
+          "kind": "heading",
+          "level": 2,
+          "text": "Spinetten Piano-Forte'ye"
+        },
+        {
+          "kind": "figures",
+          "columns": 3,
+          "items": [
+            {
+              "imagePath": "images/p04-epinette.svg",
+              "alt": "Tek klavyeli ve ses tahtası rozetli 16. yüzyıl çokgen spineti",
+              "caption": "Spinet (1564): metal tellerin (her nota için bir tel) gerildiği yumuşak ağaç ses tahtası; her tel, tuşun harekete geçirdiği bir tüy mızrapla çekilerek çalınır."
+            },
+            {
+              "imagePath": "images/p04-clavecin.svg",
+              "alt": "Kavisli kasalı ve kalkık kapaklı 18. yüzyıl çift klavyeli klavsen",
+              "caption": "Klavsen (18. yy.): kuyruklu piyano biçiminde, 5 oktav genişliğinde, çoğunlukla zengin süslemeli ve bazen iki klavyeli; karga tüyü veya deriyle çekilen nota başına 2–3 tel."
+            },
+            {
+              "imagePath": "images/p04-pianoforte.svg",
+              "alt": "Destekli kapaklı, çekiç raylı ve üç pedallı erken dönem kare piano-forte",
+              "caption": "Piano-Forte: İtalyanca piano (yumuşak/hafif) ve forte (güçlü) sözcüklerinden gelir. Teller çekilmek yerine çekiçlerle vurularak çalınır — modern piyanomuza taşınan belirleyici icat."
+            }
+          ]
+        },
+        {
           "kind": "callout",
           "tone": "tip",
           "title": "Méthode Rose'dan bir mesaj",

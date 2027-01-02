@@ -58,25 +58,42 @@
   },
   "lessons": {
     "foreword-essor": {
-      "title": "Essor — wprowadzenie",
-      "summary": "Dalszy ciąg Méthode Rose: od folkloru do klasyki i muzyki współczesnej.",
+      "title": "ESSOR — Wprowadzenie i rutyna ćwiczeń",
+      "summary": "Przejdź płynnie z Méthode Rose do repertuaru ludowego, klasycznego i współczesnego dzięki przejrzystej 4-etapowej metodzie codziennego ćwiczenia.",
       "theoryBlocks": [
         {
           "kind": "heading",
           "level": 2,
-          "text": "Od klasyki do współczesności"
+          "text": "Rozwinięcie skrzydeł po Méthode Rose"
         },
         {
           "kind": "paragraph",
-          "text": "ESSOR zaprasza młodego pianistę do odkrywania folkloru, muzyki klasycznej i współczesnej"
+          "text": "Niech tytuł tego zbioru stanie się prawdziwym symbolem lotu młodego pianisty ku wszystkim źródłom muzyki: folklorowi, klasyce i współczesności. Dwaj wybitni kompozytorzy — Pierre Maillard-Verger i Pierrick Houdy — napisali oryginalne utwory współczesne specjalnie dla ESSOR."
         },
         {
-          "kind": "paragraph",
-          "text": "Pierre Maillard-Verger, laureat Grand Prix de Rome, oraz Pierick Houdy, laureat Prix de Rome, napisali utwory specjalnie dla ESSOR. Oryginalne ilustracje wykonał Paul Guimezanes. © Éditions Van de Velde, 1960."
+          "kind": "heading",
+          "level": 3,
+          "text": "Twoja 4-etapowa rutyna ćwiczeń"
+        },
+        {
+          "kind": "list",
+          "ordered": true,
+          "items": [
+            "Czytaj przed graniem: rozpoznaj znaki przykluczowe, metrum, klucze oraz najwyższe i najniższe dźwięki, zanim dotkniesz klawiszy.",
+            "Ręce osobno w spokojnym tempie: sprawdź dokładne palcowanie, płynne podkładanie kciuka i rozluźnione nadgarstki.",
+            "Ręce razem powoli: dokładnie wyrównuj równoczesne dźwięki, wsłuchuj się w równowagę między melodią a akompaniamentem i przestrzegaj pauz.",
+            "Wykończenie muzyczne: wprowadzaj zapisane formuły rytmiczne, warianty artykulacji, dynamikę i zmiany tempa dopiero wtedy, gdy same nuty nie sprawiają już wysiłku."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Jak korzystać z tego podręcznika",
+          "text": "Każdy rozdział otwiera praktyczny przewodnik techniczny omawiający dokładnie te wyzwania, które Cię czekają. Przeczytaj go krótko przed rozpoczęciem ćwiczeń, aby każda sesja miała jasny cel."
         }
       ]
     },
-    "ex01-ut-majeur": {
+    "p3.1-tonalites-ut-majeur": {
       "title": "Ćwiczenie 1 — C-dur",
       "summary": "Czytaj nuty zapisane większym drukiem, grając jednocześnie z obu pięciolinii. Mniejsze nuty również należy grać: pokazują przebieg partii drugiej ręki. Powtórz od znaku repetycji.",
       "practiceTips": [
@@ -84,7 +101,7 @@
         "Zagraj wszystkie zapisane nuty, także te wydrukowane mniejszym drukiem."
       ]
     },
-    "ex02-la-mineur": {
+    "p3.2-tonalites-la-mineur": {
       "title": "Ćwiczenie 2 — a-moll",
       "summary": "Czytaj nuty zapisane większym drukiem w obu pięcioliniach, grając również mniejsze nuty. W takcie 5 sol jest podwyższone.",
       "practiceTips": [
@@ -93,33 +110,111 @@
       ]
     },
     "rhythm-reading-intro": {
-      "title": "Wskazówki rytmiczne",
-      "summary": "Czytaj zapisane wartości rytmiczne: ćwierćnuta trwa tyle co dwie ósemki.",
+      "title": "Wskazówki rytmiczne i podział wartości",
+      "summary": "Opanuj podział ćwierćnuty na dwie ósemki i stosuj formuły rytmiczne A–E w ćwiczeniach w C-dur i a-moll.",
       "theoryBlocks": [
         {
           "kind": "heading",
           "level": 2,
-          "text": "Prawidłowe wykonanie wartości rytmicznych"
+          "text": "Właściwe odmierzanie wartości rytmicznych"
         },
         {
           "kind": "paragraph",
-          "text": "Ćwierćnuta trwa tyle co dwie ósemki. Powtórz poprzednie ćwiczenia, stosując podane rytmy."
+          "text": "Jedna ćwierćnuta równa się dwóm ósemkom. Wróć do pierwszych ćwiczeń w C-dur i a-moll, stosując pięć poniższych zapisanych formuł rytmicznych."
         },
         {
           "kind": "diagram",
           "diagramId": "rhythm-patterns",
-          "caption": "Ćwierćnuta = dwie ósemki"
+          "caption": "Jedna ćwierćnuta = dwie ósemki"
+        },
+        {
+          "kind": "list",
+          "ordered": true,
+          "items": [
+            "Licz głośno przed rozpoczęciem gry, aby równy puls nie chwiał się na kreskach taktowych.",
+            "Nadaj dźwiękom akcentowanym (>) wyrazisty, świadomy impuls bez usztywniania dłoni.",
+            "W formule B (metrum 3/8 i 2/4) zachowaj grupę szesnastek lekką i równą zamiast się spieszyć."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Najpierw stabilne tempo",
+          "text": "Przy przechodzeniu między formułami od A do E utrzymuj powolny, niezmienny puls metronomu; precyzja zawsze wygrywa z szybkością."
         }
       ]
     },
-    "ex04-notes-tenues": {
-      "title": "4 — Dźwięki trzymane",
-      "summary": "W każdej ręce przytrzymaj G w pierwszym systemie do pauzy półnutowej, a następnie C w drugim systemie przez wiązania. Ruchome ćwierćnuty graj innymi palcami.",
+    "p3.1-tonalites-ut-majeur-rythme-a": {
+      "title": "Ćwiczenie 1 — C-dur · A · 4/4",
+      "summary": "Zastosuj rytm A w obu rękach. Zagraj także małe nuty.",
       "practiceTips": [
-        "Trzymaj klawisz G/C przez całe wiązanie; nie uderzaj ponownie nut połączonych łukiem."
+        "Zagraj także małe nuty. Przytrzymaj końcową półnutę przez dwa uderzenia."
       ]
     },
-    "ex03-rythme": {
+    "p3.2-tonalites-la-mineur-rythme-a": {
+      "title": "Ćwiczenie 2 — a-moll · A · 4/4",
+      "summary": "Zastosuj rytm A w obu rękach. Zagraj także małe nuty.",
+      "practiceTips": [
+        "Zagraj także małe nuty. Przytrzymaj końcową półnutę przez dwa uderzenia."
+      ]
+    },
+    "p3.1-tonalites-ut-majeur-rythme-b": {
+      "title": "Ćwiczenie 1 — C-dur · B · 3/8",
+      "summary": "Zastosuj rytm B w obu rękach. Zagraj także małe nuty.",
+      "practiceTips": [
+        "W tym opracowaniu końcowa półnuta znajduje się w osobnym takcie 2/4."
+      ]
+    },
+    "p3.2-tonalites-la-mineur-rythme-b": {
+      "title": "Ćwiczenie 2 — a-moll · B · 3/8",
+      "summary": "Zastosuj rytm B w obu rękach. Zagraj także małe nuty.",
+      "practiceTips": [
+        "W tym opracowaniu końcowa półnuta znajduje się w osobnym takcie 2/4."
+      ]
+    },
+    "p3.1-tonalites-ut-majeur-rythme-c": {
+      "title": "Ćwiczenie 1 — C-dur · C · 3/4",
+      "summary": "Zastosuj rytm C w obu rękach. Zagraj także małe nuty.",
+      "practiceTips": [
+        "Zagraj także małe nuty. Przytrzymaj końcową półnutę przez dwa uderzenia."
+      ]
+    },
+    "p3.2-tonalites-la-mineur-rythme-c": {
+      "title": "Ćwiczenie 2 — a-moll · C · 3/4",
+      "summary": "Zastosuj rytm C w obu rękach. Zagraj także małe nuty.",
+      "practiceTips": [
+        "Zagraj także małe nuty. Przytrzymaj końcową półnutę przez dwa uderzenia."
+      ]
+    },
+    "p3.1-tonalites-ut-majeur-rythme-d": {
+      "title": "Ćwiczenie 1 — C-dur · D · 3/4",
+      "summary": "Zastosuj rytm D w obu rękach. Zagraj także małe nuty.",
+      "practiceTips": [
+        "Zagraj także małe nuty. Przytrzymaj końcową półnutę przez dwa uderzenia."
+      ]
+    },
+    "p3.2-tonalites-la-mineur-rythme-d": {
+      "title": "Ćwiczenie 2 — a-moll · D · 3/4",
+      "summary": "Zastosuj rytm D w obu rękach. Zagraj także małe nuty.",
+      "practiceTips": [
+        "Zagraj także małe nuty. Przytrzymaj końcową półnutę przez dwa uderzenia."
+      ]
+    },
+    "p3.1-tonalites-ut-majeur-rythme-e": {
+      "title": "Ćwiczenie 1 — C-dur · E · 3/4",
+      "summary": "Zastosuj rytm E w obu rękach. Zagraj także małe nuty.",
+      "practiceTips": [
+        "Zagraj także małe nuty. Przytrzymaj końcową półnutę przez dwa uderzenia."
+      ]
+    },
+    "p3.2-tonalites-la-mineur-rythme-e": {
+      "title": "Ćwiczenie 2 — a-moll · E · 3/4",
+      "summary": "Zastosuj rytm E w obu rękach. Zagraj także małe nuty.",
+      "practiceTips": [
+        "Zagraj także małe nuty. Przytrzymaj końcową półnutę przez dwa uderzenia."
+      ]
+    },
+    "p3.3-rythmes-ut-majeur": {
       "title": "Ćwiczenie 3 — C-dur",
       "summary": "Ćwicz rytmy ćwierćnut i ósemek w naprzemiennych frazach melodycznych. Śledź duże nuty wskazanej ręki; mniejsze nuty drugiej ręki również należy zagrać w odstępie oktawy.",
       "practiceTips": [
@@ -127,23 +222,52 @@
         "Czytaj duże nuty każdej frazy i graj obiema rękami jednocześnie, także małe nuty."
       ]
     },
-    "ex07-coucou": {
-      "title": "7 — Kukułka",
-      "summary": "Krótki utwór w metrum 2/4, zapisany w kluczu wiolinowym dla obu rąk; partie odpowiadają sobie jak echo. Prawa ręka gra cicho, lewa wyraźnie. D.C.: powrót na początek.",
-      "practiceTips": [
-        "Graj prawą ręką cicho (p), a lewą wyraźnie (f), jak echo.",
-        "Zachowaj Es i przy D.C. wróć na początek."
+    "p04-notes-tenues-premieres-pieces-guide": {
+      "title": "Dźwięki przetrzymywane i pierwsze utwory",
+      "summary": "Utrzymuj przytrzymywane palce lekko oparte bez napięcia, kształtując echa, frazy i rezonans w pierwszych utworach.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Niezależność palców przy dźwiękach przetrzymywanych"
+        },
+        {
+          "kind": "paragraph",
+          "text": "W studiach z dźwiękami przetrzymywanymi (4 i 4bis) zatrzymane palce spokojnie spoczywają na dnie swoich klawiszy, podczas gdy poruszające się palce grają ponad nimi czysto i równo. Nigdy nie ściskaj klawisza ani nie blokuj nadgarstka podczas trzymania dźwięku."
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Entre amis i Petit prélude: prowadź akompaniament lewej ręki cicho pod śpiewną, płynnie połączoną melodią prawej ręki.",
+            "Coucou (echa): skontrastuj każde główne zawołanie z cichszym, delikatnym echem tuż po nim.",
+            "Berceuse i Il était une fois: kształtuj długie frazy legato jak spokojny oddech; pozwól końcowemu akordowi miękko wybrzmieć.",
+            "Carillon: dąż do dzwonkowej przejrzystości i równego balansu w powtarzających się figurach."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Sprawdź nadgarstek",
+          "text": "Między frazami sprawdź, czy nadgarstek może swobodnie, miękko unieść się w górę. Jeśli wydaje się sztywny, łagodnie oprzyj ciężar ręki i zwolnij nadmierny nacisk na przytrzymywane klawisze."
+        }
       ]
     },
-    "ex06-petit-prelude": {
-      "title": "6 — Małe preludium",
-      "summary": "Utwór w C-dur i metrum 4/4. Lewa ręka gra krótkie, oddzielone dźwięki; prawa odpowiada frazami legato. W ostatnim takcie lewa ręka przekracza do wysokiego C.",
+    "p4.1-4-notes-tenues": {
+      "title": "4 — Dźwięki trzymane",
+      "summary": "W każdej ręce przytrzymaj G w pierwszym systemie do pauzy półnutowej, a następnie C w drugim systemie przez wiązania. Ruchome ćwierćnuty graj innymi palcami.",
       "practiceTips": [
-        "Rozpocznij każdą grupę krótkim, oddzielonym dźwiękiem lewej ręki; prawa odpowiada trzema dźwiękami legato.",
-        "W ostatnim takcie lewą ręką sięgnij przez prawą do wysokiego C. Przytrzymaj oba dźwięki prawego akordu zgodnie z łukami."
+        "Trzymaj klawisz G/C przez całe wiązanie; nie uderzaj ponownie nut połączonych łukiem."
       ]
     },
-    "ex05-entre-amis": {
+    "p4.1-4bis-notes-tenues-variante": {
+      "title": "4bis — Warianty",
+      "summary": "Warianty rytmiczne ćwiczenia 4 w metrum 3/4. Trzymaj półnutę z kropką związaną łukiem przez całą część.",
+      "practiceTips": [
+        "Graj połączone ósemki równo, nie podnosząc przytrzymywanego palca."
+      ]
+    },
+    "p4.2-5-entre-amis": {
       "title": "Wśród przyjaciół",
       "summary": "Krótki, liryczny utwór w C-dur autorstwa P. Maillard-Vergera. Czytaj oba głosy i przytrzymuj dźwięki związane łukiem bez ponownego uderzania.",
       "practiceTips": [
@@ -151,721 +275,1100 @@
         "Podążaj za wydrukowanymi łukami; nie uderzaj ponownie dźwięku związanego."
       ]
     },
-    "berceuse": {
+    "p4.3-6-petit-prelude": {
+      "title": "6 — Małe preludium",
+      "summary": "Utwór w C-dur i metrum 4/4. Lewa ręka gra krótkie, oddzielone dźwięki; prawa odpowiada frazami legato. W ostatnim takcie lewa ręka przekracza do wysokiego C.",
+      "practiceTips": [
+        "Rozpocznij każdą grupę krótkim, oddzielonym dźwiękiem lewej ręki; prawa odpowiada trzema dźwiękami legato.",
+        "W ostatnim takcie lewą ręką sięgnij przez prawą do wysokiego C. Przytrzymaj oba dźwięki prawego akordu zgodnie z łukami."
+      ]
+    },
+    "p4.4-7-le-coucou": {
+      "title": "7 — Kukułka",
+      "summary": "Krótki utwór w metrum 2/4, zapisany w kluczu wiolinowym dla obu rąk; partie odpowiadają sobie jak echo. Prawa ręka gra cicho, lewa wyraźnie. D.C.: powrót na początek.",
+      "practiceTips": [
+        "Graj prawą ręką cicho (p), a lewą wyraźnie (f), jak echo.",
+        "Zachowaj Es i przy D.C. wróć na początek."
+      ]
+    },
+    "p5.1-berceuse": {
       "title": "Kołysanka",
       "summary": "Według F. Schuberta. Graj melodię bardzo cicho i łagodnie nad akompaniamentem lewej ręki.",
       "practiceTips": [
         "Przy D.C. wróć na początek i zakończ przy „Fin” w takcie 8."
       ]
     },
-    "notes-elevees-2-4": {
-      "title": "Wysokie dźwięki — ćwiczenia 2 i 4",
-      "summary": "Najpierw odczytaj nuty i prawidłowo ułóż rękę. Zagraj ćwiczenie 2 prawą ręką, a następnie ćwiczenie 4 lewą.",
-      "practiceTips": [
-        "Zagraj ćwiczenie 2 łącznie cztery razy, a ćwiczenie 4 dwa razy."
-      ]
-    },
-    "ex04bis-variantes": {
-      "title": "4bis — Warianty",
-      "summary": "Warianty rytmiczne ćwiczenia 4 w metrum 3/4. Trzymaj półnutę z kropką związaną łukiem przez całą część.",
-      "practiceTips": [
-        "Graj połączone ósemki równo, nie podnosząc przytrzymywanego palca."
-      ]
-    },
-    "il-etait-une-fois": {
+    "p5.2-il-etait-une-fois": {
       "title": "Dawno temu!...",
       "summary": "Utwór E. Van de Veldego w C-dur (2/4). Obie ręce wymieniają płynne frazy po cztery ósemki.",
       "practiceTips": [
         "Przestrzegaj dynamiki i łagodnie zwalniaj przy „rall.” oraz „poco rall.”."
       ]
     },
-    "carillon": {
+    "p6.1-carillon": {
       "title": "Carillon",
       "summary": "Utwór o charakterze dzwonów w metrum 3/4. Na przemian głośne takty (f) i ciche echa (p), zakończone akordem 8va.",
       "practiceTips": [
         "Zwróć uwagę na zmiany kluczy w lewej ręce oraz oznaczenie 8va w ostatnim takcie."
       ]
     },
-    "notes-elevees-1-3": {
-      "title": "Wysokie dźwięki — ćwiczenia 1 i 3",
-      "summary": "Najpierw odczytaj nuty i ułóż rękę. Zagraj ćwiczenie 1 prawą ręką, a następnie 3 lewą (3/4).",
+    "p07-notes-elevees-accords-guide": {
+      "title": "Wysokie dźwięki na liniach dodanych i podstawowe akordy",
+      "summary": "Czytaj dźwięki na liniach dodanych dokładnie przed ułożeniem ręki, prowadź śpiewnie Sérénité i równoważ dwudźwięki oraz trójdźwięki.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Czytanie poza pięciolinią"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Przed zagraniem ćwiczeń w wysokim rejestrze (G–A–H–C w kluczu wiolinowym, H–C–D–E w kluczu basowym) zastosuj dokładną wskazówkę z książki: najpierw przeczytaj nuty, a potem zagraj, układając rękę pewnie w odpowiedniej pozycji na klawiaturze."
+        },
+        {
+          "kind": "list",
+          "ordered": true,
+          "items": [
+            "Nazwij głośno dźwięki na liniach dodanych, zanim poruszysz palcami.",
+            "Przenoś całe ramię płynnie do nowej oktawy zamiast sięgać na ślepo ze starej pozycji dłoni.",
+            "W Sérénité (P. Maillard-Verger) dąż do ciepłego, niespiesznego śpiewnego tonu z cichą, wspierającą harmonią."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "note",
+          "title": "Dwudźwięki i trójdźwięki",
+          "text": "Niech wszystkie dźwięki każdego akordu zabrzmią dokładnie w tej samej chwili dzięki naturalnemu ciężarowi ramienia — unikaj ich rozkładania i uderzania w klawisze."
+        }
+      ]
+    },
+    "p7.1-1-notes-elevees-sol": {
+      "title": "Wysokie dźwięki — ćwiczenia 1 i 3 (Ćw. 1 — Klucz wiolinowy)",
+      "summary": "Najpierw odczytaj nuty i ułóż rękę. Zagraj ćwiczenie 1 prawą ręką, a następnie 3 lewą (3/4). (Ćw. 1 — Klucz wiolinowy)",
       "practiceTips": [
         "Zagraj ćwiczenie 1 cztery razy, a ćwiczenie 3 dwa razy."
       ]
     },
-    "serenite": {
+    "p7.2-2-notes-elevees-sol": {
+      "title": "Wysokie dźwięki — ćwiczenia 1 i 3 (Ćw. 2 — Klucz wiolinowy)",
+      "summary": "Najpierw odczytaj nuty i ułóż rękę. Zagraj ćwiczenie 1 prawą ręką, a następnie 3 lewą (3/4). (Ćw. 2 — Klucz wiolinowy)",
+      "practiceTips": [
+        "Zagraj ćwiczenie 1 cztery razy, a ćwiczenie 3 dwa razy."
+      ]
+    },
+    "p7.3-3-notes-elevees-fa": {
+      "title": "Wysokie dźwięki — ćwiczenia 2 i 4 (Ćw. 3 — Klucz basowy)",
+      "summary": "Najpierw odczytaj nuty i prawidłowo ułóż rękę. Zagraj ćwiczenie 2 prawą ręką, a następnie ćwiczenie 4 lewą. (Ćw. 3 — Klucz basowy)",
+      "practiceTips": [
+        "Zagraj ćwiczenie 2 łącznie cztery razy, a ćwiczenie 4 dwa razy."
+      ]
+    },
+    "p7.4-4-notes-elevees-fa": {
+      "title": "Wysokie dźwięki — ćwiczenia 2 i 4 (Ćw. 4 — Klucz basowy)",
+      "summary": "Najpierw odczytaj nuty i prawidłowo ułóż rękę. Zagraj ćwiczenie 2 prawą ręką, a następnie ćwiczenie 4 lewą. (Ćw. 4 — Klucz basowy)",
+      "practiceTips": [
+        "Zagraj ćwiczenie 2 łącznie cztery razy, a ćwiczenie 4 dwa razy."
+      ]
+    },
+    "p7.5-serenite": {
       "title": "Spokój (Sérénité)",
       "summary": "Spokojny, łagodny utwór P. Maillarda-Vergera w metrum 4/4. Dbaj o płynne legato i równowagę rąk.",
       "practiceTips": [
         "Przytrzymaj dźwięk D4 na łuku w takcie 4 bez ponownego uderzania."
       ]
     },
-    "accords-2-3-sons": {
+    "p7.6-6-accords-2-et-3-sons": {
       "title": "Akordy dwu- i trzydźwiękowe",
       "summary": "Ćwiczenie akordowe w C-dur i c-moll, grane wolno i wyraźnie akcentowane.",
       "practiceTips": [
         "Uderzaj wszystkie dźwięki akordu jednocześnie i powtarzaj każdą część dwa razy."
       ]
     },
-    "p08-ex07-la-mineur": {
+    "p08-tonalites-do-la-guide": {
+      "title": "C-dur i a-moll — Legato, staccato i podkładanie kciuka",
+      "summary": "Wypracuj płynne przejścia kciuka, poznaj spokojne dysonanse i skontrastuj sprężyste staccato ze śpiewnym legato.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Przygotowanie do gam i kontrast artykulacji"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Ten rozdział łączy tonacje C-dur i a-moll z podstawowym przygotowaniem do gry gam: zwróć uwagę na różnicę między dużymi drukowanymi nutami a małymi nutami pomocniczymi oraz prowadź kciuk blisko klawiszy przed zmianą pozycji."
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Passage du pouce (Ex. 8–9): trzymaj kciuk luźno i poziomo, aby płynnie przechodził pod dłonią bez unoszenia łokcia.",
+            "Dissonances (Ex. 10): przytrzymaj każde harmoniczne zderzenie ze spokojem i wsłuchaj się, jak rozwiązuje się ono w ciepło i konsonans.",
+            "Legato–Staccato (PDF 11): z początku wyolbrzymiaj kontrast — głębokie, połączone klawisze dla legato oraz lekkie, sprężyste opuszki dla staccato."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Charakter taneczny i ludowy",
+          "text": "Nadaj żywą sprężystość Bourrée d'Auvergne, klarowną klasyczną elegancję Andantino Clementiego i wyraźną budowę zdań muzycznych w Étude de phrasé."
+        }
+      ]
+    },
+    "p8.1-7-tonalites-la-mineur": {
       "title": "7 — a-moll",
       "summary": "Ćwiczenie czytania i koordynacji obu rąk w a-moll na 3/4."
     },
-    "p08-ex08-passage-pouce-ut": {
+    "p8.2-8-preparation-gammes-ut-majeur": {
       "title": "8 — Podkładanie kciuka (C-dur)",
       "summary": "Przygotowanie do gamy C-dur z końcową kadencją akordową."
     },
-    "p08-ex09-passage-pouce-la": {
+    "p8.3-9-preparation-gammes-la-mineur": {
       "title": "9 — Podkładanie kciuka (a-moll)",
       "summary": "Przygotowanie do a-moll harmonicznej (gis) z repetycjami i akordami."
     },
-    "p08-ex10-dissonances": {
+    "p8.4-10-dissonances": {
       "title": "10 — Dysonanse",
       "summary": "Ćwiczenie sostenuto na dysonansach z dynamiką mf/f i fermatą. Zagraj 3 razy."
     },
-    "p09-bourree-dauvergne": {
+    "p9.1-bourree-d-auvergne": {
       "title": "Bourrée d'Auvergne",
       "summary": "Żywy, wiejski taniec z Owernii (E. Van de Velde). Mocno akcentuj pierwszą miarę taktu."
     },
-    "p10-andantino-clementi": {
+    "p10.1-andantino": {
       "title": "Andantino (Clementi)",
       "summary": "Utwór na 3/4 według Clementiego. Powtórz pierwszych osiem taktów i zwolnij na końcu."
     },
-    "p10-savez-vous-planter-les-choux": {
+    "p10.2-savez-vous-planter-les-choux": {
       "title": "Savez-vous planter les choux?",
       "summary": "Francuska piosenka ludowa na 6/8 z tekstem i D.C."
     },
-    "p11-legato-staccato-1-2": {
-      "title": "Legato–Staccato (nr 1–2)",
-      "summary": "Obie ręce w kluczu wiolinowym: kontrast legato, staccato i par łuk/kropka."
+    "p11.1-1-legato-staccato": {
+      "title": "Legato–Staccato (nr 1–2) (Ćw. 1)",
+      "summary": "Obie ręce w kluczu wiolinowym: kontrast legato, staccato i par łuk/kropka. (Ćw. 1)"
     },
-    "p11-legato-staccato-3-4": {
-      "title": "Legato–Staccato (nr 3–4)",
-      "summary": "Obie ręce w kluczu basowym: płynne przejścia między legato i staccato."
+    "p11.2-2-legato-staccato": {
+      "title": "Legato–Staccato (nr 1–2) (Ćw. 2)",
+      "summary": "Obie ręce w kluczu wiolinowym: kontrast legato, staccato i par łuk/kropka. (Ćw. 2)"
     },
-    "p11-bavardage": {
+    "p11.3-3-legato-staccato": {
+      "title": "Legato–Staccato (nr 3–4) (Ćw. 3)",
+      "summary": "Obie ręce w kluczu basowym: płynne przejścia między legato i staccato. (Ćw. 3)"
+    },
+    "p11.4-4-legato-staccato": {
+      "title": "Legato–Staccato (nr 3–4) (Ćw. 4)",
+      "summary": "Obie ręce w kluczu basowym: płynne przejścia między legato i staccato. (Ćw. 4)"
+    },
+    "p11.5-bavardage": {
       "title": "Bavardage",
       "summary": "Naprzemienny dialog obu rąk na 2/4 przy równym pulsie."
     },
-    "p11-etude-de-phrase": {
+    "p11.6-etude-de-phrase": {
       "title": "Étude de phrasé",
       "summary": "Etiuda frazowania odróżniająca legato, staccato i louré z końcowym cédez."
     },
-    "p12-ex07-fa-majeur": {
+    "p12-tonalites-fa-re-guide": {
+      "title": "F-dur i d-moll (1♭) — 7 artykulacji i rytmy punktowane",
+      "summary": "Utrwal dźwięk B♭ (b), stosuj 7 wzorów artykulacji z PDF 12, opanuj rytmy punktowane i prowadź dwugłosowe kanony.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Znaki przykluczowe: 1 bemol (B♭ / b)"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Sprawdź przed rozpoczęciem każde B, aby b naturalnie układało się pod palcami. W F-dur zwróć uwagę na przejście przez 4. palec prawej ręki przed podłożeniem kciuka — nie zmuszaj kciuka do gry na czarnym klawiszu."
+        },
+        {
+          "kind": "callout",
+          "tone": "note",
+          "title": "PDF 12 — Siedem wzorów artykulacji",
+          "text": "Gdy pewnie opanujesz ćwiczenie, powtórz je wszystkimi 7 zapisanymi artykulacjami: (1) w całości staccato, (2) w całości legato, (3) naprzemiennie dwudźwiękowe łuki i staccato oraz (4–7) mieszane ugrupowania rytmiczne."
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Notes pointées (PDF 15): w myślach dziel takt na szesnastki, aby figury punktowane pozostały ostre i precyzyjne, a nie ospałe czy swingowane.",
+            "Kanony (Brise de printemps, Marée montante): słuchaj obu rąk jednakowo uważnie — drugi głos powinien odpowiadać tak samo wyraźnym kształtem jak pierwszy.",
+            "Utwory klasyczne (Diabelli, Clementi, Mozart): prowadź figury akompaniamentu lekko i równo, aby każda melodia mogła rozbłysnąć."
+          ]
+        }
+      ]
+    },
+    "p12.1-7-tonalites-fa-majeur": {
       "title": "7 — F-dur",
       "summary": "F-dur (jeden bemol), ręce równolegle. Po osiem dźwięków: wszystkie staccato; wszystkie legato; cztery staccato i cztery legato; cztery legato i cztery staccato; dwa staccato i dwa legato; dwa legato i dwa staccato; trzy legato i jeden staccato. Każdą z trzech ostatnich grup zagraj dwa razy."
     },
-    "p12-ex08-re-mineur": {
+    "p12.1-7-tonalites-fa-majeur-articulation-1": {
+      "title": "7 — F-dur (Artykulacja 1 (staccato))",
+      "summary": "F-dur (jeden bemol), ręce równolegle. Po osiem dźwięków: wszystkie staccato; wszystkie legato; cztery staccato i cztery legato; cztery legato i cztery staccato; dwa staccato i dwa legato; dwa legato i dwa staccato; trzy legato i jeden staccato. Każdą z trzech ostatnich grup zagraj dwa razy. (Artykulacja 1 (staccato))"
+    },
+    "p12.1-7-tonalites-fa-majeur-articulation-2": {
+      "title": "7 — F-dur (Artykulacja 2 (legato))",
+      "summary": "F-dur (jeden bemol), ręce równolegle. Po osiem dźwięków: wszystkie staccato; wszystkie legato; cztery staccato i cztery legato; cztery legato i cztery staccato; dwa staccato i dwa legato; dwa legato i dwa staccato; trzy legato i jeden staccato. Każdą z trzech ostatnich grup zagraj dwa razy. (Artykulacja 2 (legato))"
+    },
+    "p12.1-7-tonalites-fa-majeur-articulation-3": {
+      "title": "7 — F-dur (Artykulacja 3 (naprzemiennie))",
+      "summary": "F-dur (jeden bemol), ręce równolegle. Po osiem dźwięków: wszystkie staccato; wszystkie legato; cztery staccato i cztery legato; cztery legato i cztery staccato; dwa staccato i dwa legato; dwa legato i dwa staccato; trzy legato i jeden staccato. Każdą z trzech ostatnich grup zagraj dwa razy. (Artykulacja 3 (naprzemiennie))"
+    },
+    "p12.1-7-tonalites-fa-majeur-articulation-4": {
+      "title": "7 — F-dur (Artykulacja 4)",
+      "summary": "F-dur (jeden bemol), ręce równolegle. Po osiem dźwięków: wszystkie staccato; wszystkie legato; cztery staccato i cztery legato; cztery legato i cztery staccato; dwa staccato i dwa legato; dwa legato i dwa staccato; trzy legato i jeden staccato. Każdą z trzech ostatnich grup zagraj dwa razy. (Artykulacja 4)"
+    },
+    "p12.1-7-tonalites-fa-majeur-articulation-5": {
+      "title": "7 — F-dur (Artykulacja 5)",
+      "summary": "F-dur (jeden bemol), ręce równolegle. Po osiem dźwięków: wszystkie staccato; wszystkie legato; cztery staccato i cztery legato; cztery legato i cztery staccato; dwa staccato i dwa legato; dwa legato i dwa staccato; trzy legato i jeden staccato. Każdą z trzech ostatnich grup zagraj dwa razy. (Artykulacja 5)"
+    },
+    "p12.1-7-tonalites-fa-majeur-articulation-6": {
+      "title": "7 — F-dur (Artykulacja 6)",
+      "summary": "F-dur (jeden bemol), ręce równolegle. Po osiem dźwięków: wszystkie staccato; wszystkie legato; cztery staccato i cztery legato; cztery legato i cztery staccato; dwa staccato i dwa legato; dwa legato i dwa staccato; trzy legato i jeden staccato. Każdą z trzech ostatnich grup zagraj dwa razy. (Artykulacja 6)"
+    },
+    "p12.1-7-tonalites-fa-majeur-articulation-7": {
+      "title": "7 — F-dur (Artykulacja 7)",
+      "summary": "F-dur (jeden bemol), ręce równolegle. Po osiem dźwięków: wszystkie staccato; wszystkie legato; cztery staccato i cztery legato; cztery legato i cztery staccato; dwa staccato i dwa legato; dwa legato i dwa staccato; trzy legato i jeden staccato. Każdą z trzech ostatnich grup zagraj dwa razy. (Artykulacja 7)"
+    },
+    "p12.2-8-tonalites-re-mineur": {
       "title": "8 — d-moll",
       "summary": "Równoległe ćwiczenie pięciopalcowe w d-moll harmonicznym (cis)."
     },
-    "p12-ex09-passage-pouce-fa": {
+    "p12.3-9-passage-du-pouce-fa-majeur": {
       "title": "9 — Podkładanie kciuka (F-dur)",
       "summary": "Przygotuj gamę F-dur, płynnie podkładając kciuk. Powtórz takty 1–5, a końcową całą nutę zagraj tylko raz."
     },
-    "p12-ex10-passage-pouce-re": {
+    "p12.4-10-passage-du-pouce-re-mineur": {
       "title": "10 — Podkładanie kciuka (d-moll)",
       "summary": "Przygotowanie w d-moll harmonicznym (b, cis) z dwiema repetycjami."
     },
-    "p12-ex11-la-caille": {
+    "p12.5-11-la-caille": {
       "title": "11 — La Caille",
       "summary": "Ćwiczenie rytmiczne 3/8 z wyraźnymi akcentami i repetycją."
     },
-    "p13-rondo-diabelli": {
+    "p12.5-11-la-caille-variante": {
+      "title": "11 — La Caille (alternatywne palcowanie — Prawa ręka 3-2-1 / Lewa ręka 4-3-2)",
+      "summary": "Ćwiczenie rytmiczne 3/8 z wyraźnymi akcentami i repetycją. (alternatywne palcowanie — Prawa ręka 3-2-1 / Lewa ręka 4-3-2)"
+    },
+    "p13.1-rondo-diabelli": {
       "title": "1 — Rondo (Diabelli)",
       "summary": "Utwór Grazioso na 6/8 w C-dur; zmiana na klucz basowy w lewej ręce w takcie 8."
     },
-    "p13-au-moulin": {
+    "p13.2-au-moulin": {
       "title": "2 — Au Moulin",
       "summary": "Opr. E. Van de Velde, Moderato ben marcato z kontrastami dynamiki i rall."
     },
-    "p13-la-tortue-en-marche": {
+    "p13.3-la-tortue-en-marche-dissonances": {
       "title": "3 — La Tortue en Marche — Dysonanse",
       "summary": "Powolne ćwiczenie naprzemienne sekund lewej ręki i pojedynczych nut prawej."
     },
-    "p14-la-tour-prends-garde": {
+    "p14.1-4-la-tour-prends-garde": {
       "title": "4 — La Tour, Prends Garde!",
       "summary": "Francuska piosenka na 6/8 z tekstem i D.C. (3 razy)."
     },
-    "p14-gentil-coquelicot": {
+    "p14.2-5-gentil-coquelicot": {
       "title": "5 — Gentil Coquelicot",
       "summary": "Francuska piosenka ze zmianami metrum 3/4–2/4, tekstem i D.C."
     },
-    "p14-a-paris": {
+    "p14.3-6-a-paris-a-paris": {
       "title": "6 — A Paris, à Paris...",
       "summary": "Żywa piosenka na 2/4; 3 powtórzenia i przyspieszenie do ff."
     },
-    "p15-ex01-notes-elevees": {
+    "p15.0-notes-elevees-graves-tableau": {
+      "title": "1 — Wysokie nuty na liniach dodanych (Tabela odczytu)",
+      "summary": "Czytanie wysokich nut nad kluczem wiolinowym (g–e). (Tabela odczytu)"
+    },
+    "p15.1-1-notes-elevees": {
       "title": "1 — Wysokie nuty na liniach dodanych",
       "summary": "Czytanie wysokich nut nad kluczem wiolinowym (g–e)."
     },
-    "p15-ex02-notes-graves": {
+    "p15.2-2-notes-graves": {
       "title": "2 — Niskie nuty na liniach dodanych",
       "summary": "Czytanie niskich nut pod kluczem wiolinowym (c–g)."
     },
-    "p15-ex03-notes-pointees-sol": {
+    "p15.3-3-notes-pointees-rythmes-sol": {
       "title": "3 — Nuty z kropką — Rytmy (Wiolinowy)",
       "summary": "Rytmy punktowane na 4/4 dla obu rąk w kluczu wiolinowym."
     },
-    "p15-ex04-notes-pointees-fa": {
+    "p15.4-4-notes-pointees-rythmes-fa": {
       "title": "4 — Nuty z kropką — Rytmy (Basowy)",
       "summary": "Rytmy punktowane na 3/4 dla obu rąk w kluczu basowym."
     },
-    "p15-jeux-de-lumiere": {
+    "p15.5-5-jeux-de-lumiere": {
       "title": "5 — Jeux de Lumière (P. Maillard-Verger)",
       "summary": "Andantino na 3/4 w d-moll z cis i delikatnym frazowaniem."
     },
-    "p16-brise-de-printemps": {
+    "p16.1-6-brise-de-printemps": {
       "title": "6 — Brise de Printemps (Kanon w F-dur)",
       "summary": "Dwugłosowy kanon w F-dur na 4/4."
     },
-    "p16-maree-montante": {
+    "p16.2-7-maree-montante": {
       "title": "7 — Marée Montante (Kanon w d-moll)",
       "summary": "Dwugłosowy kanon w d-moll na 3/4 łączący staccato i legato."
     },
-    "p16-etude-en-forme-de-gamme": {
+    "p16.3-8-etude-en-forme-de-gamme": {
       "title": "8 — Étude en forme de gamme",
       "summary": "Etiuda gamowa w F-dur z przejściem gamy między rękami."
     },
-    "p16-le-coq": {
+    "p16.4-9-le-coq": {
       "title": "9 — Le Coq",
       "summary": "Energiczny rytm 4/4 z tekstem „Co co ri co” i nutami z podwójną kropką."
     },
-    "p17-allegro-moderato-clementi": {
+    "p17.1-allegro-moderato": {
       "title": "1 — Allegro-Moderato (wg Clementiego)",
       "summary": "Utwór na 3/4 w C-dur z kontrastami f/p, repetycjami i Lento na końcu."
     },
-    "p17-promenons-nous": {
+    "p17.2-promenons-nous": {
       "title": "2 — Promenons-nous",
       "summary": "Wyraźnie skandowana piosenka na 4/4 w F-dur z tekstem i fermatą."
     },
-    "p18-la-marjolaine": {
+    "p18.1-la-marjolaine": {
       "title": "3 — La Marjolaine",
       "summary": "Allegretto na 6/8 w d-moll ze zmianami klucza w lewej ręce."
     },
-    "p18-ah-vous-dirai-je-maman": {
+    "p18.2-ah-vous-dirai-je-maman": {
       "title": "4 — Ah! vous dirai-je, Maman... (Mozart)",
       "summary": "Klasyczny dialog Thème / Réponse Mozarta z tekstem i końcowym rall."
     },
-    "p28-ex04-sib-majeur": {
-      "title": "4 — B-dur",
-      "summary": "Ćwiczenie w równoległych oktawach w B-dur (na stronie znajdują się też dwa krótkie warianty rytmiczne w kluczu basowym)."
+    "p19-tonalites-sol-mi-guide": {
+      "title": "G-dur i e-moll (1♯) — Kadencje i Minuetto Rameau",
+      "summary": "Trzymaj dźwięk Fis pod palcami, łącz ćwiczenia z rytmami i artykulacjami oraz różnicuj powtórzenia w Minuetto Rameau.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Znaki przykluczowe: 1 krzyżyk (Fis)"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Ustaw dłoń nieco głębiej w stronę czarnych klawiszy zawsze wtedy, gdy pojawia się Fis, aby nie rzucać się do przodu w ostatniej chwili. Podczas rozgrzewki dalej łącz ćwiczenia z formułami rytmicznymi (PDF 3) i wzorami artykulacji (PDF 12)."
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Cadences — Accords (Ex. 5): wydobądź górny dźwięk melodii nieco pełniej, równo balansując niższe składniki akordu.",
+            "Synkopy i przeciwtakty (Le Forgeron, Carillon sylvestre): utrzymuj w tle stabilny, cichy puls, aby wejścia na słabe części taktu wypadały dokładnie na czas.",
+            "Clochettes i La Marguerite: dąż do przejrzystego, srebrzystego frazowania w dyszkancie nad rozluźnionym wsparciem lewej ręki."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "info",
+          "title": "PDF 21 — Minuetto Rameau",
+          "text": "W tym małym menuecie ten sam motyw powtarza się kilkakrotnie. Graj z elegancją i prostotą, subtelnie zmieniając barwę i dynamikę, aby uszanować każdy zapisany niuans."
+        }
+      ]
     },
-    "p28-ex05-sol-mineur": {
-      "title": "5 — g-moll",
-      "summary": "Ćwiczenie w równoległych oktawach w g-moll z fis i wznoszącym e."
-    },
-    "p28-ex06-passage-pouce-sib": {
-      "title": "6 — Podkładanie kciuka (B-dur)",
-      "summary": "Przygotowanie do gamy B-dur z dwiema repetycjami i forte zakończeniem."
-    },
-    "p28-ex07-passage-pouce-sol": {
-      "title": "7 — Podkładanie kciuka (g-moll)",
-      "summary": "Ćwierćnutowe przygotowanie do g-moll harmonicznej z tercją pikardyjską."
-    },
-    "p28-ex08-cadences-accords": {
-      "title": "8 — Kadencje — Akordy",
-      "summary": "Kadencje akordowe w B-dur i g-moll zakończone fermatami."
-    },
-    "p29-toujours-ensemble": {
-      "title": "Toujours ensemble",
-      "summary": "Etiuda rozpoznawania oktaw w C-dur ze zmianami klucza i M.D. 8a sup. w takcie 26."
-    },
-    "p30-meunier-tu-dors": {
-      "title": "Meunier, tu dors...",
-      "summary": "Francuska piosenka ludowa na 3/4 w B-dur z tekstem, dynamiką i repetycją."
-    },
-    "p30-theme-en-sol-mineur": {
-      "title": "Temat w g-moll (Mozart)",
-      "summary": "Temat Mozarta w g-moll (4/4) z Fin, poco rit., repetycją i D.C."
-    },
-    "p30-le-merle": {
-      "title": "Le Merle",
-      "summary": "Rytm imitacyjny na 6/8; prawa ręka oktawę wyżej (m.d. 8va) z D.C."
-    },
-    "p31-au-loin-dans-la-steppe": {
-      "title": "Au loin dans la steppe",
-      "summary": "Utwór Piericka Houdy na 3/4 (jeden krzyżyk) z melodią legato i chromatycznym basem."
-    },
-    "p32-prelude-bref": {
-      "title": "Prélude bref (Kanon)",
-      "summary": "Krótki kanon w B-dur (3/4) z powtórzeniem części środkowej."
-    },
-    "p32-la-caravane": {
-      "title": "La Caravane (Kanon)",
-      "summary": "Kanon w g-moll (4/4) z akcentami, crescendo i końcowym rallentando."
-    },
-    "p33-sur-le-pont-du-nord": {
-      "title": "Sur le pont du Nord",
-      "summary": "Żywa piosenka ludowa na 2/4 (jeden krzyżyk) z tekstem, Segno, zmianami klucza i D.C."
-    },
-    "p33-la-bonne-aventure": {
-      "title": "La Bonne Aventure",
-      "summary": "Rytmiczna piosenka na 2/4 (str. 33–34) w B-dur z tekstem i repetycją."
-    },
-    "p34-la-mere-michel": {
-      "title": "La Mère Michel",
-      "summary": "Stanowcza piosenka na 2/4 w g-moll z tekstem, akcentami i zmianami klucza."
-    },
-    "p34-le-cheval-au-galop": {
-      "title": "Le Cheval au galop",
-      "summary": "Ćwiczenie powtarzanych dźwięków (4/4 na 2/4) z symetrycznym palcowaniem i D.C."
-    },
-    "p35-notes-graves-elevees": {
-      "title": "Niskie dźwięki — Wysokie dźwięki",
-      "summary": "Dwa ćwiczenia czytania linii dodanych w kluczu basowym dla lewej ręki."
-    },
-    "p35-etude-chromatique": {
-      "title": "Etiuda chromatyczna",
-      "summary": "Równoległa gama chromatyczna w górę i w dół dla obu rąk (4/4)."
-    },
-    "p35-patrie-lointaine": {
-      "title": "Patrie lointaine",
-      "summary": "Nostalgiczny utwór P. Maillard-Vergera na 6/8 (jeden krzyżyk) z końcowym zwolnieniem."
-    },
-    "p19-ex01-sol-majeur": {
+    "p19.1-1-tonalites-sol-majeur": {
       "title": "1 — G-dur",
       "summary": "Równoległe oktawy w G-dur (1 krzyżyk).",
       "practiceTips": [
         "Nauczyciel wybiera wzory rytmiczne ze strony 2 i sposoby artykulacji ze strony 11 podręcznika."
       ]
     },
-    "p19-ex02-mi-mineur": {
+    "p19.2-2-tonalites-mi-mineur": {
       "title": "2 — e-moll",
       "summary": "Równoległe oktawy w e-moll z chromatyką.",
       "practiceTips": [
         "Nauczyciel wybiera wzory rytmiczne ze strony 2 i sposoby artykulacji ze strony 11 podręcznika."
       ]
     },
-    "p19-ex03-passage-pouce-sol": {
+    "p19.3-3-passage-du-pouce-sol-majeur": {
       "title": "3 — Podkładanie kciuka (G-dur)",
       "summary": "Przygotowanie do gamy G-dur w ruchu przeciwnym z repetycjami."
     },
-    "p19-ex04-passage-pouce-mi": {
+    "p19.4-4-passage-du-pouce-mi-mineur": {
       "title": "4 — Podkładanie kciuka (e-moll)",
       "summary": "Harmoniczna e-moll (dis) w ćwierćnutowym ruchu przeciwnym."
     },
-    "p19-ex05-cadences-accords": {
+    "p19.5-5-cadences-accords": {
       "title": "5 — Kadencje — Akordy",
       "summary": "Kadencje akordowe w G-dur i e-moll z fermatami."
     },
-    "p20-le-forgeron": {
+    "p20.1-6-le-forgeron": {
       "title": "6 — Le Forgeron",
       "summary": "Etiuda na synkopy w 4/4 z wyraźnymi akcentami."
     },
-    "p20-a-cloche-pied": {
+    "p20.2-7-a-cloche-pied": {
       "title": "7 — À cloche-pied",
       "summary": "Skoczny rytm naprzemienny w G-dur."
     },
-    "p20-carillon-sylvestre": {
+    "p20.3-8-carillon-sylvestre": {
       "title": "8 — Carillon sylvestre",
       "summary": "Ćwiczenie na kontratemps między dwiema rękami."
     },
-    "p20-petit-canon": {
+    "p20.4-9-petit-canon": {
       "title": "9 — Petit canon",
       "summary": "Mały kanon Largo w e-moll na 3/4 z repetycją."
     },
-    "p21-minuetto-rameau": {
+    "p21.1-minuetto": {
       "title": "Minuetto (Rameau)",
       "summary": "Elegancki menuet wg Rameau (G–C–G) od f do ppp."
     },
-    "p22-clochettes-alpes-suisses": {
+    "p22.1-2-cluchettes-sur-les-alpes-suisses": {
       "title": "Clochettes sur les Alpes suisses",
       "summary": "Alpejskie dzwoneczki z odcinkami 8va, zmianami kluczy, repetycjami i rall."
     },
-    "p22-la-marguerite": {
+    "p22.2-3-la-marguerite": {
       "title": "La Marguerite",
       "summary": "Francuska piosenka ludowa na 2/4 z tekstem i D.C."
     },
-    "p23-croisements": {
+    "p23-croisements-mains-alternees-guide": {
+      "title": "Krzyżowanie rąk i naprzemienna gra obu rąk",
+      "summary": "Stosuj złotą zasadę krzyżowania (zawsze nad drugą ręką), łącz naprzemienne przebiegi bez szwów i równoważ dwa głosy.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Płynne krzyżowanie rąk"
+        },
+        {
+          "kind": "callout",
+          "tone": "note",
+          "title": "Złota zasada (PDF 27)",
+          "text": "Ręka krzyżująca musi ZAWSZE przechodzić NAD drugą ręką — nigdy pod nią — z opuszczonymi barkami i miękkimi łokciami, aby linia brzmiała całkowicie nieprzerwanie."
+        },
+        {
+          "kind": "list",
+          "ordered": true,
+          "items": [
+            "Przygotuj skok wzrokiem przed skrzyżowaniem, aby bez wysiłku trafić w docelowy klawisz.",
+            "W Mains alternées (PDF 27) słuchaj uważnie miejsca przekazania melodii: słuchacz powinien usłyszeć jedną ciągłą linię, a nie łączenie między rękami.",
+            "W Invention à deux voix, La poule i Choral Méhula utrzymuj każdy głos melodyczny wyraźnie wyartykułowany i niezależny."
+          ]
+        }
+      ]
+    },
+    "p23.1-1-croisements": {
       "title": "1 — Croisements",
       "summary": "Pasaże z krzyżowaniem rąk w C-dur na 12/8."
     },
-    "p23-farandole": {
+    "p23.2-2-farandole": {
       "title": "Farandole",
       "summary": "Żywy taniec na 6/8 (P. Maillard-Verger) w G-dur z poco allarg."
     },
-    "p24-chacun-son-tour": {
+    "p24.1-3-chacun-son-tour": {
       "title": "Chacun son tour",
       "summary": "Kanon w G-dur Ben marcato (4/4); powtórz środek 3 razy."
     },
-    "p24-conversation": {
+    "p24.2-4-conversation": {
       "title": "Conversation",
       "summary": "Kanon w e-moll na 6/8 w dialogu obu rąk."
     },
-    "p24-reveil-des-oiseaux": {
+    "p24.3-5-reveil-des-oiseaux": {
       "title": "Réveil des oiseaux",
       "summary": "Śpiew ptaków w G-dur i e-moll z naprzemiennymi ósemkami."
     },
-    "p25-la-violette-double": {
+    "p25.1-la-violette-double": {
       "title": "La violette double",
       "summary": "Humorystyczna piosenka na 6/8 w F-dur (1 bemol) z tekstem i D.C."
     },
-    "p25-choral-mehul": {
+    "p25.2-choral": {
       "title": "Choral (Méhul)",
       "summary": "Chorał Largo Maestoso wg Méhula (ff, mf, f, p)."
     },
-    "p26-invention-a-deux-voix": {
+    "p26.1-3-invention-a-deux-voix": {
       "title": "Invention à deux voix",
       "summary": "Inwencja dwugłosowa w C-dur (2/4) z repetycją i poco rall."
     },
-    "p26-la-poule": {
+    "p26.2-4-la-poule": {
       "title": "La poule",
       "summary": "Rytmiczna piosenka na przemian 2/4 i 3/4 z tekstem i D.C."
     },
-    "p26-rythme-imitatif": {
+    "p26.3-5-rythme-imitatif": {
       "title": "Rythme imitatif",
       "summary": "Rytm naśladowczy (4/4 na 2/4) ze staccato, akcentami i D.C."
     },
-    "p27-ex01-mains-alternees": {
+    "p27.1-1-mains-alternees": {
       "title": "1 — Mains alternées",
       "summary": "Naprzemienne grupy ósemek w kluczach basowym i wiolinowym."
     },
-    "p27-ex02-croisements": {
+    "p27.2-2-croisements": {
       "title": "2 — Croisements",
       "summary": "Krzyżowanie rąk w górę i w dół; ręka krzyżująca idzie zawsze górą."
     },
-    "p27-ex03-croisements-accords": {
+    "p27.3-3-croisements": {
       "title": "3 — Croisements (akordy)",
       "summary": "Krzyżowanie rąk z akordami, zmianami kluczy i dwiema repetycjami."
     },
-    "p36-ex05-re-majeur": {
+    "p28-tonalites-sib-sol-guide": {
+      "title": "B-dur i g-moll (2♭) — Warianty i etiuda chromatyczna",
+      "summary": "Swobodnie orientuj się wokół B♭ i Es, ćwicz warianty rytmiczne, wyrównuj unisono i płynnie ślizgaj się po klawiszach w chromatyce.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Znaki przykluczowe: 2 bemole (B♭ / b, Es)"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Zanim zaczniesz grać, oprzyj lekko opuszki palców na klawiszach b i Es, aby wyczuć układ tonacji. Te dwa czarne klawisze stanowią naturalne punkty orientacyjne zarówno dla podkładania kciuka, jak i przenoszenia ręki."
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Variantes (Ex. 4): ćwicz powoli zapisane wariacje rytmiczne, aby wyrównać precyzję wszystkich palców i wzmocnić te słabsze.",
+            "Toujours ensemble (PDF 29): wsłuchuj się z pełną uwagą w absolutną równoczesność rytmiczną obu rąk.",
+            "Kanony i melodie ludowe (Prélude bref, La Caravane, Meunier): zaśpiewaj raz melodię głośno, aby wyczuć naturalne miejsca na oddech.",
+            "Étude chromatique (PDF 35): trzymaj opuszki tuż przy klawiszach i przesuwaj się równo z białych na czarne klawisze przy minimalnym ruchu nadgarstka."
+          ]
+        }
+      ]
+    },
+    "p28.1-4-tonalites-si-bemol-majeur": {
+      "title": "4 — B-dur",
+      "summary": "Ćwiczenie w równoległych oktawach w B-dur (na stronie znajdują się też dwa krótkie warianty rytmiczne w kluczu basowym)."
+    },
+    "p28.1-4-tonalites-si-bemol-majeur-var-1": {
+      "title": "4 — Dwie wariacje rytmiczne (War. 1)",
+      "summary": "Graj obiema rękami w odstępie oktawy. Akcentuj nuty oznaczone > we wzorach 4/4 i 3/4. Zatrzymaj się przy wielokropku każdego wzoru. (War. 1)"
+    },
+    "p28.1-4-tonalites-si-bemol-majeur-var-2": {
+      "title": "4 — Dwie wariacje rytmiczne (War. 2)",
+      "summary": "Graj obiema rękami w odstępie oktawy. Akcentuj nuty oznaczone > we wzorach 4/4 i 3/4. Zatrzymaj się przy wielokropku każdego wzoru. (War. 2)"
+    },
+    "p28.2-5-tonalites-sol-mineur": {
+      "title": "5 — g-moll",
+      "summary": "Ćwiczenie w równoległych oktawach w g-moll z fis i wznoszącym e."
+    },
+    "p28.3-6-passage-du-pouce-si-bemol-majeur": {
+      "title": "6 — Podkładanie kciuka (B-dur)",
+      "summary": "Przygotowanie do gamy B-dur z dwiema repetycjami i forte zakończeniem."
+    },
+    "p28.4-7-passage-du-pouce-sol-mineur": {
+      "title": "7 — Podkładanie kciuka (g-moll)",
+      "summary": "Ćwierćnutowe przygotowanie do g-moll harmonicznej z tercją pikardyjską."
+    },
+    "p28.5-8-cadences-accords": {
+      "title": "8 — Kadencje — Akordy",
+      "summary": "Kadencje akordowe w B-dur i g-moll zakończone fermatami."
+    },
+    "p29.1-toujours-ensemble": {
+      "title": "Toujours ensemble",
+      "summary": "Etiuda rozpoznawania oktaw w C-dur ze zmianami klucza i M.D. 8a sup. w takcie 26."
+    },
+    "p30.1-2-meunier-tu-dors": {
+      "title": "Meunier, tu dors...",
+      "summary": "Francuska piosenka ludowa na 3/4 w B-dur z tekstem, dynamiką i repetycją."
+    },
+    "p30.2-3-theme-en-sol-mineur-mozart": {
+      "title": "Temat w g-moll (Mozart)",
+      "summary": "Temat Mozarta w g-moll (4/4) z Fin, poco rit., repetycją i D.C."
+    },
+    "p30.3-4-le-merle": {
+      "title": "Le Merle",
+      "summary": "Rytm imitacyjny na 6/8; prawa ręka oktawę wyżej (m.d. 8va) z D.C."
+    },
+    "p31.1-au-loin-dans-la-steppe": {
+      "title": "Au loin dans la steppe",
+      "summary": "Utwór Piericka Houdy na 3/4 (jeden krzyżyk) z melodią legato i chromatycznym basem."
+    },
+    "p32.1-2-prelude-bref": {
+      "title": "Prélude bref (Kanon)",
+      "summary": "Krótki kanon w B-dur (3/4) z powtórzeniem części środkowej."
+    },
+    "p32.2-3-la-caravane": {
+      "title": "La Caravane (Kanon)",
+      "summary": "Kanon w g-moll (4/4) z akcentami, crescendo i końcowym rallentando."
+    },
+    "p33.1-1-sur-le-pont-du-nord": {
+      "title": "Sur le pont du Nord",
+      "summary": "Żywa piosenka ludowa na 2/4 (jeden krzyżyk) z tekstem, Segno, zmianami klucza i D.C."
+    },
+    "p33.2-2-la-bonne-aventure": {
+      "title": "La Bonne Aventure",
+      "summary": "Rytmiczna piosenka na 2/4 (str. 33–34) w B-dur z tekstem i repetycją."
+    },
+    "p34.1-3-la-mere-michel": {
+      "title": "La Mère Michel",
+      "summary": "Stanowcza piosenka na 2/4 w g-moll z tekstem, akcentami i zmianami klucza."
+    },
+    "p34.2-4-le-cheval-au-galop": {
+      "title": "Le Cheval au galop",
+      "summary": "Ćwiczenie powtarzanych dźwięków (4/4 na 2/4) z symetrycznym palcowaniem i D.C."
+    },
+    "p35.0-notes-graves-elevees-tableau": {
+      "title": "Niskie dźwięki — Wysokie dźwięki (Tabela odczytu — Lewa ręka)",
+      "summary": "Dwa ćwiczenia czytania linii dodanych w kluczu basowym dla lewej ręki. (Tabela odczytu — Lewa ręka)"
+    },
+    "p35.1-1-notes-graves": {
+      "title": "Niskie dźwięki — Wysokie dźwięki (Ćw. 1 — Niskie dźwięki (Lewa ręka))",
+      "summary": "Dwa ćwiczenia czytania linii dodanych w kluczu basowym dla lewej ręki. (Ćw. 1 — Niskie dźwięki (Lewa ręka))"
+    },
+    "p35.2-2-notes-elevees": {
+      "title": "Niskie dźwięki — Wysokie dźwięki (Ćw. 2 — Wysokie dźwięki (Lewa ręka))",
+      "summary": "Dwa ćwiczenia czytania linii dodanych w kluczu basowym dla lewej ręki. (Ćw. 2 — Wysokie dźwięki (Lewa ręka))"
+    },
+    "p35.3-3-etude-chromatique": {
+      "title": "Etiuda chromatyczna",
+      "summary": "Równoległa gama chromatyczna w górę i w dół dla obu rąk (4/4)."
+    },
+    "p35.4-4-patrie-lointaine": {
+      "title": "Patrie lointaine",
+      "summary": "Nostalgiczny utwór P. Maillard-Vergera na 6/8 (jeden krzyżyk) z końcowym zwolnieniem."
+    },
+    "p36-tonalites-re-si-guide": {
+      "title": "D-dur i h-moll (2♯) — Warianty artykulacyjne i tańce",
+      "summary": "Wygodnie ułóż dłoń na Fis i Cis, stosuj ad lib. warianty rytmu i artykulacji oraz nadaj tańcom lekką sprężystość.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Znaki przykluczowe: 2 krzyżyki (Fis, Cis)"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Pozwól dłoni spocząć nieco bliżej pokrywy klawiatury, aby palce były wygodnie zaokrąglone nad Fis i Cis bez spłaszczania. Pamiętaj o wskazówce z książki: dostosowuj formuły rytmiczne (PDF 3) i wzory artykulacji (PDF 12) dowolnie (ad lib.), gdy tylko nuty będą pewne."
+        },
+        {
+          "kind": "list",
+          "ordered": true,
+          "items": [
+            "Zagraj Ex. 6 i jego zapisaną wariację (Var.) najpierw osobno, wsłuchując się w czyste brzmienie podwyższonego dźwięku prowadzącego (Ais) w h-moll.",
+            "W On danse à la cour i Mon père m'a donné un mari utrzymuj puls lekki i taneczny, z żywą artykulacją zamiast ciężkich akordów."
+          ]
+        }
+      ]
+    },
+    "p36.1-5-tonalites-re-majeur": {
       "title": "5 — D-dur",
       "summary": "Naprzemienne ćwiczenie w D-dur (4/4) z repetycją taktów 1–4."
     },
-    "p36-ex06-si-mineur": {
+    "p36.2-6-tonalites-si-mineur": {
       "title": "6 — h-moll",
       "summary": "Naprzemienne ćwiczenie w h-moll harmonicznej (ais) z fermatą."
     },
-    "p36-ex06-var": {
+    "p36.2-6-tonalites-si-mineur-var": {
       "title": "6 (Var.) — h-moll",
       "summary": "Ośmiotaktowa wariacja w kluczu wiolinowym, unisono obiema rękami."
     },
-    "p36-ex07-passage-pouce-re": {
+    "p36.3-7-passage-du-pouce-re-majeur": {
       "title": "7 — Podkładanie kciuka (D-dur)",
       "summary": "Przygotowanie do gamy D-dur z repetycją i kadencją akordową."
     },
-    "p36-ex08-si-mineur": {
+    "p36.4-8-passage-du-pouce-si-mineur": {
       "title": "8 — h-moll",
       "summary": "Przygotowanie w h-moll harmonicznej w ćwierćnutach z dwiema repetycjami."
     },
-    "p37-on-danse-a-la-cour": {
+    "p37.1-1-on-danse-a-la-cour": {
       "title": "On danse à la cour",
       "summary": "Wdzięczny utwór Piericka Houdy’ego (str. 37–38) w G-dur (3/4)."
     },
-    "p38-mon-pere-ma-donne-un-mari": {
+    "p38.1-2-mon-pere-m-a-donne-un-mari": {
       "title": "Mon père m'a donné un mari",
       "summary": "Francuska piosenka ludowa w 6/8 (C-dur) z tekstem, fermatą i D.C."
     },
-    "p39-poignet-01": {
+    "p39-tenue-poignet-guide": {
+      "title": "Prawidłowe ułożenie nadgarstka i biegłość w kluczu basowym",
+      "summary": "Utrzymuj równy, elastyczny nadgarstek w ćwiczeniach Poignet, wzmacniaj lewą rękę i czytaj przejrzyście arpeggia w niskim rejestrze.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Dla prawidłowego ułożenia nadgarstka (PDF 39)"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Trzy ćwiczenia nadgarstkowe na PDF 39 uczą utrzymywać nadgarstek spokojny, równy i sprężysty — nigdy zapadnięty poniżej klawiszy ani uniesiony w górę — podczas gdy zaokrąglone palce wykonują wyraźną, precyzyjną artykulację."
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Kontrola rąk osobno: przyjrzyj się grzbietowi dłoni z boku; powinien być zrównoważony i swobodnie oddychać między frazami.",
+            "Étude pour la main gauche (PDF 40): nadaj lewej ręce taką samą jasność i kontrolę, jakiej wymagasz od prawej.",
+            "Czytanie w kluczu basowym (PDF 43 Ex. 1–4): przed zagraniem żywych figur arpeggiowych prześledź w ciszy pozycje ręki dla C, E i G.",
+            "Les Roseaux i Technique moderne: równoważ migotliwe faktury czystym, niespiesznym pedalizowaniem."
+          ]
+        }
+      ]
+    },
+    "p39.1-1-pour-la-bonne-tenue-du-poignet": {
       "title": "Stabilny nadgarstek (nr 1)",
       "summary": "Ćwiczenie w C-dur (3/4): dźwięki sąsiednie nad trójdźwiękiem."
     },
-    "p39-poignet-02": {
+    "p39.2-2-pour-la-bonne-tenue-du-poignet": {
       "title": "Stabilny nadgarstek (nr 2)",
       "summary": "Chromatyczne ósemki w prawej ręce nad akordami lewej (4/4)."
     },
-    "p39-poignet-03": {
+    "p39.3-3-pour-la-bonne-tenue-du-poignet": {
       "title": "Stabilny nadgarstek (nr 3)",
       "summary": "Chromatyczne ósemki w lewej ręce pod akordami prawej (4/4)."
     },
-    "p40-canon-re-majeur": {
+    "p40.1-4-canon-en-re-majeur": {
       "title": "Kanon w D-dur",
       "summary": "Kanon legato w D-dur (6/8) na nucie pedałowej A."
     },
-    "p40-chant-indien": {
+    "p40.2-5-chant-indien-canon-en-si-mineur": {
       "title": "Chant indien (Kanon w h-moll)",
       "summary": "Kanon Andantino w h-moll harmonicznej (3/4)."
     },
-    "p40-etude-main-gauche": {
+    "p40.3-6-etude-pour-la-main-gauche": {
       "title": "Etiuda na lewą rękę",
       "summary": "Etiuda Moderato w D-dur (4/4) z kluczem wiolinowym i 8a sup. na końcu."
     },
-    "p40-cascatelle": {
+    "p40.4-7-cascatelle": {
       "title": "Cascatelle",
       "summary": "Etiuda w h-moll (4/4): płynne ósemki prawej ręki nad trzymanymi głosami."
     },
-    "p40-dissonances": {
+    "p40.5-8-dissonances": {
       "title": "Dissonances",
       "summary": "Ćwiczenie Vif na dysonansach w D-dur (2/4) z 8a i repetycją."
     },
-    "p41-andantino-en-fa": {
+    "p41.1-andantino-en-fa": {
       "title": "Andantino w F (Steibelt)",
       "summary": "Utwór Steibelta (str. 41–42) w F-dur (3/8) z kadencją ad libitum."
     },
-    "p42-le-petit-chasseur": {
+    "p42.1-2-le-petit-chasseur": {
       "title": "Le petit chasseur",
       "summary": "Francuska piosenka w D-dur (2/4) z tekstem, zmianami klucza i repetycją."
     },
-    "p43-ex01": {
+    "p43.1-1-lent": {
       "title": "1 (Klucz basowy — C)",
       "summary": "Lent 6/8 rozłożone akordy C-dur z krótką zmianą na klucz wiolinowy."
     },
-    "p43-ex02": {
+    "p43.2-2-lent": {
       "title": "2 (Klucz basowy — E)",
       "summary": "6/8 rozłożone akordy C-dur od E ze zmianą na klucz wiolinowy."
     },
-    "p43-ex03": {
+    "p43.3-3-lent": {
       "title": "3 (Klucz basowy — G)",
       "summary": "6/8 rozłożone akordy C-dur od G ze zmianą na klucz wiolinowy."
     },
-    "p43-ex04-vif": {
+    "p43.4-4-vif": {
       "title": "4 (Arpeggia — Vif)",
       "summary": "Żywe naprzemienne arpeggia w C-dur (6/8)."
     },
-    "p43-les-roseaux": {
+    "p43.5-5-les-roseaux": {
       "title": "Les Roseaux",
       "summary": "Utwór Modéré w C-dur (3/4): arpeggia najpierw w prawej, potem w lewej ręce."
     },
-    "p43-technique-moderne": {
+    "p43.6-6-technique-moderne": {
       "title": "Technique moderne",
       "summary": "Lent 6/8 opadające akordy bitonalne z arpeggiowanym zakończeniem."
     },
-    "p52-ex07-la-majeur": {
-      "title": "7 — A-dur",
-      "summary": "Trzy krzyżyki (f#, c#, g#): oktawy równoległe na 4/4 (z wydrukowaną wariacją 6/8 w kluczu basowym)."
+    "p44-tonalites-mib-do-guide": {
+      "title": "Es-dur i c-moll (3♭) — Czytanie linii dodanych i warianty A–F",
+      "summary": "Orientuj się wśród trzech bemoli, kieruj się wskazówką czytelniczą z PDF 44, ćwicz warianty artykulacyjne A–F oraz kształtuj linie Haydna i walca.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Znaki przykluczowe: 3 bemole (B♭ / b, Es, As)"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Trzy bemole sprawiają, że czarne klawisze stają się wygodnymi punktami oparcia dla dłuższych palców (2, 3, 4), podczas gdy kciuk naturalnie wybiera białe klawisze."
+        },
+        {
+          "kind": "callout",
+          "tone": "note",
+          "title": "Wskazówka czytelnicza — PDF 44",
+          "text": "Przed rozpoczęciem pasaży uważnie przeczytaj nuty zapisane pod pięciolinią w kluczu basowym (dla Es-dur) oraz nad pięciolinią w kluczu wiolinowym (dla c-moll)."
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Warianty A–F w c-moll: ćwicz świadomie każdy łuk, kropkę staccato i akcent, aby każda wariacja rozwijała inny rodzaj kontroli palców.",
+            "La Surprise (Haydn): skontrastuj delikatne, ciche frazy z nagłym wyrazistym akcentem, by wydobyć prawdziwy humor muzyczny.",
+            "Les Cigognes (Valse): podkreśl ciepło pierwszą miarę i lekko unieś drugą oraz trzecią, aby uchwycić kołyszący puls walca."
+          ]
+        }
+      ]
     },
-    "p52-ex08-fa-diese-mineur": {
-      "title": "8 — fis-moll",
-      "summary": "Oktawy równoległe w fis-moll z e# (z 3 wydrukowanymi wariacjami artykulacyjnymi)."
-    },
-    "p52-ex09-passage-pouce-la": {
-      "title": "9 — Podkładanie kciuka (A-dur)",
-      "summary": "Przygotowanie do gamy A-dur z 3 repetycjami, akcentami i końcowym diminuendo."
-    },
-    "p52-ex10-passage-pouce-fad": {
-      "title": "10 — Podkładanie kciuka (fis-moll)",
-      "summary": "Ćwierćnutowe przygotowanie w fis-moll (e#) z repetycją i akordami końcowymi f–p."
-    },
-    "p53-canon-orlando-de-lassus": {
-      "title": "1 — Kanon (Orlando de Lassus)",
-      "summary": "Uroczysty dwugłosowy kanon (Largo Maestoso) w A-dur (4/4) grany legato."
-    },
-    "p53-colin-maillard": {
-      "title": "2 — Colin-Maillard",
-      "summary": "Utwór Moderato (f) w fis-moll z e# i krótkimi ósemkami staccato w lewej ręce."
-    },
-    "p53-le-furet-du-bois-joli": {
-      "title": "3 — Le Furet du Bois Joli",
-      "summary": "Żywa francuska piosenka ludowa (2/4, A-dur) z tekstem, Fin, D.C. i zmianami klucza."
-    },
-    "p54-divertissement-en-la": {
-      "title": "4 — Divertissement en la (Pierick Houdy)",
-      "summary": "Współczesny utwór dwugłosowy w A-dur z akordami kwartowo-kwintowymi i końcowym rit."
-    },
-    "p55-la-tartine-de-beurre": {
-      "title": "La tartine de beurre (Mozart)",
-      "summary": "Żartobliwa transkrypcja E. Van de Velde w C-dur (3/4): glissanda, sekstole, przednutki chromatyczne, 2º pp 8a sup., Tre corde i Calando."
-    },
-    "p56-ex01-la-gamme-par-tons": {
-      "title": "1 — Skala całotonowa",
-      "summary": "Skala całotonowa od f#2 na 6/8 (Modéré), naprzemiennie przez 3 oktawy z repetycją."
-    },
-    "p56-ex02-alternances": {
-      "title": "2 — Naprzemienność",
-      "summary": "Delikatne szesnastki (Caressant, 2/4) naprzemiennie na klawiszach czarnych i białych."
-    },
-    "p56-ex03-croisement": {
-      "title": "3 — Krzyżowanie rąk",
-      "summary": "Wolne ćwiczenie (6/8, Lent) z krzyżowaniem lewej ręki (dessus/dessous) i arpeggiem 8va."
-    },
-    "p56-ex04-arpeges": {
-      "title": "4 — Arpeggia",
-      "summary": "Legato arpeggia na 2/4 między obiema rękami z repetycją."
-    },
-    "p56-ex05-le-rossignol": {
-      "title": "5 — Le Rossignol (Słowik)",
-      "summary": "Rytm imitacyjny (3/4, A-dur): prawa ręka oktawę wyżej (8a Sup.) z końcowym trylem."
-    },
-    "p56-ex06-le-zebre": {
-      "title": "6 — Le Zèbre (Zebra)",
-      "summary": "Miniatura na 2/4 (Modéré – Vite – Rall.) z naprzemiennymi akordami, fermatami i arpeggiem."
-    },
-    "p44-ex07-mib-majeur": {
+    "p44.1-7-tonalites-mi-bemol-majeur": {
       "title": "7 — Es-dur",
       "summary": "Ćwiczenie pięciopalcowe w Es-dur (3 bemole) z wariantem do czytania w druku."
     },
-    "p44-ex08-ut-mineur": {
+    "p44.1-7-tonalites-mi-bemol-majeur-var": {
+      "title": "7 — Es-dur — Wariant",
+      "summary": "Drukowany wariant rytmiczny w metrum 4/4 na stronie 44; obie ręce grają tę samą linię w odstępie oktawy."
+    },
+    "p44.2-8-tonalites-ut-mineur": {
       "title": "8 — c-moll",
       "summary": "Ćwiczenie w c-moll harmonicznej z dźwiękiem h i wariantami rytmicznymi A–F."
     },
-    "p44-ex09-passage-pouce-mib": {
+    "p44.2-8-tonalites-ut-mineur-var-a": {
+      "title": "8 — c-moll — Warianty A–F (War. A)",
+      "summary": "Ćwicz legato i staccato w A–C, a następnie przejdź do 3/4 i zmień rozmieszczenie akcentów w D–F. (War. A)"
+    },
+    "p44.2-8-tonalites-ut-mineur-var-b": {
+      "title": "8 — c-moll — Warianty A–F (War. B)",
+      "summary": "Ćwicz legato i staccato w A–C, a następnie przejdź do 3/4 i zmień rozmieszczenie akcentów w D–F. (War. B)"
+    },
+    "p44.2-8-tonalites-ut-mineur-var-c": {
+      "title": "8 — c-moll — Warianty A–F (War. C)",
+      "summary": "Ćwicz legato i staccato w A–C, a następnie przejdź do 3/4 i zmień rozmieszczenie akcentów w D–F. (War. C)"
+    },
+    "p44.2-8-tonalites-ut-mineur-var-d": {
+      "title": "8 — c-moll — Warianty A–F (War. D)",
+      "summary": "Ćwicz legato i staccato w A–C, a następnie przejdź do 3/4 i zmień rozmieszczenie akcentów w D–F. (War. D)"
+    },
+    "p44.2-8-tonalites-ut-mineur-var-e": {
+      "title": "8 — c-moll — Warianty A–F (War. E)",
+      "summary": "Ćwicz legato i staccato w A–C, a następnie przejdź do 3/4 i zmień rozmieszczenie akcentów w D–F. (War. E)"
+    },
+    "p44.2-8-tonalites-ut-mineur-var-f": {
+      "title": "8 — c-moll — Warianty A–F (War. F)",
+      "summary": "Ćwicz legato i staccato w A–C, a następnie przejdź do 3/4 i zmień rozmieszczenie akcentów w D–F. (War. F)"
+    },
+    "p44.3-9-passage-du-pouce-mi-bemol-majeur": {
       "title": "9 — Podkładanie kciuka (Es-dur)",
       "summary": "Przygotowanie gamy Es-dur ruchem przeciwnym z repetycją i akordami końcowymi."
     },
-    "p44-ex10-passage-pouce-ut": {
+    "p44.4-10-passage-du-pouce-ut-mineur": {
       "title": "10 — Podkładanie kciuka (c-moll)",
       "summary": "Ćwiczenie ćwierćnutowe ruchem przeciwnym w c-moll z dwiema repetycjami i kadencją."
     },
-    "p45-rose-de-mai": {
+    "p45.1-1-rose-de-mai": {
       "title": "Rose de mai",
       "summary": "Wdzięczna francuska pieśń w G-dur naprzemiennie w 3/4 i 2/4 z tekstem i D.C."
     },
-    "p45-la-surprise": {
+    "p45.2-2-la-surprise": {
       "title": "La Surprise (Haydn)",
       "summary": "Temat z Symfonii „Niespodzianka” Haydna w C-dur (2/4) z dwiema repetycjami."
     },
-    "p45-pastourelle": {
+    "p45.3-3-pastourelle": {
       "title": "Pastourelle",
       "summary": "Pastoralny utwór na 6/8 E. Van de Veldego w F-dur ze zmianami klucza i zakończeniem 8va."
     },
-    "p46-les-cigognes": {
+    "p46.1-4-les-cigognes": {
       "title": "Les Cigognes (Valse)",
       "summary": "Umiarkowany walc w C-dur z triem w F-dur, Fin, fermatami i D.C."
     },
-    "p47-ex01-accords-do": {
+    "p47-accords-substitutions-guide": {
+      "title": "Trójdźwięki, zamiany palców i przeciwtakty",
+      "summary": "Przestrzegaj zasady z PDF 47 dla akordów, bezgłośnie zamieniaj palce na przytrzymywanych klawiszach i precyzyjnie umieszczaj przeciwtakty.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Trójdźwięki (PDF 47)"
+        },
+        {
+          "kind": "callout",
+          "tone": "note",
+          "title": "Dokładna zasada ćwiczenia (PDF 47)",
+          "text": "Ćwicz najpierw ręce osobno, a potem razem. Pozwól, aby ciężar ramienia opadał równomiernie przez wszystkie trzy opuszki, dzięki czemu akordy zabrzmią pełno, jednolicie i idealnie równocześnie od molto sostenuto aż do forte."
+        },
+        {
+          "kind": "heading",
+          "level": 3,
+          "text": "Linie dodane, zamiany palców i przeciwtakty (PDF 51)"
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Notes graves i élevées: spokojnie odczytaj oba skrajne rejestry przed przeniesieniem ramienia do pozycji.",
+            "Substitutions (Ex. 3–5): trzymaj klawisz w pełni wciśnięty, płynnie zamieniając jeden palec na drugi — bez słyszalnego ponownego uderzenia i bez przerwy.",
+            "Contretemps i Dissonances (Ex. 6): stale odliczaj w myślach każdą miarę, aby odpowiedzi w przeciwtakcie padały lekko i precyzyjnie."
+          ]
+        }
+      ]
+    },
+    "p47.1-1-accords-de-trois-sons-ut-majeur-mineur": {
       "title": "Trójdźwięki (nr 1 — C)",
       "summary": "Równoległe trójdźwięki w C-dur i c-moll rozwinięte do ósemek."
     },
-    "p47-ex02-accords-sol": {
+    "p47.2-2-accords-de-trois-sons-sol-majeur-mineur": {
       "title": "Trójdźwięki (nr 2 — G)",
       "summary": "Równoległe trójdźwięki w G-dur i g-moll zapisane w całości dla obu rąk."
     },
-    "p47-ex03-accords-fa": {
+    "p47.3-3-accords-de-trois-sons-fa-majeur-mineur": {
       "title": "Trójdźwięki (nr 3 — F)",
       "summary": "Równoległe trójdźwięki w F-dur i f-moll z dwiema repetycjami."
     },
-    "p47-ex04-molto-sostenuto": {
+    "p47.4-4-molto-sostenuto": {
       "title": "Trójdźwięki (nr 4 — Molto sostenuto)",
       "summary": "Spokojny pochód półnutowych akordów (f) w C-dur."
     },
-    "p47-ex05-accords-f": {
+    "p47.5-5-accords-de-trois-sons-ut-majeur": {
       "title": "Trójdźwięki (nr 5 — Forte)",
       "summary": "Akcentowana melodia półnutowa na tle ósemkowych trójdźwięków w synkopie."
     },
-    "p48-les-mesanges": {
+    "p48.1-6-les-mesanges": {
       "title": "Les Mésanges (Etiuda w Es)",
       "summary": "Etiuda legatissimo w Es-dur ćwicząca płynny dialog obu rąk."
     },
-    "p48-ronde-de-nuit": {
+    "p48.2-7-ronde-de-nuit": {
       "title": "Ronde de nuit (Kanon w c-moll)",
       "summary": "Zdecydowany kanon marcato na 6/8 w c-moll zakończony tercją pikardyjską."
     },
-    "p48-etude-en-ut-mineur": {
+    "p48.3-8-etude-en-ut-min": {
       "title": "Étude en Ut mineur",
       "summary": "Etiuda gamowa andante sostenuto w c-moll i Es-dur z Fin i D.C."
     },
-    "p49-capriccio-tarentelle": {
+    "p49.1-1-capriccio-tarentelle": {
       "title": "Capriccio-Tarentelle",
       "summary": "Żywa tarantela allegro na 6/8 w C-dur ze zmianami klucza i kontrastami dynamicznymi."
     },
-    "p49-trois-petits-bonshommes": {
+    "p49.2-2-trois-petits-bonshommes": {
       "title": "Trois petits bonshommes...",
       "summary": "Wesoła piosenka na 2/2 w G-dur z francuskim tekstem, 8va i fermatą."
     },
-    "p50-le-tambourin": {
+    "p50.1-3-le-tambourin": {
       "title": "Le Tambourin (Grétry)",
       "summary": "Żywy taniec Grétry’ego (opr. E. Van de Velde) w D-dur ze zmianami klucza w lewej ręce."
     },
-    "p51-notes-graves-elevees": {
-      "title": "Nuty niskie i wysokie (nr 1–2)",
-      "summary": "Łączy nr 1 nisko w kluczu basowym (6/8, LH) i nr 2 wysoko w kluczu wiolinowym (3/4, RH).",
+    "p51.0-notes-graves-elevees-tableau": {
+      "title": "Nuty niskie i wysokie (nr 1–2) (Tabela odczytu)",
+      "summary": "Łączy nr 1 nisko w kluczu basowym (6/8, LH) i nr 2 wysoko w kluczu wiolinowym (3/4, RH). (Tabela odczytu)",
       "practiceTips": [
         "Klucz basowy: G2 F2 | E2 D2 C2",
         "Klucz wiolinowy: C6 D6 | E6 F6 G6"
       ]
     },
-    "p51-substitutions-3-4": {
-      "title": "Podmiana palców (nr 3–4)",
-      "summary": "Ćwiczenia unisono z zamianą palców w d-moll i a-moll (3/4)."
+    "p51.1-1-notes-graves": {
+      "title": "Nuty niskie i wysokie (nr 1–2) (Ćw. 1 — Niskie dźwięki (Lewa ręka))",
+      "summary": "Łączy nr 1 nisko w kluczu basowym (6/8, LH) i nr 2 wysoko w kluczu wiolinowym (3/4, RH). (Ćw. 1 — Niskie dźwięki (Lewa ręka))",
+      "practiceTips": [
+        "Klucz basowy: G2 F2 | E2 D2 C2",
+        "Klucz wiolinowy: C6 D6 | E6 F6 G6"
+      ]
     },
-    "p51-substitutions-5": {
+    "p51.2-2-notes-elevees": {
+      "title": "Nuty niskie i wysokie (nr 1–2) (Ćw. 2 — Wysokie dźwięki (Prawa ręka))",
+      "summary": "Łączy nr 1 nisko w kluczu basowym (6/8, LH) i nr 2 wysoko w kluczu wiolinowym (3/4, RH). (Ćw. 2 — Wysokie dźwięki (Prawa ręka))",
+      "practiceTips": [
+        "Klucz basowy: G2 F2 | E2 D2 C2",
+        "Klucz wiolinowy: C6 D6 | E6 F6 G6"
+      ]
+    },
+    "p51.3-3-substitutions": {
+      "title": "Podmiana palców (nr 3–4) (Ćw. 3)",
+      "summary": "Ćwiczenia unisono z zamianą palców w d-moll i a-moll (3/4). (Ćw. 3)"
+    },
+    "p51.4-4-substitutions": {
+      "title": "Podmiana palców (nr 3–4) (Ćw. 4)",
+      "summary": "Ćwiczenia unisono z zamianą palców w d-moll i a-moll (3/4). (Ćw. 4)"
+    },
+    "p51.5-5-substitutions": {
       "title": "Podmiana palców (nr 5)",
       "summary": "Równoległe ćwiczenie podmiany palców w C-dur (4/4) na dwóch pięcioliniach."
     },
-    "p51-contretemps-dissonances": {
+    "p51.6-6-contretemps-dissonances": {
       "title": "Synkopy / Dysonanse (nr 6)",
       "summary": "Wesoła etiuda na 4/4 z akordami na odbiciu i dysonansami."
     },
-    "ex01-ut-majeur-rythme-a": {
-      "title": "Ćwiczenie 1 — C-dur · A · 4/4",
-      "summary": "Zastosuj rytm A w obu rękach. Zagraj także małe nuty.",
-      "practiceTips": [
-        "Zagraj także małe nuty. Przytrzymaj końcową półnutę przez dwa uderzenia."
+    "p52-tonalites-la-fad-moderne-guide": {
+      "title": "A-dur, fis-moll (3♯) i nowoczesne środki pianistyczne",
+      "summary": "Zakończ ESSOR biegłością w trzech krzyżykach, polifonicznymi kanonami, klarownością Mozarta i wszystkimi 6 nowoczesnymi szkicami z PDF 56.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Znaki przykluczowe: 3 krzyżyki (Fis, Cis, Gis)"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Pozwól dłoniom spocząć płynnie nieco głębiej między czarnymi klawiszami, aby Fis, Cis i Gis wygodnie układały się pod dłuższymi palcami. Spokojnie przepracuj warianty w 6/8 i artykulacyjne, następnie wyrównaj niezależne wejścia w kanonie Orlando de Lassusa oraz zachowaj iskrzącą lekkość w La tartine de beurre Mozarta."
+        },
+        {
+          "kind": "heading",
+          "level": 3,
+          "text": "Sześć nowoczesnych szkiców (PDF 56 — Quelques traits modernes)"
+        },
+        {
+          "kind": "list",
+          "ordered": true,
+          "items": [
+            "La gamme par tons (skala całotonowa, Modéré 6/8): stop lewą i prawą rękę w jeden migotliwy, nieprzerwany strumień barw.",
+            "Alternances (Caressant 2/4): przekazuj figury melodyczne z wdziękiem między rękami z jedwabistą równością.",
+            "Croisement (Lent 6/8): dokładnie przestrzegaj oznaczeń dessus (nad) i dessous (pod), zachowując luźne barki.",
+            "Arpèges (Legato 2/4): łącz płynnie zazębiające się arpeggia przechodzące z ręki do ręki bez żadnych przerw.",
+            "Le Rossignol — Rythme imitatif (3/4, 8ª Sup.): zachowaj ptasią figurę w górnej oktawie lekką, zwinną i promienną.",
+            "Le Zèbre (Modéré → Vite → Rall., 2/4): wyraziście zaznaczaj naprzemienne akordy oraz przestrzegaj ostrego przyspieszenia i końcowego ritardando."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Co dalej",
+          "text": "Gratulacje z okazji ukończenia ESSOR! Połącz codzienne ćwiczenia ze zbiorem Le Déliateur, aby dalej rozwijać biegłość, szybkość czytania a vista i niezależność rąk."
+        }
       ]
     },
-    "ex02-la-mineur-rythme-a": {
-      "title": "Ćwiczenie 2 — a-moll · A · 4/4",
-      "summary": "Zastosuj rytm A w obu rękach. Zagraj także małe nuty.",
-      "practiceTips": [
-        "Zagraj także małe nuty. Przytrzymaj końcową półnutę przez dwa uderzenia."
-      ]
+    "p52.1-7-tonalites-la-majeur": {
+      "title": "7 — A-dur",
+      "summary": "Trzy krzyżyki (f#, c#, g#): oktawy równoległe na 4/4 (z wydrukowaną wariacją 6/8 w kluczu basowym)."
     },
-    "ex01-ut-majeur-rythme-b": {
-      "title": "Ćwiczenie 1 — C-dur · B · 3/8",
-      "summary": "Zastosuj rytm B w obu rękach. Zagraj także małe nuty.",
-      "practiceTips": [
-        "W tym opracowaniu końcowa półnuta znajduje się w osobnym takcie 2/4."
-      ]
-    },
-    "ex02-la-mineur-rythme-b": {
-      "title": "Ćwiczenie 2 — a-moll · B · 3/8",
-      "summary": "Zastosuj rytm B w obu rękach. Zagraj także małe nuty.",
-      "practiceTips": [
-        "W tym opracowaniu końcowa półnuta znajduje się w osobnym takcie 2/4."
-      ]
-    },
-    "ex01-ut-majeur-rythme-c": {
-      "title": "Ćwiczenie 1 — C-dur · C · 3/4",
-      "summary": "Zastosuj rytm C w obu rękach. Zagraj także małe nuty.",
-      "practiceTips": [
-        "Zagraj także małe nuty. Przytrzymaj końcową półnutę przez dwa uderzenia."
-      ]
-    },
-    "ex02-la-mineur-rythme-c": {
-      "title": "Ćwiczenie 2 — a-moll · C · 3/4",
-      "summary": "Zastosuj rytm C w obu rękach. Zagraj także małe nuty.",
-      "practiceTips": [
-        "Zagraj także małe nuty. Przytrzymaj końcową półnutę przez dwa uderzenia."
-      ]
-    },
-    "ex01-ut-majeur-rythme-d": {
-      "title": "Ćwiczenie 1 — C-dur · D · 3/4",
-      "summary": "Zastosuj rytm D w obu rękach. Zagraj także małe nuty.",
-      "practiceTips": [
-        "Zagraj także małe nuty. Przytrzymaj końcową półnutę przez dwa uderzenia."
-      ]
-    },
-    "ex02-la-mineur-rythme-d": {
-      "title": "Ćwiczenie 2 — a-moll · D · 3/4",
-      "summary": "Zastosuj rytm D w obu rękach. Zagraj także małe nuty.",
-      "practiceTips": [
-        "Zagraj także małe nuty. Przytrzymaj końcową półnutę przez dwa uderzenia."
-      ]
-    },
-    "ex01-ut-majeur-rythme-e": {
-      "title": "Ćwiczenie 1 — C-dur · E · 3/4",
-      "summary": "Zastosuj rytm E w obu rękach. Zagraj także małe nuty.",
-      "practiceTips": [
-        "Zagraj także małe nuty. Przytrzymaj końcową półnutę przez dwa uderzenia."
-      ]
-    },
-    "ex02-la-mineur-rythme-e": {
-      "title": "Ćwiczenie 2 — a-moll · E · 3/4",
-      "summary": "Zastosuj rytm E w obu rękach. Zagraj także małe nuty.",
-      "practiceTips": [
-        "Zagraj także małe nuty. Przytrzymaj końcową półnutę przez dwa uderzenia."
-      ]
-    },
-    "p52-ex07-variantes": {
+    "p52.1-7-tonalites-la-majeur-var": {
       "title": "7 — Wariacja rytmiczna 6/8",
       "summary": "Graj obiema rękami w odstępie oktawy według wzoru w kluczu basowym. Powtórz takty 9 i 10, a potem zakończ na A."
     },
-    "p52-ex08-variantes": {
-      "title": "8 — Trzy wzory legato i staccato",
-      "summary": "Zagraj te same osiem nut obiema rękami w odstępie oktawy. W każdym wzorze zmień miejsca łuków i staccato."
+    "p52.2-8-tonalites-fa-diese-mineur": {
+      "title": "8 — fis-moll",
+      "summary": "Oktawy równoległe w fis-moll z e# (z 3 wydrukowanymi wariacjami artykulacyjnymi)."
     },
-    "p28-ex04-variantes": {
-      "title": "4 — Dwie wariacje rytmiczne",
-      "summary": "Graj obiema rękami w odstępie oktawy. Akcentuj nuty oznaczone > we wzorach 4/4 i 3/4. Zatrzymaj się przy wielokropku każdego wzoru."
+    "p52.2-8-tonalites-fa-diese-mineur-var-1": {
+      "title": "8 — Trzy wzory legato i staccato (War. 1)",
+      "summary": "Zagraj te same osiem nut obiema rękami w odstępie oktawy. W każdym wzorze zmień miejsca łuków i staccato. (War. 1)"
     },
-    "p44-ex07-variante": {
-      "title": "7 — Es-dur — Wariant",
-      "summary": "Drukowany wariant rytmiczny w metrum 4/4 na stronie 44; obie ręce grają tę samą linię w odstępie oktawy."
+    "p52.2-8-tonalites-fa-diese-mineur-var-2": {
+      "title": "8 — Trzy wzory legato i staccato (War. 2)",
+      "summary": "Zagraj te same osiem nut obiema rękami w odstępie oktawy. W każdym wzorze zmień miejsca łuków i staccato. (War. 2)"
     },
-    "p44-ex08-variantes": {
-      "title": "8 — c-moll — Warianty A–F",
-      "summary": "Ćwicz legato i staccato w A–C, a następnie przejdź do 3/4 i zmień rozmieszczenie akcentów w D–F."
+    "p52.2-8-tonalites-fa-diese-mineur-var-3": {
+      "title": "8 — Trzy wzory legato i staccato (War. 3)",
+      "summary": "Zagraj te same osiem nut obiema rękami w odstępie oktawy. W każdym wzorze zmień miejsca łuków i staccato. (War. 3)"
+    },
+    "p52.3-9-passage-du-pouce-la-majeur": {
+      "title": "9 — Podkładanie kciuka (A-dur)",
+      "summary": "Przygotowanie do gamy A-dur z 3 repetycjami, akcentami i końcowym diminuendo."
+    },
+    "p52.4-10-passage-du-pouce-fa-diese-mineur": {
+      "title": "10 — Podkładanie kciuka (fis-moll)",
+      "summary": "Ćwierćnutowe przygotowanie w fis-moll (e#) z repetycją i akordami końcowymi f–p."
+    },
+    "p53.1-1-canon": {
+      "title": "1 — Kanon (Orlando de Lassus)",
+      "summary": "Uroczysty dwugłosowy kanon (Largo Maestoso) w A-dur (4/4) grany legato."
+    },
+    "p53.2-2-colin-maillard": {
+      "title": "2 — Colin-Maillard",
+      "summary": "Utwór Moderato (f) w fis-moll z e# i krótkimi ósemkami staccato w lewej ręce."
+    },
+    "p53.3-3-le-furet-du-bois-joli": {
+      "title": "3 — Le Furet du Bois Joli",
+      "summary": "Żywa francuska piosenka ludowa (2/4, A-dur) z tekstem, Fin, D.C. i zmianami klucza."
+    },
+    "p54.1-4-divertissement-en-la": {
+      "title": "4 — Divertissement en la (Pierick Houdy)",
+      "summary": "Współczesny utwór dwugłosowy w A-dur z akordami kwartowo-kwintowymi i końcowym rit."
+    },
+    "p55.1-la-tartine-de-beurre": {
+      "title": "La tartine de beurre (Mozart)",
+      "summary": "Żartobliwa transkrypcja E. Van de Velde w C-dur (3/4): glissanda, sekstole, przednutki chromatyczne, 2º pp 8a sup., Tre corde i Calando."
+    },
+    "p56.1-la-gamme-par-tons": {
+      "title": "1 — Skala całotonowa",
+      "summary": "Skala całotonowa od f#2 na 6/8 (Modéré), naprzemiennie przez 3 oktawy z repetycją."
+    },
+    "p56.2-alternances": {
+      "title": "2 — Naprzemienność",
+      "summary": "Delikatne szesnastki (Caressant, 2/4) naprzemiennie na klawiszach czarnych i białych."
+    },
+    "p56.3-croisement": {
+      "title": "3 — Krzyżowanie rąk",
+      "summary": "Wolne ćwiczenie (6/8, Lent) z krzyżowaniem lewej ręki (dessus/dessous) i arpeggiem 8va."
+    },
+    "p56.4-arpeges": {
+      "title": "4 — Arpeggia",
+      "summary": "Legato arpeggia na 2/4 między obiema rękami z repetycją."
+    },
+    "p56.5-le-rossignol-a": {
+      "title": "5 — Le Rossignol (Słowik) (a — Prawa ręka)",
+      "summary": "Rytm imitacyjny (3/4, A-dur): prawa ręka oktawę wyżej (8a Sup.) z końcowym trylem. (a — Prawa ręka)"
+    },
+    "p56.5-le-rossignol-b": {
+      "title": "5 — Le Rossignol (Słowik) (b — Lewa ręka)",
+      "summary": "Rytm imitacyjny (3/4, A-dur): prawa ręka oktawę wyżej (8a Sup.) z końcowym trylem. (b — Lewa ręka)"
+    },
+    "p56.6-le-zebre": {
+      "title": "6 — Le Zèbre (Zebra)",
+      "summary": "Miniatura na 2/4 (Modéré – Vite – Rall.) z naprzemiennymi akordami, fermatami i arpeggiem."
     }
   },
   "scoreText": {

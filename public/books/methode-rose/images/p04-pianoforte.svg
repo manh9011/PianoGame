@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <rect width="800" height="600" fill="#FAF8F3"/>
+  <g fill="none" stroke="#1E1B18" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Floor shadow -->
+    <ellipse cx="408" cy="512" rx="280" ry="26" fill="#EAE4D7" stroke="none"/>
+
+    <!-- Back tapered legs (slightly lighter/behind) -->
+    <polygon points="622,300 644,294 636,446 624,448" fill="#DED7C8" stroke-width="2"/>
+    <polygon points="256,348 278,346 272,462 258,464" fill="#DED7C8" stroke-width="2"/>
+
+    <!-- Pedal lyre & 3 pedals beneath the case -->
+    <line x1="274" y1="398" x2="292" y2="492" stroke-width="3.2"/>
+    <line x1="340" y1="414" x2="348" y2="494" stroke-width="3.2"/>
+    <line x1="292" y1="490" x2="352" y2="494" stroke-width="4"/>
+    <!-- Three brass/ink pedals -->
+    <path d="M294,486 L276,506 C272,510 282,514 288,508 L304,488 Z" fill="#C9C0AD" stroke="#1E1B18" stroke-width="1.6"/>
+    <path d="M318,488 L302,510 C298,514 308,518 314,512 L328,490 Z" fill="#C9C0AD" stroke="#1E1B18" stroke-width="1.6"/>
+    <path d="M340,490 L328,512 C324,516 334,520 340,514 L350,492 Z" fill="#C9C0AD" stroke="#1E1B18" stroke-width="1.6"/>
+
+    <!-- Front-left tapered neoclassical leg -->
+    <polygon points="128,376 156,386 150,512 136,510" fill="#E6DFD0" stroke-width="2.2"/>
+    <!-- Front-center leg -->
+    <polygon points="354,424 382,428 376,528 360,526" fill="#EFE9DB" stroke-width="2.3"/>
+    <!-- Front-right leg -->
+    <polygon points="658,320 680,312 672,468 658,470" fill="#E6DFD0" stroke-width="2.2"/>
+    <!-- Subtle fluting lines on front legs -->
+    <path d="M140,390 L138,502 M148,392 L144,502 M364,436 L364,518 M372,438 L370,518 M666,328 L664,460" stroke="#8A8273" stroke-width="0.9"/>
+
+    <!-- Propped open hinged rectangular lid -->
+    <polygon points="148,266 198,136 654,96 686,184 398,256" fill="#F4EFE3" stroke-width="2.4"/>
+    <polygon points="168,260 212,150 644,114 668,178 398,244" stroke-width="1.2" opacity="0.65"/>
+    <g stroke="#B5AC9C" stroke-width="0.85">
+      <line x1="226" y1="168" x2="628" y2="132"/>
+      <line x1="216" y1="188" x2="634" y2="152"/>
+      <line x1="206" y1="208" x2="612" y2="174"/>
+    </g>
+    <!-- Lid stay -->
+    <line x1="654" y1="246" x2="646" y2="144" stroke-width="2.8"/>
+
+    <!-- Open rectangular square-piano soundbox interior -->
+    <polygon points="118,284 440,218 688,248 378,332" fill="#F8F4EA" stroke-width="2.4"/>
+    <polygon points="144,284 438,228 660,254 380,322" fill="#EFE9DC" stroke-width="1.4"/>
+
+    <!-- Internal diagonal strings & hammer action rail -->
+    <g stroke="#3A352E" stroke-width="0.85">
+      <line x1="192" y1="280" x2="546" y2="236"/>
+      <line x1="212" y1="284" x2="564" y2="240"/>
+      <line x1="232" y1="288" x2="582" y2="244"/>
+      <line x1="252" y1="292" x2="600" y2="248"/>
+      <line x1="272" y1="296" x2="618" y2="252"/>
+      <line x1="292" y1="300" x2="636" y2="256"/>
+      <line x1="312" y1="304" x2="612" y2="266"/>
+      <line x1="332" y1="308" x2="582" y2="276"/>
+      <line x1="352" y1="312" x2="552" y2="286"/>
+      <line x1="372" y1="316" x2="522" y2="296"/>
+    </g>
+    <!-- Hammer heads / action rail strip (distinctive struck-string mechanism) -->
+    <polygon points="248,298 408,266 418,274 260,308" fill="#E1D9C9" stroke-width="1.5"/>
+    <g fill="#1E1B18" stroke="none">
+      <circle cx="272" cy="298" r="2.1"/><circle cx="284" cy="295" r="2.1"/><circle cx="296" cy="293" r="2.1"/>
+      <circle cx="308" cy="290" r="2.1"/><circle cx="320" cy="288" r="2.1"/><circle cx="332" cy="285" r="2.1"/>
+      <circle cx="344" cy="283" r="2.1"/><circle cx="356" cy="280" r="2.1"/><circle cx="368" cy="278" r="2.1"/>
+      <circle cx="380" cy="275" r="2.1"/><circle cx="392" cy="273" r="2.1"/>
+    </g>
+
+    <!-- Front-left & front-right mahogany case cabinet walls -->
+    <polygon points="118,284 378,332 378,426 118,374" fill="#EFE9DB" stroke-width="2.4"/>
+    <polygon points="378,332 688,248 688,334 378,426" fill="#E5DEC9" stroke-width="2.4"/>
+    <!-- Decorative framed inlay panel on right case side -->
+    <polygon points="404,344 666,274 666,320 404,398" stroke-width="1.3"/>
+    <g stroke="#8E8678" stroke-width="0.7" opacity="0.65">
+      <line x1="422" y1="346" x2="422" y2="386"/>
+      <line x1="444" y1="340" x2="444" y2="380"/>
+      <line x1="466" y1="334" x2="466" y2="374"/>
+      <line x1="488" y1="328" x2="488" y2="368"/>
+      <line x1="510" y1="322" x2="510" y2="362"/>
+      <line x1="532" y1="316" x2="532" y2="356"/>
+      <line x1="554" y1="310" x2="554" y2="350"/>
+      <line x1="576" y1="304" x2="576" y2="344"/>
+      <line x1="598" y1="298" x2="598" y2="338"/>
+      <line x1="620" y1="292" x2="620" y2="332"/>
+      <line x1="642" y1="286" x2="642" y2="326"/>
+    </g>
+
+    <!-- Recessed single keyboard bay on front-left -->
+    <polygon points="134,306 364,348 364,404 134,360" fill="#DCD4C3" stroke-width="1.9"/>
+    <!-- Keyboard cheek blocks -->
+    <polygon points="134,336 146,338 146,362 134,360" fill="#E8E1D3" stroke-width="1.4"/>
+    <polygon points="350,376 364,378 364,404 350,401" fill="#E8E1D3" stroke-width="1.4"/>
+
+    <!-- White keys bed -->
+    <polygon points="146,336 350,374 338,388 134,350" fill="#FFFFFF" stroke-width="1.6"/>
+    <polygon points="134,350 338,388 338,400 134,362" fill="#EDE7DB" stroke-width="1.4"/>
+    <!-- White key dividers -->
+    <g stroke="#1E1B18" stroke-width="0.85">
+      <line x1="158" y1="338" x2="146" y2="352"/><line x1="170" y1="340" x2="158" y2="354"/>
+      <line x1="182" y1="343" x2="170" y2="357"/><line x1="194" y1="345" x2="182" y2="359"/>
+      <line x1="206" y1="347" x2="194" y2="361"/><line x1="218" y1="349" x2="206" y2="363"/>
+      <line x1="230" y1="352" x2="218" y2="366"/><line x1="242" y1="354" x2="230" y2="368"/>
+      <line x1="254" y1="356" x2="242" y2="370"/><line x1="266" y1="358" x2="254" y2="372"/>
+      <line x1="278" y1="361" x2="266" y2="375"/><line x1="290" y1="363" x2="278" y2="377"/>
+      <line x1="302" y1="365" x2="290" y2="379"/><line x1="314" y1="367" x2="302" y2="381"/>
+      <line x1="326" y1="370" x2="314" y2="384"/><line x1="338" y1="372" x2="326" y2="386"/>
+    </g>
+    <!-- Black keys (2-3-2-3 pattern) -->
+    <g fill="#1E1B18" stroke="none">
+      <polygon points="155,337 160,338 152,347 147,346"/>
+      <polygon points="167,339 172,340 164,349 159,348"/>
+      <polygon points="191,344 196,345 188,354 183,353"/>
+      <polygon points="203,346 208,347 200,356 195,355"/>
+      <polygon points="215,348 220,349 212,358 207,357"/>
+      <polygon points="239,353 244,354 236,363 231,362"/>
+      <polygon points="251,355 256,356 248,365 243,364"/>
+      <polygon points="275,360 280,361 272,370 267,369"/>
+      <polygon points="287,362 292,363 284,372 279,371"/>
+      <polygon points="299,364 304,365 296,374 291,373"/>
+      <polygon points="323,369 328,370 320,379 315,378"/>
+      <polygon points="335,371 340,372 332,381 327,380"/>
+    </g>
+
+    <!-- Bottom skirt base molding -->
+    <polyline points="116,376 378,430 690,336" stroke-width="2.4"/>
+  </g>
+</svg>

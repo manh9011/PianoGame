@@ -110,6 +110,32 @@
           ]
         },
         {
+          "kind": "heading",
+          "level": 2,
+          "text": "De l'Épinette au Piano-Forte"
+        },
+        {
+          "kind": "figures",
+          "columns": 3,
+          "items": [
+            {
+              "imagePath": "images/p04-epinette.svg",
+              "alt": "Épinette polygonale du XVIe siècle à un clavier et rosace",
+              "caption": "L'Épinette (1564) : table d'harmonie en bois résineux garnie de cordes métalliques (une par note), chacune pincée par un bec de plume commandé par la touche."
+            },
+            {
+              "imagePath": "images/p04-clavecin.svg",
+              "alt": "Clavecin à deux claviers du XVIIIe siècle au couvercle relevé",
+              "caption": "Le Clavecin (XVIIIe siècle) : forme de piano à queue, étendue de 5 octaves, souvent peint et parfois à deux claviers ; 2 ou 3 cordes par note pincées par un bec de plume ou de cuir."
+            },
+            {
+              "imagePath": "images/p04-pianoforte.svg",
+              "alt": "Piano-forte ancien à marteaux avec couvercle ouvert et trois pédales",
+              "caption": "Le Piano-Forte : de l'italien piano (doux) et forte (éclatant). Les cordes sont frappées par des marteaux — différence essentielle reprise par notre piano moderne."
+            }
+          ]
+        },
+        {
           "kind": "callout",
           "tone": "tip",
           "title": "Un message de Méthode Rose",

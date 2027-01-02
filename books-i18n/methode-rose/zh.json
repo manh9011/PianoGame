@@ -110,6 +110,32 @@
           ]
         },
         {
+          "kind": "heading",
+          "level": 2,
+          "text": "从斯皮奈特琴到古钢琴（Piano-Forte）"
+        },
+        {
+          "kind": "figures",
+          "columns": 3,
+          "items": [
+            {
+              "imagePath": "images/p04-epinette.svg",
+              "alt": "16世纪带单层键盘和音板玫瑰窗饰的多边形斯皮奈特琴",
+              "caption": "斯皮奈特琴（1564年）：软木音板上张有金属琴弦（每音一弦），每根弦由按键驱动的羽管拨片拨响。"
+            },
+            {
+              "imagePath": "images/p04-clavecin.svg",
+              "alt": "18世纪带弧形琴身和掀开琴盖的双层键盘羽管键琴",
+              "caption": "羽管键琴（18世纪）：外形似三角钢琴，音域达5个八度，常绘有精美彩画，有时配备双层键盘；每音2–3根琴弦，由乌鸦羽管或皮革拨响。"
+            },
+            {
+              "imagePath": "images/p04-pianoforte.svg",
+              "alt": "带支撑琴盖、弦槌轨道和三个踏板的早期方形古钢琴",
+              "caption": "古钢琴（Piano-Forte）：源自意大利语 piano（轻）与 forte（强）。琴弦由弦槌敲击而非拨动——这一决定性发明一直延续到现代钢琴。"
+            }
+          ]
+        },
+        {
           "kind": "callout",
           "tone": "tip",
           "title": "Méthode Rose寄语",

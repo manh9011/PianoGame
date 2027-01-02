@@ -57,17 +57,21 @@
   },
   "lessons": {
     "tenues-introduction": {
-      "title": "Držani toni",
-      "summary": "Držite celinke, da razvijete neodvisnost prstov.",
+      "title": "Ležeči toni — ogrevanje",
+      "summary": "2–3-minutno dnevno ogrevanje z mirujočo roko za neodvisnost in prožnost prstov.",
       "theoryBlocks": [
         {
           "kind": "heading",
           "level": 2,
-          "text": "Držani toni in neodvisnost prstov"
+          "text": "Ležeči toni in neodvisnost prstov"
         },
         {
           "kind": "paragraph",
-          "text": "Ko sedete za klavir, je priporočljivo začetnim vajam nameniti dve ali tri minute. Zadržani toni dajejo roki oporo na tipkah, da lahko prsti delujejo neodvisno. Če vaje izvajate sproščeno, učinkujejo kot masaža mišic."
+          "text": "Ko sedete za klavir, namenite dve do tri minute vajam na začetku te knjige. Ker je roka z ležečimi toni zasidrana na klaviaturi, je njihov namen doseči popolno neodvisnost vsakega prsta od drugih."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Če jih izvajate popolnoma prožno, delujejo kot prava masaža mišic."
         },
         {
           "kind": "heading",
@@ -77,8 +81,8 @@
         {
           "kind": "callout",
           "tone": "tip",
-          "title": "Poslušanje in gibkost",
-          "text": "Igrajte zelo počasi in sproščeno, tipke pritisnite do dna in prisluhnite zaokroženemu, polnemu zvoku. Prsti, ki držijo celinke, naj držijo tipke pritisnjene do dna ves čas trajanja note."
+          "title": "Okrogel ton in čvrsto sidrišče",
+          "text": "Vadite zelo počasi, prste pritiskajte globoko v tipke in poslušajte, da dobite »okrogel« in poln ton. Prsti, ki držijo celinke, morajo ostati čvrsto zasidrani na dnu svojih tipk ves čas trajanja tona."
         }
       ]
     },
@@ -121,26 +125,41 @@
       ]
     },
     "methode-de-travail": {
-      "title": "Način vadbe",
-      "summary": "Izmenjujte navedene artikulacije; ostanite sproščeni in nikoli ne silite.",
+      "title": "Metoda vaje",
+      "summary": "Sistem Chopin–Van de Velde: tri temeljne artikulacije in počasna prožna vaja.",
       "theoryBlocks": [
         {
           "kind": "heading",
           "level": 2,
-          "text": "Tri artikulacije"
+          "text": "Sistem Chopin–Van de Velde"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Vaje predelujte tako, da izmenjujete tri temeljne artikulacije:"
         },
         {
           "kind": "list",
           "ordered": true,
           "items": [
-            "Legato–louré: note povežite, vsak začetek tona pa rahlo poudarite.",
-            "Prstni staccato — ločene note.",
-            "Legatissimo — zelo povezane note."
+            "Legato-Louré: tone povežite gladko in vsakemu dajte nežno težo.",
+            "Staccato (iz prsta): jasni, ločeni toni, ustvarjeni z natančnim gibom prsta.",
+            "Legatissimo: zelo tesno povezani toni, pri čemer enakomerno drsite s tipke na tipko."
           ]
         },
         {
+          "kind": "callout",
+          "tone": "note",
+          "title": "Zlato pravilo počasnega študija",
+          "text": "Zapomnite si, da mora biti vsaka počasna vaja izvedena prožno, s pozornim poslušanjem tona in brez vsakršnega siljenja."
+        },
+        {
+          "kind": "heading",
+          "level": 3,
+          "text": "1°. Legato-Louré"
+        },
+        {
           "kind": "paragraph",
-          "text": "Počasno vadbo izvajajte sproščeno, prisluhnite zvoku in nikoli ne silite. Prste držite zaobljene in rahlo dvignjene nad klaviaturo, vsako tipko pritisnite globoko, vendar brez trdote, zapestje in roka pa naj ostaneta popolnoma sproščena."
+          "text": "Prste držite zaokrožene in rahlo dvignjene nad klaviaturo ter vsako tipko pritisnite zelo globoko brez ostrine. Zapestje in roka ostaneta ves čas popolnoma prožna."
         }
       ]
     },
@@ -152,14 +171,25 @@
       ]
     },
     "rhythm-syncopation": {
-      "title": "Ritem in sinkope",
-      "summary": "Začni počasi, nato pa postopoma povečuj hitrost. Natančno upoštevaj zapisane ritme.",
+      "title": "Ritem in sinkopa",
+      "summary": "Poudarite vsako sinkopo brez hitenja in s študijem razvijajte ritmično zanesljivost.",
       "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Igranje sinkop"
+        },
         {
           "kind": "callout",
           "tone": "tip",
-          "title": "Sinkope",
-          "text": "Vsako sinkopo močno poudari in predvsem ne hiti."
+          "title": "Poudarek brez hitenja",
+          "text": "Vsako sinkopo močno poudarite in predvsem ne hitite."
+        },
+        {
+          "kind": "callout",
+          "tone": "info",
+          "title": "Nasvet mojstrov — Paderewski",
+          "text": "»Čut za ritem je najzanesljivejši znak glasbenega temperamenta, vendar ga lahko učenci, ki ga nimajo po naravi, pridobijo s študijem.«"
         }
       ]
     },
@@ -496,32 +526,56 @@
       "summary": "Celotna razširjena partitura Le Déliateur s preverjenim prstnim redom. Enakomerno sledite ritmu in artikulaciji."
     },
     "p16-poignet-decontraction-guide": {
-      "title": "Teorija — Sproščanje zapestja",
-      "summary": "3 koraki za težo roke in uporabo pedala.",
+      "title": "Sproščanje zapestja — z relaksacijo",
+      "summary": "3 ilustrirani koraki navpičnega spusta zapestja, razčlenitev na 4 dobe, pedal in vezani pari tonov.",
       "theoryBlocks": [
         {
           "kind": "heading",
           "level": 2,
-          "text": "Sproščanje zapestja z navpičnim gibom"
+          "text": "a) z relaksacijo (navpični gibi)"
         },
         {
           "kind": "paragraph",
-          "text": "Uporabi naravno težo roke in dlani za poln ton brez otrdelosti zapestja."
+          "text": "Izkoristite naravno težo roke in dlani, da izvabite okrogel, poln ton brez vsakršne napetosti ali otrdelosti v zapestju."
         },
         {
-          "kind": "list",
-          "ordered": true,
+          "kind": "figures",
+          "columns": 3,
           "items": [
-            "Dvigni roko s popolnoma sproščenim zapestjem.",
-            "Pusti, da roka in dlan padeta na tipke s svojo lastno težo.",
-            "Ko prsti pritisnejo tipke, se zapestje mehko spusti pod raven tipkovnice."
+            {
+              "imagePath": "images/p16-decontraction-1.webp",
+              "alt": "Roka dvignjena nad klavirske tipke s popolnoma sproščenim zapestjem",
+              "caption": "1. Dvignite roko s popolnoma sproščenim zapestjem."
+            },
+            {
+              "imagePath": "images/p16-decontraction-2.webp",
+              "alt": "Roka in dlan padeta na tipke pod lastno naravno težo",
+              "caption": "2. Pustite, da roka in dlan padeta na tipke pod lastno težo."
+            },
+            {
+              "imagePath": "images/p16-decontraction-3.webp",
+              "alt": "Prsti pritiskajo tipke, zapestje pa se prožno spusti pod raven klaviature",
+              "caption": "3. Ko prsti pritisnejo tipke, zapestje nadaljuje svoj prožen spust in se spusti pod raven klaviature."
+            }
           ]
         },
         {
           "kind": "callout",
+          "tone": "note",
+          "title": "Vaja 1 — razčlenitev na štiri dobe",
+          "text": "Vadite počasi in gib zapestja razdelite na 4 dobe (4, 1, 2, 3, 4 …), da jasno začutite tako sproščen spust kot gladek dvig."
+        },
+        {
+          "kind": "callout",
           "tone": "tip",
-          "title": "Namig za pedal",
-          "text": "Pedal pritisni ob dvigu roke in ga spusti natančno ob udarcu naslednjega akorda."
+          "title": "Usklajevanje s pedalom",
+          "text": "Ko razumete gib zapestja, vajo dopolnite z delom na pedalu: pritisnite pedal, ko se roka dvigne, da zadržite zvok, in ga spustite točno v trenutku, ko roka udari naslednji akord."
+        },
+        {
+          "kind": "callout",
+          "tone": "info",
+          "title": "Vaje 4–6 — vezani pari tonov (loki)",
+          "text": "Prvi ton udarite odločno in ga gladko povežite z drugim, nato pa drugi ton hitro dvignite z gibom zapestja."
         }
       ]
     },
@@ -566,31 +620,39 @@
       "summary": "Celotna razširjena partitura Le Déliateur s preverjenim prstnim redom. Enakomerno sledite ritmu in artikulaciji."
     },
     "p17-poignet-rebondissement-guide": {
-      "title": "Teorija — Odboj zapestja (Staccato)",
-      "summary": "2 koraka za prožen staccato iz zapestja.",
+      "title": "Sproščanje zapestja — z odbojem (Staccato)",
+      "summary": "2 ilustrirana koraka za hiter in prožen navpični odboj zapestja pri tehniki Staccato.",
       "theoryBlocks": [
         {
           "kind": "heading",
           "level": 2,
-          "text": "Sproščanje zapestja z odbojem (Staccato)"
+          "text": "b) z odbojem: Staccato (navpični gibi)"
         },
         {
           "kind": "paragraph",
-          "text": "Razvij natančen, prožen odbojni udarec iz zapestja ob mirni roki."
+          "text": "Razvijajte jasen, prožen odboj iz zapestja, pri čemer podlahtnica ostane mehka in mirna."
         },
         {
-          "kind": "list",
-          "ordered": true,
+          "kind": "figures",
+          "columns": 2,
           "items": [
-            "Dlan drži skoraj navpično nad tipko, podlaht nekoliko višje kot običajno.",
-            "Dlan hitro in natančno spusti ter jo takoj odbij nazaj v začetni položaj."
+            {
+              "imagePath": "images/p17-rebondissement-1.webp",
+              "alt": "Roka dvignjena skoraj navpično nad klavirsko tipko",
+              "caption": "1. Roka je dvignjena skoraj navpično nad tonom, ki ga boste zaigrali, s podlahtnico rahlo nad običajnim položajem."
+            },
+            {
+              "imagePath": "images/p17-rebondissement-2.webp",
+              "alt": "Hiter odločen spust na tipko in takojšen odboj navzgor",
+              "caption": "2. Z mirno in prožno roko pustite, da dlan pade s hitrim, natančnim zamahom. V trenutku udarca na tipko se dlan odbije nazaj v začetni položaj."
+            }
           ]
         },
         {
           "kind": "callout",
           "tone": "tip",
-          "title": "Hitrost in lahkotnost",
-          "text": "Začni zelo počasi; odseke Vite/Plus vite pospeši šele ob prostem odboju (pp leggiero)."
+          "title": "Stopnjevanje tempa",
+          "text": "Vaji 1 in 2 najprej vadite počasi; na odseka Vite in Plus vite v pp leggiero preidite šele, ko se zapestje odbija prosto in brez napetosti."
         }
       ]
     },
@@ -611,31 +673,60 @@
       "summary": "Celotna razširjena partitura Le Déliateur s preverjenim prstnim redom. Enakomerno sledite ritmu in artikulaciji."
     },
     "p18-passage-pouce-guide": {
-      "title": "Teorija — Prehod palca",
-      "summary": "Sheme C–D–E–F drsenja in vrtenja zapestja.",
+      "title": "Podlaganje palca (stranski gib zapestja)",
+      "summary": "Celovita 5-slikovna analiza gladkega podlaganja palca pod dlanjo (C–D–E–F).",
       "theoryBlocks": [
         {
           "kind": "heading",
           "level": 2,
-          "text": "Prehod palca in gibljivost zapestja"
+          "text": "Mehanika podlaganja palca"
         },
         {
           "kind": "paragraph",
-          "text": "Osnova za lestvice in arpeggie v dveh fazah (C–D–E–F)."
+          "text": "Ker je podlaganje palca eden od temeljev klavirske tehnike, toplo svetujemo, da mu namenite veliko časa. Pred študijem lestvic in arpeggiov — njegovih najbolj neposrednih uporab — naj učenci temeljito usvojijo njegov mehanizem, da ga bodo pozneje le še prilagajali."
         },
         {
           "kind": "list",
           "ordered": true,
           "items": [
-            "Drsenje palca pod dlanjo s prsti in komolcem kot opornima točkama.",
-            "Vrtenje zapestja okoli palca: ob udarcu na F se zapestje poravna za 2. prst na G."
+            "Na začetku te vaje jasno razčlenijo gib: a) drsenje palca pod dlanjo, pri čemer prsti in komolec služijo kot vrtišče; b) obračanje zapestja s palcem kot vrtiščem.",
+            "Ob redni nadaljnji vadbi služijo kot prava gimnastika za doseganje popolne gibljivosti palca in zapestja."
           ]
         },
         {
-          "kind": "callout",
-          "tone": "tip",
-          "title": "Pod 3. in 4. prstom",
-          "text": "Gibanje pod 3. prstom je povsem enako kot pod 4. prstom."
+          "kind": "paragraph",
+          "text": "Brez takšne prožnosti ni pravilnega podlaganja palca v gladki, neprekinjeni liniji. Ta gib, prikazan spodaj za prehod pod 3. prstom, je popolnoma enak tudi pri prehodu pod 4. prstom."
+        },
+        {
+          "kind": "figures",
+          "columns": 2,
+          "items": [
+            {
+              "imagePath": "images/p18-pouce-1-ut.webp",
+              "alt": "Običajna lega roke na C na začetku lestvice",
+              "caption": "C (Do / UT). Običajna lega roke na začetku lestvice."
+            },
+            {
+              "imagePath": "images/p18-pouce-2-re.webp",
+              "alt": "Drugi prst udari D, palec pa začne drseti pod dlan",
+              "caption": "D (Re / RÉ). Udarec 2. prsta. Palec se začne pomikati pod 2. prst ter drsi zelo blizu tipk ob zelo rahlem stranskem zamiku zapestja v desno."
+            },
+            {
+              "imagePath": "images/p18-pouce-3-mi.webp",
+              "alt": "Tretji prst udari E, palec pa nadaljuje pot proti F",
+              "caption": "E (Mi / MI). Udarec 3. prsta. Palec nadaljuje drsenje in se postavi nad F, zapestje pa še poudari svoj stranski zamik."
+            },
+            {
+              "imagePath": "images/p18-pouce-4-fa-attaque.webp",
+              "alt": "Palec udari F, zapestje pa zaključi stranski zamik",
+              "caption": "F (Fa / FA — udarec). Palec pritisne F, medtem ko zapestje zaključi svoj stranski zamik."
+            },
+            {
+              "imagePath": "images/p18-pouce-5-fa-redressement.webp",
+              "alt": "Zapestje se hitro poravna, 2. prst pa je pripravljen nad G",
+              "caption": "F (Fa / FA — povratek). Zapestje se hitro poravna v običajni položaj in pusti 2. prst pripravljen nad G."
+            }
+          ]
         }
       ]
     },
@@ -788,31 +879,27 @@
       "summary": "Celotna razširjena partitura Le Déliateur s preverjenim prstnim redom. Enakomerno sledite ritmu in artikulaciji."
     },
     "conseils-gammes": {
-      "title": "Kako vaditi lestvice",
-      "summary": "Zapomni si oba položaja palca pri vsaki lestvici. Določata začetni prst ter vrstni red skupin treh in štirih prstov.",
+      "title": "Nasveti za vadbo lestvic",
+      "summary": "Pomnjenje, izmenjavanje skupin po 3 in 4 prste, počasen Legato z ločenimi rokami in ritmično združevanje.",
       "theoryBlocks": [
         {
           "kind": "heading",
           "level": 2,
-          "text": "Pravila prstnega reda v tej metodi"
+          "text": "Kako študirati lestvice"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Vsako durovsko in molovsko lestvico si je treba temeljito zapomniti — kot poštevanko ali spreganje glagolov — da roka brez obotavljanja najde svoj prstni red."
         },
         {
           "kind": "list",
-          "ordered": true,
+          "ordered": false,
           "items": [
-            "Palec naj ostane na belih tipkah.",
-            "Če se lestvica začne na beli tipki, desna roka začne s palcem, leva pa z mezincem. Pri H-duru in h-molu leva roka začne s četrtim prstom, da palec ne zadene fis.",
-            "Če se lestvica začne na črni tipki, postavi roko tako, da palec zaigra prvo naslednjo belo tipko.",
-            "Izmenjuj skupine treh in štirih prstov. Zaporedje se lahko obrne, da se palec izogne črnim tipkam: desna 123 1234 123 ali 1234 123 1234; leva 321 4321 321."
+            "a) Izmenjavanje skupin: zapomnite si redno izmenjavanje skupin po 3 in 4 tone (desna roka: 1-2-3 / 1-2-3-4; leva roka: 4-3-2-1 / 3-2-1) ter upoštevajte izjeme, kot sta F-dur in E♭-dur (Es-dur), da palec ostane zunaj črnih tipk.",
+            "b) Počasi z ločenima rokama: igrajte Legato v mezzo-piano (mp) in pozorno poslušajte enakomernost tona ter gladek prehod palca.",
+            "c) Z obema rokama skupaj: poskrbite, da obe roki udarita vsak par tonov popolnoma hkrati.",
+            "d) Ritmično združevanje: ko hitrost narašča, v mislih združujte po 3 ali 4 tone, da se ne opirate pretežko na palec."
           ]
-        },
-        {
-          "kind": "paragraph",
-          "text": "Začni počasi, z ločenima rokama. Igraj legato pri mp, tipke pritisni do konca in palec gladko podrsaj. Ko združiš roki, hkrati zaigraj ustrezne tone."
-        },
-        {
-          "kind": "paragraph",
-          "text": "Za enakomeren zvok in brez opiranja na palca vadi po tri ali štiri tone, kot kaže primer na natisnjeni strani 50."
         }
       ]
     },
@@ -1617,8 +1704,8 @@
       "summary": "Celotna razširjena partitura Le Déliateur s preverjenim prstnim redom. Enakomerno sledite ritmu in artikulaciji."
     },
     "p51-arpeges-regles-doigtes": {
-      "title": "Teorija — Splošna pravila prstnega reda za arpeggie",
-      "summary": "Pravila postavitve palca za obe roki iz tabele arpeggiev.",
+      "title": "Arpeggii — splošna pravila prstnega reda",
+      "summary": "Preprosta pravila za postavitev palca desne in leve roke v durovskih, molovskih in septakordnih arpeggih.",
       "theoryBlocks": [
         {
           "kind": "heading",
@@ -1626,22 +1713,18 @@
           "text": "Splošna pravila prstnega reda"
         },
         {
-          "kind": "paragraph",
-          "text": "Za vse durove in molove arpeggie čez dve oktavi veljata dve pravili:"
-        },
-        {
           "kind": "list",
           "ordered": true,
           "items": [
-            "Desna roka: palec (1) postavi na prvo belo tipko.",
-            "Leva roka: palec (1) postavi na zadnjo belo tipko (na prvo, če je samo ena)."
+            "V desni roki postavite palec na prvo belo tipko, na katero naletite.",
+            "V levi roki postavite palec na zadnjo belo tipko (ali na prvo, če je samo ena)."
           ]
         },
         {
           "kind": "callout",
           "tone": "tip",
-          "title": "Nasvet",
-          "text": "V tabelah igra leva roka oktavo nižje od zapisa."
+          "title": "Praktična uporaba",
+          "text": "Ta sidrišča uporabite v vseh preglednicah durovskih, molovskih in dominantnih septakordnih arpeggiov, da bodo prehodi palca dosledni in naravni."
         }
       ]
     },
@@ -2197,14 +2280,6 @@
       "title": "4-tonski arpeggio · 4 — Prstni red B",
       "summary": "Celotna razširjena partitura Le Déliateur s preverjenim prstnim redom. Enakomerno sledite ritmu in artikulaciji."
     },
-    "p70.10-arpeges-4-notes-5": {
-      "title": "4-tonski arpeggio · 5",
-      "summary": "Celotna razširjena partitura Le Déliateur s preverjenim prstnim redom. Enakomerno sledite ritmu in artikulaciji."
-    },
-    "p70.11-arpeges-4-notes-6": {
-      "title": "4-tonski arpeggio · 6",
-      "summary": "Celotna razširjena partitura Le Déliateur s preverjenim prstnim redom. Enakomerno sledite ritmu in artikulaciji."
-    },
     "p71.1-staccato": {
       "title": "Staccato",
       "summary": "Celotna razširjena partitura Le Déliateur s preverjenim prstnim redom. Enakomerno sledite ritmu in artikulaciji."
@@ -2218,15 +2293,23 @@
       "summary": "Celotna razširjena partitura Le Déliateur s preverjenim prstnim redom. Enakomerno sledite ritmu in artikulaciji."
     },
     "p73-variations-sight-reading": {
-      "title": "Različice in branje z lista",
+      "title": "Različice in vaja za branje z lista",
+      "summary": "Ponovite vaje z natisnjenimi različicami po 25. strani knjige in naglas berite note v obeh ključih.",
       "theoryBlocks": [
         {
-          "kind": "paragraph",
-          "text": "Ko osvojiš ritme in artikulacijo, ponovi vaje s tiskanimi različicami. Pri prvem branju na glas izgovarjaj imena not ter izmenjuj violinski in basovski ključ."
+          "kind": "heading",
+          "level": 2,
+          "text": "Vadba z različicami"
         },
         {
           "kind": "paragraph",
-          "text": "Na strani 25 preučite različice in nato hitreje zaigrajte izvirno vajo."
+          "text": "K tem vajam z natisnjenimi različicami se vrnite, ko dosežete 25. stran knjige in preučite ritmične ter artikulacijske vzorce. Ko različice obvladate, znova zaigrajte izvirno obliko v hitrejšem tempu."
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Odlična vaja za branje z lista",
+          "text": "Pri prvem prebiranju imenujte note naglas — izmenično v violinskem in basovskem ključu."
         }
       ]
     },
@@ -2283,11 +2366,14 @@
       "summary": "Varianta, uporabljena v celotni vaji s preverjenim prstnim redom."
     },
     "p77-advice-plante": {
-      "title": "Nasvet Francisa Plantéja",
+      "title": "Nasvet mojstrov — Francis Planté",
+      "summary": "Trdna tehnika je nujna, saj ton klavirja ustvarja pianistov dotik.",
       "theoryBlocks": [
         {
-          "kind": "paragraph",
-          "text": "Za muzikalno igranje je potrebna dobra tehnika. Zven klavirja oblikuje pianistov dotik, tudi če se instrument sprva zdi suh in enoličen."
+          "kind": "callout",
+          "tone": "info",
+          "title": "Francis Planté",
+          "text": "»Za lepo glasbeno izvedbo je nujna trdna tehnika. Ljudje klavirju očitajo suhost in enoličnost zvena … toda prav pianistov dotik ustvarja zvok klavirja.«"
         }
       ]
     },
@@ -2532,15 +2618,18 @@
       "summary": "Varianta, uporabljena v celotni vaji s preverjenim prstnim redom."
     },
     "p87-advice-legato": {
-      "title": "Zaobljena roka in legato",
+      "title": "Nasvet mojstrov — H. Parent",
+      "summary": "Zaokrožena roka, udarec od blizu in natančno sproščanje tipke za jasen, neprekinjen Legato.",
       "theoryBlocks": [
         {
           "kind": "paragraph",
-          "text": "Dlan drži zaobljeno in tipko napadi od blizu. Pritisni jo do konca in prst dvigni ob začetku naslednjega tona, da zvoke povežeš v legatu."
+          "text": "Roko držite zaokroženo, vsako tipko udarite zelo od blizu, jo pritisnite do konca in prst dvignite šele točno v trenutku, ko zazveni naslednji ton, da se toni povežejo brez prekinitve (pri igranju Legato)."
         },
         {
-          "kind": "paragraph",
-          "text": "Tipk ne držite pritisnjenih po nepotrebnem, da se zvoki ne pomešajo. — H. Parent"
+          "kind": "callout",
+          "tone": "info",
+          "title": "H. Parent",
+          "text": "»Nikoli ne puščajte prstov po nepotrebnem pritisnjenih v tipkah, da se toni med seboj ne zameglijo.«"
         }
       ]
     },
@@ -2577,11 +2666,14 @@
       "summary": "Varianta, uporabljena v celotni vaji s preverjenim prstnim redom."
     },
     "p89-advice-finger-pads": {
-      "title": "Igranje z blazinicami prstov",
+      "title": "Nasvet mojstrov — Isidor Philipp",
+      "summary": "Sredino vsake tipke udarite z blazinico prsta, nikoli z nohtom.",
       "theoryBlocks": [
         {
-          "kind": "paragraph",
-          "text": "Dlan naj bo sproščena in mehka nad tipkami, prsti pa zaobljeni. S prstno blazinico, ne z nohtom, pritisni na sredino tipke. — Philipp"
+          "kind": "callout",
+          "tone": "info",
+          "title": "Philipp",
+          "text": "»Roka — vedno mirna in vedno prožna — naj lebdi nad klaviaturo tako, da ukrivljeni prsti udarijo sredino vsake tipke z mehko blazinico, nikoli z nohtom.«"
         }
       ]
     },
@@ -2634,11 +2726,14 @@
       "summary": "Varianta, uporabljena v celotni vaji s preverjenim prstnim redom."
     },
     "p91-advice-attentive-study": {
-      "title": "Zbrana vadba",
+      "title": "Nasvet mojstrov — Marmontel",
+      "summary": "Tudi osnovne tehnične vaje zahtevajo popolno skrbnost in zbranost.",
       "theoryBlocks": [
         {
-          "kind": "paragraph",
-          "text": "Tudi osnovne tehnične vaje zahtevajo pozornost. Mehansko premikanje prstov brez zbranosti je izguba časa. — Marmontel"
+          "kind": "callout",
+          "tone": "info",
+          "title": "Marmontel",
+          "text": "»Tehničnim vajam, tudi osnovnim, ni mogoče posvetiti preveč skrbi in predanosti. Mehanično premikanje prstov po tipkah, medtem ko je misel drugje, je izguba časa.«"
         }
       ]
     },
@@ -2691,11 +2786,14 @@
       "summary": "Varianta, uporabljena v celotni vaji s preverjenim prstnim redom."
     },
     "p93-advice-hand-isolation": {
-      "title": "Vadba z vsako roko posebej",
+      "title": "Nasvet mojstrov — ločeni roki",
+      "summary": "Pri zahtevnih raztegovanjih ali skrčenjih vadite vsako roko posebej in ohranjajte enakomeren udarec.",
       "theoryBlocks": [
         {
-          "kind": "paragraph",
-          "text": "Ko je razširjanje ali približevanje prstov težavno, vadite vsako roko posebej. Pazite na enakomeren udarec z vsakim prstom, da bosta tudi igra in zvok enakomerna."
+          "kind": "callout",
+          "tone": "info",
+          "title": "Nasvet mojstrov",
+          "text": "»Kadar koli razteg ali skrčenje povzroča težave, vadite vsako roko posebej. Poskrbite, da vsak prst udari svojo tipko enako enakomerno — tako boste dosegli izenačenost igre in tona.«"
         }
       ]
     },
@@ -2764,11 +2862,14 @@
       "summary": "Varianta, uporabljena v celotni vaji s preverjenim prstnim redom."
     },
     "p95-advice-weak-fingers": {
-      "title": "Krepitev šibkejših prstov",
+      "title": "Nasvet mojstrov — Paul Loyonnet",
+      "summary": "Krepite 4. in 5. prst brez grobosti: klaviaturo raje »gnetite«, namesto da bi jo udarjali.",
       "theoryBlocks": [
         {
-          "kind": "paragraph",
-          "text": "Pri vadbi tehnike nenehno krepite šibkejša prsta, četrtega in petega, ter ju visoko dvigujte. Vendar po tipkah nikoli ne udarjajte: moč ne pomeni grobosti. Klaviaturo je treba tako rekoč »gnesti«. — Paul Loyonnet"
+          "kind": "callout",
+          "tone": "info",
+          "title": "Paul Loyonnet",
+          "text": "»Pri vadbi tehnike nenehno mislite na krepitev najšibkejših prstov — 4. in 5. — in ju dvigujte visoko. Vendar nikoli ne udarjajte grobo po tonih: moč ne pomeni surovosti. Mislite raje na to, da klaviaturo ‚gnetete‘.«"
         }
       ]
     },
@@ -2821,11 +2922,14 @@
       "summary": "Varianta, uporabljena v celotni vaji s preverjenim prstnim redom."
     },
     "p98-advice-difficult-extensions": {
-      "title": "Zahtevni razponi",
+      "title": "Težavni raztegi — previdnost",
+      "summary": "Široke raztege vadite počasi in brez napetosti; prenehajte ob prvem znaku utrujenosti.",
       "theoryBlocks": [
         {
-          "kind": "paragraph",
-          "text": "Težavne razmike vadi počasi in brez krča. Ob prvem znaku utrujenosti prenehaj."
+          "kind": "callout",
+          "tone": "note",
+          "title": "Različni raztegi",
+          "text": "Ker naslednje tri vaje vključujejo zahtevne raztege, jih vadite le počasi in brez napetosti. Prenehajte ob prvem znaku utrujenosti."
         }
       ]
     },
@@ -2882,11 +2986,14 @@
       "summary": "Varianta, uporabljena v celotni vaji s preverjenim prstnim redom."
     },
     "p101-advice-light-touch": {
-      "title": "Rahel dotik",
+      "title": "Nasvet mojstrov — Raoul Pugno",
+      "summary": "Močni prsti ne smejo padati na tipke kot gorjača; roka naj ostane svobodna in lahka kot pero.",
       "theoryBlocks": [
         {
-          "kind": "paragraph",
-          "text": "Močni prsti ne smejo udarjati po tipkah kot s kijem. Dlan naj bo prosta, dotik pa lahek kot pero."
+          "kind": "callout",
+          "tone": "info",
+          "title": "Raoul Pugno",
+          "text": "»Močni prsti ne smejo nikoli pasti na tipke kot gorjača. Roka mora ostati svobodna, lahka kot pero.«"
         }
       ]
     },
@@ -2993,6 +3100,276 @@
     "p105.11-memoire-20": {
       "title": "Vaja za spomin · 20",
       "summary": "Celotna razširjena partitura Le Déliateur s preverjenim prstnim redom. Enakomerno sledite ritmu in artikulaciji."
+    },
+    "p11-advice-lavignac": {
+      "title": "Ponavljanje različic in nasvet A. Lavignaca",
+      "summary": "Ponovite zgodnejše vaje z različicami v malih notah in si privzgojite počasno, zbrano vadbo.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Ponovite vaje z različicami v malih notah"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Zdaj, ko obvladate številne kombinacije ritmov in artikulacij, bo zelo koristno, da ponovite prejšnje vaje (od 4. strani naprej) z različicami, natisnjenimi v malih notah."
+        },
+        {
+          "kind": "callout",
+          "tone": "info",
+          "title": "Nasvet mojstrov — A. Lavignac",
+          "text": "»Navadite se vaditi počasi; uprite se skušnjavi, da bi drveli skozi lestvice ali hitre pasaže … Vedno se poslušajte in iščite lepo kakovost tona.«"
+        }
+      ]
+    },
+    "p14-advice-diemer": {
+      "title": "Nasvet mojstrov — Diémer",
+      "summary": "Razvijajte tipno orientacijo na klaviaturi tako, da se izogibate pogledu na tipke.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Igranje brez gledanja na klaviaturo"
+        },
+        {
+          "kind": "callout",
+          "tone": "info",
+          "title": "Nasvet mojstrov — Diémer",
+          "text": "»Te vaje vadite tako, da se čim bolj izogibate gledanju na klaviaturo: s pogostim ponavljanjem istih intervalov se bodo prsti navadili, da jih sami najdejo zanesljivo in z lahkoto.«"
+        }
+      ]
+    },
+    "p15-part2-wrist-intro": {
+      "title": "Drugi del — gibanje zapestja",
+      "summary": "Prehod od vaje prstov z mirujočim zapestjem k navpičnim in stranskim gibom zapestja.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Navpični in stranski gibi zapestja"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Po prvem delu — posvečenem urjenju prstov ob pasivnem zapestju in roki — zdaj prehajamo k značilnim gibom zapestja: navpičnim in stranskim."
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Navpični gibi vam omogočajo spreminjati udarec in barvo tona ter v igranje prinašajo lahkotnost in zanesljivost.",
+            "Stranski gibi, katerih pomena ni mogoče dovolj poudariti, so ključni pri vsaki menjavi lege roke — še posebej pri podlaganju palca."
+          ]
+        },
+        {
+          "kind": "paragraph",
+          "text": "Gibe roke, ki zahtevajo posebno pozornost, bomo proučevali ob vajah, kjer se naravno pojavijo."
+        }
+      ]
+    },
+    "p44-gammes-fusees-chromatiques-guide": {
+      "title": "Raketne lestvice in priprava na kromatiko",
+      "summary": "Spreminjajte udarce in dinamiko brez izgube enakomernosti ter se naučite obeh glavnih kromatičnih prstnih redov.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Raketne lestvice — udarci, dinamika in nadzor"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Nato te lestvice študirajte z različnimi udarci: Legato (počasi), prstni Staccato (v zmernem tempu) in Leggierissimo (hitro); ter z različno dinamiko: f, p, pp, pp < f, f > pp, pp < f > pp, f > pp < f in podobno."
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Hitrost pod nadzorom",
+          "text": "Razvijajte čedalje večjo hitrost, vendar nikoli na račun pravilnosti in enakomernosti. Tako kot mora voznik vedno obvladati svoj avto, mora pianist vedno obvladati svoje prste in hitrost prilagoditi trenutnemu nadzoru."
+        },
+        {
+          "kind": "heading",
+          "level": 3,
+          "text": "Kromatične lestvice"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Dobro je, da oba glavna prstna reda za kromatično lestvico vadite skoraj hkrati."
+        }
+      ]
+    },
+    "p47-arpeges-intro": {
+      "title": "Uvod v arpeggie",
+      "summary": "Uporaba razširjenega giba podlaganja palca in ločena vadba širokih razponov.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Podlaganje palca pri arpeggih"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Gib podlaganja palca je popolnoma enak kot pri lestvicah, le njegov razpon je večji."
+        },
+        {
+          "kind": "callout",
+          "tone": "note",
+          "title": "Široki razponi",
+          "text": "Samo za velike roke — vsako roko vadite posebej in brez napetosti."
+        }
+      ]
+    },
+    "p57-doubles-notes-tierces-guide": {
+      "title": "Priprava na lestvice v tercah",
+      "summary": "Strogo sočasni udarci, prehodi brez sunkov ter vadba obeh prstnih redov a) in b).",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Dvojni toni — priprava terc"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Začnite zelo počasi z odločnim udarcem prstov. Poskrbite, da oba tona vsake terce zazvenita strogo hkrati."
+        },
+        {
+          "kind": "list",
+          "ordered": true,
+          "items": [
+            "Izogibajte se sunkom pri menjavah lege roke: 5/3 → 3/1 in 5/3 → 2/1.",
+            "Vadite vaje 1, 2 in 3a: najprej s prstnim redom a), nato s prstnim redom b)."
+          ]
+        }
+      ]
+    },
+    "p63-doubles-notes-chromatiques-guide": {
+      "title": "Kromatične lestvice v tercah in kvartah",
+      "summary": "Drsenje palca in kazalca ob pomoči stranskega zamika zapestja in rahlega nagiba roke.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Doseganje gladkega Legata pri kromatičnih dvojnih tonih"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Tukaj priporočeni prstni red za kromatične lestvice v tercah in kvartah — z drsenjem kazalca in palca — olajša stranski zamik zapestja ob rahlem nagibu roke v smeri lestvice: v desno pri vzpenjanju in v levo pri spuščanju."
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Pravi Legato",
+          "text": "Ob gladki izvedbi ta prstni red ustvari neprekinjen Legato."
+        }
+      ]
+    },
+    "p65-doubles-notes-staccato-octaves-guide": {
+      "title": "Dvojni toni Staccato in oktave",
+      "summary": "Prilagoditev za manjše roke ter prehod od lahkih zapestnih oktav k čvrstim oktavam iz podlahtnice.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Dvojni toni Staccato (manjše roke)"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Pianisti z manjšimi rokami, ki še niso pripravljeni na oktave, bodo z veliko koristjo predelali ti dve vaji po navodilih za št. 8 in 9."
+        },
+        {
+          "kind": "heading",
+          "level": 3,
+          "text": "Vadba oktav"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Začnite pp in leggiero iz zapestja. Postopoma povečujte glasnost tako, da čedalje bolj vključujete podlahtnico, in dovolite zapestju, da se učvrsti, dokler se zapestje in podlahtnica pri f ne gibljeta kot enotna celota."
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Oktavne lestvice",
+          "text": "Vadite oktavne lestvice v vseh durovih in molih: 1) pp, leggierissimo, iz zapestja; 2) f, ločeno, iz podlahtnice — s 4. prstom na črnih tipkah, kadar koli to dopušča razpon roke."
+        }
+      ]
+    },
+    "p67-octaves-liees-guide": {
+      "title": "Vezane oktave (Legato)",
+      "summary": "Gladko drsenje s težo na zunanji strani roke (4. in 5. prst) ter lahkim, prožnim palcem.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Gladko povezovanje oktav"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Ker popoln Legato v oktavnih lestvicah ni mogoč, drsite čim bolj gladko od ene oktave do naslednje ob pomoči zelo rahlega stranskega zamika zapestja."
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Ravnotežje teže",
+          "text": "Težo roke uravnotežite proti zunanjemu robu (4. in 5. prst), palec pa naj ostane lahek in kar se da prožen."
+        }
+      ]
+    },
+    "p69-deplacements-accords-guide": {
+      "title": "Skoki, akordi, Staccato in Legatissimo",
+      "summary": "Stranski zagon za skoke, teža telesa za akorde ter Staccato in Legatissimo sistema Chopin–Van de Velde.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Hitri skoki (Déplacements)"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Da bi hitrim skokom dali več zagona, združite gib podlahtnice navzgor in navzdol s čisto stranskim drsenjem zapestja — od leve proti desni ali od desne proti levi, odvisno od smeri premika."
+        },
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Igranje akordov"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Udarite dokaj od blizu s prožno roko, med vsako pavzo pa dlan postavite neposredno nad naslednji akord. Pred vsakim akordom rahlo dvignite ramena in roke, da naravno izkoristite težo telesa. Pozorno poslušajte, da dobite poln, »okrogel« ton brez ostrine."
+        },
+        {
+          "kind": "callout",
+          "tone": "note",
+          "title": "Manjše roke",
+          "text": "Manjše roke lahko isto načelo vadijo tako, da izpustijo najnižji ton in pustijo levi roki igrati le oktavo nižje."
+        },
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Sistem Chopin–Van de Velde (nadaljevanje)"
+        },
+        {
+          "kind": "list",
+          "ordered": true,
+          "items": [
+            "2°. STACCATO: Vsak ton udarite s hitrim, natančnim trzljajem prsta ob zelo rahlem gibu zapestja, medtem ko roka ostane mirna, a popolnoma prožna. Študij tehnike Staccato, ki ga je zagovarjal Chopin, preprečuje okornost in izenačuje moč prstov s premagovanjem naravne šibkosti 4. in 5. prsta.",
+            "3°. LEGATISSIMO (zelo tesno povezano): Prste držite zelo blizu tipk in, tako rekoč, enakomerno ter brez vsakega sunka drsite od tona do tona."
+          ]
+        }
+      ]
+    },
+    "p70.10-arpeges-4-notes-5-a": {
+      "title": "4-tonski arpeggio · 5 (a — Samo desna roka)",
+      "summary": "Celotna razširjena partitura Le Déliateur s preverjenim prstnim redom. Enakomerno sledite ritmu in artikulaciji. (Samo desna roka)"
+    },
+    "p70.10-arpeges-4-notes-5-b": {
+      "title": "4-tonski arpeggio · 5 (b — Samo leva roka)",
+      "summary": "Celotna razširjena partitura Le Déliateur s preverjenim prstnim redom. Enakomerno sledite ritmu in artikulaciji. (Samo leva roka)"
+    },
+    "p70.11-arpeges-4-notes-6-a": {
+      "title": "4-tonski arpeggio · 6 (a — Samo desna roka)",
+      "summary": "Celotna razširjena partitura Le Déliateur s preverjenim prstnim redom. Enakomerno sledite ritmu in artikulaciji. (Samo desna roka)"
+    },
+    "p70.11-arpeges-4-notes-6-b": {
+      "title": "4-tonski arpeggio · 6 (b — Samo leva roka)",
+      "summary": "Celotna razširjena partitura Le Déliateur s preverjenim prstnim redom. Enakomerno sledite ritmu in artikulaciji. (Samo leva roka)"
     }
   },
   "scoreText": {

@@ -110,6 +110,32 @@
           ]
         },
         {
+          "kind": "heading",
+          "level": 2,
+          "text": "From the Spinet to the Piano-Forte"
+        },
+        {
+          "kind": "figures",
+          "columns": 3,
+          "items": [
+            {
+              "imagePath": "images/p04-epinette.svg",
+              "alt": "16th-century polygonal spinet with a single keyboard and soundboard rosette",
+              "caption": "The Spinet (1564): a softwood soundboard strung with metal strings (one per note), each plucked by a quill plectrum actuated by the key."
+            },
+            {
+              "imagePath": "images/p04-clavecin.svg",
+              "alt": "18th-century double-manual harpsichord with curved case and raised lid",
+              "caption": "The Harpsichord (18th c.): shaped like a grand piano with a 5-octave range, often richly painted and sometimes fitted with two keyboards; 2–3 strings per note plucked by crow quill or leather."
+            },
+            {
+              "imagePath": "images/p04-pianoforte.svg",
+              "alt": "Early square piano-forte with propped lid, hammer rail, and three pedals",
+              "caption": "The Piano-Forte: from Italian piano (soft) and forte (loud). Strings are struck by hammers rather than plucked—the defining invention carried into our modern piano."
+            }
+          ]
+        },
+        {
           "kind": "callout",
           "tone": "tip",
           "title": "A Message from Méthode Rose",

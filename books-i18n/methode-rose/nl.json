@@ -110,6 +110,32 @@
           ]
         },
         {
+          "kind": "heading",
+          "level": 2,
+          "text": "Van het spinet tot de pianoforte"
+        },
+        {
+          "kind": "figures",
+          "columns": 3,
+          "items": [
+            {
+              "imagePath": "images/p04-epinette.svg",
+              "alt": "16e-eeuws veelhoekig spinet met één klavier en een klankbodemrozet",
+              "caption": "Het spinet (1564): een zachthouten klankbodem bespannen met metalen snaren (één per noot), elk getokkeld door een veren plectrum dat door de toets wordt bediend."
+            },
+            {
+              "imagePath": "images/p04-clavecin.svg",
+              "alt": "18e-eeuws tweemanualig klavecimbel met gebogen kast en opengeklapte klep",
+              "caption": "Het klavecimbel (18e eeuw): gevormd als een vleugel met een bereik van 5 octaven, vaak rijk beschilderd en soms voorzien van twee klavieren; 2–3 snaren per noot, getokkeld door kraaienpen of leer."
+            },
+            {
+              "imagePath": "images/p04-pianoforte.svg",
+              "alt": "Vroege tafelpianoforte met opengezette klep, hamermechaniek en drie pedalen",
+              "caption": "De pianoforte: uit het Italiaans piano (zacht) en forte (luid). De snaren worden door hamers aangeslagen in plaats van getokkeld — de doorslaggevende uitvinding die tot onze moderne piano heeft geleid."
+            }
+          ]
+        },
+        {
           "kind": "callout",
           "tone": "tip",
           "title": "Een boodschap van Méthode Rose",

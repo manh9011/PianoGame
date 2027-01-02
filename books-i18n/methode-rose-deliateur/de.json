@@ -57,28 +57,32 @@
   },
   "lessons": {
     "tenues-introduction": {
-      "title": "Gehaltene Noten",
-      "summary": "Ganze Noten halten, um die Unabhängigkeit der Finger zu entwickeln.",
+      "title": "Haltetöne — Einspielen",
+      "summary": "Ein tägliches 2–3-minütiges Einspielprogramm mit fixierter Hand für Fingerunabhängigkeit und Geschmeidigkeit.",
       "theoryBlocks": [
         {
           "kind": "heading",
           "level": 2,
-          "text": "Gehaltene Noten und Fingerunabhängigkeit"
+          "text": "Haltetöne und Fingerunabhängigkeit"
         },
         {
           "kind": "paragraph",
-          "text": "Zu Beginn des Übens am Klavier empfiehlt es sich, zwei oder drei Minuten den ersten Übungen zu widmen. Die gehaltenen Töne geben der Hand auf der Tastatur Halt, sodass die Finger unabhängig voneinander arbeiten können. Locker ausgeführt wirken die Übungen wie eine Muskelmassage."
+          "text": "Wenn Sie sich ans Klavier setzen, widmen Sie zwei bis drei Minuten den Übungen am Anfang dieses Buches. Mit der durch Haltetöne auf der Tastatur verankerten Hand dienen sie dazu, jeden Finger von den anderen unabhängig zu machen."
+        },
+        {
+          "kind": "paragraph",
+          "text": "In völliger Geschmeidigkeit ausgeführt, wirken sie wie eine echte Muskelmassage."
         },
         {
           "kind": "heading",
           "level": 3,
-          "text": "Musterübungen"
+          "text": "Modellübungen"
         },
         {
           "kind": "callout",
           "tone": "tip",
-          "title": "Klang und Geschmeidigkeit",
-          "text": "Sehr langsam und geschmeidig spielen, die Tasten bis zum Boden drücken und auf einen runden, vollen Klang achten. Bei ganzen Noten die Tasten mit den betreffenden Fingern über die gesamte Notendauer am Tastenboden halten."
+          "title": "Runder Ton und fester Halt",
+          "text": "Üben Sie sehr langsam, drücken Sie die Finger tief in die Tasten und achten Sie auf einen ‚runden‘ und vollen Ton. Die Finger, die die ganzen Noten halten, müssen während der gesamten Notendauer fest am Tastenboden verankert bleiben."
         }
       ]
     },
@@ -121,26 +125,41 @@
       ]
     },
     "methode-de-travail": {
-      "title": "Übungsmethode",
-      "summary": "Die angegebenen Artikulationen abwechseln; geschmeidig bleiben und niemals verkrampfen.",
+      "title": "Übemethode",
+      "summary": "System Chopin–Van de Velde: die drei Grundartikulationen und langsames, geschmeidiges Üben.",
       "theoryBlocks": [
         {
           "kind": "heading",
           "level": 2,
-          "text": "Drei Artikulationsarten"
+          "text": "Das System Chopin–Van de Velde"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Erarbeiten Sie die Übungen im Wechsel dreier grundlegender Artikulationen:"
         },
         {
           "kind": "list",
           "ordered": true,
           "items": [
-            "Legato–Louré: die Noten binden und jeden Anschlag sanft hervorheben.",
-            "Fingerstaccato – abgesetzte Noten.",
-            "Legatissimo – sehr gebundene Noten."
+            "Legato-Louré: Verbinden Sie die Töne geschmeidig und geben Sie jedem Ton sanftes Gewicht.",
+            "Staccato (aus dem Finger): klare, abgesetzte Töne durch präzise Fingeraktion.",
+            "Legatissimo: sehr eng gebunden, gleichmäßig von einer Taste zur nächsten gleitend."
           ]
         },
         {
+          "kind": "callout",
+          "tone": "note",
+          "title": "Goldene Regel des langsamen Studiums",
+          "text": "Denken Sie daran, dass alles langsame Üben geschmeidig, mit aufmerksamem Hinhören auf den Ton und niemals mit Gewalt geschehen muss."
+        },
+        {
+          "kind": "heading",
+          "level": 3,
+          "text": "1°. Legato-Louré"
+        },
+        {
           "kind": "paragraph",
-          "text": "Langsam und locker üben, dabei den Klang aufmerksam hören. Die Finger gekrümmt und leicht über der Tastatur halten. Jede Taste tief anschlagen, ohne sie hart zu berühren. Handgelenk und Arm vollständig locker lassen."
+          "text": "Halten Sie die Finger gerundet und leicht über der Tastatur angehoben, und drücken Sie jede Taste sehr tief, jedoch ohne Härte. Handgelenk und Arm bleiben stets völlig geschmeidig."
         }
       ]
     },
@@ -152,14 +171,25 @@
       ]
     },
     "rhythm-syncopation": {
-      "title": "Rhythmus und Synkopen",
-      "summary": "Beginne langsam und steigere das Tempo nach und nach. Halte dich genau an die angegebenen Rhythmen.",
+      "title": "Rhythmus und Synkope",
+      "summary": "Betonen Sie jede Synkope ohne zu eilen und schulen Sie rhythmische Sicherheit durch Üben.",
       "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Synkopen spielen"
+        },
         {
           "kind": "callout",
           "tone": "tip",
-          "title": "Synkopen",
-          "text": "Betone jede Synkope kräftig und werde vor allem nicht schneller."
+          "title": "Betonen ohne zu eilen",
+          "text": "Akzentuieren Sie jede Synkope kräftig — und eilen Sie vor allem nicht."
+        },
+        {
+          "kind": "callout",
+          "tone": "info",
+          "title": "Ratschläge der Meister — Paderewski",
+          "text": "„Sinn für Rhythmus ist das sicherste Zeichen eines musikalischen Temperaments; doch Schüler, die ihn nicht von Natur aus besitzen, können ihn durch Studium erwerben.“"
         }
       ]
     },
@@ -496,32 +526,56 @@
       "summary": "Vollständig ausgeschriebene Le-Déliateur-Ausgabe mit geprüften Fingersätzen. Rhythmus und Artikulation gleichmäßig ausführen."
     },
     "p16-poignet-decontraction-guide": {
-      "title": "Theorie — Handgelenk entspannen",
-      "summary": "3-Schritt-Anleitung für vertikales Fallenlassen und Pedal.",
+      "title": "Lockern des Handgelenks — durch Entspannung",
+      "summary": "3 illustrierte Schritte des vertikalen Handgelenkfalls, 4-Zählzeiten-Zerlegung, Pedalkoordination und zweitönige Bögen.",
       "theoryBlocks": [
         {
           "kind": "heading",
           "level": 2,
-          "text": "Handgelenkslockerung durch Entspannung"
+          "text": "a) durch Entspannung (vertikale Bewegungen)"
         },
         {
           "kind": "paragraph",
-          "text": "Das natürliche Gewicht von Arm und Hand erzeugt ohne Verkrampfung einen vollen Klang."
+          "text": "Nutzen Sie das natürliche Gewicht von Arm und Hand, um einen runden, vollen Ton ohne jegliche Spannung oder Steifheit im Handgelenk hervorzubringen."
         },
         {
-          "kind": "list",
-          "ordered": true,
+          "kind": "figures",
+          "columns": 3,
           "items": [
-            "Arm anheben, das Handgelenk bleibt völlig entspannt.",
-            "Arm und Hand durch ihr Eigengewicht fallen lassen.",
-            "Nach dem Anschlag sinkt das Handgelenk geschmeidig unter die Klaviatur."
+            {
+              "imagePath": "images/p16-decontraction-1.webp",
+              "alt": "Über den Klaviertasten angehobene Hand mit völlig entspanntem Handgelenk",
+              "caption": "1. Den Arm mit völlig entspanntem Handgelenk anheben."
+            },
+            {
+              "imagePath": "images/p16-decontraction-2.webp",
+              "alt": "Arm und Hand fallen durch ihr eigenes natürliches Gewicht auf die Tasten",
+              "caption": "2. Arm und Hand durch ihr eigenes Gewicht auf die Tasten fallen lassen."
+            },
+            {
+              "imagePath": "images/p16-decontraction-3.webp",
+              "alt": "Die Finger drücken die Tasten, während das Handgelenk geschmeidig unter Tastenniveau sinkt",
+              "caption": "3. Sobald die Finger die Tasten niedergedrückt haben, setzt das Handgelenk seine geschmeidige Abwärtsbewegung fort und sinkt unter das Niveau der Tastatur."
+            }
           ]
         },
         {
           "kind": "callout",
+          "tone": "note",
+          "title": "Übung 1 — Zerlegung in vier Zählzeiten",
+          "text": "Üben Sie langsam und zerlegen Sie die Handgelenkbewegung in 4 Zählzeiten (4, 1, 2, 3, 4…), damit Sie sowohl das entspannte Absinken als auch das geschmeidige Anheben deutlich spüren."
+        },
+        {
+          "kind": "callout",
           "tone": "tip",
-          "title": "Pedalhinweis",
-          "text": "Beim Anheben der Hand das Pedal treten und exakt beim Anschlag des nächsten Akkords lösen."
+          "title": "Pedalkoordination",
+          "text": "Sobald die Handgelenkbewegung verstanden ist, ergänzen Sie die Übung durch Pedalarbeit: Treten Sie das Pedal beim Anheben der Hand, um den Klang weiterzutragen, und lassen Sie es genau in dem Moment los, in dem die Hand den nächsten Akkord anschlägt."
+        },
+        {
+          "kind": "callout",
+          "tone": "info",
+          "title": "Übungen 4–6 — Zweitönige Bindebögen",
+          "text": "Schlagen Sie die erste Note kräftig an, binden Sie sie geschmeidig zur zweiten und heben Sie die zweite Note rasch durch die Bewegung des Handgelenks ab."
         }
       ]
     },
@@ -566,31 +620,39 @@
       "summary": "Vollständig ausgeschriebene Le-Déliateur-Ausgabe mit geprüften Fingersätzen. Rhythmus und Artikulation gleichmäßig ausführen."
     },
     "p17-poignet-rebondissement-guide": {
-      "title": "Theorie — Rückprall (Staccato)",
-      "summary": "2-Schritt-Anleitung für federndes Staccato aus dem Handgelenk.",
+      "title": "Lockern des Handgelenks — durch Rückprall (Staccato)",
+      "summary": "2 illustrierte Schritte für ein flinkes, geschmeidiges vertikales Handgelenk-Staccato.",
       "theoryBlocks": [
         {
           "kind": "heading",
           "level": 2,
-          "text": "Handgelenkslockerung durch Rückprall (Staccato)"
+          "text": "b) durch Rückprall: Staccato (vertikale Bewegungen)"
         },
         {
           "kind": "paragraph",
-          "text": "Übt einen präzisen, elastischen Staccato-Anschlag aus dem Handgelenk bei ruhigem Arm."
+          "text": "Kultivieren Sie einen präzisen, elastischen Rückprall aus dem Handgelenk, während der Unterarm geschmeidig und ruhig bleibt."
         },
         {
-          "kind": "list",
-          "ordered": true,
+          "kind": "figures",
+          "columns": 2,
           "items": [
-            "Die Hand fast senkrecht über der Taste halten, den Unterarm etwas höher als gewöhnlich.",
-            "Die Hand schnell und locker fallen lassen; sofort nach dem Anschlag prallt sie in die Ausgangslage zurück."
+            {
+              "imagePath": "images/p17-rebondissement-1.webp",
+              "alt": "Fast senkrecht über der Klaviertaste angehobene Hand",
+              "caption": "1. Die Hand steht fast senkrecht über der anzuschlagenden Taste; der Unterarm liegt etwas höher als gewöhnlich."
+            },
+            {
+              "imagePath": "images/p17-rebondissement-2.webp",
+              "alt": "Schneller entschiedener Fall auf die Taste gefolgt von sofortigem Aufwärts-Rückprall",
+              "caption": "2. Bei ruhigem und geschmeidigem Arm die Hand mit einem schnellen, präzisen Schwung fallen lassen. Im Moment des Anschlags prallt die Hand sofort in ihre Ausgangsstellung zurück."
+            }
           ]
         },
         {
           "kind": "callout",
           "tone": "tip",
-          "title": "Tempo und Leichtigkeit",
-          "text": "Sehr langsam beginnen und erst bei lockerem Rückprall in den Vite/Plus-vite-Takten beschleunigen (pp leggiero)."
+          "title": "Tempofortschritt",
+          "text": "Erarbeiten Sie zunächst Übung 1 und 2 langsam; gehen Sie erst zu den Abschnitten Vite und Plus vite in pp leggiero über, wenn das Handgelenk frei und spannungsfrei zurückprallt."
         }
       ]
     },
@@ -611,31 +673,60 @@
       "summary": "Vollständig ausgeschriebene Le-Déliateur-Ausgabe mit geprüften Fingersätzen. Rhythmus und Artikulation gleichmäßig ausführen."
     },
     "p18-passage-pouce-guide": {
-      "title": "Theorie — Daumenuntersatz",
-      "summary": "C–D–E–F-Abbildungen zu Daumengleiten und Handgelenksdrehung.",
+      "title": "Der Daumenuntersatz (seitliche Handgelenkbewegung)",
+      "summary": "Vollständige 5-Bilder-Analyse des geschmeidigen Daumenuntersatzes unter die Hand (C–D–E–F).",
       "theoryBlocks": [
         {
           "kind": "heading",
           "level": 2,
-          "text": "Der Daumenuntersatz und die Beweglichkeit des Handgelenks"
+          "text": "Mechanik des Daumenuntersatzes"
         },
         {
           "kind": "paragraph",
-          "text": "Grundlage für Tonleitern und Arpeggien in zwei Teilbewegungen (C–D–E–F)."
+          "text": "Da der Daumenuntersatz zu den Grundpfeilern der Klaviertechnik gehört, empfehlen wir nachdrücklich, ihm reichlich Zeit zu widmen. Bevor man Tonleitern und Arpeggien — seine direktesten Anwendungen — studiert, sollte man seinen Mechanismus gründlich verinnerlichen, um ihn später nur noch anpassen zu müssen."
         },
         {
           "kind": "list",
           "ordered": true,
           "items": [
-            "Gleiten des Daumens unter der Hand, wobei Finger und Ellbogen als Drehpunkt dienen.",
-            "Drehung des Handgelenks um den Daumen: beim Anschlag von F richtet es sich rasch auf, sodass der 2. Finger bereit über G liegt."
+            "Zunächst helfen diese Übungen, die Bewegung klar zu zerlegen: a) Gleiten des Daumens unter die Hand, wobei Finger und Ellbogen als Drehpunkte dienen; b) Drehen des Handgelenks mit dem Daumen als Drehpunkt.",
+            "Regelmäßig danach geübt, dienen sie als echte Gymnastik für die volle Beweglichkeit von Daumen und Handgelenk."
           ]
         },
         {
-          "kind": "callout",
-          "tone": "tip",
-          "title": "3. und 4. Finger",
-          "text": "Die Bewegung unter dem 3. Finger entspricht exakt dem Untersatz unter dem 4. Finger."
+          "kind": "paragraph",
+          "text": "Ohne diese Geschmeidigkeit gibt es keinen sauberen Daumenuntersatz in einer ruhigen, durchgehenden Linie. Diese Bewegung — hier für den Untersatz unter dem 3. Finger analysiert — ist für den Untersatz unter dem 4. Finger exakt dieselbe."
+        },
+        {
+          "kind": "figures",
+          "columns": 2,
+          "items": [
+            {
+              "imagePath": "images/p18-pouce-1-ut.webp",
+              "alt": "Normale Handstellung auf C zu Beginn der Tonleiter",
+              "caption": "C (UT). Normale Handstellung zu Beginn der Tonleiter."
+            },
+            {
+              "imagePath": "images/p18-pouce-2-re.webp",
+              "alt": "Der 2. Finger schlägt D an, während der Daumen beginnt unterzugleiten",
+              "caption": "D (RÉ). Anschlag des 2. Fingers. Der Daumen beginnt, unter dem 2. Finger sehr nah an den Tasten entlangzugleiten, begleitet von einer sehr leichten Seitwärtsbewegung des Handgelenks nach rechts."
+            },
+            {
+              "imagePath": "images/p18-pouce-3-mi.webp",
+              "alt": "Der 3. Finger schlägt E an, während der Daumen weiter Richtung F gleitet",
+              "caption": "E (MI). Anschlag des 3. Fingers. Der Daumen gleitet weiter und positioniert sich über F, während das Handgelenk seine Seitwärtsbewegung verstärkt."
+            },
+            {
+              "imagePath": "images/p18-pouce-4-fa-attaque.webp",
+              "alt": "Der Daumen schlägt F an, während das Handgelenk seine Seitwärtsbewegung abschließt",
+              "caption": "F (FA — Anschlag). Der Daumen drückt F nieder, während das Handgelenk seine Seitwärtsbewegung vollendet."
+            },
+            {
+              "imagePath": "images/p18-pouce-5-fa-redressement.webp",
+              "alt": "Das Handgelenk richtet sich rasch auf, der 2. Finger steht über G bereit",
+              "caption": "F (FA — Ausrichtung). Das Handgelenk richtet sich rasch in seine normale Position zurück, sodass der 2. Finger über G bereitsteht."
+            }
+          ]
         }
       ]
     },
@@ -788,31 +879,27 @@
       "summary": "Vollständig ausgeschriebene Le-Déliateur-Ausgabe mit geprüften Fingersätzen. Rhythmus und Artikulation gleichmäßig ausführen."
     },
     "conseils-gammes": {
-      "title": "Tonleitern üben",
-      "summary": "Die beiden Daumenpositionen jeder Tonleiter auswendig lernen. Sie bestimmen den Anfangsfinger und die Reihenfolge der Dreier- und Vierergruppen.",
+      "title": "Tipps zum Üben von Tonleitern",
+      "summary": "Auswendiglernen, abwechselnde 3er- und 4er-Fingergruppen, langsames Legato mit getrennten Händen und rhythmische Gruppierung.",
       "theoryBlocks": [
         {
           "kind": "heading",
           "level": 2,
-          "text": "Fingersatzregeln dieser Methode"
+          "text": "Wie man Tonleitern studiert"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Jede Dur- und Moll-Tonleiter muss gründlich auswendig gelernt werden — wie das Einmaleins oder Verbkonjugationen —, damit die Hand ihren Fingersatz ohne Zögern findet."
         },
         {
           "kind": "list",
-          "ordered": true,
+          "ordered": false,
           "items": [
-            "Der Daumen bleibt auf weißen Tasten.",
-            "Beginnt die Tonleiter auf einer weißen Taste, startet die rechte Hand mit dem Daumen und die linke mit dem kleinen Finger. In H-Dur und h-Moll beginnt die linke Hand stattdessen mit Finger 4, damit der Daumen das F♯ vermeidet.",
-            "Beginnt die Tonleiter auf einer schwarzen Taste, die Hand so setzen, dass der Daumen die erste folgende weiße Taste spielt.",
-            "Drei- und Vierergruppen abwechseln. Die Reihenfolge kann umgekehrt werden, damit der Daumen keine schwarzen Tasten berührt: rechts 123 1234 123 oder 1234 123 1234; links 321 4321 321."
+            "a) Wechselnde Gruppen: Prägen Sie sich den regelmäßigen Wechsel von 3er- und 4er-Gruppen ein (RH: 1-2-3 / 1-2-3-4; LH: 4-3-2-1 / 3-2-1) und beachten Sie Ausnahmen wie F-Dur und Es-Dur, damit der Daumen nicht auf schwarze Tasten gerät.",
+            "b) Langsam mit getrennten Händen: Spielen Sie Legato im mezzo-piano (mp) und achten Sie genau auf klangliche Gleichmäßigkeit und einen geschmeidigen Daumenuntersatz.",
+            "c) Mit beiden Händen zusammen: Achten Sie darauf, dass beide Hände jedes zusammengehörige Tonpaar strikt im selben Augenblick anschlagen.",
+            "d) Rhythmische Gruppierung: Denken Sie bei zunehmendem Tempo in Gruppen zu 3 oder 4 Tönen, um den Daumen nicht schwer zu betonen."
           ]
-        },
-        {
-          "kind": "paragraph",
-          "text": "Langsam und mit getrennten Händen beginnen. Bei mp legato spielen, Tasten vollständig niederdrücken und den Daumen geschmeidig verschieben. Beim Zusammenspiel die entsprechenden Töne genau gleichzeitig anschlagen."
-        },
-        {
-          "kind": "paragraph",
-          "text": "Für gleichmäßigen Klang und ohne auf den Daumen zu stützen, in Dreier- oder Vierergruppen üben, wie auf der gedruckten Seite 50."
         }
       ]
     },
@@ -1617,8 +1704,8 @@
       "summary": "Vollständig ausgeschriebene Le-Déliateur-Ausgabe mit geprüften Fingersätzen. Rhythmus und Artikulation gleichmäßig ausführen."
     },
     "p51-arpeges-regles-doigtes": {
-      "title": "Theorie — Allgemeine Fingersatzregeln für Arpeggien",
-      "summary": "Daumenregeln für rechte und linke Hand aus der Arpeggien-Übersicht.",
+      "title": "Arpeggien — Allgemeine Fingersatzregeln",
+      "summary": "Einfache Regeln zur Daumenposition für rechte und linke Hand in Dur-, Moll- und Septakkord-Arpeggien.",
       "theoryBlocks": [
         {
           "kind": "heading",
@@ -1626,22 +1713,18 @@
           "text": "Allgemeine Fingersatzregeln"
         },
         {
-          "kind": "paragraph",
-          "text": "Für alle Dur- und Moll-Arpeggien über zwei Oktaven gelten zwei Grundregeln:"
-        },
-        {
           "kind": "list",
           "ordered": true,
           "items": [
-            "Rechte Hand: Daumen (1) auf die erste weiße Taste setzen.",
-            "Linke Hand: Daumen (1) auf die letzte weiße Taste setzen (auf die erste, wenn es nur eine gibt)."
+            "In der rechten Hand setzt man den Daumen auf die erste weiße Taste, der man begegnet.",
+            "In der linken Hand setzt man den Daumen auf die letzte weiße Taste (oder auf die erste, falls es nur eine gibt)."
           ]
         },
         {
           "kind": "callout",
           "tone": "tip",
-          "title": "Übehinweis",
-          "text": "In den Tabellen spielt die linke Hand eine Oktave tiefer als notiert."
+          "title": "Praktische Anwendung",
+          "text": "Wenden Sie diese Orientierungspunkte auf die Tabellen der Dur-, Moll- und Dominantsept-Arpeggien an, damit Ihre Daumenwechsel gleichmäßig und natürlich bleiben."
         }
       ]
     },
@@ -2197,14 +2280,6 @@
       "title": "4-Ton-Arpeggio · 4 — Fingersatz B",
       "summary": "Vollständig ausgeschriebene Le-Déliateur-Ausgabe mit geprüften Fingersätzen. Rhythmus und Artikulation gleichmäßig ausführen."
     },
-    "p70.10-arpeges-4-notes-5": {
-      "title": "4-Ton-Arpeggio · 5",
-      "summary": "Vollständig ausgeschriebene Le-Déliateur-Ausgabe mit geprüften Fingersätzen. Rhythmus und Artikulation gleichmäßig ausführen."
-    },
-    "p70.11-arpeges-4-notes-6": {
-      "title": "4-Ton-Arpeggio · 6",
-      "summary": "Vollständig ausgeschriebene Le-Déliateur-Ausgabe mit geprüften Fingersätzen. Rhythmus und Artikulation gleichmäßig ausführen."
-    },
     "p71.1-staccato": {
       "title": "Staccato",
       "summary": "Vollständig ausgeschriebene Le-Déliateur-Ausgabe mit geprüften Fingersätzen. Rhythmus und Artikulation gleichmäßig ausführen."
@@ -2218,15 +2293,23 @@
       "summary": "Vollständig ausgeschriebene Le-Déliateur-Ausgabe mit geprüften Fingersätzen. Rhythmus und Artikulation gleichmäßig ausführen."
     },
     "p73-variations-sight-reading": {
-      "title": "Varianten und Blattspiel",
+      "title": "Varianten & Vom-Blatt-Spiel-Übung",
+      "summary": "Übungen ab Buchseite 25 mit den gedruckten Varianten wiederholen und Noten in beiden Schlüsseln laut benennen.",
       "theoryBlocks": [
         {
-          "kind": "paragraph",
-          "text": "Sobald Rhythmen und Artikulationen vertraut sind, spiele die Übungen mit den gedruckten Varianten erneut. Lies beim ersten Durchspielen die Notennamen abwechselnd im Violin- und Bassschlüssel laut."
+          "kind": "heading",
+          "level": 2,
+          "text": "Üben mit Varianten"
         },
         {
           "kind": "paragraph",
-          "text": "Übe ab Seite 25 die Varianten und spiele danach die ursprüngliche Fassung schneller."
+          "text": "Kehren Sie mit den gedruckten Varianten zu diesen Übungen zurück, sobald Sie Seite 25 des Buches erreicht und die Rhythmus- sowie Artikulationsmuster erarbeitet haben. Spielen Sie die Originalform nach Beherrschung der Varianten erneut in flotterem Tempo."
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Ausgezeichnete Vom-Blatt-Spiel-Übung",
+          "text": "Benennen Sie die Noten beim ersten Durchspielen laut — abwechselnd im Violinschlüssel und im Bassschlüssel."
         }
       ]
     },
@@ -2283,11 +2366,14 @@
       "summary": "Über die gesamte Übung angewendete Variante mit geprüften Fingersätzen."
     },
     "p77-advice-plante": {
-      "title": "Rat von Francis Planté",
+      "title": "Ratschläge der Meister — Francis Planté",
+      "summary": "Eine solide Mechanik ist unerlässlich, denn der Anschlag des Pianisten formt den Klang des Klaviers.",
       "theoryBlocks": [
         {
-          "kind": "paragraph",
-          "text": "Gutes musikalisches Spiel erfordert sichere Technik. Der Anschlag des Pianisten formt den Klang, auch wenn das Klavier zunächst trocken und gleichförmig wirken mag."
+          "kind": "callout",
+          "tone": "info",
+          "title": "Francis Planté",
+          "text": "„Für eine gute musikalische Wiedergabe ist eine solide Mechanik unerlässlich. Man wirft dem Klavier Trockenheit und Gleichförmigkeit der Klangfarbe vor… dabei ist es der Anschlag des Pianisten, der den Klang des Klaviers erschafft.“"
         }
       ]
     },
@@ -2532,15 +2618,18 @@
       "summary": "Über die gesamte Übung angewendete Variante mit geprüften Fingersätzen."
     },
     "p87-advice-legato": {
-      "title": "Runde Hand und Legato",
+      "title": "Ratschläge der Meister — H. Parent",
+      "summary": "Gerundete Hand, naher Anschlag und präzises Loslassen der Taste für ein klares, unterbrechungsfreies Legato.",
       "theoryBlocks": [
         {
           "kind": "paragraph",
-          "text": "Halte die Hand rund und greife die Taste aus geringer Höhe an. Drücke sie ganz herunter und hebe den Finger erst mit dem nächsten Ton, damit das Legato fließt."
+          "text": "Halten Sie die Hand gerundet, schlagen Sie jede Taste aus nächster Nähe an, drücken Sie sie vollständig nieder und heben Sie den Finger erst genau in dem Moment ab, in dem der nächste Ton erklingt, damit die Töne ohne Unterbrechung ineinander übergehen (für das Legato-Spiel)."
         },
         {
-          "kind": "paragraph",
-          "text": "Halten Sie Tasten nur so lange wie nötig gedrückt, damit die Klänge nicht ineinanderfließen. — H. Parent"
+          "kind": "callout",
+          "tone": "info",
+          "title": "H. Parent",
+          "text": "„Lassen Sie die Finger niemals unnötig in den Tasten liegen, um ein Verwischen der Klänge zu vermeiden.“"
         }
       ]
     },
@@ -2577,11 +2666,14 @@
       "summary": "Über die gesamte Übung angewendete Variante mit geprüften Fingersätzen."
     },
     "p89-advice-finger-pads": {
-      "title": "Mit den Fingerkuppen spielen",
+      "title": "Ratschläge der Meister — Isidor Philipp",
+      "summary": "Die Mitte jeder Taste mit der fleischigen Fingerkuppe treffen, niemals mit dem Fingernagel.",
       "theoryBlocks": [
         {
-          "kind": "paragraph",
-          "text": "Halte die Hand locker und geschmeidig über der Klaviatur, die Finger gerundet. Schlage die Taste mittig mit der Fingerkuppe an, nicht mit dem Nagel. — Philipp"
+          "kind": "callout",
+          "tone": "info",
+          "title": "Philipp",
+          "text": "„Die Hand — stets ruhig und stets geschmeidig — soll über der Tastatur schweben, sodass die gekrümmten Finger die Mitte jeder Taste mit ihrer fleischigen Fingerkuppe anschlagen, niemals mit dem Fingernagel.“"
         }
       ]
     },
@@ -2634,11 +2726,14 @@
       "summary": "Über die gesamte Übung angewendete Variante mit geprüften Fingersätzen."
     },
     "p91-advice-attentive-study": {
-      "title": "Konzentriert üben",
+      "title": "Ratschläge der Meister — Marmontel",
+      "summary": "Selbst elementare Technikstudien verlangen volle Sorgfalt und geistige Konzentration.",
       "theoryBlocks": [
         {
-          "kind": "paragraph",
-          "text": "Auch einfache Technikübungen verlangen Sorgfalt. Mechanische Fingerbewegungen ohne Aufmerksamkeit verschwenden Zeit. — Marmontel"
+          "kind": "callout",
+          "tone": "info",
+          "title": "Marmontel",
+          "text": "„Man kann den technischen Studien, selbst den elementarsten, nicht zu viel Sorgfalt und Hingabe entgegenbringen. Die Finger mechanisch über die Tasten zu bewegen, während die Gedanken woanders sind, ist Zeitverschwendung.“"
         }
       ]
     },
@@ -2691,11 +2786,14 @@
       "summary": "Über die gesamte Übung angewendete Variante mit geprüften Fingersätzen."
     },
     "p93-advice-hand-isolation": {
-      "title": "Hände einzeln üben",
+      "title": "Ratschläge der Meister — Getrennte Hände",
+      "summary": "Isolieren Sie jede Hand bei schwierigen Dehnungen oder Zusammenziehungen und achten Sie auf gleichmäßigen Anschlag.",
       "theoryBlocks": [
         {
-          "kind": "paragraph",
-          "text": "Wenn das Spreizen oder Zusammenführen der Finger schwerfällt, übe jede Hand einzeln. Achte darauf, dass jeder Finger die Taste gleichmäßig anschlägt, damit Spiel und Klang gleichmäßig werden."
+          "kind": "callout",
+          "tone": "info",
+          "title": "Ratschläge der Meister",
+          "text": "„Wann immer eine Dehnung oder Verengung Schwierigkeiten bereitet, üben Sie jede Hand für sich. Achten Sie darauf, dass jeder Finger seine Taste mit gleicher Regelmäßigkeit anschlägt — so erreichen Sie Gleichmäßigkeit im Spiel und im Klang.“"
         }
       ]
     },
@@ -2764,11 +2862,14 @@
       "summary": "Über die gesamte Übung angewendete Variante mit geprüften Fingersätzen."
     },
     "p95-advice-weak-fingers": {
-      "title": "Schwächere Finger stärken",
+      "title": "Ratschläge der Meister — Paul Loyonnet",
+      "summary": "Stärken Sie den 4. und 5. Finger ohne Brutalität: die Tastatur eher ‚kneten‘ als schlagen.",
       "theoryBlocks": [
         {
-          "kind": "paragraph",
-          "text": "Beim Techniküben solltest du stets die schwächeren Finger – den vierten und fünften – kräftigen und hoch anheben. Schlage dennoch niemals auf die Tasten: Kraft bedeutet nicht Härte. Man muss die Tastatur gewissermaßen „kneten“. — Paul Loyonnet"
+          "kind": "callout",
+          "tone": "info",
+          "title": "Paul Loyonnet",
+          "text": "„Denken Sie beim Techniküben beständig daran, die schwächsten Finger — den 4. und 5. — zu kräftigen, indem Sie sie hoch anheben. Schlagen Sie die Töne dennoch niemals hart an: Kraft bedeutet nicht Brutalität. Stellen Sie sich vielmehr vor, die Tastatur zu ‚kneten‘.“"
         }
       ]
     },
@@ -2821,11 +2922,14 @@
       "summary": "Über die gesamte Übung angewendete Variante mit geprüften Fingersätzen."
     },
     "p98-advice-difficult-extensions": {
-      "title": "Schwierige Dehnungen",
+      "title": "Schwierige Dehnungen — Vorsicht",
+      "summary": "Weite Dehnungen langsam und ohne Spannung üben; beim ersten Anzeichen von Ermüdung abbrechen.",
       "theoryBlocks": [
         {
-          "kind": "paragraph",
-          "text": "Übe schwierige Spreizungen langsam und ohne Anspannung. Höre beim ersten Ermüdungszeichen auf."
+          "kind": "callout",
+          "tone": "note",
+          "title": "Verschiedene Dehnungen",
+          "text": "Da die folgenden drei Übungen anspruchsvolle Dehnungen verlangen, üben Sie sie ausschließlich langsam und ohne Spannung. Brechen Sie beim ersten Anzeichen von Ermüdung ab."
         }
       ]
     },
@@ -2882,11 +2986,14 @@
       "summary": "Über die gesamte Übung angewendete Variante mit geprüften Fingersätzen."
     },
     "p101-advice-light-touch": {
-      "title": "Leichter Anschlag",
+      "title": "Ratschläge der Meister — Raoul Pugno",
+      "summary": "Starke Finger dürfen nicht wie Keulen fallen; die Hand bleibt frei und federleicht.",
       "theoryBlocks": [
         {
-          "kind": "paragraph",
-          "text": "Starke Finger sollen die Tasten nicht wie Keulen treffen. Halte die Hand frei und den Anschlag federleicht."
+          "kind": "callout",
+          "tone": "info",
+          "title": "Raoul Pugno",
+          "text": "„Starke Finger dürfen niemals wie eine Keule auf die Tasten fallen. Die Hand soll frei bleiben, so leicht wie eine Feder.“"
         }
       ]
     },
@@ -2993,6 +3100,276 @@
     "p105.11-memoire-20": {
       "title": "Gedächtnisübung · 20",
       "summary": "Vollständig ausgeschriebene Le-Déliateur-Ausgabe mit geprüften Fingersätzen. Rhythmus und Artikulation gleichmäßig ausführen."
+    },
+    "p11-advice-lavignac": {
+      "title": "Varianten wiederholen & Rat von A. Lavignac",
+      "summary": "Frühere Übungen mit den kleingedruckten Varianten wiederholen und langsames, aufmerksames Üben zur Gewohnheit machen.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Übungen mit Varianten in kleinen Noten wiederholen"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Nun, da Ihnen zahlreiche Kombinationen von Rhythmen und Artikulationen vertraut sind, ist es sehr nützlich, die früheren Übungen (ab Seite 4) mit den in kleinen Noten gedruckten Varianten erneut durchzugehen."
+        },
+        {
+          "kind": "callout",
+          "tone": "info",
+          "title": "Ratschläge der Meister — A. Lavignac",
+          "text": "„Machen Sie es sich zur Gewohnheit, langsam zu üben; widerstehen Sie der Versuchung, durch Tonleitern oder schnelle Passagen zu rasen… Hören Sie sich immer selbst zu und streben Sie nach einer edlen Tonqualität.“"
+        }
+      ]
+    },
+    "p14-advice-diemer": {
+      "title": "Ratschläge der Meister — Diémer",
+      "summary": "Schulen Sie die taktile Orientierung auf der Tastatur, indem Sie möglichst nicht auf die Tasten blicken.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Spielen ohne auf die Tastatur zu blicken"
+        },
+        {
+          "kind": "callout",
+          "tone": "info",
+          "title": "Ratschläge der Meister — Diémer",
+          "text": "„Üben Sie diese Übungen möglichst, ohne auf die Tastatur zu schauen: Durch häufige Wiederholung derselben Intervalle gewöhnen sich die Finger daran, sie sicher und mühelos von selbst zu finden.“"
+        }
+      ]
+    },
+    "p15-part2-wrist-intro": {
+      "title": "Zweiter Teil — Handgelenkbewegungen",
+      "summary": "Vom Fingertraining mit passivem Handgelenk zu vertikalen und seitlichen Handgelenkbewegungen.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Vertikale und seitliche Handgelenkbewegungen"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Nach dem ersten Teil — der dem Fingertraining bei passivem Handgelenk und Arm gewidmet war — wenden wir uns nun den verschiedenen Bewegungen des Handgelenks zu: vertikal und seitlich."
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Vertikale Bewegungen ermöglichen es, Anschlag und Klangfarbe zu variieren und dem Spiel Leichtigkeit und Sicherheit zu verleihen.",
+            "Seitliche Bewegungen, deren Bedeutung gar nicht genug betont werden kann, sind bei jedem Lagenwechsel unerlässlich — insbesondere beim Daumenuntersatz."
+          ]
+        },
+        {
+          "kind": "paragraph",
+          "text": "Armbewegungen, die besondere Aufmerksamkeit erfordern, werden jeweils bei den Übungen behandelt, in denen sie natürlicherweise auftreten."
+        }
+      ]
+    },
+    "p44-gammes-fusees-chromatiques-guide": {
+      "title": "Raketentonleitern & Vorbereitung auf die Chromatische Tonleiter",
+      "summary": "Anschlag und Dynamik ohne Einbuße an Gleichmäßigkeit variieren und beide chromatischen Hauptfingersätze lernen.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Raketentonleitern — Anschlag, Dynamik und Kontrolle"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Studieren Sie diese Tonleitern anschließend mit verschiedenen Anschlagsarten: Legato (langsam), Finger-Staccato (in mäßigem Tempo) und Leggierissimo (schnell); sowie mit unterschiedlicher Dynamik: f, p, pp, pp < f, f > pp, pp < f > pp, f > pp < f usw."
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Geschwindigkeit unter Kontrolle",
+          "text": "Steigern Sie die Geschwindigkeit immer weiter, aber niemals auf Kosten von Regelmäßigkeit und Gleichmäßigkeit. Wie ein Fahrer stets Herr seines Wagens bleiben muss, muss ein Pianist stets Herr seiner Finger bleiben und das Tempo der aktuellen Kontrolle anpassen."
+        },
+        {
+          "kind": "heading",
+          "level": 3,
+          "text": "Chromatische Tonleitern"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Es empfiehlt sich, die beiden wichtigsten Fingersätze der chromatischen Tonleiter nahezu gleichzeitig zu erlernen."
+        }
+      ]
+    },
+    "p47-arpeges-intro": {
+      "title": "Einführung in die Arpeggien",
+      "summary": "Einen weiter ausgreifenden Daumenuntersatz anwenden und weite Spannweiten isoliert üben.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Der Daumenuntersatz in Arpeggien"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Die Bewegung des Daumenuntersatzes ist genau dieselbe wie in Tonleitern, nur von größerer Weite."
+        },
+        {
+          "kind": "callout",
+          "tone": "note",
+          "title": "Weite Dehnungen",
+          "text": "Nur für große Hände — jede Hand einzeln und ohne Spannung üben."
+        }
+      ]
+    },
+    "p57-doubles-notes-tierces-guide": {
+      "title": "Vorbereitung auf Terzentonleitern",
+      "summary": "Strikt gleichzeitige Anschläge, ruckfreie Lagenwechsel und Üben beider Fingersätze a) und b).",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Doppelgriffe — Vorbereitung der Terzen"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Beginnen Sie sehr langsam mit einem entschiedenen Fingeranschlag. Achten Sie darauf, dass beide Töne jeder Terz strikt gleichzeitig erklingen."
+        },
+        {
+          "kind": "list",
+          "ordered": true,
+          "items": [
+            "Vermeiden Sie Rucke bei den Lagenwechseln: 5/3 → 3/1 und 5/3 → 2/1.",
+            "Üben Sie die Übungen 1, 2 und 3a: zuerst mit Fingersatz a), dann mit Fingersatz b)."
+          ]
+        }
+      ]
+    },
+    "p63-doubles-notes-chromatiques-guide": {
+      "title": "Chromatische Tonleitern in Terzen und Quarten",
+      "summary": "Gleiten von Daumen und Zeigefinger, unterstützt durch seitliche Handgelenkbewegung und leichte Handneigung.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Nahtloses Legato in chromatischen Doppelgriffen"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Der hier empfohlene Fingersatz für chromatische Tonleitern in Terzen und Quarten — mit Gleiten von Zeigefinger und Daumen — wird durch eine seitliche Verschiebung des Handgelenks erleichtert, unterstützt von einer leichten Neigung der Hand in Richtung der Tonleiter: aufwärts nach rechts, abwärts nach links."
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Echtes Legato",
+          "text": "Geschmeidig ausgeführt erzeugt dieser Fingersatz ein nahtloses Legato."
+        }
+      ]
+    },
+    "p65-doubles-notes-staccato-octaves-guide": {
+      "title": "Staccato-Doppelgriffe & Oktaven",
+      "summary": "Anpassung für kleine Hände und Steigerung von leichten Handgelenk-Oktaven zu festen Unterarm-Oktaven.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Staccato-Doppelgriffe (kleine Hände)"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Spieler mit kleineren Händen, die noch nicht bereit für Oktaven sind, profitieren davon, diese beiden Übungen wie für Nr. 8 und 9 angegeben zu studieren."
+        },
+        {
+          "kind": "heading",
+          "level": 3,
+          "text": "Oktaven üben"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Beginnen Sie pp und leggiero aus dem Handgelenk. Steigern Sie die Lautstärke allmählich, indem Sie den Unterarm zunehmend einbeziehen, sodass sich das Handgelenk festigt, bis Handgelenk und Unterarm im f als geschlossene Einheit arbeiten."
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Oktavtonleitern",
+          "text": "Üben Sie Oktavtonleitern in allen Dur- und Molltonarten: 1) pp, leggierissimo, aus dem Handgelenk; 2) f, abgesetzt, aus dem Unterarm — mit dem 4. Finger auf schwarzen Tasten, wann immer die Handspanne es erlaubt."
+        }
+      ]
+    },
+    "p67-octaves-liees-guide": {
+      "title": "Legato-Oktaven",
+      "summary": "Geschmeidiges Gleiten mit Gewicht auf dem äußeren Handrand (4.–5. Finger) und leichtem, beweglichem Daumen.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Oktaven geschmeidig verbinden"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Da absolutes Legato bei Oktavtonleitern unmöglich ist, gleiten Sie mithilfe einer sehr leichten seitlichen Verschiebung des Handgelenks so geschmeidig wie möglich von einer Oktave zur nächsten."
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Gewichtsverteilung",
+          "text": "Verlagern Sie das Handgewicht auf den äußeren Rand (4. und 5. Finger) und halten Sie den Daumen so leicht und geschmeidig wie möglich."
+        }
+      ]
+    },
+    "p69-deplacements-accords-guide": {
+      "title": "Sprünge, Akkorde, Staccato & Legatissimo",
+      "summary": "Seitlicher Schwung für Sprünge, Körpergewicht für Akkorde sowie Staccato und Legatissimo nach Chopin–Van de Velde.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Schnelle Sprünge (Déplacements)"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Um schnellen Sprüngen mehr Schwung zu geben, verbinden Sie eine Auf-und-ab-Bewegung des Unterarms mit einem rein seitlichen Gleiten des Handgelenks — je nach Bewegungsrichtung von links nach rechts oder von rechts nach links."
+        },
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Akkorde spielen"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Schlagen Sie aus recht geringer Höhe mit geschmeidigem Arm an und führen Sie die Hand während jeder Pause direkt über den nächsten Akkord. Heben Sie Schultern und Arme vor jedem Akkord leicht an, um das Körpergewicht natürlich einzusetzen. Hören Sie aufmerksam auf einen vollen, ‚runden‘ Klang ohne Härte."
+        },
+        {
+          "kind": "callout",
+          "tone": "note",
+          "title": "Kleine Hände",
+          "text": "Kleinere Hände können dasselbe Prinzip üben, indem sie den tiefsten Ton weglassen und die linke Hand einfach eine Oktave tiefer spielen."
+        },
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "System Chopin–Van de Velde (Fortsetzung)"
+        },
+        {
+          "kind": "list",
+          "ordered": true,
+          "items": [
+            "2°. STACCATO: Schlagen Sie jede Note mit einem schnellen, präzisen Schnappen des Fingers an, unterstützt von einer sehr leichten Handgelenkbewegung, bei ruhigem und doch völlig geschmeidigem Arm. Von Chopin empfohlen, wirkt das Staccato-Studium der Schwerfälligkeit entgegen und gleicht die Fingerkraft aus, indem es die natürliche Schwäche des 4. und 5. Fingers überwindet.",
+            "3°. LEGATISSIMO (sehr eng gebunden): Halten Sie die Finger sehr nah an den Tasten und gleiten Sie sozusagen gleichmäßig und völlig ruckfrei von Ton zu Ton."
+          ]
+        }
+      ]
+    },
+    "p70.10-arpeges-4-notes-5-a": {
+      "title": "4-Ton-Arpeggio · 5 (a — Nur rechte Hand)",
+      "summary": "Vollständig ausgeschriebene Le-Déliateur-Ausgabe mit geprüften Fingersätzen. Rhythmus und Artikulation gleichmäßig ausführen. (Nur rechte Hand)"
+    },
+    "p70.10-arpeges-4-notes-5-b": {
+      "title": "4-Ton-Arpeggio · 5 (b — Nur linke Hand)",
+      "summary": "Vollständig ausgeschriebene Le-Déliateur-Ausgabe mit geprüften Fingersätzen. Rhythmus und Artikulation gleichmäßig ausführen. (Nur linke Hand)"
+    },
+    "p70.11-arpeges-4-notes-6-a": {
+      "title": "4-Ton-Arpeggio · 6 (a — Nur rechte Hand)",
+      "summary": "Vollständig ausgeschriebene Le-Déliateur-Ausgabe mit geprüften Fingersätzen. Rhythmus und Artikulation gleichmäßig ausführen. (Nur rechte Hand)"
+    },
+    "p70.11-arpeges-4-notes-6-b": {
+      "title": "4-Ton-Arpeggio · 6 (b — Nur linke Hand)",
+      "summary": "Vollständig ausgeschriebene Le-Déliateur-Ausgabe mit geprüften Fingersätzen. Rhythmus und Artikulation gleichmäßig ausführen. (Nur linke Hand)"
     }
   },
   "scoreText": {

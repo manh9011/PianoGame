@@ -58,25 +58,42 @@
   },
   "lessons": {
     "foreword-essor": {
-      "title": "Essor — Introduction",
-      "summary": "Further Lessons from the Méthode Rose, from folk music to classical and modern music.",
+      "title": "ESSOR — Introduction & Study Routine",
+      "summary": "Transition from Méthode Rose into folk, classical, and modern repertoire with a clear 4-step daily practice method.",
       "theoryBlocks": [
         {
           "kind": "heading",
           "level": 2,
-          "text": "From Classical to Modern"
+          "text": "Taking Flight After Méthode Rose"
         },
         {
           "kind": "paragraph",
-          "text": "ESSOR invites young pianists to discover folk, classical, and modern music."
+          "text": "May the title of this book truly be a symbol of your young pianist's flight toward all sources of music: Folklore, Classical, and Modern. Two distinguished composers—Pierre Maillard-Verger and Pierrick Houdy—contributed original modern pieces especially for ESSOR."
         },
         {
-          "kind": "paragraph",
-          "text": "Pierre Maillard-Verger, Grand Prix de Rome, and Pierick Houdy, Prix de Rome, wrote works especially for ESSOR. The original illustrations are by Paul Guimezanes. © Van de Velde Editions, 1960."
+          "kind": "heading",
+          "level": 3,
+          "text": "Your 4-Step Study Routine"
+        },
+        {
+          "kind": "list",
+          "ordered": true,
+          "items": [
+            "Read before playing: identify the key signature, time signature, clefs, and highest/lowest notes before touching the keys.",
+            "Hands separately at a calm tempo: verify exact fingerings, smooth thumb crossings, and relaxed wrists.",
+            "Hands together slowly: align simultaneous notes precisely, listen for clear balance between melody and accompaniment, and honor rests.",
+            "Polish with musicality: apply the printed rhythm formulas, articulation variants, dynamics, and tempo changes only once notes feel effortless."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "How to Use This Handbook",
+          "text": "Every chapter opens with a practical technique guide covering the exact challenges ahead. Read it briefly before starting the exercises so every practice session has a clear goal."
         }
       ]
     },
-    "ex01-ut-majeur": {
+    "p3.1-tonalites-ut-majeur": {
       "title": "Exercise 1 — C major",
       "summary": "Read the large notes while playing both staves simultaneously. The small notes still sound: they show what the other hand is playing. Repeat from the repeat sign.",
       "practiceTips": [
@@ -84,7 +101,7 @@
         "Play every written note, including the small ones."
       ]
     },
-    "ex02-la-mineur": {
+    "p3.2-tonalites-la-mineur": {
       "title": "Exercise 2 — A minor",
       "summary": "Read the large notes on both staves, playing the small notes too. G is sharp in measure 5.",
       "practiceTips": [
@@ -93,8 +110,8 @@
       ]
     },
     "rhythm-reading-intro": {
-      "title": "Rhythm Cues",
-      "summary": "Read the written note values: one quarter note equals two eighth notes.",
+      "title": "Rhythm Cues & Subdivision",
+      "summary": "Master the quarter-to-eighth subdivision and apply rhythmic formulas A–E across exercises in C major and A minor.",
       "theoryBlocks": [
         {
           "kind": "heading",
@@ -103,23 +120,101 @@
         },
         {
           "kind": "paragraph",
-          "text": "One quarter note equals two eighth notes. Repeat the previous exercises with the indicated rhythms."
+          "text": "One quarter note equals two eighth notes. Revisit the opening exercises in C major and A minor using the five printed rhythmic formulas below."
         },
         {
           "kind": "diagram",
           "diagramId": "rhythm-patterns",
           "caption": "One quarter note = two eighth notes"
+        },
+        {
+          "kind": "list",
+          "ordered": true,
+          "items": [
+            "Count aloud before you play so the steady pulse stays rock-solid across barlines.",
+            "Give the accented notes (>) a crisp, deliberate impulse without stiffening the hand.",
+            "In formula B (3/8 and 2/4 meters), keep the sixteenth-note group light and even rather than rushed."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Steady Tempo First",
+          "text": "Keep a slow, unwavering metronome beat when switching between formulas A through E; precision beats speed every time."
         }
       ]
     },
-    "ex04-notes-tenues": {
-      "title": "4 — Sustained Notes",
-      "summary": "In each hand, sustain G through the first system up to the half rest, then sustain C through the ties in the second system. Play the moving quarter notes with other fingers.",
+    "p3.1-tonalites-ut-majeur-rythme-a": {
+      "title": "Exercise 1 — C major · A · 4/4",
+      "summary": "Apply rhythm A to both hands. Play the small notes too.",
       "practiceTips": [
-        "Keep each tied note depressed; do not strike tied notes again."
+        "Play the small notes too. Keep the final half note for two beats."
       ]
     },
-    "ex03-rythme": {
+    "p3.2-tonalites-la-mineur-rythme-a": {
+      "title": "Exercise 2 — A minor · A · 4/4",
+      "summary": "Apply rhythm A to both hands. Play the small notes too.",
+      "practiceTips": [
+        "Play the small notes too. Keep the final half note for two beats."
+      ]
+    },
+    "p3.1-tonalites-ut-majeur-rythme-b": {
+      "title": "Exercise 1 — C major · B · 3/8",
+      "summary": "Apply rhythm B to both hands. Play the small notes too.",
+      "practiceTips": [
+        "For this arrangement, the final half note is in a separate 2/4 bar."
+      ]
+    },
+    "p3.2-tonalites-la-mineur-rythme-b": {
+      "title": "Exercise 2 — A minor · B · 3/8",
+      "summary": "Apply rhythm B to both hands. Play the small notes too.",
+      "practiceTips": [
+        "For this arrangement, the final half note is in a separate 2/4 bar."
+      ]
+    },
+    "p3.1-tonalites-ut-majeur-rythme-c": {
+      "title": "Exercise 1 — C major · C · 3/4",
+      "summary": "Apply rhythm C to both hands. Play the small notes too.",
+      "practiceTips": [
+        "Play the small notes too. Keep the final half note for two beats."
+      ]
+    },
+    "p3.2-tonalites-la-mineur-rythme-c": {
+      "title": "Exercise 2 — A minor · C · 3/4",
+      "summary": "Apply rhythm C to both hands. Play the small notes too.",
+      "practiceTips": [
+        "Play the small notes too. Keep the final half note for two beats."
+      ]
+    },
+    "p3.1-tonalites-ut-majeur-rythme-d": {
+      "title": "Exercise 1 — C major · D · 3/4",
+      "summary": "Apply rhythm D to both hands. Play the small notes too.",
+      "practiceTips": [
+        "Play the small notes too. Keep the final half note for two beats."
+      ]
+    },
+    "p3.2-tonalites-la-mineur-rythme-d": {
+      "title": "Exercise 2 — A minor · D · 3/4",
+      "summary": "Apply rhythm D to both hands. Play the small notes too.",
+      "practiceTips": [
+        "Play the small notes too. Keep the final half note for two beats."
+      ]
+    },
+    "p3.1-tonalites-ut-majeur-rythme-e": {
+      "title": "Exercise 1 — C major · E · 3/4",
+      "summary": "Apply rhythm E to both hands. Play the small notes too.",
+      "practiceTips": [
+        "Play the small notes too. Keep the final half note for two beats."
+      ]
+    },
+    "p3.2-tonalites-la-mineur-rythme-e": {
+      "title": "Exercise 2 — A minor · E · 3/4",
+      "summary": "Apply rhythm E to both hands. Play the small notes too.",
+      "practiceTips": [
+        "Play the small notes too. Keep the final half note for two beats."
+      ]
+    },
+    "p3.3-rythmes-ut-majeur": {
       "title": "Exercise 3 — C major",
       "summary": "Practice quarter-note and eighth-note rhythms through alternating melodic passages. Follow the large notes in the indicated hand; smaller notes in the other hand still sound an octave apart.",
       "practiceTips": [
@@ -127,23 +222,52 @@
         "Read the large notes for each passage and play both hands together, including smaller notes."
       ]
     },
-    "ex07-coucou": {
-      "title": "7 — Cuckoo",
-      "summary": "Short 2/4 piece in treble clef for both hands, echoing one another. Keep the right hand soft, the left hand clear. D.C.: return to the beginning.",
-      "practiceTips": [
-        "Play the right hand softly (p) and the left clearly (f), like an echo.",
-        "Observe E-flat and return to the beginning at D.C."
+    "p04-notes-tenues-premieres-pieces-guide": {
+      "title": "Held Notes & Your First Pieces",
+      "summary": "Keep sustained fingers gently anchored without tension while shaping echoes, phrases, and resonance in early pieces.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Independent Fingers with Held Notes"
+        },
+        {
+          "kind": "paragraph",
+          "text": "In the held-note studies (4 and 4bis), sustained fingers stay calmly at the bottom of their keys while moving fingers play cleanly and evenly above them. Never squeeze or lock your wrist while holding a note."
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Entre amis & Petit prélude: keep the left-hand accompaniment softly beneath a singing, connected right-hand melody.",
+            "Coucou (echoes): contrast each main call with a softer, delicate echo immediately afterward.",
+            "Berceuse & Il était une fois: shape long legato phrases like gentle breathing; let the final chord bloom calmly.",
+            "Carillon: aim for bell-like clarity and even balance across repeating figures."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Check Your Wrist",
+          "text": "Between phrases, notice whether your wrist can float softly upward. If it feels rigid, drop the hand weight gently and release excess pressure on the held keys."
+        }
       ]
     },
-    "ex06-petit-prelude": {
-      "title": "6 — Little Prelude",
-      "summary": "A C-major piece in common time. The left hand plays short detached notes; the right answers with slurred phrases. In the last measure, the left hand crosses to high C.",
+    "p4.1-4-notes-tenues": {
+      "title": "4 — Sustained Notes",
+      "summary": "In each hand, sustain G through the first system up to the half rest, then sustain C through the ties in the second system. Play the moving quarter notes with other fingers.",
       "practiceTips": [
-        "Open each group with a detached left-hand note; answer with three slurred right-hand notes.",
-        "In the final measure, cross the left hand to high C. Hold both right-hand chord notes through the ties."
+        "Keep each tied note depressed; do not strike tied notes again."
       ]
     },
-    "ex05-entre-amis": {
+    "p4.1-4bis-notes-tenues-variante": {
+      "title": "4bis — Variations",
+      "summary": "Rhythmic variations of Exercise 4 in 3/4 time. Keep the tied dotted half note held throughout each section.",
+      "practiceTips": [
+        "Play the beamed eighth-note pair smoothly and evenly without lifting the sustained finger."
+      ]
+    },
+    "p4.2-5-entre-amis": {
       "title": "Among Friends",
       "summary": "A short, lyrical C-major piece by P. Maillard-Verger. Read both voices, sustaining each tied note without re-striking it.",
       "practiceTips": [
@@ -151,721 +275,1100 @@
         "Follow the printed ties; do not strike a tied note again."
       ]
     },
-    "berceuse": {
+    "p4.3-6-petit-prelude": {
+      "title": "6 — Little Prelude",
+      "summary": "A C-major piece in common time. The left hand plays short detached notes; the right answers with slurred phrases. In the last measure, the left hand crosses to high C.",
+      "practiceTips": [
+        "Open each group with a detached left-hand note; answer with three slurred right-hand notes.",
+        "In the final measure, cross the left hand to high C. Hold both right-hand chord notes through the ties."
+      ]
+    },
+    "p4.4-7-le-coucou": {
+      "title": "7 — Cuckoo",
+      "summary": "Short 2/4 piece in treble clef for both hands, echoing one another. Keep the right hand soft, the left hand clear. D.C.: return to the beginning.",
+      "practiceTips": [
+        "Play the right hand softly (p) and the left clearly (f), like an echo.",
+        "Observe E-flat and return to the beginning at D.C."
+      ]
+    },
+    "p5.1-berceuse": {
       "title": "Lullaby",
       "summary": "After F. Schubert. Play the melody very softly and gently over the left-hand accompaniment.",
       "practiceTips": [
         "At D.C. return to the beginning and stop at Fin in measure 8."
       ]
     },
-    "notes-elevees-2-4": {
-      "title": "High notes — Exercises 2 and 4",
-      "summary": "Read the notes first, then place your hand correctly. Play Exercise 2 with the right hand, then Exercise 4 with the left.",
-      "practiceTips": [
-        "Play Exercise 2 four times in all and Exercise 4 twice."
-      ]
-    },
-    "ex04bis-variantes": {
-      "title": "4bis — Variations",
-      "summary": "Rhythmic variations of Exercise 4 in 3/4 time. Keep the tied dotted half note held throughout each section.",
-      "practiceTips": [
-        "Play the beamed eighth-note pair smoothly and evenly without lifting the sustained finger."
-      ]
-    },
-    "il-etait-une-fois": {
+    "p5.2-il-etait-une-fois": {
       "title": "Once Upon a Time!...",
       "summary": "A piece by E. Van de Velde in C major (2/4). Both hands trade flowing four-eighth-note phrases.",
       "practiceTips": [
         "Follow the crescendos and diminuendos, and slow gently at “rall.” and “poco rall.”."
       ]
     },
-    "carillon": {
+    "p6.1-carillon": {
       "title": "Carillon",
       "summary": "A bell-like piece in 3/4 time alternating strong accented chords (f) with soft echoes (p), ending with an 8va shimmer.",
       "practiceTips": [
         "Watch the treble/bass clef changes in the left hand and the 8va sign in the final bar."
       ]
     },
-    "notes-elevees-1-3": {
-      "title": "High notes — Exercises 1 and 3",
-      "summary": "Read the notes first, then place your hand accurately. Play Exercise 1 with the right hand, then Exercise 3 with the left (3/4 time).",
+    "p07-notes-elevees-accords-guide": {
+      "title": "High Ledger Notes & Basic Chords",
+      "summary": "Read ledger-line notes accurately before placing the hand, sing in Sérénité, and balance 2- and 3-note chords.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Reading Beyond the Staff"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Before playing the high-register exercises (G–A–B–C in treble clef, B–C–D–E in bass clef), follow the book's exact instruction: read the notes first, then play by placing your hand squarely in position on the keyboard."
+        },
+        {
+          "kind": "list",
+          "ordered": true,
+          "items": [
+            "Name the ledger-line notes aloud before moving your fingers.",
+            "Shift the entire arm smoothly into the new octave rather than stretching blindly from the old hand position.",
+            "In Sérénité (P. Maillard-Verger), aim for a warm, unhurried singing tone with quiet, supportive harmonies."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "note",
+          "title": "2- and 3-Note Chords",
+          "text": "Let all notes of each chord sound strictly at the same instant using natural arm weight—avoid rolling or slapping the keys."
+        }
+      ]
+    },
+    "p7.1-1-notes-elevees-sol": {
+      "title": "High notes — Exercises 1 and 3 (Ex. 1 — Treble clef)",
+      "summary": "Read the notes first, then place your hand accurately. Play Exercise 1 with the right hand, then Exercise 3 with the left (3/4 time). (Ex. 1 — Treble clef)",
       "practiceTips": [
         "Play Exercise 1 four times in all and Exercise 3 twice."
       ]
     },
-    "serenite": {
+    "p7.2-2-notes-elevees-sol": {
+      "title": "High notes — Exercises 1 and 3 (Ex. 2 — Treble clef)",
+      "summary": "Read the notes first, then place your hand accurately. Play Exercise 1 with the right hand, then Exercise 3 with the left (3/4 time). (Ex. 2 — Treble clef)",
+      "practiceTips": [
+        "Play Exercise 1 four times in all and Exercise 3 twice."
+      ]
+    },
+    "p7.3-3-notes-elevees-fa": {
+      "title": "High notes — Exercises 2 and 4 (Ex. 3 — Bass clef)",
+      "summary": "Read the notes first, then place your hand correctly. Play Exercise 2 with the right hand, then Exercise 4 with the left. (Ex. 3 — Bass clef)",
+      "practiceTips": [
+        "Play Exercise 2 four times in all and Exercise 4 twice."
+      ]
+    },
+    "p7.4-4-notes-elevees-fa": {
+      "title": "High notes — Exercises 2 and 4 (Ex. 4 — Bass clef)",
+      "summary": "Read the notes first, then place your hand correctly. Play Exercise 2 with the right hand, then Exercise 4 with the left. (Ex. 4 — Bass clef)",
+      "practiceTips": [
+        "Play Exercise 2 four times in all and Exercise 4 twice."
+      ]
+    },
+    "p7.5-serenite": {
       "title": "Serenity",
       "summary": "A calm, gentle piece by P. Maillard-Verger in 4/4 time. Keep the legato lines singing and balanced between hands.",
       "practiceTips": [
         "Hold the tie on D4 in measure 4 without restrucking it."
       ]
     },
-    "accords-2-3-sons": {
+    "p7.6-6-accords-2-et-3-sons": {
       "title": "Two- and Three-Note Chords",
       "summary": "Chord study in C major and C minor, played slowly and firmly accented (Lento e marcato).",
       "practiceTips": [
         "Strike all chord notes cleanly together and repeat each section twice."
       ]
     },
-    "p08-ex07-la-mineur": {
+    "p08-tonalites-do-la-guide": {
+      "title": "C Major & A Minor — Legato, Staccato & Thumb Turns",
+      "summary": "Build fluent thumb crossings, explore calm dissonances, and contrast crisp staccato with singing legato.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Preparing Scales & Articulation Contrast"
+        },
+        {
+          "kind": "paragraph",
+          "text": "This chapter pairs C major and A minor with foundational scale preparation: notice the difference between large printed notes and small cue notes, and glide the thumb closely across the keys before shifting."
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Passage du pouce (Ex. 8–9): keep the thumb loose and horizontal so it passes smoothly under the palm without raising the elbow.",
+            "Dissonances (Ex. 10): hold each harmonic clash calmly and listen for how it resolves into warmth and consonance.",
+            "Legato–Staccato (PDF 11): exaggerate the contrast at first—deep connected keys for legato, light springy fingertips for staccato."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Dances & Folk Character",
+          "text": "Bring lively buoyancy to Bourrée d'Auvergne, crisp classical poise to Clementi's Andantino, and clear musical sentences to Étude de phrasé."
+        }
+      ]
+    },
+    "p8.1-7-tonalites-la-mineur": {
       "title": "7 — A Minor",
       "summary": "Two-hand reading and coordination exercise in A minor in 3/4 time."
     },
-    "p08-ex08-passage-pouce-ut": {
+    "p8.2-8-preparation-gammes-ut-majeur": {
       "title": "8 — Thumb Crossing (C Major)",
       "summary": "Scale preparation in C major: smooth thumb passage followed by a closing chord cadence."
     },
-    "p08-ex09-passage-pouce-la": {
+    "p8.3-9-preparation-gammes-la-mineur": {
       "title": "9 — Thumb Crossing (A Minor)",
       "summary": "Harmonic A minor scale preparation with G#; observe both repeats and final chord fingerings."
     },
-    "p08-ex10-dissonances": {
+    "p8.4-10-dissonances": {
       "title": "10 — Dissonances",
       "summary": "Sostenuto ear-training study in dissonant intervals with mf/f dynamics and fermata. Repeat 3 times."
     },
-    "p09-bourree-dauvergne": {
+    "p9.1-bourree-d-auvergne": {
       "title": "Bourrée d'Auvergne",
       "summary": "Rustic, lively Auvergne dance (E. Van de Velde) in A minor. Accent the first beat of every measure firmly."
     },
-    "p10-andantino-clementi": {
+    "p10.1-andantino": {
       "title": "Andantino (Clementi)",
       "summary": "A 3/4 piece after Clementi. Repeat the first eight measures, sustain the long notes and slow down at the end."
     },
-    "p10-savez-vous-planter-les-choux": {
+    "p10.2-savez-vous-planter-les-choux": {
       "title": "Savez-vous planter les choux?",
       "summary": "Playful French folk song in 6/8 with lyrics and D.C. return to the beginning."
     },
-    "p11-legato-staccato-1-2": {
-      "title": "Legato–Staccato (Nos. 1–2)",
-      "summary": "Both hands in treble clef contrasting legato slurs, staccato touch, and two-slurred/two-detached groups."
+    "p11.1-1-legato-staccato": {
+      "title": "Legato–Staccato (Nos. 1–2) (Ex. 1)",
+      "summary": "Both hands in treble clef contrasting legato slurs, staccato touch, and two-slurred/two-detached groups. (Ex. 1)"
     },
-    "p11-legato-staccato-3-4": {
-      "title": "Legato–Staccato (Nos. 3–4)",
-      "summary": "Both hands in bass clef practicing smooth switches between legato and staccato touch."
+    "p11.2-2-legato-staccato": {
+      "title": "Legato–Staccato (Nos. 1–2) (Ex. 2)",
+      "summary": "Both hands in treble clef contrasting legato slurs, staccato touch, and two-slurred/two-detached groups. (Ex. 2)"
     },
-    "p11-bavardage": {
+    "p11.3-3-legato-staccato": {
+      "title": "Legato–Staccato (Nos. 3–4) (Ex. 3)",
+      "summary": "Both hands in bass clef practicing smooth switches between legato and staccato touch. (Ex. 3)"
+    },
+    "p11.4-4-legato-staccato": {
+      "title": "Legato–Staccato (Nos. 3–4) (Ex. 4)",
+      "summary": "Both hands in bass clef practicing smooth switches between legato and staccato touch. (Ex. 4)"
+    },
+    "p11.5-bavardage": {
       "title": "Bavardage",
       "summary": "Alternating melodic chatter between both hands in 2/4 time; keep the pulse steady across hand changes."
     },
-    "p11-etude-de-phrase": {
+    "p11.6-etude-de-phrase": {
       "title": "Étude de phrasé",
       "summary": "Phrasing study contrasting legato, staccato, and louré touch with expressive shaping and a closing cédez."
     },
-    "p12-ex07-fa-majeur": {
+    "p12-tonalites-fa-re-guide": {
+      "title": "F Major & D Minor (1♭) — 7 Articulations & Dotted Rhythms",
+      "summary": "Internalize B♭, apply the 7 articulation patterns from PDF 12, master dotted rhythms, and voice two-part canons.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Key Signature: 1 Flat (B♭)"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Check every B before you start so B♭ feels automatic under your fingers. In F major, notice the right-hand 4th-finger turn before crossing the thumb—avoid forcing the thumb onto the black key."
+        },
+        {
+          "kind": "callout",
+          "tone": "note",
+          "title": "PDF 12 — Seven Articulation Patterns",
+          "text": "Once each exercise is securely learned, repeat it with all 7 printed articulations: (1) staccato throughout, (2) legato throughout, (3) alternating two-note slurs and staccato, and (4–7) mixed rhythmic groupings."
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Notes pointées (PDF 15): subdivide mentally into sixteenth notes so dotted figures stay crisp rather than sluggish or swung.",
+            "Canons (Brise de printemps, Marée montante): listen equally to both hands—the second voice should answer with the same clear shape as the first.",
+            "Classical pieces (Diabelli, Clementi, Mozart): keep accompaniment figures light and even so every melody sparkles."
+          ]
+        }
+      ]
+    },
+    "p12.1-7-tonalites-fa-majeur": {
       "title": "7 — F Major",
       "summary": "F major (B♭), hands in parallel. Play eight notes in each pattern: all staccato; all legato; four detached then four slurred; four slurred then four detached; two detached then two slurred; two slurred then two detached; three slurred then one detached. Play each of the last three groups twice."
     },
-    "p12-ex08-re-mineur": {
+    "p12.1-7-tonalites-fa-majeur-articulation-1": {
+      "title": "7 — F Major (Articulation 1 (staccato))",
+      "summary": "F major (B♭), hands in parallel. Play eight notes in each pattern: all staccato; all legato; four detached then four slurred; four slurred then four detached; two detached then two slurred; two slurred then two detached; three slurred then one detached. Play each of the last three groups twice. (Articulation 1 (staccato))"
+    },
+    "p12.1-7-tonalites-fa-majeur-articulation-2": {
+      "title": "7 — F Major (Articulation 2 (legato))",
+      "summary": "F major (B♭), hands in parallel. Play eight notes in each pattern: all staccato; all legato; four detached then four slurred; four slurred then four detached; two detached then two slurred; two slurred then two detached; three slurred then one detached. Play each of the last three groups twice. (Articulation 2 (legato))"
+    },
+    "p12.1-7-tonalites-fa-majeur-articulation-3": {
+      "title": "7 — F Major (Articulation 3 (alternating))",
+      "summary": "F major (B♭), hands in parallel. Play eight notes in each pattern: all staccato; all legato; four detached then four slurred; four slurred then four detached; two detached then two slurred; two slurred then two detached; three slurred then one detached. Play each of the last three groups twice. (Articulation 3 (alternating))"
+    },
+    "p12.1-7-tonalites-fa-majeur-articulation-4": {
+      "title": "7 — F Major (Articulation 4)",
+      "summary": "F major (B♭), hands in parallel. Play eight notes in each pattern: all staccato; all legato; four detached then four slurred; four slurred then four detached; two detached then two slurred; two slurred then two detached; three slurred then one detached. Play each of the last three groups twice. (Articulation 4)"
+    },
+    "p12.1-7-tonalites-fa-majeur-articulation-5": {
+      "title": "7 — F Major (Articulation 5)",
+      "summary": "F major (B♭), hands in parallel. Play eight notes in each pattern: all staccato; all legato; four detached then four slurred; four slurred then four detached; two detached then two slurred; two slurred then two detached; three slurred then one detached. Play each of the last three groups twice. (Articulation 5)"
+    },
+    "p12.1-7-tonalites-fa-majeur-articulation-6": {
+      "title": "7 — F Major (Articulation 6)",
+      "summary": "F major (B♭), hands in parallel. Play eight notes in each pattern: all staccato; all legato; four detached then four slurred; four slurred then four detached; two detached then two slurred; two slurred then two detached; three slurred then one detached. Play each of the last three groups twice. (Articulation 6)"
+    },
+    "p12.1-7-tonalites-fa-majeur-articulation-7": {
+      "title": "7 — F Major (Articulation 7)",
+      "summary": "F major (B♭), hands in parallel. Play eight notes in each pattern: all staccato; all legato; four detached then four slurred; four slurred then four detached; two detached then two slurred; two slurred then two detached; three slurred then one detached. Play each of the last three groups twice. (Articulation 7)"
+    },
+    "p12.2-8-tonalites-re-mineur": {
       "title": "8 — D Minor",
       "summary": "Parallel five-finger study in harmonic D minor featuring C♯."
     },
-    "p12-ex09-passage-pouce-fa": {
+    "p12.3-9-passage-du-pouce-fa-majeur": {
       "title": "9 — Thumb Crossing (F Major)",
       "summary": "Prepare the F major scale with a smooth thumb pass and fourth-finger crossover. Repeat bars 1–5, then play the final whole note once."
     },
-    "p12-ex10-passage-pouce-re": {
+    "p12.4-10-passage-du-pouce-re-mineur": {
       "title": "10 — Thumb Crossing (D Minor)",
       "summary": "Harmonic D minor scale preparation (B♭, C♯) with two repeat sections."
     },
-    "p12-ex11-la-caille": {
+    "p12.5-11-la-caille": {
       "title": "11 — La Caille (The Quail)",
       "summary": "Imitative 3/8 rhythm study with crisp dotted/accented figures and repeats. Printed on one staff, mirrored in unison."
     },
-    "p13-rondo-diabelli": {
+    "p12.5-11-la-caille-variante": {
+      "title": "11 — La Caille (The Quail) (alternate fingering — Right hand 3-2-1 / Left hand 4-3-2)",
+      "summary": "Imitative 3/8 rhythm study with crisp dotted/accented figures and repeats. Printed on one staff, mirrored in unison. (alternate fingering — Right hand 3-2-1 / Left hand 4-3-2)"
+    },
+    "p13.1-rondo-diabelli": {
       "title": "1 — Rondo (Diabelli)",
       "summary": "Grazioso 6/8 piece in C major by Diabelli; LH starts in treble clef and switches to bass clef at m. 8."
     },
-    "p13-au-moulin": {
+    "p13.2-au-moulin": {
       "title": "2 — Au Moulin (At the Mill)",
       "summary": "Arr. E. Van de Velde, Moderato ben marcato with mf–p–mf–f contrasts, accents, and a closing rallentando."
     },
-    "p13-la-tortue-en-marche": {
+    "p13.3-la-tortue-en-marche-dissonances": {
       "title": "3 — La Tortue en Marche — Dissonances",
       "summary": "Lent study on one treble staff alternating LH seconds and RH single notes, with repeats and a closing rit."
     },
-    "p14-la-tour-prends-garde": {
+    "p14.1-4-la-tour-prends-garde": {
       "title": "4 — La Tour, Prends Garde!",
       "summary": "French folk song in 6/8 with lyrics, crescendo to f, and D.C. repeated 3 times."
     },
-    "p14-gentil-coquelicot": {
+    "p14.2-5-gentil-coquelicot": {
       "title": "5 — Gentil Coquelicot",
       "summary": "Charming French folk song alternating 3/4 and 2/4 meters with lyrics, poco rit., Gaiement section, and D.C."
     },
-    "p14-a-paris": {
+    "p14.3-6-a-paris-a-paris": {
       "title": "6 — A Paris, à Paris...",
       "summary": "Lively 2/4 French song (Décidé); repeat the first section 3 times, then accelerate to ff."
     },
-    "p15-ex01-notes-elevees": {
+    "p15.0-notes-elevees-graves-tableau": {
+      "title": "1 — High Ledger Notes (Reading chart)",
+      "summary": "Reading and playing ledger-line notes above the treble staff (G–A–B–C–D–E). Single-staff RH study mirrored in unison. (Reading chart)"
+    },
+    "p15.1-1-notes-elevees": {
       "title": "1 — High Ledger Notes",
       "summary": "Reading and playing ledger-line notes above the treble staff (G–A–B–C–D–E). Single-staff RH study mirrored in unison."
     },
-    "p15-ex02-notes-graves": {
+    "p15.2-2-notes-graves": {
       "title": "2 — Low Ledger Notes",
       "summary": "Reading and playing ledger-line notes below the treble staff (C–B–A–G). Single-staff RH study mirrored in unison."
     },
-    "p15-ex03-notes-pointees-sol": {
+    "p15.3-3-notes-pointees-rythmes-sol": {
       "title": "3 — Dotted Notes — Rhythms (Treble)",
       "summary": "Dotted-quarter and eighth-note rhythms for both hands in treble clef (4/4)."
     },
-    "p15-ex04-notes-pointees-fa": {
+    "p15.4-4-notes-pointees-rythmes-fa": {
       "title": "4 — Dotted Notes — Rhythms (Bass)",
       "summary": "Dotted-quarter and eighth-note rhythms for both hands in bass clef (3/4)."
     },
-    "p15-jeux-de-lumiere": {
+    "p15.5-5-jeux-de-lumiere": {
       "title": "5 — Jeux de Lumière (P. Maillard-Verger)",
       "summary": "Andantino 3/4 piece in D minor; watch the C♯ accidentals and delicate slur/staccato shaping."
     },
-    "p16-brise-de-printemps": {
+    "p16.1-6-brise-de-printemps": {
       "title": "6 — Brise de Printemps (Canon in F Major)",
       "summary": "Two-part canon in F major (4/4); keep a steady pulse and bring out both imitative voices."
     },
-    "p16-maree-montante": {
+    "p16.2-7-maree-montante": {
       "title": "7 — Marée Montante (Canon in D Minor)",
       "summary": "Two-part canon in D minor (3/4) contrasting crisp staccato entries with legato phrases."
     },
-    "p16-etude-en-forme-de-gamme": {
+    "p16.3-8-etude-en-forme-de-gamme": {
       "title": "8 — Étude en forme de gamme",
       "summary": "Scale-based study in F major with repeats; the second half passes the scale smoothly between hands."
     },
-    "p16-le-coq": {
+    "p16.4-9-le-coq": {
       "title": "9 — Le Coq (The Rooster)",
       "summary": "Energetic 4/4 imitative rhythm with \"Co co ri co\" lyrics and double-dotted fanfare rhythm. Practice hands separately, then together."
     },
-    "p17-allegro-moderato-clementi": {
+    "p17.1-allegro-moderato": {
       "title": "1 — Allegro-Moderato (after Clementi)",
       "summary": "Bright 3/4 C major piece with f/p contrasts, hairpins, repeats, and a closing Lento."
     },
-    "p17-promenons-nous": {
+    "p17.2-promenons-nous": {
       "title": "2 — Promenons-nous",
       "summary": "Crisp 4/4 French song (Très scandé) in F major with lyrics, strong accents, and a closing fermata."
     },
-    "p18-la-marjolaine": {
+    "p18.1-la-marjolaine": {
       "title": "3 — La Marjolaine",
       "summary": "Allegretto 6/8 French folk song in D minor; LH switches from bass to treble clef (m. 1) and back to bass (m. 8)."
     },
-    "p18-ah-vous-dirai-je-maman": {
+    "p18.2-ah-vous-dirai-je-maman": {
       "title": "4 — Ah! vous dirai-je, Maman... (Mozart)",
       "summary": "Mozart’s classic melody set as a Thème / Réponse dialogue; LH switches to treble clef at m. 2, with lyrics and closing rall."
     },
-    "p28-ex04-sib-majeur": {
-      "title": "4 — B-flat Major",
-      "summary": "Parallel-octave five-finger pattern in Bb major (the printed page also shows two short bass-clef rhythmic variations)."
+    "p19-tonalites-sol-mi-guide": {
+      "title": "G Major & E Minor (1♯) — Cadences & Rameau's Minuetto",
+      "summary": "Keep F♯ under the hand, pair exercises with rhythms and articulations, and vary repeats in Rameau's Minuetto.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Key Signature: 1 Sharp (F♯)"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Position the hand slightly deeper toward the black keys whenever F♯ appears so you don't lunge forward at the last instant. Continue adapting the rhythm formulas (PDF 3) and articulation patterns (PDF 12) as you warm up."
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Cadences — Accords (Ex. 5): voice the top melody note gently louder while balancing lower chord tones evenly.",
+            "Syncopation & offbeats (Le Forgeron, Carillon sylvestre): keep a steady silent pulse underneath so offbeat entries land right on time.",
+            "Clochettes & La Marguerite: aim for transparent, silvery treble phrasing over relaxed left-hand support."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "info",
+          "title": "PDF 21 — Rameau's Minuetto",
+          "text": "In this small Minuet, the same motif repeats several times. Play with elegance and simplicity, subtly varying tone color and dynamics to respect every printed nuance."
+        }
+      ]
     },
-    "p28-ex05-sol-mineur": {
-      "title": "5 — G Minor",
-      "summary": "Parallel-octave pattern in G minor featuring F# and ascending melodic E natural."
-    },
-    "p28-ex06-passage-pouce-sib": {
-      "title": "6 — Thumb Crossing (B-flat Major)",
-      "summary": "Bb major scale preparation with two repeats and a forte cadence."
-    },
-    "p28-ex07-passage-pouce-sol": {
-      "title": "7 — Thumb Crossing (G Minor)",
-      "summary": "Harmonic G minor quarter-note scale preparation with repeats and a closing Picardy G major chord."
-    },
-    "p28-ex08-cadences-accords": {
-      "title": "8 — Cadences — Chords",
-      "summary": "I–IV–I–V–I chord cadences in Bb major and G minor, each ending with a fermata."
-    },
-    "p29-toujours-ensemble": {
-      "title": "Toujours ensemble",
-      "summary": "Octave-recognition study in C major with frequent clef changes and M.D. 8a sup. in bar 26."
-    },
-    "p30-meunier-tu-dors": {
-      "title": "Meunier, tu dors...",
-      "summary": "French folk song in 3/4 in Bb major with lyrics, hairpins, clef change, and repeat."
-    },
-    "p30-theme-en-sol-mineur": {
-      "title": "Theme in G Minor (Mozart)",
-      "summary": "Theme by Mozart in G minor (4/4) with Fin, poco rit., repeat, and D.C."
-    },
-    "p30-le-merle": {
-      "title": "Le Merle",
-      "summary": "Imitative rhythm study in 6/8; right hand plays an octave above the left (m.d. 8va) with D.C."
-    },
-    "p31-au-loin-dans-la-steppe": {
-      "title": "Au loin dans la steppe",
-      "summary": "Piece by Pierick Houdy in 3/4 (one sharp) pairing a legato melody with a chromatic bass line."
-    },
-    "p32-prelude-bref": {
-      "title": "Prélude bref (Canon)",
-      "summary": "Short two-voice canon in Bb major (3/4) with a repeated middle section."
-    },
-    "p32-la-caravane": {
-      "title": "La Caravane (Canon)",
-      "summary": "Two-voice canon in G minor (4/4) with accents, crescendo, and closing rallentando."
-    },
-    "p33-sur-le-pont-du-nord": {
-      "title": "Sur le pont du Nord",
-      "summary": "Lively French folk song in 2/4 (one sharp) with lyrics, Segno, clef changes, and D.C."
-    },
-    "p33-la-bonne-aventure": {
-      "title": "La Bonne Aventure",
-      "summary": "Rhythmic French folk song in 2/4 (spanning pp. 33–34) in Bb major with lyrics and repeat."
-    },
-    "p34-la-mere-michel": {
-      "title": "La Mère Michel",
-      "summary": "Decisive French folk song in 2/4 in G minor with lyrics, left-hand clef changes, and accents."
-    },
-    "p34-le-cheval-au-galop": {
-      "title": "Le Cheval au galop",
-      "summary": "Imitative repeated-note study (4/4 to 2/4) with mirrored fingerings and D.C."
-    },
-    "p35-notes-graves-elevees": {
-      "title": "Low Notes — High Notes",
-      "summary": "Two left-hand bass-clef ledger-line reading exercises (Ex. 1 low E–F–G; Ex. 2 high C–D–E–F–G)."
-    },
-    "p35-etude-chromatique": {
-      "title": "Chromatic Study",
-      "summary": "Ascending and descending chromatic scale study for both hands in parallel motion (4/4)."
-    },
-    "p35-patrie-lointaine": {
-      "title": "Patrie lointaine",
-      "summary": "Nostalgic 6/8 piece by P. Maillard-Verger (one sharp) with chromatic inner bass and closing ritardando."
-    },
-    "p19-ex01-sol-majeur": {
+    "p19.1-1-tonalites-sol-majeur": {
       "title": "1 — G Major",
       "summary": "Parallel-octave five-finger exercise in G major (1 sharp); adaptable with varied rhythms and articulations.",
       "practiceTips": [
         "Use the rhythm patterns on page 2 and articulations on page 11 of the book as selected by your teacher."
       ]
     },
-    "p19-ex02-mi-mineur": {
+    "p19.2-2-tonalites-mi-mineur": {
       "title": "2 — E Minor",
       "summary": "Parallel-octave study in E minor with chromatic sharps and naturals.",
       "practiceTips": [
         "Use the rhythm patterns on page 2 and articulations on page 11 of the book as selected by your teacher."
       ]
     },
-    "p19-ex03-passage-pouce-sol": {
+    "p19.3-3-passage-du-pouce-sol-majeur": {
       "title": "3 — Thumb Crossing (G Major)",
       "summary": "Scale preparation in G major with contrary motion and two repeated sections."
     },
-    "p19-ex04-passage-pouce-mi": {
+    "p19.4-4-passage-du-pouce-mi-mineur": {
       "title": "4 — Thumb Crossing (E Minor)",
       "summary": "Harmonic E minor (D#) scale preparation in quarter-note contrary motion."
     },
-    "p19-ex05-cadences-accords": {
+    "p19.5-5-cadences-accords": {
       "title": "5 — Cadences — Chords",
       "summary": "Closing chord cadences in G major and E minor with fermatas."
     },
-    "p20-le-forgeron": {
+    "p20.1-6-le-forgeron": {
       "title": "6 — Le Forgeron",
       "summary": "Syncopation study (Étude de la syncope) in 4/4 time with marked accents."
     },
-    "p20-a-cloche-pied": {
+    "p20.2-7-a-cloche-pied": {
       "title": "7 — À cloche-pied",
       "summary": "Playful hopping rhythm alternating accents between both hands in G major."
     },
-    "p20-carillon-sylvestre": {
+    "p20.3-8-carillon-sylvestre": {
       "title": "8 — Carillon sylvestre",
       "summary": "Off-beat (contretemps) study trading strong beats and rests between hands."
     },
-    "p20-petit-canon": {
+    "p20.4-9-petit-canon": {
       "title": "9 — Petit canon",
       "summary": "Short Largo canon in E minor in 3/4 time with repeat sign."
     },
-    "p21-minuetto-rameau": {
+    "p21.1-minuetto": {
       "title": "Minuetto (Rameau)",
       "summary": "Elegant 3/4 minuet after Rameau moving G–C–G with dynamics from f down to ppp and poco rit."
     },
-    "p22-clochettes-alpes-suisses": {
+    "p22.1-2-cluchettes-sur-les-alpes-suisses": {
       "title": "Clochettes sur les Alpes suisses",
       "summary": "Sparkling Alpine bells with 8va passages, clef changes, repeats, and a closing rallentando."
     },
-    "p22-la-marguerite": {
+    "p22.2-3-la-marguerite": {
       "title": "La Marguerite",
       "summary": "Lively French folk song in 2/4 with lyrics, left-hand clef changes, and D.C."
     },
-    "p23-croisements": {
+    "p23-croisements-mains-alternees-guide": {
+      "title": "Hand Crossings & Alternating Hands",
+      "summary": "Apply the golden crossing rule (always over the other hand), connect alternating passages seamlessly, and balance two voices.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Graceful Hand Crossings"
+        },
+        {
+          "kind": "callout",
+          "tone": "note",
+          "title": "Golden Rule (PDF 27)",
+          "text": "The crossing hand must ALWAYS pass OVER the other hand—never underneath—keeping shoulders dropped and elbows supple so the line sounds completely unbroken."
+        },
+        {
+          "kind": "list",
+          "ordered": true,
+          "items": [
+            "Prepare the leap visually before you cross so the destination key is found effortlessly.",
+            "In Mains alternées (PDF 27), listen closely at the hand-off point: the listener should hear one continuous stream, not a seam between hands.",
+            "In Invention à deux voix, La poule, and Méhul's Choral, keep each melodic voice clearly articulated and independent."
+          ]
+        }
+      ]
+    },
+    "p23.1-1-croisements": {
       "title": "1 — Croisements",
       "summary": "Hand-crossing C major arpeggio exercise in 12/8 sweeping up and down the keyboard."
     },
-    "p23-farandole": {
+    "p23.2-2-farandole": {
       "title": "Farandole",
       "summary": "Lively 6/8 dance (P. Maillard-Verger) in G major with clef changes and a closing poco allarg."
     },
-    "p24-chacun-son-tour": {
+    "p24.1-3-chacun-son-tour": {
       "title": "Chacun son tour",
       "summary": "Ben marcato canon in G major (4/4); repeat the middle section 3 times."
     },
-    "p24-conversation": {
+    "p24.2-4-conversation": {
       "title": "Conversation",
       "summary": "Two-voice canon in E minor in 6/8 with balanced hand dialogue."
     },
-    "p24-reveil-des-oiseaux": {
+    "p24.3-5-reveil-des-oiseaux": {
       "title": "Réveil des oiseaux",
       "summary": "Morning birdsong in G major and E minor trading eighth-note lines between hands."
     },
-    "p25-la-violette-double": {
+    "p25.1-la-violette-double": {
       "title": "La violette double",
       "summary": "Humorous French folk song in 6/8 in F major (1 flat) with lyrics and D.C."
     },
-    "p25-choral-mehul": {
+    "p25.2-choral": {
       "title": "Choral (Méhul)",
       "summary": "Majestic Largo Maestoso chorale after Méhul contrasting ff, mf, f, and p."
     },
-    "p26-invention-a-deux-voix": {
+    "p26.1-3-invention-a-deux-voix": {
       "title": "Invention à deux voix",
       "summary": "Two-voice contrapuntal invention in C major (2/4) with repeat and poco rall."
     },
-    "p26-la-poule": {
+    "p26.2-4-la-poule": {
       "title": "La poule",
       "summary": "Rhythmic song alternating 2/4 and 3/4 with lyrics, grace note, and D.C."
     },
-    "p26-rythme-imitatif": {
+    "p26.3-5-rythme-imitatif": {
       "title": "Rythme imitatif",
       "summary": "Imitative clucking-rhythm drill transitioning from 4/4 to 2/4 with staccatos, accents, and D.C."
     },
-    "p27-ex01-mains-alternees": {
+    "p27.1-1-mains-alternees": {
       "title": "1 — Mains alternées",
       "summary": "Rapid alternating four-note eighth groups across bass and treble clefs."
     },
-    "p27-ex02-croisements": {
+    "p27.2-2-croisements": {
       "title": "2 — Croisements",
       "summary": "Ascending and descending hand-crossing exercise; the crossing hand always passes over."
     },
-    "p27-ex03-croisements-accords": {
+    "p27.3-3-croisements": {
       "title": "3 — Croisements (Chords)",
       "summary": "Hand-crossing chord etude with frequent clef changes and two repeated halves."
     },
-    "p36-ex05-re-majeur": {
+    "p28-tonalites-sib-sol-guide": {
+      "title": "B♭ Major & G Minor (2♭) — Variants & Chromatic Study",
+      "summary": "Orient naturally around B♭ and E♭, work rhythmic variants, align hands in unison, and glide closely in chromatics.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Key Signature: 2 Flats (B♭, E♭)"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Before playing, rest your fingertips lightly on B♭ and E♭ to map the topography of the key. The two black keys act as natural landmarks guiding both thumb crossings and hand shifts."
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Variantes (Ex. 4): practice the printed rhythmic variations slowly to equalize finger timing and strengthen weak fingers.",
+            "Toujours ensemble (PDF 29): listen with laser focus for exact rhythmic unison between both hands.",
+            "Canons & folk melodies (Prélude bref, La Caravane, Meunier): sing the melody aloud once to shape natural breathing points.",
+            "Étude chromatique (PDF 35): keep fingertips right against the keys and glide evenly from white to black keys with minimal wrist bounce."
+          ]
+        }
+      ]
+    },
+    "p28.1-4-tonalites-si-bemol-majeur": {
+      "title": "4 — B-flat Major",
+      "summary": "Parallel-octave five-finger pattern in Bb major (the printed page also shows two short bass-clef rhythmic variations)."
+    },
+    "p28.1-4-tonalites-si-bemol-majeur-var-1": {
+      "title": "4 — Two Rhythm Variations (Var. 1)",
+      "summary": "Play both hands an octave apart. Accent the notes marked > in the 4/4 and 3/4 patterns. Stop at each pattern’s ellipsis. (Var. 1)"
+    },
+    "p28.1-4-tonalites-si-bemol-majeur-var-2": {
+      "title": "4 — Two Rhythm Variations (Var. 2)",
+      "summary": "Play both hands an octave apart. Accent the notes marked > in the 4/4 and 3/4 patterns. Stop at each pattern’s ellipsis. (Var. 2)"
+    },
+    "p28.2-5-tonalites-sol-mineur": {
+      "title": "5 — G Minor",
+      "summary": "Parallel-octave pattern in G minor featuring F# and ascending melodic E natural."
+    },
+    "p28.3-6-passage-du-pouce-si-bemol-majeur": {
+      "title": "6 — Thumb Crossing (B-flat Major)",
+      "summary": "Bb major scale preparation with two repeats and a forte cadence."
+    },
+    "p28.4-7-passage-du-pouce-sol-mineur": {
+      "title": "7 — Thumb Crossing (G Minor)",
+      "summary": "Harmonic G minor quarter-note scale preparation with repeats and a closing Picardy G major chord."
+    },
+    "p28.5-8-cadences-accords": {
+      "title": "8 — Cadences — Chords",
+      "summary": "I–IV–I–V–I chord cadences in Bb major and G minor, each ending with a fermata."
+    },
+    "p29.1-toujours-ensemble": {
+      "title": "Toujours ensemble",
+      "summary": "Octave-recognition study in C major with frequent clef changes and M.D. 8a sup. in bar 26."
+    },
+    "p30.1-2-meunier-tu-dors": {
+      "title": "Meunier, tu dors...",
+      "summary": "French folk song in 3/4 in Bb major with lyrics, hairpins, clef change, and repeat."
+    },
+    "p30.2-3-theme-en-sol-mineur-mozart": {
+      "title": "Theme in G Minor (Mozart)",
+      "summary": "Theme by Mozart in G minor (4/4) with Fin, poco rit., repeat, and D.C."
+    },
+    "p30.3-4-le-merle": {
+      "title": "Le Merle",
+      "summary": "Imitative rhythm study in 6/8; right hand plays an octave above the left (m.d. 8va) with D.C."
+    },
+    "p31.1-au-loin-dans-la-steppe": {
+      "title": "Au loin dans la steppe",
+      "summary": "Piece by Pierick Houdy in 3/4 (one sharp) pairing a legato melody with a chromatic bass line."
+    },
+    "p32.1-2-prelude-bref": {
+      "title": "Prélude bref (Canon)",
+      "summary": "Short two-voice canon in Bb major (3/4) with a repeated middle section."
+    },
+    "p32.2-3-la-caravane": {
+      "title": "La Caravane (Canon)",
+      "summary": "Two-voice canon in G minor (4/4) with accents, crescendo, and closing rallentando."
+    },
+    "p33.1-1-sur-le-pont-du-nord": {
+      "title": "Sur le pont du Nord",
+      "summary": "Lively French folk song in 2/4 (one sharp) with lyrics, Segno, clef changes, and D.C."
+    },
+    "p33.2-2-la-bonne-aventure": {
+      "title": "La Bonne Aventure",
+      "summary": "Rhythmic French folk song in 2/4 (spanning pp. 33–34) in Bb major with lyrics and repeat."
+    },
+    "p34.1-3-la-mere-michel": {
+      "title": "La Mère Michel",
+      "summary": "Decisive French folk song in 2/4 in G minor with lyrics, left-hand clef changes, and accents."
+    },
+    "p34.2-4-le-cheval-au-galop": {
+      "title": "Le Cheval au galop",
+      "summary": "Imitative repeated-note study (4/4 to 2/4) with mirrored fingerings and D.C."
+    },
+    "p35.0-notes-graves-elevees-tableau": {
+      "title": "Low Notes — High Notes (Reading chart — Left hand)",
+      "summary": "Two left-hand bass-clef ledger-line reading exercises (Ex. 1 low E–F–G; Ex. 2 high C–D–E–F–G). (Reading chart — Left hand)"
+    },
+    "p35.1-1-notes-graves": {
+      "title": "Low Notes — High Notes (Ex. 1 — Low notes (Left hand))",
+      "summary": "Two left-hand bass-clef ledger-line reading exercises (Ex. 1 low E–F–G; Ex. 2 high C–D–E–F–G). (Ex. 1 — Low notes (Left hand))"
+    },
+    "p35.2-2-notes-elevees": {
+      "title": "Low Notes — High Notes (Ex. 2 — High notes (Left hand))",
+      "summary": "Two left-hand bass-clef ledger-line reading exercises (Ex. 1 low E–F–G; Ex. 2 high C–D–E–F–G). (Ex. 2 — High notes (Left hand))"
+    },
+    "p35.3-3-etude-chromatique": {
+      "title": "Chromatic Study",
+      "summary": "Ascending and descending chromatic scale study for both hands in parallel motion (4/4)."
+    },
+    "p35.4-4-patrie-lointaine": {
+      "title": "Patrie lointaine",
+      "summary": "Nostalgic 6/8 piece by P. Maillard-Verger (one sharp) with chromatic inner bass and closing ritardando."
+    },
+    "p36-tonalites-re-si-guide": {
+      "title": "D Major & B Minor (2♯) — Articulation Variants & Dances",
+      "summary": "Map F♯ and C♯ comfortably, apply ad lib. rhythm and articulation variants, and give dance pieces crisp buoyancy.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Key Signature: 2 Sharps (F♯, C♯)"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Let the hand sit slightly closer to the fallboard so fingers curve comfortably over F♯ and C♯ without flattening. Remember the book's instruction: adapt rhythm formulas (PDF 3) and articulation patterns (PDF 12) freely (ad lib.) once the notes are secure."
+        },
+        {
+          "kind": "list",
+          "ordered": true,
+          "items": [
+            "Play Ex. 6 and its printed variation (Var.) separately first, listening for clear tone in B minor's raised leading tone (A♯).",
+            "In On danse à la cour and Mon père m'a donné un mari, keep the beat light and dance-like with lively articulation rather than heavy chords."
+          ]
+        }
+      ]
+    },
+    "p36.1-5-tonalites-re-majeur": {
       "title": "5 — D Major",
       "summary": "Alternating-hand study in D major (4/4); repeat bars 1–4 before the closing half note."
     },
-    "p36-ex06-si-mineur": {
+    "p36.2-6-tonalites-si-mineur": {
       "title": "6 — B Minor",
       "summary": "Alternating-hand study in harmonic B minor (A#) ending on a fermata."
     },
-    "p36-ex06-var": {
+    "p36.2-6-tonalites-si-mineur-var": {
       "title": "6 (Var.) — B Minor",
       "summary": "Eight-bar variation on one treble staff, mirrored at unison between both hands."
     },
-    "p36-ex07-passage-pouce-re": {
+    "p36.3-7-passage-du-pouce-re-majeur": {
       "title": "7 — Thumb Crossing (D Major)",
       "summary": "D major scale preparation with repeat and closing chord cadence."
     },
-    "p36-ex08-si-mineur": {
+    "p36.4-8-passage-du-pouce-si-mineur": {
       "title": "8 — B Minor",
       "summary": "Harmonic B minor scale preparation in quarter notes with two repeats and forte ending."
     },
-    "p37-on-danse-a-la-cour": {
+    "p37.1-1-on-danse-a-la-cour": {
       "title": "On danse à la cour",
       "summary": "Graceful 3/4 piece by Pierick Houdy (pp. 37–38) in G major with contrapuntal lines."
     },
-    "p38-mon-pere-ma-donne-un-mari": {
+    "p38.1-2-mon-pere-m-a-donne-un-mari": {
       "title": "Mon père m'a donné un mari",
       "summary": "Lively French folk song in 6/8 (C major) with lyrics, fermata, LH clef change, and D.C."
     },
-    "p39-poignet-01": {
+    "p39-tenue-poignet-guide": {
+      "title": "Good Wrist Posture & Bass-Clef Fluency",
+      "summary": "Maintain a level, resilient wrist in Poignet exercises, strengthen the left hand, and read lower-register arpeggios cleanly.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "For Proper Wrist Posture (PDF 39)"
+        },
+        {
+          "kind": "paragraph",
+          "text": "The three wrist exercises on PDF 39 teach you to keep the wrist calm, level, and springy—never collapsed below the keys and never hunched upward—while the curved fingers do the crisp articulated work."
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Hands separately check: watch the back of your hand in profile; it should feel balanced and free to gently breathe between phrases.",
+            "Étude pour la main gauche (PDF 40): give the left hand the same bright clarity and control you expect from the right.",
+            "Bass-clef reading (PDF 43 Ex. 1–4): silently trace the C, E, and G hand positions before playing the lively arpeggiated figures.",
+            "Les Roseaux & Technique moderne: balance shimmering textures with clean, unhurried pedaling."
+          ]
+        }
+      ]
+    },
+    "p39.1-1-pour-la-bonne-tenue-du-poignet": {
       "title": "Steady Wrist (No. 1)",
       "summary": "Wrist-control study in C major (3/4): neighbor-tone melody over sustained triad."
     },
-    "p39-poignet-02": {
+    "p39.2-2-pour-la-bonne-tenue-du-poignet": {
       "title": "Steady Wrist (No. 2)",
       "summary": "RH chromatic neighbor eighths over steady LH chords in C major (4/4)."
     },
-    "p39-poignet-03": {
+    "p39.3-3-pour-la-bonne-tenue-du-poignet": {
       "title": "Steady Wrist (No. 3)",
       "summary": "LH chromatic neighbor eighths under steady RH chords in C major (4/4)."
     },
-    "p40-canon-re-majeur": {
+    "p40.1-4-canon-en-re-majeur": {
       "title": "Canon in D Major",
       "summary": "Two-voice legato canon in D major (6/8) over sustained A pedal tones."
     },
-    "p40-chant-indien": {
+    "p40.2-5-chant-indien-canon-en-si-mineur": {
       "title": "Chant indien (Canon in B Minor)",
       "summary": "Andantino two-voice canon in harmonic B minor (3/4) ending in double stops."
     },
-    "p40-etude-main-gauche": {
+    "p40.3-6-etude-pour-la-main-gauche": {
       "title": "Study for the Left Hand",
       "summary": "Moderato LH dexterity study in D major (4/4); bar 7 adds treble clef and 8a sup."
     },
-    "p40-cascatelle": {
+    "p40.4-7-cascatelle": {
       "title": "Cascatelle",
       "summary": "Flowing B minor study (4/4): cascading RH eighths above sustained LH two-voice line."
     },
-    "p40-dissonances": {
+    "p40.5-8-dissonances": {
       "title": "Dissonances",
       "summary": "Vif dissonance study in D major (2/4) on one treble staff with 8a and repeat."
     },
-    "p41-andantino-en-fa": {
+    "p41.1-andantino-en-fa": {
       "title": "Andantino in F (Steibelt)",
       "summary": "Piece by Steibelt (pp. 41–42) in F major (3/8) with expressive dynamics and ad libitum cadenza."
     },
-    "p42-le-petit-chasseur": {
+    "p42.1-2-le-petit-chasseur": {
       "title": "Le petit chasseur",
       "summary": "French folk song in D major (2/4) with lyrics, LH clef changes, repeat, and fermata."
     },
-    "p43-ex01": {
+    "p43.1-1-lent": {
       "title": "1 (Bass Clef — C Position)",
       "summary": "Lent 6/8 C major broken-chord study on one bass staff with brief treble clef change."
     },
-    "p43-ex02": {
+    "p43.2-2-lent": {
       "title": "2 (Bass Clef — E Position)",
       "summary": "6/8 C major broken-chord study starting on E in bass clef with treble clef passage."
     },
-    "p43-ex03": {
+    "p43.3-3-lent": {
       "title": "3 (Bass Clef — G Position)",
       "summary": "6/8 C major broken-chord study starting on G in bass clef with treble clef passage."
     },
-    "p43-ex04-vif": {
+    "p43.4-4-vif": {
       "title": "4 (Arpeggios — Vif)",
       "summary": "Lively 6/8 alternating-hand arpeggio progression in C major."
     },
-    "p43-les-roseaux": {
+    "p43.5-5-les-roseaux": {
       "title": "Les Roseaux",
       "summary": "Modéré piece in C major (3/4): RH arpeggios over LH bass, then hands swap roles."
     },
-    "p43-technique-moderne": {
+    "p43.6-6-technique-moderne": {
       "title": "Technique moderne",
       "summary": "Lent 6/8 descending bitonal chord study closing with rolled C major arpeggios."
     },
-    "p52-ex07-la-majeur": {
-      "title": "7 — A Major",
-      "summary": "Three-sharp key signature (F#, C#, G#): parallel-octave study in 4/4 (the printed page includes a 6/8 bass-clef rhythmic variation)."
+    "p44-tonalites-mib-do-guide": {
+      "title": "E♭ Major & C Minor (3♭) — Ledger Reading & Variants A–F",
+      "summary": "Orient across three flats, follow PDF 44's clef-reading cue, practice articulation variants A–F, and shape Haydn & waltz lines.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Key Signature: 3 Flats (B♭, E♭, A♭)"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Three flats turn the black keys into comfortable tactile anchors for the longer fingers (2, 3, 4), while the thumb naturally favors the white keys."
+        },
+        {
+          "kind": "callout",
+          "tone": "note",
+          "title": "PDF 44 Reading Note",
+          "text": "Carefully read the notes printed below the staff in bass clef (for E♭ major) and above the staff in treble clef (for C minor) before starting the passages."
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "C minor variants A–F: practice every slur, staccato dot, and accent deliberately so each variation builds distinct finger control.",
+            "La Surprise (Haydn): contrast delicate quiet phrases against the sudden crisp accent for genuine musical humor.",
+            "Les Cigognes (Valse): emphasize beat 1 warmly and lift beats 2–3 lightly to capture the swaying waltz pulse."
+          ]
+        }
+      ]
     },
-    "p52-ex08-fa-diese-mineur": {
-      "title": "8 — F-sharp Minor",
-      "summary": "Parallel-octave study in F# minor featuring E# (the printed page includes 3 articulation variations)."
-    },
-    "p52-ex09-passage-pouce-la": {
-      "title": "9 — Thumb Crossing (A Major)",
-      "summary": "A major scale preparation with 3 repeat sections, accents, and a closing diminuendo."
-    },
-    "p52-ex10-passage-pouce-fad": {
-      "title": "10 — Thumb Crossing (F-sharp Minor)",
-      "summary": "Quarter-note F# minor scale preparation featuring E#, middle repeat, and f–p closing chords."
-    },
-    "p53-canon-orlando-de-lassus": {
-      "title": "1 — Canon (Orlando de Lassus)",
-      "summary": "Stately two-voice canon (Largo Maestoso) in A major (4/4); sustain smooth legato phrasing between both hands."
-    },
-    "p53-colin-maillard": {
-      "title": "2 — Colin-Maillard",
-      "summary": "Playful Moderato piece (f) in F# minor with E#; observe the crisp staccato eighth notes in the left hand."
-    },
-    "p53-le-furet-du-bois-joli": {
-      "title": "3 — Le Furet du Bois Joli",
-      "summary": "Lively French folk song in 2/4 (Allegro Décidé) in A major with lyrics, Fin, D.C., and left-hand clef changes."
-    },
-    "p54-divertissement-en-la": {
-      "title": "4 — Divertissement en la (Pierick Houdy)",
-      "summary": "Modern two-voice contrapuntal piece in A major featuring colorful fifth/quartal chords in the middle before a closing reprise and rit."
-    },
-    "p55-la-tartine-de-beurre": {
-      "title": "La tartine de beurre (Mozart)",
-      "summary": "Playful arrangement by E. Van de Velde in C major (3/4) featuring glissandos (turn the hand and glide with the indicated fingers), sextuplets, rising chromatic grace notes, 2º pp 8a sup., Tre corde, and Calando."
-    },
-    "p56-ex01-la-gamme-par-tons": {
-      "title": "1 — Whole-Tone Scale",
-      "summary": "Whole-tone scale from F#2 in 6/8 (Modéré), alternating hands smoothly across 3 octaves up and down with a repeat."
-    },
-    "p56-ex02-alternances": {
-      "title": "2 — Alternations",
-      "summary": "Gentle 16th-note runs (Caressant, 2/4) alternating left and right hands between black and white keys; bar 4 repeats bar 3."
-    },
-    "p56-ex03-croisement": {
-      "title": "3 — Hand Crossing",
-      "summary": "Slow 6/8 study (Lent) pairing bitonal chords (G/Db, C/F#) with left hand crossing over (dessus) and under (dessous), closing with an arpeggiated 8va chord."
-    },
-    "p56-ex04-arpeges": {
-      "title": "4 — Arpeggios",
-      "summary": "Legato 2/4 pattern contrasting rising Cmaj7 arpeggios and descending sharp figures between both hands, with repeat."
-    },
-    "p56-ex05-le-rossignol": {
-      "title": "5 — Le Rossignol (The Nightingale)",
-      "summary": "Imitative rhythm (3/4, A major); right hand plays an octave higher (8a Sup.) with dotted birdcalls and a closing trill."
-    },
-    "p56-ex06-le-zebre": {
-      "title": "6 — Le Zèbre (The Zebra)",
-      "summary": "Playful 2/4 miniature shifting Modéré – Vite – Rall., alternating crisp 16th-note chords, fermatas, and a final arpeggiated chord."
-    },
-    "p44-ex07-mib-majeur": {
+    "p44.1-7-tonalites-mi-bemol-majeur": {
       "title": "7 — E-Flat Major",
       "summary": "Five-finger exercise in E-flat major (3 flats); the print includes a treble-clef reading variant."
     },
-    "p44-ex08-ut-mineur": {
+    "p44.1-7-tonalites-mi-bemol-majeur-var": {
+      "title": "7 — E-flat Major — Variant",
+      "summary": "Printed rhythmic variation in 4/4 on page 44; both hands play the same line an octave apart."
+    },
+    "p44.2-8-tonalites-ut-mineur": {
       "title": "8 — C Minor",
       "summary": "Harmonic C minor five-finger study featuring B natural; the print includes rhythmic variants A–F."
     },
-    "p44-ex09-passage-pouce-mib": {
+    "p44.2-8-tonalites-ut-mineur-var-a": {
+      "title": "8 — C Minor — Variations A–F (Var. A)",
+      "summary": "Practice slurs and staccato in A–C, then switch to 3/4 and change accent placement in D–F. (Var. A)"
+    },
+    "p44.2-8-tonalites-ut-mineur-var-b": {
+      "title": "8 — C Minor — Variations A–F (Var. B)",
+      "summary": "Practice slurs and staccato in A–C, then switch to 3/4 and change accent placement in D–F. (Var. B)"
+    },
+    "p44.2-8-tonalites-ut-mineur-var-c": {
+      "title": "8 — C Minor — Variations A–F (Var. C)",
+      "summary": "Practice slurs and staccato in A–C, then switch to 3/4 and change accent placement in D–F. (Var. C)"
+    },
+    "p44.2-8-tonalites-ut-mineur-var-d": {
+      "title": "8 — C Minor — Variations A–F (Var. D)",
+      "summary": "Practice slurs and staccato in A–C, then switch to 3/4 and change accent placement in D–F. (Var. D)"
+    },
+    "p44.2-8-tonalites-ut-mineur-var-e": {
+      "title": "8 — C Minor — Variations A–F (Var. E)",
+      "summary": "Practice slurs and staccato in A–C, then switch to 3/4 and change accent placement in D–F. (Var. E)"
+    },
+    "p44.2-8-tonalites-ut-mineur-var-f": {
+      "title": "8 — C Minor — Variations A–F (Var. F)",
+      "summary": "Practice slurs and staccato in A–C, then switch to 3/4 and change accent placement in D–F. (Var. F)"
+    },
+    "p44.3-9-passage-du-pouce-mi-bemol-majeur": {
       "title": "9 — Thumb Crossing (E-Flat Major)",
       "summary": "Contrary-motion scale preparation in E-flat major with repeat barline and closing cadence chords."
     },
-    "p44-ex10-passage-pouce-ut": {
+    "p44.4-10-passage-du-pouce-ut-mineur": {
       "title": "10 — Thumb Crossing (C Minor)",
       "summary": "Contrary-motion quarter-note study in C minor with two repeats and closing cadence chords."
     },
-    "p45-rose-de-mai": {
+    "p45.1-1-rose-de-mai": {
       "title": "Rose de mai",
       "summary": "Graceful French folk song in G major alternating 3/4 and 2/4 time, with lyrics and D.C."
     },
-    "p45-la-surprise": {
+    "p45.2-2-la-surprise": {
       "title": "La Surprise (Haydn)",
       "summary": "Theme from Haydn’s Surprise Symphony in C major (2/4) with two repeated sections."
     },
-    "p45-pastourelle": {
+    "p45.3-3-pastourelle": {
       "title": "Pastourelle",
       "summary": "Pastoral 6/8 piece by E. Van de Velde in F major featuring left-hand clef changes and a closing 8va chord."
     },
-    "p46-les-cigognes": {
+    "p46.1-4-les-cigognes": {
       "title": "Les Cigognes (Valse)",
       "summary": "Gentle waltz in C major moving to an F major trio, with Fin, fermatas, and D.C."
     },
-    "p47-ex01-accords-do": {
+    "p47-accords-substitutions-guide": {
+      "title": "Three-Note Chords, Finger Substitutions & Offbeats",
+      "summary": "Follow PDF 47's hands-separately rule for chords, swap fingers silently on held keys, and place offbeats with poised rhythm.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Three-Note Chords (PDF 47)"
+        },
+        {
+          "kind": "callout",
+          "tone": "note",
+          "title": "Exact Practice Rule (PDF 47)",
+          "text": "Practice hands separately first, then both hands together. Let arm weight sink evenly through all three fingertips so chords sound full, blended, and strictly simultaneous from molto sostenuto through forte."
+        },
+        {
+          "kind": "heading",
+          "level": 3,
+          "text": "Ledger Lines, Substitutions & Offbeats (PDF 51)"
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Notes graves & élevées: read both extreme registers calmly before moving the arm into position.",
+            "Substitutions (Ex. 3–5): keep the key fully depressed while smoothly exchanging one finger for another—zero audible re-strike and zero lifted break.",
+            "Contretemps & Dissonances (Ex. 6): count every beat steadily inside so offbeat responses land lightly and precisely."
+          ]
+        }
+      ]
+    },
+    "p47.1-1-accords-de-trois-sons-ut-majeur-mineur": {
       "title": "Triads (No. 1 — C)",
       "summary": "Parallel triad study in C major and C minor; slashed abbreviations expanded to explicit eighth-note chords."
     },
-    "p47-ex02-accords-sol": {
+    "p47.2-2-accords-de-trois-sons-sol-majeur-mineur": {
       "title": "Triads (No. 2 — G)",
       "summary": "Parallel triad study in G major and G minor with both hands written out in full."
     },
-    "p47-ex03-accords-fa": {
+    "p47.3-3-accords-de-trois-sons-fa-majeur-mineur": {
       "title": "Triads (No. 3 — F)",
       "summary": "Parallel triad study in F major and F minor with two repeated sections."
     },
-    "p47-ex04-molto-sostenuto": {
+    "p47.4-4-molto-sostenuto": {
       "title": "Triads (No. 4 — Molto sostenuto)",
       "summary": "Sustained half-note chord progression (f) in C major for steady hand framing and harmonic listening."
     },
-    "p47-ex05-accords-f": {
+    "p47.5-5-accords-de-trois-sons-ut-majeur": {
       "title": "Triads (No. 5 — Forte)",
       "summary": "Accented half-note melody paired against off-beat eighth-note triad accompaniment across both hands."
     },
-    "p48-les-mesanges": {
+    "p48.1-6-les-mesanges": {
       "title": "Les Mésanges (Étude in E♭)",
       "summary": "Legatissimo study in E-flat major practicing smooth contrapuntal hand exchanges."
     },
-    "p48-ronde-de-nuit": {
+    "p48.2-7-ronde-de-nuit": {
       "title": "Ronde de nuit (Canon in C minor)",
       "summary": "Bold marcato 6/8 canon in C minor ending with a bright Picardy third chord."
     },
-    "p48-etude-en-ut-mineur": {
+    "p48.3-8-etude-en-ut-min": {
       "title": "Étude in C Minor",
       "summary": "Andante sostenuto scale study moving from C minor through E-flat major, with Fin at m. 4 and D.C."
     },
-    "p49-capriccio-tarentelle": {
+    "p49.1-1-capriccio-tarentelle": {
       "title": "Capriccio-Tarentelle",
       "summary": "Lively Allegro 6/8 tarantella in C major with left-hand clef changes and sharp dynamic contrasts."
     },
-    "p49-trois-petits-bonshommes": {
+    "p49.2-2-trois-petits-bonshommes": {
       "title": "Trois petits bonshommes...",
       "summary": "Cheerful Gaiement cut-time song in G major with French lyrics, 8va ending, and fermata."
     },
-    "p50-le-tambourin": {
+    "p50.1-3-le-tambourin": {
       "title": "Le Tambourin (Grétry)",
       "summary": "Sprightly dance by Grétry (arr. E. Van de Velde) in D major with frequent left-hand clef changes."
     },
-    "p51-notes-graves-elevees": {
-      "title": "Low & High Notes (Nos. 1–2)",
-      "summary": "Combines No. 1 low bass-clef reading (6/8, LH) and No. 2 high treble-clef reading (3/4, RH).",
+    "p51.0-notes-graves-elevees-tableau": {
+      "title": "Low & High Notes (Nos. 1–2) (Reading chart)",
+      "summary": "Combines No. 1 low bass-clef reading (6/8, LH) and No. 2 high treble-clef reading (3/4, RH). (Reading chart)",
       "practiceTips": [
         "Bass clef: G2 F2 | E2 D2 C2",
         "Treble clef: C6 D6 | E6 F6 G6"
       ]
     },
-    "p51-substitutions-3-4": {
-      "title": "Finger Substitutions (Nos. 3–4)",
-      "summary": "Unison finger-substitution drills in D minor and A minor (3/4) with separate RH and LH fingerings."
+    "p51.1-1-notes-graves": {
+      "title": "Low & High Notes (Nos. 1–2) (Ex. 1 — Low notes (Left hand))",
+      "summary": "Combines No. 1 low bass-clef reading (6/8, LH) and No. 2 high treble-clef reading (3/4, RH). (Ex. 1 — Low notes (Left hand))",
+      "practiceTips": [
+        "Bass clef: G2 F2 | E2 D2 C2",
+        "Treble clef: C6 D6 | E6 F6 G6"
+      ]
     },
-    "p51-substitutions-5": {
+    "p51.2-2-notes-elevees": {
+      "title": "Low & High Notes (Nos. 1–2) (Ex. 2 — High notes (Right hand))",
+      "summary": "Combines No. 1 low bass-clef reading (6/8, LH) and No. 2 high treble-clef reading (3/4, RH). (Ex. 2 — High notes (Right hand))",
+      "practiceTips": [
+        "Bass clef: G2 F2 | E2 D2 C2",
+        "Treble clef: C6 D6 | E6 F6 G6"
+      ]
+    },
+    "p51.3-3-substitutions": {
+      "title": "Finger Substitutions (Nos. 3–4) (Ex. 3)",
+      "summary": "Unison finger-substitution drills in D minor and A minor (3/4) with separate RH and LH fingerings. (Ex. 3)"
+    },
+    "p51.4-4-substitutions": {
+      "title": "Finger Substitutions (Nos. 3–4) (Ex. 4)",
+      "summary": "Unison finger-substitution drills in D minor and A minor (3/4) with separate RH and LH fingerings. (Ex. 4)"
+    },
+    "p51.5-5-substitutions": {
       "title": "Finger Substitutions (No. 5)",
       "summary": "Grand-staff parallel substitution study in C major (4/4) maintaining smooth legato through finger changes."
     },
-    "p51-contretemps-dissonances": {
+    "p51.6-6-contretemps-dissonances": {
       "title": "Syncopations / Dissonances (No. 6)",
       "summary": "Playful Gai 4/4 off-beat accompaniment study contrasting passing dissonances against steady pulse."
     },
-    "ex01-ut-majeur-rythme-a": {
-      "title": "Exercise 1 — C major · A · 4/4",
-      "summary": "Apply rhythm A to both hands. Play the small notes too.",
-      "practiceTips": [
-        "Play the small notes too. Keep the final half note for two beats."
+    "p52-tonalites-la-fad-moderne-guide": {
+      "title": "A Major, F♯ Minor (3♯) & Modern Piano Idioms",
+      "summary": "Conclude Essor with 3-sharp fluency, polyphonic canons, Mozart clarity, and all 6 modern sketches from PDF 56.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Key Signature: 3 Sharps (F♯, C♯, G♯)"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Allow your hands to rest smoothly forward among the black keys so F♯, C♯, and G♯ sit comfortably under the longer fingers. Work the 6/8 and articulation variants calmly, then balance independent entries in Orlando de Lassus's Canon and keep Mozart's La tartine de beurre sparkling and light."
+        },
+        {
+          "kind": "heading",
+          "level": 3,
+          "text": "Six Modern Traits (PDF 56 — Quelques traits modernes)"
+        },
+        {
+          "kind": "list",
+          "ordered": true,
+          "items": [
+            "La gamme par tons (whole-tone scale, Modéré 6/8): blend the LH and RH into one shimmering, unbroken color stream.",
+            "Alternances (Caressant 2/4): pass melodic figures gracefully between hands with silky evenness.",
+            "Croisement (Lent 6/8): follow the printed dessus (over) and dessous (under) marks accurately with loose shoulders.",
+            "Arpèges (Legato 2/4): connect overlapping hand-to-hand arpeggio patterns smoothly with no gaps.",
+            "Le Rossignol — Rythme imitatif (3/4, 8ª Sup.): keep the upper-octave bird figure light, nimble, and sparkling.",
+            "Le Zèbre (Modéré → Vite → Rall., 2/4): snap alternating chords sharply and observe the crisp tempo acceleration and final ritardando."
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Where to Go Next",
+          "text": "Congratulations on completing ESSOR! Pair your daily practice with Le Déliateur to keep building agility, sight-reading speed, and hand independence."
+        }
       ]
     },
-    "ex02-la-mineur-rythme-a": {
-      "title": "Exercise 2 — A minor · A · 4/4",
-      "summary": "Apply rhythm A to both hands. Play the small notes too.",
-      "practiceTips": [
-        "Play the small notes too. Keep the final half note for two beats."
-      ]
+    "p52.1-7-tonalites-la-majeur": {
+      "title": "7 — A Major",
+      "summary": "Three-sharp key signature (F#, C#, G#): parallel-octave study in 4/4 (the printed page includes a 6/8 bass-clef rhythmic variation)."
     },
-    "ex01-ut-majeur-rythme-b": {
-      "title": "Exercise 1 — C major · B · 3/8",
-      "summary": "Apply rhythm B to both hands. Play the small notes too.",
-      "practiceTips": [
-        "For this arrangement, the final half note is in a separate 2/4 bar."
-      ]
-    },
-    "ex02-la-mineur-rythme-b": {
-      "title": "Exercise 2 — A minor · B · 3/8",
-      "summary": "Apply rhythm B to both hands. Play the small notes too.",
-      "practiceTips": [
-        "For this arrangement, the final half note is in a separate 2/4 bar."
-      ]
-    },
-    "ex01-ut-majeur-rythme-c": {
-      "title": "Exercise 1 — C major · C · 3/4",
-      "summary": "Apply rhythm C to both hands. Play the small notes too.",
-      "practiceTips": [
-        "Play the small notes too. Keep the final half note for two beats."
-      ]
-    },
-    "ex02-la-mineur-rythme-c": {
-      "title": "Exercise 2 — A minor · C · 3/4",
-      "summary": "Apply rhythm C to both hands. Play the small notes too.",
-      "practiceTips": [
-        "Play the small notes too. Keep the final half note for two beats."
-      ]
-    },
-    "ex01-ut-majeur-rythme-d": {
-      "title": "Exercise 1 — C major · D · 3/4",
-      "summary": "Apply rhythm D to both hands. Play the small notes too.",
-      "practiceTips": [
-        "Play the small notes too. Keep the final half note for two beats."
-      ]
-    },
-    "ex02-la-mineur-rythme-d": {
-      "title": "Exercise 2 — A minor · D · 3/4",
-      "summary": "Apply rhythm D to both hands. Play the small notes too.",
-      "practiceTips": [
-        "Play the small notes too. Keep the final half note for two beats."
-      ]
-    },
-    "ex01-ut-majeur-rythme-e": {
-      "title": "Exercise 1 — C major · E · 3/4",
-      "summary": "Apply rhythm E to both hands. Play the small notes too.",
-      "practiceTips": [
-        "Play the small notes too. Keep the final half note for two beats."
-      ]
-    },
-    "ex02-la-mineur-rythme-e": {
-      "title": "Exercise 2 — A minor · E · 3/4",
-      "summary": "Apply rhythm E to both hands. Play the small notes too.",
-      "practiceTips": [
-        "Play the small notes too. Keep the final half note for two beats."
-      ]
-    },
-    "p52-ex07-variantes": {
+    "p52.1-7-tonalites-la-majeur-var": {
       "title": "7 — 6/8 Rhythm Variation",
       "summary": "Follow the bass-clef pattern with both hands an octave apart. Repeat bars 9 and 10, then finish on A."
     },
-    "p52-ex08-variantes": {
-      "title": "8 — Three Slur-and-Staccato Patterns",
-      "summary": "Play the same eight notes with both hands an octave apart. Change the slurs and staccatos in each pattern."
+    "p52.2-8-tonalites-fa-diese-mineur": {
+      "title": "8 — F-sharp Minor",
+      "summary": "Parallel-octave study in F# minor featuring E# (the printed page includes 3 articulation variations)."
     },
-    "p28-ex04-variantes": {
-      "title": "4 — Two Rhythm Variations",
-      "summary": "Play both hands an octave apart. Accent the notes marked > in the 4/4 and 3/4 patterns. Stop at each pattern’s ellipsis."
+    "p52.2-8-tonalites-fa-diese-mineur-var-1": {
+      "title": "8 — Three Slur-and-Staccato Patterns (Var. 1)",
+      "summary": "Play the same eight notes with both hands an octave apart. Change the slurs and staccatos in each pattern. (Var. 1)"
     },
-    "p44-ex07-variante": {
-      "title": "7 — E-flat Major — Variant",
-      "summary": "Printed rhythmic variation in 4/4 on page 44; both hands play the same line an octave apart."
+    "p52.2-8-tonalites-fa-diese-mineur-var-2": {
+      "title": "8 — Three Slur-and-Staccato Patterns (Var. 2)",
+      "summary": "Play the same eight notes with both hands an octave apart. Change the slurs and staccatos in each pattern. (Var. 2)"
     },
-    "p44-ex08-variantes": {
-      "title": "8 — C Minor — Variations A–F",
-      "summary": "Practice slurs and staccato in A–C, then switch to 3/4 and change accent placement in D–F."
+    "p52.2-8-tonalites-fa-diese-mineur-var-3": {
+      "title": "8 — Three Slur-and-Staccato Patterns (Var. 3)",
+      "summary": "Play the same eight notes with both hands an octave apart. Change the slurs and staccatos in each pattern. (Var. 3)"
+    },
+    "p52.3-9-passage-du-pouce-la-majeur": {
+      "title": "9 — Thumb Crossing (A Major)",
+      "summary": "A major scale preparation with 3 repeat sections, accents, and a closing diminuendo."
+    },
+    "p52.4-10-passage-du-pouce-fa-diese-mineur": {
+      "title": "10 — Thumb Crossing (F-sharp Minor)",
+      "summary": "Quarter-note F# minor scale preparation featuring E#, middle repeat, and f–p closing chords."
+    },
+    "p53.1-1-canon": {
+      "title": "1 — Canon (Orlando de Lassus)",
+      "summary": "Stately two-voice canon (Largo Maestoso) in A major (4/4); sustain smooth legato phrasing between both hands."
+    },
+    "p53.2-2-colin-maillard": {
+      "title": "2 — Colin-Maillard",
+      "summary": "Playful Moderato piece (f) in F# minor with E#; observe the crisp staccato eighth notes in the left hand."
+    },
+    "p53.3-3-le-furet-du-bois-joli": {
+      "title": "3 — Le Furet du Bois Joli",
+      "summary": "Lively French folk song in 2/4 (Allegro Décidé) in A major with lyrics, Fin, D.C., and left-hand clef changes."
+    },
+    "p54.1-4-divertissement-en-la": {
+      "title": "4 — Divertissement en la (Pierick Houdy)",
+      "summary": "Modern two-voice contrapuntal piece in A major featuring colorful fifth/quartal chords in the middle before a closing reprise and rit."
+    },
+    "p55.1-la-tartine-de-beurre": {
+      "title": "La tartine de beurre (Mozart)",
+      "summary": "Playful arrangement by E. Van de Velde in C major (3/4) featuring glissandos (turn the hand and glide with the indicated fingers), sextuplets, rising chromatic grace notes, 2º pp 8a sup., Tre corde, and Calando."
+    },
+    "p56.1-la-gamme-par-tons": {
+      "title": "1 — Whole-Tone Scale",
+      "summary": "Whole-tone scale from F#2 in 6/8 (Modéré), alternating hands smoothly across 3 octaves up and down with a repeat."
+    },
+    "p56.2-alternances": {
+      "title": "2 — Alternations",
+      "summary": "Gentle 16th-note runs (Caressant, 2/4) alternating left and right hands between black and white keys; bar 4 repeats bar 3."
+    },
+    "p56.3-croisement": {
+      "title": "3 — Hand Crossing",
+      "summary": "Slow 6/8 study (Lent) pairing bitonal chords (G/Db, C/F#) with left hand crossing over (dessus) and under (dessous), closing with an arpeggiated 8va chord."
+    },
+    "p56.4-arpeges": {
+      "title": "4 — Arpeggios",
+      "summary": "Legato 2/4 pattern contrasting rising Cmaj7 arpeggios and descending sharp figures between both hands, with repeat."
+    },
+    "p56.5-le-rossignol-a": {
+      "title": "5 — Le Rossignol (The Nightingale) (a — Right hand)",
+      "summary": "Imitative rhythm (3/4, A major); right hand plays an octave higher (8a Sup.) with dotted birdcalls and a closing trill. (a — Right hand)"
+    },
+    "p56.5-le-rossignol-b": {
+      "title": "5 — Le Rossignol (The Nightingale) (b — Left hand)",
+      "summary": "Imitative rhythm (3/4, A major); right hand plays an octave higher (8a Sup.) with dotted birdcalls and a closing trill. (b — Left hand)"
+    },
+    "p56.6-le-zebre": {
+      "title": "6 — Le Zèbre (The Zebra)",
+      "summary": "Playful 2/4 miniature shifting Modéré – Vite – Rall., alternating crisp 16th-note chords, fermatas, and a final arpeggiated chord."
     }
   },
   "scoreText": {

@@ -110,6 +110,32 @@
           ]
         },
         {
+          "kind": "heading",
+          "level": 2,
+          "text": "Od szpinetu do pianoforte"
+        },
+        {
+          "kind": "figures",
+          "columns": 3,
+          "items": [
+            {
+              "imagePath": "images/p04-epinette.svg",
+              "alt": "XVI-wieczny wieloboczny szpinet z pojedynczą klawiaturą i rozetą na płycie rezonansowej",
+              "caption": "Szpinet (1564): płyta rezonansowa z miękkiego drewna z metalowymi strunami (po jednej na dźwięk), każda szarpana piórkiem uruchamianym przez klawisz."
+            },
+            {
+              "imagePath": "images/p04-clavecin.svg",
+              "alt": "XVIII-wieczny dwumanuałowy klawesyn o wygiętej skrzyni z podniesioną pokrywą",
+              "caption": "Klawesyn (XVIII w.): kształtem przypominający fortepian o skali 5 oktaw, często bogato malowany, niekiedy wyposażony w dwa manuały; 2–3 struny na dźwięk szarpane kruczym piórem lub skórą."
+            },
+            {
+              "imagePath": "images/p04-pianoforte.svg",
+              "alt": "Wczesne pianoforte stołowe z podpartą pokrywą, listwą młoteczkową i trzema pedałami",
+              "caption": "Pianoforte: od włoskiego piano (cicho) i forte (głośno). Struny są uderzane przez młoteczki, a nie szarpane — przełomowy wynalazek przeniesiony do naszego współczesnego fortepianu."
+            }
+          ]
+        },
+        {
           "kind": "callout",
           "tone": "tip",
           "title": "Przesłanie Méthode Rose",

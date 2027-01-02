@@ -110,6 +110,32 @@
           ]
         },
         {
+          "kind": "heading",
+          "level": 2,
+          "text": "Từ đàn Épinette đến Piano-Forte"
+        },
+        {
+          "kind": "figures",
+          "columns": 3,
+          "items": [
+            {
+              "imagePath": "images/p04-epinette.svg",
+              "alt": "Đàn Épinette hình đa giác thế kỷ XVI có một bàn phím và hoa văn tròn trên mặt đàn",
+              "caption": "Đàn Épinette (1564): thùng cộng hưởng gỗ mềm căng dây kim loại (mỗi nốt một dây), được gảy bằng đầu lông chim gắn theo phím."
+            },
+            {
+              "imagePath": "images/p04-clavecin.svg",
+              "alt": "Đàn Clavecin hai tầng phím thế kỷ XVIII với nắp mở",
+              "caption": "Đàn Clavecin (thế kỷ XVIII): dáng đàn đại dương cầm tầm âm 5 quãng tám, thường sơn vẽ tinh xảo, đôi khi có 2 bàn phím; 2–3 dây mỗi nốt được gảy bằng lông quạ hoặc miếng da."
+            },
+            {
+              "imagePath": "images/p04-pianoforte.svg",
+              "alt": "Đàn Piano-Forte cổ dạng hộp vuông với giàn búa gõ và ba pedal",
+              "caption": "Đàn Piano-Forte: từ tiếng Ý piano (nhẹ) và forte (mạnh). Dây đàn được gõ bằng búa thay vì gảy — phát minh cốt lõi được kế thừa trên đàn piano hiện đại."
+            }
+          ]
+        },
+        {
           "kind": "callout",
           "tone": "tip",
           "title": "Lời nhắn gửi từ Méthode Rose",

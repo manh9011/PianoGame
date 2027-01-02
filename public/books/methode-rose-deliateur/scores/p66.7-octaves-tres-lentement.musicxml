@@ -1,4 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE score-partwise PUBLIC "-//Recordare//DTD MusicXML 3.1 Partwise//EN" "http://www.musicxml.org/dtds/partwise.dtd">
 <score-partwise version="4.0">
   <work>
     <work-title>Le Déliateur — c) Octaves : 7. Très lentement (trang PDF 66)</work-title>
@@ -49,8 +50,8 @@
         <beam number="1">begin</beam>
         <notations>
           <articulations>
-            <accent/>
-            <staccato/>
+            <accent />
+            <staccato />
           </articulations>
           <technical>
             <fingering>1</fingering>
@@ -58,7 +59,7 @@
         </notations>
       </note>
       <note>
-        <chord/>
+        <chord />
         <pitch>
           <step>C</step>
           <octave>5</octave>
@@ -69,8 +70,8 @@
         <stem>up</stem>
         <notations>
           <articulations>
-            <accent/>
-            <staccato/>
+            <accent />
+            <staccato />
           </articulations>
           <technical>
             <fingering>5</fingering>
@@ -89,7 +90,7 @@
         <beam number="1">end</beam>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato />
           </articulations>
           <technical>
             <fingering>1</fingering>
@@ -97,7 +98,7 @@
         </notations>
       </note>
       <note>
-        <chord/>
+        <chord />
         <pitch>
           <step>C</step>
           <octave>5</octave>
@@ -108,7 +109,7 @@
         <stem>up</stem>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato />
           </articulations>
           <technical>
             <fingering>5</fingering>
@@ -116,13 +117,13 @@
         </notations>
       </note>
       <note>
-        <rest/>
+        <rest />
         <duration>6</duration>
         <voice>1</voice>
         <type>16th</type>
       </note>
       <note>
-        <rest/>
+        <rest />
         <duration>12</duration>
         <voice>1</voice>
         <type>eighth</type>
@@ -139,8 +140,8 @@
         <beam number="1">begin</beam>
         <notations>
           <articulations>
-            <accent/>
-            <staccato/>
+            <accent />
+            <staccato />
           </articulations>
           <technical>
             <fingering>1</fingering>
@@ -148,7 +149,7 @@
         </notations>
       </note>
       <note>
-        <chord/>
+        <chord />
         <pitch>
           <step>D</step>
           <octave>5</octave>
@@ -159,8 +160,8 @@
         <stem>up</stem>
         <notations>
           <articulations>
-            <accent/>
-            <staccato/>
+            <accent />
+            <staccato />
           </articulations>
           <technical>
             <fingering>5</fingering>
@@ -179,7 +180,7 @@
         <beam number="1">end</beam>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato />
           </articulations>
           <technical>
             <fingering>1</fingering>
@@ -187,7 +188,7 @@
         </notations>
       </note>
       <note>
-        <chord/>
+        <chord />
         <pitch>
           <step>D</step>
           <octave>5</octave>
@@ -198,7 +199,7 @@
         <stem>up</stem>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato />
           </articulations>
           <technical>
             <fingering>5</fingering>
@@ -206,13 +207,13 @@
         </notations>
       </note>
       <note>
-        <rest/>
+        <rest />
         <duration>6</duration>
         <voice>1</voice>
         <type>16th</type>
       </note>
       <note>
-        <rest/>
+        <rest />
         <duration>12</duration>
         <voice>1</voice>
         <type>eighth</type>
@@ -229,8 +230,8 @@
         <beam number="1">begin</beam>
         <notations>
           <articulations>
-            <accent/>
-            <staccato/>
+            <accent />
+            <staccato />
           </articulations>
           <technical>
             <fingering>1</fingering>
@@ -238,7 +239,7 @@
         </notations>
       </note>
       <note>
-        <chord/>
+        <chord />
         <pitch>
           <step>E</step>
           <octave>5</octave>
@@ -249,8 +250,8 @@
         <stem>up</stem>
         <notations>
           <articulations>
-            <accent/>
-            <staccato/>
+            <accent />
+            <staccato />
           </articulations>
           <technical>
             <fingering>5</fingering>
@@ -269,7 +270,7 @@
         <beam number="1">end</beam>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato />
           </articulations>
           <technical>
             <fingering>1</fingering>
@@ -277,7 +278,7 @@
         </notations>
       </note>
       <note>
-        <chord/>
+        <chord />
         <pitch>
           <step>E</step>
           <octave>5</octave>
@@ -288,7 +289,7 @@
         <stem>up</stem>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato />
           </articulations>
           <technical>
             <fingering>5</fingering>
@@ -296,13 +297,13 @@
         </notations>
       </note>
       <note>
-        <rest/>
+        <rest />
         <duration>6</duration>
         <voice>1</voice>
         <type>16th</type>
       </note>
       <note>
-        <rest/>
+        <rest />
         <duration>12</duration>
         <voice>1</voice>
         <type>eighth</type>
@@ -319,8 +320,8 @@
         <beam number="1">begin</beam>
         <notations>
           <articulations>
-            <accent/>
-            <staccato/>
+            <accent />
+            <staccato />
           </articulations>
           <technical>
             <fingering>1</fingering>
@@ -328,7 +329,7 @@
         </notations>
       </note>
       <note>
-        <chord/>
+        <chord />
         <pitch>
           <step>F</step>
           <octave>5</octave>
@@ -339,8 +340,8 @@
         <stem>up</stem>
         <notations>
           <articulations>
-            <accent/>
-            <staccato/>
+            <accent />
+            <staccato />
           </articulations>
           <technical>
             <fingering>5</fingering>
@@ -359,7 +360,7 @@
         <beam number="1">end</beam>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato />
           </articulations>
           <technical>
             <fingering>1</fingering>
@@ -367,7 +368,7 @@
         </notations>
       </note>
       <note>
-        <chord/>
+        <chord />
         <pitch>
           <step>F</step>
           <octave>5</octave>
@@ -378,7 +379,7 @@
         <stem>up</stem>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato />
           </articulations>
           <technical>
             <fingering>5</fingering>
@@ -386,13 +387,13 @@
         </notations>
       </note>
       <note>
-        <rest/>
+        <rest />
         <duration>6</duration>
         <voice>1</voice>
         <type>16th</type>
       </note>
       <note>
-        <rest/>
+        <rest />
         <duration>12</duration>
         <voice>1</voice>
         <type>eighth</type>
@@ -411,8 +412,8 @@
         <beam number="1">begin</beam>
         <notations>
           <articulations>
-            <accent/>
-            <staccato/>
+            <accent />
+            <staccato />
           </articulations>
           <technical>
             <fingering>1</fingering>
@@ -420,7 +421,7 @@
         </notations>
       </note>
       <note>
-        <chord/>
+        <chord />
         <pitch>
           <step>G</step>
           <octave>5</octave>
@@ -431,8 +432,8 @@
         <stem>up</stem>
         <notations>
           <articulations>
-            <accent/>
-            <staccato/>
+            <accent />
+            <staccato />
           </articulations>
           <technical>
             <fingering>5</fingering>
@@ -451,7 +452,7 @@
         <beam number="1">end</beam>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato />
           </articulations>
           <technical>
             <fingering>1</fingering>
@@ -459,7 +460,7 @@
         </notations>
       </note>
       <note>
-        <chord/>
+        <chord />
         <pitch>
           <step>G</step>
           <octave>5</octave>
@@ -470,7 +471,7 @@
         <stem>up</stem>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato />
           </articulations>
           <technical>
             <fingering>5</fingering>
@@ -478,13 +479,13 @@
         </notations>
       </note>
       <note>
-        <rest/>
+        <rest />
         <duration>6</duration>
         <voice>1</voice>
         <type>16th</type>
       </note>
       <note>
-        <rest/>
+        <rest />
         <duration>12</duration>
         <voice>1</voice>
         <type>eighth</type>
@@ -501,8 +502,8 @@
         <beam number="1">begin</beam>
         <notations>
           <articulations>
-            <accent/>
-            <staccato/>
+            <accent />
+            <staccato />
           </articulations>
           <technical>
             <fingering>1</fingering>
@@ -510,7 +511,7 @@
         </notations>
       </note>
       <note>
-        <chord/>
+        <chord />
         <pitch>
           <step>A</step>
           <octave>5</octave>
@@ -521,8 +522,8 @@
         <stem>up</stem>
         <notations>
           <articulations>
-            <accent/>
-            <staccato/>
+            <accent />
+            <staccato />
           </articulations>
           <technical>
             <fingering>5</fingering>
@@ -541,7 +542,7 @@
         <beam number="1">end</beam>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato />
           </articulations>
           <technical>
             <fingering>1</fingering>
@@ -549,7 +550,7 @@
         </notations>
       </note>
       <note>
-        <chord/>
+        <chord />
         <pitch>
           <step>A</step>
           <octave>5</octave>
@@ -560,7 +561,7 @@
         <stem>up</stem>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato />
           </articulations>
           <technical>
             <fingering>5</fingering>
@@ -568,13 +569,13 @@
         </notations>
       </note>
       <note>
-        <rest/>
+        <rest />
         <duration>6</duration>
         <voice>1</voice>
         <type>16th</type>
       </note>
       <note>
-        <rest/>
+        <rest />
         <duration>12</duration>
         <voice>1</voice>
         <type>eighth</type>
@@ -591,8 +592,8 @@
         <beam number="1">begin</beam>
         <notations>
           <articulations>
-            <accent/>
-            <staccato/>
+            <accent />
+            <staccato />
           </articulations>
           <technical>
             <fingering>1</fingering>
@@ -600,7 +601,7 @@
         </notations>
       </note>
       <note>
-        <chord/>
+        <chord />
         <pitch>
           <step>B</step>
           <octave>5</octave>
@@ -611,8 +612,8 @@
         <stem>up</stem>
         <notations>
           <articulations>
-            <accent/>
-            <staccato/>
+            <accent />
+            <staccato />
           </articulations>
           <technical>
             <fingering>5</fingering>
@@ -631,7 +632,7 @@
         <beam number="1">end</beam>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato />
           </articulations>
           <technical>
             <fingering>1</fingering>
@@ -639,7 +640,7 @@
         </notations>
       </note>
       <note>
-        <chord/>
+        <chord />
         <pitch>
           <step>B</step>
           <octave>5</octave>
@@ -650,7 +651,7 @@
         <stem>up</stem>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato />
           </articulations>
           <technical>
             <fingering>5</fingering>
@@ -658,13 +659,13 @@
         </notations>
       </note>
       <note>
-        <rest/>
+        <rest />
         <duration>6</duration>
         <voice>1</voice>
         <type>16th</type>
       </note>
       <note>
-        <rest/>
+        <rest />
         <duration>12</duration>
         <voice>1</voice>
         <type>eighth</type>
@@ -681,8 +682,8 @@
         <beam number="1">begin</beam>
         <notations>
           <articulations>
-            <accent/>
-            <staccato/>
+            <accent />
+            <staccato />
           </articulations>
           <technical>
             <fingering>1</fingering>
@@ -690,7 +691,7 @@
         </notations>
       </note>
       <note>
-        <chord/>
+        <chord />
         <pitch>
           <step>C</step>
           <octave>6</octave>
@@ -701,8 +702,8 @@
         <stem>up</stem>
         <notations>
           <articulations>
-            <accent/>
-            <staccato/>
+            <accent />
+            <staccato />
           </articulations>
           <technical>
             <fingering>5</fingering>
@@ -721,7 +722,7 @@
         <beam number="1">end</beam>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato />
           </articulations>
           <technical>
             <fingering>1</fingering>
@@ -729,7 +730,7 @@
         </notations>
       </note>
       <note>
-        <chord/>
+        <chord />
         <pitch>
           <step>C</step>
           <octave>6</octave>
@@ -740,7 +741,7 @@
         <stem>up</stem>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato />
           </articulations>
           <technical>
             <fingering>5</fingering>
@@ -748,13 +749,13 @@
         </notations>
       </note>
       <note>
-        <rest/>
+        <rest />
         <duration>6</duration>
         <voice>1</voice>
         <type>16th</type>
       </note>
       <note>
-        <rest/>
+        <rest />
         <duration>12</duration>
         <voice>1</voice>
         <type>eighth</type>
@@ -773,8 +774,8 @@
         <beam number="1">begin</beam>
         <notations>
           <articulations>
-            <accent/>
-            <staccato/>
+            <accent />
+            <staccato />
           </articulations>
           <technical>
             <fingering>1</fingering>
@@ -782,7 +783,7 @@
         </notations>
       </note>
       <note>
-        <chord/>
+        <chord />
         <pitch>
           <step>C</step>
           <octave>6</octave>
@@ -793,8 +794,8 @@
         <stem>up</stem>
         <notations>
           <articulations>
-            <accent/>
-            <staccato/>
+            <accent />
+            <staccato />
           </articulations>
           <technical>
             <fingering>5</fingering>
@@ -813,7 +814,7 @@
         <beam number="1">end</beam>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato />
           </articulations>
           <technical>
             <fingering>1</fingering>
@@ -821,7 +822,7 @@
         </notations>
       </note>
       <note>
-        <chord/>
+        <chord />
         <pitch>
           <step>C</step>
           <octave>6</octave>
@@ -832,7 +833,7 @@
         <stem>up</stem>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato />
           </articulations>
           <technical>
             <fingering>5</fingering>
@@ -840,13 +841,13 @@
         </notations>
       </note>
       <note>
-        <rest/>
+        <rest />
         <duration>6</duration>
         <voice>1</voice>
         <type>16th</type>
       </note>
       <note>
-        <rest/>
+        <rest />
         <duration>12</duration>
         <voice>1</voice>
         <type>eighth</type>
@@ -863,8 +864,8 @@
         <beam number="1">begin</beam>
         <notations>
           <articulations>
-            <accent/>
-            <staccato/>
+            <accent />
+            <staccato />
           </articulations>
           <technical>
             <fingering>1</fingering>
@@ -872,7 +873,7 @@
         </notations>
       </note>
       <note>
-        <chord/>
+        <chord />
         <pitch>
           <step>B</step>
           <octave>5</octave>
@@ -883,8 +884,8 @@
         <stem>up</stem>
         <notations>
           <articulations>
-            <accent/>
-            <staccato/>
+            <accent />
+            <staccato />
           </articulations>
           <technical>
             <fingering>5</fingering>
@@ -903,7 +904,7 @@
         <beam number="1">end</beam>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato />
           </articulations>
           <technical>
             <fingering>1</fingering>
@@ -911,7 +912,7 @@
         </notations>
       </note>
       <note>
-        <chord/>
+        <chord />
         <pitch>
           <step>B</step>
           <octave>5</octave>
@@ -922,7 +923,7 @@
         <stem>up</stem>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato />
           </articulations>
           <technical>
             <fingering>5</fingering>
@@ -930,13 +931,13 @@
         </notations>
       </note>
       <note>
-        <rest/>
+        <rest />
         <duration>6</duration>
         <voice>1</voice>
         <type>16th</type>
       </note>
       <note>
-        <rest/>
+        <rest />
         <duration>12</duration>
         <voice>1</voice>
         <type>eighth</type>
@@ -953,8 +954,8 @@
         <beam number="1">begin</beam>
         <notations>
           <articulations>
-            <accent/>
-            <staccato/>
+            <accent />
+            <staccato />
           </articulations>
           <technical>
             <fingering>1</fingering>
@@ -962,7 +963,7 @@
         </notations>
       </note>
       <note>
-        <chord/>
+        <chord />
         <pitch>
           <step>A</step>
           <octave>5</octave>
@@ -973,8 +974,8 @@
         <stem>up</stem>
         <notations>
           <articulations>
-            <accent/>
-            <staccato/>
+            <accent />
+            <staccato />
           </articulations>
           <technical>
             <fingering>5</fingering>
@@ -993,7 +994,7 @@
         <beam number="1">end</beam>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato />
           </articulations>
           <technical>
             <fingering>1</fingering>
@@ -1001,7 +1002,7 @@
         </notations>
       </note>
       <note>
-        <chord/>
+        <chord />
         <pitch>
           <step>A</step>
           <octave>5</octave>
@@ -1012,7 +1013,7 @@
         <stem>up</stem>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato />
           </articulations>
           <technical>
             <fingering>5</fingering>
@@ -1020,13 +1021,13 @@
         </notations>
       </note>
       <note>
-        <rest/>
+        <rest />
         <duration>6</duration>
         <voice>1</voice>
         <type>16th</type>
       </note>
       <note>
-        <rest/>
+        <rest />
         <duration>12</duration>
         <voice>1</voice>
         <type>eighth</type>
@@ -1043,8 +1044,8 @@
         <beam number="1">begin</beam>
         <notations>
           <articulations>
-            <accent/>
-            <staccato/>
+            <accent />
+            <staccato />
           </articulations>
           <technical>
             <fingering>1</fingering>
@@ -1052,7 +1053,7 @@
         </notations>
       </note>
       <note>
-        <chord/>
+        <chord />
         <pitch>
           <step>G</step>
           <octave>5</octave>
@@ -1063,8 +1064,8 @@
         <stem>up</stem>
         <notations>
           <articulations>
-            <accent/>
-            <staccato/>
+            <accent />
+            <staccato />
           </articulations>
           <technical>
             <fingering>5</fingering>
@@ -1083,7 +1084,7 @@
         <beam number="1">end</beam>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato />
           </articulations>
           <technical>
             <fingering>1</fingering>
@@ -1091,7 +1092,7 @@
         </notations>
       </note>
       <note>
-        <chord/>
+        <chord />
         <pitch>
           <step>G</step>
           <octave>5</octave>
@@ -1102,7 +1103,7 @@
         <stem>up</stem>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato />
           </articulations>
           <technical>
             <fingering>5</fingering>
@@ -1110,13 +1111,13 @@
         </notations>
       </note>
       <note>
-        <rest/>
+        <rest />
         <duration>6</duration>
         <voice>1</voice>
         <type>16th</type>
       </note>
       <note>
-        <rest/>
+        <rest />
         <duration>12</duration>
         <voice>1</voice>
         <type>eighth</type>
@@ -1135,8 +1136,8 @@
         <beam number="1">begin</beam>
         <notations>
           <articulations>
-            <accent/>
-            <staccato/>
+            <accent />
+            <staccato />
           </articulations>
           <technical>
             <fingering>1</fingering>
@@ -1144,7 +1145,7 @@
         </notations>
       </note>
       <note>
-        <chord/>
+        <chord />
         <pitch>
           <step>F</step>
           <octave>5</octave>
@@ -1155,8 +1156,8 @@
         <stem>up</stem>
         <notations>
           <articulations>
-            <accent/>
-            <staccato/>
+            <accent />
+            <staccato />
           </articulations>
           <technical>
             <fingering>5</fingering>
@@ -1175,7 +1176,7 @@
         <beam number="1">end</beam>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato />
           </articulations>
           <technical>
             <fingering>1</fingering>
@@ -1183,7 +1184,7 @@
         </notations>
       </note>
       <note>
-        <chord/>
+        <chord />
         <pitch>
           <step>F</step>
           <octave>5</octave>
@@ -1194,7 +1195,7 @@
         <stem>up</stem>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato />
           </articulations>
           <technical>
             <fingering>5</fingering>
@@ -1202,13 +1203,13 @@
         </notations>
       </note>
       <note>
-        <rest/>
+        <rest />
         <duration>6</duration>
         <voice>1</voice>
         <type>16th</type>
       </note>
       <note>
-        <rest/>
+        <rest />
         <duration>12</duration>
         <voice>1</voice>
         <type>eighth</type>
@@ -1225,8 +1226,8 @@
         <beam number="1">begin</beam>
         <notations>
           <articulations>
-            <accent/>
-            <staccato/>
+            <accent />
+            <staccato />
           </articulations>
           <technical>
             <fingering>1</fingering>
@@ -1234,7 +1235,7 @@
         </notations>
       </note>
       <note>
-        <chord/>
+        <chord />
         <pitch>
           <step>E</step>
           <octave>5</octave>
@@ -1245,8 +1246,8 @@
         <stem>up</stem>
         <notations>
           <articulations>
-            <accent/>
-            <staccato/>
+            <accent />
+            <staccato />
           </articulations>
           <technical>
             <fingering>5</fingering>
@@ -1265,7 +1266,7 @@
         <beam number="1">end</beam>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato />
           </articulations>
           <technical>
             <fingering>1</fingering>
@@ -1273,7 +1274,7 @@
         </notations>
       </note>
       <note>
-        <chord/>
+        <chord />
         <pitch>
           <step>E</step>
           <octave>5</octave>
@@ -1284,7 +1285,7 @@
         <stem>up</stem>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato />
           </articulations>
           <technical>
             <fingering>5</fingering>
@@ -1292,13 +1293,13 @@
         </notations>
       </note>
       <note>
-        <rest/>
+        <rest />
         <duration>6</duration>
         <voice>1</voice>
         <type>16th</type>
       </note>
       <note>
-        <rest/>
+        <rest />
         <duration>12</duration>
         <voice>1</voice>
         <type>eighth</type>
@@ -1315,8 +1316,8 @@
         <beam number="1">begin</beam>
         <notations>
           <articulations>
-            <accent/>
-            <staccato/>
+            <accent />
+            <staccato />
           </articulations>
           <technical>
             <fingering>1</fingering>
@@ -1324,7 +1325,7 @@
         </notations>
       </note>
       <note>
-        <chord/>
+        <chord />
         <pitch>
           <step>D</step>
           <octave>5</octave>
@@ -1335,8 +1336,8 @@
         <stem>up</stem>
         <notations>
           <articulations>
-            <accent/>
-            <staccato/>
+            <accent />
+            <staccato />
           </articulations>
           <technical>
             <fingering>5</fingering>
@@ -1355,7 +1356,7 @@
         <beam number="1">end</beam>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato />
           </articulations>
           <technical>
             <fingering>1</fingering>
@@ -1363,7 +1364,7 @@
         </notations>
       </note>
       <note>
-        <chord/>
+        <chord />
         <pitch>
           <step>D</step>
           <octave>5</octave>
@@ -1374,7 +1375,7 @@
         <stem>up</stem>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato />
           </articulations>
           <technical>
             <fingering>5</fingering>
@@ -1382,13 +1383,13 @@
         </notations>
       </note>
       <note>
-        <rest/>
+        <rest />
         <duration>6</duration>
         <voice>1</voice>
         <type>16th</type>
       </note>
       <note>
-        <rest/>
+        <rest />
         <duration>12</duration>
         <voice>1</voice>
         <type>eighth</type>
@@ -1405,8 +1406,8 @@
         <beam number="1">begin</beam>
         <notations>
           <articulations>
-            <accent/>
-            <staccato/>
+            <accent />
+            <staccato />
           </articulations>
           <technical>
             <fingering>1</fingering>
@@ -1414,7 +1415,7 @@
         </notations>
       </note>
       <note>
-        <chord/>
+        <chord />
         <pitch>
           <step>C</step>
           <octave>5</octave>
@@ -1425,8 +1426,8 @@
         <stem>up</stem>
         <notations>
           <articulations>
-            <accent/>
-            <staccato/>
+            <accent />
+            <staccato />
           </articulations>
           <technical>
             <fingering>5</fingering>
@@ -1445,7 +1446,7 @@
         <beam number="1">end</beam>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato />
           </articulations>
           <technical>
             <fingering>1</fingering>
@@ -1453,7 +1454,7 @@
         </notations>
       </note>
       <note>
-        <chord/>
+        <chord />
         <pitch>
           <step>C</step>
           <octave>5</octave>
@@ -1464,7 +1465,7 @@
         <stem>up</stem>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato />
           </articulations>
           <technical>
             <fingering>5</fingering>
@@ -1472,13 +1473,13 @@
         </notations>
       </note>
       <note>
-        <rest/>
+        <rest />
         <duration>6</duration>
         <voice>1</voice>
         <type>16th</type>
       </note>
       <note>
-        <rest/>
+        <rest />
         <duration>12</duration>
         <voice>1</voice>
         <type>eighth</type>
@@ -1501,7 +1502,7 @@
         </notations>
       </note>
       <note>
-        <chord/>
+        <chord />
         <pitch>
           <step>C</step>
           <octave>5</octave>
@@ -1517,7 +1518,7 @@
         </notations>
       </note>
       <note>
-        <rest/>
+        <rest />
         <duration>48</duration>
         <voice>1</voice>
         <type>half</type>
@@ -1536,8 +1537,9 @@
           <beat-type>4</beat-type>
         </time>
         <clef>
-          <sign>F</sign>
-          <line>4</line>
+          <sign>G</sign>
+          <line>2</line>
+          <clef-octave-change>-2</clef-octave-change>
         </clef>
       </attributes>
       <note>
@@ -1546,14 +1548,14 @@
           <octave>2</octave>
         </pitch>
         <duration>3</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>32nd</type>
         <stem>down</stem>
         <beam number="1">begin</beam>
         <notations>
           <articulations>
-            <accent/>
-            <staccato/>
+            <accent />
+            <staccato />
           </articulations>
           <technical>
             <fingering>5</fingering>
@@ -1561,19 +1563,19 @@
         </notations>
       </note>
       <note>
-        <chord/>
+        <chord />
         <pitch>
           <step>C</step>
           <octave>3</octave>
         </pitch>
         <duration>3</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>32nd</type>
         <stem>down</stem>
         <notations>
           <articulations>
-            <accent/>
-            <staccato/>
+            <accent />
+            <staccato />
           </articulations>
           <technical>
             <fingering>1</fingering>
@@ -1586,13 +1588,13 @@
           <octave>2</octave>
         </pitch>
         <duration>3</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>32nd</type>
         <stem>down</stem>
         <beam number="1">end</beam>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato />
           </articulations>
           <technical>
             <fingering>5</fingering>
@@ -1600,18 +1602,18 @@
         </notations>
       </note>
       <note>
-        <chord/>
+        <chord />
         <pitch>
           <step>C</step>
           <octave>3</octave>
         </pitch>
         <duration>3</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>32nd</type>
         <stem>down</stem>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato />
           </articulations>
           <technical>
             <fingering>1</fingering>
@@ -1619,15 +1621,15 @@
         </notations>
       </note>
       <note>
-        <rest/>
+        <rest />
         <duration>6</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>16th</type>
       </note>
       <note>
-        <rest/>
+        <rest />
         <duration>12</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>eighth</type>
       </note>
       <note>
@@ -1636,14 +1638,14 @@
           <octave>2</octave>
         </pitch>
         <duration>3</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>32nd</type>
         <stem>down</stem>
         <beam number="1">begin</beam>
         <notations>
           <articulations>
-            <accent/>
-            <staccato/>
+            <accent />
+            <staccato />
           </articulations>
           <technical>
             <fingering>5</fingering>
@@ -1651,19 +1653,19 @@
         </notations>
       </note>
       <note>
-        <chord/>
+        <chord />
         <pitch>
           <step>D</step>
           <octave>3</octave>
         </pitch>
         <duration>3</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>32nd</type>
         <stem>down</stem>
         <notations>
           <articulations>
-            <accent/>
-            <staccato/>
+            <accent />
+            <staccato />
           </articulations>
           <technical>
             <fingering>1</fingering>
@@ -1676,13 +1678,13 @@
           <octave>2</octave>
         </pitch>
         <duration>3</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>32nd</type>
         <stem>down</stem>
         <beam number="1">end</beam>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato />
           </articulations>
           <technical>
             <fingering>5</fingering>
@@ -1690,18 +1692,18 @@
         </notations>
       </note>
       <note>
-        <chord/>
+        <chord />
         <pitch>
           <step>D</step>
           <octave>3</octave>
         </pitch>
         <duration>3</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>32nd</type>
         <stem>down</stem>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato />
           </articulations>
           <technical>
             <fingering>1</fingering>
@@ -1709,15 +1711,15 @@
         </notations>
       </note>
       <note>
-        <rest/>
+        <rest />
         <duration>6</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>16th</type>
       </note>
       <note>
-        <rest/>
+        <rest />
         <duration>12</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>eighth</type>
       </note>
       <note>
@@ -1726,14 +1728,14 @@
           <octave>2</octave>
         </pitch>
         <duration>3</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>32nd</type>
         <stem>down</stem>
         <beam number="1">begin</beam>
         <notations>
           <articulations>
-            <accent/>
-            <staccato/>
+            <accent />
+            <staccato />
           </articulations>
           <technical>
             <fingering>5</fingering>
@@ -1741,19 +1743,19 @@
         </notations>
       </note>
       <note>
-        <chord/>
+        <chord />
         <pitch>
           <step>E</step>
           <octave>3</octave>
         </pitch>
         <duration>3</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>32nd</type>
         <stem>down</stem>
         <notations>
           <articulations>
-            <accent/>
-            <staccato/>
+            <accent />
+            <staccato />
           </articulations>
           <technical>
             <fingering>1</fingering>
@@ -1766,13 +1768,13 @@
           <octave>2</octave>
         </pitch>
         <duration>3</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>32nd</type>
         <stem>down</stem>
         <beam number="1">end</beam>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato />
           </articulations>
           <technical>
             <fingering>5</fingering>
@@ -1780,18 +1782,18 @@
         </notations>
       </note>
       <note>
-        <chord/>
+        <chord />
         <pitch>
           <step>E</step>
           <octave>3</octave>
         </pitch>
         <duration>3</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>32nd</type>
         <stem>down</stem>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato />
           </articulations>
           <technical>
             <fingering>1</fingering>
@@ -1799,15 +1801,15 @@
         </notations>
       </note>
       <note>
-        <rest/>
+        <rest />
         <duration>6</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>16th</type>
       </note>
       <note>
-        <rest/>
+        <rest />
         <duration>12</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>eighth</type>
       </note>
       <note>
@@ -1816,14 +1818,14 @@
           <octave>2</octave>
         </pitch>
         <duration>3</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>32nd</type>
         <stem>down</stem>
         <beam number="1">begin</beam>
         <notations>
           <articulations>
-            <accent/>
-            <staccato/>
+            <accent />
+            <staccato />
           </articulations>
           <technical>
             <fingering>5</fingering>
@@ -1831,19 +1833,19 @@
         </notations>
       </note>
       <note>
-        <chord/>
+        <chord />
         <pitch>
           <step>F</step>
           <octave>3</octave>
         </pitch>
         <duration>3</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>32nd</type>
         <stem>down</stem>
         <notations>
           <articulations>
-            <accent/>
-            <staccato/>
+            <accent />
+            <staccato />
           </articulations>
           <technical>
             <fingering>1</fingering>
@@ -1856,13 +1858,13 @@
           <octave>2</octave>
         </pitch>
         <duration>3</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>32nd</type>
         <stem>down</stem>
         <beam number="1">end</beam>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato />
           </articulations>
           <technical>
             <fingering>5</fingering>
@@ -1870,18 +1872,18 @@
         </notations>
       </note>
       <note>
-        <chord/>
+        <chord />
         <pitch>
           <step>F</step>
           <octave>3</octave>
         </pitch>
         <duration>3</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>32nd</type>
         <stem>down</stem>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato />
           </articulations>
           <technical>
             <fingering>1</fingering>
@@ -1889,15 +1891,15 @@
         </notations>
       </note>
       <note>
-        <rest/>
+        <rest />
         <duration>6</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>16th</type>
       </note>
       <note>
-        <rest/>
+        <rest />
         <duration>12</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>eighth</type>
       </note>
     </measure>
@@ -1908,14 +1910,14 @@
           <octave>2</octave>
         </pitch>
         <duration>3</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>32nd</type>
         <stem>down</stem>
         <beam number="1">begin</beam>
         <notations>
           <articulations>
-            <accent/>
-            <staccato/>
+            <accent />
+            <staccato />
           </articulations>
           <technical>
             <fingering>5</fingering>
@@ -1923,19 +1925,19 @@
         </notations>
       </note>
       <note>
-        <chord/>
+        <chord />
         <pitch>
           <step>G</step>
           <octave>3</octave>
         </pitch>
         <duration>3</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>32nd</type>
         <stem>down</stem>
         <notations>
           <articulations>
-            <accent/>
-            <staccato/>
+            <accent />
+            <staccato />
           </articulations>
           <technical>
             <fingering>1</fingering>
@@ -1948,13 +1950,13 @@
           <octave>2</octave>
         </pitch>
         <duration>3</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>32nd</type>
         <stem>down</stem>
         <beam number="1">end</beam>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato />
           </articulations>
           <technical>
             <fingering>5</fingering>
@@ -1962,18 +1964,18 @@
         </notations>
       </note>
       <note>
-        <chord/>
+        <chord />
         <pitch>
           <step>G</step>
           <octave>3</octave>
         </pitch>
         <duration>3</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>32nd</type>
         <stem>down</stem>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato />
           </articulations>
           <technical>
             <fingering>1</fingering>
@@ -1981,15 +1983,15 @@
         </notations>
       </note>
       <note>
-        <rest/>
+        <rest />
         <duration>6</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>16th</type>
       </note>
       <note>
-        <rest/>
+        <rest />
         <duration>12</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>eighth</type>
       </note>
       <note>
@@ -1998,14 +2000,14 @@
           <octave>2</octave>
         </pitch>
         <duration>3</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>32nd</type>
         <stem>down</stem>
         <beam number="1">begin</beam>
         <notations>
           <articulations>
-            <accent/>
-            <staccato/>
+            <accent />
+            <staccato />
           </articulations>
           <technical>
             <fingering>5</fingering>
@@ -2013,19 +2015,19 @@
         </notations>
       </note>
       <note>
-        <chord/>
+        <chord />
         <pitch>
           <step>A</step>
           <octave>3</octave>
         </pitch>
         <duration>3</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>32nd</type>
         <stem>down</stem>
         <notations>
           <articulations>
-            <accent/>
-            <staccato/>
+            <accent />
+            <staccato />
           </articulations>
           <technical>
             <fingering>1</fingering>
@@ -2038,13 +2040,13 @@
           <octave>2</octave>
         </pitch>
         <duration>3</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>32nd</type>
         <stem>down</stem>
         <beam number="1">end</beam>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato />
           </articulations>
           <technical>
             <fingering>5</fingering>
@@ -2052,18 +2054,18 @@
         </notations>
       </note>
       <note>
-        <chord/>
+        <chord />
         <pitch>
           <step>A</step>
           <octave>3</octave>
         </pitch>
         <duration>3</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>32nd</type>
         <stem>down</stem>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato />
           </articulations>
           <technical>
             <fingering>1</fingering>
@@ -2071,15 +2073,15 @@
         </notations>
       </note>
       <note>
-        <rest/>
+        <rest />
         <duration>6</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>16th</type>
       </note>
       <note>
-        <rest/>
+        <rest />
         <duration>12</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>eighth</type>
       </note>
       <note>
@@ -2088,14 +2090,14 @@
           <octave>2</octave>
         </pitch>
         <duration>3</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>32nd</type>
         <stem>down</stem>
         <beam number="1">begin</beam>
         <notations>
           <articulations>
-            <accent/>
-            <staccato/>
+            <accent />
+            <staccato />
           </articulations>
           <technical>
             <fingering>5</fingering>
@@ -2103,19 +2105,19 @@
         </notations>
       </note>
       <note>
-        <chord/>
+        <chord />
         <pitch>
           <step>B</step>
           <octave>3</octave>
         </pitch>
         <duration>3</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>32nd</type>
         <stem>down</stem>
         <notations>
           <articulations>
-            <accent/>
-            <staccato/>
+            <accent />
+            <staccato />
           </articulations>
           <technical>
             <fingering>1</fingering>
@@ -2128,13 +2130,13 @@
           <octave>2</octave>
         </pitch>
         <duration>3</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>32nd</type>
         <stem>down</stem>
         <beam number="1">end</beam>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato />
           </articulations>
           <technical>
             <fingering>5</fingering>
@@ -2142,18 +2144,18 @@
         </notations>
       </note>
       <note>
-        <chord/>
+        <chord />
         <pitch>
           <step>B</step>
           <octave>3</octave>
         </pitch>
         <duration>3</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>32nd</type>
         <stem>down</stem>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato />
           </articulations>
           <technical>
             <fingering>1</fingering>
@@ -2161,15 +2163,15 @@
         </notations>
       </note>
       <note>
-        <rest/>
+        <rest />
         <duration>6</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>16th</type>
       </note>
       <note>
-        <rest/>
+        <rest />
         <duration>12</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>eighth</type>
       </note>
       <note>
@@ -2178,14 +2180,14 @@
           <octave>3</octave>
         </pitch>
         <duration>3</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>32nd</type>
         <stem>down</stem>
         <beam number="1">begin</beam>
         <notations>
           <articulations>
-            <accent/>
-            <staccato/>
+            <accent />
+            <staccato />
           </articulations>
           <technical>
             <fingering>5</fingering>
@@ -2193,19 +2195,19 @@
         </notations>
       </note>
       <note>
-        <chord/>
+        <chord />
         <pitch>
           <step>C</step>
           <octave>4</octave>
         </pitch>
         <duration>3</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>32nd</type>
         <stem>down</stem>
         <notations>
           <articulations>
-            <accent/>
-            <staccato/>
+            <accent />
+            <staccato />
           </articulations>
           <technical>
             <fingering>1</fingering>
@@ -2218,13 +2220,13 @@
           <octave>3</octave>
         </pitch>
         <duration>3</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>32nd</type>
         <stem>down</stem>
         <beam number="1">end</beam>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato />
           </articulations>
           <technical>
             <fingering>5</fingering>
@@ -2232,18 +2234,18 @@
         </notations>
       </note>
       <note>
-        <chord/>
+        <chord />
         <pitch>
           <step>C</step>
           <octave>4</octave>
         </pitch>
         <duration>3</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>32nd</type>
         <stem>down</stem>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato />
           </articulations>
           <technical>
             <fingering>1</fingering>
@@ -2251,15 +2253,15 @@
         </notations>
       </note>
       <note>
-        <rest/>
+        <rest />
         <duration>6</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>16th</type>
       </note>
       <note>
-        <rest/>
+        <rest />
         <duration>12</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>eighth</type>
       </note>
     </measure>
@@ -2270,14 +2272,14 @@
           <octave>3</octave>
         </pitch>
         <duration>3</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>32nd</type>
         <stem>down</stem>
         <beam number="1">begin</beam>
         <notations>
           <articulations>
-            <accent/>
-            <staccato/>
+            <accent />
+            <staccato />
           </articulations>
           <technical>
             <fingering>5</fingering>
@@ -2285,19 +2287,19 @@
         </notations>
       </note>
       <note>
-        <chord/>
+        <chord />
         <pitch>
           <step>C</step>
           <octave>4</octave>
         </pitch>
         <duration>3</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>32nd</type>
         <stem>down</stem>
         <notations>
           <articulations>
-            <accent/>
-            <staccato/>
+            <accent />
+            <staccato />
           </articulations>
           <technical>
             <fingering>1</fingering>
@@ -2310,13 +2312,13 @@
           <octave>3</octave>
         </pitch>
         <duration>3</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>32nd</type>
         <stem>down</stem>
         <beam number="1">end</beam>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato />
           </articulations>
           <technical>
             <fingering>5</fingering>
@@ -2324,18 +2326,18 @@
         </notations>
       </note>
       <note>
-        <chord/>
+        <chord />
         <pitch>
           <step>C</step>
           <octave>4</octave>
         </pitch>
         <duration>3</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>32nd</type>
         <stem>down</stem>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato />
           </articulations>
           <technical>
             <fingering>1</fingering>
@@ -2343,15 +2345,15 @@
         </notations>
       </note>
       <note>
-        <rest/>
+        <rest />
         <duration>6</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>16th</type>
       </note>
       <note>
-        <rest/>
+        <rest />
         <duration>12</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>eighth</type>
       </note>
       <note>
@@ -2360,14 +2362,14 @@
           <octave>2</octave>
         </pitch>
         <duration>3</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>32nd</type>
         <stem>down</stem>
         <beam number="1">begin</beam>
         <notations>
           <articulations>
-            <accent/>
-            <staccato/>
+            <accent />
+            <staccato />
           </articulations>
           <technical>
             <fingering>5</fingering>
@@ -2375,19 +2377,19 @@
         </notations>
       </note>
       <note>
-        <chord/>
+        <chord />
         <pitch>
           <step>B</step>
           <octave>3</octave>
         </pitch>
         <duration>3</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>32nd</type>
         <stem>down</stem>
         <notations>
           <articulations>
-            <accent/>
-            <staccato/>
+            <accent />
+            <staccato />
           </articulations>
           <technical>
             <fingering>1</fingering>
@@ -2400,13 +2402,13 @@
           <octave>2</octave>
         </pitch>
         <duration>3</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>32nd</type>
         <stem>down</stem>
         <beam number="1">end</beam>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato />
           </articulations>
           <technical>
             <fingering>5</fingering>
@@ -2414,18 +2416,18 @@
         </notations>
       </note>
       <note>
-        <chord/>
+        <chord />
         <pitch>
           <step>B</step>
           <octave>3</octave>
         </pitch>
         <duration>3</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>32nd</type>
         <stem>down</stem>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato />
           </articulations>
           <technical>
             <fingering>1</fingering>
@@ -2433,15 +2435,15 @@
         </notations>
       </note>
       <note>
-        <rest/>
+        <rest />
         <duration>6</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>16th</type>
       </note>
       <note>
-        <rest/>
+        <rest />
         <duration>12</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>eighth</type>
       </note>
       <note>
@@ -2450,14 +2452,14 @@
           <octave>2</octave>
         </pitch>
         <duration>3</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>32nd</type>
         <stem>down</stem>
         <beam number="1">begin</beam>
         <notations>
           <articulations>
-            <accent/>
-            <staccato/>
+            <accent />
+            <staccato />
           </articulations>
           <technical>
             <fingering>5</fingering>
@@ -2465,19 +2467,19 @@
         </notations>
       </note>
       <note>
-        <chord/>
+        <chord />
         <pitch>
           <step>A</step>
           <octave>3</octave>
         </pitch>
         <duration>3</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>32nd</type>
         <stem>down</stem>
         <notations>
           <articulations>
-            <accent/>
-            <staccato/>
+            <accent />
+            <staccato />
           </articulations>
           <technical>
             <fingering>1</fingering>
@@ -2490,13 +2492,13 @@
           <octave>2</octave>
         </pitch>
         <duration>3</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>32nd</type>
         <stem>down</stem>
         <beam number="1">end</beam>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato />
           </articulations>
           <technical>
             <fingering>5</fingering>
@@ -2504,18 +2506,18 @@
         </notations>
       </note>
       <note>
-        <chord/>
+        <chord />
         <pitch>
           <step>A</step>
           <octave>3</octave>
         </pitch>
         <duration>3</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>32nd</type>
         <stem>down</stem>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato />
           </articulations>
           <technical>
             <fingering>1</fingering>
@@ -2523,15 +2525,15 @@
         </notations>
       </note>
       <note>
-        <rest/>
+        <rest />
         <duration>6</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>16th</type>
       </note>
       <note>
-        <rest/>
+        <rest />
         <duration>12</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>eighth</type>
       </note>
       <note>
@@ -2540,14 +2542,14 @@
           <octave>2</octave>
         </pitch>
         <duration>3</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>32nd</type>
         <stem>down</stem>
         <beam number="1">begin</beam>
         <notations>
           <articulations>
-            <accent/>
-            <staccato/>
+            <accent />
+            <staccato />
           </articulations>
           <technical>
             <fingering>5</fingering>
@@ -2555,19 +2557,19 @@
         </notations>
       </note>
       <note>
-        <chord/>
+        <chord />
         <pitch>
           <step>G</step>
           <octave>3</octave>
         </pitch>
         <duration>3</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>32nd</type>
         <stem>down</stem>
         <notations>
           <articulations>
-            <accent/>
-            <staccato/>
+            <accent />
+            <staccato />
           </articulations>
           <technical>
             <fingering>1</fingering>
@@ -2580,13 +2582,13 @@
           <octave>2</octave>
         </pitch>
         <duration>3</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>32nd</type>
         <stem>down</stem>
         <beam number="1">end</beam>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato />
           </articulations>
           <technical>
             <fingering>5</fingering>
@@ -2594,18 +2596,18 @@
         </notations>
       </note>
       <note>
-        <chord/>
+        <chord />
         <pitch>
           <step>G</step>
           <octave>3</octave>
         </pitch>
         <duration>3</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>32nd</type>
         <stem>down</stem>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato />
           </articulations>
           <technical>
             <fingering>1</fingering>
@@ -2613,15 +2615,15 @@
         </notations>
       </note>
       <note>
-        <rest/>
+        <rest />
         <duration>6</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>16th</type>
       </note>
       <note>
-        <rest/>
+        <rest />
         <duration>12</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>eighth</type>
       </note>
     </measure>
@@ -2632,14 +2634,14 @@
           <octave>2</octave>
         </pitch>
         <duration>3</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>32nd</type>
         <stem>down</stem>
         <beam number="1">begin</beam>
         <notations>
           <articulations>
-            <accent/>
-            <staccato/>
+            <accent />
+            <staccato />
           </articulations>
           <technical>
             <fingering>5</fingering>
@@ -2647,19 +2649,19 @@
         </notations>
       </note>
       <note>
-        <chord/>
+        <chord />
         <pitch>
           <step>F</step>
           <octave>3</octave>
         </pitch>
         <duration>3</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>32nd</type>
         <stem>down</stem>
         <notations>
           <articulations>
-            <accent/>
-            <staccato/>
+            <accent />
+            <staccato />
           </articulations>
           <technical>
             <fingering>1</fingering>
@@ -2672,13 +2674,13 @@
           <octave>2</octave>
         </pitch>
         <duration>3</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>32nd</type>
         <stem>down</stem>
         <beam number="1">end</beam>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato />
           </articulations>
           <technical>
             <fingering>5</fingering>
@@ -2686,18 +2688,18 @@
         </notations>
       </note>
       <note>
-        <chord/>
+        <chord />
         <pitch>
           <step>F</step>
           <octave>3</octave>
         </pitch>
         <duration>3</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>32nd</type>
         <stem>down</stem>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato />
           </articulations>
           <technical>
             <fingering>1</fingering>
@@ -2705,15 +2707,15 @@
         </notations>
       </note>
       <note>
-        <rest/>
+        <rest />
         <duration>6</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>16th</type>
       </note>
       <note>
-        <rest/>
+        <rest />
         <duration>12</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>eighth</type>
       </note>
       <note>
@@ -2722,14 +2724,14 @@
           <octave>2</octave>
         </pitch>
         <duration>3</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>32nd</type>
         <stem>down</stem>
         <beam number="1">begin</beam>
         <notations>
           <articulations>
-            <accent/>
-            <staccato/>
+            <accent />
+            <staccato />
           </articulations>
           <technical>
             <fingering>5</fingering>
@@ -2737,19 +2739,19 @@
         </notations>
       </note>
       <note>
-        <chord/>
+        <chord />
         <pitch>
           <step>E</step>
           <octave>3</octave>
         </pitch>
         <duration>3</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>32nd</type>
         <stem>down</stem>
         <notations>
           <articulations>
-            <accent/>
-            <staccato/>
+            <accent />
+            <staccato />
           </articulations>
           <technical>
             <fingering>1</fingering>
@@ -2762,13 +2764,13 @@
           <octave>2</octave>
         </pitch>
         <duration>3</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>32nd</type>
         <stem>down</stem>
         <beam number="1">end</beam>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato />
           </articulations>
           <technical>
             <fingering>5</fingering>
@@ -2776,18 +2778,18 @@
         </notations>
       </note>
       <note>
-        <chord/>
+        <chord />
         <pitch>
           <step>E</step>
           <octave>3</octave>
         </pitch>
         <duration>3</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>32nd</type>
         <stem>down</stem>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato />
           </articulations>
           <technical>
             <fingering>1</fingering>
@@ -2795,15 +2797,15 @@
         </notations>
       </note>
       <note>
-        <rest/>
+        <rest />
         <duration>6</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>16th</type>
       </note>
       <note>
-        <rest/>
+        <rest />
         <duration>12</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>eighth</type>
       </note>
       <note>
@@ -2812,14 +2814,14 @@
           <octave>2</octave>
         </pitch>
         <duration>3</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>32nd</type>
         <stem>down</stem>
         <beam number="1">begin</beam>
         <notations>
           <articulations>
-            <accent/>
-            <staccato/>
+            <accent />
+            <staccato />
           </articulations>
           <technical>
             <fingering>5</fingering>
@@ -2827,19 +2829,19 @@
         </notations>
       </note>
       <note>
-        <chord/>
+        <chord />
         <pitch>
           <step>D</step>
           <octave>3</octave>
         </pitch>
         <duration>3</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>32nd</type>
         <stem>down</stem>
         <notations>
           <articulations>
-            <accent/>
-            <staccato/>
+            <accent />
+            <staccato />
           </articulations>
           <technical>
             <fingering>1</fingering>
@@ -2852,13 +2854,13 @@
           <octave>2</octave>
         </pitch>
         <duration>3</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>32nd</type>
         <stem>down</stem>
         <beam number="1">end</beam>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato />
           </articulations>
           <technical>
             <fingering>5</fingering>
@@ -2866,18 +2868,18 @@
         </notations>
       </note>
       <note>
-        <chord/>
+        <chord />
         <pitch>
           <step>D</step>
           <octave>3</octave>
         </pitch>
         <duration>3</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>32nd</type>
         <stem>down</stem>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato />
           </articulations>
           <technical>
             <fingering>1</fingering>
@@ -2885,15 +2887,15 @@
         </notations>
       </note>
       <note>
-        <rest/>
+        <rest />
         <duration>6</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>16th</type>
       </note>
       <note>
-        <rest/>
+        <rest />
         <duration>12</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>eighth</type>
       </note>
       <note>
@@ -2902,14 +2904,14 @@
           <octave>2</octave>
         </pitch>
         <duration>3</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>32nd</type>
         <stem>down</stem>
         <beam number="1">begin</beam>
         <notations>
           <articulations>
-            <accent/>
-            <staccato/>
+            <accent />
+            <staccato />
           </articulations>
           <technical>
             <fingering>5</fingering>
@@ -2917,19 +2919,19 @@
         </notations>
       </note>
       <note>
-        <chord/>
+        <chord />
         <pitch>
           <step>C</step>
           <octave>3</octave>
         </pitch>
         <duration>3</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>32nd</type>
         <stem>down</stem>
         <notations>
           <articulations>
-            <accent/>
-            <staccato/>
+            <accent />
+            <staccato />
           </articulations>
           <technical>
             <fingering>1</fingering>
@@ -2942,13 +2944,13 @@
           <octave>2</octave>
         </pitch>
         <duration>3</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>32nd</type>
         <stem>down</stem>
         <beam number="1">end</beam>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato />
           </articulations>
           <technical>
             <fingering>5</fingering>
@@ -2956,18 +2958,18 @@
         </notations>
       </note>
       <note>
-        <chord/>
+        <chord />
         <pitch>
           <step>C</step>
           <octave>3</octave>
         </pitch>
         <duration>3</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>32nd</type>
         <stem>down</stem>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato />
           </articulations>
           <technical>
             <fingering>1</fingering>
@@ -2975,15 +2977,15 @@
         </notations>
       </note>
       <note>
-        <rest/>
+        <rest />
         <duration>6</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>16th</type>
       </note>
       <note>
-        <rest/>
+        <rest />
         <duration>12</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>eighth</type>
       </note>
     </measure>
@@ -2994,7 +2996,7 @@
           <octave>2</octave>
         </pitch>
         <duration>48</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>half</type>
         <stem>down</stem>
         <notations>
@@ -3004,13 +3006,13 @@
         </notations>
       </note>
       <note>
-        <chord/>
+        <chord />
         <pitch>
           <step>C</step>
           <octave>3</octave>
         </pitch>
         <duration>48</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>half</type>
         <stem>down</stem>
         <notations>
@@ -3020,9 +3022,9 @@
         </notations>
       </note>
       <note>
-        <rest/>
+        <rest />
         <duration>48</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>half</type>
       </note>
     </measure>

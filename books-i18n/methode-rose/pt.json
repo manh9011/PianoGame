@@ -110,6 +110,32 @@
           ]
         },
         {
+          "kind": "heading",
+          "level": 2,
+          "text": "Da Espineta ao Pianoforte"
+        },
+        {
+          "kind": "figures",
+          "columns": 3,
+          "items": [
+            {
+              "imagePath": "images/p04-epinette.svg",
+              "alt": "Espineta poligonal do século XVI com um único teclado e rosácea no tampo harmônico",
+              "caption": "A Espineta (1564): tampo harmônico de madeira macia encordoado com cordas de metal (uma por nota), cada uma pinçada por um plectro de pena acionado pela tecla."
+            },
+            {
+              "imagePath": "images/p04-clavecin.svg",
+              "alt": "Cravo de dois teclados do século XVIII com caixa curva e tampa levantada",
+              "caption": "O Cravo (séc. XVIII): com formato semelhante ao de um piano de cauda e extensão de 5 oitavas, frequentemente ricamente pintado e às vezes equipado com dois teclados; 2–3 cordas por nota pinçadas por pena de corvo ou couro."
+            },
+            {
+              "imagePath": "images/p04-pianoforte.svg",
+              "alt": "Pianoforte quadrado primitivo com tampa apoiada, barra de martelos e três pedais",
+              "caption": "O Pianoforte: do italiano piano (suave) e forte (intenso). As cordas são percutidas por martelos em vez de pinçadas — a invenção decisiva que deu origem ao nosso piano moderno."
+            }
+          ]
+        },
+        {
           "kind": "callout",
           "tone": "tip",
           "title": "Uma mensagem da Méthode Rose",

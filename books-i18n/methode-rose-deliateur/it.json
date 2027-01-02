@@ -57,8 +57,8 @@
   },
   "lessons": {
     "tenues-introduction": {
-      "title": "Note tenute",
-      "summary": "Tenere premute le note intere per sviluppare l’indipendenza delle dita.",
+      "title": "Note tenute — Riscaldamento",
+      "summary": "Un riscaldamento quotidiano di 2–3 minuti a mano ferma per sviluppare l'indipendenza e la morbidezza delle dita.",
       "theoryBlocks": [
         {
           "kind": "heading",
@@ -67,7 +67,11 @@
         },
         {
           "kind": "paragraph",
-          "text": "Appena ci si siede al pianoforte, è consigliabile dedicare due o tre minuti agli esercizi iniziali. Le note tenute ancorano la mano alla tastiera e permettono alle dita di muoversi in modo indipendente. Eseguiti con scioltezza, questi esercizi sono un vero massaggio muscolare."
+          "text": "Quando vi sedete al pianoforte, dedicate due o tre minuti agli esercizi presentati all'inizio di questo volume. Con la mano ancorata alla tastiera mediante note tenute, il loro scopo è rendere ciascun dito indipendente dagli altri."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Eseguiti con completa morbidezza, agiscono come un vero e proprio massaggio muscolare."
         },
         {
           "kind": "heading",
@@ -77,8 +81,8 @@
         {
           "kind": "callout",
           "tone": "tip",
-          "title": "Ascolto e scioltezza",
-          "text": "Suonare molto lentamente e con scioltezza, abbassando i tasti fino in fondo e ascoltando un suono rotondo e pieno. Le dita che tengono le semibrevi devono mantenere i tasti abbassati fino in fondo per tutta la durata delle note."
+          "title": "Suono rotondo e appoggio saldo",
+          "text": "Studiate molto lentamente, affondando profondamente le dita nei tasti e ascoltando un suono 'rotondo' e pieno. Le dita che tengono le semibrevi devono restare saldamente ancorate in fondo ai tasti per l'intera durata della nota."
         }
       ]
     },
@@ -122,25 +126,40 @@
     },
     "methode-de-travail": {
       "title": "Metodo di studio",
-      "summary": "Alternare le articolazioni indicate; mantenersi sciolti e non forzare mai.",
+      "summary": "Sistema Chopin–Van de Velde: le tre articolazioni fondamentali e lo studio lento e morbido.",
       "theoryBlocks": [
         {
           "kind": "heading",
           "level": 2,
-          "text": "Tre articolazioni"
+          "text": "Il sistema Chopin–Van de Velde"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Affrontate gli esercizi alternando tre articolazioni fondamentali:"
         },
         {
           "kind": "list",
           "ordered": true,
           "items": [
-            "Legato–louré: legare le note accentuando delicatamente ogni attacco.",
-            "Staccato di dito — note staccate.",
-            "Legatissimo — note molto legate."
+            "Legato-Louré: collegate le note con fluidità dando a ogni suono un peso dolce.",
+            "Staccato (di dito): note nitide e staccate, prodotte da un'azione precisa delle dita.",
+            "Legatissimo: strettamente collegate, scivolando in modo uniforme da un tasto all'altro."
           ]
         },
         {
+          "kind": "callout",
+          "tone": "note",
+          "title": "Regola d'oro dello studio lento",
+          "text": "Ricordate che tutto lo studio lento deve essere eseguito con morbidezza, ascoltando attentamente il suono e senza mai forzare."
+        },
+        {
+          "kind": "heading",
+          "level": 3,
+          "text": "1°. Legato-Louré"
+        },
+        {
           "kind": "paragraph",
-          "text": "Lo studio lento va eseguito con scioltezza, ascoltando il suono e senza mai forzare. Tenere le dita arcuate e leggermente sollevate sopra la tastiera, abbassare a fondo ogni tasto senza durezza e mantenere il polso e il braccio perfettamente sciolti."
+          "text": "Mantenete le dita arrotondate e leggermente sollevate sopra la tastiera, premendo ciascun tasto molto a fondo senza durezza. Polso e braccio rimangono sempre completamente morbidi."
         }
       ]
     },
@@ -152,14 +171,25 @@
       ]
     },
     "rhythm-syncopation": {
-      "title": "Ritmo e sincopi",
-      "summary": "Inizia lentamente, poi aumenta gradualmente la velocità. Rispetta rigorosamente i ritmi indicati.",
+      "title": "Ritmo e sincope",
+      "summary": "Accentate ogni sincope senza affrettare e coltivate l'equilibrio ritmico attraverso lo studio.",
       "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Suonare le sincopi"
+        },
         {
           "kind": "callout",
           "tone": "tip",
-          "title": "Sincopi",
-          "text": "Accentua con decisione ogni sincope e, soprattutto, non avere fretta."
+          "title": "Accentare senza affrettare",
+          "text": "Accentate con decisione ogni sincope e, soprattutto, non affrettate."
+        },
+        {
+          "kind": "callout",
+          "tone": "info",
+          "title": "Consigli dei Maestri — Paderewski",
+          "text": "\"Il senso del ritmo è il segno più certo di un temperamento musicale, eppure gli allievi che non lo possiedono naturalmente possono acquisirlo con lo studio.\""
         }
       ]
     },
@@ -496,32 +526,56 @@
       "summary": "Partitura completa di Le Déliateur sviluppata con diteggiature verificate. Mantieni regolari ritmo e articolazione."
     },
     "p16-poignet-decontraction-guide": {
-      "title": "Teoria — Scioltezza del polso",
-      "summary": "Guida in 3 passi per il peso del braccio e uso del pedale.",
+      "title": "Sciogliere il polso — per rilassamento",
+      "summary": "3 passaggi illustrati della caduta verticale del polso, scomposizione in 4 tempi, coordinazione del pedale e legature di due note.",
       "theoryBlocks": [
         {
           "kind": "heading",
           "level": 2,
-          "text": "Scioltezza del polso tramite il rilassamento"
+          "text": "a) per rilassamento (movimenti verticali)"
         },
         {
           "kind": "paragraph",
-          "text": "Sfrutta il peso naturale di braccio e mano per ottenere un suono morbido senza tensioni."
+          "text": "Utilizzate il peso naturale del braccio e della mano per ottenere un suono rotondo e pieno, senza alcuna tensione né rigidità nel polso."
         },
         {
-          "kind": "list",
-          "ordered": true,
+          "kind": "figures",
+          "columns": 3,
           "items": [
-            "Solleva il braccio con il polso completamente rilassato.",
-            "Lascia cadere il braccio e la mano per il loro stesso peso.",
-            "Quando le dita abbassano i tasti, il polso prosegue morbidamente sotto la tastiera."
+            {
+              "imagePath": "images/p16-decontraction-1.webp",
+              "alt": "Mano sollevata sopra i tasti del pianoforte con il polso completamente rilassato",
+              "caption": "1. Sollevate il braccio con il polso completamente rilassato."
+            },
+            {
+              "imagePath": "images/p16-decontraction-2.webp",
+              "alt": "Braccio e mano che cadono sui tasti per effetto del loro peso naturale",
+              "caption": "2. Lasciate cadere il braccio e la mano sui tasti per effetto del loro stesso peso."
+            },
+            {
+              "imagePath": "images/p16-decontraction-3.webp",
+              "alt": "Dita che premono i tasti mentre il polso scende morbidamente sotto il livello della tastiera",
+              "caption": "3. Una volta che le dita hanno abbassato i tasti, il polso prosegue la sua morbida discesa portandosi sotto il livello della tastiera."
+            }
           ]
         },
         {
           "kind": "callout",
+          "tone": "note",
+          "title": "Esercizio 1 — Scomposizione in quattro tempi",
+          "text": "Studiate lentamente, scomponendo il movimento del polso in 4 tempi (4, 1, 2, 3, 4…) in modo da avvertire chiaramente sia la discesa rilassata sia il sollevamento fluido."
+        },
+        {
+          "kind": "callout",
           "tone": "tip",
-          "title": "Uso del pedale",
-          "text": "Abbassa il pedale quando la mano si solleva e rilascialo esattamente mentre si colpisce l’accordo successivo."
+          "title": "Coordinazione del pedale",
+          "text": "Una volta compreso il movimento del polso, completate l'esercizio praticando il pedale: abbassate il pedale mentre la mano si solleva per sostenere il suono e rilasciatelo nell'esatto istante in cui la mano colpisce l'accordo successivo."
+        },
+        {
+          "kind": "callout",
+          "tone": "info",
+          "title": "Esercizi 4–6 — Legature di due note",
+          "text": "Attaccate con decisione la prima nota e collegatela fluidamente alla seconda, sollevando rapidamente quest'ultima grazie all'azione del polso."
         }
       ]
     },
@@ -566,31 +620,39 @@
       "summary": "Partitura completa di Le Déliateur sviluppata con diteggiature verificate. Mantieni regolari ritmo e articolazione."
     },
     "p17-poignet-rebondissement-guide": {
-      "title": "Teoria — Rimbalzo del polso (Staccato)",
-      "summary": "Guida in 2 passi per uno staccato elastico.",
+      "title": "Sciogliere il polso — per rimbalzo (Staccato)",
+      "summary": "2 passaggi illustrati per uno staccato di polso verticale, pronto e morbido.",
       "theoryBlocks": [
         {
           "kind": "heading",
           "level": 2,
-          "text": "Scioltezza del polso tramite il rimbalzo (Staccato)"
+          "text": "b) per rimbalzo: Staccato (movimenti verticali)"
         },
         {
           "kind": "paragraph",
-          "text": "Allena uno staccato preciso ed elastico partendo dal polso con braccio calmo e sciolto."
+          "text": "Coltivate un rimbalzo nitido ed elastico dal polso mantenendo l'avambraccio morbido e stabile."
         },
         {
-          "kind": "list",
-          "ordered": true,
+          "kind": "figures",
+          "columns": 2,
           "items": [
-            "Mantieni la mano quasi verticale sopra la nota, avambraccio leggermente sollevato.",
-            "Lascia cadere la mano con rapidità e precisione; appena suona la nota, rimbalza alla posizione iniziale."
+            {
+              "imagePath": "images/p17-rebondissement-1.webp",
+              "alt": "Mano sollevata quasi verticalmente sopra il tasto del pianoforte",
+              "caption": "1. La mano sollevata quasi verticalmente sopra la nota da suonare, con l'avambraccio leggermente più alto della sua posizione abituale."
+            },
+            {
+              "imagePath": "images/p17-rebondissement-2.webp",
+              "alt": "Discesa rapida e decisa sul tasto seguita da un rimbalzo immediato verso l'alto",
+              "caption": "2. Mantenendo il braccio immobile e morbido, lasciate cadere la mano con uno scatto rapido e preciso. Nell'istante stesso in cui il tasto viene colpito, la mano rimbalza nella posizione di partenza."
+            }
           ]
         },
         {
           "kind": "callout",
           "tone": "tip",
-          "title": "Velocità e leggerezza",
-          "text": "Inizia molto lentamente e aumenta il tempo nei tratti Vite/Plus vite solo a polso libero (pp leggiero)."
+          "title": "Progressione di tempo",
+          "text": "Studiate prima lentamente gli esercizi 1 e 2; passate alle sezioni Vite e Plus vite in pp leggiero soltanto quando il polso rimbalza liberamente senza tensione."
         }
       ]
     },
@@ -611,31 +673,60 @@
       "summary": "Partitura completa di Le Déliateur sviluppata con diteggiature verificate. Mantieni regolari ritmo e articolazione."
     },
     "p18-passage-pouce-guide": {
-      "title": "Teoria — Passaggio del pollice",
-      "summary": "Diagrammi DO–RE–MI–FA di scivolamento e rotazione.",
+      "title": "Il passaggio del pollice (movimento laterale del polso)",
+      "summary": "Analisi completa in 5 immagini del passaggio fluido del pollice sotto la mano (Do–Re–Mi–Fa).",
       "theoryBlocks": [
         {
           "kind": "heading",
           "level": 2,
-          "text": "Il passaggio del pollice e la mobilità del polso"
+          "text": "Meccanica del passaggio del pollice"
         },
         {
           "kind": "paragraph",
-          "text": "Meccanismo chiave per scale e arpeggi, scomposto in due fasi sulle posizioni DO–RE–MI–FA."
+          "text": "Poiché il passaggio del pollice è uno dei pilastri della tecnica pianistica, consigliamo vivamente di dedicarvi ampio tempo. Prima di affrontare scale e arpeggi — le sue applicazioni più dirette — è bene assimilarne a fondo il meccanismo, così da doverlo poi soltanto adattare."
         },
         {
           "kind": "list",
           "ordered": true,
           "items": [
-            "Scivolamento del pollice sotto la mano usando dita e gomito come perni.",
-            "Rotazione del polso con il pollice come perno: toccato il FA, il polso si raddrizza per preparare il 2° dito sul SOL."
+            "All'inizio questi esercizi aiutano a scomporre chiaramente il movimento: a) far scivolare il pollice sotto la mano usando dita e gomito come perni; b) ruotare il polso usando il pollice come perno.",
+            "Eseguiti poi con regolarità, costituiscono una vera ginnastica per raggiungere la completa mobilità sia del pollice sia del polso."
           ]
         },
         {
-          "kind": "callout",
-          "tone": "tip",
-          "title": "Sotto il 3° e il 4° dito",
-          "text": "Il movimento sotto il 3° dito è identico a quello sotto il 4° dito."
+          "kind": "paragraph",
+          "text": "Senza tale morbidezza non può esistere un corretto passaggio del pollice in una linea fluida e continua. Questo movimento, analizzato qui sotto per il passaggio sotto il 3° dito, è esattamente identico per il passaggio sotto il 4° dito."
+        },
+        {
+          "kind": "figures",
+          "columns": 2,
+          "items": [
+            {
+              "imagePath": "images/p18-pouce-1-ut.webp",
+              "alt": "Posizione normale della mano su Do (C) all'inizio della scala",
+              "caption": "Do (C / UT). Posizione normale della mano all'inizio della scala."
+            },
+            {
+              "imagePath": "images/p18-pouce-2-re.webp",
+              "alt": "Il secondo dito colpisce Re (D) mentre il pollice inizia a scivolare sotto",
+              "caption": "Re (D / RÉ). Attacco del 2° dito. Il pollice comincia a spostarsi sotto il 2° dito, scivolando vicinissimo ai tasti con un lievissimo spostamento laterale del polso verso destra."
+            },
+            {
+              "imagePath": "images/p18-pouce-3-mi.webp",
+              "alt": "Il terzo dito colpisce Mi (E) mentre il pollice prosegue sotto verso Fa (F)",
+              "caption": "Mi (E / MI). Attacco del 3° dito. Proseguendo lo scivolamento, il pollice si porta sopra il Fa (F) mentre il polso accentua lo spostamento laterale."
+            },
+            {
+              "imagePath": "images/p18-pouce-4-fa-attaque.webp",
+              "alt": "Il pollice colpisce Fa (F) mentre il polso completa lo spostamento laterale",
+              "caption": "Fa (F / FA — attacco). Il pollice abbassa il Fa (F) mentre il polso conclude lo spostamento laterale."
+            },
+            {
+              "imagePath": "images/p18-pouce-5-fa-redressement.webp",
+              "alt": "Il polso si raddrizza rapidamente con il secondo dito pronto sopra Sol (G)",
+              "caption": "Fa (F / FA — riallineamento). Il polso si raddrizza rapidamente tornando nella posizione normale, lasciando il 2° dito pronto sopra il Sol (G)."
+            }
+          ]
         }
       ]
     },
@@ -788,31 +879,27 @@
       "summary": "Partitura completa di Le Déliateur sviluppata con diteggiature verificate. Mantieni regolari ritmo e articolazione."
     },
     "conseils-gammes": {
-      "title": "Come studiare le scale",
-      "summary": "Memorizza le due posizioni del pollice in ogni scala. Determinano il dito di partenza e l’ordine dei gruppi di tre e quattro dita.",
+      "title": "Consigli per studiare le scale",
+      "summary": "Memorizzazione, alternanza dei gruppi di 3 e 4 dita, legato lento a mani separate e raggruppamento ritmico.",
       "theoryBlocks": [
         {
           "kind": "heading",
           "level": 2,
-          "text": "Regole di diteggiatura di questo metodo"
+          "text": "Come studiare le scale"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Ogni scala maggiore e minore deve essere memorizzata a fondo — come le tabelline o le coniugazioni verbali — affinché la mano trovi la propria diteggiatura senza esitazioni."
         },
         {
           "kind": "list",
-          "ordered": true,
+          "ordered": false,
           "items": [
-            "Il pollice deve rimanere sui tasti bianchi.",
-            "Se la scala inizia su un tasto bianco, la destra parte col pollice e la sinistra col mignolo. In si maggiore e si minore, la sinistra parte invece col dito 4, così il pollice evita il fa diesis.",
-            "Se la scala inizia su un tasto nero, posiziona la mano in modo che il pollice suoni il primo tasto bianco successivo.",
-            "Alterna gruppi di tre e quattro dita. Inverti l’ordine se serve a evitare i tasti neri col pollice: destra 123 1234 123 oppure 1234 123 1234; sinistra 321 4321 321."
+            "a) Gruppi alternati: memorizzate l'alternanza regolare dei gruppi di 3 e 4 note (MD: 1-2-3 / 1-2-3-4; MS: 4-3-2-1 / 3-2-1), facendo attenzione alle eccezioni come Fa maggiore e Mi♭ maggiore per tenere il pollice lontano dai tasti neri.",
+            "b) Mani separate lentamente: suonate legato a mezzo-piano (mp), ascoltando attentamente l'uguaglianza del suono e la fluidità del passaggio del pollice.",
+            "c) Mani unite: assicuratevi che entrambe le mani colpiscano ogni coppia di note rigorosamente nello stesso istante.",
+            "d) Raggruppamento ritmico: man mano che la velocità aumenta, raggruppate mentalmente per 3 o 4 note per evitare di appoggiarvi pesantemente sul pollice."
           ]
-        },
-        {
-          "kind": "paragraph",
-          "text": "Comincia lentamente, con le mani separate. Suona legato a mp, abbassando bene i tasti e facendo scivolare il pollice con naturalezza. Unendo le mani, attacca le note corrispondenti esattamente insieme."
-        },
-        {
-          "kind": "paragraph",
-          "text": "Per ottenere un suono uniforme ed evitare di appoggiarsi sui pollici, esercitati a gruppi di tre o quattro note come negli esempi stampati a pagina 50."
         }
       ]
     },
@@ -1617,8 +1704,8 @@
       "summary": "Partitura completa di Le Déliateur sviluppata con diteggiature verificate. Mantieni regolari ritmo e articolazione."
     },
     "p51-arpeges-regles-doigtes": {
-      "title": "Teoria — Regole generali di diteggiatura degli arpeggi",
-      "summary": "Regole del pollice per mano destra e sinistra nella Tabella degli Arpeggi.",
+      "title": "Arpeggi — Regole generali di diteggiatura",
+      "summary": "Semplici regole per il posizionamento del pollice a destra e a sinistra negli arpeggi maggiori, minori e di settima.",
       "theoryBlocks": [
         {
           "kind": "heading",
@@ -1626,22 +1713,18 @@
           "text": "Regole generali di diteggiatura"
         },
         {
-          "kind": "paragraph",
-          "text": "Le Déliateur riassume la diteggiatura degli arpeggi in due regole:"
-        },
-        {
           "kind": "list",
           "ordered": true,
           "items": [
-            "Mano destra: mettere il pollice (1) sul primo tasto bianco che si presenta.",
-            "Mano sinistra: mettere il pollice (1) sull’ultimo tasto bianco (sul primo se ce n’è uno solo)."
+            "Nella mano destra, posizionate il pollice sul primo tasto bianco che si incontra.",
+            "Nella mano sinistra, posizionate il pollice sull'ultimo tasto bianco (o sul primo se ce n'è uno solo)."
           ]
         },
         {
           "kind": "callout",
           "tone": "tip",
-          "title": "Nota di studio",
-          "text": "Nelle tabelle, la mano sinistra suona un’ottava sotto rispetto alla chiave di violino."
+          "title": "Applicazione pratica",
+          "text": "Applicate questi punti di riferimento alle tavole degli arpeggi maggiori, minori e di settima di dominante per rendere coerenti e naturali gli spostamenti del pollice."
         }
       ]
     },
@@ -2197,14 +2280,6 @@
       "title": "Arpeggio a 4 note · 4 — Diteggiatura B",
       "summary": "Partitura completa di Le Déliateur sviluppata con diteggiature verificate. Mantieni regolari ritmo e articolazione."
     },
-    "p70.10-arpeges-4-notes-5": {
-      "title": "Arpeggio a 4 note · 5",
-      "summary": "Partitura completa di Le Déliateur sviluppata con diteggiature verificate. Mantieni regolari ritmo e articolazione."
-    },
-    "p70.11-arpeges-4-notes-6": {
-      "title": "Arpeggio a 4 note · 6",
-      "summary": "Partitura completa di Le Déliateur sviluppata con diteggiature verificate. Mantieni regolari ritmo e articolazione."
-    },
     "p71.1-staccato": {
       "title": "Staccato",
       "summary": "Partitura completa di Le Déliateur sviluppata con diteggiature verificate. Mantieni regolari ritmo e articolazione."
@@ -2218,15 +2293,23 @@
       "summary": "Partitura completa di Le Déliateur sviluppata con diteggiature verificate. Mantieni regolari ritmo e articolazione."
     },
     "p73-variations-sight-reading": {
-      "title": "Varianti e lettura a prima vista",
+      "title": "Varianti ed esercizio di lettura a prima vista",
+      "summary": "Riprendete gli esercizi con le varianti stampate dopo pagina 25 e leggete ad alta voce le note tra le due chiavi.",
       "theoryBlocks": [
         {
-          "kind": "paragraph",
-          "text": "Dopo aver studiato ritmi e articolazioni, riprendi gli esercizi con le varianti stampate. Alla prima lettura, pronuncia a voce alta i nomi delle note alternando chiave di violino e di basso."
+          "kind": "heading",
+          "level": 2,
+          "text": "Studiare con le varianti"
         },
         {
           "kind": "paragraph",
-          "text": "Dalla pagina 25 studia le varianti, poi riprendi la forma originale più velocemente."
+          "text": "Tornate a questi esercizi con le varianti stampate una volta raggiunta pagina 25 del volume e studiati i modelli ritmici e di articolazione. Dopo aver padroneggiato le varianti, risuonate la forma originale a un tempo più vivace."
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Ottimo esercizio di lettura a prima vista",
+          "text": "Alla prima lettura, nominate le note ad alta voce alternando chiave di violino e chiave di basso."
         }
       ]
     },
@@ -2283,11 +2366,14 @@
       "summary": "Variante applicata all’intero esercizio con diteggiature verificate."
     },
     "p77-advice-plante": {
-      "title": "Consiglio di Francis Planté",
+      "title": "Consigli dei Maestri — Francis Planté",
+      "summary": "Un solido meccanismo è essenziale perché è il tocco del pianista a plasmare il suono del pianoforte.",
       "theoryBlocks": [
         {
-          "kind": "paragraph",
-          "text": "Per suonare con musicalità serve una buona tecnica. Il tocco del pianista dà forma al suono del pianoforte, anche se può sembrare uniforme e asciutto."
+          "kind": "callout",
+          "tone": "info",
+          "title": "Francis Planté",
+          "text": "\"Per raggiungere una bella esecuzione musicale è essenziale un solido meccanismo. Si rimprovera al pianoforte l'aridità e l'uniformità del timbro… ma è il tocco del pianista che crea il suono del pianoforte.\""
         }
       ]
     },
@@ -2532,15 +2618,18 @@
       "summary": "Variante applicata all’intero esercizio con diteggiature verificate."
     },
     "p87-advice-legato": {
-      "title": "Mano arrotondata e legato",
+      "title": "Consigli dei Maestri — H. Parent",
+      "summary": "Mano arrotondata, attacco ravvicinato e rilascio preciso per un Legato limpido e continuo.",
       "theoryBlocks": [
         {
           "kind": "paragraph",
-          "text": "Tieni la mano rotonda e attacca il tasto da vicino. Abbassalo completamente e solleva il dito all’attacco della nota successiva per legare in legato."
+          "text": "Mantenete la mano arrotondata, attaccate ciascun tasto molto da vicino, abbassatelo completamente e sollevate il dito solo nell'esatto istante in cui risuona la nota successiva, affinché i suoni si leghino senza interruzione (per l'esecuzione Legato)."
         },
         {
-          "kind": "paragraph",
-          "text": "Non tenete premuti i tasti più del necessario, per evitare che i suoni si confondano. — H. Parent"
+          "kind": "callout",
+          "tone": "info",
+          "title": "H. Parent",
+          "text": "\"Non lasciate mai le dita inutilmente abbassate nei tasti, così da evitare di impastare i suoni tra loro.\""
         }
       ]
     },
@@ -2577,11 +2666,14 @@
       "summary": "Variante applicata all’intero esercizio con diteggiature verificate."
     },
     "p89-advice-finger-pads": {
-      "title": "Suonare con i polpastrelli",
+      "title": "Consigli dei Maestri — Isidor Philipp",
+      "summary": "Colpite il centro di ciascun tasto con il polpastrello carnoso, mai con l'unghia.",
       "theoryBlocks": [
         {
-          "kind": "paragraph",
-          "text": "Tieni la mano rilassata e morbida sopra la tastiera, con le dita curve. Premi il centro di ogni tasto con il polpastrello, non con l’unghia. — Philipp"
+          "kind": "callout",
+          "tone": "info",
+          "title": "Philipp",
+          "text": "\"La mano — sempre calma e sempre morbida — deve restare sospesa sulla tastiera in modo che le dita curve colpiscano il centro di ogni tasto con il polpastrello, mai con l'unghia.\""
         }
       ]
     },
@@ -2634,11 +2726,14 @@
       "summary": "Variante applicata all’intero esercizio con diteggiature verificate."
     },
     "p91-advice-attentive-study": {
-      "title": "Studio consapevole",
+      "title": "Consigli dei Maestri — Marmontel",
+      "summary": "Anche gli studi tecnici elementari richiedono piena cura e concentrazione mentale.",
       "theoryBlocks": [
         {
-          "kind": "paragraph",
-          "text": "Anche gli esercizi tecnici elementari richiedono attenzione. Muovere le dita meccanicamente senza concentrarsi è tempo perso. — Marmontel"
+          "kind": "callout",
+          "tone": "info",
+          "title": "Marmontel",
+          "text": "\"Non si metterà mai troppa cura e dedizione negli studi tecnici, anche elementari. Muovere le dita meccanicamente sui tasti con la mente altrove è una perdita di tempo.\""
         }
       ]
     },
@@ -2691,11 +2786,14 @@
       "summary": "Variante applicata all’intero esercizio con diteggiature verificate."
     },
     "p93-advice-hand-isolation": {
-      "title": "Studio a mani separate",
+      "title": "Consigli dei Maestri — Mani separate",
+      "summary": "Isolate ciascuna mano nelle estensioni o contrazioni difficili e mantenete uniforme l'attacco.",
       "theoryBlocks": [
         {
-          "kind": "paragraph",
-          "text": "Quando è difficile allargare o avvicinare le dita, esercita ogni mano separatamente. Cura l’uniformità dell’attacco di ciascun dito, così il suono e l’esecuzione saranno regolari."
+          "kind": "callout",
+          "tone": "info",
+          "title": "Consigli dei Maestri",
+          "text": "\"Ogni volta che un'estensione o una contrazione crea difficoltà, esercitate ciascuna mano separatamente. Assicuratevi che ogni dito attacchi il proprio tasto con uguale uniformità: è così che si raggiunge l'uguaglianza del gioco e della sonorità.\""
         }
       ]
     },
@@ -2764,11 +2862,14 @@
       "summary": "Variante applicata all’intero esercizio con diteggiature verificate."
     },
     "p95-advice-weak-fingers": {
-      "title": "Rinforzare le dita deboli",
+      "title": "Consigli dei Maestri — Paul Loyonnet",
+      "summary": "Rafforzate il 4° e il 5° dito senza brutalità: pensate a 'impastare' la tastiera anziché percuoterla.",
       "theoryBlocks": [
         {
-          "kind": "paragraph",
-          "text": "Nello studio della tecnica, cerca sempre di rafforzare le dita più deboli, il quarto e il quinto dito, sollevandole bene. Non colpire però mai i tasti: forza non significa violenza. In un certo senso, bisogna «impastare» la tastiera. — Paul Loyonnet"
+          "kind": "callout",
+          "tone": "info",
+          "title": "Paul Loyonnet",
+          "text": "\"Studiando la tecnica, pensate costantemente a rafforzare le dita più deboli — il 4° e il 5° — sollevandole bene. Tuttavia non colpite mai le note con durezza: forza non significa brutalità. Pensate piuttosto a 'impastare' la tastiera.\""
         }
       ]
     },
@@ -2821,11 +2922,14 @@
       "summary": "Variante applicata all’intero esercizio con diteggiature verificate."
     },
     "p98-advice-difficult-extensions": {
-      "title": "Estensioni difficili",
+      "title": "Estensioni difficili — Avvertenza",
+      "summary": "Affrontate le estensioni ampie lentamente e senza tensione; fermatevi al primissimo segno di stanchezza.",
       "theoryBlocks": [
         {
-          "kind": "paragraph",
-          "text": "Esercita le estensioni difficili lentamente e senza irrigidirti. Fermati al primo segno di affaticamento."
+          "kind": "callout",
+          "tone": "note",
+          "title": "Estensioni varie",
+          "text": "Poiché i tre esercizi seguenti comportano estensioni impegnative, studiateli esclusivamente lentamente e senza tensione. Fermatevi al primo segno di stanchezza."
         }
       ]
     },
@@ -2882,11 +2986,14 @@
       "summary": "Variante applicata all’intero esercizio con diteggiature verificate."
     },
     "p101-advice-light-touch": {
-      "title": "Tocco leggero",
+      "title": "Consigli dei Maestri — Raoul Pugno",
+      "summary": "Evitate che le dita forti cadano come clave; lasciate la mano libera e leggera come una piuma.",
       "theoryBlocks": [
         {
-          "kind": "paragraph",
-          "text": "Le dita forti non devono colpire i tasti come mazze. Tieni la mano libera e il tocco leggero come una piuma."
+          "kind": "callout",
+          "tone": "info",
+          "title": "Raoul Pugno",
+          "text": "\"Le dita forti non devono mai cadere sui tasti come una clava. La mano deve restare libera, leggera come una piuma.\""
         }
       ]
     },
@@ -2993,6 +3100,276 @@
     "p105.11-memoire-20": {
       "title": "Esercizio di memoria · 20",
       "summary": "Partitura completa di Le Déliateur sviluppata con diteggiature verificate. Mantieni regolari ritmo e articolazione."
+    },
+    "p11-advice-lavignac": {
+      "title": "Ripasso delle varianti e consiglio di A. Lavignac",
+      "summary": "Riprendete gli esercizi precedenti con le varianti in note piccole e fate dello studio lento e attento un'abitudine.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Riprendere gli esercizi con le varianti in note piccole"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Ora che vi sentite a vostro agio con numerose combinazioni di ritmi e articolazioni, sarà molto utile riprendere gli esercizi precedenti (da pagina 4 in poi) utilizzando le varianti stampate in note piccole."
+        },
+        {
+          "kind": "callout",
+          "tone": "info",
+          "title": "Consigli dei Maestri — A. Lavignac",
+          "text": "\"Prendete l'abitudine di studiare lentamente; resistete alla tentazione di correre sulle scale o nei passaggi veloci… Ascoltatevi sempre e cercate una bella qualità sonora.\""
+        }
+      ]
+    },
+    "p14-advice-diemer": {
+      "title": "Consigli dei Maestri — Diémer",
+      "summary": "Allenare la sensibilità tattile della tastiera evitando di guardare i tasti.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Suonare senza guardare la tastiera"
+        },
+        {
+          "kind": "callout",
+          "tone": "info",
+          "title": "Consigli dei Maestri — Diémer",
+          "text": "\"Praticate questi esercizi evitando il più possibile di guardare la tastiera: grazie alla frequente ripetizione degli stessi intervalli, le dita si abitueranno da sole a trovarli con sicurezza e facilità.\""
+        }
+      ]
+    },
+    "p15-part2-wrist-intro": {
+      "title": "Parte seconda — Movimenti del polso",
+      "summary": "Passaggio dal lavoro delle dita con polso passivo ai movimenti verticali e laterali del polso.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Movimenti verticali e laterali del polso"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Dopo la Parte prima — dedicata all'allenamento delle dita con polso e braccio passivi — passiamo ora ai movimenti specifici del polso: verticali e laterali."
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "I movimenti verticali permettono di variare l'attacco e il timbro, conferendo agio e sicurezza all'esecuzione.",
+            "I movimenti laterali, sulla cui importanza non si insisterà mai abbastanza, sono essenziali per ogni spostamento della mano — in particolare per il passaggio del pollice."
+          ]
+        },
+        {
+          "kind": "paragraph",
+          "text": "I movimenti del braccio che richiedono un'attenzione particolare verranno studiati insieme agli esercizi in cui si presentano naturalmente."
+        }
+      ]
+    },
+    "p44-gammes-fusees-chromatiques-guide": {
+      "title": "Scale a razzo e preparazione cromatica",
+      "summary": "Variate attacchi e dinamiche senza sacrificare l'uguaglianza e imparate entrambe le principali diteggiature cromatiche.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Scale a razzo — Attacchi, dinamiche e controllo"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Studiate poi queste scale con attacchi variati: Legato (lentamente), Staccato di dito (a tempo moderato) e Leggierissimo (rapidamente); e con dinamiche variate: f, p, pp, pp < f, f > pp, pp < f > pp, f > pp < f, e così via."
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Velocità sotto controllo",
+          "text": "Sviluppate una velocità sempre maggiore, ma mai a scapito della regolarità e dell'uguaglianza. Proprio come un automobilista deve restare sempre padrone della vettura, così il pianista deve restare sempre padrone delle dita e adeguare la velocità al controllo attuale."
+        },
+        {
+          "kind": "heading",
+          "level": 3,
+          "text": "Scale cromatiche"
+        },
+        {
+          "kind": "paragraph",
+          "text": "È buona pratica studiare quasi simultaneamente entrambe le principali diteggiature della scala cromatica."
+        }
+      ]
+    },
+    "p47-arpeges-intro": {
+      "title": "Introduzione agli arpeggi",
+      "summary": "Applicare un passaggio del pollice più ampio e isolare gli intervalli larghi.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Il passaggio del pollice negli arpeggi"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Il movimento di passaggio del pollice è esattamente lo stesso delle scale, soltanto di ampiezza maggiore."
+        },
+        {
+          "kind": "callout",
+          "tone": "note",
+          "title": "Estensioni ampie",
+          "text": "Solo per mani grandi — esercitate ciascuna mano separatamente senza tensione."
+        }
+      ]
+    },
+    "p57-doubles-notes-tierces-guide": {
+      "title": "Preparazione alle scale di terze",
+      "summary": "Attacchi rigorosamente simultanei, spostamenti senza strappi e studio di entrambe le diteggiature a) e b).",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Note doppie — Preparazione delle terze"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Iniziate molto lentamente con un attacco deciso delle dita. Assicuratevi che entrambe le note di ciascuna terza risuonino rigorosamente insieme."
+        },
+        {
+          "kind": "list",
+          "ordered": true,
+          "items": [
+            "Evitate strappi durante gli spostamenti della mano: 5/3 → 3/1 e 5/3 → 2/1.",
+            "Eseguite gli esercizi 1, 2 e 3a: prima con la diteggiatura a), poi con la diteggiatura b)."
+          ]
+        }
+      ]
+    },
+    "p63-doubles-notes-chromatiques-guide": {
+      "title": "Scale cromatiche di terze e di quarte",
+      "summary": "Scivolamento di pollice e indice agevolato dallo spostamento laterale del polso e da una lieve inclinazione della mano.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Ottenere un Legato fluido nelle note doppie cromatiche"
+        },
+        {
+          "kind": "paragraph",
+          "text": "La diteggiatura qui consigliata per le scale cromatiche di terze e di quarte — con scivolamento dell'indice e del pollice — è facilitata da uno spostamento laterale del polso, coadiuvato da una leggera inclinazione della mano nella direzione della scala: verso destra salendo, verso sinistra scendendo."
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Vero Legato",
+          "text": "Eseguita con fluidità, questa diteggiatura produce un Legato continuo e senza interruzioni."
+        }
+      ]
+    },
+    "p65-doubles-notes-staccato-octaves-guide": {
+      "title": "Note doppie Staccato e ottave",
+      "summary": "Adattamento per mani piccole e progressione da ottave leggere di polso a ottave salde d'avambraccio.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Note doppie Staccato (mani piccole)"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Gli esecutori con mani più piccole non ancora pronti per le ottave trarranno beneficio studiando questi due esercizi come indicato per i nn. 8 e 9."
+        },
+        {
+          "kind": "heading",
+          "level": 3,
+          "text": "Studiare le ottave"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Iniziate pp e leggiero di polso. Aumentate gradualmente il volume coinvolgendo sempre di più l'avambraccio e lasciando che il polso si rassodi finché polso e avambraccio si muovano come un unico blocco solidale nel f."
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Scale d'ottava",
+          "text": "Studiate le scale d'ottava in tutte le tonalità maggiori e minori: 1) pp, leggierissimo, di polso; 2) f, staccate, d'avambraccio — usando il 4° dito sui tasti neri ogni volta che l'ampiezza della mano lo consente."
+        }
+      ]
+    },
+    "p67-octaves-liees-guide": {
+      "title": "Ottave Legato",
+      "summary": "Scivolare dolcemente con il peso sul lato esterno della mano (4°–5° dito) e un pollice leggero e morbido.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Collegare le ottave con fluidità"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Poiché un Legato assoluto è impossibile nelle scale d'ottava, scivolate il più fluidamente possibile da un'ottava all'altra aiutandovi con un lievissimo spostamento laterale del polso."
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Equilibrio del peso",
+          "text": "Bilanciate il peso della mano verso il bordo esterno (4° e 5° dito), mantenendo il pollice leggero e il più morbido possibile."
+        }
+      ]
+    },
+    "p69-deplacements-accords-guide": {
+      "title": "Salti, accordi, Staccato e Legatissimo",
+      "summary": "Slancio laterale per i salti, peso corporeo per gli accordi, più Staccato e Legatissimo secondo Chopin–Van de Velde.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Salti rapidi (Déplacements)"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Per dare maggiore slancio ai salti rapidi, combinate un movimento verticale dell'avambraccio con uno scivolamento puramente laterale del polso — da sinistra a destra o da destra a sinistra secondo la direzione dello spostamento."
+        },
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Suonare gli accordi"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Attaccate piuttosto da vicino con il braccio morbido, portando la mano direttamente sopra l'accordo successivo durante ogni pausa. Sollevate leggermente spalle e braccia prima di ciascun accordo per sfruttare naturalmente il peso del corpo. Ascoltate attentamente per ottenere un suono pieno e 'rotondo', privo di asprezza."
+        },
+        {
+          "kind": "callout",
+          "tone": "note",
+          "title": "Mani piccole",
+          "text": "Le mani più piccole possono applicare lo stesso principio omettendo la nota più grave, lasciando che la sinistra suoni semplicemente un'ottava più in basso."
+        },
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Sistema Chopin–Van de Velde (seguito)"
+        },
+        {
+          "kind": "list",
+          "ordered": true,
+          "items": [
+            "2°. STACCATO: colpite ogni nota con uno scatto rapido e preciso del dito, aiutato da un lievissimo movimento del polso, mantenendo il braccio fermo ma completamente morbido. Caldeggiato da Chopin, lo studio dello Staccato combatte la pesantezza e uniforma la forza delle dita superando la naturale debolezza del 4° e 5° dito.",
+            "3°. LEGATISSIMO (molto legato): tenete le dita vicinissime ai tasti e scivolate, per così dire, da una nota all'altra in modo uniforme e senza alcuno strappo."
+          ]
+        }
+      ]
+    },
+    "p70.10-arpeges-4-notes-5-a": {
+      "title": "Arpeggio a 4 note · 5 (a — Solo mano destra)",
+      "summary": "Partitura completa di Le Déliateur sviluppata con diteggiature verificate. Mantieni regolari ritmo e articolazione. (Solo mano destra)"
+    },
+    "p70.10-arpeges-4-notes-5-b": {
+      "title": "Arpeggio a 4 note · 5 (b — Solo mano sinistra)",
+      "summary": "Partitura completa di Le Déliateur sviluppata con diteggiature verificate. Mantieni regolari ritmo e articolazione. (Solo mano sinistra)"
+    },
+    "p70.11-arpeges-4-notes-6-a": {
+      "title": "Arpeggio a 4 note · 6 (a — Solo mano destra)",
+      "summary": "Partitura completa di Le Déliateur sviluppata con diteggiature verificate. Mantieni regolari ritmo e articolazione. (Solo mano destra)"
+    },
+    "p70.11-arpeges-4-notes-6-b": {
+      "title": "Arpeggio a 4 note · 6 (b — Solo mano sinistra)",
+      "summary": "Partitura completa di Le Déliateur sviluppata con diteggiature verificate. Mantieni regolari ritmo e articolazione. (Solo mano sinistra)"
     }
   },
   "scoreText": {

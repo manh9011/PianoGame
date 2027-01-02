@@ -110,6 +110,32 @@
           ]
         },
         {
+          "kind": "heading",
+          "level": 2,
+          "text": "De l'espineta al piano-forte"
+        },
+        {
+          "kind": "figures",
+          "columns": 3,
+          "items": [
+            {
+              "imagePath": "images/p04-epinette.svg",
+              "alt": "Espineta poligonal del segle XVI amb un sol teclat i roseta a la taula harmònica",
+              "caption": "L'espineta (1564): una taula harmònica de fusta tova amb cordes metàl·liques (una per nota), cadascuna pinçada per un plectre de ploma accionat per la tecla."
+            },
+            {
+              "imagePath": "images/p04-clavecin.svg",
+              "alt": "Clavicèmbal de doble teclat del segle XVIII amb caixa corbada i tapa aixecada",
+              "caption": "El clavicèmbal (s. XVIII): amb forma de piano de cua i un àmbit de 5 octaves, sovint ricament pintat i de vegades amb dos teclats; 2–3 cordes per nota pinçades per ploma de corb o cuir."
+            },
+            {
+              "imagePath": "images/p04-pianoforte.svg",
+              "alt": "Piano-forte quadrat primerenc amb tapa aixecada, barra de martells i tres pedals",
+              "caption": "El piano-forte: de l'italià piano (suau) i forte (fort). Les cordes són colpejades per martells en lloc de ser pinçades, la invenció decisiva que va passar al nostre piano modern."
+            }
+          ]
+        },
+        {
           "kind": "callout",
           "tone": "tip",
           "title": "Un missatge de Méthode Rose",

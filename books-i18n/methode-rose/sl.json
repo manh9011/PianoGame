@@ -110,6 +110,32 @@
           ]
         },
         {
+          "kind": "heading",
+          "level": 2,
+          "text": "Od spineta do klavirja (piano-forte)"
+        },
+        {
+          "kind": "figures",
+          "columns": 3,
+          "items": [
+            {
+              "imagePath": "images/p04-epinette.svg",
+              "alt": "Poligonalni spinet iz 16. stoletja z eno klaviaturo in rozeto na resonančni deski",
+              "caption": "Spinet (1564): resonančna deska iz mehkega lesa s kovinskimi strunami (ena na ton); vsako trza peresasti plekter, ki ga sproži tipka."
+            },
+            {
+              "imagePath": "images/p04-clavecin.svg",
+              "alt": "Dvomanualni čembalo iz 18. stoletja z ukrivljenim ohišjem in dvignjenim pokrovom",
+              "caption": "Čembalo (18. st.): v obliki koncertnega klavirja z obsegom 5 oktav, pogosto bogato poslikan in včasih z dvema klaviaturama; 2–3 strune na ton trzata krokarjevo pero ali usnje."
+            },
+            {
+              "imagePath": "images/p04-pianoforte.svg",
+              "alt": "Zgodnji mizasti klavir (piano-forte) s podprtim pokrovom, kladivci in tremi pedali",
+              "caption": "Piano-forte: iz italijanskih besed piano (tiho) in forte (glasno). V strune udarjajo kladivca, namesto da bi jih trzala — ključni izum, ohranjen v sodobnem klavirju."
+            }
+          ]
+        },
+        {
           "kind": "callout",
           "tone": "tip",
           "title": "Sporočilo Méthode Rose",

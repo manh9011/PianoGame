@@ -27,6 +27,15 @@ export type BookTheoryBlock =
       rows?: Array<{ name: string; desc: string; beats?: string }>
       meters?: string[]
     }
+  | {
+      kind: 'figures'
+      columns?: 2 | 3
+      items: Array<{
+        imagePath: string
+        alt: string
+        caption?: string
+      }>
+    }
 
 export interface BookLessonTrackRole {
   partIndex: number

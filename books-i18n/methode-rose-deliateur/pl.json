@@ -57,17 +57,21 @@
   },
   "lessons": {
     "tenues-introduction": {
-      "title": "Przytrzymywane nuty",
-      "summary": "Przytrzymuj całe nuty, aby rozwijać niezależność palców.",
+      "title": "Dźwięki trzymane — Rozgrzewka",
+      "summary": "2–3-minutowa codzienna rozgrzewka ze stabilną ręką dla niezależności i elastyczności palców.",
       "theoryBlocks": [
         {
           "kind": "heading",
           "level": 2,
-          "text": "Przytrzymywane nuty i niezależność palców"
+          "text": "Dźwięki trzymane i niezależność palców"
         },
         {
           "kind": "paragraph",
-          "text": "Po zajęciu miejsca przy fortepianie warto poświęcić dwie lub trzy minuty początkowym ćwiczeniom. Przytrzymywane dźwięki stabilizują dłoń na klawiaturze, pozwalając palcom pracować niezależnie. Wykonywane swobodnie ćwiczenia działają jak masaż mięśni."
+          "text": "Siadając do fortepianu, poświęć dwie lub trzy minuty na ćwiczenia zamieszczone na początku tej książki. Przy ręce opartej na klawiaturze dzięki trzymanym dźwiękom ich celem jest uniezależnienie każdego palca od pozostałych."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Wykonywane z pełną elastycznością działają niczym prawdziwy masaż mięśni."
         },
         {
           "kind": "heading",
@@ -77,8 +81,8 @@
         {
           "kind": "callout",
           "tone": "tip",
-          "title": "Słuch i swoboda",
-          "text": "Graj bardzo powoli i swobodnie, wciskając klawisze do końca i wsłuchując się w pełne, okrągłe brzmienie. Palce grające całe nuty powinny przytrzymywać klawisze wciśnięte do końca przez cały czas trwania nuty."
+          "title": "Okrągły dźwięk i pewne oparcie",
+          "text": "Ćwicz bardzo powoli, wciskając palce głęboko w klawisze i wsłuchując się w „okrągły”, pełny dźwięk. Palce trzymające całe nuty muszą pozostać pewnie oparte na dnie swoich klawiszy przez cały czas trwania nuty."
         }
       ]
     },
@@ -122,25 +126,40 @@
     },
     "methode-de-travail": {
       "title": "Metoda ćwiczenia",
-      "summary": "Zmieniaj wskazane sposoby artykulacji; zachowaj swobodę i nigdy nie graj na siłę.",
+      "summary": "System Chopin–Van de Velde: trzy podstawowe artykulacje oraz powolne, elastyczne ćwiczenie.",
       "theoryBlocks": [
         {
           "kind": "heading",
           "level": 2,
-          "text": "Trzy sposoby artykulacji"
+          "text": "System Chopin–Van de Velde"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Przerabiaj ćwiczenia, zmieniając na przemian trzy podstawowe artykulacje:"
         },
         {
           "kind": "list",
           "ordered": true,
           "items": [
-            "Legato–louré: łącz nuty, delikatnie zaznaczając każde uderzenie palca.",
-            "Staccato palcowe — nuty oddzielone.",
-            "Legatissimo — nuty bardzo ściśle połączone."
+            "Legato-Louré: łącz dźwięki płynnie, nadając każdemu z nich delikatny ciężar.",
+            "Staccato (z palca): wyraźne, oddzielone dźwięki uzyskiwane precyzyjnym ruchem palców.",
+            "Legatissimo: bardzo ścisłe łączenie dźwięków, płynne prześlizgiwanie się z klawisza na klawisz."
           ]
         },
         {
+          "kind": "callout",
+          "tone": "note",
+          "title": "Złota zasada powolnej pracy",
+          "text": "Pamiętaj, że wszelkie powolne ćwiczenie należy wykonywać elastycznie, uważnie słuchając brzmienia i nigdy na siłę."
+        },
+        {
+          "kind": "heading",
+          "level": 3,
+          "text": "1°. Legato-Louré"
+        },
+        {
           "kind": "paragraph",
-          "text": "Powolne ćwiczenie wykonuj swobodnie, wsłuchując się w brzmienie i nigdy nie grając na siłę. Trzymaj palce zaokrąglone i lekko uniesione nad klawiaturą, wciskaj każdy klawisz głęboko, lecz bez sztywności, a nadgarstek i ramię utrzymuj całkowicie rozluźnione."
+          "text": "Trzymaj palce zaokrąglone i lekko uniesione nad klawiaturą, wciskając każdy klawisz bardzo głęboko bez ostrości. Nadgarstek i ramię pozostają zawsze całkowicie rozluźnione i elastyczne."
         }
       ]
     },
@@ -153,13 +172,24 @@
     },
     "rhythm-syncopation": {
       "title": "Rytm i synkopy",
-      "summary": "Zacznij powoli, a potem stopniowo zwiększaj tempo. Ściśle przestrzegaj wskazanych rytmów.",
+      "summary": "Akcentuj każdą synkopę bez przyspieszania i rozwijaj wyczucie rytmu poprzez naukę.",
       "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Gra synkop"
+        },
         {
           "kind": "callout",
           "tone": "tip",
-          "title": "Synkopy",
-          "text": "Mocno akcentuj każdą synkopę i przede wszystkim nie spiesz się."
+          "title": "Akcent bez pośpiechu",
+          "text": "Wyraźnie akcentuj każdą synkopę, a przede wszystkim nie przyspieszaj."
+        },
+        {
+          "kind": "callout",
+          "tone": "info",
+          "title": "Rady mistrzów — Paderewski",
+          "text": "„Poczucie rytmu jest najpewniejszą oznaką temperamentu muzycznego, jednak uczniowie, którzy nie posiadają go z natury, mogą je wypracować dzięki nauce.”"
         }
       ]
     },
@@ -496,32 +526,56 @@
       "summary": "Pełny, rozwinięty zapis Le Déliateur ze sprawdzonym palcowaniem. Zachowuj równy rytm i artykulację."
     },
     "p16-poignet-decontraction-guide": {
-      "title": "Teoria — Rozluźnienie nadgarstka",
-      "summary": "3 kroki opuszczania ręki ciężarem ramienia i praca pedałem.",
+      "title": "Rozluźnianie nadgarstka — przez odprężenie",
+      "summary": "3 ilustrowane etapy pionowego opadania nadgarstka, rozkład na 4 miary, koordynacja z pedałem i łuki dwudźwiękowe.",
       "theoryBlocks": [
         {
           "kind": "heading",
           "level": 2,
-          "text": "Rozluźnienie nadgarstka ruchem pionowym"
+          "text": "a) przez rozluźnienie (ruchy pionowe)"
         },
         {
           "kind": "paragraph",
-          "text": "Wykorzystaj naturalny ciężar ramienia i dłoni, by uzyskać pełny dźwięk bez napięcia."
+          "text": "Wykorzystaj naturalny ciężar ramienia i dłoni, aby wydobyć okrągły, pełny dźwięk bez żadnego napięcia ani sztywności w nadgarstku."
         },
         {
-          "kind": "list",
-          "ordered": true,
+          "kind": "figures",
+          "columns": 3,
           "items": [
-            "Unieś ramię z całkowicie rozluźnionym nadgarstkiem.",
-            "Pozwól ramieniu i dłoni opaść własnym ciężarem na klawisze.",
-            "Po dociśnięciu klawiszy nadgarstek miękko opada poniżej poziomu klawiatury."
+            {
+              "imagePath": "images/p16-decontraction-1.webp",
+              "alt": "Ręka uniesiona nad klawiszami fortepianu z całkowicie rozluźnionym nadgarstkiem",
+              "caption": "1. Unieś ramię z całkowicie rozluźnionym nadgarstkiem."
+            },
+            {
+              "imagePath": "images/p16-decontraction-2.webp",
+              "alt": "Ramię i dłoń opadają na klawisze pod własnym naturalnym ciężarem",
+              "caption": "2. Pozwól ramieniu i dłoni opaść na klawisze pod własnym ciężarem."
+            },
+            {
+              "imagePath": "images/p16-decontraction-3.webp",
+              "alt": "Palce naciskają klawisze, podczas gdy nadgarstek elastycznie opada poniżej poziomu klawiatury",
+              "caption": "3. Gdy palce wcisną klawisze, nadgarstek kontynuuje elastyczne opadanie i schodzi poniżej poziomu klawiatury."
+            }
           ]
         },
         {
           "kind": "callout",
+          "tone": "note",
+          "title": "Ćwiczenie 1 — Rozkład na cztery miary",
+          "text": "Ćwicz powoli, rozkładając ruch nadgarstka na 4 liczenia (4, 1, 2, 3, 4…), aby wyraźnie poczuć zarówno rozluźnione opadanie, jak i płynne unoszenie."
+        },
+        {
+          "kind": "callout",
           "tone": "tip",
-          "title": "Wskazówka do pedału",
-          "text": "Naciskaj pedał w momencie unoszenia dłoni i puszczaj go dokładnie w chwili uderzenia następnego akordu."
+          "title": "Koordynacja z pedałem",
+          "text": "Gdy ruch nadgarstka stanie się zrozumiały, uzupełnij ćwiczenie pracą pedału: naciskaj pedał w chwili unoszenia ręki, aby podtrzymać dźwięk, i zwalniaj go dokładnie w momencie uderzenia kolejnego akordu."
+        },
+        {
+          "kind": "callout",
+          "tone": "info",
+          "title": "Ćwiczenia 4–6 — Łuki dwudźwiękowe",
+          "text": "Mocno zaatakuj pierwszą nutę i połącz ją płynnie z drugą, szybko unosząc drugą nutę ruchem nadgarstka."
         }
       ]
     },
@@ -566,31 +620,39 @@
       "summary": "Pełny, rozwinięty zapis Le Déliateur ze sprawdzonym palcowaniem. Zachowuj równy rytm i artykulację."
     },
     "p17-poignet-rebondissement-guide": {
-      "title": "Teoria — Odbicie nadgarstka (Staccato)",
-      "summary": "2 kroki sprężystego staccato z nadgarstka.",
+      "title": "Rozluźnianie nadgarstka — przez odbicie (Staccato)",
+      "summary": "2 ilustrowane etapy żywego, elastycznego staccato z pionowego odbicia nadgarstka.",
       "theoryBlocks": [
         {
           "kind": "heading",
           "level": 2,
-          "text": "Rozluźnienie nadgarstka przez odbicie (Staccato)"
+          "text": "b) przez odbicie: Staccato (ruchy pionowe)"
         },
         {
           "kind": "paragraph",
-          "text": "Ćwicz sprężyste, precyzyjne staccato z nadgarstka przy spokojnym ramieniu."
+          "text": "Wyrabiaj sprężyste, wyraziste odbicie z nadgarstka, utrzymując przedramię elastyczne i spokojne."
         },
         {
-          "kind": "list",
-          "ordered": true,
+          "kind": "figures",
+          "columns": 2,
           "items": [
-            "Ustaw dłoń niemal pionowo nad klawiszem, przedramię nieco wyżej niż zwykle.",
-            "Opuść dłoń szybko i dokładnie; zaraz po dźwięku odbija się ona do pozycji wyjściowej."
+            {
+              "imagePath": "images/p17-rebondissement-1.webp",
+              "alt": "Ręka uniesiona niemal pionowo nad klawiszem fortepianu",
+              "caption": "1. Ręka uniesiona niemal pionowo nad granym dźwiękiem, przedramię nieco wyżej niż w zwykłym położeniu."
+            },
+            {
+              "imagePath": "images/p17-rebondissement-2.webp",
+              "alt": "Szybki zdecydowany opad na klawisz i natychmiastowe odbicie w górę",
+              "caption": "2. Utrzymując ramię nieruchome i elastyczne, opuść rękę szybkim, precyzyjnym ruchem. W chwili uderzenia klawisza ręka odbija się z powrotem do pozycji wyjściowej."
+            }
           ]
         },
         {
           "kind": "callout",
           "tone": "tip",
-          "title": "Tempo i lekkość",
-          "text": "Zaczynaj bardzo powoli, a fragmenty Vite/Plus vite przyspieszaj dopiero przy swobodnym odbiciu (pp leggiero)."
+          "title": "Progresja tempa",
+          "text": "Najpierw ćwicz powoli zadania 1 i 2; przejdź do sekcji Vite i Plus vite w pp leggiero dopiero wtedy, gdy nadgarstek będzie odbijał się swobodnie i bez napięcia."
         }
       ]
     },
@@ -611,31 +673,60 @@
       "summary": "Pełny, rozwinięty zapis Le Déliateur ze sprawdzonym palcowaniem. Zachowuj równy rytm i artykulację."
     },
     "p18-passage-pouce-guide": {
-      "title": "Teoria — Podkładanie kciuka",
-      "summary": "Schematy C–D–E–F wsuwania i obrotu nadgarstka.",
+      "title": "Podkładanie kciuka (boczny ruch nadgarstka)",
+      "summary": "Pełna analiza w 5 ilustracjach płynnego podkładania kciuka pod ręką (C–D–E–F).",
       "theoryBlocks": [
         {
           "kind": "heading",
           "level": 2,
-          "text": "Podkładanie kciuka i ruchomość nadgarstka"
+          "text": "Mechanika podkładania kciuka"
         },
         {
           "kind": "paragraph",
-          "text": "Podstawa gam i pasaży, rozłożona na dwa etapy na pozycjach C–D–E–F."
+          "text": "Ponieważ podkładanie kciuka jest jednym z fundamentów techniki pianistycznej, gorąco zalecamy poświęcić mu dużo czasu. Zanim przystąpisz do gam i pasaży (arpeggiów) — jego najbardziej bezpośrednich zastosowań — dobrze przyswój sam mechanizm, aby później jedynie go dostosowywać."
         },
         {
           "kind": "list",
           "ordered": true,
           "items": [
-            "Wsuwanie kciuka pod dłoń z palcami i łokciem jako punktami podparcia.",
-            "Obrót nadgarstka wokół kciuka: po uderzeniu F nadgarstek prostuje się, przygotowując 2. palec nad G."
+            "Na początku ćwiczenia te pomagają wyraźnie rozłożyć ruch: a) przesuwanie kciuka pod dłonią, gdy palce i łokieć służą jako osie obrotu; b) obrót nadgarstka z kciukiem jako osią obrotu.",
+            "Ćwiczone regularnie później, stanowią prawdziwą gimnastykę prowadzącą do pełnej ruchomości kciuka i nadgarstka."
           ]
         },
         {
-          "kind": "callout",
-          "tone": "tip",
-          "title": "Pod 3. i 4. palcem",
-          "text": "Ruch podkładania pod 3. palcem jest identyczny jak pod 4. palcem."
+          "kind": "paragraph",
+          "text": "Bez takiej elastyczności niemożliwe jest poprawne podkładanie kciuka w płynnej, ciągłej linii. Ruch ten, omówiony poniżej dla przejścia pod 3. palcem, wygląda dokładnie tak samo przy przejściu pod 4. palcem."
+        },
+        {
+          "kind": "figures",
+          "columns": 2,
+          "items": [
+            {
+              "imagePath": "images/p18-pouce-1-ut.webp",
+              "alt": "Normalne ułożenie ręki na dźwięku C na początku gamy",
+              "caption": "C (UT). Normalne ułożenie ręki na początku gamy."
+            },
+            {
+              "imagePath": "images/p18-pouce-2-re.webp",
+              "alt": "Drugi palec uderza D, a kciuk zaczyna wsuwać się pod spód",
+              "caption": "D (RÉ). Uderzenie 2. palcem. Kciuk zaczyna przesuwać się pod 2. palcem, sunąc bardzo blisko klawiszy przy minimalnym bocznym przesunięciu nadgarstka w prawo."
+            },
+            {
+              "imagePath": "images/p18-pouce-3-mi.webp",
+              "alt": "Trzeci palec uderza E, gdy kciuk kontynuuje ruch pod dłonią w stronę F",
+              "caption": "E (MI). Uderzenie 3. palcem. Kontynuując ślizg, kciuk ustawia się nad F, a nadgarstek wyraźniej przesuwa się w bok."
+            },
+            {
+              "imagePath": "images/p18-pouce-4-fa-attaque.webp",
+              "alt": "Kciuk uderza F, gdy nadgarstek kończy przesunięcie boczne",
+              "caption": "F (FA — uderzenie). Kciuk wciska F, podczas gdy nadgarstek kończy swoje przesunięcie boczne."
+            },
+            {
+              "imagePath": "images/p18-pouce-5-fa-redressement.webp",
+              "alt": "Nadgarstek szybko się prostuje, a 2. palec jest gotowy nad G",
+              "caption": "F (FA — powrót). Nadgarstek szybko prostuje się do normalnego ułożenia, zostawiając 2. palec gotowy nad G."
+            }
+          ]
         }
       ]
     },
@@ -788,31 +879,27 @@
       "summary": "Pełny, rozwinięty zapis Le Déliateur ze sprawdzonym palcowaniem. Zachowuj równy rytm i artykulację."
     },
     "conseils-gammes": {
-      "title": "Jak ćwiczyć gamy",
-      "summary": "Zapamiętaj dwa położenia kciuka w każdej gamie. Określają palec początkowy oraz kolejność grup trzech i czterech palców.",
+      "title": "Wskazówki do ćwiczenia gam",
+      "summary": "Zapamiętywanie, naprzemienne grupy 3- i 4-palcowe, powolne legato rękami osobno i grupowanie rytmiczne.",
       "theoryBlocks": [
         {
           "kind": "heading",
           "level": 2,
-          "text": "Zasady palcowania w tej metodzie"
+          "text": "Jak ćwiczyć gamy"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Każdą gamę durową i molową trzeba opanować na pamięć — jak tabliczkę mnożenia czy odmianę czasowników — aby ręka znajdowała palcowanie bez wahania."
         },
         {
           "kind": "list",
-          "ordered": true,
+          "ordered": false,
           "items": [
-            "Kciuk trzymaj na białych klawiszach.",
-            "Gdy gama zaczyna się od białego klawisza, prawa ręka zaczyna kciukiem, a lewa małym palcem. W H-dur i h-moll lewa ręka zaczyna palcem 4, aby kciuk ominął fis.",
-            "Gdy gama zaczyna się od czarnego klawisza, ułóż rękę tak, by kciuk zagrał pierwszy kolejny biały klawisz.",
-            "Na przemian stosuj grupy trzech i czterech palców. W razie potrzeby odwróć kolejność, aby kciuk nie trafiał na czarne klawisze: prawa ręka 123 1234 123 lub 1234 123 1234, lewa 321 4321 321."
+            "a) Naprzemienne grupy: zapamiętaj regularne następstwo grup 3- i 4-dźwiękowych (prawa ręka: 1-2-3 / 1-2-3-4; lewa ręka: 4-3-2-1 / 3-2-1), pamiętając o wyjątkach takich jak F-dur i Es-dur (E♭), by nie stawiać kciuka na czarnych klawiszach.",
+            "b) Powoli rękami osobno: graj legato w mezzo-piano (mp), uważnie słuchając równości dźwięku i płynności podkładania kciuka.",
+            "c) Rękami razem: pilnuj, aby obie ręce uderzały każdą parę dźwięków dokładnie w tej samej chwili.",
+            "d) Grupowanie rytmiczne: w miarę przyspieszania grupuj w myślach po 3 lub 4 nuty, aby nie opierać się ciężko na kciuku."
           ]
-        },
-        {
-          "kind": "paragraph",
-          "text": "Zacznij powoli, osobno każdą ręką. Graj legato w dynamice mp, dokładnie wciskając klawisze i płynnie przesuwając kciuk. Po połączeniu rąk uderzaj odpowiadające sobie dźwięki dokładnie jednocześnie."
-        },
-        {
-          "kind": "paragraph",
-          "text": "Aby uzyskać równe brzmienie i nie opierać się na kciukach, ćwicz grupami po trzy lub cztery nuty, jak na wydrukowanej stronie 50."
         }
       ]
     },
@@ -1617,8 +1704,8 @@
       "summary": "Pełny, rozwinięty zapis Le Déliateur ze sprawdzonym palcowaniem. Zachowuj równy rytm i artykulację."
     },
     "p51-arpeges-regles-doigtes": {
-      "title": "Teoria — Ogólne zasady palcowania arpeggiów",
-      "summary": "Zasady ustawiania kciuka dla obu rąk z tabeli arpeggiów.",
+      "title": "Arpeggia — Ogólne zasady palcowania",
+      "summary": "Proste reguły ustawiania kciuka w prawej i lewej ręce dla arpeggiów durowych, molowych i septymowych.",
       "theoryBlocks": [
         {
           "kind": "heading",
@@ -1626,22 +1713,18 @@
           "text": "Ogólne zasady palcowania"
         },
         {
-          "kind": "paragraph",
-          "text": "Dla wszystkich arpeggiów durowych i molowych obowiązują dwie reguły:"
-        },
-        {
           "kind": "list",
           "ordered": true,
           "items": [
-            "Prawa ręka: kładziemy kciuk (1) na pierwszym białym klawiszu.",
-            "Lewa ręka: kładziemy kciuk (1) na ostatnim białym klawiszu (na pierwszym, jeśli jest tylko jeden)."
+            "W prawej ręce kładź kciuk na pierwszym napotkanym białym klawiszu.",
+            "W lewej ręce kładź kciuk na ostatnim białym klawiszu (lub na pierwszym, jeśli jest tylko jeden)."
           ]
         },
         {
           "kind": "callout",
           "tone": "tip",
-          "title": "Wskazówka",
-          "text": "W tabelach lewa ręka gra oktawę niżej od zapisu w kluczu wiolinowym."
+          "title": "Zastosowanie w ćwiczeniu",
+          "text": "Stosuj te punkty oparcia w tabelach arpeggiów durowych, molowych i dominantseptymowych, aby zmiany kciuka były spójne i naturalne."
         }
       ]
     },
@@ -2197,14 +2280,6 @@
       "title": "Arpeggio 4-dźwiękowe · 4 — Palcowanie B",
       "summary": "Pełny, rozwinięty zapis Le Déliateur ze sprawdzonym palcowaniem. Zachowuj równy rytm i artykulację."
     },
-    "p70.10-arpeges-4-notes-5": {
-      "title": "Arpeggio 4-dźwiękowe · 5",
-      "summary": "Pełny, rozwinięty zapis Le Déliateur ze sprawdzonym palcowaniem. Zachowuj równy rytm i artykulację."
-    },
-    "p70.11-arpeges-4-notes-6": {
-      "title": "Arpeggio 4-dźwiękowe · 6",
-      "summary": "Pełny, rozwinięty zapis Le Déliateur ze sprawdzonym palcowaniem. Zachowuj równy rytm i artykulację."
-    },
     "p71.1-staccato": {
       "title": "Staccato",
       "summary": "Pełny, rozwinięty zapis Le Déliateur ze sprawdzonym palcowaniem. Zachowuj równy rytm i artykulację."
@@ -2218,15 +2293,23 @@
       "summary": "Pełny, rozwinięty zapis Le Déliateur ze sprawdzonym palcowaniem. Zachowuj równy rytm i artykulację."
     },
     "p73-variations-sight-reading": {
-      "title": "Warianty i czytanie a vista",
+      "title": "Warianty i ćwiczenie czytania a vista",
+      "summary": "Wróć do ćwiczeń z drukowanymi wariantami po 25. stronie książki i czytaj nuty na głos w obu kluczach.",
       "theoryBlocks": [
         {
-          "kind": "paragraph",
-          "text": "Po opanowaniu rytmów i artykulacji powtórz ćwiczenia z wydrukowanymi wariantami. Przy pierwszym czytaniu na głos podawaj nazwy nut, na przemian w kluczu wiolinowym i basowym."
+          "kind": "heading",
+          "level": 2,
+          "text": "Ćwiczenie z wariantami"
         },
         {
           "kind": "paragraph",
-          "text": "Od strony 25 ćwicz warianty, a potem zagraj pierwotną wersję szybciej."
+          "text": "Wróć do tych ćwiczeń z wydrukowanymi wariantami, gdy dotrzesz do 25. strony książki i opanujesz wzorce rytmiczne oraz artykulacyjne. Po opanowaniu wariantów zagraj wersję oryginalną ponownie w żywszym tempie."
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Doskonałe ćwiczenie czytania a vista",
+          "text": "Przy pierwszym przejściu nazywaj nuty na głos — na przemian w kluczu wiolinowym i kluczu basowym."
         }
       ]
     },
@@ -2283,11 +2366,14 @@
       "summary": "Wariant zastosowany do całego ćwiczenia ze sprawdzonym palcowaniem."
     },
     "p77-advice-plante": {
-      "title": "Rada Francisa Plantégo",
+      "title": "Rady mistrzów — Francis Planté",
+      "summary": "Solidny warsztat jest niezbędny, ponieważ to dotyk pianisty kształtuje brzmienie fortepianu.",
       "theoryBlocks": [
         {
-          "kind": "paragraph",
-          "text": "Dobra technika jest niezbędna do muzycznej gry. To dotyk pianisty kształtuje brzmienie fortepianu, nawet gdy instrument wydaje się suchy i jednolity."
+          "kind": "callout",
+          "tone": "info",
+          "title": "Francis Planté",
+          "text": "„Aby osiągnąć piękne wykonanie muzyczne, niezbędny jest solidny mechanizm. Ludzie krytykują fortepian za suchość i jednostajność barwy… to właśnie dotyk pianisty tworzy dźwięk fortepianu.”"
         }
       ]
     },
@@ -2532,15 +2618,18 @@
       "summary": "Wariant zastosowany do całego ćwiczenia ze sprawdzonym palcowaniem."
     },
     "p87-advice-legato": {
-      "title": "Zaokrąglona dłoń i legato",
+      "title": "Rady mistrzów — H. Parent",
+      "summary": "Zaokrąglona ręka, bliski atak i precyzyjne zwalnianie klawiszy dla czystego, nieprzerwanego legato.",
       "theoryBlocks": [
         {
           "kind": "paragraph",
-          "text": "Trzymaj dłoń zaokrągloną i uderzaj klawisz z bliska. Wciśnij go do końca i unieś palec przy kolejnej nucie, by połączyć dźwięki legato."
+          "text": "Trzymaj rękę zaokrągloną, atakuj każdy klawisz z bardzo bliska, wciskaj go do końca i unoś palec dopiero w dokładnym momencie zabrzmienia następnej nuty, aby dźwięki łączyły się bez przerwy (dla gry legato)."
         },
         {
-          "kind": "paragraph",
-          "text": "Nie przytrzymuj klawiszy dłużej, niż to konieczne, aby dźwięki się nie zlewały. — H. Parent"
+          "kind": "callout",
+          "tone": "info",
+          "title": "H. Parent",
+          "text": "„Nigdy nie zostawiaj palców niepotrzebnie wciśniętych w klawisze, aby nie dopuścić do zlewania się dźwięków.”"
         }
       ]
     },
@@ -2577,11 +2666,14 @@
       "summary": "Wariant zastosowany do całego ćwiczenia ze sprawdzonym palcowaniem."
     },
     "p89-advice-finger-pads": {
-      "title": "Gra opuszkami palców",
+      "title": "Rady mistrzów — Isidor Philipp",
+      "summary": "Uderzaj w środek każdego klawisza miękką opuszką palca, nigdy paznokciem.",
       "theoryBlocks": [
         {
-          "kind": "paragraph",
-          "text": "Trzymaj dłoń swobodnie i miękko nad klawiaturą, z zaokrąglonymi palcami. Uderzaj w środek klawisza opuszką, nie paznokciem. — Philipp"
+          "kind": "callout",
+          "tone": "info",
+          "title": "Philipp",
+          "text": "„Ręka — zawsze spokojna i zawsze elastyczna — powinna unosić się nad klawiaturą tak, aby zakrzywione palce trafiały w środek każdego klawisza miękką opuszką, nigdy paznokciem.”"
         }
       ]
     },
@@ -2634,11 +2726,14 @@
       "summary": "Wariant zastosowany do całego ćwiczenia ze sprawdzonym palcowaniem."
     },
     "p91-advice-attentive-study": {
-      "title": "Ćwiczenie w skupieniu",
+      "title": "Rady mistrzów — Marmontel",
+      "summary": "Nawet podstawowe ćwiczenia techniczne wymagają pełnej staranności i skupienia umysłu.",
       "theoryBlocks": [
         {
-          "kind": "paragraph",
-          "text": "Nawet proste ćwiczenia techniczne wymagają staranności i skupienia. Bezmyślne, mechaniczne ruchy palców to strata czasu. — Marmontel"
+          "kind": "callout",
+          "tone": "info",
+          "title": "Marmontel",
+          "text": "„Nie sposób włożyć zbyt wiele staranności i oddania w studia techniczne, nawet te podstawowe. Mechaniczne poruszanie palcami po klawiszach, gdy myśli błąkają się gdzie indziej, to strata czasu.”"
         }
       ]
     },
@@ -2691,11 +2786,14 @@
       "summary": "Wariant zastosowany do całego ćwiczenia ze sprawdzonym palcowaniem."
     },
     "p93-advice-hand-isolation": {
-      "title": "Ćwiczenie każdą ręką osobno",
+      "title": "Rady mistrzów — Rękami osobno",
+      "summary": "Ćwicz każdą rękę osobno przy trudnych rozciągnięciach lub zwężeniach i dbaj o jednolity atak.",
       "theoryBlocks": [
         {
-          "kind": "paragraph",
-          "text": "Gdy rozciąganie lub zbliżanie palców sprawia trudność, ćwicz każdą rękę osobno. Zadbaj o jednakowy atak każdym palcem, aby zarówno gra, jak i brzmienie były równe."
+          "kind": "callout",
+          "tone": "info",
+          "title": "Rady mistrzów",
+          "text": "„Gdy rozciągnięcie lub zwężenie sprawia trudność, ćwicz każdą rękę osobno. Dbaj, by każdy palec atakował klawisz z jednakową równością — tak osiąga się równość gry i brzmienia.”"
         }
       ]
     },
@@ -2764,11 +2862,14 @@
       "summary": "Wariant zastosowany do całego ćwiczenia ze sprawdzonym palcowaniem."
     },
     "p95-advice-weak-fingers": {
-      "title": "Wzmacnianie słabszych palców",
+      "title": "Rady mistrzów — Paul Loyonnet",
+      "summary": "Wzmacniaj 4. i 5. palec bez brutalności: raczej „ugniataj” klawiaturę, niż w nią uderzaj.",
       "theoryBlocks": [
         {
-          "kind": "paragraph",
-          "text": "Ćwicząc technikę, stale wzmacniaj słabsze palce — czwarty i piąty — i wysoko je unoś. Nigdy jednak nie uderzaj w klawisze: siła nie oznacza gwałtowności. Jakbyś delikatnie „ugniatał” klawiaturę. — Paul Loyonnet"
+          "kind": "callout",
+          "tone": "info",
+          "title": "Paul Loyonnet",
+          "text": "„Ćwicząc technikę, nieustannie myśl o wzmacnianiu najsłabszych palców — 4. i 5. — unosząc je wysoko. Nigdy jednak nie uderzaj w dźwięki ostro: siła nie oznacza brutalności. Myśl raczej o „ugniataniu” klawiatury.”"
         }
       ]
     },
@@ -2821,11 +2922,14 @@
       "summary": "Wariant zastosowany do całego ćwiczenia ze sprawdzonym palcowaniem."
     },
     "p98-advice-difficult-extensions": {
-      "title": "Trudne rozciągnięcia palców",
+      "title": "Trudne rozciągnięcia — Ostrożność",
+      "summary": "Ćwicz szerokie rozciągnięcia powoli i bez napięcia; przerwij przy pierwszym sygnale zmęczenia.",
       "theoryBlocks": [
         {
-          "kind": "paragraph",
-          "text": "Trudne rozstawienia ćwicz powoli i bez napięcia. Przerwij przy pierwszym oznaku zmęczenia."
+          "kind": "callout",
+          "tone": "note",
+          "title": "Różne rozciągnięcia",
+          "text": "Ponieważ kolejne trzy ćwiczenia wymagają znacznych rozciągnięć, wykonuj je wyłącznie powoli i bez napięcia. Przerwij przy pierwszym sygnale zmęczenia."
         }
       ]
     },
@@ -2882,11 +2986,14 @@
       "summary": "Wariant zastosowany do całego ćwiczenia ze sprawdzonym palcowaniem."
     },
     "p101-advice-light-touch": {
-      "title": "Lekki dotyk",
+      "title": "Rady mistrzów — Raoul Pugno",
+      "summary": "Silne palce nie mogą spadać jak maczugi; dłoń powinna pozostać swobodna i lekka jak piórko.",
       "theoryBlocks": [
         {
-          "kind": "paragraph",
-          "text": "Mocne palce nie mogą walić w klawisze jak pałki. Zachowaj swobodę dłoni i lekki dotyk."
+          "kind": "callout",
+          "tone": "info",
+          "title": "Raoul Pugno",
+          "text": "„Silne palce nigdy nie mogą spadać na klawisze jak maczuga. Ręka powinna pozostać wolna, lekka jak piórko.”"
         }
       ]
     },
@@ -2993,6 +3100,276 @@
     "p105.11-memoire-20": {
       "title": "Ćwiczenie pamięciowe · 20",
       "summary": "Pełny, rozwinięty zapis Le Déliateur ze sprawdzonym palcowaniem. Zachowuj równy rytm i artykulację."
+    },
+    "p11-advice-lavignac": {
+      "title": "Powtarzanie wariantów i rada A. Lavignaca",
+      "summary": "Wracaj do wcześniejszych ćwiczeń w wariantach z małych nut i wyrób nawyk powolnej, uważnej gry.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Powtórz ćwiczenia z wariantami w małych nutach"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Teraz, gdy czujesz się swobodnie w licznych kombinacjach rytmów i artykulacji, bardzo pożyteczne będzie powrócenie do wcześniejszych ćwiczeń (od strony 4) z użyciem wariantów wydrukowanych małymi nutami."
+        },
+        {
+          "kind": "callout",
+          "tone": "info",
+          "title": "Rady mistrzów — A. Lavignac",
+          "text": "„Wyrób w sobie nawyk powolnego ćwiczenia; opieraj się pokusie pędzenia przez gamy czy szybkie pasaże… Zawsze słuchaj siebie i dąż do pięknego brzmienia.”"
+        }
+      ]
+    },
+    "p14-advice-diemer": {
+      "title": "Rady mistrzów — Diémer",
+      "summary": "Ćwicz wyczucie topografii klawiatury, unikając spoglądania na klawisze.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Gra bez patrzenia na klawiaturę"
+        },
+        {
+          "kind": "callout",
+          "tone": "info",
+          "title": "Rady mistrzów — Diémer",
+          "text": "„Ćwicz te zadania, unikając w miarę możliwości patrzenia na klawiaturę: dzięki częstemu powtarzaniu tych samych interwałów palce przyzwyczają się znajdować je pewnie i łatwo same z siebie.”"
+        }
+      ]
+    },
+    "p15-part2-wrist-intro": {
+      "title": "Część druga — Ruchy nadgarstka",
+      "summary": "Przejście od ćwiczeń palcowych z biernym nadgarstkiem do pionowych i bocznych ruchów nadgarstka.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Pionowe i boczne ruchy nadgarstka"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Po Części pierwszej — poświęconej ćwiczeniu palców przy biernym nadgarstku i ramieniu — przechodzimy teraz do właściwych ruchów nadgarstka: pionowych i bocznych."
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Ruchy pionowe pozwalają urozmaicać atak i barwę dźwięku, wnosząc swobodę i pewność do gry.",
+            "Ruchy boczne, których znaczenia nie sposób przecenić, są niezbędne przy każdej zmianie pozycji ręki — zwłaszcza przy podkładaniu kciuka."
+          ]
+        },
+        {
+          "kind": "paragraph",
+          "text": "Ruchy ramienia wymagające szczególnej uwagi będą omawiane przy ćwiczeniach, w których naturalnie się pojawiają."
+        }
+      ]
+    },
+    "p44-gammes-fusees-chromatiques-guide": {
+      "title": "Gamy „rakietowe” i przygotowanie chromatyczne",
+      "summary": "Urozmaicaj artykulację i dynamikę bez utraty równości oraz opanuj oba główne palcowania gamy chromatycznej.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Gamy „rakietowe” — Atak, dynamika i kontrola"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Następnie ćwicz te gamy różnymi artykulacjami: Legato (powoli), Staccato palcowym (w umiarkowanym tempie) i Leggierissimo (szybko), oraz z różną dynamiką: f, p, pp, pp < f, f > pp, pp < f > pp, f > pp < f itd."
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Prędkość pod kontrolą",
+          "text": "Osiągaj coraz większą szybkość, ale nigdy kosztem regularności i równości. Tak jak kierowca musi zawsze panować nad samochodem, pianista musi zawsze panować nad palcami i dopasowywać tempo do aktualnej kontroli."
+        },
+        {
+          "kind": "heading",
+          "level": 3,
+          "text": "Gamy chromatyczne"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Dobrze jest ćwiczyć niemal jednocześnie oba podstawowe palcowania gamy chromatycznej."
+        }
+      ]
+    },
+    "p47-arpeges-intro": {
+      "title": "Wprowadzenie do pasaży (arpeggiów)",
+      "summary": "Zastosowanie szerszego ruchu podkładania kciuka i osobne ćwiczenie szerokich rozpiętości.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Podkładanie kciuka w arpeggiach"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Ruch podkładania kciuka jest dokładnie taki sam jak w gamach, tylko ma większą amplitudę."
+        },
+        {
+          "kind": "callout",
+          "tone": "note",
+          "title": "Szerokie rozciągnięcia",
+          "text": "Wyłącznie dla dużych dłoni — ćwicz każdą rękę osobno, bez napięcia."
+        }
+      ]
+    },
+    "p57-doubles-notes-tierces-guide": {
+      "title": "Przygotowanie do gam w tercjach",
+      "summary": "Ściśle równoczesny atak, płynne zmiany pozycji bez szarpnięć i ćwiczenie obu palcowań a) oraz b).",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Podwójne dźwięki — Przygotowanie tercji"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Zacznij bardzo powoli od zdecydowanego ataku palców. Upewnij się, że oba dźwięki każdej tercji brzmią ściśle razem."
+        },
+        {
+          "kind": "list",
+          "ordered": true,
+          "items": [
+            "Unikaj szarpnięć przy zmianie pozycji ręki: 5/3 → 3/1 oraz 5/3 → 2/1.",
+            "Ćwicz zadania 1, 2 i 3a: najpierw z palcowaniem a), następnie z palcowaniem b)."
+          ]
+        }
+      ]
+    },
+    "p63-doubles-notes-chromatiques-guide": {
+      "title": "Gamy chromatyczne w tercjach i kwartach",
+      "summary": "Ślizganie kciuka i palca wskazującego wspierane bocznym przesunięciem nadgarstka i lekkim przechyleniem ręki.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Płynne Legato w chromatycznych podwójnych dźwiękach"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Zalecane tutaj palcowanie dla gam chromatycznych w tercjach i kwartach — z prześlizgiwaniem palca wskazującego i kciuka — ułatwia boczne przesunięcie nadgarstka, wspomagane lekkim przechyleniem ręki w kierunku ruchu gamy: w prawo w górę, w lewo w dół."
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Prawdziwe Legato",
+          "text": "Płynnie wykonane palcowanie zapewnia bezszwowe legato."
+        }
+      ]
+    },
+    "p65-doubles-notes-staccato-octaves-guide": {
+      "title": "Podwójne dźwięki staccato i oktawy",
+      "summary": "Wariant dla mniejszych dłoni oraz przejście od lekkich oktaw nadgarstkowych do mocnych oktaw przedramieniowych.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Podwójne dźwięki staccato (małe dłonie)"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Pianiści o mniejszych dłoniach, którzy nie są jeszcze gotowi na oktawy, skorzystają z ćwiczenia tych dwóch zadań zgodnie ze wskazaniami do nr 8 i 9."
+        },
+        {
+          "kind": "heading",
+          "level": 3,
+          "text": "Ćwiczenie oktaw"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Zacznij pp i leggiero z nadgarstka. Stopniowo zwiększaj wolumen, coraz mocniej angażując przedramię i usztywniając nadgarstek na tyle, by w dynamice f nadgarstek i przedramię poruszały się jako jedna spójna całość."
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Gamy oktawowe",
+          "text": "Ćwicz gamy oktawowe we wszystkich tonacjach durowych i molowych: 1) pp, leggierissimo, z nadgarstka; 2) f, oddzielnie, z przedramienia — używając 4. palca na czarnych klawiszach wszędzie, gdzie pozwala na to rozpiętość dłoni."
+        }
+      ]
+    },
+    "p67-octaves-liees-guide": {
+      "title": "Oktawy legato",
+      "summary": "Płynne prześlizgiwanie z ciężarem na zewnętrznej stronie ręki (4. i 5. palec) oraz lekkim, elastycznym kciukiem.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Płynne łączenie oktaw"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Ponieważ absolutne legato w gamach oktawowych jest niemożliwe, prześlizguj się możliwie najpłynniej z jednej oktawy do drugiej przy pomocy bardzo lekkiego bocznego ruchu nadgarstka."
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Równowaga ciężaru",
+          "text": "Przenieś ciężar dłoni ku jej zewnętrznej krawędzi (palce 4. i 5.), utrzymując kciuk lekki i możliwie najbardziej elastyczny."
+        }
+      ]
+    },
+    "p69-deplacements-accords-guide": {
+      "title": "Skoki, akordy, Staccato i Legatissimo",
+      "summary": "Boczny impet w skokach, ciężar ciała w akordach oraz Staccato i Legatissimo według Chopin–Van de Velde.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Szybkie skoki (Déplacements)"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Aby nadać szybkim skokom większy rozmach, połącz ruch przedramienia w górę i w dół z czysto bocznym ślizgiem nadgarstka — od lewej do prawej lub od prawej do lewej, zależnie od kierunku ruchu."
+        },
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Gra akordów"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Atakuj z dość niewielkiej odległości rozluźnionym ramieniem, ustawiając dłoń podczas każdej pauzy dokładnie nad kolejnym akordem. Przed każdym akordem lekko unieś barki i ramiona, by naturalnie wykorzystać ciężar ciała. Wsłuchuj się uważnie w pełne, „okrągłe” brzmienie pozbawione ostrości."
+        },
+        {
+          "kind": "callout",
+          "tone": "note",
+          "title": "Małe dłonie",
+          "text": "Osoby o mniejszych dłoniach mogą ćwiczyć tę samą zasadę, pomijając najniższy dźwięk — wtedy lewa ręka gra po prostu o oktawę niżej."
+        },
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "System Chopin–Van de Velde (ciąg dalszy)"
+        },
+        {
+          "kind": "list",
+          "ordered": true,
+          "items": [
+            "2°. STACCATO: Uderzaj każdą nutę szybkim, precyzyjnym szarpnięciem palca wspartym bardzo lekkim ruchem nadgarstka, utrzymując ramię spokojne, lecz w pełni elastyczne. Polecane przez Chopina ćwiczenie staccato zwalcza ciężkość i wyrównuje siłę palców, przezwyciężając naturalną słabość 4. i 5. palca.",
+            "3°. LEGATISSIMO (bardzo ścisłe łączenie): Trzymaj palce bardzo blisko klawiszy i niejako ślizgaj się z nuty na nutę równomiernie, bez żadnego szarpnięcia."
+          ]
+        }
+      ]
+    },
+    "p70.10-arpeges-4-notes-5-a": {
+      "title": "Arpeggio 4-dźwiękowe · 5 (a — Tylko prawa ręka)",
+      "summary": "Pełny, rozwinięty zapis Le Déliateur ze sprawdzonym palcowaniem. Zachowuj równy rytm i artykulację. (Tylko prawa ręka)"
+    },
+    "p70.10-arpeges-4-notes-5-b": {
+      "title": "Arpeggio 4-dźwiękowe · 5 (b — Tylko lewa ręka)",
+      "summary": "Pełny, rozwinięty zapis Le Déliateur ze sprawdzonym palcowaniem. Zachowuj równy rytm i artykulację. (Tylko lewa ręka)"
+    },
+    "p70.11-arpeges-4-notes-6-a": {
+      "title": "Arpeggio 4-dźwiękowe · 6 (a — Tylko prawa ręka)",
+      "summary": "Pełny, rozwinięty zapis Le Déliateur ze sprawdzonym palcowaniem. Zachowuj równy rytm i artykulację. (Tylko prawa ręka)"
+    },
+    "p70.11-arpeges-4-notes-6-b": {
+      "title": "Arpeggio 4-dźwiękowe · 6 (b — Tylko lewa ręka)",
+      "summary": "Pełny, rozwinięty zapis Le Déliateur ze sprawdzonym palcowaniem. Zachowuj równy rytm i artykulację. (Tylko lewa ręka)"
     }
   },
   "scoreText": {

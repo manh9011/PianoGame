@@ -1,4 +1,5 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE score-partwise PUBLIC "-//Recordare//DTD MusicXML 3.1 Partwise//EN" "http://www.musicxml.org/dtds/partwise.dtd">
 <score-partwise version="4.0">
   <work>
     <work-title>Le Déliateur — Accords, grandes mains (trang PDF 70)</work-title>
@@ -1381,8 +1382,9 @@
           <beat-type>4</beat-type>
         </time>
         <clef>
-          <sign>F</sign>
-          <line>4</line>
+          <sign>G</sign>
+          <line>2</line>
+          <clef-octave-change>-2</clef-octave-change>
         </clef>
       </attributes>
       <note>
@@ -1391,7 +1393,7 @@
           <octave>2</octave>
         </pitch>
         <duration>2</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>quarter</type>
       </note>
       <note>
@@ -1401,7 +1403,7 @@
           <octave>2</octave>
         </pitch>
         <duration>2</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>quarter</type>
       </note>
       <note>
@@ -1411,7 +1413,7 @@
           <octave>2</octave>
         </pitch>
         <duration>2</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>quarter</type>
       </note>
       <note>
@@ -1421,13 +1423,13 @@
           <octave>3</octave>
         </pitch>
         <duration>2</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>quarter</type>
       </note>
       <note>
         <rest />
         <duration>2</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>quarter</type>
       </note>
       <note>
@@ -1436,7 +1438,7 @@
           <octave>3</octave>
         </pitch>
         <duration>2</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>quarter</type>
       </note>
       <note>
@@ -1446,7 +1448,7 @@
           <octave>3</octave>
         </pitch>
         <duration>2</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>quarter</type>
       </note>
       <note>
@@ -1456,7 +1458,7 @@
           <octave>3</octave>
         </pitch>
         <duration>2</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>quarter</type>
       </note>
       <note>
@@ -1466,13 +1468,13 @@
           <octave>4</octave>
         </pitch>
         <duration>2</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>quarter</type>
       </note>
       <note>
         <rest />
         <duration>2</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>quarter</type>
       </note>
     </measure>
@@ -1483,7 +1485,7 @@
           <octave>2</octave>
         </pitch>
         <duration>2</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>quarter</type>
       </note>
       <note>
@@ -1493,7 +1495,7 @@
           <octave>2</octave>
         </pitch>
         <duration>2</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>quarter</type>
       </note>
       <note>
@@ -1503,7 +1505,7 @@
           <octave>2</octave>
         </pitch>
         <duration>2</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>quarter</type>
       </note>
       <note>
@@ -1513,13 +1515,13 @@
           <octave>3</octave>
         </pitch>
         <duration>2</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>quarter</type>
       </note>
       <note>
         <rest />
         <duration>2</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>quarter</type>
       </note>
       <note>
@@ -1528,7 +1530,7 @@
           <octave>3</octave>
         </pitch>
         <duration>2</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>quarter</type>
       </note>
       <note>
@@ -1538,7 +1540,7 @@
           <octave>3</octave>
         </pitch>
         <duration>2</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>quarter</type>
       </note>
       <note>
@@ -1548,7 +1550,7 @@
           <octave>3</octave>
         </pitch>
         <duration>2</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>quarter</type>
       </note>
       <note>
@@ -1558,13 +1560,13 @@
           <octave>4</octave>
         </pitch>
         <duration>2</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>quarter</type>
       </note>
       <note>
         <rest />
         <duration>2</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>quarter</type>
       </note>
     </measure>
@@ -1575,7 +1577,7 @@
           <octave>2</octave>
         </pitch>
         <duration>2</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>quarter</type>
       </note>
       <note>
@@ -1585,7 +1587,7 @@
           <octave>2</octave>
         </pitch>
         <duration>2</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>quarter</type>
       </note>
       <note>
@@ -1595,7 +1597,7 @@
           <octave>2</octave>
         </pitch>
         <duration>2</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>quarter</type>
       </note>
       <note>
@@ -1605,13 +1607,13 @@
           <octave>3</octave>
         </pitch>
         <duration>2</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>quarter</type>
       </note>
       <note>
         <rest />
         <duration>2</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>quarter</type>
       </note>
       <note>
@@ -1620,7 +1622,7 @@
           <octave>3</octave>
         </pitch>
         <duration>2</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>quarter</type>
       </note>
       <note>
@@ -1630,7 +1632,7 @@
           <octave>3</octave>
         </pitch>
         <duration>2</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>quarter</type>
       </note>
       <note>
@@ -1640,7 +1642,7 @@
           <octave>3</octave>
         </pitch>
         <duration>2</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>quarter</type>
       </note>
       <note>
@@ -1650,13 +1652,13 @@
           <octave>4</octave>
         </pitch>
         <duration>2</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>quarter</type>
       </note>
       <note>
         <rest />
         <duration>2</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>quarter</type>
       </note>
     </measure>
@@ -1667,7 +1669,7 @@
           <octave>2</octave>
         </pitch>
         <duration>2</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>quarter</type>
       </note>
       <note>
@@ -1677,7 +1679,7 @@
           <octave>2</octave>
         </pitch>
         <duration>2</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>quarter</type>
       </note>
       <note>
@@ -1687,7 +1689,7 @@
           <octave>3</octave>
         </pitch>
         <duration>2</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>quarter</type>
       </note>
       <note>
@@ -1697,13 +1699,13 @@
           <octave>3</octave>
         </pitch>
         <duration>2</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>quarter</type>
       </note>
       <note>
         <rest />
         <duration>2</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>quarter</type>
       </note>
       <note>
@@ -1712,7 +1714,7 @@
           <octave>3</octave>
         </pitch>
         <duration>2</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>quarter</type>
       </note>
       <note>
@@ -1722,7 +1724,7 @@
           <octave>3</octave>
         </pitch>
         <duration>2</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>quarter</type>
       </note>
       <note>
@@ -1732,7 +1734,7 @@
           <octave>4</octave>
         </pitch>
         <duration>2</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>quarter</type>
       </note>
       <note>
@@ -1742,13 +1744,13 @@
           <octave>4</octave>
         </pitch>
         <duration>2</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>quarter</type>
       </note>
       <note>
         <rest />
         <duration>2</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>quarter</type>
       </note>
     </measure>
@@ -1759,7 +1761,7 @@
           <octave>2</octave>
         </pitch>
         <duration>2</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>quarter</type>
       </note>
       <note>
@@ -1769,7 +1771,7 @@
           <octave>2</octave>
         </pitch>
         <duration>2</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>quarter</type>
       </note>
       <note>
@@ -1779,7 +1781,7 @@
           <octave>3</octave>
         </pitch>
         <duration>2</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>quarter</type>
       </note>
       <note>
@@ -1789,13 +1791,13 @@
           <octave>3</octave>
         </pitch>
         <duration>2</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>quarter</type>
       </note>
       <note>
         <rest />
         <duration>2</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>quarter</type>
       </note>
       <note>
@@ -1804,7 +1806,7 @@
           <octave>3</octave>
         </pitch>
         <duration>2</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>quarter</type>
       </note>
       <note>
@@ -1814,7 +1816,7 @@
           <octave>3</octave>
         </pitch>
         <duration>2</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>quarter</type>
       </note>
       <note>
@@ -1824,7 +1826,7 @@
           <octave>4</octave>
         </pitch>
         <duration>2</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>quarter</type>
       </note>
       <note>
@@ -1834,13 +1836,13 @@
           <octave>4</octave>
         </pitch>
         <duration>2</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>quarter</type>
       </note>
       <note>
         <rest />
         <duration>2</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>quarter</type>
       </note>
     </measure>
@@ -1851,7 +1853,7 @@
           <octave>2</octave>
         </pitch>
         <duration>2</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>quarter</type>
       </note>
       <note>
@@ -1861,7 +1863,7 @@
           <octave>3</octave>
         </pitch>
         <duration>2</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>quarter</type>
       </note>
       <note>
@@ -1871,7 +1873,7 @@
           <octave>3</octave>
         </pitch>
         <duration>2</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>quarter</type>
       </note>
       <note>
@@ -1881,13 +1883,13 @@
           <octave>3</octave>
         </pitch>
         <duration>2</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>quarter</type>
       </note>
       <note>
         <rest />
         <duration>2</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>quarter</type>
       </note>
       <note>
@@ -1896,7 +1898,7 @@
           <octave>3</octave>
         </pitch>
         <duration>2</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>quarter</type>
       </note>
       <note>
@@ -1906,7 +1908,7 @@
           <octave>4</octave>
         </pitch>
         <duration>2</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>quarter</type>
       </note>
       <note>
@@ -1916,7 +1918,7 @@
           <octave>4</octave>
         </pitch>
         <duration>2</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>quarter</type>
       </note>
       <note>
@@ -1926,13 +1928,13 @@
           <octave>4</octave>
         </pitch>
         <duration>2</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>quarter</type>
       </note>
       <note>
         <rest />
         <duration>2</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>quarter</type>
       </note>
     </measure>
@@ -1943,7 +1945,7 @@
           <octave>2</octave>
         </pitch>
         <duration>2</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>quarter</type>
       </note>
       <note>
@@ -1953,7 +1955,7 @@
           <octave>3</octave>
         </pitch>
         <duration>2</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>quarter</type>
       </note>
       <note>
@@ -1963,7 +1965,7 @@
           <octave>3</octave>
         </pitch>
         <duration>2</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>quarter</type>
       </note>
       <note>
@@ -1973,13 +1975,13 @@
           <octave>3</octave>
         </pitch>
         <duration>2</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>quarter</type>
       </note>
       <note>
         <rest />
         <duration>2</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>quarter</type>
       </note>
       <note>
@@ -1988,7 +1990,7 @@
           <octave>3</octave>
         </pitch>
         <duration>2</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>quarter</type>
       </note>
       <note>
@@ -1998,7 +2000,7 @@
           <octave>4</octave>
         </pitch>
         <duration>2</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>quarter</type>
       </note>
       <note>
@@ -2008,7 +2010,7 @@
           <octave>4</octave>
         </pitch>
         <duration>2</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>quarter</type>
       </note>
       <note>
@@ -2018,13 +2020,13 @@
           <octave>4</octave>
         </pitch>
         <duration>2</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>quarter</type>
       </note>
       <note>
         <rest />
         <duration>2</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>quarter</type>
       </note>
     </measure>
@@ -2035,7 +2037,7 @@
           <octave>4</octave>
         </pitch>
         <duration>2</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>quarter</type>
       </note>
       <note>
@@ -2045,7 +2047,7 @@
           <octave>4</octave>
         </pitch>
         <duration>2</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>quarter</type>
       </note>
       <note>
@@ -2055,7 +2057,7 @@
           <octave>4</octave>
         </pitch>
         <duration>2</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>quarter</type>
       </note>
       <note>
@@ -2065,13 +2067,13 @@
           <octave>5</octave>
         </pitch>
         <duration>2</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>quarter</type>
       </note>
       <note>
         <rest />
         <duration>2</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>quarter</type>
       </note>
       <note>
@@ -2080,7 +2082,7 @@
           <octave>3</octave>
         </pitch>
         <duration>2</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>quarter</type>
       </note>
       <note>
@@ -2090,7 +2092,7 @@
           <octave>3</octave>
         </pitch>
         <duration>2</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>quarter</type>
       </note>
       <note>
@@ -2100,7 +2102,7 @@
           <octave>3</octave>
         </pitch>
         <duration>2</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>quarter</type>
       </note>
       <note>
@@ -2110,13 +2112,13 @@
           <octave>4</octave>
         </pitch>
         <duration>2</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>quarter</type>
       </note>
       <note>
         <rest />
         <duration>2</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>quarter</type>
       </note>
     </measure>
@@ -2127,7 +2129,7 @@
           <octave>3</octave>
         </pitch>
         <duration>2</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>quarter</type>
       </note>
       <note>
@@ -2137,7 +2139,7 @@
           <octave>4</octave>
         </pitch>
         <duration>2</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>quarter</type>
       </note>
       <note>
@@ -2147,7 +2149,7 @@
           <octave>4</octave>
         </pitch>
         <duration>2</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>quarter</type>
       </note>
       <note>
@@ -2157,13 +2159,13 @@
           <octave>4</octave>
         </pitch>
         <duration>2</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>quarter</type>
       </note>
       <note>
         <rest />
         <duration>2</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>quarter</type>
       </note>
       <note>
@@ -2172,7 +2174,7 @@
           <octave>2</octave>
         </pitch>
         <duration>2</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>quarter</type>
       </note>
       <note>
@@ -2182,7 +2184,7 @@
           <octave>3</octave>
         </pitch>
         <duration>2</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>quarter</type>
       </note>
       <note>
@@ -2192,7 +2194,7 @@
           <octave>3</octave>
         </pitch>
         <duration>2</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>quarter</type>
       </note>
       <note>
@@ -2202,13 +2204,13 @@
           <octave>3</octave>
         </pitch>
         <duration>2</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>quarter</type>
       </note>
       <note>
         <rest />
         <duration>2</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>quarter</type>
       </note>
     </measure>
@@ -2219,7 +2221,7 @@
           <octave>3</octave>
         </pitch>
         <duration>2</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>quarter</type>
       </note>
       <note>
@@ -2229,7 +2231,7 @@
           <octave>4</octave>
         </pitch>
         <duration>2</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>quarter</type>
       </note>
       <note>
@@ -2239,7 +2241,7 @@
           <octave>4</octave>
         </pitch>
         <duration>2</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>quarter</type>
       </note>
       <note>
@@ -2249,13 +2251,13 @@
           <octave>4</octave>
         </pitch>
         <duration>2</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>quarter</type>
       </note>
       <note>
         <rest />
         <duration>2</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>quarter</type>
       </note>
       <note>
@@ -2264,7 +2266,7 @@
           <octave>2</octave>
         </pitch>
         <duration>2</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>quarter</type>
       </note>
       <note>
@@ -2274,7 +2276,7 @@
           <octave>3</octave>
         </pitch>
         <duration>2</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>quarter</type>
       </note>
       <note>
@@ -2284,7 +2286,7 @@
           <octave>3</octave>
         </pitch>
         <duration>2</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>quarter</type>
       </note>
       <note>
@@ -2294,13 +2296,13 @@
           <octave>3</octave>
         </pitch>
         <duration>2</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>quarter</type>
       </note>
       <note>
         <rest />
         <duration>2</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>quarter</type>
       </note>
     </measure>
@@ -2311,7 +2313,7 @@
           <octave>3</octave>
         </pitch>
         <duration>2</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>quarter</type>
       </note>
       <note>
@@ -2321,7 +2323,7 @@
           <octave>3</octave>
         </pitch>
         <duration>2</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>quarter</type>
       </note>
       <note>
@@ -2331,7 +2333,7 @@
           <octave>4</octave>
         </pitch>
         <duration>2</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>quarter</type>
       </note>
       <note>
@@ -2341,13 +2343,13 @@
           <octave>4</octave>
         </pitch>
         <duration>2</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>quarter</type>
       </note>
       <note>
         <rest />
         <duration>2</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>quarter</type>
       </note>
       <note>
@@ -2356,7 +2358,7 @@
           <octave>2</octave>
         </pitch>
         <duration>2</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>quarter</type>
       </note>
       <note>
@@ -2366,7 +2368,7 @@
           <octave>2</octave>
         </pitch>
         <duration>2</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>quarter</type>
       </note>
       <note>
@@ -2376,7 +2378,7 @@
           <octave>3</octave>
         </pitch>
         <duration>2</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>quarter</type>
       </note>
       <note>
@@ -2386,13 +2388,13 @@
           <octave>3</octave>
         </pitch>
         <duration>2</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>quarter</type>
       </note>
       <note>
         <rest />
         <duration>2</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>quarter</type>
       </note>
     </measure>
@@ -2403,7 +2405,7 @@
           <octave>3</octave>
         </pitch>
         <duration>2</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>quarter</type>
       </note>
       <note>
@@ -2413,7 +2415,7 @@
           <octave>3</octave>
         </pitch>
         <duration>2</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>quarter</type>
       </note>
       <note>
@@ -2423,7 +2425,7 @@
           <octave>4</octave>
         </pitch>
         <duration>2</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>quarter</type>
       </note>
       <note>
@@ -2433,13 +2435,13 @@
           <octave>4</octave>
         </pitch>
         <duration>2</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>quarter</type>
       </note>
       <note>
         <rest />
         <duration>2</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>quarter</type>
       </note>
       <note>
@@ -2448,7 +2450,7 @@
           <octave>2</octave>
         </pitch>
         <duration>2</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>quarter</type>
       </note>
       <note>
@@ -2458,7 +2460,7 @@
           <octave>2</octave>
         </pitch>
         <duration>2</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>quarter</type>
       </note>
       <note>
@@ -2468,7 +2470,7 @@
           <octave>3</octave>
         </pitch>
         <duration>2</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>quarter</type>
       </note>
       <note>
@@ -2478,13 +2480,13 @@
           <octave>3</octave>
         </pitch>
         <duration>2</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>quarter</type>
       </note>
       <note>
         <rest />
         <duration>2</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>quarter</type>
       </note>
     </measure>
@@ -2495,7 +2497,7 @@
           <octave>3</octave>
         </pitch>
         <duration>2</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>quarter</type>
       </note>
       <note>
@@ -2505,7 +2507,7 @@
           <octave>3</octave>
         </pitch>
         <duration>2</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>quarter</type>
       </note>
       <note>
@@ -2515,7 +2517,7 @@
           <octave>3</octave>
         </pitch>
         <duration>2</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>quarter</type>
       </note>
       <note>
@@ -2525,13 +2527,13 @@
           <octave>4</octave>
         </pitch>
         <duration>2</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>quarter</type>
       </note>
       <note>
         <rest />
         <duration>2</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>quarter</type>
       </note>
       <note>
@@ -2540,7 +2542,7 @@
           <octave>2</octave>
         </pitch>
         <duration>2</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>quarter</type>
       </note>
       <note>
@@ -2550,7 +2552,7 @@
           <octave>2</octave>
         </pitch>
         <duration>2</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>quarter</type>
       </note>
       <note>
@@ -2560,7 +2562,7 @@
           <octave>2</octave>
         </pitch>
         <duration>2</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>quarter</type>
       </note>
       <note>
@@ -2570,13 +2572,13 @@
           <octave>3</octave>
         </pitch>
         <duration>2</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>quarter</type>
       </note>
       <note>
         <rest />
         <duration>2</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>quarter</type>
       </note>
     </measure>
@@ -2587,7 +2589,7 @@
           <octave>3</octave>
         </pitch>
         <duration>2</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>quarter</type>
       </note>
       <note>
@@ -2597,7 +2599,7 @@
           <octave>3</octave>
         </pitch>
         <duration>2</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>quarter</type>
       </note>
       <note>
@@ -2607,7 +2609,7 @@
           <octave>3</octave>
         </pitch>
         <duration>2</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>quarter</type>
       </note>
       <note>
@@ -2617,13 +2619,13 @@
           <octave>4</octave>
         </pitch>
         <duration>2</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>quarter</type>
       </note>
       <note>
         <rest />
         <duration>2</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>quarter</type>
       </note>
       <note>
@@ -2632,7 +2634,7 @@
           <octave>2</octave>
         </pitch>
         <duration>2</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>quarter</type>
       </note>
       <note>
@@ -2642,7 +2644,7 @@
           <octave>2</octave>
         </pitch>
         <duration>2</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>quarter</type>
       </note>
       <note>
@@ -2652,7 +2654,7 @@
           <octave>2</octave>
         </pitch>
         <duration>2</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>quarter</type>
       </note>
       <note>
@@ -2662,13 +2664,13 @@
           <octave>3</octave>
         </pitch>
         <duration>2</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>quarter</type>
       </note>
       <note>
         <rest />
         <duration>2</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>quarter</type>
       </note>
     </measure>
@@ -2679,7 +2681,7 @@
           <octave>2</octave>
         </pitch>
         <duration>8</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>whole</type>
       </note>
       <note>
@@ -2689,7 +2691,7 @@
           <octave>2</octave>
         </pitch>
         <duration>8</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>whole</type>
       </note>
       <note>
@@ -2699,7 +2701,7 @@
           <octave>2</octave>
         </pitch>
         <duration>8</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>whole</type>
       </note>
       <note>
@@ -2709,7 +2711,7 @@
           <octave>3</octave>
         </pitch>
         <duration>8</duration>
-        <voice>1</voice>
+        <voice>2</voice>
         <type>whole</type>
       </note>
       <barline>

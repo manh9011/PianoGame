@@ -57,17 +57,21 @@
   },
   "lessons": {
     "tenues-introduction": {
-      "title": "持续音与手指独立性",
-      "summary": "保持全音符按键，以培养手指的独立性。",
+      "title": "保留音 — 热身练习",
+      "summary": "每天 2–3 分钟的固定手位热身，用以培养手指独立性与柔韧性。",
       "theoryBlocks": [
         {
           "kind": "heading",
           "level": 2,
-          "text": "持续音与手指独立性"
+          "text": "保留音与手指独立性"
         },
         {
           "kind": "paragraph",
-          "text": "建议每次坐到钢琴前，先用两三分钟练习本书开头的练习。保持音使手在键盘上有了支点，让各指能独立活动。放松、灵活地弹奏这些练习，就像给肌肉做按摩一样。"
+          "text": "坐到钢琴前，先花两三分钟练习本书开篇的这些练习。通过保留音将手稳固在键盘上，其目的是让每一根手指都能够彼此独立。"
+        },
+        {
+          "kind": "paragraph",
+          "text": "若能在完全放松柔韧的状态下完成，这些练习就像一次真正的肌肉按摩。"
         },
         {
           "kind": "heading",
@@ -77,8 +81,8 @@
         {
           "kind": "callout",
           "tone": "tip",
-          "title": "聆听与放松",
-          "text": "用很慢的速度放松地弹奏，将琴键按到底，仔细聆听圆润饱满的音色。弹全音符的手指要把琴键按到底，保持足够的时值。"
+          "title": "圆润音色与稳固支撑",
+          "text": "请非常缓慢地练习，把手指深深按入琴键，同时倾听“圆润”而饱满的音色。按住全音符的手指必须在整个时值内稳稳地贴住键底。"
         }
       ]
     },
@@ -122,25 +126,40 @@
     },
     "methode-de-travail": {
       "title": "练习方法",
-      "summary": "交替使用标明的奏法；保持放松，切勿用力过猛。",
+      "summary": "Chopin–Van de Velde 体系：三种核心奏法与缓慢柔韧的练习。",
       "theoryBlocks": [
         {
           "kind": "heading",
           "level": 2,
-          "text": "三种奏法"
+          "text": "Chopin–Van de Velde 体系"
+        },
+        {
+          "kind": "paragraph",
+          "text": "交替使用以下三种基本奏法来练习这些曲目："
         },
         {
           "kind": "list",
           "ordered": true,
           "items": [
-            "连奏—轻柔强调每个起音，同时保持音符连贯。",
-            "手指断奏——音符彼此分开。",
-            "极连奏——音符紧密连贯。"
+            "Legato-Louré（连奏重音）：平滑地连接各音，同时赋予每个音柔和的分量。",
+            "Staccato（手指断奏）：由精准的手指动作发出的清脆、断开的音。",
+            "Legatissimo（极连奏）：连接得极为紧密，从一个琴键均匀地滑向下一个琴键。"
           ]
         },
         {
+          "kind": "callout",
+          "tone": "note",
+          "title": "慢练的黄金法则",
+          "text": "请记住，所有慢练都必须在柔韧放松的状态下进行，仔细倾听音色，切勿僵硬用力。"
+        },
+        {
+          "kind": "heading",
+          "level": 3,
+          "text": "1°. Legato-Louré"
+        },
+        {
           "kind": "paragraph",
-          "text": "慢练时要放松，聆听音色，切勿用力过猛。手指保持弯曲，并略微抬离键盘；每个琴键都要深入按下，但不可僵硬；手腕和手臂始终保持完全放松。"
+          "text": "保持手指弯曲圆润并略高于键盘，每个键都要深深按下但不可生硬。手腕与手臂始终保持完全柔韧。"
         }
       ]
     },
@@ -153,13 +172,24 @@
     },
     "rhythm-syncopation": {
       "title": "节奏与切分音",
-      "summary": "先慢速练习，再逐渐加快。严格按照标出的节奏演奏。",
+      "summary": "强调每一个切分音且切勿抢拍，通过系统练习培养节奏感。",
       "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "演奏切分音"
+        },
         {
           "kind": "callout",
           "tone": "tip",
-          "title": "切分音",
-          "text": "每个切分音都要有力地强调，最重要的是不要抢拍。"
+          "title": "强调但不抢拍",
+          "text": "有力地强调每一个切分音，最重要的是千万不要抢拍。"
+        },
+        {
+          "kind": "callout",
+          "tone": "info",
+          "title": "大师箴言 — Paderewski",
+          "text": "“节奏感是音乐气质最可靠的标志，然而天生欠缺这一能力的人，也可以通过学习来获得。”"
         }
       ]
     },
@@ -496,32 +526,56 @@
       "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
     },
     "p16-poignet-decontraction-guide": {
-      "title": "理论 — 放松手腕（垂直动作）",
-      "summary": "利用手臂自然重量的3个步骤及踏板提示。",
+      "title": "放松手腕 — 借由松弛落键",
+      "summary": "3 幅图示讲解垂直落腕步骤、四拍分解、踏板配合与二音连线。",
       "theoryBlocks": [
         {
           "kind": "heading",
           "level": 2,
-          "text": "通过放松柔化手腕（垂直动作）"
+          "text": "a) 借由松弛（垂直动作）"
         },
         {
           "kind": "paragraph",
-          "text": "利用手臂和手掌的自然重量发声，保持手腕完全放松不僵硬。"
+          "text": "利用手臂与手掌的自然重量弹出圆润、饱满的声音，手腕不带任何紧张或僵硬。"
         },
         {
-          "kind": "list",
-          "ordered": true,
+          "kind": "figures",
+          "columns": 3,
           "items": [
-            "抬起手臂，手腕保持完全放松。",
-            "让手臂和手依靠自身重量自然落向琴键。",
-            "手指按下琴键后，手腕继续柔和地沉落至键盘平面以下。"
+            {
+              "imagePath": "images/p16-decontraction-1.webp",
+              "alt": "手腕完全放松，手抬高在琴键上方",
+              "caption": "1. 抬起手臂，手腕保持完全放松。"
+            },
+            {
+              "imagePath": "images/p16-decontraction-2.webp",
+              "alt": "手臂和手掌靠自身自然重量落向琴键",
+              "caption": "2. 让手臂和手掌靠自身重量自然落在琴键上。"
+            },
+            {
+              "imagePath": "images/p16-decontraction-3.webp",
+              "alt": "手指按住琴键的同时，手腕柔顺地沉低于键盘平面",
+              "caption": "3. 手指按下琴键后，手腕继续柔顺下沉，降至键盘平面以下。"
+            }
           ]
         },
         {
           "kind": "callout",
+          "tone": "note",
+          "title": "练习 1 — 四拍分解",
+          "text": "缓慢练习，将手腕动作分解为 4 拍（4、1、2、3、4…），以清晰体会松弛的下沉与平稳的抬起。"
+        },
+        {
+          "kind": "callout",
           "tone": "tip",
-          "title": "踏板练习提示",
-          "text": "抬手时踩下踏板延长声音，并在弹奏下一个和弦的瞬间精准放开踏板。"
+          "title": "踏板配合",
+          "text": "理解手腕动作后，可加入踏板配合练习：抬手时踩下踏板延续声音，在手弹响下一个和弦的确切瞬间松开踏板。"
+        },
+        {
+          "kind": "callout",
+          "tone": "info",
+          "title": "练习 4–6 — 二音连线",
+          "text": "第一个音有力触键并平滑地连向第二个音，随后借由手腕动作迅速提起第二个音。"
         }
       ]
     },
@@ -566,31 +620,39 @@
       "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
     },
     "p17-poignet-rebondissement-guide": {
-      "title": "理论 — 手腕反弹（断奏）",
-      "summary": "弹性断奏的2个手腕动作要点。",
+      "title": "放松手腕 — 借由反弹（Staccato）",
+      "summary": "2 幅图示说明轻快而柔韧的垂直手腕反弹 Staccato。",
       "theoryBlocks": [
         {
           "kind": "heading",
           "level": 2,
-          "text": "通过反弹柔化手腕（断奏）"
+          "text": "b) 借由反弹：Staccato（垂直动作）"
         },
         {
           "kind": "paragraph",
-          "text": "保持手臂稳定放松，训练手腕敏捷而富有弹性的断奏反弹。"
+          "text": "保持前臂柔韧稳定，培养来自手腕的清脆、富有弹性的反弹。"
         },
         {
-          "kind": "list",
-          "ordered": true,
+          "kind": "figures",
+          "columns": 2,
           "items": [
-            "手部几乎垂直立于目标琴键上方，前臂略高于平时位置。",
-            "快速而准确地下落击键，发音瞬间立即弹性反弹回起始位置。"
+            {
+              "imagePath": "images/p17-rebondissement-1.webp",
+              "alt": "手几乎垂直地抬高在琴键上方",
+              "caption": "1. 手几乎垂直地抬高在要弹的音上方，前臂略高于平时位置。"
+            },
+            {
+              "imagePath": "images/p17-rebondissement-2.webp",
+              "alt": "快速果断落键后立即向上反弹",
+              "caption": "2. 保持手臂静止且柔韧，让手以快速、精准的动作落下。触键的一瞬间，手立即反弹回起始位置。"
+            }
           ]
         },
         {
           "kind": "callout",
           "tone": "tip",
-          "title": "速度与轻盈",
-          "text": "起初务必放慢练习，待手腕能自由反弹后再加快 Vite/Plus vite 段落（pp leggiero）。"
+          "title": "速度推进",
+          "text": "先缓慢练习第 1、2 条；只有在手腕能够毫无紧张地自由反弹后，再进入 pp leggiero 的 Vite 和 Plus vite 段落。"
         }
       ]
     },
@@ -611,31 +673,60 @@
       "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
     },
     "p18-passage-pouce-guide": {
-      "title": "理论 — 大拇指穿指",
-      "summary": "以 Do–Re–Mi–Fa 图解说明拇指滑动与手腕旋转。",
+      "title": "穿指（手腕横向动作）",
+      "summary": "完整 5 图解析大拇指平滑穿过手掌下方（C–D–E–F）。",
       "theoryBlocks": [
         {
           "kind": "heading",
           "level": 2,
-          "text": "大拇指穿指与手腕灵活性"
+          "text": "穿指的动作机制"
         },
         {
           "kind": "paragraph",
-          "text": "音阶与琶音的技术核心，通过 Do–Re–Mi–Fa 手位分解为两个动作。"
+          "text": "由于穿指是钢琴技术的基石之一，我们强烈建议为此投入充足时间。在学习其最直接的应用——音阶与琶音——之前，应当彻底掌握其机制，以便日后只需加以灵活运用。"
         },
         {
           "kind": "list",
           "ordered": true,
           "items": [
-            "以手指和手肘为支点，大拇指贴近键盘从手掌下滑动穿过。",
-            "以大拇指为轴转动手腕：击中 Fa 的瞬间迅速回正手腕，让 2 指做好弹 Sol 的准备。"
+            "起初，这些练习有助于清晰分解动作：a) 以手指和手肘为支点，将大拇指从手掌下滑过；b) 以大拇指为支点，转动手腕。",
+            "此后若经常练习，它们便成为真正的体操训练，使大拇指与手腕均达到完全的灵活性。"
           ]
         },
         {
-          "kind": "callout",
-          "tone": "tip",
-          "title": "穿过 3 指与 4 指下方",
-          "text": "穿过第 3 指下方与穿过第 4 指下方的动作原理完全一致。"
+          "kind": "paragraph",
+          "text": "若没有这种柔韧性，就无法在连贯流畅的线条中完成正确的穿指。下方所分析的从 3 指下方穿过的动作，与从 4 指下方穿过完全相同。"
+        },
+        {
+          "kind": "figures",
+          "columns": 2,
+          "items": [
+            {
+              "imagePath": "images/p18-pouce-1-ut.webp",
+              "alt": "音阶开始时手在 C 音上的正常位置",
+              "caption": "C（Do / UT）。音阶开始时手的正常位置。"
+            },
+            {
+              "imagePath": "images/p18-pouce-2-re.webp",
+              "alt": "2 指弹下 D 音，大拇指开始从下方滑过",
+              "caption": "D（Re / RÉ）。2 指触键。大拇指开始向 2 指下方移动，紧贴琴键滑行，同时手腕极其轻微地向右横向移动。"
+            },
+            {
+              "imagePath": "images/p18-pouce-3-mi.webp",
+              "alt": "3 指弹下 E 音，大拇指继续从下方移向 F 音",
+              "caption": "E（Mi / MI）。3 指触键。大拇指继续滑行并定位在 F 音上方，同时手腕进一步加大横向移动。"
+            },
+            {
+              "imagePath": "images/p18-pouce-4-fa-attaque.webp",
+              "alt": "大拇指弹下 F 音，手腕完成横向移动",
+              "caption": "F（Fa / FA — 击键）。大拇指按下 F 音，同时手腕完成横向移动。"
+            },
+            {
+              "imagePath": "images/p18-pouce-5-fa-redressement.webp",
+              "alt": "手腕迅速回正，2 指准备停在 G 音上方",
+              "caption": "F（Fa / FA — 复位）。手腕迅速回正到正常位置，使 2 指稳妥地悬于 G（Sol）音上方。"
+            }
+          ]
         }
       ]
     },
@@ -788,31 +879,27 @@
       "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
     },
     "conseils-gammes": {
-      "title": "音阶的练习方法",
-      "summary": "记住每个音阶中大拇指的两个位置。这决定起始手指以及三指组、四指组的顺序。",
+      "title": "音阶练习建议",
+      "summary": "牢记指法、3 指与 4 指交替分组、分手慢速 Legato 以及节奏分组。",
       "theoryBlocks": [
         {
           "kind": "heading",
           "level": 2,
-          "text": "本教程的指法规则"
+          "text": "如何练习音阶"
+        },
+        {
+          "kind": "paragraph",
+          "text": "每一条大调和小调音阶都必须彻底熟记——就像乘法表或动词变位一样——让手能够毫不犹豫地找到指法。"
         },
         {
           "kind": "list",
-          "ordered": true,
+          "ordered": false,
           "items": [
-            "大拇指应落在白键上。",
-            "音阶从白键开始时，右手用拇指起奏，左手用小指起奏。B大调和B小调例外：左手改用4指起奏，以免拇指落在升F上。",
-            "音阶从黑键开始时，摆好手的位置，让拇指弹奏后面的第一个白键。",
-            "交替使用三指组与四指组。为避免拇指落在黑键，可反转次序：右手123 1234 123或1234 123 1234；左手321 4321 321。"
+            "a) 交替分组：熟记 3 音与 4 音分组的规律交替（右手：1-2-3 / 1-2-3-4；左手：4-3-2-1 / 3-2-1），并留意如 F 大调、E♭ 大调等例外情况，避免大拇指弹黑键。",
+            "b) 分手慢练：以 mezzo-piano（mp）音量做 Legato 演奏，仔细倾听音色均匀度以及穿指是否平滑。",
+            "c) 双手合奏：确保双手每一对对应的音严格同时发声。",
+            "d) 节奏分组：随着速度加快，在心里按 3 个或 4 个音分组，以避免重压大拇指。"
           ]
-        },
-        {
-          "kind": "paragraph",
-          "text": "先双手分开慢练。以mp力度连奏，充分按下琴键，并平稳地滑动拇指。合手时，对应音符必须同时起奏。"
-        },
-        {
-          "kind": "paragraph",
-          "text": "为使声音均匀并避免依靠拇指支撑，按三音或四音一组练习，参照印刷谱第50页的例子。"
         }
       ]
     },
@@ -1617,31 +1704,27 @@
       "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
     },
     "p51-arpeges-regles-doigtes": {
-      "title": "乐理 — 琶音指法通则",
-      "summary": "大小调琶音表中左右手大拇指的放置规则。",
+      "title": "琶音 — 通用指法规则",
+      "summary": "适用于大调、小调与属七琶音的左右手大拇指落键简易规则。",
       "theoryBlocks": [
         {
           "kind": "heading",
           "level": 2,
-          "text": "一般指法规则（Tableau des Arpèges）"
-        },
-        {
-          "kind": "paragraph",
-          "text": "为保持两个八度三和弦琶音穿指连贯，原书给出两条基本规则："
+          "text": "通用指法规则"
         },
         {
           "kind": "list",
           "ordered": true,
           "items": [
-            "右手：将大拇指（1）放在最先出现的白键上。",
-            "左手：将大拇指（1）放在最后一个白键上（若只有一个白键则放在该白键上）。"
+            "右手将大拇指放在遇到的第一个白键上。",
+            "左手将大拇指放在最后一个白键上（如果只有一个白键，则放在该白键上）。"
           ]
         },
         {
           "kind": "callout",
           "tone": "tip",
-          "title": "练习提示",
-          "text": "在琶音总表中，左手按高音谱表记谱低一个八度演奏。"
+          "title": "练习应用",
+          "text": "将这些定位原则套用到大调、小调及属七琶音指法表中，让穿指转换保持一致且自然。"
         }
       ]
     },
@@ -2197,14 +2280,6 @@
       "title": "四音琶音 · 4 — 指法 B",
       "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
     },
-    "p70.10-arpeges-4-notes-5": {
-      "title": "四音琶音 · 5",
-      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
-    },
-    "p70.11-arpeges-4-notes-6": {
-      "title": "四音琶音 · 6",
-      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
-    },
     "p71.1-staccato": {
       "title": "断奏",
       "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
@@ -2218,15 +2293,23 @@
       "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
     },
     "p73-variations-sight-reading": {
-      "title": "变奏与视奏",
+      "title": "变奏与视奏练习",
+      "summary": "学至本书第 25 页后结合印制变奏复习，并在高音与低音谱表间大声唱念音名。",
       "theoryBlocks": [
         {
-          "kind": "paragraph",
-          "text": "熟悉节奏与奏法后，按印刷的变奏重新练习。初次视奏时轮换高音谱号和低音谱号，并大声说出音名。"
+          "kind": "heading",
+          "level": 2,
+          "text": "结合变奏练习"
         },
         {
           "kind": "paragraph",
-          "text": "学到第25页时，先练习变奏，再加快速度弹奏原练习。"
+          "text": "当你学到本书第 25 页并掌握了节奏与奏法模式后，再带着印制的变奏回到这些练习。熟练掌握变奏后，以更轻快的速度重新演奏原谱形式。"
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "极佳的视奏训练",
+          "text": "第一遍视奏时请大声念出音名——在高音谱表与低音谱表之间交替进行。"
         }
       ]
     },
@@ -2283,11 +2366,14 @@
       "summary": "已将变奏完整应用于整首练习并核对指法。"
     },
     "p77-advice-plante": {
-      "title": "弗朗西斯·普朗泰的建议",
+      "title": "大师箴言 — Francis Planté",
+      "summary": "扎实的基本功不可或缺，因为钢琴的音色由演奏者的触键所塑造。",
       "theoryBlocks": [
         {
-          "kind": "paragraph",
-          "text": "要弹得有音乐表现力，扎实的技巧不可少。即使钢琴的音色显得干涩而均匀，演奏者的触键仍能塑造声音。"
+          "kind": "callout",
+          "tone": "info",
+          "title": "Francis Planté",
+          "text": "“要达成出色的音乐表现，扎实的基本功不可或缺。人们批评钢琴声音干涩、音色单一……但真正塑造钢琴声音的，正是钢琴家的触键。”"
         }
       ]
     },
@@ -2532,15 +2618,18 @@
       "summary": "已将变奏完整应用于整首练习并核对指法。"
     },
     "p87-advice-legato": {
-      "title": "手形与连奏",
+      "title": "大师箴言 — H. Parent",
+      "summary": "手型圆润、贴键触键、精准离键，以获得清晰连绵的 Legato。",
       "theoryBlocks": [
         {
           "kind": "paragraph",
-          "text": "保持手形圆润，从靠近琴键处触键。将琴键按到底，并在下一音响起时抬指，使声音连成连奏。"
+          "text": "保持手型圆润，从极近处触键，将琴键完全按下，直到下一个音发声的那一确切瞬间才抬起手指，使各音连贯不断（用于 Legato 演奏）。"
         },
         {
-          "kind": "paragraph",
-          "text": "无需按住琴键时请及时抬起手指，以免音色混在一起。——H. Parent"
+          "kind": "callout",
+          "tone": "info",
+          "title": "H. Parent",
+          "text": "“切勿让手指无谓地继续按在琴键里，以免各音彼此混浊模糊。”"
         }
       ]
     },
@@ -2577,11 +2666,14 @@
       "summary": "已将变奏完整应用于整首练习并核对指法。"
     },
     "p89-advice-finger-pads": {
-      "title": "用指腹弹奏",
+      "title": "大师箴言 — Isidor Philipp",
+      "summary": "用指尖肉垫击打琴键中央，切勿使用指甲。",
       "theoryBlocks": [
         {
-          "kind": "paragraph",
-          "text": "手掌放松柔和地悬在键盘上，手指自然弯曲。用指腹敲击琴键中央，不用指甲。——Philipp"
+          "kind": "callout",
+          "tone": "info",
+          "title": "Philipp",
+          "text": "“始终沉着且始终柔韧的手掌应当悬于键盘上方，让弯曲的手指用柔软的指肚击打每个琴键的中央，绝不要用指甲。”"
         }
       ]
     },
@@ -2634,11 +2726,14 @@
       "summary": "已将变奏完整应用于整首练习并核对指法。"
     },
     "p91-advice-attentive-study": {
-      "title": "专注练习",
+      "title": "大师箴言 — Marmontel",
+      "summary": "即便是基础的技术练习，也需要全神贯注与细致投入。",
       "theoryBlocks": [
         {
-          "kind": "paragraph",
-          "text": "即使基础技术练习也要专注用心。机械地动手指而不留意，是浪费时间。——Marmontel"
+          "kind": "callout",
+          "tone": "info",
+          "title": "Marmontel",
+          "text": "“对于技术练习——哪怕是最基础的练习——倾注再多的细心与专注也不为过。心不在焉地让手指在琴键上机械运动，纯属浪费时间。”"
         }
       ]
     },
@@ -2691,11 +2786,14 @@
       "summary": "已将变奏完整应用于整首练习并核对指法。"
     },
     "p93-advice-hand-isolation": {
-      "title": "分手练习",
+      "title": "大师箴言 — 分手练习",
+      "summary": "遇到困难的伸展或收缩时请分手练习，保持触键均匀一致。",
       "theoryBlocks": [
         {
-          "kind": "paragraph",
-          "text": "遇到伸展或收拢手指的困难时，应分手练习。注意让每根手指的触键力度均匀，这样演奏和音色都会更加匀称。"
+          "kind": "callout",
+          "tone": "info",
+          "title": "大师箴言",
+          "text": "“每当伸展或收缩遇到困难时，请分别练习左右手。务必让每根手指以同样均匀的方式触键——这正是获得演奏与音色均匀性的方法。”"
         }
       ]
     },
@@ -2764,11 +2862,14 @@
       "summary": "已将变奏完整应用于整首练习并核对指法。"
     },
     "p95-advice-weak-fingers": {
-      "title": "弱指训练",
+      "title": "大师箴言 — Paul Loyonnet",
+      "summary": "强化 4 指与 5 指但切忌粗暴：与其捶打，不如“揉捏”键盘。",
       "theoryBlocks": [
         {
-          "kind": "paragraph",
-          "text": "练习技巧时，要不断增强较弱的手指，尤其是第四、第五指，并把它们高高抬起。但切勿敲击琴键：有力不等于粗暴。弹奏时要像在键盘上“揉捏”一样。——Paul Loyonnet"
+          "kind": "callout",
+          "tone": "info",
+          "title": "Paul Loyonnet",
+          "text": "“练习技术时，要时刻想着强化最弱的手指——4 指和 5 指——把它们高高抬起。但绝不要粗暴地敲击琴键：力量不等于蛮力。不妨想象自己是在‘揉捏’键盘。”"
         }
       ]
     },
@@ -2821,11 +2922,14 @@
       "summary": "已将变奏完整应用于整首练习并核对指法。"
     },
     "p98-advice-difficult-extensions": {
-      "title": "较难的扩指练习",
+      "title": "高难度伸展 — 注意事项",
+      "summary": "缓慢且无紧张地练习大跨度伸展；一有疲劳迹象立即停止。",
       "theoryBlocks": [
         {
-          "kind": "paragraph",
-          "text": "困难的扩指动作要慢练，避免紧张。一旦感到疲劳就停止。"
+          "kind": "callout",
+          "tone": "note",
+          "title": "各种伸展练习",
+          "text": "由于以下三条练习包含难度较高的伸展动作，请务必缓慢且无紧张地练习。一旦出现疲劳迹象，立即停止。"
         }
       ]
     },
@@ -2882,11 +2986,14 @@
       "summary": "已将变奏完整应用于整首练习并核对指法。"
     },
     "p101-advice-light-touch": {
-      "title": "轻柔触键",
+      "title": "大师箴言 — Raoul Pugno",
+      "summary": "强壮的手指绝不能像木棒一样砸向琴键；手应保持自由、轻如羽毛。",
       "theoryBlocks": [
         {
-          "kind": "paragraph",
-          "text": "有力的手指也不该像棍棒一样击打琴键。保持手部放松，触键轻如羽毛。"
+          "kind": "callout",
+          "tone": "info",
+          "title": "Raoul Pugno",
+          "text": "“强壮的手指绝不能像木棒一样砸在琴键上。手应当保持自由，轻盈如羽毛。”"
         }
       ]
     },
@@ -2993,6 +3100,276 @@
     "p105.11-memoire-20": {
       "title": "记忆练习 · 20",
       "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。"
+    },
+    "p11-advice-lavignac": {
+      "title": "复习变奏与 A. Lavignac 的建议",
+      "summary": "结合小音符变奏回练前文练习，养成缓慢而专注的练习习惯。",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "用小音符变奏复习练习"
+        },
+        {
+          "kind": "paragraph",
+          "text": "既然你已经能够自如应对多种节奏与奏法组合，不妨用小音符印制的变奏去重温前面的练习（从第 4 页起），这将大有裨益。"
+        },
+        {
+          "kind": "callout",
+          "tone": "info",
+          "title": "大师箴言 — A. Lavignac",
+          "text": "“要养成慢练的习惯；克制在音阶或快速乐段中仓促飞奔的冲动……始终倾听自己的演奏，追求优美的音质。”"
+        }
+      ]
+    },
+    "p14-advice-diemer": {
+      "title": "大师箴言 — Diémer",
+      "summary": "尽量避免低头看键盘，以训练手指对键盘位置的触觉记忆。",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "不看键盘演奏"
+        },
+        {
+          "kind": "callout",
+          "tone": "info",
+          "title": "大师箴言 — Diémer",
+          "text": "“练习这些曲目时尽量避免看键盘：通过反复练习相同的音程，手指会逐渐习惯靠自身准确而轻松地找到位置。”"
+        }
+      ]
+    },
+    "p15-part2-wrist-intro": {
+      "title": "第二部分 — 手腕动作",
+      "summary": "从手腕放松静止的手指训练，过渡到垂直与横向的手腕动作。",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "垂直与横向手腕动作"
+        },
+        {
+          "kind": "paragraph",
+          "text": "在第一部分专注于手腕与手臂保持被动时的手指训练之后，我们现在转向手腕自身的两类动作：垂直动作与横向动作。"
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "垂直动作让你能够变化触键与音色，为演奏带来轻松与把握。",
+            "横向动作无论怎么强调都不为过，对于每一次手位转换——尤其是穿指（大拇指穿行）——都至关重要。"
+          ]
+        },
+        {
+          "kind": "paragraph",
+          "text": "需要特别留意的手臂动作，将在其自然出现的相应练习中一并学习。"
+        }
+      ]
+    },
+    "p44-gammes-fusees-chromatiques-guide": {
+      "title": "火箭音阶与半音阶准备",
+      "summary": "在不牺牲均匀度的前提下变换触键与力度，并同时掌握两种主要半音阶指法。",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "火箭音阶 — 触键、力度与控制"
+        },
+        {
+          "kind": "paragraph",
+          "text": "接着用不同的触键方式练习这些音阶：Legato（慢速）、手指 Staccato（中速）和 Leggierissimo（快速）；并搭配多种力度变化：f、p、pp、pp < f、f > pp、pp < f > pp、f > pp < f 等。"
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "受控的速度",
+          "text": "不断提高速度，但绝不能以牺牲规律性与均匀度为代价。正如司机必须始终掌控车辆一样，钢琴家也必须始终掌控手指，让速度与当前的控制能力相匹配。"
+        },
+        {
+          "kind": "heading",
+          "level": 3,
+          "text": "半音阶"
+        },
+        {
+          "kind": "paragraph",
+          "text": "最好几乎同时学习两种主要的半音阶指法。"
+        }
+      ]
+    },
+    "p47-arpeges-intro": {
+      "title": "琶音入门",
+      "summary": "运用幅度更大的穿指动作，并单独练习大跨度伸展。",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "琶音中的穿指"
+        },
+        {
+          "kind": "paragraph",
+          "text": "大拇指穿行的动作与音阶中完全相同，只是幅度更大。"
+        },
+        {
+          "kind": "callout",
+          "tone": "note",
+          "title": "大跨度伸展",
+          "text": "仅适用于手较大的演奏者——请分手无紧张地练习。"
+        }
+      ]
+    },
+    "p57-doubles-notes-tierces-guide": {
+      "title": "三度音阶准备",
+      "summary": "严格同时触键、换把无顿挫，并先后练习指法 a) 与 b)。",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "双音 — 三度准备"
+        },
+        {
+          "kind": "paragraph",
+          "text": "从非常缓慢且果断的手指触键开始。务必确保每一个三度的两个音严格同时发声。"
+        },
+        {
+          "kind": "list",
+          "ordered": true,
+          "items": [
+            "转换手位时避免猛扯顿挫：5/3 → 3/1 与 5/3 → 2/1。",
+            "练习第 1、2 及 3a 条：先用指法 a)，再用指法 b)。"
+          ]
+        }
+      ]
+    },
+    "p63-doubles-notes-chromatiques-guide": {
+      "title": "三度与四度半音阶",
+      "summary": "借由手腕横向移动与手掌微倾，辅助大拇指与食指平滑滑键。",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "在半音双音中实现无缝 Legato"
+        },
+        {
+          "kind": "paragraph",
+          "text": "此处为三度与四度半音阶推荐的指法——食指与大拇指滑键——可借由手腕横向移动并配合手掌朝音阶行进方向微微倾斜而更加顺畅：上行向右，下行向左。"
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "真正的 Legato",
+          "text": "当运行顺滑时，这一指法能够产生连绵无缝的 Legato。"
+        }
+      ]
+    },
+    "p65-doubles-notes-staccato-octaves-guide": {
+      "title": "Staccato 双音与八度",
+      "summary": "小手适配方案，以及从轻盈的手腕八度过渡到结实的前臂八度。",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Staccato 双音（小手）"
+        },
+        {
+          "kind": "paragraph",
+          "text": "手较小、尚未准备好练习八度的演奏者，可按第 8、9 条的提示练习这两条曲目，将会受益良多。"
+        },
+        {
+          "kind": "heading",
+          "level": 3,
+          "text": "八度练习"
+        },
+        {
+          "kind": "paragraph",
+          "text": "从手腕发力的 pp 与 leggiero 开始。逐渐增加前臂的参与度以提升音量，让手腕随之稳固起来，直至在 f 时手腕与前臂合为一个协调的整体。"
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "八度音阶",
+          "text": "在所有大调与小调上练习八度音阶：1) pp、leggierissimo，手腕发力；2) f、断开奏法，前臂发力——只要手掌跨度允许，就在黑键上使用 4 指。"
+        }
+      ]
+    },
+    "p67-octaves-liees-guide": {
+      "title": "Legato 八度",
+      "summary": "将重量平衡至手掌外侧（4、5 指），保持大拇指轻盈柔韧地平滑移动。",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "平滑连接八度"
+        },
+        {
+          "kind": "paragraph",
+          "text": "由于八度音阶中不可能做到绝对的 Legato，请借助极其轻微的手腕横向移动，尽量平滑地从一个八度滑向下一个八度。"
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "重量平衡",
+          "text": "将手的重量平衡至外侧（4 指与 5 指），保持大拇指轻盈且尽可能柔韧。"
+        }
+      ]
+    },
+    "p69-deplacements-accords-guide": {
+      "title": "跳进、和弦、Staccato 与 Legatissimo",
+      "summary": "跳进借助横向惯性，和弦借助身体重量，并补充 Chopin–Van de Velde 的 Staccato 与 Legatissimo。",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "快速跳进（Déplacements）"
+        },
+        {
+          "kind": "paragraph",
+          "text": "为了给快速跳进提供更大惯性，可将前臂的上下运动与纯粹横向的手腕滑移结合起来——根据行进方向从左到右或从右到左。"
+        },
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "和弦演奏"
+        },
+        {
+          "kind": "paragraph",
+          "text": "用柔韧的手臂从较近处触键，并在每个休止时直接将手置于下一个和弦上方。每个和弦前略微提起肩膀与手臂，以自然借助身体重量。仔细倾听饱满、“圆润”而不刺耳的声音。"
+        },
+        {
+          "kind": "callout",
+          "tone": "note",
+          "title": "小手处理",
+          "text": "手较小的演奏者可以省去最低音，让左手仅在低一个八度处弹奏，以此练习同一原则。"
+        },
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Chopin–Van de Velde 体系（续）"
+        },
+        {
+          "kind": "list",
+          "ordered": true,
+          "items": [
+            "2°. STACCATO：保持手臂稳定而完全柔韧，借助极其轻微的手腕动作，以快速、精准的手指弹性击打每个音。肖邦所推崇的 Staccato 练习能够克服沉重感，并通过改善 4 指与 5 指的天然弱点使手指力量趋于均衡。",
+            "3°. LEGATISSIMO（极连奏）：让手指极贴近琴键，仿佛毫无顿挫地、均匀地从一个音滑向下一个音。"
+          ]
+        }
+      ]
+    },
+    "p70.10-arpeges-4-notes-5-a": {
+      "title": "四音琶音 · 5 (a — 仅右手)",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。 (仅右手)"
+    },
+    "p70.10-arpeges-4-notes-5-b": {
+      "title": "四音琶音 · 5 (b — 仅左手)",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。 (仅左手)"
+    },
+    "p70.11-arpeges-4-notes-6-a": {
+      "title": "四音琶音 · 6 (a — 仅右手)",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。 (仅右手)"
+    },
+    "p70.11-arpeges-4-notes-6-b": {
+      "title": "四音琶音 · 6 (b — 仅左手)",
+      "summary": "已完整展开并核对指法的 Le Déliateur 乐谱。请保持节奏与奏法均匀。 (仅左手)"
     }
   },
   "scoreText": {

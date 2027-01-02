@@ -110,6 +110,32 @@
           ]
         },
         {
+          "kind": "heading",
+          "level": 2,
+          "text": "De la espineta al piano-forte"
+        },
+        {
+          "kind": "figures",
+          "columns": 3,
+          "items": [
+            {
+              "imagePath": "images/p04-epinette.svg",
+              "alt": "Espineta poligonal del siglo XVI con un solo teclado y roseta en la tabla armónica",
+              "caption": "La espineta (1564): una tabla armónica de madera blanda con cuerdas metálicas (una por nota), cada una pulsada por un plectro de pluma accionado por la tecla."
+            },
+            {
+              "imagePath": "images/p04-clavecin.svg",
+              "alt": "Clavecín de doble teclado del siglo XVIII con caja curva y tapa levantada",
+              "caption": "El clavecín (s. XVIII): con forma de piano de cola y una extensión de 5 octavas, a menudo ricamente pintado y en ocasiones con dos teclados; 2–3 cuerdas por nota pulsadas por pluma de cuervo o cuero."
+            },
+            {
+              "imagePath": "images/p04-pianoforte.svg",
+              "alt": "Piano-forte cuadrado temprano con tapa levantada, barra de macillos y tres pedales",
+              "caption": "El piano-forte: del italiano piano (suave) y forte (fuerte). Las cuerdas son percutidas por macillos en lugar de pulsadas, la invención decisiva heredada por nuestro piano moderno."
+            }
+          ]
+        },
+        {
           "kind": "callout",
           "tone": "tip",
           "title": "Un mensaje de Méthode Rose",

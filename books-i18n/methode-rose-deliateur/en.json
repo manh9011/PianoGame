@@ -57,28 +57,32 @@
   },
   "lessons": {
     "tenues-introduction": {
-      "title": "Sustained Notes",
-      "summary": "Hold the whole notes to develop finger independence.",
+      "title": "Held Notes — Warm-Up",
+      "summary": "A 2–3 minute daily fixed-hand warm-up to build finger independence and suppleness.",
       "theoryBlocks": [
         {
           "kind": "heading",
           "level": 2,
-          "text": "Sustained Notes and Finger Independence"
+          "text": "Held Notes and Finger Independence"
         },
         {
           "kind": "paragraph",
-          "text": "When you sit down at the piano, spend two or three minutes on the opening exercises. The held notes anchor your hand to the keyboard so your fingers can move independently. Played with a supple hand, these exercises feel like a massage for the muscles."
+          "text": "When sitting down at the piano, spend two or three minutes practicing the exercises presented at the opening of this book. With the hand anchored to the keyboard by held notes, their purpose is to make each finger independent from the others."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Performed with complete suppleness, they act like a genuine muscular massage."
         },
         {
           "kind": "heading",
           "level": 3,
-          "text": "Model exercises"
+          "text": "Model Exercises"
         },
         {
           "kind": "callout",
           "tone": "tip",
-          "title": "Listening and Flexibility",
-          "text": "Play very slowly and freely. Press the keys all the way down and listen for a full, rounded tone. Keep the keys under the fingers holding whole notes fully depressed for the entire value of each note."
+          "title": "Round Tone and Firm Anchor",
+          "text": "Practice very slowly, pressing the fingers deeply into the keys while listening for a 'round' and full tone. Fingers holding the whole notes must remain firmly anchored at the bottom of their keys for the entire duration of the note."
         }
       ]
     },
@@ -122,25 +126,40 @@
     },
     "methode-de-travail": {
       "title": "Practice Method",
-      "summary": "Alternate the indicated articulations; stay relaxed and never force the movement.",
+      "summary": "Chopin–Van de Velde system: the three core articulations and slow supple practice.",
       "theoryBlocks": [
         {
           "kind": "heading",
           "level": 2,
-          "text": "Three Articulations"
+          "text": "The Chopin–Van de Velde System"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Work through the exercises by alternating three fundamental articulations:"
         },
         {
           "kind": "list",
           "ordered": true,
           "items": [
-            "Legato-portato: connect notes with slight separation and gentle emphasis on each note.",
-            "Finger staccato — detached notes.",
-            "Legatissimo — very smoothly connected notes."
+            "Legato-Louré: connect the notes smoothly while giving each tone gentle weight.",
+            "Staccato (from the finger): crisp, detached notes produced by precise finger action.",
+            "Legatissimo: very closely connected, gliding evenly from one key to the next."
           ]
         },
         {
+          "kind": "callout",
+          "tone": "note",
+          "title": "Golden Rule of Slow Study",
+          "text": "Remember that all slow practice must be performed with suppleness, listening closely to the tone, and never forcing."
+        },
+        {
+          "kind": "heading",
+          "level": 3,
+          "text": "1°. Legato-Louré"
+        },
+        {
           "kind": "paragraph",
-          "text": "Slow practice should be done flexibly, listening to the tone, without ever forcing the movement. Keep the fingers rounded and slightly raised above the keyboard; press each key deeply without stiffness, and keep the wrist and arm completely relaxed."
+          "text": "Keep the fingers rounded and raised slightly above the keyboard, pressing each key very deeply without harshness. The wrist and arm always remain completely supple."
         }
       ]
     },
@@ -152,14 +171,25 @@
       ]
     },
     "rhythm-syncopation": {
-      "title": "Rhythm and syncopation",
-      "summary": "Start slowly, then gradually increase speed. Observe the indicated rhythms strictly.",
+      "title": "Rhythm and Syncopation",
+      "summary": "Accent every syncopation without rushing, and cultivate rhythmic poise through study.",
       "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Playing Syncopations"
+        },
         {
           "kind": "callout",
           "tone": "tip",
-          "title": "Syncopation",
-          "text": "Accent each syncopation strongly and above all do not rush."
+          "title": "Accent Without Rushing",
+          "text": "Strongly accent each syncopation, and above all do not rush."
+        },
+        {
+          "kind": "callout",
+          "tone": "info",
+          "title": "Advice of the Masters — Paderewski",
+          "text": "\"A sense of rhythm is the surest sign of a musical temperament, yet students who do not possess it naturally can acquire it through study.\""
         }
       ]
     },
@@ -496,32 +526,56 @@
       "summary": "Full expanded Le Déliateur score with verified fingerings. Follow the printed rhythm and articulations evenly."
     },
     "p16-poignet-decontraction-guide": {
-      "title": "Theory — Loosening the Wrist (Vertical Motion)",
-      "summary": "3-step arm-weight wrist drop guide plus pedal coordination advice.",
+      "title": "Loosening the Wrist — by Relaxation",
+      "summary": "3 illustrated vertical wrist-drop steps, 4-beat decomposition, pedal coordination, and two-note slurs.",
       "theoryBlocks": [
         {
           "kind": "heading",
           "level": 2,
-          "text": "Loosening the Wrist by Relaxation (Vertical Motion)"
+          "text": "a) by Relaxation (Vertical Movements)"
         },
         {
           "kind": "paragraph",
-          "text": "Let the natural weight of the arm and hand produce a full tone without stiffening the wrist."
+          "text": "Use the natural weight of the arm and hand to draw a round, full sound without any tension or stiffness in the wrist."
         },
         {
-          "kind": "list",
-          "ordered": true,
+          "kind": "figures",
+          "columns": 3,
           "items": [
-            "Lift the arm with the wrist completely relaxed.",
-            "Let the arm and hand drop onto the keys by their own weight.",
-            "Once the fingers depress the keys, let the wrist continue dropping gently below keyboard level."
+            {
+              "imagePath": "images/p16-decontraction-1.webp",
+              "alt": "Hand lifted above the piano keys with a completely relaxed wrist",
+              "caption": "1. Lift the arm with the wrist completely relaxed."
+            },
+            {
+              "imagePath": "images/p16-decontraction-2.webp",
+              "alt": "Arm and hand falling onto the keys by their own natural weight",
+              "caption": "2. Let the arm and hand drop onto the keys by their own weight."
+            },
+            {
+              "imagePath": "images/p16-decontraction-3.webp",
+              "alt": "Fingers pressing the keys while the wrist drops supplely below keyboard level",
+              "caption": "3. Once the fingers have depressed the keys, the wrist continues its supple drop and lowers below keyboard level."
+            }
           ]
         },
         {
           "kind": "callout",
+          "tone": "note",
+          "title": "Exercise 1 — Four-Beat Decomposition",
+          "text": "Practice slowly, breaking the wrist motion down into 4 counts (4, 1, 2, 3, 4…) so you clearly feel both the relaxed descent and the smooth lift."
+        },
+        {
+          "kind": "callout",
           "tone": "tip",
-          "title": "Pedal practice tip",
-          "text": "Once the wrist motion is understood, depress the pedal as the hand lifts to sustain the sound and release it precisely as the next chord strikes."
+          "title": "Pedal Coordination",
+          "text": "Once the wrist motion is understood, complement the exercise by practicing the pedal: depress the pedal as the hand lifts to sustain the sound, and release it at the exact moment the hand strikes the following chord."
+        },
+        {
+          "kind": "callout",
+          "tone": "info",
+          "title": "Exercises 4–6 — Two-Note Slurs",
+          "text": "Attack the first note strongly and connect it smoothly to the second, lifting the second note swiftly through the action of the wrist."
         }
       ]
     },
@@ -566,31 +620,39 @@
       "summary": "Full expanded Le Déliateur score with verified fingerings. Follow the printed rhythm and articulations evenly."
     },
     "p17-poignet-rebondissement-guide": {
-      "title": "Theory — Wrist Rebound (Staccato)",
-      "summary": "2-step elastic rebound stroke guide for crisp wrist staccato.",
+      "title": "Loosening the Wrist — by Rebound (Staccato)",
+      "summary": "2 illustrated steps for a brisk, supple vertical wrist-rebound staccato.",
       "theoryBlocks": [
         {
           "kind": "heading",
           "level": 2,
-          "text": "Loosening the Wrist by Rebound (Staccato)"
+          "text": "b) by Rebound: Staccato (Vertical Movements)"
         },
         {
           "kind": "paragraph",
-          "text": "Train a crisp, elastic rebound stroke from the wrist while keeping the arm calm and supple."
+          "text": "Cultivate a crisp, elastic rebound from the wrist while keeping the forearm supple and steady."
         },
         {
-          "kind": "list",
-          "ordered": true,
+          "kind": "figures",
+          "columns": 2,
           "items": [
-            "Hold the hand nearly upright above the target note, with the forearm slightly higher than usual.",
-            "Keep the arm still and relaxed; drop the hand quickly and precisely, rebounding straight back to starting position the instant the key sounds."
+            {
+              "imagePath": "images/p17-rebondissement-1.webp",
+              "alt": "Hand raised almost vertically above the piano key",
+              "caption": "1. The hand raised almost vertically above the note to be played, with the forearm slightly above its usual position."
+            },
+            {
+              "imagePath": "images/p17-rebondissement-2.webp",
+              "alt": "Quick decisive drop onto the key followed by immediate upward rebound",
+              "caption": "2. Keeping the arm immobile and supple, let the hand drop with a quick, precise snap. The instant the key is struck, the hand rebounds to its starting position."
+            }
           ]
         },
         {
           "kind": "callout",
           "tone": "tip",
-          "title": "Tempo and lightness",
-          "text": "Practice very slowly at first; accelerate in the Vite/Plus vite bars only once the wrist rebounds freely and softly (pp leggiero)."
+          "title": "Tempo Progression",
+          "text": "Work slowly on exercises 1 and 2 first; move to the Vite and Plus vite sections in pp leggiero only once the wrist rebounds freely without tension."
         }
       ]
     },
@@ -611,31 +673,60 @@
       "summary": "Full expanded Le Déliateur score with verified fingerings. Follow the printed rhythm and articulations evenly."
     },
     "p18-passage-pouce-guide": {
-      "title": "Theory — Thumb Passage and Wrist Mobility",
-      "summary": "UT–RE–MI–FA diagrams explaining thumb glide under the hand and wrist rotation over the thumb.",
+      "title": "The Thumb Passage (Lateral Wrist Movement)",
+      "summary": "Complete 5-image analysis of passing the thumb smoothly under the hand (C–D–E–F).",
       "theoryBlocks": [
         {
           "kind": "heading",
           "level": 2,
-          "text": "The Thumb Passage and Wrist Mobility"
+          "text": "Mechanics of the Thumb Passage"
         },
         {
           "kind": "paragraph",
-          "text": "Smooth thumb crossing underpins every scale and arpeggio. Study the UT–RE–MI–FA hand positions before playing the drills."
+          "text": "Because passing the thumb under is one of the cornerstones of piano technique, we strongly advise devoting ample time to it. Before studying scales and arpeggios—its most direct applications—students should thoroughly absorb its mechanism so they need only adapt it later."
         },
         {
           "kind": "list",
           "ordered": true,
           "items": [
-            "Slide the thumb quietly under the palm, using the fingers and elbow as pivots (moving toward F as fingers 2 and 3 play D and E).",
-            "Rotate the wrist with the thumb as pivot: as the thumb strikes F, the wrist snaps smoothly back into alignment so finger 2 is ready for G."
+            "At first, these exercises help break down the movement clearly: a) sliding the thumb under the hand with fingers and elbow serving as pivots; b) rotating the wrist with the thumb serving as pivot.",
+            "Practiced regularly thereafter, they serve as true gymnastics for achieving complete mobility of both thumb and wrist."
           ]
         },
         {
-          "kind": "callout",
-          "tone": "tip",
-          "title": "Passing under fingers 3 and 4",
-          "text": "The motion illustrated for crossing under the 3rd finger is identical for the 4th finger. Regular drill builds effortless legato."
+          "kind": "paragraph",
+          "text": "Without such suppleness, there can be no correct thumb passage in a smooth, continuous line. This motion, analyzed below for passing under the 3rd finger, is exactly the same for passing under the 4th finger."
+        },
+        {
+          "kind": "figures",
+          "columns": 2,
+          "items": [
+            {
+              "imagePath": "images/p18-pouce-1-ut.webp",
+              "alt": "Normal hand position on C at the start of the scale",
+              "caption": "C (UT). Normal position of the hand at the start of the scale."
+            },
+            {
+              "imagePath": "images/p18-pouce-2-re.webp",
+              "alt": "Second finger strikes D as the thumb begins sliding underneath",
+              "caption": "D (RÉ). Attack of the 2nd finger. The thumb begins moving under the 2nd finger, gliding very close to the keys with a very slight lateral shift of the wrist to the right."
+            },
+            {
+              "imagePath": "images/p18-pouce-3-mi.webp",
+              "alt": "Third finger strikes E while the thumb continues underneath toward F",
+              "caption": "E (MI). Attack of the 3rd finger. Continuing its glide, the thumb positions itself above F while the wrist accentuates its lateral shift."
+            },
+            {
+              "imagePath": "images/p18-pouce-4-fa-attaque.webp",
+              "alt": "Thumb strikes F while the wrist completes its lateral shift",
+              "caption": "F (FA — strike). The thumb depresses F while the wrist finishes its lateral shift."
+            },
+            {
+              "imagePath": "images/p18-pouce-5-fa-redressement.webp",
+              "alt": "Wrist swiftly straightens with 2nd finger ready above G",
+              "caption": "F (FA — reset). The wrist swiftly straightens back to its normal position, leaving the 2nd finger poised over G."
+            }
+          ]
         }
       ]
     },
@@ -788,31 +879,27 @@
       "summary": "Full expanded Le Déliateur score with verified fingerings. Follow the printed rhythm and articulations evenly."
     },
     "conseils-gammes": {
-      "title": "How to practise scales",
-      "summary": "Memorise the two thumb positions in each scale. They determine the starting finger and the order of the three- and four-finger groups.",
+      "title": "Advice on Practicing Scales",
+      "summary": "Memorization, alternating 3- and 4-finger groups, slow separate-hand legato, and rhythmic grouping.",
       "theoryBlocks": [
         {
           "kind": "heading",
           "level": 2,
-          "text": "Fingering rules in this method"
+          "text": "How to Study Scales"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Every major and minor scale must be memorized thoroughly—like multiplication tables or verb conjugations—so the hand finds its fingering without hesitation."
         },
         {
           "kind": "list",
-          "ordered": true,
+          "ordered": false,
           "items": [
-            "Keep the thumb on white keys.",
-            "When the scale starts on a white key, begin with the right thumb and left little finger. For B major and B minor, start the left hand with finger 4 instead, so the thumb avoids F♯.",
-            "When the scale starts on a black key, place the hand so the thumb plays the first white key that follows.",
-            "Alternate groups of three and four fingers. Reverse the order as needed to keep the thumb off black keys: right hand 123 1234 123 or 1234 123 1234; left hand 321 4321 321."
+            "a) Alternating groups: memorize the regular alternation of 3- and 4-note groups (RH: 1-2-3 / 1-2-3-4; LH: 4-3-2-1 / 3-2-1), noting exceptions like F major and E♭ major to keep the thumb off black keys.",
+            "b) Slow hands separately: play legato at mezzo-piano (mp), listening closely for evenness of tone and a smooth thumb passage.",
+            "c) Hands together: ensure both hands strike each paired note rigorously at the same instant.",
+            "d) Rhythmic grouping: as speed increases, group mentally by 3 or 4 notes to avoid leaning heavily on the thumb."
           ]
-        },
-        {
-          "kind": "paragraph",
-          "text": "Start slowly with hands separate. Play legato at mp, pressing each key fully and sliding the thumb smoothly. When joining hands, strike corresponding notes at exactly the same time."
-        },
-        {
-          "kind": "paragraph",
-          "text": "For an even sound and to avoid leaning on the thumbs, practise groups of three or four notes as shown on printed page 50."
         }
       ]
     },
@@ -1617,31 +1704,27 @@
       "summary": "Full expanded Le Déliateur score with verified fingerings. Follow the printed rhythm and articulations evenly."
     },
     "p51-arpeges-regles-doigtes": {
-      "title": "Theory — General Fingering Rules for Arpeggios",
-      "summary": "Thumb placement rules for right and left hands from the Major/Minor Arpeggio Table.",
+      "title": "Arpeggios — General Fingering Rules",
+      "summary": "Simple thumb-placement rules for right and left hands across major, minor, and seventh arpeggios.",
       "theoryBlocks": [
         {
           "kind": "heading",
           "level": 2,
-          "text": "General Fingering Rules (Tableau des Arpèges)"
-        },
-        {
-          "kind": "paragraph",
-          "text": "To keep thumb crossings consistent across all two-octave triadic arpeggios, Le Déliateur states two simple rules:"
+          "text": "General Fingering Rules"
         },
         {
           "kind": "list",
           "ordered": true,
           "items": [
-            "Right hand: place the thumb (1) on the first white key that appears.",
-            "Left hand: place the thumb (1) on the last white key (or on the first if there is only one)."
+            "In the right hand, place the thumb on the first white key encountered.",
+            "In the left hand, place the thumb on the last white key (or on the first if there is only one)."
           ]
         },
         {
           "kind": "callout",
           "tone": "tip",
-          "title": "Practice note",
-          "text": "All-white-key chords follow the standard triad fingerings. In the arpeggio tables, the left hand plays one octave below the treble-clef notation."
+          "title": "Practice Application",
+          "text": "Apply these anchors across the major, minor, and dominant-seventh arpeggio tables to keep your thumb shifts consistent and natural."
         }
       ]
     },
@@ -2197,14 +2280,6 @@
       "title": "4-note arpeggio · 4 — Fingering B",
       "summary": "Full expanded Le Déliateur score with verified fingerings. Follow the printed rhythm and articulations evenly."
     },
-    "p70.10-arpeges-4-notes-5": {
-      "title": "4-note arpeggio · 5",
-      "summary": "Full expanded Le Déliateur score with verified fingerings. Follow the printed rhythm and articulations evenly."
-    },
-    "p70.11-arpeges-4-notes-6": {
-      "title": "4-note arpeggio · 6",
-      "summary": "Full expanded Le Déliateur score with verified fingerings. Follow the printed rhythm and articulations evenly."
-    },
     "p71.1-staccato": {
       "title": "Staccato",
       "summary": "Full expanded Le Déliateur score with verified fingerings. Follow the printed rhythm and articulations evenly."
@@ -2218,15 +2293,23 @@
       "summary": "Full expanded Le Déliateur score with verified fingerings. Follow the printed rhythm and articulations evenly."
     },
     "p73-variations-sight-reading": {
-      "title": "Variations and sight-reading",
+      "title": "Variants & Sight-Reading Exercise",
+      "summary": "Revisit exercises with printed variants after book page 25 and read notes aloud across clefs.",
       "theoryBlocks": [
         {
-          "kind": "paragraph",
-          "text": "After studying the rhythm and articulation patterns, revisit the exercises with the printed variations. On first sight-reading, say note names aloud, alternating treble and bass clefs."
+          "kind": "heading",
+          "level": 2,
+          "text": "Practicing with Variants"
         },
         {
           "kind": "paragraph",
-          "text": "Once you reach page 25, study the variations, then play the original exercise faster."
+          "text": "Return to these exercises with the printed variants once you have reached book page 25 and studied the rhythmic and articulation patterns. After mastering the variants, play the original form again at a brisker tempo."
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Excellent Sight-Reading Drill",
+          "text": "On your first read-through, name the notes aloud—alternating between treble clef and bass clef."
         }
       ]
     },
@@ -2283,11 +2366,14 @@
       "summary": "Full-piece variation applied across the entire exercise with verified fingerings."
     },
     "p77-advice-plante": {
-      "title": "Advice from Francis Planté",
+      "title": "Advice of the Masters — Francis Planté",
+      "summary": "Solid mechanism is essential because the pianist's touch shapes the piano's tone.",
       "theoryBlocks": [
         {
-          "kind": "paragraph",
-          "text": "For good musical playing, sound technique matters. The pianist’s touch shapes the piano tone, even when the instrument seems dry and uniform."
+          "kind": "callout",
+          "tone": "info",
+          "title": "Francis Planté",
+          "text": "\"To achieve fine musical performance, a solid mechanism is essential. People criticize the piano for dryness and uniformity of timbre… it is the pianist's touch that creates the sound of the piano.\""
         }
       ]
     },
@@ -2532,15 +2618,18 @@
       "summary": "Full-piece variation applied across the entire exercise with verified fingerings."
     },
     "p87-advice-legato": {
-      "title": "Rounded hand and legato",
+      "title": "Advice of the Masters — H. Parent",
+      "summary": "Rounded hand, close attack, and precise key release for a clear, unbroken legato.",
       "theoryBlocks": [
         {
           "kind": "paragraph",
-          "text": "Keep the hand rounded and attack the key from close range. Depress it fully, then lift at the next note to connect the sound in legato."
+          "text": "Keep the hand rounded, attack each key from very close, depress it completely, and lift the finger only at the exact moment the next note sounds so the tones link without interruption (for legato playing)."
         },
         {
-          "kind": "paragraph",
-          "text": "Do not hold keys down longer than necessary, or the sounds will blur together. — H. Parent"
+          "kind": "callout",
+          "tone": "info",
+          "title": "H. Parent",
+          "text": "\"Never leave fingers needlessly depressed inside the keys, so as to avoid blurring the sounds together.\""
         }
       ]
     },
@@ -2577,11 +2666,14 @@
       "summary": "Full-piece variation applied across the entire exercise with verified fingerings."
     },
     "p89-advice-finger-pads": {
-      "title": "Playing with the finger pads",
+      "title": "Advice of the Masters — Isidor Philipp",
+      "summary": "Strike the center of each key with the fleshy fingertip pad, never the fingernail.",
       "theoryBlocks": [
         {
-          "kind": "paragraph",
-          "text": "Keep the hand relaxed and supple above the keyboard. Curve the fingers and strike the center of each key with the fleshy fingertip, not the nail. — Philipp"
+          "kind": "callout",
+          "tone": "info",
+          "title": "Philipp",
+          "text": "\"The hand—always calm and always supple—should hover over the keyboard so that the curved fingers strike the center of each key with their fleshy pad, never with the fingernail.\""
         }
       ]
     },
@@ -2634,11 +2726,14 @@
       "summary": "Full-piece variation applied across the entire exercise with verified fingerings."
     },
     "p91-advice-attentive-study": {
-      "title": "Mindful practice",
+      "title": "Advice of the Masters — Marmontel",
+      "summary": "Even elementary technical studies demand full care and mental concentration.",
       "theoryBlocks": [
         {
-          "kind": "paragraph",
-          "text": "Even elementary technique study needs care and concentration. Mechanical finger motion without attention wastes time. — Marmontel"
+          "kind": "callout",
+          "tone": "info",
+          "title": "Marmontel",
+          "text": "\"One cannot bring too much care and dedication to technical studies, even elementary ones. Moving your fingers mechanically over the keys while your mind is elsewhere is a waste of time.\""
         }
       ]
     },
@@ -2691,11 +2786,14 @@
       "summary": "Full-piece variation applied across the entire exercise with verified fingerings."
     },
     "p93-advice-hand-isolation": {
-      "title": "Hands-separate practice",
+      "title": "Advice of the Masters — Hands Separately",
+      "summary": "Isolate each hand on difficult extensions or contractions and keep key attacks uniform.",
       "theoryBlocks": [
         {
-          "kind": "paragraph",
-          "text": "When a stretch or contraction is difficult, practise each hand separately. Aim for the same touch with every finger, so that both your playing and the sound are even."
+          "kind": "callout",
+          "tone": "info",
+          "title": "Advice of the Masters",
+          "text": "\"Whenever an extension or contraction poses difficulty, practice each hand separately. Make sure every finger attacks its key with equal uniformity—that is how you attain evenness of playing and tone.\""
         }
       ]
     },
@@ -2764,11 +2862,14 @@
       "summary": "Full-piece variation applied across the entire exercise with verified fingerings."
     },
     "p95-advice-weak-fingers": {
-      "title": "Strengthening weaker fingers",
+      "title": "Advice of the Masters — Paul Loyonnet",
+      "summary": "Strengthen the 4th and 5th fingers without brutality: 'knead' the keyboard rather than striking it.",
       "theoryBlocks": [
         {
-          "kind": "paragraph",
-          "text": "While working on technique, keep giving more strength to the weaker fingers, the fourth and fifth, and lift them high. Never strike the keys: strength does not mean forceful blows. In a sense, you must knead the keyboard. — Paul Loyonnet"
+          "kind": "callout",
+          "tone": "info",
+          "title": "Paul Loyonnet",
+          "text": "\"When practicing technique, constantly think of strengthening the weakest fingers—the 4th and 5th—raising them high. Yet never strike harshly at the notes: strength does not mean brutality. Think rather of 'kneading' the keyboard.\""
         }
       ]
     },
@@ -2821,11 +2922,14 @@
       "summary": "Full-piece variation applied across the entire exercise with verified fingerings."
     },
     "p98-advice-difficult-extensions": {
-      "title": "Difficult stretches",
+      "title": "Difficult Extensions — Caution",
+      "summary": "Work wide stretches slowly and without tension; stop at the very first sign of fatigue.",
       "theoryBlocks": [
         {
-          "kind": "paragraph",
-          "text": "Practise difficult stretches slowly and without tension. Stop at the first sign of fatigue."
+          "kind": "callout",
+          "tone": "note",
+          "title": "Various Extensions",
+          "text": "Because the following three exercises involve demanding stretches, practice them only slowly and without tension. Stop at the first sign of fatigue."
         }
       ]
     },
@@ -2882,11 +2986,14 @@
       "summary": "Full-piece variation applied across the entire exercise with verified fingerings."
     },
     "p101-advice-light-touch": {
-      "title": "A light touch",
+      "title": "Advice of the Masters — Raoul Pugno",
+      "summary": "Keep strong fingers from dropping like clubs; let the hand stay free and feather-light.",
       "theoryBlocks": [
         {
-          "kind": "paragraph",
-          "text": "Strong fingers must not strike the keys like clubs. Keep the hand free and the touch feather-light."
+          "kind": "callout",
+          "tone": "info",
+          "title": "Raoul Pugno",
+          "text": "\"Strong fingers must never drop onto the keys like a club. The hand should remain free, as light as a feather.\""
         }
       ]
     },
@@ -2993,6 +3100,276 @@
     "p105.11-memoire-20": {
       "title": "Memory exercise · 20",
       "summary": "Full expanded Le Déliateur score with verified fingerings. Follow the printed rhythm and articulations evenly."
+    },
+    "p11-advice-lavignac": {
+      "title": "Reviewing Variants & Advice from A. Lavignac",
+      "summary": "Revisit earlier exercises with their small-note variants and make slow attentive practice a habit.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Revisit Exercises with Small-Note Variants"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Now that you are comfortable with numerous combinations of rhythms and articulations, it will be very useful to revisit the earlier exercises (from page 4 onward) using the variants printed in small notes."
+        },
+        {
+          "kind": "callout",
+          "tone": "info",
+          "title": "Advice of the Masters — A. Lavignac",
+          "text": "\"Make a habit of practicing slowly; resist the temptation to race through scales or fast passages… Always listen to yourself and seek fine tone quality.\""
+        }
+      ]
+    },
+    "p14-advice-diemer": {
+      "title": "Advice of the Masters — Diémer",
+      "summary": "Train tactile keyboard geography by avoiding looking down at the keys.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Playing Without Looking at the Keyboard"
+        },
+        {
+          "kind": "callout",
+          "tone": "info",
+          "title": "Advice of the Masters — Diémer",
+          "text": "\"Practice these exercises while avoiding looking at the keyboard as much as possible: through frequent repetition of the same intervals, the fingers will grow accustomed to finding them securely and easily on their own.\""
+        }
+      ]
+    },
+    "p15-part2-wrist-intro": {
+      "title": "Part Two — Wrist Movements",
+      "summary": "Moving from finger training with a passive wrist to vertical and lateral wrist motions.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Vertical and Lateral Wrist Movements"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Following Part One—devoted to finger training while the wrist and arm remained passive—we now turn to the distinct movements of the wrist: vertical and lateral."
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            "Vertical movements let you vary attack and tone color, bringing ease and security to your playing.",
+            "Lateral movements, which cannot be emphasized enough, are vital for every hand-position shift—especially passing the thumb under."
+          ]
+        },
+        {
+          "kind": "paragraph",
+          "text": "Arm movements requiring special attention will be studied alongside the exercises where they naturally arise."
+        }
+      ]
+    },
+    "p44-gammes-fusees-chromatiques-guide": {
+      "title": "Rocket Scales & Chromatic Preparation",
+      "summary": "Vary attacks and dynamics without sacrificing evenness, and learn both main chromatic fingerings.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Rocket Scales — Attacks, Dynamics, and Control"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Next, study these scales with varied attacks: Legato (slowly), finger Staccato (at a moderate tempo), and Leggierissimo (rapidly); and with varied dynamics: f, p, pp, pp < f, f > pp, pp < f > pp, f > pp < f, and so on."
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Speed Under Control",
+          "text": "Build greater and greater speed, but never at the expense of regularity and evenness. Just as a driver must always remain master of the car, a pianist must always remain master of the fingers and match speed to current control."
+        },
+        {
+          "kind": "heading",
+          "level": 3,
+          "text": "Chromatic Scales"
+        },
+        {
+          "kind": "paragraph",
+          "text": "It is good practice to study both primary chromatic scale fingerings almost simultaneously."
+        }
+      ]
+    },
+    "p47-arpeges-intro": {
+      "title": "Introduction to Arpeggios",
+      "summary": "Applying an amplified thumb-passage motion and isolating wide spans.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "The Thumb Passage in Arpeggios"
+        },
+        {
+          "kind": "paragraph",
+          "text": "The motion of passing the thumb under is exactly the same as in scales, only wider in amplitude."
+        },
+        {
+          "kind": "callout",
+          "tone": "note",
+          "title": "Wide Extensions",
+          "text": "For large hands only — practice each hand separately without tension."
+        }
+      ]
+    },
+    "p57-doubles-notes-tierces-guide": {
+      "title": "Preparation for Scales in Thirds",
+      "summary": "Strictly simultaneous attacks, jerk-free shifts, and practicing both fingerings a) and b).",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Double Notes — Preparing Thirds"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Begin very slowly with a decisive finger attack. Make sure both notes of each third sound strictly together."
+        },
+        {
+          "kind": "list",
+          "ordered": true,
+          "items": [
+            "Avoid jerks during hand-position shifts: 5/3 → 3/1 and 5/3 → 2/1.",
+            "Practice exercises 1, 2, and 3a: first with fingering a), then with fingering b)."
+          ]
+        }
+      ]
+    },
+    "p63-doubles-notes-chromatiques-guide": {
+      "title": "Chromatic Scales in Thirds and Fourths",
+      "summary": "Thumb and index gliding aided by lateral wrist shift and subtle hand inclination.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Achieving Seamless Legato in Chromatic Double Notes"
+        },
+        {
+          "kind": "paragraph",
+          "text": "The fingering recommended here for chromatic scales in thirds and fourths—with gliding of the index finger and thumb—is made easier by a lateral shift of the wrist, assisted by a slight tilt of the hand in the direction of the scale: to the right ascending, to the left descending."
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "True Legato",
+          "text": "When executed smoothly, this fingering produces a seamless legato."
+        }
+      ]
+    },
+    "p65-doubles-notes-staccato-octaves-guide": {
+      "title": "Staccato Double Notes & Octaves",
+      "summary": "Small-hand adaptation and progressing from light wrist octaves to firm forearm octaves.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Staccato Double Notes (Small Hands)"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Players with smaller hands who are not yet ready for octaves will benefit from studying these two exercises as indicated for nos. 8 and 9."
+        },
+        {
+          "kind": "heading",
+          "level": 3,
+          "text": "Practicing Octaves"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Start pp and leggiero from the wrist. Gradually increase the volume by involving the forearm more and more, allowing the wrist to firm up until wrist and forearm move as a single cohesive unit at f."
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Octave Scales",
+          "text": "Practice octave scales in every major and minor key: 1) pp, leggierissimo, from the wrist; 2) f, detached, from the forearm—using the 4th finger on black keys whenever hand span allows."
+        }
+      ]
+    },
+    "p67-octaves-liees-guide": {
+      "title": "Legato Octaves",
+      "summary": "Gliding smoothly with outer-hand weight (4th–5th fingers) and a light supple thumb.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Connecting Octaves Smoothly"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Since absolute legato is impossible in octave scales, glide as smoothly as possible from one octave to the next with the help of a very slight lateral wrist shift."
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": "Weight Balance",
+          "text": "Balance the weight of the hand toward the outer edge (4th and 5th fingers), keeping the thumb light and as supple as possible."
+        }
+      ]
+    },
+    "p69-deplacements-accords-guide": {
+      "title": "Leaps, Chords, Staccato & Legatissimo",
+      "summary": "Lateral momentum for leaps, body weight for chords, plus Chopin–Van de Velde Staccato and Legatissimo.",
+      "theoryBlocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Rapid Leaps (Déplacements)"
+        },
+        {
+          "kind": "paragraph",
+          "text": "To give rapid leaps more momentum, combine an up-and-down forearm motion with a purely lateral wrist glide—left to right or right to left according to the direction of travel."
+        },
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Playing Chords"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Attack from fairly close with a supple arm, placing the hand directly over the next chord during each rest. Lift shoulders and arms slightly before each chord to harness body weight naturally. Listen closely for a full, 'round' sound free of harshness."
+        },
+        {
+          "kind": "callout",
+          "tone": "note",
+          "title": "Small Hands",
+          "text": "Smaller hands can practice the same principle by omitting the lowest note, letting the left hand play just an octave below."
+        },
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "Chopin–Van de Velde System (Continued)"
+        },
+        {
+          "kind": "list",
+          "ordered": true,
+          "items": [
+            "2°. STACCATO: Strike each note with a quick, precise snap of the finger aided by a very slight wrist motion, keeping the arm steady yet completely supple. Championed by Chopin, staccato study combats heaviness and equalizes finger strength by overcoming the natural weakness of the 4th and 5th fingers.",
+            "3°. LEGATISSIMO (very closely linked): Keep the fingers very close to the keys and glide, so to speak, from note to note evenly and without any jolt."
+          ]
+        }
+      ]
+    },
+    "p70.10-arpeges-4-notes-5-a": {
+      "title": "4-note arpeggio · 5 (a — Right hand only)",
+      "summary": "Full expanded Le Déliateur score with verified fingerings. Follow the printed rhythm and articulations evenly. (Right hand only)"
+    },
+    "p70.10-arpeges-4-notes-5-b": {
+      "title": "4-note arpeggio · 5 (b — Left hand only)",
+      "summary": "Full expanded Le Déliateur score with verified fingerings. Follow the printed rhythm and articulations evenly. (Left hand only)"
+    },
+    "p70.11-arpeges-4-notes-6-a": {
+      "title": "4-note arpeggio · 6 (a — Right hand only)",
+      "summary": "Full expanded Le Déliateur score with verified fingerings. Follow the printed rhythm and articulations evenly. (Right hand only)"
+    },
+    "p70.11-arpeges-4-notes-6-b": {
+      "title": "4-note arpeggio · 6 (b — Left hand only)",
+      "summary": "Full expanded Le Déliateur score with verified fingerings. Follow the printed rhythm and articulations evenly. (Left hand only)"
     }
   },
   "scoreText": {

@@ -110,6 +110,32 @@
           ]
         },
         {
+          "kind": "heading",
+          "level": 2,
+          "text": "Vom Spinett zum Pianoforte"
+        },
+        {
+          "kind": "figures",
+          "columns": 3,
+          "items": [
+            {
+              "imagePath": "images/p04-epinette.svg",
+              "alt": "Polygonales Spinett des 16. Jahrhunderts mit einer Klaviatur und Schallloch-Rosette",
+              "caption": "Das Spinett (1564): ein Resonanzboden aus Weichholz, bespannt mit Metallsaiten (eine pro Ton), die jeweils von einem über die Taste ausgelösten Federkiel angerissen werden."
+            },
+            {
+              "imagePath": "images/p04-clavecin.svg",
+              "alt": "Zweimanualiges Cembalo des 18. Jahrhunderts mit geschwungenem Korpus und aufgeklapptem Deckel",
+              "caption": "Das Cembalo (18. Jh.): in Flügelform mit einem Umfang von 5 Oktaven, oft reich bemalt und zuweilen mit zwei Manualen; 2–3 Saiten pro Ton, angerissen von Rabenkiel oder Leder."
+            },
+            {
+              "imagePath": "images/p04-pianoforte.svg",
+              "alt": "Frühes Tafelklavier (Pianoforte) mit abgestütztem Deckel, Hammermechanik und drei Pedalen",
+              "caption": "Das Pianoforte: aus dem Italienischen piano (leise) und forte (laut). Die Saiten werden von Hämmern angeschlagen statt gezupft – die entscheidende Erfindung, die bis in unser modernes Klavier weiterlebt."
+            }
+          ]
+        },
+        {
           "kind": "callout",
           "tone": "tip",
           "title": "Eine Botschaft von Méthode Rose",
